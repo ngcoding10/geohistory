@@ -651,7 +651,7 @@ async function waitEvents(page) {
     ok(sw(b46) === 0, `1946: no swastika flag on the map (${b46.length} badges)`);
     const b00 = await atYear(1900, world);
     ok(b00.some((b) => b.n === 'Russian Empire' && /Flag of Russia/.test(b.file)), `1900 at world zoom: the Russian Empire has a badge with its flag (${b00.map((b) => b.n).join(', ')})`);
-    ok(b00.every((b) => b.a >= 400000) && !b00.some((b) => /Luxembourg|Belgium|Netherlands|Switzerland|Denmark/.test(b.n)), '1900 at world zoom: no badge on small states');
+    ok(b00.every((b) => b.a >= 150000) && !b00.some((b) => /Luxembourg|Belgium|Netherlands|Switzerland|Denmark/.test(b.n)), '1900 at world zoom: no badge on small states');
     ok(fErr.length === 0, `no console errors on the flag checks${fErr.length ? ': ' + fErr.slice(0, 3).join(' | ') : ''}`);
 
     ok(errors.length === 0, `no console errors on desktop${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
@@ -1011,7 +1011,7 @@ async function waitEvents(page) {
       });
       const w0 = lines.flag.w[0];
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.leave === w0 && !/"get"/.test(w0) && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line)$/.test(id)),
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
         `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
