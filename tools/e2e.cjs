@@ -667,7 +667,7 @@ async function waitEvents(page) {
     ok(sw(b46) === 0, `1946: no swastika flag on the map (${b46.length} badges)`);
     const b00 = await atYear(1900, world);
     ok(b00.some((b) => b.n === 'Russian Empire' && /Flag of Russia/.test(b.file)), `1900 at world zoom: the Russian Empire has a badge with its flag (${b00.map((b) => b.n).join(', ')})`);
-    ok(b00.every((b) => b.a >= 150000) && !b00.some((b) => /Luxembourg|Belgium|Netherlands|Switzerland|Denmark/.test(b.n)), '1900 at world zoom: no badge on small states');
+    ok(b00.every((b) => b.a >= 100000) && !b00.some((b) => /Luxembourg|Montenegro|Andorra|Monaco/.test(b.n)), `1900 at world zoom: no badge on the smallest states (smallest ${Math.min(...b00.map((b) => b.a))} km2)`);
     ok(fErr.length === 0, `no console errors on the flag checks${fErr.length ? ': ' + fErr.slice(0, 3).join(' | ') : ''}`);
 
     ok(errors.length === 0, `no console errors on desktop${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);

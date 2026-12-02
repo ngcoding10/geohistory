@@ -222,7 +222,7 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'us-flash', type: 'line', source: 'us', filter: NONE, layout: { 'line-join': 'round' },
       paint: { 'line-color': c.us, 'line-width': 2, 'line-opacity': 0, 'line-opacity-transition': { duration: 0 } } });
 
-    // war: the land where this year's shown battles were fought, edged in red (a slow pulse at rest)
+    // war: the land where this year's shown battles were fought, edged in red
     this._warCol = this.dark ? '#ff6b57' : '#d9261c';
     m.addLayer({ id: 'war-glow', type: 'line', source: 'tA', filter: NONE, layout: { 'line-join': 'round', visibility: 'none' },
       paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 3, 7), 'line-blur': zoomIn(1, 6, 2, 4), 'line-opacity': 0.25,
@@ -1224,12 +1224,10 @@ export class HistoryMap extends EventTarget {
       m.setFilter(id, gs.length ? ['in', ['get', 'k'], ['literal', gs]] : NONE);
       m.setLayoutProperty(id, 'visibility', gs.length ? 'visible' : 'none');
     }
-    // a slow, subtle pulse of the red glow, at rest only (it repaints the map)
+    // the red glow is steady: a pulse kept the whole map redrawing every frame while nothing changed
     clearInterval(this._pulse);
-    if (gs.length && !this._travel && !reduceMotion()) {
-      let hi = false;
-      this._pulse = setInterval(() => { hi = !hi; if (m.getLayer('war-glow')) m.setPaintProperty('war-glow', 'line-opacity', hi ? 0.35 : 0.15); }, 1200);
-    } else m.setPaintProperty('war-glow', 'line-opacity', 0.25);
+    this._pulse = null;
+    m.setPaintProperty('war-glow', 'line-opacity', 0.25);
   }
 
   selectPolity(k) { this.selK = k; this.selG = null; this._sel(); }
