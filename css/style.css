@@ -867,7 +867,6 @@ p.lead.century, .ctx-glance .ctx-body > p:first-child { font: 400 15.5px/1.6 var
 .tn { display: flex; align-items: center; gap: 10px; min-width: 0; padding: 10px 12px; border-radius: 12px; background: var(--paper-2); border: 1px solid transparent; color: var(--ink); text-align: left; }
 button.tn:hover { background: var(--accent-soft); }
 .tn-flag { flex: none; height: 30px; width: auto; max-width: 54px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(15, 20, 28, .16); object-fit: cover; }
-.tn-sw { flex: none; width: 30px; height: 30px; border-radius: 8px; box-shadow: inset 0 0 0 1px rgba(15, 20, 28, .14); }
 .tn-text { min-width: 0; display: flex; flex-direction: column; }
 .tn-lbl { font: 600 11px/1.3 var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); }
 .tn-name { font: 700 14px/1.25 var(--sans); overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }

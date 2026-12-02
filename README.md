@@ -103,9 +103,9 @@ cannot keep up with.
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
-a state is the same thin line in one colour (white by day, near-black at night; 0.9 px at world zoom to 2 px
-zoomed in), whatever lies beyond it; lines inside an empire are the same line, thinner, zoomed in only; the coast
-is one soft line. Under a state's name is its own flag in the year shown, large (26 px high at world zoom, up to
+a state is the same white line with round joins (1.5 px at world zoom to 3.2 px zoomed in, in both themes),
+whatever lies beyond it; lines inside an empire are the same line, thinner, zoomed in only; the coast is drawn in
+the same white, a little thinner. A state with no recorded flag shows none, on the map or in its panel. Under a state's name is its own flag in the year shown, large (26 px high at world zoom, up to
 about 32 px zoomed in, with rounded corners and a white frame; images from `data/flags/b/`, loaded one by one for
 the states that show one). After the name comes a small flag of the country that land is today, where that is
 another country: the Soviet Union's name is followed by Russia's flag, the Belgian Congo's by the Democratic
@@ -144,22 +144,22 @@ names.
 **Lines: one rule for the whole map** (`js/outline.js`, rounds 15 and 16). Each edge of each state's outline is
 classed by what lies just beyond it (a point a little outside the middle of the edge): another state, land of no
 state (the sea, peoples, unclaimed land) or another part of the same empire. Since round 16 the first two are
-drawn alike, as one thin line in one colour (white by day, near-black at night), so a border never changes
-weight or colour along its way; the sea layer lies above and covers the outer half of a line that runs along the
-coast, and the coast itself is one soft blue-grey line. Lines between the parts of an empire are the same line,
+drawn alike, as one white line with round joins, so a border never changes weight or colour along its way; the
+sea layer lies above and covers the outer half of a line that runs along the coast, and the coast itself is the
+same white, a little thinner. Lines between the parts of an empire are the same line,
 thinner and a little fainter, and show only when zoomed in; peoples get a light hairline when zoomed in. (Round
 15 drew borders between states as a heavy black line and a state's other edges as a thin grey one, which read as
-two kinds of border.) The outlines are simplified by MapLibre per zoom to 0.9 screen pixels: about 2,200 instead
-of 9,900 vertices of state outlines at world zoom, and the same as the data from zoom 5. Neighbours are
+two kinds of border.) The outlines are simplified by MapLibre per zoom to 1.4 screen pixels (0.9 in round 15), which takes the small
+wobbles out of a border at world zoom; they are the same as the data from about zoom 5. Neighbours are
 simplified one by one (MapLibre has no shared topology), so they can part by up to about a pixel, all of it under
 the border line. Pieces under about one square pixel are left out at each zoom, and the outline of a piece under
 20 square pixels is not drawn, so specks are not blots.
 
 **Badge = the flag at the time.** A flag under each state's name, drawn from the panel images in
 `data/flags/b/` into a rounded card with a white frame (`js/flags.js` `ensureBadgeImages`; the sprite sheets
-`data/flags/s*.png` of earlier rounds are no longer loaded). A badge shows once its state covers about 50 by 50
-pixels; at world zoom only the largest powers have one (at most 6, 12 and 30 below zoom 2, 3 and 3.2), and more
-as you zoom in. Badges are placed by MapLibre's symbol collision after the names and after an invisible block at
+`data/flags/s*.png` of earlier rounds are no longer loaded). A badge shows once its state covers about 30 by 30
+pixels; at world zoom the larger states have one (at most 18, 45 and 90 below zoom 2, 3 and 3.2), and more as
+you zoom in. Badges are placed by MapLibre's symbol collision after the names and after an invisible block at
 each war marker, so a badge never covers a name or a marker; one that would is not drawn. An empire shows its
 ruling state's flag at world zoom and its parts' own flags (colonies) when zoomed in. Badges hide while the years
 run and come back when the map rests. The panel of a territory or empire shows the flag larger, with its name,

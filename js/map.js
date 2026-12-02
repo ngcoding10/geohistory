@@ -16,10 +16,10 @@ export const isDark = () => document.documentElement.dataset.theme === 'dark'
   || (document.documentElement.dataset.theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
 
 const COLORS = {
-  light: { sea: '#cfe2f0', seaLine: '#9dbdd2', lake: '#d9e9f4', land: '#f0eee8', line: '#ffffff', inner: '#ffffff', edge: '#7f9fb5', uline: '#b3ac9c',
+  light: { sea: '#cfe2f0', seaLine: '#9dbdd2', lake: '#d9e9f4', land: '#f0eee8', line: '#ffffff', inner: '#ffffff', edge: '#ffffff', uline: '#b3ac9c',
     text: '#111111', textPart: '#111111', textUnder: '#4a4a4a', textSea: '#7d9bb0',
     us: '#3d4652', modern: '#1d4f91', sel: '#111827', marker: '#ffffff', cluster: '#1f2937', clusterText: '#ffffff' },
-  dark: { sea: '#17222e', seaLine: '#2c4257', lake: '#1b2937', land: '#2a2f38', line: '#0d131a', inner: '#0d131a', edge: '#4b6478', uline: '#5b6470',
+  dark: { sea: '#17222e', seaLine: '#2c4257', lake: '#1b2937', land: '#2a2f38', line: '#f4f7fa', inner: '#f4f7fa', edge: '#f4f7fa', uline: '#5b6470',
     text: '#f4f4f4', textPart: '#f4f4f4', textUnder: '#c2c8d0', textSea: '#5b7389',
     us: '#e8edf4', modern: '#9cc3ef', sel: '#ffffff', marker: '#10161d', cluster: '#f3f5f8', clusterText: '#1b2430' },
 };
@@ -40,13 +40,13 @@ const Z_PEOPLES = 3.4;         // above this zoom peoples are drawn one by one i
 // day, near-black at night), BORDER_W wide, whatever lies beyond it: another state, land of no state or the sea
 // (there the sea covers its outer half). Lines inside an empire are the same line, thinner, zoomed in only. The
 // coast is one soft line of EDGE_W; peoples a light hairline, zoomed in only.
-const BORDER_W = ['interpolate', ['linear'], ['zoom'], 1, 0.9, 4, 1.4, 7, 2];
-const EDGE_W = ['interpolate', ['linear'], ['zoom'], 1, 0.6, 6, 1.1];
+const BORDER_W = ['interpolate', ['linear'], ['zoom'], 1, 1.5, 4, 2.3, 7, 3.2];
+const EDGE_W = ['interpolate', ['linear'], ['zoom'], 1, 1, 4, 1.5, 7, 2];
 // Outlines are simplified by MapLibre per zoom to about this many screen pixels (tile pixels of 512): the borders
 // are as detailed as the data when zoomed in and smooth at world zoom. Pieces smaller than this squared are
 // left out at that zoom (fill and line), and the outline of a piece smaller than SPECK square pixels on screen
 // is not drawn (a fat outline round a speck reads as a blot).
-const TOLERANCE = 0.9;
+const TOLERANCE = 1.4;
 const SPECK = 20;
 const EDGE_OP = 0.9;
 /** A line opacity that is `on(z)` at zoom z, and 0 for the outline of a piece under SPECK square pixels. */
@@ -176,7 +176,7 @@ export class HistoryMap extends EventTarget {
       m.addLayer({ id: 'open' + id, type: 'line', source: 't' + id, filter: ol('o'), layout: { 'line-join': 'round', 'line-cap': 'round' },
         paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'inner' + id, type: 'line', source: 't' + id, filter: ol('i'), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
-        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': zoomIn(Z_SPLIT, 7, 0.7, 1.3), 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': zoomIn(Z_SPLIT, 7, 1.1, 1.8), 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'bord' + id, type: 'line', source: 't' + id, filter: ol('b'), layout: { 'line-join': 'round', 'line-cap': 'round' },
         paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
     }
@@ -235,10 +235,10 @@ export class HistoryMap extends EventTarget {
     // the sea, above everything that is filled: one coastline for all sources
     m.addSource('sea', { type: 'geojson', data: EMPTY, tolerance: 0.02 });   // nearly unsimplified: the cells the sea is stored in must meet without gaps
     m.addLayer({ id: 'sea', type: 'fill', source: 'sea', paint: { 'fill-color': c.sea, 'fill-antialias': false } });
-    m.addSource('coast', { type: 'geojson', data: EMPTY, tolerance: 0.15 });
+    m.addSource('coast', { type: 'geojson', data: EMPTY, tolerance: 1 });
     m.addLayer({ id: 'coast-glow', type: 'line', source: 'coast', layout: { 'line-join': 'round' },
       paint: { 'line-color': c.seaLine, 'line-width': zoomIn(1, 6, 3, 9), 'line-blur': zoomIn(1, 6, 2.5, 7), 'line-opacity': this.dark ? 0.5 : 0.4 } });
-    m.addLayer({ id: 'coast', type: 'line', source: 'coast', layout: { 'line-join': 'round' },
+    m.addLayer({ id: 'coast', type: 'line', source: 'coast', layout: { 'line-join': 'round', 'line-cap': 'round' },
       paint: { 'line-color': c.edge, 'line-width': EDGE_W, 'line-opacity': EDGE_OP } });   // the same line as a state's edge towards no state
     m.addSource('lakes', { type: 'geojson', data: EMPTY });
     m.addLayer({ id: 'lakes', type: 'fill', source: 'lakes', paint: { 'fill-color': c.lake, 'fill-outline-color': this.dark ? '#4b5d66' : '#7f979f' } });
@@ -1233,7 +1233,7 @@ export class HistoryMap extends EventTarget {
     const z = Math.round(this.map.getZoom() * 4) / 4;
     if (z === this._bz || !this._badges) return;
     this._bz = z;
-    const cap = z < 2 ? 6 : z < 3 ? 12 : 30;     // at world zoom only the largest powers
+    const cap = z < 2 ? 18 : z < 3 ? 45 : 90;     // at world zoom the larger states
     const fs = this._badges.filter((f) => f.properties.zm <= z && (z >= Z_SPLIT || f.properties.re < cap));
     this.badgeCount = fs.length;
     const tok = (this._badgeTok = (this._badgeTok || 0) + 1);

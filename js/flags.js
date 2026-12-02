@@ -111,7 +111,7 @@ export function ensureBadgeImages(map, features) {
   }));
 }
 
-const MIN_PX2 = 2600;     // a badge shows once the state covers about 50 by 50 pixels
+const MIN_PX2 = 900;      // a badge shows once the state covers about 30 by 30 pixels
 /** Badge points for a prepared map document: [{type:'Feature', ...}] with properties
  *  id (image), k ('s' state, 'e' empire at world zoom, 'p' part when zoomed in), a (area), zm (smallest
  *  zoom at which the state is large enough), r (rank by area among the badges of its zoom range). */
@@ -185,5 +185,5 @@ export async function flagBlock(name, year, { label = null } = {}) {
         h('p.note', null, h('a', { href: commonsUrl(e.file), target: '_blank', rel: 'noopener' }, 'Wikimedia Commons'), ` · ${e.lic}${e.by ? ', ' + e.by : ''}`)));
     return box;
   }
-  return h('p.note.noflag', null, `No flag is recorded for ${label || name} in ${formatYear(year)}. Many states before modern times had none.`);
+  return null;   // no flag recorded: nothing is shown
 }

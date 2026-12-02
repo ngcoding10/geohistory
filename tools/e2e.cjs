@@ -625,7 +625,7 @@ async function waitEvents(page) {
     const world = { center: [40, 35], zoom: 1.6 };
     const b50 = await atYear(1950, world);
     ok(b50.some((b) => b.n === 'Soviet Union' && /Soviet Union/.test(b.file)), `1950 at world zoom: the Soviet Union has a badge with the Soviet flag (${b50.length} badges: ${b50.slice(0, 6).map((b) => b.n).join(', ')})`);
-    ok(b50.length <= 12 && b50.every((b) => b.a >= 400000), `1950 at world zoom: badges only on large states, at most 12 (${b50.length}; smallest ${Math.min(...b50.map((b) => b.a))} km2)`);
+    ok(b50.length >= 6 && b50.length <= 45 && b50.every((b) => b.a >= 150000), `1950 at world zoom: the larger states carry their flag, at most 45 (${b50.length}; smallest ${Math.min(...b50.map((b) => b.a))} km2)`);
     const nb = await fp.evaluate(() => {
       const d = window.__geo.state.snapDoc; let pairs = 0, bad = 0, min = 9;
       for (const [i, js] of d.adj) for (const j of js) {
@@ -1013,10 +1013,10 @@ async function waitEvents(page) {
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.leave === w0 && !/"get"/.test(w0) && lines.flag.op === lines.plain.op && lines.old.length === 0
         && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
-      ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol !== lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
-        `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is its own soft line (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
+      ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
+        `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
       ok(lines.inner[0] >= 2.5 && lines.inner[1] === lines.bcol, `lines between the parts of an empire are the same line, thinner, and shown only when zoomed in (from zoom ${lines.inner[0]}, ${lines.inner[1]})`);
-      ok(lines.tol === 0.9 * 16 && lines.uline !== '#111111' && lines.udash == null, `borders are simplified to 0.9 screen pixels by zoom (tolerance ${lines.tol} tile units); peoples get a light hairline (${lines.uline})`);
+      ok(Math.abs(lines.tol - 1.4 * 16) < 1e-6 && lines.uline !== '#111111' && lines.udash == null, `borders are simplified to 1.4 screen pixels by zoom (tolerance ${lines.tol} tile units); peoples get a light hairline (${lines.uline})`);
       // the pixels: black next to beige land (peoples, no state) in the South America and Sahel views
       const beige = async (c, z) => {
         await pg.evaluate(([c, z]) => { const m = window.__geo.map.map; m.jumpTo({ center: c, zoom: z });

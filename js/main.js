@@ -947,12 +947,11 @@ async function renderSelection() {
 /** Then and today, at the top of a territory or empire panel: the state's own flag in the year shown beside its
  *  name, and the flag and name of the country that holds most of that land now (data/flags/colors.json; the
  *  full list by overlap is the "Today this is" line further down). `flagName`: the map state whose flag it is. */
-function thenNow(name, flagName, pk, color) {
+function thenNow(name, flagName, pk) {
   const iso = modernOf(pk);
   const f = flagName ? flagFor(flagName, state.year) : null;
   const then = h('div.tn', null,
-    f ? h('img.tn-flag', { src: dataUrl(`flags/b/${f.id}.png`), alt: `Flag of ${flagName} in ${formatYear(state.year)}` })
-      : h('span.tn-sw', { style: `background:${color || 'var(--line-2)'}`, title: 'No flag is recorded for this year: its colour on the map', 'aria-hidden': 'true' }),
+    f ? h('img.tn-flag', { src: dataUrl(`flags/b/${f.id}.png`), alt: `Flag of ${flagName} in ${formatYear(state.year)}` }) : null,   // no flag recorded: none shown
     h('span.tn-text', null, h('span.tn-lbl', null, `In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
   const mn = iso && nowName(iso);
   if (!mn || state.year >= 2010) return h('div.thennow.solo', null, then);
@@ -1001,7 +1000,7 @@ async function selectionHeader(s) {
     else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state in Cliopatria: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
     else facts.append(h('dt', null, 'Map'), h('dd', null, `Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? ', approximate' : ''}`));
     box.append(facts);
-    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
+    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
     for (const o of occupiedNow(s.name)) box.append(occupationNote(o));
     box.append(await successionBlock(s.name), todayBlock(s));
     try {
@@ -1081,7 +1080,7 @@ async function selectionHeader(s) {
     const coreName = coreP?.n || (e.core || [])[0];
     const grp = doc?.groups?.[(coreP || drawn[0]?.p)?.g];
     if (grp?.pk) box.insertBefore(thenNow(s.name, coreName, grp.pk, (coreP || drawn[0]?.p)?.color), facts);
-    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
+    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
     box.append(h('p.note', null, 'At world zoom the parts are drawn as one power. Zoom in to see each part, or choose one below.'));
     if (drawn.length) {
       box.append(h('h2', null, `Parts on the map in ${formatYear(state.year)}`));
