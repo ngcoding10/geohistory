@@ -557,7 +557,7 @@ async function waitEvents(page) {
     await page.waitForFunction(() => /Battle/.test(document.querySelector('#panelBody .kicker')?.textContent || ''), null, { timeout: 30000 });
     const btText = await page.locator('#panelBody').innerText();
     ok(/Part of/i.test(btText) && (await page.evaluate(() => window.__geo.state.year)) === 1916, `clicking a battle marker opens it in 1916 with its war ("${btName.slice(0, 60)}")`);
-    ok(await page.locator('#key .key-toggle').isVisible() && /present-day successor|today's country's flag/.test(await page.locator('#key').innerText()) && /Badge = the flag at the time/.test(await page.locator('#key').innerText()) && /Occupied/.test(await page.locator('#key').innerText()), 'the map key is visible and explains states, empires, occupation, war and events');
+    ok(await page.locator('#key .key-toggle').isVisible() && /One solid colour per state/.test(await page.locator('#key').innerText()) && /Large flag under a name = the state's own flag in that year/.test(await page.locator('#key').innerText()) && /Occupied/.test(await page.locator('#key').innerText()), 'the map key is visible and explains states, empires, occupation, war and events');
     await page.locator('#key input[type=checkbox]').uncheck();
     await page.waitForTimeout(500);
     ok(await page.evaluate(() => [...document.querySelectorAll('.warwrap')].every((e) => getComputedStyle(e).display === 'none') && window.__geo.map.map.getLayoutProperty('war-edge', 'visibility') === 'none'), 'the key turns the war layer off');
