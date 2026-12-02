@@ -1,5 +1,5 @@
 // Builds the map label glyphs (fonts/<stack>/<range>.pbf, the signed-distance-field format MapLibre reads)
-// from the Source Sans 3 web fonts in fonts/src (Adobe, SIL Open Font License; the @fontsource/source-sans-3
+// from the Inter web fonts in fonts/src (The Inter Project Authors, SIL Open Font License; the @fontsource/inter
 // files), by drawing every character in headless Chromium. One stack per role on the map:
 //   "Atlas Sans Bold"          states, empires and the parts of empires (bold black, no halo)
 //   "Atlas Sans Semibold"      (earlier: empires and major powers; kept for older cached pages)
@@ -20,7 +20,7 @@ const UR = {
   greek: 'U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF',
   latin: 'U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD',
 };
-const ss = (w, style) => (s) => `source-sans-3-${s}-${w}-${style}.woff2`;
+const ss = (w, style) => (s) => `inter-${s}-${w}-${style}.woff2`;
 const ALL = [
   { name: 'Atlas Sans Bold', family: 'AtlasBd', file: ss(700, 'normal'), css: '700 24px AtlasBd', style: 'normal', weight: 700 },
   { name: 'Atlas Sans Semibold', family: 'AtlasSB', file: ss(600, 'normal'), css: '600 24px AtlasSB', style: 'normal', weight: 600 },

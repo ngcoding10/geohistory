@@ -1,13 +1,13 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
-import { prepareDoc, setFlagColors, modernOf } from './prepare.js';
-import { loadFlagColors, loadFlags, ensureSheet, badgeFeatures, flagBlock, flagFor } from './flags.js';
+import { prepareDoc, setFlagColors, setModernAt, modernOf, nowChip } from './prepare.js';
+import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
 import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
 import {
   loadBordersIndex, snapshotFor, nextSnapshotAfter, datedRange, clioRange, loadSnapshot, loadEventsIndex, eventsBetween, nearestYearsWithEvents,
   loadPowers, loadEntities, getJSON, loadUS, loadModern, loadSea, loadMeta, countFor, findEvent, loadEmpires, loadSuccession, loadOccupations, loadShape, decodeGeom,
-  storedYears,
+  storedYears, dataUrl,
 } from './data.js';
 import { DATA_VERSION } from './data-version.js';
 import { parseYear, formatYear, formatDate, addYears, yearToFrac, fracToYear, ERAS, MIN_YEAR, MAX_YEAR } from './year.js';
@@ -61,6 +61,17 @@ const SECEDED = { sc_state: 18601220, ms_state: 18610109, fl_state: 18610110, al
 const CSA_END = 18650526;
 
 /** A power's colour on the map shown (it can differ from its own colour where a neighbour holds that one). */
+/** In a list: a state's flag in the year shown (small), or nothing. */
+function thenFlag(name) {
+  const f = flagFor(name, state.year);
+  return f ? h('img.lg-then', { src: dataUrl(`flags/b/${f.id}.png`), alt: '', loading: 'lazy' }) : null;
+}
+/** In a list: "today [flag] Russia" after a name whose land is another country now, or nothing. */
+function nowTag(pk, name) {
+  const iso = modernOf(pk), mn = iso && nowName(iso);
+  if (!mn || state.year >= 2010 || !nowChip(iso, name, name, state.year)) return null;
+  return h('span.lg-now', { title: `Most of this land is in ${mn} today` }, '→', nowFlag(iso, 12), mn);
+}
 function pcolor(key) {
   return state.snapDoc?.powerColor?.get(key) || vividColor(key || '', powers[key]?.color);
 }
@@ -121,14 +132,21 @@ async function init() {
   });
 
   const [, , pw, em, oc, fc] = await Promise.all([loadBordersIndex(), loadEventsIndex(), loadPowers(), loadEmpires(), loadOccupations(),
-    loadFlagColors().catch(() => null)]);
+    loadFlagColors().catch(() => null),
+    // the flags of the time and of today, before the first map is prepared: its names carry today's flags
+    loadFlags().catch(() => null), loadNow().catch(() => null),
+    modernIndex().then((idx) => setModernAt((x, y) => idx.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y))?.iso || null)).catch(() => null)]);
   setFlagColors(fc);
   powers = pw;
   empires = em;
   occupations = oc;
   drawTicks();
   await mapReady;
-  if (mapOk) { setupTravel(); map.setWarVisible(state.warOn); map.flagEmp = empires; map.setFillMode(fillMode()); }
+  if (mapOk) {
+    setupTravel(); map.setWarVisible(state.warOn); map.flagEmp = empires; map.setFillMode(fillMode());
+    map.badgeImages = (fs) => ensureBadgeImages(map.map, fs);
+    await addNowImages(map.map).catch((e) => console.warn('flags of today', e));
+  }
   if (p.get('debug') === '1') showDiag();
   drawKey();
   await goToYear(state.year, { month: state.month, day: state.day, keepSel: false });
@@ -562,7 +580,7 @@ async function renderYear() {
       const name = p.name;
       ul.append(h('li', null, h('button', { type: 'button', onclick: () => selectPower(p.p) },
         h('span.sw', { style: `background:${col}`, 'aria-hidden': 'true' }),
-        h('span', null, name, p.n > 1 ? h('span.muted', null, ` (${p.n} areas)`) : null),
+        h('span.lg-name', null, thenFlag(name), h('span', null, name, p.n > 1 ? h('span.muted', null, ` (${p.n} areas)`) : null), nowTag(p.p, name)),
         h('span.a', null, fmtArea(p.a)))));
     }
     nodes.push(ul, h('p.note', null, 'Areas are rough, measured from the simplified map. Some entries are peoples or cultures rather than states.'));
@@ -634,7 +652,7 @@ async function updateWar(y, data = null) {
   drawKey();
 }
 
-// flag badges: the flag of each state at the time, beside its name (js/flags.js). Set when the map rests; hidden
+// flag badges: the flag of each state at the time, large, under its name (js/flags.js). Set when the map rests; hidden
 // while the years run.
 let flagTok = 0;
 async function updateFlags() {
@@ -643,21 +661,18 @@ async function updateFlags() {
   const y = state.year, doc = state.snapDoc;
   try {
     await loadFlags();
-    await ensureSheet(map.map, y);
   } catch (e) { console.warn('flags', e); return; }
   if (tok !== flagTok || y !== state.year || doc !== state.snapDoc) return;
   map.setBadges(badgeFeatures(doc, y, empires));
   map.refreshFlags();
 }
 
-// 'fill2': a choice made since round 12. An older 'fill' ("Plain colours" picked before the flag fill was
-// finished) is not carried over: flag fill is the default again.
-const fillMode = () => (getPref('fill2', 'flag') === 'plain' ? 'plain' : 'flag');
+// Land is one solid colour per state (round 16). The older flag fill (each state painted with a flag) is kept
+// behind ?fill=flag only.
+const fillMode = () => (/^(flag|pattern|fail)$/.test(new URLSearchParams(location.search).get('fill') || '') ? 'flag' : 'plain');
 
 function drawKey() {
   renderKey(els.key, {
-    fill: fillMode(),
-    onFill: (mode) => { setPref('fill2', mode); if (mapOk) map.setFillMode(mode); drawKey(); },
     doc: state.snapDoc, year: state.year, dark: isDark(), wars: state.wars, warOn: state.warOn,
     onWar: (on) => { state.warOn = on; setPref('wars', on); if (mapOk) map.setWarVisible(on); updateWar(state.year); if (state.view === 'year' && !state.sel) render(); },
     onOpenWar: (id) => openEvent(id, { fly: true, stay: true }),
@@ -929,12 +944,31 @@ async function renderSelection() {
   setBody(nodes);
 }
 
+/** Then and today, at the top of a territory or empire panel: the state's own flag in the year shown beside its
+ *  name, and the flag and name of the country that holds most of that land now (data/flags/colors.json; the
+ *  full list by overlap is the "Today this is" line further down). `flagName`: the map state whose flag it is. */
+function thenNow(name, flagName, pk, color) {
+  const iso = modernOf(pk);
+  const f = flagName ? flagFor(flagName, state.year) : null;
+  const then = h('div.tn', null,
+    f ? h('img.tn-flag', { src: dataUrl(`flags/b/${f.id}.png`), alt: `Flag of ${flagName} in ${formatYear(state.year)}` })
+      : h('span.tn-sw', { style: `background:${color || 'var(--line-2)'}`, title: 'No flag is recorded for this year: its colour on the map', 'aria-hidden': 'true' }),
+    h('span.tn-text', null, h('span.tn-lbl', null, `In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
+  const mn = iso && nowName(iso);
+  if (!mn || state.year >= 2010) return h('div.thennow.solo', null, then);
+  const now = h('button.tn', { type: 'button', title: `Most of this land is in ${mn} today. Show ${mn}.`, onclick: () => selectModern(iso, { fly: true }) },
+    nowFlag(iso, 30),
+    h('span.tn-text', null, h('span.tn-lbl', null, 'Today, mostly'), h('span.tn-name', null, mn)));
+  return h('div.thennow', null, then, h('span.tn-arrow', { 'aria-hidden': 'true' }, '→'), now);
+}
+
 async function selectionHeader(s) {
   const box = h('div');
   box.append(h('button.back', { type: 'button', onclick: clearSelection }, `← The world in ${formatYear(state.year)}`));
   if (s.kind === 'polity') {
     const p = s.p;
     box.append(h('p.kicker', null, 'Territory'), h('h1', null, s.name));
+    if (!s.missing && (!p.under || p.s)) box.append(thenNow(s.name, s.name, p.p, p.color));
     box.append(historyLine(s.name));
     if (s.missing) {
       box.append(h('p.lead', null, `${s.name} is not on the ${state.snap ? formatYear(state.snap.y) : ''} map. Events below are inside its last outline.`));
@@ -967,7 +1001,7 @@ async function selectionHeader(s) {
     else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state in Cliopatria: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
     else facts.append(h('dt', null, 'Map'), h('dd', null, `Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? ', approximate' : ''}`));
     box.append(facts);
-    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(fb); }
+    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
     for (const o of occupiedNow(s.name)) box.append(occupationNote(o));
     box.append(await successionBlock(s.name), todayBlock(s));
     try {
@@ -1045,7 +1079,9 @@ async function selectionHeader(s) {
     box.append(facts);
     const coreP = drawn.find(({ p }) => p.core)?.p;
     const coreName = coreP?.n || (e.core || [])[0];
-    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(fb); }
+    const grp = doc?.groups?.[(coreP || drawn[0]?.p)?.g];
+    if (grp?.pk) box.insertBefore(thenNow(s.name, coreName, grp.pk, (coreP || drawn[0]?.p)?.color), facts);
+    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
     box.append(h('p.note', null, 'At world zoom the parts are drawn as one power. Zoom in to see each part, or choose one below.'));
     if (drawn.length) {
       box.append(h('h2', null, `Parts on the map in ${formatYear(state.year)}`));
@@ -1851,6 +1887,7 @@ function applyPadding() {
   const w = window.innerWidth;
   if (w >= 900) map.setPadding({ top: 40, bottom: 20, left: 20, right: els.panel.offsetWidth + 24 });
   else map.setPadding({ top: 40, bottom: Math.min(els.panel.offsetHeight, window.innerHeight * 0.5), left: 0, right: 0 });
+  map.fitMinZoom(w >= 900 ? w - els.panel.offsetWidth - 28 : w);
 }
 
 function setupTools() {
@@ -1933,7 +1970,7 @@ function sourcesContent(meta, audit) {
       h('li', null, h('a', { href: 'https://www.naturalearthdata.com/', target: '_blank', rel: 'noopener' }, 'Natural Earth'), ': coastlines and today\'s countries (public domain).'),
       h('li', null, h('a', { href: 'https://www.wikidata.org/', target: '_blank', rel: 'noopener' }, 'Wikidata'), ': events and descriptions (CC0). Links go to Wikipedia.'),
       h('li', null, h('a', { href: 'https://en.wikipedia.org/wiki/List_of_years', target: '_blank', rel: 'noopener' }, 'English Wikipedia year articles'), ': one-sentence descriptions of events, © Wikipedia contributors, ', h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', target: '_blank', rel: 'noopener' }, 'CC BY-SA 4.0'), '. The sentences are shortened and stripped of links; the same licence applies to them here.'),
-      h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, 'MapLibre GL JS'), ' (BSD licence) draws the map; map labels and the interface use Source Sans 3, with Noto Sans (both SIL Open Font License).')),
+      h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, 'MapLibre GL JS'), ' (BSD licence) draws the map; map labels and the interface use Inter, with Noto Sans (both SIL Open Font License).')),
     h('p', null, 'Full credits and licences: ', h('a', { href: 'https://github.com/ngcoding10/geohistory/blob/main/CREDITS.md', target: '_blank', rel: 'noopener' }, 'CREDITS.md'),
       '. Data built on ', meta?.built || '?', '.'),
     h('p', null, h('a', { href: 'privacy.html' }, 'Privacy'), ' · ', h('a', { href: 'terms.html' }, 'Terms'), ' · ',

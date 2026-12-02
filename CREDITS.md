@@ -264,11 +264,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Alegreya** and **Alegreya SC** by Juan Pablo del Peral (Huerta Tipográfica), SIL Open Font License 1.1,
   `fonts/LICENSE-Alegreya-OFL.txt`; files from the `@fontsource/alegreya` and `@fontsource/alegreya-sc` packages.
   Used for the interface headings (`fonts/web/`). https://github.com/huertatipografica/Alegreya
-- **Source Sans 3** by Paul D. Hunt for Adobe, SIL Open Font License 1.1, `fonts/LICENSE-SourceSans3-OFL.txt`;
-  files from the `@fontsource/source-sans-3` package (`fonts/src/`). Drawn into MapLibre's glyph format by
-  `tools/make_glyphs.cjs` for the map labels: "Atlas Sans Semibold" (empires and major powers, in capitals),
-  "Atlas Sans Medium" (states), "Atlas Sans Italic" (peoples, regions) and "Atlas Sans Light Italic" (seas).
-  https://github.com/adobe-fonts/source-sans
+- **Inter** by Rasmus Andersson and The Inter Project Authors, SIL Open Font License 1.1,
+  `fonts/LICENSE-Inter-OFL.txt`; files from the `@fontsource/inter` package (`fonts/web/` for the interface,
+  `fonts/src/` for the map). Drawn into MapLibre's glyph format by `tools/make_glyphs.cjs` for the map labels:
+  "Atlas Sans Bold" (states, empires and their parts), "Atlas Sans Italic" (peoples, regions) and "Atlas Sans
+  Light Italic" (seas). https://github.com/rsms/inter
 - **fuzzy.js**, the shared typo-tolerant search from `ngcoding10/backend-combination`, copied unchanged.
 
 ## Not used, and why

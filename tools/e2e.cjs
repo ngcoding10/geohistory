@@ -586,24 +586,24 @@ async function waitEvents(page) {
         eras: getComputedStyle(document.querySelector('.eras > span') || document.body).fontVariantCaps,
       };
     });
-    ok(look.casing.length === 0 && look.bord[0] === '#111111' && look.bord[1] && look.bord[2] === 'round' && look.old.length === 0,
-      `borders are one solid black line, no casing or rim layers (${look.casing.length} casing layers; border ${look.bord.join(' ')}; old border layers ${look.old.length})`);
-    ok(look.halo.every((w) => w === 0) && look.peoples === 0 && look.color.length === 1 && look.color[0] === JSON.stringify(['match', ['get', 'lc'], 'dark', '#ffffff', 'light', '#111111', '#111111']) && look.font.length === 1 && look.font[0] === 'Atlas Sans Bold',
-      `state and empire names are bold with halo width 0 (${look.font.join()}, halos ${[...new Set(look.halo)].join()})`);
+    ok(look.casing.length === 0 && look.bord[0] === '#ffffff' && look.bord[1] && look.bord[2] === 'round' && look.old.length === 0,
+      `borders are one thin white line (by day), no casing or rim layers (${look.casing.length} casing layers; border ${look.bord.join(' ')}; old border layers ${look.old.length})`);
+    ok(look.halo.every((w) => w === 1.1) && look.peoples === 0 && look.color.length === 1 && look.color[0] === JSON.stringify(['match', ['get', 'lc'], 'dark', '#ffffff', 'light', '#111111', '#111111']) && look.font.length === 1 && look.font[0] === 'Atlas Sans Bold',
+      `state and empire names are bold, black or white by the land under them, with a soft thin halo (${look.font.join()}, halos ${[...new Set(look.halo)].join()})`);
     const darkL = look.tones.filter((t) => t[1] === 'dark').map((t) => t[0]), lightL = look.tones.filter((t) => t[1] === 'light').map((t) => t[0]);
-    // round 15: the flags are faded, so nearly every name is black; white stays for the few names over dark land
-    ok(lightL.length && darkL.length <= lightL.length / 3, `names are black over the (faded) land and white only over dark land (white: ${[...new Set(darkL)].slice(0, 4).join(', ') || 'none'}; black: ${[...new Set(lightL)].slice(0, 4).join(', ')})`);
+    // by day the solid colours are light, so nearly every name is black; white stays for the few names over deep colours
+    ok(lightL.length && darkL.length <= lightL.length / 3, `names are black over light land and white only over dark land (white: ${[...new Set(darkL)].slice(0, 4).join(', ') || 'none'}; black: ${[...new Set(lightL)].slice(0, 4).join(', ')})`);
     ok(look.mk && look.mk[0] <= 18 && /^#(d9261c|e0261b)$/.test(look.mk[1]) && look.mk[2], `war markers are small red discs with a sword through them (${look.mk && look.mk.join(' ')})`);
-    ok(look.top === 'rgb(255, 255, 255)' && look.bar === 'rgb(255, 255, 255)' && look.go === 'rgb(29, 111, 224)' && /Source Sans 3/.test(look.yearFont) && look.eras === 'normal',
-      `white top and time bars, a blue Go button, sans text in normal case (${look.top}, ${look.bar}, ${look.go}, ${look.yearFont.split(',')[0]}, caps ${look.eras})`);
+    ok(/255/.test(look.top) && /255/.test(look.bar) || /srgb 1 1 1/.test(look.top + look.bar) ? look.go === 'rgb(37, 99, 235)' && /Inter/.test(look.yearFont) && look.eras === 'normal' : false,
+      `white top and time bars, a blue Go button, Inter text in normal case (${look.top}, ${look.bar}, ${look.go}, ${look.yearFont.split(',')[0]}, caps ${look.eras})`);
     await page.click('#key .key-toggle');
     ok(await page.locator('#keyBody').isHidden(), 'the key collapses');
     await page.click('#key .key-toggle');
     }
     // ---------------- flags: fills from today's country's flag, badges with the flag at the time ----------------
     const { page: fp, errors: fErr, ctx: fCtx } = await newPage(browser, { width: 1280, height: 800 });
-    const atYear = async (y, view) => {
-      await fp.goto(BASE + '?y=' + y);
+    const atYear = async (y, view, fill = '') => {
+      await fp.goto(BASE + '?y=' + y + fill);
       await waitH1(fp, 'The world in ' + y);
       await fp.waitForFunction((yy) => window.__geo?.state.year === yy && window.__geo.state.snapDoc && window.__geo.map?.ready, y, { timeout: 60000 });
       if (view) await fp.evaluate((v) => window.__geo.map.map.jumpTo(v), view);
@@ -679,29 +679,46 @@ async function waitEvents(page) {
       await ctxR.close();
     }
 
-    // ---------------- round 11: flag fill (today's successor's flag over the land), badges stay the flag of the time ----------------
+    // ---------------- round 16: solid colours; the flag of the time under the name, today's flag after it ----------------
+    const s50 = await atYear(1950, world);
+    const solid = await fp.evaluate(() => {
+      const g = window.__geo, M = g.map, m = M.map, d = g.state.snapDoc;
+      const lab = (n, t) => d.labels.features.find((f) => f.properties.n === n && f.properties.t === t)?.properties.mf || null;
+      const im = (id) => { const i = m.style.getImage(id)?.data; return i ? [i.width, i.height] : null; };
+      return { at: M.fillAt(37.6, 55.75), mode: M.fillMode, su: lab('Soviet Union', 'e') || lab('Soviet Union', 's'), cn: lab('China', 's'), us: lab('United States', 'e') || lab('United States', 's'),
+        now: im('now-RU'), key: document.querySelector('#key').textContent, seg: !!document.querySelector('#key .kseg'), minZoom: m.getMinZoom() };
+    });
+    const sb = s50.find((b) => b.n === 'Soviet Union');
+    const sbImg = sb ? await fp.evaluate((id) => { const i = window.__geo.map.map.style.getImage(id)?.data; return i ? [i.width, i.height, i.data[(1 * i.width + (i.width >> 1)) * 4]] : null; }, sb.id) : null;
+    ok(solid.mode === 'plain' && solid.at && !solid.at.on && !solid.seg, `land is one solid colour per state by default: no flag fill and no switch for it in the key (mode ${solid.mode})`);
+    ok(solid.su === 'now-RU' && solid.cn == null && solid.us == null && solid.now && solid.now[1] <= 30,
+      `1950: the Soviet Union's name is followed by Russia's flag of today (${solid.su}, ${solid.now && solid.now.join('x')} px); China and the United States, which are the same country today, have none`);
+    ok(sbImg && sbImg[1] >= 56 && sbImg[2] > 200, `the flag of the time under the name is large (${sbImg && sbImg.slice(0, 2).join('x')} px at pixel ratio 2) in a white frame`);
+    ok(/Small flag after a name/.test(solid.key) && /state's own flag in that year/.test(solid.key), 'the key explains the large flag (then) and the small flag (today)');
+    ok(solid.minZoom > 0.3, `the flat map cannot be zoomed out to two worlds side by side (smallest zoom ${solid.minZoom.toFixed(2)})`);
+    await fp.evaluate(() => window.__geo.selectPolityByName('Soviet Union', { fly: false }));
+    await fp.waitForSelector('#panelBody .thennow', { timeout: 30000 }).catch(() => {});
+    const tn = await fp.evaluate(() => { const b = document.querySelector('#panelBody .thennow'); return b ? { t: b.textContent, flag: !!b.querySelector('img.tn-flag'), now: !!b.querySelector('button.tn .nowflag') } : null; });
+    ok(tn && /In 1950\s*Soviet Union/.test(tn.t) && /Today, mostly\s*Russia/.test(tn.t) && tn.flag && tn.now, `the Soviet Union's panel opens with then and today, each with its flag (${tn && tn.t})`);
+    const parts = await atYear(1914, { center: [20, 5], zoom: 3.6 });
+    const pmf = await fp.evaluate(() => { const d = window.__geo.state.snapDoc; const mf = (n) => d.labels.features.find((f) => f.properties.n === n && f.properties.t === 'p')?.properties.mf || null; return [mf('Belgian Congo'), mf('India'), mf('French Sudan')]; });
+    ok(pmf[0] === 'now-CD' && pmf[1] == null && pmf[2] === 'now-ML' && parts.length >= 0, `1914: a colony's name is followed by the flag of the country its land is today (Belgian Congo ${pmf[0]}, French Sudan ${pmf[2]}; India, the same name, none)`);
+
+    // ---------------- round 11: flag fill (today's successor's flag over the land), kept behind ?fill=flag ----------------
     const fillAt = (lon, lat) => fp.evaluate(([x, y]) => window.__geo.map.fillAt(x, y), [lon, lat]);
     const waitFill = () => fp.waitForFunction(() => { const M = window.__geo.map; return M._flagOn(M.active); }, null, { timeout: 30000 }).catch(() => {});
-    const r50 = await atYear(1950, world); await waitFill();
+    const r50 = await atYear(1950, world, '&fill=flag'); await waitFill();
     const ru50 = await fillAt(37.6, 55.75);
     ok(ru50?.on && ru50.key === 'm:RU' && r50.some((b) => b.n === 'Soviet Union' && /Soviet Union/.test(b.file)), `1950: Moscow (${ru50?.name}) is drawn with the Russian flag fill (${ru50?.key}) and the Soviet Union keeps its Soviet badge`);
     await fp.screenshot({ path: path.join(SHOTS, 'flagfill-1950.png') });
-    const r40 = await atYear(1940, europe); await waitFill();
+    const r40 = await atYear(1940, europe, '&fill=flag'); await waitFill();
     const de40 = await fillAt(13.4, 52.5);
     ok(de40?.on && de40.key === 'm:DE' && r40.some((b) => b.n === 'Germany' && /1935–1945/.test(b.file)), `1940: Berlin (${de40?.name}) has the German flag fill (${de40?.key}) and the swastika badge`);
-    await atYear(1900, world); await waitFill();
+    await atYear(1900, world, '&fill=flag'); await waitFill();
     const in00 = await fillAt(77.2, 28.6);
     ok(in00?.on && in00.key === 'm:GB', `1900: Delhi (${in00?.name}) is drawn with the UK flag fill (${in00?.key})`);
     const ah00 = await fillAt(16.37, 48.2);
     ok(ah00?.on && /^h:/.test(ah00.key || ''), `1900: Vienna (${ah00?.name}), with no obvious successor, is filled with its own flag of the time (${ah00?.key})`);
-    await fp.locator('#key .key-toggle[aria-expanded="false"]').click().catch(() => {});
-    await fp.locator('#key .kseg button', { hasText: 'Plain colours' }).click();
-    await fp.waitForTimeout(600);
-    const plain = await fillAt(77.2, 28.6);
-    await fp.locator('#key .kseg button', { hasText: 'Flag fill' }).click();
-    await waitFill();
-    const flagBack = await fillAt(77.2, 28.6);
-    ok(plain && !plain.on && flagBack?.on, `the key switches between flag fill and plain colours (plain: flags ${plain?.on ? 'on' : 'off'}; flag fill: ${flagBack?.on ? 'on' : 'off'})`);
     ok(fErr.length === 0, `no console errors with flag fill${fErr.length ? ': ' + fErr.slice(0, 3).join(' | ') : ''}`);
 
     // ---------------- round 11: the year panel opens with the year itself ----------------
@@ -970,7 +987,7 @@ async function waitEvents(page) {
     {
       const p = await newPage(browser, { width: 390, height: 844 });
       const pg = p.page;
-      await pg.goto(BASE + '?y=1776');
+      await pg.goto(BASE + '?y=1776&fill=flag');
       await waitH1(pg, 'The world in 1776');
       await pg.waitForFunction(() => window.__geo?.state.snapDoc && window.__geo.map?.ready && window.__geo.map.fillDiag().on, null, { timeout: 60000 }).catch(() => {});
       await pg.waitForTimeout(2000);
@@ -978,7 +995,8 @@ async function waitEvents(page) {
       const lines = await pg.evaluate(async () => {
         const M = window.__geo.map, m = M.map, ids = m.getStyle().layers.map((l) => l.id);
         const P = (id, k) => JSON.stringify(m.getPaintProperty(id, k));
-        const black = m.getStyle().layers.filter((l) => l.type === 'line' && /^#(111111|000000)$/.test(String(m.getPaintProperty(l.id, 'line-color')))).map((l) => l.id);
+        const bcol = m.getPaintProperty('bordA', 'line-color');
+        const black = m.getStyle().layers.filter((l) => l.type === 'line' && m.getPaintProperty(l.id, 'line-color') === bcol).map((l) => l.id);
         const src = m.getSource('t' + M.active);
         const flag = { w: ['A', 'B', 'C'].map((s) => P('bord' + s, 'line-width')), op: P('bord' + M.active, 'line-opacity'), open: P('open' + M.active, 'line-width'), coast: P('coast', 'line-width'), ocol: m.getPaintProperty('open' + M.active, 'line-color'), ccol: m.getPaintProperty('coast', 'line-color') };
         M.setFillMode('plain');
@@ -988,16 +1006,16 @@ async function waitEvents(page) {
         await new Promise((r) => setTimeout(r, 1500));
         const d = window.__geo.state.snapDoc, c = { b: 0, i: 0, o: 0 };
         for (const f of d.outlines || []) c[f.properties.e]++;
-        return { black, flag, plain, leave: P('leave-line', 'line-width'), tol: src.workerOptions?.geojsonVtOptions?.tolerance, old: ids.filter((id) => /^(fline|line\d)/.test(id)), c,
+        return { black, bcol, flag, plain, leave: P('leave-line', 'line-width'), tol: src.workerOptions?.geojsonVtOptions?.tolerance, old: ids.filter((id) => /^(fline|line\d)/.test(id)), c,
           inner: [m.getLayer('inner' + M.active).minzoom, m.getPaintProperty('inner' + M.active, 'line-color')], uline: m.getPaintProperty('uline' + M.active, 'line-color'), udash: m.getPaintProperty('uline' + M.active, 'line-dasharray') };
       });
       const w0 = lines.flag.w[0];
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.leave === w0 && !/"get"/.test(w0) && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.black.every((id) => /^(bord[ABC]|leave-line)$/.test(id)),
-        `every state border is one black line layer of one width per zoom, in flag and plain mode alike (${w0}; black line layers: ${lines.black.join(', ')})`);
-      ok(lines.flag.open === lines.flag.coast && lines.flag.ocol === lines.flag.ccol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
-        `a state's edge towards the sea or land of no state is the same thin dark line as the coast (${lines.flag.ocol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
-      ok(lines.inner[0] >= 2.5 && /^#[3-5]/.test(lines.inner[1]), `lines between the parts of an empire are thin grey and shown only when zoomed in (from zoom ${lines.inner[0]}, ${lines.inner[1]})`);
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line)$/.test(id)),
+        `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
+      ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol !== lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
+        `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is its own soft line (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
+      ok(lines.inner[0] >= 2.5 && lines.inner[1] === lines.bcol, `lines between the parts of an empire are the same line, thinner, and shown only when zoomed in (from zoom ${lines.inner[0]}, ${lines.inner[1]})`);
       ok(lines.tol === 0.9 * 16 && lines.uline !== '#111111' && lines.udash == null, `borders are simplified to 0.9 screen pixels by zoom (tolerance ${lines.tol} tile units); peoples get a light hairline (${lines.uline})`);
       // the pixels: black next to beige land (peoples, no state) in the South America and Sahel views
       const beige = async (c, z) => {
@@ -1091,15 +1109,15 @@ async function waitEvents(page) {
             const o = (y * im.width + x) * 4, a = im.data[o], b = im.data[o + 1], c = im.data[o + 2], mv = Math.max(a, b, c);
             if (mv > 40) s2 = Math.max(s2, (mv - Math.min(a, b, c)) / mv);
           }
-          const fr = im.data.slice(0, 3);
-          return { id, s: s2, frame: Math.max(...fr) < 60, w: im.width };
+          const fo = (1 * im.width + (im.width >> 1)) * 4;   // the middle of the second row: the white frame
+          return { id, s: s2, frame: Math.min(im.data[fo], im.data[fo + 1], im.data[fo + 2]) > 200, w: im.width, h: im.height };
         }).filter(Boolean);
         return { tested, missing, maxS, n, es: !!es, bsat, size: JSON.stringify(m.getLayoutProperty('badge-lo', 'icon-size')) };
       });
       ok(fl.tested > 40 && fl.missing.length === 0, `flag mode: every piece of a state with a flag shows the flag, none the plain colour (${fl.tested} pieces tested in South America and the world${fl.missing.length ? '; plain: ' + fl.missing.slice(0, 5).join(', ') : ''})`);
       ok(fl.n > 1000 && fl.maxS < 0.66 && fl.es, `the flags on the land are faded: highest saturation on the canvas ${fl.maxS.toFixed(2)} (full-colour flags reach 1.0)`);
-      ok(fl.bsat.length >= 3 && fl.bsat.some((b) => b.s > 0.85) && fl.bsat.every((b) => b.frame) && /"zoom"\],1,1,/.test(fl.size),
-        `badges stay at full colour in a thin dark frame and are larger (${fl.bsat.length} badges; highest saturation ${Math.max(...fl.bsat.map((b) => b.s)).toFixed(2)}; size ${fl.size})`);
+      ok(fl.bsat.length >= 3 && fl.bsat.some((b) => b.s > 0.85) && fl.bsat.every((b) => b.frame && b.h >= 56) && /"zoom"\],1,0\.85,/.test(fl.size),
+        `badges stay at full colour in a white frame and are large (${fl.bsat.length} badges; highest saturation ${Math.max(...fl.bsat.map((b) => b.s)).toFixed(2)}; size ${fl.size})`);
       const tones = await pg.evaluate(async () => {
         const m = window.__geo.map.map;
         m.jumpTo({ center: [20, 45], zoom: 2.2 });
@@ -1108,7 +1126,7 @@ async function waitEvents(page) {
         return { light: t.filter((x) => x === 'light').length, dark: t.filter((x) => x === 'dark').length };
       });
       ok(tones.light >= 3 * tones.dark && tones.light > 5, `over the faded flags most names are black (${tones.light} black, ${tones.dark} white)`);
-      ok(/faded so the names stay readable/.test(await pg.locator('#key').textContent()), 'the key says that the flags are shown faded');
+      ok(/One solid colour per state/.test(await pg.locator('#key').textContent()), 'the key says that each state is one solid colour');
       ok(p.errors.length === 0, `no console errors in the line and flag checks${p.errors.length ? ': ' + p.errors.slice(0, 3).join(' | ') : ''}`);
       await p.ctx.close();
     }
@@ -1133,12 +1151,12 @@ async function waitEvents(page) {
       const perr = [];
       pg.on('pageerror', (e) => perr.push(String(e)));
       pg.on('console', (m) => { if (m.type() === 'error') perr.push(m.text()); });
-      await pg.goto(BASE + '?y=1914&debug=1');
+      await pg.goto(BASE + '?y=1914&debug=1&fill=flag');
       await waitH1(pg, 'The world in 1914');
       await pg.waitForFunction(() => window.__geo?.state.snapDoc && window.__geo.map?.ready, null, { timeout: 60000 });
       await pg.waitForFunction(() => window.__geo.map.fillDiag().on, null, { timeout: 30000 }).catch(() => {});
       const d0 = await pg.evaluate(() => ({ ...window.__geo.map.fillDiag(), at: window.__geo.map.fillAt(37.6, 55.75), diag: document.querySelector('.diag')?.textContent || '' }));
-      ok(d0.mode === 'flag' && d0.impl === 'canvas' && d0.at?.on && d0.at.key === 'm:RU', `phone: flag fill is on despite an old stored "plain" (${d0.mode} via ${d0.impl}; Moscow ${d0.at?.key}, ${d0.check})`);
+      ok(d0.mode === 'flag' && d0.impl === 'canvas' && d0.at?.on && d0.at.key === 'm:RU', `phone: with ?fill=flag the flag fill is on (${d0.mode} via ${d0.impl}; Moscow ${d0.at?.key}, ${d0.check})`);
       ok(/fill flag via canvas/.test(d0.diag) && /max texture \d+/.test(d0.diag) && d0.cap <= Math.min(1536, d0.maxTex), `?debug=1 shows the renderer, texture size, canvases and fill mode (canvas cap ${d0.cap}, ${d0.canvasMB} MB)`);
       const js = await pg.evaluate(() => performance.getEntriesByType('resource').map((r) => r.name).filter((n) => /\/js\/[^/]+\.js/.test(n)));
       ok(js.length >= 10 && js.every((n) => /\?v=[0-9a-f]{10}$/.test(n)), `every module is fetched with its version (${js.length} modules${js.filter((n) => !/\?v=/.test(n)).map((n) => ' unversioned: ' + n).join('')})`);

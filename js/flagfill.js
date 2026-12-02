@@ -1,3 +1,4 @@
+// (Since round 16 the map shows solid colours; this fill is only drawn with ?fill=flag in the address.)
 // Flag fill (flag-map art): each state's land painted with a flag, stretched over each piece of it and clipped
 // to its borders. Which flag (data/flags/fill.json, tools/build_flag_fills.py): today's country's flag for a
 // power with an obvious present-day successor (colonies take their ruler's: British India gets the UK flag),

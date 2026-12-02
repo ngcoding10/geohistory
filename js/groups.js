@@ -178,12 +178,12 @@ export function tones(hex, name, dark) {
   if (memo.has(key)) return memo.get(key);
   const [L, C, H] = hexToLch(hex);
   const t = hash(name);
-  const fl = dark ? L * 0.74 : L;
-  const fc = dark ? C * 0.95 : C;
+  const fl = dark ? L * 0.86 : L;      // dark theme: a little deeper than by day, still bright on the dark sea
+  const fc = dark ? C * 1.02 : C;
   const out = {
     fill: lchToHex([fl, fc, H]),
     part: lchToHex([fl + (t - 0.5) * (dark ? 0.09 : 0.085), fc * (0.78 + 0.4 * hash(name + 'c')), H + (hash(name + 'h') - 0.5) * 22]),
-    under: lchToHex(dark ? [0.3 + (t - 0.5) * 0.03, Math.min(0.05, C * 0.4), H] : [0.9 + (t - 0.5) * 0.025, Math.min(0.045, C * 0.4), H]),
+    under: lchToHex(dark ? [0.34 + (t - 0.5) * 0.03, Math.min(0.05, C * 0.4), H] : [0.9 + (t - 0.5) * 0.025, Math.min(0.045, C * 0.4), H]),
     edge: lchToHex(dark ? [0.13, Math.min(0.04, fc * 0.4), H] : [0.33, Math.min(0.06, C * 0.5), H]),
   };
   memo.set(key, out);

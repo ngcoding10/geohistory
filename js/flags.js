@@ -1,6 +1,6 @@
-// Flags (tools/build_flags.py, data/flags/): the flag of each state in each year it is on the map, as a small
-// badge beside the state's name and larger in the click panel. Badges come from sprite sheets, one per era,
-// loaded when a year of that era is first shown; the panel image is loaded on click.
+// Flags (tools/build_flags.py, data/flags/): the flag of each state in each year it is on the map, as a large
+// badge under the state's name and larger still in the click panel; and today's country's flag, small, after
+// the name (what that land is now). Badge images are loaded one by one for the states that show one.
 import { getJSON, dataUrl } from './data.js';
 import { h } from './ui.js';
 import { formatYear } from './year.js';
@@ -33,45 +33,82 @@ export function emblemFor(name) {
   return { id: e[0], item: e[1], file: f[0], lic: f[1], by: f[2] || '' };
 }
 
-// ---- badges on the map
-const sheets = new Map();
+// ---- today's countries' flags: a small atlas (data/flags/now.png, tools/make_now_flags.cjs), 48 pixels high
+let NOW = null, nowImg = null, nowLoading = null;
 const loadImage = (url) => new Promise((res, rej) => {
   const im = new Image();
   if (new URL(url, location.href).origin !== location.origin) im.crossOrigin = 'anonymous';
   im.onload = () => res(im); im.onerror = rej; im.src = url;
 });
-// a badge is the flag at full colour in a thin dark frame (1 CSS pixel: 2 pixels of the sheet, which is drawn at
-// pixel ratio 2), so that it stands out from the faded flags of the land under it
-export const BADGE_FRAME = [28, 26, 22, 235];
-function framed(src) {
-  const b = 2, w = src.width + 2 * b, hh = src.height + 2 * b;
-  const out = new ImageData(w, hh);
-  const d = out.data, sd = src.data;
-  for (let o = 0; o < d.length; o += 4) { d[o] = BADGE_FRAME[0]; d[o + 1] = BADGE_FRAME[1]; d[o + 2] = BADGE_FRAME[2]; d[o + 3] = BADGE_FRAME[3]; }
-  for (let y = 0; y < src.height; y++) d.set(sd.subarray(y * src.width * 4, (y + 1) * src.width * 4), ((y + b) * w + b) * 4);
-  return out;
+export function loadNow() {
+  nowLoading ||= Promise.all([getJSON('flags/now.json'), loadImage(dataUrl('flags/now.png'))])
+    .then(([d, im]) => { NOW = d; nowImg = im; return d; })
+    .catch((e) => { nowLoading = null; throw e; });
+  return nowLoading;
 }
-/** Add the badge images of the era of `year` to the map (once per era). */
-export function ensureSheet(map, year) {
-  const sh = idx?.sheets?.find(([a, b]) => a <= year && year <= b);
-  if (!sh) return Promise.resolve();
-  const n = sh[2];
-  if (!sheets.has(n)) {
-    const p = Promise.all([getJSON(`flags/s${n}.json`), loadImage(dataUrl(`flags/s${n}.png`))]).then(([pos, img]) => {
-      const cv = document.createElement('canvas');
-      cv.width = img.width; cv.height = img.height;
-      const cx = cv.getContext('2d', { willReadFrequently: true });
-      cx.drawImage(img, 0, 0);
-      for (const [id, [x, y, w, hh]] of Object.entries(pos)) {
-        const nm = 'flag-' + id;
-        if (!map.hasImage(nm)) map.addImage(nm, framed(cx.getImageData(x, y, w, hh)), { pixelRatio: 2 });
-      }
-      cv.width = cv.height = 0;   // released at once: iOS counts canvas memory until a canvas is collected
-    });
-    p.catch(() => sheets.delete(n));
-    sheets.set(n, p);
+/** The name of one of today's countries by ISO code, or null (also null until loadNow() has finished). */
+export const nowName = (iso) => NOW?.n?.[iso] || null;
+/** Today's flag of a country as an element `px` pixels high (a piece of the atlas), or null. */
+export function nowFlag(iso, px = 18) {
+  const r = NOW?.a?.[iso];
+  if (!r || !nowImg) return null;
+  const k = px / r[3];
+  return h('span.nowflag', { role: 'img', 'aria-label': `Flag of ${NOW.n[iso] || iso}`, title: `Today: ${NOW.n[iso] || iso}`,
+    style: `width:${Math.round(r[2] * k)}px;height:${px}px;background-image:url("${dataUrl('flags/now.png')}");background-size:${nowImg.naturalWidth * k}px auto;background-position:${-r[0] * k}px ${-r[1] * k}px` });
+}
+
+// ---- flags on the map. Two kinds of image, both drawn here with rounded corners and a thin light frame:
+//   flag-<id>   the flag of a state at the time, large, under its name (from data/flags/b/<id>.png)
+//   now-<ISO>   today's country's flag, small, after the name (from the atlas above)
+export const BADGE_H = 26;      // CSS pixels: the height of a flag-<id> image at icon-size 1
+const RATIO = 2;
+/** A flag drawn into a rounded card: ImageData of (w + 2 pad) x (h + 2 pad) device pixels. */
+function card(cx, img, sx, sy, sw, sh, hpx, { frame = 2, radius = 5 } = {}) {
+  const hh = hpx * RATIO, w = Math.max(hh * 0.9, Math.min(hh * 2.1, Math.round((sw / sh) * hh)));
+  const W = Math.round(w) + 2 * frame, H = hh + 2 * frame;
+  cx.canvas.width = W; cx.canvas.height = H;
+  const rr = (x, y, ww, h2, r) => { cx.beginPath(); cx.moveTo(x + r, y); cx.arcTo(x + ww, y, x + ww, y + h2, r); cx.arcTo(x + ww, y + h2, x, y + h2, r); cx.arcTo(x, y + h2, x, y, r); cx.arcTo(x, y, x + ww, y, r); cx.closePath(); };
+  // the frame: white with a faint dark rim, so the flag stands off any colour of land
+  rr(0, 0, W, H, radius + frame); cx.fillStyle = 'rgba(15, 20, 28, 0.55)'; cx.fill();
+  rr(1, 1, W - 2, H - 2, radius + frame - 1); cx.fillStyle = '#ffffff'; cx.fill();
+  cx.save();
+  rr(frame, frame, W - 2 * frame, H - 2 * frame, radius); cx.clip();
+  cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high';
+  cx.drawImage(img, sx, sy, sw, sh, frame, frame, W - 2 * frame, H - 2 * frame);
+  cx.restore();
+  return cx.getImageData(0, 0, W, H);
+}
+const scratch = () => document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+
+/** Add today's flags to the map as images 'now-<ISO>' (once): 13 CSS pixels high with the frame, about the
+ *  height of a capital letter of a name (MapLibre draws an image inside a text at its own size). */
+export async function addNowImages(map) {
+  await loadNow();
+  const cx = scratch();
+  for (const [iso, [x, y, w, hh]] of Object.entries(NOW.a)) {
+    const nm = 'now-' + iso;
+    if (!map.hasImage(nm)) map.addImage(nm, card(cx, nowImg, x, y, w, hh, 11, { frame: 2, radius: 3 }), { pixelRatio: RATIO });
   }
-  return sheets.get(n);
+  cx.canvas.width = cx.canvas.height = 0;   // released at once: iOS counts canvas memory until a canvas is collected
+}
+
+const big = new Map();   // flag id -> Promise (its image is on the map)
+/** Add the large flag images that a set of badge features needs (each once; a flag that fails to load is left out). */
+export function ensureBadgeImages(map, features) {
+  const ids = [...new Set(features.map((f) => f.properties.id))].filter((nm) => !map.hasImage(nm));
+  return Promise.all(ids.map((nm) => {
+    if (!big.has(nm)) {
+      const p = loadImage(dataUrl(`flags/b/${nm.slice(5)}.png`)).then((img) => {
+        if (map.hasImage(nm)) return;
+        const cx = scratch();
+        map.addImage(nm, card(cx, img, 0, 0, img.naturalWidth, img.naturalHeight, BADGE_H, { frame: 3, radius: 6 }), { pixelRatio: RATIO });
+        cx.canvas.width = cx.canvas.height = 0;
+      });
+      p.catch(() => big.delete(nm));
+      big.set(nm, p);
+    }
+    return big.get(nm).catch(() => {});
+  }));
 }
 
 const MIN_PX2 = 2600;     // a badge shows once the state covers about 50 by 50 pixels

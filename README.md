@@ -44,7 +44,9 @@ the live `index.html` when it comes back to the front and reloads once for a new
 home-screen web apps) pick up a deploy. Add `?debug=1` to the address to see how the device draws the flag fill
 (`?fill=pattern` forces the tiled-flag fallback).
 The map label glyphs in `fonts/Atlas Sans */` are not part of that run: `tools/make_glyphs.cjs` draws them
-from the Source Sans 3 fonts in `fonts/src/` with headless Chromium.
+from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small atlas of today's flags
+(`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py`, then
+`tools/build_version.py`.
 
 Curated text lives in `tools/curated/`: period supplements (`events/*.json`), decade summaries, state
 descriptions, dated border changes and a few hand corrections. Every entry names the Wikipedia article it
@@ -100,6 +102,25 @@ cannot keep up with.
 
 ## Colours and flags
 
+**The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
+a state is the same thin line in one colour (white by day, near-black at night; 0.9 px at world zoom to 2 px
+zoomed in), whatever lies beyond it; lines inside an empire are the same line, thinner, zoomed in only; the coast
+is one soft line. Under a state's name is its own flag in the year shown, large (26 px high at world zoom, up to
+about 32 px zoomed in, with rounded corners and a white frame; images from `data/flags/b/`, loaded one by one for
+the states that show one). After the name comes a small flag of the country that land is today, where that is
+another country: the Soviet Union's name is followed by Russia's flag, the Belgian Congo's by the Democratic
+Republic of the Congo's (`js/prepare.js` `nowChip`). For a state or an empire that is the country holding most of
+its land (`data/flags/colors.json`); for a part of an empire it is the country its own land lies in now (the
+label point tested against `data/base/modern.json`), so British India is followed by India's flag, not the
+United Kingdom's. The small flag is left out when the name already says it (Russia, West Germany) or the flag of
+the time is that country's own (the British Empire under the Union Jack). Today's flags come from a small atlas,
+`data/flags/now.png` (48 px high, `tools/make_now_flags.cjs`). A territory or empire panel opens with the same
+pair, "In 1953: Soviet Union" beside "Today, mostly: Russia" (a button that shows that country), and the list of
+the largest territories in the year panel carries both flags too. On the flat map the world cannot be zoomed out
+further than once across the free width, so it is never drawn twice side by side. The interface and the map
+labels are set in Inter. The flag fill described below (each state painted with a flag) is no longer shown; it is
+kept behind `?fill=flag`, and the paragraphs on it describe that mode.
+
 **Fill colour = today's country's flag.** Each power is filled with a colour of the flag of the present-day
 country that holds most of its land (`data/flags/colors.json`, `tools/build_flags.py`): the Russian Empire, the
 Soviet Union and Russia take Russia's flag, the Ottoman Empire Türkiye's, Rome Italy's. That country is measured
@@ -120,30 +141,29 @@ only on the map, not on the year shown before. Powers with no country (none of t
 today's countries hold) keep their round-8 palette colour. Peoples and sketch-map regions stay pale with italic
 names.
 
-**Lines: one rule for the whole map** (`js/outline.js`, round 15). Each edge of each state's outline is classed by
-what lies just beyond it (a point a little outside the middle of the edge): another state gets the border, one
-solid black line of the same width everywhere (1.7 px at world zoom to 3.2 px zoomed in), over flags and plain
-colours alike; land of no state (the sea, peoples, unclaimed land) gets a thin dark line, the same line as the
-coast; another part of the same empire gets a thin grey line that shows only when zoomed in; peoples get a light
-hairline when zoomed in, never a black one. Before, the borders came from drawing order (a double-width line half
-hidden under each fill), which drew coasts in black only where a state's outline fell short of the coastline, and
-ringed the beige land of peoples inside states with a line three pixels wide. The outlines are simplified by
-MapLibre per zoom to 0.9 screen pixels (was 0.2): about 2,200 instead of 9,900 vertices of state outlines at world
-zoom and 2,200 instead of 4,600 over South America at zoom 2.5, and the same as before from zoom 5. Neighbours
-are simplified one by one (MapLibre has no shared topology), so they can part by up to about a pixel: the land
-showing between them at world zoom grew by about 1% of the land colour's pixels, all of it under the border line.
-Pieces under about one square pixel are left out at each zoom, and the outline of a piece under 20 square pixels
-is not drawn, so specks are not blots of black.
+**Lines: one rule for the whole map** (`js/outline.js`, rounds 15 and 16). Each edge of each state's outline is
+classed by what lies just beyond it (a point a little outside the middle of the edge): another state, land of no
+state (the sea, peoples, unclaimed land) or another part of the same empire. Since round 16 the first two are
+drawn alike, as one thin line in one colour (white by day, near-black at night), so a border never changes
+weight or colour along its way; the sea layer lies above and covers the outer half of a line that runs along the
+coast, and the coast itself is one soft blue-grey line. Lines between the parts of an empire are the same line,
+thinner and a little fainter, and show only when zoomed in; peoples get a light hairline when zoomed in. (Round
+15 drew borders between states as a heavy black line and a state's other edges as a thin grey one, which read as
+two kinds of border.) The outlines are simplified by MapLibre per zoom to 0.9 screen pixels: about 2,200 instead
+of 9,900 vertices of state outlines at world zoom, and the same as the data from zoom 5. Neighbours are
+simplified one by one (MapLibre has no shared topology), so they can part by up to about a pixel, all of it under
+the border line. Pieces under about one square pixel are left out at each zoom, and the outline of a piece under
+20 square pixels is not drawn, so specks are not blots.
 
-**Badge = the flag at the time.** A small flag beside each state's name (below it), from sprite sheets of
-15-pixel-high badges, one sheet per era, loaded when a year of that era is first shown (`js/flags.js`). A badge
-shows once its state covers about 50 by 50 pixels; at world zoom only the largest powers have one (at most 6,
-12 and 30 below zoom 2, 3 and 3.2), and more as you zoom in (30, 60, 120). Badges are placed by MapLibre's symbol
-collision after the names and after an invisible block at each war marker, so a badge never covers a name or a
-marker; one that would is not drawn. An empire shows its ruling state's flag at world zoom and its parts' own
-flags (colonies) when zoomed in. Badges hide while the years run and come back when the map rests. The panel of
-a territory or empire shows the flag larger, with its name, the years it is shown for, notes, its licence and
-links to Commons and Wikidata.
+**Badge = the flag at the time.** A flag under each state's name, drawn from the panel images in
+`data/flags/b/` into a rounded card with a white frame (`js/flags.js` `ensureBadgeImages`; the sprite sheets
+`data/flags/s*.png` of earlier rounds are no longer loaded). A badge shows once its state covers about 50 by 50
+pixels; at world zoom only the largest powers have one (at most 6, 12 and 30 below zoom 2, 3 and 3.2), and more
+as you zoom in. Badges are placed by MapLibre's symbol collision after the names and after an invisible block at
+each war marker, so a badge never covers a name or a marker; one that would is not drawn. An empire shows its
+ruling state's flag at world zoom and its parts' own flags (colonies) when zoomed in. Badges hide while the years
+run and come back when the map rests. The panel of a territory or empire shows the flag larger, with its name,
+the years it is shown for, notes, its licence and links to Commons and Wikidata.
 
 **Flag fill, faded** (`js/flagfill.js`, round 15). The flags drawn over the land are faded once per flag when it is
 first needed, in pixel code (not `ctx.filter`, which older Safari lacks): each colour keeps 55% of its saturation

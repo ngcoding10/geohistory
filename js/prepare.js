@@ -9,6 +9,24 @@ export function setFlagColors(fc) { FC = fc; }
 export const modernOf = (pk) => FC?.p?.[pk] || null;
 import { makeAreaTest } from './geo.js';
 import { buildOutlines } from './outline.js';
+import { flagFor, nowName } from './flags.js';
+
+// today's country at a point (set by main.js once data/base/modern.json is in): (lon, lat) -> ISO code or null
+let modernAt = null;
+export function setModernAt(fn) { modernAt = fn; }
+const norm = (t) => String(t || '').toLowerCase().replace(/^the /, '');
+/** Today's flag to show after a name on the map ('now-XX'): the country that holds most of that land today.
+ *  Null when the name already says it (Russia, West Germany) or the flag of the time shown under the name is
+ *  that country's own (the British Empire under the Union Jack). */
+export function nowChip(iso, label, flagName, year) {
+  const mn = iso && nowName(iso);
+  if (!mn) return null;
+  const a = norm(label), b = norm(mn);
+  if (!a || a.includes(b) || b.includes(a)) return null;
+  const f = flagName && flagFor(flagName, year);
+  if (f && norm(f.file).includes(b)) return null;
+  return 'now-' + iso;
+}
 
 const REGION_HUES = ['#d9c08c', '#b4cf9c', '#dab4a0', '#a9cfc6', '#dccb8e', '#c9c0e0', '#bcd3a0', '#e0b7b9', '#a8c6dc', '#d6c4a2'];
 const hash = (s) => { let hsh = 0; for (let i = 0; i < s.length; i++) hsh = (hsh * 31 + s.charCodeAt(i)) >>> 0; return hsh; };
@@ -129,7 +147,18 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
   const placed = new Map();
   const text = (p) => p.ln || p.n;
   const kOf = new Map(pols.map((p, k) => [p, k]));   // a label's polity: the map picks a black or white name from the land under it
-  const point = (t, n, a, p, extra = {}, at = p.l) => labels.push({ type: 'Feature', geometry: { type: 'Point', coordinates: at }, properties: { t, n, a, k: kOf.get(p) ?? -1, ...extra } });
+  // today's flag after the name of a state, an empire or a part of one (see nowChip)
+  const chipOf = (t, n, p) => {
+    if (t !== 's' && t !== 'e' && t !== 'p') return {};
+    const g = groups[p.g];
+    const core = t === 'e' && g ? g.members.map((k) => pols[k]).find((q) => q.core) : null;
+    // a state or an empire: the country that holds most of its land (by its power); a part of an empire: the
+    // country its own land is in now (British India is India, not the United Kingdom)
+    const iso = t === 'p' ? (p.core ? g?.iso : modernAt && p.l ? modernAt(p.l[0], p.l[1]) : null) : g?.iso;
+    const mf = nowChip(iso, n, core?.n || p.n, year);
+    return mf ? { mf } : {};
+  };
+  const point = (t, n, a, p, extra = {}, at = p.l) => labels.push({ type: 'Feature', geometry: { type: 'Point', coordinates: at }, properties: { t, n, a, k: kOf.get(p) ?? -1, ...chipOf(t, n, p), ...extra } });
   const big = (t, n, a, p) => {
     const geoms = (featsOf.get(pols.indexOf(p)) || []).map((f) => f.geometry);
     let key = t + '|' + n;
@@ -142,7 +171,9 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
       if (test(pv.at[0], pv.at[1])) at = pv.at;
       if (pv.line && at === pv.at && pv.line.every((q) => test(q[0], q[1]))) {
         // the same name along the same line as on the map before
-        lines.push({ type: 'Feature', geometry: { type: 'LineString', coordinates: pv.line }, properties: { ...pv.props, a, k: kOf.get(p) ?? -1 } });
+        const lp = { ...pv.props, a, k: kOf.get(p) ?? -1 };
+        delete lp.mf;
+        lines.push({ type: 'Feature', geometry: { type: 'LineString', coordinates: pv.line }, properties: { ...lp, ...chipOf(t, n, p) } });
         placed.set(key, pv);
         point(t, n, a, p, { zf: pv.props.zf }, at);
         return at;
@@ -151,7 +182,7 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
     const ll = a >= BIG ? labelLine(geoms, at) : null;
     const chars = n.length;
     let zf = 99;
-    const props = { t, n, a, k: kOf.get(p) ?? -1 };
+    const props = { t, n, a, k: kOf.get(p) ?? -1, ...chipOf(t, n, p) };
     placed.set(key, { at, line: ll && ll.len >= 6 ? ll.line : null, props });
     if (ll && ll.len >= 6) {
       const pxAt = (z) => (ll.len * 512 * 2 ** z) / 360;

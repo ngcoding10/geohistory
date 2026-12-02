@@ -2,7 +2,9 @@
 // ruling power; empires drawn as one at world zoom and as their parts when zoomed in; peoples without a state
 // as soft regional tints; a sea layer above the territories so that every coast is the same crisp line;
 // year changes that animate only the land that changed hands (no whole-map cross-fade: borders snap, each
-// changed piece settles in calmly, sweeping out from its new owner); flag fill (js/flagfill.js); US states and colonies; occupation hatching; war markers; event markers.
+// changed piece settles in calmly, sweeping out from its new owner); each state one solid colour, with its flag
+// of the time under its name and today's country's flag after it (js/flags.js; the older flag fill of
+// js/flagfill.js only with ?fill=flag); US states and colonies; occupation hatching; war markers; event markers.
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
@@ -14,15 +16,15 @@ export const isDark = () => document.documentElement.dataset.theme === 'dark'
   || (document.documentElement.dataset.theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
 
 const COLORS = {
-  light: { sea: '#c4dbe6', seaLine: '#86a8b8', lake: '#cfe2ea', land: '#ece6d8', line: '#111111', inner: '#4a4a4a', edge: '#3d4a50', uline: '#a39a88',
-    text: '#111111', textPart: '#111111', textUnder: '#444444', textSea: '#7d9aa3',
-    us: '#4a3a2a', modern: '#2c4a6b', sel: '#1d1810', marker: '#fffdf8', cluster: '#2f2820', clusterText: '#fffdf8' },
-  dark: { sea: '#121a21', seaLine: '#3a4a52', lake: '#16202a', land: '#2b2822', line: '#000000', inner: '#141414', edge: '#5a6b73', uline: '#57524a',
-    text: '#f4f4f4', textPart: '#f4f4f4', textUnder: '#bdbdbd', textSea: '#55676f',
-    us: '#f3e9d6', modern: '#9cc3ef', sel: '#fff6e0', marker: '#1b1916', cluster: '#efe8da', clusterText: '#2a241c' },
+  light: { sea: '#cfe2f0', seaLine: '#9dbdd2', lake: '#d9e9f4', land: '#f0eee8', line: '#ffffff', inner: '#ffffff', edge: '#7f9fb5', uline: '#b3ac9c',
+    text: '#111111', textPart: '#111111', textUnder: '#4a4a4a', textSea: '#7d9bb0',
+    us: '#3d4652', modern: '#1d4f91', sel: '#111827', marker: '#ffffff', cluster: '#1f2937', clusterText: '#ffffff' },
+  dark: { sea: '#17222e', seaLine: '#2c4257', lake: '#1b2937', land: '#2a2f38', line: '#0d131a', inner: '#0d131a', edge: '#4b6478', uline: '#5b6470',
+    text: '#f4f4f4', textPart: '#f4f4f4', textUnder: '#c2c8d0', textSea: '#5b7389',
+    us: '#e8edf4', modern: '#9cc3ef', sel: '#ffffff', marker: '#10161d', cluster: '#f3f5f8', clusterText: '#1b2430' },
 };
-// map labels: Source Sans 3 (tools/make_glyphs.cjs), one weight per role. State and empire names are bold and
-// plain black (light mode) with no halo: a cartoon-map look over the flags.
+// map labels: Inter (tools/make_glyphs.cjs), one weight per role. State and empire names are bold, black on
+// light land and white on dark land, with no halo.
 const POWER = ['Atlas Sans Bold'];          // empires and major powers, in capitals
 const STATE_F = ['Atlas Sans Bold'];        // ordinary states and the parts of empires
 const ITALIC = ['Atlas Sans Italic'];       // peoples, sketch regions, US states and colonies
@@ -34,18 +36,19 @@ export const SLOTS = 7;
 const STACKS = ['A', 'B', 'C'];   // one shown, one leaving (only its changed land, on top), one being loaded with the next map
 export const Z_SPLIT = 3.2;    // above this zoom an empire is drawn as its parts
 const Z_PEOPLES = 3.4;         // above this zoom peoples are drawn one by one instead of as regions
-// Lines (one rule for the whole map): borders between states one solid black line of BORDER_W; coasts and the
-// edges of states towards land of no state one thin dark line of EDGE_W; lines inside an empire thin and grey,
-// zoomed in only; peoples a light hairline, zoomed in only.
-const BORDER_W = ['interpolate', ['linear'], ['zoom'], 1, 1.7, 6, 3.2];
-const EDGE_W = ['interpolate', ['linear'], ['zoom'], 1, 0.7, 6, 1.2];
+// Lines (one rule for the whole map): every outline of a state is the same thin line in one colour (white by
+// day, near-black at night), BORDER_W wide, whatever lies beyond it: another state, land of no state or the sea
+// (there the sea covers its outer half). Lines inside an empire are the same line, thinner, zoomed in only. The
+// coast is one soft line of EDGE_W; peoples a light hairline, zoomed in only.
+const BORDER_W = ['interpolate', ['linear'], ['zoom'], 1, 0.9, 4, 1.4, 7, 2];
+const EDGE_W = ['interpolate', ['linear'], ['zoom'], 1, 0.6, 6, 1.1];
 // Outlines are simplified by MapLibre per zoom to about this many screen pixels (tile pixels of 512): the borders
 // are as detailed as the data when zoomed in and smooth at world zoom. Pieces smaller than this squared are
 // left out at that zoom (fill and line), and the outline of a piece smaller than SPECK square pixels on screen
 // is not drawn (a fat outline round a speck reads as a blot).
 const TOLERANCE = 0.9;
 const SPECK = 20;
-const EDGE_OP = 0.85;
+const EDGE_OP = 0.9;
 /** A line opacity that is `on(z)` at zoom z, and 0 for the outline of a piece under SPECK square pixels. */
 const unlessSpeck = (on) => ['interpolate', ['linear'], ['zoom'],
   ...Array.from({ length: 19 }, (_, i) => i / 2).flatMap((z) => [z, ['case', ['<', ['get', 'pa'], SPECK / 4 ** z], 0, on(z)]])];
@@ -171,9 +174,9 @@ export class HistoryMap extends EventTarget {
     for (const id of STACKS) {
       const ol = (e) => ['all', ['==', ['get', 'ol'], 1], ['==', ['get', 'e'], e]];
       m.addLayer({ id: 'open' + id, type: 'line', source: 't' + id, filter: ol('o'), layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': c.edge, 'line-opacity': 0, 'line-width': EDGE_W, 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'inner' + id, type: 'line', source: 't' + id, filter: ol('i'), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
-        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': zoomIn(Z_SPLIT, 7, 0.8, 1.5), 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': zoomIn(Z_SPLIT, 7, 0.7, 1.3), 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'bord' + id, type: 'line', source: 't' + id, filter: ol('b'), layout: { 'line-join': 'round', 'line-cap': 'round' },
         paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
     }
@@ -234,7 +237,7 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'sea', type: 'fill', source: 'sea', paint: { 'fill-color': c.sea, 'fill-antialias': false } });
     m.addSource('coast', { type: 'geojson', data: EMPTY, tolerance: 0.15 });
     m.addLayer({ id: 'coast-glow', type: 'line', source: 'coast', layout: { 'line-join': 'round' },
-      paint: { 'line-color': c.seaLine, 'line-width': zoomIn(1, 6, 3, 9), 'line-blur': zoomIn(1, 6, 2.5, 7), 'line-opacity': this.dark ? 0.35 : 0.45 } });
+      paint: { 'line-color': c.seaLine, 'line-width': zoomIn(1, 6, 3, 9), 'line-blur': zoomIn(1, 6, 2.5, 7), 'line-opacity': this.dark ? 0.5 : 0.4 } });
     m.addLayer({ id: 'coast', type: 'line', source: 'coast', layout: { 'line-join': 'round' },
       paint: { 'line-color': c.edge, 'line-width': EDGE_W, 'line-opacity': EDGE_OP } });   // the same line as a state's edge towards no state
     m.addSource('lakes', { type: 'geojson', data: EMPTY });
@@ -260,16 +263,20 @@ export class HistoryMap extends EventTarget {
     m.addSource('labels', { type: 'geojson', data: EMPTY });
     m.addSource('label-lines', { type: 'geojson', data: EMPTY, tolerance: 0, maxzoom: 0 });   // one tile: a line is never cut, so its name is placed once
     const kind = (k) => ['==', ['get', 't'], k];
+    // a name, and after it the small flag of today's country where the land is another country now ('mf', set
+    // by js/prepare.js: the Soviet Union's name is followed by Russia's flag)
+    const NAME = ['case', ['has', 'mf'], ['format', ['get', 'n'], {}, '\u2009', {}, ['image', ['get', 'mf']], { 'vertical-align': 'center' }], ['format', ['get', 'n'], {}]];
     const sym = (id, filter, layout, paint, extra = {}) => m.addLayer({ id, type: 'symbol', source: extra.source || 'labels', filter, ...(extra.minzoom != null ? { minzoom: extra.minzoom } : {}), ...(extra.maxzoom != null ? { maxzoom: extra.maxzoom } : {}),
-      layout: { 'text-field': ['get', 'n'], 'text-max-width': 7.5, 'symbol-sort-key': ['-', 0, ['get', 'a']], ...layout },
-      paint: { 'text-halo-width': 0, ...paint } });
-    // flag badges (js/flags.js): beside the name, below it; placed after the names (lower in the stack), so a
-    // badge never covers a name, and after the war markers' blocks, so it never sits under a marker. A badge
-    // shows once its state covers about 50 by 50 pixels; at world zoom only the largest powers have one.
+      layout: { 'text-field': NAME, 'text-max-width': 7.5, 'symbol-sort-key': ['-', 0, ['get', 'a']], ...layout },
+      paint: { 'text-halo-width': 0, ...paint } });   // (a paint given by the caller sets its own halo)
+    // flag badges (js/flags.js): the state's flag at the time, large, under its name; placed after the names
+    // (lower in the stack), so a badge never covers a name, and after the war markers' blocks, so it never sits
+    // under a marker. A badge shows once its state covers about 50 by 50 pixels; at world zoom only the
+    // largest powers have one.
     m.addSource('badges', { type: 'geojson', data: EMPTY });
     const badge = (id, kinds, extra) => m.addLayer({ id, type: 'symbol', source: 'badges', filter: ['in', ['get', 'k'], ['literal', kinds]], ...extra,
-      layout: { 'icon-image': ['get', 'id'], 'icon-size': ['interpolate', ['linear'], ['zoom'], 1, 1, 4, 1.2, 7, 1.35],
-        'icon-anchor': 'top', 'icon-offset': ['match', ['get', 'o'], 2, ['literal', [0, 26]], ['literal', [0, 18]]], 'icon-padding': 1, 'symbol-sort-key': ['-', 0, ['get', 'a']], visibility: 'visible' },
+      layout: { 'icon-image': ['get', 'id'], 'icon-size': ['interpolate', ['linear'], ['zoom'], 1, 0.85, 4, 1.05, 7, 1.25],
+        'icon-anchor': 'top', 'icon-offset': ['match', ['get', 'o'], 2, ['literal', [0, 24]], ['literal', [0, 15]]], 'icon-padding': 2, 'symbol-sort-key': ['-', 0, ['get', 'a']], visibility: 'visible' },
       paint: { 'icon-opacity': 1 } });
     badge('badge-lo', ['s', 'e'], { maxzoom: Z_SPLIT });
     badge('badge-hi', ['s', 'p'], { minzoom: Z_SPLIT });
@@ -289,22 +296,24 @@ export class HistoryMap extends EventTarget {
     sym('lbl-region', kind('r'), { 'text-font': ITALIC, 'text-size': zoomIn(1, 3.4, 11, 13.5), 'text-letter-spacing': 0.04, 'text-padding': 8 }, under, { maxzoom: Z_PEOPLES });
     // black names on light land, white on dark land (flag or plain colour under the name: 'lc', set by _labelTones)
     const tone = ['match', ['get', 'lc'], 'dark', '#ffffff', 'light', '#111111', c.text];
-    const st = { 'text-color': tone, 'text-halo-width': 0 };
-    const big = { 'text-color': tone, 'text-halo-width': 0 };
+    // a soft halo in the opposite tone, so a name that runs over a border or out to sea stays readable
+    const halo = { 'text-halo-color': ['match', ['get', 'lc'], 'dark', 'rgba(8, 12, 18, 0.45)', 'light', 'rgba(255, 255, 255, 0.6)', this.dark ? 'rgba(8, 12, 18, 0.45)' : 'rgba(255, 255, 255, 0.6)'], 'text-halo-width': 1.1, 'text-halo-blur': 0.6 };
+    const st = { 'text-color': tone, ...halo };
+    const big = { 'text-color': tone, ...halo };
     const AREA = { s: 30000, m: 250000, l: 1300000 };
     const ar = (lo, hi) => [...(lo != null ? [['>=', ['get', 'a'], lo]] : []), ...(hi != null ? [['<', ['get', 'a'], hi]] : [])];
     const stOrPart = ['any', kind('s'), kind('p')];
     // minor states and the parts of empires: upright, smaller
-    sym('lbl-xs', ['all', stOrPart, ...ar(null, AREA.s)], { 'text-font': STATE_F, 'text-size': 10.5, 'text-padding': 2 }, st, { minzoom: 4.4 });
-    sym('lbl-s', ['all', stOrPart, ...ar(AREA.s, AREA.m)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 10.5, 12.5), 'text-padding': 2 }, st, { minzoom: 3.2 });
-    sym('lbl-part', ['all', kind('p'), ...ar(AREA.m, null)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 12, 15), 'text-letter-spacing': 0.01, 'text-padding': 3,
+    sym('lbl-xs', ['all', stOrPart, ...ar(null, AREA.s)], { 'text-font': STATE_F, 'text-size': 10, 'text-padding': 2 }, st, { minzoom: 4.4 });
+    sym('lbl-s', ['all', stOrPart, ...ar(AREA.s, AREA.m)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 10, 12), 'text-padding': 2 }, st, { minzoom: 3.2 });
+    sym('lbl-part', ['all', kind('p'), ...ar(AREA.m, null)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 11.5, 14), 'text-letter-spacing': 0, 'text-padding': 3,
       'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.8 }, st, { minzoom: Z_SPLIT });
-    sym('lbl-m', ['all', kind('s'), ...ar(AREA.m, AREA.l)], { 'text-font': STATE_F, 'text-size': zoomIn(1.5, 5, 11, 14.5), 'text-letter-spacing': 0.01, 'text-padding': 3,
+    sym('lbl-m', ['all', kind('s'), ...ar(AREA.m, AREA.l)], { 'text-font': STATE_F, 'text-size': zoomIn(1.5, 5, 10.5, 13.5), 'text-letter-spacing': 0, 'text-padding': 3,
       'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8, 'text-justify': 'center' }, st, { minzoom: 1.6 });
     // major powers and empires: semibold capitals with modest letter-spacing, sized by area; along a line across the state when it fits
-    const bigSize = ['interpolate', ['linear'], ['zoom'], 1, ['interpolate', ['linear'], ['get', 'a'], 1300000, 10.5, 12000000, 13], 5, ['interpolate', ['linear'], ['get', 'a'], 1300000, 13.5, 12000000, 17]];
+    const bigSize = ['interpolate', ['linear'], ['zoom'], 1, ['interpolate', ['linear'], ['get', 'a'], 1300000, 9.8, 12000000, 12], 5, ['interpolate', ['linear'], ['get', 'a'], 1300000, 12.5, 12000000, 15.5]];   // Inter runs wider than the earlier face
     const fits = ['>=', ['zoom'], ['get', 'zf']];
-    const bigPt = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'text-letter-spacing': 0.07, 'text-padding': 3, 'text-max-width': 6.5, 'text-line-height': 1.05,
+    const bigPt = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'text-letter-spacing': 0.04, 'text-padding': 2, 'text-max-width': 7, 'text-line-height': 1.1,
       'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
     const bigLine = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'symbol-placement': 'line-center', 'text-max-angle': 28, 'text-padding': 2, 'text-max-width': 100,
       'text-letter-spacing': ['interpolate', ['linear'], ['zoom'], 1, ['get', 's1'], 2, ['get', 's2'], 3, ['get', 's3'], 4, ['get', 's4'], 5, ['get', 's5'], 6, ['get', 's6'], 7, ['get', 's7'], 8, ['get', 's8']] };
@@ -484,7 +493,7 @@ export class HistoryMap extends EventTarget {
     for (let s = 0; s < SLOTS; s++) m.setPaintProperty(`fill${s}${sid}`, 'fill-opacity', on ? 1 : 0);
     m.setPaintProperty('ufill' + sid, 'fill-opacity', on ? (this.dark ? 0.85 : 0.9) : 0);
     m.setPaintProperty('bord' + sid, 'line-opacity', on ? unlessSpeck(() => 1) : 0);
-    m.setPaintProperty('open' + sid, 'line-opacity', on ? unlessSpeck(() => EDGE_OP) : 0);
+    m.setPaintProperty('open' + sid, 'line-opacity', on ? unlessSpeck(() => 1) : 0);
     m.setPaintProperty('inner' + sid, 'line-opacity', on ? unlessSpeck((z) => 0.7 * Math.max(0, Math.min(1, (z - (Z_SPLIT - 0.5)) / 0.9))) : 0);
     const fl = on && this._flagOn(sid);
     const pat = on && this._patOn(sid);
@@ -796,7 +805,7 @@ export class HistoryMap extends EventTarget {
       if (v == null) v = plain(p.k);
       if (v == null) return null;
       if (this.dark && cx) v *= 0.8;   // dark mode dims the flags
-      return v < 0.42 ? 'dark' : 'light';
+      return v < (this.dark ? 0.6 : 0.45) ? 'dark' : 'light';   // at night the fills are deeper: white names on all but the palest
     };
     let changed = false;
     const set = (ft, lc) => { if (ft.properties.lc !== lc) { if (lc == null) delete ft.properties.lc; else ft.properties.lc = lc; changed = true; } };
@@ -1227,7 +1236,11 @@ export class HistoryMap extends EventTarget {
     const cap = z < 2 ? 6 : z < 3 ? 12 : 30;     // at world zoom only the largest powers
     const fs = this._badges.filter((f) => f.properties.zm <= z && (z >= Z_SPLIT || f.properties.re < cap));
     this.badgeCount = fs.length;
-    this._setData('badges', { type: 'FeatureCollection', features: fs });
+    const tok = (this._badgeTok = (this._badgeTok || 0) + 1);
+    // the large flag images first (js/flags.js ensureBadgeImages), so no badge is laid out without its image
+    Promise.resolve(this.badgeImages ? this.badgeImages(fs) : null).catch(() => {}).then(() => {
+      if (tok === this._badgeTok) this._setData('badges', { type: 'FeatureCollection', features: fs });
+    });
   }
 
   /** Badges are hidden while the years run and come back when the map rests. */
@@ -1257,7 +1270,17 @@ export class HistoryMap extends EventTarget {
     this.map.setFilter('ev-sel', ['==', ['get', 'i'], id || '__none']);
   }
 
-  setProjection(type) { this.map.setProjection({ type }); }
+  setProjection(type) { this.map.setProjection({ type }); this.fitMinZoom(); }
+
+  /** The flat map cannot be zoomed out further than one world across the free width (`free`: the map's width
+   *  not covered by the panel), so the world is never drawn twice side by side; the globe has no such limit. */
+  fitMinZoom(free = this._free) {
+    this._free = free;
+    const m = this.map;
+    const flat = m.getProjection?.()?.type !== 'globe';
+    const w = free || m.getContainer().clientWidth || 512;
+    m.setMinZoom(flat ? Math.max(0, Math.min(3, Math.log2(w / 512))) : 0);
+  }
 
   setPadding(p) { this.map.setPadding(p); }
 
