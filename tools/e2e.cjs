@@ -523,10 +523,26 @@ async function waitEvents(page) {
     ok(lc.gained >= 10 && lc.lost >= 1 && lc.gained < lc.n / 3, `1992: only the changed territories animate (${lc.lost} old shapes leave, ${lc.gained} of ${lc.n} new shapes settle in)`);
     const mid = (set) => [...set].filter((v) => v > 0 && v < 1).length;
     const ez = await page.evaluate(() => { const c = window.__geo.map.lastChange; return { e: c.eases?.size || 0, f: c.fades?.size || 0, seen: 0 }; });
-    ok(ez.e >= 3 && ez.f >= 1, `1992: changed land eases in steps, no blinking (outline passed through ${ez.e} in-between values, the leaving land's fade ${ez.f}; sampled on screen: ${mid(fxSeen.e) + mid(fxSeen.o) + mid(fxSeen.a)})`);
+    ok(ez.e === 0 && ez.f >= 1 && mid(fxSeen.e) + mid(fxSeen.a) === 0, `1992: the leaving land eases away in steps (${ez.f} in-between values) and nothing flashes: no lighter tint, no outline blinking in and out (${mid(fxSeen.e) + mid(fxSeen.a)} seen)`);
     const calm = await page.evaluate(() => { const m = window.__geo.map.map; return { pop: !!m.getLayer('fx-pop') || !!m.getLayer('fx-line'), us: m.getPaintProperty('us-flash', 'line-color'), edge: JSON.stringify(m.getPaintProperty('fx-edge', 'line-color')) }; });
     ok(!calm.pop && !/^#fff/i.test(calm.us) && calm.edge === '["get","ce"]', `no white flash layers; the outline of changed land is in the new owner's colour (${calm.edge}, US ${calm.us})`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
+    // round 17: a state about to take land is announced (arrows, and the edge of that land in its colour), and
+    // the land is then taken slice by slice from the taker's side
+    await page.goto(BASE + '?y=1939&v=flat');
+    await waitH1(page, 'The world in 1939');
+    await page.waitForFunction(() => window.__geo?.map?.advanceShown?.arrows > 0, null, { timeout: 60000 }).catch(() => {});
+    const adv0 = await page.evaluate(() => { const M = window.__geo.map, d = window.__geo.state.snapDoc; return { ...M.advanceShown, frac: M._adv?.frac, who: (M._adv?.al.items || []).map((v) => d.polities[d.features[v.i].properties.k].n).sort().join(', ') }; });
+    ok(adv0.arrows >= 3 && adv0.bites >= 3 && /Estonia/.test(adv0.who) && /Latvia/.test(adv0.who) && /Lithuania/.test(adv0.who) && adv0.frac > 0.1,
+      `1939, a year before the Soviet Union takes the Baltic states: ${adv0.arrows} arrows and ${adv0.bites} edges of land already in the taker's colour (${adv0.who}; ${Math.round((adv0.frac || 0) * 100)}% of the way in)`);
+    await page.evaluate(() => { const t = window.__geo.travel; t.full = true; t.durScale = 5; window.__geo.travelTo(1940); });
+    await page.waitForFunction(() => window.__geo.map._run?.t0 != null, null, { timeout: 60000 }).catch(() => {});
+    const advRun = await page.evaluate(async () => { const M = window.__geo.map; const d = await M.map.getSource('leave').getData(); return { strips: d.features.filter((f) => f.properties.st === 1).length, arrows: M.advanceShown?.arrows }; });
+    await page.waitForFunction(() => !window.__geo.travel.running && !window.__geo.map._run, null, { timeout: 120000 });
+    await page.waitForTimeout(1500);
+    const adv1 = await page.evaluate(() => ({ ...window.__geo.map.advanceShown, y: window.__geo.state.year }));
+    ok(advRun.strips >= 20 && advRun.arrows >= 3 && adv1.y === 1940, `1940: the land taken goes slice by slice from the taker's side, under the arrows (${advRun.strips} slices, ${advRun.arrows} arrows while it runs; ${adv1.arrows} arrows left afterwards)`);
+    await page.evaluate(() => { window.__geo.travel.durScale = 1; window.__geo.travel.full = false; });
     await page.goto(BASE + '?y=1938&v=flat');
     await waitH1(page, 'The world in 1938');
     await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc, null, { timeout: 60000 });

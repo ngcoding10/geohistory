@@ -8,6 +8,7 @@
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
+import { direction, slices, bite, arrow, mercY as amercY, unmercY } from './advance.js';
 import { loadFills, fillsReady, fillsOf, ensureImages, extentFor, extentOk, paint, flagTile, setCanvasCap, canvasCap, setFlagPaper, mx, my } from './flagfill.js';
 
 const maplibregl = window.maplibregl;
@@ -185,10 +186,17 @@ export class HistoryMap extends EventTarget {
     m.addSource('leave', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
     // per-feature opacity 'o' (1 until its moment, then easing to 0), stepped by show()
     const gone = ['coalesce', ['feature-state', 'o'], 1];
-    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: ['!=', ['get', 'u'], 1], layout: { 'line-join': 'round' },
+    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: ['all', ['!=', ['get', 'u'], 1], ['!=', ['get', 'st'], 1]], layout: { 'line-join': 'round' },
       paint: { 'line-color': c.line, 'line-opacity': gone, 'line-width': BORDER_W } });
     m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave',
-      paint: { 'fill-color': fillColor, 'fill-opacity': ['*', gone, ['case', ['==', ['get', 'u'], 1], this.dark ? 0.85 : 0.9, 1]] } });
+      paint: { 'fill-color': fillColor, 'fill-antialias': false, 'fill-opacity': ['*', gone, ['case', ['==', ['get', 'u'], 1], this.dark ? 0.85 : 0.9, 1]] } });
+
+    // a state about to take land (js/advance.js, setAdvance()): the edge of that land already in the taker's
+    // colour, with the border line along its front
+    m.addSource('adv', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE });
+    m.addLayer({ id: 'adv-fill', type: 'fill', source: 'adv', filter: ['!=', ['get', 'fr'], 1], paint: { 'fill-color': fillColor, 'fill-opacity': 1, 'fill-opacity-transition': { duration: 350 } } });
+    m.addLayer({ id: 'adv-line', type: 'line', source: 'adv', filter: ['==', ['get', 'fr'], 1], layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': c.line, 'line-width': BORDER_W } });
 
     // US states (filled 1783 to 1912) and colonial counties, below the sea. us-old and us-vis draw the fills (the
     // previous date fades out under the new one); us-fill is the invisible layer that clicks are tested against.
@@ -252,6 +260,12 @@ export class HistoryMap extends EventTarget {
       paint: { 'line-color': c.us, 'line-opacity': 0.6, 'line-width': zoomIn(2, 6, 0.5, 1.2), 'line-dasharray': [2, 1.5] } });
     m.addLayer({ id: 'us-sel', type: 'line', source: 'us', filter: NONE, paint: { 'line-color': c.sel, 'line-width': 2.4 } });
     m.addLayer({ id: 'col-sel', type: 'line', source: 'col', filter: NONE, paint: { 'line-color': c.sel, 'line-width': 2.2 } });
+
+    // arrows: where a state is advancing into another's land (from three years before, and while it happens)
+    m.addSource('arr', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
+    m.addLayer({ id: 'arr-fill', type: 'fill', source: 'arr', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': 0.96 } });
+    m.addLayer({ id: 'arr-line', type: 'line', source: 'arr', layout: { 'line-join': 'round' },
+      paint: { 'line-color': '#ffffff', 'line-width': zoomIn(1, 6, 1.3, 2.2) } });
 
     // ---- labels. Added from least to most important: MapLibre places the upper layers first.
     m.addSource('seas', { type: 'geojson', data: { type: 'FeatureCollection', features: SEAS.map(([n, x, y, z]) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [x, y] }, properties: { n, z } })) } });
@@ -456,7 +470,7 @@ export class HistoryMap extends EventTarget {
     const tok = (this._snapTok = (this._snapTok || 0) + 1);
     const id = await this.stage(doc);
     if (tok !== this._snapTok) { this.release(id); return; }   // a later call took over
-    await this.show(id, doc, { dur: reduceMotion() || this.snapshotYear == null || !fade ? 0 : 900 * (this.durScale || 1) });
+    await this.show(id, doc, { dur: reduceMotion() || this.snapshotYear == null || !fade ? 0 : 1400 * (this.durScale || 1) });
   }
 
   /** Load a document into a hidden stack and wait until its tiles are in. Resolves with the stack id, which is
@@ -533,6 +547,7 @@ export class HistoryMap extends EventTarget {
     };
     const many = out.gained.length + out.lost.length > 700;
     const raw = new Map();
+    out.adv = [];
     let dMax = 12;
     const gainTests = many ? [] : out.gained.map((i) => ({ i, f: newDoc.features[i], test: null }));
     const ownerAt = (x, y) => {
@@ -557,6 +572,16 @@ export class HistoryMap extends EventTarget {
       const l = lp(oldDoc, f);
       const gt = l && !many ? ownerAt(l[0], l[1]) : null;
       raw.set('o' + i, gt ? raw.get('n' + gt.i) : -1.5);
+      // one state taking this land from another: the direction it comes from (its own land towards this
+      // piece). Not when the taker's own middle lies in this land (a state renamed or succeeded on the spot).
+      if (gt && f.properties.u !== 1) {
+        const ng = gt.f.properties.g, a = anchorOf(ng);
+        const og = oldDoc.groups?.[f.properties.g], nw = newDoc.groups?.[ng];
+        if (a && og && nw && nw.kind !== 'region' && og.name !== nw.name && Math.abs(a[0] - l[0]) < 170 && !testOf(f.geometry)(a[0], a[1])) {
+          const { u, len } = direction(a, l);
+          if (len > 0.8) out.adv.push({ i, gi: gt.i, a, l, u, len });
+        }
+      }
     }
     for (const [k, d] of raw) out.t.set(k, d < 0 ? 0.15 + 0.6 * (-1 - d) : Math.min(1, d / dMax) * 0.85);
     // the colour each gained feature had on the old map (at its label point): it is shown in that colour until
@@ -601,15 +626,45 @@ export class HistoryMap extends EventTarget {
       m.moveLayer('flag' + id, 'flag' + prev);
       for (const l of ['open', 'inner', 'bord']) m.moveLayer(l + id, 'open' + prev);
       this._mode(id, 'on');
-      const d = dur ? this.diff(oldDoc, doc) : null;
+      const al = dur ? this.advanceList(oldDoc, doc) : null;
+      const d = al ? al.d : null;
+      // the preview of this very change may be on screen (setAdvance): it stays, and the sweep goes on from it
+      const pre = al && this._adv && this._adv.al.key === al.key ? this._adv.frac : 0;
+      // (a preview that belongs to the map now coming on stays too: it was set while this map was loading)
+      if (!pre && this._adv && this._adv.al.fromKey !== docKey(doc)) { this._adv = null; this._drawAdvance(null); }
       if (d && (d.lost.length || d.gained.length)) {
+        if (pre) this._drawAdvance(al, pre, true, false);   // the preview stays, without its front line: the land beyond it starts to go
+        else if (!lite) { this._adv = null; this._drawAdvance(al, 0, false); }   // the arrows of this change, while it runs
         stats.lost = d.lost.length; stats.gained = d.gained.length;
         // flags on both maps: the leaving land is drawn with its old flags into the 'X' canvas; else the old
         // map's changed land is copied to the 'leave' layers. Either is drawn over the new map, and the old
         // stack goes once they are in, so no frame shows the new map there early.
         const flagged = this._flagOn(id) && this._flagOn(prev);
         const ffx = flagged ? this._fc[prev] : null;
-        const leave = flagged ? [] : d.lost.map((i, j) => ({ type: 'Feature', id: j, geometry: oldDoc.features[i].geometry, properties: { ...oldDoc.features[i].properties } }));
+        const W = Math.round(Math.max(90, Math.min(1100 * (this.durScale || 1), dur * 0.7)));
+        const span = Math.max(0, dur - W);
+        // items: [start, kind, j]; kinds: 'o' a leaving piece, 'n' a gained piece
+        const items = [];
+        // the leaving land. Land that another state takes goes slice by slice from the taker's side (js/advance.js),
+        // so the taker is seen growing across it; other land (a state that is new as a whole) eases away in one.
+        const leave = [];
+        if (flagged) d.lost.forEach((i, j) => items.push([d.t.get('o' + i) * span, 'o', j, i]));
+        else {
+          const sweep = lite || dur < 300 ? new Set() : new Set(al.items.map((v) => v.i));
+          for (const i of d.lost) {
+            const f = oldDoc.features[i], t0 = d.t.get('o' + i) * span;
+            const parts = sweep.has(i) ? slices(f.geometry, al.dir.get(i).u, SLICES) : null;
+            if (parts && parts.length > 1) {
+              for (const sl of parts) {
+                items.push([t0 + Math.max(0, sl.f - pre) * W * 0.6, 'o', leave.length, i]);
+                leave.push({ type: 'Feature', id: leave.length, geometry: sl.g, properties: { ...f.properties, st: 1 } });
+              }
+            } else {
+              items.push([t0, 'o', leave.length, i]);
+              leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
+            }
+          }
+        }
         const light = (hex) => { try { const [L, C, H] = hexToLch(hex); return lchToHex([Math.min(0.97, L + (1 - L) * 0.45), C * 0.7, H]); } catch { return hex; } };
         const paper = this.dark ? '#3a352c' : '#f6f1e4';
         const fx = d.gained.map((i, j) => {
@@ -619,11 +674,6 @@ export class HistoryMap extends EventTarget {
         });
         m.removeFeatureState({ source: 'leave' });
         m.removeFeatureState({ source: 'fx' });
-        const W = Math.round(Math.max(90, Math.min(700 * (this.durScale || 1), dur * 0.55)));
-        const span = Math.max(0, dur - W);
-        // items: [start, kind, j]; kinds: 'o' a leaving piece, 'n' a gained piece
-        const items = [];
-        d.lost.forEach((i, j) => items.push([d.t.get('o' + i) * span, 'o', j, i]));
         // (with flags the leaving land is already in the 'X' canvas in its old flags: no plain-colour cover)
         d.gained.forEach((i, j) => items.push([d.t.get('n' + i) * span, 'n', j, i, !flagged && d.oc.has(i) && d.t.get('n' + i) > 0]));
         items.sort((a, b) => a[0] - b[0]);
@@ -665,8 +715,8 @@ export class HistoryMap extends EventTarget {
                 if (out > 0 && out < 1) stats.fades.add(out);
                 a.last = st || a.last;
               } else {
-                const s2 = run.lite ? { c: covered ? out : 0, a: 0, e: 0 }
-                  : { c: covered ? out : 0, a: q(u < 0.3 ? 0.55 : 0.55 * (1 - ease((u - 0.3) / 0.7))), e: q(0.85 * Math.sin(Math.PI * u)) };
+                // (no lighter tint and no outline blinking in and out any more: the land just changes hands)
+                const s2 = { c: covered ? out : 0, a: 0, e: 0 };
                 if (s2.c !== a.last.c || s2.a !== a.last.a || s2.e !== a.last.e) { m.setFeatureState({ source: 'fx', id: j }, s2); a.last = s2; if (s2.e > 0 && s2.e < 0.85) stats.eases.add(s2.e); }
               }
               return u < 1;
@@ -726,9 +776,76 @@ export class HistoryMap extends EventTarget {
         this._fc.X.cv.width = this._fc.X.cv.height = 1;   // the leaving land's canvas is not needed until the next change
       }
       this._flagsAfter();
+      // the arrows of the change go; a preview that arrived meanwhile (the next change) comes on
+      const nx = this._advNext;
+      this._advNext = null;
+      this._adv = nx?.al ? nx : null;
+      this._drawAdvance(nx?.al || null, nx?.frac || 0, true);
     }
     clearTimeout(this._endT);
     this._out = null;
+  }
+
+  // ---------------------------------------------------------------- one state advancing into another's land
+  /** What the change from one prepared map to the next takes from whom: {to, d (the diff), dir: Map(old feature
+   *  index -> {u}), items: the largest pieces taken, [{i, u, geom, B (where the taker's line of advance enters
+   *  the piece), l, c, c2, ce (the taker's colours)}]}. Remembered per pair of maps. */
+  advanceList(oldDoc, newDoc) {
+    if (!oldDoc || !newDoc || oldDoc === newDoc) return null;
+    // (a stored map can be loaded as a new object each time: the pair is known by what it holds)
+    const key = docKey(oldDoc) + '>' + docKey(newDoc);
+    const known = ADV.get(key);
+    if (known) return known;
+    const d = this.diff(oldDoc, newDoc);
+    const items = d.adv.map((v) => {
+      const f = oldDoc.features[v.i], nf = newDoc.features[v.gi].properties;
+      const test = testOf(f.geometry);
+      let B = v.l;
+      for (let t = 1; t < 40; t++) {
+        const x = v.a[0] + ((v.l[0] - v.a[0]) * t) / 40, y = v.a[1] + ((v.l[1] - v.a[1]) * t) / 40;
+        if (test(x, y)) { B = [x, y]; break; }
+      }
+      return { ...v, geom: f.geometry, B, area: oldDoc.polities[f.properties.k]?.a || 0, c: nf.c, c2: nf.c2, ce: nf.ce };
+    }).sort((a, b) => b.area - a.area).slice(0, ADV_MAX);
+    const out = { fromKey: docKey(oldDoc), key, d, items, dir: new Map(d.adv.map((v) => [v.i, v])) };
+    if (ADV.size > 6) ADV.delete(ADV.keys().next().value);
+    ADV.set(key, out);
+    return out;
+  }
+
+  /** The preview of the next change (main.js, from three years before it): arrows from each state that is
+   *  about to take land, and the first `frac` of that land already in its colour. null: nothing. While a change
+   *  is running the preview waits for its end. */
+  setAdvance(al, frac = 0) {
+    if (this._run) { this._advNext = { al, frac }; return; }
+    this._advNext = null;
+    if ((this._adv?.al.key || null) === (al?.key || null) && (!al || this._adv.frac === frac)) return;
+    this._adv = al ? { al, frac } : null;
+    this._drawAdvance(al, frac, true);
+  }
+
+  _drawAdvance(al, frac = 0, bites = true, front = true) {
+    const m = this.map;
+    if (!m.getSource('adv')) return;
+    const fs = [], ar = [];
+    for (const v of al?.items || []) {
+      if (bites && frac > 0) {
+        const bt = bite(v.geom, v.u, frac);
+        if (bt) fs.push({ type: 'Feature', geometry: bt.g, properties: { c: v.c, c2: v.c2 } });
+        if (bt?.front && front) fs.push({ type: 'Feature', geometry: bt.front, properties: { fr: 1 } });   // its front: the border, moved
+      }
+      // the arrow: from a little inside the taker's land, across the border, well into the land it takes
+      const fwd = Math.max(1.3, direction(v.B, v.l).len * 0.7), back = Math.min(2.5, Math.max(0.7, fwd * 0.4));
+      const bx = v.B[0], by = amercY(v.B[1]);
+      const g = arrow([bx - v.u[0] * back, unmercY(by - v.u[1] * back)], [bx + v.u[0] * fwd, unmercY(by + v.u[1] * fwd)]);
+      if (g) ar.push({ type: 'Feature', geometry: g, properties: { c: v.ce } });
+    }
+    const k = (al ? al.key : '') + '|' + frac + '|' + bites + '|' + front + '|' + fs.length + '|' + ar.length;
+    if (k === this._advKey) return;
+    this._advKey = k;
+    this.advanceShown = { arrows: ar.length, bites: fs.filter((f) => !f.properties.fr).length };   // for the checks
+    this._setData('adv', { type: 'FeatureCollection', features: fs });
+    this._setData('arr', { type: 'FeatureCollection', features: ar });
   }
 
   // ---------------------------------------------------------------- flag fill
@@ -1320,6 +1437,10 @@ function hatch(hex, dark) {
   return { width: n, height: n, data: new Uint8Array(d.data.buffer) };
 }
 
+const ADV = new Map();       // 'old map > next map' -> the advance list of that change (the last few)
+const docKey = (d) => `${d.key ?? d.year}@${d.fy}#${d.features.length}#${d.sig}`;
+const ADV_MAX = 14;          // arrows (and swept pieces) per change: the largest pieces of land taken
+const SLICES = 12;           // a piece of land taken goes in this many slices
 const GK = new WeakMap();
 /** A cheap fingerprint of an outline (point count and coordinate sums), cached per geometry object. */
 function gk(g) {

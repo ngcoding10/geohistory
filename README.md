@@ -100,6 +100,20 @@ may take larger steps (at most four). With `prefers-reduced-motion` there is no 
 slowly (over 70 ms on two changes in a row) a jump goes to its end in one change and play skips the maps it
 cannot keep up with.
 
+**Round 17: no flashing, and a state is seen growing.** The lighter tint and the outline that eased in and out
+over land that had just changed hands are gone. When one state takes land from another (`js/map.js` `diff()`
+finds, for each old shape that changes, the new owner at its middle and the direction from that owner's own land),
+the old shape is cut into 12 slices across that direction (`js/advance.js`) and they go one after another from the
+taker's side, so the taker's colour is seen moving across the land; an arrow from the taker's land into the land
+taken (the 14 largest pieces of a change) stays while that runs. The same is announced beforehand: from three
+years before a change of borders the arrows are already there, and the first 7%, 13% and 20% of the land (three,
+two and one year ahead) is drawn in the taker's colour with the border line along its front (`setAdvance()`,
+`js/main.js` `updateAdvance()`, which loads the next map and prepares it for its year). A state that is new as a
+whole, or renamed on the spot, gets no arrow. A change lasts longer than before (up to 1.4 s for a single step,
+1.1 s while playing). Limits: a shape is given to the one state that holds its middle afterwards, so land split
+between two takers shows one arrow; the border sources give the recognised borders on 1 July, so a conquest they
+do not record is not announced; a part joining an empire it already belonged to in all but name can get an arrow.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of

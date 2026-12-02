@@ -939,3 +939,6 @@ button.tn:hover { background: var(--accent-soft); }
   .chip { padding: 0 10px; }
   .year-input { width: 74px; }
 }
+
+/* the key's arrow: a state advancing into another's land */
+.karrow { display: inline-block; width: 26px; height: 14px; background: var(--ink-2); clip-path: polygon(0 38%, 58% 30%, 58% 0, 100% 50%, 58% 100%, 58% 70%, 0 62%); }

@@ -212,6 +212,7 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
   updateOccupied();
   updateWar(state.year);
   updateFlags();
+  updateAdvance();
   await updateUS();
   if (token !== state.token) return;
 
@@ -650,6 +651,36 @@ async function updateWar(y, data = null) {
   state.warIds = new Set(markers.map((m) => m.id));
   map.setWar({ markers, groups: [...groups] });
   drawKey();
+}
+
+// A state about to take land: from three years before a change of borders the map shows arrows from each state
+// that will take land from another, and the edge of that land already in its colour, a little more each year
+// (js/map.js setAdvance). The next map is loaded and prepared for its year to find out who takes what.
+const ADV_YEARS = 3, ADV_FRAC = [0, 0.2, 0.13, 0.07];
+let advTok = 0;
+async function updateAdvance() {
+  if (!mapOk) return;
+  const tok = ++advTok;
+  const y = state.year, doc = state.snapDoc;
+  const none = () => { if (tok === advTok) map.setAdvance(null); };
+  if (travel?.mode === 'to') return;     // a jump is running: the map shows the arrows of each change itself
+  if (!doc || reducedMotion()) return none();
+  try {
+    // the first change within three years in which a state takes land from another
+    for (const next of changeYears().filter((c) => c > y).slice(0, ADV_YEARS)) {
+      const dy = next - y - (y < 0 && next > 0 ? 1 : 0);
+      if (dy > ADV_YEARS) break;
+      const snap = snapshotFor(next);
+      const nd = snap ? await loadSnapshot(snap) : null;
+      if (tok !== advTok || y !== state.year || doc !== state.snapDoc) return;
+      if (!nd || nd === doc) continue;         // the same stored map: only memberships change that year
+      if (nd.fy !== next || !nd.groups) prepareDoc(nd, { emp: empires, powers, year: next, dark: isDark(), prev: doc._lbl });
+      const al = map.advanceList(doc, nd);
+      if (al?.items.length) { map.setAdvance(al, ADV_FRAC[dy] || 0.07); return; }
+      break;                                   // borders change before that with no land taken: nothing to announce yet
+    }
+    none();
+  } catch (e) { console.warn('advance', e); none(); }
 }
 
 // flag badges: the flag of each state at the time, large, under its name (js/flags.js). Set when the map rests; hidden
@@ -1624,6 +1655,7 @@ function travelShow(dur = 0) {
   updateOccupied();
   updateUS({ dur: Math.min(dur || 400, 500) });
   updateWar(state.year);
+  updateAdvance();
   ++flagTok;
   map.setBadgesVisible(false);
   if (state.sel?.kind === 'polity') remapPolity();

@@ -134,9 +134,9 @@ export class Travel {
     if (this.mode === 'play') {
       const after = this.stopsBetween(stop, MAX_YEAR)[0];
       const gap = after != null ? astro(after) - astro(stop) : 1;
-      return Math.round(Math.max(140, Math.min(700, (850 * gap) / this.speed)));
+      return Math.round(Math.max(160, Math.min(1100, (1100 * gap) / this.speed)));
     }
-    if (remaining <= 1) return this.scrub ? 300 : 900;
+    if (remaining <= 1) return this.scrub ? 300 : 1400;
     return Math.round(Math.max(120, Math.min(this.scrub ? 260 : 420, 2600 / remaining)));
   }
 
