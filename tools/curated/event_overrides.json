@@ -3993,6 +3993,15 @@
    "note": "Wikidata dated it AD 40 and put it at Camp Nou in Barcelona, filed under New Zealand; the riot broke out at the Estadio Corregidora in Querétaro, Mexico, on 5 March 2022 (drawn at the city's point).",
    "source": "https://en.wikipedia.org/wiki/Querétaro–Atlas_riot",
    "verified": true
+  },
+  {
+   "q": "Q735876",
+   "set": {
+    "dd": 26
+   },
+   "note": "Wikidata had 21 July 657, a date no source gives; Wikipedia's article says the battle began on Wednesday, 26 July 657, and went on to the Friday or Saturday morning.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Siffin",
+   "verified": true
   }
  ]
 }

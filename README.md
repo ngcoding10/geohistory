@@ -485,7 +485,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
   about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
   the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (393 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (394 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
