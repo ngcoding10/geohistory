@@ -113,7 +113,7 @@ in the taker's colour (`setAdvance()`, `js/main.js` `updateAdvance()`, which loa
 for its year), and the change then sweeps on from there. Everything is built once per change (4 to 8 ms for 14
 pieces) and the animation only switches feature states, frame by frame while something moves and not at all at
 rest. Up to 14 pieces per change are swept (the largest; a piece lying on a larger one of the list is not, and of
-two arrows starting close together the same way only the larger piece's is drawn); the rest of the land that
+two arrows starting at nearly the same place the same way only the larger piece's is drawn); the rest of the land that
 changes eases away in one. Limits: a shape is given to the one state that holds its middle afterwards, so land
 split between two takers shows one arrow; the border sources give the recognised borders on 1 July, so a conquest
 they do not record is not announced (Italy's conquest of Ethiopia in 1936 is one); a part joining an empire it

@@ -837,7 +837,7 @@ export class HistoryMap extends EventTarget {
     for (const v of items0) {
       if (items.length >= ADV_MAX) break;
       if (items.some((o) => testOf(o.geom)(v.l[0], v.l[1]))) continue;
-      v.noArrow = items.some((o) => !o.noArrow && Math.hypot(o.B[0] - v.B[0], amercY(o.B[1]) - amercY(v.B[1])) < 4 && o.u[0] * v.u[0] + o.u[1] * v.u[1] > 0.85);
+      v.noArrow = items.some((o) => !o.noArrow && Math.hypot(o.B[0] - v.B[0], amercY(o.B[1]) - amercY(v.B[1])) < 1.6 && o.u[0] * v.u[0] + o.u[1] * v.u[1] > 0.9);
       items.push(v);
     }
     // the taker's own land on the old map near each piece (its border with the piece is overrun as it advances)
