@@ -411,7 +411,8 @@ found for this event." The work queue for more hand-written ones is `tools/curat
 
 ## Known limits
 
-- Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July. 3400 BC to 1885 come from
+- Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July; later years show its map of 1 July
+  2019 (changes since then are not drawn). 3400 BC to 1885 come from
   Cliopatria: a map is stored for each of the 508 years in which the map changes, and every other year
   uses the latest one before it. These are approximate (a state is redrawn every few years, in antiquity
   every few decades). Outlines keep the detail of the sources (simplified to about 1.3 km, coordinates to

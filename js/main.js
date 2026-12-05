@@ -437,7 +437,8 @@ function badgeText() {
     return out;
   }
   if (s.cs) {
-    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}.`));
+    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}.`
+      + (state.year > datedRange()[1] ? ` CShapes ends there, so later years show that map: changes since then are not drawn.` : '')));
     out.push(h('p', null, 'Rulers of colonies come from the older world maps or from a short curated list, so they can lag a change by a few years.'));
     if (usNote()) out.push(usNote());
     out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, 'Sources and accuracy')));
@@ -2069,7 +2070,7 @@ function sourcesContent(meta, audit, wu) {
   return [
     h('p', null, 'GeoHistory is a way to explore the past, not an authority on it. Please check anything important against a good history book or the linked articles.'),
     h('h3', null, 'Borders'),
-    h('p', null, `From 1886 to 2019 the map uses CShapes 2.0, which dates every change of state borders. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
+    h('p', null, `From 1886 to 2019 the map uses CShapes 2.0, which dates every change of state borders, and later years show its last map, of 1 July 2019. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
     h('p', null, 'Every state is cut to one coastline (Natural Earth, 1:10 million), drawn above the borders, so coasts are sharper than the border sources themselves; inland borders are as detailed as the sources, which generalise them to a few kilometres.'),
     h('h3', null, 'Colours, lines and flags'),
     h('p', null, 'Each state is one solid colour, taken from the flag of the country that holds most of its land today (the Russian Empire and the Soviet Union take the colours of Russia\'s flag); neighbours never share a colour. Every border is the same white line, whatever lies beyond it.'),

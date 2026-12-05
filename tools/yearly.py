@@ -1,5 +1,7 @@
 """Yearly border maps: CShapes 2.0 for 1886-2019, Cliopatria for 3400 BC-1885 (stored at change years). One place to ask "which map
-covers this year, and what is on it" for event placement, the audit and the ruled-by history."""
+covers this year, and what is on it" for event placement, the audit and the ruled-by history. Years after CShapes ends
+show its last map (1 July 2019), as in the app (js/data.js snapshotFor): the newest sketch map, of 2010, is out of date
+there (Zaire, no South Sudan)."""
 import os
 from common import DATA, read_json
 
@@ -16,7 +18,14 @@ def ranges():
     return _R
 
 
+def _last(y):
+    """y, or the last CShapes year for a year after it."""
+    cs = ranges().get('cshapes')
+    return cs[1] if cs and y > cs[1] else y
+
+
 def source(y):
+    y = _last(y)
     for src, (a, b) in ranges().items():
         if a <= y <= b:
             return src
@@ -25,6 +34,7 @@ def source(y):
 
 def year_doc(y):
     """[{n, p, s, a, g}] for a year with a yearly map, else None."""
+    y = _last(y)
     src = source(y)
     if src == 'cshapes':
         import build_cshapes
@@ -37,6 +47,7 @@ def year_doc(y):
 
 def map_key(y):
     """A key that is the same for every year sharing one stored map (Cliopatria stores change years only)."""
+    y = _last(y)
     src = source(y)
     if src == 'clio':
         import build_clio
