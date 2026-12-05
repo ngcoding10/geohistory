@@ -599,7 +599,7 @@ async function waitEvents(page) {
         tones: m.queryRenderedFeatures({ layers: lbl }).map((f) => [f.properties.n, f.properties.lc]),
         font: [...new Set(lbl.map((l) => m.getLayoutProperty(l, 'text-font').join()))],
         peoples: m.getPaintProperty('lbl-people', 'text-halo-width'),
-        mk: mk ? [Math.round(r(mk).width), mk.querySelector('circle')?.getAttribute('fill'), !!mk.querySelector('g[transform^="rotate"]')] : null,
+        mk: mk ? [Math.round(r(mk.querySelector('svg')).width), mk.querySelector('circle')?.getAttribute('fill'), !!mk.querySelector('g[transform^="rotate"]'), Math.round(r(mk).width)] : null,
         top: getComputedStyle(document.querySelector('.top')).backgroundColor, bar: getComputedStyle(document.querySelector('.timebar')).backgroundColor,
         go: getComputedStyle(document.querySelector('.go')).backgroundColor, yearFont: getComputedStyle(document.querySelector('.year-input')).fontFamily,
         eras: getComputedStyle(document.querySelector('.eras > span') || document.body).fontVariantCaps,
@@ -612,7 +612,7 @@ async function waitEvents(page) {
     const darkL = look.tones.filter((t) => t[1] === 'dark').map((t) => t[0]), lightL = look.tones.filter((t) => t[1] === 'light').map((t) => t[0]);
     // by day the solid colours are light, so nearly every name is black; white stays for the few names over deep colours
     ok(lightL.length && darkL.length <= lightL.length / 3, `names are black over light land and white only over dark land (white: ${[...new Set(darkL)].slice(0, 4).join(', ') || 'none'}; black: ${[...new Set(lightL)].slice(0, 4).join(', ')})`);
-    ok(look.mk && look.mk[0] <= 18 && /^#(d9261c|e0261b)$/.test(look.mk[1]) && look.mk[2], `war markers are small red discs with a sword through them (${look.mk && look.mk.join(' ')})`);
+    ok(look.mk && look.mk[0] <= 18 && /^#(d9261c|e0261b)$/.test(look.mk[1]) && look.mk[2] && look.mk[3] >= 24, `war markers are small red discs with a sword through them, in a 24 px touch target (${look.mk && look.mk.join(' ')})`);
     ok(/255/.test(look.top) && /255/.test(look.bar) || /srgb 1 1 1/.test(look.top + look.bar) ? look.go === 'rgb(37, 99, 235)' && /Inter/.test(look.yearFont) && look.eras === 'normal' : false,
       `white top and time bars, a blue Go button, Inter text in normal case (${look.top}, ${look.bar}, ${look.go}, ${look.yearFont.split(',')[0]}, caps ${look.eras})`);
     await page.click('#key .key-toggle');
