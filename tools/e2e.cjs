@@ -769,7 +769,7 @@ async function waitEvents(page) {
         await ep.goto(BASE + 'pages/europe-1500.html');
         const pg1 = await ep.evaluate(() => ({ h1: document.querySelector('h1')?.textContent, img: document.querySelector('.mapfig img')?.naturalWidth || 0,
           powers: document.querySelectorAll('.powers .power').length, evs: document.querySelectorAll('.evs li').length,
-          ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => JSON.parse(x.textContent)['@type']).join(','),
+          ld: [...document.querySelectorAll('script[type="application/ld+json"]')].flatMap((x) => [].concat(JSON.parse(x.textContent)).map((o) => o['@type'])).join(','),
           map: document.querySelector('.actions .button')?.getAttribute('href') || '', canon: document.querySelector('link[rel=canonical]')?.href || '' }));
         ok(pg1.h1 === 'Europe in 1500' && pg1.img === 1200 && pg1.powers >= 5 && pg1.evs >= 3 && /Article/.test(pg1.ld) && /at=15,51,2\.95/.test(pg1.map) && /pages\/europe-1500\.html$/.test(pg1.canon),
           `pages/europe-1500.html: a heading, its map (${pg1.img} px wide), ${pg1.powers} powers, ${pg1.evs} events, structured data (${pg1.ld}) and a link to the map at that view`);
