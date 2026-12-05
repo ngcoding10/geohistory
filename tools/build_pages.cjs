@@ -19,7 +19,8 @@ const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'pages');
 const IMG = path.join(OUT, 'img');
 const TMP = path.join(OUT, '.tmp');
-const SITE = 'https://ngcoding10.github.io/geohistory/';   // as tools/site_url.py SITE_URL
+// the site's address, from its one place (tools/site_url.py SITE_URL)
+const SITE = fs.readFileSync(path.join(ROOT, 'tools', 'site_url.py'), 'utf8').match(/^SITE_URL = '([^']+)'/m)[1];
 const PORT = 8600 + Math.floor(Math.random() * 300);
 
 const REGIONS = [

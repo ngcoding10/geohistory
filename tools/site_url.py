@@ -5,7 +5,8 @@ constant at run time, so after changing SITE_URL (e.g. when the custom domain is
     python3 tools/site_url.py
 which finds the address currently in robots.txt and replaces it in every file below. `--check` only reports
 whether the files match SITE_URL (exit 1 if not).
-(404.html works out its own base path at run time and needs no change.)
+(404.html works out its own base path at run time and needs no change. The era and region pages in pages/ take
+the address from here when tools/build_pages.cjs makes them: run it again after a change.)
 """
 import os
 import re
