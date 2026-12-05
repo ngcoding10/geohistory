@@ -55,19 +55,46 @@
     "supports": [
      1,
      4,
+     5,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/api/rest_v1/page/html/Dictionary_of_National_Biography,_1885-1900%2FWallace,_William_(1272%3F-1305)",
+    "title": "Wallace, Sir William (1272?–1305) (Æ. M.) (rev 10753382)",
+    "publisher": "Dictionary of National Biography, 1885-1900, via Wikisource (public domain)",
+    "accessed": "2026-12-05",
+    "supports": [
+     4,
      5
     ]
    },
    {
-    "url": "https://portal.historicenvironment.scot/designation/BTL28",
-    "title": "Battle of Stirling Bridge (Inventory of Historic Battlefields, BTL28)",
-    "publisher": "Historic Environment Scotland",
-    "accessed": "2026-11-27",
+    "url": "https://en.wikisource.org/api/rest_v1/page/html/Dictionary_of_National_Biography,_1885-1900%2FDouglas,_William_de",
+    "title": "Douglas, William de, 'the Hardy' (H. P.) (rev 10745947)",
+    "publisher": "Dictionary of National Biography, 1885-1900, via Wikisource (public domain)",
+    "accessed": "2026-12-05",
     "supports": [
-     4,
-     9,
+     9
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/api/rest_v1/page/html/1911_Encyclop%C3%A6dia_Britannica%2FWallace,_Sir_William",
+    "title": "Wallace, Sir William, Encyclopaedia Britannica (11th ed., 1911) (rev 12395659)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
      10,
-     11,
+     11
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Stone_of_Scone",
+    "title": "Stone of Scone (rev 1388824648)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
      13
     ]
    }
@@ -76,16 +103,16 @@
    "Edward I deposed John Balliol in 1296 and ruled Scotland through English officials.",
    "William de Ormesby was appointed Justice of Scotland when Earl Warenne became warden.",
    "Edward ordered Ormesby to take homage and fealty; he did so with severity and exiled those who refused.",
-   "The Scots rose against English rule in spring 1297; Wallace killed the English sheriff of Lanark in May 1297.",
+   "The Scots rose against English rule in spring 1297, in several rebellions across Scotland (Wikipedia, William Wallace); Wallace killed the English sheriff of Lanark, William de Heselrig, in May 1297 (Wikipedia, William Wallace; Dictionary of National Biography: in May 1297 Wallace burnt Lanark and slew Hezelrig the sheriff).",
    "Wallace joined Sir William Douglas the Hardy and they raided Scone.",
    "Ormesby was warned at the last moment and escaped with difficulty, leaving all his property as spoil.",
    "Ormesby was attacked at Scone when Wallace's revolt broke out in May 1297 (DNB; Ormesby article).",
    "The raid article dates the raid to June 1297.",
-   "Douglas was captured following the Capitulation of Irvine.",
-   "Wallace and Andrew Moray won the Battle of Stirling Bridge on 11 September 1297.",
-   "After Stirling Bridge Wallace became Guardian of Scotland.",
+   "Douglas was captured after the Scottish nobles' submission at Irvine: he was put in irons and imprisoned at Berwick (Dictionary of National Biography).",
+   "Andrew Moray had risen in the north; on 11 September 1297 an army led by Wallace and Moray won the Battle of Stirling Bridge (Wikipedia, William Wallace; the 1911 Britannica also dates the battle to 11 September 1297).",
+   "After Stirling Bridge Wallace became Guardian of Scotland (Wikipedia: with Moray, after the battle; 1911 Britannica: elected guardian on his return from raiding northern England).",
    "Ormesby was appointed on 23 October 1297 to raise foot soldiers in English counties.",
-   "Scone was where Scottish kings were inaugurated and the Stone of Destiny was kept until Edward I removed it."
+   "Scone was where Scottish kings were inaugurated: the Stone of Scone, kept at Scone Abbey, was used in the coronation of Scottish monarchs until Edward I's forces seized it in 1296 (Wikipedia, Stone of Scone)."
   ],
   "disagree": "Month of the raid: June 1297 (Wikipedia, Raid on Scone; the event record) or May 1297, at the outbreak of the revolt (DNB; Wikipedia, William de Ormesby).",
   "checked": null
@@ -434,7 +461,7 @@
   "paras": [
    "Christopher Columbus, a Genoese navigator, sailed in the service of the Catholic Monarchs, Ferdinand of Aragon and Isabella of Castile. Under the Capitulations of Santa Fe, signed on 17 April 1492, they made him Admiral of the Ocean Sea and governor of any lands he found, with a share of their revenue. He planned to reach Asia by sailing west.",
    "Three ships left Palos on 3 August 1492: the Santa María, owned by Juan de la Cosa and commanded by Columbus, the Pinta under Martín Alonso Pinzón and the Niña under Vicente Yáñez Pinzón, crewed largely by local volunteers recruited by Pinzón. After repairs and provisioning in the Canary Islands they left La Gomera on 6 September. Land was sighted in the night of 11 October and on 12 October they landed on an island its Taíno inhabitants called Guanahani, which Columbus named San Salvador; which modern island it was is disputed, though San Salvador Island in the Bahamas is the most likely. The seaman Rodrigo de Triana first sighted land, though Columbus later claimed the reward.",
-   "The fleet sailed on through the Bahamas, reached Cuba on 28 October and Hispaniola in early December, looking for gold; Columbus's own log tells of natives taken from San Salvador as guides. On 25 December the Santa María ran aground off Hispaniola and was wrecked; about 39 men were left at a fort called La Navidad, built from its timbers. The Niña and Pinta started home on 16 January 1493 and, after storms, a stop in the Azores and a call at Lisbon, reached Palos on 15 March 1493.",
+   "The fleet sailed on through the Bahamas, reached Cuba in late October and Hispaniola in early December, looking for gold; Columbus's own log tells of natives taken from San Salvador as guides. On 25 December the Santa María ran aground off Hispaniola and was wrecked; 39 men (44 in the 1911 Britannica) were left at a fort called La Navidad, built from its timbers. The Niña and Pinta started home on 16 January 1493 and, after storms, a stop in the Azores and a call at Lisbon, reached Palos on 15 March 1493.",
    "Columbus believed to the end that he had reached the edge of Asia. In 1493 the papal bull Inter caetera assigned the new lands to Castile, and in 1494 the Treaty of Tordesillas divided the non-European world between Spain and Portugal. The voyage began lasting European colonisation of the Americas and the exchange of plants and animals between the two hemispheres. Norse Greenlanders had reached Newfoundland about 500 years earlier, without lasting consequence."
   ],
   "sources": [
@@ -460,10 +487,10 @@
     ]
    },
    {
-    "url": "https://sourcebooks.fordham.edu/source/columbus1.asp",
+    "url": "https://sourcebooks.web.fordham.edu/source/columbus1.asp",
     "title": "Christopher Columbus: Extracts from Journal (1492)",
     "publisher": "Internet Medieval Sourcebook, Fordham University",
-    "accessed": "2026-11-27",
+    "accessed": "2026-12-05",
     "supports": [
      6,
      8
@@ -477,6 +504,35 @@
     "supports": [
      14
     ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Christopher_Columbus",
+    "title": "Christopher Columbus (rev 1389061082)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     8
+    ]
+   },
+   {
+    "url": "https://www.history.com/articles/christopher-columbus-ships",
+    "title": "What Happened to Christopher Columbus’s Ships?",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     9
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/api/rest_v1/page/html/1911_Encyclop%C3%A6dia_Britannica%2FColumbus,_Christopher",
+    "title": "Columbus, Christopher, Encyclopaedia Britannica (11th ed., 1911) (rev 11672281)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     6,
+     9
+    ]
    }
   ],
   "claims": [
@@ -487,15 +543,15 @@
    "They left La Gomera in the Canaries on 6 September.",
    "Land was sighted on the night of 11 October and the landing was on 12 October on the island Columbus named San Salvador.",
    "The identity of San Salvador is disputed; Rodrigo de Triana sighted land first but Columbus claimed it.",
-   "They reached Cuba on 28 October and Hispaniola in early December, seeking gold, with natives taken as guides.",
-   "The Santa María was wrecked on 25 December 1492; about 39 men stayed at La Navidad.",
+   "They reached Cuba in late October and Hispaniola in early December (the Wikipedia articles on the voyages and on Columbus: Cuba on 28 October; Hispaniola sighted on 5 or 6 December, landing on 6 December), seeking gold; Columbus's journal tells of natives taken from San Salvador who guided him.",
+   "The Santa María ran aground off Hispaniola early on Christmas Day, 25 December 1492, and was wrecked (Wikipedia, HISTORY.com); 39 men stayed at La Navidad, a fort built from its timbers (Wikipedia, HISTORY.com; the 1911 Britannica gives 44).",
    "The return began on 16 January 1493; they reached Palos on 15 March 1493 after the Azores and Lisbon.",
    "Columbus believed he had reached Asia.",
    "Inter caetera (1493) and the Treaty of Tordesillas (1494) divided the new lands.",
    "The voyage began European colonisation and the exchange between hemispheres.",
    "Norse Greenlanders had reached Newfoundland around 1000."
   ],
-  "disagree": "Which island Columbus first landed on is not settled. Who first sighted land is disputed between the seaman Rodrigo de Triana and Columbus.",
+  "disagree": "Which island Columbus first landed on is not settled. Who first sighted land is disputed between the seaman Rodrigo de Triana and Columbus. Men left at La Navidad: 39 (Wikipedia, HISTORY.com) or 44 (1911 Britannica).",
   "checked": null
  },
  "Q179684": {
@@ -592,10 +648,10 @@
     ]
    },
    {
-    "url": "https://sourcebooks.fordham.edu/source/luther95.txt",
+    "url": "https://sourcebooks.web.fordham.edu/source/luther95.txt",
     "title": "Martin Luther: The 95 Theses (text)",
     "publisher": "Internet History Sourcebooks, Fordham University",
-    "accessed": "2026-11-27",
+    "accessed": "2026-12-05",
     "supports": [
      3,
      4
@@ -818,9 +874,9 @@
   "y": 1917,
   "place": "Petrograd (Russia)",
   "paras": [
-   "In the October Revolution the Bolshevik party, led by Vladimir Lenin, seized power in Petrograd from Russia's Provisional Government on 25-26 October 1917 by the Julian calendar then used in Russia, 7-8 November by the Gregorian. The rising was organised by the Military Revolutionary Committee of the Petrograd Soviet, which the Soviet had set up three weeks before the Congress of Soviets on a resolution of Leon Trotsky.",
-   "The February Revolution had brought down Tsar Nicholas II, but the Provisional Government, led by Alexander Kerensky, kept Russia in the unpopular world war amid food shortages and economic collapse. Workers and soldiers organised in soviets, and the Bolsheviks won support with anti-war slogans and the demand 'All power to the soviets'. After the July Days the party was repressed and Lenin went into hiding, but the failed Kornilov affair, a right-wing military move on Petrograd, led to the release of Bolsheviks including Trotsky and strengthened them. On 10 October (Old Style) the Bolshevik Central Committee voted for an armed rising.",
-   "On 24-25 October, after the government moved to close Bolshevik newspapers, Bolshevik forces under the Military Revolutionary Committee occupied the bridges, the telegraph office and other key points; the cruiser Aurora fired a signal shot. In the early hours of 26 October they entered the Winter Palace, where the government's ministers were, and arrested them, meeting little resistance; Kerensky had already left. The dramatic battle for the palace shown in later Soviet re-enactments and films largely did not happen.",
+   "In the October Revolution the Bolshevik party, led by Vladimir Lenin, seized power in Petrograd from Russia's Provisional Government on 25-26 October 1917 by the Julian calendar then used in Russia, 7-8 November by the Gregorian. The rising was organised by the Military Revolutionary Committee of the Petrograd Soviet, whose chairman was Leon Trotsky.",
+   "The February Revolution had brought down Tsar Nicholas II, but the Provisional Government, led by Alexander Kerensky, kept Russia in the unpopular world war amid food shortages and economic collapse. Workers and soldiers organised in soviets, and the Bolsheviks won support with anti-war slogans and the demand 'All power to the soviets'. After the July Days the party was repressed and Lenin went into hiding, but the failed Kornilov affair, a right-wing military move on Petrograd, led to the release of jailed Bolsheviks and strengthened them. On 10 October (Old Style) the Bolshevik Central Committee voted for an armed rising.",
+   "On 24-25 October, after the government moved to close Bolshevik newspapers, Bolshevik forces under the Military Revolutionary Committee occupied the bridges, the telegraph office and other key points; the cruiser Aurora fired a signal shot. That night they entered the Winter Palace, where the government's ministers were, and arrested them, meeting little resistance; Kerensky had already left. The dramatic battle for the palace shown in later Soviet re-enactments and films largely did not happen.",
    "The Second All-Russian Congress of Soviets, with a Bolshevik majority, approved the seizure of power; Mensheviks and right Socialist Revolutionaries walked out. It set up a Council of People's Commissars (Sovnarkom) headed by Lenin and adopted the Decree on Peace and the Decree on Land; further decrees nationalised banks and factories and brought in the eight-hour day. When elections to the Constituent Assembly gave the Bolsheviks only about a quarter of the seats, they dissolved it after its first sitting in January 1918. Civil war followed, ending in 1922 with the founding of the Soviet Union. Soviet historians presented the revolution as a popular uprising; many Western historians have called it a coup."
   ],
   "sources": [
@@ -844,25 +900,31 @@
     ]
    },
    {
-    "url": "https://alphahistory.com/russianrevolution/october-revolution/",
-    "title": "The October Revolution",
-    "publisher": "Alpha History",
-    "accessed": "2026-11-27",
+    "url": "https://www.encyclopedia.com/history/modern-europe/russian-soviet-and-cis-history/october-revolution",
+    "title": "October Revolution (Alexander Rabinowitch, Encyclopedia of Russian History)",
+    "publisher": "Encyclopedia.com",
+    "accessed": "2026-12-05",
     "supports": [
      2,
+     3,
+     4,
      5,
-     7
+     6,
+     7,
+     8,
+     9,
+     11
     ]
    }
   ],
   "claims": [
    "The Bolsheviks under Lenin seized power in Petrograd on 25-26 October 1917 Old Style (7-8 November New Style).",
-   "The Military Revolutionary Committee of the Petrograd Soviet organised it; it was formed on Trotsky's resolution about three weeks before the Congress.",
+   "The Military Revolutionary Committee of the Petrograd Soviet organised the rising (Wikipedia; Encyclopedia.com); Trotsky was chairman of the Petrograd Soviet (Encyclopedia.com; Wikipedia: the committee was led by the Soviet's president, Trotsky).",
    "The February Revolution toppled Nicholas II; the Provisional Government under Kerensky stayed in the war amid shortages.",
    "The Bolsheviks gained with anti-war and 'All power to the soviets' slogans; after the July Days Lenin went underground.",
-   "The Kornilov affair failed; Bolsheviks including Trotsky were released and their influence grew.",
+   "The Kornilov affair, a right-wing military move on Petrograd, failed; Bolsheviks detained after the July uprising were released at that time (Encyclopedia.com), and the Bolsheviks' support grew (Wikipedia; Encyclopedia.com).",
    "On 10 October (O.S.) the Central Committee voted for an armed rising.",
-   "On 24-25 October Bolshevik forces seized bridges and the telegraph; the Aurora fired a signal shot; ministers in the Winter Palace were arrested early on 26 October; Kerensky had fled.",
+   "On 24-25 October Bolshevik forces seized the bridges, the telegraph and other key points, and the Aurora fired a blank shot (Wikipedia; Encyclopedia.com for the bridges and communications); that night the Winter Palace was taken and the ministers arrested (Wikipedia: by 2:10 a.m. on 26 October; Encyclopedia.com: occupied after nightfall); Kerensky had already left.",
    "Resistance at the Winter Palace was minimal; later re-enactments dramatised a fight that largely did not happen.",
    "The Second Congress of Soviets proclaimed Soviet power; Mensheviks and right SRs walked out; Sovnarkom under Lenin passed the decrees on peace and land.",
    "The Constituent Assembly, with about a quarter Bolshevik seats, was dissolved in January 1918 after one day.",
