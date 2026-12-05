@@ -297,6 +297,10 @@ made again. The pages and their pictures (120 pages, about 11 MB of WebP) are li
 `WebApplication`; an `AboutPage`). Keep their names, addresses and descriptions in step with the pages' meta tags.
 `404.html` is served for a missing address at any depth, so its icons and links use absolute paths under
 `/geohistory/`; its small script points them at `/` when the site is served from the root.
+Every page has a Content-Security-Policy meta tag that only forbids plugins (`object-src 'none'`) and changes of
+the page's base address (`base-uri 'self'`), and lets forms submit only to the site (`form-action 'self'`; every
+form here is handled by script). It deliberately limits no scripts, connections or images: the map tiles,
+Firebase, reCAPTCHA and analytics must keep working.
 
 ## Empires and their parts
 
