@@ -890,8 +890,10 @@ button.tn:hover { background: var(--accent-soft); }
 .slider::-moz-range-track { height: 3px; border-radius: 3px; background: var(--line-2); }
 .slider::-webkit-slider-thumb { width: 16px; height: 16px; margin-top: -6.5px; border-radius: 50%; background: var(--accent); border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--accent), 0 2px 6px rgba(16, 24, 40, .25); }
 .slider::-moz-range-thumb { width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 3px solid var(--card); box-shadow: 0 0 0 1px var(--accent), 0 2px 6px rgba(16, 24, 40, .25); }
-.ticks i { background: var(--ink-3); opacity: .4; }
-.ticks i.mj { opacity: .8; }
+/* a tick is faded by its colour, not by opacity: opacity would fade its year label too (too faint to read) */
+.ticks i, .ticks i.mj { opacity: 1; }
+.ticks i { background: var(--ink-3); background: color-mix(in srgb, var(--ink-3) 40%, transparent); }
+.ticks i.mj { background: color-mix(in srgb, var(--ink-3) 80%, transparent); }
 .ticks i b { font: 500 11px/1 var(--sans); color: var(--ink-3); }
 .thumb-year { border-radius: 999px; padding: 3px 9px; font: 700 12px/1.3 var(--sans); }
 

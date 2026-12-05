@@ -24,6 +24,8 @@ const COLORS = {
     text: '#f4f4f4', textPart: '#f4f4f4', textUnder: '#c2c8d0', textSea: '#5b7389',
     us: '#e8edf4', modern: '#9cc3ef', sel: '#ffffff', marker: '#10161d', cluster: '#f3f5f8', clusterText: '#1b2430' },
 };
+/** The colour of the map's pale, italic names (peoples, regions, rough borders); the key's sample name uses it. */
+export const underInk = (dark) => COLORS[dark ? 'dark' : 'light'].textUnder;
 // map labels: Inter (tools/make_glyphs.cjs), one weight per role. State and empire names are bold, black on
 // light land and white on dark land, with no halo.
 const POWER = ['Atlas Sans Bold'];          // empires and major powers, in capitals
