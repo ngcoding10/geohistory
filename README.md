@@ -291,6 +291,11 @@ and names its sources. There is room for one or two ads per page (`<div class="a
 `<body class="ads">`); no ad code is included. Pictures already made are kept unless `--force`; the text is always
 made again. The pages and their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
+## Page heads
+
+`index.html` and `about.html` describe the site for search engines in schema.org JSON-LD (a `WebSite` and a free
+`WebApplication`; an `AboutPage`). Keep their names, addresses and descriptions in step with the pages' meta tags.
+
 ## Empires and their parts
 
 At world zoom an empire is drawn as one power: one colour, one name, no inner borders. Zoom in (past

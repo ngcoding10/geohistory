@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="e7129e76d3">
+  <meta name="build" content="7641b8bcaf">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>GeoHistory · a world history map you can scroll through time</title>
   <meta name="description" content="Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.">
@@ -22,6 +22,37 @@
   <meta name="twitter:title" content="GeoHistory · the world in any year">
   <meta name="twitter:description" content="Type a year and the map changes to show the empires, borders and events of that time.">
   <meta name="twitter:image" content="https://ngcoding10.github.io/geohistory/assets/share.png">
+  <!-- for search engines: what the site and the app are (schema.org structured data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ngcoding10.github.io/geohistory/#website",
+        "url": "https://ngcoding10.github.io/geohistory/",
+        "name": "GeoHistory",
+        "description": "Type a year and the map changes to show the empires, borders and events of that time.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://ngcoding10.github.io/geohistory/#app",
+        "url": "https://ngcoding10.github.io/geohistory/",
+        "name": "GeoHistory",
+        "description": "Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and WebGL",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://ngcoding10.github.io/geohistory/assets/share.png",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://ngcoding10.github.io/geohistory/#website" }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
