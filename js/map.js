@@ -1578,11 +1578,15 @@ export class HistoryMap extends EventTarget {
     });
   }
 
-  /** Badges are hidden while the years run and come back when the map rests. */
+  /** Badges fade out while the years run and fade back in when the map rests (they never pop). */
   setBadgesVisible(on) {
     if (this._badgesOn === on) return;
     this._badgesOn = on;
-    for (const l of ['badge-lo', 'badge-hi']) this.map.setLayoutProperty(l, 'visibility', on ? 'visible' : 'none');
+    const fade = reduceMotion() ? 0 : on ? 420 : 160;
+    for (const l of ['badge-lo', 'badge-hi']) {
+      this.map.setPaintProperty(l, 'icon-opacity-transition', { duration: fade, delay: 0 });
+      this.map.setPaintProperty(l, 'icon-opacity', on ? 1 : 0);
+    }
   }
 
   setModern(fc, visible) {
