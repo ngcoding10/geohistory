@@ -7,6 +7,8 @@
 // edge, so neighbours whose outlines were simplified apart (or overlap a little) still find each other.
 // Each line carries the area of its piece at zoom 0 ('pa', square pixels of a 512-pixel world), so the map can
 // leave out the outlines of specks that would be smaller than a few pixels on screen.
+import { runSync } from './steps.js';
+
 const EPS = [0.03, 0.1];      // degrees: how far outside an edge to look (again further where nothing was found)
 const CELL = 4;               // degrees: the grid the pieces are indexed by
 
@@ -56,13 +58,17 @@ function inside(pc, x, y) {
 }
 
 /** Line features for the outlines of the states of a prepared document (features need properties k, u, g). */
-export function buildOutlines(doc) {
+export const buildOutlines = (doc) => runSync(outlineSteps(doc));
+
+/** The same as buildOutlines, as a generator that yields after each piece (js/steps.js). */
+export function* outlineSteps(doc) {
   const pieces = [];
-  doc.features.forEach((f, fi) => {
-    const p = f.properties;
-    if (p.u === 1 || !(p.k >= 0)) return;
-    for (const poly of polysOf(f.geometry)) if (poly[0]?.length > 3) pieces.push(indexPiece(poly, fi, p.k, p.g));
-  });
+  for (let fi = 0; fi < doc.features.length; fi++) {
+    const p = doc.features[fi].properties;
+    if (p.u === 1 || !(p.k >= 0)) continue;
+    for (const poly of polysOf(doc.features[fi].geometry)) if (poly[0]?.length > 3) pieces.push(indexPiece(poly, fi, p.k, p.g));
+    if (fi % 16 === 15) yield;
+  }
   const grid = new Map();
   const cellKey = (cx, cy) => cx * 1000 + cy;
   pieces.forEach((pc, i) => {
@@ -94,12 +100,13 @@ export function buildOutlines(doc) {
   const out = [];
   // the features again, in the same order as the pieces were indexed
   let pi = 0;
-  doc.features.forEach((f, fi) => {
+  for (const f of doc.features) {
     const p = f.properties;
-    if (p.u === 1 || !(p.k >= 0)) return;
+    if (p.u === 1 || !(p.k >= 0)) continue;
     for (const poly of polysOf(f.geometry)) {
       if (!(poly[0]?.length > 3)) continue;
       const self = pieces[pi++];
+      yield;
       // the pieces around this one, and how they relate to it: the lines are the same while these are
       const [w0, s0, e0, n0] = self.bb, pad = EPS[1] + 0.01;
       const padX = pad / Math.max(0.05, Math.cos((Math.max(Math.abs(s0), Math.abs(n0)) * Math.PI) / 180));
@@ -134,13 +141,15 @@ export function buildOutlines(doc) {
       }
       pa = Math.round(Math.abs(pa / 2) * 1000) / 1000;
       const runs = { b: [], i: [], o: [] };
-      poly.forEach((ring, ri) => {
+      for (let ri = 0; ri < poly.length; ri++) {
+        const ring = poly[ri];
         // which side of the ring is inside the piece: the left for a counter-clockwise outer ring
         let sa = 0;
         for (let i = 0; i < ring.length - 1; i++) sa += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
         const left = (ri === 0) === (sa > 0);
         const cls = [];
         for (let i = 0; i < ring.length - 1; i++) {
+          if (i % 1500 === 1499) yield;
           const a = ring[i], b = ring[i + 1];
           const mxp = (a[0] + b[0]) / 2, myp = (a[1] + b[1]) / 2;
           const cos = Math.max(0.05, Math.cos((myp * Math.PI) / 180));
@@ -158,11 +167,11 @@ export function buildOutlines(doc) {
         }
         // runs of edges of one class, as lines (a run through the ring's start is joined up)
         const n = cls.length;
-        if (!n) return;
+        if (!n) continue;
         let start = 0;
         if (cls.every((c) => c === cls[0])) {
           if (cls[0] !== 'x') runs[cls[0]].push(ring);
-          return;
+          continue;
         }
         while (cls[start] === cls[(start - 1 + n) % n]) start++;
         let cur = [ring[start]], cc = cls[start];
@@ -175,12 +184,12 @@ export function buildOutlines(doc) {
           cur.push(ring[i + 1]);
         }
         if (cc !== 'x' && cur.length > 1) runs[cc].push(cur);
-      });
+      }
       memo.set(poly, { sig: key, runs, pa });
       for (const e of ['b', 'i', 'o']) {
         if (runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa } });
       }
     }
-  });
+  }
   return out;
 }

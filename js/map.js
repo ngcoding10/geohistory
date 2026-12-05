@@ -8,8 +8,39 @@
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
+import { runSliced } from './steps.js';
 import { direction, arrow, sweepParts, areaIndex, mercY as amercY, unmercY } from './advance.js';
 import { loadFills, fillsReady, fillsOf, ensureImages, extentFor, extentOk, paint, flagTile, setCanvasCap, canvasCap, setFlagPaper, mx, my } from './flagfill.js';
+
+// Large GeoJSON goes to the map's worker as a file (a blob: URL) that the worker reads and parses itself. Handed
+// over as an object, it is deep-copied on the main thread first (about 200 ms for a map of the 20th century on a
+// laptop, longer on a phone), which stalls whatever is moving on screen; the next map is handed over while a change
+// is still running. The text is written a few features at a time, with frames drawn in between (js/steps.js).
+function* jsonParts(features) {
+  const parts = ['{"type":"FeatureCollection","features":['];
+  let n = 0;
+  for (let i = 0; i < features.length; i++) {
+    const f = features[i];
+    const t = (i ? ',' : '') + JSON.stringify({ type: 'Feature', id: f.id, geometry: f.geometry, properties: f.properties });
+    parts.push(t);
+    if ((n += t.length) > 150000) { n = 0; yield; }
+  }
+  parts.push(']}');
+  return parts;
+}
+// (a collection with fewer points than this goes over as it is: the copy is quick)
+const BLOB_MIN = 2500;
+const bigger = (features, n) => {
+  let k = 0;
+  const walk = (c) => { if (typeof c[0] === 'number') k++; else if (typeof c[0]?.[0] === 'number') k += c.length; else for (const x of c) { walk(x); if (k >= n) return; } };
+  for (const f of features) { if (f.geometry?.coordinates) walk(f.geometry.coordinates); if (k >= n) return true; }
+  return false;
+};
+async function setFeatures(src, features) {
+  if (!bigger(features, BLOB_MIN) || typeof Blob === 'undefined' || !URL.createObjectURL) return src.setData({ type: 'FeatureCollection', features }, true);
+  const url = URL.createObjectURL(new Blob(await runSliced(jsonParts(features)), { type: 'application/json' }));
+  try { await src.setData(url, true); } finally { setTimeout(() => URL.revokeObjectURL(url), 1000); }
+}
 
 const maplibregl = window.maplibregl;
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -511,7 +542,7 @@ export class HistoryMap extends EventTarget {
     if (doc?.outlines) doc.outlines.forEach((f, j) => { f.id = n0 + j; });   // the lines of the states (js/outline.js)
     this.map.removeFeatureState({ source: 't' + id });
     // only the features go to the worker (the document also holds polities, groups and label places)
-    try { await src.setData(doc ? { type: 'FeatureCollection', features: doc.outlines ? doc.features.concat(doc.outlines) : doc.features } : EMPTY, true); } catch { /* the source reports errors itself */ }
+    try { await setFeatures(src, doc ? (doc.outlines ? doc.features.concat(doc.outlines) : doc.features) : []); } catch { /* the source reports errors itself */ }
     const t0 = performance.now();
     await new Promise((res) => {
       const poll = () => (this.map.isSourceLoaded('t' + id) || performance.now() - t0 > 8000 ? res() : setTimeout(poll, 16));
@@ -779,7 +810,7 @@ export class HistoryMap extends EventTarget {
 
   /** setData and wait until the source's tiles are in (at most 400 ms). */
   async _load(id, features) {
-    try { await this.map.getSource(id).setData({ type: 'FeatureCollection', features }, true); } catch { /* reported by the source */ }
+    try { await setFeatures(this.map.getSource(id), features); } catch { /* reported by the source */ }
     const t0 = performance.now();
     while (!this.map.isSourceLoaded(id) && performance.now() - t0 < 400) await new Promise((r) => setTimeout(r, 8));
   }
@@ -1663,7 +1694,7 @@ const ADV = new Map();       // 'old map > next map' -> the advance list of that
 const docKey = (d) => `${d.key ?? d.year}@${d.fy}#${d.features.length}#${d.sig}`;
 const ADV_MAX = 14;          // arrows (and swept pieces) per change: the largest pieces of land taken
 const N_SL = 28;             // a piece of land taken is swept across in this many slices
-const K_AR = 24;             // lengths of each arrow (it grows with the front)
+const K_AR = 48;             // lengths of each arrow (it grows with the front, a step every frame or two)
 const easeInOutSine = (u) => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
 const easeOutCubic = (u) => 1 - (1 - Math.max(0, Math.min(1, u))) ** 3;
 const GK = new WeakMap();

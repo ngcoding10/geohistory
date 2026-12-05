@@ -112,7 +112,7 @@ finds, for each old shape that changes, the new owner at its middle and the dire
 the land taken is cut once per change into 28 thin slices across that direction (`js/advance.js` `sweepParts`),
 and the taker's colour moves across it with a soft front one slice wide; a border line in the border colour moves
 with the front, the old border towards the taker disappears where it has been overrun (its other edges, towards
-third states and the sea, stay), and an arrow in a deep shade of the taker's colour grows with the front (24
+third states and the sea, stay), and an arrow in a deep shade of the taker's colour grows with the front (48
 lengths per arrow, one shown at a time). The same is announced beforehand: from three years before a change of
 borders the arrows ease in and the first 7%, 14% and 21% of the land (three, two and one year ahead) is already
 in the taker's colour (`setAdvance()`, `js/main.js` `updateAdvance()`, which loads the next map and prepares it
@@ -125,6 +125,17 @@ split between two takers shows one arrow; the border sources give the recognised
 they do not record is not announced (Italy's conquest of Ethiopia in 1936 is one); a part joining an empire it
 already belonged to in all but name can get an arrow. Changes one year apart while playing at Normal speed or
 faster are too short to sweep and switch with a short fade.
+
+**Round 18: nothing else runs in one long piece while a change is on screen.** The next map is loaded and prepared
+while the current change is still sweeping, and that work used to stall the animation: preparing a map took one
+block of 50 to 90 ms on a laptop (twice per year: once for the preview's arrows and again for the change), and
+handing it to MapLibre's worker as an object cost another 170 to 240 ms of deep copying on the main thread for a map
+of the 20th century. Now a map is prepared once and shared by the preview and the change (`js/main.js`
+`preparedFor()`), the preparation runs in slices of a few milliseconds with frames drawn in between
+(`js/steps.js`; `prepareDocAsync`, and `outlineSteps` and `slotSteps` yield as they go), and a large collection
+goes to the worker as JSON text in a blob: URL that the worker parses itself (`js/map.js` `setFeatures()`), the
+text written a few features at a time. Measured during play from 1930 on a laptop: the longest stretch of this work
+without a frame is now about 10 ms, and every hand-over to the worker under 2 ms.
 
 ## Colours and flags
 

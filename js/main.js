@@ -1,6 +1,6 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
-import { prepareDoc, setFlagColors, setModernAt, modernOf, nowChip } from './prepare.js';
+import { prepareDoc, prepareDocAsync, setFlagColors, setModernAt, modernOf, nowChip } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
 import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
@@ -703,6 +703,30 @@ async function updateWar(y, data = null) {
   drawKey();
 }
 
+// The next map, loaded and prepared for its year once: for the arrows of the preview (updateAdvance) and again
+// for the change itself (travel's docFor) the same document serves. It is prepared in slices (prepareDocAsync), so
+// a change running on screen keeps its frames. A document re-prepared since for another year (the same stored
+// map shown for a later year) is not reused.
+const prepped = new Map();
+function preparedFor(snap, year, prev) {
+  const dark = isDark();
+  const key = `${snap.src || ''}|${snap.y}|${snap.f || ''}|${year}|${dark}`;
+  const hit = prepped.get(key);
+  if (hit && hit.prev === prev) {
+    return hit.p.then((r) => (r.doc.fy === year && r.doc.sig === r.full ? r : (prepped.get(key) === hit && prepped.delete(key), preparedFor(snap, year, prev))));
+  }
+  const p = (async () => {
+    const doc = await loadSnapshot(snap);
+    const sig = await prepareDocAsync(doc, { emp: empires, powers, year, dark, prev });
+    return { doc, sig, full: doc.sig };
+  })();
+  const entry = { p, prev };
+  prepped.set(key, entry);
+  if (prepped.size > 4) prepped.delete(prepped.keys().next().value);
+  p.catch(() => { if (prepped.get(key) === entry) prepped.delete(key); });
+  return p;
+}
+
 // A state about to take land: from three years before a change of borders the map shows arrows from each state
 // that will take land from another, and the edge of that land already in its colour, a little more each year
 // (js/map.js setAdvance). The next map is loaded and prepared for its year to find out who takes what.
@@ -721,10 +745,10 @@ async function updateAdvance() {
       const dy = next - y - (y < 0 && next > 0 ? 1 : 0);
       if (dy > ADV_YEARS) break;
       const snap = snapshotFor(next);
-      const nd = snap ? await loadSnapshot(snap) : null;
+      if (!snap) continue;
+      const nd = (await preparedFor(snap, next, doc._lbl)).doc;
       if (tok !== advTok || y !== state.year || doc !== state.snapDoc) return;
       if (!nd || nd === doc) continue;         // the same stored map: only memberships change that year
-      if (nd.fy !== next || !nd.groups) prepareDoc(nd, { emp: empires, powers, year: next, dark: isDark(), prev: doc._lbl });
       const al = map.advanceList(doc, nd);
       if (al?.items.length) { map.setAdvance(al, ADV_FRAC[dy] || 0.07); return; }
       break;                                   // borders change before that with no land taken: nothing to announce yet
@@ -1678,8 +1702,7 @@ function setupTravel() {
     docFor: async (y, prevDoc) => {
       const snap = snapshotFor(y);
       if (!snap) return { snap: null, doc: null, sig: 'none' };
-      const doc = await loadSnapshot(snap);
-      const sig = prepareDoc(doc, { emp: empires, powers, year: y, dark: isDark(), prev: prevDoc?._lbl || state.snapDoc?._lbl });
+      const { doc, sig } = await preparedFor(snap, y, prevDoc?._lbl || state.snapDoc?._lbl);
       return { snap, doc, sig };
     },
     keyNow: () => `${state.snapDoc?.key ?? state.snap?.y}#${state.snap ? state.sig : 'none'}`,

@@ -1,6 +1,6 @@
 // Turns a loaded border snapshot into what the map draws for one year: groups (empires, states, regions of
 // peoples), draw slots, colours, and labels (points, and lines across the largest states for spaced lettering).
-import { attachGroups, assignSlots, tones, empireName, colorGroups, fillCandidates } from './groups.js';
+import { attachGroups, slotSteps, tones, empireName, colorGroups, fillCandidates } from './groups.js';
 
 // today's countries' flag colours (data/flags/colors.json): {p: power key -> ISO, c: ISO -> [first, second]}
 let FC = null;
@@ -8,7 +8,8 @@ export function setFlagColors(fc) { FC = fc; }
 /** The present-day country a power's fill comes from (ISO code), or null. */
 export const modernOf = (pk) => FC?.p?.[pk] || null;
 import { makeAreaTest } from './geo.js';
-import { buildOutlines } from './outline.js';
+import { outlineSteps } from './outline.js';
+import { runSync, runSliced } from './steps.js';
 import { flagFor, nowName } from './flags.js';
 
 // today's country at a point (set by main.js once data/base/modern.json is in): (lon, lat) -> ISO code or null
@@ -93,7 +94,13 @@ function labelLine(geoms, l) {
 /** Prepare a snapshot document for a year. Returns the signature of its empire groups.
  *  `prev`: the label places of the map shown before (doc._lbl of that map). While the years run, a power's
  *  name stays where it was as long as that place is still inside the power, so names do not jump about. */
-export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
+export const prepareDoc = (doc, opts) => runSync(prepareSteps(doc, opts));
+
+/** The same, in slices of a few milliseconds with frames drawn in between (the next map is prepared while a
+ *  change is on screen). The document is only half prepared until the promise resolves: do not show it before. */
+export const prepareDocAsync = (doc, opts) => runSliced(prepareSteps(doc, opts));
+
+function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
   const { groups, sig } = attachGroups(doc, emp, year);
   doc.groups = groups;
   doc.fy = year;          // the year the flags are drawn for (js/flagfill.js)
@@ -101,7 +108,8 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
   const featsOf = new Map();
   for (const f of doc.features) { const k = f.properties.k; if (!featsOf.has(k)) featsOf.set(k, []); featsOf.get(k).push(f); }
   for (const f of doc.features) { const p = pols[f.properties.k]; f.properties.u = p.under && !p.s ? 1 : 0; }
-  const adj = assignSlots(doc, groups, 7);
+  yield;
+  const adj = yield* slotSteps(doc, groups, 7);
   doc.adj = adj;
   const colorOf = (key) => powers[key]?.color || '#c9c1b0';
   // each group's power key: what its colour is remembered by from year to year
@@ -142,6 +150,7 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
     }
   }
 
+  yield;
   // ---- labels
   const labels = [], lines = [];
   const placed = new Map();
@@ -198,6 +207,7 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
     return at;
   };
   for (const g of groups) {
+    yield;
     const ms = g.members.map((k) => pols[k]).filter((p) => p.l);
     if (!ms.length) continue;
     if (g.kind === 'state') {
@@ -232,7 +242,7 @@ export function prepareDoc(doc, { emp, powers, year, dark, prev = null }) {
   // the lines of the map (js/outline.js): they depend on the groups only
   if (doc._olSig !== sig) {
     const t0 = performance.now();
-    doc.outlines = buildOutlines(doc);
+    doc.outlines = yield* outlineSteps(doc);
     doc._olSig = sig;
     doc._olMs = Math.round(performance.now() - t0);
   }

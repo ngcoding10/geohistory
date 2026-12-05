@@ -3,7 +3,7 @@
 Before any page is fetched, the site's robots.txt is read (cached in tools/cache/robots/) and the page is refused when
   - robots.txt declares 'Content-Signal: ... ai-input=no' for '*', for our User-Agent or for one of Anthropic's agents;
   - robots.txt disallows the path for '*' (or our User-Agent when it is named), except a documented API used as its
-    documentation says (the Wikimedia REST API, /api/rest_v1/, with an identifying User-Agent and slow requests);
+    documentation says (the Wikimedia REST API, /api/rest_v1/ and /w/rest.php/v1/page/, with slow requests);
   - robots.txt names one of Anthropic's agents (ClaudeBot, Claude-User, Claude-SearchBot, Claude-Web, anthropic-ai)
     and disallows the path for it: the pages are read by Claude, so a block on Claude covers this use;
   - robots.txt itself is refused (401/403: the site refuses our honest User-Agent; no browser disguise is used) or
@@ -40,7 +40,8 @@ ROBOTS = os.path.join(SHARED, 'robots')
 UA = 'historical-map-research/1.0 (non-commercial)'   # generic: no names or contact details in requests
 TOKEN = 'historical-map-research'
 CLAUDE = ('claudebot', 'claude-user', 'claude-searchbot', 'claude-web', 'anthropic-ai')
-API_OK = re.compile(r'^https://[a-z\-]+\.(wikipedia|wikisource)\.org/api/rest_v1/')   # documented API
+# the Wikimedia REST API (a title that redirects is served from /w/rest.php/v1/page/, the same API)
+API_OK = re.compile(r'^https://[a-z\-]+\.(wikipedia|wikisource)\.org/(api/rest_v1/|w/rest\.php/v1/page/)')
 CA = '/root/.ccr/ca-bundle.crt'
 CTX = ssl.create_default_context(cafile=CA) if os.path.exists(CA) else ssl.create_default_context()
 ROBOTS_MAX_AGE = 7 * 86400

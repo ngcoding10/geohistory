@@ -1,6 +1,8 @@
 // Groups on the map: empires and their parts, and the regions that stateless peoples are merged into at
 // world zoom. Also the draw order ("slots") that hides the borders inside a group, and colour helpers.
 
+import { runSync } from './steps.js';
+
 /** The membership of a map row in a year: {id, kind, flags, note, part} or null. */
 export function membershipOf(emp, name, year) {
   const ms = emp?.rows?.[name];
@@ -247,7 +249,10 @@ export function attachGroups(doc, emp, year) {
 
 /** Draw slots: groups that touch get different slots, so a line drawn under a group's own fill shows only
  *  along its outer border. Greedy colouring over a grid of outline samples. */
-export function assignSlots(doc, groups, nSlots) {
+export const assignSlots = (doc, groups, nSlots) => runSync(slotSteps(doc, groups, nSlots));
+
+/** The same as assignSlots, as a generator that yields now and then (js/steps.js). */
+export function* slotSteps(doc, groups, nSlots) {
   const cell = 0.5;
   const grid = new Map();
   const put = (x, y, g) => {
@@ -256,6 +261,7 @@ export function assignSlots(doc, groups, nSlots) {
     if (!s) grid.set(key, (s = new Set()));
     s.add(g);
   };
+  let ne = 0;
   for (const f of doc.features) {
     const p = doc.polities[f.properties.k];
     if (!p || (p.under && !p.s)) continue;
@@ -263,6 +269,7 @@ export function assignSlots(doc, groups, nSlots) {
     const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
     for (const poly of polys) for (const ring of poly) {
       for (let i = 0; i < ring.length - 1; i++) {
+        if (++ne % 2500 === 0) yield;
         const [x0, y0] = ring[i], [x1, y1] = ring[i + 1];
         const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (cell * 0.8)));
         for (let j = 0; j < n; j++) put(x0 + ((x1 - x0) * j) / n, y0 + ((y1 - y0) * j) / n, g);
@@ -271,7 +278,10 @@ export function assignSlots(doc, groups, nSlots) {
   }
   const adj = new Map();
   const link = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); adj.get(a).add(b); };
+  yield;
+  let nc = 0;
   for (const [key, s] of grid) {
+    if (++nc % 512 === 0) yield;
     // neighbours: same cell and the cells to the east and north (and both diagonals)
     const all = new Set(s);
     for (const d of [4096, 1, 4097, 4095]) { const t = grid.get(key + d); if (t) for (const g of t) all.add(g); }
