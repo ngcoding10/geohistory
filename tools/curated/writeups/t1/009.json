@@ -2466,7 +2466,7 @@
   "paras": [
    "The Chinese Communist Party and Chiang Kai-shek's Nationalist Party (Kuomintang) had fought on and off since 1927. After Japan's defeat in 1945 their civil war resumed in full, despite American attempts at mediation, and by 1949 the Communists' People's Liberation Army had won control of most of the mainland. In September 1949 a Chinese People's Political Consultative Conference of delegates from the Communist Party, allied parties, mass organisations, the army and the regions met in Beijing. It adopted a Common Program, chose Beijing as the capital and elected Mao Zedong chairman of a new Central People's Government.",
    "On 1 October 1949, at 3 p.m. according to Wikipedia, Mao announced from the top of the Tiananmen Gate, the entrance to the former imperial palace, that the Central People's Government of the People's Republic of China had been established. The national anthem, 'March of the Volunteers', was played, the new five-starred red flag was raised for the first time, and a military parade of the People's Liberation Army followed. In the proclamation Mao then read, as Wikipedia gives its text, the new government named Zhou Enlai premier and foreign minister, called itself the sole legal government of all the people of China and offered diplomatic relations to any foreign government that would respect equality, mutual benefit and territorial integrity and sovereignty.",
-   "The proclamation ended the full-scale civil war on the mainland. Chiang Kai-shek's government withdrew to Taiwan, where it was established by December 1949. The United States, which had backed the Nationalists, did not recognise the new state: according to the State Department's Office of the Historian, for more than twenty years there were few contacts and no diplomatic ties, and until the 1970s the United States recognised the Republic of China on Taiwan as China's government. By early 1950, according to the EBSCO research starter, a good number of other countries had recognised the People's Republic. 1 October became the new state's National Day."
+   "The proclamation ended the full-scale civil war on the mainland. Chiang Kai-shek's government withdrew to Taiwan, where it was established by December 1949. The United States, which had backed the Nationalists, did not recognise the new state: according to the State Department's Office of the Historian, for more than twenty years there were few contacts and no diplomatic ties, and until the 1970s the United States recognised the Republic of China on Taiwan as China's government. The Soviet Union was the first country to recognise the People's Republic, and other communist states soon followed. 1 October became the new state's National Day."
   ],
   "sources": [
    {
@@ -2475,6 +2475,7 @@
     "publisher": "Wikipedia (CC BY-SA 4.0)",
     "accessed": "2026-12-05",
     "supports": [
+     1,
      2,
      3,
      4,
@@ -2484,6 +2485,7 @@
      8,
      9,
      10,
+     11,
      12
     ]
    },
@@ -2500,34 +2502,20 @@
      9,
      10
     ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/politics-and-government/mao-zedong-proclaims-communist-peoples-republic-china/",
-    "title": "Mao Zedong Proclaims a Communist People's Republic in China (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
-     3,
-     4,
-     5,
-     6,
-     8,
-     11
-    ]
    }
   ],
   "claims": [
    "Conflict on and off since 1927 (Office of the Historian: White Terror of 1927; Wikipedia: intermittently 1927-1949).",
    "Civil war resumed after the Japanese surrender, all-out by 1946, despite Marshall's mediation (Office of the Historian; Wikipedia: civil war resumed with the Japanese defeat).",
-   "Communist victory by 1949, control of most of the mainland (Wikipedia; Office of the Historian: string of military victories; EBSCO: major cities accepted Communist rule in 1949).",
-   "CPPCC of September 1949 with delegates of parties, organisations, army, regions (Wikipedia: first plenary session, 21 September; text of the proclamation); Common Program, Beijing capital, Mao chairman of the Central People's Government (Wikipedia, text of the proclamation; EBSCO: Beijing the new capital).",
-   "1 October 1949 proclamation (Wikipedia; Office of the Historian; EBSCO); from the Tiananmen Gate (Wikipedia; EBSCO: from the walls of the Imperial Palace overlooking Tiananmen Square).",
-   "Announcement of the establishment of the Central People's Government (Wikipedia: 'Fellow countrymen, the Central People's Government of the People's Republic of China was established today!'; EBSCO: proclaimed the birth of the People's Republic).",
+   "Communist victory by 1949, control of most of the mainland (Wikipedia; Office of the Historian: string of military victories).",
+   "CPPCC of September 1949 with delegates of parties, organisations, army, regions (Wikipedia: first plenary session, 21 September; text of the proclamation); Common Program, Beijing capital, Mao chairman of the Central People's Government (Wikipedia, text of the proclamation).",
+   "1 October 1949 proclamation (Wikipedia; Office of the Historian); from the top of the Tiananmen Gate (Wikipedia).",
+   "Announcement of the establishment of the Central People's Government (Wikipedia: 'Fellow countrymen, the Central People's Government of the People's Republic of China was established today!').",
    "3 p.m. (Wikipedia, attributed).",
-   "Anthem, first raising of the five-starred red flag, military parade (Wikipedia); Zhou Enlai premier (Wikipedia, text of the proclamation; EBSCO: Zhou premier, international relations).",
+   "Anthem, first raising of the five-starred red flag, military parade (Wikipedia); Zhou Enlai premier and concurrently foreign minister (Wikipedia, text of the proclamation).",
    "Proclamation's terms: sole legal government, diplomatic relations with governments respecting equality, mutual benefit, territorial integrity and sovereignty (Wikipedia's text, attributed); end of the full-scale civil war (Office of the Historian: the announcement ended the costly full-scale civil war).",
    "Retreat to Taiwan (Office of the Historian: Chiang fled to Taiwan; Wikipedia: by December 1949); U.S. non-recognition, few contacts and no diplomatic ties for more than twenty years, recognition of the ROC until the 1970s (Office of the Historian, attributed).",
-   "Recognition by a good number of nations by early 1950 (EBSCO, attributed).",
+   "The Soviet Union the first country to recognise the People's Republic, soon followed by other communist states (Wikipedia: Soviet recognition on 2 October 1949, then Bulgaria, Romania, Hungary, North Korea and others).",
    "1 October the first National Day (Wikipedia)."
   ],
   "disagree": null,
@@ -2745,10 +2733,10 @@
   "y": 1948,
   "place": "Ashgabat, Turkmen SSR, Soviet Union (now Turkmenistan), at the foot of the Kopet Dag",
   "paras": [
-   "Ashgabat, capital of the Turkmen Soviet Socialist Republic, lies at the foot of the Kopet Dag mountains near the Iranian border, in a zone prone to earthquakes. Most of its people lived in single-storey houses of unreinforced brick and clay with heavy roofs, and wartime evacuees had swelled the population to an estimated 150,000, according to the EBSCO research starter.",
-   "The earthquake struck in the early hours of 6 October 1948, local time. Two strong shocks a few seconds apart reduced the city to rubble: almost all brick buildings collapsed, the hospitals and the railway station were wrecked, and communications were cut. There was damage and loss of life across the border in Iran as well. The sources differ on the details. Wikipedia and EBSCO give a magnitude of 7.3, and the US Geological Survey's catalogue (from the ISC-GEM catalogue) a moment magnitude of 7.2. Wikipedia places the epicentre near the village of Gara-Gaudan, 25 km south-west of the city, and the USGS about 14 km north of it. Wikipedia gives the time as 1:12 a.m., which matches the USGS record of 20:12 UTC on 5 October, while EBSCO gives 1:17 a.m.",
-   "Help was slow to arrive. Soldiers at the airport sent word of the disaster by aircraft radio, and army units were brought in to clear the ruins, distribute food and restore services, while doctors treated the injured in the open. Many of the gravely injured died for lack of prompt care. The number of dead has never been settled: Wikipedia's article on the earthquake gives a range of 10,000 to 110,000, and its article on the city 110,000 to 176,000, two-thirds of the population, against an official Soviet figure of 40,000; EBSCO puts the death toll at 70,000 to 100,000 and notes estimates in different accounts ranging from 400 to 110,000. Among the dead was the family of Saparmurat Niyazov, later president of Turkmenistan.",
-   "Soviet censorship hid the scale of the disaster. Pravda printed only a brief report, and according to EBSCO officials in Turkmenistan began to open the sealed archives only in 1973. Wikipedia notes that historians believe the secrecy kept the government from committing enough resources to the response, and EBSCO that reconstruction was slow, although the new city was planned with earthquake-resistant building in mind."
+   "Ashgabat, capital of the Turkmen Soviet Socialist Republic, lies at the foot of the Kopet Dag mountains near the Iranian border, on a plain highly prone to earthquakes. In 1948 it was still a low-built city: most of its buildings were of adobe or fired brick, and few rose above one storey.",
+   "The earthquake struck in the early hours of 6 October 1948, local time. Two strong shocks reduced the city to rubble: almost all brick buildings collapsed, freight trains were derailed, and telephone and telegraph links were cut. There was damage and loss of life across the border in Iran as well. The sources differ on the details. Wikipedia gives a surface-wave magnitude of 7.3, and the US Geological Survey's catalogue (from the ISC-GEM catalogue) a moment magnitude of 7.2. Wikipedia places the epicentre near the village of Gara-Gaudan, 25 km south-west of the city, and the USGS about 14 km north of it. Wikipedia gives the time as 1:12 a.m., which matches the USGS record of 20:12 UTC on 5 October.",
+   "According to Wikipedia, word of the disaster got out by radio: a wounded flight mechanic reached an airliner at the airport and sent the news on its radio, and a military radio operator got a message through to Tashkent. Army units from the surrounding garrisons were brought in to deal with the aftermath, handing out bread and restoring services, and with the hospitals destroyed, the injured were treated in the open. The number of dead has never been settled: Wikipedia's article on the earthquake gives a range of 10,000 to 110,000, and its article on the city 110,000 to 176,000, two-thirds of the population, against an official Soviet figure of 40,000. Among the dead was the family of Saparmurat Niyazov, later president of Turkmenistan.",
+   "Soviet censorship hid the scale of the disaster, and it was not widely reported in the Soviet press. Wikipedia notes that historians believe the secrecy kept the government from committing enough resources to the response. According to its article on the city, a new plan for Ashgabat was hastily drawn up by July 1949, and the rebuilding began that year."
   ],
   "sources": [
    {
@@ -2777,26 +2765,12 @@
     "publisher": "Wikipedia (CC BY-SA 4.0)",
     "accessed": "2026-12-05",
     "supports": [
-     10
-    ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/history/earthquake-devastates-ashgabat-and-kills-100000-people/",
-    "title": "Earthquake Devastates Ashgabat and Kills Up to 100,000 People (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
      1,
      2,
      3,
      4,
-     5,
-     7,
-     8,
-     9,
+     6,
      10,
-     11,
-     12,
      13
     ]
    },
@@ -2813,21 +2787,21 @@
    }
   ],
   "claims": [
-   "Capital of the Turkmen SSR at the foot of the Kopet-Dag near Iran, earthquake-prone (EBSCO; Wikipedia: Turkmen SSR, damage in Iran).",
-   "Houses of unreinforced brick and stone with heavy clay roofs; wartime evacuees, about 150,000 people (EBSCO, attributed).",
-   "Early hours of 6 October 1948 local time (Wikipedia: 01:12 local, 6 October; EBSCO: 1:17 a.m., 6 October; USGS: 1948-10-05 20:12:09 UTC).",
-   "Two strong shocks, city reduced to rubble (Wikipedia; EBSCO); brick buildings collapsed (Wikipedia); hospitals destroyed (Wikipedia; EBSCO); railway station (EBSCO: in ruins; Wikipedia: functioning again on the third day); communications cut (Wikipedia; EBSCO).",
+   "Capital of the Turkmen SSR (Wikipedia, Ashgabat: capital from 1924; Wikipedia, earthquake: Turkmen SSR); near the Iranian border, bounded by the foothills of the Köpetdag, on a highly seismically active plain (Wikipedia, Ashgabat).",
+   "Most buildings of adobe or fired brick, nearly no tall buildings (Wikipedia, Ashgabat: the bulk of the city built of adobe or fired brick; a 1948 description: 'nearly no tall buildings', every two-storey building visible from the foothills).",
+   "Early hours of 6 October 1948 local time (Wikipedia: 01:12 local, 6 October; USGS: 1948-10-05 20:12:09 UTC; Wikipedia, Ashgabat: October 6, 1948).",
+   "Two strong shocks reduced the city to rubble; almost all brick buildings collapsed; freight trains derailed; telephone and telegraph cut (Wikipedia, earthquake); all but a very few buildings collapsed or were damaged beyond repair (Wikipedia, Ashgabat).",
    "Damage and casualties in Darreh Gaz, Iran (Wikipedia).",
-   "Magnitude: 7.3 (Wikipedia, surface-wave; EBSCO) and Mw 7.2 (USGS, 7.15, ISC-GEM) - attributed.",
-   "Epicentre near Gara-Gaudan, 25 km south-west (Wikipedia) or 14 km north (USGS) - attributed; time 1:12 (Wikipedia, matching USGS UTC time) or 1:17 (EBSCO) - attributed.",
-   "News sent by aircraft radio from the airport (Wikipedia: Il-12 radio, received at Sverdlovsk; EBSCO: soldiers at the airport used an aircraft radio to contact Baku and Sverdlovsk).",
-   "Troops brought in, bread distributed, services restored (Wikipedia: four divisions, bread from military bakeries, electricity after six days; EBSCO: reinforcements and supplies from Tashkent and Baku); treatment in the open (Wikipedia: municipal parade ground; EBSCO: emergency station in Karl Marx Square); many gravely injured died for lack of prompt attention (EBSCO).",
-   "Death toll: 10,000-110,000 (Wikipedia, earthquake); 110,000-176,000, two-thirds of the population, official Soviet figure 40,000 (Wikipedia, Ashgabat); 70,000-100,000, with estimates from 400 to 110,000 (EBSCO) - attributed.",
-   "Niyazov lost his family (Wikipedia: mother and the rest of his family; EBSCO: lost his entire family).",
-   "Censorship (Wikipedia; EBSCO); Pravda's brief report (EBSCO; Wikipedia: not widely reported in the Soviet media); archives opened from 1973 (EBSCO, attributed).",
-   "Historians: secrecy prevented adequate resources (Wikipedia, attributed); slow reconstruction with seismic standards (EBSCO, attributed)."
+   "Magnitude: 7.3 (Wikipedia, surface-wave, in both articles) and Mw 7.2 (USGS, 7.15, ISC-GEM) - attributed.",
+   "Epicentre near Gara-Gaudan, 25 km south-west (Wikipedia) or 14 km north (USGS) - attributed; time 1:12 (Wikipedia), matching the USGS time of 20:12 UTC.",
+   "News sent out by radio: the wounded flight mechanic Yury Drozdov used the on-board radio of an Il-12 at the airport (received at Sverdlovsk); a military radio operator's message received in Tashkent (Wikipedia, attributed).",
+   "Military units called in from neighbouring garrisons, four divisions; bread from military bakeries; electricity restored after six days, railway station working on the third day; all hospitals destroyed, treatment on the municipal parade ground (Wikipedia).",
+   "Death toll: 10,000-110,000 (Wikipedia, earthquake); 110,000-176,000, two-thirds of the population, official Soviet figure 40,000 (Wikipedia, Ashgabat) - attributed.",
+   "Niyazov lost his family (Wikipedia: mother and the rest of his family).",
+   "Censorship; not widely reported in the Soviet media (Wikipedia).",
+   "Historians: the ban on reporting did not allow adequate resources (Wikipedia, attributed); new general plan hastily developed by July 1949, reconstruction begun that year (Wikipedia, Ashgabat, attributed)."
   ],
-  "disagree": "Magnitude 7.3 (Wikipedia, surface-wave; EBSCO) or 7.2 (USGS, moment magnitude); epicentre 25 km south-west of Ashgabat near Gara-Gaudan (Wikipedia) or 14 km north (USGS); time 1:12 a.m. local (Wikipedia, consistent with the USGS's 20:12 UTC) or 1:17 a.m. (EBSCO); death toll 10,000-110,000 (Wikipedia, article on the earthquake), 110,000-176,000 against an official Soviet figure of 40,000 (Wikipedia, article on Ashgabat) or 70,000-100,000 (EBSCO, which cites estimates from 400 to 110,000).",
+  "disagree": "Magnitude 7.3 (Wikipedia, surface-wave) or 7.2 (USGS, moment magnitude); epicentre 25 km south-west of Ashgabat near Gara-Gaudan (Wikipedia) or 14 km north (USGS); death toll 10,000-110,000 (Wikipedia, article on the earthquake) or 110,000-176,000 against an official Soviet figure of 40,000 (Wikipedia, article on Ashgabat).",
   "checked": null
  },
  "Q586755": {
@@ -2836,8 +2810,8 @@
   "place": "Semipalatinsk test site, Kazakh SSR, Soviet Union (now Kazakhstan)",
   "paras": [
    "The Soviet Union began a small atomic bomb programme during the Second World War under the physicist Igor Kurchatov; Wikipedia dates its start to 1942, the Atomic Heritage Foundation to February 1943. After the American bombings of Hiroshima and Nagasaki in 1945, Stalin ordered an all-out effort, overseen by a special committee under the security chief Lavrentiy Beria. The physicist Yulii Khariton led the design work at a secret laboratory known as Arzamas-16, the first Soviet chain reaction was achieved in a graphite pile at the end of 1946, and in 1948 the first plutonium production reactor began to work properly. Espionage helped: agents such as Klaus Fuchs had passed on details of the American 'Fat Man' bomb, and at Beria's insistence the first Soviet bomb copied its proven implosion design with a plutonium core.",
-   "The device, called RDS-1 or 'First Lightning', was assembled at the Semipalatinsk test site in Kazakhstan and raised on a tower. Around it the engineers built wooden and brick houses, a bridge and other structures and placed caged animals, to study the bomb's effects. Early on 29 August 1949 it was exploded, with Kurchatov giving the order and Beria watching from the command post. Its yield is given as 22 kilotons by Wikipedia, about 20 kilotons by PBS, and 10 to 20 kilotons by the EBSCO research starter.",
-   "The test surprised the West: according to Wikipedia, American intelligence had not expected a Soviet bomb before 1953, and according to the EBSCO research starter many analysts had thought it would take twenty years. On 3 September an American aircraft equipped to sample the air picked up radioactive debris from the explosion, and on 23 September President Harry S. Truman announced that an atomic explosion had occurred in the Soviet Union. The Americans called the device 'Joe-1'. The end of the American atomic monopoly led Truman to order the development of the hydrogen bomb, and the nuclear arms race between the two powers began in earnest."
+   "The device, called RDS-1 or 'First Lightning', was tested on a tower at the Semipalatinsk test site in Kazakhstan. Around it workers built houses of wood and brick, a bridge and other structures, and placed military equipment and caged animals nearby, to study the bomb's effects. It was exploded at 7 a.m. local time on 29 August 1949, in a test supervised by Beria. Its yield is given as 22 kilotons by Wikipedia and Radio Free Europe/Radio Liberty, and as 20 kilotons by HISTORY.com.",
+   "The test surprised the West: American intelligence had thought 1953 the most likely date for a Soviet bomb. On 3 September an American aircraft equipped to sample the air picked up radioactive debris from the explosion, and on 23 September President Harry S. Truman announced that an atomic explosion had occurred in the Soviet Union. The Americans called the device 'Joe-1'. The end of the American atomic monopoly led Truman to order the development of the hydrogen bomb, and the nuclear arms race between the two powers began in earnest."
   ],
   "sources": [
    {
@@ -2882,58 +2856,69 @@
      4,
      5,
      7,
-     9
+     9,
+     13
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/history/first-soviet-nuclear-weapon-test/",
-    "title": "First Soviet Nuclear Weapon Test (Research Starters)",
-    "publisher": "EBSCO",
+    "url": "https://www.rferl.org/a/Sixty_Years_After_First_Soviet_Nuclear_Test_Legacy_Of_Misery_Lives_On/1809712.html",
+    "title": "60 Years After First Soviet Nuclear Test, Legacy Of Misery Lives On In Kazakhstan",
+    "publisher": "Radio Free Europe/Radio Liberty",
     "accessed": "2026-12-05",
     "supports": [
+     7,
      9,
      11,
-     12,
      13,
      14
     ]
    },
    {
-    "url": "https://www.pbs.org/wgbh/americanexperience/features/bomb-soviet-tests/",
-    "title": "The Soviet Tests (Race for the Superbomb, American Experience)",
-    "publisher": "PBS",
+    "url": "https://nsarchive2.gwu.edu/nukevault/ebb286/",
+    "title": "U.S. Intelligence and the Detection of the First Soviet Nuclear Test, September 1949 (Electronic Briefing Book No. 286)",
+    "publisher": "National Security Archive, George Washington University",
     "accessed": "2026-12-05",
     "supports": [
-     2,
-     3,
+     9,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/august-29/soviets-explode-atomic-bomb",
+    "title": "Soviets explode atomic bomb (This Day in History, August 29)",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
      7,
      8,
-     9,
-     10,
-     11
+     11,
+     13,
+     14
     ]
    }
   ],
   "claims": [
    "Wartime programme under Kurchatov: begun in February 1943 (Atomic Heritage Foundation) or authorized by Stalin in 1942, Kurchatov technical director from late 1942 (Wikipedia, Soviet atomic bomb project) - both stated.",
-   "Crash programme after Hiroshima and Nagasaki ordered by Stalin (Atomic Heritage Foundation; Wikipedia, Soviet atomic bomb project: special committee set up after the bombing); Beria chair of the Special Committee (PBS).",
-   "Khariton lead scientist, secret facility Arzamas-16 (Atomic Heritage Foundation; PBS: Iulii Khariton, scientific director of Arzamas; Wikipedia, Soviet atomic bomb project: KB-11 led by Khariton in Arzamas-16).",
+   "Crash programme after Hiroshima and Nagasaki ordered by Stalin (Atomic Heritage Foundation; Wikipedia, Soviet atomic bomb project: special committee set up after the bombing); the new Committee under Beria, head of the NKVD (Wikipedia, Soviet atomic bomb project).",
+   "Khariton lead scientist, secret facility Arzamas-16 (Atomic Heritage Foundation; Wikipedia, Soviet atomic bomb project: KB-11 led by Khariton in Arzamas-16).",
    "First chain reaction in a graphite structure at the end of 1946 (Atomic Heritage Foundation: 25 December 1946; Wikipedia, Soviet atomic bomb project: F-1 critical in late 1946).",
-   "First production reactor working properly in 1948 (Atomic Heritage Foundation: fall of 1948; Wikipedia, Soviet atomic bomb project: A-1 operational mid-1948); Fuchs passed design information (Atomic Heritage Foundation).",
+   "First production reactor working properly in 1948 (Atomic Heritage Foundation: fall of 1948; Wikipedia, Soviet atomic bomb project: A-1 operational mid-1948); Fuchs passed design information (Atomic Heritage Foundation; HISTORY.com: a blueprint of the Fat Man bomb).",
    "Implosion design with a solid plutonium core, like Fat Man, at Beria's insistence; Soviet intelligence on Fat Man (Wikipedia).",
-   "RDS-1, 'First Lightning', Semipalatinsk test site in Kazakhstan (Wikipedia; Atomic Heritage Foundation; PBS); tower test (Wikipedia: tower; PBS: device hoisted to the top of the tower).",
-   "Houses of wood and brick, a bridge, other structures and caged animals to test effects (PBS; Wikipedia: houses, bridge, simulated metro, over 1,500 animals).",
-   "29 August 1949 (Wikipedia; Atomic Heritage Foundation; EBSCO; PBS); early morning (Wikipedia: 7:00 a.m. Kazakhstan time; PBS: scheduled for 6 a.m.).",
-   "Kurchatov gave the order; Beria present at the command post (PBS; Wikipedia: Beria supervised the test, Kurchatov in charge of development).",
-   "Yield 22 kilotons (Wikipedia), about 20 kilotons (PBS), 10-20 kilotons (EBSCO) - attributed.",
-   "U.S. intelligence expected a Soviet bomb no earlier than 1953 (Wikipedia, attributed); many analysts thought the Soviets would not be capable of building a bomb for 20 years (EBSCO, attributed); the test came as a great shock (EBSCO).",
-   "3 September: U.S. aircraft detected fallout (Wikipedia: WB-29 flight; EBSCO: air force plane found residual fallout); Truman's announcement 23 September 1949 (Wikipedia; EBSCO); code name Joe-1 (Wikipedia; Atomic Heritage Foundation).",
-   "Truman ordered development of the hydrogen bomb; arms race (Wikipedia; EBSCO)."
+   "RDS-1, 'First Lightning', Semipalatinsk test site in Kazakhstan (Wikipedia; Atomic Heritage Foundation; RFE/RL; HISTORY.com); tower test (Wikipedia: test type tower).",
+   "Houses of wood and brick, a bridge, a simulated metro, armoured hardware, about 50 aircraft and over 1,500 animals to test the effects (Wikipedia); buildings, bridges and other civilian structures, animals in cages (HISTORY.com).",
+   "29 August 1949 (Wikipedia; Atomic Heritage Foundation; RFE/RL; National Security Archive); 7 a.m. local time (Wikipedia: 7:00 a.m. Kazakhstan time; RFE/RL: 7 a.m. local time).",
+   "Beria supervised the test; Kurchatov and Khariton in charge of weapons development (Wikipedia).",
+   "Yield 22 kilotons (Wikipedia; RFE/RL), 20 kilotons (HISTORY.com) - attributed (RFE/RL also quotes a researcher of Kazakhstan's National Nuclear Center saying that a bomb reported at the site as 20 kilotons was measured at 80, without naming the test).",
+   "U.S. intelligence: 1953 the most probable date for a Soviet bomb (Wikipedia: not until 1953; National Security Archive: mid-1953 'the most probable date', mid-1950 possible); the test surprised the West (Wikipedia; National Security Archive: a jolt for U.S. intelligence).",
+   "3 September: U.S. aircraft detected fallout (Wikipedia and National Security Archive: WB-29 flight of 3 September 1949; HISTORY.com: a U.S. spy plane, September 3); Truman's announcement 23 September 1949 (Wikipedia; National Security Archive); code name Joe-1 (Wikipedia; Atomic Heritage Foundation; National Security Archive; RFE/RL: Joe 1).",
+   "Truman ordered development of the hydrogen bomb (Wikipedia; HISTORY.com); arms race (Wikipedia; RFE/RL)."
   ],
-  "disagree": "Start of the Soviet programme: 1942 (Wikipedia, Soviet atomic bomb project) or February 1943 (Atomic Heritage Foundation). Yield: 22 kilotons (Wikipedia), about 20 kilotons (PBS) or 10 to 20 kilotons (EBSCO). Western expectations: no Soviet bomb before 1953 (Wikipedia) or not for twenty years (EBSCO).",
+  "disagree": "Start of the Soviet programme: 1942 (Wikipedia, Soviet atomic bomb project) or February 1943 (Atomic Heritage Foundation). Yield: 22 kilotons (Wikipedia; Radio Free Europe/Radio Liberty) or 20 kilotons (HISTORY.com).",
   "checked": {
-   "by": "https://www.history.com/this-day-in-history/august-29/soviets-explode-atomic-bomb",
-   "result": "7 claims re-checked against HISTORY.com's 'Soviets explode atomic bomb': Semipalatinsk in Kazakhstan; the code name 'First Lightning'; buildings, bridges and caged animals placed to measure the effects; a yield of 20 kilotons (as PBS, attributed in the entry); radioactivity detected by a U.S. aircraft on 3 September; Truman's announcement later that month; Fuchs had passed on the Fat Man design. 0 errors.",
+   "by": "https://www.atomicarchive.com/history/cold-war/page-3.html",
+   "result": "9 claims re-checked against the Atomic Archive's 'The Soviet Atomic Bomb' (not used for writing; redone after a page refused under rule 9 was dropped and HISTORY.com, the earlier re-check page, was cited for its yield figure): Kurchatov at the head of the programme; the secret site Arzamas-16; help from spies, Klaus Fuchs above all; the programme speeded up after Hiroshima and Nagasaki; a near copy of the Fat Man bomb; the name Joe-1 given in the West; the test at Semipalatinsk in Kazakhstan on 29 August 1949; a yield of about 22 kilotons (as Wikipedia and RFE/RL); radioactive debris collected by a specially equipped U.S. weather plane (the page says 'a few weeks later', where Wikipedia and the National Security Archive, followed by the entry, date the flight to 3 September). 0 errors.",
    "errors": 0
   }
  },
@@ -3113,16 +3098,6 @@
      5,
      6
     ]
-   },
-   {
-    "url": "https://www.presidency.ucsb.edu/documents/special-message-the-senate-transmitting-treaty-and-protocol-with-the-philippines",
-    "title": "Harry S. Truman, Special Message to the Senate Transmitting a Treaty and Protocol With the Philippines (1946)",
-    "publisher": "The American Presidency Project, UC Santa Barbara",
-    "accessed": "2026-12-05",
-    "supports": [
-     5,
-     10
-    ]
    }
   ],
   "claims": [
@@ -3130,12 +3105,12 @@
    "Philippine-American War against the republic proclaimed in 1898 (Wikipedia).",
    "Tydings-McDuffie Act (Philippine Independence Act) 1934; Commonwealth; independence after a ten-year transition (Wikipedia Treaty of Manila; Wikipedia Tydings-McDuffie Act; treaty Article V refers to the Independence Act of 1934).",
    "Quezon elected president of the Commonwealth in 1935 (Wikipedia Treaty of Manila; Wikipedia Tydings-McDuffie Act: 1935 Constitution and Commonwealth established under the act); Japanese occupation during the war; independence on 4 July 1946 as scheduled by the act (Wikipedia Treaty of Manila).",
-   "4 July 1946 Truman's proclamation recognizing independence; treaty signed the same day (Office of the Historian; Wikipedia: Proclamation 2695; Truman's message: treaty signed at Manila July 4, 1946; treaty text).",
+   "4 July 1946 Truman's proclamation recognizing independence; treaty signed the same day (Office of the Historian; Wikipedia: Proclamation 2695; treaty text: signed at Manila, 4 July 1946).",
    "Signed in Manila by McNutt (high commissioner) and Roxas (Wikipedia; treaty text signatures); United States renounced its claims and recognized independence (Office of the Historian; Wikipedia).",
    "Article I: withdrawal and surrender of rights of possession, supervision, jurisdiction, control or sovereignty; recognition as a separate self-governing nation under its constitution (treaty text; Wikipedia: relinquished U.S. sovereignty, recognized independence).",
    "Article I exception for bases retained by agreement for mutual protection (treaty text; Wikipedia: military base retention).",
    "Article VII Treaty of Paris obligations; Article III representation of Philippine interests on request (treaty text; Wikipedia); Article IV assumption of debts (treaty text, attributed to the article).",
-   "Approval by the U.S. Senate (Wikipedia) and the Philippine Senate (Proclamation No. 11: Resolution No. 11); ratifications exchanged at Manila, in force 22 October 1946 (Proclamation No. 11; Wikipedia; note to Truman's message).",
+   "Approval by the U.S. Senate (Wikipedia) and the Philippine Senate (Proclamation No. 11: Resolution No. 11); ratifications exchanged at Manila, in force 22 October 1946 (Proclamation No. 11; Wikipedia).",
    "Military Bases Agreement, dozens of bases; Bell Trade Act as a precondition of war rehabilitation grants, preferential tariffs, peso pegged to the dollar, equal access to natural resources (Wikipedia, attributed)."
   ],
   "disagree": null,
@@ -3446,9 +3421,9 @@
   "y": 1908,
   "place": "Brussels and Boma; the Congo Free State, now the Democratic Republic of the Congo",
   "paras": [
-   "From 1885 the Congo Free State was the personal possession of King Leopold II of Belgium, recognised by the European powers at the time of the Berlin Conference but not a part of Belgium. His officials and the concession companies forced Africans to collect wild rubber and ivory under quotas enforced by terror: villages were burned, women and children taken hostage, and people killed or mutilated. How many died is debated. Wikipedia says the highest estimates put the deaths at half the population of the rubber regions, and the EBSCO research starter cites an estimate of ten million, half the population.",
-   "Reports by missionaries, by the journalist E. D. Morel and by the British consul Roger Casement, whose report of 1904 confirmed the abuses, fed an international campaign led by the Congo Reform Association, which Morel and Casement helped to found. A commission of inquiry that Leopold set up in 1904 largely confirmed the charges. Britain and the United States pressed Belgium to take the Congo out of the king's hands, and Leopold agreed to cede it, giving up the private Crown domain he held within the state in return for generous compensation.",
-   "Many Belgians were reluctant to take on a vast, distant and badly run country, but annexation was seen as the only way out. The 1911 Encyclopaedia Britannica dates the Chamber's vote on the treaty of annexation and the colonial law, which placed the colony under parliamentary control, to 20 August 1908 and the Senate's to 9 September. Wikipedia dates Parliament's vote to 18 October 1908, the date of the Colonial Charter, and gives it as 90 to 48 with seven abstentions, most Socialists and half the Liberals voting against. On 15 November 1908 Belgium assumed sovereignty and the Congo Free State became the Belgian Congo; the EBSCO research starter describes a ceremony at the capital, Boma, while the Britannica says the transfer took place 'without ceremony of any kind'.",
+   "From 1885 the Congo Free State was the personal possession of King Leopold II of Belgium, recognised by the European powers at the time of the Berlin Conference but not a part of Belgium. His officials and the concession companies forced Africans to collect wild rubber and ivory under quotas enforced by terror: villages were burned, hostages taken, and people killed or mutilated. How many died is debated. Wikipedia says the highest estimates put the deaths at half the population of the rubber regions, but that the lack of accurate records makes the number hard to measure.",
+   "Reports by missionaries, by the journalist E. D. Morel and by the British consul Roger Casement, whose detailed eyewitness report was published in 1904, fed an international campaign led by the Congo Reform Association, which Morel and Casement founded. A commission of inquiry that Leopold set up in 1904 confirmed the reports of grave abuses. Britain and the United States pressed Belgium to take the Congo out of the king's hands, and Leopold agreed to cede it, giving up the private Crown domain he held within the state in return for generous compensation.",
+   "Many Belgians did not want colonies, but annexation was seen as the only way out of a situation the country found intolerable. The 1911 Encyclopaedia Britannica dates the Chamber's vote on the treaty of annexation and the colonial law, which placed the colony under parliamentary control, to 20 August 1908 and the Senate's to 9 September. Wikipedia dates Parliament's vote to 18 October 1908, the date of the Colonial Charter, and gives it as 90 to 48 with seven abstentions, most Socialists and half the Liberals voting against. On 15 November 1908 Belgium assumed sovereignty and the Congo Free State became the Belgian Congo; the Britannica says the transfer took place 'without ceremony of any kind'.",
    "Annexation ended the worst abuses: the violence of the concession companies and the 'red rubber' system were curbed. According to Wikipedia, the Colonial Charter forbade forcing anyone to work for companies or private persons, but forced labour went on in less obvious forms. The colony was run from Brussels by a new ministry of the colonies with a Colonial Council, under the authority of the Belgian parliament. Leopold died the following year, in 1909."
   ],
   "sources": [
@@ -3480,7 +3455,9 @@
      2,
      3,
      4,
+     5,
      7,
+     11,
      13
     ]
    },
@@ -3496,45 +3473,27 @@
      8,
      9,
      10,
-     12
-    ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/history/belgium-confiscates-congo-free-state-king-leopold-ii/",
-    "title": "Belgium Confiscates the Congo Free State from King Leopold II (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     10,
      11,
      13
     ]
    }
   ],
   "claims": [
-   "Congo Free State from 1885, Leopold's personal possession / personal fiefdom, recognised around the Berlin Conference of 1884-1885 (Wikipedia Congo Free State; EBSCO; Britannica: recognitions 1884-1885, General Act; Wikipedia Belgian Congo).",
+   "Congo Free State from 1885, Leopold's personal possession / personal fiefdom, recognised around the Berlin Conference of 1884-1885 (Wikipedia Congo Free State; Britannica: recognitions 1884-1885, General Act; Wikipedia Belgian Congo).",
    "Not part of Belgium; personal union (Wikipedia Congo Free State).",
-   "Forced collection of rubber and ivory with quotas; burned villages, kidnapped wives and children, killings, mutilation (EBSCO); forced labour, torture, murder (Wikipedia Congo Free State).",
-   "Death toll debated; highest estimates 50 per cent of the population in the rubber provinces (Wikipedia Congo Free State, attributed); ten million, half the population (EBSCO, attributed).",
-   "Morel's articles and Casement's 1904 report (EBSCO; Wikipedia Belgian Congo: 1904 Casement Report); Congo Reform Association founded by Morel and Casement (EBSCO; Wikipedia Congo Free State).",
-   "Commission of inquiry of 1904 confirming the accusations (EBSCO; Wikipedia Belgian Congo: commission of inquiry admitted in 1904; Britannica: commissioners' report November 1905).",
-   "Pressure from Britain and the United States (Britannica: Grey's declarations, U.S. Senate support for Roosevelt; EBSCO: U.S., Britain, France, Germany); Leopold's cession with the Crown domain (Fondation de la couronne) given up for compensation (Britannica: additional act, generous compensation; EBSCO: Leopold insisted on being paid).",
-   "Public reluctance; annexation the only escape (Britannica; Wikipedia Belgian Congo: reluctantly annexed).",
+   "Forced collection of rubber (from wild vines) and ivory under quotas; the Force Publique took and tortured hostages, burned recalcitrant villages, killed people and cut off hands (Wikipedia Congo Free State); forced labour, torture, murder (Wikipedia Congo Free State).",
+   "Death toll debated; highest estimates 50 per cent of the population in the rubber provinces (Wikipedia Congo Free State, attributed); lack of accurate records makes the deaths difficult to quantify (Wikipedia Congo Free State; Wikipedia Belgian Congo).",
+   "Missionaries documented and exposed the atrocities (Wikipedia Congo Free State); Casement's detailed eyewitness report of 1904 (Wikipedia Congo Free State; Wikipedia Belgian Congo: 1904 Casement Report); Congo Reform Association founded by Casement and the journalist E. D. Morel (Wikipedia Congo Free State).",
+   "Commission of inquiry of 1904 (Wikipedia Belgian Congo: commission of inquiry admitted in 1904; Britannica: appointed by Leopold's decree of July 1904; its report, published in November 1905, confirmed the reports of grave abuses in the upper Congo).",
+   "Pressure from Britain and the United States (Britannica: Grey's declarations, U.S. Senate support for Roosevelt); Leopold's cession with the Crown domain (Fondation de la couronne) given up for compensation (Britannica: additional act, generous compensation).",
+   "Belgian people did not desire colonial possessions; annexation the only means of escape from a situation the country found intolerable (Britannica; Wikipedia Belgian Congo: reluctantly annexed).",
    "Colonial law replaced the king's absolutism with parliamentary control (Britannica; Wikipedia Belgian Congo: Parliament's legislative authority under the Colonial Charter).",
-   "Chamber vote 20 August, Senate 9 September 1908 (Britannica, attributed); EBSCO: passed in September 1908; Wikipedia: vote of 18 October 1908, 90 for, 48 against, 7 abstentions, socialists and half the Liberals against (attributed).",
-   "15 November 1908 Belgium assumed sovereignty, Belgian Congo (Wikipedia Belgian Congo; EBSCO; Britannica: state ceased on 14 November, sovereignty assumed the next day); ceremony at Boma (EBSCO) / without ceremony (Britannica) - stated.",
-   "Abuses curbed, 'red rubber' stopped (Wikipedia Belgian Congo; EBSCO: abuses prohibited, exploitation persisted more benignly); Article 3 of the Colonial Charter and continued forced labour (Wikipedia Belgian Congo, attributed).",
-   "Ministry of the colonies in Brussels (Britannica); Minister of Colonial Affairs and Colonial Council in Brussels under Parliament (Wikipedia Belgian Congo); Leopold died 1909 (EBSCO: 1835-1909; Wikipedia Congo Free State: December 1909)."
+   "Chamber vote 20 August, Senate 9 September 1908 (Britannica, attributed); Wikipedia: vote of 18 October 1908, 90 for, 48 against, 7 abstentions, socialists and half the Liberals against (attributed).",
+   "15 November 1908 Belgium assumed sovereignty, Belgian Congo (Wikipedia Belgian Congo; Wikipedia Congo Free State: annexed 15 November 1908; Britannica: state ceased on 14 November, sovereignty assumed the next day 'without ceremony of any kind', attributed).",
+   "Abuses curbed, 'red rubber' stopped (Wikipedia Belgian Congo); Article 3 of the Colonial Charter and continued forced labour (Wikipedia Belgian Congo, attributed).",
+   "Ministry of the colonies in Brussels (Britannica); Minister of Colonial Affairs and Colonial Council in Brussels under Parliament (Wikipedia Belgian Congo); Leopold died in December 1909 (Wikipedia Congo Free State)."
   ],
-  "disagree": "Date and form of the parliamentary vote: Chamber 20 August and Senate 9 September 1908 (1911 Britannica; EBSCO: September 1908) or 18 October 1908 (Wikipedia, which gives 90 votes to 48 with 7 abstentions). The transfer on 15 November 1908: a ceremony at Boma (EBSCO) or 'without ceremony of any kind' (1911 Britannica). Death toll of the Free State: half the population of the rubber regions at the highest estimates (Wikipedia) or an estimated ten million, half the population (EBSCO).",
+  "disagree": "Date and form of the parliamentary vote: Chamber 20 August and Senate 9 September 1908 (1911 Britannica) or 18 October 1908 (Wikipedia, which gives 90 votes to 48 with 7 abstentions).",
   "checked": null
  },
  "cp11-19": {
@@ -3543,9 +3502,9 @@
   "place": "Pretoria and Cape Town; the Cape, Natal, Transvaal and Orange River colonies",
   "paras": [
    "After the South African War of 1899-1902 Britain held four colonies in South Africa: the Cape and Natal, and the two former Boer republics, now the Transvaal and the Orange River Colony. Once the former republics were given self-government in 1906 and 1907, parties led by Afrikaners governed three of the four colonies, with the former Boer generals Louis Botha and Jan Smuts at the head of the Transvaal. Rivalry over customs duties and railway rates threatened a trade war between the colonies, and in May 1908 an inter-colonial conference resolved that only an early union under the British Crown could secure the country's prosperity, and called a national convention to draft a constitution.",
-   "The convention met at Durban in October 1908 (the 1922 Britannica's article on Botha puts its calling in 1909), moved to Cape Town and had a draft ready by February 1909. No Africans, Coloured people or Indians took part; the EBSCO research starter counts 30 voting delegates, 16 of British origin and 14 Afrikaners. The convention chose a unitary state rather than a federation, made English and Dutch equal official languages and divided the capitals, with Pretoria as the seat of government and Cape Town as the seat of parliament. On the franchise it compromised: each colony kept its existing rules, so that in the Cape men of every race who met the qualifications could vote, while elsewhere only white men could. The colonial parliaments approved the draft with amendments, Natal accepted it by referendum in June 1909, and the British Parliament passed it as the South Africa Act 1909.",
-   "The act received royal assent on 20 September 1909, and the Union of South Africa came into being on 31 May 1910, eight years to the day after the peace that ended the war had been signed, as a self-governing dominion of the British Empire. The four colonies became provinces with subordinate provincial councils, and the Orange River Colony became the Orange Free State province. The first governor-general, Herbert Gladstone, asked Botha to form the first government. John X. Merriman, the premier of the Cape, who had hoped to lead it, declined to serve under him.",
-   "Union brought the two white communities together under Botha and Smuts, but it shut the black majority out of power. Black leaders sent a delegation to London to protest against the colour bar, which members of the British Parliament deplored but would not change for fear of wrecking the union. Native affairs became a matter for the national government, and the Union's whites-only politics led on to later segregation and apartheid. The Union gained full sovereignty with the Statute of Westminster of 1931 and lasted until South Africa became a republic in 1961."
+   "The convention met at Durban in October 1908 (the 1922 Britannica's article on Botha puts its calling in 1909), moved to Cape Town and had a draft ready by February 1909. According to Wikipedia, its 33 delegates, three of them from Rhodesia, met behind closed doors, and all of them were white men. The convention chose a unitary state rather than a federation, made English and Dutch equal official languages and divided the capitals, with Pretoria as the seat of government and Cape Town as the seat of parliament. On the franchise it compromised: each colony kept its existing rules, so that in the Cape men of every race who met the qualifications could vote, while elsewhere only white men could. The colonial parliaments approved the draft with amendments, Natal accepted it by referendum in June 1909, and the British Parliament passed it as the South Africa Act 1909.",
+   "The act received royal assent on 20 September 1909, and the Union of South Africa came into being on 31 May 1910, eight years to the day after the peace that ended the war had been signed, as a self-governing dominion of the British Empire. The four colonies became provinces with subordinate provincial councils, and the Orange River Colony became the Orange Free State province. The first governor-general, Herbert Gladstone, asked Botha to form the first government. John X. Merriman, the premier of the Cape, declined to serve under him.",
+   "Union brought the two white communities together: Botha's first government stood for both Afrikaners and English-speaking whites. But it shut the black majority out of power. In 1909 a deputation of Black and Coloured leaders, led by the former Cape premier W. P. Schreiner, went to London to protest against the colour bar, which members of the British Parliament deplored but would not change for fear of wrecking the union. Native affairs became a matter for the national government, and the Union's whites-only politics led on to later segregation and apartheid. The Union gained full sovereignty with the Statute of Westminster of 1931 and lasted until South Africa became a republic in 1961."
   ],
   "sources": [
    {
@@ -3555,9 +3514,14 @@
     "accessed": "2026-12-05",
     "supports": [
      1,
+     5,
+     6,
      7,
+     8,
      9,
      10,
+     11,
+     12,
      13,
      14,
      15
@@ -3571,9 +3535,20 @@
     "supports": [
      5,
      7,
+     8,
      9,
      10,
+     11,
      15
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/National_Convention_(South_Africa)",
+    "title": "National Convention (South Africa) (rev 1353126710)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     6
     ]
    },
    {
@@ -3598,34 +3573,32 @@
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/history/formation-union-south-africa/",
-    "title": "Formation of the Union of South Africa (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     11,
-     12,
-     13,
-     14
-    ]
-   },
-   {
     "url": "https://sahistory.org.za/dated-event/union-south-africa-inaugurated",
     "title": "Union of South Africa is inaugurated (This Day in History, 31 May 1910)",
     "publisher": "South African History Online",
     "accessed": "2026-12-05",
     "supports": [
      11
+    ]
+   },
+   {
+    "url": "https://sahistory.org.za/dated-event/draft-south-africa-act-signed",
+    "title": "The Draft South Africa Act is signed (This Day in History, 11 May 1909)",
+    "publisher": "South African History Online",
+    "accessed": "2026-12-05",
+    "supports": [
+     7,
+     11,
+     14
+    ]
+   },
+   {
+    "url": "https://www.historyworkshop.org.uk/empire-decolonisation/a-menu-for-change-the-south-african-deputation-to-london-1909/",
+    "title": "Radical Objects: A Menu for Change - The South African Deputation to London, 1909 (Martin Plaut)",
+    "publisher": "History Workshop",
+    "accessed": "2026-12-05",
+    "supports": [
+     14
     ]
    },
    {
@@ -3639,23 +3612,23 @@
    }
   ],
   "claims": [
-   "War of 1899-1902 (Britannica; EBSCO: Second Boer War 1899-1902); four colonies, Cape, Natal, Transvaal, Orange River (Britannica; EBSCO; Wikipedia).",
-   "Self-government for the Transvaal (1906) and the Orange River Colony (1907) (EBSCO; Britannica: Transvaal letters patent December 1906, elections 1907; Orange River elections November 1907).",
-   "Afrikaner-led parties in power in three of the four colonies; Botha premier and Smuts colonial secretary in the Transvaal (Britannica; EBSCO).",
-   "Customs and railway rivalry, threat of a tariff war (Britannica; EBSCO: customs union, railway projects); May 1908 conference resolved on 'an early union, under the crown of Great Britain', recommended a national convention (Britannica; EBSCO: May 1908 at Pretoria, Smuts's proposal).",
-   "Convention at Durban October 1908, moved to Cape Town, draft by February 1909 (Britannica; EBSCO; Wikipedia South Africa Act: met 12 October 1908); 1922 Britannica, Botha: convention called in 1909 - stated.",
-   "No Africans, Coloureds or Indians; 30 voting delegates, 16 of British origin and 14 Afrikaners (EBSCO, attributed).",
-   "Unitary rather than federal state (Britannica; EBSCO; Wikipedia Union); English and Dutch official languages with equal status (Britannica; Wikipedia South Africa Act).",
+   "War of 1899-1902 (Britannica); four colonies, Cape, Natal, Transvaal, Orange River (Britannica; Wikipedia).",
+   "Self-government for the Transvaal (1906) and the Orange River Colony (1907) (Britannica: Transvaal letters patent December 1906, elections 1907; Orange River elections November 1907).",
+   "Afrikaner-led parties in power in three of the four colonies; Botha premier and Smuts colonial secretary in the Transvaal (Britannica).",
+   "Customs and railway rivalry, prospect of a tariff war (Britannica); May 1908 conference resolved on 'an early union, under the crown of Great Britain', recommended a national convention (Britannica).",
+   "Convention at Durban October 1908, moved to Cape Town, draft by February 1909 (Britannica; Wikipedia South Africa Act: met 12 October 1908; Wikipedia Union: Durban 12 October to 5 November 1908, Cape Town to 3 February 1909); 1922 Britannica, Botha: convention called in 1909 - stated.",
+   "33 delegates, the four colonies and a delegation from Rhodesia, assembled behind closed doors (Wikipedia Union; Wikipedia National Convention: 12 from the Cape, 8 Transvaal, 5 Orange River, 5 Natal, 3 Rhodesia; attributed); all the delegates white men (Wikipedia National Convention).",
+   "Unitary rather than federal state (Britannica; Wikipedia Union; South African History Online: a union rather than a federal state); English and Dutch official languages with equal status (Britannica; Wikipedia South Africa Act).",
    "Pretoria seat of administration, Cape Town seat of the legislature (Britannica; Wikipedia Union; Wikipedia South Africa Act: appellate division at Bloemfontein).",
-   "Franchise compromise: existing franchises kept; Cape franchise without a colour bar, elsewhere whites only (Britannica; Wikipedia Union: Cape Qualified Franchise entrenched; Wikipedia South Africa Act; EBSCO: political participation restricted to white men).",
-   "Colonial parliaments' amendments and approval; Natal referendum June 1909 (Britannica: 11,121 to 3,701; EBSCO: three-to-one majority in a whites-only referendum, June 1909); passed by the British Parliament as the South Africa Act 1909 (Britannica; EBSCO; Wikipedia South Africa Act).",
-   "Royal assent 20 September 1909 (Britannica; Wikipedia South Africa Act: royal assent 20 September 1909; EBSCO: approved in September); Union established 31 May 1910 (Britannica; Wikipedia Union; Wikipedia South Africa Act; EBSCO), a dominion (Wikipedia Union; EBSCO); eighth anniversary of the peace (Britannica: eighth anniversary of the signing of the articles of peace at Pretoria; SAHO: Treaty of Vereeniging signed 31 May 1902, Union inaugurated eight years later).",
+   "Franchise compromise: existing franchises kept; Cape franchise without a colour bar, elsewhere whites only (Britannica; Wikipedia Union: Cape Qualified Franchise entrenched; Wikipedia South Africa Act).",
+   "Colonial parliaments' amendments and approval; Natal referendum June 1909 (Britannica: 11,121 to 3,701); passed by the British Parliament as the South Africa Act 1909 (Britannica; Wikipedia South Africa Act).",
+   "Royal assent 20 September 1909 (Britannica; Wikipedia South Africa Act: royal assent 20 September 1909; South African History Online, draft act: signed by King Edward VII on 20 September 1909); Union established 31 May 1910 (Britannica; Wikipedia Union; Wikipedia South Africa Act; South African History Online), a dominion (Wikipedia Union); eighth anniversary of the peace (Britannica: eighth anniversary of the signing of the articles of peace at Pretoria; South African History Online, Union inaugurated: Treaty of Vereeniging signed 31 May 1902, Union inaugurated eight years later).",
    "Colonies became provinces, colonial legislatures replaced by subordinate provincial councils; Orange River Colony renamed Orange Free State province (Britannica; Wikipedia Union: provincial councils).",
-   "Gladstone first governor-general, called on Botha to form the ministry; Merriman declined to serve under Botha (Britannica; EBSCO: Merriman hoped to become prime minister, Gladstone chose Botha; Wikipedia Union: Botha first prime minister, Gladstone first governor-general).",
-   "Botha and Smuts the leading figures; black elite's delegation to London (EBSCO); exclusion of natives from the franchise deplored by all parties in the British parliament but not altered for fear of wrecking the union (Britannica); native affairs a national matter (Britannica; Wikipedia Union); later segregation and apartheid (EBSCO; Wikipedia Union).",
+   "Gladstone first governor-general, called on Botha to form the ministry; Merriman declined to serve under Botha (Britannica; Wikipedia Union: Botha first prime minister, Gladstone first governor-general).",
+   "Botha's first government a coalition representing the white Afrikaner and English-speaking communities (Wikipedia Union); deputation of Black and Coloured leaders led by W. P. Schreiner, former Cape premier, to London in 1909 against the non-white franchise provisions (South African History Online, draft act; History Workshop: Schreiner at the head of a nine-strong deputation in 1909, the rest Africans or Coloured, apart from one other white member); exclusion of natives from the franchise deplored by all parties in the British parliament but not altered for fear of wrecking the union (Britannica); native affairs a national matter (Britannica; Wikipedia Union); later segregation and apartheid (Wikipedia Union).",
    "Statute of Westminster 1931; republic in 1961 (Wikipedia Union; Wikipedia South Africa Act)."
   ],
-  "disagree": "Date of the National Convention: met at Durban in October 1908 (1911 Britannica, EBSCO, Wikipedia) or called in 1909 (1922 Britannica, article on Botha).",
+  "disagree": "Date of the National Convention: met at Durban in October 1908 (1911 Britannica, Wikipedia) or called in 1909 (1922 Britannica, article on Botha).",
   "checked": null
  },
  "cp12-08": {
@@ -3664,7 +3637,7 @@
   "place": "Off the Old Head of Kinsale, south coast of Ireland",
   "paras": [
    "Early in the First World War Britain blockaded Germany, and in February 1915 Germany answered by declaring the waters around the British Isles a war zone in which its submarines (U-boats) would sink enemy merchant ships without warning. The Cunard liner Lusitania, one of the largest and fastest ships on the Atlantic, stayed on her route between Liverpool and New York. Before she sailed from New York on 1 May 1915, the German embassy published notices in American newspapers warning travellers that they would be sailing into the war zone.",
-   "In the early afternoon of 7 May, off the Old Head of Kinsale on the south coast of Ireland, the submarine U-20, commanded by Walther Schwieger, fired a single torpedo into the liner's starboard side. A second explosion followed inside the ship, and she sank in about eighteen minutes. The cause of the second explosion has never been settled: Royal Museums Greenwich calls it never fully explained, the National WWI Museum and Memorial in Kansas City blames the ammunition in the cargo, and Wikipedia reports other theories, such as coal dust or a failure in the boiler rooms. The sources give different figures: 1,197 dead of the 1,960 people on board according to Wikipedia (1,199 dead in its article on American entry into the war), 1,198 dead of 1,959 on board according to Royal Museums Greenwich, 1,201 dead according to the EBSCO research starter, and some 1,962 on board according to the US National Archives. All agree that 128 of the dead were Americans. Most of the survivors were landed at Queenstown (now Cobh).",
+   "In the early afternoon of 7 May, off the Old Head of Kinsale on the south coast of Ireland, the submarine U-20, commanded by Walther Schwieger, fired a single torpedo into the liner's starboard side. A second explosion followed inside the ship, and she sank in about eighteen minutes. The cause of the second explosion has never been settled: Royal Museums Greenwich calls it never fully explained, the National WWI Museum and Memorial in Kansas City blames the ammunition in the cargo, and Wikipedia reports other theories, such as coal dust or a failure in the boiler rooms. The sources give different figures: 1,197 dead of the 1,960 people on board according to Wikipedia (1,199 dead in its article on American entry into the war), 1,198 dead of 1,959 on board according to Royal Museums Greenwich, and some 1,962 on board according to the US National Archives. All agree that 128 of the dead were Americans. Most of the survivors were landed at Queenstown (now Cobh).",
    "The ship's cargo included rifle ammunition and shell cases for Britain, and Germany defended the sinking by arguing that she was carrying war material. Britain and the United States denied or played down the military cargo at the time and called the attack on an unarmed passenger ship an atrocity. A British inquiry under Lord Mersey cleared the captain, William Turner, and placed the blame on the German government.",
    "The sinking turned American opinion sharply against Germany, but President Woodrow Wilson protested through diplomatic notes rather than going to war, and Germany ordered its submarines to spare passenger ships. When Germany resumed unrestricted submarine warfare in 1917, the memory of the Lusitania helped carry the United States into the war, and images of the stricken liner were used in American recruiting campaigns."
   ],
@@ -3705,6 +3678,7 @@
      7,
      8,
      10,
+     11,
      13
     ]
    },
@@ -3715,6 +3689,7 @@
     "accessed": "2026-12-05",
     "supports": [
      1,
+     3,
      4,
      5,
      6,
@@ -3722,22 +3697,8 @@
      8,
      9,
      10,
-     12,
+     11,
      13
-    ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/military-history-and-science/german-torpedoes-sink-lusitania/",
-    "title": "German Torpedoes Sink the Lusitania (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     3,
-     4,
-     5,
-     7,
-     8
     ]
    },
    {
@@ -3761,21 +3722,21 @@
    }
   ],
   "claims": [
-   "British blockade; German war zone around the British Isles declared in February 1915 with attacks on merchant ships without warning (Wikipedia: declared 4 February, sinking without warning from 18 February; National WWI Museum: February 1915; Royal Museums Greenwich: British waters declared a war zone; EBSCO: as of 4 February ships carrying contraband to be attacked).",
+   "British blockade; German war zone around the British Isles declared in February 1915 with attacks on merchant ships without warning (Wikipedia: declared 4 February, sinking without warning from 18 February; National WWI Museum: February 1915; Royal Museums Greenwich: British waters declared a war zone).",
    "Lusitania a Cunard liner on the Liverpool-New York route, among the largest and fastest (Wikipedia; Royal Museums Greenwich: Cunard, fastest and most luxurious).",
-   "Sailed from New York on 1 May 1915 (Wikipedia; Royal Museums Greenwich); German embassy notices in American newspapers warning travellers of the war zone (EBSCO: notices in New York newspapers; Wikipedia: notice published 30 April, travellers in the war zone on British ships sail at their own risk).",
-   "7 May 1915, off the Old Head of Kinsale (Wikipedia; Royal Museums Greenwich; EBSCO: off the coast of Ireland; National WWI Museum: off the southern coast of Ireland), early afternoon (Wikipedia: 14:10; Royal Museums Greenwich: around 14.15; National WWI Museum: afternoon).",
-   "U-20 under Schwieger, single torpedo, starboard side (Wikipedia; Royal Museums Greenwich: U-20; EBSCO: a torpedo; National WWI Museum: a torpedo).",
-   "Second explosion; sank in about 18 minutes (Wikipedia: 18 minutes; EBSCO: eighteen minutes later; Royal Museums Greenwich and National WWI Museum: less than 20 minutes).",
+   "Sailed from New York on 1 May 1915 (Wikipedia; Royal Museums Greenwich); German embassy notices in American newspapers warning travellers of the war zone (Wikipedia: notice to appear in 50 American newspapers, published 30 April, travellers in the war zone on British ships sail at their own risk; National WWI Museum: the German government issued warnings).",
+   "7 May 1915, off the Old Head of Kinsale (Wikipedia; Royal Museums Greenwich; National WWI Museum: off the southern coast of Ireland), early afternoon (Wikipedia: 14:10; Royal Museums Greenwich: around 14.15; National WWI Museum: afternoon).",
+   "U-20 under Schwieger, single torpedo, starboard side (Wikipedia; Royal Museums Greenwich: U-20; National WWI Museum: a torpedo).",
+   "Second explosion; sank in about 18 minutes (Wikipedia: 18 minutes; Royal Museums Greenwich and National WWI Museum: less than 20 minutes).",
    "Cause of the second explosion: never fully explained (Royal Museums Greenwich), ammunition (National WWI Museum), coal dust or steam plant theories (Wikipedia) - attributed.",
-   "Deaths 1,197 of 1,960 aboard (Wikipedia, Sinking), 1,199 (Wikipedia, American entry into World War I), 1,198 of 1,959 aboard (Royal Museums Greenwich), 1,201 (EBSCO), some 1,962 aboard (National Archives) - attributed; 128 Americans (Royal Museums Greenwich; National WWI Museum; EBSCO; National Archives; Wikipedia: about 128).",
+   "Deaths 1,197 of 1,960 aboard (Wikipedia, Sinking), 1,199 (Wikipedia, American entry into World War I), 1,198 of 1,959 aboard (Royal Museums Greenwich), some 1,962 aboard (National Archives) - attributed (National WWI Museum: nearly 1,200 dead, around 2,000 aboard); 128 Americans (Royal Museums Greenwich; National WWI Museum; National Archives; Wikipedia: about 128).",
    "Survivors landed at Queenstown (Cobh) (Wikipedia: 767 rescued and landed at Queenstown; National WWI Museum).",
    "Ammunition in the cargo; Germany claimed a legitimate target (Wikipedia: rifle cartridges, shell casings, fuses on the manifest; Royal Museums Greenwich: German claim technically correct, a quantity of ammunition; National WWI Museum: about 5,000 cases of ammunition). National Archives: several thousand cases of ammunition and shrapnel.",
    "British and U.S. denial or downplaying of the cargo; atrocity (National WWI Museum; Royal Museums Greenwich: regarded in Britain and the USA as an atrocity, British authorities denied).",
    "Mersey inquiry absolved Captain Turner, Cunard and the Navy and blamed the German government (Wikipedia).",
    "Public opinion turned against Germany; Wilson's diplomatic protests; Germany restricted attacks on passenger ships (National WWI Museum; Wikipedia: Berlin ordered submarines to avoid passenger ships); renewed unrestricted warfare in 1917, contributed to U.S. entry, images used in recruiting (Wikipedia; National WWI Museum; Royal Museums Greenwich: played a role in bringing the USA into the war in 1917)."
   ],
-  "disagree": "Death toll and number on board: 1,197 of 1,960 (Wikipedia, Sinking of RMS Lusitania; 1,199 in its article on American entry into the war), 1,198 of 1,959 (Royal Museums Greenwich), 1,201 (EBSCO), some 1,962 on board (US National Archives). Cause of the second explosion: never fully explained (Royal Museums Greenwich), the ammunition in the cargo (National WWI Museum and Memorial), or coal dust or a steam-plant failure, with experts rejecting the cargo theory (Wikipedia).",
+  "disagree": "Death toll and number on board: 1,197 of 1,960 (Wikipedia, Sinking of RMS Lusitania; 1,199 in its article on American entry into the war), 1,198 of 1,959 (Royal Museums Greenwich), some 1,962 on board (US National Archives). Cause of the second explosion: never fully explained (Royal Museums Greenwich), the ammunition in the cargo (National WWI Museum and Memorial), or coal dust or a steam-plant failure, with experts rejecting the cargo theory (Wikipedia).",
   "checked": null
  },
  "cp12-15": {
@@ -3981,9 +3942,9 @@
   "y": 1923,
   "place": "Grand National Assembly, Ankara",
   "paras": [
-   "After the Ottoman Empire's defeat in the First World War the Allies occupied Istanbul and Greek forces invaded western Anatolia. Mustafa Kemal (later Atatürk) organised national resistance from Ankara, where a Grand National Assembly first met on 23 April 1920, in opposition to the sultan's government in Istanbul. The nationalists won the Turkish War of Independence, the Assembly abolished the Ottoman sultanate in November 1922, and the Treaty of Lausanne of July 1923 replaced the punitive Treaty of Sèvres and recognised the new Turkish state. On 13 October 1923 the Assembly made Ankara the capital.",
+   "After the Ottoman Empire's defeat in the First World War the Allies occupied Istanbul and Greek forces invaded western Anatolia. Mustafa Kemal (later Atatürk) organised national resistance from Ankara, where a Grand National Assembly first met on 23 April 1920, in opposition to the sultan's government in Istanbul. The nationalists won the Turkish War of Independence, the Assembly abolished the Ottoman sultanate in November 1922, and in July 1923 the Treaty of Lausanne replaced the Treaty of Sèvres and confirmed the Ankara government's rule over Turkey. On 13 October 1923 the Assembly made Ankara the capital.",
    "The state still had no defined form of government: under the constitution of 1921 sovereignty belonged to the nation and was exercised by the Assembly, which elected each minister itself. A cabinet crisis gave Mustafa Kemal his opening. After the government resigned in late October and no new one could be formed, he put a constitutional amendment, drafted with İsmet Pasha, to his party's deputies on the morning of 29 October 1923, and the Assembly passed it the same day. As Wikipedia translates the amended first article, 'the form of government of the Turkish state is a republic'.",
-   "The Assembly then elected Mustafa Kemal president of the republic, unanimously and, according to Wikipedia, by the votes of 158 deputies; he held the office until his death. İsmet Pasha became prime minister. According to Hérodote, the deputies were not yet ready to abolish the caliphate, which Mustafa Kemal made them do a few months later; Wikipedia dates its abolition to March 1924. The proclamation opened the way for Atatürk's secularising and modernising reforms, and 29 October is celebrated in Turkey as Republic Day."
+   "The Assembly then elected Mustafa Kemal president of the republic, unanimously and, according to Wikipedia, by the votes of 158 deputies; he held the office until his death. İsmet Pasha became prime minister. According to Hérodote, the deputies were not yet ready to abolish the caliphate, which Mustafa Kemal made them do a few months later; Wikipedia dates its abolition to March 1924. The proclamation opened the way for Atatürk's modernising reforms, and 29 October is celebrated in Turkey as Republic Day."
   ],
   "sources": [
    {
@@ -4014,6 +3975,7 @@
      2,
      8,
      9,
+     10,
      13
     ]
    },
@@ -4044,26 +4006,13 @@
      10,
      11
     ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/history/turkish-war-independence/",
-    "title": "Turkish War of Independence (Research Starters)",
-    "publisher": "EBSCO",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     2,
-     3,
-     4,
-     12
-    ]
    }
   ],
   "claims": [
-   "Allied occupation of Istanbul and Greek invasion of western Anatolia after the Ottoman defeat (EBSCO; Hérodote).",
-   "Mustafa Kemal organised resistance from Ankara (EBSCO: nationalist government with its capital at Ankara; Hérodote); Grand National Assembly in Ankara from 23 April 1920 (Wikipedia Proclamation; Wikipedia Republic Day; Hérodote: 23 April 1920).",
-   "Nationalist victory in the War of Independence (EBSCO; Hérodote; Wikipedia Proclamation); sultanate abolished in November 1922 (Wikipedia Proclamation and Wikipedia Abolition of the Ottoman sultanate: 1 November 1922; Hérodote: motion to separate caliphate and sultanate and abolish the latter, Mehmed VI fled 17 November 1922).",
-   "Treaty of Lausanne, July 1923, replacing Sèvres (EBSCO: July 1923; Hérodote: 24 July 1923; Wikipedia Abolition of the Ottoman sultanate: 24 July 1923); recognition of Turkey's sovereignty (EBSCO).",
+   "Allied occupation of Istanbul and Greek invasion of western Anatolia after the Ottoman defeat (Hérodote: French and British occupy the Straits and Constantinople; Greek landing at Smyrna on 15 May 1919 and invasion of Anatolia).",
+   "Mustafa Kemal organised resistance from Ankara (Hérodote: the nationalists gathered round Mustafa Kemal at Ankara); Grand National Assembly in Ankara from 23 April 1920 (Wikipedia Proclamation; Wikipedia Republic Day; Hérodote: 23 April 1920).",
+   "Nationalist victory in the War of Independence (Hérodote; Wikipedia Proclamation); sultanate abolished in November 1922 (Wikipedia Proclamation and Wikipedia Abolition of the Ottoman sultanate: 1 November 1922; Hérodote: motion to separate caliphate and sultanate and abolish the latter, Mehmed VI fled 17 November 1922).",
+   "Treaty of Lausanne, July 1923, replacing Sèvres (Hérodote: 24 July 1923; Wikipedia Abolition of the Ottoman sultanate: 24 July 1923); sovereignty of the Grand National Assembly exercised by the Ankara government over Turkey recognised at the Conference of Lausanne, legal position solidified by the treaty (Wikipedia Abolition of the Ottoman sultanate).",
    "Ankara made the capital by law on 13 October 1923 (Wikipedia Proclamation; Hérodote).",
    "1921 constitution: sovereignty belongs to the nation, no form of government defined; Assembly elected each minister (Wikipedia Proclamation).",
    "Government (Executive Committee) resigned, read in the Assembly on 27 October; no new government could be formed; amendment drafted by Mustafa Kemal and İsmet Pasha; People's Party group meeting on the morning of 29 October (Wikipedia Proclamation).",
@@ -4071,7 +4020,7 @@
    "Amended article 1: the form of government is a republic (Wikipedia Proclamation, quoted as Wikipedia's translation; Wikipedia Republic Day: status as a republic declared; Hérodote).",
    "Mustafa Kemal elected first president (Wikipedia Proclamation; Wikipedia Republic Day: kept the post until his death; Hérodote); unanimous vote of 158 members (Wikipedia Proclamation, attributed).",
    "İsmet Pasha prime minister (Hérodote; Wikipedia Proclamation, infobox); caliphate abolished a few months later (Hérodote, attributed); March 1924 (Wikipedia, Abolition of the Ottoman sultanate, attributed).",
-   "Atatürk's reforms (Wikipedia Proclamation: part of Atatürk's reforms; EBSCO: set about turning Turkey into a modern secular republic).",
+   "Atatürk's modernising reforms (Wikipedia Proclamation: part of Atatürk's reforms aimed at modernizing Turkish society, paved the way for other reforms).",
    "29 October celebrated as Republic Day (Wikipedia Republic Day)."
   ],
   "disagree": null,
@@ -4298,9 +4247,9 @@
   "y": 1948,
   "place": "Colombo, Ceylon (now Sri Lanka)",
   "paras": [
-   "Britain had held Ceylon since taking it from the Dutch during the Napoleonic Wars, and in the twentieth century it gradually handed over internal government: under the Donoughmore constitution, which introduced universal suffrage in 1931, an elected legislature ran most domestic affairs. After the Second World War, in which the island was an important naval base and supplier of raw materials, pressure for independence grew. A commission under Lord Soulbury drafted a new constitution, the United National Party of D. S. Senanayake won the election of 1947 and he became prime minister, and the British Parliament passed the Ceylon Independence Act 1947.",
-   "Ceylon became independent on 4 February 1948 as a dominion within the British Commonwealth, sharing its monarch, King George VI, with Britain and the other dominions, and with an amended constitution that took effect the same day. According to the EBSCO research starter, the colony ceased to exist at midnight on 3 February, and the next morning the last British governor, Sir Henry Monck-Mason Moore, took office as governor-general; the king's brother, the Duke of Gloucester, opened the new parliament. Senanayake led the new dominion's first government. The United States recognised the new dominion on the day of independence.",
-   "Independence was carefully prepared, and defence agreements with Britain kept British air and naval bases on the island, while British officers continued to hold most senior posts in the army. The EBSCO research starter calls Ceylon the first dominion in which Britain handed power to the country's original inhabitants rather than to settlers. But the new state inherited deep divisions: one of its parliament's first acts was to take the vote from the Indian Tamil plantation workers, and tension grew between the Sinhalese majority and the Tamil minority. The British bases were later given up, and in 1972 the dominion became a republic named Sri Lanka."
+   "Britain took the coast of Ceylon from the Dutch in 1796, during the wars with revolutionary France, and the whole island in 1815. In the twentieth century the island moved towards self-government step by step: the Donoughmore reforms of 1931 brought in universal suffrage and an elected State Council. After the Second World War pressure for independence grew. A commission under Lord Soulbury drafted a new constitution. In the election of 1947 D. S. Senanayake's United National Party fell short of a majority, but he formed a coalition government and became prime minister, and the British Parliament passed the Ceylon Independence Act 1947.",
+   "Ceylon became independent on 4 February 1948 as a dominion within the British Commonwealth, sharing its monarch, King George VI, with Britain and the other dominions, and with an amended constitution that took effect the same day. Sir Henry Monck-Mason Moore became the first governor-general, and the Duke of Gloucester opened the new parliament. Senanayake led the new dominion's first government. The United States recognised the new dominion on the day of independence.",
+   "Independence was won by negotiation rather than confrontation, and defence agreements with Britain kept British air and naval bases on the island, while British officers continued to hold most senior posts in the army. But the new state inherited deep divisions: in 1949 the government took the vote from the Indian Tamil plantation workers, and tension grew between the Sinhalese majority and the Tamil minority. The British bases were later given up, and in 1972 the dominion became a republic named Sri Lanka."
   ],
   "sources": [
    {
@@ -4313,11 +4262,11 @@
      4,
      5,
      6,
+     7,
      8,
-     9,
      10,
-     12,
-     13
+     11,
+     12
     ]
    },
    {
@@ -4327,7 +4276,8 @@
     "accessed": "2026-12-05",
     "supports": [
      2,
-     4
+     4,
+     9
     ]
    },
    {
@@ -4336,27 +4286,24 @@
     "publisher": "Wikipedia (CC BY-SA 4.0)",
     "accessed": "2026-12-05",
     "supports": [
-     13
+     1,
+     2,
+     4,
+     8,
+     11,
+     12
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/history/ceylon-becomes-independent-dominion/",
-    "title": "Ceylon Becomes an Independent Dominion (Research Starters)",
-    "publisher": "EBSCO",
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/D._S._Senanayake",
+    "title": "D. S. Senanayake (rev 1385407168)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
     "accessed": "2026-12-05",
     "supports": [
-     1,
-     2,
-     3,
      4,
-     5,
-     6,
      7,
      8,
-     9,
-     11,
-     12,
-     13
+     9
     ]
    },
    {
@@ -4372,19 +4319,18 @@
    }
   ],
   "claims": [
-   "British rule since taking the island from the Dutch during the Napoleonic Wars (EBSCO: since 1795).",
-   "Donoughmore constitution, universal franchise and elections in 1931, elected legislature for most internal affairs (EBSCO: commission of the 1920s, elections under the Donoughmore constitution in 1931; Wikipedia Soulbury Commission: universal franchise in 1931, succeeded the Donoughmore Commission).",
-   "War-time importance as a naval staging point and supplier of raw materials (EBSCO); post-war pressure for independence (Wikipedia).",
-   "Soulbury commission and constitution (EBSCO; Wikipedia Soulbury Commission); 1947 election won by Senanayake's UNP (EBSCO; Wikipedia: Senanayake first prime minister); Ceylon Independence Act 1947 (Wikipedia).",
-   "Independence on 4 February 1948 as a dominion (Wikipedia; EBSCO; Office of the Historian: dominion status within the British Commonwealth on February 4, 1948).",
-   "Shared monarch, George VI; amended constitution in effect the same day (Wikipedia: shared a monarch with the other dominions, amended constitution on the same date; EBSCO: the duke of Gloucester opened parliament on behalf of his brother King George VI).",
-   "Colony ceased at midnight of 3 February; Moore governor-general the next morning (EBSCO, attributed; Office of the Historian: Truman's letter to Sir Henry Moore, Governor General; Wikipedia: Moore governor-general 1948-1949); Duke of Gloucester opened parliament (EBSCO).",
-   "Senanayake prime minister from 1947 and first prime minister of the dominion (EBSCO: prime minister 1947-1952; Wikipedia: Senanayake became the first prime minister of Ceylon).",
-   "Peaceful, prepared transition (EBSCO: considerable effort went into preparing the transition; Wikipedia).",
+   "British occupation of the Dutch-held coastal areas in 1796, during the French Revolutionary Wars; Kandy taken and the whole island ceded in 1815 (Wikipedia, Sri Lanka).",
+   "Donoughmore reforms of 1931: universal adult franchise; State Council succeeding the legislative council (Wikipedia, Sri Lanka; Wikipedia Soulbury Commission: universal franchise in 1931, succeeded the Donoughmore Commission).",
+   "Post-war pressure for independence (Wikipedia Dominion of Ceylon: following the Second World War, public pressure for independence increased).",
+   "Soulbury commission and constitution (Wikipedia Soulbury Commission; Wikipedia, Sri Lanka); Ceylon Independence Act 1947 (Wikipedia Dominion of Ceylon); 1947 election: Senanayake's UNP fell short of a majority and formed a coalition with the All Ceylon Tamil Congress, Senanayake invited to form the first cabinet on 24 September 1947 (Wikipedia, D. S. Senanayake).",
+   "Independence on 4 February 1948 as a dominion (Wikipedia; Office of the Historian: dominion status within the British Commonwealth on February 4, 1948).",
+   "Shared monarch, George VI; amended constitution in effect the same day (Wikipedia: shared a monarch with the other dominions, amended constitution on the same date).",
+   "Moore the first governor-general (Wikipedia Dominion of Ceylon: governor-general 1948-1949; Wikipedia, D. S. Senanayake; Office of the Historian: Truman's letter to Sir Henry Moore, Governor General); the Duke of Gloucester opened the first parliament (Wikipedia, D. S. Senanayake).",
+   "Senanayake the dominion's first prime minister (Wikipedia Dominion of Ceylon; Wikipedia, Sri Lanka; Wikipedia, D. S. Senanayake: in office from 24 September 1947).",
+   "Independence fought for on constitutionalist lines rather than by confrontation (Wikipedia Soulbury Commission); the British government accepted Senanayake's proposals for self-rule in negotiations (Wikipedia, D. S. Senanayake).",
    "U.S. recognition on 4 February 1948 (Office of the Historian); British air and sea bases kept by military treaties, British officers in most senior army ranks (Wikipedia).",
-   "First dominion handed to the original inhabitants (EBSCO, attributed).",
-   "Disenfranchisement of the Indian Tamil plantation workers among the new legislature's first acts (EBSCO: disenfranchise recent Indian immigrants; Wikipedia: 1949, Indian Tamil plantation workers); Sinhalese-Tamil divisions (EBSCO; Wikipedia).",
-   "British bases removed later (Wikipedia: 1957; EBSCO: British closed the Trincomalee naval base); republic named Sri Lanka in 1972 (Wikipedia Dominion of Ceylon; Wikipedia Sri Lanka: became a republic named Sri Lanka in 1972; EBSCO: the country's name became Sri Lanka)."
+   "The UNP government disenfranchised the Indian Tamil plantation workers in 1949 (Wikipedia Dominion of Ceylon); Sinhalese-Tamil tension (Wikipedia, Sri Lanka: Sinhala Only Act, looming ethnic conflict).",
+   "British bases removed later (Wikipedia Dominion of Ceylon: 1957; Wikipedia, Sri Lanka: Royal Navy at Trincomalee until 1956); republic named Sri Lanka in 1972 (Wikipedia Dominion of Ceylon; Wikipedia, Sri Lanka: a republic named Sri Lanka in 1972)."
   ],
   "disagree": null,
   "checked": null
