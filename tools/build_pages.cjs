@@ -225,7 +225,7 @@ function lead(d) {
   return `In ${fy(d.y)} the map shows ${st.length} state${st.length > 1 ? 's and empires' : ''}${where}. The largest ${names.length > 1 ? 'were' : 'was'} ${list(names)}.`;
 }
 
-function head({ title, desc, canonical, image, css }) {
+function head({ title, desc, canonical, image, css, ld = null }) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -245,7 +245,8 @@ function head({ title, desc, canonical, image, css }) {
   <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
   <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="../css/page.css?v=${css}">
+  <link rel="stylesheet" href="../css/page.css?v=${css}">${ld ? `
+  <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>`;
 }
 const topBar = (cur) => `<header class="top"><div class="in"><a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="Site"><a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>Eras and regions</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a class="cta" href="../">Open the map</a></nav></div></header>`;
@@ -293,7 +294,17 @@ function pageHtml(slug, d, manifest) {
   const idx = sameRegion.findIndex(([s]) => s === slug);
   const prev = sameRegion[idx - 1], next = sameRegion[idx + 1];
   const td = top ? today(top.iso, top.name) : null;
-  return `${head({ title: `${title} · GeoHistory`, desc, canonical, image: `${SITE}pages/img/${slug}.webp`, css: hash('css/page.css') })}
+  const built = manifest[slug]?.built || new Date().toISOString().slice(0, 10);
+  const ld = [
+    { '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: [`${SITE}pages/img/${slug}.webp`], mainEntityOfPage: canonical,
+      datePublished: built, dateModified: built, author: { '@type': 'Organization', name: 'GeoHistory', url: SITE }, publisher: { '@type': 'Organization', name: 'GeoHistory', url: SITE },
+      about: { '@type': 'Place', name: r.slug === 'world' ? 'World' : r.name.replace(/^The /, '') }, temporalCoverage: String(y) },
+    { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'GeoHistory', item: SITE },
+      { '@type': 'ListItem', position: 2, name: 'Eras and regions', item: `${SITE}pages/index.html` },
+      { '@type': 'ListItem', position: 3, name: title, item: canonical }] },
+  ];
+  return `${head({ title: `${title} · GeoHistory`, desc, canonical, image: `${SITE}pages/img/${slug}.webp`, css: hash('css/page.css'), ld })}
 <body>
 ${topBar('page')}
 <main class="wrap era">
