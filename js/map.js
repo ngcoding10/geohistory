@@ -949,9 +949,9 @@ export class HistoryMap extends EventTarget {
   _swGo(to, dur, { delay = null, alpha = null, adur = 350, ease = easeInOutSine } = {}) {
     const st = this._sw;
     if (!st) return;
-    const now = performance.now();
-    st.sw.pieces.forEach((pc, p) => { st.tw[p] = { from: st.P[p], to, t0: now + (delay ? delay(p) : 0), dur: Math.max(1, dur), ease }; });
-    if (alpha != null) st.atw = { from: st.alpha, to: alpha, t0: now, dur: Math.max(1, adur) };
+    const now = performance.now(), still = reduceMotion();   // reduced motion: every move ends at once
+    st.sw.pieces.forEach((pc, p) => { st.tw[p] = { from: st.P[p], to, t0: still ? now : now + (delay ? delay(p) : 0), dur: still ? 1 : Math.max(1, dur), ease }; });
+    if (alpha != null) st.atw = { from: st.alpha, to: alpha, t0: now, dur: still ? 1 : Math.max(1, adur) };
     if (!this._swRaf) this._swRaf = requestAnimationFrame(() => this._swStep());
   }
 
