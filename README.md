@@ -485,7 +485,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
   about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
   the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (159 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (273 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -497,6 +497,19 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   Nam Quan, which Wikidata dates 10 May 1855 and Wikipedia 1853; and seven minor events whose name and
   date disagree and for which no text was found to settle it (among them the Lwów pogrom of 1664, dated
   1644, and the 1959 Perlis state election, dated 1955).
+- A second pass read the 183 events whose name or description gives a year exactly one off from their
+  date. 114 are corrected: 40 dates had the wrong year (the Treaty of Jassy and the Ciurea rail disaster
+  carried their Old Style dates, 29 December 1791 and 31 December 1916; the Unification Act of 22 January
+  1919 was dated 1918, the Treaty of Corbeil of 1258 carried the date of the Treaty of Paris of 1259, and
+  the 2018 Czech Senate election was dated 13 August 2019); 32 names and 54 descriptions were wrong (16
+  short descriptions of battles of antiquity, such as "296 BCE battle" for one fought in 297 BC, were one
+  year off from a date the Wikipedia article confirms); entries taken from Wikipedia's year pages that
+  carried the name of the article they link to now say what happened that year ("Russia banned from the
+  2018 Winter Olympics", dated 5 December 2017, was named "2018 Winter Olympics"); and an election to Hong
+  Kong's Sanitary Board was placed in London and described as "hanbok (Korean Traditional Clothing)". The
+  other 69 are kept for now: the year in the name is the year an event ended or the one the article is
+  named for (the 2020 Summer Olympics, held in 2021), the sources give both years, or no text settling it
+  has been read yet (most of them minor battles of antiquity whose only text is Wikidata's).
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

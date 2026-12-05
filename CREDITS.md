@@ -184,7 +184,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   24 famous years, used only for ranking.
 - `famous_include.json`: titles of well-known Wikidata items that the class filters miss (content comes
   from Wikidata). `aliases.json`: extra search names for 11 events.
-- `territory_changes.json`: 81 dated border changes before 1886 (70 match). `event_overrides.json`: 159 hand
+- `territory_changes.json`: 81 dated border changes before 1886 (70 match). `event_overrides.json`: 273 hand
   corrections to single Wikidata events (dates, names, places), each with a source and a note shown in the
   app. `dependency_owners.json`: rulers of 1886-2019 dependencies (unverified). `cshapes_names.json`: era
   names of renamed states. `centuries.json`: a short "state of the world" per century (narrative, unverified).
