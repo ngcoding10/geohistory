@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="a66e072667">
+  <meta name="build" content="516acce440">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>GeoHistory · a world history map you can scroll through time</title>
   <meta name="description" content="Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.">
@@ -44,7 +44,7 @@
   "./js/geo.js": "./js/geo.js?v=f016475afd",
   "./js/groups.js": "./js/groups.js?v=2e2975b85f",
   "./js/key.js": "./js/key.js?v=c0efab1a73",
-  "./js/main.js": "./js/main.js?v=bb8e5fdcc7",
+  "./js/main.js": "./js/main.js?v=2fae7034cd",
   "./js/map.js": "./js/map.js?v=d3d8659c7d",
   "./js/outline.js": "./js/outline.js?v=0bf68fd9f2",
   "./js/prepare.js": "./js/prepare.js?v=936454a23a",
@@ -58,7 +58,7 @@
  }
 }
   </script>
-  <link rel="modulepreload" href="js/main.js?v=bb8e5fdcc7">
+  <link rel="modulepreload" href="js/main.js?v=2fae7034cd">
   <link rel="modulepreload" href="js/map.js?v=d3d8659c7d">
   <link rel="modulepreload" href="js/data.js?v=2aeec11306">
   <link rel="modulepreload" href="js/prepare.js?v=936454a23a">
@@ -79,7 +79,7 @@
   <link rel="modulepreload" href="js/data-version.js?v=dead4c4652">
   <link rel="modulepreload" href="js/flagfill.js?v=c2adc5fb06">
   <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
-  <link rel="stylesheet" href="css/style.css?v=2d1b225fe1">
+  <link rel="stylesheet" href="css/style.css?v=4867114a26">
 </head>
 <body>
   <a class="skip" href="#panel">Skip to the year panel</a>
@@ -98,6 +98,7 @@
     <div class="tools">
       <button id="projBtn" class="chip" type="button" title="Switch between a globe and a flat map">Flat</button>
       <button id="modernBtn" class="chip" type="button" aria-pressed="false" title="Draw today's country borders over the map as dashed blue lines">Today's borders</button>
+      <a id="erasLink" class="chip" href="pages/index.html" title="Maps of famous years, region by region">Eras</a>
       <button id="sourcesBtn" class="chip" type="button" title="Where the maps and events come from, and how accurate they are">Sources</button>
     </div>
   </header>
@@ -171,7 +172,7 @@
 
   <noscript><p class="noscript">GeoHistory needs JavaScript and WebGL to draw the map.</p></noscript>
   <script defer src="vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
-  <script type="module" src="js/main.js?v=bb8e5fdcc7"></script>
+  <script type="module" src="js/main.js?v=2fae7034cd"></script>
   <script defer src="analytics.js"></script>
 </body>
 </html>

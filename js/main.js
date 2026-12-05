@@ -61,6 +61,14 @@ const SECEDED = { sc_state: 18601220, ms_state: 18610109, fl_state: 18610110, al
 const CSA_END = 18650526;
 
 /** A power's colour on the map shown (it can differ from its own colour where a neighbour holds that one). */
+let eraIndex = null;
+/** The era and region pages of a year: [[slug, region name]], from pages/pages.json (none if it is missing). */
+async function eraPagesFor(y) {
+  eraIndex ||= fetch('pages/pages.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  const idx = await eraIndex;
+  return Object.entries(idx).filter(([, m]) => m.y === y).map(([slug, m]) => [slug, String(m.title).replace(/ in [^ ]+( BC)?$/, '')]);
+}
+
 /** Once today's countries are known (they load after the page): the flag of today after each part of an empire
  *  on the map shown, as js/prepare.js gives it to the maps prepared from then on. */
 function addPartChips() {
@@ -570,6 +578,9 @@ async function renderYear() {
   dec.verified ? 'curated' : 'curated, unverified')));
   else if (cen) nodes.push(h('h2.context', null, `Context: ${cen.from >= 100 ? `the ${cen.from}s` : cen.to < 0 ? `${-cen.from} to ${-cen.to} BC` : `AD ${cen.from} to ${cen.to}`}`),
     h('p.lead.century', null, cen.text, h('span.unver', { title: 'Curated summary, not checked against a dataset' }, 'curated')));
+  // the era and region pages of this very year, if there are any (pages/pages.json, tools/build_pages.cjs)
+  const eras = await eraPagesFor(y);
+  if (eras.length) nodes.push(h('p.note.era-links', null, `${formatYear(y)} region by region: `, eras.map(([slug, label], i) => [i ? ' · ' : '', h('a', { href: `pages/${slug}.html` }, label)])));
   for (const nt of await worldNotes(y)) {
     nodes.push(h('p.note.worldnote', null, h('span.unver', { title: 'A known limit of the border source, written for GeoHistory' }, 'map note'), ' ', nt.note, ' ',
       h('a', { href: nt.source, target: '_blank', rel: 'noopener' }, 'Source')));
