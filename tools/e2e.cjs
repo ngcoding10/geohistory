@@ -761,6 +761,40 @@ async function waitEvents(page) {
     ok(/No major recorded events for 5,000 BC in this dataset/.test(await fp.locator('#panelBody .yearhead').innerText()), 'a year with no events of its own says so plainly before any overview');
     await fCtx.close();
 
+    // ---------------- round 17: era and region pages, links to them, ?at= views, the Sources dialog ----------------
+    {
+      const { page: ep, errors: eErr, ctx: eCtx } = await newPage(browser, { width: 1280, height: 800 });
+      const pagesIdx = fs.existsSync(path.join(ROOT, 'pages', 'pages.json')) ? JSON.parse(fs.readFileSync(path.join(ROOT, 'pages', 'pages.json'), 'utf8')) : {};
+      if (pagesIdx['europe-1500']) {
+        await ep.goto(BASE + 'pages/europe-1500.html');
+        const pg1 = await ep.evaluate(() => ({ h1: document.querySelector('h1')?.textContent, img: document.querySelector('.mapfig img')?.naturalWidth || 0,
+          powers: document.querySelectorAll('.powers .power').length, evs: document.querySelectorAll('.evs li').length,
+          ld: [...document.querySelectorAll('script[type="application/ld+json"]')].map((x) => JSON.parse(x.textContent)['@type']).join(','),
+          map: document.querySelector('.actions .button')?.getAttribute('href') || '', canon: document.querySelector('link[rel=canonical]')?.href || '' }));
+        ok(pg1.h1 === 'Europe in 1500' && pg1.img === 1200 && pg1.powers >= 5 && pg1.evs >= 3 && /Article/.test(pg1.ld) && /at=15,51,2\.95/.test(pg1.map) && /pages\/europe-1500\.html$/.test(pg1.canon),
+          `pages/europe-1500.html: a heading, its map (${pg1.img} px wide), ${pg1.powers} powers, ${pg1.evs} events, structured data (${pg1.ld}) and a link to the map at that view`);
+        const sm = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8');
+        ok(Object.keys(pagesIdx).every((k) => sm.includes(`pages/${k}.html`)) && Object.keys(pagesIdx).every((k) => fs.existsSync(path.join(ROOT, 'pages', k + '.html')) && fs.existsSync(path.join(ROOT, 'pages', 'img', k + '.webp'))),
+          `all ${Object.keys(pagesIdx).length} era and region pages exist with their pictures and are in the sitemap`);
+        await ep.goto(BASE + '?y=1500&v=flat');
+        await waitH1(ep, 'The world in 1500');
+        await ep.waitForSelector('#panelBody .era-links a', { timeout: 30000 }).catch(() => {});
+        const el = await ep.evaluate(() => [...document.querySelectorAll('#panelBody .era-links a')].map((a) => a.getAttribute('href')));
+        ok(el.includes('pages/europe-1500.html') && el.length >= 5, `the year panel of 1500 links its era and region pages (${el.length}: ${el.slice(0, 3).join(', ')})`);
+      }
+      await ep.goto(BASE + '?y=1914&v=flat&at=15,51,3.5');
+      await waitH1(ep, 'The world in 1914');
+      const v = await ep.evaluate(() => { const m = window.__geo.map.map, c = m.getCenter(); return [c.lng, c.lat, m.getZoom()]; });
+      ok(Math.abs(v[0] - 15) < 0.5 && Math.abs(v[1] - 51) < 0.5 && Math.abs(v[2] - 3.5) < 0.05, `?at=15,51,3.5 opens the map on that view (${v.map((x) => x.toFixed(2)).join(', ')})`);
+      await ep.click('#sourcesBtn');
+      await ep.waitForFunction(() => /Spot checks of famous years/.test(document.querySelector('#sourcesBody')?.textContent || ''), null, { timeout: 30000 }).catch(() => {});
+      const src = await ep.locator('#sourcesBody').innerText();
+      ok(/The arrows and the moving border/.test(src) && /does not show where a front/.test(src) && /Colours, lines and flags/.test(src) && /\d+ states have a dated flag/.test(src) && /\d+ are written for GeoHistory/.test(src) && /Spot checks of famous years/.test(src),
+        'the Sources dialog explains the colours, flags (with counts), the arrows (an animation, not where a front stood), the write-ups (with their count) and the spot checks');
+      ok(eErr.length === 0, `no console errors on the era page, the panel's era links and the Sources dialog${eErr.length ? ': ' + eErr.slice(0, 3).join(' | ') : ''}`);
+      await eCtx.close();
+    }
+
     }   // end of the desktop checks
     // ---------------- reader suggestions and the hidden admin page (E2E_ONLY=suggest runs only these) ----------------
     // Firebase is replaced by small fake modules served in place of Google's CDN files, so the real js/cloud.js and
