@@ -158,6 +158,7 @@ async function loadCsYear(y, src) {
     if (sh.o) { pol.o = sh.o; pol.ohm = sh.ohm; }   // an OpenHistoricalMap outline the sources lack (tools/curated/ohm_patches.json)
     else {
       pol.dated = [sh.s, sh.e];
+      if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
       if (extra) pol.cur = 1;
     }
     if (s) pol.s = s;
