@@ -2098,7 +2098,8 @@ function sourcesContent(meta, audit, wu) {
       h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, 'MapLibre GL JS'), ' (BSD licence) draws the map; map labels and the interface use Inter, with Noto Sans (both SIL Open Font License).')),
     h('p', null, 'Full credits and licences: ', h('a', { href: 'https://github.com/ngcoding10/geohistory/blob/main/CREDITS.md', target: '_blank', rel: 'noopener' }, 'CREDITS.md'),
       '. Data built on ', meta?.built || '?', '.'),
-    h('p', null, h('a', { href: 'privacy.html' }, 'Privacy'), ' · ', h('a', { href: 'terms.html' }, 'Terms'), ' · ',
+    h('p', null, h('a', { href: 'about.html' }, 'About'), ' · ', h('a', { href: 'contact.html' }, 'Contact'), ' · ',
+      h('a', { href: 'privacy.html' }, 'Privacy'), ' · ', h('a', { href: 'terms.html' }, 'Terms'), ' · ',
       h('a', { href: 'https://github.com/ngcoding10/geohistory/issues', target: '_blank', rel: 'noopener' }, 'Report a mistake')),
   ];
 }
