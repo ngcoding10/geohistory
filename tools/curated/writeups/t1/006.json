@@ -232,7 +232,7 @@
   "place": "Border between Italy and Austria-Hungary: the Isonzo, the Karst, the Trentino and the Alps, later the Piave",
   "paras": [
    "The Italian front was the theatre of the First World War along the border between the Kingdom of Italy and Austria-Hungary, fought from 1915 to 1918. Although Italy had been allied with Germany and Austria-Hungary, it stayed neutral when the war began in August 1914; relations in the alliance were already strained by Italian claims to Habsburg lands. In the secret Treaty of London of 26 April 1915, Britain, France and Russia promised Italy territory at Austria-Hungary's expense; Wikipedia lists Trento, Trieste, South Tyrol, Istria and northern Dalmatia. Italy declared war on Austria-Hungary on 23 May 1915.",
-   "The front ran for hundreds of kilometres from the Adriatic coast along the Karst plateau and the Isonzo (Soča) river up into the Alps. In the mountains both sides faced avalanches, extreme cold and difficult supply. The main Italian effort was on the Isonzo, aimed at Gorizia and Trieste: twelve battles were fought there between June 1915 and October 1917, beginning on 23 June 1915. Despite superior numbers and material, the Italians made little headway; in August 1916, when Austria-Hungary had to move troops east to face Russia's Brusilov offensive, they took Gorizia in the Sixth Battle. An Austro-Hungarian offensive from the Trentino in May 1916 made early gains before being pushed back. Italy did not declare war on Germany until August 1916.",
+   "The front ran for hundreds of kilometres from the Adriatic coast along the Karst plateau and the Isonzo (Soča) river up into the Alps; The Past puts its length at almost 400 miles. In the mountains both sides faced avalanches, extreme cold and difficult supply. The main Italian effort was on the Isonzo, aimed at Gorizia and Trieste: twelve battles were fought there between June 1915 and October 1917, beginning on 23 June 1915. Despite superior numbers and material, the Italians made little headway; in August 1916, when Austria-Hungary had to move troops east to face Russia's Brusilov offensive, they took Gorizia in the Sixth Battle. An Austro-Hungarian offensive from the Trentino in May 1916 made early gains before being pushed back. According to The Past, Austria-Hungary fought alone on this front for more than two years, because Germany refused to intervene against Italy until the autumn of 1917.",
    "After the Eleventh Battle of the Isonzo in 1917 (LeMO: 48 Italian divisions and 6,800 guns on a 70-kilometre front) the Austro-Hungarian line was close to collapse. German troops were then sent to help, and on 24 October 1917 Austro-Hungarian and German forces opened the Twelfth Battle of the Isonzo, known as Caporetto, with gas shells and infiltration tactics. Within two weeks they had broken through to the Piave river. Under a new chief of staff, Armando Diaz, the Italians held a line on the Piave and Monte Grappa, reinforced by British and French divisions, and in June 1918 they threw back a major Austro-Hungarian attack across the Piave.",
    "In late October 1918, as Austria-Hungary was breaking apart, the Italian army attacked across the Piave towards Vittorio Veneto. The Austro-Hungarian front collapsed; Wikipedia says 300,000 soldiers surrendered on 3 November, the day Italian troops entered Trento and Trieste. The armistice signed at Villa Giusti near Padua on 3 November took effect on 4 November 1918. Wikipedia gives over 531,000 Italian military dead in the war and about 400,000 Austro-Hungarian dead on the Italian front. The treaties of 1919 and 1920 gave Italy Trento, Trieste, South Tyrol and Istria, while northern Dalmatia, except Zara, went to Yugoslavia."
   ],
@@ -281,10 +281,21 @@
      7,
      8,
      9,
-     11,
      12,
      13,
      14
+    ]
+   },
+   {
+    "url": "https://the-past.com/?p=93041",
+    "title": "Disaster over the Alps: The Austro-Hungarian army on the Italian Front, 1915-1918 (opening, free part)",
+    "publisher": "The Past (Military History Matters)",
+    "accessed": "2026-11-28",
+    "supports": [
+     3,
+     5,
+     6,
+     11
     ]
    },
    {
@@ -309,29 +320,20 @@
      19,
      20
     ]
-   },
-   {
-    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Military_history_of_Italy_during_World_War_I",
-    "title": "Military history of Italy during World War I (rev 1309159606)",
-    "publisher": "Wikipedia",
-    "accessed": "2026-12-05",
-    "supports": [
-     11
-    ]
    }
   ],
   "claims": [
    "The Italian front was a theatre of World War I along the border between Italy and Austria-Hungary, 1915–1918 (Wikipedia; LeMO: the southern front after Italy's entry).",
    "Italy was allied with Germany and Austria-Hungary but remained neutral in August 1914; there were tensions because Italy claimed regions of the Habsburg empire (LeMO; Wikipedia: Triple Alliance; Salandra declared neutrality on 2 August 1914).",
-   "Treaty of London, 26 April 1915 (Wikipedia), secretly promising Italy territory (LeMO: extensive territorial gains at the expense of the Habsburg monarchy); Wikipedia: Trento, Trieste, South Tyrol, Istria and northern Dalmatia, promised by Britain, France and Russia.",
+   "Treaty of London, 26 April 1915 (Wikipedia), secretly promising Italy territory (LeMO: extensive territorial gains at the expense of the Habsburg monarchy); Wikipedia: Trento, Trieste, South Tyrol, Istria and northern Dalmatia, promised by Britain, France and Russia (The Past: Italy's aims ran from Trentino-South Tyrol to Trieste and down the Dalmatian coast).",
    "Italy declared war on Austria-Hungary on 23 May 1915 (LeMO; Wikipedia).",
-   "The front ran from the Adriatic coast along the Karst and the Isonzo up into the high Alps over hundreds of kilometres (LeMO; Wikipedia topography).",
-   "Avalanches, extreme cold and logistics difficulties in the mountains (LeMO: bringing soldiers, weapons, ammunition and food to the front needed great logistical effort; Wikipedia: high altitudes and extremely cold winters, avalanches of December 1916).",
+   "The front ran from the Adriatic coast along the Karst and the Isonzo up into the high Alps over hundreds of kilometres (LeMO; Wikipedia topography); The Past: almost 400 miles long.",
+   "Avalanches, extreme cold and logistics difficulties in the mountains (LeMO; Wikipedia: high altitudes and extremely cold winters, avalanches of December 1916; The Past: alpine terrain).",
    "Twelve battles on the Isonzo between June 1915 and October 1917 (LeMO; NAM: 12 battles); the Italian offensives aimed at Gorizia (Wikipedia) and Trieste (LeMO); the first began on 23 June 1915 (Wikipedia).",
    "Despite material superiority the Italians failed to make significant progress (LeMO; Wikipedia: outnumbered the Austrians three-to-one at the First Isonzo but failed to penetrate).",
    "Sixth Battle of the Isonzo, August 1916: Gorizia taken (Wikipedia; LeMO: when the Central Powers had to move troops away because of the Brusilov offensive).",
    "Austro-Hungarian offensive from the Trentino (Asiago) began 15 May 1916 with initial gains, then pushed back (Wikipedia).",
-   "Italy declared war on Austria-Hungary in May 1915 but on Germany only in August 1916 (LeMO; Wikipedia, Military history of Italy during World War I: 28 August 1916).",
+   "The Past: Austria-Hungary fought alone on the front for more than two years; Germany refused to intervene against Italy until autumn 1917.",
    "LeMO: Eleventh Battle of the Isonzo with 48 divisions and 6,800 guns on a 70 km front; afterwards the Austro-Hungarian Isonzo front was close to collapse (Wikipedia: the Italians had almost exhausted the Austro-Hungarian army, forcing it to call for German help).",
    "Battle of Caporetto launched 24 October 1917 by Austro-Hungarian and German forces (Wikipedia; LeMO: end of October 1917, supported by a German army; NAM: Caporetto, also known as the Twelfth Battle of the Isonzo), with gas shells and infiltration tactics (Wikipedia).",
    "Within two weeks they broke through to the Piave (LeMO; Wikipedia: Italians pushed back to the Piave).",
@@ -344,7 +346,7 @@
    "Wikipedia: over 531,000 Italian military dead; about 400,000 Austro-Hungarian dead on the Italian front (one third of its losses).",
    "Wikipedia: treaties of 1919 and 1920 gave Italy Trento, Trieste, South Tyrol and Istria; northern Dalmatia to Yugoslavia except Zara."
   ],
-  "disagree": "Euronews (used only for points also in Wikipedia) dates the start of the final offensive to 23 October and has other errors, so its details are not used.",
+  "disagree": "Length of the front: The Past gives almost 400 miles; LeMO 'hundreds of kilometres'. Euronews (used only for points also in Wikipedia) dates the start of the final offensive to 23 October and has other errors, so its details are not used.",
   "checked": null
  },
  "Q278960": {
@@ -569,6 +571,21 @@
     ]
    },
    {
+    "url": "https://www.npr.org/sections/the-picture-show/2025/04/30/g-s1-63099/fall-of-saigon-photos-50-years-later",
+    "title": "Photos: A look back at the fall of Saigon and the final days of the Vietnam War",
+    "publisher": "NPR",
+    "accessed": "2026-11-28",
+    "supports": [
+     1,
+     7,
+     8,
+     9,
+     10,
+     13,
+     14
+    ]
+   },
+   {
     "url": "https://www.history.com/this-day-in-history/april-30/south-vietnam-surrenders",
     "title": "Fall of Saigon: South Vietnam surrenders",
     "publisher": "HISTORY.com",
@@ -579,20 +596,20 @@
    }
   ],
   "claims": [
-   "Saigon, capital of South Vietnam, was captured by North Vietnamese (PAVN) and Viet Cong forces on 30 April 1975, ending the Vietnam War (Wikipedia; TIME).",
+   "Saigon, capital of South Vietnam, was captured by North Vietnamese (PAVN) and Viet Cong forces on 30 April 1975, ending the Vietnam War (Wikipedia; NPR; TIME).",
    "The Paris agreement was signed on 27 January 1973 and enabled the US to withdraw; neither Vietnamese party abided by it and the war continued (State Dept; Wikipedia: 1973 Paris Peace Accords violated by both sides immediately).",
    "Wikipedia: Dũng's offensive in the Central Highlands began on 10 March 1975 and took Buôn Ma Thuột; the ARVN began a disorderly retreat.",
    "Wikipedia: the ARVN 18th Division held Xuân Lộc, the last line of defence before Saigon, for 11 days, withdrawing on 20 April; Thiệu resigned on 21 April (HISTORY.com, used only in the re-check: Xuan Loc abandoned on 21 April).",
    "Wikipedia: Hương resigned on 28 April and was succeeded by Dương Văn Minh, who it was hoped could negotiate a ceasefire; Hanoi was in no mood to negotiate (TIME: Minh was 'president for all of two days').",
    "Wikipedia: the final attack on Saigon began on 29 April 1975 with heavy artillery bombardment.",
-   "Operation Frequent Wind was ordered on the morning of 29 April after the runways at Tan Son Nhut were judged unusable (Wikipedia: order given at 10:51; TIME: on 29 April helicopters began airlifting evacuees).",
-   "Helicopters flew Americans and South Vietnamese associated with the government from the DAO compound and the embassy to ships including the Seventh Fleet (Wikipedia; TIME: Marines securing the Defense Attaché Office compound for the evacuation; helicopters landing on the USS Blue Ridge).",
-   "Crowds scaled the embassy walls; helicopters pushed off carrier decks to make room (TIME; Wikipedia).",
-   "Largest helicopter evacuation in history (Wikipedia).",
+   "Operation Frequent Wind was ordered on the morning of 29 April after the runways at Tan Son Nhut were judged unusable (Wikipedia: order given at 10:51; TIME: on 29 April helicopters began airlifting evacuees; NPR: Operation Frequent Wind).",
+   "Helicopters flew Americans and South Vietnamese associated with the government from the DAO compound and the embassy to ships including the Seventh Fleet (Wikipedia; NPR: evacuees arriving on USS Midway; TIME: USS Blue Ridge).",
+   "Crowds scaled the embassy walls; helicopters pushed off carrier decks to make room (NPR; TIME; Wikipedia).",
+   "Largest helicopter evacuation in history (Wikipedia; NPR).",
    "Wikipedia: Ambassador Martin's helicopter took off at 04:58 on 30 April; the last Marines left the embassy at 07:53; 420 Vietnamese and South Koreans left behind in the compound.",
    "TIME: at 10:24 on the morning of 30 April Minh announced the unconditional surrender of South Vietnam (Wikipedia: by 30 April President Minh had surrendered).",
-   "Around midday tanks broke through the gates of the Presidential (Independence) Palace where Minh waited (TIME: at midday; Wikipedia: around noon), and the VC flag was raised over it (Wikipedia).",
-   "Wikipedia: the existence of South Vietnam ended.",
+   "Around midday tanks broke through the gates of the Presidential (Independence) Palace where Minh waited (TIME: at midday; Wikipedia: around noon), and the VC flag was raised over it (Wikipedia; NPR: communist flags fly from the palace).",
+   "Wikipedia: the existence of South Vietnam ended (NPR: end of the South Vietnamese government).",
    "Wikipedia: reunification formalised on 2 July 1976 as the Socialist Republic of Vietnam with Hanoi as capital; Saigon renamed Ho Chi Minh City the same day.",
    "Wikipedia: names: Vietnam's government calls it the 'Day of the Liberation of the South and National Reunification'; many overseas Vietnamese refugees call it 'Black April' among other names."
   ],
@@ -1231,7 +1248,7 @@
   "paras": [
    "The Diet of Worms was the assembly of the estates of the Holy Roman Empire that Emperor Charles V held in the imperial city of Worms from January to May 1521. It is remembered for the hearing of Martin Luther. Luther's attacks on indulgences and on papal authority since 1517, and his pamphlets of 1520, had led Pope Leo X to excommunicate him in January 1521. By medieval precedent an imperial ban should have followed, but Luther's prince, Elector Frederick the Wise of Saxony, and other princes insisted that he be heard first; the electoral agreement Charles had signed promised that no one would be outlawed unheard. Charles summoned Luther in March 1521 and promised him safe conduct.",
    "Luther entered Worms to a crowd on 16 April. The next day, in the bishop's palace where Charles was staying, an official of the Archbishop of Trier, Johann von der Ecken, showed him a pile of his books and asked whether he had written them and whether he would recant. Luther asked for time and was given a day. On the evening of 18 April he answered that he could not recant unless he were proved wrong by Scripture or by clear reason, because his conscience was bound by the word of God. The famous words 'Here I stand, I can do no other' are, according to the historian Axel Gotthard, a printer's later addition.",
-   "On 19 April Charles had a declaration read: a single friar who set himself against a thousand years of Christian teaching must be in error, and he would proceed against Luther as a notorious heretic. Luther left Worms on 26 April; on the way home Frederick had him seized in a staged attack and hidden at the Wartburg castle, where he stayed until March 1522. The Edict of Worms put Luther under the imperial ban: no one was to shelter or feed him, he was to be arrested and handed over, and his writings were not to be bought, read, copied or printed. The City of Worms dates the edict 8 May 1521 and says it was published on 26 May, the day on which, according to the Christian History Institute, a rump session of the diet approved it; Wikipedia says it was issued on 25 May, the day the diet ended.",
+   "On 19 April Charles had a declaration read: a single friar who set himself against a thousand years of Christian teaching must be in error, and he would proceed against Luther as a notorious heretic. Luther left Worms on 26 April; on the way home Frederick had him seized in a staged attack and hidden at the Wartburg castle, where he stayed until March 1522. The Edict of Worms put Luther under the imperial ban: no one was to shelter or feed him, he was to be arrested and handed over, and his writings were not to be bought, read, copied or printed. The edict is dated 8 May 1521 but was proclaimed only on 26 May, after the diet had closed (the City of Worms, the Deutsche Nationalbibliothek and Lex.dk give 8 May; the City of Worms, Lex.dk and the Christian History Institute give 26 May for its publication by a rump session; Wikipedia says it was issued on 25 May, the day the diet ended).",
    "The edict was never enforced in Germany, because many Germans supported Luther and princes protected him; in the Habsburg Netherlands, under Charles's direct rule, it was applied, and two Augustinian friars were burned in Brussels on 1 July 1523. Even so, the ban hung over the Lutheran movement until the religious peace of 1555, and Luther's travel was limited for the rest of his life. At the same diet Charles also arranged the government of his lands, making his brother Ferdinand his representative in Germany and ruler of the Austrian hereditary lands."
   ],
   "sources": [
@@ -1317,6 +1334,27 @@
     ]
    },
    {
+    "url": "https://mediengeschichte.dnb.de/DBSMZBN/Content/EN/Censorship/06-wormser-edikt-en.html",
+    "title": "Censorship: Edict of Worms",
+    "publisher": "Deutsches Buch- und Schriftmuseum, Deutsche Nationalbibliothek",
+    "accessed": "2026-11-28",
+    "supports": [
+     15,
+     16
+    ]
+   },
+   {
+    "url": "https://lex.dk/Worms-ediktet",
+    "title": "Worms-ediktet (Thorkild C. Lyby)",
+    "publisher": "Lex.dk (Den Store Danske)",
+    "accessed": "2026-11-28",
+    "supports": [
+     1,
+     16,
+     17
+    ]
+   },
+   {
     "url": "https://christianhistoryinstitute.org/magazine/article/diet-of-worms",
     "title": "1521 The Diet of Worms",
     "publisher": "Christian History Institute",
@@ -1333,7 +1371,7 @@
    }
   ],
   "claims": [
-   "Imperial diet of the Holy Roman Empire called by Charles V at the imperial free city of Worms (Wikipedia; City of Worms; bpb), meeting from January 1521 (City of Worms: visitors since January 1521; Wikipedia: 28 January) to May (Wikipedia: 25 May).",
+   "Imperial diet of the Holy Roman Empire called by Charles V at the imperial free city of Worms (Wikipedia; City of Worms; bpb), meeting from January 1521 (City of Worms: visitors since January 1521; Wikipedia: 28 January) to May (Wikipedia: 25 May; Lex.dk: the edict proclaimed after the diet ended).",
    "Luther attacked indulgences from 1517 (Wikipedia; City of Worms: 95 theses of 31 October 1517) and published three pamphlets in 1520 (City of Worms; bpb: flood of pamphlets from about 1520).",
    "Pope Leo X excommunicated Luther in January 1521 (Wikipedia; bpb; Christian History Institute; City of Worms: 3 January 1521).",
    "Medieval precedent said the imperial ban should follow excommunication (bpb; City of Worms: normally followed by the imperial ban).",
@@ -1347,16 +1385,16 @@
    "bpb (Gotthard): 'Here I stand, I can do no other' is not authentic, added by a printer's editors (City of Worms: added retrospectively; Wikipedia: according to tradition).",
    "On 19 April Charles had a declaration read saying a single brother who opposed all Christendom's teaching of more than a thousand years must err, and that he would act against Luther as a notorious heretic (bpb; City of Worms; GHDI text dated 19 April 1521; Christian History Institute: 'a notorious heretic').",
    "Luther left Worms on 26 April and was taken in a staged attack arranged by Frederick and hidden at the Wartburg (City of Worms; Wikipedia), until early March 1522 (Wikipedia).",
-   "Edict of Worms: imperial ban (Reichsacht) on Luther; forbade sheltering or feeding him, required his arrest and delivery; forbade buying, selling, reading, keeping, copying or printing his writings (GHDI edict text; City of Worms; bpb: imperial ban and burning of his books).",
-   "The City of Worms dates the edict 8 May 1521 ('issued in this form on 8 May').",
-   "Published on 26 May (City of Worms: 'then published on 26 May'; Christian History Institute: a rump session of the diet approved a condemnation edict on May 26); Wikipedia: issued on 25 May 1521, the last day of the diet.",
+   "Edict of Worms: imperial ban (Reichsacht) on Luther; forbade sheltering or feeding him, required his arrest and delivery; forbade buying, selling, reading, keeping, copying or printing his writings (GHDI edict text; City of Worms; DNB; bpb: imperial ban and burning of his books).",
+   "The edict is dated 8 May 1521 (City of Worms: issued 8 May; DNB: imperial decree of May 8, 1521; Lex.dk: dated 8.5.1521).",
+   "Published/proclaimed on 26 May after the diet ended (City of Worms: published on 26 May; Lex.dk: proclaimed as imperial law 26 May after the diet's close; Christian History Institute: a rump session of the diet approved a condemnation edict on May 26); Wikipedia: issued on 25 May 1521, the last day of the diet.",
    "Never enforced in Germany, because of public support and the protection of German princes (Wikipedia; GHDI and bpb: the movement spread nonetheless).",
    "Enforced in the Habsburg Netherlands under Charles's direct rule; Jan van Essen and Hendrik Vos, Augustinians, burned at the stake in Brussels on 1 July 1523 (Wikipedia).",
    "bpb: the ban hung over the new movement until the religious peace of 1555.",
    "Luther's travel was restricted for the rest of his life (Wikipedia; GHDI: the decree forced Luther to change his whereabouts for the rest of the decade).",
    "At Worms Charles made his brother Ferdinand imperial lieutenant, regent of the Austrian hereditary lands and his representative in Germany (Wikipedia)."
   ],
-  "disagree": "Date of the Edict of Worms: dated 8 May 1521 and published on 26 May (City of Worms); approved by a rump session of the diet on 26 May (Christian History Institute); Wikipedia says issued on 25 May, the last day of the diet. Opening of the diet: Wikipedia gives 28 January in its lead and 23 January in its background section; the event record has 27 January; not changed, as no two sources agree on the day.",
+  "disagree": "Date of the Edict of Worms: dated 8 May 1521 (City of Worms, Deutsche Nationalbibliothek, Lex.dk) and proclaimed on 26 May (City of Worms, Lex.dk, Christian History Institute); Wikipedia says issued on 25 May. Opening of the diet: Wikipedia gives 28 January in its lead and 23 January in its background section; the event record has 27 January; not changed, as no two sources agree on the day.",
   "checked": {
    "by": "https://www.evangelisch.de/inhalte/184367/16-04-2021/luther-beim-reichstag-worms",
    "result": "Claims 5, 8, 9, 10, 11, 12, 13, 15, 18 and the Wartburg timing in 14 checked against evangelisch.de (epd, 2021): all agree (arrival 16 April with crowds; two questions in the bishop's palace; one night's reflection; refusal on 18 April citing Scripture and conscience; 'Here I stand' not said literally; Charles's 'single monk' reply; the edict banned his writings and outlawed him; Luther already at the Wartburg when it was published in May; not enforceable in parts of the Empire). evangelisch.de dates the excommunication loosely to spring 1521; January is given by four fetched sources. 10 claims, 0 errors.",
@@ -1661,11 +1699,27 @@
   "y": 1792,
   "place": "Tuileries palace and the Legislative Assembly (Salle du Manège), Paris",
   "paras": [
-   "The insurrection of 10 August 1792 was the armed rising in Paris that brought down the French monarchy. Since 1789 Louis XVI and his family had lived in the Tuileries palace in Paris; their attempted flight in June 1791, stopped at Varennes, convinced many that the King opposed the Revolution. In the summer of 1792 France was at war with Austria and Prussia, and the King was vetoing decrees of the Legislative Assembly. Early in August Paris learned that the Duke of Brunswick, commander of the enemy armies, threatened to destroy the city if the royal family were harmed, and fédérés, volunteers from the provinces such as the battalion from Marseille, were arriving in the capital.",
-   "In the night of 9 to 10 August the tocsin rang and an insurrectionary Commune took over the city government. The palace was defended by the Swiss Guards, with some armed noblemen and National Guards. In the morning, before the fighting began, the King left with his family to take refuge with the Assembly in its hall, the Salle du Manège. The insurgents, sans-culottes, National Guards and fédérés from Marseille and Brittany, attacked the palace (around ten o'clock, according to the City of Paris) and fought the Swiss. During the fighting the King sent the Swiss a written order to lay down their arms and go back to their barracks. Running short of ammunition, they fell back through the palace garden, where many were cut down, and others were killed after they had surrendered.",
-   "Figures for the dead vary. According to Wikipedia's English articles, about 600 Swiss were killed in the fighting or after they surrendered, and more died later of their wounds or in the September massacres; the French Wikipedia, like a report made in November 1792 by the regiment's colonel, d'Affry, puts the Swiss dead at about 300. Between 200 and 400 of the attackers were also killed, by Wikipedia's estimates. The Assembly suspended the King, who was then arrested and imprisoned in the Temple; the rising ended the monarchy in France. In Switzerland the Guards are remembered by the Lion Monument in Lucerne, unveiled in 1821, whose inscription records 26 officers and about 760 men killed."
+   "The insurrection of 10 August 1792 was the armed rising in Paris that brought down the French monarchy. Since 1789 Louis XVI and his family had lived in the Tuileries palace in Paris; their attempted flight in June 1791, stopped at Varennes, convinced many that the King opposed the Revolution. In the summer of 1792 France was at war with Austria, soon with Prussia as well, and the King was refusing to sign decrees of the Legislative Assembly. On 1 August Paris learned that the Duke of Brunswick, commander of the enemy armies, threatened to destroy the city if the royal family were harmed, and fédérés, volunteers from the provinces such as the battalion from Marseille, were arriving in the capital.",
+   "In the night of 9 to 10 August the tocsin rang and an insurrectionary Commune took over the city government. The palace was defended by the Swiss Guards, 800 to 900 men according to the Historisches Lexikon der Schweiz, with some noblemen and National Guards. Early in the morning the King left with his family to take refuge with the Assembly in its hall, the Salle du Manège. The insurgents, sans-culottes and fédérés, attacked the palace in the morning (at 9.30 according to swissinfo, around ten according to the City of Paris) and fought the Swiss, who had been ordered to hold out. During the fighting the King sent the Swiss an order to lay down their arms, which left them at the mercy of the crowd, and many were killed during and after the battle.",
+   "Figures for the Swiss dead vary: the colonel of the regiment, d'Affry, reported about 300 in November 1792, and the historian Alain-Jacques Czouz-Tornare gives fewer than 400, plus about 70 killed in the executions of September, while older works give 630 or 760; the revolutionaries counted 300 dead of their own, according to the Swiss historical lexicon. The Assembly suspended the King, who was then arrested and imprisoned in the Temple; the rising ended the monarchy in France. In Switzerland the Guards' death is commemorated by the Lion Monument in Lucerne, unveiled in 1821."
   ],
   "sources": [
+   {
+    "url": "https://hls-dhs-dss.ch/de/articles/008916/2014-02-25/",
+    "title": "Tuileriensturm (Alain-Jacques Czouz-Tornare)",
+    "publisher": "Historisches Lexikon der Schweiz",
+    "accessed": "2026-11-28",
+    "supports": [
+     1,
+     3,
+     6,
+     8,
+     9,
+     10,
+     11,
+     13
+    ]
+   },
    {
     "url": "https://parcoursrevolution.paris.fr/en/points-of-interest/62-the-king-s-return-to-the-tuileries-and-the-fall-of-the-monarchy",
     "title": "The King's Return to the Tuileries and the Fall of the Monarchy",
@@ -1680,10 +1734,10 @@
     ]
    },
    {
-    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Insurrection_of_10_August_1792",
-    "title": "Insurrection of 10 August 1792 (rev 1384905021)",
-    "publisher": "Wikipedia",
-    "accessed": "2026-12-05",
+    "url": "https://www.swissinfo.ch/fre/l-horreur-aux-tuileries/242998",
+    "title": "L'horreur aux Tuileries",
+    "publisher": "SWI swissinfo.ch",
+    "accessed": "2026-11-28",
     "supports": [
      1,
      3,
@@ -1694,72 +1748,26 @@
      8,
      9,
      10,
-     11
-    ]
-   },
-   {
-    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Swiss_Guards",
-    "title": "Swiss Guards (rev 1385262969)",
-    "publisher": "Wikipedia",
-    "accessed": "2026-12-05",
-    "supports": [
-     9,
-     10,
-     13
-    ]
-   },
-   {
-    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Brunswick_Manifesto",
-    "title": "Brunswick Manifesto (rev 1369393719)",
-    "publisher": "Wikipedia",
-    "accessed": "2026-12-05",
-    "supports": [
-     3,
-     4
-    ]
-   },
-   {
-    "url": "https://fr.wikipedia.org/api/rest_v1/page/html/Journ%C3%A9e_du_10_ao%C3%BBt_1792",
-    "title": "Journée du 10 août 1792 (rev 241810186)",
-    "publisher": "Wikipedia (French)",
-    "accessed": "2026-12-05",
-    "supports": [
-     4,
-     5,
-     6,
-     7,
-     9,
-     10,
-     11,
      12
-    ]
-   },
-   {
-    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lucerne_(town)",
-    "title": "Lucerne (town), Encyclopaedia Britannica (11th ed., 1911)",
-    "publisher": "Wikisource",
-    "accessed": "2026-12-05",
-    "supports": [
-     13
     ]
    }
   ],
   "claims": [
-   "10 August 1792: armed insurrection in Paris that stormed the Tuileries and ended the monarchy (Parcours Révolution: sans-culottes attacked the palace, the end of the monarchy; Wikipedia: led France to abolish the monarchy).",
+   "10 August 1792: insurrection in Paris against the Tuileries that ended the monarchy (Parcours Révolution; swissinfo; HLS: revolutionaries wanted to abolish the monarchy definitively).",
    "The royal family moved to the Tuileries in October 1789; their escape on the night of 20-21 June 1791 was stopped at Varennes and they were brought back (Parcours Révolution); the King had shown he no longer supported the Revolution (Parcours Révolution).",
-   "In the summer of 1792 France was at war with Austria and Prussia, and the King vetoed decrees of the Legislative Assembly (Wikipedia: war declared on Austria in April 1792, Prussia allied with Austria; 'The King vetoed the decrees'; Brunswick Manifesto article: Austria and Prussia invaded France).",
-   "News of the Duke of Brunswick's manifesto, threatening Paris with 'unforgettable vengeance' (Wikipedia; Brunswick Manifesto article: to burn Paris to the ground; French Wikipedia: military occupation of Paris) if the royal family were harmed, reached Paris early in August (all three give 1 August); fédérés kept arriving, among them some 500 from Marseille (Wikipedia; French Wikipedia).",
-   "At midnight in the night of 9-10 August the tocsin rang (French Wikipedia) and a new insurrectionary Commune took over the Hôtel de Ville (Wikipedia: on the night of 9 August; French Wikipedia).",
-   "The palace was defended by the Swiss Guards (Wikipedia; French Wikipedia), with some armed aristocrats and National Guards (French Wikipedia).",
-   "In the morning, before the fighting, the King left the palace with his family and took refuge with the Assembly in the Salle du Manège (Parcours Révolution: refuge with his family in the Assembly's Salle du Manège; French Wikipedia: after the review of the troops at 5 a.m., Roederer took the family across the garden to the Assembly, after which Bachmann organised the defence; Wikipedia: Louis heard the firing from the Manège).",
-   "The attackers were sans-culottes (Parcours Révolution), National Guards of the Commune and fédérés from Marseille and Brittany (Wikipedia); Parcours Révolution: around ten o'clock in the morning, battalions of fédérés attacked the Swiss Guards.",
-   "During the fighting the King sent the Swiss a written order to lay down their arms (French Wikipedia: to cease fire) and retire to their barracks; with ammunition running low they retreated through the garden, where they were cut down in small groups, and others were massacred after surrendering (Wikipedia, both articles; French Wikipedia).",
-   "Swiss dead: Wikipedia, about 600 killed in the fighting or massacred after surrendering (Swiss Guards: about 600 of 900; Insurrection of 10 August: only about 300 of 900 survived the fighting), with more dying later of wounds or in the September Massacres; French Wikipedia: about 300 died on the spot; d'Affry, colonel of the Swiss Guards, reported in November 1792 that about 300 had been killed (Wikipedia; French Wikipedia: d'Affry was the regiment's colonel).",
-   "Attackers killed: about 200 to 400 (Wikipedia and French Wikipedia infoboxes; Wikipedia's text: 400; French Wikipedia: the revolutionaries counted 300 victims).",
-   "The Assembly voted the suspension of the King (French Wikipedia); he was arrested and imprisoned in the Temple keep; end of the monarchy (Parcours Révolution).",
-   "The Lion Monument in Lucerne, dedicated in 1821, commemorates the Swiss Guards; its inscription records 26 officers and about 760 men killed (Wikipedia, Swiss Guards: on 10 August and 2-3 September 1792; 1911 Britannica, Lucerne: 26 officers and about 760 men slain defending the Tuileries)."
+   "France had been at war with Austria since April 1792 and would soon be at war with Prussia; the King refused decrees of the Legislative Assembly (swissinfo; HLS: Austrian and Prussian armies were overrunning French lines).",
+   "On 1 August Paris learned of the Duke of Brunswick's threat to destroy the city if the royal family were harmed; fédérés arrived from the provinces, among them the Marseillais (swissinfo).",
+   "The tocsin sounded in the night of 9-10 August and the insurrectionary Commune of Paris was formed (swissinfo).",
+   "The palace was defended by the Swiss Guards (all three), 800 to 900 of them (HLS), with some gentlemen and National Guards (swissinfo).",
+   "The King left the palace with his family for the Assembly (swissinfo: at 8.30 a.m.; Parcours Révolution: found refuge with his family in the Assembly's Salle du Manège).",
+   "Sans-culottes and fédérés attacked the palace (Parcours Révolution: around ten o'clock, battalions of fédérés attacked the Swiss Guards; swissinfo: first assault at 9.30); the Swiss had received an order to hold out (HLS).",
+   "The King ordered the Swiss to lay down their arms, which sacrificed them (HLS; swissinfo).",
+   "Swiss dead: about 300 according to d'Affry's report of 12 November 1792 (HLS); swissinfo: figures vary between works (760, 630); Czouz-Tornare: fewer than 400, plus about 70 in the September executions.",
+   "HLS: the revolutionaries recorded 300 dead.",
+   "The Assembly suspended the King (swissinfo); he was arrested and imprisoned in the Temple keep; end of the monarchy (Parcours Révolution).",
+   "The Lion Monument of Lucerne, by Thorvaldsen, inaugurated in 1821 (HLS)."
   ],
-  "disagree": "Swiss dead: about 600 killed in the fighting or after surrendering (English Wikipedia's articles on the insurrection and on the Swiss Guards), about 300 (French Wikipedia, and d'Affry's report of November 1792 as cited by English Wikipedia); the Lion Monument's inscription records 26 officers and about 760 men killed in August and September 1792 (English Wikipedia; 1911 Encyclopaedia Britannica). Attackers killed: 400 in English Wikipedia's text, 200 to 400 in its summary and the French Wikipedia's, which also says the revolutionaries counted 300 victims.",
+  "disagree": "Time of the first assault: 9.30 (swissinfo) or around ten (City of Paris). Swiss dead: about 300 (d'Affry's report, in the Historisches Lexikon der Schweiz); under 400 plus about 70 in September (Czouz-Tornare, in swissinfo); 630 or 760 in older works (swissinfo).",
   "checked": null
  },
  "Q728480": {
@@ -2421,7 +2429,7 @@
   "place": "Madrid: Royal Palace, Puerta del Sol, Monteleón artillery park",
   "paras": [
    "The Dos de Mayo (Second of May) was the rising of the people of Madrid against the French troops occupying their city on 2 May 1808, followed by mass executions on 3 May. The fighters were mostly ordinary townspeople, joined by a handful of Spanish artillery officers; against them stood the French forces of Marshal Joachim Murat, which had held Madrid since 23 March. Spain was then France's ally but its crown was in crisis: in March the Tumult of Aranjuez had forced King Charles IV to abdicate in favour of his son Ferdinand VII, and Napoleon had drawn both of them to Bayonne in France, where each hoped for his backing.",
-   "Early on 2 May a crowd gathered in front of the Royal Palace to stop the French from taking Prince Francisco de Paula to France to join the rest of the royal family. Murat sent Imperial Guard troops with artillery, which fired on the crowd, and the unrest spread across the city as people fought the French with whatever weapons they could find; Wikipedia notes heavy fighting around the Puerta del Sol, the scene of Goya's later painting of the charge of the Mamelukes, and the Puerta de Toledo. The Spanish garrison was ordered to stay in its barracks, but at the Monteleón artillery park Captains Luis Daoíz and Pedro Velarde, with Lieutenant Jacinto Ruiz, armed the crowd and held the park. The French took it by assault: Velarde was shot, Daoíz killed by bayonets and Ruiz badly wounded. The Army Museum names General Lefranc as commander of the attacking column and says the fighting ended at two in the afternoon; the Army's annual eulogy of Daoíz and Velarde gives the final assault to General Lagrange.",
+   "Early on 2 May a crowd gathered in front of the Royal Palace to stop the French from taking the youngest prince, Francisco de Paula, and the last members of the royal family still in Madrid to France. Murat sent Imperial Guard troops with artillery, which fired on the crowd, and the unrest spread across the city as people fought the French with whatever weapons they could find; Wikipedia notes heavy fighting around the Puerta del Sol, the scene of Goya's later painting of the charge of the Mamelukes, and the Puerta de Toledo. The Spanish garrison was ordered to stay in its barracks, but at the Monteleón artillery park Captains Luis Daoíz and Pedro Velarde, with Lieutenant Jacinto Ruiz, armed the crowd and held the park. The French took it by assault: Velarde was shot, Daoíz killed by bayonets and Ruiz badly wounded. The Army Museum names General Lefranc as commander of the attacking column and says the fighting ended at two in the afternoon; the Army's annual eulogy of Daoíz and Velarde gives the final assault to General Lagrange.",
    "Murat answered with harsh repression. That evening he set up a military commission under General Grouchy that condemned to death anyone captured carrying arms of any kind, and hundreds of prisoners were shot the next day, among them men executed on the hill of Príncipe Pío, the scene Goya painted in The Third of May 1808. According to Wikipedia, the news led the mayors of nearby Móstoles to sign a proclamation calling on all Spaniards to rise against the invaders.",
    "Days later at Bayonne, Charles and Ferdinand gave up the crown, which Napoleon passed to his brother Joseph. Instead of cowing Spain, the crushing of the rising and the new king set the country in revolt, ended the Franco-Spanish alliance and opened the Peninsular War (in Spain, the War of Independence), which ended with the defeat of the French in 1814. The second of May is now the public holiday of the Community of Madrid, and the site of the Monteleón park is the Plaza del Dos de Mayo."
   ],
@@ -2461,7 +2469,6 @@
      4,
      5,
      6,
-     7,
      8,
      9,
      10,
@@ -2469,6 +2476,21 @@
      13,
      14,
      15
+    ]
+   },
+   {
+    "url": "https://www.enciclopedia.cat/EC-GEC-0022857",
+    "title": "el Dos de Maig",
+    "publisher": "Enciclopèdia Catalana",
+    "accessed": "2026-11-28",
+    "supports": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11
     ]
    },
    {
@@ -2489,7 +2511,6 @@
     "supports": [
      4,
      5,
-     7,
      8,
      9
     ]
@@ -2499,14 +2520,14 @@
    "The uprising took place in Madrid on 2-3 May 1808, mainly by civilians with some junior officers, against the French occupation, and was violently repressed with hundreds of executions (Wikipedia; Army Museum: spontaneous popular rebellion, brutally repressed).",
    "Madrid had been occupied by Murat's army since 23 March 1808 (Wikipedia; Army Museum).",
    "The Tumult of Aranjuez forced Charles IV to abdicate in favour of Ferdinand VII (Army Museum: on 19 March); both were in Bayonne at Napoleon's invitation/insistence, each seeking his support (Wikipedia; Army Museum).",
-   "On the morning of 2 May a crowd gathered before the Royal Palace to prevent the removal of the infante Francisco de Paula (Wikipedia; Army Museum: to take him to France to join the rest of the royal family; Army eulogy 2023: to take him to Bayonne).",
-   "Murat sent Imperial Guard troops with artillery, which fired on the crowd, and the revolt spread (Wikipedia; Army Museum; Army eulogy 2023: a detachment with two guns fired on the crowd, and the people of Madrid took to the streets).",
-   "Street fighting with improvised weapons in all parts of the city (Wikipedia; Army Museum: improvised attacks and street fighting); heavy fighting at the Puerta del Sol and Puerta de Toledo; Goya's Charge of the Mamelukes shows the street fighting at the Puerta del Sol (Wikipedia; Fondation Napoléon: attack on the Mamelukes at the Puerta del Sol on 2 May).",
-   "Spanish troops were confined to barracks (Wikipedia; Army eulogy 2023: the soldiers had orders not to side with the people or act against the French); the artillery at Monteleón joined the rising (Wikipedia; Army Museum; Army eulogy 2023).",
-   "Daoíz and Velarde, with infantry lieutenant (Jacinto) Ruiz, organised the defence of the Monteleón artillery park (Army Museum: Daoíz opened the gate to Velarde and Lieutenant Ruiz with a company; Army eulogy 2023: Daoíz in command, joined by Velarde and Lieutenant Jacinto Ruiz, opened the gates and handed out arms to the people; Wikipedia: Daoíz and Velarde).",
-   "The French took the park; Velarde was shot, Daoíz run through by bayonets, Ruiz badly wounded; the Army Museum names General Lefranc's column and says fighting ended at 2 p.m. (Army Museum; Army eulogy 2023: final assault under General Lagrange, Velarde shot in the heart; Wikipedia: both died in the French assault).",
+   "On the morning of 2 May a crowd gathered before the Royal Palace to prevent the removal of the infante Francisco de Paula (Wikipedia; Army Museum); Enciclopèdia Catalana: secret orders for the queen of Etruria, Infante Antonio and Infante Francisco de Paula to leave, the last of the royal family in Madrid.",
+   "Murat sent Imperial Guard troops with artillery, which fired on the crowd, and the revolt spread (Wikipedia; Army Museum; Enciclopèdia Catalana: crowd repelled by Murat's forces).",
+   "Street fighting with improvised weapons in all parts of the city (Wikipedia, Army Museum, Enciclopèdia Catalana); heavy fighting at the Puerta del Sol and Puerta de Toledo; Goya's Charge of the Mamelukes shows the street fighting at the Puerta del Sol (Wikipedia; Fondation Napoléon: attack on the Mamelukes at the Puerta del Sol on 2 May).",
+   "Spanish troops were confined to barracks (Wikipedia; Enciclopèdia Catalana: Captain General Negrete ordered the troops kept in barracks); the artillery at Monteleón joined the rising (Wikipedia; Enciclopèdia Catalana).",
+   "Daoíz and Velarde, with infantry lieutenant (Jacinto) Ruiz, organised the defence of the Monteleón artillery park (Enciclopèdia Catalana; Army Museum: Daoíz opened the gate to Velarde and Lieutenant Ruiz with a company; Wikipedia: Daoíz and Velarde).",
+   "The French took the park; Velarde was shot, Daoíz run through by bayonets, Ruiz badly wounded; the Army Museum names General Lefranc's column and says fighting ended at 2 p.m. (Army Museum; Army eulogy 2023: final assault under General Lagrange, Velarde shot in the heart; Wikipedia: both died in the French assault; Enciclopèdia Catalana: the French seized the park).",
    "On the evening of 2 May Murat created a military commission under General Grouchy that sentenced to death all captured bearing arms of any kind (Wikipedia; Army Museum).",
-   "Hundreds of prisoners were executed the next day, 3 May, shown in Goya's painting (Wikipedia; Army Museum); executions at the Príncipe Pío hill (Fondation Napoléon).",
+   "Hundreds of prisoners were executed the next day, 3 May, shown in Goya's painting (Wikipedia; Army Museum); executions at the Príncipe Pío hill (Enciclopèdia Catalana; Fondation Napoléon).",
    "News of the repression led the mayors of Móstoles to sign a declaration calling on all Spaniards to rise against the invaders (Wikipedia).",
    "At Bayonne the throne was ceded to Napoleon, who gave it to his brother Joseph (Army Museum; Wikipedia: proclamation of Joseph as king).",
    "The uprising and Joseph's proclamation led to a rebellion against French rule, the Peninsular War, and ended the Franco-Spanish alliance (Wikipedia); it triggered the War of Independence, ending with the French defeat in 1814 (Army Museum).",
@@ -2719,7 +2740,7 @@
   "paras": [
    "The presidential election of 6 November 1860 was fought over slavery and was won by the Republican Abraham Lincoln of Illinois, with Hannibal Hamlin of Maine as his running mate. The Democratic president James Buchanan did not run again. The Republican platform promised not to interfere with slavery in the states where it existed but opposed its spread into the western territories, and also called for protective tariffs, free homesteads for settlers in the West and a railroad to the Pacific.",
    "The parties split along sectional lines. At the Republican convention in Chicago in May, the front-runner was Senator William H. Seward of New York. Seward led on the first ballot, Lincoln's managers won over delegates (the Miller Center says with offers of cabinet posts to Indiana and Pennsylvania), and Lincoln won on the third ballot on 18 May. The Democratic convention in Charleston broke up when Southern delegates walked out over the party's slavery platform. When the party met again in Baltimore in June, Southern delegates walked out once more. The remaining Northern Democrats nominated Senator Stephen A. Douglas of Illinois, who wanted the settlers of each territory to decide on slavery. The bolters nominated Vice President John C. Breckinridge of Kentucky on a platform calling for federal protection of slavery in the territories. Former Whigs and Know Nothings formed the Constitutional Union Party and nominated John Bell of Tennessee, hoping to save the Union by avoiding the slavery question.",
-   "Following custom, Lincoln stayed at home in Springfield while Republican 'Wide Awake' clubs marched for him; only Douglas toured the country in person. Turnout was 81.2 percent, then the highest in American history. Lincoln carried the free states of the North and the Pacific coast and won 180 electoral votes, a clear majority, with just under 40 percent of the popular vote (39.7 percent according to Wikipedia). He received votes in only one of the eleven states that would later form the Confederacy, Virginia; the Miller Center says he was not on the ballot in any Southern state. Breckinridge won 72 electoral votes and eleven slave states, Bell 39 and three states of the upper South (Virginia, Kentucky and Tennessee), and Douglas, second in the popular vote, only 12 electoral votes, from Missouri and part of New Jersey.",
+   "Following custom, Lincoln stayed at home in Springfield while Republican 'Wide Awake' clubs marched for him; only Douglas toured the country in person. Turnout was 81.2 percent, then the highest in American history. Lincoln carried the free states of the North and the Pacific coast and won 180 electoral votes, a clear majority, with just under 40 percent of the popular vote (39.7 percent according to Wikipedia, 39.8 according to the American Presidency Project). He received votes in only one of the eleven states that would later form the Confederacy, Virginia; the Miller Center says he was not on the ballot in any Southern state. Breckinridge won 72 electoral votes and eleven slave states, Bell 39 and three states of the upper South (Virginia, Kentucky and Tennessee), and Douglas, second in the popular vote, only 12 electoral votes, from Missouri and part of New Jersey.",
    "Lincoln's victory without a single slave state ended the South's long hold over the federal government and became the main trigger of secession. Seven Southern states, all of which had voted for Breckinridge, left the Union before his inauguration on 4 March 1861. The Civil War began less than two months later with the attack on Fort Sumter, after which four more slave states seceded."
   ],
   "sources": [
@@ -2764,6 +2785,15 @@
      13,
      14
     ]
+   },
+   {
+    "url": "https://www.presidency.ucsb.edu/statistics/elections/1860",
+    "title": "Election of 1860",
+    "publisher": "The American Presidency Project, UC Santa Barbara",
+    "accessed": "2026-11-28",
+    "supports": [
+     13
+    ]
    }
   ],
   "claims": [
@@ -2779,14 +2809,14 @@
    "Former Whigs and Know Nothings formed the Constitutional Union Party and nominated John Bell of Tennessee, seeking to avoid disunion by avoiding/compromising over slavery (Wikipedia; Miller Center).",
    "Turnout was 81.2%, the highest in American history up to that time (Wikipedia).",
    "Lincoln stayed at home in Springfield; Douglas campaigned across the country; Wide Awake parades (Miller Center; Wikipedia: Wide Awakes).",
-   "Lincoln won 180 electoral votes, 18 free states, 39.7% of the popular vote (Wikipedia); Breckinridge 72 and eleven slave states; Bell 39 (Miller Center) and Virginia, Kentucky and Tennessee; Douglas 12, second in the popular vote (both); Douglas's electoral votes came from Missouri and New Jersey (Wikipedia; Miller Center: Douglas carried only Missouri).",
+   "Lincoln won 180 electoral votes, 18 free states, 39.7% of the popular vote (Wikipedia; American Presidency Project: 39.8%); Breckinridge 72 and eleven slave states; Bell 39 (Miller Center) and Virginia, Kentucky and Tennessee; Douglas 12, second in the popular vote (both); Douglas's electoral votes came from Missouri and New Jersey (Wikipedia; Miller Center: Douglas carried only Missouri).",
    "Among the eleven states that later formed the Confederacy, Lincoln received votes only in Virginia (Wikipedia); Miller Center: Lincoln was not on the ballot in any Southern state; a Republican win would end the South's political dominance of the Union (Miller Center).",
    "Lincoln's election was the main catalyst of secession; seven Southern states, all of which voted for Breckinridge, seceded before his inauguration on 4 March 1861; the Civil War began less than two months later at Fort Sumter, after which four more slave states seceded (Wikipedia)."
   ],
-  "disagree": "Douglas's electoral votes: Missouri and part of New Jersey (Wikipedia); the Miller Center says he carried only Missouri. Lincoln in the South: votes only in Virginia among the future Confederate states (Wikipedia); 'not on the ballot in any Southern state' (Miller Center).",
+  "disagree": "Douglas's electoral votes: Missouri and part of New Jersey (Wikipedia); the Miller Center says he carried only Missouri. Lincoln in the South: votes only in Virginia among the future Confederate states (Wikipedia); 'not on the ballot in any Southern state' (Miller Center). Lincoln's share of the popular vote: 39.7 percent (Wikipedia) or 39.8 percent (American Presidency Project).",
   "checked": {
-   "by": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Lincoln,_Abraham",
-   "result": "10 claims checked against the 1911 Encyclopaedia Britannica's article on Lincoln, not used for writing (Republican convention at Chicago in May, on the 16th; Seward the strongest at first and ahead on the first ballot, 173 1/2 to 102; Lincoln nominated on the third ballot; Hamlin of Maine; Lincoln staying in Springfield; the Wide Awake clubs; 180, 72, 39 and 12 electoral votes; Douglas second in the popular vote; seven states seceded before the inauguration on 4 March 1861; Fort Sumter): all agree. The Britannica gives raw votes rather than a percentage (Lincoln 1,866,452 of some 4.68 million cast for the four candidates), which fits 'just under 40 percent'; it does not say where Douglas's electoral votes came from.",
+   "by": "https://www.presidency.ucsb.edu/statistics/elections/1860",
+   "result": "7 claims checked (Lincoln and Hamlin; 180, 72, 39 and 12 electoral votes; Douglas second in the popular vote; Lane as Breckinridge's running mate): all confirmed. Lincoln's popular share is 39.8 percent there against Wikipedia's 39.7; the text now gives both, and the page is added as a source.",
    "errors": 0
   }
  },
@@ -3055,8 +3085,8 @@
   "y": 1962,
   "place": "Évian-les-Bains, Haute-Savoie, France",
   "paras": [
-   "The Évian Accords, concluded on 18 March 1962 at Évian-les-Bains on Lake Geneva, ended the Algerian War between France and the Algerian nationalists of the National Liberation Front (FLN), which had begun with the FLN's call for independence in November 1954. The two sides were the French government of President Charles de Gaulle and the Provisional Government of the Algerian Republic (GPRA). The official French text names the FLN as the other party, as Paris never recognised the GPRA, while the Algerian text published in El Moudjahid names the GPRA.",
-   "De Gaulle, in power since 1958, accepted the principle of self-determination for Algeria in September 1959, and a referendum in January 1961 opened the way to talks. After talks at Melun near Paris failed in June 1960, Switzerland acted as go-between: the Swiss diplomat Olivier Long passed on the first contacts, the Algerian delegates stayed in Switzerland under the protection of the Swiss army, and the two sides met at Évian and Lugrin in 1961 and then in secret at Les Rousses, near the Swiss border. The final round at Évian ran from 7 to 18 March 1962.",
+   "The Évian Accords, concluded on 18 March 1962 at Évian-les-Bains on Lake Geneva, ended the Algerian War between France and the Algerian nationalists of the National Liberation Front (FLN), which had begun with the FLN's call for independence on 1 November 1954. The two sides were the French government of President Charles de Gaulle and the Provisional Government of the Algerian Republic (GPRA). The official French text names the FLN as the other party, as Paris never recognised the GPRA, while the Algerian text published in El Moudjahid names the GPRA.",
+   "De Gaulle, in power since 1958, accepted the principle of self-determination for Algeria in September 1959, and a referendum in January 1961 opened the way to talks. After talks at Melun near Paris failed in June 1960, Switzerland acted as go-between at the request of both sides: the Swiss diplomat Olivier Long passed on the first contacts, the Algerian delegates stayed in Switzerland, and the two sides met at Lucerne and Neuchâtel and then just across the border at Évian, Lugrin and Les Rousses. The Swiss Historical Dictionary calls this the most remarkable chapter of Swiss 'good offices' diplomacy. The final round at Évian ran from 7 to 18 March 1962.",
    "The accords had two parts. A ceasefire ended all military operations and armed action throughout Algeria at noon on 19 March 1962. Government declarations then set out the transition. A provisional executive and a French high commissioner would govern until a referendum on self-determination, to be held within three to six months. Prisoners were to be released within 20 days and an amnesty declared. If Algeria chose independence, there were guarantees for people keeping French civil status, French troops would withdraw in stages, France kept the naval base of Mers el-Kébir on a 15-year lease along with other military facilities, and French companies kept their rights in Saharan oil and mining in return for French technical and financial aid.",
    "French voters approved the accords in a referendum on 8 April 1962, by 17,866,423 votes to 1,809,074 according to Wikipedia. In Algeria the referendum of 1 July 1962 approved independence, which France recognised on 3 July; Algerians celebrated it on 5 July, ending 132 years of French rule. But peace did not come at once. The OAS, a secret army of opponents of independence, carried on its bombing campaign, and several hundred thousand Europeans left Algeria. Hundreds of Europeans were killed or abducted in Oran on 5 July, and thousands of harkis, Algerians who had served with the French army, were massacred despite the amnesty."
   ],
@@ -3081,13 +3111,23 @@
     ]
    },
    {
+    "url": "https://hls-dhs-dss.ch/fr/articles/017347",
+    "title": "Evian, accords d' (Antoine Fleury)",
+    "publisher": "Dictionnaire historique de la Suisse",
+    "accessed": "2026-11-28",
+    "supports": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
     "url": "https://www.axl.cefan.ulaval.ca/afrique/algerie-accords_d%27Evian.htm",
     "title": "Accords d'Évian (textes complets)",
     "publisher": "L'aménagement linguistique dans le monde (CEFAN, Université Laval)",
     "accessed": "2026-11-28",
     "supports": [
      3,
-     6,
      7,
      8
     ]
@@ -3104,30 +3144,16 @@
      11,
      12
     ]
-   },
-   {
-    "url": "https://fr.wikipedia.org/api/rest_v1/page/html/Accords_d%27%C3%89vian",
-    "title": "Accords d'Évian (rev 241489225)",
-    "publisher": "Wikipedia (French)",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7
-    ]
    }
   ],
   "claims": [
-   "On 18 March 1962 the French government and the GPRA concluded the accords at Évian, ending the war begun in November 1954 (Wikipedia; French Wikipedia; Musée de l'Armée: signed 18 March 1962).",
-   "The FLN called for independence in its declaration of 1 November 1954 (Wikipedia; French Wikipedia: the war of independence broke out on 1 November 1954, with Algerian demands for negotiations towards independence).",
+   "On 18 March 1962 the French government and the GPRA concluded the accords at Évian, ending the war begun in November 1954 (Swiss Historical Dictionary; Wikipedia; Musée de l'Armée: signed 18 March 1962).",
+   "The FLN called for independence in its declaration of 1 November 1954 (Wikipedia; Swiss Historical Dictionary: conflict started in November 1954 by Algerian nationalists).",
    "The French text names the FLN, the Algerian text in El Moudjahid the GPRA; the French government dealt with the FLN and denied the GPRA's representativeness (CEFAN; Wikipedia: Provisional Government of the Algerian Republic).",
-   "De Gaulle came to power in 1958 and accepted the principle of self-determination on 16 September 1959; referendum on self-determination on 8 January 1961 (Wikipedia; French Wikipedia).",
-   "Talks with the FLN at Melun (25–29 June 1960) failed; the day after the referendum of 8 January 1961 France renewed contact with the FLN through the Swiss diplomat Olivier Long and the Algerian Tayeb Boulahrouf; the negotiators met at Évian (20 May–13 June 1961) and Lugrin (20–28 July 1961), and the accords were negotiated in secret at Les Rousses, near the Swiss border, in the preceding weeks; the GPRA delegation stayed in Switzerland, protected by the Swiss army, which flew its members to Évian by helicopter (French Wikipedia).",
-   "Negotiations at Évian from 7 to 18 March 1962 (Wikipedia; French Wikipedia; the accord text, CEFAN; Musée de l'Armée: negotiations at Évian began in May 1961 and ended on 18 March 1962).",
-   "Ceasefire: end of military operations and all armed action throughout Algeria on 19 March 1962 at noon (accord text, art. 1; Wikipedia: ceasefire declared 19 March; French Wikipedia: from noon on 19 March throughout Algeria).",
+   "De Gaulle came to power in 1958 and accepted the principle of self-determination on 16 September 1959; referendum on self-determination on 8 January 1961 (Wikipedia).",
+   "After talks at Melun failed in June 1960, Switzerland's good offices were sought; Olivier Long passed on contacts from January 1961; Algerian delegates stayed in Switzerland; meetings at Lucerne, Neuchâtel, Évian, Lugrin and Les Rousses; the most remarkable chapter of Swiss good-offices diplomacy (Swiss Historical Dictionary).",
+   "Negotiations at Évian from 7 to 18 March 1962 (Wikipedia; Musée de l'Armée: negotiations at Évian began in May 1961 and ended on 18 March 1962).",
+   "Ceasefire: end of military operations and all armed action throughout Algeria on 19 March 1962 at noon (accord text, art. 1; Wikipedia: ceasefire declared 19 March).",
    "Government declarations: provisional executive and a high commissioner for the transition; release of prisoners within 20 days and general amnesty; self-determination referendum within three to six months; guarantees for persons keeping French civil status; scheduled withdrawal of French forces (CEFAN summary of the texts; Wikipedia: prisoner releases, no sanctions for acts before the ceasefire, withdrawal of forces).",
    "Mers el-Kébir leased to France for 15 years plus airfields; French mining titles and Saharan hydrocarbons interests guaranteed in exchange for technical, cultural, social and economic aid (Wikipedia).",
    "Referendum of 8 April 1962 in France: 17,866,423 for and 1,809,074 against (Wikipedia).",
@@ -3148,7 +3174,7 @@
   "paras": [
    "From 21 to 28 February 1972 President Richard Nixon visited the People's Republic of China, the first American president to visit mainland China while in office. He came at the invitation of Premier Zhou Enlai, accompanied by his wife Pat Nixon, Secretary of State William Rogers and National Security Adviser Henry Kissinger. Since the Communist victory of 1949 the United States had recognised only the Republic of China on Taiwan, and the two countries had no official relations.",
    "Both sides had reasons to change this. The US Office of the Historian says that the Vietnam War led American officials to seek better relations with Communist governments in Asia, to isolate North Vietnam and gain leverage over the Soviet Union, while the Sino-Soviet split made Beijing look for a counterweight. Nixon eased travel and trade restrictions and opened a secret channel through Pakistan's President Yahya Khan, and China's foreign ministry notes that messages also passed through Romania. Beijing answered through the writer Edgar Snow and by inviting the American table tennis team in April 1971 ('ping-pong diplomacy'). Kissinger made a secret trip to Beijing in July 1971, and on 15 July Nixon announced on television that he would go to China.",
-   "Soon after his arrival in Beijing on 21 February, Nixon met Chairman Mao Zedong, and he held many meetings with Zhou Enlai. The party saw the Great Wall, Hangzhou and Shanghai, while Pat Nixon toured schools, hospitals and a commune before a large American press corps. The visit ended with the Shanghai Communiqué. The US text is dated 27 February, while China's foreign ministry dates the communiqué 28 February. In it both sides set out their differences openly. Both agreed to base their relations on peaceful coexistence and that neither would seek hegemony in the Asia-Pacific region. China called Taiwan the crucial obstacle to normal relations and a province of China. The United States 'acknowledged' that Chinese on both sides of the Taiwan Strait held that there was but one China, did not challenge that position, and promised to reduce its forces on Taiwan as tension eased.",
+   "Soon after his arrival in Beijing on 21 February, Nixon met Chairman Mao Zedong, the only meeting between the two during the visit, and he held long talks with Zhou Enlai. The party saw the Great Wall, Hangzhou and Shanghai, while Pat Nixon toured schools, hospitals and a commune before a large American press corps. The visit ended with the Shanghai Communiqué. The US text is dated 27 February, while China's foreign ministry dates the communiqué 28 February. In it both sides set out their differences openly. Both agreed to base their relations on peaceful coexistence and that neither would seek hegemony in the Asia-Pacific region. China called Taiwan the crucial obstacle to normal relations and a province of China. The United States 'acknowledged' that Chinese on both sides of the Taiwan Strait held that there was but one China, did not challenge that position, and promised to reduce its forces on Taiwan as tension eased.",
    "Nixon called it 'the week that changed the world'. The visit shifted the Cold War balance and widened the rift between Moscow and Beijing. Taiwan saw it as a betrayal, and Japan and South Korea were shocked not to have been consulted. Within a year Japan, Australia and West Germany had broken relations with Taiwan in favour of Beijing. The principles of the Shanghai Communiqué became the basis for full diplomatic relations between the United States and the People's Republic, established in 1979."
   ],
   "sources": [
@@ -3156,7 +3182,7 @@
     "url": "https://en.wikipedia.org/api/rest_v1/page/html/1972_visit_by_Richard_Nixon_to_China",
     "title": "1972 visit by Richard Nixon to China (rev 1384885358)",
     "publisher": "Wikipedia",
-    "accessed": "2026-12-05",
+    "accessed": "2026-11-28",
     "supports": [
      1,
      2,
@@ -3166,7 +3192,6 @@
      6,
      7,
      8,
-     9,
      10,
      11,
      12,
@@ -3185,9 +3210,23 @@
      5,
      6,
      7,
-     8,
+     9,
      10,
      13
+    ]
+   },
+   {
+    "url": "https://www.presidency.ucsb.edu/documents/joint-statement-following-discussions-with-leaders-the-peoples-republic-china",
+    "title": "Joint Statement Following Discussions With Leaders of the People's Republic of China (Shanghai Communiqué), February 27, 1972",
+    "publisher": "The American Presidency Project, UC Santa Barbara",
+    "accessed": "2026-11-28",
+    "supports": [
+     1,
+     2,
+     7,
+     8,
+     9,
+     10
     ]
    },
    {
@@ -3199,19 +3238,6 @@
      5,
      6,
      7,
-     8,
-     10
-    ]
-   },
-   {
-    "url": "https://history.state.gov/historicaldocuments/frus1969-76v17/d203",
-    "title": "Joint Statement Following Discussions With Leaders of the People's Republic of China (Shanghai Communiqué), Shanghai, February 27, 1972 (Foreign Relations of the United States, 1969–1976, vol. XVII, doc. 203)",
-    "publisher": "Office of the Historian, US Department of State",
-    "accessed": "2026-12-05",
-    "supports": [
-     1,
-     2,
-     8,
      9,
      10
     ]
@@ -3225,14 +3251,14 @@
    "Nixon eased travel and trade restrictions and opened a secret channel through Yahya Khan of Pakistan (Office of the Historian; Wikipedia: Pakistan facilitated Kissinger's trip; messages via Romania and Pakistan; Chinese foreign ministry: Pakistan and Romania).",
    "China signalled through Edgar Snow and the invitation to the US table tennis team in April 1971 (Office of the Historian; Chinese foreign ministry).",
    "Kissinger's secret trip to Beijing in July 1971 (Wikipedia; Office of the Historian: first trip in great secrecy); Nixon's television announcement on 15 July 1971 (Wikipedia).",
-   "Nixon met Mao on 21 February (communiqué; Wikipedia: soon after arrival; Chinese foreign ministry); talks with Zhou Enlai (all; Wikipedia: many meetings with Zhou during the trip).",
+   "Nixon met Mao on 21 February (communiqué; Wikipedia: soon after arrival; Chinese foreign ministry); only one meeting with Mao (Wikipedia; communiqué); talks with Zhou Enlai (all).",
    "Visits to Beijing, the Great Wall, Hangzhou and Shanghai; Pat Nixon toured schools, factories, hospitals and a commune with the press corps (Wikipedia; communiqué: Peking, Hangchow, Shanghai).",
-   "Shanghai Communiqué dated 27 February in the US text (Foreign Relations of the United States; Wikipedia: February 27) and 28 February by the Chinese foreign ministry; peaceful coexistence and no hegemony in the Asia-Pacific; China's position on Taiwan; US 'acknowledges' one China, does not challenge it, will progressively reduce forces on Taiwan (communiqué text; Chinese foreign ministry; Office of the Historian).",
+   "Shanghai Communiqué dated 27 February in the US text (American Presidency Project; Wikipedia: February 27) and 28 February by the Chinese foreign ministry; peaceful coexistence and no hegemony in the Asia-Pacific; China's position on Taiwan; US 'acknowledges' one China, does not challenge it, will progressively reduce forces on Taiwan (communiqué text; Chinese foreign ministry; Office of the Historian).",
    "Nixon called it 'the week that changed the world' (Wikipedia).",
    "Shift in the Cold War balance; Taiwan saw a betrayal; Japan and South Korea were shocked; within a year Japan, Australia and West Germany broke relations with Taiwan (Wikipedia).",
    "The Shanghai Communiqué principles became the basis of formal relations in 1979 (Office of the Historian; Wikipedia: full relations in 1979)."
   ],
-  "disagree": "Date of the Shanghai Communiqué: 27 February 1972 (US text in Foreign Relations of the United States; Wikipedia) or 28 February 1972 (Chinese Ministry of Foreign Affairs).",
+  "disagree": "Date of the Shanghai Communiqué: 27 February 1972 (US text in the American Presidency Project; Wikipedia) or 28 February 1972 (Chinese Ministry of Foreign Affairs).",
   "checked": null
  },
  "Q4142069": {
