@@ -6,6 +6,10 @@
   <title>Page not found · GeoHistory</title>
   <meta name="description" content="This page does not exist. Go back to the GeoHistory map.">
   <meta name="robots" content="noindex">
+  <!-- absolute: this page is served for any missing address, at any depth (the script below fixes them off /geohistory/) -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/geohistory/assets/favicon-32.png" data-asset="assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="/geohistory/assets/icon.svg" data-asset="assets/icon.svg">
+  <link rel="apple-touch-icon" href="/geohistory/assets/apple-touch-icon.png" data-asset="assets/apple-touch-icon.png">
   <style>
 /* Plain pages (about, contact, privacy, terms; the 404 page carries a copy of this inline): the same look as the
    map's frame. Inter, a cool white or deep slate ground, one blue for links and the primary button, a large
@@ -110,6 +114,7 @@ GeoHistory</a><nav aria-label="Site"><a data-page="about.html" href="/geohistory
   document.querySelectorAll('a.home').forEach(function (a) { a.href = base; });
   document.querySelectorAll('a[data-page]').forEach(function (a) { a.href = base + a.getAttribute('data-page'); });
   document.querySelectorAll('a[data-year]').forEach(function (a) { a.href = base + '?y=' + a.getAttribute('data-year'); });
+  if (base !== '/geohistory/') document.querySelectorAll('link[data-asset]').forEach(function (l) { l.href = base + l.getAttribute('data-asset'); });
 </script>
 </body>
 </html>
