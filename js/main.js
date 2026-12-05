@@ -286,7 +286,7 @@ function remapPolity() {
     sel.missing = true;
     sel.k = null;
   }
-  if (mapOk) map.selectPolity(sel.k);
+  if (mapOk) map.selectPolity(sel.k, doc);
 }
 
 function remapUS() {
@@ -335,7 +335,7 @@ async function updateColonies() {
       const p = f.properties;
       if (p.s > d || p.e < d) continue;
       const st = colParent(p.st);
-      const a = bboxArea(f.geometry);
+      const a = (f._ba ??= bboxArea(f.geometry));
       if (!best[st] || a > best[st].a) best[st] = { a, l: p.l };
     }
     const labels = { type: 'FeatureCollection', features: Object.entries(best).map(([st, b]) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: b.l }, properties: { n: colonyName(st, d) } })) };
@@ -700,7 +700,7 @@ async function updateWar(y, data = null) {
   }
   state.wars = wars;
   state.warIds = new Set(markers.map((m) => m.id));
-  map.setWar({ markers, groups: [...groups] });
+  map.setWar({ markers, groups: [...groups], doc });
   drawKey();
 }
 
@@ -750,7 +750,9 @@ async function updateAdvance() {
       const nd = (await preparedFor(snap, next, doc._lbl)).doc;
       if (tok !== advTok || y !== state.year || doc !== state.snapDoc) return;
       if (!nd || nd === doc) continue;         // the same stored map: only memberships change that year
-      const al = map.advanceList(doc, nd);
+      // (worked out in slices: the clock and any change on screen keep their frames)
+      const al = await map.prepareChange(doc, nd);
+      if (tok !== advTok || y !== state.year || doc !== state.snapDoc) return;
       if (al?.items.length) { map.setAdvance(al, ADV_FRAC[dy] || 0.07); return; }
       break;                                   // borders change before that with no land taken: nothing to announce yet
     }
@@ -874,7 +876,7 @@ function remapEmpire() {
   let w = 180, s0 = 90, e = -180, n = -90;
   for (const k of g.members) { const bb = doc.polities[k].bb; if (!bb) continue; w = Math.min(w, bb[0]); s0 = Math.min(s0, bb[1]); e = Math.max(e, bb[2]); n = Math.max(n, bb[3]); }
   sel.bb = [w, s0, e, n];
-  if (mapOk) map.selectGroup(gi);
+  if (mapOk) map.selectGroup(gi, doc);
 }
 
 async function selectGone(name, since) {

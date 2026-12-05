@@ -269,10 +269,11 @@ export function* slotSteps(doc, groups, nSlots) {
     const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
     for (const poly of polys) for (const ring of poly) {
       for (let i = 0; i < ring.length - 1; i++) {
-        if (++ne % 2500 === 0) yield;
         const [x0, y0] = ring[i], [x1, y1] = ring[i + 1];
         const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (cell * 0.8)));
         for (let j = 0; j < n; j++) put(x0 + ((x1 - x0) * j) / n, y0 + ((y1 - y0) * j) / n, g);
+        // (by the samples put: a long edge of a simplified outline puts many)
+        if ((ne += n + 2) > 3000) { ne = 0; yield; }
       }
     }
   }

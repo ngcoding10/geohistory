@@ -8,25 +8,51 @@
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
-import { runSliced } from './steps.js';
-import { direction, arrow, sweepParts, areaIndex, mercY as amercY, unmercY } from './advance.js';
+import { runSliced, runSync } from './steps.js';
+import { direction, arrow, sweepSteps, areaIndex, mercY as amercY, unmercY } from './advance.js';
 import { loadFills, fillsReady, fillsOf, ensureImages, extentFor, extentOk, paint, flagTile, setCanvasCap, canvasCap, setFlagPaper, mx, my } from './flagfill.js';
 
 // Large GeoJSON goes to the map's worker as a file (a blob: URL) that the worker reads and parses itself. Handed
 // over as an object, it is deep-copied on the main thread first (about 200 ms for a map of the 20th century on a
 // laptop, longer on a phone), which stalls whatever is moving on screen; the next map is handed over while a change
 // is still running. The text is written a few features at a time, with frames drawn in between (js/steps.js).
+// MapLibre's worker does not fetch a blob: URL itself: it asks the page to, and the page then parses the file and
+// deep-copies the result back to the worker, the very stall this avoids. So the workers get a protocol of their own,
+// ghblob://<blob URL>, with which they fetch and parse the file themselves. And a worker sends a GeoJSON it loaded
+// from a URL back to the page whole (for getData(), which this site does not use), where it is copied in again on
+// the main thread (about 280 ms for a map of the 20th century here): for these files it keeps it. (MapLibre 5.23
+// internals, looked for and left alone when not found.) Without the protocol the object goes as it is.
+const WORKER_BLOB = `self.addProtocol('ghblob', (p, ac) => fetch(p.url.slice(9), { signal: ac.signal })
+  .then((r) => { if (!r.ok) throw new Error('ghblob ' + r.status); return r.json(); }).then((data) => ({ data })));
+(() => {
+  const a = self.worker && self.worker.actor, h = a && a.messageHandlers && a.messageHandlers.LD;
+  if (typeof h !== 'function') return;
+  a.messageHandlers.LD = (id, q, ac) => Promise.resolve(h(id, q, ac)).then((r) => {
+    if (r && r.data && q && q.request && /^ghblob:/.test(q.request.url)) delete r.data;
+    return r;
+  });
+})();`;
+let blobProto = null;
+const blobProtocol = () => (blobProto ||= (async () => {
+  if (typeof Blob === 'undefined' || !URL.createObjectURL || !maplibregl?.importScriptInWorkers) return false;
+  const url = URL.createObjectURL(new Blob([WORKER_BLOB], { type: 'text/javascript' }));
+  try { await maplibregl.importScriptInWorkers(url); return true; } catch (e) { console.warn('ghblob', e); return false; } finally { URL.revokeObjectURL(url); }
+})());
+// Each slice's text goes into a Blob of its own within the slice (one Blob of all the text, made at the end, was
+// one long step); the Blob of those Blobs is quick.
 function* jsonParts(features) {
-  const parts = ['{"type":"FeatureCollection","features":['];
+  const blobs = [];
+  let parts = ['{"type":"FeatureCollection","features":['];
   let n = 0;
   for (let i = 0; i < features.length; i++) {
     const f = features[i];
     const t = (i ? ',' : '') + JSON.stringify({ type: 'Feature', id: f.id, geometry: f.geometry, properties: f.properties });
     parts.push(t);
-    if ((n += t.length) > 150000) { n = 0; yield; }
+    if ((n += t.length) > 100000) { blobs.push(new Blob(parts)); parts = []; n = 0; yield; }
   }
   parts.push(']}');
-  return parts;
+  blobs.push(new Blob(parts));
+  return blobs;
 }
 // (a collection with fewer points than this goes over as it is: the copy is quick)
 const BLOB_MIN = 2500;
@@ -37,9 +63,9 @@ const bigger = (features, n) => {
   return false;
 };
 async function setFeatures(src, features) {
-  if (!bigger(features, BLOB_MIN) || typeof Blob === 'undefined' || !URL.createObjectURL) return src.setData({ type: 'FeatureCollection', features }, true);
+  if (!bigger(features, BLOB_MIN) || !(await blobProtocol())) return src.setData({ type: 'FeatureCollection', features }, true);
   const url = URL.createObjectURL(new Blob(await runSliced(jsonParts(features)), { type: 'application/json' }));
-  try { await src.setData(url, true); } finally { setTimeout(() => URL.revokeObjectURL(url), 1000); }
+  try { await src.setData('ghblob://' + url, true); } finally { setTimeout(() => URL.revokeObjectURL(url), 1000); }
 }
 
 const maplibregl = window.maplibregl;
@@ -82,9 +108,23 @@ const COVER_W = ['interpolate', ['linear'], ['zoom'], 1, 2.7, 4, 3.7, 7, 4.9];  
 const TOLERANCE = 1.4;
 const SPECK = 20;
 const EDGE_OP = 0.9;
-/** A line opacity that is `on(z)` at zoom z, and 0 for the outline of a piece under SPECK square pixels. */
-const unlessSpeck = (on) => ['interpolate', ['linear'], ['zoom'],
-  ...Array.from({ length: 19 }, (_, i) => i / 2).flatMap((z) => [z, ['case', ['<', ['get', 'pa'], SPECK / 4 ** z], 0, on(z)]])];
+/** A line width that is `w(z)` at zoom z, and 0 (no line) for the outline of a piece under SPECK square pixels.
+ *  The rule is in the width, which is set once, and not in the opacity, which _mode() switches on and off: a
+ *  data-driven paint value that is changed makes MapLibre cut the whole stack again in its worker and hand all of
+ *  it to the page again, and that happened at the start of every change. */
+const unlessSpeck = (w) => ['interpolate', ['linear'], ['zoom'],
+  ...Array.from({ length: 19 }, (_, i) => i / 2).flatMap((z) => [z, ['case', ['<', ['get', 'pa'], SPECK / 4 ** z], 0, w(z)]])];
+/** The value of ['interpolate', ['linear'], ['zoom'], z0, v0, z1, v1, ...] at zoom z. */
+const atZoom = (e, z) => {
+  const st = e.slice(3);
+  if (z <= st[0]) return st[1];
+  for (let i = 2; i < st.length; i += 2) if (z <= st[i]) return st[i - 1] + ((st[i + 1] - st[i - 1]) * (z - st[i - 2])) / (st[i] - st[i - 2]);
+  return st[st.length - 1];
+};
+const INNER_W0 = ['interpolate', ['linear'], ['zoom'], Z_SPLIT, 1.1, 7, 1.8];
+const LINE_W = unlessSpeck((z) => Math.round(atZoom(BORDER_W, z) * 1000) / 1000);        // borders and open edges of the stacks
+const INNER_W = unlessSpeck((z) => Math.round(atZoom(INNER_W0, z) * 1000) / 1000);       // lines inside an empire
+const INNER_OP = ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, 0.7];
 
 const SEAS = [
   ['Atlantic Ocean', -38, 30, 0], ['Atlantic Ocean', -18, -25, 0], ['Pacific Ocean', -150, 15, 0], ['Pacific Ocean', -125, -30, 0], ['Pacific Ocean', 165, 22, 0],
@@ -214,11 +254,11 @@ export class HistoryMap extends EventTarget {
     for (const id of STACKS) {
       const ol = (e) => ['all', ['==', ['get', 'ol'], 1], ['==', ['get', 'e'], e]];
       m.addLayer({ id: 'open' + id, type: 'line', source: 't' + id, filter: ol('o'), layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': LINE_W, 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'inner' + id, type: 'line', source: 't' + id, filter: ol('i'), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
-        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': zoomIn(Z_SPLIT, 7, 1.1, 1.8), 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.inner, 'line-opacity': 0, 'line-width': INNER_W, 'line-opacity-transition': { duration: 0 } } });
       m.addLayer({ id: 'bord' + id, type: 'line', source: 't' + id, filter: ol('b'), layout: { 'line-join': 'round', 'line-cap': 'round' },
-        paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': BORDER_W, 'line-opacity-transition': { duration: 0 } } });
+        paint: { 'line-color': c.line, 'line-opacity': 0, 'line-width': LINE_W, 'line-opacity-transition': { duration: 0 } } });
     }
 
     // land of the map being left that has not changed hands yet, over the new map during a change (show())
@@ -274,16 +314,20 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'us-flash', type: 'line', source: 'us', filter: NONE, layout: { 'line-join': 'round' },
       paint: { 'line-color': c.us, 'line-width': 2, 'line-opacity': 0, 'line-opacity-transition': { duration: 0 } } });
 
-    // war: the land where this year's shown battles were fought, edged in red
+    // war: the land where this year's shown battles were fought, edged in red. Its own source, a copy of those
+    // pieces of the map shown (_warLayers): a layer moved to a stack's source, or a filter changed on it, makes
+    // MapLibre cut that whole stack again, and that happened at the start of every change and every year played.
     this._warCol = this.dark ? '#ff6b57' : '#d9261c';
-    m.addLayer({ id: 'war-glow', type: 'line', source: 'tA', filter: NONE, layout: { 'line-join': 'round', visibility: 'none' },
+    m.addSource('warland', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
+    m.addLayer({ id: 'war-glow', type: 'line', source: 'warland', layout: { 'line-join': 'round', visibility: 'none' },
       paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 3, 7), 'line-blur': zoomIn(1, 6, 2, 4), 'line-opacity': 0.25,
         'line-opacity-transition': { duration: 800 } } });
-    m.addLayer({ id: 'war-edge', type: 'line', source: 'tA', filter: NONE, layout: { 'line-join': 'round', visibility: 'none' },
+    m.addLayer({ id: 'war-edge', type: 'line', source: 'warland', layout: { 'line-join': 'round', visibility: 'none' },
       paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 1.6, 2.6), 'line-dasharray': [2, 1.2] } });
 
-    // selected territory (or every member of the selected empire), under the sea layer
-    m.addLayer({ id: 'sel', type: 'line', source: 'tA', filter: ['==', ['get', 'k'], -99], layout: { 'line-join': 'round' },
+    // selected territory (or every member of the selected empire), under the sea layer; a copy of its pieces too
+    m.addSource('selland', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
+    m.addLayer({ id: 'sel', type: 'line', source: 'selland', layout: { 'line-join': 'round' },
       paint: { 'line-color': c.sel, 'line-width': 2.8 } });
 
     // occupied territories: the own fill made faint by a wash of the land colour, then lines in the occupier's colour
@@ -561,9 +605,10 @@ export class HistoryMap extends EventTarget {
     const on = mode === 'on';
     for (let s = 0; s < SLOTS; s++) m.setPaintProperty(`fill${s}${sid}`, 'fill-opacity', on ? 1 : 0);
     m.setPaintProperty('ufill' + sid, 'fill-opacity', on ? (this.dark ? 0.85 : 0.9) : 0);
-    m.setPaintProperty('bord' + sid, 'line-opacity', on ? unlessSpeck(() => 1) : 0);
-    m.setPaintProperty('open' + sid, 'line-opacity', on ? unlessSpeck(() => 1) : 0);
-    m.setPaintProperty('inner' + sid, 'line-opacity', on ? unlessSpeck((z) => 0.7 * Math.max(0, Math.min(1, (z - (Z_SPLIT - 0.5)) / 0.9))) : 0);
+    // (constant or by zoom only: switching them does not make MapLibre cut the stack again, see unlessSpeck)
+    m.setPaintProperty('bord' + sid, 'line-opacity', on ? 1 : 0);
+    m.setPaintProperty('open' + sid, 'line-opacity', on ? 1 : 0);
+    m.setPaintProperty('inner' + sid, 'line-opacity', on ? INNER_OP : 0);
     const fl = on && this._flagOn(sid);
     const pat = on && this._patOn(sid);
     m.setPaintProperty('flag' + sid, 'raster-opacity-transition', { duration: 0 });
@@ -578,12 +623,23 @@ export class HistoryMap extends EventTarget {
    *  [new feature ids], t: Map('o'+id | 'n'+id -> start time in 0..1)}. Times sweep outwards from the part of
    *  the new owner that it already held, so a conquest spreads from the conqueror's side; new states stamp in
    *  one after another. */
-  diff(oldDoc, newDoc) {
+  diff(oldDoc, newDoc) { return runSync(this._diffSteps(oldDoc, newDoc)); }
+
+  /** diff() as a generator that yields now and then (js/steps.js): a change is worked out in slices before it is
+   *  shown (prepareChange), with frames drawn in between. */
+  *_diffSteps(oldDoc, newDoc) {
     const out = { lost: [], gained: [], t: new Map() };
     if (!oldDoc || !newDoc) return out;
     const key = (f) => `${gk(f.geometry)}|${f.properties.c}|${f.properties.c2}|${f.properties.u}`;
-    const oldKeys = new Set(oldDoc.features.map(key));
-    const newKeys = new Set(newDoc.features.map(key));
+    // (the fingerprints of a newly loaded map's outlines take a while: they are made a few at a time)
+    let work = 0;
+    const keysOf = function* (doc) {
+      const ks = new Set();
+      for (const f of doc.features) { ks.add(key(f)); if (++work % 40 === 0) yield; }
+      return ks;
+    };
+    const oldKeys = yield* keysOf(oldDoc);
+    const newKeys = yield* keysOf(newDoc);
     oldDoc.features.forEach((f, i) => { if (!newKeys.has(key(f))) out.lost.push(i); });
     newDoc.features.forEach((f, i) => { if (!oldKeys.has(key(f))) out.gained.push(i); });
     const lp = (doc, f) => doc.polities[f.properties.k]?.l;
@@ -623,6 +679,7 @@ export class HistoryMap extends EventTarget {
       if (!own) dMax = Math.max(dMax, d);
     }
     for (const i of out.lost) {
+      yield;
       const f = oldDoc.features[i];
       const l = lp(oldDoc, f);
       const gt = l && !many ? ownerAt(l[0], l[1]) : null;
@@ -645,6 +702,7 @@ export class HistoryMap extends EventTarget {
     if (!many) {
       const olds = oldDoc.features.filter((f) => f.properties.u !== 1);
       for (const i of out.gained) {
+        yield;
         const f = newDoc.features[i];
         const l = lp(newDoc, f);
         if (!l) continue;
@@ -850,14 +908,32 @@ export class HistoryMap extends EventTarget {
   /** What the change from one prepared map to the next takes from whom: {to, d (the diff), dir: Map(old feature
    *  index -> {u}), items: the largest pieces taken, [{i, u, geom, B (where the taker's line of advance enters
    *  the piece), l, c, c2, ce (the taker's colours)}]}. Remembered per pair of maps. */
-  advanceList(oldDoc, newDoc) {
+  advanceList(oldDoc, newDoc) { return runSync(this._advSteps(oldDoc, newDoc)); }
+
+  /** Work a change out ahead of showing it, in slices with frames drawn in between: what changes hands, who takes
+   *  what, and the pieces of its sweep. show(), sweepPx() and setAdvance() then find it done. Travel calls this
+   *  for each map it loads (js/travel.js), the preview for the next change (main.js updateAdvance). */
+  async prepareChange(oldDoc, newDoc, { sweep = true } = {}) {
+    if (!oldDoc || !newDoc || oldDoc === newDoc) return null;
+    const al = await runSliced(this._advSteps(oldDoc, newDoc));
+    if (sweep && al?.items.length && !al.sw) await runSliced(this._sweepSteps(al));
+    return al;
+  }
+
+  /** The map shown (the old map of the next change). */
+  shownDoc() { return this._docs?.[this.active] || null; }
+
+  *_advSteps(oldDoc, newDoc) {
     if (!oldDoc || !newDoc || oldDoc === newDoc) return null;
     // (a stored map can be loaded as a new object each time: the pair is known by what it holds)
     const key = docKey(oldDoc) + '>' + docKey(newDoc);
     const known = ADV.get(key);
     if (known) return known;
-    const d = this.diff(oldDoc, newDoc);
-    const items = d.adv.map((v) => {
+    const d = yield* this._diffSteps(oldDoc, newDoc);
+    yield;
+    const items = [];
+    for (const v of d.adv) {
+      yield;
       const f = oldDoc.features[v.i], nf = newDoc.features[v.gi].properties;
       const test = testOf(f.geometry);
       let B = v.l;
@@ -868,8 +944,9 @@ export class HistoryMap extends EventTarget {
       // the arrow in a deep shade of the taker's colour (a light one at night)
       let ac = nf.ce;
       try { const [L, C, H] = hexToLch(nf.c); ac = lchToHex(this.dark ? [Math.max(L, 0.74) + 0.06, Math.min(0.2, C * 0.95), H] : [Math.min(L, 0.56) - 0.1, Math.min(0.2, C * 1.15), H]); } catch { /* keep the edge colour */ }
-      return { ...v, geom: f.geometry, B, area: oldDoc.polities[f.properties.k]?.a || 0, c: nf.c, c2: nf.c2, ce: ac, oc: f.properties.c, oc2: f.properties.c2 };
-    }).sort((a, b) => b.area - a.area);
+      items.push({ ...v, geom: f.geometry, B, area: oldDoc.polities[f.properties.k]?.a || 0, c: nf.c, c2: nf.c2, ce: ac, oc: f.properties.c, oc2: f.properties.c2 });
+    }
+    items.sort((a, b) => b.area - a.area);
     // a piece that lies on a larger piece of this list (sketch maps can overlap) is not swept separately; and
     // where two arrows would start close together pointing the same way, only the larger piece's is drawn
     const items0 = items.splice(0);
@@ -881,6 +958,7 @@ export class HistoryMap extends EventTarget {
     }
     // the taker's own land on the old map near each piece (its border with the piece is overrun as it advances)
     for (const v of items) {
+      yield;
       const bb = bbOf(v.geom);
       if (!bb || v.pk == null) continue;
       const polys = [];
@@ -893,6 +971,8 @@ export class HistoryMap extends EventTarget {
       if (polys.length) v.tk = { type: 'MultiPolygon', coordinates: polys };
     }
     const out = { fromKey: docKey(oldDoc), key, d, items, dir: new Map(d.adv.map((v) => [v.i, v])) };
+    // (worked out meanwhile by another call: that one is kept, its features may be on the map already)
+    if (ADV.has(key)) return ADV.get(key);
     if (ADV.size > 6) ADV.delete(ADV.keys().next().value);
     ADV.set(key, out);
     return out;
@@ -901,12 +981,19 @@ export class HistoryMap extends EventTarget {
   /** The features of a change's advance, built once per change (js/advance.js sweepParts): {fs (for 'sw'), ar
    *  (for 'arr'), pieces: [{i (old feature), band: [[ids] per slice], front: [id | null], arrows: [id | null],
    *  lo, hi, minTip, maxTip}]}. */
-  _sweepOf(al) {
+  _sweepOf(al) { return al.sw || runSync(this._sweepSteps(al)); }
+
+  *_sweepSteps(al) {
     if (al.sw) return al.sw;
     const fs = [], ar = [], pieces = [];
     let id = 0, aid = 0;
     for (const v of al.items) {
-      const parts = sweepParts(v.geom, v.u, N_SL, areaIndex(v.geom), v.tk ? areaIndex(v.tk) : () => false);
+      yield;
+      const inside = areaIndex(v.geom);
+      yield;
+      const tk = v.tk ? areaIndex(v.tk) : () => false;
+      yield;
+      const parts = yield* sweepSteps(v.geom, v.u, N_SL, inside, tk);
       if (!parts.slices.some(Boolean)) continue;
       const pc = { i: v.i, band: [], front: [], arrows: [], lo: parts.lo, hi: parts.hi };
       const add = (geometry, properties) => { fs.push({ type: 'Feature', id, geometry, properties }); return id++; };
@@ -934,7 +1021,8 @@ export class HistoryMap extends EventTarget {
       }
       pieces.push(pc);
     }
-    al.sw = { fs, ar, pieces };
+    // (done meanwhile by another call: that one is kept, its ids may be on the map already)
+    al.sw ||= { fs, ar, pieces };
     return al.sw;
   }
 
@@ -1407,8 +1495,9 @@ export class HistoryMap extends EventTarget {
 
   /** War on the map: markers [{id, kind: 'battle'|'war', lo, la, label, minor}] and the polity indices (of the
    *  shown map) where shown battles were fought. Markers are buttons (a click opens the event). */
-  setWar({ markers = [], groups = [] } = {}) {
+  setWar({ markers = [], groups = [], doc = null } = {}) {
     this._warGroups = groups;
+    this._warFor = doc || this._docs?.[this.active];
     const m = this.map;
     this._wm ||= new Map();
     const keep = new Set();
@@ -1479,33 +1568,49 @@ export class HistoryMap extends EventTarget {
     const m = this.map;
     if (!m.getLayer('war-edge')) return;
     const gs = this._warOn === false ? [] : this._warGroups || [];
-    for (const id of ['war-glow', 'war-edge']) {
-      const lay = m.getLayer(id);
-      const paint = {};
-      for (const p of ['line-color', 'line-width', 'line-blur', 'line-opacity', 'line-dasharray']) { const v = m.getPaintProperty(id, p); if (v !== undefined) paint[p] = v; }
-      if (lay.source !== 't' + this.active) {
-        m.removeLayer(id);
-        m.addLayer({ id, type: 'line', source: 't' + this.active, layout: { 'line-join': 'round' }, paint: { ...paint, 'line-opacity-transition': { duration: 800 } } }, 'occ');
-      }
-      m.setFilter(id, gs.length ? ['in', ['get', 'k'], ['literal', gs]] : NONE);
-      m.setLayoutProperty(id, 'visibility', gs.length ? 'visible' : 'none');
+    // (the groups are polities of the map they were worked out for, drawn from that map: on another map the same
+    // numbers mean other land)
+    const doc = this._warFor;
+    const ok = gs.length && doc;
+    const key = ok ? docKey(doc) + '|' + gs.join(',') : '';
+    if (key !== this._warKey) {
+      this._warKey = key;
+      const set = new Set(gs);
+      this._feats('warland', ok ? doc.features.filter((f) => f.properties.u !== 1 && set.has(f.properties.k)).map((f) => ({ type: 'Feature', geometry: f.geometry, properties: {} })) : []);
     }
+    for (const id of ['war-glow', 'war-edge']) m.setLayoutProperty(id, 'visibility', gs.length ? 'visible' : 'none');
     // the red glow is steady: a pulse kept the whole map redrawing every frame while nothing changed
     clearInterval(this._pulse);
     this._pulse = null;
     m.setPaintProperty('war-glow', 'line-opacity', 0.25);
   }
 
-  selectPolity(k) { this.selK = k; this.selG = null; this._sel(); }
-  selectGroup(g) { this.selG = g; this.selK = null; this._sel(); }
+  /** The selected polity k (or group g) of the map `doc` (by default the map shown), outlined. */
+  selectPolity(k, doc = null) { this.selK = k; this.selG = null; this._selFor = doc; this._sel(); }
+  selectGroup(g, doc = null) { this.selG = g; this.selK = null; this._selFor = doc; this._sel(); }
 
   _sel() {
     const m = this.map;
     if (!m.getLayer('sel')) return;
-    m.removeLayer('sel');
-    m.addLayer({ id: 'sel', type: 'line', source: 't' + this.active, layout: { 'line-join': 'round' },
-      filter: this.selG != null ? ['==', ['get', 'g'], this.selG] : ['==', ['get', 'k'], this.selK == null ? -99 : this.selK],
-      paint: { 'line-color': this.c.sel, 'line-width': this.selG != null ? 2 : 2.8 } }, 'occ');   // below the sea: the coast stays the coastline
+    const doc = this._selFor || this._docs?.[this.active], g = this.selG, k = this.selK;
+    const key = doc && (g != null || k != null) ? `${docKey(doc)}|${g}|${k}` : '';
+    if (key === this._selKey) return;
+    this._selKey = key;
+    m.setPaintProperty('sel', 'line-width', g != null ? 2 : 2.8);
+    this._feats('selland', key ? doc.features.filter((f) => f.properties.k >= 0 && (g != null ? f.properties.g === g : f.properties.k === k))
+      .map((f) => ({ type: 'Feature', geometry: f.geometry, properties: {} })) : []);
+  }
+
+  /** setFeatures (large collections through the worker's own file) one at a time per source: a call made while
+   *  another runs replaces any call still waiting. */
+  _feats(id, features) {
+    const st = ((this._fq ||= {})[id] ||= { busy: false, next: null });
+    if (st.busy) { st.next = features; return; }
+    st.busy = true;
+    setFeatures(this.map.getSource(id), features).catch(() => {}).finally(() => {
+      st.busy = false;
+      if (st.next) { const f = st.next; st.next = null; this._feats(id, f); } else this.map.triggerRepaint();
+    });
   }
 
   /** Occupied territories: features with {by, c (occupier colour)}; drawn hatched. */
@@ -1522,6 +1627,7 @@ export class HistoryMap extends EventTarget {
 
   setUS(fc) {
     this._usFC = fc;
+    this._usSteps = null;
     this.map.getSource('us').setData(fc || EMPTY);
     this.map.getSource('us-lbl').setData({ type: 'FeatureCollection', features: (fc?.features || []).filter((f) => f.properties.l).map((f) => ({
       type: 'Feature', geometry: { type: 'Point', coordinates: f.properties.l }, properties: { n: f.properties.n, s: f.properties.s, e: f.properties.e, id: f.properties.id },
@@ -1562,13 +1668,18 @@ export class HistoryMap extends EventTarget {
    *  date fade in over those of the old one (a territory organized or admitted grows in instead of popping). */
   setUSDate(d, selId = null, { dur = 0 } = {}) {
     const m = this.map;
+    // a date on which the same states and territories are drawn as on the date shown changes nothing: the filters
+    // stay (a changed filter makes MapLibre cut the whole layer again, which played every year from 1783 to 2000)
+    const filled = this._usFill && !this._usFill.startsWith('null');
+    const look = `${selId}|${filled}|${!!this._usFlagHide}`;
+    if (d != null && this.usDate != null && this._usFC && look === this._usLook && sameStep(this._usSteps ||= dateSteps(this._usFC), d, this.usDate)) { this.usDate = d; return; }
+    this._usLook = look;
     const at = (x) => (x == null ? NONE : ['all', ['<=', ['get', 's'], x], ['>=', ['get', 'e'], x]]);
     const f = at(d);
     const vis = (x) => (x == null ? NONE : ['all', at(x), ['!=', ['get', 't'], 'Other']]);
     const prev = this.usDate;
     for (const l of ['us-fill', 'us-line', 'us-label']) m.setFilter(l, f);
     const op = (l, v, du = 0, delay = 0) => { m.setPaintProperty(l, 'fill-opacity-transition', { duration: du, delay }); m.setPaintProperty(l, 'fill-opacity', v); };
-    const filled = this._usFill && !this._usFill.startsWith('null');
     clearTimeout(this._usT);
     // the new date at once; states and territories that are new on it get an outline that eases in and out
     m.setFilter('us-vis', vis(d));
@@ -1595,11 +1706,17 @@ export class HistoryMap extends EventTarget {
 
   /** Colonial counties on a date (yyyymmdd), coloured by colony; null hides them. */
   setColonies(fc, d, labels, selSt = null) {
-    if (fc && !this._colSet) { this.map.getSource('col').setData(fc); this._colSet = true; }
-    const f = d == null ? NONE : ['all', ['<=', ['get', 's'], d], ['>=', ['get', 'e'], d]];
-    this.map.setFilter('col-fill', f);
-    this.map.setFilter('col-sel', d == null || !selSt ? NONE : ['all', f, ['==', ['get', 'st'], selSt]]);
-    this.map.getSource('col-lbl').setData(labels || EMPTY);
+    if (fc && !this._colSet) { this.map.getSource('col').setData(fc); this._colSet = true; this._colFC = fc; this._colSteps = null; }
+    // (the same counties as on the date shown: the filters stay, see setUSDate)
+    const same = d != null && this._colDate != null && this._colFC && selSt === this._colSel && sameStep(this._colSteps ||= dateSteps(this._colFC), d, this._colDate);
+    if (!same) {
+      const f = d == null ? NONE : ['all', ['<=', ['get', 's'], d], ['>=', ['get', 'e'], d]];
+      this.map.setFilter('col-fill', f);
+      this.map.setFilter('col-sel', d == null || !selSt ? NONE : ['all', f, ['==', ['get', 'st'], selSt]]);
+      this._colDate = d; this._colSel = selSt;
+    }
+    const lk = JSON.stringify(labels?.features || []);
+    if (lk !== this._colLbl) { this._colLbl = lk; this.map.getSource('col-lbl').setData(labels || EMPTY); }
   }
 
   /** The names of the map shown again, after their properties changed (main.js addPartChips). */
@@ -1717,6 +1834,15 @@ const N_SL = 28;             // a piece of land taken is swept across in this ma
 const K_AR = 48;             // lengths of each arrow (it grows with the front, a step every frame or two)
 const easeInOutSine = (u) => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
 const easeOutCubic = (u) => 1 - (1 - Math.max(0, Math.min(1, u))) ** 3;
+// The dates (yyyymmdd) at which features with properties s and e (first and last day) come and go: two dates
+// between the same two of them show the same features.
+function dateSteps(fc) {
+  const b = new Set();
+  for (const f of fc?.features || []) { const p = f.properties; if (p.s != null) b.add(p.s); if (p.e != null) b.add(p.e + 1); }
+  return Float64Array.from(b).sort();
+}
+const stepOf = (steps, d) => { let lo = 0, hi = steps.length; while (lo < hi) { const mid = (lo + hi) >> 1; if (steps[mid] <= d) lo = mid + 1; else hi = mid; } return lo; };
+const sameStep = (steps, a, b) => stepOf(steps, a) === stepOf(steps, b);
 const GK = new WeakMap();
 /** A cheap fingerprint of an outline (point count and coordinate sums), cached per geometry object. */
 function gk(g) {

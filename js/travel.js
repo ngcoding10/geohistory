@@ -155,6 +155,12 @@ export class Travel {
       st.key = `${st.doc?.key ?? st.snap?.y}#${st.sig}`;
       if (st.key === this._key) { st.skip = true; return st; }
       st.id = await this.map.stage(st.doc);
+      // what changes, worked out in slices while frames go on, so that the change starts at once when it is shown
+      // (its sweep only where the change may last long enough to sweep: not at the fastest speed)
+      if (this.map.prepareChange && !reducedMotion()) {
+        const sweep = !(this.mode === 'play' && this.speed > 20);
+        await this.map.prepareChange(prevDoc || this.map.shownDoc?.(), st.doc, { sweep }).catch((e) => console.warn('prepare', e));
+      }
       this.stats.stages.push(Math.round(performance.now() - t0));
       return st;
     })();

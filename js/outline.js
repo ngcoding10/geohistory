@@ -63,11 +63,16 @@ export const buildOutlines = (doc) => runSync(outlineSteps(doc));
 /** The same as buildOutlines, as a generator that yields after each piece (js/steps.js). */
 export function* outlineSteps(doc) {
   const pieces = [];
+  let work = 0;
   for (let fi = 0; fi < doc.features.length; fi++) {
     const p = doc.features[fi].properties;
     if (p.u === 1 || !(p.k >= 0)) continue;
-    for (const poly of polysOf(doc.features[fi].geometry)) if (poly[0]?.length > 3) pieces.push(indexPiece(poly, fi, p.k, p.g));
-    if (fi % 16 === 15) yield;
+    for (const poly of polysOf(doc.features[fi].geometry)) {
+      if (!(poly[0]?.length > 3)) continue;
+      pieces.push(indexPiece(poly, fi, p.k, p.g));
+      for (const r of poly) work += r.length;
+      if (work > 12000) { work = 0; yield; }
+    }
   }
   const grid = new Map();
   const cellKey = (cx, cy) => cx * 1000 + cy;
@@ -149,7 +154,7 @@ export function* outlineSteps(doc) {
         const left = (ri === 0) === (sa > 0);
         const cls = [];
         for (let i = 0; i < ring.length - 1; i++) {
-          if (i % 1500 === 1499) yield;
+          if (i % 500 === 499) yield;
           const a = ring[i], b = ring[i + 1];
           const mxp = (a[0] + b[0]) / 2, myp = (a[1] + b[1]) / 2;
           const cos = Math.max(0.05, Math.cos((myp * Math.PI) / 180));

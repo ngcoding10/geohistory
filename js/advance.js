@@ -5,6 +5,8 @@
 // (one is shown at a time, growing with the front). All of it is computed once per change, so the animation itself
 // only switches feature states. Work is done in a flat Mercator plane in degrees (x = longitude, y = Mercator
 // latitude), which is what the map shows.
+import { runSync } from './steps.js';
+
 const R2D = 180 / Math.PI;
 export const mercY = (lat) => R2D * Math.log(Math.tan(Math.PI / 4 + (Math.max(-84, Math.min(84, lat)) * Math.PI) / 360));
 export const unmercY = (y) => 2 * R2D * Math.atan(Math.exp(y / R2D)) - 90;
@@ -118,13 +120,20 @@ const EPS = [0.03, 0.1];   // degrees: how far outside an edge to look for the t
  *    keep:   [geometry | null] }          the rest of its outline in band j (other states, the sea).
  *  `inside`: (lon, lat) -> boolean on the piece itself; `taker`: (lon, lat) -> boolean on the taker's land after
  *  the change (which includes the piece). */
-export function sweepParts(geom, u, n, inside, taker) {
+export const sweepParts = (geom, u, n, inside, taker) => runSync(sweepSteps(geom, u, n, inside, taker));
+
+/** sweepParts as a generator that yields now and then (js/steps.js), for working a change out in slices. */
+export function* sweepSteps(geom, u, n, inside, taker) {
   const { lo, hi } = extent(geom, u);
   const out = { lo, hi, slices: [], fronts: [], take: [], keep: [] };
   if (!(hi > lo)) return out;
   const d = (hi - lo) / n;
   const at = (j) => lo + d * j;            // the start of band j
-  for (let j = 0; j < n; j++) out.slices.push(slice(geom, u, j ? at(j) : lo - 1, j < n - 1 ? at(j + 1) : hi + 1));
+  for (let j = 0; j < n; j++) {
+    out.slices.push(slice(geom, u, j ? at(j) : lo - 1, j < n - 1 ? at(j + 1) : hi + 1));
+    if (j % 4 === 3) yield;
+  }
+  yield;
   // the fronts: the edges of each slice that lie on its far cut and inside the piece (Sutherland-Hodgman joins the
   // parts of a concave piece with zero-width bridges along the cut; those lie outside it and are left out)
   for (let j = 0; j < n - 1; j++) {
@@ -145,6 +154,7 @@ export function sweepParts(geom, u, n, inside, taker) {
   const take = Array.from({ length: n }, () => []), keep = Array.from({ length: n }, () => []);
   const band = (s) => Math.max(0, Math.min(n - 1, Math.floor((s - lo) / d)));
   for (const poly of polysOf(geom)) {
+    yield;
     poly.forEach((ring, ri) => {
       let sa = 0;
       for (let i = 0; i < ring.length - 1; i++) sa += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];

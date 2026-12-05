@@ -646,7 +646,7 @@ async function waitEvents(page) {
       const mk = document.querySelector('.warwrap:not(.minor) .warmk');
       return {
         casing: ids.filter((id) => /^(fcase|glow)/.test(id)),
-        bord: [m.getPaintProperty('bord' + sid, 'line-color'), JSON.stringify(m.getPaintProperty('bord' + sid, 'line-opacity')).includes('"pa"'), m.getLayoutProperty('bord' + sid, 'line-join')],
+        bord: [m.getPaintProperty('bord' + sid, 'line-color'), JSON.stringify(m.getPaintProperty('bord' + sid, 'line-width')).includes('"pa"'), m.getLayoutProperty('bord' + sid, 'line-join')],
         old: ids.filter((id) => /^(fline|line\d)/.test(id)),
         halo: lbl.map((l) => m.getPaintProperty(l, 'text-halo-width')),
         color: [...new Set(lbl.map((l) => JSON.stringify(m.getPaintProperty(l, 'text-color'))))],
@@ -1118,7 +1118,16 @@ async function waitEvents(page) {
           inner: [m.getLayer('inner' + M.active).minzoom, m.getPaintProperty('inner' + M.active, 'line-color')], uline: m.getPaintProperty('uline' + M.active, 'line-color'), udash: m.getPaintProperty('uline' + M.active, 'line-dasharray') };
       });
       const w0 = lines.flag.w[0];
-      ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.leave === w0 && !/"get"/.test(w0) && lines.flag.op === lines.plain.op && lines.old.length === 0
+      // one width per zoom, the leaving land's: the only rule by feature leaves out the outlines of specks (width 0)
+      const oneWidth = (() => {
+        try {
+          const e = JSON.parse(w0), lv = JSON.parse(lines.leave), st = lv.slice(3);
+          const at = (z) => { if (z <= st[0]) return st[1]; for (let i = 2; i < st.length; i += 2) if (z <= st[i]) return st[i - 1] + ((st[i + 1] - st[i - 1]) * (z - st[i - 2])) / (st[i] - st[i - 2]); return st[st.length - 1]; };
+          const stops = e.slice(3);
+          return e[0] === 'interpolate' && stops.length > 8 && stops.every((v, i) => i % 2 === 0 || (Array.isArray(v) && v[0] === 'case' && JSON.stringify(v[1]).includes('"pa"') && v[2] === 0 && Math.abs(v[3] - at(stops[i - 1])) < 0.01));
+        } catch { return false; }
+      })();
+      ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
         && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line|sw-keep|sw-edge|sw-front|arr-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
