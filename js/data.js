@@ -153,7 +153,8 @@ async function loadCsYear(y, src) {
     const pol = { n, p, a: sh.a, l: sh.l, bb: sh.bb, pr: 3 };
     if (clio) pol.clio = [sh.s, sh.e];
     if (sh.o) { pol.o = sh.o; pol.ohm = sh.ohm; }   // an OpenHistoricalMap outline the sources lack (tools/curated/ohm_patches.json)
-    else {
+    else if (!clio) {
+      // CShapes dates its shapes by day (yyyymmdd); a Cliopatria shape's years are in pol.clio
       pol.dated = [sh.s, sh.e];
       if (extra) pol.cur = 1;
     }
