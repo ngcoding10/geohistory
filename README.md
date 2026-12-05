@@ -45,8 +45,11 @@ home-screen web apps) pick up a deploy. Add `?debug=1` to the address to see how
 (`?fill=pattern` forces the tiled-flag fallback).
 The map label glyphs in `fonts/Atlas Sans */` are not part of that run: `tools/make_glyphs.cjs` draws them
 from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small atlas of today's flags
-(`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py`, then
-`tools/build_version.py`.
+(`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py`. The site loads the flags
+as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` from `data/flags/b/*.png` and
+`data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
+`tools/context/writeup_patch.py` (no Wikipedia dump needed). The era and region pages (`pages/`, see "Era and
+region pages") are made by `tools/build_pages.cjs`.
 
 Curated text lives in `tools/curated/`: period supplements (`events/*.json`), decade summaries, state
 descriptions, dated border changes and a few hand corrections. Every entry names the Wikipedia article it
@@ -264,6 +267,29 @@ about half of the snapshot). Measured in headless Chromium on a local server (bo
 before the first map: 1776 6.37 to 4.39 MB, 1942 7.41 to 5.71 MB, 300 BC 5.47 to 3.66 MB. Round 9 (flags; measured up to the first map with its badges, a slightly later point):
 1776 4.08 to 4.33 MB, 1942 5.53 to 5.79 MB, 300 BC 3.53 to 3.68 MB: the fill colours (36 KB), the flag index (80 KB,
 28 KB compressed) and one era's badge sheet (17 to 251 KB). The panel's larger flag (about 10 KB) loads on click.
+Round 17 (after a Lighthouse report of a main thread that never went idle): the map no longer redraws at rest
+(the war glow's pulse kept it drawing every frame); the US states (1 MB), today's countries (373 KB) and the
+preview of the next change load once the page is idle, and the panel no longer waits for the US layer; flags load
+as WebP (the flags of the time 2.2 MB in all instead of 6.2 MB, today's flags 95 KB instead of 225 KB, only the
+ones shown are loaded); MapLibre loads deferred and the app's modules are preloaded; on phones the map credits
+start folded (their unfolded text was redrawn as each source loaded and counted as the page's largest paint). No
+text is under 12 px, war markers have 24 px targets and never overlap, and accessible names match the labels.
+
+## Era and region pages
+
+`pages/` holds static pages for search engines and readers who want the map in words: the world, Europe, the
+Middle East and North Africa, Africa, Asia and the Americas in 20 famous years from AD 1 to 2000
+(`pages/europe-1500.html`), with an index (`pages/index.html`, also the "Eras" link of the top bar and the year
+panel's "region by region" line). `tools/build_pages.cjs` makes them with the site itself (headless Chromium on a
+local server): for each year and region it draws the map (1200 by 750, and a close-up of the largest state that has
+a flag), and takes the states drawn there from the map's own data. The text is put together only from the site's
+data: the largest states by the area the map draws for them, with the flag they flew that year, the country most of
+their land is in today, and the curated description (`data/polities.json`) or else Wikidata's; the year's events in
+the region (births, deaths and foundings only to fill up; wars under way); and the decade's or century's curated
+summary. Every page links into the live map (`?at=lon,lat,zoom` opens a view) and to the next and previous years,
+and names its sources. There is room for one or two ads per page (`<div class="ad-slot">`, shown only with
+`<body class="ads">`); no ad code is included. Pictures already made are kept unless `--force`; the text is always
+made again. The pages and their pictures (about 15 MB of WebP) are listed in `sitemap.xml`.
 
 ## Empires and their parts
 
