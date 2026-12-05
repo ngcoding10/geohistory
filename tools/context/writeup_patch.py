@@ -5,7 +5,8 @@ event's block held for it (an excerpt or nothing), in the same record format as 
 Blocks that do not change stay byte-identical. Updates data/writeups/index.json (counts and sizes).
 
 Entries listed in tools/curated/writeups/held.json are left out (kept back until the reason given there is dealt
-with); an entry already in the data stays as it is.
+with), and a hand-written record already in the data for a held id is taken out (the event then shows no write-up
+until it is released).
 
 Usage: python3 tools/context/writeup_patch.py [--check]   (--check: report what would change, write nothing)
 """
@@ -36,15 +37,21 @@ def main(check=False):
     blocks = read_json(os.path.join(DATA, 'events', 'index.json'))['blocks']
     idx = read_json(os.path.join(DEST, 'index.json')) if os.path.exists(os.path.join(DEST, 'index.json')) else {}
     changed, added, mismatch = [], 0, []
+    removed = 0
     for b in blocks:
         events = read_json(os.path.join(DATA, 'events', b['f']))['events']
         mine = {e['i']: e for e in events if e['i'] in t1}
-        if not mine:
+        pulled = [e['i'] for e in events if e['i'] in held]
+        if not mine and not pulled:
             continue
         name = b['f'].replace('.json', '.json.gz')
         path = os.path.join(DEST, name)
         out = json.loads(gzip.decompress(open(path, 'rb').read())) if os.path.exists(path) else {}
         before = json.dumps(out, ensure_ascii=False, separators=(',', ':'))
+        for i in pulled:
+            if out.get(i, {}).get('k') == 1:
+                del out[i]
+                removed += 1
         for i, e in mine.items():
             w = t1[i]
             if w['y'] != e['y']:
@@ -69,7 +76,7 @@ def main(check=False):
         cnt = os.path.join(DEST, 'count.json')
         if not os.path.exists(cnt) or read_json(cnt).get('t1') != len(t1):
             write_json(cnt, {'t1': len(t1)})
-    print(f'write-ups: {len(t1)} hand-written ({len(held)} held back), {added} newly put in, {len(changed)} block(s) {"would change" if check else "changed"}'
+    print(f'write-ups: {len(t1)} hand-written ({len(held)} held back, {removed} of them taken out of the data), {added} newly put in, {len(changed)} block(s) {"would change" if check else "changed"}'
           + (f'; left out (year differs from the event record): {", ".join(mismatch)}' if mismatch else ''))
 
 
