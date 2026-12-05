@@ -546,6 +546,25 @@ async function waitEvents(page) {
     ok(advRun.strips >= 60 && advRun.fronts >= 30 && advRun.arrows >= 3 && advRun.mode === 'run' && advRun.P.some((x) => x > 0.21) && adv1.y === 1940 && adv1.arrows === 0,
       `1940: the land taken is swept across from the taker's side, a border line moving with the front, the arrows growing with it (${advRun.strips} slices, ${advRun.fronts} front lines, ${advRun.arrows} arrows while it runs, fronts at ${(advRun.P || []).map((x) => x.toFixed(2)).join(', ')}; ${adv1.arrows} arrows left afterwards)`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; window.__geo.travel.full = false; });
+    // playing at Normal speed (a year: 200 ms) a change the eye can follow gets the time its sweep needs
+    await page.goto(BASE + '?y=1938&v=flat&at=22,52,3.3');
+    await waitH1(page, 'The world in 1938');
+    await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc, null, { timeout: 60000 });
+    await page.evaluate(() => {
+      const M = window.__geo.map, o = M.show.bind(M);
+      window.__geo.travel.full = true;
+      window.__held = [];
+      M.show = (id, doc, opts) => { window.__held.push({ px: Math.round(M.sweepPx(doc)), dur: opts?.dur }); return o(id, doc, opts); };
+    });
+    await page.selectOption('#speedSel', '5');
+    await page.click('#playBtn');
+    await page.waitForFunction(() => window.__geo.state.year >= 1941, null, { timeout: 240000 }).catch(() => {});
+    await page.click('#playBtn');
+    await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 60000 }).catch(() => {});
+    const hd = await page.evaluate(() => ({ log: window.__held, held: window.__geo.travel.stats.held }));
+    ok(hd.held >= 1 && hd.log.some((e) => e.px >= 40 && e.dur === 640) && hd.log.filter((e) => e.px < 40).every((e) => e.dur !== 640),
+      `playing at Normal speed, a change with land taken that is drawn large (the Baltic states in 1940) gets ${Math.max(...hd.log.map((e) => e.dur))} ms for its sweep; the others keep the pace (${hd.log.map((e) => `${e.px} px: ${e.dur} ms`).join(', ')})`);
+    await page.evaluate(() => { window.__geo.travel.full = false; });
     await page.goto(BASE + '?y=1938&v=flat');
     await waitH1(page, 'The world in 1938');
     await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc, null, { timeout: 60000 });

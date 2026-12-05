@@ -13,6 +13,11 @@ const astro = (y) => (y < 0 ? y + 1 : y);
 const hist = (a) => (a <= 0 ? a - 1 : a);
 export const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const SPEEDS = [2, 5, 20, 60];   // years per second: slow, normal, fast, fastest
+// While playing at Normal or Fast speed a year lasts 200 or 50 ms, too short for a sweep (js/map.js show() sweeps
+// changes of 300 ms or more). A change in which a state takes land drawn at least SEEN px across gets this long
+// instead, and the year waits meanwhile; smaller changes, and every change at Fastest, keep the pace.
+const HOLD = { 5: 640, 20: 340 };
+const SEEN = 40;
 
 export class Travel {
   /** stopsBetween(a, b): the years between a (exclusive) and b (inclusive) in which the map may change, in
@@ -28,7 +33,7 @@ export class Travel {
     this.slowRuns = 0;
     this.fastRuns = 0;
     this.recoveries = 0;
-    this.stats = { transitions: 0, frames: [], skipped: 0, coarse: 0, stages: [] };
+    this.stats = { transitions: 0, frames: [], skipped: 0, coarse: 0, held: 0, stages: [] };
   }
 
   get running() { return this._running || this.mode != null; }
@@ -194,7 +199,13 @@ export class Travel {
         if (this.mode === 'play') await this._clockAt(stop);
         if (this._silent || this.mode == null) { this.map.release(st.id); break; }
         const remaining = this.mode === 'to' ? this.stopsBetween(stop, this.target).length + 1 : 1;
-        const dur = this._duration(stop, remaining);
+        let dur = this._duration(stop, remaining);
+        // a change the eye can follow gets the time its sweep needs (HOLD, above)
+        const hold = this.mode === 'play' && !this._degraded() && dur > 0 ? (HOLD[this.speed] || 0) * this.durScale : 0;
+        if (dur < hold && (this.map.sweepPx?.(st.doc) || 0) >= SEEN) {
+          dur = Math.round(hold);
+          this.stats.held++;
+        }
         const shown = this.map.show(st.id, st.doc, { dur, lite: this._degraded() });
         this.cur = stop;
         this._key = st.key;

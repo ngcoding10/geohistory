@@ -1063,6 +1063,26 @@ export class HistoryMap extends EventTarget {
     this._swLoad(al).then(go);
   }
 
+  /** For play (js/travel.js): how large the largest piece of land that a state takes on the change from the map
+   *  shown to `doc` is drawn now, in pixels (the shorter side of its box; 0 when no state takes land on screen).
+   *  A change that can be seen gets the time its sweep needs. */
+  sweepPx(doc) {
+    const old = this._docs?.[this.active];
+    const al = old && doc && old !== doc ? this.advanceList(old, doc) : null;
+    if (!al?.items.length) return 0;
+    const m = this.map, cv = m.getCanvas(), W = cv.clientWidth, H = cv.clientHeight;
+    let best = 0;
+    for (const v of al.items) {
+      const bb = bbOf(v.geom);
+      if (!bb) continue;
+      const c = m.project([(bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2]);
+      if (!(c.x >= 0 && c.y >= 0 && c.x <= W && c.y <= H)) continue;   // not on screen
+      const a = m.project([bb[0], bb[1]]), b = m.project([bb[2], bb[3]]);
+      best = Math.max(best, Math.min(Math.abs(b.x - a.x), Math.abs(b.y - a.y)));
+    }
+    return best;
+  }
+
   /** For the checks: the advance on screen, {key, target, mode, pieces: [old feature index]}, or null. */
   advanceState() {
     const st = this._sw;

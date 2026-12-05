@@ -68,7 +68,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (225 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (226 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -125,8 +125,11 @@ two arrows starting at nearly the same place the same way only the larger piece'
 changes eases away in one. Limits: a shape is given to the one state that holds its middle afterwards, so land
 split between two takers shows one arrow; the border sources give the recognised borders on 1 July, so a conquest
 they do not record is not announced (Italy's conquest of Ethiopia in 1936 is one); a part joining an empire it
-already belonged to in all but name can get an arrow. Changes one year apart while playing at Normal speed or
-faster are too short to sweep and switch with a short fade.
+already belonged to in all but name can get an arrow. While playing, a year lasts 200 ms at Normal speed and 50 ms
+at Fast, too short for a sweep: a change in which a state takes land drawn at least 40 pixels across (the shorter
+side of its box, at the zoom shown) gets 640 ms (at Fast 340 ms) and the year waits meanwhile (`js/travel.js`
+`HOLD`, `js/map.js` `sweepPx()`); other changes one year apart switch with a short fade, and at Fastest nothing
+waits.
 
 **Round 18: nothing else runs in one long piece while a change is on screen.** The next map is loaded and prepared
 while the current change is still sweeping, and that work used to stall the animation: preparing a map took one
