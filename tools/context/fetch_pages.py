@@ -11,8 +11,9 @@ Before any page is fetched, the site's robots.txt is read (cached in tools/cache
 A missing robots.txt (404/410) allows everything.
 
 Requests use one honest generic User-Agent, one at a time, at least --delay seconds apart (default 12) per site, also
-across processes and git worktrees (a lock file per site in ~/.cache/geohistory/fetch/), and wait on 429/503
-(Retry-After or 90 s, doubling, at most 3 tries). 401/403 and bot checks are never retried.
+across processes and git worktrees (a lock file per site in ~/.cache/geohistory/fetch/). After a 429 or 503 every
+process leaves that site alone for the Retry-After time or 90 s, whichever is longer, doubling up to 15 minutes, and
+the request is tried again (at most 6 tries). 401/403 and bot checks are never retried.
 
 Usage:
   python3 tools/context/fetch_pages.py --check URL [URL ...]      print the verdict for each URL, fetch no page
@@ -48,21 +49,39 @@ ROBOTS_MAX_AGE = 7 * 86400
 
 
 def _space(host, delay):
-    """Wait until at least `delay` seconds have passed since the last request to this host by any process."""
+    """Wait until at least `delay` seconds have passed since the last request to this host by any process, and
+    until any cool-down set after a 429 or 503 (_cool) is over."""
     os.makedirs(SHARED, exist_ok=True)
     with open(os.path.join(SHARED, host + '.lock'), 'a+') as f:
         fcntl.flock(f, fcntl.LOCK_EX)
         f.seek(0)
         try:
-            last = float(f.read().strip() or 0)
+            last, until = (list(map(float, f.read().split())) + [0.0, 0.0])[:2]
         except ValueError:
-            last = 0.0
-        gap = time.time() - last
-        if gap < delay:
-            time.sleep(delay - gap)
+            last, until = 0.0, 0.0
+        wait = max(last + delay, until) - time.time()
+        if wait > 0:
+            time.sleep(wait)
         f.seek(0)
         f.truncate()
-        f.write(str(time.time()))
+        f.write(f'{time.time()} {until}')
+        f.flush()
+        fcntl.flock(f, fcntl.LOCK_UN)
+
+
+def _cool(host, seconds):
+    """After a 429 or 503: no process sends this host anything for `seconds`."""
+    os.makedirs(SHARED, exist_ok=True)
+    with open(os.path.join(SHARED, host + '.lock'), 'a+') as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        f.seek(0)
+        try:
+            last, until = (list(map(float, f.read().split())) + [0.0, 0.0])[:2]
+        except ValueError:
+            last, until = 0.0, 0.0
+        f.seek(0)
+        f.truncate()
+        f.write(f'{last} {max(until, time.time() + seconds)}')
         f.flush()
         fcntl.flock(f, fcntl.LOCK_UN)
 
@@ -255,17 +274,17 @@ def run(jobs, out, delay):
             json.dump({'name': name, 'url': url, 'status': None, 'refused': why}, open(mp, 'w'), ensure_ascii=False, indent=1)
             print(f'{name}: REFUSED ({why})', flush=True)
             continue
-        wait, tries = 90, 0
+        wait, tries, host = 90, 0, urllib.parse.urlsplit(url).hostname
         while True:
-            _space(urllib.parse.urlsplit(url).hostname, delay)
+            _space(host, delay)
             st, final, hdr, body = _get(url)
             tries += 1
-            if st in (429, 503) and tries < 3:
+            if st in (429, 503) and tries < 6:
                 ra = hdr.get('Retry-After') or hdr.get('retry-after')
-                w = int(ra) if ra and ra.isdigit() else wait
-                print(f'{name}: {st}, waiting {w} s', flush=True)
-                time.sleep(w)
-                wait *= 2
+                w = max(int(ra) if ra and ra.isdigit() else 0, wait)
+                print(f'{name}: {st}, every process waits {w} s', flush=True)
+                _cool(host, w)
+                wait = min(wait * 2, 900)
                 continue
             break
         ctype = hdr.get('Content-Type') or hdr.get('content-type') or ''
