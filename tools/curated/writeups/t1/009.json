@@ -2458,5 +2458,2033 @@
    "result": "3 claims checked against the Britannica's Rhodes article: Rhodes's resignation and the Ndebele rising of March 1896 confirmed; 1 error, Jameson's force given as about 600 where this article says some 500 (now stated).",
    "errors": 1
   }
+ },
+ "Q10872057": {
+  "title": "Proclamation of the People's Republic of China",
+  "y": 1949,
+  "place": "Tiananmen Gate, Beijing",
+  "paras": [
+   "The Chinese Communist Party and Chiang Kai-shek's Nationalist Party (Kuomintang) had fought on and off since 1927. After Japan's defeat in 1945 their civil war resumed in full, despite American attempts at mediation, and by 1949 the Communists' People's Liberation Army had won control of most of the mainland. In September 1949 a Chinese People's Political Consultative Conference of delegates from the Communist Party, allied parties, mass organisations, the army and the regions met in Beijing. It adopted a Common Program, chose Beijing as the capital and elected Mao Zedong chairman of a new Central People's Government.",
+   "On 1 October 1949, at 3 p.m. according to Wikipedia, Mao announced from the top of the Tiananmen Gate, the entrance to the former imperial palace, that the Central People's Government of the People's Republic of China had been established. The national anthem, 'March of the Volunteers', was played, the new five-starred red flag was raised for the first time, and a military parade of the People's Liberation Army followed. In the proclamation Mao then read, as Wikipedia gives its text, the new government named Zhou Enlai premier and foreign minister, called itself the sole legal government of all the people of China and offered diplomatic relations to any foreign government that would respect equality, mutual benefit and territorial integrity and sovereignty.",
+   "The proclamation ended the full-scale civil war on the mainland. Chiang Kai-shek's government withdrew to Taiwan, where it was established by December 1949. The United States, which had backed the Nationalists, did not recognise the new state: according to the State Department's Office of the Historian, for more than twenty years there were few contacts and no diplomatic ties, and until the 1970s the United States recognised the Republic of China on Taiwan as China's government. By early 1950, according to the EBSCO research starter, a good number of other countries had recognised the People's Republic. 1 October became the new state's National Day."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Proclamation_of_the_People%27s_Republic_of_China",
+    "title": "Proclamation of the People's Republic of China (rev 1381719609)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   {
+    "url": "https://history.state.gov/milestones/1945-1952/chinese-rev",
+    "title": "The Chinese Revolution of 1949 (Milestones in the History of U.S. Foreign Relations)",
+    "publisher": "Office of the Historian, U.S. Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     5,
+     9,
+     10
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/politics-and-government/mao-zedong-proclaims-communist-peoples-republic-china/",
+    "title": "Mao Zedong Proclaims a Communist People's Republic in China (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     11
+    ]
+   }
+  ],
+  "claims": [
+   "Conflict on and off since 1927 (Office of the Historian: White Terror of 1927; Wikipedia: intermittently 1927-1949).",
+   "Civil war resumed after the Japanese surrender, all-out by 1946, despite Marshall's mediation (Office of the Historian; Wikipedia: civil war resumed with the Japanese defeat).",
+   "Communist victory by 1949, control of most of the mainland (Wikipedia; Office of the Historian: string of military victories; EBSCO: major cities accepted Communist rule in 1949).",
+   "CPPCC of September 1949 with delegates of parties, organisations, army, regions (Wikipedia: first plenary session, 21 September; text of the proclamation); Common Program, Beijing capital, Mao chairman of the Central People's Government (Wikipedia, text of the proclamation; EBSCO: Beijing the new capital).",
+   "1 October 1949 proclamation (Wikipedia; Office of the Historian; EBSCO); from the Tiananmen Gate (Wikipedia; EBSCO: from the walls of the Imperial Palace overlooking Tiananmen Square).",
+   "Announcement of the establishment of the Central People's Government (Wikipedia: 'Fellow countrymen, the Central People's Government of the People's Republic of China was established today!'; EBSCO: proclaimed the birth of the People's Republic).",
+   "3 p.m. (Wikipedia, attributed).",
+   "Anthem, first raising of the five-starred red flag, military parade (Wikipedia); Zhou Enlai premier (Wikipedia, text of the proclamation; EBSCO: Zhou premier, international relations).",
+   "Proclamation's terms: sole legal government, diplomatic relations with governments respecting equality, mutual benefit, territorial integrity and sovereignty (Wikipedia's text, attributed); end of the full-scale civil war (Office of the Historian: the announcement ended the costly full-scale civil war).",
+   "Retreat to Taiwan (Office of the Historian: Chiang fled to Taiwan; Wikipedia: by December 1949); U.S. non-recognition, few contacts and no diplomatic ties for more than twenty years, recognition of the ROC until the 1970s (Office of the Historian, attributed).",
+   "Recognition by a good number of nations by early 1950 (EBSCO, attributed).",
+   "1 October the first National Day (Wikipedia)."
+  ],
+  "disagree": null,
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/Chinese_Communist_Revolution",
+   "result": "3 claims re-checked against Wikipedia's article on the Chinese Communist Revolution: the conflict from 1927; its culmination in the proclamation of the People's Republic on 1 October 1949; the retreat of the Republic of China's government to Taiwan in 1949. 0 errors.",
+   "errors": 0
+  }
+ },
+ "Q1137302": {
+  "title": "Battle of Omdurman",
+  "y": 1898,
+  "place": "Kerreri (Karari), on the Nile north of Omdurman, Sudan",
+  "paras": [
+   "In January 1885 the forces of the Mahdi, Muhammad Ahmad, took Khartoum and killed General Charles Gordon. The Mahdi's successor, the Khalifa Abdallahi ibn Muhammad, ruled the Sudan from Omdurman, on the west bank of the Nile opposite Khartoum. In 1896 Britain decided to reconquer the Sudan with the Egyptian army, whose British commander (sirdar), Herbert Kitchener, pushed up the Nile, building a railway as he went. His forces took Dongola in 1896 and Abu Hamed in 1897, and in 1898, with a British force now fighting beside the Egyptians, he defeated a Mahdist army on the Atbara in April.",
+   "Kitchener's army, 8,200 British and 17,600 Egyptian and Sudanese soldiers in Winston Churchill's account (Wikipedia's text gives 8,000 and 17,000), was supported by gunboats on the river. On 1 September it reached the plain of Kerreri north of Omdurman and camped behind a thorn fence (zariba) around the village of Egeiga on the Nile. Early on 2 September the Khalifa's army advanced across the open plain to attack. Churchill, who rode with the 21st Lancers, says the Khalifa had gathered more than 60,000 men, of whom 52,000 took part in the battle; Wikipedia gives 35,000 to 50,000. Artillery, Maxim machine guns and rifle volleys broke the frontal attack before it could reach the British and Egyptian lines.",
+   "Kitchener then marched on Omdurman to occupy the city before the beaten army could fall back on it. The 21st Lancers, sent ahead to clear the way, charged what they took to be a few hundred men and found a much larger force hidden in a dry watercourse; they cut their way through, and Lancers later received the Victoria Cross for rescuing wounded comrades. Meanwhile the Khalifa's reserves fell on the rear brigade of Sudanese troops under Hector MacDonald, which held them off until reinforcements arrived and the attackers broke. The army entered Omdurman, and the Khalifa fled towards Kordofan.",
+   "The Khalifa's army was destroyed. Churchill gives its losses as 9,700 killed, 10,000 to 16,000 wounded and 5,000 prisoners; Wikipedia gives about 12,000 killed, 13,000 wounded and 5,000 prisoners, and the Anglo-Egyptian losses as 47 killed and 382 wounded. According to Wikipedia, the journalist Ernest Bennett accused Kitchener's troops of killing the wounded, and Churchill toned down his own criticism of Kitchener in the 1902 edition of his book. Days later Kitchener went on up the Nile to Fashoda to confront a French expedition; for his victory he was made Baron Kitchener of Khartoum. The Khalifa was killed in battle in 1899, and the Sudan became an Anglo-Egyptian condominium under British control."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_Omdurman",
+    "title": "Battle of Omdurman (rev 1388318809)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://archive.org/download/riverwarhistoric00chur/riverwarhistoric00chur_djvu.txt",
+    "title": "Winston S. Churchill, The River War: An Historical Account of the Reconquest of the Soudan (new edition, London: Longmans, 1902), full text",
+    "publisher": "Internet Archive (University of Pittsburgh copy)",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Omdurman",
+    "title": "Omdurman, Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     6,
+     7
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Kitchener,_Horatio_Herbert_Kitchener,_Viscount",
+    "title": "Kitchener, Horatio Herbert Kitchener, Viscount, Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Mahdists",
+    "title": "Mahdists (the Sudan article's section on the Mahdist period), Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     11,
+     14
+    ]
+   }
+  ],
+  "claims": [
+   "Khartoum taken and Gordon killed January 1885 (Wikipedia: 26 January 1885; Britannica Omdurman: fall of Khartum January 1885; Britannica Sudan); the Khalifa succeeded the Mahdi in 1885 (Wikipedia; Britannica Sudan).",
+   "Omdurman the Mahdist capital, on the west bank of the Nile, opposite Khartoum (Britannica Omdurman: west bank, 2 miles from Khartum, capital since 1884; Wikipedia).",
+   "British decision of 1896 to reconquer the Sudan (Wikipedia); Kitchener sirdar of the Egyptian army; frontier and railway advanced (Britannica Kitchener; Churchill, chapters on the railway).",
+   "Dongola 1896 and Abu Hamed 1897 (Wikipedia: 21 September 1896, 7 August 1897; Britannica Kitchener: 1896, Aug. 7 1897); British force sent in 1898; Atbara April 1898 (Wikipedia: 7 April; Britannica Kitchener: 8 April - month only given).",
+   "8,200 British and 17,600 Egyptian soldiers (Churchill; Wikipedia infobox 8,200 and 17,600); Wikipedia's text 8,000 and 17,000 - both stated; gunboats (Wikipedia: twelve-gunboat flotilla; Churchill: guns and Maxims on the river).",
+   "Arrival 1 September (Wikipedia; Churchill: operations of the first of September); zariba around Egeiga by the Nile (Wikipedia; Churchill); Kerreri north of Omdurman (Britannica Omdurman: 7 miles north; Wikipedia: 11 km north).",
+   "Attack early on 2 September (Wikipedia: about 6 a.m.; Churchill; Britannica Omdurman: 2nd of September 1898).",
+   "Churchill with the 21st Lancers (Wikipedia; Churchill's own account); more than 60,000 concentrated, 52,000 engaged (Churchill, attributed); 35,000-50,000 (Wikipedia, attributed).",
+   "Frontal attack broken by artillery, Maxims and rifle fire short of the lines (Wikipedia: none closer than 50 m; Churchill: the attack was shattered).",
+   "March on Omdurman to occupy it first (Wikipedia; Churchill); Lancers' charge into a larger force hidden in a depression / dry watercourse (khor) (Wikipedia; Churchill); Victoria Crosses for Lancers rescuing wounded comrades (Wikipedia: three to Lancers).",
+   "Reserves attacked MacDonald's Sudanese brigade, reinforced, attackers broke (Wikipedia; Churchill); Khalifa fled (Wikipedia: escaped; Britannica Sudan: fled to Kordofan; Churchill: towards El Obeid).",
+   "Losses: Churchill 9,700 killed, 10,000-16,000 wounded, 5,000 prisoners; Wikipedia about 12,000 killed, 13,000 wounded, 5,000 prisoners, Anglo-Egyptian 47 killed and 382 wounded - attributed.",
+   "Bennett's accusation of killing the wounded; Churchill moderated criticism of Kitchener in the 1902 edition (Wikipedia, attributed; Churchill, preface of 1902: controversial impressions and opinions removed); Kitchener raised to the peerage as Baron Kitchener of Khartoum (Britannica Kitchener; Wikipedia); sent to Fashoda days later (Wikipedia; Churchill, chapter on the Fashoda incident).",
+   "Khalifa killed in battle in 1899 (Wikipedia: Umm Diwaykarat, 1899; Britannica Sudan: November 1899; Churchill's last chapter); Anglo-Egyptian condominium (Britannica Sudan; Wikipedia: Anglo-Egyptian Sudan established)."
+  ],
+  "disagree": "Size of the armies: Churchill gives 8,200 British and 17,600 Egyptian soldiers (as does Wikipedia's infobox) and more than 60,000 Mahdists, 52,000 of them engaged; Wikipedia's text gives 8,000 British and 17,000 Egyptian and Sudanese troops and 35,000-50,000 Mahdists. Mahdist losses: 9,700 killed, 10,000-16,000 wounded and 5,000 prisoners (Churchill) or about 12,000 killed, 13,000 wounded and 5,000 prisoners (Wikipedia).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/Abdallahi_ibn_Muhammad",
+   "result": "5 claims re-checked against Wikipedia's article on the Khalifa Abdallahi ibn Muhammad: Dongola lost in 1896 and Abu Hamad in 1897; the Atbara lost in April 1898 (8 April; the entry gives the month); the battle of 2 September 1898, in which his army of 52,000 was destroyed (Churchill's figure for the force engaged, attributed in the entry); his flight and death in battle in 1899 (25 November 1899 at Umm Dibaykarat). 0 errors.",
+   "errors": 0
+  }
+ },
+ "Q1661772": {
+  "title": "Proclamation of Indonesian Independence",
+  "y": 1945,
+  "place": "Sukarno's house, 56 Jalan Pegangsaan Timur, Jakarta",
+  "paras": [
+   "Japan conquered the Dutch East Indies in March 1942. The occupiers freed the nationalist leader Sukarno from Dutch exile and worked with him and Mohammad Hatta to rally support for the war, and as the war turned against Japan they promised independence. In the last days of the war they set up a Preparatory Committee for Indonesian Independence (PPKI) with Sukarno as chairman and Hatta as vice-chairman. Japan's surrender on 15 August left the islands in limbo: the Japanese forces there were ordered to keep the status quo until the Allies arrived.",
+   "Young nationalists (pemuda) wanted independence declared at once and without the Japanese-sponsored committee, so that it could not be called a Japanese gift. On the night of 15 August a deputation confronted Sukarno at his house, and when he and Hatta refused, the young men took the two leaders before dawn on 16 August to Rengasdengklok, a small town near Karawang, to press them. Sukarno and Hatta still held out. That afternoon the older nationalist Achmad Soebardjo came to fetch them, guaranteeing that independence would be proclaimed the next day, and brought them back to Jakarta. During the night, at the house of the Japanese rear admiral Tadashi Maeda, the text was drafted, and it was agreed that only Sukarno and Hatta would sign it, in the name of the Indonesian people.",
+   "At 10 a.m. on Friday 17 August 1945 Sukarno, with Hatta beside him, read the proclamation in front of his house at 56 Jalan Pegangsaan Timur in Jakarta; a reading on the city's central square had been dropped for fear of a clash with Japanese troops. The text was two sentences long: 'We the people of Indonesia hereby declare the independence of Indonesia. Matters concerning the transfer of power and other matters will be executed in an orderly manner and in the shortest possible time.' A PETA officer, Latief Hendraningrat, helped raise the red-and-white flag, and those present sang 'Indonesia Raya'. The next day the committee elected Sukarno president and Hatta vice-president and adopted a constitution.",
+   "The Netherlands did not recognise the republic and tried to restore its rule by negotiation and by force, including two large offensives, the so-called police actions of 1947 and 1948-1949. It transferred sovereignty only on 27 December 1949, after four years of war. 17 August is Indonesia's national day, and Wikipedia notes that in 2023 the Netherlands recognised 17 August 1945 as the date of Indonesian independence, while maintaining that sovereignty was transferred in 1949."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Proclamation_of_Indonesian_Independence",
+    "title": "Proclamation of Indonesian Independence (rev 1377046708)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "url": "https://www.setneg.go.id/baca/index/membuka_catatan_sejarah_detik_detik_proklamasi_17_agustus_1945",
+    "title": "Membuka Catatan Sejarah: Detik-Detik Proklamasi, 17 Agustus 1945",
+    "publisher": "Kementerian Sekretariat Negara Republik Indonesia (Ministry of State Secretariat)",
+    "accessed": "2026-12-05",
+    "supports": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://www.canonvannederland.nl/en/indonesie",
+    "title": "Indonesia (Canon of the Netherlands)",
+    "publisher": "Canon van Nederland",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://parlement.com/soevereiniteitsoverdracht-aan-indonesie-1949",
+    "title": "Soevereiniteitsoverdracht aan Indonesië in 1949",
+    "publisher": "Parlement.com (Parlementair Documentatie Centrum, Universiteit Leiden)",
+    "accessed": "2026-12-05",
+    "supports": [
+     14
+    ]
+   }
+  ],
+  "claims": [
+   "Japanese invasion; Dutch capitulation 8 March 1942 (Canon; Wikipedia).",
+   "Japanese freed Sukarno from exile (Wikipedia: freed from exile in Sumatra in July 1943; Canon, children's text: Japanese released Sukarno and the other prisoners); Sukarno and Hatta cooperated with the Japanese (Wikipedia).",
+   "Promise of independence; PPKI formed in August 1945 (7 August), Sukarno chairman and Hatta vice-chairman (Wikipedia); Japan's surrender two days before the proclamation (Canon; Wikipedia: 15 August).",
+   "Japanese ordered to maintain the status quo pending the Allies (Wikipedia; State Secretariat: Nishimura said the army could no longer change the status quo).",
+   "Pemuda demanded an immediate proclamation without the PPKI (Wikipedia; State Secretariat).",
+   "Night of 15 August deputation at Sukarno's house (State Secretariat: about 22.00 at Pegangsaan Timur 56; Wikipedia: Wikana's deputation at his home).",
+   "Taken to Rengasdengklok early on 16 August (Wikipedia: early hours of 16 August; State Secretariat: 04.00 on 16 August); near Karawang (Wikipedia: Karawang Regency; State Secretariat).",
+   "Sukarno and Hatta refused under pressure (Wikipedia; State Secretariat).",
+   "Soebardjo fetched them, guarantee of a proclamation on 17 August (State Secretariat: arrived about 17.00, guaranteed proclamation on 17 August by 12.00 at the latest; Wikipedia: Subardjo brought them back).",
+   "Text drafted at Maeda's house that night; only Sukarno and Hatta to sign, in the name of the Indonesian people (Wikipedia; State Secretariat).",
+   "10 a.m. on 17 August 1945 at 56 Jalan Pegangsaan Timur, Hatta beside Sukarno (Wikipedia; State Secretariat); Friday (Wikipedia; State Secretariat: Jumat).",
+   "Public reading in the central square dropped for fear of clashes (Wikipedia: Japanese deployed soldiers; State Secretariat: Sukarno refused the Ikada field to avoid incidents); text of the proclamation (Wikipedia English translation; State Secretariat Indonesian text); Latief Hendraningrat helped raise the flag; Indonesia Raya sung (Wikipedia; State Secretariat).",
+   "Next day the PPKI elected Sukarno president and Hatta vice-president and ratified the constitution (Wikipedia; Canon: Sukarno first president).",
+   "Netherlands did not recognise the republic; negotiations and force; police actions of 1947 and 1948-1949 (Canon; parlement.com: first police action from 21 July 1947, second from 19 December 1948; Wikipedia: Dutch forces fought until 1949); sovereignty transferred 27 December 1949 (Canon; parlement.com); four years of war (Canon; parlement.com: more than four years of military and political struggle).",
+   "17 August a public holiday (Wikipedia: decree of 18 June 1946); Dutch recognition of 17 August 1945 in 2023 (Wikipedia, attributed)."
+  ],
+  "disagree": null,
+  "checked": null
+ },
+ "Q2391429": {
+  "title": "1948 Ashgabat earthquake",
+  "y": 1948,
+  "place": "Ashgabat, Turkmen SSR, Soviet Union (now Turkmenistan), at the foot of the Kopet Dag",
+  "paras": [
+   "Ashgabat, capital of the Turkmen Soviet Socialist Republic, lies at the foot of the Kopet Dag mountains near the Iranian border, in a zone prone to earthquakes. Most of its people lived in single-storey houses of unreinforced brick and clay with heavy roofs, and wartime evacuees had swelled the population to an estimated 150,000, according to the EBSCO research starter.",
+   "The earthquake struck in the early hours of 6 October 1948, local time. Two strong shocks a few seconds apart reduced the city to rubble: almost all brick buildings collapsed, the hospitals and the railway station were wrecked, and communications were cut. There was damage and loss of life across the border in Iran as well. The sources differ on the details. Wikipedia and EBSCO give a magnitude of 7.3, and the US Geological Survey's catalogue (from the ISC-GEM catalogue) a moment magnitude of 7.2. Wikipedia places the epicentre near the village of Gara-Gaudan, 25 km south-west of the city, and the USGS about 14 km north of it. Wikipedia gives the time as 1:12 a.m., which matches the USGS record of 20:12 UTC on 5 October, while EBSCO gives 1:17 a.m.",
+   "Help was slow to arrive. Soldiers at the airport sent word of the disaster by aircraft radio, and army units were brought in to clear the ruins, distribute food and restore services, while doctors treated the injured in the open. Many of the gravely injured died for lack of prompt care. The number of dead has never been settled: Wikipedia's article on the earthquake gives a range of 10,000 to 110,000, and its article on the city 110,000 to 176,000, two-thirds of the population, against an official Soviet figure of 40,000; EBSCO puts the death toll at 70,000 to 100,000 and notes estimates in different accounts ranging from 400 to 110,000. Among the dead was the family of Saparmurat Niyazov, later president of Turkmenistan.",
+   "Soviet censorship hid the scale of the disaster. Pravda printed only a brief report, and according to EBSCO officials in Turkmenistan began to open the sealed archives only in 1973. Wikipedia notes that historians believe the secrecy kept the government from committing enough resources to the response, and EBSCO that reconstruction was slow, although the new city was planned with earthquake-resistant building in mind."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/1948_Ashgabat_earthquake",
+    "title": "1948 Ashgabat earthquake (rev 1387038981)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Ashgabat",
+    "title": "Ashgabat (rev 1387615475)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     10
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/earthquake-devastates-ashgabat-and-kills-100000-people/",
+    "title": "Earthquake Devastates Ashgabat and Kills Up to 100,000 People (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=iscgem897583&format=geojson",
+    "title": "M 7.2 - 14 km N of Ashgabat, Turkmenistan (event iscgem897583, ComCat record)",
+    "publisher": "U.S. Geological Survey, Earthquake Hazards Program",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     6,
+     7
+    ]
+   }
+  ],
+  "claims": [
+   "Capital of the Turkmen SSR at the foot of the Kopet-Dag near Iran, earthquake-prone (EBSCO; Wikipedia: Turkmen SSR, damage in Iran).",
+   "Houses of unreinforced brick and stone with heavy clay roofs; wartime evacuees, about 150,000 people (EBSCO, attributed).",
+   "Early hours of 6 October 1948 local time (Wikipedia: 01:12 local, 6 October; EBSCO: 1:17 a.m., 6 October; USGS: 1948-10-05 20:12:09 UTC).",
+   "Two strong shocks, city reduced to rubble (Wikipedia; EBSCO); brick buildings collapsed (Wikipedia); hospitals destroyed (Wikipedia; EBSCO); railway station (EBSCO: in ruins; Wikipedia: functioning again on the third day); communications cut (Wikipedia; EBSCO).",
+   "Damage and casualties in Darreh Gaz, Iran (Wikipedia).",
+   "Magnitude: 7.3 (Wikipedia, surface-wave; EBSCO) and Mw 7.2 (USGS, 7.15, ISC-GEM) - attributed.",
+   "Epicentre near Gara-Gaudan, 25 km south-west (Wikipedia) or 14 km north (USGS) - attributed; time 1:12 (Wikipedia, matching USGS UTC time) or 1:17 (EBSCO) - attributed.",
+   "News sent by aircraft radio from the airport (Wikipedia: Il-12 radio, received at Sverdlovsk; EBSCO: soldiers at the airport used an aircraft radio to contact Baku and Sverdlovsk).",
+   "Troops brought in, bread distributed, services restored (Wikipedia: four divisions, bread from military bakeries, electricity after six days; EBSCO: reinforcements and supplies from Tashkent and Baku); treatment in the open (Wikipedia: municipal parade ground; EBSCO: emergency station in Karl Marx Square); many gravely injured died for lack of prompt attention (EBSCO).",
+   "Death toll: 10,000-110,000 (Wikipedia, earthquake); 110,000-176,000, two-thirds of the population, official Soviet figure 40,000 (Wikipedia, Ashgabat); 70,000-100,000, with estimates from 400 to 110,000 (EBSCO) - attributed.",
+   "Niyazov lost his family (Wikipedia: mother and the rest of his family; EBSCO: lost his entire family).",
+   "Censorship (Wikipedia; EBSCO); Pravda's brief report (EBSCO; Wikipedia: not widely reported in the Soviet media); archives opened from 1973 (EBSCO, attributed).",
+   "Historians: secrecy prevented adequate resources (Wikipedia, attributed); slow reconstruction with seismic standards (EBSCO, attributed)."
+  ],
+  "disagree": "Magnitude 7.3 (Wikipedia, surface-wave; EBSCO) or 7.2 (USGS, moment magnitude); epicentre 25 km south-west of Ashgabat near Gara-Gaudan (Wikipedia) or 14 km north (USGS); time 1:12 a.m. local (Wikipedia, consistent with the USGS's 20:12 UTC) or 1:17 a.m. (EBSCO); death toll 10,000-110,000 (Wikipedia, article on the earthquake), 110,000-176,000 against an official Soviet figure of 40,000 (Wikipedia, article on Ashgabat) or 70,000-100,000 (EBSCO, which cites estimates from 400 to 110,000).",
+  "checked": null
+ },
+ "Q586755": {
+  "title": "RDS-1, the first Soviet atomic bomb test",
+  "y": 1949,
+  "place": "Semipalatinsk test site, Kazakh SSR, Soviet Union (now Kazakhstan)",
+  "paras": [
+   "The Soviet Union began a small atomic bomb programme during the Second World War under the physicist Igor Kurchatov; Wikipedia dates its start to 1942, the Atomic Heritage Foundation to February 1943. After the American bombings of Hiroshima and Nagasaki in 1945, Stalin ordered an all-out effort, overseen by a special committee under the security chief Lavrentiy Beria. The physicist Yulii Khariton led the design work at a secret laboratory known as Arzamas-16, the first Soviet chain reaction was achieved in a graphite pile at the end of 1946, and in 1948 the first plutonium production reactor began to work properly. Espionage helped: agents such as Klaus Fuchs had passed on details of the American 'Fat Man' bomb, and at Beria's insistence the first Soviet bomb copied its proven implosion design with a plutonium core.",
+   "The device, called RDS-1 or 'First Lightning', was assembled at the Semipalatinsk test site in Kazakhstan and raised on a tower. Around it the engineers built wooden and brick houses, a bridge and other structures and placed caged animals, to study the bomb's effects. Early on 29 August 1949 it was exploded, with Kurchatov giving the order and Beria watching from the command post. Its yield is given as 22 kilotons by Wikipedia, about 20 kilotons by PBS, and 10 to 20 kilotons by the EBSCO research starter.",
+   "The test surprised the West: according to Wikipedia, American intelligence had not expected a Soviet bomb before 1953, and according to the EBSCO research starter many analysts had thought it would take twenty years. On 3 September an American aircraft equipped to sample the air picked up radioactive debris from the explosion, and on 23 September President Harry S. Truman announced that an atomic explosion had occurred in the Soviet Union. The Americans called the device 'Joe-1'. The end of the American atomic monopoly led Truman to order the development of the hydrogen bomb, and the nuclear arms race between the two powers began in earnest."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/RDS-1",
+    "title": "RDS-1 (rev 1374663618)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Soviet_atomic_bomb_project",
+    "title": "Soviet atomic bomb project (rev 1388806846)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "url": "https://ahf.nuclearmuseum.org/ahf/history/soviet-atomic-program-1946/",
+    "title": "Soviet Atomic Program - 1946",
+    "publisher": "Atomic Heritage Foundation (National Museum of Nuclear Science and History)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     9
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/first-soviet-nuclear-weapon-test/",
+    "title": "First Soviet Nuclear Weapon Test (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     9,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://www.pbs.org/wgbh/americanexperience/features/bomb-soviet-tests/",
+    "title": "The Soviet Tests (Race for the Superbomb, American Experience)",
+    "publisher": "PBS",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "claims": [
+   "Wartime programme under Kurchatov: begun in February 1943 (Atomic Heritage Foundation) or authorized by Stalin in 1942, Kurchatov technical director from late 1942 (Wikipedia, Soviet atomic bomb project) - both stated.",
+   "Crash programme after Hiroshima and Nagasaki ordered by Stalin (Atomic Heritage Foundation; Wikipedia, Soviet atomic bomb project: special committee set up after the bombing); Beria chair of the Special Committee (PBS).",
+   "Khariton lead scientist, secret facility Arzamas-16 (Atomic Heritage Foundation; PBS: Iulii Khariton, scientific director of Arzamas; Wikipedia, Soviet atomic bomb project: KB-11 led by Khariton in Arzamas-16).",
+   "First chain reaction in a graphite structure at the end of 1946 (Atomic Heritage Foundation: 25 December 1946; Wikipedia, Soviet atomic bomb project: F-1 critical in late 1946).",
+   "First production reactor working properly in 1948 (Atomic Heritage Foundation: fall of 1948; Wikipedia, Soviet atomic bomb project: A-1 operational mid-1948); Fuchs passed design information (Atomic Heritage Foundation).",
+   "Implosion design with a solid plutonium core, like Fat Man, at Beria's insistence; Soviet intelligence on Fat Man (Wikipedia).",
+   "RDS-1, 'First Lightning', Semipalatinsk test site in Kazakhstan (Wikipedia; Atomic Heritage Foundation; PBS); tower test (Wikipedia: tower; PBS: device hoisted to the top of the tower).",
+   "Houses of wood and brick, a bridge, other structures and caged animals to test effects (PBS; Wikipedia: houses, bridge, simulated metro, over 1,500 animals).",
+   "29 August 1949 (Wikipedia; Atomic Heritage Foundation; EBSCO; PBS); early morning (Wikipedia: 7:00 a.m. Kazakhstan time; PBS: scheduled for 6 a.m.).",
+   "Kurchatov gave the order; Beria present at the command post (PBS; Wikipedia: Beria supervised the test, Kurchatov in charge of development).",
+   "Yield 22 kilotons (Wikipedia), about 20 kilotons (PBS), 10-20 kilotons (EBSCO) - attributed.",
+   "U.S. intelligence expected a Soviet bomb no earlier than 1953 (Wikipedia, attributed); many analysts thought the Soviets would not be capable of building a bomb for 20 years (EBSCO, attributed); the test came as a great shock (EBSCO).",
+   "3 September: U.S. aircraft detected fallout (Wikipedia: WB-29 flight; EBSCO: air force plane found residual fallout); Truman's announcement 23 September 1949 (Wikipedia; EBSCO); code name Joe-1 (Wikipedia; Atomic Heritage Foundation).",
+   "Truman ordered development of the hydrogen bomb; arms race (Wikipedia; EBSCO)."
+  ],
+  "disagree": "Start of the Soviet programme: 1942 (Wikipedia, Soviet atomic bomb project) or February 1943 (Atomic Heritage Foundation). Yield: 22 kilotons (Wikipedia), about 20 kilotons (PBS) or 10 to 20 kilotons (EBSCO). Western expectations: no Soviet bomb before 1953 (Wikipedia) or not for twenty years (EBSCO).",
+  "checked": {
+   "by": "https://www.history.com/this-day-in-history/august-29/soviets-explode-atomic-bomb",
+   "result": "7 claims re-checked against HISTORY.com's 'Soviets explode atomic bomb': Semipalatinsk in Kazakhstan; the code name 'First Lightning'; buildings, bridges and caged animals placed to measure the effects; a yield of 20 kilotons (as PBS, attributed in the entry); radioactivity detected by a U.S. aircraft on 3 September; Truman's announcement later that month; Fuchs had passed on the Fat Man design. 0 errors.",
+   "errors": 0
+  }
+ },
+ "Q705553": {
+  "title": "Maji Maji War",
+  "y": 1905,
+  "place": "Southern German East Africa (now southern Tanzania), from the Matumbi Hills to Mahenge and Songea",
+  "paras": [
+   "German East Africa, now mainland Tanzania, was held by a small German force made up largely of African soldiers (askari). From 1898 the colonial government taxed Africans and relied heavily on forced labour, and Governor Gustav Adolf von Götzen made villages grow cotton for export. According to Germany's Federal Agency for Civic Education (bpb), in March 1905 he replaced the hut tax with a head tax, which multiplied what people owed and drove more of them into forced labour while their own fields lay idle.",
+   "The rising began in July 1905 in the south of the colony; the 1911 Encyclopaedia Britannica dates the outbreak of serious disturbances to August. A spirit medium, Kinjikitile Ngwale, had given his followers a medicine of water, maji in Swahili, which was believed to make them invulnerable to German bullets, and under the cry 'Maji Maji' peoples of the south rose together across ethnic and religious lines. The bpb dates the first act to 20 July 1905, when insurgents symbolically destroyed a cotton field worked by forced labour; Wikipedia describes Matumbi men destroying the cotton crop and a trading post at Samanga on 31 July. Kinjikitile was arrested and hanged. In August the rebels attacked German stations, farms and missions across the south, at one point holding about a fifth of the colony according to the bpb, but their assault on the German post at Mahenge at the end of August was beaten off with heavy losses, which the bpb calls the turning point of the war.",
+   "The Germans, reinforced with troops and marines sent from Germany, answered the guerrilla war that followed by burning villages and destroying fields, wells and food stores, deliberately causing famine. Wikipedia says the Ngoni joined the rising with some 5,000 men and were routed in October 1905; the 1911 Britannica puts their decisive defeat in July 1906. The heaviest fighting ended in April 1906, according to the Deutsches Historisches Museum's LeMO; the bpb says the end of the war was officially proclaimed on 18 February 1907, Wikipedia dates the last embers of the rising to August 1907, and both German sources say operations dragged on into 1908.",
+   "Most of the dead died in the famine. The colonial government put the number of African victims at 75,000 (bpb); the 1911 Britannica cites an official statement that at least 120,000 died; LeMO considers 180,000 likely and the bpb cites current estimates of 250,000 to 300,000, about a third of the population, while Wikipedia gives a range of 75,000 to 300,000. On the colonial side LeMO counts 15 German soldiers and about 450 African soldiers and porters dead, and Wikipedia 15 Germans, 73 askari and 316 auxiliaries (ruga-ruga). The brutality of the campaign drew protests in the Reichstag, and colonial policy changed course under Bernhard Dernburg in Berlin and Governor Albrecht von Rechenberg in the colony. Some scholars have called the German methods genocidal, and Tanzanian nationalists later saw the war as a first stirring of national resistance, a view other historians have questioned."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Maji_Maji_Rebellion",
+    "title": "Maji Maji Rebellion (rev 1385252386)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ]
+   },
+   {
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/209829/vor-115-jahren-der-maji-maji-aufstand/",
+    "title": "Vor 115 Jahren: Der Maji-Maji-Aufstand (Hintergrund aktuell)",
+    "publisher": "Bundeszentrale für politische Bildung (bpb)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15
+    ]
+   },
+   {
+    "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/aussenpolitik/maji-maji-krieg",
+    "title": "Der Maji-Maji-Krieg (LeMO, Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/German_East_Africa",
+    "title": "German East Africa, Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     11,
+     13,
+     14,
+     15
+    ]
+   }
+  ],
+  "claims": [
+   "Small colonial force made up largely of African askari (bpb: Schutztruppe largely African mercenaries; LeMO: small contingent of German troops leading many askari and ruga-ruga).",
+   "Tax from 1898 and heavy reliance on forced labour (Wikipedia: head taxes 1898, forced labour; bpb: hut tax 1898, forced labour for those who could not pay).",
+   "Götzen ordered villages to grow cotton for export (Wikipedia; bpb: labour for state cotton plantations).",
+   "March 1905 head tax replaced the hut tax, multiplying the tax owed and driving people into forced labour (bpb, attributed; LeMO: head tax led to forced labour).",
+   "Rising began July 1905 (Wikipedia; LeMO: first attacks from July 1905; bpb: 20 July 1905); serious disturbances from August 1905 (1911 Britannica, attributed).",
+   "Kinjikitile Ngwale, medicine of water (maji, Swahili) believed to give invulnerability (LeMO; Wikipedia: turn bullets into water; bpb: maji magic); 'Maji-Maji' battle cry (bpb); united across linguistic, religious, cultural and political differences (LeMO).",
+   "20 July 1905 symbolic destruction of a cotton field worked by forced labour (bpb, attributed); 31 July Matumbi march on Samanga, cotton crop and trading post destroyed (Wikipedia, attributed).",
+   "Kinjikitile arrested and hanged (Wikipedia; bpb: before the great risings broke out).",
+   "August 1905 attacks on stations, farms and missions (bpb; Wikipedia: attacks on garrisons throughout August, Ifakara 16 August); control of about a fifth of the colony (bpb, attributed).",
+   "Mahenge assault failed at the end of August 1905 with heavy Maji losses, turning point (bpb, attributed; Wikipedia: Mahenge attacks beaten off by gunfire; LeMO: Mahenge an embattled station).",
+   "Reinforcements requested by Götzen; cruisers with marines and regular soldiers sent from Germany (Wikipedia; 1911 Britannica: naval and military contingents from Germany, natives brought from New Guinea).",
+   "Guerrilla war; burning of settlements, destruction of fields, wells, stores; deliberate famine (bpb; Wikipedia: scorched earth deliberately caused famine; LeMO: scorched earth aimed at the population's livelihood).",
+   "End: heaviest fighting ended April 1906 (LeMO, attributed); end officially proclaimed 18 February 1907 (bpb, attributed); last embers August 1907 (Wikipedia, attributed); operations until 1908 (bpb; LeMO). Ngoni 5,000, routed October 1905 (Wikipedia, attributed); Wangoni beaten in a decisive engagement in July 1906 (1911 Britannica, attributed).",
+   "Deaths mostly from famine (Wikipedia; bpb); 75,000 colonial government figure and 250,000-300,000, a third of the population (bpb); official death-roll not below 120,000 (1911 Britannica); 180,000 (LeMO); 75,000-300,000 (Wikipedia) - all attributed. Colonial dead: 15 German soldiers and about 450 African soldiers and porters (LeMO); 15 Germans, 73 askari, 316 ruga-ruga (Wikipedia) - attributed.",
+   "Protests in the Reichstag by Social Democrats and Centre; Dernburg's change of course (bpb; 1911 Britannica: Dernburg's visit of 1907 brought more humane methods); reforms under Governor Rechenberg (Wikipedia).",
+   "Tactics described as genocidal by scholars; Tanzanian nationalists' view of the war as first stirrings of nationalism, challenged by later historians (Wikipedia, attributed)."
+  ],
+  "disagree": "Start of the rising: July 1905 (Wikipedia; LeMO; the bpb dates the first act to 20 July) or August 1905 (1911 Britannica). Defeat of the Ngoni: October 1905 (Wikipedia) or a decisive engagement in July 1906 (1911 Britannica). Death toll: 75,000 (colonial government, cited by the bpb), at least 120,000 (official statement cited by the 1911 Britannica), 180,000 (LeMO), 250,000-300,000 (current estimates cited by the bpb), 75,000-300,000 (Wikipedia). Colonial dead: 15 Germans and about 450 African soldiers and porters (LeMO) or 15 Germans, 73 askari and 316 ruga-ruga (Wikipedia). End of the war: heaviest fighting over in April 1906 (LeMO), end officially proclaimed 18 February 1907 (bpb), last embers August 1907 (Wikipedia), operations into 1908 (bpb, LeMO).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/German_East_Africa",
+   "result": "4 claims re-checked against Wikipedia's article on German East Africa: the rising of 1905; Governor von Götzen's measures to create a famine; a toll of up to 300,000 lives (within the ranges stated); Dernburg's appointment in 1907 to reform the colonial administration. 0 errors.",
+   "errors": 0
+  }
+ },
+ "Q7837141": {
+  "title": "Treaty of Manila (1946)",
+  "y": 1946,
+  "place": "Manila, Philippines",
+  "paras": [
+   "The United States acquired the Philippines from Spain by the Treaty of Paris of 1898 and then fought a war against the Philippine republic that had declared independence that year. In 1934 Congress passed the Tydings-McDuffie Act, the Philippine Independence Act, which set up a self-governing Commonwealth under a constitution of 1935, with Manuel Quezon as its president and full independence to follow after ten years. The Japanese occupation of the islands in the Second World War interrupted the transition, but the date set by the act was kept.",
+   "On 4 July 1946 President Harry S. Truman proclaimed the independence of the Republic of the Philippines, and in Manila on the same day the American high commissioner, Paul V. McNutt, and President Manuel Roxas signed the Treaty of General Relations, known as the Treaty of Manila. In its first article the United States withdrew and surrendered all its rights of possession, jurisdiction and sovereignty over the islands and their people, and recognized the Philippines as a separate self-governing nation under its own constitution.",
+   "The treaty also set limits on that independence. The United States kept the use of such military bases as it might, by agreement with the Philippine government, need to retain for the mutual protection of both countries. The Philippines took on the continuing obligations of the 1898 Treaty of Paris, and the American Foreign Service was to represent Philippine interests, on request, in countries where the new republic had no envoys; under Article IV the Philippines also assumed the debts of the colonial government. After the senates of both countries had approved it, the treaty came into force when ratifications were exchanged in Manila on 22 October 1946.",
+   "Wikipedia notes that the Philippines' independence was qualified in other ways too. The Military Bases Agreement that followed kept dozens of American bases in the country, and the Bell Trade Act, which the Philippines accepted as a condition of American war rehabilitation grants, gave American goods preferential tariffs, pegged the peso to the dollar and gave American citizens and companies equal access to the country's natural resources."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Treaty_of_Manila_(1946)",
+    "title": "Treaty of Manila (1946) (rev 1389174877)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Tydings%E2%80%93McDuffie_Act",
+    "title": "Tydings–McDuffie Act (rev 1370081995)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4
+    ]
+   },
+   {
+    "url": "https://lawphil.net/executive/proc/proc1946/proc_11_1946.html",
+    "title": "Proclamation No. 11, October 22, 1946, making public the Treaty of General Relations between the Republic of the Philippines and the United States of America (full text of the treaty and protocol)",
+    "publisher": "The Lawphil Project, Arellano Law Foundation",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "url": "https://history.state.gov/countries/philippines",
+    "title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: Philippines",
+    "publisher": "Office of the Historian, U.S. Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     6
+    ]
+   },
+   {
+    "url": "https://www.presidency.ucsb.edu/documents/special-message-the-senate-transmitting-treaty-and-protocol-with-the-philippines",
+    "title": "Harry S. Truman, Special Message to the Senate Transmitting a Treaty and Protocol With the Philippines (1946)",
+    "publisher": "The American Presidency Project, UC Santa Barbara",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     10
+    ]
+   }
+  ],
+  "claims": [
+   "Philippines ceded to the United States by the Treaty of Paris of 1898 (Wikipedia; treaty Article VII: Treaty of Paris of 10 December 1898, by which the islands were ceded).",
+   "Philippine-American War against the republic proclaimed in 1898 (Wikipedia).",
+   "Tydings-McDuffie Act (Philippine Independence Act) 1934; Commonwealth; independence after a ten-year transition (Wikipedia Treaty of Manila; Wikipedia Tydings-McDuffie Act; treaty Article V refers to the Independence Act of 1934).",
+   "Quezon elected president of the Commonwealth in 1935 (Wikipedia Treaty of Manila; Wikipedia Tydings-McDuffie Act: 1935 Constitution and Commonwealth established under the act); Japanese occupation during the war; independence on 4 July 1946 as scheduled by the act (Wikipedia Treaty of Manila).",
+   "4 July 1946 Truman's proclamation recognizing independence; treaty signed the same day (Office of the Historian; Wikipedia: Proclamation 2695; Truman's message: treaty signed at Manila July 4, 1946; treaty text).",
+   "Signed in Manila by McNutt (high commissioner) and Roxas (Wikipedia; treaty text signatures); United States renounced its claims and recognized independence (Office of the Historian; Wikipedia).",
+   "Article I: withdrawal and surrender of rights of possession, supervision, jurisdiction, control or sovereignty; recognition as a separate self-governing nation under its constitution (treaty text; Wikipedia: relinquished U.S. sovereignty, recognized independence).",
+   "Article I exception for bases retained by agreement for mutual protection (treaty text; Wikipedia: military base retention).",
+   "Article VII Treaty of Paris obligations; Article III representation of Philippine interests on request (treaty text; Wikipedia); Article IV assumption of debts (treaty text, attributed to the article).",
+   "Approval by the U.S. Senate (Wikipedia) and the Philippine Senate (Proclamation No. 11: Resolution No. 11); ratifications exchanged at Manila, in force 22 October 1946 (Proclamation No. 11; Wikipedia; note to Truman's message).",
+   "Military Bases Agreement, dozens of bases; Bell Trade Act as a precondition of war rehabilitation grants, preferential tariffs, peso pegged to the dollar, equal access to natural resources (Wikipedia, attributed)."
+  ],
+  "disagree": null,
+  "checked": null
+ },
+ "Q792340": {
+  "title": "German invasion of Belgium (1914)",
+  "y": 1914,
+  "place": "Belgium, from the frontier near Aachen through Liège to Brussels, Antwerp and the Yser",
+  "paras": [
+   "Belgium's neutrality had been recognised and guaranteed by the great powers in the Treaty of London of 1839. Germany's war plan, the Schlieffen Plan, depended on marching through Belgium to outflank the French armies. On 2 August 1914 the German minister in Brussels handed the Belgian government an ultimatum demanding free passage for German troops. The government of King Albert I refused and resolved to defend the country's neutrality. German troops crossed the frontier early on 4 August. That day King Albert told the Belgian parliament that the country would resist, and Britain, which had guaranteed Belgian neutrality, declared war on Germany.",
+   "The first obstacle was Liège, guarded by a ring of twelve forts. The Germans took the city within days, but the forts held out until enormous siege howitzers were brought up, and the last of them fell in mid-August; their commander, General Gérard Leman, was taken prisoner. The Belgian field army fell back on the fortress of Antwerp, the Germans entered Brussels on 20 August and laid siege to Namur, and the main German armies marched on into France while Belgian sorties from Antwerp tied down German troops.",
+   "From the first days the invaders, fearing attacks by civilian snipers (francs-tireurs), shot hostages and civilians and burned towns and villages, among them Visé and Dinant; at Louvain they burned the town centre and the university library. These atrocities became known as the 'Rape of Belgium'. HISTORY.com counts 5,521 civilians killed in Belgium; Wikipedia gives about 6,000; and Hérodote puts the toll at about six thousand or perhaps twenty-five thousand. The killings and burnings damned Germany in the eyes of much of the world.",
+   "German super-heavy artillery destroyed the forts of Antwerp, and the Belgian army left the city in early October and withdrew westwards to the river Yser, where it held the line in the battle of the second half of October. Most of Belgium remained under German military occupation until late 1918."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/German_invasion_of_Belgium_(1914)",
+    "title": "German invasion of Belgium (1914) (rev 1389090693)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Belgium",
+    "title": "Belgium, Encyclopaedia Britannica (12th ed., 1922)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   {
+    "url": "https://www.herodote.net/4_aout_1914-evenement-19140804.php",
+    "title": "4 août 1914 : l'Allemagne envahit la Belgique",
+    "publisher": "Hérodote.net",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/august-5/german-assault-on-liege-begins-first-battle-of-world-war-i",
+    "title": "German assault on Liège begins (This Day in History, August 5)",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     6,
+     7,
+     10,
+     11
+    ]
+   }
+  ],
+  "claims": [
+   "Neutrality recognised in the Treaty of London (1839) (Wikipedia; 1922 Britannica: the part assigned to Belgium by the treaty of 1839).",
+   "Schlieffen Plan: advance through Belgium into France (Hérodote; HISTORY.com; Wikipedia: German armies to invade France through Belgium).",
+   "2 August 1914 ultimatum by the German minister in Brussels demanding passage (1922 Britannica; Wikipedia; Hérodote); refused, resolved to defend neutrality (1922 Britannica: reply that night, 'resolved to defend her neutrality'; Wikipedia; Hérodote: rejected by the government of Albert I).",
+   "Crossing of the frontier early on 4 August (Wikipedia: 4 August; Hérodote: at dawn on 4 August at Gemmenich; 1922 Britannica: night of 3-4 August).",
+   "4 August: Albert's speech to the Chambers announcing resistance (1922 Britannica; Hérodote: at noon before the joint Chambers); Britain declared war, the invasion its stated casus belli (Wikipedia; Hérodote).",
+   "Liège ringed by twelve forts (HISTORY.com; Hérodote: douze forts).",
+   "City taken within days (Wikipedia: fall of Liège on 7 August; 1922 Britannica: town in German hands on 7 August); forts held until siege guns arrived; last fell in mid-August (HISTORY.com: 15 August, Fort Loncin; Wikipedia: last forts 16-17 August - given as mid-August); Leman captured (HISTORY.com; 1922 Britannica: Leman commanded at Liège).",
+   "Belgian army fell back on Antwerp; Brussels entered 20 August; siege of Namur; main German armies into France; Belgian sorties from Antwerp (Wikipedia; 1922 Britannica: Brussels 20 August, sorties 25-26 August, 4 and 9 September).",
+   "Atrocities against civilians: hostages and civilians shot, towns and villages burned, Visé, Dinant (1922 Britannica; Wikipedia: massacres, executions, hostage-taking, burning of towns and villages).",
+   "Fear of francs-tireurs (Wikipedia; HISTORY.com; Hérodote); Louvain town centre and library burned (1922 Britannica; Hérodote: historic library of Louvain).",
+   "Civilian dead: 5,521 in Belgium (HISTORY.com); about 6,000 (Wikipedia, infobox); about 6,000 or perhaps 25,000 (Hérodote) - attributed; Germany damned in the eyes of foreign observers (HISTORY.com).",
+   "'Rape of Belgium' (Wikipedia); Antwerp forts destroyed by super-heavy artillery, city abandoned in early October (Wikipedia: 9 October; 1922 Britannica: army retreated on 6 October after the destruction of the forts); withdrawal to the Yser (Wikipedia; 1922 Britannica: position on the Yser 10 October); Battle of the Yser 16-31 October (Wikipedia).",
+   "Most of Belgium under German occupation until late 1918 (Wikipedia)."
+  ],
+  "disagree": "Civilians killed: 5,521 in Belgium (HISTORY.com), about 6,000 (Wikipedia) or about 6,000 to perhaps 25,000 (Hérodote).",
+  "checked": null
+ },
+ "Q83780345": {
+  "title": "Liberation of Auschwitz",
+  "y": 1945,
+  "place": "Auschwitz camps at Oświęcim, German-occupied Poland",
+  "paras": [
+   "Auschwitz, at Oświęcim in German-occupied Poland, was the largest of the Nazi concentration and extermination camps: Wikipedia gives about 1.3 million people deported there between 1940 and 1945, most of them Jews, of whom 1.1 million were murdered. In January 1945 the Red Army opened the Vistula-Oder offensive and soon took Warsaw and Kraków. As it approached, the SS emptied the camps. Tens of thousands of prisoners were driven west on death marches through the winter cold (almost 60,000 according to Wikipedia's article on the liberation, some 58,000 according to its article on the camp, and about 56,000 according to the Jewish Historical Institute in Warsaw), and thousands died or were killed on the way. To hide their crimes the SS blew up the gas chambers and crematoria and set fire to storehouses and records.",
+   "On 27 January 1945 soldiers of the Soviet 60th Army of the First Ukrainian Front reached the camps. The Auschwitz Memorial notes that the Red Army obtained detailed information about Auschwitz only after it had liberated Kraków. More than 230 Soviet soldiers died in the fighting around the main camp, Birkenau, Monowitz and the town of Oświęcim. In the camps they found about 7,000 prisoners still alive, most of them sick and starving, who had been left behind as too weak to march. They also found about 600 corpses (648 according to HISTORY.com), storehouses holding hundreds of thousands of suits and dresses, and seven tonnes of human hair.",
+   "Soviet medical units and the Polish Red Cross cared for the survivors; some were still too weak to be moved months later. Because the Germans had not had time to destroy it, the camp remained largely intact, and Soviet soldiers and film crews documented what they found, although, as Wikipedia notes, Soviet newspapers such as Pravda left out that most of the victims had been Jews. The anniversary of the liberation, 27 January, is now observed as International Holocaust Remembrance Day."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Liberation_of_Auschwitz_concentration_camp",
+    "title": "Liberation of Auschwitz concentration camp (rev 1378233678)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Auschwitz_concentration_camp",
+    "title": "Auschwitz concentration camp (rev 1389250711)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     13
+    ]
+   },
+   {
+    "url": "https://www.auschwitz.org/en/history/liberation/day-of-liberation",
+    "title": "Day of liberation",
+    "publisher": "Auschwitz-Birkenau State Museum (Auschwitz Memorial)",
+    "accessed": "2026-12-05",
+    "supports": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "url": "https://www.jhi.pl/en/articles/january-27-1945-liberation-of-auschwitz,2320",
+    "title": "January 27, 1945. Liberation of Auschwitz",
+    "publisher": "Emanuel Ringelblum Jewish Historical Institute",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     8,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/january-27/soviets-liberate-auschwitz",
+    "title": "Soviets liberate Auschwitz (This Day in History, January 27)",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     5,
+     6,
+     9,
+     10,
+     12
+    ]
+   }
+  ],
+  "claims": [
+   "About 1.3 million deported 1940-1945, mostly Jews, 1.1 million murdered (Wikipedia, attributed); largest camp complex (Wikipedia: more than a million murdered).",
+   "Vistula-Oder offensive in January 1945 (Wikipedia; Jewish Historical Institute: launched 12 January); Warsaw and Kraków taken (Jewish Historical Institute: 17 and 18 January; HISTORY.com: having liberated Warsaw and Krakow).",
+   "SS evacuation and death marches westward in winter (Wikipedia; Jewish Historical Institute; HISTORY.com: SS murder spree before the Soviet arrival); almost 60,000 (Wikipedia, Liberation), some 58,000 (Wikipedia, Auschwitz concentration camp) and about 56,000 (Jewish Historical Institute) - attributed.",
+   "Thousands died or were murdered on the marches (Jewish Historical Institute; Wikipedia: forced death march, trains to camps in Germany).",
+   "SS blew up the gas chambers and crematoria and burned storehouses and documents (Jewish Historical Institute: gas chambers and crematoria II, III and V, warehouses and documents; HISTORY.com: blowing up crematoria, storehouses they had no time to burn).",
+   "27 January 1945 (Wikipedia; Auschwitz Memorial; Jewish Historical Institute; HISTORY.com); 60th Army of the First Ukrainian Front (Auschwitz Memorial; Jewish Historical Institute: Soviet 60th Army; Wikipedia: Monowitz liberated by the 60th Army, 1st Ukrainian Front).",
+   "Detailed information only after the liberation of Kraków (Auschwitz Memorial, attributed).",
+   "Over 230 Soviet soldiers died around the Main Camp, Birkenau, Monowitz and Oświęcim (Auschwitz Memorial; Wikipedia: 231; Jewish Historical Institute: about 230).",
+   "About 7,000 prisoners left alive in the three camps, mostly seriously ill (Auschwitz Memorial: about 7 thousand; Wikipedia: about 7,000, most seriously ill; HISTORY.com: more than 7,000 starving survivors).",
+   "About 600 corpses (Wikipedia; Auschwitz Memorial) or 648 (HISTORY.com) - attributed; clothing in storehouses (Wikipedia: 370,000 men's suits, 837,000 women's garments; HISTORY.com: hundreds of thousands of dresses, suits and shoes); seven tonnes of hair (Wikipedia; HISTORY.com).",
+   "Care by Red Army hospitals and the Polish Red Cross; 300 still too weak to move in June 1945 (Wikipedia); help arrived (Jewish Historical Institute: Poles sent to clean the camp and wash the sick).",
+   "Camp remained largely intact (Jewish Historical Institute); documentation, Soviet film (Wikipedia: efforts to document the camp; HISTORY.com: Soviet film about the liberation); Pravda's omission of the Jews (Wikipedia, attributed).",
+   "27 January International Holocaust Remembrance Day (Wikipedia: recognized by the United Nations and the European Union; Jewish Historical Institute: celebrated since 2006; Wikipedia, Auschwitz concentration camp: commemorated since 2005)."
+  ],
+  "disagree": "Prisoners sent on death marches: almost 60,000 (Wikipedia, Liberation of Auschwitz), some 58,000 (Wikipedia, Auschwitz concentration camp) or about 56,000 (Jewish Historical Institute). Corpses found: about 600 (Wikipedia, Auschwitz Memorial) or 648 (HISTORY.com).",
+  "checked": null
+ },
+ "Q911448": {
+  "title": "Battle of Amiens (1918)",
+  "y": 1918,
+  "place": "East of Amiens, on both sides of the Somme, Picardy, France",
+  "paras": [
+   "Germany's great offensives of spring 1918 had driven the Allies back but failed to win the war, and the last of them ended in July with the Allied counter-attack of the Second Battle of the Marne. The Allied commander-in-chief, Ferdinand Foch, now wanted a series of attacks. One of them, proposed by General Sir Henry Rawlinson of the British Fourth Army, was to strike east of Amiens, where the German front was close enough to threaten the railway from Paris to northern France. The plan built on the methods the Australian commander John Monash had used at Hamel in early July: surprise, with no long preliminary bombardment, and close cooperation between infantry, artillery, tanks and aircraft.",
+   "Planning was kept in strict secrecy, and the Canadian Corps was moved to the front without the Germans noticing. At 4.20 a.m. on 8 August, in thick fog, the Australian and Canadian Corps attacked side by side, with a British corps on their left, north of the Somme, and the French First Army on their right; an American division also took part. They were backed by a creeping barrage and by hundreds of tanks, nearly 600 according to Wikipedia and some 400 according to HISTORY.com. By the end of the day the Australians had advanced about 11 km and the Canadians about 13 km. The British advanced less on the rougher ground north of the river.",
+   "German losses on the first day were heavy and, above all, many men surrendered: HISTORY.com counts 27,000 German casualties on 8 August, 12,000 of them prisoners, while Wikipedia gives an estimated 30,000 German losses and over 15,000 prisoners. The German general Erich Ludendorff called 8 August 'the black day of the German Army', less for the ground lost than for the collapse of his troops' morale. The advance slowed in the following days as the infantry outran its artillery and the tanks broke down, and when the momentum faltered, on 11 August according to the History of Government blog, the Allies switched their attacks to other parts of the front.",
+   "Amiens opened the Allied offensive later called the Hundred Days, which drove the German army back until the armistice of November 1918. Many British historians regard it as the final turning point of the war, and it showed how far the Allied armies had learned to combine surprise, artillery, tanks and aircraft since the slaughter of the Somme and Passchendaele."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_Amiens_(1918)",
+    "title": "Battle of Amiens (1918) (rev 1379279369)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.awm.gov.au/articles/blog/battle-amiens",
+    "title": "8 August 1918: The Black Day of the German Army",
+    "publisher": "Australian War Memorial",
+    "accessed": "2026-12-05",
+    "supports": [
+     4,
+     5,
+     6,
+     8,
+     10,
+     12
+    ]
+   },
+   {
+    "url": "https://history.blog.gov.uk/2018/08/08/the-battle-of-amiens/",
+    "title": "The Battle of Amiens (History of Government blog, 8 August 2018)",
+    "publisher": "GOV.UK",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/august-8/battle-of-amiens",
+    "title": "Battle of Amiens begins (This Day in History, August 8)",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     7,
+     9,
+     10,
+     12
+    ]
+   }
+  ],
+  "claims": [
+   "German spring offensives from 21 March 1918 failed to win; last ended in July; Allied counter-attack, Second Battle of the Marne (Wikipedia; History of Government blog: last German offensive ended mid-July, 15 July-6 August counter-attack).",
+   "Foch's series of attacks (HISTORY.com: series of limited attacks in quick succession; Wikipedia: Foch's plan of 23-24 July); Rawlinson suggested Amiens (History of Government blog; Wikipedia: Fourth Army); the Paris-northern France railway (History of Government blog; Wikipedia: railway lines through Amiens; HISTORY.com: Amiens railway line).",
+   "Monash's methods from Hamel (4 July): surprise without preliminary bombardment, combined arms (Wikipedia); Hamel four weeks earlier, network of firepower (Australian War Memorial); lessons of surprise and integration of air power, cavalry, infantry and tanks (History of Government blog).",
+   "Strict secrecy (Australian War Memorial; Wikipedia); Canadian Corps moved without detection (Wikipedia).",
+   "4.20 a.m. on 8 August 1918, in fog (Australian War Memorial: 4.20 am; Wikipedia: dense fog at 4:20 am); Australian and Canadian Corps with a British corps on the left and the French First Army on the right (Australian War Memorial; Wikipedia); a single American division (History of Government blog; Wikipedia: 33rd U.S. Division).",
+   "Creeping barrage (Australian War Memorial; Wikipedia); every available British tank used (Australian War Memorial).",
+   "Tanks: almost 600 (Wikipedia) and some 400 (HISTORY.com) - attributed.",
+   "Advance of about 11 km (Australians) and about 13 km (Canadians) (Australian War Memorial: 11 km and nearly 13 km; Wikipedia: 11 km and 13 km); less success north of the river for the British III Corps (Wikipedia: British 3.2 km, rougher terrain).",
+   "German first-day losses: 27,000 casualties with 12,000 surrendered (HISTORY.com); estimated 30,000 losses and over 15,000 prisoners (Wikipedia) - attributed; whole units surrendered (History of Government blog).",
+   "Ludendorff's 'black day of the German Army' (Wikipedia; Australian War Memorial; History of Government blog; HISTORY.com); morale and surrenders rather than ground (Wikipedia; History of Government blog: destroyed the German army's morale).",
+   "Slowing: infantry outran artillery, tanks reduced (Wikipedia); momentum faltered on 11 August (History of Government blog, attributed), offensive shifted to other parts of the line (History of Government blog; Wikipedia: battle 8-12 August).",
+   "Beginning of the offensive that led to the end of the war / the Hundred Days (Australian War Memorial; Wikipedia; HISTORY.com: later known as the Hundred Days Offensive).",
+   "Many British historians consider it the final turning point (History of Government blog, attributed as 'many British historians'); lessons of the Somme and Passchendaele (History of Government blog; Wikipedia: armoured warfare, combined arms)."
+  ],
+  "disagree": "Tanks used: almost 600 (Wikipedia) or some 400 (HISTORY.com). German losses on 8 August: 27,000 casualties including 12,000 who surrendered (HISTORY.com) or an estimated 30,000 losses and over 15,000 prisoners (Wikipedia).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/John_Monash",
+   "result": "4 claims re-checked against Wikipedia's article on John Monash: the battle launched on 8 August 1918; Rawlinson's British Fourth Army with the Australian Corps under Monash and the Canadian Corps; Ludendorff's 'black day of the German Army'; the start of a broad Allied offensive. 0 errors.",
+   "errors": 0
+  }
+ },
+ "cp11-18": {
+  "title": "Belgium annexes the Congo",
+  "y": 1908,
+  "place": "Brussels and Boma; the Congo Free State, now the Democratic Republic of the Congo",
+  "paras": [
+   "From 1885 the Congo Free State was the personal possession of King Leopold II of Belgium, recognised by the European powers at the time of the Berlin Conference but not a part of Belgium. His officials and the concession companies forced Africans to collect wild rubber and ivory under quotas enforced by terror: villages were burned, women and children taken hostage, and people killed or mutilated. How many died is debated. Wikipedia says the highest estimates put the deaths at half the population of the rubber regions, and the EBSCO research starter cites an estimate of ten million, half the population.",
+   "Reports by missionaries, by the journalist E. D. Morel and by the British consul Roger Casement, whose report of 1904 confirmed the abuses, fed an international campaign led by the Congo Reform Association, which Morel and Casement helped to found. A commission of inquiry that Leopold set up in 1904 largely confirmed the charges. Britain and the United States pressed Belgium to take the Congo out of the king's hands, and Leopold agreed to cede it, giving up the private Crown domain he held within the state in return for generous compensation.",
+   "Many Belgians were reluctant to take on a vast, distant and badly run country, but annexation was seen as the only way out. The 1911 Encyclopaedia Britannica dates the Chamber's vote on the treaty of annexation and the colonial law, which placed the colony under parliamentary control, to 20 August 1908 and the Senate's to 9 September. Wikipedia dates Parliament's vote to 18 October 1908, the date of the Colonial Charter, and gives it as 90 to 48 with seven abstentions, most Socialists and half the Liberals voting against. On 15 November 1908 Belgium assumed sovereignty and the Congo Free State became the Belgian Congo; the EBSCO research starter describes a ceremony at the capital, Boma, while the Britannica says the transfer took place 'without ceremony of any kind'.",
+   "Annexation ended the worst abuses: the violence of the concession companies and the 'red rubber' system were curbed. According to Wikipedia, the Colonial Charter forbade forcing anyone to work for companies or private persons, but forced labour went on in less obvious forms. The colony was run from Brussels by a new ministry of the colonies with a Colonial Council, under the authority of the Belgian parliament. Leopold died the following year, in 1909."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Belgian_Congo",
+    "title": "Belgian Congo (rev 1387093760)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Congo_Free_State",
+    "title": "Congo Free State (rev 1386730953)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Congo_Free_State",
+    "title": "Congo Free State, Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/belgium-confiscates-congo-free-state-king-leopold-ii/",
+    "title": "Belgium Confiscates the Congo Free State from King Leopold II (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     13
+    ]
+   }
+  ],
+  "claims": [
+   "Congo Free State from 1885, Leopold's personal possession / personal fiefdom, recognised around the Berlin Conference of 1884-1885 (Wikipedia Congo Free State; EBSCO; Britannica: recognitions 1884-1885, General Act; Wikipedia Belgian Congo).",
+   "Not part of Belgium; personal union (Wikipedia Congo Free State).",
+   "Forced collection of rubber and ivory with quotas; burned villages, kidnapped wives and children, killings, mutilation (EBSCO); forced labour, torture, murder (Wikipedia Congo Free State).",
+   "Death toll debated; highest estimates 50 per cent of the population in the rubber provinces (Wikipedia Congo Free State, attributed); ten million, half the population (EBSCO, attributed).",
+   "Morel's articles and Casement's 1904 report (EBSCO; Wikipedia Belgian Congo: 1904 Casement Report); Congo Reform Association founded by Morel and Casement (EBSCO; Wikipedia Congo Free State).",
+   "Commission of inquiry of 1904 confirming the accusations (EBSCO; Wikipedia Belgian Congo: commission of inquiry admitted in 1904; Britannica: commissioners' report November 1905).",
+   "Pressure from Britain and the United States (Britannica: Grey's declarations, U.S. Senate support for Roosevelt; EBSCO: U.S., Britain, France, Germany); Leopold's cession with the Crown domain (Fondation de la couronne) given up for compensation (Britannica: additional act, generous compensation; EBSCO: Leopold insisted on being paid).",
+   "Public reluctance; annexation the only escape (Britannica; Wikipedia Belgian Congo: reluctantly annexed).",
+   "Colonial law replaced the king's absolutism with parliamentary control (Britannica; Wikipedia Belgian Congo: Parliament's legislative authority under the Colonial Charter).",
+   "Chamber vote 20 August, Senate 9 September 1908 (Britannica, attributed); EBSCO: passed in September 1908; Wikipedia: vote of 18 October 1908, 90 for, 48 against, 7 abstentions, socialists and half the Liberals against (attributed).",
+   "15 November 1908 Belgium assumed sovereignty, Belgian Congo (Wikipedia Belgian Congo; EBSCO; Britannica: state ceased on 14 November, sovereignty assumed the next day); ceremony at Boma (EBSCO) / without ceremony (Britannica) - stated.",
+   "Abuses curbed, 'red rubber' stopped (Wikipedia Belgian Congo; EBSCO: abuses prohibited, exploitation persisted more benignly); Article 3 of the Colonial Charter and continued forced labour (Wikipedia Belgian Congo, attributed).",
+   "Ministry of the colonies in Brussels (Britannica); Minister of Colonial Affairs and Colonial Council in Brussels under Parliament (Wikipedia Belgian Congo); Leopold died 1909 (EBSCO: 1835-1909; Wikipedia Congo Free State: December 1909)."
+  ],
+  "disagree": "Date and form of the parliamentary vote: Chamber 20 August and Senate 9 September 1908 (1911 Britannica; EBSCO: September 1908) or 18 October 1908 (Wikipedia, which gives 90 votes to 48 with 7 abstentions). The transfer on 15 November 1908: a ceremony at Boma (EBSCO) or 'without ceremony of any kind' (1911 Britannica). Death toll of the Free State: half the population of the rubber regions at the highest estimates (Wikipedia) or an estimated ten million, half the population (EBSCO).",
+  "checked": null
+ },
+ "cp11-19": {
+  "title": "Union of South Africa formed",
+  "y": 1910,
+  "place": "Pretoria and Cape Town; the Cape, Natal, Transvaal and Orange River colonies",
+  "paras": [
+   "After the South African War of 1899-1902 Britain held four colonies in South Africa: the Cape and Natal, and the two former Boer republics, now the Transvaal and the Orange River Colony. Once the former republics were given self-government in 1906 and 1907, parties led by Afrikaners governed three of the four colonies, with the former Boer generals Louis Botha and Jan Smuts at the head of the Transvaal. Rivalry over customs duties and railway rates threatened a trade war between the colonies, and in May 1908 an inter-colonial conference resolved that only an early union under the British Crown could secure the country's prosperity, and called a national convention to draft a constitution.",
+   "The convention met at Durban in October 1908 (the 1922 Britannica's article on Botha puts its calling in 1909), moved to Cape Town and had a draft ready by February 1909. No Africans, Coloured people or Indians took part; the EBSCO research starter counts 30 voting delegates, 16 of British origin and 14 Afrikaners. The convention chose a unitary state rather than a federation, made English and Dutch equal official languages and divided the capitals, with Pretoria as the seat of government and Cape Town as the seat of parliament. On the franchise it compromised: each colony kept its existing rules, so that in the Cape men of every race who met the qualifications could vote, while elsewhere only white men could. The colonial parliaments approved the draft with amendments, Natal accepted it by referendum in June 1909, and the British Parliament passed it as the South Africa Act 1909.",
+   "The act received royal assent on 20 September 1909, and the Union of South Africa came into being on 31 May 1910, eight years to the day after the peace that ended the war had been signed, as a self-governing dominion of the British Empire. The four colonies became provinces with subordinate provincial councils, and the Orange River Colony became the Orange Free State province. The first governor-general, Herbert Gladstone, asked Botha to form the first government. John X. Merriman, the premier of the Cape, who had hoped to lead it, declined to serve under him.",
+   "Union brought the two white communities together under Botha and Smuts, but it shut the black majority out of power. Black leaders sent a delegation to London to protest against the colour bar, which members of the British Parliament deplored but would not change for fear of wrecking the union. Native affairs became a matter for the national government, and the Union's whites-only politics led on to later segregation and apartheid. The Union gained full sovereignty with the Statute of Westminster of 1931 and lasted until South Africa became a republic in 1961."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Union_of_South_Africa",
+    "title": "Union of South Africa (rev 1388517910)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     7,
+     9,
+     10,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/South_Africa_Act_1909",
+    "title": "South Africa Act 1909 (rev 1382151614)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     7,
+     9,
+     10,
+     15
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/South_Africa",
+    "title": "South Africa, Encyclopaedia Britannica (11th ed., 1911)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/formation-union-south-africa/",
+    "title": "Formation of the Union of South Africa (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://sahistory.org.za/dated-event/union-south-africa-inaugurated",
+    "title": "Union of South Africa is inaugurated (This Day in History, 31 May 1910)",
+    "publisher": "South African History Online",
+    "accessed": "2026-12-05",
+    "supports": [
+     11
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Botha,_Louis",
+    "title": "Botha, Louis, Encyclopaedia Britannica (12th ed., 1922)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     5
+    ]
+   }
+  ],
+  "claims": [
+   "War of 1899-1902 (Britannica; EBSCO: Second Boer War 1899-1902); four colonies, Cape, Natal, Transvaal, Orange River (Britannica; EBSCO; Wikipedia).",
+   "Self-government for the Transvaal (1906) and the Orange River Colony (1907) (EBSCO; Britannica: Transvaal letters patent December 1906, elections 1907; Orange River elections November 1907).",
+   "Afrikaner-led parties in power in three of the four colonies; Botha premier and Smuts colonial secretary in the Transvaal (Britannica; EBSCO).",
+   "Customs and railway rivalry, threat of a tariff war (Britannica; EBSCO: customs union, railway projects); May 1908 conference resolved on 'an early union, under the crown of Great Britain', recommended a national convention (Britannica; EBSCO: May 1908 at Pretoria, Smuts's proposal).",
+   "Convention at Durban October 1908, moved to Cape Town, draft by February 1909 (Britannica; EBSCO; Wikipedia South Africa Act: met 12 October 1908); 1922 Britannica, Botha: convention called in 1909 - stated.",
+   "No Africans, Coloureds or Indians; 30 voting delegates, 16 of British origin and 14 Afrikaners (EBSCO, attributed).",
+   "Unitary rather than federal state (Britannica; EBSCO; Wikipedia Union); English and Dutch official languages with equal status (Britannica; Wikipedia South Africa Act).",
+   "Pretoria seat of administration, Cape Town seat of the legislature (Britannica; Wikipedia Union; Wikipedia South Africa Act: appellate division at Bloemfontein).",
+   "Franchise compromise: existing franchises kept; Cape franchise without a colour bar, elsewhere whites only (Britannica; Wikipedia Union: Cape Qualified Franchise entrenched; Wikipedia South Africa Act; EBSCO: political participation restricted to white men).",
+   "Colonial parliaments' amendments and approval; Natal referendum June 1909 (Britannica: 11,121 to 3,701; EBSCO: three-to-one majority in a whites-only referendum, June 1909); passed by the British Parliament as the South Africa Act 1909 (Britannica; EBSCO; Wikipedia South Africa Act).",
+   "Royal assent 20 September 1909 (Britannica; Wikipedia South Africa Act: royal assent 20 September 1909; EBSCO: approved in September); Union established 31 May 1910 (Britannica; Wikipedia Union; Wikipedia South Africa Act; EBSCO), a dominion (Wikipedia Union; EBSCO); eighth anniversary of the peace (Britannica: eighth anniversary of the signing of the articles of peace at Pretoria; SAHO: Treaty of Vereeniging signed 31 May 1902, Union inaugurated eight years later).",
+   "Colonies became provinces, colonial legislatures replaced by subordinate provincial councils; Orange River Colony renamed Orange Free State province (Britannica; Wikipedia Union: provincial councils).",
+   "Gladstone first governor-general, called on Botha to form the ministry; Merriman declined to serve under Botha (Britannica; EBSCO: Merriman hoped to become prime minister, Gladstone chose Botha; Wikipedia Union: Botha first prime minister, Gladstone first governor-general).",
+   "Botha and Smuts the leading figures; black elite's delegation to London (EBSCO); exclusion of natives from the franchise deplored by all parties in the British parliament but not altered for fear of wrecking the union (Britannica); native affairs a national matter (Britannica; Wikipedia Union); later segregation and apartheid (EBSCO; Wikipedia Union).",
+   "Statute of Westminster 1931; republic in 1961 (Wikipedia Union; Wikipedia South Africa Act)."
+  ],
+  "disagree": "Date of the National Convention: met at Durban in October 1908 (1911 Britannica, EBSCO, Wikipedia) or called in 1909 (1922 Britannica, article on Botha).",
+  "checked": null
+ },
+ "cp12-08": {
+  "title": "Sinking of the Lusitania",
+  "y": 1915,
+  "place": "Off the Old Head of Kinsale, south coast of Ireland",
+  "paras": [
+   "Early in the First World War Britain blockaded Germany, and in February 1915 Germany answered by declaring the waters around the British Isles a war zone in which its submarines (U-boats) would sink enemy merchant ships without warning. The Cunard liner Lusitania, one of the largest and fastest ships on the Atlantic, stayed on her route between Liverpool and New York. Before she sailed from New York on 1 May 1915, the German embassy published notices in American newspapers warning travellers that they would be sailing into the war zone.",
+   "In the early afternoon of 7 May, off the Old Head of Kinsale on the south coast of Ireland, the submarine U-20, commanded by Walther Schwieger, fired a single torpedo into the liner's starboard side. A second explosion followed inside the ship, and she sank in about eighteen minutes. The cause of the second explosion has never been settled: Royal Museums Greenwich calls it never fully explained, the National WWI Museum and Memorial in Kansas City blames the ammunition in the cargo, and Wikipedia reports other theories, such as coal dust or a failure in the boiler rooms. The sources give different figures: 1,197 dead of the 1,960 people on board according to Wikipedia (1,199 dead in its article on American entry into the war), 1,198 dead of 1,959 on board according to Royal Museums Greenwich, 1,201 dead according to the EBSCO research starter, and some 1,962 on board according to the US National Archives. All agree that 128 of the dead were Americans. Most of the survivors were landed at Queenstown (now Cobh).",
+   "The ship's cargo included rifle ammunition and shell cases for Britain, and Germany defended the sinking by arguing that she was carrying war material. Britain and the United States denied or played down the military cargo at the time and called the attack on an unarmed passenger ship an atrocity. A British inquiry under Lord Mersey cleared the captain, William Turner, and placed the blame on the German government.",
+   "The sinking turned American opinion sharply against Germany, but President Woodrow Wilson protested through diplomatic notes rather than going to war, and Germany ordered its submarines to spare passenger ships. When Germany resumed unrestricted submarine warfare in 1917, the memory of the Lusitania helped carry the United States into the war, and images of the stricken liner were used in American recruiting campaigns."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Sinking_of_the_RMS_Lusitania",
+    "title": "Sinking of RMS Lusitania (rev 1387550122; 'Sinking of the RMS Lusitania' redirects here)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.rmg.co.uk/stories/maritime-history/sinking-lusitania",
+    "title": "The sinking of the Lusitania",
+    "publisher": "Royal Museums Greenwich",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     13
+    ]
+   },
+   {
+    "url": "https://www.theworldwar.org/learn/about-wwi/torpedoes-and-tragedy-sinking-rms-lusitania",
+    "title": "Torpedoes and Tragedy: The Sinking of RMS Lusitania",
+    "publisher": "National WWI Museum and Memorial",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/military-history-and-science/german-torpedoes-sink-lusitania/",
+    "title": "German Torpedoes Sink the Lusitania (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     7,
+     8
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/American_entry_into_World_War_I",
+    "title": "American entry into World War I (rev 1389445530)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     8
+    ]
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany",
+    "title": "Joint Address to Congress Leading to a Declaration of War Against Germany (1917)",
+    "publisher": "U.S. National Archives (Milestone Documents)",
+    "accessed": "2026-12-05",
+    "supports": [
+     8,
+     10
+    ]
+   }
+  ],
+  "claims": [
+   "British blockade; German war zone around the British Isles declared in February 1915 with attacks on merchant ships without warning (Wikipedia: declared 4 February, sinking without warning from 18 February; National WWI Museum: February 1915; Royal Museums Greenwich: British waters declared a war zone; EBSCO: as of 4 February ships carrying contraband to be attacked).",
+   "Lusitania a Cunard liner on the Liverpool-New York route, among the largest and fastest (Wikipedia; Royal Museums Greenwich: Cunard, fastest and most luxurious).",
+   "Sailed from New York on 1 May 1915 (Wikipedia; Royal Museums Greenwich); German embassy notices in American newspapers warning travellers of the war zone (EBSCO: notices in New York newspapers; Wikipedia: notice published 30 April, travellers in the war zone on British ships sail at their own risk).",
+   "7 May 1915, off the Old Head of Kinsale (Wikipedia; Royal Museums Greenwich; EBSCO: off the coast of Ireland; National WWI Museum: off the southern coast of Ireland), early afternoon (Wikipedia: 14:10; Royal Museums Greenwich: around 14.15; National WWI Museum: afternoon).",
+   "U-20 under Schwieger, single torpedo, starboard side (Wikipedia; Royal Museums Greenwich: U-20; EBSCO: a torpedo; National WWI Museum: a torpedo).",
+   "Second explosion; sank in about 18 minutes (Wikipedia: 18 minutes; EBSCO: eighteen minutes later; Royal Museums Greenwich and National WWI Museum: less than 20 minutes).",
+   "Cause of the second explosion: never fully explained (Royal Museums Greenwich), ammunition (National WWI Museum), coal dust or steam plant theories (Wikipedia) - attributed.",
+   "Deaths 1,197 of 1,960 aboard (Wikipedia, Sinking), 1,199 (Wikipedia, American entry into World War I), 1,198 of 1,959 aboard (Royal Museums Greenwich), 1,201 (EBSCO), some 1,962 aboard (National Archives) - attributed; 128 Americans (Royal Museums Greenwich; National WWI Museum; EBSCO; National Archives; Wikipedia: about 128).",
+   "Survivors landed at Queenstown (Cobh) (Wikipedia: 767 rescued and landed at Queenstown; National WWI Museum).",
+   "Ammunition in the cargo; Germany claimed a legitimate target (Wikipedia: rifle cartridges, shell casings, fuses on the manifest; Royal Museums Greenwich: German claim technically correct, a quantity of ammunition; National WWI Museum: about 5,000 cases of ammunition). National Archives: several thousand cases of ammunition and shrapnel.",
+   "British and U.S. denial or downplaying of the cargo; atrocity (National WWI Museum; Royal Museums Greenwich: regarded in Britain and the USA as an atrocity, British authorities denied).",
+   "Mersey inquiry absolved Captain Turner, Cunard and the Navy and blamed the German government (Wikipedia).",
+   "Public opinion turned against Germany; Wilson's diplomatic protests; Germany restricted attacks on passenger ships (National WWI Museum; Wikipedia: Berlin ordered submarines to avoid passenger ships); renewed unrestricted warfare in 1917, contributed to U.S. entry, images used in recruiting (Wikipedia; National WWI Museum; Royal Museums Greenwich: played a role in bringing the USA into the war in 1917)."
+  ],
+  "disagree": "Death toll and number on board: 1,197 of 1,960 (Wikipedia, Sinking of RMS Lusitania; 1,199 in its article on American entry into the war), 1,198 of 1,959 (Royal Museums Greenwich), 1,201 (EBSCO), some 1,962 on board (US National Archives). Cause of the second explosion: never fully explained (Royal Museums Greenwich), the ammunition in the cargo (National WWI Museum and Memorial), or coal dust or a steam-plant failure, with experts rejecting the cargo theory (Wikipedia).",
+  "checked": null
+ },
+ "cp12-15": {
+  "title": "United States declares war on Germany",
+  "y": 1917,
+  "place": "Washington, D.C. (Congress)",
+  "paras": [
+   "When the First World War began in 1914, President Woodrow Wilson declared the United States neutral, and most Americans wanted to stay out of the war. German submarine warfare strained that neutrality. On 7 May 1915 a U-boat sank the British liner Lusitania off the south coast of Ireland, and 128 Americans were among the dead. After a submarine attack on the unarmed French ship Sussex in the English Channel in March 1916, Wilson threatened to break off relations, and Germany promised, in what became known as the Sussex pledge, to spare passenger ships and to let the crews of merchant ships leave before an attack.",
+   "Early in 1917 Germany's leaders decided to resume unrestricted submarine warfare, reckoning that it would win the war before American troops could reach Europe. On 31 January the German ambassador told the State Department that the campaign would begin the next day, and on 3 February Wilson told Congress that he had broken off diplomatic relations. In the following weeks German submarines sank several American merchant ships. Anti-war senators filibustered Wilson's request for authority to arm merchant ships, and he armed them by executive order. Meanwhile British naval intelligence had intercepted and decrypted a telegram from the German foreign minister, Arthur Zimmermann, offering Mexico an alliance if the United States entered the war and help in recovering the territory it had lost to the United States. Britain passed it to Wilson on 24 February, and its release to the press on 1 March angered the American public.",
+   "On 2 April 1917 Wilson went before a joint session of Congress and asked for a declaration of war. He cited the submarine campaign and Germany's attempt to draw Mexico into an alliance, and declared that 'the world must be made safe for democracy'. Congress declared war on 6 April. The State Department's Office of the Historian dates the Senate's vote to 4 April and the House's to 6 April; Wikipedia dates the congressional vote as a whole to 6 April and gives the votes as 82 to 6 in the Senate and 373 to 50 in the House. The United States declared war on Germany's ally Austria-Hungary on 7 December 1917.",
+   "American troops went on to fight on the Western Front under General John J. Pershing, above all in the Allied offensives of the war's final months. Historians still debate why Wilson chose war in 1917 after avoiding it over the Lusitania; the Office of the Historian points to the renewed attacks on American ships, the threat implied by the Zimmermann telegram, and the change in public opinion they brought about."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/American_entry_into_World_War_I",
+    "title": "American entry into World War I (rev 1389445530)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://history.state.gov/milestones/1914-1920/wwi",
+    "title": "U.S. Entry into World War I, 1917 (Milestones in the History of U.S. Foreign Relations)",
+    "publisher": "Office of the Historian, U.S. Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     14
+    ]
+   },
+   {
+    "url": "https://www.archives.gov/milestone-documents/address-to-congress-declaration-of-war-against-germany",
+    "title": "Joint Address to Congress Leading to a Declaration of War Against Germany (1917)",
+    "publisher": "U.S. National Archives (Milestone Documents)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     5,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Sinking_of_the_RMS_Lusitania",
+    "title": "Sinking of RMS Lusitania (rev 1387550122; 'Sinking of the RMS Lusitania' redirects here)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     11
+    ]
+   }
+  ],
+  "claims": [
+   "Wilson declared America's intent to stay neutral (National Archives); public opinion generally reflected a desire to stay out of the war (Wikipedia).",
+   "Lusitania sunk 7 May 1915 off the southern coast of Ireland; 128 Americans died (National Archives; Wikipedia: 128 US citizens).",
+   "Sussex, an unarmed French boat, in the English Channel, March 1916; Wilson threatened to sever relations; Germany accepted the terms (passenger ships spared, crews of merchant vessels allowed to abandon ship) in the 'Sussex pledge' (Office of the Historian).",
+   "Germany decided in January 1917 to resume unrestricted submarine warfare (Office of the Historian: January conference, would end the war before U.S. troopships landed; Wikipedia: 9 January Crown Council, decision made public 31 January).",
+   "31 January 1917 the ambassador (Bernstorff) announced to the Secretary of State that the campaign would start the following day (Office of the Historian; Wikipedia: communicated on 31 January; National Archives: renewal on 1 February).",
+   "3 February 1917 Wilson announced to Congress the break in relations (Office of the Historian; Wikipedia, caption; Wilson's address in the National Archives: 'On the third of February last').",
+   "German submarines sank several U.S. ships in February and March 1917 (Office of the Historian; Wikipedia: ten U.S. merchant ships, 3 February to 4 April).",
+   "Filibuster by anti-war senators against arming merchant ships; Wilson armed them by executive order (Office of the Historian; Wikipedia: isolationists in the Senate filibustered; Wilson's address: armed guards on merchant ships).",
+   "Zimmermann telegram intercepted and decrypted by British intelligence; offer of an alliance if the U.S. entered the war and help to recover the territory lost to the U.S. (Office of the Historian; Wikipedia); passed to Wilson on 24 February (Office of the Historian; National Archives); released to the press 1 March (Wikipedia; National Archives; Office of the Historian: the press carried it the following week).",
+   "2 April 1917 joint session; Wilson requested a declaration of war, citing submarine warfare and the approach to Mexico; 'The world must be made safe for democracy' (National Archives, text of the address; Office of the Historian; Wikipedia).",
+   "Congress declared war on 6 April 1917, the event's own date (Wikipedia, American entry; also Wikipedia, Sinking of RMS Lusitania: U.S. entry on 6 April 1917; Office of the Historian: House concurred two days after the Senate's vote of 4 April) - dates of the two votes stated with their sources.",
+   "Votes 82 to 6 and 373 to 50 (Wikipedia, attributed); Senate vote on 4 April (Office of the Historian, attributed).",
+   "U.S. troops served on the Western Front under Pershing, particularly in the final Hundred Days Offensive (Wikipedia).",
+   "Reasons for Wilson's decision debated by historians; continued submarine attacks, the Zimmermann telegram's implied threat and the shift in public opinion (Office of the Historian, attributed)."
+  ],
+  "disagree": "Date of the Senate's vote: 4 April 1917 (Office of the Historian, with the House two days later) or 6 April, the date Wikipedia gives for the congressional vote as a whole.",
+  "checked": {
+   "by": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Wilson,_Woodrow",
+   "result": "8 claims re-checked against the 1922 Encyclopaedia Britannica's article on Woodrow Wilson: neutrality proclaimed in August 1914; the Lusitania sunk on 7 May 1915 with over 100 American lives lost; the Sussex sunk in March 1916 (24 March), Wilson's ultimatum threatening to sever relations and Germany's promise not to sink merchant ships without warning; Bernstorff's note of 31 January 1917; the armed-neutrality request of 26 February blocked by a filibuster; Wilson before Congress on 2 April 1917; the resolution passed by the Senate on 4 April and the House on 6 April (agrees with the Office of the Historian against Wikipedia's single date, already stated). 0 errors.",
+   "errors": 0
+  }
+ },
+ "cp12-20": {
+  "title": "Abdication of Wilhelm II",
+  "y": 1918,
+  "place": "Berlin and army headquarters at Spa, Belgium; Amerongen, Netherlands",
+  "paras": [
+   "By the autumn of 1918 Germany had lost the war. In the exchange of notes on an armistice, the American government made clear that it would not deal with Germany's 'monarchical autocrats', and Germans took this to mean that Emperor Wilhelm II had to go. The new chancellor, Prince Max von Baden, came to the same view and sent emissaries to urge him to abdicate, but Wilhelm refused and at the end of October left Berlin for army headquarters at Spa in Belgium. A mutiny in the navy at Kiel then grew into a revolution that spread across Germany.",
+   "On 9 November, as the revolution reached Berlin, Wilhelm was still at Spa, toying with the idea of leading the army home to put it down, but his generals advised that the troops would not fight their own countrymen for him. He then offered to give up the imperial crown while remaining King of Prussia. Before his answer reached Berlin, Prince Max, on his own initiative and without the emperor's consent, announced that Wilhelm had abdicated, and handed the chancellorship to the Social Democrat Friedrich Ebert, a step the constitution did not allow him to take. At two o'clock that afternoon Philipp Scheidemann proclaimed the German republic from the Reichstag building.",
+   "That afternoon and evening Wilhelm's advisers, Hindenburg among them, urged him to flee to the Netherlands, which had stayed neutral in the war. Wikipedia and the 1922 Encyclopaedia Britannica date his flight to 10 November, when, the Britannica says, he crossed the Dutch frontier at Eysden by car early in the morning; the Deutsches Historisches Museum's LeMO dates his going into exile to 11 November, the day of the armistice. He found refuge at Count Godard Bentinck's castle at Amerongen and later at Doorn, and the Dutch government did not hand him over to the Allies, who sought to put him on trial.",
+   "On 28 November, at Amerongen, Wilhelm signed a formal abdication, renouncing for all time the crowns of Prussia and of the German Empire and releasing officials and soldiers from their oath to him. It ended the rule of the Hohenzollern dynasty, and the monarchies of all the other German states fell with it. The new republic was governed at first by a Council of the People's Deputies of Social Democrats and Independent Social Democrats, formed on 10 November."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Abdication_of_Wilhelm_II",
+    "title": "Abdication of Wilhelm II (rev 1389015684)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/revolution-191819/abdankung-wilhelms-ii",
+    "title": "Die Abdankung Wilhelms II. (LeMO, Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     5,
+     6,
+     7,
+     10,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/William_II._of_Hohenzollern",
+    "title": "William II. of Hohenzollern, Encyclopaedia Britannica (12th ed., 1922)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Scheidemann,_Philipp",
+    "title": "Scheidemann, Philipp, Encyclopaedia Britannica (12th ed., 1922)",
+    "publisher": "Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     7,
+     8,
+     14
+    ]
+   }
+  ],
+  "claims": [
+   "Germany facing defeat in autumn 1918 (Wikipedia; Britannica William II: Hindenburg and Ludendorff's appeal for an armistice).",
+   "American notes: Wilson's note of 23 October on the 'monarchical autocrats' implied abdication (Wikipedia); only abdication of the 'monarchistic autocrat' would bring bearable armistice terms (LeMO).",
+   "Max convinced Wilhelm could not remain (Wikipedia: since 20 October); government emissaries at Spa from 3 November urging abdication (Britannica William II); Wikipedia: Drews sent on 1 November.",
+   "Wilhelm left Berlin for Spa at the end of October (Wikipedia: 29 October; Britannica William II: 30 October - given as end of October).",
+   "Kiel naval mutiny grew into the revolution (Wikipedia; Britannica William II: revolution broke out in the navy at Kiel, then Munich and Berlin).",
+   "At Spa on 9 November Wilhelm thought of leading the troops against the revolution (Wikipedia: intention to recapture Berlin; Britannica: contemplating a fratricidal war); generals' opinion that the troops would not fight their own comrades (Britannica William II: Hindenburg's report; Wikipedia: Heye's survey, Groener).",
+   "Offer to abdicate as emperor but remain King of Prussia (Wikipedia; LeMO; Britannica William II); Max announced the abdication without consulting him (Wikipedia; LeMO; Britannica William II: 'Too late: we have already published his abdication'; Britannica Scheidemann: published by Prince Max on his own initiative).",
+   "Chancellorship handed to Ebert without constitutional competence (LeMO; Wikipedia: illegal or revolutionary act; Britannica Scheidemann: Max handed over to Ebert).",
+   "Scheidemann proclaimed the republic from the Reichstag building at two o'clock (Wikipedia: 2 p.m.; Britannica Scheidemann: at two o'clock in front of the building).",
+   "Advisers urged flight to the Netherlands (Britannica William II: his suite, Hintze; Wikipedia: Hindenburg advised him to leave); Netherlands neutral (Wikipedia).",
+   "Flight on 10 November (Wikipedia; Britannica William II: crossed to Eysden early on 10 November by motor car) or 11 November, the day of the armistice (LeMO) - stated.",
+   "Amerongen, Count Bentinck's castle; later Doorn (Britannica William II; Wikipedia: Amerongen Castle); extradition refused by the Dutch government (Wikipedia: Queen Wilhelmina and the Dutch government refused; Britannica: Allies' demand for extradition, Dutch regarded him as a refugee); Allies sought trial (Wikipedia: Article 227 of the Treaty of Versailles).",
+   "28 November formal abdication at Amerongen renouncing both crowns, release from oaths (Wikipedia, text of the statement; LeMO; Britannica William II); end of Hohenzollern rule (Wikipedia); monarchies of all German states collapsed (LeMO; Wikipedia: rulers of the monarchical states relinquished their titles).",
+   "Council of the People's Deputies of MSPD and USPD formed 10 November (Wikipedia; Britannica Scheidemann: provisional government of 'Commissioners of the People' formed on 10 November)."
+  ],
+  "disagree": "Date of Wilhelm's flight into the Netherlands: 10 November 1918 (Wikipedia; 1922 Britannica, crossing at Eysden early that morning) or 11 November, the day of the armistice (LeMO).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/German_Revolution_of_1918%E2%80%931919",
+   "result": "5 claims re-checked against Wikipedia's article on the German Revolution of 1918-1919: the revolution reached Berlin on 9 November and a republic was proclaimed; Wilhelm fled to Holland the next day (agrees with the 10 November of Wikipedia's abdication article and the 1922 Britannica, against LeMO's 11 November, already stated); the Council of the People's Deputies formed on 10 November by the two socialist parties; the formal statement of abdication of 28 November. 0 errors.",
+   "errors": 0
+  }
+ },
+ "cp13-09": {
+  "title": "Republic of Turkey proclaimed",
+  "y": 1923,
+  "place": "Grand National Assembly, Ankara",
+  "paras": [
+   "After the Ottoman Empire's defeat in the First World War the Allies occupied Istanbul and Greek forces invaded western Anatolia. Mustafa Kemal (later Atatürk) organised national resistance from Ankara, where a Grand National Assembly first met on 23 April 1920, in opposition to the sultan's government in Istanbul. The nationalists won the Turkish War of Independence, the Assembly abolished the Ottoman sultanate in November 1922, and the Treaty of Lausanne of July 1923 replaced the punitive Treaty of Sèvres and recognised the new Turkish state. On 13 October 1923 the Assembly made Ankara the capital.",
+   "The state still had no defined form of government: under the constitution of 1921 sovereignty belonged to the nation and was exercised by the Assembly, which elected each minister itself. A cabinet crisis gave Mustafa Kemal his opening. After the government resigned in late October and no new one could be formed, he put a constitutional amendment, drafted with İsmet Pasha, to his party's deputies on the morning of 29 October 1923, and the Assembly passed it the same day. As Wikipedia translates the amended first article, 'the form of government of the Turkish state is a republic'.",
+   "The Assembly then elected Mustafa Kemal president of the republic, unanimously and, according to Wikipedia, by the votes of 158 deputies; he held the office until his death. İsmet Pasha became prime minister. According to Hérodote, the deputies were not yet ready to abolish the caliphate, which Mustafa Kemal made them do a few months later; Wikipedia dates its abolition to March 1924. The proclamation opened the way for Atatürk's secularising and modernising reforms, and 29 October is celebrated in Turkey as Republic Day."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Proclamation_of_the_Republic_of_Turkey",
+    "title": "Proclamation of the Republic of Turkey (rev 1373622030)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Republic_Day_(Turkey)",
+    "title": "Republic Day (Turkey) (rev 1382722979)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     8,
+     9,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Abolition_of_the_Ottoman_sultanate",
+    "title": "Abolition of the Ottoman sultanate (rev 1384987097)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4,
+     11
+    ]
+   },
+   {
+    "url": "https://www.herodote.net/29_octobre_1923-evenement-19231029.php",
+    "title": "29 octobre 1923 : proclamation de la République turque",
+    "publisher": "Hérodote.net",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/turkish-war-independence/",
+    "title": "Turkish War of Independence (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     12
+    ]
+   }
+  ],
+  "claims": [
+   "Allied occupation of Istanbul and Greek invasion of western Anatolia after the Ottoman defeat (EBSCO; Hérodote).",
+   "Mustafa Kemal organised resistance from Ankara (EBSCO: nationalist government with its capital at Ankara; Hérodote); Grand National Assembly in Ankara from 23 April 1920 (Wikipedia Proclamation; Wikipedia Republic Day; Hérodote: 23 April 1920).",
+   "Nationalist victory in the War of Independence (EBSCO; Hérodote; Wikipedia Proclamation); sultanate abolished in November 1922 (Wikipedia Proclamation and Wikipedia Abolition of the Ottoman sultanate: 1 November 1922; Hérodote: motion to separate caliphate and sultanate and abolish the latter, Mehmed VI fled 17 November 1922).",
+   "Treaty of Lausanne, July 1923, replacing Sèvres (EBSCO: July 1923; Hérodote: 24 July 1923; Wikipedia Abolition of the Ottoman sultanate: 24 July 1923); recognition of Turkey's sovereignty (EBSCO).",
+   "Ankara made the capital by law on 13 October 1923 (Wikipedia Proclamation; Hérodote).",
+   "1921 constitution: sovereignty belongs to the nation, no form of government defined; Assembly elected each minister (Wikipedia Proclamation).",
+   "Government (Executive Committee) resigned, read in the Assembly on 27 October; no new government could be formed; amendment drafted by Mustafa Kemal and İsmet Pasha; People's Party group meeting on the morning of 29 October (Wikipedia Proclamation).",
+   "Law passed on 29 October 1923 (Wikipedia Proclamation; Wikipedia Republic Day; Hérodote: deputies made Turkey a republic on 29 October 1923).",
+   "Amended article 1: the form of government is a republic (Wikipedia Proclamation, quoted as Wikipedia's translation; Wikipedia Republic Day: status as a republic declared; Hérodote).",
+   "Mustafa Kemal elected first president (Wikipedia Proclamation; Wikipedia Republic Day: kept the post until his death; Hérodote); unanimous vote of 158 members (Wikipedia Proclamation, attributed).",
+   "İsmet Pasha prime minister (Hérodote; Wikipedia Proclamation, infobox); caliphate abolished a few months later (Hérodote, attributed); March 1924 (Wikipedia, Abolition of the Ottoman sultanate, attributed).",
+   "Atatürk's reforms (Wikipedia Proclamation: part of Atatürk's reforms; EBSCO: set about turning Turkey into a modern secular republic).",
+   "29 October celebrated as Republic Day (Wikipedia Republic Day)."
+  ],
+  "disagree": null,
+  "checked": null
+ },
+ "cp13-14": {
+  "title": "Hitler becomes Chancellor of Germany",
+  "y": 1933,
+  "place": "Berlin",
+  "paras": [
+   "The world economic crisis that began in 1929 shook the Weimar Republic, and from 1930 its chancellors governed through 'presidential cabinets' that relied on President Paul von Hindenburg's emergency decrees rather than on a majority in the Reichstag. Adolf Hitler's National Socialists (NSDAP) grew fast. At the election of 31 July 1932 they became the largest party in the Reichstag, but Hindenburg refused to make Hitler chancellor and kept Franz von Papen in office. At a new election on 6 November the Nazis lost about two million votes yet remained the largest party, and on 3 December Hindenburg appointed the defence minister, General Kurt von Schleicher, chancellor.",
+   "Schleicher's plan to win a broad base of support had failed by early January 1933. When Hindenburg would not let him dissolve the Reichstag and put off new elections, he resigned on 28 January. Papen, meanwhile, had been negotiating with Hitler with the president's consent. He persuaded the reluctant Hindenburg that Hitler would be harmless if 'framed' by a conservative majority in the cabinet, with Papen himself as vice-chancellor. On 30 January 1933 Hindenburg appointed Hitler chancellor and the new cabinet was sworn in; according to the Deutsches Historisches Museum's LeMO, the appointment was hurried along by a rumour that Schleicher was planning a military coup.",
+   "Only three members of the cabinet were Nazis: Hitler, Wilhelm Frick as minister of the interior and Hermann Göring as minister without portfolio. The others were conservatives, among them Alfred Hugenberg of the German National People's Party (DNVP), and men of no party. That evening columns of Nazi supporters marched through Berlin with torches. Hindenburg dissolved the Reichstag once more, and at the election of 5 March 1933 the NSDAP won 43.9 per cent of the vote according to Germany's Federal Agency for Civic Education (bpb), short of a majority.",
+   "Papen's calculation failed. After the Reichstag fire of February 1933 a presidential decree curtailed civil liberties, the Enabling Act passed in March let the government make laws without parliament, and parties were banned, the state parliaments dissolved and the trade unions broken up. In August 1934, after Hindenburg's death, Hitler combined the offices of head of state and chancellor as 'Führer and Reich Chancellor'. The Nazis called 30 January their 'seizure of power' (Machtergreifung), although the appointment itself took place within the constitution."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Adolf_Hitler%27s_rise_to_power",
+    "title": "Adolf Hitler's rise to power (rev 1389183200)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     6,
+     7,
+     9,
+     10,
+     11,
+     13,
+     14,
+     15
+    ]
+   },
+   {
+    "url": "https://www.dhm.de/lemo/kapitel/ns-regime/etablierung-der-ns-herrschaft/ernennung-hitlers-zum-reichskanzler",
+    "title": "Die Ernennung Hitlers zum Reichskanzler (LeMO, Lebendiges Museum Online)",
+    "publisher": "Deutsches Historisches Museum",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/263635/hindenburg-ernennt-hitler-zum-reichskanzler/",
+    "title": "Hindenburg ernennt Hitler zum Reichskanzler (Hintergrund aktuell)",
+    "publisher": "Bundeszentrale für politische Bildung (bpb)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     9,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/30-januar-1933-ernennung-adolf-hitlers-zum-reichskanzler/",
+    "title": "30. Januar 1933: Ernennung Adolf Hitlers zum Reichskanzler",
+    "publisher": "Bundesarchiv",
+    "accessed": "2026-12-05",
+    "supports": [
+     4,
+     7,
+     9,
+     10,
+     11
+    ]
+   }
+  ],
+  "claims": [
+   "World economic crisis of 1929 destabilised the republic (bpb; Wikipedia: Great Depression after the Wall Street crash of 1929).",
+   "Presidential cabinets from 1930 governing by emergency decree without a parliamentary majority (bpb; LeMO: since 1930 the fourth chancellor in a row to lead a presidential cabinet without a majority).",
+   "Election of 31 July 1932: NSDAP largest party (LeMO; bpb; Wikipedia: July 1932); Hindenburg refused Hitler, Papen stayed in office (LeMO; bpb; Wikipedia).",
+   "Election of 6 November 1932: lost about two million votes, still largest party (LeMO; bpb; Wikipedia: Nazi vote declined); Schleicher, Reichswehr minister, chancellor 3 December 1932 (LeMO; Bundesarchiv; Wikipedia: Major-General Schleicher became chancellor).",
+   "Schleicher's concept failed by early January 1933; Hindenburg refused dissolution with postponed elections (LeMO); resignation 28 January 1933 (LeMO; bpb: lost Hindenburg's backing).",
+   "Papen negotiated with Hitler with Hindenburg's consent (LeMO; Wikipedia: backroom negotiations, agreement with Hitler).",
+   "Papen persuaded Hindenburg that a Hitler 'framed' by a conservative cabinet majority was little danger (LeMO; Wikipedia: believed he could 'tame' Hitler); Papen vice-chancellor (Wikipedia; Bundesarchiv).",
+   "Rumour of an imminent military coup by Schleicher hastened the appointment (LeMO, attributed).",
+   "30 January 1933 appointment and swearing-in of the cabinet (Wikipedia; LeMO; bpb; Bundesarchiv).",
+   "NSDAP held three posts: Hitler, Frick (interior), Göring (without portfolio) (Wikipedia; LeMO; Bundesarchiv); DNVP members such as Hugenberg and non-party men the majority (LeMO; Wikipedia: NSDAP-DNVP coalition).",
+   "Torchlight parades in Berlin on the evening of 30 January (Wikipedia: SA and SS torchlit parades; LeMO and Bundesarchiv: photographs of the torchlight procession).",
+   "Reichstag dissolved again; election of 5 March 1933, NSDAP 43.9 per cent, no absolute majority (bpb, attributed; Wikipedia: March 1933 elections, no single party a majority).",
+   "Reichstag fire decree (February 1933) and Enabling Act (March 1933) (Wikipedia); bans on parties, dissolution of state parliaments, destruction of the unions, Gleichschaltung (bpb).",
+   "August 1934: Hitler confirmed as 'Führer und Reichskanzler', uniting the offices (bpb; Wikipedia: after Hindenburg's death in August 1934 merged chancellery and presidency).",
+   "Term Machtergreifung; transfer of power within the existing constitutional framework (Wikipedia)."
+  ],
+  "disagree": null,
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/Kurt_von_Schleicher",
+   "result": "4 claims re-checked against Wikipedia's article on Kurt von Schleicher: chancellor from 3 December 1932; minister of defence before that; his proposal that Hindenburg dissolve the Reichstag and rule by decree was rejected; he resigned on 28 January 1933. 0 errors.",
+   "errors": 0
+  }
+ },
+ "cp15-02": {
+  "title": "Vietnam declares independence",
+  "y": 1945,
+  "place": "Ba Đình Square, Hanoi",
+  "paras": [
+   "France had ruled Vietnam since the nineteenth century. In the Second World War Japan occupied French Indochina from 1940, and in March 1945 it overthrew the French administration. In 1941 the communist leader Ho Chi Minh founded the Viet Minh to fight both the French and the Japanese, and it received some help from the Americans. When Japan surrendered in August 1945, the Viet Minh took over Hanoi and other cities in what became known as the August Revolution, and Emperor Bảo Đại, head of a Japanese-sponsored government, abdicated.",
+   "On 2 September 1945, the day Japan formally surrendered in Tokyo Bay, Ho Chi Minh read a declaration of independence in Ba Đình Square in Hanoi, proclaiming the Democratic Republic of Vietnam under a provisional government that he headed. The crowd numbered thousands according to Wikipedia; Võ Nguyên Giáp, who was there, put it at a million.",
+   "The declaration opened with words from the American Declaration of Independence of 1776, that all men are created equal, and from the French Declaration of the Rights of Man. It accused France of more than eighty years of oppression and blamed French and Japanese rule for a famine in which, it said, more than two million Vietnamese had starved. 'We have wrested our independence from the Japanese and not from the French,' it declared, and it called on the Allies, who had accepted the principle of self-determination, to recognise Vietnam's independence.",
+   "Ho hoped for American support, and officers of the US Office of Strategic Services were in Hanoi at the time, but no foreign country recognised the new republic for years. French forces returned to the south, talks with the Viet Minh broke down, and in December 1946 the First Indochina War began. It ended in 1954 with France's defeat and the division of Vietnam, with Ho's Democratic Republic in the north. The declaration is regarded today as the founding document of the Socialist Republic of Vietnam."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Proclamation_of_Independence_of_the_Democratic_Republic_of_Vietnam",
+    "title": "Declaration of independence of the Democratic Republic of Vietnam (rev 1387623751; 'Proclamation of Independence of the Democratic Republic of Vietnam' redirects here)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://www.history.com/this-day-in-history/september-2/vietnam-independence-proclaimed",
+    "title": "Vietnam independence proclaimed (This Day in History, September 2)",
+    "publisher": "HISTORY.com (A&E Television Networks)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     13
+    ]
+   },
+   {
+    "url": "https://sourcebooks.web.fordham.edu/mod/1945vietnam.asp",
+    "title": "Ho Chi Minh: Declaration of Independence, Democratic Republic of Vietnam, 1945 (Internet Modern History Sourcebook)",
+    "publisher": "Fordham University",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://www.marxists.org/archive/giap/works/1975/unforgettable-days/part1-ch05.htm",
+    "title": "Vo Nguyen Giap, Unforgettable Days (1975), part 1, chapter 5",
+    "publisher": "Marxists Internet Archive",
+    "accessed": "2026-12-05",
+    "supports": [
+     6,
+     7,
+     8,
+     10
+    ]
+   },
+   {
+    "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1945/declaration-independence.htm",
+    "title": "Ho Chi Minh, Declaration of Independence of the Democratic Republic of Viet Nam (2 September 1945)",
+    "publisher": "Marxists Internet Archive",
+    "accessed": "2026-12-05",
+    "supports": [
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  ],
+  "claims": [
+   "French protectorates from 1883 (Wikipedia); 'more than eighty years' of French rule (declaration, Fordham text).",
+   "Japanese occupation from 1940 (Wikipedia; HISTORY.com).",
+   "March 1945: Japan overthrew the French administration (Wikipedia; HISTORY.com: early 1945 Japan ousted the French administration; declaration: on March 9 the French troops were disarmed by the Japanese).",
+   "Ho Chi Minh founded the Viet Minh in 1941 against the Japanese and French (Wikipedia; HISTORY.com: left in 1911, returned 1941; Fordham introduction: guerrilla war against the Japanese and Vichy French, ally of the United States); OSS support (Wikipedia).",
+   "Japanese surrender; Viet Minh took over public buildings, August Revolution (Wikipedia); Bảo Đại abdicated (Wikipedia: 25 August; declaration: 'Emperor Bao Dai has abdicated').",
+   "2 September 1945, Ba Đình Square, Hanoi (Wikipedia; HISTORY.com; Giáp); same day as Japan's formal surrender in Tokyo Bay (Wikipedia; HISTORY.com).",
+   "Democratic Republic of Vietnam proclaimed; Ho head of the provisional government (Wikipedia; Giáp; HISTORY.com).",
+   "Crowd: thousands (Wikipedia) or a million (Giáp) - attributed; HISTORY.com: enormous crowd.",
+   "Opening quotations from the U.S. Declaration of 1776 and the French Declaration of the Rights of Man (declaration text, Fordham and marxists.org copies; Wikipedia; HISTORY.com: paraphrased the U.S. Declaration).",
+   "Accusation of more than eighty years of French oppression (declaration text, both copies; Giáp: struggle lasting eighty years).",
+   "Famine of more than two million deaths, as stated in the declaration (declaration text, both copies; attributed to the declaration).",
+   "'We have wrested our independence from the Japanese and not from the French'; appeal to the Allies who had recognised self-determination at Tehran and San Francisco (declaration text, both copies).",
+   "No foreign recognition for years (Wikipedia: for the next five years not recognised; Fordham introduction: the West recognised French claims); French forces returned to the south, talks collapsed, war from December 1946, defeat in 1954 and division of Vietnam (HISTORY.com; Fordham introduction: 1946-1954, division; Wikipedia: war broke out December 1946).",
+   "Declaration regarded as the foundation of the Socialist Republic of Vietnam (Wikipedia)."
+  ],
+  "disagree": "Size of the crowd at Ba Đình Square: thousands (Wikipedia) or a million (Võ Nguyên Giáp, who was present).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/August_Revolution",
+   "result": "5 claims re-checked against Wikipedia's article on the August Revolution: the Viet Minh created in 1941; its seizure of power across the cities in August 1945; Bảo Đại's abdication (the article gives 30 August, Wikipedia's article on the declaration 25 August; the entry gives no date); the proclamation of the Democratic Republic of Vietnam in Hanoi on 2 September 1945; the new state's lack of international recognition. 0 errors.",
+   "errors": 0
+  }
+ },
+ "cp15-05": {
+  "title": "Ceylon becomes independent",
+  "y": 1948,
+  "place": "Colombo, Ceylon (now Sri Lanka)",
+  "paras": [
+   "Britain had held Ceylon since taking it from the Dutch during the Napoleonic Wars, and in the twentieth century it gradually handed over internal government: under the Donoughmore constitution, which introduced universal suffrage in 1931, an elected legislature ran most domestic affairs. After the Second World War, in which the island was an important naval base and supplier of raw materials, pressure for independence grew. A commission under Lord Soulbury drafted a new constitution, the United National Party of D. S. Senanayake won the election of 1947 and he became prime minister, and the British Parliament passed the Ceylon Independence Act 1947.",
+   "Ceylon became independent on 4 February 1948 as a dominion within the British Commonwealth, sharing its monarch, King George VI, with Britain and the other dominions, and with an amended constitution that took effect the same day. According to the EBSCO research starter, the colony ceased to exist at midnight on 3 February, and the next morning the last British governor, Sir Henry Monck-Mason Moore, took office as governor-general; the king's brother, the Duke of Gloucester, opened the new parliament. Senanayake led the new dominion's first government. The United States recognised the new dominion on the day of independence.",
+   "Independence was carefully prepared, and defence agreements with Britain kept British air and naval bases on the island, while British officers continued to hold most senior posts in the army. The EBSCO research starter calls Ceylon the first dominion in which Britain handed power to the country's original inhabitants rather than to settlers. But the new state inherited deep divisions: one of its parliament's first acts was to take the vote from the Indian Tamil plantation workers, and tension grew between the Sinhalese majority and the Tamil minority. The British bases were later given up, and in 1972 the dominion became a republic named Sri Lanka."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Dominion_of_Ceylon",
+    "title": "Dominion of Ceylon (rev 1378448791)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     3,
+     4,
+     5,
+     6,
+     8,
+     9,
+     10,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Soulbury_Commission",
+    "title": "Soulbury Commission (rev 1376041879)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     4
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Ceylon_Independence_Act_1947",
+    "title": "Sri Lanka (rev 1389419606; 'Ceylon Independence Act 1947' redirects here)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     13
+    ]
+   },
+   {
+    "url": "https://www.ebsco.com/research-starters/history/ceylon-becomes-independent-dominion/",
+    "title": "Ceylon Becomes an Independent Dominion (Research Starters)",
+    "publisher": "EBSCO",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://history.state.gov/countries/sri-lanka",
+    "title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: Sri Lanka",
+    "publisher": "Office of the Historian, U.S. Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     7,
+     10
+    ]
+   }
+  ],
+  "claims": [
+   "British rule since taking the island from the Dutch during the Napoleonic Wars (EBSCO: since 1795).",
+   "Donoughmore constitution, universal franchise and elections in 1931, elected legislature for most internal affairs (EBSCO: commission of the 1920s, elections under the Donoughmore constitution in 1931; Wikipedia Soulbury Commission: universal franchise in 1931, succeeded the Donoughmore Commission).",
+   "War-time importance as a naval staging point and supplier of raw materials (EBSCO); post-war pressure for independence (Wikipedia).",
+   "Soulbury commission and constitution (EBSCO; Wikipedia Soulbury Commission); 1947 election won by Senanayake's UNP (EBSCO; Wikipedia: Senanayake first prime minister); Ceylon Independence Act 1947 (Wikipedia).",
+   "Independence on 4 February 1948 as a dominion (Wikipedia; EBSCO; Office of the Historian: dominion status within the British Commonwealth on February 4, 1948).",
+   "Shared monarch, George VI; amended constitution in effect the same day (Wikipedia: shared a monarch with the other dominions, amended constitution on the same date; EBSCO: the duke of Gloucester opened parliament on behalf of his brother King George VI).",
+   "Colony ceased at midnight of 3 February; Moore governor-general the next morning (EBSCO, attributed; Office of the Historian: Truman's letter to Sir Henry Moore, Governor General; Wikipedia: Moore governor-general 1948-1949); Duke of Gloucester opened parliament (EBSCO).",
+   "Senanayake prime minister from 1947 and first prime minister of the dominion (EBSCO: prime minister 1947-1952; Wikipedia: Senanayake became the first prime minister of Ceylon).",
+   "Peaceful, prepared transition (EBSCO: considerable effort went into preparing the transition; Wikipedia).",
+   "U.S. recognition on 4 February 1948 (Office of the Historian); British air and sea bases kept by military treaties, British officers in most senior army ranks (Wikipedia).",
+   "First dominion handed to the original inhabitants (EBSCO, attributed).",
+   "Disenfranchisement of the Indian Tamil plantation workers among the new legislature's first acts (EBSCO: disenfranchise recent Indian immigrants; Wikipedia: 1949, Indian Tamil plantation workers); Sinhalese-Tamil divisions (EBSCO; Wikipedia).",
+   "British bases removed later (Wikipedia: 1957; EBSCO: British closed the Trincomalee naval base); republic named Sri Lanka in 1972 (Wikipedia Dominion of Ceylon; Wikipedia Sri Lanka: became a republic named Sri Lanka in 1972; EBSCO: the country's name became Sri Lanka)."
+  ],
+  "disagree": null,
+  "checked": null
+ },
+ "cp15-07": {
+  "title": "Netherlands recognises Indonesian independence",
+  "y": 1949,
+  "place": "The Hague and Amsterdam, Netherlands; Jakarta (Batavia), Indonesia",
+  "paras": [
+   "The Netherlands refused to recognise the Republic of Indonesia proclaimed by Sukarno on 17 August 1945, regarding it as a product of the Japanese occupation, and for four years tried to restore its rule by negotiation and by force. Agreements reached at Linggadjati and on the American warship Renville broke down, and in two large offensives, the so-called police actions of 1947 and 1948-1949, Dutch troops took large parts of Java and Sumatra; in the second they captured the republic's leaders, Sukarno among them. The UN Security Council condemned the Dutch action, and according to the Dutch parliamentary history site parlement.com the United States threatened to stop its aid for the Netherlands' post-war recovery. In May 1949 the diplomats Herman van Roijen and Mohammad Roem agreed on a ceasefire and a round table conference.",
+   "The conference opened in The Hague in August 1949, between the Netherlands, the Republic of Indonesia and the federal states the Dutch had set up in the rest of the archipelago, with a United Nations commission assisting. It agreed that sovereignty would pass to a federal Republic of the United States of Indonesia, linked to the Netherlands in a Netherlands-Indonesian Union under the Dutch Crown that would be no more than a consultative body, and that Dutch troops would be withdrawn. According to Wikipedia, Indonesia agreed to take over about 4.5 billion guilders of the colonial government's debt, and the future of Western New Guinea, which the Dutch would not give up, was left to negotiations within a year.",
+   "Ratification was hard in the Netherlands, where many feared the loss of the Indies. Parlement.com gives the votes as 71 to 29 in the lower house on 8 December and 34 to 15 in the upper house on 21 December, where the two-thirds majority required was only just reached; Wikipedia dates both houses' approval to 21 December. On 27 December 1949 the act transferring sovereignty was signed in the Royal Palace on the Dam in Amsterdam by Queen Juliana and the Indonesian prime minister, Mohammad Hatta, and at the same time power was handed over in the governor-general's palace in Jakarta, where the Indonesian flag was raised.",
+   "The State Department's Office of the Historian notes that the United States recognised the new state the next day, when its ambassador, H. Merle Cochran, presented his credentials to Sukarno. The federal state was soon dissolved into a unitary Republic of Indonesia. Relations with the Netherlands stayed tense: Indonesia renounced the Union in 1956, and the dispute over Western New Guinea was settled only in 1962."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Dutch%E2%80%93Indonesian_Round_Table_Conference",
+    "title": "Dutch–Indonesian Round Table Conference (rev 1388736090)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "url": "https://parlement.com/soevereiniteitsoverdracht-aan-indonesie-1949",
+    "title": "Soevereiniteitsoverdracht aan Indonesië in 1949",
+    "publisher": "Parlement.com (Parlementair Documentatie Centrum, Universiteit Leiden)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     14
+    ]
+   },
+   {
+    "url": "https://www.canonvannederland.nl/en/indonesie",
+    "title": "Indonesia (Canon of the Netherlands)",
+    "publisher": "Canon van Nederland",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     5,
+     12,
+     14
+    ]
+   },
+   {
+    "url": "https://history.state.gov/countries/indonesia",
+    "title": "A Guide to the United States' History of Recognition, Diplomatic, and Consular Relations, by Country, since 1776: Indonesia",
+    "publisher": "Office of the Historian, U.S. Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     13
+    ]
+   }
+  ],
+  "claims": [
+   "Proclamation of 17 August 1945 not recognised; seen as a consequence of the Japanese occupation (parlement.com; Wikipedia: viewed the leaders as Japanese collaborators; Canon: the Netherlands does not acknowledge the republic).",
+   "Linggadjati agreement and Renville agreement on an American warship (parlement.com: signed March 1947; Renville, American naval ship; Wikipedia: Linggadjati, Renville).",
+   "Police actions of 1947 and 1948-1949 (Canon; parlement.com: 21 July-5 August 1947 and from 19 December 1948); Java and Sumatra (parlement.com).",
+   "Republican leaders captured in the second action (parlement.com; Canon: Sukarno imprisoned; Wikipedia: leaders in exile on Bangka).",
+   "Security Council condemnation (parlement.com; Wikipedia: Resolution 67; Canon: UN ordered the Dutch to cease); U.S. threat to stop recovery aid (parlement.com, attributed).",
+   "May 1949 Van Roijen-Roem agreement, ceasefire, round table conference (parlement.com; Wikipedia: Roem-Van Roijen Agreement of May 1949; Canon: the Netherlands gave way in May 1949).",
+   "Conference in The Hague from August 1949 (parlement.com; Wikipedia: 23 August-2 November); Netherlands, Republic and federal delegates; UN Commission for Indonesia assisting (Wikipedia; parlement.com: UN commission for Indonesia).",
+   "Transfer of sovereignty to the federal Republic of the United States of Indonesia; Netherlands-Indonesian Union under the Crown, consultative (Wikipedia; parlement.com: Union under Queen Juliana); withdrawal of Dutch troops (Wikipedia).",
+   "Debt of about 4.5 billion guilders; Western New Guinea left to negotiation within a year (Wikipedia, attributed; parlement.com: VVD's demand that New Guinea stay outside).",
+   "Opposition in the Netherlands, fear of losing the Indies (parlement.com: 'Indië verloren, rampspoed geboren').",
+   "Votes 71-29 on 8 December (lower house) and 34-15 on 21 December (upper house), two-thirds needed (parlement.com, attributed); Wikipedia: both houses on 21 December - stated.",
+   "27 December 1949 act of transfer signed in the Palace on the Dam in Amsterdam by Queen Juliana and Hatta, and in the governor-general's palace in Batavia, Indonesian flag raised (parlement.com; Canon: transfer of sovereignty signed in Amsterdam on 27 December 1949; Wikipedia: sovereignty transferred on 27 December).",
+   "U.S. recognition on 28 December 1949 with Cochran's credentials (Office of the Historian, attributed); federal state dissolved into the unitary republic (Wikipedia: United States of Indonesia dissolved in 1950).",
+   "Union renounced by Indonesia in 1956 (parlement.com); New Guinea dispute settled in 1962 (parlement.com; Canon; Wikipedia)."
+  ],
+  "disagree": "Dutch parliamentary votes on the agreement: lower house on 8 December and upper house on 21 December 1949 (parlement.com) or both on 21 December (Wikipedia).",
+  "checked": {
+   "by": "https://en.wikipedia.org/api/rest_v1/page/html/United_States_of_Indonesia",
+   "result": "4 claims re-checked against Wikipedia's article on the United States of Indonesia: independence from the Netherlands on 27 December 1949; a federal republic; Hatta as prime minister; replaced by the unitary Republic of Indonesia (17 August 1950). 0 errors.",
+   "errors": 0
+  }
  }
 }
