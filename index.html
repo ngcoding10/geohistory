@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="f31e411742">
+  <meta name="build" content="b2e2850018">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>GeoHistory · a world history map you can scroll through time</title>
   <meta name="description" content="Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.">
@@ -38,14 +38,14 @@
   "./js/core.js": "./js/core.js?v=067514af01",
   "./js/data-version.js": "./js/data-version.js?v=23481f26e6",
   "./js/data.js": "./js/data.js?v=2aeec11306",
-  "./js/flagfill.js": "./js/flagfill.js?v=0c9d98059d",
-  "./js/flags.js": "./js/flags.js?v=bc60505dd4",
+  "./js/flagfill.js": "./js/flagfill.js?v=c2adc5fb06",
+  "./js/flags.js": "./js/flags.js?v=3e1111add4",
   "./js/fuzzy.js": "./js/fuzzy.js?v=1aa6d4655d",
   "./js/geo.js": "./js/geo.js?v=f016475afd",
   "./js/groups.js": "./js/groups.js?v=2e2975b85f",
   "./js/key.js": "./js/key.js?v=c0efab1a73",
-  "./js/main.js": "./js/main.js?v=671e4529a4",
-  "./js/map.js": "./js/map.js?v=b730d9f70f",
+  "./js/main.js": "./js/main.js?v=38b3a1efe6",
+  "./js/map.js": "./js/map.js?v=e4c129139a",
   "./js/outline.js": "./js/outline.js?v=0bf68fd9f2",
   "./js/prepare.js": "./js/prepare.js?v=936454a23a",
   "./js/search.js": "./js/search.js?v=cfe92c2124",
@@ -58,9 +58,28 @@
  }
 }
   </script>
-  <link rel="modulepreload" href="js/main.js?v=671e4529a4">
+  <link rel="modulepreload" href="js/main.js?v=38b3a1efe6">
+  <link rel="modulepreload" href="js/map.js?v=e4c129139a">
+  <link rel="modulepreload" href="js/data.js?v=2aeec11306">
+  <link rel="modulepreload" href="js/prepare.js?v=936454a23a">
+  <link rel="modulepreload" href="js/groups.js?v=2e2975b85f">
+  <link rel="modulepreload" href="js/outline.js?v=0bf68fd9f2">
+  <link rel="modulepreload" href="js/advance.js?v=65baf9dd78">
+  <link rel="modulepreload" href="js/flags.js?v=3e1111add4">
+  <link rel="modulepreload" href="js/ui.js?v=6f04cca640">
+  <link rel="modulepreload" href="js/year.js?v=5484306e43">
+  <link rel="modulepreload" href="js/travel.js?v=a8651236ee">
+  <link rel="modulepreload" href="js/key.js?v=c0efab1a73">
+  <link rel="modulepreload" href="js/search.js?v=cfe92c2124">
+  <link rel="modulepreload" href="js/types.js?v=cbfdcca893">
+  <link rel="modulepreload" href="js/store.js?v=7581abfcbe">
+  <link rel="modulepreload" href="js/geo.js?v=f016475afd">
+  <link rel="modulepreload" href="js/context.js?v=e25f9f1548">
+  <link rel="modulepreload" href="js/fuzzy.js?v=1aa6d4655d">
+  <link rel="modulepreload" href="js/data-version.js?v=23481f26e6">
+  <link rel="modulepreload" href="js/flagfill.js?v=c2adc5fb06">
   <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
-  <link rel="stylesheet" href="css/style.css?v=fa3a69a9e5">
+  <link rel="stylesheet" href="css/style.css?v=2d1b225fe1">
 </head>
 <body>
   <a class="skip" href="#panel">Skip to the year panel</a>
@@ -95,8 +114,8 @@
 
   <aside id="panel" class="panel" aria-label="Details" tabindex="-1" data-size="collapsed">
     <div id="sheetBar" class="sheet-bar">
-      <button id="sheetHandle" class="sheet-handle" type="button" aria-label="Show the panel" aria-expanded="false" aria-controls="panelBody">
-        <span class="grip" aria-hidden="true"></span><span id="sheetTitle" class="sheet-title">GeoHistory</span></button>
+      <button id="sheetHandle" class="sheet-handle" type="button" aria-expanded="false" aria-controls="panelBody">
+        <span class="grip" aria-hidden="true"></span><span id="sheetTitle" class="sheet-title">GeoHistory</span><span id="sheetAct" class="sr">, show the panel</span></button>
       <button id="sheetChev" class="sheet-chev" type="button" aria-label="Show more of the panel" aria-controls="panelBody">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.4 15.4 12 9.8l5.6 5.6 1.4-1.4-7-7-7 7z"/></svg></button>
     </div>
@@ -113,12 +132,12 @@
         <button class="go" type="submit">Go</button>
       </form>
       <div class="transport" role="group" aria-label="Move through time">
-        <button type="button" id="prevChange" class="tbtn" aria-label="Previous border change" title="Back to the last year in which borders changed (Shift + Left arrow)">
+        <button type="button" id="prevChange" class="tbtn" aria-label="Previous change" title="Back to the last year in which borders changed (Shift + Left arrow)">
           <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9.5 12z"/></svg><span class="tl">Previous change</span></button>
         <button type="button" id="playBtn" class="play" aria-pressed="false" aria-label="Play" title="Play through time (Space)">
           <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="ico-play" d="M7 5v14l12-7z"/><path class="ico-pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
         </button>
-        <button type="button" id="nextChange" class="tbtn" aria-label="Next border change" title="Forward to the next year in which borders change (Shift + Right arrow)">
+        <button type="button" id="nextChange" class="tbtn" aria-label="Next change" title="Forward to the next year in which borders change (Shift + Right arrow)">
           <span class="tl">Next change</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15.6 5H18v14h-2.4zM5 5v14l9.5-7z"/></svg></button>
         <label class="speed" title="How fast the years go by when you press play">
           <span class="speed-lbl">Speed</span>
@@ -151,8 +170,8 @@
   </dialog>
 
   <noscript><p class="noscript">GeoHistory needs JavaScript and WebGL to draw the map.</p></noscript>
-  <script src="vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
-  <script type="module" src="js/main.js?v=671e4529a4"></script>
+  <script defer src="vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
+  <script type="module" src="js/main.js?v=38b3a1efe6"></script>
   <script defer src="analytics.js"></script>
 </body>
 </html>

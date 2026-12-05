@@ -150,7 +150,7 @@ export async function ensureImages(fills) {
   const ids = new Set();
   for (const fl of fills.values()) if (fl.src === 'hist') ids.add(fl.id);
   await Promise.all([...ids].map((id) => {
-    if (!hist.has(id)) hist.set(id, loadImage(dataUrl(`flags/b/${id}.png`)).catch(() => null));
+    if (!hist.has(id)) hist.set(id, loadImage(dataUrl(`flags/w/${id}.webp`)).catch(() => null));
     return hist.get(id);
   }));
   const ready = new Map();

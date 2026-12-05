@@ -942,3 +942,15 @@ button.tn:hover { background: var(--accent-soft); }
 
 /* the key's arrow: a state advancing into another's land */
 .karrow { display: inline-block; width: 26px; height: 14px; background: var(--ink-2); clip-path: polygon(0 38%, 58% 30%, 58% 0, 100% 50%, 58% 100%, 58% 70%, 0 62%); }
+
+/* ======================================================================================================
+   Accessibility floor (round 17): no text under 12 px, war markers with a 24 px touch target, visible focus
+   on the map's own buttons. Overrides everything above.
+   ====================================================================================================== */
+.maplibregl-ctrl-attrib, .maplibregl-ctrl-attrib-inner { font-size: 12px; }
+.panel h2, h2.context, .kicker, .key-body h3, .tn-lbl, .eras > span, .ticks i b, .thumb-year, .unver, .facts dt { font-size: 12px; }
+.ticks { height: 24px; }
+.warwrap { width: 24px; height: 24px; }
+.warmk, .warmk.battle { width: 24px; height: 24px; }
+.maplibregl-ctrl button:focus-visible, .warmk:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.map .warwrap.crowd { display: none; }

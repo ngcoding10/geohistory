@@ -22,17 +22,22 @@ const path = require('path');
     await p2.waitForFunction(() => window.__geo && window.__geo.state.snapDoc, null, { timeout: 60000 });
     await p2.setViewportSize({ width: 1280, height: 800 });
     await p2.waitForTimeout(6000);
-    await p2.addStyleTag({ content: '.badges,.maplibregl-control-container{display:none!important}' });
+    await p2.addStyleTag({ content: '.badges,.key,.maplibregl-control-container{display:none!important}' });
     await p2.evaluate(() => window.__geo.map.setEvents([]));
     await p2.waitForTimeout(1500);
-    const shot = await p2.screenshot({ clip: { x: 40, y: 60, width: 800, height: 628 } });
+    const shot = await p2.screenshot({ clip: { x: 40, y: 60, width: 800, height: 612 } });
     const b64 = shot.toString('base64');
+    // the card: the site's own look (Inter, white, one blue), the map beside it on the same ground
+    const font = fs.readFileSync(path.join(root, 'fonts/web/inter-latin-700-normal.woff2')).toString('base64');
     await p2.setContent(`<style>
-      body{margin:0;width:1200px;height:630px;background:#f5f0e6;font-family:"Iowan Old Style",Palatino,Georgia,serif;display:flex;overflow:hidden}
-      .t{width:420px;padding:64px 40px 0 56px;color:#26211a} h1{font-size:64px;margin:0 0 18px;line-height:1} p{font-size:28px;line-height:1.35;color:#51483c;margin:0}
-      .y{margin-top:36px;font-size:44px;color:#8a2d1c;font-weight:600}
-      img{height:630px;width:auto;object-fit:cover;flex:1;min-width:0;border-left:1px solid #d8cebc}</style>
-      <div class="t"><h1>GeoHistory</h1><p>Type a year. See who ruled where, and what happened.</p><div class="y">1715</div></div><img src="data:image/png;base64,${b64}">`);
+      @font-face{font-family:I;font-weight:700;src:url(data:font/woff2;base64,${font}) format('woff2')}
+      body{margin:0;width:1200px;height:630px;background:#f3f5f8;font-family:I,system-ui,sans-serif;display:flex;overflow:hidden}
+      .t{width:430px;padding:70px 40px 0 60px;color:#0f1218;box-sizing:border-box} .m{display:flex;align-items:center;gap:14px;font-size:30px;letter-spacing:-.02em}
+      .m svg{width:52px;height:52px} h1{font-size:62px;line-height:1.04;letter-spacing:-.035em;margin:48px 0 18px} p{font-size:26px;line-height:1.4;color:#2b313b;margin:0}
+      .y{display:inline-block;margin-top:34px;font-size:30px;color:#fff;background:#2563eb;border-radius:999px;padding:10px 26px}
+      .img{flex:1;min-width:0;margin:22px 22px 22px 0;border-radius:22px;overflow:hidden;box-shadow:0 2px 6px rgba(16,24,40,.08),0 18px 40px rgba(16,24,40,.14)}
+      img{height:100%;width:100%;object-fit:cover;display:block}</style>
+      <div class="t"><div class="m">${svg}GeoHistory</div><h1>The world in any year</h1><p>Who ruled where, and what happened.</p><div class="y">1715</div></div><div class="img"><img src="data:image/png;base64,${b64}"></div>`);
     await p2.setViewportSize({ width: 1200, height: 630 });
     await p2.screenshot({ path: path.join(root, 'assets/share.png') });
   }
