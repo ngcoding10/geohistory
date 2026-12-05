@@ -61,10 +61,30 @@ const SECEDED = { sc_state: 18601220, ms_state: 18610109, fl_state: 18610110, al
 const CSA_END = 18650526;
 
 /** A power's colour on the map shown (it can differ from its own colour where a neighbour holds that one). */
+/** Once today's countries are known (they load after the page): the flag of today after each part of an empire
+ *  on the map shown, as js/prepare.js gives it to the maps prepared from then on. */
+function addPartChips() {
+  const doc = state.snapDoc;
+  if (!doc?.labels || !mapOk) return;
+  let n = 0;
+  for (const f of doc.labels.features) {
+    const pr = f.properties;
+    if (pr.t !== 'p' || pr.mf) continue;
+    const p = doc.polities[pr.k];
+    if (!p?.l || p.core) continue;
+    const mf = nowChip(modernAtPoint(p.l[0], p.l[1]), pr.n, p.n, state.year);
+    if (mf) { pr.mf = mf; n++; }
+  }
+  if (n) map.refreshLabels(doc);
+}
+function modernAtPoint(x, y) {
+  return modernTests?.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y))?.iso || null;
+}
+
 /** In a list: a state's flag in the year shown (small), or nothing. */
 function thenFlag(name) {
   const f = flagFor(name, state.year);
-  return f ? h('img.lg-then', { src: dataUrl(`flags/b/${f.id}.png`), alt: '', loading: 'lazy' }) : null;
+  return f ? h('img.lg-then', { src: dataUrl(`flags/w/${f.id}.webp`), alt: '', loading: 'lazy', decoding: 'async', width: 22, height: 14 }) : null;
 }
 /** In a list: "today [flag] Russia" after a name whose land is another country now, or nothing. */
 function nowTag(pk, name) {
@@ -105,7 +125,10 @@ async function init() {
 
   map = new HistoryMap($('#map'));
   if (window.innerWidth < 600) $('#q').placeholder = 'Search';
-  const mapReady = map.init({ projection: state.projection, zoom: startZoom() }).then(() => {
+  // ?at=lon,lat,zoom opens the map on that view (the era and region pages link to it)
+  const at = (p.get('at') || '').split(',').map(Number);
+  const view = at.length === 3 && at.every(Number.isFinite) ? { center: [at[0], Math.max(-80, Math.min(80, at[1]))], zoom: Math.max(0, Math.min(8, at[2])) } : { zoom: startZoom() };
+  const mapReady = map.init({ projection: state.projection, ...view }).then(() => {
     mapOk = true;
     showStatus('');
     map.addEventListener('polity', (e) => selectPolityByIndex(e.detail.k, { fly: false, whole: e.detail.whole }));
@@ -134,8 +157,7 @@ async function init() {
   const [, , pw, em, oc, fc] = await Promise.all([loadBordersIndex(), loadEventsIndex(), loadPowers(), loadEmpires(), loadOccupations(),
     loadFlagColors().catch(() => null),
     // the flags of the time and of today, before the first map is prepared: its names carry today's flags
-    loadFlags().catch(() => null), loadNow().catch(() => null),
-    modernIndex().then((idx) => setModernAt((x, y) => idx.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y))?.iso || null)).catch(() => null)]);
+    loadFlags().catch(() => null), loadNow().catch(() => null)]);
   setFlagColors(fc);
   powers = pw;
   empires = em;
@@ -151,6 +173,16 @@ async function init() {
   drawKey();
   await goToYear(state.year, { month: state.month, day: state.day, keepSel: false });
   if (state.modern) toggleModern(true);
+  // not while the page is still loading: the preview of the next change (it loads and prepares another map), and
+  // today's countries (373 KB), which give the parts of empires their flag of today after the name
+  whenIdle(() => {
+    advReady = true;
+    updateAdvance();
+    modernIndex().then((idx) => {
+      setModernAt((x, y) => idx.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y))?.iso || null);
+      addPartChips();
+    }).catch(() => null);
+  });
   if (want.em) await selectEmpire(want.em, { fly: true });
   else if (want.c) await selectPolityByName(want.c, { fly: true });
   else if (want.s) await selectUS(want.s, { fly: true });
@@ -213,7 +245,7 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
   updateWar(state.year);
   updateFlags();
   updateAdvance();
-  await updateUS();
+  updateUS();      // (not awaited: the panel does not wait for the US layer)
   if (token !== state.token) return;
 
   // keep a selected territory across years (matched by name); close an open event that belongs to another year
@@ -321,12 +353,19 @@ async function selectColony(st, { fly }) {
   await render();
 }
 
+const whenIdle = (f, timeout = 4000) => (window.requestIdleCallback || ((g) => setTimeout(g, 1500)))(f, { timeout });
+let usIdle = null;
 async function updateUS({ dur = 0 } = {}) {
   await updateColonies();
   const y = state.year;
   if (y < 1783 || y > 2000) { if (mapOk && map.usDate != null) map.setUSDate(null); return; }
   try {
-    if (!usFC) { usFC = await loadUS(); if (mapOk) map.setUS(usFC); }
+    // the US states (1 MB) load once the page has settled
+    if (!usFC) {
+      await (usIdle ||= new Promise((r) => whenIdle(r, 3000)));
+      usFC ||= await loadUS();
+      if (mapOk && !map._usFC) map.setUS(usFC);
+    }
     if (mapOk) map.setUSDate(usDateInt(), state.sel?.kind === 'us' ? state.sel.id : null, { dur });
     // 1783 to 1912: fill states, organized territories and unorganized territory in three tints of the US colour
     if (mapOk) {
@@ -617,12 +656,12 @@ async function updateWar(y, data = null) {
   const battles = data.events.filter((e) => e.t === 'battle' && e.y === y && e.lo != null && !e.mi)
     .sort((a, b) => (b.s + (major.has(b.pq) ? 40 : 0)) - (a.s + (major.has(a.pq) ? 40 : 0)))
     .slice(0, WAR_MAX);
-  // at world zoom: at most WAR_WORLD battles, none within 2.5 degrees of another (a front's many battles would
+  // at world zoom: at most WAR_WORLD battles, none within 6 degrees of another (a front's many battles would
   // stack up); the others show once zoomed in
   const world = [];
   for (const e of battles) {
     if (world.length >= WAR_WORLD) break;
-    if (world.every((o) => Math.hypot(o.lo - e.lo, o.la - e.la) > 2.5)) world.push(e);
+    if (world.every((o) => Math.hypot(o.lo - e.lo, o.la - e.la) > 6)) world.push(e);
   }
   const worldSet = new Set(world);
   battles.sort((a, b) => worldSet.has(b) - worldSet.has(a));
@@ -657,9 +696,9 @@ async function updateWar(y, data = null) {
 // that will take land from another, and the edge of that land already in its colour, a little more each year
 // (js/map.js setAdvance). The next map is loaded and prepared for its year to find out who takes what.
 const ADV_YEARS = 3, ADV_FRAC = [0, 0.2, 0.13, 0.07];
-let advTok = 0;
+let advTok = 0, advReady = false;
 async function updateAdvance() {
-  if (!mapOk) return;
+  if (!mapOk || !advReady) return;
   const tok = ++advTok;
   const y = state.year, doc = state.snapDoc;
   const none = () => { if (tok === advTok) map.setAdvance(null); };
@@ -982,7 +1021,7 @@ function thenNow(name, flagName, pk) {
   const iso = modernOf(pk);
   const f = flagName ? flagFor(flagName, state.year) : null;
   const then = h('div.tn', null,
-    f ? h('img.tn-flag', { src: dataUrl(`flags/b/${f.id}.png`), alt: `Flag of ${flagName} in ${formatYear(state.year)}` }) : null,   // no flag recorded: none shown
+    f ? h('img.tn-flag', { src: dataUrl(`flags/w/${f.id}.webp`), alt: `Flag of ${flagName} in ${formatYear(state.year)}`, decoding: 'async', width: 47, height: 30 }) : null,   // no flag recorded: none shown
     h('span.tn-text', null, h('span.tn-lbl', null, `In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
   const mn = iso && nowName(iso);
   if (!mn || state.year >= 2010) return h('div.thennow.solo', null, then);
@@ -1510,14 +1549,16 @@ function drawTicks() {
       ticks.push([yy, y % major === 0]);
     }
   }
-  // labels: left to right, none closer than 58 px to the one before
+  // labels: left to right, each centred on its tick and at least 12 px clear of the one before (widths estimated
+  // for the 12 px labels)
   const out = [];
-  let last = -1e9;
+  let last = -1e9, lastW = 0;
+  const wOf = (t) => t.length * 6.8;
   for (const [y, isMajor] of ticks.sort((a, b) => a[0] - b[0])) {
     const x = px(y);
     let t = isMajor ? labels.get(y) : null;
-    if (t && x - last < 58) t = null;
-    if (t) last = x;
+    if (t && x - last < lastW / 2 + wOf(t) / 2 + 12) t = null;
+    if (t) { last = x; lastW = wOf(t); }
     out.push(h('i' + (isMajor ? '.mj' : ''), { style: `left:${x.toFixed(1)}px` }, t ? h('b', { style: x < 30 ? 'transform:none' : x > W - 30 ? 'transform:translateX(-100%)' : null }, t) : null));
   }
   els.ticks.replaceChildren(...out);
@@ -1902,7 +1943,9 @@ function setSheet(size, byUser = false) {
   if (!SHEET.includes(size)) size = 'collapsed';
   els.panel.dataset.size = size;
   els.handle.setAttribute('aria-expanded', size === 'collapsed' ? 'false' : 'true');
-  els.handle.setAttribute('aria-label', size === 'collapsed' ? 'Show the panel' : 'Hide the panel');
+  // (the accessible name is the title shown on the handle and this hidden text)
+  const act = $('#sheetAct');
+  if (act) act.textContent = size === 'collapsed' ? ', show the panel' : ', hide the panel';
   const chev = $('#sheetChev');
   chev.setAttribute('aria-label', { collapsed: 'Show more of the panel', half: 'Show the whole panel', full: 'Hide the panel' }[size]);
   chev.dataset.dir = size === 'full' ? 'down' : 'up';

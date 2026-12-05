@@ -33,7 +33,8 @@ export function emblemFor(name) {
   return { id: e[0], item: e[1], file: f[0], lic: f[1], by: f[2] || '' };
 }
 
-// ---- today's countries' flags: a small atlas (data/flags/now.png, tools/make_now_flags.cjs), 48 pixels high
+// ---- today's countries' flags: a small atlas (data/flags/now.webp from now.png, tools/make_now_flags.cjs and
+// tools/make_webp.py), 48 pixels high
 let NOW = null, nowImg = null, nowLoading = null;
 const loadImage = (url) => new Promise((res, rej) => {
   const im = new Image();
@@ -41,7 +42,7 @@ const loadImage = (url) => new Promise((res, rej) => {
   im.onload = () => res(im); im.onerror = rej; im.src = url;
 });
 export function loadNow() {
-  nowLoading ||= Promise.all([getJSON('flags/now.json'), loadImage(dataUrl('flags/now.png'))])
+  nowLoading ||= Promise.all([getJSON('flags/now.json'), loadImage(dataUrl('flags/now.webp'))])
     .then(([d, im]) => { NOW = d; nowImg = im; return d; })
     .catch((e) => { nowLoading = null; throw e; });
   return nowLoading;
@@ -54,11 +55,12 @@ export function nowFlag(iso, px = 18) {
   if (!r || !nowImg) return null;
   const k = px / r[3];
   return h('span.nowflag', { role: 'img', 'aria-label': `Flag of ${NOW.n[iso] || iso}`, title: `Today: ${NOW.n[iso] || iso}`,
-    style: `width:${Math.round(r[2] * k)}px;height:${px}px;background-image:url("${dataUrl('flags/now.png')}");background-size:${nowImg.naturalWidth * k}px auto;background-position:${-r[0] * k}px ${-r[1] * k}px` });
+    style: `width:${Math.round(r[2] * k)}px;height:${px}px;background-image:url("${dataUrl('flags/now.webp')}");background-size:${nowImg.naturalWidth * k}px auto;background-position:${-r[0] * k}px ${-r[1] * k}px` });
 }
 
 // ---- flags on the map. Two kinds of image, both drawn here with rounded corners and a thin light frame:
-//   flag-<id>   the flag of a state at the time, large, under its name (from data/flags/b/<id>.png)
+//   flag-<id>   the flag of a state at the time, large, under its name (data/flags/w/<id>.webp, made from
+//               data/flags/b/<id>.png by tools/make_webp.py)
 //   now-<ISO>   today's country's flag, small, after the name (from the atlas above)
 export const BADGE_H = 26;      // CSS pixels: the height of a flag-<id> image at icon-size 1
 const RATIO = 2;
@@ -98,7 +100,7 @@ export function ensureBadgeImages(map, features) {
   const ids = [...new Set(features.map((f) => f.properties.id))].filter((nm) => !map.hasImage(nm));
   return Promise.all(ids.map((nm) => {
     if (!big.has(nm)) {
-      const p = loadImage(dataUrl(`flags/b/${nm.slice(5)}.png`)).then((img) => {
+      const p = loadImage(dataUrl(`flags/w/${nm.slice(5)}.webp`)).then((img) => {
         if (map.hasImage(nm)) return;
         const cx = scratch();
         map.addImage(nm, card(cx, img, 0, 0, img.naturalWidth, img.naturalHeight, BADGE_H, { frame: 3, radius: 6 }), { pixelRatio: RATIO });
@@ -164,7 +166,7 @@ export async function flagBlock(name, year, { label = null } = {}) {
     if (f.flags.includes('s')) notes.push('A royal banner or standard: the state had no national flag.');
     if (f.flags.includes('u')) notes.push('Uncertain: not an official national flag, or the source gives no dates (dated from the file name).');
     box.append(
-      h('img.flagbig', { src: dataUrl(`flags/b/${f.id}.png`), alt: fileTitle(f.file), loading: 'lazy' }),
+      h('img.flagbig', { src: dataUrl(`flags/w/${f.id}.webp`), alt: fileTitle(f.file), loading: 'lazy', decoding: 'async', width: 132, height: 85 }),
       h('div.flagtext', null,
         h('p.flagname', null, fileTitle(f.file)),
         h('p.muted', null, `${label || name}, shown for ${formatYear(f.from)}${f.to !== f.from ? ` to ${formatYear(f.to)}` : ''}`),
@@ -178,7 +180,7 @@ export async function flagBlock(name, year, { label = null } = {}) {
   }
   const e = emblemFor(name);
   if (e) {
-    box.append(h('img.flagbig.emblem', { src: dataUrl(`flags/b/${e.id}.png`), alt: fileTitle(e.file), loading: 'lazy' }),
+    box.append(h('img.flagbig.emblem', { src: dataUrl(`flags/w/${e.id}.webp`), alt: fileTitle(e.file), loading: 'lazy', decoding: 'async', width: 96, height: 96 }),
       h('div.flagtext', null,
         h('p.flagname', null, h('span.unver', null, 'emblem, not a flag'), ' ', fileTitle(e.file)),
         h('p.note', null, 'No flag is recorded for this state. This is the coat of arms Wikidata gives for it, undated.'),

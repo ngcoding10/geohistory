@@ -7,40 +7,109 @@
   <meta name="description" content="This page does not exist. Go back to the GeoHistory map.">
   <meta name="robots" content="noindex">
   <style>
-/* Plain text pages: privacy, terms, 404. */
-:root { --paper: #f5f0e6; --card: #fffdf8; --ink: #26211a; --ink-2: #51483c; --ink-3: #74695a; --line: #d8cebc; --accent: #8a2d1c; --focus: #1f5fa6; color-scheme: light; }
+/* Plain pages (about, contact, privacy, terms; the 404 page carries a copy of this inline): the same look as the
+   map's frame. Inter, a cool white or deep slate ground, one blue for links and the primary button, a large
+   clear heading, the text on a card that sits on the ground. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400; font-display: swap; src: url("/geohistory/fonts/web/inter-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 600; font-display: swap; src: url("/geohistory/fonts/web/inter-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 700; font-display: swap; src: url("/geohistory/fonts/web/inter-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+:root {
+  --paper: #f3f5f8; --card: #ffffff; --ink: #0f1218; --ink-2: #2b313b; --ink-3: #5b6472; --line: #e3e7ed;
+  --accent: #2563eb; --accent-2: #1d4fd0; --accent-ink: #ffffff; --accent-soft: #e9f0ff; --focus: #2563eb;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 8px 24px rgba(16, 24, 40, .08);
+  color-scheme: light;
+}
 @media (prefers-color-scheme: dark) {
-  :root { --paper: #1b1916; --card: #2a2620; --ink: #efe8da; --ink-2: #cfc5b3; --ink-3: #a39886; --line: #3e382e; --accent: #e3906f; --focus: #8cc0ff; color-scheme: dark; }
+  :root { --paper: #12151b; --card: #191d25; --ink: #f4f6f9; --ink-2: #d2d8e1; --ink-3: #9aa4b2; --line: #2a313c;
+    --accent: #7db1ff; --accent-2: #a3c8ff; --accent-ink: #0b1220; --accent-soft: #1c2a44; --focus: #7db1ff;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4), 0 10px 28px rgba(0, 0, 0, .45); color-scheme: dark; }
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--paper); color: var(--ink-2); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
-.wrap { max-width: 720px; margin: 0 auto; padding: 28px 16px 64px; }
-.logo { display: inline-flex; align-items: center; gap: 8px; font: 600 20px/1 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--ink); text-decoration: none; }
-h1 { font: 600 clamp(26px, 6vw, 34px)/1.2 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--ink); margin: 32px 0 8px; }
-h2 { font: 600 20px/1.3 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--ink); margin: 32px 0 8px; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink-2); font: 16px/1.7 "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); text-underline-offset: 2px; }
+a:hover { color: var(--accent-2); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+.top { position: sticky; top: 0; z-index: 2; background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.top .in { max-width: 860px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; gap: 16px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; font: 700 18px/1 "Inter", system-ui, sans-serif; letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
+.logo img, .logo svg { border-radius: 8px; }
+.top nav { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
+.top nav a { padding: 8px 12px; border-radius: 999px; color: var(--ink-2); text-decoration: none; font-weight: 600; font-size: 14px; }
+.top nav a:hover, .top nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); }
+.top nav a.cta { background: var(--accent); color: var(--accent-ink); }
+.top nav a.cta:hover { background: var(--accent-2); color: var(--accent-ink); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 40px 20px 72px; }
+.wrap > .logo { margin-bottom: 8px; }
+h1 { font: 700 clamp(34px, 7vw, 54px)/1.06 "Inter", system-ui, sans-serif; letter-spacing: -.035em; color: var(--ink); margin: 8px 0 14px; text-wrap: balance; }
+h2 { font: 700 22px/1.3 "Inter", system-ui, sans-serif; letter-spacing: -.015em; color: var(--ink); margin: 40px 0 10px; }
+h3 { font: 600 17px/1.4 "Inter", system-ui, sans-serif; color: var(--ink); margin: 24px 0 6px; }
+p { margin: 0 0 14px; }
 .updated { color: var(--ink-3); font-size: 14px; margin: 0 0 24px; }
-.lead { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; color: var(--ink); }
-a { color: var(--accent); }
-:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 4px; }
-ul { padding-left: 22px; } li { margin: 4px 0; }
-b { color: var(--ink); font-weight: 600; }
-footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
-.button { display: inline-block; margin-top: 12px; padding: 10px 18px; border-radius: 10px; background: var(--accent); color: #fff; text-decoration: none; font-weight: 600; }
+.lead { font-size: 18px; line-height: 1.65; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px 24px; box-shadow: var(--shadow); }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; box-shadow: var(--shadow); }
+ul { padding-left: 22px; } li { margin: 6px 0; }
+b, strong { color: var(--ink); font-weight: 600; }
+.button { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); text-decoration: none; font-weight: 700; box-shadow: 0 2px 10px color-mix(in srgb, var(--accent) 35%, transparent); }
+.button:hover { background: var(--accent-2); color: var(--accent-ink); }
+.button.ghost { background: var(--card); color: var(--ink-2); box-shadow: none; border: 1px solid var(--line); }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+footer a { color: var(--ink-3); }
+footer a:hover { color: var(--accent); }
+@media (max-width: 560px) {
+  .top .in { height: auto; padding: 10px 16px; flex-wrap: wrap; }
+  .top nav { margin-left: 0; width: 100%; }
+  .wrap { padding: 28px 16px 56px; }
+  .lead { padding: 16px 18px; font-size: 17px; }
+}
+
+.lost { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; margin-top: 12px; }
+.num { font: 700 clamp(72px, 18vw, 140px)/.9 "Inter", system-ui, sans-serif; letter-spacing: -.06em; color: var(--accent); }
+.years { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; list-style: none; }
+.years a { display: inline-block; padding: 8px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink-2); text-decoration: none; font-weight: 600; }
+.years a:hover { border-color: var(--accent); color: var(--accent); }
+@media (max-width: 560px) { .lost { grid-template-columns: 1fr; gap: 4px; } }
   </style>
 </head>
 <body>
+<header class="top"><div class="in"><a class="logo home" href="/geohistory/"><svg width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><linearGradient id="gh4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="url(#gh4)"/>
+  <circle cx="32" cy="32" r="20" fill="#ffffff" fill-opacity=".16"/>
+  <path d="M21.5 18.5c4.5 2 6 6 4 9.5s-7 3.5-7.5 8c-.4 3.6 2.4 6 1.8 9.8M41 15.5c-2.5 3.5.5 6.5 4.5 7.5s6.5 4.5 4 8.5-6.5 4-7.5 8.5c-.8 3.6.8 6.5 2.7 8.5" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#ffffff" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="8.5" ry="20" fill="none" stroke="#ffffff" stroke-width="2"/>
+  <path d="M12.6 26h38.8M12.6 38h38.8" stroke="#ffffff" stroke-width="2"/>
+</svg>
+GeoHistory</a><nav aria-label="Site"><a data-page="about.html" href="/geohistory/about.html">About</a><a class="cta home" href="/geohistory/">Open the map</a></nav></div></header>
 <main class="wrap">
-  <a class="logo home" href="/geohistory/"><svg width="26" height="26" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">  <rect width="64" height="64" rx="14" fill="#8a2d1c"/>  <circle cx="32" cy="32" r="21" fill="#f5f0e6"/>  <path d="M22 17c5 4 7 9 5 13s-8 4-9 9c-1 4 2 7 1 11M38 13c-2 4 1 7 5 8s7 5 5 9-6 5-7 10c-1 4 1 7 3 9" fill="none" stroke="#d9b77e" stroke-width="5" stroke-linecap="round" opacity=".9"/>  <circle cx="32" cy="32" r="21" fill="none" stroke="#26211a" stroke-width="2.5"/>  <ellipse cx="32" cy="32" rx="9" ry="21" fill="none" stroke="#26211a" stroke-width="1.6"/>  <path d="M11 32h42M14 21h36M14 43h36" stroke="#26211a" stroke-width="1.6"/></svg>GeoHistory</a>
-  <h1>This page is lost to history</h1>
-  <p>There is nothing at this address. The map is still where you left it.</p>
-  <a class="button home" href="/geohistory/">Open the map</a>
-  <footer><a class="home" href="/geohistory/">GeoHistory</a><a data-page="about.html" href="/geohistory/about.html">About</a><a data-page="contact.html" href="/geohistory/contact.html">Contact</a><a data-page="privacy.html" href="/geohistory/privacy.html">Privacy policy</a><a data-page="terms.html" href="/geohistory/terms.html">Terms of service</a></footer>
+  <div class="lost">
+    <div class="num" aria-hidden="true">404</div>
+    <div>
+      <h1>This page is lost to history</h1>
+      <p>There is nothing at this address. The map is still where you left it.</p>
+    </div>
+  </div>
+  <div class="card" style="margin-top:28px">
+    <p style="margin:0"><b>Pick up somewhere famous:</b></p>
+    <ul class="years">
+      <li><a data-year="1492" href="/geohistory/?y=1492">1492</a></li>
+      <li><a data-year="1776" href="/geohistory/?y=1776">1776</a></li>
+      <li><a data-year="1815" href="/geohistory/?y=1815">1815</a></li>
+      <li><a data-year="1914" href="/geohistory/?y=1914">1914</a></li>
+      <li><a data-year="1945" href="/geohistory/?y=1945">1945</a></li>
+      <li><a data-year="1989" href="/geohistory/?y=1989">1989</a></li>
+    </ul>
+    <a class="button home" href="/geohistory/">Open the map</a>
+  </div>
+  <footer><a class="home" href="/geohistory/">The map</a><a data-page="pages/index.html" href="/geohistory/pages/index.html">Eras and regions</a><a data-page="about.html" href="/geohistory/about.html">About</a><a data-page="contact.html" href="/geohistory/contact.html">Contact</a><a data-page="privacy.html" href="/geohistory/privacy.html">Privacy policy</a><a data-page="terms.html" href="/geohistory/terms.html">Terms of service</a></footer>
 </main>
 <script>
   // GitHub Pages serves this page for any missing path; point the links at the site's own folder.
   var base = location.pathname.indexOf('/geohistory/') === 0 ? '/geohistory/' : '/';
   document.querySelectorAll('a.home').forEach(function (a) { a.href = base; });
   document.querySelectorAll('a[data-page]').forEach(function (a) { a.href = base + a.getAttribute('data-page'); });
+  document.querySelectorAll('a[data-year]').forEach(function (a) { a.href = base + '?y=' + a.getAttribute('data-year'); });
 </script>
 </body>
 </html>

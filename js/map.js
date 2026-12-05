@@ -102,6 +102,13 @@ export class HistoryMap extends EventTarget {
       compact: true,
       customAttribution: 'Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (GPL-3.0), <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, <a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener">Cliopatria</a> (CC BY 4.0), <a href="https://publications.newberry.org/ahcb/" target="_blank" rel="noopener">Newberry AHCB</a>, <a href="https://icr.ethz.ch/data/cshapes/" target="_blank" rel="noopener">CShapes 2.0</a> (CC BY-NC-SA) · Events: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>',
     }), 'bottom-left');
+    // on a phone the sources' credits start folded behind their (i) button (MapLibre folds them on the first drag):
+    // unfolded, their text was redrawn each time a source loaded, which counted as the page's largest paint
+    if (window.innerWidth < 900) {
+      const at = this.el.querySelector('.maplibregl-ctrl-attrib');
+      at?.classList.remove('maplibregl-compact-show');
+      at?.removeAttribute('open');
+    }
     return new Promise((resolve, reject) => {
       this.map.on('error', (e) => { if (!this.ready) reject(e.error || e); else console.warn(e.error || e); });
       this.map.on('load', () => { this._build(); this.ready = true; resolve(this); });
@@ -295,7 +302,8 @@ export class HistoryMap extends EventTarget {
     const kind = (k) => ['==', ['get', 't'], k];
     // a name, and after it the small flag of today's country where the land is another country now ('mf', set
     // by js/prepare.js: the Soviet Union's name is followed by Russia's flag)
-    const NAME = ['case', ['has', 'mf'], ['format', ['get', 'n'], {}, '\u2009', {}, ['image', ['get', 'mf']], { 'vertical-align': 'center' }], ['format', ['get', 'n'], {}]];
+    // (a plain space: a thin one would load another 100 KB range of glyphs)
+    const NAME = ['case', ['has', 'mf'], ['format', ['get', 'n'], {}, ' ', {}, ['image', ['get', 'mf']], { 'vertical-align': 'center' }], ['format', ['get', 'n'], {}]];
     const sym = (id, filter, layout, paint, extra = {}) => m.addLayer({ id, type: 'symbol', source: extra.source || 'labels', filter, ...(extra.minzoom != null ? { minzoom: extra.minzoom } : {}), ...(extra.maxzoom != null ? { maxzoom: extra.maxzoom } : {}),
       layout: { 'text-field': NAME, 'text-max-width': 7.5, 'symbol-sort-key': ['-', 0, ['get', 'a']], ...layout },
       paint: { 'text-halo-width': 0, ...paint } });   // (a paint given by the caller sets its own halo)
@@ -1381,8 +1389,33 @@ export class HistoryMap extends EventTarget {
       el.title = mk.label;
     }
     for (const [id, w] of this._wm) if (!keep.has(id)) { w.remove(); this._wm.delete(id); }
+    this._warOrder = markers.map((mk) => mk.id);
+    if (!this._declutterHook) {
+      this._declutterHook = () => this._declutterWar();
+      m.on('zoomend', this._declutterHook);
+      m.on('moveend', this._declutterHook);
+    }
+    this._declutterWar();
     this._setData('warblk', { type: 'FeatureCollection', features: this._warOn === false ? [] : markers.map((mk) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [mk.lo, mk.la] }, properties: { w: 1 } })) });
     this._warLayers();
+  }
+
+  /** War markers never overlap: one that would come within 26 px of a more important one (earlier in the list)
+   *  is hidden at this zoom. Keeps every marker a clear touch target. */
+  _declutterWar() {
+    const m = this.map;
+    if (!this._wm) return;
+    const shown = [];
+    for (const id of this._warOrder || []) {
+      const w = this._wm.get(id);
+      if (!w) continue;
+      const el = w.getElement();
+      if (el.classList.contains('minor') && m.getZoom() < 3.2) { el.classList.remove('crowd'); continue; }
+      const p = m.project(w.getLngLat());
+      const crowd = shown.some((q) => Math.hypot(q.x - p.x, q.y - p.y) < 26);
+      el.classList.toggle('crowd', crowd);
+      if (!crowd) shown.push(p);
+    }
   }
 
   setWarVisible(on) {
@@ -1516,6 +1549,11 @@ export class HistoryMap extends EventTarget {
     this.map.setFilter('col-fill', f);
     this.map.setFilter('col-sel', d == null || !selSt ? NONE : ['all', f, ['==', ['get', 'st'], selSt]]);
     this.map.getSource('col-lbl').setData(labels || EMPTY);
+  }
+
+  /** The names of the map shown again, after their properties changed (main.js addPartChips). */
+  refreshLabels(doc) {
+    if (doc && doc === this._docs?.[this.active]) this._setData('labels', doc.labels);
   }
 
   /** Flag badges for the map shown (js/flags.js badgeFeatures). */
