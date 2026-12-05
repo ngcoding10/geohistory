@@ -103,16 +103,22 @@ cannot keep up with.
 **Round 17: no flashing, and a state is seen growing.** The lighter tint and the outline that eased in and out
 over land that had just changed hands are gone. When one state takes land from another (`js/map.js` `diff()`
 finds, for each old shape that changes, the new owner at its middle and the direction from that owner's own land),
-the old shape is cut into 12 slices across that direction (`js/advance.js`) and they go one after another from the
-taker's side, so the taker's colour is seen moving across the land; an arrow from the taker's land into the land
-taken (the 14 largest pieces of a change) stays while that runs. The same is announced beforehand: from three
-years before a change of borders the arrows are already there, and the first 7%, 13% and 20% of the land (three,
-two and one year ahead) is drawn in the taker's colour with the border line along its front (`setAdvance()`,
-`js/main.js` `updateAdvance()`, which loads the next map and prepares it for its year). A state that is new as a
-whole, or renamed on the spot, gets no arrow. A change lasts longer than before (up to 1.4 s for a single step,
-1.1 s while playing). Limits: a shape is given to the one state that holds its middle afterwards, so land split
-between two takers shows one arrow; the border sources give the recognised borders on 1 July, so a conquest they
-do not record is not announced; a part joining an empire it already belonged to in all but name can get an arrow.
+the land taken is cut once per change into 28 thin slices across that direction (`js/advance.js` `sweepParts`),
+and the taker's colour moves across it with a soft front one slice wide; a border line in the border colour moves
+with the front, the old border towards the taker disappears where it has been overrun (its other edges, towards
+third states and the sea, stay), and an arrow in a deep shade of the taker's colour grows with the front (24
+lengths per arrow, one shown at a time). The same is announced beforehand: from three years before a change of
+borders the arrows ease in and the first 7%, 14% and 21% of the land (three, two and one year ahead) is already
+in the taker's colour (`setAdvance()`, `js/main.js` `updateAdvance()`, which loads the next map and prepares it
+for its year), and the change then sweeps on from there. Everything is built once per change (4 to 8 ms for 14
+pieces) and the animation only switches feature states, frame by frame while something moves and not at all at
+rest. Up to 14 pieces per change are swept (the largest; a piece lying on a larger one of the list is not, and of
+two arrows starting close together the same way only the larger piece's is drawn); the rest of the land that
+changes eases away in one. Limits: a shape is given to the one state that holds its middle afterwards, so land
+split between two takers shows one arrow; the border sources give the recognised borders on 1 July, so a conquest
+they do not record is not announced (Italy's conquest of Ethiopia in 1936 is one); a part joining an empire it
+already belonged to in all but name can get an arrow. Changes one year apart while playing at Normal speed or
+faster are too short to sweep and switch with a short fade.
 
 ## Colours and flags
 

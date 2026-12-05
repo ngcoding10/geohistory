@@ -532,16 +532,19 @@ async function waitEvents(page) {
     await page.goto(BASE + '?y=1939&v=flat');
     await waitH1(page, 'The world in 1939');
     await page.waitForFunction(() => window.__geo?.map?.advanceShown?.arrows > 0, null, { timeout: 60000 }).catch(() => {});
-    const adv0 = await page.evaluate(() => { const M = window.__geo.map, d = window.__geo.state.snapDoc; return { ...M.advanceShown, frac: M._adv?.frac, who: (M._adv?.al.items || []).map((v) => d.polities[d.features[v.i].properties.k].n).sort().join(', ') }; });
-    ok(adv0.arrows >= 3 && adv0.bites >= 3 && /Estonia/.test(adv0.who) && /Latvia/.test(adv0.who) && /Lithuania/.test(adv0.who) && adv0.frac > 0.1,
+    await page.waitForTimeout(1200);   // the preview eases in
+    const adv0 = await page.evaluate(() => { const M = window.__geo.map, d = window.__geo.state.snapDoc, st = M.advanceState(); return { ...M.advanceShown, frac: st?.target, P: st?.P, who: (st?.pieces || []).map((i) => d.polities[d.features[i].properties.k].n).sort().join(', ') }; });
+    ok(adv0.arrows >= 3 && adv0.bites >= 3 && adv0.mode === 'pre' && /Estonia/.test(adv0.who) && /Latvia/.test(adv0.who) && /Lithuania/.test(adv0.who) && adv0.frac > 0.1 && adv0.P.every((x) => Math.abs(x - adv0.frac) < 1e-6),
       `1939, a year before the Soviet Union takes the Baltic states: ${adv0.arrows} arrows and ${adv0.bites} edges of land already in the taker's colour (${adv0.who}; ${Math.round((adv0.frac || 0) * 100)}% of the way in)`);
     await page.evaluate(() => { const t = window.__geo.travel; t.full = true; t.durScale = 5; window.__geo.travelTo(1940); });
     await page.waitForFunction(() => window.__geo.map._run?.t0 != null, null, { timeout: 60000 }).catch(() => {});
-    const advRun = await page.evaluate(async () => { const M = window.__geo.map; const d = await M.map.getSource('leave').getData(); return { strips: d.features.filter((f) => f.properties.st === 1).length, arrows: M.advanceShown?.arrows }; });
+    await page.waitForTimeout(800);
+    const advRun = await page.evaluate(async () => { const M = window.__geo.map; const d = await M.map.getSource('sw').getData(); const st = M.advanceState(); return { strips: d.features.filter((f) => f.properties.t === 's').length, fronts: d.features.filter((f) => f.properties.t === 'f').length, arrows: M.advanceShown?.arrows, mode: st?.mode, P: st?.P }; });
     await page.waitForFunction(() => !window.__geo.travel.running && !window.__geo.map._run, null, { timeout: 120000 });
     await page.waitForTimeout(1500);
     const adv1 = await page.evaluate(() => ({ ...window.__geo.map.advanceShown, y: window.__geo.state.year }));
-    ok(advRun.strips >= 20 && advRun.arrows >= 3 && adv1.y === 1940, `1940: the land taken goes slice by slice from the taker's side, under the arrows (${advRun.strips} slices, ${advRun.arrows} arrows while it runs; ${adv1.arrows} arrows left afterwards)`);
+    ok(advRun.strips >= 60 && advRun.fronts >= 30 && advRun.arrows >= 3 && advRun.mode === 'run' && advRun.P.some((x) => x > 0.21) && adv1.y === 1940 && adv1.arrows === 0,
+      `1940: the land taken is swept across from the taker's side, a border line moving with the front, the arrows growing with it (${advRun.strips} slices, ${advRun.fronts} front lines, ${advRun.arrows} arrows while it runs, fronts at ${(advRun.P || []).map((x) => x.toFixed(2)).join(', ')}; ${adv1.arrows} arrows left afterwards)`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; window.__geo.travel.full = false; });
     await page.goto(BASE + '?y=1938&v=flat');
     await waitH1(page, 'The world in 1938');
