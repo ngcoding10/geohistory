@@ -508,10 +508,10 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   checked only in headless Chromium with software rendering, not yet on real phones. No relief or paper
   texture is drawn (no hillshade source was evaluated); the map has a faint vignette only.
 - Births and deaths (the 12 most notable per year) are off by default; turn them on under "Event types".
-- `tools/audit.py` checks 1,376 hand-written well-known facts (who held a city in a given year; dates of
+- `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
-  parties, religions, movements and where discoveries were made); 1,364 pass. One context failure: HYDE gives
+  parties, religions, movements and where discoveries were made); 1,376 pass. One context failure: HYDE gives
   the French Consulate of 1801 36.2 million against a checked range of 24 to 34 million. The other 11 failures are listed in `data/audit.json`: all are map points
   where the border source is wrong, late or blank (three of them blank in every source) (see the map notes); no check was removed or
   loosened, and the six checks that were themselves corrected say so in `tools/audit/facts.txt`.
