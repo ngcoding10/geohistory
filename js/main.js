@@ -1101,7 +1101,8 @@ async function selectionHeader(s) {
         const gap = (x) => (x.from != null && state.year < x.from ? x.from - state.year : x.to != null && state.year > x.to ? state.year - x.to : 0);
         return d.polities.filter((x) => x.names.includes(s.name)).sort((a, b) => gap(a) - gap(b))[0];
       }).catch(() => null);
-      if (pd && (pd.from == null || pd.from - 25 <= state.year) && (pd.to == null || pd.to + 25 >= state.year)) {
+      // (only for the years it is about: after its end a name can stand for another regime, as Brazil after 1889)
+      if (pd && (pd.from == null || pd.from - 10 <= state.year) && (pd.to == null || pd.to + 3 >= state.year)) {
         box.insertBefore(h('p.about', null, pd.text, h('span.unver', { title: pd.verified
           ? 'Written for GeoHistory; the years in it match Wikidata' : 'Written for GeoHistory; not every year in it could be confirmed in Wikidata' },
         pd.verified ? 'curated' : 'curated, unverified')), facts);

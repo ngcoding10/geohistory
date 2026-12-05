@@ -289,7 +289,7 @@ the region (births, deaths and foundings only to fill up; wars under way); and t
 summary. Every page links into the live map (`?at=lon,lat,zoom` opens a view) and to the next and previous years,
 and names its sources. There is room for one or two ads per page (`<div class="ad-slot">`, shown only with
 `<body class="ads">`); no ad code is included. Pictures already made are kept unless `--force`; the text is always
-made again. The pages and their pictures (about 15 MB of WebP) are listed in `sitemap.xml`.
+made again. The pages and their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
 ## Empires and their parts
 

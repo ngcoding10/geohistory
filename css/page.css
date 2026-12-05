@@ -89,13 +89,17 @@ footer a:hover { color: var(--accent); }
 .chips a:hover { border-color: var(--accent); color: var(--accent); }
 .chips span[aria-current] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .yr h2 { margin-top: 36px; }
-.tiles { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+.tiles { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 .tiles li { margin: 0; }
-.tile { display: block; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
+.tile { display: block; height: 100%; text-decoration: none; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; box-shadow: var(--shadow); }
 .tile img { display: block; width: 100%; height: auto; aspect-ratio: 8 / 5; background: #cfe2f0; }
 .tile span { display: block; padding: 8px 12px 10px; font-weight: 600; font-size: 14px; }
 .tile:hover { border-color: var(--accent); }
 /* room for an ad (one or two per page), shown only once ads are switched on with class "ads" on <body> */
 .ad-slot { display: none; }
 body.ads .ad-slot { display: block; min-height: 280px; margin: 32px 0; }
+@media (max-width: 860px) { .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .closeup { grid-template-columns: 1fr; } .evs li { grid-template-columns: 1fr; } }
+@media (max-width: 460px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* phones: the header keeps what fits (Contact stays in the footer) */
+@media (max-width: 560px) { .top nav a[href$="contact.html"] { display: none; } }

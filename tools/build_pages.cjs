@@ -66,14 +66,20 @@ function eventsOf(y) {
   const uniq = (xs) => xs.filter((e) => !seen.has(e.i) && seen.add(e.i));
   return { events: uniq(out), ongoing: uniq(ongoing) };
 }
+// a description only for the years it is about (a name can stand for another regime before or after: Brazil in
+// 1914 is not the Empire of Brazil of 1822 to 1889)
 function about(name, y) {
+  const fits = (x) => (x.from == null || x.from - 10 <= y) && (x.to == null || y <= x.to + 3);
   const gap = (x) => (x.from != null && y < x.from ? x.from - y : x.to != null && y > x.to ? y - x.to : 0);
-  const p = POL.filter((x) => x.names.includes(name)).sort((a, b) => gap(a) - gap(b))[0];
-  if (p && gap(p) <= 25) return { text: p.text, src: p.verified ? 'curated' : 'curated, not every year confirmed in Wikidata' };
+  const p = POL.filter((x) => x.names.includes(name) && fits(x)).sort((a, b) => gap(a) - gap(b))[0];
+  if (p) return { text: p.text, src: p.verified ? 'curated' : 'curated, not every year confirmed in Wikidata' };
   const e = ENT[name];
-  if (e?.d && (e.from == null || e.from - 25 <= y) && (e.to == null || e.to + 25 >= y)) return { text: e.d.charAt(0).toUpperCase() + e.d.slice(1) + '.', src: 'Wikidata' };
+  if (e?.d && fits(e)) return { text: e.d.charAt(0).toUpperCase() + e.d.slice(1) + '.', src: 'Wikidata' };
   return null;
 }
+// "the British Empire", "the Kingdom of France", but "China" and "Brazil"
+const THE = /\b(Empire|Kingdom|Union|Republic|Dynasty|Sultanate|Khanate|Caliphate|Confederation|Confederacy|States|Horde|Realm|Principality|Duchy|Emirate|Shogunate|Commonwealth|Federation|Provinces|Islands|Crown|House|Order|League|Raj|Conference|Protectorate|Mandate|Territory|Colony|Settlements|Imamate|Khaganate|Tsardom|Papal)\b/;
+const the = (n) => (/^the /i.test(n) || !THE.test(n) ? n : 'the ' + n);
 const norm = (t) => String(t || '').toLowerCase().replace(/^the /, '');
 function today(iso, name) {
   const n = iso && NOW.n[iso];
@@ -219,7 +225,7 @@ for f in glob.glob(os.path.join(tmp, '*.png')):
 
 function lead(d) {
   const st = d.info.states;
-  const names = st.slice(0, 3).map((s) => s.name);
+  const names = st.slice(0, 3).map((s) => the(s.name));
   if (!st.length) return `No state on the map holds land in ${d.region.in} in ${fy(d.y)}; the map shows the peoples and cultures of the region.`;
   const where = d.region.slug === 'world' ? '' : ` with land in ${d.region.in}`;
   return `In ${fy(d.y)} the map shows ${st.length} state${st.length > 1 ? 's and empires' : ''}${where}. The largest ${names.length > 1 ? 'were' : 'was'} ${list(names)}.`;
@@ -275,7 +281,7 @@ function pageHtml(slug, d, manifest) {
   const ong = ev.ongoing.filter(inBox).filter((e) => e.t === 'war').sort(byS).slice(0, 4);
   const ctx = context(y);
   const leadText = lead(d);
-  const desc = `${title}: who held which land on the map, the flags they flew, and what happened that year. ${st.length ? 'The largest powers were ' + list(st.slice(0, 3).map((s) => s.name)) + '.' : ''}`.trim();
+  const desc = `${title}: who held which land on the map, the flags they flew, and what happened that year. ${st.length ? 'The largest powers were ' + list(st.slice(0, 3).map((s) => the(s.name))) + '.' : ''}`.trim();
   const powers = st.map((s) => {
     const ab = about(s.name, y) || about(s.flagName, y) || (s.kind !== 'empire' ? about(s.key, y) : null);
     const td = today(s.iso, s.name);
@@ -312,7 +318,7 @@ ${topBar('page')}
   <h1>${esc(title)}</h1>
   <p class="sub">${esc(leadText)}</p>
   <p class="actions"><a class="button" href="${mapUrl}">Open ${esc(fy(y))} on the map</a>${prev ? `<a class="button ghost" href="${prev[0]}.html">← ${esc(fy(prev[1].y))}</a>` : ''}${next ? `<a class="button ghost" href="${next[0]}.html">${esc(fy(next[1].y))} →</a>` : ''}</p>
-  <figure class="mapfig"><a href="${mapUrl}"><img src="img/${slug}.webp" width="1200" height="750" alt="${esc(`Map of ${r.in} in ${fy(y)}${st.length ? ', showing ' + list(st.slice(0, 5).map((s) => s.name)) : ''}`)}" fetchpriority="high"></a>
+  <figure class="mapfig"><a href="${mapUrl}"><img src="img/${slug}.webp" width="1200" height="750" alt="${esc(`Map of ${r.in} in ${fy(y)}${st.length ? ', showing ' + list(st.slice(0, 5).map((s) => the(s.name))) : ''}`)}" fetchpriority="high"></a>
     <figcaption>${esc(sourceNote(info))} Click the map to explore ${esc(fy(y))}.</figcaption></figure>
   ${adSlot('era-top')}
   ${st.length ? `<section>
@@ -326,7 +332,7 @@ ${powers}
   ${top && info.detail ? `<section class="closeup">
     <figure><img src="img/${slug}-detail.webp" width="600" height="400" alt="${esc(`Close-up of ${top.name} on the map in ${fy(y)}`)}" loading="lazy" decoding="async"></figure>
     <div><h2>Close up: ${esc(top.name)}</h2>
-      <p>On the map each state is one solid colour. ${top.flag ? `Under its name is the flag ${esc(top.name)} flew in ${esc(fy(y))}` : `No flag is recorded for ${esc(top.name)} in ${esc(fy(y))}, so none is shown`}${td ? `; after its name, the small flag of ${esc(td.n)}, the country most of that land is in today` : ''}.</p>
+      <p>On the map each state is one solid colour. ${top.flag ? `Under the name of ${esc(top.name)} is the flag it flew in ${esc(fy(y))}` : `No flag is recorded for ${esc(top.name)} in ${esc(fy(y))}, so none is shown`}${td ? `; after the name, the small flag of today's ${esc(td.n)}, the country most of that land is in now` : ''}.</p>
       <p><a href="../?y=${y}&v=flat&c=${encodeURIComponent(top.key)}">Open ${esc(top.name)} in ${esc(fy(y))}</a> for its rulers, what came before and after it, and its events.</p></div>
   </section>` : ''}
   <section>
