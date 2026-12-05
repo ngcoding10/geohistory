@@ -4,6 +4,9 @@ CirrusSearch dump in tools/cache/, which a fresh checkout does not have). Each t
 event's block held for it (an excerpt or nothing), in the same record format as build_writeups.py writes.
 Blocks that do not change stay byte-identical. Updates data/writeups/index.json (counts and sizes).
 
+Entries listed in tools/curated/writeups/held.json are left out (kept back until the reason given there is dealt
+with); an entry already in the data stays as it is.
+
 Usage: python3 tools/context/writeup_patch.py [--check]   (--check: report what would change, write nothing)
 """
 import glob
@@ -27,6 +30,9 @@ def main(check=False):
     t1 = {}
     for f in sorted(glob.glob(os.path.join(TOOLS, 'curated', 'writeups', 't1', '*.json'))):
         t1.update(read_json(f))
+    hp = os.path.join(TOOLS, 'curated', 'writeups', 'held.json')
+    held = set(read_json(hp).get('ids', [])) if os.path.exists(hp) else set()
+    t1 = {k: v for k, v in t1.items() if k not in held}
     blocks = read_json(os.path.join(DATA, 'events', 'index.json'))['blocks']
     idx = read_json(os.path.join(DEST, 'index.json')) if os.path.exists(os.path.join(DEST, 'index.json')) else {}
     changed, added, mismatch = [], 0, []
@@ -63,7 +69,7 @@ def main(check=False):
         cnt = os.path.join(DEST, 'count.json')
         if not os.path.exists(cnt) or read_json(cnt).get('t1') != len(t1):
             write_json(cnt, {'t1': len(t1)})
-    print(f'write-ups: {len(t1)} hand-written, {added} newly put in, {len(changed)} block(s) {"would change" if check else "changed"}'
+    print(f'write-ups: {len(t1)} hand-written ({len(held)} held back), {added} newly put in, {len(changed)} block(s) {"would change" if check else "changed"}'
           + (f'; left out (year differs from the event record): {", ".join(mismatch)}' if mismatch else ''))
 
 
