@@ -1375,6 +1375,10 @@ export class HistoryMap extends EventTarget {
         el.addEventListener('click', (e) => { e.stopPropagation(); this.dispatchEvent(new CustomEvent('event', { detail: mk.id })); });
         wrap.append(el);
         w = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat([mk.lo, mk.la]).addTo(m);
+        // MapLibre makes a marker's element a button named "Map marker"; here it only positions the real button,
+        // and a button inside a button is announced twice and confuses screen readers
+        wrap.removeAttribute('role');
+        wrap.removeAttribute('aria-label');
         this._wm.set(mk.id, w);
         if (!this._zoomHook) {
           this._zoomHook = () => this.el.classList.toggle('zlow', m.getZoom() < 3.2);
