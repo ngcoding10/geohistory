@@ -1,0 +1,17 @@
+{
+ "about": "Border changes that CShapes 2.0 draws but most states do not recognise. From the date of a rule, tools/build_cshapes.py gives the unit named 'cs' (CShapes' own name) the outline it had on the day before, so the map keeps the recognised border; the change itself is drawn as an overlay, hatched in the other state's colour (tools/curated/occupations.json), as for wartime occupations and annexations. A later real change to the same unit would be hidden too: check the rule when CShapes is updated.",
+ "rules": [
+  {
+   "cs": "Russia (Soviet Union)",
+   "from": 20140318,
+   "why": "Crimea and Sevastopol, annexed by Russia on 18 March 2014; the annexation is not recognised by Ukraine and most states.",
+   "source": "https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation"
+  },
+  {
+   "cs": "Ukraine",
+   "from": 20140318,
+   "why": "The same change: CShapes draws Ukraine without Crimea from 18 March 2014.",
+   "source": "https://en.wikipedia.org/wiki/Annexation_of_Crimea_by_the_Russian_Federation"
+  }
+ ]
+}

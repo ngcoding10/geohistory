@@ -437,7 +437,8 @@ function badgeText() {
     return out;
   }
   if (s.cs) {
-    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}.`));
+    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}.`
+      + (state.year > datedRange()[1] ? ` CShapes ends there, so later years show that map: changes since then are not drawn.` : '')));
     out.push(h('p', null, 'Rulers of colonies come from the older world maps or from a short curated list, so they can lag a change by a few years.'));
     if (usNote()) out.push(usNote());
     out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, 'Sources and accuracy')));
@@ -1098,7 +1099,10 @@ async function selectionHeader(s) {
     facts.append(h('dt', null, 'Area'), h('dd', null, `about ${fmtArea(p.a)}`));
     if (p.dated) {
       const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
-      facts.append(h('dt', null, 'Map'), h('dd', null, `These borders held from ${f(p.dated[0])} to ${p.dated[1] >= 20191231 ? '2019 or later' : f(p.dated[1])} (CShapes)`));
+      const md = Math.min(state.year, datedRange()[1]) * 10000 + 701;   // the date of the map shown
+      facts.append(h('dt', null, 'Map'), h('dd', null, p.kept && md >= p.kept
+        ? `CShapes draws these borders from ${f(p.dated[0])} to ${f(p.dated[1])}; the map keeps them after that, because most states do not recognise the change CShapes makes on ${f(p.kept)}`
+        : `These borders held from ${f(p.dated[0])} to ${p.dated[1] >= 20191231 ? '2019 or later' : f(p.dated[1])} (CShapes)`));
     } else if (p.ohm) facts.append(h('dt', null, 'Map'), h('dd', null, `Not in Cliopatria for this year: outline from OpenHistoricalMap (public domain), drawn for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} `,
       h('a', { href: `https://www.openhistoricalmap.org/relation/${p.ohm}`, target: '_blank', rel: 'noopener' }, 'relation ' + p.ohm), ' (approximate)'));
     else if (p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria gives this shape for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} (approximate)`));
@@ -1352,10 +1356,13 @@ function occupiedNow(name) {
   const d = occDate();
   return (occupations.rows || []).filter((o) => o.from <= d && d <= o.to && (!name || o.n.includes(name) || (o.in || []).includes(name)));
 }
+const OCC_OPEN = 99991231;   // the "to" of a row that has not ended (Crimea)
 function occupationNote(o) {
   const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
-  return h('p.note.occ', null, h('span.unver', { title: o.ds ? 'The outline is Cliopatria\'s for this calendar year, cut to the country; the dates are from GeoHistory\'s list' : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? 'occupation' : 'occupation, unverified'), ' ',
-    h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : `${o.kind || 'Occupied'} by ${o.by}`), o.ds ? `, outline of ${Math.floor(o.from / 10000)}. ` : ` from ${f(o.from)} to ${f(o.to)}. `, o.note || '', ' ',
+  const what = o.kind === 'Annexed' ? 'annexation' : 'occupation';
+  const when = o.to >= OCC_OPEN ? ` since ${f(o.from)}. ` : ` from ${f(o.from)} to ${f(o.to)}. `;
+  return h('p.note.occ', null, h('span.unver', { title: o.ds ? 'The outline is Cliopatria\'s for this calendar year, cut to the country; the dates are from GeoHistory\'s list' : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? what : what + ', unverified'), ' ',
+    h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? `${o.kind || 'Occupied'} by ${o.by}` : `${o.label}: ${(o.kind || 'Occupied').toLowerCase()} by ${o.by}`), o.ds ? `, outline of ${Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
     h('a', { href: o.src, target: '_blank', rel: 'noopener' }, 'Source'));
 }
 let occToken = 0;
@@ -2069,7 +2076,7 @@ function sourcesContent(meta, audit, wu) {
   return [
     h('p', null, 'GeoHistory is a way to explore the past, not an authority on it. Please check anything important against a good history book or the linked articles.'),
     h('h3', null, 'Borders'),
-    h('p', null, `From 1886 to 2019 the map uses CShapes 2.0, which dates every change of state borders. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
+    h('p', null, `From 1886 to 2019 the map uses CShapes 2.0, which dates every change of state borders, and later years show its last map, of 1 July 2019. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
     h('p', null, 'Every state is cut to one coastline (Natural Earth, 1:10 million), drawn above the borders, so coasts are sharper than the border sources themselves; inland borders are as detailed as the sources, which generalise them to a few kilometres.'),
     h('h3', null, 'Colours, lines and flags'),
     h('p', null, 'Each state is one solid colour, taken from the flag of the country that holds most of its land today (the Russian Empire and the Soviet Union take the colours of Russia\'s flag); neighbours never share a colour. Every border is the same white line, whatever lies beyond it.'),
@@ -2078,7 +2085,7 @@ function sourcesContent(meta, audit, wu) {
     h('p', null, 'When a state takes land from another, the map draws an arrow from the taker\'s land and moves the border across the land taken, and from three years before the change it already shows the arrow and the first part of that land in the taker\'s colour. This is an animation between two border maps, to make the change easy to follow: it does not show where a front or a frontier actually stood in those years. On the map the land changes hands on the date of the border map that shows it: the day of the change for CShapes (1886 to 2019), a year that can be a few years off for Cliopatria.'),
     h('h3', null, 'Empires, occupations, before and after'),
     h('p', null, `At world zoom an empire is drawn as one power and splits into its parts when you zoom in. A part belongs to an empire only in the years a source says so: the border sources themselves (Cliopatria's member-of field, CShapes dependencies) and a dated list written for GeoHistory${meta?.empires ? ` (${n(meta.empires.memberships)} memberships, ${n(meta.empires.verified)} confirmed by Wikidata)` : ''}. Parts that the sources do not draw (New Spain, the Soviet republics) are listed in the empire's panel, never drawn.`),
-    h('p', null, 'Wartime occupations are not in the border sources. An occupied country keeps its own colour, made faint, under diagonal lines in the occupier\'s colour (the year panel shows which colour is which occupier). The list of occupations is written for GeoHistory; most entries are whole countries, and each says so where only a part was occupied. Where only a part of a country was occupied (the Soviet Union, China, France in both world wars, Russia in 1915 to 1918) the part is Cliopatria\'s outline of what the occupier held in that calendar year, cut to the country; Manchukuo is OpenHistoricalMap\'s outline. Cliopatria has one outline per year and does not say which day it stands for, so a front line is approximate.'),
+    h('p', null, 'Wartime occupations are not in the border sources. An occupied country keeps its own colour, made faint, under diagonal lines in the occupier\'s colour (the year panel shows which colour is which occupier). The list of occupations is written for GeoHistory; most entries are whole countries, and each says so where only a part was occupied. Where only a part of a country was occupied (the Soviet Union, China, France in both world wars, Russia in 1915 to 1918) the part is Cliopatria\'s outline of what the occupier held in that calendar year, cut to the country; Manchukuo is OpenHistoricalMap\'s outline. Cliopatria has one outline per year and does not say which day it stands for, so a front line is approximate. Russia\'s annexation of Crimea in March 2014 is shown the same way: CShapes draws it as a border, but most states do not recognise it, so the map keeps Ukraine\'s border and hatches the peninsula in Russia\'s colour.'),
     h('p', null, '"Before" and "After" in a territory panel go one step only: what Wikidata lists as replaced and replacing, and who held the same land on the map just before and just after. "Today this is" is measured by overlap with today\'s borders and is approximate.'),
     h('h3', null, 'Events come from Wikidata'),
     h('p', null, `${n(c.events)} events, most of them from Wikidata's free database, ranked by how many Wikipedia language editions cover them. Entries made from a city, a state or a person rather than from an event of their own ("X founded", "X becomes king") count for less, periods that run for decades count for less in their first year, and the curated landmark events of each period and the defining event of ${n(c.headlines || 0)} famous years are listed first. Dates, places and descriptions can be wrong or missing, and coverage is much thinner for Africa, Asia and the distant past than for Europe and North America. ${meta?.consistency?.handCorrections ? `${n(meta.consistency.handCorrections)} events whose date, name or place was plainly wrong (a battle of 1811 dated 2000, a 2022 offensive dated 2020) were corrected by hand, each from a cited source and marked "corrected by hand". ` : ''}${n(c.placedInModernCountry || 0)} of them could be placed in one of today's countries.`),

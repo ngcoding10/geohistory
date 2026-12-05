@@ -159,6 +159,15 @@ async function waitEvents(page) {
     await page.waitForSelector('.strip', { timeout: 30000 }).catch(() => {});
     ok(/Poland/.test(await page.locator('#panelBody').innerText()), '1772 "What changed this year" names the partition of Poland');
 
+    // after CShapes ends (2019) its last map stands, not the older sketch map of 2010 (Zaire, no South Sudan)
+    await typeYear(page, '2024');
+    await waitH1(page, 'The world in 2024');
+    await page.waitForFunction(() => window.__geo?.state.year === 2024 && window.__geo.state.snapDoc?.polities.some((p) => p.n === 'South Sudan'), null, { timeout: 60000 }).catch(() => {});
+    await page.waitForFunction(() => /Crimea/.test(document.querySelector('#panelBody').innerText), null, { timeout: 30000 }).catch(() => {});
+    const m24 = await page.evaluate(() => ({ n: window.__geo.state.snapDoc.polities.map((p) => p.n), badge: document.querySelector('#badge').textContent, t: document.querySelector('#panelBody').innerText }));
+    ok(/^Borders on 1 July 2019/.test(m24.badge) && m24.n.includes('DR Congo') && m24.n.includes('South Sudan') && !m24.n.includes('Zaire') && /by Russia: Crimea/.test(m24.t),
+      `2024 shows the last CShapes map (badge "${m24.badge}": DR Congo and South Sudan, no Zaire), and the year panel lists Crimea as annexed by Russia`);
+
     // click a territory on the map
     await typeYear(page, '1776');
     await waitH1(page, 'The world in 1776');
@@ -443,6 +452,21 @@ async function waitEvents(page) {
     await waitH1(page, 'Poland');
     await page.waitForSelector('#panelBody .facts');
     ok((await page.locator('#panelBody .occ').count()) === 0, '1938: Poland is not marked occupied');
+    // Crimea: CShapes gives it to Russia from 18 March 2014; the map keeps the recognised border and hatches it
+    await page.goto(BASE + '?y=2015&v=flat&c=Ukraine');
+    await waitH1(page, 'Ukraine');
+    await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').length > 0, null, { timeout: 30000 }).catch(() => {});
+    const ua15 = await page.evaluate(() => {
+      const doc = window.__geo.state.snapDoc;
+      const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+      const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((h) => inRing(x, y, h)));
+      const f = doc.features.find((ft) => ft.geometry && inGeom(34.1, 44.95, ft.geometry));   // Simferopol
+      return { at: f ? doc.polities[f.properties.k].n : null, occ: document.querySelector('#panelBody .occ')?.innerText || '',
+        hatch: window.__geo.map.map.querySourceFeatures('occ').some((ft) => ft.properties.by === 'Russia') };
+    });
+    ok(ua15.at === 'Ukraine' && /Crimea: annexed by Russia since 18 March 2014/.test(ua15.occ) && ua15.hatch,
+      `2015: Simferopol is inside Ukraine on the map (${ua15.at}), Crimea is hatched in Russia's colour, and the Ukraine panel says "Crimea: annexed by Russia since 18 March 2014"`);
     const p117 = await polAt(117);
     ok(p117.some((p) => /Irish kingdoms/.test(p.n) && p.u) && p117.some((p) => /Germanic peoples/.test(p.n) && p.u), 'AD 117: Ireland and Germania are labelled as peoples (italic, from the sketch maps), not left blank');
     const p1770 = await polAt(1770);

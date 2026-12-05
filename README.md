@@ -411,7 +411,8 @@ found for this event." The work queue for more hand-written ones is `tools/curat
 
 ## Known limits
 
-- Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July. 3400 BC to 1885 come from
+- Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July; later years show its map of 1 July
+  2019 (changes since then are not drawn). 3400 BC to 1885 come from
   Cliopatria: a map is stored for each of the 508 years in which the map changes, and every other year
   uses the latest one before it. These are approximate (a state is redrawn every few years, in antiquity
   every few decades). Outlines keep the detail of the sources (simplified to about 1.3 km, coordinates to
@@ -462,6 +463,12 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   1941 outline predates the invasion of the Soviet Union, so 1941 shows only the Baltic states); its outlines are
   coarse (tens of kilometres); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut to the occupied
   part; no source found has the front lines themselves.
+- One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
+  which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
+  of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline
+  of the peninsula, `cs_gain` in `tools/curated/occupations.json`), hatched in Russia's colour since 18 March
+  2014. Western Sahara is drawn inside Morocco from 1976 (its southern third inside Mauritania until August
+  1979), as CShapes has it; a map note in those panels says that its status is disputed.
 - Colonies carry the name they had at the time (`tools/curated/cshapes_names.json`) and their ruler comes
   from a curated table of 176 dated rules (`tools/curated/dependency_owners.json`), written from general
   knowledge and not checked against a dataset.

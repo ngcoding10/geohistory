@@ -1,5 +1,5 @@
 {
- "about": "Dated occupations and wartime annexations that the recognised borders of CShapes do not show. 'rows' re-tint an existing outline: the territory called 'names' on the map of that year, or, when that territory is not on the map (the Baltic states after 1940), the CShapes outline named in 'shape' as it stood on the given date; these are whole countries, and where only a part was occupied the note says so. A row with 'ohm' is drawn from the outline of that boundary relation in OpenHistoricalMap (public domain, CC0): Manchukuo inside China ('within'). 'areas' draw the occupied part of a country from Cliopatria (CC BY 4.0), which has one outline per calendar year of everything a power held: tools/build_occupations.py cuts the outline of 'clio' to each country in 'over' as CShapes draws it that year (and takes away the OpenHistoricalMap outline in 'minus_ohm'), between the dates given; 'covers' names rows whose own outline that part replaces. Cliopatria does not say which day of the year an outline stands for, and fronts moved within a year. Dates are the commonly cited ones from the Wikipedia article in 'source'. 'verified' is set by tools/build_occupations.py when the Wikidata item of that article has the same start and end years.",
+ "about": "Dated occupations and wartime annexations that the recognised borders of CShapes do not show. 'rows' re-tint an existing outline: the territory called 'names' on the map of that year, or, when that territory is not on the map (the Baltic states after 1940), the CShapes outline named in 'shape' as it stood on the given date; these are whole countries, and where only a part was occupied the note says so. A row with 'ohm' is drawn from the outline of that boundary relation in OpenHistoricalMap (public domain, CC0): Manchukuo inside China ('within'). A row with 'cs_gain' is drawn from what a CShapes unit gained on a date, against its outline of the day before: Crimea, which CShapes gives to Russia from 18 March 2014 while tools/curated/cshapes_keep.json keeps Ukraine's recognised border on the map; its 'to' of 99991231 means it has not ended. 'areas' draw the occupied part of a country from Cliopatria (CC BY 4.0), which has one outline per calendar year of everything a power held: tools/build_occupations.py cuts the outline of 'clio' to each country in 'over' as CShapes draws it that year (and takes away the OpenHistoricalMap outline in 'minus_ohm'), between the dates given; 'covers' names rows whose own outline that part replaces. Cliopatria does not say which day of the year an outline stands for, and fronts moved within a year. Dates are the commonly cited ones from the Wikipedia article in 'source'. 'verified' is set by tools/build_occupations.py when the Wikidata item of that article has the same start and end years.",
  "rows": [
   {
    "label": "Poland",
@@ -599,6 +599,25 @@
    "note": "Baghdad fell on 9 April 2003; the Coalition Provisional Authority handed power to an Iraqi government on 28 June 2004.",
    "source": "https://en.wikipedia.org/wiki/Coalition_Provisional_Authority",
    "verified": true
+  },
+  {
+   "label": "Crimea",
+   "names": [],
+   "within": [
+    "Ukraine"
+   ],
+   "cs_gain": {
+    "cs": "Russia (Soviet Union)",
+    "date": 20140318
+   },
+   "by": "Russia",
+   "key": "russia",
+   "from": 20140318,
+   "to": 99991231,
+   "kind": "Annexed",
+   "note": "Russia invaded and occupied the Crimean Peninsula of Ukraine in February and March 2014 and annexed it after a referendum held under occupation; CShapes dates the change 18 March 2014. Ukraine and most states do not recognise the annexation, so the map keeps Ukraine's border and hatches the peninsula, Sevastopol included.",
+   "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea",
+   "verified": false
   }
  ],
  "areas": [

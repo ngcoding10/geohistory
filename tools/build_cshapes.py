@@ -8,7 +8,9 @@ ruling power (data/cshapes/years/<year>.json). So 134 years do not mean 134 copi
 Who rules a unit: if its Gleditsch-Ward code is an independent state on that date (the GW list of
 independent states, ksgleditsch.com), it rules itself. Otherwise it is a dependency, and its ruler is
 the ruling power of the historical-basemaps territory under its label point on the nearest earlier map.
-Display names follow tools/curated/cshapes_names.json (e.g. "Ottoman Empire" before 29 Oct 1923).
+Display names follow tools/curated/cshapes_names.json (e.g. "Ottoman Empire" before 29 Oct 1923). A change that
+most states do not recognise is not drawn (tools/curated/cshapes_keep.json: Crimea, 2014): the units keep the
+outlines of the day before, and the change is an overlay (tools/build_occupations.py).
 
 Writes data/cshapes/index.json, shapes-N.json, years/<year>.json and updates data/powers.json for powers
 that only appear here. Also exposes year_doc(year) for build_events.py.
@@ -41,6 +43,27 @@ def load_gw():
         d1, m1, y1 = map(int, bits[4].split(':'))
         end = 99991231 if y1 >= 2017 else dint(y1, m1, d1)
         out[int(bits[0])].append((dint(y0, m0, d0), end))
+    return out
+
+
+def day_before(d):
+    import datetime
+    t = datetime.date(d // 10000, d // 100 % 100, d % 100) - datetime.timedelta(days=1)
+    return dint(t.year, t.month, t.day)
+
+
+def keep_rules(shapes):
+    """{shape id: id of the shape drawn instead} from tools/curated/cshapes_keep.json: from a rule's date the unit
+    keeps the outline it had on the day before."""
+    out = {}
+    for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_keep.json'))['rules']:
+        d0 = day_before(r['from'])
+        before = [s for s in shapes if s['cs'] == r['cs'] and s['s'] <= d0 <= s['e']]
+        if len(before) != 1:
+            raise SystemExit(f"cshapes_keep: {r['cs']} has {len(before)} outlines on {d0}")
+        for s in shapes:
+            if s['cs'] == r['cs'] and s['s'] >= r['from']:
+                out[s['id']] = before[0]['id']
     return out
 
 
@@ -79,6 +102,10 @@ def build():
     shapes.sort(key=lambda s: (s['s'], s['gw']))
     for i, s in enumerate(shapes):
         s['id'] = i
+    byid = {s['id']: s for s in shapes}
+    keep = keep_rules(shapes)
+    for old_id, kept_id in keep.items():   # the outline drawn on past its own end: from when (the panel says so)
+        byid[kept_id]['kept'] = min(byid[kept_id].get('kept', 99999999), byid[old_id]['s'])
 
     # coarse maps, for the rulers of dependencies
     bindex = read_json(os.path.join(DATA, 'borders', 'index.json'))['snapshots']
@@ -109,6 +136,7 @@ def build():
         for s in shapes:
             if not (s['s'] <= date <= s['e']):
                 continue
+            s = byid.get(keep.get(s['id']), s)    # a change most states do not recognise is not drawn
             name = display_name(s['cs'], date, rules)
             indep = any(a <= date <= b for a, b in gw.get(s['gw'], []))
             if indep:
@@ -191,7 +219,8 @@ def main():
     for i in range(0, len(shapes), CHUNK):
         part = shapes[i:i + CHUNK]
         f = f'shapes-{i // CHUNK}.json'
-        doc = {str(s['id']): {'g': encode_geom(s['g']), 'a': s['a'], 'l': s['l'], 'bb': s['bb'], 'cs': s['cs'], 's': s['s'], 'e': s['e']}
+        doc = {str(s['id']): {'g': encode_geom(s['g']), 'a': s['a'], 'l': s['l'], 'bb': s['bb'], 'cs': s['cs'], 's': s['s'], 'e': s['e'],
+                              **({'kept': s['kept']} if s.get('kept') else {})}
                for s in part}
         total += write_json(os.path.join(out, f), doc)
         chunks.append({'f': f, 'lo': part[0]['id'], 'hi': part[-1]['id']})

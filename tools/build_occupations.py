@@ -13,6 +13,12 @@ data/occupation_shapes.json (Manchukuo inside China).
 power held (the German Empire of 1915 to 1918, Nazi Germany, the Empire of Japan). That outline is cut to the
 country as CShapes draws it on 1 July of the year (geo.clip_geom) and written to data/occupations/<id>.json.
 Nothing is drawn by hand.
+
+A row with "cs_gain" draws what a CShapes unit gained on a date that most states do not recognise: the polygons of
+its outline from that day that lie outside its outline of the day before (Crimea, which CShapes gives to Russia
+from 18 March 2014). tools/curated/cshapes_keep.json keeps the recognised border on the map itself; this row
+hatches the part in the other state's colour, written to data/occupations/<key>-<label>.json like the parts of
+countries above. A row whose "to" is 99991231 has not ended.
 """
 import json
 import urllib.parse
@@ -26,6 +32,28 @@ from build_empires import titles_to_q
 
 
 from ohm import OVERPASS, ohm_shape   # noqa: F401 (shared with build_clio.py)
+
+OPEN = 99991231   # the "to" of a row that has not ended
+
+
+def cs_gain(spec, idx):
+    """The polygons the CShapes unit spec['cs'] gained on spec['date']: those of its outline from that day whose
+    label point is outside its outline of the day before. None when CShapes has no such change."""
+    from build_cshapes import day_before
+    from geo import decode_geom, label_point, point_in_polys
+    d0 = day_before(spec['date'])
+    new = old = None
+    for c in idx['chunks']:
+        for s in read_json(os.path.join(DATA, 'cshapes', c['f'])).values():
+            if s['cs'] == spec['cs'] and s['s'] == spec['date']:
+                new = decode_geom(s['g'])
+            if s['cs'] == spec['cs'] and s['s'] <= d0 <= s['e']:
+                old = decode_geom(s['g'])
+    if not new or not old:
+        return None
+    olds = polys_of(old)
+    part = [p for p in polys_of(new) if not point_in_polys(*label_point({'type': 'Polygon', 'coordinates': p}), olds)]
+    return {'type': 'MultiPolygon', 'coordinates': part} if part else None
 
 
 def main():
@@ -58,9 +86,10 @@ def main():
     out = []
     missing = []
     ohm = {}
+    gains = {}
     for r, t in zip(cur['rows'], titles):
         d = dates.get(t2q.get(t))
-        r['verified'] = bool(d and r['from'] // 10000 in d[0] and r['to'] // 10000 in d[1])
+        r['verified'] = bool(d and r['from'] // 10000 in d[0] and (r['to'] // 10000 in d[1] if r['to'] != OPEN else not d[1]))
         ya, yb = max(r['from'] // 10000, idx['from']), min(r['to'] // 10000, idx['to'])
         on_map = sorted({n for y in range(ya, yb + 1) for n in r['names'] if n in names[y]})
         row = {'label': r['label'], 'n': on_map, 'in': r.get('within', []), 'covers': r.get('covers', []), 'by': r['by'], 'key': r['key'], 'from': r['from'], 'to': r['to'], 'kind': r['kind'],
@@ -79,6 +108,16 @@ def main():
                 row['n'] = []   # drawn from its own outline, never by re-tinting a whole country
             else:
                 log('  OpenHistoricalMap relation does not fit the row:', r['label'], info)
+        if r.get('cs_gain'):
+            g = cs_gain(r['cs_gain'], idx)
+            if g:
+                sid = r['key'] + '-' + re.sub(r'[^a-z0-9]+', '-', r['label'].lower()).strip('-')
+                gains[sid] = {'g': g, 'km2': round(sum(polygon_area_km2(q) for q in polys_of(g))),
+                              'from': f"CShapes 2.0, {r['cs_gain']['cs']} from {r['cs_gain']['date']}, less its outline of the day before", 'cut': None}
+                row['shape'] = {'src': 'area', 'id': sid}
+                row['n'] = []
+            else:
+                log('  CShapes has no such change:', r['label'], r['cs_gain'])
         if not on_map and 'shape' not in row:
             missing.append(r['label'])
             continue
@@ -91,6 +130,8 @@ def main():
     os.makedirs(odir, exist_ok=True)
     for f in os.listdir(odir):
         os.remove(os.path.join(odir, f))
+    for sid, doc in gains.items():
+        write_json(os.path.join(odir, sid + '.json'), doc)
     clio = None
     n_area = 0
     for ar in cur.get('areas', []):

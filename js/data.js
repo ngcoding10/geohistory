@@ -46,11 +46,14 @@ export const isDatedYear = (y) => !!yearlySource(y);
 export const datedRange = () => csIndex && [csIndex.from, csIndex.to];
 export const clioRange = () => clioIndex && [clioIndex.from, clioIndex.to];
 
-/** The border map for a year: a yearly map (CShapes or Cliopatria), else the latest snapshot at or before it. */
+/** The border map for a year: a yearly map (CShapes or Cliopatria), else the latest snapshot at or before it.
+ *  After CShapes ends (2019) its last map stands: the newest sketch map (2010) is older and out of date there
+ *  (Zaire, no South Sudan). tools/yearly.py places events by the same rule. */
 export function snapshotFor(year) {
   const src = yearlySource(year);
   if (src === 'clio') return { y: clioStored(year), cs: true, src };
   if (src) return { y: year, cs: true, src };
+  if (csIndex && year > csIndex.to) return { y: csIndex.to, cs: true, src: 'cshapes' };
   let best = null;
   for (const s of bordersIndex || []) if (s.y <= year) best = s;
   return best;
@@ -155,6 +158,7 @@ async function loadCsYear(y, src) {
     if (sh.o) { pol.o = sh.o; pol.ohm = sh.ohm; }   // an OpenHistoricalMap outline the sources lack (tools/curated/ohm_patches.json)
     else {
       pol.dated = [sh.s, sh.e];
+      if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
       if (extra) pol.cur = 1;
     }
     if (s) pol.s = s;
