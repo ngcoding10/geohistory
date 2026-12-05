@@ -59,6 +59,10 @@ def main(check=False):
         idx[b['f']] = {'n': len(out), 'kb': len(gz) // 1024}
     if not check and changed:
         write_json(os.path.join(DEST, 'index.json'), idx)
+    if not check:   # the count the Sources dialog gives
+        cnt = os.path.join(DEST, 'count.json')
+        if not os.path.exists(cnt) or read_json(cnt).get('t1') != len(t1):
+            write_json(cnt, {'t1': len(t1)})
     print(f'write-ups: {len(t1)} hand-written, {added} newly put in, {len(changed)} block(s) {"would change" if check else "changed"}'
           + (f'; left out (year differs from the event record): {", ".join(mismatch)}' if mismatch else ''))
 

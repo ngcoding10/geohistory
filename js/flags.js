@@ -25,6 +25,9 @@ export function flagFor(name, year) {
   return null;
 }
 
+/** The coverage of the flags (data/flags/index.json stats): {states, flags, coverage: {era: [with a flag, drawn]}}. */
+export const flagStats = () => idx?.stats || null;
+
 /** A coat of arms for a state with no flag at all (Wikidata P94 on the state's own item), or null. */
 export function emblemFor(name) {
   const e = idx?.e?.[name];

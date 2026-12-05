@@ -1,7 +1,7 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
 import { prepareDoc, setFlagColors, setModernAt, modernOf, nowChip } from './prepare.js';
-import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor } from './flags.js';
+import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
 import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
 import {
@@ -2016,23 +2016,31 @@ async function openSources() {
   const body = els.sourcesBody;
   if (!body.dataset.filled) {
     body.replaceChildren(h('p', null, 'Loading…'));
-    let meta = null, audit = null;
+    let meta = null, audit = null, wu = null;
     try { meta = await loadMeta(); } catch { /* still show the text */ }
     try { audit = await getJSON('audit.json'); } catch { /* optional */ }
-    body.replaceChildren(...sourcesContent(meta, audit));
+    try { wu = await getJSON('writeups/count.json'); } catch { /* optional */ }
+    try { await loadFlags(); } catch { /* optional */ }
+    body.replaceChildren(...sourcesContent(meta, audit, wu));
     body.dataset.filled = '1';
   }
   els.sources.showModal();
 }
 
-function sourcesContent(meta, audit) {
+function sourcesContent(meta, audit, wu) {
   const n = (x) => (x == null ? '?' : Number(x).toLocaleString('en-GB'));
   const c = meta?.counts || {};
+  const fs = flagStats(), early = fs?.coverage?.['-3400-1599'];
   return [
     h('p', null, 'GeoHistory is a way to explore the past, not an authority on it. Please check anything important against a good history book or the linked articles.'),
     h('h3', null, 'Borders'),
     h('p', null, `From 1886 to 2019 the map uses CShapes 2.0, which dates every change of state borders. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
     h('p', null, 'Every state is cut to one coastline (Natural Earth, 1:10 million), drawn above the borders, so coasts are sharper than the border sources themselves; inland borders are as detailed as the sources, which generalise them to a few kilometres.'),
+    h('h3', null, 'Colours, lines and flags'),
+    h('p', null, 'Each state is one solid colour, taken from the flag of the country that holds most of its land today (the Russian Empire and the Soviet Union take the colours of Russia\'s flag); neighbours never share a colour. Every border is the same white line, whatever lies beyond it.'),
+    h('p', null, `The large flag under a name is the state's own flag in the year shown: the flag image Wikidata gives for it with its start and end dates, the image itself from Wikimedia Commons (each panel names its licence and author)${fs ? `. ${n(fs.states)} states have a dated flag (${n(fs.flags)} images)` : ''}${early ? `; before 1600 only ${n(early[0])} of the ${n(early[1])} states drawn have one, because most had no national flag` : ''}. A state with no recorded flag shows none. The small flag after a name is the country most of that land is in today (Natural Earth's countries; for a part of an empire, the country its own land is in).`),
+    h('h3', null, 'The arrows and the moving border'),
+    h('p', null, 'When a state takes land from another, the map draws an arrow from the taker\'s land and moves the border across the land taken, and from three years before the change it already shows the arrow and the first part of that land in the taker\'s colour. This is an animation between two border maps, to make the change easy to follow: it does not show where a front or a frontier actually stood in those years. On the map the land changes hands on the date of the border map that shows it: the day of the change for CShapes (1886 to 2019), a year that can be a few years off for Cliopatria.'),
     h('h3', null, 'Empires, occupations, before and after'),
     h('p', null, `At world zoom an empire is drawn as one power and splits into its parts when you zoom in. A part belongs to an empire only in the years a source says so: the border sources themselves (Cliopatria's member-of field, CShapes dependencies) and a dated list written for GeoHistory${meta?.empires ? ` (${n(meta.empires.memberships)} memberships, ${n(meta.empires.verified)} confirmed by Wikidata)` : ''}. Parts that the sources do not draw (New Spain, the Soviet republics) are listed in the empire's panel, never drawn.`),
     h('p', null, 'Wartime occupations are not in the border sources. An occupied country keeps its own colour, made faint, under diagonal lines in the occupier\'s colour (the year panel shows which colour is which occupier). The list of occupations is written for GeoHistory; most entries are whole countries, and each says so where only a part was occupied. Where only a part of a country was occupied (the Soviet Union, China, France in both world wars, Russia in 1915 to 1918) the part is Cliopatria\'s outline of what the occupier held in that calendar year, cut to the country; Manchukuo is OpenHistoricalMap\'s outline. Cliopatria has one outline per year and does not say which day it stands for, so a front line is approximate.'),
@@ -2040,6 +2048,13 @@ function sourcesContent(meta, audit) {
     h('h3', null, 'Events come from Wikidata'),
     h('p', null, `${n(c.events)} events, most of them from Wikidata's free database, ranked by how many Wikipedia language editions cover them. Entries made from a city, a state or a person rather than from an event of their own ("X founded", "X becomes king") count for less, periods that run for decades count for less in their first year, and the curated landmark events of each period and the defining event of ${n(c.headlines || 0)} famous years are listed first. Dates, places and descriptions can be wrong or missing, and coverage is much thinner for Africa, Asia and the distant past than for Europe and North America. ${n(c.placedInModernCountry || 0)} of them could be placed in one of today's countries.`),
     h('p', null, `English Wikipedia's year articles add ${n(c.yearArticleEvents || 0)} more whose linked article Wikidata dates to the same year, and ${n(c.yearArticleUnverified || 0)} further entries that are shown as "unverified": complete sentences from the year's own article whose date nothing else confirms (sport and entertainment are left out). For both kinds the one-sentence description is Wikipedia's text, shortened, © Wikipedia contributors, CC BY-SA 4.0; each such event links to the year article it comes from. Archaeological cultures and periods are listed with approximate dates.`),
+    h('h3', null, 'State context and event write-ups'),
+    h('p', null, 'A click on a state adds, where known, its population (HYDE 3.2.1 grids summed over the map\'s own outline, and the Maddison Project 2023 where a state is close to one of today\'s countries; always shown as estimates with their range and source), its government, religion, parties and leaders (Wikidata, with dated hand entries), and the movements and discoveries of its time.'),
+    h('p', null, `An event opens with a write-up. ${wu?.t1 ? `${n(wu.t1)} are` : 'Some are'} written for GeoHistory from two or more fetched sources each: they are AI-written and marked so, list their sources and the points where the sources disagree, and in every batch a share of the claims is checked again against a source not used for writing. The others quote the opening of the event's English Wikipedia article (CC BY-SA 4.0, from the dump of 22 November 2026), and are marked "From Wikipedia".`),
+    h('h3', null, 'Spot checks of famous years'),
+    h('p', null, 'The maps of 1500, 1815, 1914 and 1945 were read against general histories. 1914 and 1945 follow CShapes 2.0 (recognised borders on 1 July; CShapes counts Outer Mongolia as part of China until 1921). 1500 and 1815 come from Cliopatria and are right in outline, with known slips, each marked with a "map note" in the panel of the state concerned: the Kazakh Khanate drawn over Samarkand before 1502, the German Confederation drawn as one state over most of its members (Prussia among them), and one Republic of Haiti drawn over the whole west of Hispaniola from 1807 to 1820.'),
+    h('h3', null, 'Era and region pages'),
+    h('p', null, ['The pages under ', h('a', { href: 'pages/index.html' }, 'Eras and regions'), ' are made from the same data by a script (tools/build_pages.cjs): the map of that year and region, the largest states drawn there with their flags and descriptions, that year\'s events, and the summary of the decade or century. Nothing on them is written by hand for the page.']),
     h('h3', null, 'Curated text'),
     h('p', null, `Decade summaries from 1500, short descriptions of major states and ${n(c.curated)} events for major periods were written for GeoHistory. Each is checked against Wikidata by its year and tagged "curated", or "curated, unverified" when Wikidata has no matching date.`),
     h('p', null, `Rulers come from Wikidata's "position held" statements. Where Wikidata files an office under something other than the state on the map (Roman emperors under "Ancient Rome", popes under the Catholic Church), a hand-made table attaches them to the map's territories (${n(c.rulerTermsAttached || 0)} terms). ${n(c.curatedRulerTerms || 0)} more terms for major states (the Chinese dynasties, the caliphates, the Tokugawa shoguns and others) were written for GeoHistory and are tagged "curated" when Wikidata confirms both years, otherwise "curated, unverified". An end year shown with "c." is the year the next holder took office.`),
@@ -2053,6 +2068,9 @@ function sourcesContent(meta, audit) {
       h('li', null, h('a', { href: 'https://icr.ethz.ch/data/cshapes/', target: '_blank', rel: 'noopener' }, 'CShapes 2.0'), ': dated state borders 1886 to 2019 (CC BY-NC-SA, non-commercial).'),
       h('li', null, h('a', { href: 'https://www.naturalearthdata.com/', target: '_blank', rel: 'noopener' }, 'Natural Earth'), ': coastlines and today\'s countries (public domain).'),
       h('li', null, h('a', { href: 'https://www.wikidata.org/', target: '_blank', rel: 'noopener' }, 'Wikidata'), ': events and descriptions (CC0). Links go to Wikipedia.'),
+      h('li', null, h('a', { href: 'https://commons.wikimedia.org/', target: '_blank', rel: 'noopener' }, 'Wikimedia Commons'), ': the flag images (public domain or free licences; each flag\'s panel names its own).'),
+      h('li', null, h('a', { href: 'https://doi.org/10.17026/DANS-25G-GEZ3', target: '_blank', rel: 'noopener' }, 'HYDE 3.2.1'), ' (Klein Goldewijk et al., 2017): population grids, and the ', h('a', { href: 'https://doi.org/10.34894/INZBF2', target: '_blank', rel: 'noopener' }, 'Maddison Project Database 2023'), ' (CC BY 4.0): population by country.'),
+      h('li', null, h('a', { href: 'https://www.openhistoricalmap.org/', target: '_blank', rel: 'noopener' }, 'OpenHistoricalMap'), ' (CC0): a few dated outlines the other sources lack.'),
       h('li', null, h('a', { href: 'https://en.wikipedia.org/wiki/List_of_years', target: '_blank', rel: 'noopener' }, 'English Wikipedia year articles'), ': one-sentence descriptions of events, © Wikipedia contributors, ', h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', target: '_blank', rel: 'noopener' }, 'CC BY-SA 4.0'), '. The sentences are shortened and stripped of links; the same licence applies to them here.'),
       h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, 'MapLibre GL JS'), ' (BSD licence) draws the map; map labels and the interface use Inter, with Noto Sans (both SIL Open Font License).')),
     h('p', null, 'Full credits and licences: ', h('a', { href: 'https://github.com/ngcoding10/geohistory/blob/main/CREDITS.md', target: '_blank', rel: 'noopener' }, 'CREDITS.md'),
