@@ -1,15 +1,23 @@
-"""Fetch a page (browser-like User-Agent), turn it into plain text and print the sentences that contain any of
-the given words, for checking facts against a second source. Usage: srcfetch.py URL word [word ...]"""
+"""Fetch a page (with the honest generic User-Agent of fetch_pages.py, after its rule-9 robots.txt check), turn it
+into plain text and print the sentences that contain any of the given words, for checking facts against a second
+source. Usage: srcfetch.py URL word [word ...]"""
 import html
 import re
 import sys
 import urllib.request
+import os
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from fetch_pages import CTX, UA, verdict  # noqa: E402
 
 
 def main():
     url, words = sys.argv[1], [w.lower() for w in sys.argv[2:]]
-    req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'})
-    raw = urllib.request.urlopen(req, timeout=60).read().decode('utf-8', 'replace')
+    ok, why = verdict(url)
+    if not ok:
+        sys.exit(f'not used ({why}): tools/curated/writeups/about.json rule 9')
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    raw = urllib.request.urlopen(req, context=CTX, timeout=60).read().decode('utf-8', 'replace')
     t = re.search(r'<title[^>]*>(.*?)</title>', raw, re.S)
     print('TITLE:', html.unescape(t.group(1).strip()) if t else '?')
     raw = re.sub(r'(?is)<(script|style|nav|footer|header|noscript)[^>]*>.*?</\1>', ' ', raw)

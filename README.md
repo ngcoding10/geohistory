@@ -48,7 +48,10 @@ from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small at
 (`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py`. The site loads the flags
 as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` from `data/flags/b/*.png` and
 `data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
-`tools/context/writeup_patch.py` (no Wikipedia dump needed). The era and region pages (`pages/`, see "Era and
+`tools/context/writeup_patch.py` (no Wikipedia dump needed). Their sources are fetched with
+`tools/context/fetch_pages.py`, which reads each site's robots.txt first and refuses pages whose site declares
+`ai-input=no`, blocks Claude's agents or refuses an honest User-Agent; `tools/context/writeup_sources.py` lists
+entries that still cite such a page (rule 9 in `tools/curated/writeups/about.json`). The era and region pages (`pages/`, see "Era and
 region pages") are made by `tools/build_pages.cjs`.
 
 Curated text lives in `tools/curated/`: period supplements (`events/*.json`), decade summaries, state
