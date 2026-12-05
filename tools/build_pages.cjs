@@ -6,7 +6,8 @@
 // hand per page, and no figure is invented: areas are the map's own (rounded), and every list says where it comes
 // from. Writes pages/<region>-<year>.html, pages/index.html, pages/img/*.webp, and the sitemap entries.
 //
-// Usage: NODE_PATH=$(npm root -g) node tools/build_pages.cjs [year ...]   (no years: all of YEARS)
+// Usage: NODE_PATH=$(npm root -g) node tools/build_pages.cjs [--force] [year ...]   (no years: all of YEARS)
+// Pictures that already exist are kept (the text is always made again); --force draws them again too.
 // Needs Playwright with Chromium (it runs the site itself to draw the maps) and Python 3 with Pillow (WebP).
 const { chromium } = require('playwright');
 const { spawn, execFileSync } = require('child_process');
@@ -122,7 +123,8 @@ async function settle(page) {
 }
 
 async function main() {
-  const years = process.argv.slice(2).map(Number).filter(Number.isFinite);
+  const force = process.argv.includes('--force');
+  const years = process.argv.slice(2).filter((a) => !a.startsWith('--')).map(Number).filter(Number.isFinite);
   const todo = years.length ? years : YEARS;
   fs.mkdirSync(IMG, { recursive: true });
   fs.mkdirSync(TMP, { recursive: true });
@@ -145,9 +147,12 @@ async function main() {
       await page.evaluate(() => { const M = window.__geo.map; M.setEvents([]); M.setAdvance(null); M.setAdvance = () => {}; M.setWarVisible(false); });
       for (const r of REGIONS) {
         const slug = `${r.slug}-${y < 0 ? -y + 'bc' : y}`;
-        await page.evaluate(([lo, la, z]) => { const M = window.__geo.map; M.map.setMinZoom(0); M.map.jumpTo({ center: [lo, la], zoom: z }); M.setEvents([]); }, r.view);
-        await settle(page);
-        await page.screenshot({ path: path.join(TMP, slug + '.png') });
+        const draw = force || !fs.existsSync(path.join(IMG, slug + '.webp'));
+        if (draw) {
+          await page.evaluate(([lo, la, z]) => { const M = window.__geo.map; M.map.setMinZoom(0); M.map.jumpTo({ center: [lo, la], zoom: z }); M.setEvents([]); }, r.view);
+          await settle(page);
+          await page.screenshot({ path: path.join(TMP, slug + '.png') });
+        }
         const info = await page.evaluate(({ y: yy, bbox }) => {
           const g = window.__geo, d = g.state.snapDoc;
           const inBox = (l) => l && l[0] >= bbox[0] && l[0] <= bbox[2] && l[1] >= bbox[1] && l[1] <= bbox[3];
@@ -172,10 +177,12 @@ async function main() {
         // the close-up: the largest state, nearer
         const top = info.states.slice(0, 15).find((s) => s.flag) || info.states[0];
         if (top?.at) {
-          await page.evaluate(([c, z]) => window.__geo.map.map.jumpTo({ center: c, zoom: z }), [top.at, Math.min(6, r.view[2] + 1.7)]);
-          await settle(page);
-          await page.screenshot({ path: path.join(TMP, slug + '-detail.png'), clip: { x: 300, y: 175, width: 600, height: 400 } });
-          info.detail = top.key;
+          if (draw) {
+            await page.evaluate(([c, z]) => window.__geo.map.map.jumpTo({ center: c, zoom: z }), [top.at, Math.min(6, r.view[2] + 1.7)]);
+            await settle(page);
+            await page.screenshot({ path: path.join(TMP, slug + '-detail.png'), clip: { x: 300, y: 175, width: 600, height: 400 } });
+          }
+          if (fs.existsSync(path.join(IMG, slug + '-detail.webp')) || draw) info.detail = top.key;
         }
         data[slug] = { y, region: r, info };
         console.log(slug, info.states.length, 'states', info.peoples.length, 'peoples');
@@ -214,7 +221,8 @@ function lead(d) {
   const st = d.info.states;
   const names = st.slice(0, 3).map((s) => s.name);
   if (!st.length) return `No state on the map holds land in ${d.region.in} in ${fy(d.y)}; the map shows the peoples and cultures of the region.`;
-  return `In ${fy(d.y)} the map shows ${st.length} state${st.length > 1 ? 's and empires' : ''} with land in ${d.region.in}. The largest ${names.length > 1 ? 'were' : 'was'} ${list(names)}.`;
+  const where = d.region.slug === 'world' ? '' : ` with land in ${d.region.in}`;
+  return `In ${fy(d.y)} the map shows ${st.length} state${st.length > 1 ? 's and empires' : ''}${where}. The largest ${names.length > 1 ? 'were' : 'was'} ${list(names)}.`;
 }
 
 function head({ title, desc, canonical, image, css }) {
@@ -298,7 +306,7 @@ ${topBar('page')}
   ${adSlot('era-top')}
   ${st.length ? `<section>
     <h2>The powers</h2>
-    <p>The largest states and empires with land in ${esc(r.in)} on the ${esc(fy(info.snapYear))} map, by the area the map draws for them. Each is shown with the flag it flew in ${esc(fy(y))} where one is recorded, and with the country most of its land belongs to today.</p>
+    <p>The largest states and empires${r.slug === 'world' ? '' : ` with land in ${esc(r.in)}`} on the ${esc(fy(info.snapYear))} map, by the area the map draws for them. Each is shown with the flag it flew in ${esc(fy(y))} where one is recorded, and with the country most of its land belongs to today.</p>
     <ol class="powers">
 ${powers}
     </ol>
