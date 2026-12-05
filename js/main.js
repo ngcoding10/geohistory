@@ -1873,11 +1873,20 @@ function setupPanel() {
     els.panel.style.height = hgt + 'px';
     return true;
   };
-  const end = () => {
+  // a tap (touch or pen) on the handle or the chevron acts on pointerup: when the page is busy (a map being
+  // prepared), the browser can drop the click that would follow; that click is then ignored
+  let tapAt = -1e9;
+  const tap = (target) => {
+    if (target?.closest?.('#sheetChev')) setSheet(SHEET[(SHEET.indexOf(els.panel.dataset.size) + 1) % SHEET.length], true);
+    else if (target?.closest?.('#sheetHandle')) setSheet(els.panel.dataset.size === 'collapsed' ? 'half' : 'collapsed', true);
+    else return;
+    tapAt = performance.now();
+  };
+  const end = (e) => {
     if (!drag) return;
     const d = drag;
     drag = null;
-    if (!d.moved) return;
+    if (!d.moved) { if (e?.type === 'pointerup' && e.pointerType !== 'mouse') tap(e.target); return; }
     d.v = speed(d);   // px per ms, + is downwards
     justDragged = true;
     setTimeout(() => { justDragged = false; }, 0);
@@ -1926,10 +1935,11 @@ function setupPanel() {
   els.body.addEventListener('touchcancel', pullEnd);
 
   els.handle.addEventListener('click', () => {
-    if (justDragged) return;
+    if (justDragged || performance.now() - tapAt < 700) return;
     setSheet(els.panel.dataset.size === 'collapsed' ? 'half' : 'collapsed', true);
   });
   chev.addEventListener('click', () => {
+    if (performance.now() - tapAt < 700) return;
     const next = SHEET[(SHEET.indexOf(els.panel.dataset.size) + 1) % SHEET.length];
     setSheet(next, true);
   });
