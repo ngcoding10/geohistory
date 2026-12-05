@@ -103,8 +103,10 @@ empire membership or name changes; a year with the same rows as the one before o
 the years run, small states' and peoples' names hide, and a power's name stays where it was while that place is
 still inside it. Play never skips a map: the year waits for the next map to be ready. Dragging the timeline far
 may take larger steps (at most four). With `prefers-reduced-motion` there is no animation; when frames come
-slowly (over 70 ms on two changes in a row) a jump goes to its end in one change and play skips the maps it
-cannot keep up with.
+slowly (over 70 ms on average in two changes in a row) a jump goes to its end in one change and play skips the maps it
+cannot keep up with. A change during which the page was hidden is not counted, and the slowest tenth of a change's
+frames is left out, so one stall (a first load, a phone busy for a moment) does not switch the animation off; fast
+frames in three changes in a row switch it back on (at most twice a visit).
 
 **Round 17: no flashing, and a state is seen growing.** The lighter tint and the outline that eased in and out
 over land that had just changed hands are gone. When one state takes land from another (`js/map.js` `diff()`
