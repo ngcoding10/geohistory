@@ -420,7 +420,11 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   1763). `tools/curated/clio_dates.json` re-dates or renames 16 single Cliopatria shapes that outlive their
   state or carry a later name (Khwarezm after 1221, France and Germany in 1870 to 1872, Tang in 907 to 910,
   Mitanni, Great Moravia before 833, Hoysala after 1346, Congress Poland). Known source errors are listed in
-  `tools/curated/map_notes.json` (42 notes) and shown in the panel of the territory concerned; three rows
+  `tools/curated/map_notes.json` (45 notes) and shown in the panel of the territory concerned (round 17's spot
+  check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
+  Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
+  western Hispaniola in 1807 to 1820; 1914 and 1945 matched CShapes, which counts Outer Mongolia as part of China
+  until 1921; still open from that check: the Kabul region named "Kapisa" around 1500); three rows
   that Cliopatria files under a wrong name are renamed (`tools/curated/names.json`: "Assyrian Egypt" for the
   whole Assyrian Empire of 650 to 616 BC, "Ptolemaic Kingdom" for Alexander's conquests of 331 to 324 BC,
   "Western Jin" for the Eastern Jin after 317).
