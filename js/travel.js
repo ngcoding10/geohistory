@@ -26,6 +26,8 @@ export class Travel {
     this.durScale = 1;       // stretches every transition (tests, to look at the frames in between)
     this.slow = false;
     this.slowRuns = 0;
+    this.fastRuns = 0;
+    this.recoveries = 0;
     this.stats = { transitions: 0, frames: [], skipped: 0, coarse: 0, stages: [] };
   }
 
@@ -223,19 +225,36 @@ export class Travel {
     }
   }
 
-  /** Frame times during a transition; slow frames twice in a row switch to the degraded mode. */
+  /** Frame times during a transition. Slow frames in two changes in a row switch to the degraded mode; fast frames
+   *  in three changes in a row switch back (at most twice a visit, so a device on the edge does not go to and fro).
+   *  A change during which the page was hidden is not judged, and of four or more frames the slowest tenth (at least
+   *  one) is left out: one stall (a first load, garbage collection, a phone busy for a moment) is not the device's
+   *  pace, and before this a stall in each of two changes in a row turned the animation off for the whole visit. */
   async _watch(shown, dur) {
     if (dur < 100) { await shown; return; }
     const ts = [];
     let on = true;
+    let hidden = document.visibilityState === 'hidden';
+    const vis = () => { if (document.visibilityState === 'hidden') hidden = true; };
+    document.addEventListener('visibilitychange', vis);
     const f = (t) => { ts.push(t); if (on) requestAnimationFrame(f); };
     requestAnimationFrame(f);
-    await shown;
-    on = false;
+    try { await shown; } finally { on = false; document.removeEventListener('visibilitychange', vis); }
     const d = ts.slice(1).map((t, i) => t - ts[i]);
-    if (!d.length) return;
-    const mean = d.reduce((a, b) => a + b, 0) / d.length;
-    this.stats.frames.push({ mean: Math.round(mean * 10) / 10, max: Math.round(Math.max(...d)), n: d.length, dur });
-    if (mean > 70) { if (++this.slowRuns >= 2) this.slow = true; } else this.slowRuns = 0;
+    if (!d.length || hidden) return;
+    const sorted = [...d].sort((a, b) => a - b);
+    const kept = sorted.slice(0, sorted.length - (d.length >= 4 ? Math.max(1, Math.round(d.length / 10)) : 0));
+    const mean = kept.reduce((a, b) => a + b, 0) / kept.length;
+    const max = Math.round(sorted[sorted.length - 1]);
+    this.stats.frames.push({ mean: Math.round(mean * 10) / 10, max, n: d.length, dur });
+    if (mean > 70) {
+      this.fastRuns = 0;
+      if (++this.slowRuns >= 2) this.slow = true;
+    } else {
+      this.slowRuns = 0;
+      if (this.slow && mean < 30 && ++this.fastRuns >= 3 && this.recoveries < 2) {
+        this.slow = false; this.fastRuns = 0; this.recoveries++;
+      }
+    }
   }
 }
