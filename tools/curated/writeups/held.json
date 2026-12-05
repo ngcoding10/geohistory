@@ -1,34 +1,5 @@
 {
  "_about": "Hand-written write-ups kept out of the served data (tools/context/writeup_patch.py skips them) until the reason below is dealt with. Remove an id once its entry is fixed and run writeup_patch.py.",
  "reason": "These entries cite EBSCO research starters (www.ebsco.com). EBSCO's robots.txt sets 'Content-Signal: search=yes, ai-input=no, ai-train=no' for user agents it does not name, which includes the generic one used for these fetches (checked 2026-12-05). The pages are therefore not to be used as input for AI-written text: each claim resting on EBSCO alone is to be re-sourced from another open source or removed, and the EBSCO citations dropped.",
- "ids": [
-  "Q10872057",
-  "Q2391429",
-  "Q240352",
-  "Q3090983",
-  "Q4120993",
-  "Q42761",
-  "Q586755",
-  "Q7321053",
-  "cp11-18",
-  "cp11-19",
-  "cp12-08",
-  "cp13-09",
-  "cp15-05",
-  "cp15-12",
-  "cp15-14",
-  "cp15-15",
-  "cp15-16",
-  "cp15-17",
-  "cp15-18",
-  "cp15-20",
-  "cp15-24",
-  "cp15-25",
-  "cp15-26",
-  "cp16-10",
-  "cp16-12",
-  "cp16-13",
-  "cp16-26",
-  "cp16-27"
- ]
+ "ids": []
 }

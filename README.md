@@ -402,9 +402,9 @@ is in `tools/cache/context/coverage.json` when built; thin before 1000 (populati
 parties before 1900.
 
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 19 MB, loaded when an event is
-opened): 454 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
-sources each, marked "AI-written", with their sources and the points where sources disagree; 28 more are held
-back until their sources are fixed, `tools/curated/writeups/held.json`), and lead
+opened): 482 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
+sources are being fixed can be held back with `tools/curated/writeups/held.json`), and lead
 excerpts of the event's English Wikipedia article for the rest (labelled "From Wikipedia", with a link and the
 CC BY-SA licence; from the CirrusSearch dump of 22 November 2026). Events with neither say "No detailed source
 found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
@@ -485,7 +485,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
   about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
   the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (273 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (393 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -510,6 +510,16 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   other 69 are kept for now: the year in the name is the year an event ended or the one the article is
   named for (the 2020 Summer Olympics, held in 2021), the sources give both years, or no text settling it
   has been read yet (most of them minor battles of antiquity whose only text is Wikidata's).
+- A third pass read the events whose text names a country other than the one they are filed under, and
+  the year-page entries the geocoder put at a point its sentence only names in passing (the Atlantic,
+  "the Southern Hemisphere", "40 degrees north"). 121 are corrected: the yellow vests movement was filed
+  under Croatia, the Fronde under Belgium, the Mozambican Civil War drawn in Sudan (its point had lost the
+  minus sign of its latitude), the 2020 abortion protests in Poland drawn in London, Tacky's War in
+  Brazil, the Galle Trilingual Inscription in central China, the Graf Zeppelin at longitude 0 in France;
+  27 events of the Netherlands Antilles drawn in the open Caribbean are at Willemstad; 13 Hong Kong
+  events, 3 Danish and 15 French elections held in the colonies or overseas are filed under the place
+  they were held; and the 2022 Querétaro–Atlas riot, which Wikidata dated AD 40 and put at Camp Nou, is
+  at the Estadio Corregidora in Querétaro on 5 March 2022.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

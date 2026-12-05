@@ -2427,9 +2427,10 @@
   {
    "q": "Q30738027",
    "set": {
-    "l": "2017 Saint Pierre and Miquelon legislative election"
+    "l": "2017 Saint Pierre and Miquelon legislative election",
+    "mc": "PM"
    },
-   "note": "Named for 2018 on Wikidata but dated 19 March 2017, when the elections were held.",
+   "note": "Named for 2018 on Wikidata but dated 19 March 2017, when the elections were held. Filed under France; the election was held in Saint Pierre and Miquelon.",
    "source": "https://en.wikipedia.org/wiki/2017_Saint_Pierre_and_Miquelon_legislative_election",
    "verified": true
   },
@@ -2715,6 +2716,1282 @@
    },
    "note": "Wikidata's description says c. 359 BCE; the siege took place in about 360 BC.",
    "source": "https://en.wikipedia.org/wiki/Siege_of_Theodosia_(c._360_BC)",
+   "verified": true
+  },
+  {
+   "q": "Q58805164",
+   "set": {
+    "lo": 2.3522,
+    "la": 48.8566,
+    "mc": "FR",
+    "loc": "Paris"
+   },
+   "note": "Filed under Croatia (the first country Wikidata lists) with no place on the map; the movement began in France in 2018.",
+   "source": "https://en.wikipedia.org/wiki/Yellow_vests_protests",
+   "verified": true
+  },
+  {
+   "q": "Q656186",
+   "set": {
+    "lo": 2.3522,
+    "la": 48.8566,
+    "mc": "FR",
+    "loc": "Paris"
+   },
+   "note": "Filed under Belgium with no place on the map; the Fronde was a series of civil wars in France.",
+   "source": "https://en.wikipedia.org/wiki/The_Fronde",
+   "verified": true
+  },
+  {
+   "q": "Q139821980",
+   "set": {
+    "lo": 30.04,
+    "la": 1.95,
+    "mc": "CD",
+    "loc": "Ituri Province"
+   },
+   "note": "Filed under Nigeria with no place on the map; the outbreak is mainly in the eastern Democratic Republic of the Congo (first cases in Ituri Province; early infections in Mongbwalu).",
+   "source": "https://en.wikipedia.org/wiki/2026_Ebola_epidemic",
+   "verified": true
+  },
+  {
+   "q": "Q657661",
+   "set": {
+    "la": -18.25,
+    "mc": "MZ"
+   },
+   "note": "Drawn at 18.25 degrees north, in Sudan (Wikidata's point for the People's Republic of Mozambique has lost its minus sign); Mozambique is at 18.25 degrees south.",
+   "source": "https://en.wikipedia.org/wiki/Mozambican_Civil_War",
+   "verified": true
+  },
+  {
+   "q": "Q100791760",
+   "set": {
+    "lo": 21.0122,
+    "la": 52.2297,
+    "mc": "PL",
+    "loc": "Warsaw"
+   },
+   "note": "Drawn in London; the protests were in Poland, against the tightening of its abortion law.",
+   "source": "https://en.wikipedia.org/wiki/2020–2021_women's_strike_protests_in_Poland",
+   "verified": true
+  },
+  {
+   "q": "Q3439107",
+   "set": {
+    "lo": 14.5058,
+    "la": 46.0569,
+    "mc": "SI",
+    "loc": "Slovenia"
+   },
+   "note": "Drawn in Belgrade, Yugoslavia's capital; the referendum was held in Slovenia.",
+   "source": "https://en.wikipedia.org/wiki/1990_Slovenian_independence_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q20047123",
+   "set": {
+    "lo": -58.3816,
+    "la": -34.6037,
+    "mc": "AR",
+    "loc": "Buenos Aires"
+   },
+   "note": "Drawn in Spain; the movement started in Argentina.",
+   "source": "https://en.wikipedia.org/wiki/Ni_una_menos",
+   "verified": true
+  },
+  {
+   "q": "Q1194568",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; the line is in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/Tsuen_Wan_line",
+   "verified": true
+  },
+  {
+   "q": "Q3902588",
+   "set": {
+    "mc": "HU"
+   },
+   "note": "Filed under North Macedonia with no place on the map; the wars were fought in Hungary.",
+   "source": "https://en.wikipedia.org/wiki/Habsburg–Ottoman_wars_in_Hungary_(1526–1568)",
+   "verified": true
+  },
+  {
+   "q": "Q249853",
+   "set": {
+    "mc": "LA"
+   },
+   "note": "Filed under Vietnam with no place on the map; the insurgency was in Laos.",
+   "source": "https://en.wikipedia.org/wiki/Insurgency_in_Laos",
+   "verified": true
+  },
+  {
+   "q": "Q7318712",
+   "set": {
+    "lo": 21.0122,
+    "la": 52.2297,
+    "mc": "PL",
+    "loc": "Kingdom of Poland"
+   },
+   "note": "Drawn in western Siberia (Wikidata's point for the Russian Empire); the revolution took place in the Russian partition of Poland.",
+   "source": "https://en.wikipedia.org/wiki/Revolution_in_the_Kingdom_of_Poland",
+   "verified": true
+  },
+  {
+   "q": "Q29512029",
+   "set": {
+    "mc": "AZ"
+   },
+   "note": "Filed under China with no place on the map; the repressions were carried out in the Azerbaijan SSR.",
+   "source": "https://en.wikipedia.org/wiki/Stalinist_repressions_in_Azerbaijan",
+   "verified": true
+  },
+  {
+   "q": "Q2597051",
+   "set": {
+    "lo": 157.03,
+    "la": -8.05,
+    "mc": "SB",
+    "loc": "Blackett Strait"
+   },
+   "note": "Drawn near Rabaul, New Britain; the battle was fought in the Blackett Strait, between Kolombangara and Arundel Island in the Solomon Islands.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Blackett_Strait",
+   "verified": true
+  },
+  {
+   "q": "Q3354417",
+   "set": {
+    "mc": "TH"
+   },
+   "note": "Filed under Cambodia; the raids were made into Thailand.",
+   "source": "https://en.wikipedia.org/wiki/Vietnamese_border_raids_in_Thailand",
+   "verified": true
+  },
+  {
+   "q": "Q2386936",
+   "set": {
+    "lo": -77.3,
+    "la": 18.15,
+    "mc": "JM",
+    "loc": "Colony of Jamaica"
+   },
+   "note": "Drawn in northern Brazil; Tacky's Revolt was a slave rebellion in the British colony of Jamaica.",
+   "source": "https://en.wikipedia.org/wiki/Tacky's_Revolt",
+   "verified": true
+  },
+  {
+   "q": "Q4301647",
+   "set": {
+    "mc": "MN"
+   },
+   "note": "Filed under Russia with no place on the map; the intervention was in Mongolia.",
+   "source": "https://en.wikipedia.org/wiki/Soviet_intervention_in_Mongolia",
+   "verified": true
+  },
+  {
+   "q": "Q1639009",
+   "set": {
+    "mc": "DK"
+   },
+   "note": "Filed under Greenland; the referendum was held in Denmark.",
+   "source": "https://en.wikipedia.org/wiki/1972_Danish_European_Communities_membership_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q3722230",
+   "set": {
+    "mc": "DK"
+   },
+   "note": "Filed under Greenland; the election was held in Denmark.",
+   "source": "https://en.wikipedia.org/wiki/1979_European_Parliament_election_in_Denmark",
+   "verified": true
+  },
+  {
+   "q": "Q3722233",
+   "set": {
+    "mc": "DK"
+   },
+   "note": "Filed under Greenland; the election was held in Denmark.",
+   "source": "https://en.wikipedia.org/wiki/1984_European_Parliament_election_in_Denmark",
+   "verified": true
+  },
+  {
+   "q": "Q12019518",
+   "set": {
+    "lo": 17.807,
+    "la": 43.343,
+    "mc": "BA",
+    "loc": "Herzegovina"
+   },
+   "note": "Drawn in the Balkan Mountains of Bulgaria; the uprising was in Bosnia and Herzegovina, against Austro-Hungarian rule.",
+   "source": "https://en.wikipedia.org/wiki/1882_Herzegovina_uprising",
+   "verified": true
+  },
+  {
+   "q": "Q1769884",
+   "set": {
+    "mc": "KM"
+   },
+   "note": "Filed under France; the referendum was held in the Comoros.",
+   "source": "https://en.wikipedia.org/wiki/1974_Comorian_independence_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q21187601",
+   "set": {
+    "mc": "AX"
+   },
+   "note": "Filed under Finland; the election was held in Åland.",
+   "source": "https://en.wikipedia.org/wiki/2015_Ålandic_legislative_election",
+   "verified": true
+  },
+  {
+   "q": "Q4393800",
+   "set": {
+    "mc": "AX"
+   },
+   "note": "Filed under Finland; the referendum was held in Åland.",
+   "source": "https://en.wikipedia.org/wiki/1994_Ålandic_European_Union_membership_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q96620627",
+   "set": {
+    "mc": "ES"
+   },
+   "note": "Filed under Italy; the war was fought in Spain.",
+   "source": "https://en.wikipedia.org/wiki/Gothic_War_in_Spain_(416–418)",
+   "verified": true
+  },
+  {
+   "q": "Q123920315",
+   "set": {
+    "mc": "ES"
+   },
+   "note": "Filed under Italy; the war was fought in Spain.",
+   "source": "https://en.wikipedia.org/wiki/Gothic_War_in_Spain_(456)",
+   "verified": true
+  },
+  {
+   "q": "Q5851623",
+   "set": {
+    "lo": -57.5759,
+    "la": -25.2637,
+    "mc": "PY",
+    "loc": "Asunción"
+   },
+   "note": "Drawn in Lima, the capital of the viceroyalty; the uprisings were in Paraguay.",
+   "source": "https://en.wikipedia.org/wiki/Revolt_of_the_Comuneros_(Paraguay)",
+   "verified": true
+  },
+  {
+   "q": "Q6445746",
+   "set": {
+    "mc": "IQ"
+   },
+   "note": "Filed under Iran; the rebellions were in Iraq.",
+   "source": "https://en.wikipedia.org/wiki/1983–1986_Kurdish_rebellions_in_Iraq",
+   "verified": true
+  },
+  {
+   "q": "Q6734465",
+   "set": {
+    "lo": 45.437,
+    "la": 35.557,
+    "mc": "IQ",
+    "loc": "Sulaymaniyah"
+   },
+   "note": "Drawn in Lebanon (Wikidata's point for the Occupied Enemy Territory Administration); the revolts were Kurdish revolts in Iraq, led from Sulaymaniyah.",
+   "source": "https://en.wikipedia.org/wiki/Mahmud_Barzanji_revolts",
+   "verified": true
+  },
+  {
+   "q": "Q1634875",
+   "set": {
+    "lo": 114.16,
+    "la": 22.28,
+    "mc": "HK",
+    "loc": "Hong Kong"
+   },
+   "note": "Drawn in Inner Mongolia (Wikidata's point for China); the strike and boycott took place in British Hong Kong and Guangzhou.",
+   "source": "https://en.wikipedia.org/wiki/Canton–Hong_Kong_strike",
+   "verified": true
+  },
+  {
+   "q": "Q94213399",
+   "set": {
+    "mc": "PN"
+   },
+   "note": "Filed under the United Kingdom; it is about the Pitcairn Islands.",
+   "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_the_Pitcairn_Islands",
+   "verified": true
+  },
+  {
+   "q": "Q831132",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "Filed under Mongolia; the garrisons were on Northern Wei's northern frontier, in today's China.",
+   "source": "https://www.wikidata.org/wiki/Q831132",
+   "verified": true
+  },
+  {
+   "q": "Q12252519",
+   "set": {
+    "mc": "ES"
+   },
+   "note": "Filed under France; the floods were in Spain.",
+   "source": "https://en.wikipedia.org/wiki/1983_Spanish_floods",
+   "verified": true
+  },
+  {
+   "q": "Q109023290",
+   "set": {
+    "mc": "PF",
+    "d": "legislative election in French Polynesia"
+   },
+   "note": "Filed under France and described as a future election; it was held in French Polynesia in 2023.",
+   "source": "https://en.wikipedia.org/wiki/2023_French_Polynesian_legislative_election",
+   "verified": true
+  },
+  {
+   "q": "Q140616464",
+   "set": {
+    "lo": -75.2049,
+    "la": -12.0651,
+    "mc": "PE",
+    "loc": "Junín"
+   },
+   "note": "Drawn off the coast of Chiapas, Mexico; the earthquake struck the department of Junín, Peru, on 18 July 2026.",
+   "source": "https://en.wikipedia.org/wiki/2026_Huancayo_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q2882725",
+   "set": {
+    "mc": "DE"
+   },
+   "note": "Filed under Czechia; the movement was in Germany.",
+   "source": "https://en.wikipedia.org/wiki/First_homosexual_movement",
+   "verified": true
+  },
+  {
+   "q": "Q22948412",
+   "set": {
+    "mc": "KM"
+   },
+   "note": "Filed under France; the election was held in the Comoros.",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_the_Comoros",
+   "verified": true
+  },
+  {
+   "q": "Q91702918",
+   "set": {
+    "lo": 15.554,
+    "la": 38.193,
+    "mc": "IT",
+    "loc": "Messina"
+   },
+   "note": "Drawn at Caffa in Crimea, where the ship came from; the plague reached Italy at Messina, Sicily, in October 1347.",
+   "source": "https://en.wikipedia.org/wiki/Black_Death_in_Italy",
+   "verified": true
+  },
+  {
+   "q": "Q573619",
+   "set": {
+    "lo": 19.097,
+    "la": 50.812,
+    "mc": "PL",
+    "loc": "Jasna Góra"
+   },
+   "note": "Drawn in Jerusalem, where the icon came from; the event is its arrival at the Jasna Góra Monastery in Częstochowa.",
+   "source": "https://en.wikipedia.org/wiki/Black_Madonna_of_Częstochowa",
+   "verified": true
+  },
+  {
+   "q": "Q5518913",
+   "set": {
+    "lo": 80.217,
+    "la": 6.033,
+    "mc": "LK",
+    "loc": "Galle"
+   },
+   "note": "Drawn in central China; the inscription was installed by Zheng He in Galle, Sri Lanka.",
+   "source": "https://en.wikipedia.org/wiki/Galle_Trilingual_Inscription",
+   "verified": true
+  },
+  {
+   "q": "Q5502289",
+   "set": {
+    "mc": "DZ"
+   },
+   "note": "Filed under France; the election was held in Algeria.",
+   "source": "https://en.wikipedia.org/wiki/1876_French_legislative_election_in_Algeria",
+   "verified": true
+  },
+  {
+   "q": "Q5502292",
+   "set": {
+    "mc": "DZ"
+   },
+   "note": "Filed under France; the election was held in Algeria.",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_Algeria",
+   "verified": true
+  },
+  {
+   "q": "Q5502293",
+   "set": {
+    "mc": "DZ"
+   },
+   "note": "Filed under France; the election was held in Algeria.",
+   "source": "https://en.wikipedia.org/wiki/1951_French_legislative_election_in_Algeria",
+   "verified": true
+  },
+  {
+   "q": "Q18356406",
+   "set": {
+    "mc": "CI"
+   },
+   "note": "Filed under France; the election was held in Ivory Coast.",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_Ivory_Coast",
+   "verified": true
+  },
+  {
+   "q": "Q25245986",
+   "set": {
+    "mc": "CI"
+   },
+   "note": "Filed under France; the election was held in Ivory Coast.",
+   "source": "https://en.wikipedia.org/wiki/1951_French_legislative_election_in_Ivory_Coast",
+   "verified": true
+  },
+  {
+   "q": "Q17001126",
+   "set": {
+    "mc": "SN"
+   },
+   "note": "Filed under France; the election was held in Mauritania and Senegal (the seat of the colonies was Saint-Louis, Senegal).",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_Mauritania–Senegal",
+   "verified": true
+  },
+  {
+   "q": "Q19895068",
+   "set": {
+    "mc": "GA"
+   },
+   "note": "Filed under France; the election was held in Gabon and Middle Congo.",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_Gabon–Moyen_Congo",
+   "verified": true
+  },
+  {
+   "q": "Q20312310",
+   "set": {
+    "mc": "GA"
+   },
+   "note": "Filed under France; the election was held in Gabon and Middle Congo.",
+   "source": "https://en.wikipedia.org/wiki/1956_French_legislative_election_in_Gabon–Moyen_Congo",
+   "verified": true
+  },
+  {
+   "q": "Q20312081",
+   "set": {
+    "mc": "CM"
+   },
+   "note": "Filed under France; the election was held in Cameroon.",
+   "source": "https://en.wikipedia.org/wiki/1945_French_legislative_election_in_Cameroon",
+   "verified": true
+  },
+  {
+   "q": "Q19895076",
+   "set": {
+    "mc": "CM"
+   },
+   "note": "Filed under France; the election was held in Cameroon.",
+   "source": "https://en.wikipedia.org/wiki/June_1946_French_legislative_election_in_Cameroon",
+   "verified": true
+  },
+  {
+   "q": "Q113155556",
+   "set": {
+    "mc": "SN"
+   },
+   "note": "Filed under France; the election was held in Senegal.",
+   "source": "https://en.wikipedia.org/wiki/1951_French_legislative_election_in_Senegal",
+   "verified": true
+  },
+  {
+   "q": "Q111763221",
+   "set": {
+    "mc": "SN"
+   },
+   "note": "Filed under France; the election was held in Senegal.",
+   "source": "https://en.wikipedia.org/wiki/1956_French_legislative_election_in_Senegal",
+   "verified": true
+  },
+  {
+   "q": "Q3587571",
+   "set": {
+    "mc": "NC"
+   },
+   "note": "Filed under France; the election was held in New Caledonia.",
+   "source": "https://en.wikipedia.org/wiki/1972_New_Caledonian_legislative_election",
+   "verified": true
+  },
+  {
+   "q": "Q60761897",
+   "set": {
+    "lo": -59.5,
+    "la": -11.0,
+    "mc": "BR",
+    "loc": "Mato Grosso"
+   },
+   "note": "Drawn at longitude 0 in the Gulf of Guinea; the massacre of Cinta Larga people near the 11th parallel south was in Brazil (the point is approximate).",
+   "source": "https://en.wikipedia.org/wiki/Massacre_at_the_11th_Parallel",
+   "verified": true
+  },
+  {
+   "q": "Q56085433",
+   "set": {
+    "lo": 65.5,
+    "la": 35.95,
+    "mc": "AF",
+    "loc": "Darzab"
+   },
+   "note": "Drawn at longitude 0 in Algeria; the battle was fought over Jowzjan Province's Darzab District in Afghanistan (the point is approximate).",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Darzab_(2018)",
+   "verified": true
+  },
+  {
+   "q": "Q4601257",
+   "set": {
+    "d": "June 2003 earthquake in Chile"
+   },
+   "note": "Wikidata's description puts it in Colombia; the item's own country and point are in Chile, in the Coquimbo Region.",
+   "source": "https://www.wikidata.org/wiki/Q4601257",
+   "verified": true
+  },
+  {
+   "q": "Q117018081",
+   "set": {
+    "d": "1999 terrorist attack in Algeria"
+   },
+   "note": "Wikidata's description puts it in Morocco; Beni Ounif is in Algeria, near the Moroccan border.",
+   "source": "https://en.wikipedia.org/wiki/Beni_Ounif_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q130372760",
+   "set": {
+    "mc": "NG"
+   },
+   "note": "Filed under Niger; the massacre was in Nigeria.",
+   "source": "https://en.wikipedia.org/wiki/Ungwan_Wakili_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q25274",
+   "set": {
+    "l": "Harvard study on the early spread of COVID-19 in China"
+   },
+   "note": "A year-page entry that carried the name of the article it links to ('2019').",
+   "source": "https://en.wikipedia.org/wiki/2020",
+   "verified": true
+  },
+  {
+   "q": "Q639251",
+   "set": {
+    "d": "unexplained disappearance of a child in 2007 in Portugal"
+   },
+   "note": "Wikidata's description says Spain; Madeleine McCann disappeared in Praia da Luz, Portugal.",
+   "source": "https://en.wikipedia.org/wiki/Disappearance_of_Madeleine_McCann",
+   "verified": true
+  },
+  {
+   "q": "nQ43070",
+   "set": {
+    "d": "city in eastern Ukraine"
+   },
+   "note": "Wikidata's description said 'city in Russia'; Donetsk is in eastern Ukraine (occupied by Russia since 2014).",
+   "source": "https://en.wikipedia.org/wiki/Donetsk",
+   "verified": true
+  },
+  {
+   "q": "xQ146740",
+   "set": {
+    "d": "historical state in the French Mandate for Syria and the Lebanon"
+   },
+   "note": "Wikidata's description put it in the French Mandate in Palestine; the Jabal Druze State was in the French Mandate for Syria and the Lebanon.",
+   "source": "https://en.wikipedia.org/wiki/Jabal_Druze_State",
+   "verified": true
+  },
+  {
+   "q": "Q130549291",
+   "set": {
+    "l": "Killing of Yahya Sinwar"
+   },
+   "note": "Named 'Shahadat of Yahya Sinwar' on Wikidata; Wikipedia's neutral title is used.",
+   "source": "https://en.wikipedia.org/wiki/Killing_of_Yahya_Sinwar",
+   "verified": true
+  },
+  {
+   "q": "Q8740",
+   "set": {
+    "lo": 107.585,
+    "la": 16.463,
+    "mc": "VN",
+    "loc": "Vietnam"
+   },
+   "note": "Drawn in Cambodia (the first place Wikidata lists); the war was fought mainly in Vietnam, and is drawn at Huế, in its centre.",
+   "source": "https://en.wikipedia.org/wiki/Vietnam_War",
+   "verified": true
+  },
+  {
+   "q": "Q120069037",
+   "set": {
+    "lo": 2.2069,
+    "la": 48.8924,
+    "mc": "FR",
+    "loc": "Nanterre"
+   },
+   "note": "Drawn in Belgium; the riots began in Nanterre, France, after the death of Nahel Merzouk there.",
+   "source": "https://en.wikipedia.org/wiki/Nahel_Merzouk_riots",
+   "verified": true
+  },
+  {
+   "q": "Q83873556",
+   "set": {
+    "lo": 101.6869,
+    "la": 3.139,
+    "mc": "MY",
+    "loc": "Malaysia"
+   },
+   "note": "Drawn in the South China Sea, in Indonesian waters; drawn at Kuala Lumpur.",
+   "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Malaysia",
+   "verified": true
+  },
+  {
+   "q": "Q88521330",
+   "set": {
+    "lo": 102.6331,
+    "la": 17.9757,
+    "mc": "LA",
+    "loc": "Laos"
+   },
+   "note": "Drawn in Thailand; drawn at Vientiane.",
+   "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Laos",
+   "verified": true
+  },
+  {
+   "q": "Q76382",
+   "set": {
+    "lo": -6.2603,
+    "la": 53.3498,
+    "mc": "IE",
+    "loc": "Dublin"
+   },
+   "note": "Filed under the United Kingdom with no place on the map; Sinn Féin was founded in Dublin in 1905.",
+   "source": "https://en.wikipedia.org/wiki/Sinn_Féin",
+   "verified": true
+  },
+  {
+   "q": "Q743768",
+   "set": {
+    "lo": -1.5,
+    "la": 52.5,
+    "mc": "GB",
+    "loc": "England"
+   },
+   "note": "Drawn in Normandy while named for England; the civil war was fought in England and Normandy, and is drawn in England.",
+   "source": "https://en.wikipedia.org/wiki/The_Anarchy",
+   "verified": true
+  },
+  {
+   "q": "nQ126415",
+   "set": {
+    "mc": "SY"
+   },
+   "note": "Filed under Turkey: the town lies on the border and the map of today is coarse there; Kobani is in Syria.",
+   "source": "https://en.wikipedia.org/wiki/Kobani",
+   "verified": true
+  },
+  {
+   "q": "nQ273779",
+   "set": {
+    "mc": "SN"
+   },
+   "note": "Filed under Mauritania: the city lies on the border river and the map of today is coarse there; Saint-Louis is in Senegal.",
+   "source": "https://en.wikipedia.org/wiki/Saint-Louis,_Senegal",
+   "verified": true
+  },
+  {
+   "q": "nQ1013454",
+   "set": {
+    "mc": "AZ"
+   },
+   "note": "Filed under Iran: the city lies on the border river and the map of today is coarse there; this Julfa is in Azerbaijan's Nakhchivan.",
+   "source": "https://en.wikipedia.org/wiki/Julfa,_Azerbaijan_(city)",
+   "verified": true
+  },
+  {
+   "q": "Q28410177",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2019_Hong_Kong_local_elections",
+   "verified": true
+  },
+  {
+   "q": "Q6465885",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2017_Hong_Kong_Chief_Executive_election",
+   "verified": true
+  },
+  {
+   "q": "Q55613914",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2021_Hong_Kong_legislative_election",
+   "verified": true
+  },
+  {
+   "q": "Q39054078",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2022_Hong_Kong_Chief_Executive_election",
+   "verified": true
+  },
+  {
+   "q": "Q10843835",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/1894_Hong_Kong_plague",
+   "verified": true
+  },
+  {
+   "q": "Q122363367",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2023_Hong_Kong_rainstorm_and_floods",
+   "verified": true
+  },
+  {
+   "q": "Q4606093",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2006_Hong_Kong_Election_Committee_Subsector_elections",
+   "verified": true
+  },
+  {
+   "q": "Q28973592",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2017_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "Q19630573",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/1997_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "Q19630765",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2002_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "Q16922435",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2008_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "Q19646311",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2012_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "Q115371844",
+   "set": {
+    "mc": "HK"
+   },
+   "note": "Filed under China; it took place in Hong Kong.",
+   "source": "https://en.wikipedia.org/wiki/2022_National_People's_Congress_election_in_Hong_Kong",
+   "verified": true
+  },
+  {
+   "q": "rQ6894784-1951",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "fQ25227",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad",
+    "p": "Netherlands Antilles",
+    "pw": null
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ21547562-1954",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ11690668-1968",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ108887777-1969",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ107749562-1969",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ107736852-1971",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ108887830-1971",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ107736852-1972",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ1382147-1973",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ107970411-1977",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ28183782-1977",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ6082011-1977",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ27837985-1979",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ27837985-1986",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ22001917-1993",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ2898039-1993",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ2515535-1994",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ22001917-1998",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ2515535-1999",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ2805147-2002",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ456419-2003",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ13859441-2003",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ2805147-2004",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "rQ463431-2006",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad"
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "xQ25227",
+   "set": {
+    "lo": -68.9335,
+    "la": 12.1224,
+    "mc": "CW",
+    "loc": "Willemstad",
+    "p": "Netherlands Antilles",
+    "pw": null
+   },
+   "note": "Drawn in the open Caribbean Sea (Wikidata's point for the Netherlands Antilles, between its islands); drawn at Willemstad, Curaçao, its capital.",
+   "source": "https://en.wikipedia.org/wiki/Netherlands_Antilles",
+   "verified": true
+  },
+  {
+   "q": "Q5317415",
+   "set": {
+    "lo": -62.98,
+    "la": 17.49,
+    "mc": "NL",
+    "loc": "Sint Eustatius"
+   },
+   "note": "Drawn in the open Caribbean Sea; the campaign's main event was the British capture of Sint Eustatius in February 1781.",
+   "source": "https://en.wikipedia.org/wiki/Dutch_West_Indies_campaign",
+   "verified": true
+  },
+  {
+   "q": "yp975-0136a995",
+   "set": {
+    "lo": 31.2357,
+    "la": 30.0444,
+    "mc": "EG",
+    "loc": "Cairo"
+   },
+   "note": "Drawn in the Atlantic Ocean, which its sentence names; the caliph died in Egypt, at Cairo.",
+   "source": "https://en.wikipedia.org/wiki/975",
+   "verified": true
+  },
+  {
+   "q": "yp511-75bf4d0b",
+   "set": {
+    "lo": 12.2035,
+    "la": 44.4184,
+    "mc": "IT",
+    "loc": "Ravenna"
+   },
+   "note": "Drawn in the Atlantic Ocean, which its sentence names; Theodoric ruled from Ravenna.",
+   "source": "https://en.wikipedia.org/wiki/511",
+   "verified": true
+  },
+  {
+   "q": "yp1682-2071729b",
+   "set": {
+    "lo": -76.0,
+    "la": 40.0,
+    "mc": "US",
+    "loc": "Pennsylvania–Maryland boundary"
+   },
+   "note": "Drawn in Spain at 40 degrees north, the latitude its sentence names; the boundary it is about lies in North America.",
+   "source": "https://en.wikipedia.org/wiki/1682",
+   "verified": true
+  },
+  {
+   "q": "yp1955-56364b76",
+   "set": {
+    "lo": 175.2,
+    "la": -41.12,
+    "mc": "NZ",
+    "loc": "Rimutaka Tunnel"
+   },
+   "note": "Drawn in the South Atlantic (its sentence names the Southern Hemisphere); the tunnel is on New Zealand's North Island.",
+   "source": "https://en.wikipedia.org/wiki/1955",
+   "verified": true
+  },
+  {
+   "q": "Q16999865",
+   "set": {
+    "lo": 106.8456,
+    "la": -6.2088,
+    "mc": "ID",
+    "loc": "Jakarta"
+   },
+   "note": "Drawn in the South Atlantic (its sentence names the Southern Hemisphere); the line runs from Jakarta to Bandung.",
+   "source": "https://en.wikipedia.org/wiki/High-speed_rail_in_Indonesia",
+   "verified": true
+  },
+  {
+   "q": "yp950-76636ecb",
+   "set": {
+    "lo": -175.2,
+    "la": -21.13,
+    "mc": "TO",
+    "loc": "Tonga"
+   },
+   "note": "Drawn in the open Pacific; the Tu'i Tonga Empire was centred on Tonga.",
+   "source": "https://en.wikipedia.org/wiki/950",
+   "verified": true
+  },
+  {
+   "q": "Q16933025",
+   "set": {
+    "lo": -73.77,
+    "la": 42.62,
+    "mc": "US",
+    "loc": "Fort Nassau (New Netherland)"
+   },
+   "note": "Drawn in Spain at 40 degrees north (the southern limit of its trading charter); the company traded in New Netherland, from Fort Nassau on the Hudson.",
+   "source": "https://en.wikipedia.org/wiki/New_Netherland_Company",
+   "verified": true
+  },
+  {
+   "q": "Q721226",
+   "set": {
+    "lo": 9.4797,
+    "la": 47.65,
+    "mc": "DE",
+    "loc": "Friedrichshafen"
+   },
+   "note": "Drawn at longitude 0 in France; the airship was built and based at Friedrichshafen.",
+   "source": "https://en.wikipedia.org/wiki/LZ_127_Graf_Zeppelin",
+   "verified": true
+  },
+  {
+   "q": "Q111123805",
+   "set": {
+    "y": 2022,
+    "m": 3,
+    "dd": 5,
+    "loc": "Estadio Corregidora, Querétaro",
+    "lo": -100.388,
+    "la": 20.588,
+    "ap": 1,
+    "cn": [
+     "Mexico"
+    ],
+    "mc": "MX"
+   },
+   "note": "Wikidata dated it AD 40 and put it at Camp Nou in Barcelona, filed under New Zealand; the riot broke out at the Estadio Corregidora in Querétaro, Mexico, on 5 March 2022 (drawn at the city's point).",
+   "source": "https://en.wikipedia.org/wiki/Querétaro–Atlas_riot",
    "verified": true
   }
  ]
