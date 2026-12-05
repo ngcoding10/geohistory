@@ -1574,6 +1574,15 @@ function drawTicks() {
     out.push(h('i' + (isMajor ? '.mj' : ''), { style: `left:${x.toFixed(1)}px` }, t ? h('b', { style: x < 30 ? 'transform:none' : x > W - 30 ? 'transform:translateX(-100%)' : null }, t) : null));
   }
   els.ticks.replaceChildren(...out);
+  // the 58 px rule counts from the ticks, but a long label can still run into the next one (100,000 BC at the
+  // left end is drawn rightwards from its tick): drop a label that comes within 6 px of the one kept before it
+  if (els.ticks.clientWidth) {
+    let end = -1e9;
+    for (const b of els.ticks.querySelectorAll('b')) {
+      const r = b.getBoundingClientRect();
+      if (r.left < end + 6) b.remove(); else end = r.right;
+    }
+  }
   els.eras.replaceChildren(...ERAS.map((e) => {
     const l = px(Math.max(MIN_YEAR, e.from)), r = px(Math.min(MAX_YEAR, e.to));
     return h('span', { style: `left:${l.toFixed(1)}px;width:${(r - l).toFixed(1)}px`, title: `${e.label}: ${formatYear(e.from)} to ${e.to >= MAX_YEAR ? 'today' : formatYear(e.to)} (rough dates)` },
@@ -1667,6 +1676,8 @@ function setupTimebar() {
   els.speed.addEventListener('change', () => { sp = +els.speed.value; setPref('speed2', sp); if (travel) travel.speed = sp; });
   els.speed._sp = () => sp;
   new ResizeObserver(() => drawTicks()).observe(els.timeline);
+  // the labels' widths change when the web font arrives
+  document.fonts?.addEventListener?.('loadingdone', () => drawTicks());
 }
 
 const travelOn = () => mapOk && travel && !reducedMotion();
