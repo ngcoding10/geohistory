@@ -6,7 +6,6 @@ place, state and power the discovery was placed on, unless it already has coordi
 discovery without such an event is added, with its year, place and state. A discovery with no state is not
 drawn on the map (it keeps its place in the context panel only if it has one).
 """
-import glob
 import os
 import re
 import sys
@@ -24,7 +23,8 @@ def main():
     docs = {b['f']: read_json(os.path.join(DATA, 'events', b['f'])) for b in blocks}
     by_id = {}
     for f, doc in docs.items():
-        for e in doc['events']:
+        # a block's 'ongoing' list holds copies of long events that started earlier: they change with the record
+        for e in doc['events'] + doc.get('ongoing', []):
             by_id.setdefault(e['i'], []).append(e)
     changed = added = 0
     for x in items:
@@ -41,6 +41,8 @@ def main():
         if not hits and x.get('w'):
             hits = [e for es in by_id.values() for e in es if e.get('w') == x['w'] and abs(e['y'] - x['y']) <= 1] if x['id'].startswith('c:') else []
         if hits:
+            ids = {e['i'] for e in hits}
+            hits = [e for i in ids for e in by_id[i]]   # with every copy of the same record
             for e in hits:
                 e['t'] = 'invention'
                 if e.get('lo') is None and x['lo'] is not None:

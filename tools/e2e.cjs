@@ -394,6 +394,17 @@ async function waitEvents(page) {
     await page.waitForSelector('#panelBody .wu', { timeout: 60000 });
     const hast = await page.locator('#panelBody .wu').innerText();
     ok(/AI-written/i.test(hast) && /Sources/i.test(hast) && (await page.locator('#panelBody .wu-src li').count()) >= 2, 'Battle of Hastings: a written write-up labelled AI-written with at least two sources');
+    // a hand-corrected date (tools/curated/event_overrides.json): Wikidata dated the Battle of Calderón Bridge 2000
+    const cald = await page.evaluate(async () => {
+      const { eventsBetween } = await import('./js/data.js');
+      const [a, b] = await Promise.all([eventsBetween(1811, 1811), eventsBetween(2000, 2000)]);
+      return { y1811: a.events.filter((e) => e.i === 'Q786657').map((e) => e.po), y2000: b.events.filter((e) => e.i === 'Q786657').length };
+    });
+    ok(cald.y1811.length === 1 && cald.y1811[0] === 'Mexican War of Independence' && cald.y2000 === 0,
+      `the Battle of Calderón Bridge is in 1811, filed under the Mexican War of Independence, and no longer in 2000 (${JSON.stringify(cald)})`);
+    await page.goto(BASE + '?y=1811&v=flat&e=Q786657');
+    await page.waitForSelector('#panelBody .note', { timeout: 60000 });
+    ok(/corrected by hand/i.test(await page.locator('#panelBody').innerText()), 'a hand-corrected event says so in its panel');
 
     // ---------------- before and after ----------------
     await page.goto(BASE + '?y=1900&v=flat&c=Ottoman+Empire');
@@ -808,8 +819,9 @@ async function waitEvents(page) {
       await ep.click('#sourcesBtn');
       await ep.waitForFunction(() => /Spot checks of famous years/.test(document.querySelector('#sourcesBody')?.textContent || ''), null, { timeout: 30000 }).catch(() => {});
       const src = await ep.locator('#sourcesBody').innerText();
-      ok(/The arrows and the moving border/.test(src) && /does not show where a front/.test(src) && /Colours, lines and flags/.test(src) && /\d+ states have a dated flag/.test(src) && /\d+ are written for GeoHistory/.test(src) && /Spot checks of famous years/.test(src),
-        'the Sources dialog explains the colours, flags (with counts), the arrows (an animation, not where a front stood), the write-ups (with their count) and the spot checks');
+      ok(/The arrows and the moving border/.test(src) && /does not show where a front/.test(src) && /Colours, lines and flags/.test(src) && /\d+ states have a dated flag/.test(src) && /\d+ are written for GeoHistory/.test(src) && /Spot checks of famous years/.test(src)
+        && /\d+ events whose date, name or place was plainly wrong/.test(src),
+        'the Sources dialog explains the colours, flags (with counts), the arrows (an animation, not where a front stood), the write-ups (with their count), the hand corrections (with their count) and the spot checks');
       ok(eErr.length === 0, `no console errors on the era page, the panel's era links and the Sources dialog${eErr.length ? ': ' + eErr.slice(0, 3).join(' | ') : ''}`);
       await eCtx.close();
     }

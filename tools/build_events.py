@@ -439,6 +439,7 @@ def main():
     for k, v in regs['kept'].items():
         kept.setdefault(k, v)
     parent_q = {}
+    today = datetime.date.today()
     for k, v in kept.items():
         r = det.get(k)
         if not r or not good_label(r.get('label')) or JUNK.search(r['label']):
@@ -452,6 +453,8 @@ def main():
         if not main:
             continue
         y, m, d, approx = main
+        if (y, m or 0, d or 0) > (today.year, today.month, today.day):
+            continue   # elections to come and other future dates are not history yet (nor is a hypothetical war)
         ev = {'i': k, 'l': r['label'], 'y': y, 't': v['type'], 's': v['sl']}
         if set(v.get('cls') or []) & THINGS:
             ev['_inc'] = 1     # a currency, prize, town or school with a start date: a thing, not an event
@@ -1318,11 +1321,39 @@ def main():
             stats['curatedAliases'] += 1
 
     # ---------- hand corrections (tools/curated/event_overrides.json) ----------
+    # A field set to None is removed. An override that moves an event in time or space also moves its state on the
+    # map (p, pw) and its US state or colony (c, ci) to those at its point on the new date, unless it sets them
+    # itself; one that moves the point sets mc too. tools/event_patch.py applies the same rule to the built data.
     for o in read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']:
         e = events.get(o['q'])
         if e:
-            e.update(o['set'])
+            fix = o['set']
+            moved = any(k in fix and fix[k] != e.get(k) for k in ('y', 'm', 'dd', 'lo', 'la'))
+            e.update(fix)
+            for k, v in fix.items():
+                if v is None:
+                    del e[k]
             e['on'] = o['note']
+            if moved and e.get('lo') is not None:
+                if 'p' not in fix:
+                    sy, si = snap_index(e['y'])
+                    k = None
+                    if si:
+                        k = si[0].lookup(e['lo'], e['la'])
+                        if k is None:
+                            k = si[0].nearest(e['lo'], e['la'], 0.6)
+                    if k is not None:
+                        e['p'], e['pw'] = si[1][k]['n'], si[1][k]['p']
+                    else:
+                        e.pop('p', None)
+                        e.pop('pw', None)
+                if 'c' not in fix:
+                    st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
+                    if st:
+                        e['c'], e['ci'] = st
+                    else:
+                        e.pop('c', None)
+                        e.pop('ci', None)
             stats['handCorrections'] += 1
 
     # ---------- parents by Wikidata id, not by name ----------
@@ -1607,6 +1638,7 @@ def main():
         'eventsByType': {t: by_type.get(t, 0) for t in TYPE_ORDER},
         'eventsByEra': by_era,
         'eventsByRegionEra': {rg: dict(c) for rg, c in sorted(grid.items())},
+        'regionOf': dict(sorted(sub.items())),   # today's country -> region of that table (for tools/event_patch.py)
         'yearRange': {'events': [evs[0]['y'], evs[-1]['y']], 'borders': [snap_years[0], snap_years[-1]]},
         'gaps': [
             'Before 3400 BC borders are snapshots: only a handful of sketch maps, so most years show the nearest earlier map.',

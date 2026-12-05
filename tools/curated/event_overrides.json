@@ -1,5 +1,5 @@
 {
- "_about": "Hand corrections to single Wikidata events, applied by tools/build_events.py. Only for cases where the Wikidata date is plainly a slip or leaves out a well-known second date. Each has a source and a note that the app shows with the event.",
+ "_about": "Hand corrections to single Wikidata events: a date, label or description that is plainly a slip, or a well-known second date left out. Applied by tools/build_events.py, and to the built data by tools/event_patch.py. A field set to null is removed. Each has a source and a note that the app shows with the event; verified: true when the correct date or name was read in the source's text (for most, the Wikipedia text in data/writeups).",
  "overrides": [
   {
    "q": "Q771451",
@@ -194,6 +194,1428 @@
    },
    "note": "Wikidata dates this February 1885; the Russian attack on the Afghans at Panjdeh came in March 1885 (30 March, 18 March Old Style, in Wikipedia; March in the 1911 Encyclopaedia Britannica, Afghanistan).",
    "source": "https://en.wikipedia.org/wiki/Panjdeh_incident",
+   "verified": true
+  },
+  {
+   "q": "Q113027451",
+   "set": {
+    "y": 2022,
+    "m": 8,
+    "dd": 29,
+    "ya": null
+   },
+   "note": "Wikidata dates this 2020; Ukraine launched the counteroffensive on 29 August 2022.",
+   "source": "https://en.wikipedia.org/wiki/2022_Kherson_counteroffensive",
+   "verified": true
+  },
+  {
+   "q": "Q1633080",
+   "set": {
+    "y": 2007
+   },
+   "note": "Wikidata dates this 2017; the conference was held in Bali from 3 to 15 December 2007.",
+   "source": "https://en.wikipedia.org/wiki/2007_United_Nations_Climate_Change_Conference",
+   "verified": true
+  },
+  {
+   "q": "Q892169",
+   "set": {
+    "y": 447
+   },
+   "note": "Wikidata dates this 477; the battle between the Eastern Roman army and Attila's Huns was fought in 447.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Utus",
+   "verified": true
+  },
+  {
+   "q": "Q1450680",
+   "set": {
+    "y": 1946,
+    "m": 10,
+    "dd": 27
+   },
+   "note": "Wikidata dates this 4 October 1958, the day the constitution of the Fifth Republic replaced it; it was promulgated on 27 October 1946.",
+   "source": "https://en.wikipedia.org/wiki/French_Constitution_of_27_October_1946",
+   "verified": true
+  },
+  {
+   "q": "Q1152973",
+   "set": {
+    "y": 2013,
+    "m": 2,
+    "dd": 17
+   },
+   "note": "Wikidata dates this 24 February 2008; the election was held on 17 February 2013, with a runoff on 24 February.",
+   "source": "https://en.wikipedia.org/wiki/2013_Cypriot_presidential_election",
+   "verified": true
+  },
+  {
+   "q": "Q61303743",
+   "set": {
+    "y": 2019,
+    "dd": null
+   },
+   "note": "Wikidata dates this 24 January 1995; the cold wave struck in late January 2019.",
+   "source": "https://en.wikipedia.org/wiki/January–February_2019_North_American_cold_wave",
+   "verified": true
+  },
+  {
+   "q": "Q2457479",
+   "set": {
+    "y": 2011
+   },
+   "note": "Wikidata dates this 2013; the protests took place in 2011.",
+   "source": "https://en.wikipedia.org/wiki/2011_Albanian_opposition_demonstrations",
+   "verified": true
+  },
+  {
+   "q": "Q2115098",
+   "set": {
+    "y": 2011,
+    "m": 11,
+    "dd": 13
+   },
+   "note": "Wikidata dates this 27 November 2013; the election was held on 13 November 2011, with a runoff on 27 November that the Supreme Court of South Ossetia annulled.",
+   "source": "https://en.wikipedia.org/wiki/2011_South_Ossetian_presidential_election",
+   "verified": true
+  },
+  {
+   "q": "Q786657",
+   "set": {
+    "y": 1811,
+    "po": "Mexican War of Independence",
+    "pq": "Q68750"
+   },
+   "note": "Wikidata dates this 17 January 2000; the battle was fought in January 1811.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Calderón_Bridge",
+   "verified": true
+  },
+  {
+   "q": "Q2575960",
+   "set": {
+    "y": 1018
+   },
+   "note": "Wikidata gives only the decade, the 1010s; the battle was most likely fought in 1018 (or perhaps 1016).",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Carham",
+   "verified": true
+  },
+  {
+   "q": "Q92803835",
+   "set": {
+    "y": 2018
+   },
+   "note": "Wikidata dates this 2028; the floods struck Sudan from July to November 2018.",
+   "source": "https://en.wikipedia.org/wiki/2018_Sudan_floods",
+   "verified": true
+  },
+  {
+   "q": "Q7887994",
+   "set": {
+    "y": 1806
+   },
+   "note": "Wikidata dates this 29 October 1802; the election was held from 29 October to 17 December 1806.",
+   "source": "https://en.wikipedia.org/wiki/1806_United_Kingdom_general_election",
+   "verified": true
+  },
+  {
+   "q": "Q23020602",
+   "set": {
+    "y": 1872,
+    "m": 1,
+    "dd": 9,
+    "l": "Loizaga–Cotegipe Treaty",
+    "loc": "Asunción",
+    "lo": -57.63,
+    "la": -25.29,
+    "ap": 1,
+    "cn": [
+     "Paraguay",
+     "Brazil"
+    ],
+    "mc": "PY"
+   },
+   "note": "Wikidata dates this 3 February 1876 and places it in Buenos Aires; the treaty between Paraguay and Brazil was signed in Asunción on 9 January 1872.",
+   "source": "https://en.wikipedia.org/wiki/Loizaga–Cotegipe_Treaty",
+   "verified": true
+  },
+  {
+   "q": "Q60840333",
+   "set": {
+    "y": 1245,
+    "m": 11,
+    "dd": null
+   },
+   "note": "Wikidata dates this 19 April 1323; the battle between the imperial forces under Enzo of Sardinia and Milan was fought in November 1245.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Gorgonzola",
+   "verified": true
+  },
+  {
+   "q": "Q8244305",
+   "set": {
+    "y": 1817,
+    "po": "Venezuelan War of Independence",
+    "pq": "Q8934"
+   },
+   "note": "Wikidata dates this 31 July 2025; the battle was fought on 31 July 1817.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Matasiete",
+   "verified": true
+  },
+  {
+   "q": "Q4870957",
+   "set": {
+    "y": 1813
+   },
+   "note": "Wikidata dates this 17 October 1815; the battle was fought on 17 October 1813.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_El_Roble",
+   "verified": true
+  },
+  {
+   "q": "Q108304414",
+   "set": {
+    "y": 2022,
+    "m": 11,
+    "dd": 8
+   },
+   "note": "Wikidata dates this 3 November 2020; the elections were held on 8 November 2022.",
+   "source": "https://en.wikipedia.org/wiki/2022_United_States_House_of_Representatives_elections_in_Virginia",
+   "verified": true
+  },
+  {
+   "q": "Q6102465",
+   "set": {
+    "y": 1723,
+    "y2": 1726,
+    "m": null,
+    "dd": null
+   },
+   "note": "Wikidata gives only 13 February 1726; the uprising began in 1723, and Mapuche factions began to sue for peace in 1725.",
+   "source": "https://en.wikipedia.org/wiki/Mapuche_uprising_of_1723",
+   "verified": true
+  },
+  {
+   "q": "Q16949505",
+   "set": {
+    "y": 2013
+   },
+   "note": "Wikidata dates this 13 October 2010; the election of Kevin Rudd's successor as Labor leader was held in October 2013.",
+   "source": "https://en.wikipedia.org/wiki/October_2013_Australian_Labor_Party_leadership_election",
+   "verified": true
+  },
+  {
+   "q": "Q4555221",
+   "set": {
+    "y": 1868,
+    "m": 8,
+    "dd": 15
+   },
+   "note": "Wikidata dates this 23 February 1863; the earthquakes struck on 15 and 16 August 1868.",
+   "source": "https://en.wikipedia.org/wiki/1868_Ecuador_earthquakes",
+   "verified": true
+  },
+  {
+   "q": "Q55600365",
+   "set": {
+    "y": 1458
+   },
+   "note": "Wikidata dates this 1465; the eruption is known from a sulfate spike in ice cores, dated to 1458.",
+   "source": "https://en.wikipedia.org/wiki/1458_mystery_eruption",
+   "verified": true
+  },
+  {
+   "q": "Q139761779",
+   "set": {
+    "y": 2026
+   },
+   "note": "Wikidata dates this 4 July 202; the referendum was held on 4 July 2026.",
+   "source": "https://en.wikipedia.org/wiki/2026_Slovak_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q130974877",
+   "set": {
+    "y": 2024,
+    "p": "United States",
+    "pw": "usa"
+   },
+   "note": "Wikidata dates this 2014; the outbreak occurred in September and October 2024.",
+   "source": "https://en.wikipedia.org/wiki/2024_McDonald's_E._coli_outbreak",
+   "verified": true
+  },
+  {
+   "q": "Q55605054",
+   "set": {
+    "y": 1780,
+    "m": 7,
+    "dd": 10
+   },
+   "note": "Wikidata dates this 1782; the battle this record links to was fought on 10 July 1780.",
+   "source": "https://en.wikipedia.org/wiki/Battle_off_Halifax_(1780)",
+   "verified": true
+  },
+  {
+   "q": "Q17054592",
+   "set": {
+    "y": 1991,
+    "m": 5,
+    "dd": 20
+   },
+   "note": "Wikidata dates this 2 July 1987; the election was held on 20 May 1991.",
+   "source": "https://en.wikipedia.org/wiki/1991_Haryana_Legislative_Assembly_election",
+   "verified": true
+  },
+  {
+   "q": "Q11932234",
+   "set": {
+    "y": 1994
+   },
+   "note": "Wikidata dates this 19 November 1998; the election was part of the Czech municipal elections of November 1994.",
+   "source": "https://en.wikipedia.org/wiki/1994_Prague_municipal_election",
+   "verified": true
+  },
+  {
+   "q": "Q125743799",
+   "set": {
+    "y": 1239,
+    "m": 10,
+    "dd": null
+   },
+   "note": "Wikidata dates this 12 November 1356; this battle, in Frederick II's offensive against Milan, was fought in October 1239.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Casorate",
+   "verified": true
+  },
+  {
+   "q": "Q7510380",
+   "set": {
+    "y": 1502,
+    "m": null
+   },
+   "note": "Wikidata dates this July 1420; Sarai was sacked in 1502, in the war between the Crimean Khanate and the Great Horde.",
+   "source": "https://en.wikipedia.org/wiki/Sack_of_Sarai_(1502)",
+   "verified": true
+  },
+  {
+   "q": "Q5895472",
+   "set": {
+    "y": 1935,
+    "m": 5,
+    "dd": 22
+   },
+   "note": "Wikidata dates this 10 December 1933; the election was due on 22 May 1935 (the seat was uncontested).",
+   "source": "https://en.wikipedia.org/wiki/1935_Hong_Kong_Sanitary_Board_election",
+   "verified": true
+  },
+  {
+   "q": "Q107008084",
+   "set": {
+    "y": 2022,
+    "m": 11,
+    "dd": 8
+   },
+   "note": "Wikidata dates this 3 November 2020; the general election was held on 8 November 2022.",
+   "source": "https://en.wikipedia.org/wiki/2022_Illinois_judicial_elections",
+   "verified": true
+  },
+  {
+   "q": "Q107751069",
+   "set": {
+    "y": 2022
+   },
+   "note": "Wikidata dates this 8 November 2020; the general election was held on 8 November 2022.",
+   "source": "https://en.wikipedia.org/wiki/2022_Oklahoma_elections",
+   "verified": true
+  },
+  {
+   "q": "Q7229688",
+   "set": {
+    "y": 2008
+   },
+   "note": "Wikidata dates this 9 March 2011; the primaries were held on 9 March 2008.",
+   "source": "https://en.wikipedia.org/wiki/2008_Popular_Democratic_Party_of_Puerto_Rico_primaries",
+   "verified": true
+  },
+  {
+   "q": "Q25246135",
+   "set": {
+    "y": 2015
+   },
+   "note": "Wikidata dates this 22 November 2011; the election was held on 22 November 2015.",
+   "source": "https://en.wikipedia.org/wiki/2015_Islands_District_Council_election",
+   "verified": true
+  },
+  {
+   "q": "Q116214180",
+   "set": {
+    "y": 2014
+   },
+   "note": "Wikidata dates this 6 April 2016; the elections were held on 6 April 2014.",
+   "source": "https://en.wikipedia.org/wiki/2014_Andhra_Pradesh_rural_local_bodies_elections",
+   "verified": true
+  },
+  {
+   "q": "Q85721303",
+   "set": {
+    "y": 1915,
+    "m": 8,
+    "dd": 14
+   },
+   "note": "Wikidata dates this 7 April 1880; the by-election was held on 14 August 1915.",
+   "source": "https://en.wikipedia.org/wiki/1915_Clarence_state_by-election",
+   "verified": true
+  },
+  {
+   "q": "Q107694861",
+   "set": {
+    "y": 2018,
+    "m": 11,
+    "dd": 6
+   },
+   "note": "Wikidata dates this 4 November 2014; the election was held on 6 November 2018.",
+   "source": "https://en.wikipedia.org/wiki/2018_Ohio_Attorney_General_election",
+   "verified": true
+  },
+  {
+   "q": "Q85721466",
+   "set": {
+    "y": 1920,
+    "m": 6,
+    "dd": 4
+   },
+   "note": "Wikidata dates this 23 June 1925; the election was held on 4 June 1920.",
+   "source": "https://en.wikipedia.org/wiki/1920_Kildare_County_Council_election",
+   "verified": true
+  },
+  {
+   "q": "Q122237886",
+   "set": {
+    "y": 2012,
+    "p": "United States of America",
+    "pw": "usa"
+   },
+   "note": "Wikidata dates this 6 November 2023; the elections were held on 15 May and 6 November 2012.",
+   "source": "https://en.wikipedia.org/wiki/2012_Portland,_Oregon,_City_Commission_election",
+   "verified": true
+  },
+  {
+   "q": "Q19866452",
+   "set": {
+    "y": 1971,
+    "m": 11,
+    "dd": 2
+   },
+   "note": "Wikidata dates this 6 November 1973; the election was held on 2 November 1971.",
+   "source": "https://en.wikipedia.org/wiki/1971_New_Jersey_Senate_election",
+   "verified": true
+  },
+  {
+   "q": "Q99372899",
+   "set": {
+    "y": 1870
+   },
+   "note": "Wikidata dates this 12 December 1879; the by-election was held on 12 December 1870.",
+   "source": "https://en.wikipedia.org/wiki/December_1870_Goldfields_South_colonial_by-election",
+   "verified": true
+  },
+  {
+   "q": "Q4693988",
+   "set": {
+    "y": 2006,
+    "m": 11,
+    "dd": 7
+   },
+   "note": "Wikidata dates this 2 November 2010; the election was held on 7 November 2006.",
+   "source": "https://en.wikipedia.org/wiki/2006_Florida_Commissioner_of_Agriculture_election",
+   "verified": true
+  },
+  {
+   "q": "Q48800986",
+   "set": {
+    "y": 2006
+   },
+   "note": "Wikidata dates this 7 November 2010; the election was held on 7 November 2006.",
+   "source": "https://en.wikipedia.org/wiki/2006_Minnesota_Attorney_General_election",
+   "verified": true
+  },
+  {
+   "q": "Q140157484",
+   "set": {
+    "y": 1989
+   },
+   "note": "Wikidata dates this 14 October 1089; the election closed on 14 October 1989.",
+   "source": "https://en.wikipedia.org/wiki/1989_Nelson-Marlborough_Regional_Council_election",
+   "verified": true
+  },
+  {
+   "q": "Q17102066",
+   "set": {
+    "y": 1992
+   },
+   "note": "Wikidata dates this 3 November 2004; the election was held on 3 November 1992.",
+   "source": "https://en.wikipedia.org/wiki/1992_Washington_Secretary_of_State_election",
+   "verified": true
+  },
+  {
+   "q": "Q17102071",
+   "set": {
+    "y": 1996
+   },
+   "note": "Wikidata dates this 5 November 2004; the election was held on 5 November 1996.",
+   "source": "https://en.wikipedia.org/wiki/1996_Washington_Secretary_of_State_election",
+   "verified": true
+  },
+  {
+   "q": "Q17102079",
+   "set": {
+    "y": 2000
+   },
+   "note": "Wikidata dates this 7 November 2004; the election was held on 7 November 2000.",
+   "source": "https://en.wikipedia.org/wiki/2000_Washington_Secretary_of_State_election",
+   "verified": true
+  },
+  {
+   "q": "Q104880364",
+   "set": {
+    "y2": 1906
+   },
+   "note": "Wikidata gives only 1900; the clashes in Port Louis went on from 1900 to 1906.",
+   "source": "https://en.wikipedia.org/wiki/1906_Pagoda_riots",
+   "verified": true
+  },
+  {
+   "q": "Q110413214",
+   "set": {
+    "y": 2010
+   },
+   "note": "Wikidata dates this 2 November 2008; the elections were held in 2010, with the United States elections of that year.",
+   "source": "https://en.wikipedia.org/wiki/2010_Texas_House_of_Representatives_election",
+   "verified": true
+  },
+  {
+   "q": "Q1343239",
+   "set": {
+    "d": "1868 battle of the Boshin War"
+   },
+   "note": "Wikidata's description dates this 1861; the battle was fought on 28 January 1868.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Awa",
+   "verified": true
+  },
+  {
+   "q": "Q119608409",
+   "set": {
+    "d": "2024 election of members of the European Parliament for Estonia"
+   },
+   "note": "Wikidata's description says 2019; this is the election of 9 June 2024.",
+   "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Estonia",
+   "verified": true
+  },
+  {
+   "q": "Q124374025",
+   "set": {
+    "d": "2024 election of members of the European Parliament for Malta",
+    "dd": 8
+   },
+   "note": "Wikidata's description says 2019; this is the election of 8 June 2024.",
+   "source": "https://en.wikipedia.org/wiki/2024_European_Parliament_election_in_Malta",
+   "verified": true
+  },
+  {
+   "q": "Q701607",
+   "set": {
+    "d": "1886 riot of Chinese sailors in Japan",
+    "dd": 13
+   },
+   "note": "Wikidata's description dates this 1883; the incident took place on 13 August 1886.",
+   "source": "https://en.wikipedia.org/wiki/Nagasaki_incident",
+   "verified": true
+  },
+  {
+   "q": "Q2888371",
+   "set": {
+    "d": "1813 battle"
+   },
+   "note": "Wikidata's description says 2025; the battle was fought on 28 February 1813.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Cúcuta",
+   "verified": true
+  },
+  {
+   "q": "Q5037060",
+   "set": {
+    "d": "1782 battle in the Fourth Anglo-Dutch War"
+   },
+   "note": "Wikidata's description says 1872; the British took Trincomalee on 11 January 1782.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Trincomalee",
+   "verified": true
+  },
+  {
+   "q": "Q55710028",
+   "set": {
+    "d": "1865 battle of the Paraguayan War",
+    "l": "Battle of São Borja",
+    "loc": "São Borja",
+    "lo": -56.0,
+    "la": -28.66,
+    "ap": 1,
+    "cn": [
+     "Brazil"
+    ],
+    "mc": "BR",
+    "mi": null
+   },
+   "note": "Wikidata's description says 1868; the battle was fought at São Borja, in Rio Grande do Sul (Brazil), on 10 June 1865.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_São_Borja",
+   "verified": true
+  },
+  {
+   "q": "Q4870542",
+   "set": {
+    "d": "1643 battle of the First English Civil War"
+   },
+   "note": "Wikidata's description says 1564; the battle was fought on 19 January 1643.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Braddock_Down",
+   "verified": true
+  },
+  {
+   "q": "Q60767747",
+   "set": {
+    "d": "1780 naval battle"
+   },
+   "note": "Wikidata's description says 1790; the action was fought on 10 August 1780.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_10_August_1780",
+   "verified": true
+  },
+  {
+   "q": "Q2888171",
+   "set": {
+    "d": "1822 battle"
+   },
+   "note": "Wikidata's description says 2026; the battle was fought on 7 April 1822.",
+   "source": "https://www.wikidata.org/wiki/Q2888171",
+   "verified": false
+  },
+  {
+   "q": "Q64517495",
+   "set": {
+    "d": "2007 riot in Terengganu, Malaysia"
+   },
+   "note": "Wikidata's description says 200; the riot took place on 8 September 2007.",
+   "source": "https://en.wikipedia.org/wiki/2007_Terengganu_riot",
+   "verified": true
+  },
+  {
+   "q": "Q16056897",
+   "set": {
+    "d": "1773 naval battle of the Russo-Turkish War (1768–1774)",
+    "m": 9,
+    "dd": 3
+   },
+   "note": "Wikidata's description says 1973; the action was fought on 3 September 1773.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_3_September_1773",
+   "verified": true
+  },
+  {
+   "q": "Q3491711",
+   "set": {
+    "d": "1655 uprising in England"
+   },
+   "note": "Wikidata's description says 1659; the uprising was launched on 11 March 1655.",
+   "source": "https://en.wikipedia.org/wiki/Penruddock_uprising",
+   "verified": true
+  },
+  {
+   "q": "Q57936963",
+   "set": {
+    "d": "1472 siege of Barcelona in the Catalan Civil War"
+   },
+   "note": "Wikidata's description says 1742; this is the siege of 1472, in the Catalan Civil War.",
+   "source": "https://www.wikidata.org/wiki/Q57936963",
+   "verified": false
+  },
+  {
+   "q": "Q125167172",
+   "set": {
+    "d": "1788 siege during the Austro-Turkish War"
+   },
+   "note": "Wikidata's description says 1790; the siege took place in August 1788.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Veterani_Cave",
+   "verified": true
+  },
+  {
+   "q": "Q89277064",
+   "set": {
+    "l": "COVID-19 pandemic in Nauru"
+   },
+   "note": "Wikidata's label says 2020; the virus was first confirmed in Nauru on 2 April 2022, the date given here.",
+   "source": "https://en.wikipedia.org/wiki/COVID-19_pandemic_in_Nauru",
+   "verified": true
+  },
+  {
+   "q": "Q3246639",
+   "set": {
+    "l": "2005 Azores subtropical storm"
+   },
+   "note": "Wikidata's English label says 2007; its date and description, and the Wikipedia article it links to, are those of the subtropical storm of October 2005.",
+   "source": "https://en.wikipedia.org/wiki/2005_Azores_subtropical_storm",
+   "verified": false
+  },
+  {
+   "q": "Q4188884",
+   "set": {
+    "l": "1995 Airstan incident"
+   },
+   "note": "Wikidata's label says 2000; the Taliban forced the Airstan Il-76 to land at Kandahar on 3 August 1995.",
+   "source": "https://en.wikipedia.org/wiki/1995_Airstan_Ilyushin_Il-76_hijacking",
+   "verified": true
+  },
+  {
+   "q": "Q130664293",
+   "set": {
+    "l": "1982–1985 Bolivian economic crisis",
+    "y2": 1985
+   },
+   "note": "Wikidata names only 1985 and gives only 1982; the crisis ran from 1982 to 1985.",
+   "source": "https://en.wikipedia.org/wiki/1982–1985_Bolivian_economic_crisis",
+   "verified": true
+  },
+  {
+   "q": "Q5870271",
+   "set": {
+    "l": "1909 Yunnan earthquake"
+   },
+   "note": "Wikidata's English label says 2011; its date, description and coordinates are those of the earthquake of 11 May 1909.",
+   "source": "https://www.wikidata.org/wiki/Q5870271",
+   "verified": false
+  },
+  {
+   "q": "Q5874038",
+   "set": {
+    "l": "1914 Xinjiang earthquake"
+   },
+   "note": "Wikidata's English label says 2009; its date, description and coordinates are those of the earthquake of 4 August 1914.",
+   "source": "https://www.wikidata.org/wiki/Q5874038",
+   "verified": false
+  },
+  {
+   "q": "Q5821041",
+   "set": {
+    "l": "1900 Honshu earthquake"
+   },
+   "note": "Wikidata's English label says 2024 Sea of Japan; its date, description and coordinates are those of an earthquake off eastern Honshu on 11 May 1900.",
+   "source": "https://www.wikidata.org/wiki/Q5821041",
+   "verified": false
+  },
+  {
+   "q": "Q120335849",
+   "set": {
+    "y": 2015
+   },
+   "note": "Wikidata dates this 12 April 2019; the election named was held on 12 April 2015, the first day of that year's unified local elections in Japan.",
+   "source": "https://www.wikidata.org/wiki/Q120335849",
+   "verified": false
+  },
+  {
+   "q": "Q104855962",
+   "set": {
+    "y": 1977
+   },
+   "note": "Wikidata dates this 1974; the elections to the seventh Orissa Legislative Assembly were held in 1977.",
+   "source": "https://en.wikipedia.org/wiki/1977_Orissa_Legislative_Assembly_election",
+   "verified": true
+  },
+  {
+   "q": "Q122962941",
+   "set": {
+    "y": 2023,
+    "m": 10,
+    "dd": 7,
+    "ya": null,
+    "loc": "Gaza Strip",
+    "lo": 34.4,
+    "la": 31.45,
+    "ap": 1,
+    "mc": "PS"
+   },
+   "note": "Wikidata gives only the decade, the 2020s and places the war in Iran; it began on 7 October 2023, when Hamas led an attack on Israel from the Gaza Strip.",
+   "source": "https://en.wikipedia.org/wiki/Gaza_war",
+   "verified": true
+  },
+  {
+   "q": "Q137612545",
+   "set": {
+    "y": 2025,
+    "m": 12,
+    "dd": 28,
+    "y2": 2026,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the protests began on 28 December 2025.",
+   "source": "https://en.wikipedia.org/wiki/2025–2026_Iranian_protests",
+   "verified": true
+  },
+  {
+   "q": "Q154510",
+   "set": {
+    "y": 2007,
+    "y2": 2009,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2000s; the recession ran from late 2007 to mid-2009.",
+   "source": "https://en.wikipedia.org/wiki/Great_Recession",
+   "verified": true
+  },
+  {
+   "q": "Q465744",
+   "set": {
+    "y": 1784,
+    "y2": 1785,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1780s; the affair ran from 1784 to 1785.",
+   "source": "https://en.wikipedia.org/wiki/Affair_of_the_Diamond_Necklace",
+   "verified": true
+  },
+  {
+   "q": "Q51139646",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 30,
+    "y2": 2019,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2010s; the protests were held from 30 March 2018 into 2019.",
+   "source": "https://en.wikipedia.org/wiki/2018–2019_Gaza_border_protests",
+   "verified": true
+  },
+  {
+   "q": "Q122974556",
+   "set": {
+    "y": 2023,
+    "m": 10,
+    "dd": 8,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the conflict began on 8 October 2023.",
+   "source": "https://en.wikipedia.org/wiki/Hezbollah–Israel_conflict_(2023–present)",
+   "verified": true
+  },
+  {
+   "q": "Q111013851",
+   "set": {
+    "y": 2022,
+    "m": 2,
+    "dd": 24,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; Russia invaded southern Ukraine on 24 February 2022.",
+   "source": "https://en.wikipedia.org/wiki/Southern_Ukraine_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q111025771",
+   "set": {
+    "y": 2022,
+    "m": 2,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the fighting in the east began with the invasion of February 2022.",
+   "source": "https://en.wikipedia.org/wiki/Eastern_Ukraine_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q28482411",
+   "set": {
+    "y": 2017,
+    "m": 1,
+    "y2": 2019,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2010s; the protests began in January 2017 and went on into 2019.",
+   "source": "https://en.wikipedia.org/wiki/2017–2019_Romanian_protests",
+   "verified": true
+  },
+  {
+   "q": "Q123036458",
+   "set": {
+    "y": 2023,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the Israeli offensive in Gaza followed the attack of 7 October 2023.",
+   "source": "https://en.wikipedia.org/wiki/Israeli_invasion_of_the_Gaza_Strip",
+   "verified": true
+  },
+  {
+   "q": "Q715450",
+   "set": {
+    "y": 1977,
+    "y2": 1983,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1970s; North Korean agents abducted Japanese citizens between 1977 and 1983.",
+   "source": "https://en.wikipedia.org/wiki/North_Korean_abductions_of_Japanese_citizens",
+   "verified": true
+  },
+  {
+   "q": "Q115429985",
+   "set": {
+    "y": 2022,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the strikes on Ukrainian infrastructure began in 2022.",
+   "source": "https://en.wikipedia.org/wiki/Russian_strikes_against_Ukrainian_infrastructure",
+   "verified": true
+  },
+  {
+   "q": "Q4499410",
+   "set": {
+    "y": 1941,
+    "y2": 1945,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1940s; the killings began after the German invasion of June 1941.",
+   "source": "https://en.wikipedia.org/wiki/The_Holocaust_in_Ukraine",
+   "verified": true
+  },
+  {
+   "q": "Q112206624",
+   "set": {
+    "y": 2022,
+    "m": 4,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; Russian forces took Kreminna in April 2022, at the start of the battle of Donbas.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kreminna",
+   "verified": true
+  },
+  {
+   "q": "Q814018",
+   "set": {
+    "y": 1963,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1960s; the cuts followed Beeching's reports of 1963 and 1965.",
+   "source": "https://en.wikipedia.org/wiki/Beeching_cuts",
+   "verified": true
+  },
+  {
+   "q": "Q122970923",
+   "set": {
+    "y": 2023,
+    "m": 10,
+    "dd": 7,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the war began on 7 October 2023.",
+   "source": "https://en.wikipedia.org/wiki/International_reactions_to_the_Gaza_war",
+   "verified": true
+  },
+  {
+   "q": "Q111607033",
+   "set": {
+    "y": 2022,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the attacks followed the invasion of Ukraine of 24 February 2022.",
+   "source": "https://en.wikipedia.org/wiki/Attacks_in_Russia_during_the_Russo-Ukrainian_war",
+   "verified": true
+  },
+  {
+   "q": "Q114500533",
+   "set": {
+    "y": 2022,
+    "m": 9,
+    "dd": 19,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the campaign began on 19 September 2022.",
+   "source": "https://en.wikipedia.org/wiki/Luhansk_Oblast_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q114566556",
+   "set": {
+    "y": 2022,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the fighting around Svatove began in the Ukrainian counteroffensive of autumn 2022.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Svatove",
+   "verified": true
+  },
+  {
+   "q": "Q114550059",
+   "set": {
+    "y": 2022,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the attacks in Crimea began during the invasion of 2022.",
+   "source": "https://en.wikipedia.org/wiki/Crimea_attacks",
+   "verified": true
+  },
+  {
+   "q": "Q123550499",
+   "set": {
+    "y": 2023,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 2020s; the attacks began with the Gaza war of 2023.",
+   "source": "https://en.wikipedia.org/wiki/Attacks_on_health_facilities_during_the_Gaza_war",
+   "verified": false
+  },
+  {
+   "q": "Q4940724",
+   "set": {
+    "y": 1944,
+    "y2": 1945,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1940s; the Allies bombed South-East Asia from 1944 to 1945.",
+   "source": "https://en.wikipedia.org/wiki/Bombing_of_South-East_Asia_(1944–1945)",
+   "verified": true
+  },
+  {
+   "q": "Q370380",
+   "set": {
+    "y": 1926,
+    "y2": 1927,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1920s; the two pacts were signed in 1926 and 1927.",
+   "source": "https://www.wikidata.org/wiki/Q370380",
+   "verified": false
+  },
+  {
+   "q": "Q4971242",
+   "set": {
+    "y": 1934,
+    "y2": 1939,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1930s; the unrest broke out between 1934 and 1939.",
+   "source": "https://en.wikipedia.org/wiki/British_West_Indian_labour_unrest_of_1934–1939",
+   "verified": true
+  },
+  {
+   "q": "Q7970684",
+   "set": {
+    "y": 1997,
+    "y2": 2003,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1990s; the conflicts lasted from 1997 to 2003.",
+   "source": "https://en.wikipedia.org/wiki/Warri_Crisis",
+   "verified": true
+  },
+  {
+   "q": "Q126489116",
+   "set": {
+    "y": 1368,
+    "y2": null,
+    "ya": null
+   },
+   "note": "Wikidata gives the 1360s to 1368; the siege took place in 1368.",
+   "source": "https://www.wikidata.org/wiki/Q126489116",
+   "verified": false
+  },
+  {
+   "q": "Q6105122",
+   "set": {
+    "y": 1856,
+    "y2": 1859,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1850s; the massacres took place from 1856 to 1859.",
+   "source": "https://en.wikipedia.org/wiki/Round_Valley_Settler_Massacres_of_1856–1859",
+   "verified": true
+  },
+  {
+   "q": "Q96418472",
+   "set": {
+    "y": 1964,
+    "y2": 1969,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1960s; the riots took place from 1964 to 1969.",
+   "source": "https://www.wikidata.org/wiki/Q96418472",
+   "verified": false
+  },
+  {
+   "q": "Q5140856",
+   "set": {
+    "y": 1892,
+    "y2": 1899,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1890s; the strike came in 1892 and the confrontation in 1899.",
+   "source": "https://en.wikipedia.org/wiki/Coeur_d'Alene_miners'_dispute",
+   "verified": true
+  },
+  {
+   "q": "Q61115841",
+   "set": {
+    "y": 1918,
+    "y2": 1919,
+    "ya": null
+   },
+   "note": "Wikidata gives only the decade, the 1910s; its description dates the battle to 1918 and 1919.",
+   "source": "https://www.wikidata.org/wiki/Q61115841",
+   "verified": false
+  },
+  {
+   "q": "Q2563105",
+   "set": {
+    "y": 614,
+    "y2": 616,
+    "ya": null
+   },
+   "note": "Wikidata dates this 606 to 608; the raids took place from 614 to 616.",
+   "source": "https://en.wikipedia.org/wiki/Hephthalite–Göktürk_raids_of_614–616",
+   "verified": true
+  },
+  {
+   "q": "Q1125035",
+   "set": {
+    "y": 256
+   },
+   "note": "Wikidata gives only the decade, the 250s; the Sasanians besieged the city in 256.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Dura-Europos_(256)",
+   "verified": true
+  },
+  {
+   "q": "Q124255676",
+   "set": {
+    "y": 788
+   },
+   "note": "Wikidata gives only the decade, the 780s; the expedition was sent in late 788 or early 789.",
+   "source": "https://en.wikipedia.org/wiki/Byzantine_expedition_to_Calabria_(788/789)",
+   "verified": true
+  },
+  {
+   "q": "Q3882218",
+   "set": {
+    "y": 1996
+   },
+   "note": "Wikidata dates this 7 September 1991; Tupac Shakur was shot on 7 September 1996.",
+   "source": "https://en.wikipedia.org/wiki/Murder_of_Tupac_Shakur",
+   "verified": true
+  },
+  {
+   "q": "Q656660",
+   "set": {
+    "y": 1896,
+    "m": null,
+    "dd": null
+   },
+   "note": "Wikidata dates this 13 April 1886; the Supreme Court decided the case in 1896.",
+   "source": "https://en.wikipedia.org/wiki/Plessy_v._Ferguson",
+   "verified": true
+  },
+  {
+   "q": "Q3307987",
+   "set": {
+    "y": 1629,
+    "y2": 1631
+   },
+   "note": "Wikidata dates this 1625 to 1627; the plague struck Italy from 1629 to 1631.",
+   "source": "https://en.wikipedia.org/wiki/1629–1631_Italian_plague",
+   "verified": true
+  },
+  {
+   "q": "Q7388664",
+   "set": {
+    "y": 1990
+   },
+   "note": "Wikidata dates this 15 January 2011; the plane crashed on 15 January 1990.",
+   "source": "https://en.wikipedia.org/wiki/SANSA_Flight_32",
+   "verified": true
+  },
+  {
+   "q": "Q2682126",
+   "set": {
+    "y": 1863,
+    "y2": 1864
+   },
+   "note": "Wikidata dates this 1858; the campaign was fought in 1863 and 1864.",
+   "source": "https://en.wikipedia.org/wiki/Ambela_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q6931189",
+   "set": {
+    "y": 1829,
+    "d": "1829 flood affecting the Highlands of Scotland"
+   },
+   "note": "Wikidata dates this August 1820; the flood came in August 1829.",
+   "source": "https://en.wikipedia.org/wiki/Muckle_Spate",
+   "verified": true
+  },
+  {
+   "q": "Q11698",
+   "set": {
+    "y": 1789,
+    "m": 3,
+    "dd": 4,
+    "mc": "US",
+    "p": "United States of America",
+    "pw": "usa"
+   },
+   "note": "Wikidata dates this 17 September 2026; the Constitution, signed on 17 September 1787, took effect on 4 March 1789.",
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_the_United_States",
+   "verified": true
+  },
+  {
+   "q": "Q351722",
+   "set": {
+    "y": 1819
+   },
+   "note": "Wikidata dates this 22 February 1821; the treaty was signed on 22 February 1819.",
+   "source": "https://en.wikipedia.org/wiki/Adams–Onís_Treaty",
+   "verified": true
+  },
+  {
+   "q": "Q4353506",
+   "set": {
+    "l": "1202 Syria earthquake",
+    "m": 5,
+    "dd": 20
+   },
+   "note": "Wikidata's label calls this \"1202 B.C. Syria Earthshake\"; the earthquake struck at dawn on 20 May 1202 (AD).",
+   "source": "https://en.wikipedia.org/wiki/1202_Syria_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q2890450",
+   "set": {
+    "l": "Battle of the Acul",
+    "d": "1794 battle of the Haitian Revolution"
+   },
+   "note": "Wikidata's label and description (\"Rich Boyyz\", \"2019 Founder\") are not about this item; it is the Battle of the Acul, fought on 19 February 1794 in the Haitian Revolution.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Acul",
+   "verified": true
+  },
+  {
+   "q": "Q681517",
+   "set": {
+    "d": "1915–1917 series of battles between Italy and Austria-Hungary during the First World War"
+   },
+   "note": "Wikidata's description says 1910; the battles were fought from 1915 to 1917.",
+   "source": "https://en.wikipedia.org/wiki/Battles_of_the_Isonzo",
+   "verified": true
+  },
+  {
+   "q": "Q583937",
+   "set": {
+    "d": "1907 massacre of striking nitrate workers in Iquique, Chile",
+    "dd": 21
+   },
+   "note": "Wikidata's description says 2020 and its date is 22 December; the massacre was committed on 21 December 1907.",
+   "source": "https://en.wikipedia.org/wiki/Santa_María_School_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q13835935",
+   "set": {
+    "d": "2013 rail disaster near Paris, France"
+   },
+   "note": "Wikidata's description says 203; the train crashed on 12 July 2013.",
+   "source": "https://en.wikipedia.org/wiki/Brétigny-sur-Orge_train_crash",
+   "verified": true
+  },
+  {
+   "q": "Q1091656",
+   "set": {
+    "d": "2000 meeting of world leaders at the United Nations in New York City"
+   },
+   "note": "Wikidata's description says 2020; the summit was held from 6 to 8 September 2000.",
+   "source": "https://en.wikipedia.org/wiki/Millennium_Summit",
+   "verified": true
+  },
+  {
+   "q": "Q483257",
+   "set": {
+    "d": "2007 hostage crisis in Afghanistan"
+   },
+   "note": "Wikidata's description says 2004; the missionaries were captured on 19 July 2007.",
+   "source": "https://en.wikipedia.org/wiki/2007_South_Korean_hostage_crisis_in_Afghanistan",
+   "verified": true
+  },
+  {
+   "q": "Q117866944",
+   "set": {
+    "d": "2024 Paralympic sporting event"
+   },
+   "note": "Wikidata's description says 2020; this is the triathlon of the Paris Paralympics of 2024.",
+   "source": "https://en.wikipedia.org/wiki/Triathlon_at_the_2024_Summer_Paralympics",
+   "verified": true
+  },
+  {
+   "q": "Q3299165",
+   "set": {
+    "d": "1987 plane crash of a Varig Boeing 707-320C near Abidjan, Cote d'Ivoire"
+   },
+   "note": "Wikidata's description says 1989; the plane crashed on 3 January 1987.",
+   "source": "https://en.wikipedia.org/wiki/Varig_Flight_797",
+   "verified": true
+  },
+  {
+   "q": "Q1571713",
+   "set": {
+    "d": "1902 world's fair in Turin, Italy"
+   },
+   "note": "Wikidata's description says 1911; the exhibition opened in Turin on 10 May 1902.",
+   "source": "https://en.wikipedia.org/wiki/Prima_Esposizione_Internazionale_d'Arte_Decorativa_Moderna",
+   "verified": true
+  },
+  {
+   "q": "Q24933842",
+   "set": {
+    "d": "277 BCE battle between the Antigonids and the Gauls in Thrace"
+   },
+   "note": "Wikidata's description says 227 BCE; the battle was fought in 277 BC.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lysimachia",
+   "verified": true
+  },
+  {
+   "q": "Q4242030",
+   "set": {
+    "d": "1866 uprising of Polish exiles in Siberia"
+   },
+   "note": "Wikidata's description says 1886; the uprising broke out in 1866.",
+   "source": "https://en.wikipedia.org/wiki/Baikal_Insurrection",
+   "verified": true
+  },
+  {
+   "q": "Q7260462",
+   "set": {
+    "d": "1946 communist uprising in the princely state of Travancore"
+   },
+   "note": "Wikidata's description says 1949; the uprising came in October 1946.",
+   "source": "https://en.wikipedia.org/wiki/Punnapra-Vayalar_uprising",
+   "verified": true
+  },
+  {
+   "q": "Q23540878",
+   "set": {
+    "d": "1983 Nigerian military coup against President Shehu Shagari; Muhammadu Buhari installed"
+   },
+   "note": "Wikidata's description says 1985; the coup took place on 31 December 1983.",
+   "source": "https://en.wikipedia.org/wiki/1983_Nigerian_coup_d'état",
+   "verified": true
+  },
+  {
+   "q": "Q16207208",
+   "set": {
+    "d": "1729 battle between the Marathas and the Mughals in Bundelkhand"
+   },
+   "note": "Wikidata's description says 1738; the battle was fought in March 1729.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Bundelkhand",
+   "verified": true
+  },
+  {
+   "q": "Q2913176",
+   "set": {
+    "d": "1786 raid by Kentucky militia on Shawnee towns in Ohio"
+   },
+   "note": "Wikidata's description says 1791; the raid was made in October 1786.",
+   "source": "https://en.wikipedia.org/wiki/Logan's_raid",
+   "verified": true
+  },
+  {
+   "q": "Q7318713",
+   "set": {
+    "d": "1812 revolution in Argentina"
+   },
+   "note": "Wikidata's description says 1810; the revolution took place on 8 October 1812.",
+   "source": "https://en.wikipedia.org/wiki/Revolution_of_8_October_1812",
+   "verified": true
+  },
+  {
+   "q": "Q4871010",
+   "set": {
+    "d": "1813 Austrian-French engagement of the War of the Sixth Coalition"
+   },
+   "note": "Wikidata's description says 1816; the battle was fought on 6 September 1813.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Feistritz",
+   "verified": true
+  },
+  {
+   "q": "Q20639049",
+   "set": {
+    "d": "1899 municipal election in Dublin, Ireland",
+    "m": 1
+   },
+   "note": "Wikidata's description says 1889; the election took place in January 1899.",
+   "source": "https://en.wikipedia.org/wiki/1899_Dublin_Corporation_election",
+   "verified": true
+  },
+  {
+   "q": "Q112649309",
+   "set": {
+    "d": "1990 House elections in Texas"
+   },
+   "note": "Wikidata's description says 1992; the elections were held on 6 November 1990.",
+   "source": "https://en.wikipedia.org/wiki/1990_United_States_House_of_Representatives_elections_in_Texas",
+   "verified": true
+  },
+  {
+   "q": "Q127424915",
+   "set": {
+    "d": "September 1991 earthquake in Guatemala"
+   },
+   "note": "Wikidata's description is that of the earthquake of February 1976; this one struck on 18 September 1991.",
+   "source": "https://en.wikipedia.org/wiki/1991_Guatemala_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q7971943",
+   "set": {
+    "d": "2008 legislative election in Washington state"
+   },
+   "note": "Wikidata's description says 2010; the election took place on 4 November 2008.",
+   "source": "https://en.wikipedia.org/wiki/2008_Washington_House_of_Representatives_election",
+   "verified": true
+  },
+  {
+   "q": "Q110442706",
+   "set": {
+    "d": "2011 Ogun State House of Assembly election"
+   },
+   "note": "Wikidata's description says 2015; the election was held on 26 April 2011.",
+   "source": "https://en.wikipedia.org/wiki/2011_Ogun_State_House_of_Assembly_election",
+   "verified": true
+  },
+  {
+   "q": "Q110129800",
+   "set": {
+    "d": "2013 Philippine local elections"
+   },
+   "note": "Wikidata's description says 2016; the elections were held on 13 May 2013.",
+   "source": "https://en.wikipedia.org/wiki/2013_Las_Piñas_local_elections",
+   "verified": true
+  },
+  {
+   "q": "Q122955334",
+   "set": {
+    "d": "2024 Tennessee House of Representatives election"
+   },
+   "note": "Wikidata's description says 2022; the election was held on 5 November 2024.",
+   "source": "https://en.wikipedia.org/wiki/2024_Tennessee_House_of_Representatives_election",
+   "verified": true
+  },
+  {
+   "q": "Q24192103",
+   "set": {
+    "y": 1962
+   },
+   "note": "Wikidata dates this 29 March 1960; Argentina's coup of that decade came in 1962 (its coups of the century were in 1930, 1943, 1955, 1962, 1966, 1976 and 1981).",
+   "source": "https://en.wikipedia.org/wiki/Military_coups_in_Argentina",
+   "verified": true
+  },
+  {
+   "q": "Q65044087",
+   "set": {
+    "y": 1897,
+    "m": null,
+    "dd": null
+   },
+   "note": "Dated 5 November 1895 on Wikidata; its Wikipedia article is about the eight special elections to the House held in 1897, during the 55th Congress.",
+   "source": "https://en.wikipedia.org/wiki/1897_United_States_House_of_Representatives_elections",
    "verified": true
   }
  ]

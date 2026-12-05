@@ -1,0 +1,519 @@
+"""Apply the hand corrections of tools/curated/event_overrides.json to the built event data in place, without the
+Wikidata caches that tools/build_events.py needs (a fresh checkout does not have them; a full run of
+build_events.py applies the same overrides). For each override not yet in the data:
+  - the record gets the override's fields and its note ('on', shown with the event as "corrected by hand");
+  - a new year moves the record to the event block of that year (data/events/), and the per-year counts and the
+    blocks' 'ongoing' lists are brought up to date; its write-up record moves with it (data/writeups/), and its rows
+    in the timelines (data/timelines/) and the search list follow;
+  - an excerpt write-up is flagged again for whether its text names the event's year ('yd', "dates may differ");
+  - when it moves the event in time or space, the state on the map at its point (p, pw: the territory of the map of
+    the new year there, else the nearest one within 0.6 degrees) and its US state or colony (c, ci: tools/us_place.py)
+    are looked up again, unless the override sets them (an override that moves the point must also set mc, the
+    modern country: that needs the Natural Earth map, which only the full build has). A field set to None is removed;
+  - the date it corrects is no longer marked doubtful ('dq') unless the event still falls outside the war it is filed
+    under, judged by the rule of build_events.py.
+The timeline rows and search entries of every corrected event, including ones corrected earlier, are checked as well:
+a row left under a state it no longer belongs to, or one with an old label or year, is put right (one corrected by
+hand before this script existed may have kept one).
+Overrides already in the data change nothing, so the script can be run again. The event blocks keep their years: if
+the moves would make build_events.py cut the years into other blocks, the script stops and says so (a full run is
+needed then).
+
+Usage: python3 tools/event_patch.py [--check]   (--check: report what would change, write nothing)
+"""
+import copy
+import gzip
+import hashlib
+import json
+import os
+import re
+import sys
+from collections import Counter, defaultdict
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import DATA, TOOLS, read_json, write_json  # noqa: E402
+from geo import PolyIndex  # noqa: E402
+import yearly  # noqa: E402
+from us_place import us_state  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
+from build_writeups import date_flag  # noqa: E402
+
+EV = os.path.join(DATA, 'events')
+WU = os.path.join(DATA, 'writeups')
+TL = os.path.join(DATA, 'timelines')
+
+
+def sort_key(e):
+    return (e['y'], e.get('m') or 0, e.get('dd') or 0, -e['s'])
+
+
+def cut_blocks(per_year):
+    """The year ranges of the event blocks, as build_events.py cuts them."""
+    def count(a, b):
+        return sum(n for y, n in per_year.items() if a <= y < b)
+    blocks = [(-200000, -10000)]
+    for a, b, opts in [(-10000, -1000, [9000, 1000, 500, 100]), (-1000, 1000, [500, 100, 50]),
+                       (1000, 2100, [100, 50, 25, 10, 5, 2, 1])]:
+        y = a
+        while y < b:
+            for o in opts:
+                if (y - a) % o == 0 and o <= (b - y) and (count(y, y + o) <= 900 or o == opts[-1]):
+                    blocks.append((y, y + o))
+                    y += o
+                    break
+            else:
+                blocks.append((y, y + opts[-1]))
+                y += opts[-1]
+    return blocks
+
+
+_SNAP = {}
+_BINDEX = None
+
+
+def snap(y):
+    """(index, polities) of the map build_events.py places an event of year y on."""
+    global _BINDEX
+    if yearly.source(y):
+        key = yearly.map_key(y)
+        if key not in _SNAP:
+            pols = yearly.year_doc(y)
+            _SNAP[key] = (PolyIndex([(k, p['g']) for k, p in enumerate(pols)]), pols)
+        return _SNAP[key]
+    if _BINDEX is None:
+        _BINDEX = read_json(os.path.join(DATA, 'borders', 'index.json'))['snapshots']
+    best = None
+    for s in _BINDEX:
+        if s['y'] <= y:
+            best = s['y']
+    if best is None:
+        return None
+    if best not in _SNAP:
+        doc = read_json(os.path.join(DATA, 'borders', f'{best}.json'))
+        _SNAP[best] = (PolyIndex([(f['properties']['k'], f['geometry']) for f in doc['features'] if f['properties']['k'] >= 0]),
+                       doc['polities'])
+    return _SNAP[best]
+
+
+def territory(lon, lat, y):
+    si = snap(y)
+    if not si:
+        return None
+    k = si[0].lookup(lon, lat)
+    if k is None:
+        k = si[0].nearest(lon, lat, 0.6)
+    return si[1][k] if k is not None else None
+
+
+def replace(e, new):
+    """Bring dict e to the content of dict new, keeping the order of e's keys (new keys go last)."""
+    for k in list(e):
+        if k not in new:
+            del e[k]
+    for k, v in new.items():
+        e[k] = v
+
+
+def apply_override(e, o):
+    """An override as build_events.py applies it: its fields replace the record's (None removes a field) and its note
+    goes in 'on'. When it moves the event in time or space, the state on the map at the event's point in the new year
+    (p, pw) and the US state or colony there on the new date (c, ci) follow, unless the override sets them itself."""
+    fix = o['set']
+    moved = any(k in fix and fix[k] != e.get(k) for k in ('y', 'm', 'dd', 'lo', 'la'))
+    e.update(fix)
+    for k, v in fix.items():
+        if v is None:
+            del e[k]
+    e['on'] = o['note']
+    if not moved or e.get('lo') is None:
+        return
+    if 'p' not in fix:
+        t = territory(e['lo'], e['la'], e['y'])
+        if t:
+            e['p'], e['pw'] = t['n'], t['p']
+        else:
+            e.pop('p', None)
+            e.pop('pw', None)
+    if 'c' not in fix:
+        st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
+        if st:
+            e['c'], e['ci'] = st
+        else:
+            e.pop('c', None)
+            e.pop('ci', None)
+
+
+def war_rule(e, by_id):
+    """build_events.py's rule for an event dated outside the war it is filed under (applied after the overrides)."""
+    par = by_id.get(e.get('pq'))
+    e.pop('dq', None)
+    if not par or par['t'] != 'war' or not par.get('y2') or par['y'] - 1 <= e['y'] <= par['y2'] + 1:
+        return
+    years_in_name = set(re.findall(r'(?<!\d)(\d{3,4})(?!\d)', e['l'] + ' ' + e.get('w', '')))
+    gap = min(abs(e['y'] - par['y']), abs(e['y'] - par['y2']))
+    e2 = e.get('y2') or e['y']
+    if str(abs(e['y'])) in years_in_name or (e['y'] < par['y'] and e2 > par['y2']):
+        del e['po'], e['pq']
+    elif e['y'] < par['y'] <= e2:
+        pass
+    elif gap > 20:
+        del e['po'], e['pq']
+        e['dq'] = 1
+    else:
+        e['dq'] = 1
+
+
+ERAS = [('before 3000 BC', -10**6, -3000), ('3000 BC to 500 BC', -3000, -500), ('500 BC to AD 500', -500, 500),
+        ('500 to 1500', 500, 1500), ('1500 to 1800', 1500, 1800), ('1800 to 1900', 1800, 1900), ('1900 to today', 1900, 3000)]
+GRID_ERAS = [(-10**6, -500, 'before 500 BC'), (-500, 500, '500 BC-AD 500'), (500, 1000, '500-1000'), (1000, 1500, '1000-1500'),
+             (1500, 1700, '1500-1700'), (1700, 1800, '1700s'), (1800, 1900, '1800s'), (1900, 3000, '1900-today')]
+OUTSIDE = {'kept': 'outsideWar:kept (started earlier, overlaps the war)',
+           'kept, doubtful': 'outsideWar:kept, date marked doubtful (within 20 years)',
+           'detached, doubtful': 'outsideWar:detached and date marked doubtful (more than 20 years off)'}
+
+
+def outside_war(e, by_id):
+    """How build_events.py counted an event filed under a war it is dated outside of, as far as the record still
+    shows it (an event detached because its name carries its year, or because it outlasts the war, shows nothing)."""
+    par = by_id.get(e.get('pq'))
+    if par and par['t'] == 'war' and par.get('y2') and not par['y'] - 1 <= e['y'] <= par['y2'] + 1:
+        return OUTSIDE['kept, doubtful' if e.get('dq') else 'kept']
+    if e.get('dq') and not e.get('pq'):
+        return OUTSIDE['detached, doubtful']
+    return None
+
+
+def meta_delta(meta, pairs, by_id_before, by_id_after):
+    """Bring the counts that build_events.py writes to data/meta.json in line with corrected records: pairs of
+    (record before, record after). The region of each modern country is meta['regionOf'] (the build writes it);
+    returns the ids whose region-by-era cell could not be recounted without it."""
+    c, cons, grid = meta['counts'], meta['consistency'], meta['eventsByRegionEra']
+    region_of = meta.get('regionOf')
+    unknown = []
+
+    def add(d, k, n, drop_zero=False):
+        d[k] = d.get(k, 0) + n
+        if drop_zero and d[k] == 0:
+            del d[k]
+
+    for before, e in pairs:
+        for rec, n, ids in ((before, -1, by_id_before), (e, 1, by_id_after)):
+            add(meta['eventsByEra'], next(lab for lab, a, b in ERAS if a <= rec['y'] < b), n)
+            add(c, 'withCoordinates', n * (rec.get('lo') is not None))
+            add(c, 'coordinatesFromLocation', n * bool(rec.get('ap')))
+            add(c, 'placedInModernCountry', n * bool(rec.get('mc')))
+            # 'mi' with a parent: placed in the parent event's country (the build's last fallback)
+            add(cons, 'placedByParent', n * bool(rec.get('mi') and rec.get('pq')))
+            k = outside_war(rec, ids)
+            if k:
+                add(cons, k, n)
+                add(cons, 'outsideWar', n)
+        if region_of is None:
+            unknown.append(e['i'])
+            continue
+        for rec, n in ((before, -1), (e, 1)):
+            if rec['t'] in ('birth', 'death'):
+                continue
+            rg = region_of.get(rec.get('mc'), 'unplaced')
+            era = next(lab for a, b, lab in GRID_ERAS if a <= rec['y'] < b)
+            add(grid.setdefault(rg, {}), era, n, drop_zero=True)
+    return unknown
+
+
+def main(check=False):
+    overrides = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    index = read_json(os.path.join(EV, 'index.json'))
+    blocks = {b['f']: read_json(os.path.join(EV, b['f'])) for b in index['blocks']}
+    raw0 = {f: json.dumps(d, ensure_ascii=False, separators=(',', ':')) for f, d in blocks.items()}
+    where, by_id = {}, {}
+    for f, d in blocks.items():
+        for e in d['events']:
+            where[e['i']] = f
+            by_id[e['i']] = e
+    # the per-year counts as the build wrote them (they also count events beyond the last block, e.g. a year 2200)
+    per_year0 = Counter({int(y): n for y, n in index['counts'].items()})
+    cut0 = cut_blocks(per_year0)
+    built = [(b['a'], b['b']) for b in index['blocks']]
+    if [ab for ab in cut0 if any(ab == x for x in built)] != built:
+        sys.exit('event_patch: the event blocks in data/events/ are not the ones build_events.py would cut; run the full build')
+
+    changed, moved, log = [], [], []
+    meta_pairs = []   # (record before, record after) in the order the changes were made, for data/meta.json
+    for o in overrides:
+        e = by_id.get(o['q'])
+        if e is None:
+            log.append(f'{o["q"]}: not in the data (left out by the build?)')
+            continue
+        fix = o['set']
+        if 'p' in fix and 'pw' not in fix:
+            sys.exit(f'event_patch: {o["q"]}: an override that sets p must set pw too')
+        if ('lo' in fix or 'la' in fix) and 'mc' not in fix:
+            sys.exit(f'event_patch: {o["q"]}: an override that moves the point must set mc (the modern country) too')
+        new = copy.deepcopy(e)
+        apply_override(new, o)
+        if new == e:
+            continue
+        if new['y'] != e['y'] and new.get('lo') is None and new.get('p'):
+            si = snap(new['y'])
+            if si and new['p'] not in {p['n'] for p in si[1]}:
+                log.append(f'{e["i"]}: note: {new["p"]} is not on the map of {new["y"]} (set p and pw in the override)')
+        war_rule(new, by_id)
+        if new['y'] != e['y'] or new.get('y2') != e.get('y2'):
+            for c in by_id.values():   # events filed under a war whose dates changed
+                if c.get('pq') == e['i'] and c is not e:
+                    c0 = copy.deepcopy(c)
+                    war_rule(c, {**by_id, e['i']: new})
+                    if c != c0:
+                        meta_pairs.append((c0, copy.deepcopy(c)))
+                        log.append(f'  {c["i"]} {c["l"]} (filed under it): ' + ', '.join(
+                            f'{k} {c0.get(k)!r} -> {c.get(k)!r}' for k in sorted(set(c0) | set(c)) if c0.get(k) != c.get(k)))
+        before = copy.deepcopy(e)
+        replace(e, new)
+        changed.append((before, e))
+        meta_pairs.append((before, copy.deepcopy(e)))
+        if e['y'] != before['y']:
+            moved.append(e['i'])
+        log.append(f'{e["i"]} {e["l"]}: ' + ', '.join(f'{k} {before.get(k)!r} -> {e.get(k)!r}' for k in sorted(set(before) | set(e))
+                                                       if k != 'on' and before.get(k) != e.get(k)))
+    # events corrected earlier: their timeline rows and search entries are checked too (one patched by hand may still
+    # show the old label or year there)
+    done = {e['i'] for _, e in changed}
+    synced = [(e, e) for e in {o['q']: by_id[o['q']] for o in overrides if o['q'] in by_id}.values() if e['i'] not in done]
+
+    # blocks: the same cut as before, or stop
+    per_year = per_year0.copy()
+    for before, e in changed:
+        per_year[before['y']] -= 1
+        per_year[e['y']] += 1
+    per_year = Counter({y: n for y, n in per_year.items() if n > 0})
+    cut = cut_blocks(per_year)
+    if cut != cut0:
+        sys.exit('event_patch: with these years build_events.py would cut the event blocks differently; run the full build')
+    fname = {ab: f'{ab[0]}_{ab[1]}.json' for ab in cut}
+
+    def block_of(y):
+        for a, b in cut:
+            if a <= y < b:
+                return fname[(a, b)]
+        sys.exit(f'event_patch: no block for the year {y}')
+
+    # a corrected record goes to its place in the block of its year (other blocks keep their order: later build steps,
+    # tools/context/merge_discoveries.py, add events without sorting them in)
+    for before, e in changed:
+        if sort_key(before) == sort_key(e):
+            continue
+        src, dst = where[e['i']], block_of(e['y'])
+        blocks[src]['events'] = [x for x in blocks[src]['events'] if x is not e]
+        if dst not in blocks:
+            a, b = (int(x) for x in re.match(r'(-?\d+)_(-?\d+)\.json', dst).groups())
+            blocks[dst] = {'a': a, 'b': b, 'events': [], 'ongoing': []}
+        lst, k = blocks[dst]['events'], 0
+        while k < len(lst) and sort_key(lst[k]) <= sort_key(e):
+            k += 1
+        lst.insert(k, e)
+        where[e['i']] = dst
+    # 'ongoing': long events that started before a block and run into it (the 60 most notable), as the build makes them
+    order = [b for b in cut if fname[b] in blocks]
+    evs = [e for ab in order for e in blocks[fname[ab]]['events']]
+    evs.sort(key=sort_key)
+    long_events = [e for e in evs if e.get('y2') and e['y2'] > e['y'] and e['s'] >= 8]
+    touched = {b['i'] for b, _ in changed}
+    surprise = []
+    for ab in order:
+        d = blocks[fname[ab]]
+        ong = sorted([e for e in long_events if e['y'] < ab[0] and e['y2'] >= ab[0]], key=lambda e: -e['s'])[:60]
+        ids, ids0 = [x['i'] for x in ong], [x['i'] for x in d['ongoing']]
+        if not touched & (set(ids) | set(ids0)):
+            if ids != ids0:
+                surprise.append(fname[ab])
+            continue
+        # the corrected records go in; the other entries stay as they are
+        kept = {x['i']: x for x in d['ongoing']}
+        d['ongoing'] = [x if x['i'] in touched or x['i'] not in kept else kept[x['i']] for x in ong]
+    if surprise:
+        sys.exit(f'event_patch: the ongoing lists of {", ".join(surprise[:5])} differ from the build\'s rule; run the full build')
+
+    # write-ups move with their event
+    wi = read_json(os.path.join(WU, 'index.json'))
+    gz = {}
+
+    def wu(f):
+        if f not in gz:
+            p = os.path.join(WU, f.replace('.json', '.json.gz'))
+            gz[f] = [json.loads(gzip.decompress(open(p, 'rb').read())) if os.path.exists(p) else {}, False]
+        return gz[f]
+
+    for before, e in changed:
+        old_f, new_f = block_of(before['y']), where[e['i']]
+        if old_f != new_f:
+            w0 = wu(old_f)
+            if e['i'] in w0[0]:
+                w1 = wu(new_f)
+                w1[0][e['i']] = w0[0].pop(e['i'])
+                w0[1] = w1[1] = True
+        # an excerpt that does not name the event's year is flagged 'yd' (tools/context/build_writeups.py)
+        w = wu(new_f)
+        r = w[0].get(e['i'])
+        if r and r.get('k') != 1 and (before['y'], before.get('y2')) != (e['y'], e.get('y2')):
+            flag = date_flag(' '.join(r['p']), e)
+            if bool(r.get('yd')) != flag:
+                if flag:
+                    r['yd'] = 1
+                else:
+                    r.pop('yd', None)
+                w[1] = True
+
+    # timelines: rows [id, year, label, type, block] under the state's name and under 'iso:' + modern country
+    ti = read_json(os.path.join(TL, 'index.json'))
+    ruled = read_json(os.path.join(DATA, 'history', 'ruledby.json'))
+    tdocs = {}
+
+    def tl(key):
+        if key not in tdocs:
+            f = ti.get(key)
+            tdocs[key] = [f, read_json(os.path.join(TL, f)) if f else None, False]
+        return tdocs[key]
+
+    # where the corrected events have rows now (a correction made by hand earlier may have left one behind)
+    ids = {e['i'] for _, e in changed + synced}
+    file_key = {f: k for k, f in ti.items()}
+    pat = re.compile(r'\["(' + '|'.join(re.escape(i) for i in sorted(ids)) + r')",')
+    found = defaultdict(set)
+    for f in os.listdir(TL):
+        if f != 'index.json' and f in file_key:
+            with open(os.path.join(TL, f), encoding='utf-8') as fh:
+                for i in set(pat.findall(fh.read())):
+                    found[i].add(file_key[f])
+
+    tl_note, resynced = [], set()
+    for before, e in changed + synced:
+        if e['t'] in ('birth', 'death'):
+            new_keys = set()
+        else:
+            new_keys = {k for k in ([e.get('p')] if e.get('p') else []) + (['iso:' + e['mc']] if e.get('mc') else [])}
+        old_keys = found[e['i']] | {k for k in ([before.get('p')] if before.get('p') else [])
+                                    + (['iso:' + before['mc']] if before.get('mc') else [])}
+        row = [e['i'], e['y'], e['l'], e['t'], where[e['i']]]
+        for k in old_keys | new_keys:
+            t = tl(k)
+            if t[1] is None:
+                if k in new_keys and not k.startswith('iso:') and k in ruled:
+                    t[0] = None
+                    t[1] = {'name': k, 'ruledBy': ruled[k] or [], 'events': [], 'wars': []}
+                elif k in new_keys:
+                    if before is not e:
+                        tl_note.append(f'{e["i"]}: no timeline for {k}')
+                    continue
+                else:
+                    continue
+            rows = [r for r in t[1]['events'] if r[0] != e['i']]
+            if k in new_keys:
+                rows.append(row)
+            rows.sort(key=lambda r: (r[1], r[2]))
+            if rows != t[1]['events']:
+                t[1]['events'] = rows
+                t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
+                t[2] = True
+                if before is e:
+                    resynced.add(e['i'])
+
+    # the search list: [label, id, year, '', score, aliases]
+    sp = os.path.join(DATA, 'search.json')
+    search = read_json(sp)
+    s_changed = False
+    for before, e in changed + synced:
+        for r in search['events']:
+            if r[1] == e['i'] and (r[0] != e['l'] or r[2] != e['y']):
+                r[0], r[2] = e['l'], e['y']
+                s_changed = True
+                if before is e:
+                    resynced.add(e['i'])
+    log += [f'{i} {by_id[i]["l"]}: timeline rows or search entry brought in line with the event' for i in sorted(resynced)]
+    # data/meta.json: the counts the build makes (events by era and region, placement, events outside their war, hand
+    # corrections) follow the changed records
+    meta_p = os.path.join(DATA, 'meta.json')
+    meta = read_json(meta_p)
+    meta0 = copy.deepcopy(meta)
+    by_id_before = dict(by_id)
+    for b, _ in reversed(meta_pairs):
+        by_id_before[b['i']] = b      # the earliest state of each changed record
+    no_region = meta_delta(meta, meta_pairs, by_id_before, by_id)
+    meta['consistency']['handCorrections'] = sum(1 for o in overrides if o['q'] in by_id)
+    meta['consistency'] = dict(sorted(meta['consistency'].items()))
+    if no_region:
+        log.append(f'note: data/meta.json has no regionOf table, so the region-by-era counts of {", ".join(no_region)} '
+                   'were not moved (a full build recounts them)')
+    meta_diff = [f'{k}: {meta0[k]!r} -> {meta[k]!r}' if not isinstance(meta[k], dict) else
+                 f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
+                 for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
+                 if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
+    if not changed and not resynced and not meta_diff:
+        print('event_patch: every override is already in the data')
+        return
+    log += ['data/meta.json ' + d for d in meta_diff]
+
+    for line in log + tl_note:
+        print(line)
+    out_blocks = [{'a': ab[0], 'b': ab[1], 'f': fname[ab], 'n': len(blocks[fname[ab]]['events'])}
+                  for ab in cut if fname[ab] in blocks and blocks[fname[ab]]['events']]
+    counts = {str(y): n for y, n in sorted(per_year.items())}
+    wrote = []
+    if not check:
+        for f, d in blocks.items():
+            if not d['events']:
+                if os.path.exists(os.path.join(EV, f)):
+                    os.remove(os.path.join(EV, f))
+                    wrote.append(f'-{f}')
+                continue
+            raw = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+            if raw != raw0.get(f):
+                write_json(os.path.join(EV, f), d)
+                wrote.append(f)
+        if out_blocks != index['blocks'] or counts != index['counts']:
+            write_json(os.path.join(EV, 'index.json'), {'blocks': out_blocks, 'counts': counts})
+            wrote.append('events/index.json')
+        for f, (d, dirty) in gz.items():
+            if not dirty:
+                continue
+            p = os.path.join(WU, f.replace('.json', '.json.gz'))
+            if not d:
+                if os.path.exists(p):
+                    os.remove(p)
+                wi.pop(f, None)
+            else:
+                g = gzip.compress(json.dumps(d, ensure_ascii=False, separators=(',', ':')).encode(), compresslevel=9, mtime=0)
+                with open(p, 'wb') as fh:
+                    fh.write(g)
+                wi[f] = {'n': len(d), 'kb': len(g) // 1024}
+            wrote.append('writeups/' + f.replace('.json', '.json.gz'))
+        if any(dirty for _, dirty in gz.values()):
+            write_json(os.path.join(WU, 'index.json'), wi)
+        for key, (f, doc, dirty) in tdocs.items():
+            if not dirty:
+                continue
+            if not doc['events'] and not doc.get('rulers') and not doc['ruledBy']:
+                if f:
+                    os.remove(os.path.join(TL, f))
+                    ti.pop(key, None)
+                continue
+            if not f:
+                s = re.sub(r'[^a-z0-9]+', '-', key.lower()).strip('-')[:40] or 'x'
+                f = f'{s}-{hashlib.sha1(key.encode()).hexdigest()[:6]}.json'
+                ti[key] = f
+            write_json(os.path.join(TL, f), doc)
+            wrote.append('timelines/' + f)
+        if any(t[2] for t in tdocs.values()):
+            write_json(os.path.join(TL, 'index.json'), ti)
+        if s_changed:
+            write_json(sp, search)
+            wrote.append('search.json')
+        if meta_diff:
+            write_json(meta_p, meta, pretty=True)
+            wrote.append('meta.json')
+    print(f'event_patch: {len(changed)} event(s) corrected, {len(moved)} moved to another year'
+          + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
+          + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
+
+
+if __name__ == '__main__':
+    main(check='--check' in sys.argv)

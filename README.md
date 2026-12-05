@@ -440,11 +440,11 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   1763). `tools/curated/clio_dates.json` re-dates or renames 16 single Cliopatria shapes that outlive their
   state or carry a later name (Khwarezm after 1221, France and Germany in 1870 to 1872, Tang in 907 to 910,
   Mitanni, Great Moravia before 833, Hoysala after 1346, Congress Poland). Known source errors are listed in
-  `tools/curated/map_notes.json` (45 notes) and shown in the panel of the territory concerned (round 17's spot
+  `tools/curated/map_notes.json` (46 notes) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
   western Hispaniola in 1807 to 1820; 1914 and 1945 matched CShapes, which counts Outer Mongolia as part of China
-  until 1921; still open from that check: the Kabul region named "Kapisa" around 1500); three rows
+  until 1921; a fourth followed: the Kabul region that Cliopatria names "Kapisa" in 1475 to 1502); three rows
   that Cliopatria files under a wrong name are renamed (`tools/curated/names.json`: "Assyrian Egypt" for the
   whole Assyrian Empire of 650 to 616 BC, "Ptolemaic Kingdom" for Alexander's conquests of 331 to 324 BC,
   "Western Jin" for the Eastern Jin after 317).
@@ -477,6 +477,26 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   modern country.
 - Events that Wikidata dates outside the war it files them under are detached from the war or marked
   "doubtful date" (`data/meta.json`, `consistency`).
+- Some Wikidata dates are plain slips: the Battle of Calderón Bridge (1811) was dated 2000, the 2022
+  Kherson counteroffensive 2020, the 2007 Bali climate conference 2017, and the Gaza war, dated only to
+  its decade, was drawn in 2020 and in Iran. Every event whose name or description starts with a year
+  ("1128 battle"), or whose name ends with one ("French Constitution of 1946"), more than one year from
+  its date, and every event dated only to its decade whose name, description or Wikipedia text gives the
+  year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
+  about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
+  the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
+  holds them with the other hand corrections (159 in all), each with its source, and the app shows each
+  with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
+  data without the build's caches: a re-dated event moves to the event file of its new year with its
+  write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
+  year (and its US state or colony, `tools/us_place.py`); a full build applies the same file by the same
+  rule. Where the other year is another stage of the same event (a treaty signed in one year and in force
+  in another, a siege begun in one year and ended in another), the date was kept. Left as they are: the
+  Battle of Haram (1125 or 1128), the siege of Thessalonica (614 or 616), the Battle of Covadonga (718 or
+  722) and the Battle of the Crimissus (341 or 339 BC), which the sources date either way; the Battle of
+  Nam Quan, which Wikidata dates 10 May 1855 and Wikipedia 1853; and seven minor events whose name and
+  date disagree and for which no text was found to settle it (among them the Lwów pogrom of 1664, dated
+  1644, and the 1959 Perlis state election, dated 1955).
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
