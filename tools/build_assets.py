@@ -17,7 +17,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', '404.html', 'privacy.html', 'terms.html', 'admin.html']
+PAGES = ['index.html', '404.html', 'privacy.html', 'terms.html', 'about.html', 'contact.html', 'admin.html']
 MODULE_PAGES = ('index.html', 'admin.html')   # pages whose ES modules are versioned by an import map
 
 

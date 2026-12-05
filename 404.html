@@ -34,11 +34,13 @@ footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line);
   <h1>This page is lost to history</h1>
   <p>There is nothing at this address. The map is still where you left it.</p>
   <a class="button home" href="/geohistory/">Open the map</a>
+  <footer><a class="home" href="/geohistory/">GeoHistory</a><a data-page="about.html" href="/geohistory/about.html">About</a><a data-page="contact.html" href="/geohistory/contact.html">Contact</a><a data-page="privacy.html" href="/geohistory/privacy.html">Privacy policy</a><a data-page="terms.html" href="/geohistory/terms.html">Terms of service</a></footer>
 </main>
 <script>
   // GitHub Pages serves this page for any missing path; point the links at the site's own folder.
   var base = location.pathname.indexOf('/geohistory/') === 0 ? '/geohistory/' : '/';
   document.querySelectorAll('a.home').forEach(function (a) { a.href = base; });
+  document.querySelectorAll('a[data-page]').forEach(function (a) { a.href = base + a.getAttribute('data-page'); });
 </script>
 </body>
 </html>
