@@ -4002,6 +4002,44 @@
    "note": "Wikidata had 21 July 657, a date no source gives; Wikipedia's article says the battle began on Wednesday, 26 July 657, and went on to the Friday or Saturday morning.",
    "source": "https://en.wikipedia.org/wiki/Battle_of_Siffin",
    "verified": true
+  },
+  {
+   "q": "Q645257",
+   "set": {
+    "d": "1553 battle in Chile"
+   },
+   "note": "Wikidata's description said 1554; the battle was fought on Christmas Day, 25 December 1553, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Tucapel",
+   "verified": true
+  },
+  {
+   "q": "Q2003866",
+   "set": {
+    "y": 1816,
+    "m": 3,
+    "dd": 4
+   },
+   "note": "Wikidata had 2 December 1815, when a draft was initialled at Sagauli; the treaty was signed on 4 March 1816, after Nepal first refused the terms and then ratified them.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Sugauli",
+   "verified": true
+  },
+  {
+   "q": "Q2401276",
+   "set": {
+    "d": "battle of the Egyptian-Babylonian wars, after Carchemish"
+   },
+   "note": "Wikidata's description said 604 BCE; Wikipedia dates the battle about 605 BC, as the record has it, after the Egyptian defeat at Carchemish.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Hamath",
+   "verified": true
+  },
+  {
+   "q": "Q1799032",
+   "set": {
+    "d": "battle of the Third Samnite War"
+   },
+   "note": "Wikidata's description said 294 BCE, the record has 295 BC and Wikipedia's article 298 BC (citing Polybius 2.19 and Livy 10.25); the year shown is left as it was and the description no longer names one.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Camerinum",
+   "verified": true
   }
  ]
 }
