@@ -39,18 +39,45 @@ const blobProtocol = () => (blobProto ||= (async () => {
   try { await maplibregl.importScriptInWorkers(url); return true; } catch (e) { console.warn('ghblob', e); return false; } finally { URL.revokeObjectURL(url); }
 })());
 // Each slice's text goes into a Blob of its own within the slice (one Blob of all the text, made at the end, was
-// one long step); the Blob of those Blobs is quick.
+// one long step); the Blob of those Blobs is quick. A large country is written a ring at a time, and a long ring
+// a few thousand points at a time (one empire's outline as one string was a step of 15 ms and more).
+const RUN = 4000;
 function* jsonParts(features) {
   const blobs = [];
   let parts = ['{"type":"FeatureCollection","features":['];
   let n = 0;
-  for (let i = 0; i < features.length; i++) {
-    const f = features[i];
-    const t = (i ? ',' : '') + JSON.stringify({ type: 'Feature', id: f.id, geometry: f.geometry, properties: f.properties });
-    parts.push(t);
-    if ((n += t.length) > 100000) { blobs.push(new Blob(parts)); parts = []; n = 0; yield; }
+  const put = (t) => { parts.push(t); n += t.length; };
+  const full = () => {
+    if (n <= 100000) return false;
+    blobs.push(new Blob(parts)); parts = []; n = 0;
+    return true;
+  };
+  function* coords(c) {
+    if (!c.length || typeof c[0] === 'number') { put(JSON.stringify(c)); return; }
+    if (typeof c[0][0] === 'number') {
+      // a ring or line: its points, a run at a time
+      if (c.length <= RUN) { put(JSON.stringify(c)); if (full()) yield; return; }
+      put('[');
+      for (let a = 0; a < c.length; a += RUN) {
+        put((a ? ',' : '') + JSON.stringify(c.slice(a, a + RUN)).slice(1, -1));
+        if (full()) yield;
+      }
+      put(']');
+      return;
+    }
+    put('[');
+    for (let i = 0; i < c.length; i++) { if (i) put(','); yield* coords(c[i]); }
+    put(']');
   }
-  parts.push(']}');
+  for (let i = 0; i < features.length; i++) {
+    const f = features[i], g = f.geometry;
+    put((i ? ',' : '') + '{"type":"Feature"' + (f.id != null ? ',"id":' + JSON.stringify(f.id) : '')
+      + ',"properties":' + JSON.stringify(f.properties ?? {}) + ',"geometry":');
+    if (g?.coordinates) { put('{"type":' + JSON.stringify(g.type) + ',"coordinates":'); yield* coords(g.coordinates); put('}}'); }
+    else put(JSON.stringify(g ?? null) + '}');
+    if (full()) yield;
+  }
+  put(']}');
   blobs.push(new Blob(parts));
   return blobs;
 }
@@ -69,6 +96,9 @@ async function setFeatures(src, features) {
 }
 
 const maplibregl = window.maplibregl;
+// (setFilter without MapLibre's check: the check makes a copy of the whole style every time, several ms with this
+// many layers, and our filters are of a few fixed shapes)
+const NV = { validate: false };
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const isDark = () => document.documentElement.dataset.theme === 'dark'
   || (document.documentElement.dataset.theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -594,6 +624,7 @@ export class HistoryMap extends EventTarget {
     });
     if (!this._flagHold && this._wantFlags()) await this._drawFlags(id, doc);
     else Object.assign(this._fc[id], { doc, ok: false });
+    this._warmSoon(2500);
     return id;
   }
 
@@ -868,9 +899,47 @@ export class HistoryMap extends EventTarget {
 
   /** setData and wait until the source's tiles are in (at most 400 ms). */
   async _load(id, features) {
+    const gen = this._gen ||= {};
+    gen[id] = (gen[id] || 0) + 1;     // (_warmUp: whether someone else has put data in since)
     try { await setFeatures(this.map.getSource(id), features); } catch { /* reported by the source */ }
     const t0 = performance.now();
     while (!this.map.isSourceLoaded(id) && performance.now() - t0 < 400) await new Promise((r) => setTimeout(r, 8));
+  }
+
+  _warmSoon(ms) {
+    if (this._warmed || this._warmT || reduceMotion()) return;
+    this._warmT = setTimeout(() => { this._warmT = null; this._warmUp(); }, ms);
+  }
+
+  /** A GL program is compiled the first time something is drawn with it, and the overlays of a change (the
+   *  leaving land, the sweep, the new land's tint, the arrows) use six programs nothing else uses: compiled in
+   *  the first change played, they held up its first frames (100 ms and more on some machines). Here, while
+   *  nothing moves, a square of each overlay is drawn for a frame, invisibly (the overlays' opacity is a feature
+   *  state, 0 for these), and taken away again. Whatever a change puts in meanwhile stays (_load's count). */
+  async _warmUp() {
+    const m = this.map;
+    if (this._warmed) return;
+    if (this._run || this._sw || !m.isStyleLoaded()) { this._warmSoon(1000); return; }
+    this._warmed = true;
+    const b = m.getBounds(), c = m.getCenter();
+    const r = Math.max(0.05, Math.min(5, (b.getEast() - b.getWest()) * 0.02));
+    const sq = { type: 'Polygon', coordinates: [[[c.lng - r, c.lat - r], [c.lng + r, c.lat - r], [c.lng + r, c.lat + r], [c.lng - r, c.lat + r], [c.lng - r, c.lat - r]]] };
+    const one = (properties) => [{ type: 'Feature', id: 0, geometry: sq, properties }];
+    const g = '#808080';
+    const data = { leave: one({ c: g, c2: g, u: 0, st: 0 }), fx: one({ oc: g, lc: g, ce: g }), arr: one({ c: g }), sw: one({ t: 'ct', c: g, c2: g }) };
+    m.setFeatureState({ source: 'leave', id: 0 }, { o: 0 });
+    // (the sweep's layers are off when no change is on: the one with a program of its own goes on first, so that
+    // its tiles are cut with it)
+    const cover = !this._sw;
+    if (cover) m.setLayoutProperty('sw-cover', 'visibility', 'visible');
+    // (_load counts at once, before its first await: the count read right after the call is this load's)
+    const mine = {};
+    await Promise.all(Object.entries(data).map(([id, fs]) => { const p = this._load(id, fs); mine[id] = this._gen[id]; return p; }));
+    // two frames drawn (or half a second: a tab in the background draws none)
+    for (let i = 0; i < 2; i++) await new Promise((res) => { m.once('render', res); m.triggerRepaint(); setTimeout(res, 500); });
+    for (const id of Object.keys(data)) if (this._gen[id] === mine[id]) this._load(id, []);
+    if (this._gen.leave === mine.leave) m.removeFeatureState({ source: 'leave', id: 0 });
+    if (cover) this._swMode(this._sw?.mode || 'off');
   }
 
   /** End the change on screen at once: the old map goes, the overlays switch off. */
@@ -1311,12 +1380,12 @@ export class HistoryMap extends EventTarget {
       byK.set(doc.features[i].properties.k, id);
     }
     const f = this._fc[sid];
-    if (!byK.size) { m.setFilter('fpat' + sid, NONE); f.pat = { doc, fy: year }; return; }
+    if (!byK.size) { m.setFilter('fpat' + sid, NONE, NV); f.pat = { doc, fy: year }; return; }
     const ks = [...byK.keys()];
     const match = ['match', ['get', 'k']];
     for (const [k, id] of byK) match.push(k, id);
     match.push('pf-none');
-    m.setFilter('fpat' + sid, ['all', ['!=', ['get', 'u'], 1], ['in', ['get', 'k'], ['literal', ks]]]);
+    m.setFilter('fpat' + sid, ['all', ['!=', ['get', 'u'], 1], ['in', ['get', 'k'], ['literal', ks]]], NV);
     m.setPaintProperty('fpat' + sid, 'fill-pattern', match);
     f.pat = { doc, fy: year, n: byK.size };
   }
@@ -1678,12 +1747,12 @@ export class HistoryMap extends EventTarget {
     const f = at(d);
     const vis = (x) => (x == null ? NONE : ['all', at(x), ['!=', ['get', 't'], 'Other']]);
     const prev = this.usDate;
-    for (const l of ['us-fill', 'us-line', 'us-label']) m.setFilter(l, f);
+    for (const l of ['us-fill', 'us-line', 'us-label']) m.setFilter(l, f, NV);
     const op = (l, v, du = 0, delay = 0) => { m.setPaintProperty(l, 'fill-opacity-transition', { duration: du, delay }); m.setPaintProperty(l, 'fill-opacity', v); };
     clearTimeout(this._usT);
     // the new date at once; states and territories that are new on it get an outline that eases in and out
-    m.setFilter('us-vis', vis(d));
-    m.setFilter('us-old', NONE);
+    m.setFilter('us-vis', vis(d), NV);
+    m.setFilter('us-old', NONE, NV);
     op('us-vis', filled && !this._usFlagHide ? 1 : 0);
     if (dur && prev != null && d != null && prev !== d && filled && !reduceMotion() && this._usFC) {
       const was = new Set(this._usFC.features.filter((f) => f.properties.s <= prev && f.properties.e >= prev && f.properties.t !== 'Other').map((f) => f.properties.id + '|' + f.properties.t));
@@ -1691,7 +1760,7 @@ export class HistoryMap extends EventTarget {
       if (fresh.length && fresh.length < 40) {
         // a thin outline that eases in and out (no blinking)
         const t = Math.max(120, Math.min(350, dur * 0.4));
-        m.setFilter('us-flash', ['all', at(d), ['in', ['get', 'id'], ['literal', fresh]]]);
+        m.setFilter('us-flash', ['all', at(d), ['in', ['get', 'id'], ['literal', fresh]]], NV);
         m.setPaintProperty('us-flash', 'line-opacity-transition', { duration: t });
         m.setPaintProperty('us-flash', 'line-opacity', 0.75);
         this._usT = setTimeout(() => {
@@ -1700,7 +1769,7 @@ export class HistoryMap extends EventTarget {
         }, t);
       }
     } else { m.setPaintProperty('us-flash', 'line-opacity-transition', { duration: 0 }); m.setPaintProperty('us-flash', 'line-opacity', 0); }
-    m.setFilter('us-sel', d == null || !selId ? NONE : ['all', f, ['==', ['get', 'id'], selId]]);
+    m.setFilter('us-sel', d == null || !selId ? NONE : ['all', f, ['==', ['get', 'id'], selId]], NV);
     this.usDate = d;
   }
 
@@ -1711,8 +1780,8 @@ export class HistoryMap extends EventTarget {
     const same = d != null && this._colDate != null && this._colFC && selSt === this._colSel && sameStep(this._colSteps ||= dateSteps(this._colFC), d, this._colDate);
     if (!same) {
       const f = d == null ? NONE : ['all', ['<=', ['get', 's'], d], ['>=', ['get', 'e'], d]];
-      this.map.setFilter('col-fill', f);
-      this.map.setFilter('col-sel', d == null || !selSt ? NONE : ['all', f, ['==', ['get', 'st'], selSt]]);
+      this.map.setFilter('col-fill', f, NV);
+      this.map.setFilter('col-sel', d == null || !selSt ? NONE : ['all', f, ['==', ['get', 'st'], selSt]], NV);
       this._colDate = d; this._colSel = selSt;
     }
     const lk = JSON.stringify(labels?.features || []);
@@ -1774,7 +1843,7 @@ export class HistoryMap extends EventTarget {
   }
 
   selectEvent(id) {
-    this.map.setFilter('ev-sel', ['==', ['get', 'i'], id || '__none']);
+    this.map.setFilter('ev-sel', ['==', ['get', 'i'], id || '__none'], NV);
   }
 
   setProjection(type) { this.map.setProjection({ type }); this.fitMinZoom(); }

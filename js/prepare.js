@@ -7,7 +7,7 @@ let FC = null;
 export function setFlagColors(fc) { FC = fc; }
 /** The present-day country a power's fill comes from (ISO code), or null. */
 export const modernOf = (pk) => FC?.p?.[pk] || null;
-import { makeAreaTest } from './geo.js';
+import { makeAreaTest, bboxOf } from './geo.js';
 import { outlineSteps } from './outline.js';
 import { runSync, runSliced } from './steps.js';
 import { flagFor, nowName } from './flags.js';
@@ -245,6 +245,11 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     doc.outlines = yield* outlineSteps(doc);
     doc._olSig = sig;
     doc._olMs = Math.round(performance.now() - t0);
+  }
+  // the boxes the war layer finds a battle's land by (main.js updateWar): here, in slices, not as the year shows
+  for (let i = 0; i < doc.features.length; i++) {
+    const f = doc.features[i];
+    if (!f._bb) { f._bb = bboxOf([f.geometry]); if (i % 50 === 49) yield; }
   }
   return doc.sig;
 }
