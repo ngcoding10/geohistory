@@ -912,10 +912,12 @@ export class HistoryMap extends EventTarget {
   }
 
   /** A GL program is compiled the first time something is drawn with it, and the overlays of a change (the
-   *  leaving land, the sweep, the new land's tint, the arrows) use six programs nothing else uses: compiled in
-   *  the first change played, they held up its first frames (100 ms and more on some machines). Here, while
-   *  nothing moves, a square of each overlay is drawn for a frame, invisibly (the overlays' opacity is a feature
-   *  state, 0 for these), and taken away again. Whatever a change puts in meanwhile stays (_load's count). */
+   *  sweep, the new land's tint, the arrows) use six programs nothing else uses: compiled in the first change
+   *  played, they held up its first frames (100 ms and more on some machines). Here, while nothing moves, a
+   *  square of each overlay is drawn for a frame and taken away again. It is never seen: the opacity of each of
+   *  these layers is a feature state that is 0 until a change sets it (the leaving land, at 1 unless a change
+   *  sets it, has the programs of the sweep and is left alone). What a change puts in meanwhile stays (_load's
+   *  count). */
   async _warmUp() {
     const m = this.map;
     if (this._warmed) return;
@@ -924,22 +926,20 @@ export class HistoryMap extends EventTarget {
     const b = m.getBounds(), c = m.getCenter();
     const r = Math.max(0.05, Math.min(5, (b.getEast() - b.getWest()) * 0.02));
     const sq = { type: 'Polygon', coordinates: [[[c.lng - r, c.lat - r], [c.lng + r, c.lat - r], [c.lng + r, c.lat + r], [c.lng - r, c.lat + r], [c.lng - r, c.lat - r]]] };
-    const one = (properties) => [{ type: 'Feature', id: 0, geometry: sq, properties }];
     const g = '#808080';
-    const data = { leave: one({ c: g, c2: g, u: 0, st: 0 }), fx: one({ oc: g, lc: g, ce: g }), arr: one({ c: g }), sw: one({ t: 'ct', c: g, c2: g }) };
-    m.setFeatureState({ source: 'leave', id: 0 }, { o: 0 });
-    // (the sweep's layers are off when no change is on: the one with a program of its own goes on first, so that
-    // its tiles are cut with it)
-    const cover = !this._sw;
-    if (cover) m.setLayoutProperty('sw-cover', 'visibility', 'visible');
+    const f = (id, properties) => ({ type: 'Feature', id, geometry: sq, properties });
+    // the sweep: a slice (sw-new) and a piece of edge (sw-cover), both at n = 0
+    const data = { fx: [f(0, { oc: g, lc: g, ce: g })], arr: [f(0, { c: g })], sw: [f(0, { t: 's', c: g, c2: g, oc: g, oc2: g }), f(1, { t: 'ct', c: g, c2: g })] };
+    // (the sweep's layers are off while no change is on: these two go on first, so that their tiles are cut with them)
+    const on = this._sw ? [] : ['sw-new', 'sw-cover'];
+    for (const l of on) m.setLayoutProperty(l, 'visibility', 'visible');
     // (_load counts at once, before its first await: the count read right after the call is this load's)
     const mine = {};
     await Promise.all(Object.entries(data).map(([id, fs]) => { const p = this._load(id, fs); mine[id] = this._gen[id]; return p; }));
     // two frames drawn (or half a second: a tab in the background draws none)
     for (let i = 0; i < 2; i++) await new Promise((res) => { m.once('render', res); m.triggerRepaint(); setTimeout(res, 500); });
     for (const id of Object.keys(data)) if (this._gen[id] === mine[id]) this._load(id, []);
-    if (this._gen.leave === mine.leave) m.removeFeatureState({ source: 'leave', id: 0 });
-    if (cover) this._swMode(this._sw?.mode || 'off');
+    if (on.length) this._swMode(this._sw?.mode || 'off');
   }
 
   /** End the change on screen at once: the old map goes, the overlays switch off. */

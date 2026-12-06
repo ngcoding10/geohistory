@@ -4040,6 +4040,15 @@
    "note": "Wikidata's description said 294 BCE, the record has 295 BC and Wikipedia's article 298 BC (citing Polybius 2.19 and Livy 10.25); the year shown is left as it was and the description no longer names one.",
    "source": "https://en.wikipedia.org/wiki/Battle_of_Camerinum",
    "verified": true
+  },
+  {
+   "q": "Q15197556",
+   "set": {
+    "d": "battle during the wars of Alexander the Great"
+   },
+   "note": "Wikidata's description said 330 BCE; Wikipedia dates the battle to December 331 BC, as the record has it, between Gaugamela and the Persian Gate.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Uxian_Defile",
+   "verified": true
   }
  ]
 }
