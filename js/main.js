@@ -1438,7 +1438,7 @@ async function updateOccupied(dur = 0) {
             : [(await loadShape('cshapes', o.shape.f, o.shape.id)).g];
       } catch { geoms = []; }
     }
-    for (const g of geoms) feats.push({ type: 'Feature', geometry: g, properties: { by: o.by, c, a: o.shape?.src === 'area' ? 1 : 0 } });
+    for (const g of geoms) feats.push({ type: 'Feature', geometry: g, properties: { by: o.by, c, a: o.shape?.src === 'area' ? 1 : 0, l: o.label } });
   }
   if (token === occToken) map.setOccupied(feats, { dur });
 }
@@ -1790,7 +1790,7 @@ function travelShow(dur = 0) {
   if (!(travel.mode === 'to' && travel.scrub)) updateSlider();
   updateBadge();
   updateOccupied(dur || 400);
-  updateUS({ dur: Math.min(dur || 400, 500) });
+  updateUS({ dur: Math.min(dur || 400, 1500) });
   updateWar(state.year);
   updateAdvance();
   ++flagTok;

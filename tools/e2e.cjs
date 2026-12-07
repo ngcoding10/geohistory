@@ -135,8 +135,9 @@ async function r30Run(page, from, to) {
   return page.evaluate(async (to) => {
     const G = window.__geo, M = G.map, m = M.map, gl = m.painter.context.gl, L = window.__r30;
     // (names, markers, arrows, the war edge and occupation hatching are not land colour)
-    const hide = () => { for (const l of m.getStyle().layers) if ((l.type === 'symbol' || l.type === 'circle' || /^(arr|war|occ)/.test(l.id)) && m.getLayoutProperty(l.id, 'visibility') !== 'none') m.setLayoutProperty(l.id, 'visibility', 'none'); };
-    hide();
+    // (shown again at the end: left hidden, the occupations were missing from the checks after this one)
+    const hid = [];
+    for (const l of m.getStyle().layers) if ((l.type === 'symbol' || l.type === 'circle' || /^(arr|war|occ)/.test(l.id)) && m.getLayoutProperty(l.id, 'visibility') !== 'none') { m.setLayoutProperty(l.id, 'visibility', 'none'); hid.push(l.id); }
     let pts = null;
     const px = new Uint8Array(4);
     const onRender = () => {
@@ -165,8 +166,157 @@ async function r30Run(page, from, to) {
     await new Promise((r) => setTimeout(r, 300));
     while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
     M.show = show0; m.off('render', onRender); t.durScale = 1;
+    for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
     return (pts || []).map((p) => ({ kind: p.kind, bad: p.bad, n: p.cols.length, base: p.cols[0], near: p.cols.filter((c) => L.dist(c, p.bad) <= 24).length, far: L.dist(p.cols[0] || [0, 0, 0], p.bad) > 40 }));
   }, to);
+}
+
+// round 31 (in the page): points where an outline blinked round new US states, inside a state whose tint changes,
+// and where both years' shapes of an occupation lie
+function r31Lib() {
+  const bbs = new WeakMap();
+  const bbOf = (g) => {
+    let b = bbs.get(g);
+    if (b) return b;
+    b = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const [x, y] of p[0] || []) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }
+    bbs.set(g, b);
+    return b;
+  };
+  const inGeom = (g, x, y) => {
+    const b = bbOf(g);
+    if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) return false;
+    let ins = false;
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) {
+      for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+        const [xi, yi] = r[i], [xj, yj] = r[j];
+        if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) ins = !ins;
+      }
+    }
+    return ins;
+  };
+  const topAt = (doc, x, y) => {
+    let best = null;
+    for (const f of doc.features) {
+      const p = f.properties;
+      if (p.u === 1 || !(p.k >= 0) || (best && (best.properties.s || 0) >= (p.s || 0))) continue;
+      if (inGeom(f.geometry, x, y)) best = f;
+    }
+    return best;
+  };
+  const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const dist = (a, b) => { const A = typeof a === 'string' ? rgb(a) : a, B = typeof b === 'string' ? rgb(b) : b; return Math.max(...A.map((v, i) => Math.abs(v - B[i]))); };
+  const around = (test, x, y, e) => test(x, y) && test(x + e, y) && test(x - e, y) && test(x, y + e) && test(x, y - e);
+  const grid = (b, n, fn) => { for (let gx = 0; gx < n; gx++) for (let gy = 0; gy < n; gy++) if (fn(b[0] + ((b[2] - b[0]) * (gx + 0.37)) / n, b[1] + ((b[3] - b[1]) * (gy + 0.61)) / n) === false) return; };
+  // the US features filled on a date
+  const usOn = (fc, d) => fc.features.filter((f) => f.properties.s <= d && f.properties.e >= d && f.properties.t !== 'Other');
+  const inUS = (on, x, y) => on.some((f) => inGeom(f.geometry, x, y));
+  const usPts = (fc, prev, d) => {
+    const before = usOn(fc, prev), now = usOn(fc, d);
+    const was = new Set(before.map((f) => f.properties.id + '|' + f.properties.t));
+    const fresh = now.filter((f) => !was.has(f.properties.id + '|' + f.properties.t));
+    const edge = [], inner = [];
+    for (const f of fresh) {
+      // on its border, where there is US land all round on both dates (borders inside the US, not its edge)
+      for (const p of f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates) {
+        const r = p[0], step = Math.max(1, Math.floor(r.length / 16));
+        for (let i = 0; i < r.length - 1; i += step) {
+          const [x, y] = r[i];
+          if (around((a, b) => inUS(before, a, b) && inUS(now, a, b), x, y, 0.25)) edge.push({ x, y, id: f.properties.id, kind: 'edge' });
+        }
+      }
+      // inside a state that was a territory: its tint changes
+      if (f.properties.t !== 'State') continue;
+      let n = 0;
+      grid(bbOf(f.geometry), 7, (x, y) => {
+        if (n >= 3) return false;
+        if (!around((a, b) => inGeom(f.geometry, a, b), x, y, 0.4)) return;
+        const o = before.find((g) => inGeom(g.geometry, x, y));
+        if (o?.properties.t !== 'Territory' || !around((a, b) => inGeom(o.geometry, a, b), x, y, 0.4)) return;
+        inner.push({ x, y, id: f.properties.id, kind: 'inner' });
+        n++;
+      });
+    }
+    return { fresh: fresh.map((f) => f.properties.id), edge, inner };
+  };
+  // inside both years' shapes of an occupation (margin e degrees), where the map is the same state on both
+  const occPts = (old, doc, a, b, max = 8) => {
+    const out = [], ba = bbOf(a), bb = bbOf(b);
+    const box = [Math.max(ba[0], bb[0]), Math.max(ba[1], bb[1]), Math.min(ba[2], bb[2]), Math.min(ba[3], bb[3])];
+    if (box[0] >= box[2] || box[1] >= box[3]) return out;
+    grid(box, 9, (x, y) => {
+      if (out.length >= max) return false;
+      if (!around((p, q) => inGeom(a, p, q) && inGeom(b, p, q), x, y, 0.5)) return;
+      const o = topAt(old, x, y), n = topAt(doc, x, y);
+      if (!o || !n || dist(o.properties.c, n.properties.c) > 8) return;
+      if (!around((p, q) => topAt(old, p, q) === o && topAt(doc, p, q) === n, x, y, 0.5)) return;
+      out.push({ x, y, kind: 'occ' });
+    });
+    return out;
+  };
+  return { usPts, occPts, dist };
+}
+// read the mean colour of an 8 x 8 block at each point in every frame drawn (names, markers, arrows and the war
+// edge hidden); `setup` (in the page, given the map) returns the points, or null to set them when a change starts
+async function r31Run(page, from, to, kind) {
+  await page.evaluate((y) => window.__geo.goToYear(y), from);
+  await page.waitForFunction((d) => !window.__geo.map._run && window.__geo.map.map.loaded() && (!d || (window.__geo.map._usFC && window.__geo.map.usDate === d)), kind === 'us' ? from * 10000 + 1231 : 0, { timeout: 60000 });
+  await page.waitForTimeout(1200);
+  const shapes = kind === 'occ' ? await page.evaluate(async () => Promise.all(['germany-france-1917', 'germany-france-1918', 'germany-russian-empire-1917', 'germany-russia-1918'].map((id) => fetch(`data/occupations/${id}.json`).then((r) => r.json()).then((j) => j.g)))) : null;
+  return page.evaluate(async ({ to, kind, shapes, from }) => {
+    const G = window.__geo, M = G.map, m = M.map, gl = m.painter.context.gl, L = window.__r31;
+    const hid = [];
+    for (const l of m.getStyle().layers) if ((l.type === 'symbol' || l.type === 'circle' || /^(arr|war)/.test(l.id)) && m.getLayoutProperty(l.id, 'visibility') !== 'none') { m.setLayoutProperty(l.id, 'visibility', 'none'); hid.push(l.id); }
+    let pts = null, info = null;
+    const px = new Uint8Array(8 * 8 * 4);
+    const onRender = () => {
+      if (!pts) return;
+      const cv = m.getCanvas(), r = cv.width / cv.clientWidth, H = gl.drawingBufferHeight;
+      for (const p of pts) {
+        const q = m.project([p.x, p.y]), B = p.kind === 'edge' ? 2 : 8;   // (on a border: the pixels on it; inside: a block, the hatching's pattern averaged)
+        gl.readPixels(Math.round(q.x * r) - B / 2, Math.round(H - 1 - q.y * r) - B / 2, B, B, gl.RGBA, gl.UNSIGNED_BYTE, px);
+        const s = [0, 0, 0];
+        for (let i = 0; i < B * B; i++) for (let k = 0; k < 3; k++) s[k] += px[i * 4 + k];
+        p.cols.push(s.map((v) => Math.round(v / (B * B))));
+      }
+    };
+    m.on('render', onRender);
+    const show0 = M.show;
+    if (kind === 'us') {
+      const yd = (y) => y * 10000 + 1231;
+      info = L.usPts(M._usFC, yd(from), yd(to));
+      pts = [...info.edge, ...info.inner].map((p) => ({ ...p, cols: [] }));
+      m.triggerRepaint();
+    } else {
+      M.show = function (id, doc, opts) {
+        const old = this._docs?.[this.active];
+        if (!pts && old && doc && old !== doc && opts?.dur) pts = [...L.occPts(old, doc, shapes[0], shapes[1]), ...L.occPts(old, doc, shapes[2], shapes[3])].map((p) => ({ ...p, cols: [] }));
+        return show0.call(this, id, doc, opts);
+      };
+    }
+    const t = G.travel; t.full = true; t.durScale = 4;
+    G.travelTo(to);
+    const t0 = performance.now();
+    await new Promise((r) => setTimeout(r, 300));
+    while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
+    await new Promise((r) => setTimeout(r, 1500));   // (the US fade and the occupations' ends may outlast the change)
+    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
+    const luma = (c) => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
+    return {
+      fresh: info?.fresh,
+      pts: (pts || []).map((p) => {
+        const c = p.cols, a = c[0], z = c[c.length - 1], Ls = c.map(luma);
+        return {
+          kind: p.kind, id: p.id, n: c.length, a, z,
+          dip: c.length ? Math.round(Math.min(Ls[0], Ls[Ls.length - 1]) - Math.min(...Ls)) : 0,
+          mid: c.filter((x) => L.dist(x, a) > 6 && L.dist(x, z) > 6).length,
+          back: c.length ? Math.max(0, ...c.map((x, i) => L.dist(x, z) - Math.min(...c.slice(0, i + 1).map((y) => L.dist(y, z))))) : 0,
+          dev: c.length ? Math.max(...c.map((x) => L.dist(x, a))) : 0,
+        };
+      }),
+    };
+  }, { to, kind, shapes, from });
 }
 
 (async () => {
@@ -781,8 +931,8 @@ async function r30Run(page, from, to) {
     const mid = (set) => [...set].filter((v) => v > 0 && v < 1).length;
     const ez = await page.evaluate(() => { const c = window.__geo.map.lastChange; return { e: c.eases?.size || 0, f: c.fades?.size || 0, seen: 0 }; });
     ok(ez.e === 0 && ez.f >= 1 && mid(fxSeen.e) + mid(fxSeen.a) === 0, `1992: the leaving land eases away in steps (${ez.f} in-between values) and nothing flashes: no lighter tint, no outline blinking in and out (${mid(fxSeen.e) + mid(fxSeen.a)} seen)`);
-    const calm = await page.evaluate(() => { const m = window.__geo.map.map; return { pop: !!m.getLayer('fx-pop') || !!m.getLayer('fx-line'), us: m.getPaintProperty('us-flash', 'line-color'), edge: JSON.stringify(m.getPaintProperty('fx-edge', 'line-color')) }; });
-    ok(!calm.pop && !/^#fff/i.test(calm.us) && calm.edge === '["get","ce"]', `no white flash layers; the outline of changed land is in the new owner's colour (${calm.edge}, US ${calm.us})`);
+    const calm = await page.evaluate(() => { const m = window.__geo.map.map; return { pop: !!m.getLayer('fx-pop') || !!m.getLayer('fx-line'), us: !!m.getLayer('us-flash'), edge: JSON.stringify(m.getPaintProperty('fx-edge', 'line-color')) }; });
+    ok(!calm.pop && !calm.us && calm.edge === '["get","ce"]', `no white flash layers, and no outline layer to blink round new US states; the outline of changed land is in the new owner's colour (${calm.edge})`);
     // round 29: the next change does not bring back the land the last one took away. That land is hidden when its
     // change ends, and its states are cleared only once the next change's own leaving land is in: cleared when the
     // next change was set up, the last change's land, still in the source's tiles, came back at full strength, in
@@ -814,6 +964,20 @@ async function r30Run(page, from, to) {
     const cov = r30.filter((p) => p.kind === 'cover' && p.far), und = r30.filter((p) => p.kind === 'under' && p.far);
     ok(cov.length >= 1 && und.length >= 1 && [...cov, ...und].every((p) => p.n >= 5 && p.near === 0),
       `-331 -> -326 and 1718 -> 1721: land of one colour before and after a change never takes another's while it runs: ${cov.length} points where a state gaining land was held in its label point's old colour (${cov.reduce((s, p) => s + p.near, 0)} frames in it), ${und.length} where a people's land that left lay under a state (${und.reduce((s, p) => s + p.near, 0)} frames in its colour), ${r30.reduce((s, p) => s + p.n, 0)} frames read`);
+    // round 31: no outline blinks round new US states and territories: their fills ease in over the old date's
+    // (an outline in the US line colour used to ease in and out round them, dark over the light fills); and an
+    // occupation drawn with an outline of its own for each year keeps its wash and hatching where both lie (faded
+    // out and in one over the other, they thinned halfway and came back, every year)
+    await page.evaluate(`window.__r31 = (${r31Lib.toString()})();`);
+    await page.evaluate(() => window.__geo.map.map.jumpTo({ center: [-86, 39.5], zoom: 4.2 }));
+    const us31 = await r31Run(page, 1802, 1803, 'us');
+    const edge31 = us31.pts.filter((p) => p.kind === 'edge' && p.n >= 5), in31 = us31.pts.filter((p) => p.kind === 'inner' && p.n >= 5 && p.a && p.z && Math.max(...p.a.map((v, i) => Math.abs(v - p.z[i]))) > 15);
+    ok(edge31.length >= 5 && edge31.every((p) => p.dip <= 12) && in31.length >= 1 && in31.every((p) => p.mid >= 1 && p.back <= 8),
+      `1802 -> 1803: no outline blinks round the new states and territories (${(us31.fresh || []).join(', ')}): at ${edge31.length} points on their borders inside the US the colour never goes more than ${Math.max(0, ...edge31.map((p) => p.dip))} darker than before and after it; inside ${[...new Set(in31.map((p) => p.id))].join(', ')} the territory's tint eases into the state's (${in31.map((p) => p.mid).join(', ')} frames between them, ${Math.max(0, ...in31.map((p) => p.back))} back at most)`);
+    await page.evaluate(() => window.__geo.map.map.jumpTo({ center: [15, 50], zoom: 4 }));
+    const oc31 = (await r31Run(page, 1917, 1918, 'occ')).pts.filter((p) => p.n >= 5);
+    ok(oc31.length >= 4 && oc31.every((p) => p.dev <= 8),
+      `1917 -> 1918: where both years' outlines of an occupation lie (the occupied north of France, the occupied west of Russia), its wash and hatching stay as they are while it takes its new shape: ${oc31.length} points, colour moved at most ${Math.max(0, ...oc31.map((p) => p.dev))} (${oc31.map((p) => p.dev).join(' ')}; ${JSON.stringify(oc31[0]?.a)} at the first)`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first

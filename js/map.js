@@ -377,8 +377,8 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'sw-edge', type: 'line', source: 'sw', filter: ['in', ['get', 't'], ['literal', ['ct', 'ck']]], layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': so } });
     m.addLayer({ id: 'sw-front', type: 'line', source: 'sw', filter: swT('f'), layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': ['coalesce', ['feature-state', 'f'], 0] } });
 
-    // US states (filled 1783 to 1912) and colonial counties, below the sea. us-old and us-vis draw the fills (the
-    // previous date fades out under the new one); us-fill is the invisible layer that clicks are tested against.
+    // US states (filled 1783 to 1912) and colonial counties, below the sea. us-vis draws the fills; us-old, under it,
+    // holds the date before while a new one eases in (setUSDate); us-fill is the invisible layer clicks are tested on.
     m.addSource('us', { type: 'geojson', data: EMPTY });
     for (const id of ['us-old', 'us-vis']) m.addLayer({ id, type: 'fill', source: 'us', filter: NONE, paint: { 'fill-color': '#000', 'fill-opacity': 0, 'fill-antialias': false, 'fill-opacity-transition': { duration: 0 } } });
     m.addLayer({ id: 'us-fill', type: 'fill', source: 'us', filter: NONE, paint: { 'fill-color': '#000', 'fill-opacity': 0.001, 'fill-antialias': false } });
@@ -398,8 +398,6 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'fx-tint', type: 'fill', source: 'fx', paint: { 'fill-color': ['get', 'lc'], 'fill-opacity': fv('a'), 'fill-antialias': false } });
     m.addLayer({ id: 'fx-edge', type: 'line', source: 'fx', layout: { 'line-join': 'round' },
       paint: { 'line-color': ['get', 'ce'], 'line-width': zoomIn(1, 6, 1.4, 2.4), 'line-opacity': fv('e') } });
-    m.addLayer({ id: 'us-flash', type: 'line', source: 'us', filter: NONE, layout: { 'line-join': 'round' },
-      paint: { 'line-color': c.us, 'line-width': 2, 'line-opacity': 0, 'line-opacity-transition': { duration: 0 } } });
 
     // war: the land where this year's shown battles were fought, edged in red. Its own source, a copy of those
     // pieces of the map shown (_warLayers): a layer moved to a stack's source, or a filter changed on it, makes
@@ -420,20 +418,24 @@ export class HistoryMap extends EventTarget {
       paint: { 'line-color': c.sel, 'line-width': 2.8 } });
 
     // occupied territories: the own fill made faint by a wash of the land colour, then lines in the occupier's colour
-    // (feature state 'o': an occupation that begins or ends during a change eases in or out, setOccupied)
+    // (feature state 'o': an occupation that begins or ends during a change eases in or out; 'w', 'h' and 'l': the
+    // wash's, the hatching's and the line's own opacities while one that goes on changes its shape, setOccupied)
     m.addSource('occ', { type: 'geojson', data: EMPTY });
     const occO = ['coalesce', ['feature-state', 'o'], 1];
-    m.addLayer({ id: 'occ-wash', type: 'fill', source: 'occ', paint: { 'fill-color': c.land, 'fill-opacity': ['*', 0.6, occO], 'fill-antialias': false } });
-    m.addLayer({ id: 'occ', type: 'fill', source: 'occ', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occO } });
-    m.addLayer({ id: 'occ-line', type: 'line', source: 'occ', filter: ['!=', ['get', 'a'], 1], paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': ['*', 0.8, occO] } });
+    const occW = ['coalesce', ['feature-state', 'w'], ['*', OCC_WASH, occO]];
+    const occH = ['coalesce', ['feature-state', 'h'], occO];
+    const occL = ['coalesce', ['feature-state', 'l'], ['*', OCC_LINE, occO]];
+    m.addLayer({ id: 'occ-wash', type: 'fill', source: 'occ', paint: { 'fill-color': c.land, 'fill-opacity': occW, 'fill-antialias': false } });
+    m.addLayer({ id: 'occ', type: 'fill', source: 'occ', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occH } });
+    m.addLayer({ id: 'occ-line', type: 'line', source: 'occ', filter: ['!=', ['get', 'a'], 1], paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': occL } });
     // the same three layers over a source that is empty but for a moment in _warmUp, and never seen (opacity 0 times
     // the same feature state): drawn once then, the GL programs of the hatching are ready before the first occupation
     // comes on in a change (four programs, compiled in that change's first frame otherwise)
     m.addSource('occwarm', { type: 'geojson', data: EMPTY });
-    const occ0 = ['*', 0, occO];
-    m.addLayer({ id: 'occwarm-wash', type: 'fill', source: 'occwarm', paint: { 'fill-color': c.land, 'fill-opacity': occ0, 'fill-antialias': false } });
-    m.addLayer({ id: 'occwarm', type: 'fill', source: 'occwarm', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occ0 } });
-    m.addLayer({ id: 'occwarm-line', type: 'line', source: 'occwarm', paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': occ0 } });
+    const occ0 = (x) => ['*', 0, x];
+    m.addLayer({ id: 'occwarm-wash', type: 'fill', source: 'occwarm', paint: { 'fill-color': c.land, 'fill-opacity': occ0(occW), 'fill-antialias': false } });
+    m.addLayer({ id: 'occwarm', type: 'fill', source: 'occwarm', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occ0(occH) } });
+    m.addLayer({ id: 'occwarm-line', type: 'line', source: 'occwarm', paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': occ0(occL) } });
 
     // the sea, above everything that is filled: one coastline for all sources
     m.addSource('sea', { type: 'geojson', data: EMPTY, tolerance: 0.02 });   // nearly unsimplified: the cells the sea is stored in must meet without gaps
@@ -1934,14 +1936,15 @@ export class HistoryMap extends EventTarget {
 
   /** Occupied territories: features with {by, c (occupier colour)}; drawn hatched. With `dur` (a change on
    *  screen, ms) an occupation that begins eases in and one that ends eases out over the change, instead of the
-   *  hatching standing over the old map from the change's first frame; one that goes on is left alone. The same
-   *  occupations as those drawn change nothing (this is called for every year played). */
+   *  hatching standing over the old map from the change's first frame; one that goes on is left alone, and one
+   *  that goes on with another shape (`l`, its row, the same) keeps its wash and hatching where both shapes lie.
+   *  The same occupations as those drawn change nothing (this is called for every year played). */
   setOccupied(features, { dur = 0 } = {}) {
     const m = this.map;
     const o = (this._occ ||= { ids: new Map(), feats: new Map(), next: 1, fade: null });
     const want = new Map();
     for (const f of features) {
-      let k = `${f.properties.by}|${f.properties.c}|${f.properties.a}|${this.dark ? 1 : 0}|${geomKey(f.geometry)}`;
+      let k = `${f.properties.by}|${f.properties.c}|${f.properties.a}|${this.dark ? 1 : 0}|${f.properties.l ?? ''}|${geomKey(f.geometry)}`;
       while (want.has(k)) k += '+';
       want.set(k, f);
     }
@@ -1965,10 +1968,19 @@ export class HistoryMap extends EventTarget {
       this._setData('occ', fc([...want.values()]));
       return;
     }
+    // an occupation that goes on with another shape (some are drawn with an outline of their own for each year:
+    // the occupied north of France, 1915 to 1918): its old and new shapes change places in step (occPair), where
+    // both lie the wash and the hatching stay as they are. Faded out and in one over the other, they thinned
+    // halfway and came back, every year. Others ease in or out on their own ('o').
+    const row = (k) => k.slice(0, k.lastIndexOf('|'));
+    const goneRows = new Set(gone.map(row)), freshRows = new Set(fresh.map(row));
+    const inIds = [], outIds = [], pairIn = [], pairOut = [];
+    for (const k of fresh) (goneRows.has(row(k)) ? pairIn : inIds).push(o.ids.get(k));
+    for (const k of gone) (freshRows.has(row(k)) ? pairOut : outIds).push(o.ids.get(k));
     // the new ones go in at 0 (a state set before the data is applied when its tiles come in; a new id never
     // stands for a feature still drawn, so nothing on screen changes until the fade moves it)
-    const inIds = fresh.map((k) => o.ids.get(k)), outIds = gone.map((k) => o.ids.get(k));
     for (const id of inIds) m.setFeatureState({ source: 'occ', id }, { o: 0 });
+    for (const id of pairIn) m.setFeatureState({ source: 'occ', id }, occPair(0).in);
     const old = o.feats;
     this._setData('occ', fc([...want.values(), ...gone.map((k) => old.get(k))]));
     for (const k of gone) o.ids.delete(k);
@@ -1977,7 +1989,7 @@ export class HistoryMap extends EventTarget {
     const a = dur * 0.1, w = Math.max(200, dur * 0.6);
     const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
     const q = (v) => Math.round(v * 32) / 32;
-    const fd = (o.fade = { t0: performance.now(), inIds, outIds, last: -1, raf: 0 });
+    const fd = (o.fade = { t0: performance.now(), inIds, outIds, pairIn, pairOut, last: -1, raf: 0 });
     wantFrames(a + w + 150);
     const tick = () => {
       if (o.fade !== fd) return;
@@ -1986,6 +1998,9 @@ export class HistoryMap extends EventTarget {
         fd.last = u;
         for (const id of inIds) m.setFeatureState({ source: 'occ', id }, { o: u });
         for (const id of outIds) m.setFeatureState({ source: 'occ', id }, { o: 1 - u });
+        const p = (pairIn.length || pairOut.length) && occPair(u);
+        if (p) for (const id of pairIn) m.setFeatureState({ source: 'occ', id }, p.in);
+        if (p) for (const id of pairOut) m.setFeatureState({ source: 'occ', id }, p.out);
       }
       if (u < 1) fd.raf = requestAnimationFrame(tick);
       else this._occSnap();
@@ -2000,7 +2015,9 @@ export class HistoryMap extends EventTarget {
     o.fade = null;
     cancelAnimationFrame(fd.raf);
     for (const id of fd.inIds) this.map.setFeatureState({ source: 'occ', id }, { o: 1 });
-    if (fd.outIds.length) this._setData('occ', { type: 'FeatureCollection', features: [...o.feats.values()] });
+    // (a shape that came in for another is then drawn as any other: by 'o', for when its occupation ends)
+    for (const id of fd.pairIn) for (const k of ['w', 'h', 'l']) this.map.removeFeatureState({ source: 'occ', id }, k);
+    if (fd.outIds.length || fd.pairOut.length) this._setData('occ', { type: 'FeatureCollection', features: [...o.feats.values()] });
   }
 
   setUS(fc) {
@@ -2020,6 +2037,7 @@ export class HistoryMap extends EventTarget {
     if (this._usFill === key) return;
     this._usFill = key;
     if (!color) {
+      this._usSnap();
       m.setPaintProperty('us-fill', 'fill-color', '#000');
       for (const l of ['us-old', 'us-vis']) { m.setPaintProperty(l, 'fill-opacity-transition', { duration: 0 }); m.setPaintProperty(l, 'fill-opacity', 0); }
       m.setPaintProperty('us-line', 'line-dasharray', [2, 1.5]);
@@ -2042,8 +2060,10 @@ export class HistoryMap extends EventTarget {
     m.setPaintProperty('us-line', 'line-dasharray', [1, 0]);
   }
 
-  /** Show US states/colonies valid on a date (yyyymmdd), or hide them (null). With `dur`, the fills of the new
-   *  date fade in over those of the old one (a territory organized or admitted grows in instead of popping). */
+  /** Show US states/colonies valid on a date (yyyymmdd), or hide them (null). With `dur` (a change on screen, ms)
+   *  the fills of the new date ease in over those of the old one in the middle of the change, and the lines and
+   *  names change halfway through: a territory organized or admitted grows in instead of popping. (An outline
+   *  used to ease in and out round the new ones as well, dark over the light fills: a border that blinked.) */
   setUSDate(d, selId = null, { dur = 0 } = {}) {
     const m = this.map;
     // a date on which the same states and territories are drawn as on the date shown changes nothing: the filters
@@ -2052,34 +2072,60 @@ export class HistoryMap extends EventTarget {
     const look = `${selId}|${filled}|${!!this._usFlagHide}`;
     if (d != null && this.usDate != null && this._usFC && look === this._usLook && sameStep(this._usSteps ||= dateSteps(this._usFC), d, this.usDate)) { this.usDate = d; return; }
     this._usLook = look;
-    const at = (x) => (x == null ? NONE : ['all', ['<=', ['get', 's'], x], ['>=', ['get', 'e'], x]]);
-    const f = at(d);
-    const vis = (x) => (x == null ? NONE : ['all', at(x), ['!=', ['get', 't'], 'Other']]);
-    const prev = this.usDate;
-    for (const l of ['us-fill', 'us-line', 'us-label']) m.setFilter(l, f, NV);
-    const op = (l, v, du = 0, delay = 0) => { m.setPaintProperty(l, 'fill-opacity-transition', { duration: du, delay }); m.setPaintProperty(l, 'fill-opacity', v); };
-    clearTimeout(this._usT);
-    // the new date at once; states and territories that are new on it get an outline that eases in and out
-    m.setFilter('us-vis', vis(d), NV);
-    m.setFilter('us-old', NONE, NV);
-    op('us-vis', filled && !this._usFlagHide ? 1 : 0);
-    if (dur && prev != null && d != null && prev !== d && filled && !reduceMotion() && this._usFC) {
-      const was = new Set(this._usFC.features.filter((f) => f.properties.s <= prev && f.properties.e >= prev && f.properties.t !== 'Other').map((f) => f.properties.id + '|' + f.properties.t));
-      const fresh = this._usFC.features.filter((f) => f.properties.s <= d && f.properties.e >= d && f.properties.t !== 'Other' && !was.has(f.properties.id + '|' + f.properties.t)).map((f) => f.properties.id);
-      if (fresh.length && fresh.length < 40) {
-        // a thin outline that eases in and out (no blinking)
-        const t = Math.max(120, Math.min(350, dur * 0.4));
-        m.setFilter('us-flash', ['all', at(d), ['in', ['get', 'id'], ['literal', fresh]]], NV);
-        m.setPaintProperty('us-flash', 'line-opacity-transition', { duration: t });
-        m.setPaintProperty('us-flash', 'line-opacity', 0.75);
-        this._usT = setTimeout(() => {
-          m.setPaintProperty('us-flash', 'line-opacity-transition', { duration: t * 1.4 });
-          m.setPaintProperty('us-flash', 'line-opacity', 0);
-        }, t);
-      }
-    } else { m.setPaintProperty('us-flash', 'line-opacity-transition', { duration: 0 }); m.setPaintProperty('us-flash', 'line-opacity', 0); }
-    m.setFilter('us-sel', d == null || !selId ? NONE : ['all', f, ['==', ['get', 'id'], selId]], NV);
+    this._usSnap();   // (a fade still running ends at once: the date it brought in drawn whole)
+    const prev = this.usDate, on = filled && !this._usFlagHide;
+    // us-old is filtered to the date shown once each change is over, unseen, and is drawn only while a fade runs:
+    // then it holds that date while the new one eases in over it. It must have been cut for it by then: a layer
+    // whose filter has changed draws its old tiles until MapLibre has cut them again, and brought in before, it
+    // would show an older date for a few frames. Otherwise the new date comes in at once.
+    const old = this._usOld;
+    const ready = old?.d === prev && old.drawn && m.isSourceLoaded('us');
+    m.setFilter('us-vis', usVis(d), NV);
+    if (!(on && dur > 0 && prev != null && d != null && prev !== d && ready && !reduceMotion())) {
+      usOp(m, 'us-vis', on ? 1 : 0);
+      this._usLines(d, selId);
+      this._usOldTo(d);
+      this.usDate = d;
+      return;
+    }
+    // (us-vis draws its old tiles, the date before, until it is cut again: as us-old does, so nothing changes)
+    usOp(m, 'us-old', 1);
+    usOp(m, 'us-vis', 0);
+    const t0 = dur * 0.15, w = dur * 0.5;
+    const fd = (this._usFade = { d, selId, lines: false, raf: 0, mid: 0, end: 0 });
+    // (set again in the next frame: a transition starts from the value last drawn)
+    fd.raf = requestAnimationFrame(() => { if (this._usFade === fd) usOp(m, 'us-vis', 1, w, t0); });
+    fd.mid = setTimeout(() => { fd.lines = true; this._usLines(d, selId); }, t0 + w / 2);
+    fd.end = setTimeout(() => this._usSnap(), t0 + w + 40);
+    wantFrames(t0 + w + 100);
     this.usDate = d;
+  }
+
+  /** The US layers but the fills (the click target, the lines, the names, a selected state's outline) on date d. */
+  _usLines(d, selId) {
+    const m = this.map, f = usAt(d);
+    for (const l of ['us-fill', 'us-line', 'us-label']) m.setFilter(l, f, NV);
+    m.setFilter('us-sel', d == null || !selId ? NONE : ['all', f, ['==', ['get', 'id'], selId]], NV);
+  }
+
+  /** us-old to date d, unseen (setUSDate); `drawn` once a frame has been drawn since, when its tiles are being cut. */
+  _usOldTo(d) {
+    usOp(this.map, 'us-old', 0);
+    if (this._usOld?.d === d) return;
+    this.map.setFilter('us-old', usVis(d), NV);
+    const rec = (this._usOld = { d, drawn: false });
+    this.map.once('render', () => { rec.drawn = true; });
+  }
+
+  /** The US fills' fade (setUSDate) ends at once: the new date drawn whole, its lines in, us-old put away. */
+  _usSnap() {
+    const fd = this._usFade;
+    if (!fd) return;
+    this._usFade = null;
+    cancelAnimationFrame(fd.raf); clearTimeout(fd.mid); clearTimeout(fd.end);
+    usOp(this.map, 'us-vis', 1);
+    if (!fd.lines) this._usLines(fd.d, fd.selId);
+    this._usOldTo(fd.d);
   }
 
   /** Colonial counties on a date (yyyymmdd), coloured by colony; null hides them. */
@@ -2241,6 +2287,27 @@ function dateSteps(fc) {
 }
 const stepOf = (steps, d) => { let lo = 0, hi = steps.length; while (lo < hi) { const mid = (lo + hi) >> 1; if (steps[mid] <= d) lo = mid + 1; else hi = mid; } return lo; };
 const sameStep = (steps, a, b) => stepOf(steps, a) === stepOf(steps, b);
+
+// the US features on a date (yyyymmdd; null: none), and those of them filled (not 'Other')
+const usAt = (x) => (x == null ? NONE : ['all', ['<=', ['get', 's'], x], ['>=', ['get', 'e'], x]]);
+const usVis = (x) => (x == null ? NONE : ['all', usAt(x), ['!=', ['get', 't'], 'Other']]);
+const usOp = (m, l, v, duration = 0, delay = 0) => { m.setPaintProperty(l, 'fill-opacity-transition', { duration, delay }); m.setPaintProperty(l, 'fill-opacity', v); };
+
+// an occupation's wash (OCC_WASH of the land colour over the state's) and line (OCC_LINE)
+const OCC_WASH = 0.6, OCC_LINE = 0.8;
+/** The opacities of an occupation's old and new shapes at u (0 to 1) of their change (setOccupied). Drawn over each
+ *  other at opacities a and b, the same colour covers 1 - (1 - a)(1 - b). The wash keeps its full value there all
+ *  the way: the new shape's rises evenly, the old one's is whatever makes up the rest. The hatching's lines have
+ *  soft edges, which no two opacities keep as they are: the two shapes' cross at 0.71 each, where the middle of a
+ *  line loses 8 % and its edges gain about as much (faded across each other evenly, the middle lost a quarter);
+ *  the dashed line, whose dashes need not meet, the same. Where only one shape lies, it eases in or out. */
+function occPair(u) {
+  const w = OCC_WASH * u, i = Math.min(1, Math.SQRT2 * u), o = Math.min(1, Math.SQRT2 * (1 - u));
+  return {
+    in: { w, h: i, l: OCC_LINE * i },
+    out: { w: Math.max(0, 1 - (1 - OCC_WASH) / (1 - w)), h: o, l: OCC_LINE * o },
+  };
+}
 const GK = new WeakMap();
 /** A cheap fingerprint of an outline (point count and coordinate sums), cached per geometry object. */
 function gk(g) {

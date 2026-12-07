@@ -297,6 +297,31 @@ territories, and the one-pixel edge of a border, where the changing land is draw
 test plays -331 to -326 and 1718 to 1721 slowly and reads the colour in every frame at points of both kinds: with
 the code before this round they took the wrong colour in 49 frames, now in none.
 
+**Round 31: no outline blinking round new US states; occupations keep their hatching.** From 1783 to 1912 the US
+states and territories are filled by status over the map: states in the US colour, organized territories lighter,
+unorganized territory lightest. When a territory was organized or a state admitted, the new fills came in at once
+as the change began, and an outline in the dark US line colour eased in round the new ones and out again within
+half a second: a border that blinked, dark over the light fills (playing from 1790 and from 1800, the colour flicks
+left in the US). That outline is gone. The new date's fills now ease in over the old date's in the middle of the
+change, and the dashed lines and names change halfway through (`js/map.js` `setUSDate()`). The old date is held
+meanwhile by a second fill layer, filtered to it once the change before was over; a layer whose filter has just
+changed draws its old tiles until MapLibre has cut new ones, so when that layer is not ready yet, the new date
+comes in at once, as before, rather than show an older one. Some occupations are drawn with an outline of their own
+for each year: the occupied north of France and the occupied west of Russia from 1915 to 1918, the occupied zone of
+France from 1940 to 1944, the occupied parts of China from 1938 to 1945. Each year the old outline's wash and
+hatching faded out as the new one's faded in, so where both lay they thinned halfway and came back. The two now
+change places in step (`setOccupied()`, `occPair()`). Where both lie, the wash keeps its full value all the way:
+drawn over each other at opacities a and b, the same colour covers 1 - (1 - a)(1 - b), and the old shape's opacity
+makes up what the new one's lacks. The hatching's lines have soft edges, which no pair of opacities keeps exactly,
+so the two hatchings cross at 0.71 each: the middle of a line loses 8 % and its edges gain about as much. Faded
+evenly, the middle lost a quarter. Playing the same ten eras, colours that changed, went back and changed again
+went from 30 to 24, and colours that changed and went back from 106 to 79, most of it in the US (from 1790, 18 to
+2; from 1800 at speed 20, 22 to 12). Two tests check this. Played slowly from 1802 to 1803, the borders of Ohio and
+the Louisiana Purchase never get darker than before and after, and Ohio's tint eases from the territory's to the
+state's: with the code before this round those borders darkened by up to 31 and the tint jumped. From 1917 to 1918,
+where both years' outlines of an occupation lie, the colour moves by at most 5 (the test allows 8). Before this
+round it moved by 16 to 18.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
