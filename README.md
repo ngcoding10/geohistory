@@ -82,7 +82,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (241 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (242 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -209,6 +209,12 @@ that year was skipped as the same map: Poland and Lithuania stayed "Poland and L
 1569 until Cliopatria's next map, of 1572. The signature now includes the names and the flags after them. (An empire
 with a single drawn member shows that member's own name, the map row's, by design: the Habsburg Monarchy is named so
 on the map of 1803 also in 1804.)
+
+**Round 23: Play never steps back.** The time a frame is given (`requestAnimationFrame`) is when the frame began, which
+can be a little before the press of Play, and the play clock counted from the press: its first frame moved the clock
+back, and for that frame (a fifth of a second in the slow test browser) the map showed the year before the one
+played from, with that year's badge, battles and occupations, then the year again. The clock now never goes back
+(`js/travel.js` `_startClock()`); a test watches every year shown while playing from 1989.
 
 ## Colours and flags
 

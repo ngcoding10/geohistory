@@ -568,11 +568,19 @@ async function waitEvents(page) {
     await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc, null, { timeout: 60000 });
     await page.evaluate(() => { window.__geo.travel.full = true; });
     await page.selectOption('#speedSel', '5');
+    // every year shown while playing, in order
+    await page.evaluate(() => {
+      const s = window.__geo.state; let v = s.year; window.__seenYears = [];
+      Object.defineProperty(s, 'year', { get: () => v, set: (x) => { if (x !== v) window.__seenYears.push(x); v = x; }, configurable: true });
+    });
     await page.click('#playBtn');
     await page.waitForFunction(() => window.__geo.state.year >= 1992, null, { timeout: 120000 });
     ok((await page.getAttribute('#playBtn', 'aria-pressed')) === 'true', 'play runs (the button shows pause)');
     await page.click('#playBtn');
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 60000 });
+    const seenY = await page.evaluate(() => window.__seenYears.slice());
+    ok(seenY.length >= 3 && seenY.every((y, i) => y > 1989 && (i === 0 || y >= seenY[i - 1])),
+      `playing from 1989 the year only moves forward (${seenY.slice(0, 8).join(', ')}); a frame's time from before the press of Play used to show 1988 for a moment`);
     const paused = await page.evaluate(() => ({ y: window.__geo.state.year, snap: window.__geo.state.snap?.y, key: window.__geo.state.snapDoc?.year }));
     await waitH1(page, `The world in ${paused.y}`);
     ok(paused.y >= 1992 && paused.snap === paused.y, `pause rests on a year with its own map (${paused.y}, map ${paused.snap})`);

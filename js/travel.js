@@ -82,7 +82,9 @@ export class Travel {
     let last = performance.now();
     const tick = (t) => {
       if (this.mode !== 'play') return;
-      const dt = Math.min(0.25, (t - last) / 1000);
+      // (a frame's time is when the frame began, which can be before the press of Play: never a step back, which
+      // showed the year before the one played from, its battles and badge, for a fifth of a second)
+      const dt = Math.max(0, Math.min(0.25, (t - last) / 1000));
       last = t;
       const nxt = this._nextStop();
       const limit = nxt != null ? astro(nxt) - 0.0005 : astro(MAX_YEAR) + 0.9;
