@@ -2331,5 +2331,519 @@
    "result": "4 claims re-checked against UN News, 'In Haiti, UN staff remember their fallen colleagues' (28 January 2010; not used for writing): the magnitude of 7.0; the earthquake in January 2010; the death of the head of MINUSTAH, Hédi Annabi; Léogâne lying just west of Port-au-Prince. 0 errors. A further UN News report, of the memorial of 9 March 2010, put the UN's dead at 101 against the 102 of UN News in 2020; the entry now gives both.",
    "errors": 0
   }
+ },
+ "Q98073118": {
+  "title": "The Beirut port explosion",
+  "y": 2020,
+  "place": "Port of Beirut, Lebanon",
+  "paras": [
+   "On 4 August 2020 one of the largest non-nuclear explosions in history pulverised the port of Beirut and damaged more than half of the Lebanese capital. According to Human Rights Watch (HRW), it killed 218 people, among them nationals of more than a dozen countries, and wounded 7,000, at least 150 of whom were left with a physical disability; it damaged 77,000 apartments and displaced more than 300,000 people. A fire had broken out that afternoon in hangar 12 of the port, where ammonium nitrate - a chemical used as fertiliser but also to make explosives - had been stored for nearly six years; the firefighters sent to put it out had not been told what the hangar contained. In HRW's account, based on video footage, a new, intense heat source appeared at 6:07 p.m. and the massive detonation followed at 6:08 p.m.",
+   "The ammonium nitrate, 2,750 tonnes according to the ship's papers, had come into the port in November 2013 aboard the Moldovan-flagged Rhosus, whose documents named Mozambique as its destination - a claim HRW's evidence called into question. It was brought ashore in 2014 - into hangar 12 on 23 and 24 October, according to HRW - and kept there alongside flammable or explosive materials, in a poorly secured and ventilated building in the middle of a densely populated area, despite repeated warnings by customs officials. According to HRW, a State Security report warning of the danger reached President Michel Aoun and Prime Minister Hassan Diab in July 2020. How much of it was still in the hangar when it exploded is disputed: some experts estimate only 700 to 1,000 tonnes, and Diab told HRW that according to an FBI report only 500 tonnes exploded, while two experts consulted by The New York Times calculated that most or all of it had remained there and detonated. What started the fire has not been established; one theory investigated by the judge in charge is that sparks from welding work done on the hangar that afternoon set it off.",
+   "Diab announced his government's resignation on 10 August. A Rapid Damage and Needs Assessment by the World Bank, the United Nations and the European Union put the damage to physical assets at US$3.8-4.6 billion and the losses in economic activity at US$2.9-3.5 billion, with housing, transport and cultural heritage the worst-hit sectors; Wikipedia puts the likely cost above US$15 billion. The judge first appointed to investigate the blast, Fadi Sawan, charged Diab and three former ministers with criminal negligence in December 2020, but in February 2021, according to HRW, the Court of Cassation removed him from the case on a complaint by two of the former ministers, and his successor, Tarek Bitar, came up against the same immunities. A year after the explosion HRW concluded that the evidence implicated senior officials and called on the UN Human Rights Council to mandate an international investigation. Wikipedia reports that the stalled domestic investigation resumed in January 2025, after Nawaf Salam was nominated prime minister."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/2020_Beirut_explosion",
+    "title": "2020 Beirut explosion (rev 1388869080)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     11,
+     13,
+     14,
+     15,
+     17,
+     18,
+     20
+    ]
+   },
+   {
+    "url": "https://www.hrw.org/report/2021/08/03/they-killed-us-inside/investigation-august-4-beirut-blast",
+    "title": "\"They Killed Us from the Inside\": An Investigation into the August 4 Beirut Blast (3 August 2021)",
+    "publisher": "Human Rights Watch",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     19,
+     20,
+     21
+    ]
+   },
+   {
+    "url": "https://www.worldbank.org/en/news/press-release/2020/08/30/beirut-explosion-decisive-action-and-change-needed-to-reform-and-rebuild-a-better-lebanon",
+    "title": "Beirut Explosion: Decisive Action and Change Needed to Reform and Rebuild a Better Lebanon (press release, 31 August 2020)",
+    "publisher": "World Bank",
+    "accessed": "2026-12-05",
+    "supports": [
+     16,
+     17
+    ]
+   }
+  ],
+  "claims": [
+   "On 4 August 2020 one of the largest non-nuclear explosions in history pulverised the port of Beirut and damaged over half the city (HRW); among the most powerful non-nuclear explosions ever recorded; the damage affected over half of Beirut (Wikipedia).",
+   "The explosion killed 218 people, including nationals of Lebanon, Syria, Egypt, Ethiopia, Bangladesh, the Philippines, Pakistan, Palestine, the Netherlands, Canada, Germany, France, Australia and the United States (HRW); 218 deaths (Wikipedia).",
+   "It wounded 7,000 people, at least 150 of whom acquired a physical disability, damaged 77,000 apartments and displaced over 300,000 people (HRW); 7,000 injuries, approximately 300,000 displaced people, at least 150 people left permanently disabled (Wikipedia; the 77,000 apartments are attributed to HRW in the text).",
+   "The ammonium nitrate, a fertiliser compound that can also be used to manufacture explosives, had been stored in hangar 12 for nearly six years (HRW); the cargo was placed in Warehouse 12 in 2014 and remained there for the next six years (Wikipedia).",
+   "A fire broke out in hangar 12 on the day of the explosion; the firefighters sent to it were not told about the ammonium nitrate (HRW); a fire broke out in Warehouse 12 around 17:45 local time and a team of nine firefighters and one paramedic was dispatched (Wikipedia).",
+   "Video analysis cited by HRW shows a new intense heat source at 6:07 p.m. and a massive detonation at 6:08 p.m. (HRW, attributed); Wikipedia: initial explosion at about 18:07 local time, the second 33 to 35 seconds later, infobox time 18:08:18 (description stated in disagree).",
+   "The ammonium nitrate entered Beirut's port on the Moldovan-flagged ship Rhosus in November 2013; the Rhosus arrived carrying 2,750 tonnes (HRW); the Moldovan-flagged MV Rhosus, carrying 2,750 tonnes of ammonium nitrate, made port in Beirut on 21 November 2013 (Wikipedia).",
+   "The Rhosus's shipping documents stated that the cargo was bound for Mozambique; HRW says the evidence raises questions about this (attributed); the Rhosus set sail from Batumi, Georgia, for Beira, Mozambique, and the shipment had been ordered for mining in Mozambique (Wikipedia).",
+   "The cargo was offloaded into hangar 12 on 23 and 24 October 2014 (HRW, the days attributed in the text); by order of the judge, Rhosus's cargo was brought ashore in 2014 and placed in Warehouse 12 (Wikipedia).",
+   "It was stored alongside flammable or explosive materials in a poorly secured and ventilated hangar in the middle of a densely populated commercial and residential area (HRW).",
+   "Customs officials repeatedly warned of the danger (HRW: Joseph Skaf, Nehme Brax and at least six letters by customs directors); customs officials sent letters to judges on 27 June and 5 December 2014, 6 May 2015, 20 May and 13 October 2016 and 27 October 2017 (Wikipedia).",
+   "A State Security report of 20 July 2020 warning of the danger was sent to the president and the prime minister; Aoun confirmed receiving it on 21 July and Diab on 22 July (HRW, attributed in the text).",
+   "Some experts estimated that only 700-1,000 tons remained in the hangar at the time of the explosion; Diab told HRW on 8 June 2021 that according to the FBI report only 500 tons exploded; two experts who spoke to the New York Times said that by their calculations most or all of the ammonium nitrate remained in the hangar and detonated (HRW, attributed); Wikipedia gives the same three estimates: 700 to 1,000 tonnes remaining according to some experts, about 500 tonnes according to the FBI, a figure later cited by Diab, and most or all exploding according to two experts.",
+   "The judge is investigating several theories, including that welding sparks caused the fire in hangar 12; welding was reportedly done on the hangar's doors at around 4 p.m. on 4 August; the FBI reportedly reached no firm conclusion on the cause (HRW); LBCI reported, citing attendees of a Higher Defence Council briefing, that the fire was ignited by workers welding a door at a warehouse (Wikipedia).",
+   "The prime minister resigned on 10 August 2020 (HRW); Prime Minister Hassan Diab and his cabinet resigned on 10 August 2020 (Wikipedia, lead and body).",
+   "The World Bank Group, with the UN and the EU, carried out a Rapid Damage and Needs Assessment (World Bank, 31 August 2020).",
+   "Preliminary estimates: US$3.8-4.6 billion in damage to physical stock and US$2.9-3.5 billion in losses; the most severely affected sectors are housing, transport, and tangible and intangible cultural assets (World Bank); Wikipedia: the likely cost above US$15 billion and insured losses around US$3 billion (attributed in the text; stated in disagree).",
+   "Judge Fadi Sawan, named judicial investigator on 13 August 2020, charged Caretaker Prime Minister Hassan Diab and former ministers Ghazi Zeaiter, Ali Hassan Khalil and Youssef Fenianos with criminal negligence in December 2020 (HRW: 10 December); in December 2020 outgoing Prime Minister Diab and three former ministers, Ali Hassan Khalil, Ghazi Zeitar and Youssef Fenianos, were charged with negligence, Sawan being responsible for the investigation (Wikipedia).",
+   "In February 2021 the Court of Cassation removed Sawan after a complaint by two of the former ministers who are also members of parliament (HRW, attributed in the text).",
+   "His replacement, Judge Tarek Bitar, faced the same limitations, including immunities (HRW); Bitar led the investigation in October 2021, and in 2022 parliamentary immunity and complaints by two MPs and former ministers, Khalil and Zaiter, continued to prevent progress; on 16 January 2025 the investigation was resumed following the nomination of Nawaf Salam as prime minister (Wikipedia; attributed in the text, month only).",
+   "HRW (August 2021) found that the evidence implicated senior Lebanese officials and called on the UN Human Rights Council to mandate an investigation (HRW)."
+  ],
+  "disagree": "Amount of ammonium nitrate that exploded, as reported by Human Rights Watch and in the same terms by Wikipedia: 2,750 tonnes were unloaded (2,750.4 tonnes in the bill of lading, according to HRW); some experts estimate that 700-1,000 tonnes remained; Hassan Diab cites an FBI report for only 500 tonnes (about 500 tonnes in Wikipedia); two experts calculated that most or all of it remained and detonated. Cost: US$3.8-4.6 billion in damage to physical assets and US$2.9-3.5 billion in losses in the assessment by the World Bank, the UN and the EU (August 2020), against a likely cost above US$15 billion, with insured losses of around US$3 billion, in Wikipedia. Sequence of the blast: HRW's video analysis shows a new, intense heat source at 6:07 p.m. and the massive detonation at 6:08 p.m.; Wikipedia describes an initial explosion at about 18:07, likely triggered by fireworks stored in the warehouse, and a far more substantial second explosion 33 to 35 seconds later.",
+  "checked": {
+   "by": "https://www.hrw.org/video-photos/interactive/2021/08/02/lebanon-evidence-implicates-officials-beirut-blast-targeted",
+   "result": "9 claims re-checked against Human Rights Watch's news feature 'Lebanon: Evidence Implicates Officials in Beirut Blast' (3 August 2021; not used for writing): the date of the explosion; its place among the largest non-nuclear explosions, pulverising the port and damaging over half the city; the toll of 218 dead and 7,000 wounded, at least 150 of them left with a physical disability, 77,000 apartments damaged and more than 300,000 people displaced; the storage for nearly six years alongside flammable or explosive materials in a poorly secured and ventilated hangar in a densely populated area; the unloading into hangar 12 on 23-24 October 2014; the doubt over Mozambique as the destination; the State Security report of 20 July 2020 to the president and the prime minister; the World Bank's damage estimate of US$3.8-4.6 billion; the call on the UN Human Rights Council. 0 errors. The feature quotes the State Security report as warning of '2700 tons', the full report as warning of 'the 2,750 tonnes'.",
+   "errors": 0
+  }
+ },
+ "Q127421251": {
+  "title": "Attempted assassination of Donald Trump at Butler",
+  "y": 2024,
+  "place": "Butler Farm Show grounds, Butler County, Pennsylvania",
+  "paras": [
+   "On 13 July 2024 the former president Donald Trump, campaigning to return to the White House, held a rally at the Butler Farm Show grounds in Butler, Pennsylvania. Just outside the secure perimeter stood the buildings of American Glass Research (AGR), which the House of Representatives' task force later called a recognised high-risk area immediately adjacent to the venue; local police snipers were posted inside them. Thomas Crooks, a 20-year-old man from Bethel Park, Pennsylvania, flew a drone over the site that afternoon. In the task force's timeline, three local law-enforcement officers independently noticed him behaving suspiciously at about 5 p.m.; at about 5:10 p.m. a sniper saw him with a rangefinder, looking towards the stage; at 5:38 p.m. a sniper sent photographs of him to a group of local snipers; from about 5:45 p.m. word of the suspicious man reached Secret Service personnel; and at about 6:05 p.m. Crooks climbed onto the roof of an AGR building. Wikipedia's timeline differs on several of these times. From that roof, less than 200 yards from where Trump was speaking according to the Senate homeland security committee's interim report, Crooks fired eight rounds from an AR-15 semi-automatic rifle at 6:11 p.m.",
+   "A bullet grazed Trump's right ear; he dropped to the stage, and Secret Service agents rushed to cover him. Crooks's bullets also struck three spectators: Corey Comperatore was killed, and David Dutch and James Copenhaver were gravely wounded; Copenhaver died in September 2026 of complications from his wounds, Wikipedia reports, citing Pennsylvania's attorney general. An officer of the Butler County Emergency Services Unit and a Secret Service counter-sniper returned fire, and the counter-sniper's shot killed Crooks. Before agents led him off the stage, Trump raised his fist towards the crowd with the words 'Fight! Fight! Fight!'",
+   "On 24 July 2024 the House of Representatives unanimously set up a bipartisan Task Force on the Attempted Assassination of Donald J. Trump. Its final report, adopted unanimously in December 2024 after, among other things, 46 transcribed witness interviews, found significant failures in the planning, execution and leadership of the Secret Service and its law-enforcement partners - foremost the failure to secure the AGR complex - and made 37 recommendations; it also examined a second attempt on Trump's life, at his golf club in West Palm Beach, Florida, on 15 September 2024. A bipartisan interim report of the Senate's homeland security committee, in September 2024, called the Secret Service's failures foreseeable, preventable and directly related to the events of the day. Its final report, released in July 2025 by the committee's chairman, Rand Paul, described 'a disturbing pattern of communication failures and negligence', found that the gunman had evaded detection by the Secret Service for nearly 45 minutes, and noted that no one had been fired and only six people had been disciplined."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Attempted_assassination_of_Donald_Trump_in_Pennsylvania",
+    "title": "Attempted assassination of Donald Trump in Pennsylvania (rev 1388019732)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     21
+    ]
+   },
+   {
+    "url": "https://fallon.house.gov/uploadedfiles/tf.finalreport.pdf",
+    "title": "Final Report of Findings and Recommendations (Task Force on the Attempted Assassination of Donald J. Trump, December 2024)",
+    "publisher": "U.S. House of Representatives",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "url": "https://kelly.house.gov/media/press-releases/final-report-task-force-concludes-its-investigation-releases-report-text",
+    "title": "FINAL REPORT: Task Force Concludes its Investigation, Releases Report Text on Findings and Policy Recommendations (11 December 2024)",
+    "publisher": "Office of Representative Mike Kelly, U.S. House of Representatives",
+    "accessed": "2026-12-05",
+    "supports": [
+     15,
+     16,
+     17
+    ]
+   },
+   {
+    "url": "https://www.hsgac.senate.gov/wp-content/uploads/USSS-HSGAC-Interim-Report-Executive-Summary.pdf",
+    "title": "Examination of U.S. Secret Service Planning and Security Failures Related to the July 13, 2024 Assassination Attempt (bipartisan interim staff report, September 2024)",
+    "publisher": "U.S. Senate Committee on Homeland Security and Governmental Affairs",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     4,
+     6,
+     7,
+     9,
+     10,
+     18,
+     19
+    ]
+   },
+   {
+    "url": "https://www.hsgac.senate.gov/wp-content/uploads/USSS-Chairman-Report-Final-July-20254.pdf",
+    "title": "Chairman's report on the Secret Service failures at Butler, Pennsylvania (July 2025)",
+    "publisher": "U.S. Senate Committee on Homeland Security and Governmental Affairs",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     7,
+     10,
+     12,
+     20,
+     21
+    ]
+   }
+  ],
+  "claims": [
+   "On 13 July 2024 Trump held a campaign rally at the Butler Farm Show grounds in Butler, Pennsylvania (task force; Senate interim and chairman's reports; Wikipedia).",
+   "The American Glass Research (AGR) grounds and building complex were a recognised high-risk area immediately adjacent to the venue, whose security failure the task force puts foremost (task force); snipers were stationed inside the AGR complex (task force); the building housed three police snipers tasked with covering the rally (Wikipedia).",
+   "Thomas Crooks was a 20-year-old man from Bethel Park, Pennsylvania (Senate chairman's report; task force: family home in Bethel Park); the FBI identified the shooter as 20-year-old Thomas Matthew Crooks of Bethel Park, Pennsylvania (Wikipedia).",
+   "At about 3:50 p.m. Crooks flew a drone over the site for 11 minutes (task force); he was able to fly a drone 200 yards from the site (Senate interim report); around 3:50 p.m. Crooks flew a drone for about 11 minutes (Wikipedia).",
+   "Three local law-enforcement (LLE) officers first noticed Crooks at approximately 5:00 p.m., independently, as suspicious (task force, attributed in the text; Wikipedia's earlier sighting at 4:26 p.m. is stated in disagree).",
+   "At approximately 5:10 p.m. a Beaver County ESU sniper saw Crooks with a rangefinder (task force, attributed in the text; a sniper's message: 'I did see him with a rangefinder looking towards stage'; Wikipedia's 5:14 p.m. is stated in disagree); he used a rangefinder less than an hour before Trump began speaking (Senate interim report).",
+   "At 5:38 p.m. a Beaver ESU sniper sent a text message with photographs of Crooks to a group of local snipers (task force; Wikipedia: at 5:38 p.m. photographs showing Crooks using a rangefinder were shared among Beaver County ESU members); from 5:38 to 5:51 p.m. a series of calls and messages about Crooks reached the Secret Service, and starting at approximately 5:45 p.m. USSS personnel began learning of the suspicious person (task force); the report was relayed to the USSS Security Room at approximately 5:44 pm and to the USSS Counter Sniper Team Leader at 5:45 pm (Senate interim report); the USSS Security Room agent first learned of the suspicious individual at 5:45 p.m., 25 minutes before the shooting (Senate chairman's report).",
+   "Crooks climbed to the roof via A/C units at approximately 6:05 p.m. (task force, attributed in the text); Crooks scaled an air-conditioning unit to reach the roof of the AGR complex (Wikipedia, at 6:06 p.m. - stated in disagree).",
+   "The AGR building roof was less than 200 yards from where Trump was speaking (Senate interim report, attributed in the text); his firing position was between 400 and 450 feet north of the venue stage (Wikipedia).",
+   "At 6:11 p.m. Crooks fired eight rounds (task force; Senate interim report, which names an AR-15 semiautomatic rifle; Senate chairman's report: eight shots at approximately 6:11 p.m.); starting at 6:11:33 p.m. Crooks fired eight shots, with an AR-15-style rifle (Wikipedia).",
+   "Trump felt a bullet graze his right ear, dropped to the stage and took cover; Secret Service agents rushed the stage to cover him (task force); the shots grazed Trump's right ear, and he dropped behind his lectern for cover as agents moved to surround him (Wikipedia).",
+   "The bullets struck attendees Corey Comperatore, who died, and David Dutch and James Copenhaver, gravely wounded (task force; Senate chairman's report: Comperatore killed, three others injured including Trump); Crooks struck three rallygoers, killing Corey Comperatore; two men aged 57 and 74 were critically injured; the 74-year-old, Jim Copenhaver, died on 23 September 2026 of complications from his wounds, according to Pennsylvania attorney general Dave Sunday (Wikipedia; month only in the text, attributed).",
+   "A Secret Service counter-sniper and a Butler County Emergency Services Unit operator returned fire; the USSS counter-sniper fired the shot that killed Crooks (task force); a member of Butler County's Emergency Services Unit fired a shot that hit Crooks's rifle stock, and a Secret Service countersniper fatally shot Crooks (Wikipedia).",
+   "Trump raised his fist and addressed the crowd, yelling 'Fight! Fight! Fight!' (task force); Trump raised his fist, pumped it at the crowd and mouthed the words 'Fight! Fight! Fight!' as agents escorted him offstage (Wikipedia; the text gives neither 'yelling' nor 'mouthed').",
+   "On 24 July 2024 the House unanimously passed H.Res. 1367 creating the bipartisan Task Force on the Attempted Assassination of Donald J. Trump (task force report; Kelly press release).",
+   "The final report text was unanimously approved by the task force on 5 December and released on 11 December 2024 (Kelly press release; the text gives December 2024; Wikipedia dates the release to 5 December - stated in disagree); the task force conducted 46 transcribed interviews (Kelly press release; task force report: 'Forty-six transcribed witness interviews').",
+   "The report highlights significant failures in the planning, execution and leadership of the Secret Service and its law enforcement partners and proposes 37 recommendations; its findings include West Palm Beach, Florida (Kelly press release); the report's numbered recommendations run to 37, the failure to secure the AGR complex coming first, and it has a section 'West Palm Beach, FL: Findings and Recommendations' (task force report).",
+   "On 15 September 2024 a suspect was taken into custody in West Palm Beach after being identified hiding near the Trump International Golf Club with a rifle; the FBI investigated it as an apparent assassination attempt (Senate interim report); on 15 September 2024 a Secret Service agent scouting ahead of Trump at Trump International Golf Club in West Palm Beach discovered a second would-be assassin lying in wait (task force report).",
+   "The Senate committee's bipartisan interim report found that USSS failures for the Butler rally were foreseeable, preventable, and directly related to the events resulting in the assassination attempt (Senate interim report).",
+   "Senator Rand Paul, chairman of the Senate Homeland Security and Governmental Affairs Committee, released the final report (July 2025); a preliminary report was issued in September 2024 (Senate chairman's report).",
+   "The report reveals 'a disturbing pattern of communication failures and negligence'; the gunman evaded detection by the Secret Service for nearly 45 minutes; not a single person was fired and only six individuals faced disciplinary action (Senate chairman's report, attributed); on 10 July 2025 six Secret Service agents received short-term suspensions (Wikipedia)."
+  ],
+  "disagree": "Timeline (the text gives the task force's): first suspicion at about 5 p.m., when three local law-enforcement officers independently noticed Crooks (task force), or at 4:26 p.m., when a local countersniper ending his shift spotted him near the AGR warehouse and texted his colleagues (Wikipedia, which cites The New York Times as saying these messages suggest police suspicion more than 90 minutes before the shooting); the rangefinder seen at about 5:10 p.m. (task force) or Crooks photographed with a rangefinder at 5:14 p.m. (Wikipedia); the Secret Service learning of the suspicious man from about 5:45 p.m. (task force; Senate chairman's report), at about 5:44 p.m. in its Security Room and at 5:45 p.m. by its counter-sniper team leader (Senate interim report), or, in Wikipedia's timeline, when a state police officer forwarded Crooks's photograph to his Secret Service counterparts at 5:51 p.m., the Secret Service notifying its counter-sniper team at 5:52 p.m.; Crooks reaching the roof at about 6:05 p.m. (task force) or 6:06 p.m. (Wikipedia). The House task force was created by the resolution passed on 24 July 2024 (task force report; Kelly press release) or launched on 29 July (Wikipedia). Its final report was unanimously approved on 5 December and released on 11 December 2024 (Kelly press release) or released on 5 December, the day of the acting Secret Service director's testimony (Wikipedia). Documents examined: nearly 20,000 pages (Kelly press release) or access to more than 18,000 pages (task force report). Trump's words: 'yelling' (task force) or 'mouthed' (Wikipedia, which also quotes Trump as saying he started shouting).",
+  "checked": {
+   "by": "https://www.hsgac.senate.gov/media/dems/peters-paul-blumenthal-and-johnson-release-bipartisan-report-examining-u-s-secret-service-security-failures-and-assassination-attempt-on-former-president-trump/",
+   "result": "6 claims re-checked against the Senate homeland security committee's press release of 25 September 2024 on its bipartisan interim report (not used for writing): the rally of 13 July 2024 in Butler, Pennsylvania; the local snipers posted inside the AGR building; the suspicious man seen with a rangefinder near it; the time the Secret Service learned of him; the bipartisan interim report of September 2024 and its finding that the failures were preventable; Rand Paul's part in the committee's investigation. 1 error: the entry said that calls and messages about the gunman reached the Secret Service from 5:38 p.m.; the release puts the first notice to Secret Service personnel at about 5:44 p.m. (the committee's interim report and the task force: about 5:45 p.m.), and the 5:38 p.m. message went to local snipers. The entry now says so.",
+   "errors": 1
+  }
+ },
+ "Q699872": {
+  "title": "The 2016 US presidential election",
+  "y": 2016,
+  "place": "United States",
+  "paras": [
+   "On 8 November 2016 the Republican candidate, Donald J. Trump, defeated the Democrat Hillary Clinton in the election for the presidency of the United States. Trump won 304 electoral votes to Clinton's 227; 270 of the 538 were needed for a majority.",
+   "Clinton nevertheless won more of the popular vote - the fifth presidential election, Wikipedia notes, in which the winner lost it. According to the official results compiled by the Federal Election Commission (FEC), she received 65,853,514 votes (48.18 per cent) to Trump's 62,984,828 (46.09 per cent) - a Congressional Research Service report of May 2017, citing the FEC's official results of January 2017, gives 65,853,516 and 62,984,825; the Libertarian Gary Johnson took 3.28 per cent and the Green Party's Jill Stein 1.07 per cent of the 136,669,276 votes cast. When the electors voted, seven of them chose someone other than the candidate who had carried their state - which is why Trump's 306 electors and Clinton's 232, as Wikipedia counts them, cast 304 and 227 votes: in Texas one voted for John Kasich and one for Ron Paul instead of Trump, and in Hawaii one voted for Bernie Sanders and in Washington three for Colin Powell and one for Faith Spotted Eagle instead of Clinton. According to Wikipedia, three more of Clinton's electors, in Minnesota, Colorado and Maine, tried to vote for other candidates but were replaced or voted again. Maine, which gives two of its four electoral votes to the statewide winner and one to the winner in each of its two congressional districts, split its votes between the two tickets for the first time since it adopted that system: three went to Clinton and one to Trump.",
+   "The election was followed by investigations into Russian interference. A 2017 assessment by the US intelligence community concluded that Russia had conducted an unprecedented, multi-faceted campaign to interfere with it. A Special Counsel investigation concluded in March 2019, according to Wikipedia, that Russia had interfered 'in sweeping and systematic fashion' in favour of Trump's candidacy, but did not establish that members of his campaign had colluded with the Russian government. The Senate Intelligence Committee's bipartisan review of that assessment, released in April 2020 by its Republican chairman, Richard Burr, and its Democratic vice chairman, Mark Warner, found it a coherent and well-constructed intelligence basis for the case that Russia had tried to interfere, with all its analytic lines supported. Burr said that the committee had found no reason to dispute the intelligence community's conclusions, and Warner that the assessment had correctly found that the Russians interfered 'to hurt Secretary Clinton and help the candidacy of Donald Trump'. According to the committee, its investigation, published in five volumes totalling more than 1,300 pages, drew on more than 200 witness interviews and more than a million pages of documents."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/2016_United_States_presidential_election",
+    "title": "2016 United States presidential election (rev 1389886515)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   },
+   {
+    "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf",
+    "title": "Federal Elections 2016: Election Results for the U.S. President, the U.S. Senate and the U.S. House of Representatives",
+    "publisher": "Federal Election Commission",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "url": "https://www.archives.gov/electoral-college/2016",
+    "title": "2016 Electoral College Results",
+    "publisher": "U.S. National Archives and Records Administration (Office of the Federal Register)",
+    "accessed": "2026-12-05",
+    "supports": [
+     2,
+     3,
+     5,
+     6
+    ]
+   },
+   {
+    "url": "https://www.intelligence.senate.gov/2020/04/21/press-senate-intel-releases-new-report-intel-community-assessment-russian-interference/",
+    "title": "Senate Intel Releases New Report on Intel Community Assessment of Russian Interference (21 April 2020)",
+    "publisher": "U.S. Senate Select Committee on Intelligence",
+    "accessed": "2026-12-05",
+    "supports": [
+     7,
+     8,
+     9,
+     10
+    ]
+   },
+   {
+    "url": "https://www.intelligence.senate.gov/2020/08/18/press-senate-intel-releases-volume-5-bipartisan-russia-report/",
+    "title": "Senate Intel Releases Volume 5 of Bipartisan Russia Report (18 August 2020)",
+    "publisher": "U.S. Senate Select Committee on Intelligence",
+    "accessed": "2026-12-05",
+    "supports": [
+     11
+    ]
+   },
+   {
+    "url": "https://www.everycrsreport.com/reports/RL32611.html",
+    "title": "The Electoral College: How It Works in Contemporary Presidential Elections (RL32611, version of 15 May 2017)",
+    "publisher": "Congressional Research Service (via EveryCRSReport.com)",
+    "accessed": "2026-12-05",
+    "supports": [
+     12
+    ]
+   }
+  ],
+  "claims": [
+   "The general election for president was held on 8 November 2016 (FEC; Wikipedia).",
+   "Donald J. Trump (Republican) defeated Hillary Clinton (Democrat) (NARA; FEC; Wikipedia).",
+   "Electoral vote: Trump 304, Clinton 227; total 538, majority 270 (NARA; FEC); on election night Trump won 306 electors and Clinton 232, but because of seven faithless electors (five Democratic and two Republican) Trump received 304 votes and Clinton 227 (Wikipedia, attributed in the text).",
+   "Popular vote: Clinton 65,853,514 (48.18%), Trump 62,984,828 (46.09%), Johnson (Libertarian) 4,489,341 (3.28%), Stein (Green) 1,457,218 (1.07%); total 136,669,276 (FEC, attributed); Wikipedia gives the same figures and percentages, and calls 2016 the fifth presidential election in which the winning candidate lost the popular vote (attributed in the text).",
+   "Votes for president by electors against their state's result: Texas 1 Kasich and 1 Ron Paul (Trump 36 of 38); Hawaii 1 Bernie Sanders (Clinton 3 of 4); Washington 3 Colin Powell and 1 Faith Spotted Eagle (Clinton 8 of 12) (NARA; FEC); Wikipedia: five Democrats rebelled in Washington and Hawaii and two Republicans in Texas; a further three electors attempted to vote against Clinton - in Minnesota and Colorado they were replaced after voting for Bernie Sanders and John Kasich respectively, and in Maine the elector voted for Clinton in a second vote (attributed in the text).",
+   "Maine gives two at-large electors to the statewide winner and one to the winner of each of its two congressional districts; for the first time since adopting this system its four votes were split between the two major tickets: Clinton 3, Trump 1 (NARA); the first time that Maine split its electoral votes since it began awarding them by congressional district in 1972, Trump winning Maine's second congressional district (Wikipedia).",
+   "The 2017 Intelligence Community Assessment determined that Russia conducted an unprecedented, multi-faceted campaign to interfere with the 2016 presidential election (Senate Intelligence Committee, 21 April 2020); on 6 January 2017 the US Intelligence Community concluded that the Russian government had interfered in the election; a Special Counsel investigation concluded in March 2019 that Russia had interfered 'in sweeping and systematic fashion' in favor of Trump's candidacy but did not establish that members of the Trump campaign colluded with the Russian government (Wikipedia, the latter attributed in the text).",
+   "Chairman Richard Burr (R-NC) and Vice Chairman Mark Warner (D-VA) released the committee's review of the ICA, the fourth volume of its bipartisan Russia investigation, on 21 April 2020 (Senate Intelligence Committee).",
+   "The committee found that the ICA presents a coherent and well-constructed intelligence basis for the case that Russia engaged in an attempt to interfere with the 2016 presidential election, and that all analytic lines are supported with all-source intelligence (Senate Intelligence Committee, key findings).",
+   "Burr: 'The Committee found no reason to dispute the Intelligence Community's conclusions'; Warner: 'The ICA correctly found the Russians interfered in our 2016 election to hurt Secretary Clinton and help the candidacy of Donald Trump' (attributed statements).",
+   "The investigation comprised more than 200 witness interviews and more than a million pages of reviewed documents; the five volumes total more than 1,300 pages (Senate Intelligence Committee, 18 August 2020, attributed).",
+   "The Congressional Research Service (May 2017), citing the FEC's official 2016 results of 30 January 2017, gives Clinton and Kaine 65,853,516 popular votes (48.18%) and Trump and Pence 62,984,825 (46.09%) (stated in the text and in disagree; the report was the batch's re-check source and is cited only for this difference)."
+  ],
+  "disagree": "Popular votes: Clinton 65,853,514 and Trump 62,984,828 in the FEC's 'Federal Elections 2016' (published December 2017) and in Wikipedia, or 65,853,516 and 62,984,825 in the Congressional Research Service's report of May 2017, which cites the FEC's official results of 30 January 2017; the percentages are the same.",
+  "checked": {
+   "by": "https://www.everycrsreport.com/reports/RL32611.html",
+   "result": "5 claims re-checked against the Congressional Research Service report 'The Electoral College: How It Works in Contemporary Presidential Elections' (May 2017; not used for writing these claims, and cited afterwards only for the difference in the popular vote that this re-check found): Trump's 304 electoral votes to Clinton's 227, with 270 of 538 needed to win; Clinton's larger share of the popular vote, 48.18 to 46.09 per cent; the seven electors who voted against their state's result (Hawaii: one for Sanders; Texas: one each for Kasich and Ron Paul; Washington: three for Colin Powell, one for Faith Spotted Eagle); Maine's district system; its first split vote, three to Clinton and one to Trump. 0 errors. The report's popular-vote counts differ from the FEC's later publication by two and three votes; the difference is now stated.",
+   "errors": 0
+  }
+ },
+ "Q131969": {
+  "title": "Battle of Thermopylae",
+  "y": -480,
+  "place": "The coastal pass of Thermopylae, central Greece",
+  "paras": [
+   "In 480 BC the Persian king Xerxes invaded Greece with a very large army and fleet - an army that ancient authors put in the millions and modern scholars, Wikipedia notes, at between 40,000 and 300,000 soldiers. The Greek states that resisted him, under Spartan leadership, decided to fight the Persian fleet at Artemisium and, to protect it from the rear, to block the narrow coastal road at Thermopylae, the 'hot gates', named after sulphurous springs nearby; in antiquity the sea reached much closer to the mountains than it does today. Herodotus, the main source, lists the Greek force under the Spartan king Leonidas: 300 Spartans, contingents from Tegea, Mantinea and the rest of Arcadia, from Corinth, Phlius and Mycenae, 700 Thespians and 400 Thebans, joined by the Locrians of Opus and 1,000 Phocians. Livius puts the garrison at 4,000 men, Wikipedia at about 7,000. According to Herodotus the Spartans had sent only an advance force because of the festival of the Carneia, and Leonidas had chosen his 300 from men who had sons.",
+   "Xerxes waited four days, Herodotus says, expecting the Greeks to flee, and on the fifth sent in the Medes and Cissians and then his elite 'Immortals' under Hydarnes; fighting in the narrows with longer spears, the Greeks threw them back on two successive days. Then, according to Herodotus, a Malian named Ephialtes told the king of a path over the mountain, the Anopaea; Livius finds the story hardly credible, since Persian scouts could probably have found the path themselves. During the night the Immortals followed the path, and at dawn they drove off the 1,000 Phocians who guarded it and descended behind the Greek position.",
+   "Warned, Herodotus says, by deserters and lookouts, the Greeks held a council. Herodotus reports both that many of the allies simply left and that Leonidas sent them away, and he himself preferred the second account, linking it to an oracle that Sparta would either be destroyed or lose its king. Only the Spartans, the 700 Thespians and the 400 Thebans stayed - the Thebans, Herodotus claims, against their will, as hostages; Livius counts 300 Spartiates with 900 helpers. On the last day they advanced into the wider part of the pass. Leonidas fell, and, Herodotus says, the Greeks put the enemy to flight four times and dragged his body away. When the Immortals arrived in their rear, the survivors withdrew to a small hill, where they were overwhelmed by arrows and other missiles, while the Thebans surrendered; according to Herodotus most of the Thebans were then branded on Xerxes' orders, and Xerxes had Leonidas's head cut off and impaled. Livius treats the fight over the body and the Theban desertion with suspicion but thinks the last stand on the hill probably true; arrowheads have been found there - large numbers of Persian bronze arrowheads, Wikipedia records, in the excavations of Spyridon Marinatos in 1939.",
+   "After Thermopylae the road into central Greece lay open: the Greek fleet left Artemisium, Athens was sacked, and the Greeks' fortunes were restored only at the naval battle of Salamis, before the Persians were decisively defeated at Plataea in 479. The dead were buried where they fell. Herodotus quotes the inscriptions set over them, one for all who fought there - 'Four thousand warriors, flower of Pelops' land, / Did here against three hundred myriads stand' in A. D. Godley's translation - and one for the Spartans: 'Go tell the Spartans, thou that passest by, / That here obedient to their words we lie.' The exact date of the battle is unknown; Livius, reasoning that the night march needed a nearly full moon, places it on 17-19 September 480 BC or one day later, while Wikipedia gives 21-23 July, 20 August or 8-10 September."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_Thermopylae",
+    "title": "Battle of Thermopylae (rev 1389029031)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     18,
+     19,
+     21,
+     24,
+     25,
+     26,
+     27,
+     30,
+     31,
+     32,
+     33
+    ]
+   },
+   {
+    "url": "https://www.livius.org/articles/battle/thermopylae-480-bce/",
+    "title": "Thermopylae (480 BCE) (Jona Lendering)",
+    "publisher": "Livius.org",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     16,
+     17,
+     20,
+     21,
+     24,
+     25,
+     26,
+     27,
+     29,
+     30,
+     31,
+     33
+    ]
+   },
+   {
+    "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/7D*.html",
+    "title": "Herodotus, The Histories, Book VII, chapters 175-239 (trans. A. D. Godley, Loeb Classical Library, 1922)",
+    "publisher": "LacusCurtius (Bill Thayer)",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     32
+    ]
+   },
+   {
+    "url": "https://sourcebooks.web.fordham.edu/ancient/herodotus-thermopylae.asp",
+    "title": "Herodotus: The Battle of Thermopylae (Histories 7.201-234, trans. G. C. Macaulay)",
+    "publisher": "Internet Ancient History Sourcebook, Fordham University",
+    "accessed": "2026-12-05",
+    "supports": [
+     5,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     32
+    ]
+   }
+  ],
+  "claims": [
+   "Xerxes decided to attack the Greeks in the summer of 480 and built a very large army (Livius); ancient authors vastly inflated the size of the Persian army, with estimates in the millions, while modern scholars estimate it at between 40,000 and 300,000 soldiers (Wikipedia, attributed in the text).",
+   "The Greeks had accepted Spartan leadership; the Greek navy made a stand at Artemisium, and the Spartans under King Leonidas were to hold the coastal road at Thermopylae so that the Persian army could not attack the Greek navy in the rear (Livius); the Greek defensive strategy required both Thermopylae and Artemisium to be held (Wikipedia).",
+   "The name 'hot gate' comes from a sulphurous spring nearby; in antiquity the pass was narrower and the sea reached as far inland as the modern road (Livius); the name 'Hot Gates' comes from the hot springs located there, and the modern road approximates the 480 BC shoreline (Wikipedia).",
+   "Herodotus is the main source for the battle (Livius); the primary source for the Graeco-Persian Wars is Herodotus (Wikipedia).",
+   "Herodotus 7.202-203 lists 300 Spartans, 1,000 from Tegea and Mantinea, 120 from Orchomenus and 1,000 from the rest of Arcadia, 400 from Corinth, 200 from Phlius, 80 from Mycenae, 700 Thespians and 400 Thebans, with the Opuntian Locrians in full force and 1,000 Phocians (Godley; Macaulay); Wikipedia's table of Herodotus's numbers gives the same contingents (Mantineans 500, Tegeans 500, Arcadian Orchomenos 120, other Arcadians 1,000, Corinthians 400, Phlians 200, Mycenaeans 80, Thespians 700, Thebans 400, Phocians 1,000, Opuntian Locrians 'all they had').",
+   "Leonidas was the commander of the whole army (Herodotus 7.204, Godley/Macaulay; Livius: 'commanded by their king Leonidas'; Wikipedia: a Greek force led by Leonidas).",
+   "Livius calls the Greek garrison 4,000 men (attributed); Wikipedia: a Greek force of approximately 7,000 men (lead), more than 7,000 by the time it arrived at the pass, 7,700 in its infobox; Herodotus's tally 5,200 (or 6,100) plus the Opuntian Locrians, Diodorus's 7,400 (or 7,700) (Wikipedia; 'about 7,000' attributed in the text, the rest stated in disagree).",
+   "The Spartans sent Leonidas's force first because of the Carneia festival, meaning to come in full force afterwards (Herodotus 7.206); during the Carneia military activity was forbidden by Spartan law, and the ephors sent an advance expedition under Leonidas (Wikipedia).",
+   "Leonidas chose the 300 from men who had sons (Herodotus 7.205); Herodotus tells that Leonidas selected only Spartans with living sons (Wikipedia).",
+   "Xerxes waited four days expecting the Greeks to flee and on the fifth sent the Medes and Cissians against them (Herodotus 7.210); Livius: four days, Median and Elamite contingents; Wikipedia: Xerxes delayed for four days, and on the fifth day sent a force of Medes and Cissians.",
+   "Then the Immortals under Hydarnes attacked, with no better success (Herodotus 7.211; Livius; Wikipedia: the Immortals fared no better than the Medes).",
+   "The Persians fought in a narrow place with shorter spears than the Greeks (Herodotus 7.211); Livius: the defenders had longer spears and better armour; Wikipedia: the weaker shields and shorter spears and swords of the Persians.",
+   "The second day brought the Persians no better result (Herodotus 7.212; Livius; Wikipedia: two full days of battle).",
+   "Epialtes (Ephialtes), son of Eurydemus, a Malian, told Xerxes of the path over the mountain (Herodotus 7.213; Livius 'a Greek named Ephialtes'; Wikipedia: 'a Trachinian named Ephialtes', stated in disagree).",
+   "The mountain and the path are both called Anopaea (Herodotus 7.216); the path led along the ridge of Mt. Anopaea (Wikipedia).",
+   "Livius: the story is hardly credible; the Persian scouts were probably capable of finding the path themselves.",
+   "The Immortals under Hydarnes followed the path through the night (Herodotus 7.215, 7.217; Livius).",
+   "At dawn they reached the summit, guarded by 1,000 Phocian hoplites, who fled to the peak under the Persian arrows; the Persians ignored them and descended (Herodotus 7.217-218); at daybreak the Phocians guarding the path became aware of the Persian column; they retreated to a nearby hill, and the Persians shot a volley of arrows at them before bypassing them (Wikipedia; 1,000 Phocians in its table).",
+   "The Greeks learnt of the encircling force from the seer Megistias, from deserters during the night and from the day-watchers at dawn, and held a council (Herodotus 7.219, attributed in the text); Leonidas called a council of war at dawn after learning from a runner that the Phocians had not held the path (Wikipedia, stated in disagree).",
+   "Herodotus reports that some allies left and also that Leonidas sent them away, prefers the latter, and connects it with the oracle that either Sparta would be destroyed or its king would die (Herodotus 7.219-220; Livius on Herodotus's two accounts and the oracle).",
+   "Only the Spartans (Livius: 300 Spartiates and 900 helpers), 700 Thespians and 400 Thebans remained (Livius; Herodotus 7.222 on the Thespians and Thebans); Leonidas remained with 300 Spartans and 700 Thespians, and others reportedly also remained, including up to 900 helots and 400 Thebans (Wikipedia).",
+   "Herodotus says the Thebans stayed against their will, kept by Leonidas as hostages (Herodotus 7.222).",
+   "On the last day the Greeks advanced further than before into the wider part of the pass (Herodotus 7.223).",
+   "Leonidas fell in this fighting (Herodotus 7.224; Livius; Wikipedia).",
+   "Herodotus says the Greeks dragged Leonidas's body away and put their enemies to flight four times (Herodotus 7.225); Livius: 'too homeric to be true'; Wikipedia: the two sides fought over his body and the Greeks took possession.",
+   "When the men with Ephialtes arrived, the Greeks except the Thebans withdrew to the hillock at the entrance of the pass and were overwhelmed there by missiles (Herodotus 7.225); Livius: killed on a small hill by Persian archers; Wikipedia: as the Immortals approached, the Greeks took a stand on a hill behind the wall, and the Persians rained down arrows until every last Greek was dead.",
+   "The Thebans surrendered and most of them were branded with the royal marks on Xerxes' orders (Herodotus 7.233; Livius on the surrender; Wikipedia: the king later had the Theban prisoners branded with the royal mark).",
+   "Xerxes had Leonidas's head cut off and impaled (Herodotus 7.238, Godley).",
+   "Livius considers the Theban desertion probably written with hindsight and Herodotus accused of 'malice' by Plutarch, and thinks it more probable that the Thebans were fighting for Greece too.",
+   "Livius thinks the story of the last stand on the hill probably correct; the hill was still covered with arrowheads in the nineteenth century and archaeologists have found arrowheads there; in 1939 the archaeologist Spyridon Marinatos found large numbers of Persian bronze arrowheads on Kolonos Hill (Wikipedia, attributed in the text).",
+   "After Thermopylae the road to Greece was open, Artemisium was evacuated and Athens' sack became unavoidable; Greece's fortunes were restored at Salamis and the Persians were decisively defeated in the summer of 479 (Livius); the Greeks withdrew to Salamis, the Persians captured the evacuated city of Athens, the Greek fleet won the Battle of Salamis in late 480 BC, and the following year a Greek army decisively defeated Mardonius at Plataea (Wikipedia).",
+   "The dead were buried where they fell; Herodotus 7.228 quotes the common inscription (four thousand from the Peloponnese against three hundred myriads) and the Spartan epitaph (Godley's and Macaulay's translations); an epigram usually attributed to Simonides was engraved as an epitaph on a stone placed on the burial mound of the Spartans (Wikipedia).",
+   "Livius dates the battle, from the need for a night with a more or less full moon, to 17, 18 and 19 September (or one day later) (attributed in the text); Wikipedia's infobox: 21-23 July, 20 August or 8-10 September 480 BC (attributed in the text; stated in disagree)."
+  ],
+  "disagree": "Size of the Greek force: 4,000 men (Livius); approximately 7,000, or more than 7,000 on arrival at the pass, in Wikipedia's text and 7,700 in its infobox; Wikipedia tabulates Herodotus's contingents as 5,200 (or 6,100) men plus the Opuntian Locrians and Diodorus's as 7,400 (or 7,700), and notes that the inscription quoted by Herodotus speaks of 4,000 Peloponnesians, against the 3,100 Peloponnesians of his list. Date: 17-19 September 480 BC or one day later (Livius, from the phase of the moon needed for the night march); 21-23 July, 20 August or 8-10 September 480 BC (Wikipedia's infobox), which also says the Persians arrived by late August or early September. Ephialtes: a Malian, son of Eurydemus (Herodotus), 'a Greek' (Livius), a Trachinian (Wikipedia). How the Greeks learnt that they were being encircled: from the seer Megistias, from deserters during the night and from lookouts at dawn (Herodotus); from a runner (Wikipedia), or, according to Diodorus as cited by Wikipedia, from a Persian named Tyrrhastiadas.",
+  "checked": {
+   "by": "https://www.livius.org/articles/person/leonidas/",
+   "result": "16 claims re-checked against the Livius.org article 'Leonidas' (not used for writing; by the same author, Jona Lendering, as the Livius article on the battle that was used, so a check of the entry's rendering rather than an independent confirmation): the plan to hold Thermopylae so that the Persian army could not take the Greek fleet at Artemisium in the rear; the sea reaching as far inland as the modern road in antiquity; Leonidas's choice of men who had sons; the garrison of three hundred Spartans and about 3,700 others (the entry's 4,000); Xerxes' four days of waiting; the first attack by the Median and Elamite contingents and the failure of the Immortals; the second day, and the Greeks' longer spears; the doubt about the Ephialtes story, since Persian scouts could have found the path; the night march of the Immortals; the Spartans (300 with 900 helpers), 700 Thespians and 400 Thebans who stayed; the fight over Leonidas's body, four times driving off the enemy, judged too Homeric to be true; the last stand on a small hill under Persian archers and the arrowheads found there; the open road after Thermopylae, the evacuation of Artemisium, the sack of Athens, Salamis and the decisive defeat of the Persians in 479; and the date of 17, 18 and 19 September or one day later. 0 errors. The article calls Ephialtes 'a Greek', so it does not confirm Herodotus's 'Malian'.",
+   "errors": 0
+  }
  }
 }
