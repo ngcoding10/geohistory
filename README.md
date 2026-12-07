@@ -52,7 +52,9 @@ as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` 
 `tools/context/writeup_patch.py` (no Wikipedia dump needed). `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
-"[citation needed]" marks; `tools/context/build_writeups.py` runs it on every excerpt it builds. The hand-written
+"[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
+of St.") or that the dump's text left unfinished (" …" marks one kept); `tools/context/build_writeups.py` runs it on
+every excerpt it builds, and no longer ends an excerpt after an abbreviation or an initial. The hand-written
 write-ups' sources are fetched with
 `tools/context/fetch_pages.py`, which reads each site's robots.txt first and refuses pages whose site declares
 `ai-input=no`, blocks Claude's agents or refuses an honest User-Agent; `tools/context/writeup_sources.py` lists
@@ -481,7 +483,9 @@ from pages fetched again, or the claims that rested on them reworded or left out
 excerpts of the event's English Wikipedia article for the rest (labelled "From Wikipedia", with a link and the
 CC BY-SA licence; from the CirrusSearch dump of 22 November 2026; on 7 December 2026 7,690 of their paragraphs
 were cleaned of reference lists, boxes and coordinates the dump's text had run on into, 118 sections that held
-nothing else were dropped, and 9 excerpts whose lead held nothing else were taken out). Events with neither say
+nothing else were dropped, and 9 excerpts whose lead held nothing else were taken out; then 3,482 more, of
+campaign-map legends, captions given twice, labels of dropped pronunciations, maintenance tags such as "[update]",
+and sentences cut off after an abbreviation or left without their full stop). Events with neither say
 "No detailed source found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
 
 ## Known limits

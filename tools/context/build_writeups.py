@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, DATA, TOOLS, log, read_json, write_json  # noqa: E402
 from writeup_prep import article, index  # noqa: E402
-from excerpt_clean import clean as xclean  # noqa: E402
+from excerpt_clean import NOSPLIT, clean as xclean  # noqa: E402
 
 DEST = os.path.join(DATA, 'writeups')
 DUMP_DATE = '2026-11-22'
@@ -47,7 +47,8 @@ def sentences(t, limit):
     if len(t) <= limit:
         return t
     cut = t[:limit]
-    m = list(re.finditer(r'(?<=[.!?])\s+(?=[A-Z0-9"\'(])', cut))
+    m = [x for x in re.finditer(r'(?<=[.!?])\s+(?=[A-Z0-9"\'(])', cut)
+         if not NOSPLIT.search(cut[max(0, x.start() - 12):x.start()])]   # not after 'St.', 'U.S.', 'John F.'
     if m and m[-1].start() > limit * 0.4:
         return cut[:m[-1].start()].strip()
     return cut.rsplit(' ', 1)[0] + ' …'

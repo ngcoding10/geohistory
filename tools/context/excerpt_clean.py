@@ -24,7 +24,10 @@ JUNK = re.compile(
     r'\bpp?\.\s*(?:\d|[xivl]+\b)|\bv t e\b|https?://|\{\{|'
     r'\bWiki(?:quote|source|media Commons|books|voyage|species|news|versity) has\b|'
     r'\bportal\b(?= [A-Z"“]| v t e|$)|\bOne or more of the preceding sentences\b|\bThis article incorporates\b|'
-    r'\bExternal links\b|\bFurther reading\b|\bSee also\b|\(disambiguation\)')
+    r'\bExternal links\b|\bFurther reading\b|\bWorks related to\b|\bat Wikisource\b|["“]Archived copy["”]|'
+    r'(?:\b\d{1,2}|\?\?)\.? [A-ZÄÖÜ][a-zäöü]+ \d{4}: [^.]{3,150}?(?:\.? Database and Search Engine for)? Direct Democracy\b|\bSee also\b|\(disambiguation\)|\bpp \d|'
+    r'\bArchived (?:\d{4}-\d\d-\d\d|\d{1,2} [A-Z][a-z]+ \d{4}|[A-Z][a-z]+ \d{1,2}, \d{4}) at\b|\bat the Wayback Machine\b|'
+    r'\bMain articles?: |\bFurther information: |\b\d+(?:\.\d+)?\s?k?m \d+(?:\.\d+)?\s?(?:miles|yds)\b')
 # markers inside a citation: the sentence just before one belongs to it (the title, work or publisher)
 MID = re.compile(r'ISBN|ISSN|OCLC|S2CID|JSTOR|PMID|LCCN|ProQuest|doi|Retrieved|Archived|Accessed|pp?\.')
 # no sentence ends after an initial or a usual abbreviation
@@ -57,7 +60,7 @@ AUTHOR_DATE = re.compile(r'\((?:c\. )?(?:\d{1,2} )?(?:[A-Z][a-z]+\.? )?(?:\d{1,2
 PUBLISHER = re.compile(r'\b(?:Press|Publishing|Publishers|Publications|Verlag|Verlagsgesellschaft|Éditions|Presses|Books)\.$')
 LANGS = 'English|French|German|Spanish|Italian|Portuguese|Russian|Polish|Dutch|Swedish|Norwegian|Danish|Finnish|Czech|Slovak|Hungarian|Romanian|Bulgarian|Serbian|Croatian|Slovene|Slovenian|Greek|Turkish|Arabic|Persian|Hebrew|Chinese|Japanese|Korean|Vietnamese|Thai|Indonesian|Malay|Hindi|Urdu|Bengali|Tamil|Telugu|Marathi|Lithuanian|Latvian|Estonian|Ukrainian|Belarusian|Georgian|Armenian|Azerbaijani|Kazakh|Kyrgyz|Uzbek|Mongolian|Catalan|Basque|Galician|Icelandic|Latin|Albanian|Macedonian|Bosnian|Irish|Welsh|Afrikaans|Swahili|Amharic|Tagalog|Filipino|Burmese|Khmer|Lao|Nepali|Sinhala|Pashto|Kurdish|Tajik|Turkmen|Tatar|Faroese|Luxembourgish|Maltese'
 LANG_END = re.compile(r'\((?:PDF|in (?:' + LANGS + r')(?:(?:,| and) (?:' + LANGS + r'))*)\)\.$')
-QEND = re.compile(r'["“][A-Z0-9][^"“”]{0,300}["”][.,]?$')
+QEND = re.compile(r'["“](?:[A-Z0-9]|[^\w\s"“”])[^"“”]{0,300}["”][.,]?$')
 INTRO = re.compile(r'(?:[,:]|\b(?:that|as|called|named|titled|entitled|reads?|wrote|writes|said|says))\s*["“][^"“”]*["”][.,]?$')
 AUTHOR_END = re.compile(r"\b[A-Z][\w'’-]+, (?:[A-Z][\w'’-]*\.? ?){1,3}\.?$")
 
@@ -79,7 +82,7 @@ def citation(s):
     s = s.strip()
     if re.match(r'(?:It|He|She|They|We|This|These|There|His|Her|Its|Their)\s+[a-z]', s):
         return False                      # 'It concerns the settlements in "Palestinian territories ..."'
-    if re.search(r'["“][^"“”]{8,}["”] \(PDF\)\.$', s):
+    if re.search(r'["“][^"“”]{8,}["”] \(PDF\)\.$', s) or re.search(r'["“][^"“”]{3,200} \| [^"“”]{3,200}["”][.,]?$', s):
         return True                       # '... Assembly "STATISTICAL REPORT ON GENERAL ELECTION ..." (PDF).'
     if LANG_END.search(s) and ': ' in s and not has_verb(re.sub(r'["“][^"“”]*["”]', '', s.rsplit(': ', 1)[1])):
         return True                       # 'The results were: <see-also title> <Russian title> (in Russian).'
@@ -155,6 +158,11 @@ def first_junk(t):
 def cut(t, m):
     """Cut at the junk marker m: back to the start of the citation it is in, then to the last sentence of prose."""
     sents, tail = split(t[:m.start()])
+    if not sents:   # 'The ... outside Iraqi Kurdistan and Kirkuk. final election results Archived 12 October 2011 at'
+        e = [x.end() for x in re.finditer(r'[.!?](?=\s+[a-z])', t[:m.start()])
+             if not NOSPLIT.search(t[max(0, x.end() - 13):x.end()])]
+        if e and clause(t[:e[-1]]) and prose(t[:e[-1]]):
+            return t[:e[-1]].strip()
     pos = 0
     for k, s in enumerate(sents):    # the citation block starts at its first plain citation (in the 400 characters before)
         if pos >= m.start() - 400 and citation(s):
@@ -182,11 +190,86 @@ def cite_end(t):
     return t
 
 
+# where the builder cut a sentence short, taking an abbreviation or initial for its end ('... Cardinal-Deacon of St.')
+ABBR_END = re.compile(r'(?:^|(?<=[\s(\[]))(?:[A-HJ-UWYZ]|St|Ste|Mt|Ft|Dr|Mr|Mrs|Ms|Gen|Col|Lt|Capt|Maj|Adm|Cmdr|Gov|'
+                      r'Rep|Pres|Hon|Rev|Fr|Prof|Sgt|Brig|Lieut|No|Nos|Vol|vol|pp?|c|ca|fl|vs|i\.e|e\.g|O\.S|N\.S|U\.S)\.$')
+
+
+# ... or inside a bracket it opened: '(r.', '(lit.', '(Germ.', '(39 Eliz.', '(German: Abwehrschlacht der 6.', '(Spanish:'
+OPEN_END = re.compile(r'(?:[(\[]["“]?[\w.-]{1,9}\.|\b(?:lit|transl|abbr|est|no|xx|Eliz|Cha|Hen|Geo|Vict|Will|Edw|Ric|Jac|Car|'
+                      r'Diod)\.|\b(?:der|die|das|des|den|dem) \d{1,2}\.|:)$')
+
+
+def trunc_end(t):
+    """An excerpt that ends in a sentence the builder cut short after an abbreviation or an initial ('... made
+    Cardinal-Deacon of St.', '... by judge Elbert E.', 'According to the U.S.', '... Bahram V (r.'): without that
+    sentence; when it is the only one, cut at the abbreviation or the bracket (' …'). '... the most populous city in
+    the U.S.' is a whole sentence."""
+    if t.endswith('…') or re.search(r'(?:\d°\s?[NSEW]|\bMrauk U|\bMarquise of O|\bAdèle H)\.$', t):
+        return t                  # '... between latitudes 38° and 45° N.', 'the Kingdom of Mrauk U.'
+    o = t.rfind('(')
+    if o > t.rfind(')') and OPEN_END.search(t[o:]):
+        sents, tail = split(t[:o])
+        if sents:
+            return ''.join(sents).strip()
+        return re.sub(r'[\s,;:–-]*$', '', t[:o]) + ' …'
+    m = ABBR_END.search(t)
+    if not m:
+        return t
+    sents, tail = split(t)
+    if not tail.strip():
+        return t
+    if m.group(0) == 'U.S.' and clause(tail) and not re.fullmatch(r'\s*According to the U\.S\.', tail) and re.search(
+            r'\b(?:in|of|to|with|and|by|from|across|throughout|within|into|for|against|than|outside) the U\.S\.$', tail):
+        return t
+    if sents:
+        return ''.join(sents).strip()
+    return re.sub(r'[\s,;:(\[–-]*$', '', t[:m.start()]) + ' …'
+
+
+# words no sentence ends with ('... on 28 October 1859 because', '... was signed on November 18, 1667, between')
+NOTLAST = set('''because between while whereas although though if when where after before since until unless whose whom
+which who that than including such his her its their our my your this these those be being been is was were are has
+had have not also both either neither near during under over against among about around within without toward towards
+like whether so very more most less least each every all any some no nor its'''.split())
+
+
+# a sentence that may well end here: a place or a name after a preposition, or a year
+PLACE_END = re.compile(r"\b(?:in|at|of|from|to|on|by|near|during|since|until|as|into|for|with|against|under|over|across|"
+                       r"throughout)(?: (?:the|present-day|modern|northern|southern|eastern|western|central))? "
+                       r"[A-Z][\w'’-]*(?:,? [A-Z][\w'’-]*){0,3}$|\b\d{3,4}(?:[–-]\d{2,4})?(?: (?:BC|AD|BCE|CE))?$")
+
+
+def unended(t):
+    """An excerpt whose last words have no full stop: a list or a sentence the dump cut short ('... as a union
+    official. In 1891,', '... the micro-region. Aratuípe Laje São Miguel das Matas Varzedo', 'The results were as
+    follows:') is dropped, or marked ' …' when it is the only sentence; a whole sentence that lost only its full stop
+    gets one when it ends in a place or a year, else ' …'."""
+    t = re.sub(r'(?<=[.!?])\s+[a-z]$', '', t)    # a note's letter after the last sentence ('... assemblies. a')
+    if not t or re.search(r'[.!?…]["”’\'»)\]]*$', t):
+        return t
+    sents, tail = split(t)
+    if not sents:     # '... outside Iraqi Kurdistan and Kirkuk. final election results, Niqash, 2009-02-25'
+        e = [x.end() for x in re.finditer(r'[.!?](?=\s+[a-z])', t) if not NOSPLIT.search(t[max(0, x.end() - 13):x.end()])]
+        if e and clause(t[:e[-1]]) and prose(t[:e[-1]]):
+            return t[:e[-1]].strip()
+    end = tail.strip()
+    if (len(end.split()) >= 5 and clause(end) and balanced(end) and prose(end + '.') and not re.match(r'[—–-]', end)
+            and not re.search(r'[:*•]|\s[-–—]\s', end) and not re.search(r'(?:[,;–-]|\b(?:' + '|'.join(sorted(FUNC | NOTLAST)) + r'))$', end, re.I)):
+        if PLACE_END.search(end):
+            return t.rstrip() + '.'      # '... won 44 seats and formed a Government in Tripura', '... from 1330 to 1336'
+        return t.rstrip() + ' …'         # '... Led by General Sam Houston, the Texian Army engaged and defeated'
+    if sents:
+        return ''.join(sents).strip()
+    return re.sub(r'[\s,;:–-]*$', '', t) + ' …'
+
+
 LEAD_BOX = re.compile(
     r'^(?:[A-Z][\w\'’-]*(?: (?:and|of|the) [A-Z][\w\'’-]*| [A-Z][\w\'’-]*)* portal ?)+(?=[A-Z])|'
     r'^(?:[A-Z][a-z]+ )?Wiki(?:media Commons has media related to|voyage has a travel guide for) [^.]+?\.\s+(?=[A-Z])|'
     r'^See also [^()]{1,80} \(disambiguation\)\s+|^v t e\s+|^\{\{\{1\}\}\}\s*|'
-    r'^This (?:page|article) is about [^.]{1,150}\.\s+(?:For [^.]{1,150}, see [^.]{1,150}\.\s+)?(?=[A-Z])')
+    r'^This (?:page|article) is about [^.]{1,150}\.\s+(?:For [^.]{1,150}, see [^.]{1,150}\.\s+)?(?=[A-Z])|'
+    r'^This article contains [^.]{1,120}\.\s+(?:For [^.]{1,200}, see [^.]{1,120}\.\s+){0,3}(?=[A-Z])')
 # a sister-project box whose own title runs on into the lead: "Wikinews has related news: <headline> <lead>"
 SISTER = re.compile(r'^(?:[A-Z][a-z]+ )?Wiki(?:source|news|quote|books|species|versity) has (?:[^:]{0,90}?: |(?=an? |the |original |related ))')
 LEADVERB = re.compile(r' (?:is|was|were|are|has been|had been|refers to|took place|occurred|struck|began)\b')
@@ -200,7 +283,7 @@ def fold(s):
     return ''.join(c for c in unicodedata.normalize('NFKD', s.lower()) if not unicodedata.combining(c))
 
 
-MAPSCALE = re.compile(r'^\d+(?:\.\d+)?\s?k?m \d+(?:\.\d+)?\s?(?:miles|yds)\s+')
+MAPSCALE = re.compile(r'^(?:[^.!?]{0,120}? )?\d+(?:\.\d+)?\s?k?m \d+(?:\.\d+)?\s?(?:miles|yds)\s+|^-\d{3,5} (?=[A-Z])')
 
 
 def strip_box(t, title):
@@ -270,16 +353,21 @@ def _lead(rest, end, title, t, mp):
     a = [p for k, (p, w, d) in enumerate(words) if ok(k) and solo(k) and OPEN.match(w)]
     if a:
         return a[-1]
+    if mp:                     # a map's legend: the last capital after a number that follows a number or a name
+        c = [k for k, (p, w, d) in enumerate(words) if ok(k) and w[:1].isupper() and k >= 2
+             and re.fullmatch(r'\d{1,2}', words[k - 1][1]) and re.fullmatch(r'\d{1,2}|[A-Z]\S*', words[k - 2][1])]
+        if not c:
+            return None
+        k, tw = c[-1], {x.lower() for x in re.findall(r'\w{4,}', title or '')}
+        if (k + 1 < len(words) and words[k + 1][1][:1].isupper() and words[k][1].strip(',.').lower() not in tw
+                and any(re.sub(r'\W', '', x[1]).lower() in tw for x in words[k + 1:k + 4])):
+            return words[k + 1][0]  # the last label is one word ('1 Pella Cyropolis was', '1 Kolberg Count Alexander')
+        return words[k][0]
     for k, (p, w, d) in enumerate(words):
         if ok(k) and w[:1].isupper():
             prev = words[k - 1][1]
-            if mp:
-                if re.fullmatch(r'\d', prev) and k >= 2 and re.fullmatch(r'\d|[A-Z]\S*', words[k - 2][1]):
-                    return p
-            elif prev[-1:].isdigit() or (prev[:1].islower() and prev.strip(',;:') not in FUNC):
+            if prev[-1:].isdigit() or (prev[:1].islower() and prev.strip(',;:') not in FUNC):
                 return p
-    if mp:
-        return None
     for k, (p, w, d) in enumerate(words):
         if ok(k) and w[:1].isupper() and len(w) > 3 and re.search(r'(?<![\w-])' + re.escape(w.lower()) + r'(?![\w-])', t):
             return p
@@ -302,6 +390,12 @@ LOC_AT = re.compile(r',?\s*(?:(?:located|situated) )?(?:approximately )?(?:at|on
 INLINE = re.compile(r'(?<![A-Z]\. )\[\d{1,3}\]|\[(?:citation needed|clarification needed|unreliable source\?|dead link|failed verification|'
                     r'better source needed|page needed|when\?|who\?|which\?|where\?|why\?|according to whom\?|by whom\?|'
                     r'original research\?|dubious[^\]]{0,30}|not in citation given|verification needed|relevant\? – discuss|'
+                    r'update|needs update|circular reference|non-primary source needed|permanent dead link|excessive citations|'
+                    r'not verified in body|not in body|further explanation needed|pronunciation\?|full citation needed|'
+                    r'need quotation to verify|self-published source|vague|contradictory|ambiguous|unreliable source|'
+                    r'page range too broad|as of\?|broken anchor|chronology citation needed|example needed|close paraphrasing|'
+                    r'undue weight\? – discuss|what language is this\?|tone|'
+                    r'[a-z][^\[\]]{0,40}?(?:needed|source|discuss|discussion|verify|verification)\??|'
                     r'[a-z]|[A-Z]|note \d+|nb \d+|[a-z]{2,3}(?:-[a-z]+)?)\]')
 
 
@@ -319,7 +413,14 @@ def clean(text, title=None, section=False):
     t = LOC_COP.sub(r'\1 ', t)          # 'Its epicenter was located at <coordinates>, at a depth of 30 km'
     t = LOC_AT.sub('', t).replace('\x00', '')   # '..., 297 km east of Jakarta, at <coordinates>.'
     t = INLINE.sub('', t)
+    t = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]', r'\1', t).replace('[[', '')   # '[[Kingdom of Hungary |Hungary]]'
+    t = re.sub(r'^\|\s*[a-z_]+\s*=\s*(?:[a-z_]+\s*=\s*)*', '', t)              # '|campaignbox = campaignbox = The Battle'
+    t = re.sub(r'^([A-Z][^,()]{2,60}?) pronunciation(?=, )', r'\1', t)            # 'San Nicolás de los Garza pronunciation, sometimes'
+    t = re.sub(r'[,;]?\s*IPA:\s*\[[^\]]{1,60}\]', '', t)   # '(Russian: Тверь, IPA: [tvʲerʲ])'
     t = re.sub(r'\{\{efn\|[^(]*', ' ', t)
+    t = re.sub(r',\s*pronounced\)\s+(?=\d)', '; ', t)      # 'Vespasianus, pronounced) 17 November 9 AD – 23 June 79)'
+    t = re.sub(r',?\s*\bpronounced\s*(?=[;)])', '', t)      # 'in Welsh as Buddug, pronounced)'
+    t = re.sub(r'\s*\b(?:[A-Z][\w-]+ ){0,3}[A-Z][\w-]+: or(?=[;)])|(?<=[\w.])\s+or(?=\))', '', t)  # '(Spanish: or)', 'PSOE or)', not 'Candide: or, The Optimist'
     for _ in range(3):    # 'Polish: Troki Polish:;' takes two
         t2 = re.sub(r'\s*(?:(?:[A-Z][\w-]+ ){0,3}(?:[A-Z][\w-]+|pronunciation)|local pronunciation|short|listen):\s*(?=[;),])', '', t)
         if t2 == t:
@@ -331,6 +432,7 @@ def clean(text, title=None, section=False):
     t = re.sub(r'\s*[;,]\s*\)', ')', t)
     t = re.sub(r'\s*\(\s*\)', '', t)                           # an empty pair of brackets, after pronunciations
     t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'(?<=\S) \)', ')', re.sub(r'\( (?=\S)', '(', t))   # '(Romanian: București )'
     t = re.sub(r'(?<=[\w)\]"”’]) +([.,;:!?])(?=\s|$)', r'\1', t)  # 'Salduie .' where an interlanguage mark was
     t = re.sub(r'[;,:]\s*(?=\.(?:\s|$))', '', t)               # 'local time;.'
     t = re.sub(r'([)\]]);\s+(?=(?:was|is|were|are)\b)', r'\1 ', t)  # '(1868 – 1929); was' after a label went
@@ -341,15 +443,29 @@ def clean(text, title=None, section=False):
             break
         t = t2
     t = re.sub(r'^\[[^\]]{20,400}\]\s*', '', t)              # an editor's note opening a section
-    m = first_junk(t)
-    if m:
-        t = cut(t, m)
-    elif not t.endswith('…'):
-        for _ in range(3):    # a list of honours: '... Finland (1969). Empire of Iran: Commemorative Medal ...'
-            t2 = cite_end(t)
-            if t2 == t:
-                break
-            t = t2
+    t = re.sub(r'^((?:[A-Z][\w\'’-]+ ){1,3})\1(?:[\w\'’ -]{0,40} )?(?:\([A-Z][\w ]+\) )?(?=(?:The|A|An|On|In|During|After)\b)',
+               '', t)                                       # 'Gippsland Gippsland (Australia) The Gippsland massacres'
+    name = re.sub(r'\s*\([^)]*\)$', '', title or '').strip()
+    if name and ' ' not in name and t.startswith(name + ' ' + name + ' '):
+        t = t[len(name) + 1:]                               # 'Hamazi Hamazi or Khamazi (Sumerian: ...)'
+    t = re.sub(r'^(?:[,;:]|\}\})\s+', '', t)                 # ', The Battle of Lubusz', '}} Banten invasions'
+    t = re.sub(r'^(the|baron|count|king|queen|prince|princess|emperor|sultan|saint|sir|lord|duke) (?=[A-Z])',
+               lambda m: m.group(1).capitalize() + ' ', t)  # 'the Battle of Lorca (1042) was'
+    for _ in range(5):            # each cut can leave a new end to look at
+        t0 = t
+        t = trunc_end(t)
+        m = first_junk(t)
+        if m:
+            t = cut(t, m)
+        elif not t.endswith('…'):
+            for _ in range(3):    # a list of honours: '... Finland (1969). Empire of Iran: Commemorative Medal ...'
+                t2 = cite_end(t)
+                if t2 == t:
+                    break
+                t = t2
+        t = unended(t)
+        if t == t0:
+            break
     if not t or ((pre or section) and not (t[0].isupper() or t[0].isdigit() or t[0] in '"“(‘\'¿¡#')):
         return ''                        # nothing left, or a section that lost its first words (a name in a template)
     return pre + t
