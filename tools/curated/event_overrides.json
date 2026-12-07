@@ -19786,6 +19786,1048 @@
    "note": "An alleged plot to kill Kim Il Sung at the military parade of 25 April 1992 (the lead of its Wikipedia article, as stored with the event), a '1992 alleged coup attempt' (its Wikidata description); it was dated c. 1980 to 1994.",
    "source": "https://en.wikipedia.org/wiki/1992_North_Korean_coup_attempt",
    "verified": true
+  },
+  {
+   "q": "Q1067837",
+   "set": {
+    "t": "politics",
+    "d": null,
+    "wx": null
+   },
+   "note": "A proclamation that Henry I issued on his accession in 1100 (the lead of its Wikipedia article, as stored with the event). The year article's sentence filed with it is about his coronation, and his accession is in the data on its own (Henry I of England becomes Monarch of England), so the record keeps the charter, without that sentence, under politics and law, not rulers.",
+   "source": "https://en.wikipedia.org/wiki/Charter_of_Liberties",
+   "verified": true
+  },
+  {
+   "q": "Q5417547",
+   "set": {
+    "t": "culture",
+    "d": null,
+    "wx": null
+   },
+   "note": "A play by Ben Jonson of 1598 (the lead of its Wikipedia article, as stored with the event). The year article's sentence filed with it is about the hanging of the fencer John Barrose; the record keeps the play, without that sentence, under cultures, not massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/Every_Man_in_His_Humour",
+   "verified": true
+  },
+  {
+   "q": "Q65086749",
+   "set": {
+    "t": "religion",
+    "dd": 17,
+    "d": null,
+    "wx": null,
+    "lo": null,
+    "la": null,
+    "ap": null,
+    "p": null,
+    "pw": null,
+    "mc": null
+   },
+   "note": "A papal bull of 17 November 1234 calling for a crusade to the Holy Land (the lead of its Wikipedia article, as stored with the event). The year article's sentence filed with it is about another event, Gregory IX's war on the city of Rome; the record keeps the bull, with its day, under religion, without that sentence and without the point at Jerusalem, the crusade's goal rather than where the bull was issued.",
+   "source": "https://en.wikipedia.org/wiki/Rachel_suum_videns",
+   "verified": true
+  },
+  {
+   "q": "Q8059449",
+   "set": {
+    "t": "politics",
+    "m": 4,
+    "dd": 21,
+    "d": null,
+    "wx": null
+   },
+   "note": "The Ypiranga incident took place at Veracruz on 21 April 1914 (the lead of its Wikipedia article, as stored with the event). The year article's sentence filed with it is about the US landing at Veracruz, which is in the data as the Battle of Veracruz; the record keeps the incident, with its day, under politics and law, without that sentence.",
+   "source": "https://en.wikipedia.org/wiki/Ypiranga_incident",
+   "verified": true
+  },
+  {
+   "q": "Q1549793",
+   "set": {
+    "y": 1836,
+    "t": "politics",
+    "d": null,
+    "wx": null,
+    "src": null
+   },
+   "note": "The party was founded in 1836 by Manuel Oribe (the lead of its Wikipedia article, as stored with the event). It was filed in 1835 with the year article's sentence 'Civil war erupts in Uruguay, between supporters of the Blanco and Colorado parties', which is not about its founding; the record keeps the party, in 1836, without that sentence (the Battle of Carpintería of 1836, the first of that war, is in the data).",
+   "source": "https://en.wikipedia.org/wiki/National_Party_(Uruguay)",
+   "verified": true
+  },
+  {
+   "q": "Q488511",
+   "set": {
+    "d": null,
+    "wx": null
+   },
+   "note": "Founded in 1983 by Turgut Özal (the lead of its Wikipedia article, as stored with the event). The year article's sentence filed with it is about Özal forming his government, which is in the data on its own (Turgut Özal becomes Prime Minister of Turkey, 13 December 1983); the record keeps the party, without that sentence.",
+   "source": "https://en.wikipedia.org/wiki/Motherland_Party_(Turkey)",
+   "verified": true
+  },
+  {
+   "q": "Q33018",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Hulagu Khan entering Baghdad, filed under the House of Wisdom, the library of Baghdad; the fall of Baghdad is in the data (the Siege of Baghdad, 1258, and the year article's own sentence on it).",
+   "source": "https://en.wikipedia.org/wiki/1258",
+   "verified": true
+  },
+  {
+   "q": "Q1324807",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Hōjō Hirotoki becoming regent, filed under Shōwa, the Japanese era of its date; his accession is in the data (Hōjō Hirotoki becomes Shikken, 1312).",
+   "source": "https://en.wikipedia.org/wiki/1312",
+   "verified": true
+  },
+  {
+   "q": "Q1327136",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Hōjō Munenobu becoming regent, filed under Ōchō, the Japanese era of its date; his accession is in the data (Hōjō Munenobu becomes Shikken, 1311).",
+   "source": "https://en.wikipedia.org/wiki/1311",
+   "verified": true
+  },
+  {
+   "q": "Q1194430",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Hōjō Yasutoki becoming regent, filed under Gennin, the Japanese era of its date; his accession is in the data (Hōjō Yasutoki becomes Shikken, 1224).",
+   "source": "https://en.wikipedia.org/wiki/1224",
+   "verified": true
+  },
+  {
+   "q": "Q1194421",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Kujō Yoritsune being made shōgun, filed under Karoku, the Japanese era of its date; his accession is in the data (Kujō Yoritsune becomes Shogun, 1226).",
+   "source": "https://en.wikipedia.org/wiki/1226",
+   "verified": true
+  },
+  {
+   "q": "Q431465",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about Ashikaga Yoshitane becoming shōgun, filed under Entoku, the Japanese era of its date; his accession is in the data (Ashikaga Yoshitane becomes Shogun, 1490).",
+   "source": "https://en.wikipedia.org/wiki/1490",
+   "verified": true
+  },
+  {
+   "q": "Q1193841",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the accession of Emperor Go-Kashiwabara, filed under Meiō, the Japanese era of its date; his accession is in the data (Emperor Go-Kashiwabara becomes Emperor of Japan, 16 November 1500).",
+   "source": "https://en.wikipedia.org/wiki/1500",
+   "verified": true
+  },
+  {
+   "q": "Q1143910",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the Battle of Nagara-gawa, filed under Kōji, the Japanese era of its date; the battle is in the data (1556).",
+   "source": "https://en.wikipedia.org/wiki/1556",
+   "verified": true
+  },
+  {
+   "q": "Q1145064",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the Battle of Anegawa, filed under Genki, the Japanese era of its date; the battle is in the data (30 July 1570).",
+   "source": "https://en.wikipedia.org/wiki/1570",
+   "verified": true
+  },
+  {
+   "q": "Q1192853",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the Battle of Miyajima, filed under Tenbun, the Japanese era of its date; the battle is in the data (16 October 1555).",
+   "source": "https://en.wikipedia.org/wiki/1555",
+   "verified": true
+  },
+  {
+   "q": "Q1193596",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the Battle of Goryō, with which the Ōnin War began, filed under Bunshō, the Japanese era of its date; the battle and the war are in the data (1467).",
+   "source": "https://en.wikipedia.org/wiki/1467",
+   "verified": true
+  },
+  {
+   "q": "Q1193238",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the murder of the shōgun Ashikaga Yoshinori, filed under Kakitsu, the Japanese era of its date; the murder is in the data as the Kakitsu Incident (1441).",
+   "source": "https://en.wikipedia.org/wiki/1441",
+   "verified": true
+  },
+  {
+   "q": "Q1143370",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about an earthquake and tsunami off the east coast of Japan, filed under Kyōtoku, the Japanese era of its date; it is in the data as the 1454 Kyōtoku earthquake (13 December 1454).",
+   "source": "https://en.wikipedia.org/wiki/1454",
+   "verified": true
+  },
+  {
+   "q": "Q1193287",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about a fire that devastated Kyoto, filed under Angen, the Japanese era of its date; it is in the data as the Great Fire of Angen (1177).",
+   "source": "https://en.wikipedia.org/wiki/1177",
+   "verified": true
+  },
+  {
+   "q": "Q729609",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about a famine in Japan, filed under Yōwa, the Japanese era of its date; it is in the data as the Yōwa famine (1181).",
+   "source": "https://en.wikipedia.org/wiki/1181",
+   "verified": true
+  },
+  {
+   "q": "Q24706",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the first Japanese era, Taika, filed under the article on Japanese era names; the Taika era is in the data (645).",
+   "source": "https://en.wikipedia.org/wiki/645",
+   "verified": true
+  },
+  {
+   "q": "Q611806",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the seizures of children who watched an episode of the Pokémon anime, filed under the episode, Dennō Senshi Porygon; it is in the data as the Pokémon shock (16 December 1997).",
+   "source": "https://en.wikipedia.org/wiki/1997",
+   "verified": true
+  },
+  {
+   "q": "Q502278",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the end of the racial violence in Phoenix, South Carolina, filed under Greenwood County, the county around Phoenix; it is in the data as the Phoenix Election Riot (8 November 1898).",
+   "source": "https://en.wikipedia.org/wiki/1898",
+   "verified": true
+  },
+  {
+   "q": "Q204543",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about the FLN's attacks on French colonial buildings, filed under the FLN itself; the attacks of 1 November 1954 are in the data as the start of the Algerian War.",
+   "source": "https://en.wikipedia.org/wiki/1954",
+   "verified": true
+  },
+  {
+   "q": "Q918356",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about an armistice in Algeria, dated 24 January 1962, filed under the OAS, founded in 1961; the ceasefire in Algeria is in the data with the Évian Accords (18 March 1962).",
+   "source": "https://en.wikipedia.org/wiki/1962",
+   "verified": true
+  },
+  {
+   "q": "Q1588",
+   "drop": true,
+   "note": "Left out: a sentence of the year article, about a slave revolt led by Charles Deslondes, filed under Louisiana, the state; it is in the data as the 1811 German Coast Uprising (8 January 1811).",
+   "source": "https://en.wikipedia.org/wiki/1811",
+   "verified": true
+  },
+  {
+   "q": "yp2020-05ca46cc",
+   "drop": true,
+   "note": "Left out: repeats the Koshebe massacre, in the data on the same day (28 November 2020); the year article spells the village Koshobe.",
+   "source": "https://en.wikipedia.org/wiki/2020",
+   "verified": true
+  },
+  {
+   "q": "Q5453516",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A speech of Demosthenes to the Athenians against Philip II of Macedon (the lead of its Wikipedia article, as stored with the event): politics and law, not battles.",
+   "source": "https://en.wikipedia.org/wiki/First_Philippic",
+   "verified": true
+  },
+  {
+   "q": "Q195232",
+   "set": {
+    "t": "other"
+   },
+   "note": "A football match played in occupied Kyiv on 9 August 1942 (the lead of its Wikipedia article, as stored with the event): under other events, with sports, not battles.",
+   "source": "https://en.wikipedia.org/wiki/The_Death_Match",
+   "verified": true
+  },
+  {
+   "q": "Q1287971",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Bashō's journey and the major work of haibun that records it (the lead of its Wikipedia article, as stored with the event): cultures, not other events.",
+   "source": "https://en.wikipedia.org/wiki/Oku_no_Hosomichi",
+   "verified": true
+  },
+  {
+   "q": "Q54258",
+   "set": {
+    "t": "politics"
+   },
+   "note": "The King's Province joined to the colony of Rhode Island (its sentence in the year article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1729",
+   "verified": true
+  },
+  {
+   "q": "Q136498",
+   "set": {
+    "t": "founding"
+   },
+   "note": "The town of Fort Borbón, today Fuerte Olimpo, founded (its sentence in the year article, as stored with the event): cities founded, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1792",
+   "verified": true
+  },
+  {
+   "q": "Q4167569",
+   "set": {
+    "t": "battle"
+   },
+   "note": "George Rogers Clark takes Kaskaskia (its sentence in the year article, as stored with the event): battles and sieges, not other events.",
+   "source": "https://en.wikipedia.org/wiki/1778",
+   "verified": true
+  },
+  {
+   "q": "Q820204",
+   "set": {
+    "t": "politics"
+   },
+   "note": "An order of the German High Command issued on 6 June 1941 (the lead of its Wikipedia article, as stored with the event): politics and law, not battles.",
+   "source": "https://en.wikipedia.org/wiki/Commissar_Order",
+   "verified": true
+  },
+  {
+   "q": "Q5370631",
+   "set": {
+    "t": "politics"
+   },
+   "note": "An act of the Parliament of the United Kingdom (the lead of its Wikipedia article, as stored with the event): politics and law, not treaties.",
+   "source": "https://en.wikipedia.org/wiki/Emergency_Powers_(Defence)_Act_1939",
+   "verified": true
+  },
+  {
+   "q": "Q52230346",
+   "set": {
+    "t": "politics",
+    "m": 3,
+    "dd": 25
+   },
+   "note": "Kim Jong Un met Xi Jinping on 25 to 28 March 2018 (the lead of its Wikipedia article, as stored with the event): politics and law, from 25 March.",
+   "source": "https://en.wikipedia.org/wiki/Kim–Xi_meetings",
+   "verified": true
+  },
+  {
+   "q": "Q4621284",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A snowstorm that left 1.7 million people without power (its sentence in the year article, as stored with the event): a disaster, not other events.",
+   "source": "https://en.wikipedia.org/wiki/2011",
+   "verified": true
+  },
+  {
+   "q": "Q127699022",
+   "set": {
+    "t": "treaty",
+    "m": 7,
+    "dd": 23,
+    "lo": 116.407,
+    "la": 39.904,
+    "mc": "CN",
+    "mi": null
+   },
+   "note": "An agreement signed on 23 July 2024 by 14 Palestinian factions (the lead of its Wikipedia article, as stored with the event), named after Beijing, where China brokered it: a treaty, on its day, placed at Beijing rather than the centre of China.",
+   "source": "https://en.wikipedia.org/wiki/2024_Beijing_Declaration",
+   "verified": true
+  },
+  {
+   "q": "Q16169150",
+   "set": {
+    "t": "disaster",
+    "lo": 127.12,
+    "la": 37.54,
+    "mc": "KR"
+   },
+   "note": "A bus fell into the Han River 200 m south of the Cheonho Bridge in Gangdong District, Seoul (the lead of its Wikipedia article, as stored with the event): a disaster, placed in Seoul (it was placed in North Korea).",
+   "source": "https://en.wikipedia.org/wiki/Cheonho_Bridge_bus_crash",
+   "verified": true
+  },
+  {
+   "q": "Q1798319",
+   "set": {
+    "lo": 23.904,
+    "la": 54.899,
+    "mc": "LT"
+   },
+   "note": "Lithuanian Radio began from Kauno radiofonas, the Kaunas station (its sentence in the year article, as stored with the event): placed at Kaunas, not Vilnius (in Poland in 1926).",
+   "source": "https://en.wikipedia.org/wiki/1926",
+   "verified": true
+  },
+  {
+   "q": "Q6474504",
+   "set": {
+    "t": "violence",
+    "m": 1,
+    "dd": 31
+   },
+   "note": "Armed men of the Japanese Red Army and the PFLP attacked the Shell refinery on Pulau Bukom and hijacked a ferry on 31 January 1974 (the lead of its Wikipedia article, as stored with the event): massacres and attacks, on its day.",
+   "source": "https://en.wikipedia.org/wiki/Laju_incident",
+   "verified": true
+  },
+  {
+   "q": "Q12579932",
+   "set": {
+    "m": 10,
+    "dd": 27
+   },
+   "note": "153 people were arrested and investigated on 27 October 1980 (the lead of its Wikipedia article, as stored with the event).",
+   "source": "https://en.wikipedia.org/wiki/October_27th_Buddhist_Persecution",
+   "verified": true
+  },
+  {
+   "q": "Q64688675",
+   "set": {
+    "dd": 16
+   },
+   "note": "The bombers struck on the evening of 16 June 2019 (the lead of its Wikipedia article, as stored with the event); it had 17 June.",
+   "source": "https://en.wikipedia.org/wiki/2019_Konduga_bombings",
+   "verified": true
+  },
+  {
+   "q": "yp1841-5e7deccf",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A steamship lost with all aboard in rough seas (its sentence in the year article, as stored with the event): a disaster, not massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1841",
+   "verified": true
+  },
+  {
+   "q": "yp2018-52b97c91",
+   "set": {
+    "t": "battle",
+    "lo": 38.583,
+    "la": 35.217,
+    "mc": "SY"
+   },
+   "note": "The bombing of Syrian military bases (its sentence in the year article, as stored with the event): battles and sieges, placed in Syria, where the bases were, not in the United States.",
+   "source": "https://en.wikipedia.org/wiki/2018",
+   "verified": true
+  },
+  {
+   "q": "Q1287860",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The opening of a railway, the first regular electric tram service, near Berlin (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways.",
+   "source": "https://en.wikipedia.org/wiki/1881",
+   "verified": true
+  },
+  {
+   "q": "Q235319",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The opening of a railway, the Beijing Subway begins operation (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways.",
+   "source": "https://en.wikipedia.org/wiki/1969",
+   "verified": true
+  },
+  {
+   "q": "Q4165124",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The opening of a railway, the Light Rail Transit in Manila begins service (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways.",
+   "source": "https://en.wikipedia.org/wiki/1984",
+   "verified": true
+  },
+  {
+   "q": "Q5973617",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The opening of a railway, the first elevated railway in the United States (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways.",
+   "source": "https://en.wikipedia.org/wiki/1868",
+   "verified": true
+  },
+  {
+   "q": "Q2373436",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The opening of a railway, the IND Eighth Avenue Line begins operation (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways.",
+   "source": "https://en.wikipedia.org/wiki/1932",
+   "verified": true
+  },
+  {
+   "q": "yp1839-145544c4",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The first railway in Italy, Naples to Portici, inaugurated by the king (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways, not rulers.",
+   "source": "https://en.wikipedia.org/wiki/1839",
+   "verified": true
+  },
+  {
+   "q": "yp1986-904054bd",
+   "set": {
+    "t": "economy"
+   },
+   "note": "New stations of the Washington Metro open (its sentence in the year article, as stored with the event): under the economy, as the other openings of railways, not religion.",
+   "source": "https://en.wikipedia.org/wiki/1986",
+   "verified": true
+  },
+  {
+   "q": "Q1327472",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The start or end of a Japanese era (its sentence in the year article, as stored with the event), not what prompted it: under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/1302",
+   "verified": true
+  },
+  {
+   "q": "Q1146245",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The start or end of a Japanese era (its sentence in the year article, as stored with the event), not what prompted it: under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/1368",
+   "verified": true
+  },
+  {
+   "q": "Q1145780",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The start or end of a Japanese era (its sentence in the year article, as stored with the event), not what prompted it: under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/1379",
+   "verified": true
+  },
+  {
+   "q": "Q1145032",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The start or end of a Japanese era (its sentence in the year article, as stored with the event), not what prompted it: under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/1394",
+   "verified": true
+  },
+  {
+   "q": "Q1145818",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A Japanese era (the lead of its Wikipedia article, as stored with the event): under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/Kōwa_(Muromachi_period)",
+   "verified": true
+  },
+  {
+   "q": "Q1143606",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A Japanese era (the lead of its Wikipedia article, as stored with the event): under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/Hōtoku",
+   "verified": true
+  },
+  {
+   "q": "Q1143903",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A Japanese era (the lead of its Wikipedia article, as stored with the event): under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/Ōnin",
+   "verified": true
+  },
+  {
+   "q": "Q1145289",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A Japanese era (the lead of its Wikipedia article, as stored with the event): under cultures and periods, as the other eras.",
+   "source": "https://en.wikipedia.org/wiki/Tenna",
+   "verified": true
+  },
+  {
+   "q": "dQ190302",
+   "set": {
+    "y": 1771
+   },
+   "note": "Helvétius died on 26 December 1771 (the lead and infobox of his Wikipedia article); it had 1777.",
+   "source": "https://en.wikipedia.org/wiki/Claude_Adrien_Helv%C3%A9tius",
+   "verified": true
+  },
+  {
+   "q": "bQ132682",
+   "set": {
+    "y": 1839,
+    "m": 3,
+    "dd": 21
+   },
+   "note": "Mussorgsky was born on 21 March 1839 (9 March Old Style; the lead of his Wikipedia article); it had 1835.",
+   "source": "https://en.wikipedia.org/wiki/Modest_Mussorgsky",
+   "verified": true
+  },
+  {
+   "q": "dQ75886",
+   "set": {
+    "y": 1919
+   },
+   "note": "Liebknecht was killed on 15 January 1919 (the lead and infobox of his Wikipedia article); it had 1929.",
+   "source": "https://en.wikipedia.org/wiki/Karl_Liebknecht",
+   "verified": true
+  },
+  {
+   "q": "bQ75886",
+   "set": {
+    "m": 8,
+    "dd": 13
+   },
+   "note": "Liebknecht was born on 13 August 1871 (the lead and infobox of his Wikipedia article).",
+   "source": "https://en.wikipedia.org/wiki/Karl_Liebknecht",
+   "verified": true
+  },
+  {
+   "q": "bQ201315",
+   "set": {
+    "y": 1580
+   },
+   "note": "Quevedo was born on 14 September 1580 (the lead and infobox of his Wikipedia article); it had 1584.",
+   "source": "https://en.wikipedia.org/wiki/Francisco_de_Quevedo",
+   "verified": true
+  },
+  {
+   "q": "dQ326434",
+   "set": {
+    "dd": 30
+   },
+   "note": "Couture died on 30 March 1879 (the lead and infobox of his Wikipedia article); it had 29 March.",
+   "source": "https://en.wikipedia.org/wiki/Thomas_Couture",
+   "verified": true
+  },
+  {
+   "q": "yp-46-2bb2c9bc",
+   "set": {
+    "t": "religion",
+    "lo": 12.485,
+    "la": 41.894,
+    "mc": "IT",
+    "ap": null
+   },
+   "note": "The temple stands in the Forum of Caesar in Rome and was dedicated by Julius Caesar on 26 September 46 BC (the lead of the Wikipedia article on the temple). The sentence was placed at Pharsalus, where Caesar made the vow, and filed under battles; it is placed at the temple, under religion.",
+   "source": "https://en.wikipedia.org/wiki/Temple_of_Venus_Genetrix",
+   "verified": true
+  },
+  {
+   "q": "Q172907",
+   "set": {
+    "l": "The use of military tribunes with consular power is abandoned permanently and the dual consulship is restored.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "politics"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the end of the consular tribunes and the return to two consuls, but it was filed under Praetor, the Roman office, which the same line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/366_BC",
+   "verified": true
+  },
+  {
+   "q": "Q1090634",
+   "set": {
+    "l": "The author Geoffrey Chaucer is appointed by King Edward III of England as a valet de chambre as a means of…",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "other"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Chaucer's appointment at Edward III's court, but it was filed under The Book of the Duchess, Chaucer's poem, which the same line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under other events.",
+   "source": "https://en.wikipedia.org/wiki/1367",
+   "verified": true
+  },
+  {
+   "q": "Q7836610",
+   "set": {
+    "l": "The 24th English Parliament of King Richard II is dissolved after having met since September 17.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the dissolution of Richard II's Parliament, but it was filed under the Treason Act 1397, an act of that Parliament, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1398",
+   "verified": true
+  },
+  {
+   "q": "Q6832",
+   "set": {
+    "l": "Augsburg is granted the status of a free imperial city.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Augsburg, but it was filed under Ravensburg, another city, which the same line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1276",
+   "verified": true
+  },
+  {
+   "q": "Q871565",
+   "set": {
+    "l": "Pope John XXII claims imperial rights of government in Italy for the papacy.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "politics"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Pope John XXII's claim to imperial rights in Italy, but it was filed under the Diocese of Luçon, a diocese in France, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1317",
+   "verified": true
+  },
+  {
+   "q": "Q2255390",
+   "set": {
+    "l": "The Protestant Reformation begins in Sweden.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the start of the Reformation in Sweden, but it was filed under the Riksdag of the Estates, the Swedish diet, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1527",
+   "verified": true
+  },
+  {
+   "q": "Q16150804",
+   "set": {
+    "l": "Mary, Queen of Scots, is forced to abdicate, and replaced by her one-year-old son James VI.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the forced abdication of Mary, Queen of Scots, but it was filed under the Accession and Coronation Act 1567, the act of December that confirmed it (in the data as the year article's own sentence, 12 December 1567), and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1567",
+   "verified": true
+  },
+  {
+   "q": "Q3398298",
+   "set": {
+    "l": "William Alexander, 1st Earl of Stirling briefly establishes a Scottish colony at Port Royal, Nova Scotia.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about a Scottish colony at Port Royal, but it was filed under Port-Royal, the French settlement there of 1605 to 1713, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1629",
+   "verified": true
+  },
+  {
+   "q": "Q43502",
+   "set": {
+    "l": "The survivors of the wreck of the Dutch freighter Arnhem strike reefs but are able to make their way to an…",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "disaster"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the wreck of the Dutch ship Arnhem off Mauritius, but it was filed under the dodo, the bird, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1662",
+   "verified": true
+  },
+  {
+   "q": "Q5378393",
+   "set": {
+    "l": "A Portuguese garrison invades Morocco and kidnaps 35 women and girls, then steals 400 head of cattle.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about a raid into Morocco by a Portuguese garrison, but it was filed under English Tangier, the period of English rule in Tangier, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1662",
+   "verified": true
+  },
+  {
+   "q": "Q27539",
+   "set": {
+    "l": "The first motor race in Italy is held, on a course from Turin to Asti and back, a total of 93 km.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "other"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Italy's first motor race, from Turin to Asti, but it was filed under the Daimler Company, a British carmaker, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under other events.",
+   "source": "https://en.wikipedia.org/wiki/1895",
+   "verified": true
+  },
+  {
+   "q": "Q3069025",
+   "set": {
+    "l": "A Czech worker, František Pavlík, is bayoneted to death during a demonstration for a Czech university in Brno.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "violence",
+    "lo": 16.608,
+    "la": 49.195,
+    "mc": "CZ"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the killing of František Pavlík at a demonstration in Brno, but it was filed under 1. X. 1905, a piano sonata by Janáček, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1905",
+   "verified": true
+  },
+  {
+   "q": "Q1894881",
+   "set": {
+    "l": "The Paris Film Congress opens.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "economy",
+    "lo": 2.352,
+    "la": 48.857,
+    "mc": "FR"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the opening of the Paris Film Congress, but it was filed under the Motion Picture Patents Company, founded in December 1908, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under the economy.",
+   "source": "https://en.wikipedia.org/wiki/1909",
+   "verified": true
+  },
+  {
+   "q": "Q2612451",
+   "set": {
+    "l": "British police officers raid the office of the Soviet trade delegation in London.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "politics",
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the police raid on the Soviet trade delegation in London, but it was filed under the All-Russian Co-operative Society (ARCOS), the Soviet trade body, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1927",
+   "verified": true
+  },
+  {
+   "q": "Q637829",
+   "set": {
+    "l": "The politically powerful General Kurt von Schleicher meets secretly with Adolf Hitler.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "politics"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about a secret meeting of Schleicher and Hitler, but it was filed under the Reichstag of the Weimar Republic, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1932",
+   "verified": true
+  },
+  {
+   "q": "Q5440156",
+   "set": {
+    "l": "Al Capone is released from Terminal Island, due to deteriorating health caused by syphilis.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Al Capone's release from prison, but it was filed under the prison itself, the Federal Correctional Institution on Terminal Island, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1939",
+   "verified": true
+  },
+  {
+   "q": "Q7440162",
+   "set": {
+    "l": "WWII: American troops land at Nouméa on New Caledonia to build a base and garrison the island.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the American landing at Nouméa, but it was filed under the Seabees, the US Navy's construction battalions, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1942",
+   "verified": true
+  },
+  {
+   "q": "Q7310",
+   "set": {
+    "l": "Kurt Gerron was forced to begin shooting the Nazi propaganda film Theresienstadt in Theresienstadt…",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "culture",
+    "lo": 14.15,
+    "la": 50.511,
+    "mc": "CZ",
+    "ap": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the filming of the propaganda film Theresienstadt in the camp of that name, but it was filed under Nazism, the ideology, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under cultures. It was placed in southern Poland, and is now placed at Terezín (Theresienstadt).",
+   "source": "https://en.wikipedia.org/wiki/1944",
+   "verified": true
+  },
+  {
+   "q": "Q446604",
+   "set": {
+    "l": "Reichssender Hamburg's Flensburg radio station announces that Hitler has died in battle, \"fighting up to…",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "other"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about a Flensburg radio station's announcement of Hitler's death, but it was filed under Nordwestdeutscher Rundfunk, the post-war broadcaster, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under other events.",
+   "source": "https://en.wikipedia.org/wiki/1945",
+   "verified": true
+  },
+  {
+   "q": "Q932701",
+   "set": {
+    "l": "Charles Manson is released from Terminal Island.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Charles Manson's release from Terminal Island, but it was filed under the Summer of Love, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1967",
+   "verified": true
+  },
+  {
+   "q": "Q3278067",
+   "set": {
+    "l": "Cambodian–Vietnamese War: The People's Army of Vietnam and Vietnamese-backed Cambodian insurgents announce…",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "battle",
+    "lo": 104.917,
+    "la": 11.55,
+    "mc": "KH",
+    "ap": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the fall of Phnom Penh to the Vietnamese army, but it was filed under the Kampuchean United Front for National Salvation, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under battles and sieges. It was placed in the south-east of the country, and is now placed at Phnom Penh.",
+   "source": "https://en.wikipedia.org/wiki/1979",
+   "verified": true
+  },
+  {
+   "q": "Q1003",
+   "set": {
+    "l": "Pope John Paul II arrives in his native Poland on his first official, nine-day stay, becoming the first…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Pope John Paul II's first visit to Poland, but it was filed under Solidarity, the trade union founded in August 1980, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1979",
+   "verified": true
+  },
+  {
+   "q": "Q648924",
+   "set": {
+    "l": "Salvadoran Civil War: The FMLN launches its first major offensive, gaining control of most of Morazán and…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the FMLN's first major offensive, but it was filed under the FMLN itself, founded in 1980, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1981",
+   "verified": true
+  },
+  {
+   "q": "Q7840578",
+   "set": {
+    "l": "South Africa approves a new constitution granting limited political rights to Coloureds and Asians as part…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about South Africa's approval of a new constitution, but it was filed under the Tricameral Parliament, which that constitution set up from 1984, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1983",
+   "verified": true
+  },
+  {
+   "q": "Q170245",
+   "set": {
+    "l": "Dissolution of Yugoslavia: The UN Security Council unanimously adopts a resolution opening the way to the…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the Security Council resolution that opened the way to peacekeeping in Yugoslavia, but it was filed under the United Nations Protection Force, set up in 1992 (its own resolution, 743, is in the data), and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1991",
+   "verified": true
+  },
+  {
+   "q": "Q12248840",
+   "set": {
+    "l": "Lakhmid king Imru' al-Qays ibn 'Amr dies.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "death"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the death of the Lakhmid king Imru' al-Qays ibn 'Amr, but it was filed under the Namara inscription, his epitaph, which the line links, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under deaths.",
+   "source": "https://en.wikipedia.org/wiki/328",
+   "verified": true
+  },
+  {
+   "q": "Q111943760",
+   "set": {
+    "l": "Diet of Verona: Emperor Otto II (the Red) declares war against the Byzantine Empire and the Emirate of Sicily.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "d": null,
+    "t": "politics",
+    "lo": 10.992,
+    "la": 45.438,
+    "mc": "IT",
+    "ap": null
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Otto II's declaration of war at the Diet of Verona, but it was filed under the royal election held at the same diet (Otto III's accession is in the data), and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under politics and law. It was placed in Calabria, and is now placed at Verona.",
+   "source": "https://en.wikipedia.org/wiki/983",
+   "verified": true
+  },
+  {
+   "q": "Q1150852",
+   "set": {
+    "l": "An epidemic in Kyoto (Japan) is so severe that there are corpses in the streets; disease spreads throughout…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about an epidemic in Kyoto, but it was filed under Jian, the Japanese era of its date, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1023",
+   "verified": true
+  },
+  {
+   "q": "Q1194181",
+   "set": {
+    "l": "Emperor Go-En'yū is enthroned in Kyoto as Emperor of the Northern Court, after having succeeded his father…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the enthronement of Emperor Go-En'yū, but it was filed under Bunchū, the Japanese era of its date, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1375",
+   "verified": true
+  },
+  {
+   "q": "Q1193070",
+   "set": {
+    "l": "Japan's Emperor Shōkō dies at the age of 27.",
+    "w": null,
+    "uv": 1,
+    "s": 2,
+    "t": "death"
+   },
+   "note": "This sentence of the year article (as stored with the event) is about the death of Emperor Shōkō, but it was filed under Shōchō, the Japanese era of its date, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified). It goes under deaths.",
+   "source": "https://en.wikipedia.org/wiki/1428",
+   "verified": true
+  },
+  {
+   "q": "Q1143341",
+   "set": {
+    "l": "Takeda Shingen becomes the shugo (military governor) of Shinano Province after his successful military…",
+    "w": null,
+    "uv": 1,
+    "s": 2
+   },
+   "note": "This sentence of the year article (as stored with the event) is about Takeda Shingen being made governor of Shinano, but it was filed under Eiroku, the Japanese era of its date, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
+   "source": "https://en.wikipedia.org/wiki/1558",
+   "verified": true
   }
  ]
 }

@@ -567,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,154 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,253 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -738,6 +738,26 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   century; a theory of where the Battle of Catraeth was fought; a parable, a Gospel miracle dated only by
   its century and an apocryphal subject of art; conspiracy theories about a pope's death; and a planned
   invasion of Silla dated 600, 164 years before the rebellion that its planner led.
+- Sentences filed under the wrong article. A sentence of a year article is named after the first of its first
+  three links that Wikidata dates to that year; when that article is not the event, the sentence took its
+  name, link and excerpt (Ravensburg for Augsburg's charter as a free imperial city in 1276, the House of
+  Wisdom for Hulagu Khan entering Baghdad, the dodo for the wreck of the Arnhem, a Japanese era for what
+  happened in it). About 140 such records were read by hand. 31 now go by their own sentence, without the
+  article's link and excerpt, and are tagged "unverified" like the other sentences that only the year
+  article dates (the panel gives them no Wikidata link); 21 that only repeat an event already in the data are
+  left out (15 of them filed under Japanese eras: the battles of Anegawa, Miyajima and Nagara-gawa, regents
+  and shōguns, the Kyōtoku earthquake, the Great Fire of Angen; also the Pokémon shock, the Phoenix Election
+  Riot, the German Coast Uprising), and a second copy of the Koshebe massacre with them; six keep their
+  article, an event of that year, and lose the unrelated sentence (the Charter of Liberties, the bull Rachel
+  suum videns, the Ypiranga incident, the Motherland Party, and Uruguay's National Party, which moves to
+  1836, its founding year). Eight Japanese eras go to cultures and periods, seven openings of railways to the
+  economy, and 18 more types, days and places are set (the Cheonho Bridge bus crash from North Korea to
+  Seoul, Lithuanian Radio from Vilnius to Kaunas, the bombing of Syria in 2018 from the United States to
+  Syria, Caesar's dedication of the temple of Venus Genetrix from Pharsalus to Rome). Dates from the leads of
+  the articles: Helvétius died in 1771 (not 1777), Mussorgsky was born on 21 March 1839 (not 1835), Quevedo
+  in 1580 (not 1584), Liebknecht was killed in 1919 (not 1929), Couture died on 30 March 1879 (not 29
+  March). `tools/event_patch.py`: a record that loses its Wikipedia link also loses that article's excerpt,
+  as in a full build.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
@@ -749,7 +769,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   "curated, unverified". Still empty: the Maya and Sumerian city-states (Wikidata has dated holders only for
   single cities such as Tikal, which are not territories on the maps), Elam, Champa.
 - Year-article sentences are Wikipedia text (CC BY-SA 4.0), shown with a link to the year article. The
-  27,564 entries whose date nothing but the year article confirms are tagged "unverified" and ranked last.
+  27,601 entries whose date nothing but the year article confirms are tagged "unverified" and ranked last.
   Their type comes from keyword rules (`tools/classify.py`), rewritten in round 5. Judged strictly by one
   reader, a sample of 150 under the old rules had 18 wrong types and 30 left as the general "Event" although
   a specific type applies (48 in 150). Two fresh samples of 150 under the new rules had 15 wrong and 12

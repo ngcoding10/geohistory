@@ -1542,7 +1542,9 @@ async function renderEvent() {
   nodes.push(facts);
   const links = h('p.note');
   if (e.w) links.append(h('a.ext', { href: wikiUrl(e.w), target: '_blank', rel: 'noopener' }, 'Read on Wikipedia'), '  ');
-  if (/^Q\d+$/.test(e.i)) links.append(h('a.ext', { href: wikidataUrl(e.i), target: '_blank', rel: 'noopener' }, 'Wikidata'));
+  // a year-article sentence that was filed under an article it is not about keeps that article's id, but none of its
+  // dates, link or text (tools/curated/event_overrides.json): no Wikidata link for it
+  if (/^Q\d+$/.test(e.i) && !(e.wx && e.uv)) links.append(h('a.ext', { href: wikidataUrl(e.i), target: '_blank', rel: 'noopener' }, 'Wikidata'));
   nodes.push(links);
   if (e.vt) nodes.push(h('p', null, e.vt, ' ', h('span.unver', { title: 'Written for GeoHistory from the source linked; checked against Wikidata where it has the date' }, 'AI-written'), ' ',
     h('a.ext', { href: e.vs, target: '_blank', rel: 'noopener' }, 'Source')), e.vn ? h('p.note', null, e.vn) : null);

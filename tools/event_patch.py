@@ -425,9 +425,15 @@ def main(check=False):
                 w1 = wu(new_f)
                 w1[0][e['i']] = w0[0].pop(e['i'])
                 w0[1] = w1[1] = True
-        # an excerpt that does not name the event's year is flagged 'yd' (tools/context/build_writeups.py)
+        # an event that no longer links a Wikipedia article (an override removed 'w') loses the excerpt of that
+        # article, as in a full build (tools/context/build_writeups.py); a write-up written for GeoHistory stays
         w = wu(new_f)
         r = w[0].get(e['i'])
+        if r and r.get('k') != 1 and before.get('w') and not e.get('w'):
+            del w[0][e['i']]
+            w[1] = True
+            continue
+        # an excerpt that does not name the event's year is flagged 'yd' (tools/context/build_writeups.py)
         if r and r.get('k') != 1 and (before['y'], before.get('y2')) != (e['y'], e.get('y2')):
             flag = date_flag(' '.join(r['p']), e)
             if bool(r.get('yd')) != flag:
