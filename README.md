@@ -226,6 +226,16 @@ show, 'n' before the change and 'o' while it runs (`js/map.js`, the 'sw' layers 
 frame drawn, the colour at two points of that steppe now turns from the old colour to the taker's once, as the
 front passes.
 
+**Round 26: arrows and war markers fade out; they no longer vanish.** A change's arrows went in one frame when
+its advance was replaced or cleared: at the end of a change, while they were still fading, and when a preview was
+taken off because its change came too fast or too small to sweep. Playing 15 s from 1220, the arrows went from
+showing to nothing in one frame six times. There are now two arrow sources, used in turn (`js/map.js` `_arrRetire()`).
+The arrows of an advance replaced or cleared fade out over 0.3 s in their own source, and the next advance's
+arrows come in through the other. In the same 15 s, and from 1500 at the fast speed and from 1938, each of the
+eleven arrow fades now runs over two or three frames, with no single-frame drops. War and battle markers faded in
+but were removed at once, so in play a year's battles blinked out. Now a marker no longer listed fades out from
+the opacity it has (`_warGone()`), and one listed again while it fades comes back (`_warBack()`).
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
@@ -703,7 +713,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,290 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,291 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

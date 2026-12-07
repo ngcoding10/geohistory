@@ -405,6 +405,7 @@ h2.context { font-size: 13px; text-transform: uppercase; letter-spacing: .1em; c
 .warmk:hover { z-index: 3; transform: scale(1.15); }
 .warmk:focus-visible { outline-offset: 1px; }
 .map.zlow .warwrap.minor, .map.war-off .warwrap { display: none; }
+.warwrap.gone { pointer-events: none; }
 @keyframes settle { 0% { opacity: 0; } 100% { opacity: 1; } }
 
 /* ---------- state context and event write-ups ---------- */

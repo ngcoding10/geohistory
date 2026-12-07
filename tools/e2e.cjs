@@ -587,6 +587,10 @@ async function waitEvents(page) {
     await page.evaluate(() => {
       const s = window.__geo.state; let v = s.year; window.__seenYears = [];
       Object.defineProperty(s, 'year', { get: () => v, set: (x) => { if (x !== v) window.__seenYears.push(x); v = x; }, configurable: true });
+      // round 26: the war and battle markers that go while playing
+      window.__gone = new Set();
+      new MutationObserver((ms) => { for (const m of ms) if (m.target.classList?.contains('warwrap') && m.target.classList.contains('gone')) window.__gone.add(m.target); })
+        .observe(document.body, { subtree: true, attributes: true, attributeFilter: ['class'] });
     });
     await page.click('#playBtn');
     await page.waitForFunction(() => window.__geo.state.year >= 1992, null, { timeout: 120000 });
@@ -603,6 +607,10 @@ async function waitEvents(page) {
     const paused = await page.evaluate(() => ({ y: window.__geo.state.year, snap: window.__geo.state.snap?.y, key: window.__geo.state.snapDoc?.year }));
     await waitH1(page, `The world in ${paused.y}`);
     ok(paused.y >= 1992 && paused.snap === paused.y, `pause rests on a year with its own map (${paused.y}, map ${paused.snap})`);
+    await page.waitForFunction(() => !document.querySelector('.warwrap.gone'), null, { timeout: 5000 }).catch(() => {});
+    const gone = await page.evaluate(() => { const g = [...window.__gone]; return { n: g.length, out: g.filter((e) => !e.isConnected).length, back: g.filter((e) => e.isConnected && !e.classList.contains('gone')).length, left: document.querySelectorAll('.warwrap.gone').length }; });
+    ok(gone.n >= 3 && gone.out + gone.back === gone.n && gone.left === 0,
+      `while playing from 1989 the war and battle markers that go fade out, then are removed (${gone.out} removed, ${gone.back} listed again while fading, ${gone.left} left fading); they used to go in one frame`);
     // the timeline dragged far: it may take larger steps, but ends on the year of the thumb
     const scrub = await runTo(() => { const s = document.querySelector('#slider'); s.value = 2560; s.dispatchEvent(new Event('input')); });
     const scrubY = await page.evaluate(() => (window.__geo.state.year));
@@ -713,7 +721,7 @@ async function waitEvents(page) {
     await waitH1(page, 'The world in 1916');
     await waitEvents(page);
     await page.waitForSelector('.warmk', { timeout: 30000 });
-    const wm = await page.evaluate(() => ({ all: document.querySelectorAll('.warwrap').length, shown: [...document.querySelectorAll('.warwrap')].filter((e) => getComputedStyle(e).display !== 'none').length,
+    const wm = await page.evaluate(() => ({ all: document.querySelectorAll('.warwrap:not(.gone)').length, shown: [...document.querySelectorAll('.warwrap:not(.gone)')].filter((e) => getComputedStyle(e).display !== 'none').length,
       edge: window.__geo.map.map.getLayoutProperty('war-edge', 'visibility'), wars: [...document.querySelectorAll('#key .kwars button')].map((b) => b.textContent) }));
     ok(wm.shown >= 3 && wm.shown <= 11 && wm.all <= 27, `1916: ${wm.shown} war markers at world zoom (of ${wm.all}, capped)`);
     ok(wm.edge === 'visible' && wm.wars.some((w) => /World War I/.test(w)), `1916: land with battles is edged in red and the key names the major wars (${wm.wars.slice(0, 3).join(', ')})`);
@@ -1238,7 +1246,7 @@ async function waitEvents(page) {
         } catch { return false; }
       })();
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line|sw-keep|sw-edge|sw-front|arr-line|coast)$/.test(id)),
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
         `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);

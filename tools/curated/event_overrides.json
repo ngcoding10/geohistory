@@ -21218,6 +21218,18 @@
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Thornton_Affair",
    "source2": "https://www.history.com/articles/mexican-american-war",
    "verified": true
+  },
+  {
+   "q": "yp1649-722aad8d",
+   "set": {
+    "lo": -0.12537,
+    "la": 51.49986,
+    "mc": "GB",
+    "loc": "Westminster Hall, London"
+   },
+   "note": "Drawn in the Highlands, the middle of Scotland, and filed under the Kingdom of Scotland; the King was tried in Westminster Hall, London (Wikipedia's Westminster Hall: the state trials held in the Hall included King Charles I's, in 1649), at 51°29′59″N, 0°07′31″W.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Westminster_Hall",
+   "verified": true
   }
  ]
 }

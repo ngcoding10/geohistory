@@ -442,12 +442,16 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'col-sel', type: 'line', source: 'col', filter: NONE, paint: { 'line-color': c.sel, 'line-width': 2.2 } });
 
     // arrows: where a state is advancing into another's land (from three years before, and while it happens)
-    // (several lengths of each arrow; one at a time has the state 'a' above 0, so it grows with the front)
-    m.addSource('arr', { type: 'geojson', data: EMPTY, tolerance: 0.2 });
+    // (several lengths of each arrow; one at a time has the state 'a' above 0, so it grows with the front). Two
+    // sources, used in turn: the arrows of an advance replaced or cleared while they still show fade out in theirs
+    // while the next advance's come in the other (_arrRetire).
     const aa = ['coalesce', ['feature-state', 'a'], 0];
-    m.addLayer({ id: 'arr-fill', type: 'fill', source: 'arr', paint: { 'fill-color': ['get', 'c'], 'fill-opacity': ['*', 0.96, aa] } });
-    m.addLayer({ id: 'arr-line', type: 'line', source: 'arr', layout: { 'line-join': 'round' },
-      paint: { 'line-color': this.dark ? '#0d131a' : '#ffffff', 'line-width': zoomIn(1, 6, 1.3, 2.2), 'line-opacity': aa } });
+    for (const s of ARR) {
+      m.addSource(s, { type: 'geojson', data: EMPTY, tolerance: 0.2 });
+      m.addLayer({ id: s + '-fill', type: 'fill', source: s, paint: { 'fill-color': ['get', 'c'], 'fill-opacity': ['*', 0.96, aa] } });
+      m.addLayer({ id: s + '-line', type: 'line', source: s, layout: { 'line-join': 'round' },
+        paint: { 'line-color': this.dark ? '#0d131a' : '#ffffff', 'line-width': zoomIn(1, 6, 1.3, 2.2), 'line-opacity': aa } });
+    }
 
     // ---- labels. Added from least to most important: MapLibre places the upper layers first.
     m.addSource('seas', { type: 'geojson', data: { type: 'FeatureCollection', features: SEAS.map(([n, x, y, z]) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [x, y] }, properties: { n, z } })) } });
@@ -983,7 +987,7 @@ export class HistoryMap extends EventTarget {
   async _warmUp() {
     const m = this.map;
     if (this._warmed) return;
-    if (this._run || this._sw || !m.isStyleLoaded()) { this._warmSoon(1000); return; }
+    if (this._run || this._sw || this._ret || !m.isStyleLoaded()) { this._warmSoon(1000); return; }
     this._warmed = true;
     const b = m.getBounds(), c = m.getCenter();
     const r = Math.max(0.05, Math.min(5, (b.getEast() - b.getWest()) * 0.02));
@@ -1113,7 +1117,7 @@ export class HistoryMap extends EventTarget {
   }
 
   /** The features of a change's advance, built once per change (js/advance.js sweepParts): {fs (for 'sw'), ar
-   *  (for 'arr'), pieces: [{i (old feature), band: [[ids] per slice], front: [id | null], arrows: [id | null],
+   *  (for an arrow source), pieces: [{i (old feature), band: [[ids] per slice], front: [id | null], arrows: [id | null],
    *  lo, hi, minTip, maxTip}]}. */
   _sweepOf(al) { return al.sw || runSync(this._sweepSteps(al)); }
 
@@ -1160,23 +1164,26 @@ export class HistoryMap extends EventTarget {
     return al.sw;
   }
 
-  /** Put a change's advance into the 'sw' and 'arr' sources (once per change, one load at a time); resolves when
+  /** Put a change's advance into the 'sw' source and an arrow source (once per change, one load at a time); resolves when
    *  its tiles are in. */
   _swLoad(al) {
     if (this._sw?.al.key === al.key) return this._sw.ready;
     const sw = this._sweepOf(al), n = sw.pieces.length;
-    const st = this._sw = { al, sw, mode: 'off', P: new Float64Array(n), tw: [], k: new Int16Array(n).fill(-1), alpha: 0, atw: null, nS: new Map(), fS: new Map(), aS: new Map(), target: null };
+    // (the advance replaced: its arrows fade out in their source, and this one takes the other)
+    if (this._sw) this._arrRetire(this._sw);
+    const as = this._ret?.st.as === ARR[0] ? ARR[1] : ARR[0];
+    const st = this._sw = { al, sw, as, mode: 'off', P: new Float64Array(n), tw: [], k: new Int16Array(n).fill(-1), alpha: 0, atw: null, nS: new Map(), fS: new Map(), aS: new Map(), target: null };
     // (the layers go on now, before the data, so that its tiles are cut with them; the states of what the sources
     // still hold are cleared first: with none, nothing shows)
     this.map.removeFeatureState({ source: 'sw' });
-    this.map.removeFeatureState({ source: 'arr' });
+    this.map.removeFeatureState({ source: as });
     this._swMode('off');
     st.ready = this._swChain = (this._swChain || Promise.resolve()).catch(() => {}).then(async () => {
       if (this._sw !== st) return;
       this.map.removeFeatureState({ source: 'sw' });
-      this.map.removeFeatureState({ source: 'arr' });
+      this.map.removeFeatureState({ source: as });
       st.nS.clear(); st.fS.clear(); st.aS.clear(); st.k.fill(-1);
-      await Promise.all([this._load('sw', sw.fs), this._load('arr', sw.ar)]);
+      await Promise.all([this._load('sw', sw.fs), this._load(as, sw.ar)]);
       // (a preview set again while this loaded may have moved already: its states go in with the data)
       if (this._sw === st && st.mode !== 'off') this._swApply();
     });
@@ -1189,10 +1196,33 @@ export class HistoryMap extends EventTarget {
     this._swMode('off');
     this.advanceShown = { arrows: 0, bites: 0, mode: 'off' };
     if (!st) return;
+    this._arrRetire(st);               // its arrows fade out if they still show
     this._swChain = (this._swChain || Promise.resolve()).catch(() => {}).then(async () => {
       if (this._sw) return;            // another advance was loaded meanwhile: it replaced the data
-      await Promise.all([this._load('sw', []), this._load('arr', [])]);
+      await this._load('sw', []);
     });
+  }
+
+  /** An advance replaced or cleared: its arrows, if they still show, fade out over 300 ms in their source (one
+   *  advance at a time; an older one still fading goes at once), and the source is emptied. The next change's
+   *  arrows come in the other source meanwhile, so the arrows of two changes a year apart cross-fade: they used
+   *  to vanish in one frame when the next change began. */
+  _arrRetire(st) {
+    const m = this.map, old = this._ret;
+    if (old) { cancelAnimationFrame(old.raf); this._ret = null; this._load(old.st.as, []); }
+    const ids = st.sw.pieces.map((pc, p) => (st.k[p] >= 0 ? pc.arrows[st.k[p]] : null)).filter((id) => id != null);
+    if (!(st.alpha > 0.02) || !ids.length || reduceMotion()) { this._load(st.as, []); return; }
+    const r = this._ret = { st, raf: 0 }, a0 = st.alpha, t0 = performance.now(), dur = 300;
+    wantFrames(dur + 100);
+    let last = -1;
+    const step = () => {
+      if (this._ret !== r) return;
+      const u = Math.min(1, (performance.now() - t0) / dur), a = Math.round(a0 * (1 - easeOutCubic(u)) * 48) / 48;
+      if (a !== last) { last = a; for (const id of ids) m.setFeatureState({ source: st.as, id }, { a }); }
+      if (u < 1) r.raf = requestAnimationFrame(step);
+      else { this._ret = null; this._load(st.as, []); }
+    };
+    r.raf = requestAnimationFrame(step);
   }
 
   /** The advance's mode: 'pre' (over the old map), 'run' (over the new map) or 'off'. Its layers are on while an
@@ -1271,9 +1301,9 @@ export class HistoryMap extends EventTarget {
       }
       const span = pc.hi - pc.lo, tip = pc.lo + st.P[p] * span + span * 0.12;
       const k = Math.round(Math.max(0, Math.min(1, (tip - pc.minTip) / ((pc.maxTip - pc.minTip) || 1))) * (K_AR - 1));
-      if (st.k[p] !== k && st.k[p] >= 0) set('arr', st.aS, 'a', pc.arrows[st.k[p]], 0);
+      if (st.k[p] !== k && st.k[p] >= 0) set(st.as, st.aS, 'a', pc.arrows[st.k[p]], 0);
       st.k[p] = k;
-      set('arr', st.aS, 'a', pc.arrows[k], st.alpha);
+      set(st.as, st.aS, 'a', pc.arrows[k], st.alpha);
       if (st.alpha > 0.02 && pc.arrows[k] != null) arrows++;
       if (st.P[p] > 0.001) bites++;
     });
@@ -1667,7 +1697,7 @@ export class HistoryMap extends EventTarget {
     const keep = new Set();
     for (const mk of markers) {
       keep.add(mk.id);
-      let w = this._wm.get(mk.id);
+      let w = this._wm.get(mk.id) || this._warBack(mk.id);
       if (!w) {
         // the marker's own element is positioned by MapLibre (with a transform); the button inside it animates
         const wrap = document.createElement('div');
@@ -1692,7 +1722,9 @@ export class HistoryMap extends EventTarget {
       el.setAttribute('aria-label', mk.label);
       el.title = mk.label;
     }
-    for (const [id, w] of this._wm) if (!keep.has(id)) { w.remove(); this._wm.delete(id); }
+    const gone = [];
+    for (const [id, w] of this._wm) if (!keep.has(id)) { this._wm.delete(id); gone.push([id, w]); }
+    if (gone.length) this._warGone(gone);
     this._warOrder = markers.map((mk) => mk.id);
     if (!this._declutterHook) {
       this._declutterHook = () => this._declutterWar();
@@ -1702,6 +1734,37 @@ export class HistoryMap extends EventTarget {
     this._declutterWar();
     this._setData('warblk', { type: 'FeatureCollection', features: this._warOn === false ? [] : markers.map((mk) => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [mk.lo, mk.la] }, properties: { w: 1 } })) });
     this._warLayers();
+  }
+
+  /** Markers no longer listed fade out from where they are (0.3 s at most), then go; one listed again meanwhile
+   *  comes back (_warBack). (They used to go in one frame while the new ones faded in: in play the battles of a
+   *  year blinked out.) */
+  _warGone(gone) {
+    if (reduceMotion()) { for (const [, w] of gone) w.remove(); return; }
+    this._wgone ||= new Map();
+    const os = gone.map(([, w]) => Number(getComputedStyle(w.getElement().firstChild).opacity) || 0);
+    gone.forEach(([id, w], i) => {
+      const wrap = w.getElement(), el = wrap.firstChild;
+      wrap.classList.add('gone');
+      el.style.animation = 'none';
+      const a = el.animate([{ opacity: os[i] }, { opacity: 0 }], { duration: Math.round(300 * os[i]), easing: 'ease-in', fill: 'forwards' });
+      const g = { w, a };
+      a.onfinish = () => { if (this._wgone.get(id) === g) { this._wgone.delete(id); w.remove(); } };
+      this._wgone.set(id, g);
+    });
+  }
+
+  /** A marker listed again while it fades out: it comes back from where it is. */
+  _warBack(id) {
+    const g = this._wgone?.get(id);
+    if (!g) return null;
+    this._wgone.delete(id);
+    const wrap = g.w.getElement(), el = wrap.firstChild, o = Number(getComputedStyle(el).opacity) || 0;
+    g.a.cancel();
+    wrap.classList.remove('gone');
+    el.animate([{ opacity: o }, { opacity: 1 }], { duration: Math.round(250 * (1 - o)), easing: 'ease-out' });
+    this._wm.set(id, g.w);
+    return g.w;
   }
 
   /** War markers never overlap: one that would come within 26 px of a more important one (earlier in the list)
@@ -2073,6 +2136,7 @@ const docKey = (d) => `${d.key ?? d.year}@${d.fy}#${d.features.length}#${d.sig}`
 const ADV_MAX = 14;          // arrows (and swept pieces) per change: the largest pieces of land taken
 const N_SL = 28;             // a piece of land taken is swept across in this many slices
 const SW_LAYERS = ['sw-new', 'sw-old', 'sw-cover', 'sw-keep', 'sw-edge', 'sw-front'];
+const ARR = ['arr', 'arr1'];   // the two arrow sources (_arrRetire)
 const K_AR = 48;             // lengths of each arrow (it grows with the front, a step every frame or two)
 const easeInOutSine = (u) => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
 const easeOutCubic = (u) => 1 - (1 - Math.max(0, Math.min(1, u))) ** 3;
