@@ -19014,11 +19014,16 @@
   {
    "q": "Q187650",
    "set": {
-    "t": "violence"
+    "t": "violence",
+    "loc": "Moscow",
+    "lo": 37.6175,
+    "la": 55.7506,
+    "mc": "RU"
    },
-   "note": "Filed under general events; its description (\"Soviet campaign of political repression, imprisonment, and execution\") makes it a campaign of state terror, so under massacres and attacks, as the Red Terror is.",
+   "note": "Filed under general events; its description (\"Soviet campaign of political repression, imprisonment, and execution\") makes it a campaign of state terror, so under massacres and attacks, as the Red Terror is. Its point lay at Ürümqi, in China, and it was filed under China. Wikidata gives its location as the Soviet Union, and its show trials were held in Moscow (History.com, in the write-up), so the point is put at Moscow (55°45′N, 37°37′E, from Moscow's Wikidata item).",
    "source": "https://www.wikidata.org/wiki/Q187650",
-   "verified": true
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q649"
   },
   {
    "q": "Q10894714",
@@ -21229,6 +21234,87 @@
    },
    "note": "Drawn in the Highlands, the middle of Scotland, and filed under the Kingdom of Scotland; the King was tried in Westminster Hall, London (Wikipedia's Westminster Hall: the state trials held in the Hall included King Charles I's, in 1649), at 51°29′59″N, 0°07′31″W.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Westminster_Hall",
+   "verified": true
+  },
+  {
+   "q": "Q182062",
+   "set": {
+    "loc": "Peloponnese",
+    "lo": 22.3833,
+    "la": 37.5167,
+    "mc": "GR"
+   },
+   "note": "The point lay at Constantinople, given for the Ottoman Empire as a whole (the location in Wikidata). The rising that led to the founding of the Greek state was the one in the Peloponnese, where the insurgents held most of the land by the end of 1821 (OUPblog, in the write-up), so the point is put at Tripolitsa in the Peloponnese, besieged and taken by the Greeks in 1821 (37°31′N, 22°23′E, from the Wikidata item of the Siege of Tripolitsa).",
+   "source": "https://www.wikidata.org/wiki/Q182062",
+   "source2": "https://www.wikidata.org/wiki/Q2590023",
+   "verified": true
+  },
+  {
+   "q": "Q170850",
+   "set": {
+    "loc": "Zanzibar Town",
+    "lo": 39.2,
+    "la": -6.1667,
+    "mc": "TZ"
+   },
+   "note": "The point lay in the middle of the island of Unguja, some 15 km east of the town. The war was the bombardment of the Sultan's palace on the harbour of Zanzibar Town (the write-up), so the point is put at Zanzibar City (6°10′S, 39°12′E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q2222874",
+   "verified": true
+  },
+  {
+   "q": "Q49104",
+   "set": {
+    "loc": "Southern Lebanon",
+    "lo": 35.3453,
+    "la": 33.197,
+    "mc": "LB"
+   },
+   "note": "The point lay in Israel's Northern District, the second of the places Wikidata gives, and the war was filed under Israel. Wikidata gives Southern Lebanon first, and the war was fought above all in the south of Lebanon and the southern suburbs of Beirut (the write-up, after the CRS and Human Rights Watch), so the point is put in Southern Lebanon (33°12′N, 35°21′E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q49104",
+   "source2": "https://www.wikidata.org/wiki/Q1480109",
+   "verified": true
+  },
+  {
+   "q": "Q20857240",
+   "set": {
+    "lo": null,
+    "la": null,
+    "mc": null,
+    "p": null,
+    "pw": null
+   },
+   "note": "Its point, imported into Wikidata from the Catalan Wikipedia, lay near Böblingen in Germany, and the crisis was filed under Germany. Wikidata gives its location as Europe, and it ran along the sea crossings to Greece and Italy and the Balkan route to the countries of destination, above all Germany and Sweden (the write-up), so it has no point.",
+   "source": "https://www.wikidata.org/wiki/Q20857240",
+   "verified": true
+  },
+  {
+   "q": "Q19830062",
+   "set": {
+    "lo": 84.7314,
+    "la": 28.2305,
+    "mc": "NP"
+   },
+   "note": "The point was the one in Wikidata (28.165°N, 84.725°E); it is put at the epicentre in the catalogue of the US Geological Survey (28.2305°N, 84.7314°E).",
+   "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us20002926&format=geojson",
+   "verified": true
+  },
+  {
+   "q": "Q15920546",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under battles. Wikidata has it as an annexation: armed men occupied the Crimean parliament, which called a referendum, and Russia incorporated Crimea by a treaty (the write-up), so it is filed under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q15920546",
+   "verified": true
+  },
+  {
+   "q": "Q104705419",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under battles. It was the storming of the Capitol by rioters while Congress met to count the electoral votes (the write-up, after the staff report of two Senate committees and the House select committee), so it is filed under massacres and attacks, as its own name, an attack, calls it.",
+   "source": "https://www.rules.senate.gov/imo/media/doc/Jan%206%20HSGAC%20Rules%20Report.pdf",
+   "source2": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/html-submitted/ch8.html",
    "verified": true
   }
  ]
