@@ -34,7 +34,7 @@
    "label": [68.0, 5.0, 92.0, 26.0],
    "note": "The source counts the Comoros as part of French India from 1677 to 1841, and from 1791 to 1819 they are all it draws of it; France took Mayotte in 1841 and the other islands only from 1886. They are left out, and the label is put on the settlements in India, not on Réunion.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
-   "verified": false
+   "verified": true
   },
   {
    "name": "Bourbon Kingdom of France",
@@ -43,9 +43,9 @@
    "parts": [
     {"omit": [[43.0, -13.0, 44.7, -11.2]]}
    ],
-   "note": "France bought Mayotte in 1841; Grande Comore, Mohéli and Anjouan became French protectorates only in 1886. The source draws all four islands as French from 1842; the three are left out until its row that runs into 1886.",
+   "note": "France took Mayotte in 1841; Mohéli and Grande Comore came under French protection only in 1886, and the sultan of Anjouan gave way to French rule in 1909. The source draws all four islands as French from 1842; the other three are left out until its row that runs into 1886.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
-   "verified": false
+   "verified": true
   },
   {
    "name": "French Africa",
@@ -54,9 +54,9 @@
    "parts": [
     {"omit": [[43.0, -13.0, 44.7, -11.2]]}
    ],
-   "note": "France bought Mayotte in 1841; Grande Comore, Mohéli and Anjouan became French protectorates only in 1886. The source draws all four islands as French from 1842; the three are left out until its row that runs into 1886.",
+   "note": "France took Mayotte in 1841; Mohéli and Grande Comore came under French protection only in 1886, and the sultan of Anjouan gave way to French rule in 1909. The source draws all four islands as French from 1842; the other three are left out until its row that runs into 1886.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
-   "verified": false
+   "verified": true
   },
   {
    "name": "New Caledonia",
@@ -70,7 +70,7 @@
    ],
    "note": "From 1856 the source files France's colonies east of Africa under one name ('New Caledonia', from 1860 'French Indochina'): New Caledonia, Réunion, the French settlements in India and, from 1859, Cochinchina, where the name stood in 1859. Each is drawn under its own name, as part of the French colonial empire.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/New_Caledonia",
-   "verified": false
+   "verified": true
   },
   {
    "name": "French Indochina",
@@ -97,7 +97,7 @@
    "label": [-76.0, 38.0, -70.0, 44.0],
    "note": "The source files the Dutch West India Company's American lands under 'New Netherland', so that from 1632 the name stood over Pernambuco, and until 1658. Dutch Brazil is drawn under its own name until 1653 (Recife surrendered to the Portuguese in January 1654), and New Netherland's label is put on the Hudson.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Dutch_Brazil",
-   "verified": false
+   "verified": true
   },
   {
    "name": "Netherlands Antilles",
@@ -109,7 +109,7 @@
    ],
    "note": "The source's 'Netherlands Antilles' of 1820 to 1885 takes in Suriname, a Dutch colony of its own; it is drawn as Surinam.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
-   "verified": false
+   "verified": true
   },
   {
    "name": "Dutch Republic",
@@ -118,7 +118,7 @@
    "label": [3.0, 50.5, 7.5, 54.0],
    "note": "The source draws Suriname as part of the Dutch Republic from 1670; its polygon is the larger, so the label is put in the Netherlands.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
-   "verified": false
+   "verified": true
   },
   {
    "name": "Batavian Republic",
@@ -127,7 +127,7 @@
    "label": [3.0, 50.5, 7.5, 54.0],
    "note": "As for the Dutch Republic: the label is put in the Netherlands, not in Suriname.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
-   "verified": false
+   "verified": true
   }
  ]
 }
