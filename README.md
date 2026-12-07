@@ -236,6 +236,13 @@ eleven arrow fades now runs over two or three frames, with no single-frame drops
 but were removed at once, so in play a year's battles blinked out. Now a marker no longer listed fades out from
 the opacity it has (`_warGone()`), and one listed again while it fades comes back (`_warBack()`).
 
+**Round 27: the red edge of the land with battles rests while the years run.** The edge follows the battles shown
+for the year. In play it moved from state to state with each year: playing 12 s from 1500 in the test browser it
+was redrawn 13 times over 9 years, and in a fast browser at the normal speed that is up to five times a second.
+It now fades out over 0.4 s as the years begin to run, its land is emptied once it is out, and it fades in again,
+for the year the map rests on, when they stop (`js/map.js` `_warLayers()`, `this._travel`). This is the same
+rule as for the small names. The battle markers stay on. Over the same 12 s the edge is now put in once (emptied).
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
@@ -428,7 +435,8 @@ place (not those only placed at a state's centre), battles of the major wars fir
 world zoom and 24 when zoomed in, plus up to 3 war markers for major wars none of whose battles is shown. The
 state (or part of an empire) where a shown battle was fought is edged in red (a dashed line with a soft glow). A click
 on a marker opens the battle or war: its war ("Part of") and the participants Wikidata lists; Wikidata does not
-record sides, and the panel says so. The key turns the layer off. The markers stay on while the years play.
+record sides, and the panel says so. The key turns the layer off. The markers stay on while the years play; the
+red edge fades out while they run and back in when the map rests (round 27).
 
 ## Map key
 

@@ -393,11 +393,13 @@ export class HistoryMap extends EventTarget {
     // MapLibre cut that whole stack again, and that happened at the start of every change and every year played.
     this._warCol = this.dark ? '#ff6b57' : '#d9261c';
     m.addSource('warland', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
+    // (faded out while the years run: _warLayers)
     m.addLayer({ id: 'war-glow', type: 'line', source: 'warland', layout: { 'line-join': 'round', visibility: 'none' },
       paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 3, 7), 'line-blur': zoomIn(1, 6, 2, 4), 'line-opacity': 0.25,
-        'line-opacity-transition': { duration: 800 } } });
+        'line-opacity-transition': { duration: 400 } } });
     m.addLayer({ id: 'war-edge', type: 'line', source: 'warland', layout: { 'line-join': 'round', visibility: 'none' },
-      paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 1.6, 2.6), 'line-dasharray': [2, 1.2] } });
+      paint: { 'line-color': this._warCol, 'line-width': zoomIn(1, 6, 1.6, 2.6), 'line-dasharray': [2, 1.2], 'line-opacity': 1,
+        'line-opacity-transition': { duration: 400 } } });
 
     // selected territory (or every member of the selected empire), under the sea layer; a copy of its pieces too
     m.addSource('selland', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
@@ -1800,16 +1802,23 @@ export class HistoryMap extends EventTarget {
     const doc = this._warFor;
     const ok = gs.length && doc;
     const key = ok ? docKey(doc) + '|' + gs.join(',') : '';
-    if (key !== this._warKey) {
-      this._warKey = key;
-      const set = new Set(gs);
-      this._feats('warland', ok ? doc.features.filter((f) => f.properties.u !== 1 && set.has(f.properties.k)).map((f) => ({ type: 'Feature', geometry: f.geometry, properties: {} })) : []);
+    const vis = this._warOn === false ? 'none' : 'visible';
+    for (const id of ['war-glow', 'war-edge']) if (m.getLayoutProperty(id, 'visibility') !== vis) m.setLayoutProperty(id, 'visibility', vis);
+    // While the years run the edge is not drawn: with each year's battles it jumped from state to state, up to five
+    // times a second in play. It fades out as they begin, its land is emptied once it is out, and it fades in again,
+    // for the year the map rests on, when they stop. (The red glow is steady: a pulse kept the whole map redrawing.)
+    const run = !!this._travel;
+    if (run !== this._warRun) {
+      this._warRun = run;
+      m.setPaintProperty('war-edge', 'line-opacity', run ? 0 : 1);
+      m.setPaintProperty('war-glow', 'line-opacity', run ? 0 : 0.25);
+      clearTimeout(this._warT);
+      if (run) this._warT = setTimeout(() => { if (this._warRun) { this._warKey = ''; this._feats('warland', []); } }, 450);
     }
-    for (const id of ['war-glow', 'war-edge']) m.setLayoutProperty(id, 'visibility', gs.length ? 'visible' : 'none');
-    // the red glow is steady: a pulse kept the whole map redrawing every frame while nothing changed
-    clearInterval(this._pulse);
-    this._pulse = null;
-    m.setPaintProperty('war-glow', 'line-opacity', 0.25);
+    if (run || key === this._warKey) return;
+    this._warKey = key;
+    const set = new Set(gs);
+    this._feats('warland', ok ? doc.features.filter((f) => f.properties.u !== 1 && set.has(f.properties.k)).map((f) => ({ type: 'Feature', geometry: f.geometry, properties: {} })) : []);
   }
 
   /** The selected polity k (or group g) of the map `doc` (by default the map shown), outlined. */

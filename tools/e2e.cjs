@@ -595,6 +595,7 @@ async function waitEvents(page) {
     await page.click('#playBtn');
     await page.waitForFunction(() => window.__geo.state.year >= 1992, null, { timeout: 120000 });
     const holdOn = await page.evaluate(() => window.__geo.map.map.getLayoutProperty('ev-pad', 'text-ignore-placement'));
+    const edgePlay = await page.evaluate(() => { const m = window.__geo.map.map; return [m.getPaintProperty('war-edge', 'line-opacity'), m.getPaintProperty('war-glow', 'line-opacity'), m.querySourceFeatures('warland').length]; });
     ok((await page.getAttribute('#playBtn', 'aria-pressed')) === 'true', 'play runs (the button shows pause)');
     await page.click('#playBtn');
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 60000 });
@@ -607,6 +608,9 @@ async function waitEvents(page) {
     const paused = await page.evaluate(() => ({ y: window.__geo.state.year, snap: window.__geo.state.snap?.y, key: window.__geo.state.snapDoc?.year }));
     await waitH1(page, `The world in ${paused.y}`);
     ok(paused.y >= 1992 && paused.snap === paused.y, `pause rests on a year with its own map (${paused.y}, map ${paused.snap})`);
+    const edgeRest = await page.evaluate(() => { const m = window.__geo.map.map; return [m.getPaintProperty('war-edge', 'line-opacity'), m.getPaintProperty('war-glow', 'line-opacity'), m.getLayoutProperty('war-edge', 'visibility')]; });
+    ok(edgePlay[0] === 0 && edgePlay[1] === 0 && edgeRest[0] === 1 && edgeRest[1] === 0.25 && edgeRest[2] === 'visible',
+      `the red edge of the land with battles is not drawn while the years play (opacity ${edgePlay[0]}, ${edgePlay[2]} pieces of land), and is back when the map rests (opacity ${edgeRest[0]}); it used to jump from state to state every year`);
     await page.waitForFunction(() => !document.querySelector('.warwrap.gone'), null, { timeout: 5000 }).catch(() => {});
     const gone = await page.evaluate(() => { const g = [...window.__gone]; return { n: g.length, out: g.filter((e) => !e.isConnected).length, back: g.filter((e) => e.isConnected && !e.classList.contains('gone')).length, left: document.querySelectorAll('.warwrap.gone').length }; });
     ok(gone.n >= 3 && gone.out + gone.back === gone.n && gone.left === 0,
