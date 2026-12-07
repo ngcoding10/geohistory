@@ -333,10 +333,21 @@ export class HistoryMap extends EventTarget {
     m.addSource('leave', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
     // per-feature opacity 'o' (1 until its moment, then easing to 0), stepped by show()
     const gone = ['coalesce', ['feature-state', 'o'], 1];
-    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: ['all', ['!=', ['get', 'u'], 1], ['!=', ['get', 'st'], 1]], layout: { 'line-join': 'round' },
-      paint: { 'line-color': c.line, 'line-opacity': gone, 'line-width': BORDER_W } });
-    m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave',
+    m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave', filter: ['!=', ['get', 'ol'], 1],   // (a fill layer fills lines too)
       paint: { 'fill-color': fillColor, 'fill-antialias': false, 'fill-opacity': ['*', gone, ['case', ['==', ['get', 'u'], 1], this.dark ? 0.85 : 0.9, 1]] } });
+    // over it, the old map's own lines of that land (its outlines from js/outline.js, under the same feature id, so
+    // the same state 'o'), drawn as the stacks draw them. They stay at full strength until the land is two thirds
+    // gone and then fade with it. (The land covered the new map's lines with it, and a state that changed anywhere
+    // leaves as a whole: in every change of the Mongol Empire its coasts, lake shores and inner borders went from
+    // the map and came back as its land faded, a blink of white lines across Asia; the lines of land that is the
+    // same on both maps are the same lines, and the new map's are under these. Fading with the land, a line on
+    // both maps dimmed to three quarters halfway through; this way it dims by at most a twelfth.)
+    const olGone = ['case', ['==', ['get', 'w'], 1], 0, ['min', 1, ['*', 3, gone]]];   // w: _warmUp's line, never seen
+    const olOf = (inner) => ['all', ['==', ['get', 'ol'], 1], [inner ? '==' : '!=', ['get', 'e'], 'i']];
+    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: olOf(false), layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': c.line, 'line-opacity': olGone, 'line-width': LINE_W } });
+    m.addLayer({ id: 'leave-inner', type: 'line', source: 'leave', filter: olOf(true), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
+      paint: { 'line-color': c.inner, 'line-opacity': ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, ['*', 0.7, olGone]], 'line-width': INNER_W } });
 
     // a state taking land from another (js/advance.js; setAdvance() before the change, show() during it): the land
     // taken, cut into thin slices across the direction of advance, each with the feature state 'n' (0 not taken
@@ -811,13 +822,12 @@ export class HistoryMap extends EventTarget {
     return out;
   }
 
-  /** Show a staged stack. Without `dur`, at once. With it, only the land that changed hands moves: the new map
-   *  is laid under the old one at once, every unchanged part of the old map drops away in the same frame (the
-   *  two are identical there), and each changed part of the old map eases away at its own moment, sweeping out
-   *  from the new owner. The land under it is shown a little lighter in its new colour (or over its new flag)
-   *  and settles to its final look, with a thin outline in the new owner's colour that eases in and out.
-   *  Borders snap; nothing else moves. Each piece takes about 55% of `dur` (400-700 ms for a single change at
-   *  Normal speed). `lite` (a slow device): the old land just eases away. Resolves when the change is over. */
+  /** Show a staged stack. Without `dur`, at once. With it, only the land that changed hands moves: the old map's
+   *  changed parts, with their lines, go into the 'leave' layers (land taken by a neighbour into the sweep's);
+   *  in the frame they are in, the new map comes on under them and the old one goes (the two are identical
+   *  everywhere else), and each changed part eases away at its own moment, sweeping out from the new owner.
+   *  Each piece takes about 55% of `dur` (400-700 ms for a single change at Normal speed). `lite` (a slow
+   *  device): the old land just eases away. Resolves when the change is over. */
   show(id, doc, { dur = 0, lite = false } = {}) {
     const m = this.map;
     if (dur > 0 && !lite) wantFrames(dur + 150);   // (lite: a slow device, where keeping pace comes first)
@@ -834,7 +844,9 @@ export class HistoryMap extends EventTarget {
       for (const l of order) m.moveLayer(l + id, 'ufill' + prev);
       m.moveLayer('flag' + id, 'flag' + prev);
       for (const l of ['open', 'inner', 'bord']) m.moveLayer(l + id, 'open' + prev);
-      this._mode(id, 'on');
+      // (it comes on in the frame the old one goes, below: until then the old map is all there is to see. On at
+      // once, under the old map while the leaving land was put in, it drew every line of land unchanged a second
+      // time, bolder for a few frames, and its new borders over the old land, gone again when that land came in)
       const al = dur ? this.advanceList(oldDoc, doc) : null;
       const d = al ? al.d : null;
       const flagged = this._flagOn(id) && this._flagOn(prev);
@@ -859,11 +871,18 @@ export class HistoryMap extends EventTarget {
         if (flagged) d.lost.forEach((i, j) => items.push([d.t.get('o' + i) * span, 'o', j, i]));
         else {
           const swept = sweepOn ? new Set(this._sweepOf(al).pieces.map((pc) => pc.i)) : new Set();
+          const jOf = new Map();
           for (const i of d.lost) {
             if (swept.has(i)) continue;
             const f = oldDoc.features[i];
+            jOf.set(i, leave.length);
             items.push([d.t.get('o' + i) * span, 'o', leave.length, i]);
             leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
+          }
+          // and its lines on the old map, with the id of their land ('leave-line')
+          for (const ol of oldDoc.outlines || []) {
+            const j = jOf.get(ol.properties.fi);
+            if (j != null) leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: ol.properties });
           }
         }
         const light = (hex) => { try { const [L, C, H] = hexToLch(hex); return lchToHex([Math.min(0.97, L + (1 - L) * 0.45), C * 0.7, H]); } catch { return hex; } };
@@ -878,7 +897,7 @@ export class HistoryMap extends EventTarget {
         // (with flags the leaving land is already in the 'X' canvas in its old flags: no plain-colour cover)
         d.gained.forEach((i, j) => items.push([d.t.get('n' + i) * span, 'n', j, i, !flagged && d.oc.has(i) && d.t.get('n' + i) > 0]));
         items.sort((a, b) => a[0] - b[0]);
-        const run = this._run = { items, i: 0, act: [], t0: null, prev, nfx: fx.length, nleave: leave.length, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
+        const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx: fx.length, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
         const loads = [this._load('leave', leave), this._load('fx', fx)];
         if (sweepOn) loads.push(this._swLoad(al));
         if (ffx) {
@@ -897,6 +916,8 @@ export class HistoryMap extends EventTarget {
         Promise.all(loads).then(() => {
           if (this._run !== run) return;
           if (!flagged) d.gained.forEach((i, j) => { if (d.oc.has(i) && d.t.get('n' + i) > 0) m.setFeatureState({ source: 'fx', id: j }, { c: 1 }); });
+          run.on = true;
+          this._mode(id, 'on');
           this._mode(prev, 'off');
           run.t0 = performance.now();
           // in the same frame: the slices not taken yet keep the old colour over the new map, and the front moves
@@ -938,7 +959,7 @@ export class HistoryMap extends EventTarget {
           };
           tick();
         });
-      } else this._mode(prev, 'off');
+      } else { this._mode(id, 'on'); this._mode(prev, 'off'); }
       this._out = prev;
     } else this._mode(id, 'on');
     this.active = id;
@@ -984,8 +1005,8 @@ export class HistoryMap extends EventTarget {
    *  (100 ms and more on some machines). Here, while nothing moves, a
    *  square of each overlay is drawn for a frame and taken away again. It is never seen: the opacity of each of
    *  these layers is a feature state that is 0 until a change sets it (the leaving land, at 1 unless a change
-   *  sets it, has the programs of the sweep and is left alone). What a change puts in meanwhile stays (_load's
-   *  count). */
+   *  sets it, has the programs of the sweep, but for its lines: a line with 'w' set, which they draw at 0). What a
+   *  change puts in meanwhile stays (_load's count). */
   async _warmUp() {
     const m = this.map;
     if (this._warmed) return;
@@ -1000,7 +1021,8 @@ export class HistoryMap extends EventTarget {
     // the occupation hatching's twin layers (in 'occwarm', at opacity 0 whatever the data)
     if (!m.hasImage('hatch-' + g)) m.addImage('hatch-' + g, hatch(g, this.dark), { pixelRatio: 2 });
     const data = { fx: [f(0, { oc: g, lc: g, ce: g })], arr: [f(0, { c: g })], sw: [f(0, { t: 's', c: g, c2: g, oc: g, oc2: g }), f(1, { t: 'ct', c: g, c2: g })],
-      occwarm: [f(0, { pat: 'hatch-' + g, ce: g })] };
+      occwarm: [f(0, { pat: 'hatch-' + g, ce: g })],
+      leave: [{ type: 'Feature', id: 0, geometry: { type: 'LineString', coordinates: [[c.lng - r, c.lat], [c.lng + r, c.lat]] }, properties: { ol: 1, e: 'b', pa: 1e9, w: 1 } }] };
     // (the sweep's layers are off while no advance is loaded: these two go on first, so that their tiles are cut with them)
     const on = this._sw ? [] : ['sw-new', 'sw-cover'];
     for (const l of on) m.setLayoutProperty(l, 'visibility', 'visible');
@@ -1019,6 +1041,7 @@ export class HistoryMap extends EventTarget {
     if (r) {
       cancelAnimationFrame(r.raf);
       this._run = null;
+      if (!r.on) { r.on = true; this._mode(r.id, 'on'); }   // (ended before its leaving land was in)
       this._mode(r.prev, 'off');
       for (let j = 0; j < r.nfx; j++) this.map.setFeatureState({ source: 'fx', id: j }, { c: 0, a: 0, e: 0 });
       this.map.getSource('leave').setData(EMPTY);

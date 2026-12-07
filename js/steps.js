@@ -9,8 +9,15 @@ export function runSync(it) {
   return r.value;
 }
 
-// a task of its own, queued behind the tasks waiting
-const post = (res) => { const c = new MessageChannel(); c.port1.onmessage = () => { c.port1.close(); res(); }; c.port2.postMessage(0); };
+// a task of its own, queued behind the tasks waiting. (Each channel is held until its message has come: one that
+// nothing held could be collected with its message on the way, and the work waiting on it never went on.)
+const posting = new Set();
+const post = (res) => {
+  const c = new MessageChannel();
+  posting.add(c);
+  c.port1.onmessage = () => { posting.delete(c); c.port1.close(); res(); };
+  c.port2.postMessage(0);
+};
 // a task boundary
 const pause = () => (globalThis.scheduler?.yield ? globalThis.scheduler.yield() : new Promise(post));
 

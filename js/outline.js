@@ -123,9 +123,10 @@ export function* outlineSteps(doc) {
   };
   const out = [];
   // the features again, in the same order as the pieces were indexed
-  let pi = 0;
+  let pi = 0, fi = -1;
   for (const f of doc.features) {
     const p = f.properties;
+    fi++;
     if (p.u === 1 || !(p.k >= 0)) continue;
     for (const poly of polysOf(f.geometry)) {
       if (!(poly[0]?.length > 3)) continue;
@@ -161,7 +162,7 @@ export function* outlineSteps(doc) {
       if (known && known.sig === key) {
         outlineStats.reused++;
         for (const e of ['b', 'i', 'o']) {
-          if (known.runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: known.runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa: known.pa } });
+          if (known.runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: known.runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa: known.pa, fi } });
         }
         continue;
       }
@@ -220,7 +221,7 @@ export function* outlineSteps(doc) {
       }
       memo.set(poly, { sig: key, runs, pa });
       for (const e of ['b', 'i', 'o']) {
-        if (runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa } });
+        if (runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa, fi } });
       }
     }
   }

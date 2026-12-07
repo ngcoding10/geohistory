@@ -105,13 +105,13 @@ timeline Page Up/Down ten years.
 When the year changes by the timeline, the change buttons, the arrow keys or play, the map passes through
 every stored border map in between, in order (`js/travel.js`). Each change animates only the land that
 changed hands (`js/map.js` `show()` and `diff()`): a shape is unchanged when the next map has the same outline in
-the same colours, and everything else is changed land. The new map is laid under the old one; in the same frame
-every unchanged part of the old map goes (the two are identical there), and the old map's changed shapes stay
-on top in their own layer and are taken away one by one, sweeping out from the part of the new owner that it
-already held (a conquest spreads from the conqueror's side; new states stamp in one after another). Each gained
-shape shows in its old owner's colour until its moment, then flashes: a light fill and a white outline that switch
-off in two steps. Nothing is faded or cross-faded: borders snap, and unchanged land does not change at all. Feature
-state switches the shapes on and off, so a frame costs no rebuilt sources. At rest the map is always a stored map
+the same colours, and everything else is changed land. The old map's changed shapes, with their own lines, are
+put in a layer of their own; in the frame they are in, the new map comes on under them and the old one goes (the
+two are identical everywhere else). The changed shapes then ease away one by one, sweeping out from the part of the
+new owner that it already held (a conquest spreads from the conqueror's side; new states come in one after
+another), and land taken by a neighbour is swept across from the taker's side behind arrows (rounds 17 to 28,
+below). A whole map is never cross-faded, and unchanged land, with its lines, does not change at all. Feature
+state steps the shapes, so a frame costs no rebuilt sources. At rest the map is always a stored map
 for the year shown; nothing is interpolated or morphed. The stops are every year in which a stored map starts or an
 empire membership or name changes; a year with the same rows as the one before only moves the year on. While
 the years run, small states' and peoples' names hide, and a power's name stays where it was while that place is
@@ -242,6 +242,26 @@ was redrawn 13 times over 9 years, and in a fast browser at the normal speed tha
 It now fades out over 0.4 s as the years begin to run, its land is emptied once it is out, and it fades in again,
 for the year the map rests on, when they stop (`js/map.js` `_warLayers()`, `this._travel`). This is the same
 rule as for the small names. The battle markers stay on. Over the same 12 s the edge is now put in once (emptied).
+
+**Round 28: a change keeps the lines it does not move.** During a change the old map's changed land is laid over
+the new map, and each piece fades out at its own moment. A state that changed anywhere leaves as a whole, and its
+land covered the new map's lines. So in every change of a large state, its coasts, lake shores and inner borders
+went from the map and came back as its land faded. Playing from 1234, a point by Lake Balkhash went from the light
+of the shore line to the Mongol Empire's plain blue and back in each of its changes. The leaving land now carries
+its own lines from the old map (`js/outline.js` gives each line the index of its land, `fi`). They are drawn over
+it as the stacks draw theirs (`leave-line`, `leave-inner`), at full strength until the land is two thirds gone,
+and then fade with it. Where both maps have the same line, the new map's is under it. The new map also comes on
+in the frame the old one goes, not when the change is set up (`show()`). While the leaving land was put in (0.2
+to 0.7 s), both maps were on: every unchanged line was drawn twice, a little bolder, and the new borders showed
+over the old land and went again when that land came in. Playing ten eras for 12 to 15 s each in the test
+browser, with a grid of points read in every frame drawn, colours that changed, went back and changed again fell
+from 1,287 to 257, and colours that changed and went back from 2,038 to 689.
+
+Time-sliced work could also stop for good. `js/steps.js` resumed it through a message sent to itself on a new
+channel, and a channel that nothing held could be collected with its message on the way, so the work waiting on it
+never went on. In the test browser this hit a sweep's data in two runs of three from 1234: the change it belonged
+to stood still, with the old map over the new, until the next change, and then jumped. Each channel is now held
+until its message has come.
 
 ## Colours and flags
 

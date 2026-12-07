@@ -634,18 +634,30 @@ async function waitEvents(page) {
     const px = [];
     const opac = [];
     const fxSeen = { a: new Set(), e: new Set(), o: new Set() };
+    const leaveSeen = { land: 0, lines: 0, orphan: 0 };
     for (let i = 0; i < 8; i++) {
       const buf = await page.screenshot({ clip: { x: mbox.x + spot[0], y: mbox.y + spot[1], width: 2, height: 2 } });
       px.push(buf.toString('base64'));
       opac.push(await page.evaluate(() => { const M = window.__geo.map, m = M.map; return ['A', 'B', 'C'].map((s) => m.getPaintProperty('fill0' + s, 'fill-opacity')).join(','); }));
       const st = await page.evaluate(() => { const m = window.__geo.map.map; const out = []; for (let j = 0; j < 40; j++) { out.push(m.getFeatureState({ source: 'fx', id: j }), m.getFeatureState({ source: 'leave', id: j })); } return out; });
       for (const x of st) for (const k of ['a', 'e', 'o']) if (typeof x[k] === 'number') fxSeen[k].add(x[k]);
+      // the leaving land's lines: in the leave source with the id of their land
+      const lv = await page.evaluate(() => {
+        const fs = window.__geo.map.map.querySourceFeatures('leave'), land = new Set(fs.filter((f) => f.properties.ol !== 1).map((f) => f.id));
+        const ls = fs.filter((f) => f.properties.ol === 1);
+        return { land: land.size, lines: ls.length, orphan: ls.filter((f) => !land.has(f.id)).length };
+      });
+      if (lv.lines > leaveSeen.lines) Object.assign(leaveSeen, lv);
       await page.waitForTimeout(250);
     }
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 120000 });
     const lc = await page.evaluate(() => ({ ...window.__geo.map.lastChange, n: window.__geo.state.snapDoc.features.length }));
     ok(new Set(px).size === 1, `while 1991 -> 1992 runs, unchanged land (China) never changes colour (${new Set(px).size} distinct samples in ${px.length})`);
     ok(opac.every((o) => o.split(',').every((v) => v === '0' || v === '1')), `stacks are only ever fully on or off, never cross-faded (${[...new Set(opac)].join(' | ')})`);
+    ok(opac.every((o) => o.split(',').filter((v) => v === '1').length === 1), `one map is on at a time: the new one comes on in the frame the old one goes (no lines drawn twice, no new border over the old land) (${[...new Set(opac)].join(' | ')})`);
+    const lvOrder = await page.evaluate(() => { const ids = window.__geo.map.map.getStyle().layers.map((l) => l.id); return ['leave-fill', 'leave-line', 'leave-inner', 'sw-new'].map((id) => ids.indexOf(id)); });
+    ok(leaveSeen.lines > 0 && leaveSeen.orphan === 0 && lvOrder[0] >= 0 && lvOrder[0] < lvOrder[1] && lvOrder[1] < lvOrder[2] && lvOrder[2] < lvOrder[3],
+      `1992: the leaving land carries its own lines from the old map, over it and under the sweep, with the id of their land (${leaveSeen.lines} line pieces on ${leaveSeen.land} pieces of land, ${leaveSeen.orphan} without; layers ${lvOrder.join(' < ')})`);
     ok(lc.gained >= 10 && lc.lost >= 1 && lc.gained < lc.n / 3, `1992: only the changed territories animate (${lc.lost} old shapes leave, ${lc.gained} of ${lc.n} new shapes settle in)`);
     const mid = (set) => [...set].filter((v) => v > 0 && v < 1).length;
     const ez = await page.evaluate(() => { const c = window.__geo.map.lastChange; return { e: c.eases?.size || 0, f: c.fades?.size || 0, seen: 0 }; });
@@ -1236,11 +1248,12 @@ async function waitEvents(page) {
         await new Promise((r) => setTimeout(r, 1500));
         const d = window.__geo.state.snapDoc, c = { b: 0, i: 0, o: 0 };
         for (const f of d.outlines || []) c[f.properties.e]++;
-        return { black, bcol, flag, plain, leave: P('leave-line', 'line-width'), tol: src.workerOptions?.geojsonVtOptions?.tolerance, old: ids.filter((id) => /^(fline|line\d)/.test(id)), c,
+        return { black, bcol, flag, plain, leave: P('sw-keep', 'line-width'), lw: P('leave-line', 'line-width'), tol: src.workerOptions?.geojsonVtOptions?.tolerance, old: ids.filter((id) => /^(fline|line\d)/.test(id)), c,
           inner: [m.getLayer('inner' + M.active).minzoom, m.getPaintProperty('inner' + M.active, 'line-color')], uline: m.getPaintProperty('uline' + M.active, 'line-color'), udash: m.getPaintProperty('uline' + M.active, 'line-dasharray') };
       });
       const w0 = lines.flag.w[0];
-      // one width per zoom, the leaving land's: the only rule by feature leaves out the outlines of specks (width 0)
+      // one width per zoom, the sweep's: the only rule by feature leaves out the outlines of specks (width 0); the
+      // leaving land's own lines are drawn as the stacks draw theirs
       const oneWidth = (() => {
         try {
           const e = JSON.parse(w0), lv = JSON.parse(lines.leave), st = lv.slice(3);
@@ -1249,8 +1262,8 @@ async function waitEvents(page) {
           return e[0] === 'interpolate' && stops.length > 8 && stops.every((v, i) => i % 2 === 0 || (Array.isArray(v) && v[0] === 'case' && JSON.stringify(v[1]).includes('"pa"') && v[2] === 0 && Math.abs(v[3] - at(stops[i - 1])) < 0.01));
         } catch { return false; }
       })();
-      ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-line|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
+      ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.lw === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-(line|inner)|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
         `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);
