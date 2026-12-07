@@ -300,7 +300,10 @@ def main():
     mf = []
     for f in mod['features']:
         p = f['properties']
-        g = simplify_geom(f['geometry'], 0.06, 2, min_area_km2=600)
+        # a piece under 600 km² is left out unless it is a twentieth of the country's land or more (the Gaza Strip,
+        # Gozo, Lantau, Anjouan): before, Palestine was drawn without Gaza and a point there had no country today
+        land = sum(polygon_area_km2(q) for q in polys_of(f['geometry']))
+        g = simplify_geom(f['geometry'], 0.06, 2, min_area_km2=min(600, 0.05 * land))
         if not g:
             continue
         iso = p.get('ISO_A2_EH') if p.get('ISO_A2_EH') not in (None, '-99') else p.get('ADM0_A3')

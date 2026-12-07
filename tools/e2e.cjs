@@ -262,6 +262,11 @@ async function waitEvents(page) {
     ok(p1640.some((p) => p.n === 'Dutch Brazil') && nn && nn.l[1] > 35, `1640: Dutch Brazil is drawn under its own name and New Netherland's name sits on the Hudson (${nn && nn.l})`);
     const p1460 = await labelsAt(1460);
     ok(p1460.some((p) => p.n === 'County of Gorizia') && !p1460.some((p) => p.n === 'Duchy of Styria'), '1460: the shape around Gorizia is the County of Gorizia, not a Duchy of Styria drawn in Friuli');
+    // today's countries keep a piece that is a twentieth of their land or more (tools/build_borders.py)
+    const modern = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'base', 'modern.json'), 'utf8')).features;
+    const inRing = (r, x, y) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; };
+    const isoAt = (x, y) => modern.find((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).some((pl) => inRing(pl[0], x, y) && !pl.slice(1).some((h) => inRing(h, x, y))))?.properties.iso;
+    ok(isoAt(34.45, 31.5) === 'PS' && isoAt(113.95, 22.26) === 'HK', `today's map: Gaza City is in Palestine and Lantau in Hong Kong (${isoAt(34.45, 31.5)}, ${isoAt(113.95, 22.26)})`);
     await page.goto(BASE + '?y=1800&c=' + encodeURIComponent('Danish India'));
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});

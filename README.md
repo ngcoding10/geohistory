@@ -81,7 +81,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (237 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (238 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -511,9 +511,10 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   angular, not blocky, when you zoom far in. Coasts are sharper than that: the sea is drawn above the
   territories from Natural Earth's 1:10m coastline.
 - Today's countries on the map (`data/base/modern.json`: the overlay and "today, mostly") are
-  Natural Earth's 1:50m outlines, simplified, with pieces under 600 km² left out: the Gaza Strip is missing from
-  Palestine's outline (its dependency of 1948 to 1966 is set to Palestine by hand), and the outline of Morocco
-  takes in the west of Western Sahara, whose own outline is the land east of it.
+  Natural Earth's 1:50m outlines, simplified, with pieces under 600 km² left out unless they are a twentieth of
+  their country's land or more (the Gaza Strip, Gozo, Lantau, Anjouan: until 7 December 2026 Palestine was drawn
+  without Gaza, and a point there had no country today); the outline of Morocco takes in the west of Western
+  Sahara, whose own outline is the land east of it.
 - Peoples without a state, and states Cliopatria lacks, are filled in from the nearest earlier
   historical-basemaps sketch map, drawn pale and without outlines, with italic names. At world zoom they are
   merged into 41 named regions ("Great Plains", "Amazonia and the Guianas"); the peoples themselves appear
@@ -621,7 +622,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,271 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,282 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -645,7 +646,14 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   Kong's Sanitary Board was placed in London and described as "hanbok (Korean Traditional Clothing)". The
   other 69 are kept for now: the year in the name is the year an event ended or the one the article is
   named for (the 2020 Summer Olympics, held in 2021), the sources give both years, or no text settling it
-  has been read yet (most of them minor battles of antiquity whose only text is Wikidata's).
+  has been read yet (most of them minor battles of antiquity whose only text is Wikidata's). Eleven of them
+  were settled later from articles fetched since (English and German Wikipedia): three descriptions one year
+  off (the Battle of Arrapha, 616 BC; the Second Battle of Beneventum, 212 BC; the Battle of Larissa, 1083),
+  four names carrying the year of the article's title rather than of the vote (three New South Wales
+  by-elections of 1856 and 1861, and the Queensland referendum of 23 March 1992), the Rif Dimashq clashes
+  dated from November 2011 to March 2012, the Djibo massacres given their end in 2020, and two records left
+  out (the Battle of Carmona, another name for Ilipa, and a by-election of 1973 that carried the date of the
+  1972 general election).
 - A third pass read the events whose text names a country other than the one they are filed under, and
   the year-page entries the geocoder put at a point its sentence only names in passing (the Atlantic,
   "the Southern Hemisphere", "40 degrees north"). 121 are corrected: the yellow vests movement was filed

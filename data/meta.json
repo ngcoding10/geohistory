@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 130912,
+  "events": 130910,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83361,
+  "withCoordinates": 83360,
   "coordinatesFromLocation": 43868,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109133,
+  "placedInModernCountry": 109131,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,10 +94,10 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 1950,
+  "handCorrections": 1959,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
-  "leftOutByHand": 321,
+  "leftOutByHand": 323,
   "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
@@ -125,13 +125,13 @@
  },
  "eventsByType": {
   "war": 2795,
-  "battle": 26170,
+  "battle": 26169,
   "revolt": 4638,
   "violence": 5391,
   "treaty": 2996,
   "state": 7525,
   "ruler": 17714,
-  "politics": 19702,
+  "politics": 19701,
   "economy": 1218,
   "epidemic": 935,
   "disaster": 7156,
@@ -146,11 +146,11 @@
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
-  "500 BC to AD 500": 9144,
+  "500 BC to AD 500": 9143,
   "500 to 1500": 23647,
   "1500 to 1800": 21249,
   "1800 to 1900": 19091,
-  "1900 to today": 56321
+  "1900 to today": 56320
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -180,7 +180,7 @@
   },
   "Europe": {
    "before 500 BC": 195,
-   "500 BC-AD 500": 3575,
+   "500 BC-AD 500": 3574,
    "500-1000": 3054,
    "1000-1500": 7549,
    "1500-1700": 5116,
@@ -252,7 +252,7 @@
    "1500-1700": 567,
    "1700s": 480,
    "1800s": 357,
-   "1900-today": 2930
+   "1900-today": 2929
   },
   "Southeast Asia": {
    "before 500 BC": 6,

@@ -21017,6 +21017,106 @@
    "note": "The war was fought in Chechnya and parts of Ingushetia, Stavropol Krai and Dagestan; the point was in Dagestan and is put at Chechnya's capital, Grozny (43°18′45″N, 45°41′55″E, from Grozny's Wikidata item).",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/First_Chechen_War",
    "verified": true
+  },
+  {
+   "q": "Q4870346",
+   "set": {
+    "d": "616 BCE battle"
+   },
+   "note": "Wikidata's description says 615 BCE; the article dates the battle to 616 BC, the year the record gives.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_Arrap%E1%B8%ABa",
+   "verified": true
+  },
+  {
+   "q": "Q233363",
+   "set": {
+    "d": "212 BCE battle of the Second Punic War"
+   },
+   "note": "Wikidata's description says 211 BCE; the German Wikipedia article dates the battle to 212 BC, the year the record gives.",
+   "source": "https://de.wikipedia.org/api/rest_v1/page/html/Zweite_Schlacht_von_Beneventum",
+   "verified": true
+  },
+  {
+   "q": "Q30693443",
+   "set": {
+    "d": "1083 battle that ended the Norman siege of Larissa, begun in November 1082"
+   },
+   "note": "Wikidata's description said 1082; the article has the Normans besiege Larissa from 3 November 1082 and the Byzantine relief attack in July of the following year, the date the record gives.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Larissa",
+   "verified": true
+  },
+  {
+   "q": "Q3402232",
+   "set": {
+    "l": "Rif Dimashq clashes (2011–2012)",
+    "d": "armed clashes in and around Damascus, from November 2011 to March 2012",
+    "y": 2011,
+    "m": 11,
+    "dd": null,
+    "y2": 2012
+   },
+   "note": "The article, now 'Rif Dimashq clashes (November 2011–March 2012)', dates the clashes from November 2011 to a stalemate in March 2012; the record had 21 January 2012 and the old title.",
+   "source": "https://en.wikipedia.org/wiki/Rif_Dimashq_clashes_(November_2011–March_2012)",
+   "verified": true
+  },
+  {
+   "q": "Q4870658",
+   "drop": true,
+   "note": "Left out: Battle of Carmona is another name of the Battle of Ilipa (206 BC), which the article it links to describes and which the data has under its own name.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Ilipa",
+   "verified": true
+  },
+  {
+   "q": "Q102200734",
+   "set": {
+    "l": "1856 Cumberland (South Riding) colonial by-election"
+   },
+   "note": "The article, titled 1857, says the by-election was held on 12 June 1856, the date the record gives.",
+   "source": "https://en.wikipedia.org/wiki/1857_Cumberland_(South_Riding)_colonial_by-election",
+   "verified": true
+  },
+  {
+   "q": "Q85720013",
+   "set": {
+    "l": "1861 Shoalhaven colonial by-election"
+   },
+   "note": "The article, titled 1862, says the by-election was held in January 1861, the date the record gives.",
+   "source": "https://en.wikipedia.org/wiki/1862_Shoalhaven_colonial_by-election",
+   "verified": true
+  },
+  {
+   "q": "Q107291623",
+   "set": {
+    "l": "1861 Wellington colonial by-election"
+   },
+   "note": "The article, titled 1862, says the by-election was held on 26 February 1861, the date the record gives.",
+   "source": "https://en.wikipedia.org/wiki/1862_Wellington_colonial_by-election",
+   "verified": true
+  },
+  {
+   "q": "Q42916455",
+   "drop": true,
+   "note": "Left out: the record carries the date of the first Meghalaya Legislative Assembly election, 9 March 1972, the article its title leads to; no source at hand dates the 1973 by-election.",
+   "source": "https://en.wikipedia.org/wiki/1972_Meghalaya_Legislative_Assembly_election",
+   "verified": true
+  },
+  {
+   "q": "Q63253662",
+   "set": {
+    "l": "1992 Queensland four-year terms referendum"
+   },
+   "note": "The article, titled 1991, says the referendum was held on 23 March 1992, the date the record gives.",
+   "source": "https://en.wikipedia.org/wiki/1991_Queensland_four_year_terms_referendum",
+   "verified": true
+  },
+  {
+   "q": "Q125447758",
+   "set": {
+    "y2": 2020
+   },
+   "note": "The article dates the killings from November 2019 to June 2020.",
+   "source": "https://en.wikipedia.org/wiki/2020_Djibo_massacres",
+   "verified": true
   }
  ]
 }
