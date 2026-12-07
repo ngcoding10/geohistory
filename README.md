@@ -280,24 +280,26 @@ only on the map, not on the year shown before. Powers with no country (none of t
 today's countries hold) keep their round-8 palette colour. Peoples and sketch-map regions stay pale with italic
 names.
 
-**Round 22: the same order of choosing in every year.** "Larger" was the size in the year shown, and two
-neighbours of about the same size took turns to choose first from one map to the next, so both changed colour
-while the years ran: the British Empire, counted by all its land (its ruling state is also listed as a member in
-Cliopatria, 1801-1885, and was not found), was now larger and now smaller than the Russian Empire, and the two
-traded red and blue six times between 1846 and 1868; the United States, the Ottoman Empire and the Qing Empire did
-the same with their neighbours. The powers now choose in the order of the largest each ever is
-(`data/ranks.json`, written by `tools/build_ranks.mjs`, which groups every year of the yearly maps with the map's
-own code), so the order between two powers never changes; an empire's size counts its ruling state also when the
-source lists it as a member (`js/groups.js` `groupSize`). Only a power's largest group of the year has that rank:
-another of its groups, a dependency drawn as a state in its ruler's colour (Egypt under British occupation, British
-Togoland, Eritrea and Libya under British administration), chooses by its own size, or each would choose before
-France and the French Empire change colour whenever one came or went. A power then changes colour only when a
-neighbour that chooses before it comes or goes. Measured over the 234 maps from 1700 to today: colour changes from one map to the
-next of a power on both went from 1,173 to 870 (by area from 2.8% to 1.6%); from 1815 to 1885 the British Empire
-changes colour once instead of six times, the Russian Empire never instead of five, the United States twice
-instead of seven times and the Ottoman Empire three times instead of seven. What is left comes with the borders: a
-neighbour that appears (India and Pakistan in 1947), the change of source in 1886, or a small piece that comes and
-goes (the American concession at Tianjin made the United States a neighbour of the Qing Empire in 1879 only).
+**Round 22: the same order of choosing in every year.** "Larger" was the size in the year shown, and two neighbours
+of about the same size took turns to choose first from one map to the next, so both changed colour while the years
+ran: the British Empire, counted by all its land (its ruling state is also listed as a member in Cliopatria,
+1801-1885, and was not found), was now larger and now smaller than the Russian Empire, and the two traded red and
+blue six times between 1846 and 1868; the United States, the Ottoman Empire and the Qing Empire did the same with
+their neighbours. The powers now choose in the order of the largest each ever is (`data/ranks.json`, written by
+`tools/build_ranks.mjs`, which groups every year of the yearly maps with the map's own code), so the order between
+two powers never changes; an empire's size counts its ruling state also when the source lists it as a member
+(`js/groups.js` `groupSize`). Only a power's largest group of the year has that rank: another of its groups, a
+dependency drawn as a state in its ruler's colour (Egypt under British occupation, British Togoland, Eritrea and
+Libya under British administration), chooses by its own size, or each would choose before France and the French
+Empire change colour whenever one came or went. A power then changes colour only when a neighbour that chooses
+before it comes or goes. Measured over the 234 maps from 1700 to today (a power on two maps in a row counted once
+for each pair): colour changes went from 1,173 to 794 (by area from 2.8% to 1.1%), those of states of over a million
+km² from 102 to 44; the British Empire changes colour 4 times instead of 16, France 14 instead of 27, the United
+States 3 instead of 8, and the Russian Empire and the Soviet Union, the Ottoman Empire and China (the Qing Empire
+and after) never (6, 9 and 4 times before). Over the 364 maps from 1000 BC to 1500: from 2,016 to 1,631 (by area
+from 4.3% to 3.1%). What is left comes with the borders: a neighbour that appears (India and Pakistan in 1947), the
+change of source in 1886, or a small piece that comes and goes (the American concession at Tianjin made the United
+States a neighbour of the Qing Empire in 1879 only).
 
 **Lines: one rule for the whole map** (`js/outline.js`, rounds 15 and 16). Each edge of each state's outline is
 classed by what lies just beyond it (a point a little outside the middle of the edge): another state, land of no
