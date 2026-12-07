@@ -336,14 +336,17 @@ the years it is shown for, notes, its licence and links to Commons and Wikidata.
 which is the world view of most screens, and an event marker there (each carries an invisible block, so that names
 keep off it) hid the name: the Russian Empire's from 1903, when the founding of the Mensheviks, placed by its
 country, sits by the label point. In the world view of a 1280 × 800 window, 70 of the 203 large names of ten sample
-years (1700 to 2000) were not drawn. Where the line is not drawn, the compact name now tries the other sides and the
-corners like any name (`js/map.js` `lineOn`; the fixed name stays where it backs up a line that a marker blocks):
-22 are not drawn, where names and markers crowd (130 to 70 in a 960 × 540 window; from 500 BC to 1200, 21 of 26 to
-12, the Achaemenid Empire, the Roman and Han empires and the Tang now named). And while the years play, the
-names keep their places: the event markers, which change every few seconds while playing, no longer push them aside
-(`js/map.js` `setNameHold()`, from `js/travel.js`); a marker may lie over a name until the map rests, when the names
-move aside again. Counted in 15 s of play at 1280 × 800, large names that appeared or disappeared: from 1938, 30
-before, 7 with the names that move aside, 2 with both (the borders' own changes); from 1900, 20, 9 and 6.
+years (1700 to 2000) were not drawn. Where the line is not drawn, the compact name now moves above or beside its
+point when it must (`js/map.js` `lineOn`; never below it, where the state's flag badge hangs; the fixed name stays
+where it backs up a line that a marker blocks): 30 are not drawn, where names and markers crowd (130 to 82 in a
+960 × 540 window; from 500 BC to 1200, 21 of 26 to 16, the Achaemenid, Roman and Han empires now named). A name drawn
+takes room that a badge had: in those world views 26 badges are drawn instead of 32 (at zoom 1.6 in 1850, 1914 and
+1950, 12 as before); letting names move below their point as well drew 8 more names but 2 fewer badges, among them
+the Russian Empire's in 1903. And while the years play, the names keep their places: the event markers, which change
+every few seconds while playing, no longer push them aside (`js/map.js` `setNameHold()`, from `js/travel.js`); a
+marker may lie over a name until the map rests, when the names move aside again. Counted in 15 s of play at
+1280 × 800, large names that appeared or disappeared: from 1938, 30 before and 2 now (the borders' own changes);
+from 1900, 20 and 10.
 
 **Flag fill, faded** (`js/flagfill.js`, round 15). The flags drawn over the land are faded once per flag when it is
 first needed, in pixel code (not `ctx.filter`, which older Safari lacks): each colour keeps 55% of its saturation

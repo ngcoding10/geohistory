@@ -566,12 +566,15 @@ async function waitEvents(page) {
     await page.goto(BASE + '?y=1903&v=flat');
     await waitH1(page, 'The world in 1903');
     await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc && window.__geo.map?.ready, null, { timeout: 60000 });
-    await page.waitForTimeout(4000);
-    const ru03 = await page.evaluate(() => {
+    const bigNames = () => page.evaluate(() => {
       const m = window.__geo.map.map;
       const big = ['lbl-l', 'lbl-l-fb', 'lbl-l-line', 'lbl-emp', 'lbl-emp-fb', 'lbl-emp-line'];
-      return { z: Math.round(m.getZoom() * 100) / 100, names: [...new Set(m.queryRenderedFeatures({ layers: big }).map((f) => f.properties.n))] };
+      try { return { z: Math.round(m.getZoom() * 100) / 100, names: [...new Set(m.queryRenderedFeatures({ layers: big }).map((f) => f.properties.n))] }; } catch { return { z: m.getZoom(), names: [] }; }
     });
+    // (the names come in once their glyphs and the event markers are in: wait for them, then for the markers' place)
+    for (let i = 0; i < 30 && !(await bigNames()).names.length; i++) await page.waitForTimeout(1000);
+    await page.waitForTimeout(2500);
+    const ru03 = await bigNames();
     ok(ru03.z < 1 && ru03.names.includes('Russian Empire') && ru03.names.length >= 12,
       `1903 in the world view (zoom ${ru03.z}): the Russian Empire's name is drawn beside the event marker by its label point (${ru03.names.length} large names: ${ru03.names.slice(0, 8).join(', ')})`);
     // play and pause

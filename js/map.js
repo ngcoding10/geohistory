@@ -504,8 +504,10 @@ export class HistoryMap extends EventTarget {
     // major powers and empires: semibold capitals with modest letter-spacing, sized by area; along a line across the state when it fits
     const bigSize = ['interpolate', ['linear'], ['zoom'], 1, ['interpolate', ['linear'], ['get', 'a'], 1300000, 9.8, 12000000, 12], 5, ['interpolate', ['linear'], ['get', 'a'], 1300000, 12.5, 12000000, 15.5]];   // Inter runs wider than the earlier face
     const fits = ['>=', ['zoom'], ['get', 'zf']];
+    // (a name that must move goes above or beside its point, never below it, where its flag badge hangs: an anchor
+    // names the side of the text that is at the point, so 'bottom' puts the name above it)
     const bigPt = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'text-letter-spacing': 0.04, 'text-padding': 2, 'text-max-width': 7, 'text-line-height': 1.1,
-      'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
+      'text-variable-anchor': ['center', 'bottom', 'left', 'right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
     const bigLine = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'symbol-placement': 'line-center', 'text-max-angle': 28, 'text-padding': 2, 'text-max-width': 100,
       'text-letter-spacing': ['interpolate', ['linear'], ['zoom'], 1, ['get', 's1'], 2, ['get', 's2'], 3, ['get', 's3'], 4, ['get', 's4'], 5, ['get', 's5'], 6, ['get', 's6'], 7, ['get', 's7'], 8, ['get', 's8']] };
     // the point label stays as a fallback: where the spaced name along the line is blocked (an event marker on
