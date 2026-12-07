@@ -142,6 +142,19 @@ goes to the worker as JSON text in a blob: URL that the worker parses itself (`j
 text written a few features at a time. Measured during play from 1930 on a laptop: the longest stretch of this work
 without a frame is now about 10 ms, and every hand-over to the worker under 2 ms.
 
+**Round 19: one budget per task, programs ready, occupations that ease in.** Several pieces of sliced work started
+in the same task (the next map's changes, the outlines sent to the map) each used to take a full slice before their
+first pause; they now share one budget per task (`js/steps.js`). A GL program is compiled the first time something
+is drawn with it, and the overlays of a change (the sweep, the arrows) and the occupation hatching use ten programs
+nothing else uses: compiled in the first change played, or the first with an occupation, they held up its first
+frames. While nothing moves, a square of each is drawn once at opacity 0 and taken away (`js/map.js` `_warmUp()`;
+the hatching has empty twin layers for this, `occwarm`), so no program is compiled during play. Occupation hatching
+used to be switched on in the first frame of a change, over the old map, and was sent to the map again for every
+year played; an occupation that begins or ends now eases in or out over the middle of the change (feature state
+`o`, `setOccupied()`), one that goes on is left alone, and the same occupations as those drawn are not sent again.
+Measured in a software-rendered test browser while playing 1938 to 1950: no script run longer than about 15 ms,
+and no GL program compiled after the page settled.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
@@ -492,7 +505,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
   about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
   the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (394 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (412 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

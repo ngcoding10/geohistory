@@ -4049,6 +4049,127 @@
    "note": "Wikidata's description said 330 BCE; Wikipedia dates the battle to December 331 BC, as the record has it, between Gaugamela and the Persian Gate.",
    "source": "https://en.wikipedia.org/wiki/Battle_of_the_Uxian_Defile",
    "verified": true
+  },
+  {
+   "q": "Q11949529",
+   "set": {
+    "d": "113–112 BCE siege of the Numidian capital by Jugurtha"
+   },
+   "note": "Wikidata's description said 111 BCE; Wikipedia dates the siege to 113–112 BC (the record has 112 BC, when the city gave in); the Jugurthine War that it set off began in 111 BC.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Cirta",
+   "verified": true
+  },
+  {
+   "q": "Q742306",
+   "set": {
+    "y": -55,
+    "y2": -54
+   },
+   "note": "Wikidata dated the campaigns to 56 BCE; Caesar invaded Britain twice, in 55 and 54 BC, as Wikipedia says and the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Julius_Caesar's_invasions_of_Britain",
+   "verified": true
+  },
+  {
+   "q": "Q1509221",
+   "set": {
+    "d": "86 BCE battle between Rome and Mithridates VI of Pontus"
+   },
+   "note": "Wikidata's description said 85 BCE; Wikipedia dates the battle to autumn 86 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Orchomenus",
+   "verified": true
+  },
+  {
+   "q": "Q2505574",
+   "set": {
+    "d": "rising of the Eburones against Caesar in the winter of 54–53 BCE"
+   },
+   "note": "Wikidata's description called it a 53 BCE battle; Wikipedia dates the uprising to the winter of 54–53 BCE (the record has October 54 BCE).",
+   "source": "https://en.wikipedia.org/wiki/Ambiorix's_revolt",
+   "verified": true
+  },
+  {
+   "q": "Q137567",
+   "set": {
+    "d": "89 BCE battle of the Social War"
+   },
+   "note": "Wikidata's description said 88 BCE; Wikipedia dates the battle to 89 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Asculum_(90–89_BC)",
+   "verified": true
+  },
+  {
+   "q": "Q1972070",
+   "set": {
+    "d": "52 BCE battle of the Gallic Wars"
+   },
+   "note": "Wikidata's description said 51 BCE; Wikipedia dates the battle to 52 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lutetia",
+   "verified": true
+  },
+  {
+   "q": "Q4871069",
+   "set": {
+    "d": "89 BCE battle of the Social War"
+   },
+   "note": "Wikidata's description said 88 BCE; Wikipedia dates the battle to 89 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Fucine_Lake",
+   "verified": true
+  },
+  {
+   "q": "Q4871811",
+   "set": {
+    "d": "83 BCE battle of Sulla's civil war",
+    "po": "Sulla's Civil War",
+    "pq": "Q521868"
+   },
+   "note": "Wikidata's description said 82 BCE and filed the battle under Sulla's first civil war (88–86 BCE); Wikipedia dates it to 83 BC, as the record has it, in the civil war Sulla fought after his return to Italy (83–81 BCE).",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Mount_Tifata",
+   "verified": true
+  },
+  {
+   "q": "Q46861274",
+   "set": {
+    "d": "57 BCE siege of the Gallic Wars"
+   },
+   "note": "Wikidata's description said 56 BCE; Wikipedia dates the siege to September 57 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_the_Atuatuci",
+   "verified": true
+  },
+  {
+   "q": "Q5452512",
+   "set": {
+    "d": "82 BCE battle of Sulla's civil war"
+   },
+   "note": "Wikidata's description said 81 BCE; Wikipedia dates the battle to June 82 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/First_Battle_of_Clusium",
+   "verified": true
+  },
+  {
+   "q": "Q2841547",
+   "set": {
+    "d": "82 BCE battle of Sulla's civil war"
+   },
+   "note": "Wikidata's description said 81 BCE; Wikipedia dates the battle to September 82 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Faventia_(82_BC)",
+   "verified": true
+  },
+  {
+   "q": "Q4870221",
+   "set": {
+    "d": "52 BCE battle of the Gallic Wars"
+   },
+   "note": "Wikidata's description said 51 BCE; the Wikipedia text this event's write-up is drawn from (Battle of Lutetia) dates the battle to 52 BC, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lutetia",
+   "verified": true
+  },
+  {
+   "q": "Q11093342",
+   "set": {
+    "y": 1569,
+    "d": "1569 attack by the Miyoshi Three on the shogun Ashikaga Yoshiaki in Kyoto"
+   },
+   "note": "Wikidata had 31 January 1559; the Miyoshi Three attacked the shogun Ashikaga Yoshiaki at Honkoku-ji on 31 January – 1 February 1569 (Eiroku 12, first month, days 5–6), as Japanese Wikipedia dates it and the description had it. Yoshiaki became shogun only in 1568.",
+   "source": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%9C%80%E5%AF%BA%E3%81%AE%E5%A4%89",
+   "verified": true
   }
  ]
 }

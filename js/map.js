@@ -361,10 +361,20 @@ export class HistoryMap extends EventTarget {
       paint: { 'line-color': c.sel, 'line-width': 2.8 } });
 
     // occupied territories: the own fill made faint by a wash of the land colour, then lines in the occupier's colour
+    // (feature state 'o': an occupation that begins or ends during a change eases in or out, setOccupied)
     m.addSource('occ', { type: 'geojson', data: EMPTY });
-    m.addLayer({ id: 'occ-wash', type: 'fill', source: 'occ', paint: { 'fill-color': c.land, 'fill-opacity': 0.6, 'fill-antialias': false } });
-    m.addLayer({ id: 'occ', type: 'fill', source: 'occ', paint: { 'fill-pattern': ['get', 'pat'] } });
-    m.addLayer({ id: 'occ-line', type: 'line', source: 'occ', filter: ['!=', ['get', 'a'], 1], paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': 0.8 } });
+    const occO = ['coalesce', ['feature-state', 'o'], 1];
+    m.addLayer({ id: 'occ-wash', type: 'fill', source: 'occ', paint: { 'fill-color': c.land, 'fill-opacity': ['*', 0.6, occO], 'fill-antialias': false } });
+    m.addLayer({ id: 'occ', type: 'fill', source: 'occ', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occO } });
+    m.addLayer({ id: 'occ-line', type: 'line', source: 'occ', filter: ['!=', ['get', 'a'], 1], paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': ['*', 0.8, occO] } });
+    // the same three layers over a source that is empty but for a moment in _warmUp, and never seen (opacity 0 times
+    // the same feature state): drawn once then, the GL programs of the hatching are ready before the first occupation
+    // comes on in a change (four programs, compiled in that change's first frame otherwise)
+    m.addSource('occwarm', { type: 'geojson', data: EMPTY });
+    const occ0 = ['*', 0, occO];
+    m.addLayer({ id: 'occwarm-wash', type: 'fill', source: 'occwarm', paint: { 'fill-color': c.land, 'fill-opacity': occ0, 'fill-antialias': false } });
+    m.addLayer({ id: 'occwarm', type: 'fill', source: 'occwarm', paint: { 'fill-pattern': ['get', 'pat'], 'fill-opacity': occ0 } });
+    m.addLayer({ id: 'occwarm-line', type: 'line', source: 'occwarm', paint: { 'line-color': ['get', 'ce'], 'line-width': 1.1, 'line-dasharray': [2, 1.5], 'line-opacity': occ0 } });
 
     // the sea, above everything that is filled: one coastline for all sources
     m.addSource('sea', { type: 'geojson', data: EMPTY, tolerance: 0.02 });   // nearly unsimplified: the cells the sea is stored in must meet without gaps
@@ -912,8 +922,9 @@ export class HistoryMap extends EventTarget {
   }
 
   /** A GL program is compiled the first time something is drawn with it, and the overlays of a change (the
-   *  sweep, the new land's tint, the arrows) use six programs nothing else uses: compiled in the first change
-   *  played, they held up its first frames (100 ms and more on some machines). Here, while nothing moves, a
+   *  sweep, the new land's tint, the arrows) use six programs nothing else uses, and the occupation hatching four
+   *  more: compiled in the first change played (or the first with an occupation), they held up its first frames
+   *  (100 ms and more on some machines). Here, while nothing moves, a
    *  square of each overlay is drawn for a frame and taken away again. It is never seen: the opacity of each of
    *  these layers is a feature state that is 0 until a change sets it (the leaving land, at 1 unless a change
    *  sets it, has the programs of the sweep and is left alone). What a change puts in meanwhile stays (_load's
@@ -929,7 +940,10 @@ export class HistoryMap extends EventTarget {
     const g = '#808080';
     const f = (id, properties) => ({ type: 'Feature', id, geometry: sq, properties });
     // the sweep: a slice (sw-new) and a piece of edge (sw-cover), both at n = 0
-    const data = { fx: [f(0, { oc: g, lc: g, ce: g })], arr: [f(0, { c: g })], sw: [f(0, { t: 's', c: g, c2: g, oc: g, oc2: g }), f(1, { t: 'ct', c: g, c2: g })] };
+    // the occupation hatching's twin layers (in 'occwarm', at opacity 0 whatever the data)
+    if (!m.hasImage('hatch-' + g)) m.addImage('hatch-' + g, hatch(g, this.dark), { pixelRatio: 2 });
+    const data = { fx: [f(0, { oc: g, lc: g, ce: g })], arr: [f(0, { c: g })], sw: [f(0, { t: 's', c: g, c2: g, oc: g, oc2: g }), f(1, { t: 'ct', c: g, c2: g })],
+      occwarm: [f(0, { pat: 'hatch-' + g, ce: g })] };
     // (the sweep's layers are off while no change is on: these two go on first, so that their tiles are cut with them)
     const on = this._sw ? [] : ['sw-new', 'sw-cover'];
     for (const l of on) m.setLayoutProperty(l, 'visibility', 'visible');
@@ -1682,16 +1696,74 @@ export class HistoryMap extends EventTarget {
     });
   }
 
-  /** Occupied territories: features with {by, c (occupier colour)}; drawn hatched. */
-  setOccupied(features) {
+  /** Occupied territories: features with {by, c (occupier colour)}; drawn hatched. With `dur` (a change on
+   *  screen, ms) an occupation that begins eases in and one that ends eases out over the change, instead of the
+   *  hatching standing over the old map from the change's first frame; one that goes on is left alone. The same
+   *  occupations as those drawn change nothing (this is called for every year played). */
+  setOccupied(features, { dur = 0 } = {}) {
     const m = this.map;
+    const o = (this._occ ||= { ids: new Map(), feats: new Map(), next: 1, fade: null });
+    const want = new Map();
     for (const f of features) {
-      const id = 'hatch-' + f.properties.c;
-      if (!m.hasImage(id)) m.addImage(id, hatch(f.properties.c, this.dark), { pixelRatio: 2 });
-      f.properties.pat = id;
-      f.properties.ce = hatchColor(f.properties.c, this.dark);
+      let k = `${f.properties.by}|${f.properties.c}|${f.properties.a}|${this.dark ? 1 : 0}|${geomKey(f.geometry)}`;
+      while (want.has(k)) k += '+';
+      want.set(k, f);
     }
-    this._setData('occ', { type: 'FeatureCollection', features });
+    if (want.size === o.feats.size && [...want.keys()].every((k) => o.feats.has(k))) return;
+    this._occSnap();
+    const fresh = [], gone = [];
+    for (const [k, f] of want) {
+      const pat = 'hatch-' + f.properties.c;
+      if (!m.hasImage(pat)) m.addImage(pat, hatch(f.properties.c, this.dark), { pixelRatio: 2 });
+      f.properties.pat = pat;
+      f.properties.ce = hatchColor(f.properties.c, this.dark);
+      if (!o.ids.has(k)) { o.ids.set(k, o.next++); fresh.push(k); }   // (ids are never used again: see below)
+      f.id = o.ids.get(k);
+    }
+    for (const k of o.feats.keys()) if (!want.has(k)) gone.push(k);
+    const fc = (fs) => ({ type: 'FeatureCollection', features: fs });
+    const fade = dur > 0 && !reduceMotion() && (fresh.length || gone.length);
+    if (!fade) {
+      for (const k of gone) o.ids.delete(k);
+      o.feats = want;
+      this._setData('occ', fc([...want.values()]));
+      return;
+    }
+    // the new ones go in at 0 (a state set before the data is applied when its tiles come in; a new id never
+    // stands for a feature still drawn, so nothing on screen changes until the fade moves it)
+    const inIds = fresh.map((k) => o.ids.get(k)), outIds = gone.map((k) => o.ids.get(k));
+    for (const id of inIds) m.setFeatureState({ source: 'occ', id }, { o: 0 });
+    const old = o.feats;
+    this._setData('occ', fc([...want.values(), ...gone.map((k) => old.get(k))]));
+    for (const k of gone) o.ids.delete(k);
+    o.feats = want;
+    // over the middle of the change, when most of its land changes hands
+    const a = dur * 0.1, w = Math.max(200, dur * 0.6);
+    const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
+    const q = (v) => Math.round(v * 32) / 32;
+    const fd = (o.fade = { t0: performance.now(), inIds, outIds, last: -1, raf: 0 });
+    const tick = () => {
+      if (o.fade !== fd) return;
+      const u = q(ease((performance.now() - fd.t0 - a) / w));
+      if (u !== fd.last) {
+        fd.last = u;
+        for (const id of inIds) m.setFeatureState({ source: 'occ', id }, { o: u });
+        for (const id of outIds) m.setFeatureState({ source: 'occ', id }, { o: 1 - u });
+      }
+      if (u < 1) fd.raf = requestAnimationFrame(tick);
+      else this._occSnap();
+    };
+    fd.raf = requestAnimationFrame(tick);
+  }
+
+  /** The occupations' fade (setOccupied) ends at once: what was coming in is in, what was going is taken away. */
+  _occSnap() {
+    const o = this._occ, fd = o?.fade;
+    if (!fd) return;
+    o.fade = null;
+    cancelAnimationFrame(fd.raf);
+    for (const id of fd.inIds) this.map.setFeatureState({ source: 'occ', id }, { o: 1 });
+    if (fd.outIds.length) this._setData('occ', { type: 'FeatureCollection', features: [...o.feats.values()] });
   }
 
   setUS(fc) {
@@ -1873,6 +1945,24 @@ export class HistoryMap extends EventTarget {
   flyTo(lon, lat, zoom = 5) {
     this.map.easeTo({ center: [lon, lat], zoom: Math.max(this.map.getZoom(), zoom), duration: reduceMotion() ? 0 : 900 });
   }
+}
+
+/** A short fingerprint of a geometry (its number of points and their sums): the same outline gives the same key,
+ *  whichever copy of it a map document holds. Remembered per geometry object. */
+const GEOM_KEYS = new WeakMap();
+function geomKey(g) {
+  if (!g) return '-';
+  let k = GEOM_KEYS.get(g);
+  if (k) return k;
+  let n = 0, sx = 0, sy = 0;
+  const walk = (c) => {
+    if (typeof c[0] === 'number') { n++; sx += c[0]; sy += c[1]; return; }
+    for (const x of c) walk(x);
+  };
+  walk(g.coordinates || []);
+  k = `${g.type}:${n}:${sx.toFixed(2)}:${sy.toFixed(2)}`;
+  GEOM_KEYS.set(g, k);
+  return k;
 }
 
 /** The colour of the hatch lines for an occupier: its map colour, darker (lighter on the dark theme) and stronger,

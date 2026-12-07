@@ -226,6 +226,8 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
 
   // borders
   const snap = snapshotFor(year);
+  // (occupations that begin or end ease in or out: with the new map as it comes on, else over 0.4 s)
+  let occDur = mapOk && map.snapshotYear != null ? 400 : 0;
   if (snap?.y !== state.snap?.y) {
     state.snap = snap;
     if (snap) {
@@ -234,7 +236,7 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
         if (token !== state.token && state.snap?.y !== snap.y) return;
         state.snapDoc = doc;
         state.sig = prepareDoc(doc, { emp: empires, powers, year: state.year, dark: isDark() });
-        if (mapOk) map.setSnapshot(doc);
+        if (mapOk) { occDur = map.snapshotYear != null ? 1400 * (map.durScale || 1) : 0; map.setSnapshot(doc); }
       } catch (e) {
         console.warn(e);
         showStatus('The borders for this year did not load. Check your connection and try again.', true);
@@ -249,7 +251,7 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
     if (sig !== state.sig) { state.sig = sig; if (mapOk) map.setSnapshot(state.snapDoc, { fade: false }); }
   }
   updateBadge();
-  updateOccupied();
+  updateOccupied(occDur);
   updateWar(state.year);
   updateFlags();
   updateAdvance();
@@ -1369,7 +1371,7 @@ function occupationNote(o) {
 }
 let occToken = 0;
 let occShapesP = null;
-async function updateOccupied() {
+async function updateOccupied(dur = 0) {
   if (!mapOk) return;
   const token = ++occToken;
   const doc = state.snapDoc;
@@ -1390,7 +1392,7 @@ async function updateOccupied() {
     }
     for (const g of geoms) feats.push({ type: 'Feature', geometry: g, properties: { by: o.by, c, a: o.shape?.src === 'area' ? 1 : 0 } });
   }
-  if (token === occToken) map.setOccupied(feats);
+  if (token === occToken) map.setOccupied(feats, { dur });
 }
 
 let changesP = null;
@@ -1737,7 +1739,7 @@ function travelShow(dur = 0) {
   showYearInput();
   if (!(travel.mode === 'to' && travel.scrub)) updateSlider();
   updateBadge();
-  updateOccupied();
+  updateOccupied(dur || 400);
   updateUS({ dur: Math.min(dur || 400, 500) });
   updateWar(state.year);
   updateAdvance();
