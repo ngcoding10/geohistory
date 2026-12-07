@@ -426,7 +426,7 @@ For the year shown (`js/main.js` `updateWar()`), from the event data only: the m
 the highest notability score, at most six, named in the map key), and the battles fought that year at a recorded
 place (not those only placed at a state's centre), battles of the major wars first. At most 8 battle markers at
 world zoom and 24 when zoomed in, plus up to 3 war markers for major wars none of whose battles is shown. The
-state (or part of an empire) where a shown battle was fought is edged in red, with a slow pulse at rest. A click
+state (or part of an empire) where a shown battle was fought is edged in red (a dashed line with a soft glow). A click
 on a marker opens the battle or war: its war ("Part of") and the participants Wikidata lists; Wikidata does not
 record sides, and the panel says so. The key turns the layer off. The markers stay on while the years play.
 
@@ -434,8 +434,8 @@ record sides, and the panel says so. The key turns the layer off. The markers st
 
 A collapsible card on the map (`js/key.js`), open on wide screens and closed on phones, with icons drawn in the
 map's own colours for the year shown: states, empires and their parts, peoples and sketch borders, occupation
-hatching, the change flash, battle and war markers and the red edge, event dots by type, clusters, and what a
-click does.
+hatching, the arrows of a state taking land, battle and war markers and the red edge, event dots by type,
+clusters, and what a click does.
 
 ## First load
 
