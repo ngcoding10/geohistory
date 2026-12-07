@@ -263,6 +263,12 @@ never went on. In the test browser this hit a sweep's data in two runs of three 
 to stood still, with the old map over the new, until the next change, and then jumped. Each channel is now held
 until its message has come.
 
+On phones a tap on the sheet's handle or arrow acts when the finger lifts, because a busy page can drop the click
+that follows. The click that does come was let through when it came more than 700 ms after the tap, and the
+page can be busy that long while a map is prepared: in the test browser one tap in three opened the sheet and the
+late click closed it again. The tap now marks its button, and its own click is left alone however late it comes
+(`js/main.js`). The next press clears the mark, and a mark older than 3 s is ignored.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of

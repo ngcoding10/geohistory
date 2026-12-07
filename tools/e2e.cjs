@@ -1431,7 +1431,7 @@ async function waitEvents(page) {
       ok(g0.size === 'collapsed' && g0.mapVisible > 844 * 0.7 && g0.title === 'The world in 1914', `phone: the sheet starts collapsed with the year as its title; the map shows ${g0.mapVisible}px of 844`);
       await pg.tap('#sheetHandle'); await settle();
       const g1 = await geo();
-      ok(g1.size === 'half' && g1.mapVisible < g0.mapVisible - 200, `tapping the handle opens the sheet half way (map ${g0.mapVisible} -> ${g1.mapVisible}px)`);
+      ok(g1.size === 'half' && g1.mapVisible < g0.mapVisible - 200, `tapping the handle opens the sheet half way, and its click (however late it comes) leaves it so (${g1.size}; map ${g0.mapVisible} -> ${g1.mapVisible}px)`);
       // drags by touch (CDP touch events: the phone's own path)
       const cdp = await ctx.newCDPSession(pg);
       // each event carries its own time, `pause` ms apart (a slow software renderer then does not turn a swipe into a drag)

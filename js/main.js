@@ -1970,14 +1970,20 @@ function setupPanel() {
     return true;
   };
   // a tap (touch or pen) on the handle or the chevron acts on pointerup: when the page is busy (a map being
-  // prepared), the browser can drop the click that would follow; that click is then ignored
-  let tapAt = -1e9;
+  // prepared), the browser can drop the click that would follow. The click that does come is the tap's own and is
+  // left alone however late it comes: the page can be busy for most of a second between the two, and a click let
+  // through after 700 ms closed the sheet its tap had just opened. The tap's mark goes with its click, or with the
+  // next press (a tap's click comes before the next press), and is no good after 3 s (so a dropped click's mark
+  // cannot take a later press of a key)
+  let tapped = null;
   const tap = (target) => {
-    if (target?.closest?.('#sheetChev')) setSheet(SHEET[(SHEET.indexOf(els.panel.dataset.size) + 1) % SHEET.length], true);
-    else if (target?.closest?.('#sheetHandle')) setSheet(els.panel.dataset.size === 'collapsed' ? 'half' : 'collapsed', true);
+    const el = target?.closest?.('#sheetChev, #sheetHandle');
+    if (el === chev) setSheet(SHEET[(SHEET.indexOf(els.panel.dataset.size) + 1) % SHEET.length], true);
+    else if (el === els.handle) setSheet(els.panel.dataset.size === 'collapsed' ? 'half' : 'collapsed', true);
     else return;
-    tapAt = performance.now();
+    tapped = { el, at: performance.now() };
   };
+  const tapsClick = (el) => { const t = tapped; tapped = null; return t?.el === el && performance.now() - t.at < 3000; };
   const end = (e) => {
     if (!drag) return;
     const d = drag;
@@ -2001,6 +2007,7 @@ function setupPanel() {
   };
   // the bar: pointer events (mouse, pen and touch), with touch-action: none so the page never scrolls instead
   bar.addEventListener('pointerdown', (e) => {
+    tapped = null;
     if (!isPhone() || (e.pointerType === 'mouse' && e.button !== 0)) return;
     start(e.clientY, e.pointerId, e.timeStamp);
   });
@@ -2031,11 +2038,11 @@ function setupPanel() {
   els.body.addEventListener('touchcancel', pullEnd);
 
   els.handle.addEventListener('click', () => {
-    if (justDragged || performance.now() - tapAt < 700) return;
+    if (tapsClick(els.handle) || justDragged) return;
     setSheet(els.panel.dataset.size === 'collapsed' ? 'half' : 'collapsed', true);
   });
   chev.addEventListener('click', () => {
-    if (performance.now() - tapAt < 700) return;
+    if (tapsClick(chev)) return;
     const next = SHEET[(SHEET.indexOf(els.panel.dataset.size) + 1) % SHEET.length];
     setSheet(next, true);
   });
