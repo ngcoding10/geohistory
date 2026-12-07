@@ -20978,6 +20978,45 @@
    "note": "Filed under Armenia: Azerbaijan's attack was on positions inside the Republic of Armenia (the lead of its Wikipedia article). Wikidata's point for the Armenia–Azerbaijan border lies where the map of 2020 to today draws Turkey.",
    "source": "https://en.wikipedia.org/wiki/September_2022_Armenia–Azerbaijan_clashes",
    "verified": true
+  },
+  {
+   "q": "Q150229",
+   "set": {
+    "m": null,
+    "lo": 116.4075,
+    "la": 39.904,
+    "mc": "CN"
+   },
+   "note": "None of the sources of the write-up gives the record's August 1899 for the start: Wikipedia's infobox dates the rising from 17 September 1899 without explaining the date, and its text has the movement spreading across Shandong and the North China Plain from 1899, so only the year is kept. The point was in western Inner Mongolia, outside the rising's area (North China); it is put at Beijing (39°54′15″N, 116°24′27″E, from Beijing's Wikidata item), where the rising came to a head in June 1900.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Boxer_Rebellion",
+   "verified": true
+  },
+  {
+   "q": "Q33745",
+   "set": {
+    "loc": "Greece",
+    "lo": 23.7281,
+    "la": 37.9842,
+    "cn": [
+     "Greece"
+    ],
+    "mc": "GR"
+   },
+   "note": "The war of Athens and its allies against Sparta and its allies was fought in Greece, Asia Minor, Thrace and Sicily; the point was in the middle of Sicily, the scene of one phase of it (the Sicilian Expedition, 415-413 BC), and is put at Athens (37°59′3″N, 23°43′41″E, from Athens's Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Peloponnesian_War",
+   "verified": true
+  },
+  {
+   "q": "Q29269",
+   "set": {
+    "loc": "Chechnya",
+    "lo": 45.6986,
+    "la": 43.3125,
+    "mc": "RU"
+   },
+   "note": "The war was fought in Chechnya and parts of Ingushetia, Stavropol Krai and Dagestan; the point was in Dagestan and is put at Chechnya's capital, Grozny (43°18′45″N, 45°41′55″E, from Grozny's Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/First_Chechen_War",
+   "verified": true
   }
  ]
 }
