@@ -21117,6 +21117,107 @@
    "note": "The article dates the killings from November 2019 to June 2020.",
    "source": "https://en.wikipedia.org/wiki/2020_Djibo_massacres",
    "verified": true
+  },
+  {
+   "q": "Q51656",
+   "set": {
+    "loc": "Constantinople",
+    "lo": 28.945,
+    "la": 41.0375,
+    "mc": "TR"
+   },
+   "note": "The crusade, planned against Egypt, ended instead with the sack of Constantinople in 1204 (Wikipedia's Fourth Crusade), the city its own description names; the point lay in North Macedonia and is put at Constantinople (41°02′15″N, 28°56′42″E, from Wikipedia's article on the Sack of Constantinople).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Fourth_Crusade",
+   "source2": "https://en.wikipedia.org/api/rest_v1/page/html/Sack_of_Constantinople",
+   "verified": true
+  },
+  {
+   "q": "Q174205",
+   "set": {
+    "loc": "Plevna",
+    "lo": 24.617,
+    "la": 43.417,
+    "mc": "BG",
+    "p": "Ottoman Empire",
+    "pw": "ottoman"
+   },
+   "note": "The point lay in North Macedonia; it is put at Plevna (Pleven) in Bulgaria, whose siege, from 20 July to 10 December 1877, ended in a Russian–Romanian victory that Wikipedia's article on the siege calls decisive for the outcome of the war (43°25′N, 24°37′E, from the same article). It stays under the Ottoman Empire, which held Plevna until the siege ended; the yearly map draws Bulgaria as Russian from 1877.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Siege_of_Plevna",
+   "verified": true
+  },
+  {
+   "q": "Q25906338",
+   "set": {
+    "dd": 15
+   },
+   "note": "The record had 16 July 2016; the attempt began on the evening of 15 July (the Turkish foreign ministry's note on it; Anadolu Agency, 'What happened on July 15, 2016?').",
+   "source": "https://www.mfa.gov.tr/an-informative-note-of-the-ministry-of-foreign-affairs-on-the-failed-coup-attempt.en.mfa",
+   "source2": "https://www.aa.com.tr/en/todays-headlines/what-happened-on-july-15-2016/1204733",
+   "verified": true
+  },
+  {
+   "q": "Q154705",
+   "set": {
+    "lo": 13.3833,
+    "la": 52.5167,
+    "mc": "DE"
+   },
+   "note": "The record dates the unification from 18 August 1866, when the North German Confederation Treaty was adopted (Wikipedia: 18 August 1866 to 10 May 1871), but its point was at Versailles, where the German Empire was proclaimed on 18 January 1871 (an event of its own here), and so filed the year 1866 under France. It is put at Berlin, the capital of Prussia, which dominated the North German Confederation (Wikipedia), at 52°31′N, 13°23′E (Berlin's Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Unification_of_Germany",
+   "source2": "https://www.wikidata.org/wiki/Q64",
+   "verified": true
+  },
+  {
+   "q": "Q51654",
+   "set": {
+    "loc": "Damascus",
+    "lo": 36.3,
+    "la": 33.5167,
+    "cn": null,
+    "mc": "SY"
+   },
+   "note": "The point lay in Egypt. The crusaders, kept by their losses in Asia Minor from advancing on Edessa, besieged Damascus and had to retreat after a few weeks, in July 1148 (the Catholic Encyclopedia), so the point is put at Damascus (33°31′N, 36°18′E, from Damascus's Wikidata item).",
+   "source": "https://www.newadvent.org/cathen/04543c.htm",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "Q119458726",
+   "set": {
+    "loc": "Patigi",
+    "lo": 5.75,
+    "la": 8.7333,
+    "mc": "NG"
+   },
+   "note": "Wikidata places the disaster on the Niger River in Patigi (Pategi), Kwara State, Nigeria; the point, given for the river, lay in Guinea and is put at Patigi (8°44′N, 5°45′E, from Patigi's Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q119458726",
+   "source2": "https://www.wikidata.org/wiki/Q7144399",
+   "verified": true
+  },
+  {
+   "q": "Q191282",
+   "set": {
+    "m": 9,
+    "dd": 4,
+    "loc": "Canton",
+    "lo": 113.26,
+    "la": 23.13,
+    "mc": "CN"
+   },
+   "note": "No fetched source gives the record's 18 March 1839 (Wikipedia's 18 March is the British attack on Guangzhou in 1841); Wikipedia, in its infobox and its text, and the UK National Archives date the outbreak of the war 4 September 1839. The point, given for China as a whole, lay in Gansu; it is put at Canton (Guangzhou), where the seizure of the merchants' opium stocks on which the war centred took place (Wikipedia), at 23°7′48″N, 113°15′36″E (Guangzhou's Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/First_Opium_War",
+   "source2": "https://www.nationalarchives.gov.uk/education/resources/hong-kong-and-the-opium-wars/",
+   "verified": true
+  },
+  {
+   "q": "Q6683",
+   "set": {
+    "dd": 25
+   },
+   "note": "The war's first clash, the Thornton Affair, in which Mexican cavalry attacked U.S. soldiers in the disputed zone, was on 25 April 1846 (Wikipedia's article on it, which calls it the opening of hostilities; HISTORY); on the record's 24 April, Taylor received reports of Mexicans crossing the Rio Grande (Wikipedia).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Thornton_Affair",
+   "source2": "https://www.history.com/articles/mexican-american-war",
+   "verified": true
   }
  ]
 }

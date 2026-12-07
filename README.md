@@ -552,7 +552,7 @@ is in `tools/cache/context/coverage.json` when built; thin before 1000 (populati
 parties before 1900.
 
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 20 MB, loaded when an event is
-opened): 524 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+opened): 544 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
 sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
 AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
@@ -630,7 +630,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   Surinam); its "New Caledonia" of 1856 to 1859 and "French Indochina" of 1860 to 1885 put New Caledonia, Réunion,
   the French settlements in India and Cochinchina under one name (each is now drawn under its own); and it draws
   the Comoros inside French India before 1842 and all four islands as French from 1842, while France took Mayotte
-  in 1841 and the other three only in 1886 (they are left out until the source's row that runs into 1886). The
+  in 1841 and the other three only from 1886 (they are left out until the source's row that runs into 1886). The
   Dutch Republic's and the Batavian Republic's labels move from Suriname to the Netherlands, French India's from
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
@@ -693,7 +693,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,282 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,290 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
