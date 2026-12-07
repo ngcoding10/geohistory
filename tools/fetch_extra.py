@@ -94,15 +94,20 @@ def main():
     ids = sorted({x['p'] for x in pe} | set(fo), key=lambda q: int(q[1:]))
     for i in range(0, len(ids), 150):
         v = ' '.join('wd:' + x for x in ids[i:i + 150])
-        q = f'''SELECT ?x ?prop ?t ?prec ?cal ?pc WHERE {{ VALUES ?x {{ {v} }} VALUES ?prop {{ "P569" "P570" "P571" }}
+        # every statement but a deprecated one, with its rank (1: preferred), so that build_events.py can take the
+        # preferred date of a person who has several (this used to take every statement and the build the first one:
+        # about 150 births and deaths were dated a year or more off, among them Rafael Nadal born in 1892)
+        q = f'''SELECT ?x ?prop ?t ?prec ?cal ?pc ?rank WHERE {{ VALUES ?x {{ {v} }} VALUES ?prop {{ "P569" "P570" "P571" }}
   BIND(IRI(CONCAT("http://www.wikidata.org/prop/", ?prop)) AS ?pp)
   BIND(IRI(CONCAT("http://www.wikidata.org/prop/statement/value/", ?prop)) AS ?pv)
   ?x ?pp ?st . ?st ?pv [ wikibase:timeValue ?t; wikibase:timePrecision ?prec; wikibase:timeCalendarModel ?cal ] .
+  ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
   OPTIONAL {{ FILTER(?prop = "P569") ?x wdt:P19/wdt:P625 ?pc }}
   OPTIONAL {{ FILTER(?prop = "P570") ?x wdt:P20/wdt:P625 ?pc }} }}'''
         try:
             for r in sparql(q):
-                extra_dates.setdefault(qid(r['x']), []).append([r['prop'], r['t'], r['prec'], qid(r['cal']), r.get('pc')])
+                extra_dates.setdefault(qid(r['x']), []).append([r['prop'], r['t'], r['prec'], qid(r['cal']), r.get('pc'),
+                                                                1 if r['rank'].endswith('PreferredRank') else 0])
         except Exception as e:
             log(f'  dates batch {i} failed: {e}')
         if i % 3000 == 0:

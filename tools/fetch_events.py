@@ -198,7 +198,8 @@ WHERE {{
   OPTIONAL {{ ?item wdt:P625 ?coord }}
   OPTIONAL {{ VALUES ?dp {{ "P585" "P580" "P582" }} BIND(IRI(CONCAT("http://www.wikidata.org/prop/", ?dp)) AS ?pp)
              BIND(IRI(CONCAT("http://www.wikidata.org/prop/statement/value/", ?dp)) AS ?pv)
-             ?item ?pp ?dst . ?dst ?pv ?dnode . ?dnode wikibase:timeValue ?dv; wikibase:timePrecision ?dprec; wikibase:timeCalendarModel ?dcal . }}
+             ?item ?pp ?dst . ?dst ?pv ?dnode . ?dnode wikibase:timeValue ?dv; wikibase:timePrecision ?dprec; wikibase:timeCalendarModel ?dcal .
+             ?dst wikibase:rank ?drank . FILTER(?drank != wikibase:DeprecatedRank) }}
   OPTIONAL {{ ?item wdt:P17 ?country . ?country rdfs:label ?countryL FILTER(LANG(?countryL) = "en") }}
   OPTIONAL {{ ?item wdt:P276 ?loc . ?loc rdfs:label ?locL FILTER(LANG(?locL) = "en") OPTIONAL {{ ?loc wdt:P625 ?locC }} }}
   OPTIONAL {{ ?item wdt:P710 ?part . ?part rdfs:label ?partL FILTER(LANG(?partL) = "en") }}

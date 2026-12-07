@@ -970,7 +970,8 @@ def main():
         r = det.get(x['p'])
         if not r or not good_label(r.get('label')):
             continue
-        for prop, val, prec, cal, pc in extra['dates'].get(x['p'], []):
+        # a preferred statement first (rows of tools/fetch_extra.py carry the rank; older caches do not)
+        for prop, val, prec, cal, pc, *_ in sorted(extra['dates'].get(x['p'], []), key=lambda r: -(r[5] if len(r) > 5 else 0)):
             if (prop == 'P569') != (x['k'] == 'birth') or prop not in ('P569', 'P570'):
                 continue
             dt = to_date(val, prec, cal)
@@ -1001,7 +1002,10 @@ def main():
         r = det.get(q)
         if not r or not good_label(r.get('label')):
             continue
-        ds = [to_date(val, prec, cal) for prop, val, prec, cal, _ in extra['dates'].get(q, []) if prop == 'P571']
+        incs = [row for row in extra['dates'].get(q, []) if row[0] == 'P571']
+        if any(len(row) > 5 and row[5] for row in incs):
+            incs = [row for row in incs if row[5]]     # the preferred inception, where there is one; else the earliest
+        ds = [to_date(row[1], row[2], row[3]) for row in incs]
         ds = [d for d in ds if d]
         if not ds:
             continue

@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 452,
+  "handCorrections": 628,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "outsideWar": 236,
@@ -146,10 +146,10 @@
   "before 3000 BC": 210,
   "3000 BC to 500 BC": 1400,
   "500 BC to AD 500": 9223,
-  "500 to 1500": 23670,
-  "1500 to 1800": 21283,
-  "1800 to 1900": 19098,
-  "1900 to today": 56364
+  "500 to 1500": 23669,
+  "1500 to 1800": 21284,
+  "1800 to 1900": 19095,
+  "1900 to today": 56367
  },
  "eventsByRegionEra": {
   "Antarctica": {

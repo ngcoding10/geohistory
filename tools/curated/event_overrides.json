@@ -4537,6 +4537,1736 @@
    "note": "Wikidata had 11 January 1838, the Julian date; Wikipedia dates the earthquake to 23 January 1838 (Old Style 11 January), as the description had it.",
    "source": "https://en.wikipedia.org/wiki/1838_Vrancea_earthquake",
    "verified": true
+  },
+  {
+   "q": "dQ44011",
+   "set": {
+    "y": 390
+   },
+   "note": "Wikidata had 25 January 389; Wikipedia gives 25 January 390.",
+   "source": "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus",
+   "verified": true
+  },
+  {
+   "q": "bQ333359",
+   "set": {
+    "y": 932
+   },
+   "note": "Wikidata had 28 August 933; Wikipedia gives 28 August 932.",
+   "source": "https://en.wikipedia.org/wiki/Richard_I_of_Normandy",
+   "verified": true
+  },
+  {
+   "q": "bQ17612464",
+   "set": {
+    "y": 1988
+   },
+   "note": "Wikidata had 17 August 999; Wikipedia gives 17 August 1988.",
+   "source": "https://en.wikipedia.org/wiki/Jihadi_John",
+   "verified": true
+  },
+  {
+   "q": "bQ41380",
+   "set": {
+    "y": 1000
+   },
+   "note": "Wikidata had 22 June 1004; Wikipedia gives 22 June 1000.",
+   "source": "https://en.wikipedia.org/wiki/Robert_I_of_Normandy",
+   "verified": true
+  },
+  {
+   "q": "bQ26486",
+   "set": {
+    "y": 1040
+   },
+   "note": "Wikidata had 27 June 1046; Wikipedia gives 27 June 1040.",
+   "source": "https://en.wikipedia.org/wiki/Ladislaus_I_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "bQ130221",
+   "set": {
+    "y": 1194,
+    "m": 12,
+    "dd": 26
+   },
+   "note": "Wikidata had 2 January 1195; Wikipedia gives 26 December 1194.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_II,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ346",
+   "set": {
+    "y": 1214
+   },
+   "note": "Wikidata had 25 April 1215; Wikipedia gives 25 April 1214.",
+   "source": "https://en.wikipedia.org/wiki/Louis_IX_of_France",
+   "verified": true
+  },
+  {
+   "q": "bQ174044",
+   "set": {
+    "y": 1221
+   },
+   "note": "Wikidata had 13 May 1220; Wikipedia gives 13 May 1221.",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Nevsky",
+   "verified": true
+  },
+  {
+   "q": "dQ293571",
+   "set": {
+    "y": 1277,
+    "dd": 21
+   },
+   "note": "Wikidata had 22 December 1278; Wikipedia gives 21 December 1277.",
+   "source": "https://en.wikipedia.org/wiki/Al-Nawawi",
+   "verified": true
+  },
+  {
+   "q": "dQ61934",
+   "set": {
+    "y": 1302
+   },
+   "note": "Wikidata had 17 November 1301; Wikipedia gives 17 November 1302.",
+   "source": "https://en.wikipedia.org/wiki/Gertrude_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ230031",
+   "set": {
+    "y": 1312
+   },
+   "note": "Wikidata had 28 January 1311; Wikipedia gives 28 January 1312.",
+   "source": "https://en.wikipedia.org/wiki/Joan_II_of_Navarre",
+   "verified": true
+  },
+  {
+   "q": "dQ230906",
+   "set": {
+    "y": 1322
+   },
+   "note": "Wikidata had 12 January 1321; Wikipedia gives 12 January 1322.",
+   "source": "https://en.wikipedia.org/wiki/Marie_of_Brabant,_Queen_of_France",
+   "verified": true
+  },
+  {
+   "q": "dQ185316",
+   "set": {
+    "y": 1340
+   },
+   "note": "Wikidata had 31 March 1341; Wikipedia gives 31 March 1340.",
+   "source": "https://en.wikipedia.org/wiki/Ivan_I_of_Moscow",
+   "verified": true
+  },
+  {
+   "q": "bQ160369",
+   "set": {
+    "y": 1378,
+    "m": 12,
+    "dd": 31
+   },
+   "note": "Wikidata had 8 January 1379; Wikipedia gives 31 December 1378.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Callixtus_III",
+   "verified": true
+  },
+  {
+   "q": "bQ316357",
+   "set": {
+    "y": 1493
+   },
+   "note": "Wikidata had 6 March 1492; Wikipedia gives 6 March 1493.",
+   "source": "https://en.wikipedia.org/wiki/Juan_Luis_Vives",
+   "verified": true
+  },
+  {
+   "q": "bQ83029",
+   "set": {
+    "y": 1502,
+    "dd": 7
+   },
+   "note": "Wikidata had 1 January 1501; Wikipedia gives 7 January 1502.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Gregory_XIII",
+   "verified": true
+  },
+  {
+   "q": "bQ123088",
+   "set": {
+    "y": 1537,
+    "m": 5
+   },
+   "note": "Wikidata had 31 August 1533; Wikipedia gives 31 May 1537.",
+   "source": "https://en.wikipedia.org/wiki/Ismail_II",
+   "verified": true
+  },
+  {
+   "q": "bQ186321",
+   "set": {
+    "y": 1557,
+    "dd": 31
+   },
+   "note": "Wikidata had 11 May 1556; Wikipedia gives 31 May 1557.",
+   "source": "https://en.wikipedia.org/wiki/Feodor_I_of_Russia",
+   "verified": true
+  },
+  {
+   "q": "dQ207929",
+   "set": {
+    "y": 1557,
+    "m": 1,
+    "dd": 2
+   },
+   "note": "Wikidata had 31 December 1556; Wikipedia gives 2 January 1557.",
+   "source": "https://en.wikipedia.org/wiki/Pontormo",
+   "verified": true
+  },
+  {
+   "q": "dQ52945",
+   "set": {
+    "y": 1577
+   },
+   "note": "Wikidata had 26 February 1572; Wikipedia gives 26 February 1577.",
+   "source": "https://en.wikipedia.org/wiki/Erik_XIV",
+   "verified": true
+  },
+  {
+   "q": "bQ182021",
+   "set": {
+    "y": 1575
+   },
+   "note": "Wikidata had 26 April 1573; Wikipedia gives 26 April 1575.",
+   "source": "https://en.wikipedia.org/wiki/Marie_de'_Medici",
+   "verified": true
+  },
+  {
+   "q": "bQ360512",
+   "set": {
+    "y": 1601
+   },
+   "note": "Wikidata had 8 January 1604; Wikipedia gives 8 January 1601.",
+   "source": "https://en.wikipedia.org/wiki/Baltasar_Gracián",
+   "verified": true
+  },
+  {
+   "q": "dQ76684",
+   "set": {
+    "y": 1625,
+    "m": 1,
+    "dd": 5,
+    "d": "German astronomer (1573–1625)"
+   },
+   "note": "Wikidata had 26 December 1624 (and 1573–1624 in its description); Wikipedia gives 5 January 1625 (1573–1625).",
+   "source": "https://en.wikipedia.org/wiki/Simon_Marius",
+   "verified": true
+  },
+  {
+   "q": "bQ287081",
+   "set": {
+    "y": 1632,
+    "m": 8,
+    "dd": 30
+   },
+   "note": "Wikidata had 20 December 1633; Wikipedia gives 30 August 1632.",
+   "source": "https://en.wikipedia.org/wiki/Abbas_II_of_Persia",
+   "verified": true
+  },
+  {
+   "q": "bQ129987",
+   "set": {
+    "y": 1650
+   },
+   "note": "Wikidata had 4 November 1663; Wikipedia gives 4 November 1650.",
+   "source": "https://en.wikipedia.org/wiki/William_III_of_England",
+   "verified": true
+  },
+  {
+   "q": "bQ203229",
+   "set": {
+    "y": 1726,
+    "m": 9
+   },
+   "note": "Wikidata had 7 August 1727; Wikipedia gives 7 September 1726.",
+   "source": "https://en.wikipedia.org/wiki/François-André_Danican_Philidor",
+   "verified": true
+  },
+  {
+   "q": "bQ202303",
+   "set": {
+    "y": 1740
+   },
+   "note": "Wikidata had 9 May 1741; Wikipedia gives 9 May 1740.",
+   "source": "https://en.wikipedia.org/wiki/Giovanni_Paisiello",
+   "verified": true
+  },
+  {
+   "q": "dQ558714",
+   "set": {
+    "y": 1748,
+    "dd": 26
+   },
+   "note": "Wikidata had 16 April 1747; Wikipedia gives 26 April 1748.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_Shah",
+   "verified": true
+  },
+  {
+   "q": "dQ310326",
+   "set": {
+    "y": 1753
+   },
+   "note": "Wikidata had 11 January 1752; Wikipedia gives 11 January 1753 (in England the year then began on 25 March).",
+   "source": "https://en.wikipedia.org/wiki/Hans_Sloane",
+   "verified": true
+  },
+  {
+   "q": "bQ47812",
+   "set": {
+    "y": 1770,
+    "dd": 19
+   },
+   "note": "Wikidata had 13 November 1768; Wikipedia gives 19 November 1770.",
+   "source": "https://en.wikipedia.org/wiki/Bertel_Thorvaldsen",
+   "verified": true
+  },
+  {
+   "q": "dQ312670",
+   "set": {
+    "y": 1773
+   },
+   "note": "Wikidata had 20 February 1772; Wikipedia gives 20 February 1773.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Emmanuel_III",
+   "verified": true
+  },
+  {
+   "q": "bQ32027",
+   "set": {
+    "y": 1792
+   },
+   "note": "Wikidata had 23 December 1793; Wikipedia gives 23 December 1792.",
+   "source": "https://en.wikipedia.org/wiki/Dost_Mohammad_Khan",
+   "verified": true
+  },
+  {
+   "q": "bQ44862",
+   "set": {
+    "y": 1801
+   },
+   "note": "Wikidata had 7 December 1802; Wikipedia gives 7 December 1801.",
+   "source": "https://en.wikipedia.org/wiki/Johann_Nestroy",
+   "verified": true
+  },
+  {
+   "q": "bQ1063392",
+   "set": {
+    "y": 1804
+   },
+   "note": "Wikidata had 23 December 1803; Wikipedia gives 23 December 1804.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Augustin_Sainte-Beuve",
+   "verified": true
+  },
+  {
+   "q": "bQ81219",
+   "set": {
+    "y": 1823,
+    "m": 1,
+    "dd": 1
+   },
+   "note": "Wikidata had 31 December 1822; Wikipedia gives 1 January 1823.",
+   "source": "https://en.wikipedia.org/wiki/Sándor_Petőfi",
+   "verified": true
+  },
+  {
+   "q": "bQ122701",
+   "set": {
+    "y": 1824
+   },
+   "note": "Wikidata had 26 June 1825; Wikipedia gives 26 June 1824.",
+   "source": "https://en.wikipedia.org/wiki/Lord_Kelvin",
+   "verified": true
+  },
+  {
+   "q": "bQ78474",
+   "set": {
+    "y": 1836
+   },
+   "note": "Wikidata had 27 January 1835; Wikipedia gives 27 January 1836.",
+   "source": "https://en.wikipedia.org/wiki/Leopold_von_Sacher-Masoch",
+   "verified": true
+  },
+  {
+   "q": "dQ346451",
+   "set": {
+    "y": 1836,
+    "m": 11,
+    "dd": 16
+   },
+   "note": "Wikidata had 17 February 1837; Wikipedia gives 16 November 1836.",
+   "source": "https://en.wikipedia.org/wiki/Christiaan_Hendrik_Persoon",
+   "verified": true
+  },
+  {
+   "q": "bQ189841",
+   "set": {
+    "y": 1828
+   },
+   "note": "Wikidata had 18 March 1838; Wikipedia gives 18 March 1828.",
+   "source": "https://en.wikipedia.org/wiki/Randal_Cremer",
+   "verified": true
+  },
+  {
+   "q": "dQ160499",
+   "set": {
+    "y": 1838
+   },
+   "note": "Wikidata had 17 May 1839; Wikipedia gives 17 May 1838.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Maurice_de_Talleyrand-Périgord",
+   "verified": true
+  },
+  {
+   "q": "dQ219895",
+   "set": {
+    "y": 1814
+   },
+   "note": "Wikidata had 19 July 1840; Wikipedia gives 19 July 1814.",
+   "source": "https://en.wikipedia.org/wiki/Matthew_Flinders",
+   "verified": true
+  },
+  {
+   "q": "bQ335092",
+   "set": {
+    "y": 1845
+   },
+   "note": "Wikidata had 13 March 1846; Wikipedia gives 13 March 1845.",
+   "source": "https://en.wikipedia.org/wiki/Jan_Baudouin_de_Courtenay",
+   "verified": true
+  },
+  {
+   "q": "dQ9711",
+   "set": {
+    "y": 1850,
+    "dd": 18
+   },
+   "note": "Wikidata had 19 August 1851; Wikipedia gives 18 August 1850.",
+   "source": "https://en.wikipedia.org/wiki/Honoré_de_Balzac",
+   "verified": true
+  },
+  {
+   "q": "bQ855",
+   "set": {
+    "y": 1878,
+    "dd": 18
+   },
+   "note": "Wikidata had 21 December 1879; Wikipedia gives 18 December 1878 (the date of 21 December 1879 is the birthday Stalin later gave).",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Stalin",
+   "verified": true
+  },
+  {
+   "q": "bQ156844",
+   "set": {
+    "y": 1882
+   },
+   "note": "Wikidata had 19 April 1883; Wikipedia gives 19 April 1882.",
+   "source": "https://en.wikipedia.org/wiki/Getúlio_Vargas",
+   "verified": true
+  },
+  {
+   "q": "bQ212486",
+   "set": {
+    "y": 1885
+   },
+   "note": "Wikidata had 20 May 1886; Wikipedia gives 20 May 1885.",
+   "source": "https://en.wikipedia.org/wiki/Faisal_I",
+   "verified": true
+  },
+  {
+   "q": "dQ102822",
+   "set": {
+    "y": 1911
+   },
+   "note": "Wikidata had 1 March 1901; Wikipedia gives 1 March 1911.",
+   "source": "https://en.wikipedia.org/wiki/Jacobus_Henricus_van_'t_Hoff",
+   "verified": true
+  },
+  {
+   "q": "dQ102870",
+   "set": {
+    "y": 1913
+   },
+   "note": "Wikidata had 10 March 1912; Wikipedia gives 10 March 1913.",
+   "source": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+   "verified": true
+  },
+  {
+   "q": "bQ134262",
+   "set": {
+    "y": 1911
+   },
+   "note": "Wikidata had 26 March 1914; Wikipedia gives 26 March 1911.",
+   "source": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+   "verified": true
+  },
+  {
+   "q": "bQ1768",
+   "set": {
+    "y": 1917
+   },
+   "note": "Wikidata had 25 April 1918; Wikipedia gives 25 April 1917.",
+   "source": "https://en.wikipedia.org/wiki/Ella_Fitzgerald",
+   "verified": true
+  },
+  {
+   "q": "dQ49080",
+   "set": {
+    "y": 1940
+   },
+   "note": "Wikidata had 27 January 1941; Wikipedia gives 27 January 1940.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_Babel",
+   "verified": true
+  },
+  {
+   "q": "dQ204733",
+   "set": {
+    "y": 1957
+   },
+   "note": "Wikidata had 26 October 1956; Wikipedia gives 26 October 1957.",
+   "source": "https://en.wikipedia.org/wiki/Gerty_Cori",
+   "verified": true
+  },
+  {
+   "q": "dQ134262",
+   "set": {
+    "y": 1983
+   },
+   "note": "Wikidata had 25 February 1985; Wikipedia gives 25 February 1983.",
+   "source": "https://en.wikipedia.org/wiki/Tennessee_Williams",
+   "verified": true
+  },
+  {
+   "q": "dQ561147",
+   "set": {
+    "y": 1992
+   },
+   "note": "Wikidata had 21 June 1991; Wikipedia gives 21 June 1992.",
+   "source": "https://en.wikipedia.org/wiki/Joan_Fuster",
+   "verified": true
+  },
+  {
+   "q": "bQ8778",
+   "set": {
+    "y": 129,
+    "m": 9
+   },
+   "note": "Wikidata had 200; Wikipedia gives September 129.",
+   "source": "https://en.wikipedia.org/wiki/Galen",
+   "verified": true
+  },
+  {
+   "q": "bQ1769",
+   "set": {
+    "y": 208,
+    "m": 10,
+    "dd": 1
+   },
+   "note": "Wikidata had 205; Wikipedia gives 1 October 208.",
+   "source": "https://en.wikipedia.org/wiki/Severus_Alexander",
+   "verified": true
+  },
+  {
+   "q": "bQ8413",
+   "set": {
+    "y": 272,
+    "m": 2,
+    "dd": 27
+   },
+   "note": "Wikidata had 300; Wikipedia gives 27 February 272.",
+   "source": "https://en.wikipedia.org/wiki/Constantine_the_Great",
+   "verified": true
+  },
+  {
+   "q": "dQ298654",
+   "set": {
+    "y": 386
+   },
+   "note": "Wikidata had 387; Wikipedia gives 386.",
+   "source": "https://en.wikipedia.org/wiki/Cyril_of_Jerusalem",
+   "verified": true
+  },
+  {
+   "q": "bQ371670",
+   "set": {
+    "y": 495
+   },
+   "note": "Wikidata had 498; Wikipedia gives 495.",
+   "source": "https://en.wikipedia.org/wiki/Amalasuintha",
+   "verified": true
+  },
+  {
+   "q": "bQ493136",
+   "set": {
+    "y": 580,
+    "m": 3,
+    "dd": 5
+   },
+   "note": "Wikidata had 581; Wikipedia gives 5 March 580.",
+   "source": "https://en.wikipedia.org/wiki/Bilal_ibn_Rabah",
+   "verified": true
+  },
+  {
+   "q": "dQ493136",
+   "set": {
+    "y": 640,
+    "m": 3,
+    "dd": 2
+   },
+   "note": "Wikidata had 641; Wikipedia gives 2 March 640.",
+   "source": "https://en.wikipedia.org/wiki/Bilal_ibn_Rabah",
+   "verified": true
+  },
+  {
+   "q": "bQ747731",
+   "set": {
+    "y": 583
+   },
+   "note": "Wikidata had 581; Wikipedia gives 583.",
+   "source": "https://en.wikipedia.org/wiki/Abu_Ubayda_ibn_al-Jarrah",
+   "verified": true
+  },
+  {
+   "q": "dQ9458",
+   "set": {
+    "y": 632,
+    "m": 6,
+    "dd": 8
+   },
+   "note": "Wikidata had 634; Wikipedia gives 8 June 632.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad",
+   "verified": true
+  },
+  {
+   "q": "dQ335430",
+   "set": {
+    "y": 653
+   },
+   "note": "Wikidata had 640; Wikipedia gives 653.",
+   "source": "https://en.wikipedia.org/wiki/Abu_Sufyan",
+   "verified": true
+  },
+  {
+   "q": "dQ182914",
+   "set": {
+    "y": 670,
+    "m": 4,
+    "dd": 2
+   },
+   "note": "Wikidata had 669; Wikipedia gives 2 April 670.",
+   "source": "https://en.wikipedia.org/wiki/Hasan_ibn_Ali",
+   "verified": true
+  },
+  {
+   "q": "dQ3303021",
+   "set": {
+    "y": 671,
+    "m": null
+   },
+   "note": "Wikidata had January 672; Wikipedia gives 671.",
+   "source": "https://en.wikipedia.org/wiki/Maymunah_bint_al-Harith",
+   "verified": true
+  },
+  {
+   "q": "bQ9746",
+   "set": {
+    "y": 685,
+    "m": 9,
+    "dd": 8
+   },
+   "note": "Wikidata had 682; Wikipedia gives 8 September 685.",
+   "source": "https://en.wikipedia.org/wiki/Emperor_Xuanzong_of_Tang",
+   "verified": true
+  },
+  {
+   "q": "dQ334847",
+   "set": {
+    "y": 767
+   },
+   "note": "Wikidata had 768; Wikipedia gives 767.",
+   "source": "https://en.wikipedia.org/wiki/Ibn_Ishaq",
+   "verified": true
+  },
+  {
+   "q": "dQ312299",
+   "set": {
+    "y": 795
+   },
+   "note": "Wikidata had 796; Wikipedia gives 795.",
+   "source": "https://en.wikipedia.org/wiki/Malik_ibn_Anas",
+   "verified": true
+  },
+  {
+   "q": "dQ336550",
+   "set": {
+    "y": 870
+   },
+   "note": "Wikidata had 861; Wikipedia gives 870.",
+   "source": "https://en.wikipedia.org/wiki/Al-Farghani",
+   "verified": true
+  },
+  {
+   "q": "bQ316349",
+   "set": {
+    "y": 874
+   },
+   "note": "Wikidata had 873; Wikipedia gives 874.",
+   "source": "https://en.wikipedia.org/wiki/Abu_al-Hasan_al-Ash'ari",
+   "verified": true
+  },
+  {
+   "q": "dQ316349",
+   "set": {
+    "y": 936
+   },
+   "note": "Wikidata had 935; Wikipedia gives 936.",
+   "source": "https://en.wikipedia.org/wiki/Abu_al-Hasan_al-Ash'ari",
+   "verified": true
+  },
+  {
+   "q": "dQ196527",
+   "set": {
+    "y": 935,
+    "m": 9,
+    "dd": 28
+   },
+   "note": "Wikidata had 929; Wikipedia gives 28 September 935.",
+   "source": "https://en.wikipedia.org/wiki/Wenceslaus_I,_Duke_of_Bohemia",
+   "verified": true
+  },
+  {
+   "q": "bQ130650",
+   "set": {
+    "y": -382
+   },
+   "note": "Wikidata had 386 BC; Wikipedia gives 382 BC.",
+   "source": "https://en.wikipedia.org/wiki/Philip_II_of_Macedon",
+   "verified": true
+  },
+  {
+   "q": "bQ868",
+   "set": {
+    "y": -384
+   },
+   "note": "Wikidata had 383 BC; Wikipedia gives 384 BC.",
+   "source": "https://en.wikipedia.org/wiki/Aristotle",
+   "verified": true
+  },
+  {
+   "q": "bQ39576",
+   "set": {
+    "y": -309
+   },
+   "note": "Wikidata had 308 BC; Wikipedia gives 309 BC.",
+   "source": "https://en.wikipedia.org/wiki/Ptolemy_II_Philadelphus",
+   "verified": true
+  },
+  {
+   "q": "bQ296304",
+   "set": {
+    "y": -185
+   },
+   "note": "Wikidata had 187 BC; Wikipedia gives 185 BC.",
+   "source": "https://en.wikipedia.org/wiki/Demetrius_I_Soter",
+   "verified": true
+  },
+  {
+   "q": "bQ39952",
+   "set": {
+    "y": -186
+   },
+   "note": "Wikidata had 184 BC; Wikipedia gives 186 BC.",
+   "source": "https://en.wikipedia.org/wiki/Ptolemy_VI_Philometor",
+   "verified": true
+  },
+  {
+   "q": "dQ40252",
+   "set": {
+    "y": -176
+   },
+   "note": "Wikidata had 177 BC; Wikipedia gives 176 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cleopatra_I_Syra",
+   "verified": true
+  },
+  {
+   "q": "dQ314685",
+   "set": {
+    "y": -148
+   },
+   "note": "Wikidata had 149 BC; Wikipedia gives 148 BC.",
+   "source": "https://en.wikipedia.org/wiki/Masinissa",
+   "verified": true
+  },
+  {
+   "q": "dQ298729",
+   "set": {
+    "y": -103
+   },
+   "note": "Wikidata had 102 BC; Wikipedia gives 103 BC.",
+   "source": "https://en.wikipedia.org/wiki/Gaius_Lucilius",
+   "verified": true
+  },
+  {
+   "q": "dQ242172",
+   "set": {
+    "y": -527
+   },
+   "note": "Wikidata had 528 BC; Wikipedia gives 527 BC.",
+   "source": "https://en.wikipedia.org/wiki/Pisistratus",
+   "verified": true
+  },
+  {
+   "q": "bQ7196",
+   "set": {
+    "y": -229
+   },
+   "note": "Wikidata had 230 BC; Wikipedia gives 229 BC.",
+   "source": "https://en.wikipedia.org/wiki/Qin_Er_Shi",
+   "verified": true
+  },
+  {
+   "q": "dQ46090",
+   "set": {
+    "y": 1063,
+    "m": 10
+   },
+   "note": "Wikidata had 1060; Wikipedia gives October 1063.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Sylvester_III",
+   "verified": true
+  },
+  {
+   "q": "bQ41628",
+   "set": {
+    "y": 1087,
+    "m": 9,
+    "dd": 13
+   },
+   "note": "Wikidata had 1088; Wikipedia gives 13 September 1087.",
+   "source": "https://en.wikipedia.org/wiki/John_II_Komnenos",
+   "verified": true
+  },
+  {
+   "q": "bQ188411",
+   "set": {
+    "y": 1090
+   },
+   "note": "Wikidata had 1091; Wikipedia gives 1090.",
+   "source": "https://en.wikipedia.org/wiki/Bernard_of_Clairvaux",
+   "verified": true
+  },
+  {
+   "q": "dQ173441",
+   "set": {
+    "y": 1165
+   },
+   "note": "Wikidata had 1166; Wikipedia gives 1165.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_al-Idrisi",
+   "verified": true
+  },
+  {
+   "q": "bQ316364",
+   "set": {
+    "y": 1179
+   },
+   "note": "Wikidata had 1178; Wikipedia gives 1179.",
+   "source": "https://en.wikipedia.org/wiki/Yaqut_al-Hamawi",
+   "verified": true
+  },
+  {
+   "q": "dQ487543",
+   "set": {
+    "y": 1242
+   },
+   "note": "Wikidata had 1241; Wikipedia gives 1242.",
+   "source": "https://en.wikipedia.org/wiki/Chagatai_Khan",
+   "verified": true
+  },
+  {
+   "q": "bQ37067",
+   "set": {
+    "y": 1259,
+    "m": 3,
+    "dd": 25
+   },
+   "note": "Wikidata had 1258; Wikipedia gives 25 March 1259.",
+   "source": "https://en.wikipedia.org/wiki/Andronikos_II_Palaiologos",
+   "verified": true
+  },
+  {
+   "q": "dQ43347",
+   "set": {
+    "y": 1273,
+    "m": 12,
+    "dd": 17
+   },
+   "note": "Wikidata had 1263; Wikipedia gives 17 December 1273.",
+   "source": "https://en.wikipedia.org/wiki/Rumi",
+   "verified": true
+  },
+  {
+   "q": "bQ57161",
+   "set": {
+    "y": 1282,
+    "m": 4,
+    "dd": 1
+   },
+   "note": "Wikidata had 1286; Wikipedia gives 1 April 1282.",
+   "source": "https://en.wikipedia.org/wiki/Louis_IV,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ312899",
+   "set": {
+    "y": 1314,
+    "m": 5,
+    "dd": 14
+   },
+   "note": "Wikidata had May 1322; Wikipedia gives 14 May 1314.",
+   "source": "https://en.wikipedia.org/wiki/Sergius_of_Radonezh",
+   "verified": true
+  },
+  {
+   "q": "bQ297278",
+   "set": {
+    "y": 1405,
+    "m": 3,
+    "dd": 6
+   },
+   "note": "Wikidata had 1404; Wikipedia gives 6 March 1405.",
+   "source": "https://en.wikipedia.org/wiki/John_II_of_Castile",
+   "verified": true
+  },
+  {
+   "q": "bQ58056",
+   "set": {
+    "y": 1416,
+    "m": 2,
+    "dd": 26
+   },
+   "note": "Wikidata had 1418; Wikipedia gives 26 February 1416.",
+   "source": "https://en.wikipedia.org/wiki/Christopher_of_Bavaria",
+   "verified": true
+  },
+  {
+   "q": "bQ191423",
+   "set": {
+    "y": 1448,
+    "m": 6,
+    "dd": 2
+   },
+   "note": "Wikidata had 1449; Wikipedia gives 2 June 1448.",
+   "source": "https://en.wikipedia.org/wiki/Domenico_Ghirlandaio",
+   "verified": true
+  },
+  {
+   "q": "bQ280851",
+   "set": {
+    "y": 1462,
+    "m": 1,
+    "dd": 2
+   },
+   "note": "Wikidata had 1461; Wikipedia gives 2 January 1462.",
+   "source": "https://en.wikipedia.org/wiki/Piero_di_Cosimo",
+   "verified": true
+  },
+  {
+   "q": "bQ187998",
+   "set": {
+    "y": 1475,
+    "m": 9,
+    "dd": 13
+   },
+   "note": "Wikidata had 1476; Wikipedia gives 13 September 1475.",
+   "source": "https://en.wikipedia.org/wiki/Cesare_Borgia",
+   "verified": true
+  },
+  {
+   "q": "bQ870262",
+   "set": {
+    "y": 1486,
+    "m": 2,
+    "dd": 18
+   },
+   "note": "Wikidata had 1485; Wikipedia gives 18 February 1486.",
+   "source": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu",
+   "verified": true
+  },
+  {
+   "q": "bQ255368",
+   "set": {
+    "y": 1492,
+    "m": 4
+   },
+   "note": "Wikidata had 1490; Wikipedia gives April 1492.",
+   "source": "https://en.wikipedia.org/wiki/Vittoria_Colonna",
+   "verified": true
+  },
+  {
+   "q": "bQ326548",
+   "set": {
+    "y": 1508
+   },
+   "note": "Wikidata had 1507; Wikipedia gives 1508.",
+   "source": "https://en.wikipedia.org/wiki/Pieter_Aertsen",
+   "verified": true
+  },
+  {
+   "q": "dQ57197",
+   "set": {
+    "y": 1520,
+    "m": 3,
+    "dd": 16
+   },
+   "note": "Wikidata had 1521; Wikipedia gives 16 March 1520.",
+   "source": "https://en.wikipedia.org/wiki/Martin_Waldseemüller",
+   "verified": true
+  },
+  {
+   "q": "dQ280851",
+   "set": {
+    "y": 1522,
+    "m": 4,
+    "dd": 12
+   },
+   "note": "Wikidata had 1521; Wikipedia gives 12 April 1522.",
+   "source": "https://en.wikipedia.org/wiki/Piero_di_Cosimo",
+   "verified": true
+  },
+  {
+   "q": "dQ870262",
+   "set": {
+    "y": 1534,
+    "m": 6,
+    "dd": 14
+   },
+   "note": "Wikidata had 1533; Wikipedia gives 14 June 1534.",
+   "source": "https://en.wikipedia.org/wiki/Chaitanya_Mahaprabhu",
+   "verified": true
+  },
+  {
+   "q": "bQ295598",
+   "set": {
+    "y": 1583,
+    "m": 3,
+    "dd": 24
+   },
+   "note": "Wikidata had 1570; Wikipedia gives 24 March 1583.",
+   "source": "https://en.wikipedia.org/wiki/Tirso_de_Molina",
+   "verified": true
+  },
+  {
+   "q": "bQ242640",
+   "set": {
+    "y": 1623
+   },
+   "note": "Wikidata had 1617; Wikipedia gives 1623.",
+   "source": "https://en.wikipedia.org/wiki/Margaret_Cavendish,_Duchess_of_Newcastle-upon-Tyne",
+   "verified": true
+  },
+  {
+   "q": "bQ49496",
+   "set": {
+    "y": 1621,
+    "m": 7,
+    "dd": 8
+   },
+   "note": "Wikidata had 1620; Wikipedia gives 8 July 1621.",
+   "source": "https://en.wikipedia.org/wiki/Jean_de_La_Fontaine",
+   "verified": true
+  },
+  {
+   "q": "bQ469439",
+   "set": {
+    "y": 1642
+   },
+   "note": "Wikidata had 1641; Wikipedia gives 1642.",
+   "source": "https://en.wikipedia.org/wiki/Shitao",
+   "verified": true
+  },
+  {
+   "q": "bQ260006",
+   "set": {
+    "y": 1652,
+    "m": 9
+   },
+   "note": "Wikidata had 1650; Wikipedia gives September 1652.",
+   "source": "https://en.wikipedia.org/wiki/Madame_d'Aulnoy",
+   "verified": true
+  },
+  {
+   "q": "dQ57330",
+   "set": {
+    "y": 1670,
+    "m": 3,
+    "dd": 16
+   },
+   "note": "Wikidata had 1668; Wikipedia gives 16 March 1670.",
+   "source": "https://en.wikipedia.org/wiki/Johann_Rudolf_Glauber",
+   "verified": true
+  },
+  {
+   "q": "dQ391591",
+   "set": {
+    "y": 1683,
+    "m": 3
+   },
+   "note": "Wikidata had 1684; Wikipedia gives March 1683.",
+   "source": "https://en.wikipedia.org/wiki/Roger_Williams",
+   "verified": true
+  },
+  {
+   "q": "bQ207532",
+   "set": {
+    "y": 1658,
+    "m": 4,
+    "dd": 22
+   },
+   "note": "Wikidata had 1685; Wikipedia gives 22 April 1658.",
+   "source": "https://en.wikipedia.org/wiki/Giuseppe_Torelli",
+   "verified": true
+  },
+  {
+   "q": "dQ207532",
+   "set": {
+    "y": 1709,
+    "m": 2,
+    "dd": 8
+   },
+   "note": "Wikidata had 1708; Wikipedia gives 8 February 1709.",
+   "source": "https://en.wikipedia.org/wiki/Giuseppe_Torelli",
+   "verified": true
+  },
+  {
+   "q": "bQ182874",
+   "set": {
+    "y": 1710,
+    "m": 4,
+    "dd": 4
+   },
+   "note": "Wikidata had 1715; Wikipedia gives 4 April 1710.",
+   "source": "https://en.wikipedia.org/wiki/Cao_Xueqin",
+   "verified": true
+  },
+  {
+   "q": "dQ446965",
+   "set": {
+    "y": 1727,
+    "m": 9,
+    "dd": 9
+   },
+   "note": "Wikidata had 1726; Wikipedia gives 9 September 1727.",
+   "source": "https://en.wikipedia.org/wiki/Soltan_Hoseyn",
+   "verified": true
+  },
+  {
+   "q": "bQ319854",
+   "set": {
+    "y": 1743,
+    "m": 9,
+    "dd": 11
+   },
+   "note": "Wikidata had 1744; Wikipedia gives 11 September 1743.",
+   "source": "https://en.wikipedia.org/wiki/Nicolai_Abildgaard",
+   "verified": true
+  },
+  {
+   "q": "bQ39637",
+   "set": {
+    "y": 1749,
+    "m": 11,
+    "dd": 17
+   },
+   "note": "Wikidata had 1752; Wikipedia gives 17 November 1749.",
+   "source": "https://en.wikipedia.org/wiki/Nicolas_Appert",
+   "verified": true
+  },
+  {
+   "q": "bQ237575",
+   "set": {
+    "y": 1768,
+    "m": 1,
+    "dd": 1
+   },
+   "note": "Wikidata had 1767; Wikipedia gives 1 January 1768.",
+   "source": "https://en.wikipedia.org/wiki/Maria_Edgeworth",
+   "verified": true
+  },
+  {
+   "q": "bQ239260",
+   "set": {
+    "y": 1765,
+    "m": 7,
+    "dd": 10
+   },
+   "note": "Wikidata had 1769; Wikipedia gives 10 July 1765.",
+   "source": "https://en.wikipedia.org/wiki/Pyotr_Bagration",
+   "verified": true
+  },
+  {
+   "q": "bQ28930",
+   "set": {
+    "y": 1778,
+    "m": 8,
+    "dd": 20
+   },
+   "note": "Wikidata had 1776; Wikipedia gives 20 August 1778.",
+   "source": "https://en.wikipedia.org/wiki/Bernardo_O'Higgins",
+   "verified": true
+  },
+  {
+   "q": "dQ326449",
+   "set": {
+    "y": 1781,
+    "m": 5,
+    "dd": 14
+   },
+   "note": "Wikidata had 1783; Wikipedia gives 14 May 1781.",
+   "source": "https://en.wikipedia.org/wiki/Abram_Petrovich_Gannibal",
+   "verified": true
+  },
+  {
+   "q": "bQ11896",
+   "set": {
+    "y": 1784,
+    "m": 11,
+    "dd": 24
+   },
+   "note": "Wikidata had 1787; Wikipedia gives 24 November 1784.",
+   "source": "https://en.wikipedia.org/wiki/Zachary_Taylor",
+   "verified": true
+  },
+  {
+   "q": "bQ704385",
+   "set": {
+    "y": 1787,
+    "m": 11,
+    "dd": 4
+   },
+   "note": "Wikidata had 1789; Wikipedia gives 4 November 1787.",
+   "source": "https://en.wikipedia.org/wiki/Edmund_Kean",
+   "verified": true
+  },
+  {
+   "q": "bQ230491",
+   "set": {
+    "y": 1799,
+    "m": 5,
+    "dd": 21
+   },
+   "note": "Wikidata had 1800; Wikipedia gives 21 May 1799.",
+   "source": "https://en.wikipedia.org/wiki/Mary_Anning",
+   "verified": true
+  },
+  {
+   "q": "bQ233656",
+   "set": {
+    "y": 1818,
+    "m": 2,
+    "dd": 13
+   },
+   "note": "Wikidata had 1816; Wikipedia gives 13 February 1818.",
+   "source": "https://en.wikipedia.org/wiki/Angelica_Singleton_Van_Buren",
+   "verified": true
+  },
+  {
+   "q": "bQ161154",
+   "set": {
+    "y": 1821,
+    "m": 2,
+    "dd": 17
+   },
+   "note": "Wikidata had 1823; Wikipedia gives 17 February 1821.",
+   "source": "https://en.wikipedia.org/wiki/Lola_Montez",
+   "verified": true
+  },
+  {
+   "q": "bQ301816",
+   "set": {
+    "y": 1854,
+    "m": 12
+   },
+   "note": "Wikidata had June 1855; Wikipedia gives December 1854.",
+   "source": "https://en.wikipedia.org/wiki/Ned_Kelly",
+   "verified": true
+  },
+  {
+   "q": "dQ161154",
+   "set": {
+    "y": 1861,
+    "m": 1,
+    "dd": 17
+   },
+   "note": "Wikidata had 1860; Wikipedia gives 17 January 1861.",
+   "source": "https://en.wikipedia.org/wiki/Lola_Montez",
+   "verified": true
+  },
+  {
+   "q": "bQ230299",
+   "set": {
+    "y": 1864,
+    "m": 5,
+    "dd": 5
+   },
+   "note": "Wikidata had 1865; Wikipedia gives 5 May 1864.",
+   "source": "https://en.wikipedia.org/wiki/Nellie_Bly",
+   "verified": true
+  },
+  {
+   "q": "dQ234572",
+   "set": {
+    "y": 1910,
+    "m": 5,
+    "dd": 31
+   },
+   "note": "Wikidata had 1890; Wikipedia gives 31 May 1910.",
+   "source": "https://en.wikipedia.org/wiki/Elizabeth_Blackwell",
+   "verified": true
+  },
+  {
+   "q": "dQ47906",
+   "set": {
+    "y": 1946,
+    "m": 10,
+    "dd": 15
+   },
+   "note": "Wikidata had 1945; Wikipedia gives 15 October 1946.",
+   "source": "https://en.wikipedia.org/wiki/Hermann_Göring",
+   "verified": true
+  },
+  {
+   "q": "bQ10132",
+   "set": {
+    "y": 1986,
+    "m": 6,
+    "dd": 3
+   },
+   "note": "Wikidata had 8 June 1892; Wikipedia gives 3 June 1986.",
+   "source": "https://en.wikipedia.org/wiki/Rafael_Nadal",
+   "verified": true
+  },
+  {
+   "q": "bQ234679",
+   "set": {
+    "y": 1946
+   },
+   "note": "Wikidata had 5 February 1945; Wikipedia gives 5 February 1946.",
+   "source": "https://en.wikipedia.org/wiki/Charlotte_Rampling",
+   "verified": true
+  },
+  {
+   "q": "bQ57373",
+   "set": {
+    "y": 1955,
+    "dd": 26
+   },
+   "note": "Wikidata had 21 July 1956; Wikipedia gives 26 July 1955.",
+   "source": "https://en.wikipedia.org/wiki/Asif_Ali_Zardari",
+   "verified": true
+  },
+  {
+   "q": "bQ37150",
+   "set": {
+    "y": 1985
+   },
+   "note": "Wikidata had 21 June 1986; Wikipedia gives 21 June 1985.",
+   "source": "https://en.wikipedia.org/wiki/Lana_Del_Rey",
+   "verified": true
+  },
+  {
+   "q": "bQ294425",
+   "set": {
+    "y": 870
+   },
+   "note": "Wikidata had 23 November 872; Wikipedia gives 23 November 870.",
+   "source": "https://en.wikipedia.org/wiki/Alexander_(Byzantine_emperor)",
+   "verified": true
+  },
+  {
+   "q": "bQ68529",
+   "set": {
+    "y": 1574
+   },
+   "note": "Wikidata had 13 August 1567; Wikipedia gives 13 August 1574 (the day of his baptism).",
+   "source": "https://en.wikipedia.org/wiki/Samuel_de_Champlain",
+   "verified": true
+  },
+  {
+   "q": "bQ258766",
+   "set": {
+    "y": 1613,
+    "dd": 14
+   },
+   "note": "Wikidata had 3 February 1612; Wikipedia gives 14 February 1613 (the day of his baptism).",
+   "source": "https://en.wikipedia.org/wiki/Samuel_Butler_(poet)",
+   "verified": true
+  },
+  {
+   "q": "bQ192958",
+   "set": {
+    "y": 1566,
+    "m": 3
+   },
+   "note": "Wikidata had 1561; Wikipedia gives March 1566 (between 8 and 30 March).",
+   "source": "https://en.wikipedia.org/wiki/Carlo_Gesualdo",
+   "verified": true
+  },
+  {
+   "q": "bQ107082",
+   "set": {
+    "y": 1837,
+    "m": 8,
+    "dd": 1
+   },
+   "note": "Wikidata had 1 May 1830; Wikipedia gives 1 August 1837 (the day of her baptism; she gave 1 May 1830 as her birthday).",
+   "source": "https://en.wikipedia.org/wiki/Mother_Jones",
+   "verified": true
+  },
+  {
+   "q": "bQ315937",
+   "set": {
+    "y": 1742,
+    "m": null,
+    "dd": null
+   },
+   "note": "Wikidata had 4 November 1780; Wikipedia gives about 1742 (4 November 1780 is the day his rebellion began).",
+   "source": "https://en.wikipedia.org/wiki/Túpac_Amaru_II",
+   "verified": true
+  },
+  {
+   "q": "bQ44555",
+   "set": {
+    "y": 1840,
+    "m": null,
+    "dd": null
+   },
+   "note": "Wikidata had 4 December 1849; Wikipedia gives about 1840.",
+   "source": "https://en.wikipedia.org/wiki/Crazy_Horse",
+   "verified": true
+  },
+  {
+   "q": "bQ122392",
+   "set": {
+    "y": 1655,
+    "m": 1,
+    "dd": 6
+   },
+   "note": "Wikidata had 27 December 1654; Wikipedia gives 6 January 1655 (Old Style 27 December 1654).",
+   "source": "https://en.wikipedia.org/wiki/Jacob_Bernoulli",
+   "verified": true
+  },
+  {
+   "q": "bQ185801",
+   "set": {
+    "y": 1745,
+    "m": 9,
+    "dd": 16
+   },
+   "note": "Wikidata had 5 September 1747; Wikipedia gives 16 September 1745 (Old Style 5 September).",
+   "source": "https://en.wikipedia.org/wiki/Mikhail_Kutuzov",
+   "verified": true
+  },
+  {
+   "q": "bQ76754",
+   "set": {
+    "y": 1778,
+    "m": 9,
+    "dd": 20
+   },
+   "note": "Wikidata had 18 August 1779; Wikipedia gives 20 September 1778 (Old Style 9 September).",
+   "source": "https://en.wikipedia.org/wiki/Fabian_Gottlieb_von_Bellingshausen",
+   "verified": true
+  },
+  {
+   "q": "bQ135329",
+   "set": {
+    "y": 1797,
+    "m": 1,
+    "dd": 9
+   },
+   "note": "Wikidata had 29 December 1796; Wikipedia gives 9 January 1797 (Old Style 29 December 1796).",
+   "source": "https://en.wikipedia.org/wiki/Ferdinand_von_Wrangel",
+   "verified": true
+  },
+  {
+   "q": "bQ333900",
+   "set": {
+    "y": 1803
+   },
+   "note": "Wikidata had 26 December 1802; Wikipedia gives 26 December 1803 (Old Style 14 December).",
+   "source": "https://en.wikipedia.org/wiki/Friedrich_Reinhold_Kreutzwald",
+   "verified": true
+  },
+  {
+   "q": "bQ193064",
+   "set": {
+    "y": 1832,
+    "m": 1,
+    "dd": 25
+   },
+   "note": "Wikidata had 13 January 1831; Wikipedia gives 25 January 1832 (Old Style 13 January).",
+   "source": "https://en.wikipedia.org/wiki/Ivan_Shishkin",
+   "verified": true
+  },
+  {
+   "q": "bQ315237",
+   "set": {
+    "y": 1834,
+    "m": 1,
+    "dd": 2
+   },
+   "note": "Wikidata had 21 December 1833; Wikipedia gives 2 January 1834 (Old Style 21 December 1833).",
+   "source": "https://en.wikipedia.org/wiki/Vasily_Perov",
+   "verified": true
+  },
+  {
+   "q": "bQ185718",
+   "set": {
+    "y": 1874
+   },
+   "note": "Wikidata had 16 November 1870; Wikipedia gives 16 November 1874 (Old Style 4 November).",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Kolchak",
+   "verified": true
+  },
+  {
+   "q": "dQ208003",
+   "set": {
+    "y": 1878,
+    "m": 1,
+    "dd": 8
+   },
+   "note": "Wikidata had 27 December 1877; Wikipedia gives 8 January 1878 (Old Style 27 December 1877).",
+   "source": "https://en.wikipedia.org/wiki/Nikolay_Nekrasov",
+   "verified": true
+  },
+  {
+   "q": "bQ151874",
+   "set": {
+    "y": 1881
+   },
+   "note": "Wikidata had 12 February 1882; Wikipedia gives 12 February 1881 (Old Style 31 January).",
+   "source": "https://en.wikipedia.org/wiki/Anna_Pavlova",
+   "verified": true
+  },
+  {
+   "q": "dQ191799",
+   "set": {
+    "y": 1906,
+    "m": 1,
+    "dd": 13
+   },
+   "note": "Wikidata had 31 December 1905; Wikipedia gives 13 January 1906 (Old Style 31 December 1905).",
+   "source": "https://en.wikipedia.org/wiki/Aleksandr_Popov_(physicist)",
+   "verified": true
+  },
+  {
+   "q": "bQ319653",
+   "set": {
+    "d": "Irish missionary and saint (543-615)"
+   },
+   "note": "Wikidata's description gave the years 540–615; Wikipedia gives 543–615.",
+   "source": "https://en.wikipedia.org/wiki/Columbanus",
+   "verified": true
+  },
+  {
+   "q": "dQ319653",
+   "set": {
+    "d": "Irish missionary and saint (543-615)"
+   },
+   "note": "Wikidata's description gave the years 540–615; Wikipedia gives 543–615.",
+   "source": "https://en.wikipedia.org/wiki/Columbanus",
+   "verified": true
+  },
+  {
+   "q": "bQ272156",
+   "set": {
+    "d": "Grand Prince of Moscow (1371-1425)"
+   },
+   "note": "Wikidata's description gave the years 1372–1425; Wikipedia gives 1371–1425.",
+   "source": "https://en.wikipedia.org/wiki/Vasily_I_of_Moscow",
+   "verified": true
+  },
+  {
+   "q": "dQ272156",
+   "set": {
+    "d": "Grand Prince of Moscow (1371-1425)"
+   },
+   "note": "Wikidata's description gave the years 1372–1425; Wikipedia gives 1371–1425.",
+   "source": "https://en.wikipedia.org/wiki/Vasily_I_of_Moscow",
+   "verified": true
+  },
+  {
+   "q": "bQ312104",
+   "set": {
+    "d": "king of Castille (1379-1406)"
+   },
+   "note": "Wikidata's description gave the years 1379–1407; Wikipedia gives 1379–1406.",
+   "source": "https://en.wikipedia.org/wiki/Henry_III_of_Castile",
+   "verified": true
+  },
+  {
+   "q": "dQ312104",
+   "set": {
+    "d": "king of Castille (1379-1406)"
+   },
+   "note": "Wikidata's description gave the years 1379–1407; Wikipedia gives 1379–1406.",
+   "source": "https://en.wikipedia.org/wiki/Henry_III_of_Castile",
+   "verified": true
+  },
+  {
+   "q": "bQ312137",
+   "set": {
+    "d": "Duke of York (1411-1460)"
+   },
+   "note": "Wikidata's description gave the years 1411–1461; Wikipedia gives 1411–1460.",
+   "source": "https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York",
+   "verified": true
+  },
+  {
+   "q": "dQ312137",
+   "set": {
+    "d": "Duke of York (1411-1460)"
+   },
+   "note": "Wikidata's description gave the years 1411–1461; Wikipedia gives 1411–1460.",
+   "source": "https://en.wikipedia.org/wiki/Richard_of_York,_3rd_Duke_of_York",
+   "verified": true
+  },
+  {
+   "q": "bQ76684",
+   "set": {
+    "d": "German astronomer (1573–1625)"
+   },
+   "note": "Wikidata's description gave the years 1573–1624; Wikipedia gives 1573–1625.",
+   "source": "https://en.wikipedia.org/wiki/Simon_Marius",
+   "verified": true
+  },
+  {
+   "q": "bQ244766",
+   "set": {
+    "d": "Prime Minister of Great Britain; (1694-1754)"
+   },
+   "note": "Wikidata's description gave the years 1695–1754; Wikipedia gives 1694–1754.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Pelham",
+   "verified": true
+  },
+  {
+   "q": "dQ244766",
+   "set": {
+    "d": "Prime Minister of Great Britain; (1694-1754)"
+   },
+   "note": "Wikidata's description gave the years 1695–1754; Wikipedia gives 1694–1754.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Pelham",
+   "verified": true
+  },
+  {
+   "q": "bQ355892",
+   "set": {
+    "d": "Ukrainian mathematician (1801–1862)"
+   },
+   "note": "Wikidata's description gave the years 1801–1861; Wikipedia gives 1801–1862.",
+   "source": "https://en.wikipedia.org/wiki/Mikhail_Ostrogradsky",
+   "verified": true
+  },
+  {
+   "q": "dQ355892",
+   "set": {
+    "d": "Ukrainian mathematician (1801–1862)"
+   },
+   "note": "Wikidata's description gave the years 1801–1861; Wikipedia gives 1801–1862.",
+   "source": "https://en.wikipedia.org/wiki/Mikhail_Ostrogradsky",
+   "verified": true
+  },
+  {
+   "q": "bQ192111",
+   "set": {
+    "d": "Korean independence activist (1865-1945)"
+   },
+   "note": "Wikidata's description gave the years 1864–1945; Wikipedia gives 1865–1945.",
+   "source": "https://en.wikipedia.org/wiki/Yun_Ch'iho",
+   "verified": true
+  },
+  {
+   "q": "dQ298678",
+   "set": {
+    "d": "Religious leader in the Sudan, self-proclaimed as the Mahdi (1843-1885)"
+   },
+   "note": "Wikidata's description gave the years 1844–1885; Wikipedia gives 1843–1885.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_Ahmad",
+   "verified": true
+  },
+  {
+   "q": "bQ4724",
+   "set": {
+    "d": "Swiss-French architect, designer, urbanist, and writer (1887–1965)"
+   },
+   "note": "Wikidata's description gave the years 1886–1965; Wikipedia gives 1887–1965.",
+   "source": "https://en.wikipedia.org/wiki/Le_Corbusier",
+   "verified": true
+  },
+  {
+   "q": "dQ4724",
+   "set": {
+    "d": "Swiss-French architect, designer, urbanist, and writer (1887–1965)"
+   },
+   "note": "Wikidata's description gave the years 1886–1965; Wikipedia gives 1887–1965.",
+   "source": "https://en.wikipedia.org/wiki/Le_Corbusier",
+   "verified": true
+  },
+  {
+   "q": "bQ75612",
+   "set": {
+    "d": "Polish-American writer (1903–1991)"
+   },
+   "note": "Wikidata's description gave the years 1904–1991; Wikipedia gives 1903–1991.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_Bashevis_Singer",
+   "verified": true
+  },
+  {
+   "q": "dQ75612",
+   "set": {
+    "d": "Polish-American writer (1903–1991)"
+   },
+   "note": "Wikidata's description gave the years 1904–1991; Wikipedia gives 1903–1991.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_Bashevis_Singer",
+   "verified": true
+  },
+  {
+   "q": "dQ297134",
+   "set": {
+    "d": "president of Argentina (1852-1933)"
+   },
+   "note": "Wikidata's description gave the years 1852–1937; Wikipedia gives 1852–1933.",
+   "source": "https://en.wikipedia.org/wiki/Hipólito_Yrigoyen",
+   "verified": true
+  },
+  {
+   "q": "bQ37615",
+   "set": {
+    "d": "Italian operatic tenor (1935–2007)"
+   },
+   "note": "Wikidata's description gave the years 1935–2006; Wikipedia gives 1935–2007.",
+   "source": "https://en.wikipedia.org/wiki/Luciano_Pavarotti",
+   "verified": true
+  },
+  {
+   "q": "dQ37615",
+   "set": {
+    "d": "Italian operatic tenor (1935–2007)"
+   },
+   "note": "Wikidata's description gave the years 1935–2006; Wikipedia gives 1935–2007.",
+   "source": "https://en.wikipedia.org/wiki/Luciano_Pavarotti",
+   "verified": true
+  },
+  {
+   "q": "dQ208301",
+   "set": {
+    "d": "King of Saudi Arabia (1913-1982)"
+   },
+   "note": "Wikidata's description gave the years 1911–1982; Wikipedia gives 1913–1982.",
+   "source": "https://en.wikipedia.org/wiki/Khalid_of_Saudi_Arabia",
+   "verified": true
   }
  ]
 }

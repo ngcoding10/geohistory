@@ -511,7 +511,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (452 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (628 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -580,6 +580,20 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   checked only in headless Chromium with software rendering, not yet on real phones. No relief or paper
   texture is drawn (no hillshade source was evaluated); the map has a faint vignette only.
 - Births and deaths (the 12 most notable per year) are off by default; turn them on under "Event types".
+- Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
+  included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
+  7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected: among them
+  Rafael Nadal born in 1892, Muhammad dead in 634, Constantine the Great born in 300, Matthew Flinders dead in
+  1840, Hermann Göring dead in 1945 and Tennessee Williams born in 1914 and dead in 1985. The descriptions of 14
+  people whose life years were off ("Italian operatic tenor (1935–2006)") are corrected with them. Five of the 153
+  were Old Style dates at the turn of a year (Jacob Bernoulli, born 27 December 1654 Old Style, is 6 January 1655
+  in the Gregorian calendar): they now carry the Gregorian date, as Wikipedia does, and so do six more people of
+  Old Style countries whose year was wrong; an Old Style day within the same year is kept as Wikidata gives it.
+  Where the sources differ (Kim Jong Il born in 1941 or 1942, García Márquez in 1927 or 1928, Joan Crawford
+  between 1904 and 1908, most people of antiquity known only within a few years) the date was kept.
+  `tools/fetch_extra.py` now leaves deprecated statements out and `tools/build_events.py` takes a preferred one
+  first; `tools/fetch_events.py` leaves out deprecated dates of events too (`tools/fetch_famous.py` and
+  `tools/fetch_regions.py` already did).
 - `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
