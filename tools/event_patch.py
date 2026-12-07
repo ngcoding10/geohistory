@@ -314,11 +314,13 @@ def main(check=False):
     changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []
+    dropped = {o['q'] for o in drops}
     for o in drops:
         e = by_id.get(o['q'])
         if e is None:
             continue
-        if any(c.get('pq') == e['i'] for c in by_id.values()):
+        # events filed under it that stay would point at a record that is gone (those left out with it do not)
+        if any(c.get('pq') == e['i'] and c['i'] not in dropped for c in by_id.values()):
             sys.exit(f'event_patch: {o["q"]}: other events are filed under it; leave it out with a full build')
         removed.append(e)
         meta_pairs.append((copy.deepcopy(e), None))

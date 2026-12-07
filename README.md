@@ -567,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (1,869 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,072 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -672,6 +672,48 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   under politics and law); the Olympic marathon of 1908 to general events; Edward Balliol's surrender
   of his title as King of Scotland to rulers; four more to politics and law; a protest in São Paulo in
   1984 and the clash in London in 1979 in which Blair Peach was killed to revolts and protests.
+- General events, second pass. One with no description of its own, or one that says no more than "event"
+  or "historical event", is filed by its name where the name says what it was (`classify._OTHER_BARE`: an
+  outbreak, a crash, an oil spill or a sinking, a declaration of war, an agreement or a treaty, a trial or
+  an affair, an exhibition or a prize). More description keywords name space programmes and experiments,
+  peace agreements, pandemics and lockdowns, transfers of sovereignty, Supreme Court cases and Security
+  Council resolutions, border and territorial disputes, purges and policies, papal encyclicals, expulsions
+  and deportations, riots and coups; an item whose name begins "Dissolution of", "Partition of" or "Breakup
+  of" goes to new and ended states (the dissolution of a monastery, a parliament or a company excepted),
+  and a dynasty of Egypt or a "history of" a country or a city to cultures and periods. 290 are
+  re-filed: 98 to politics and law (Plessy v. Ferguson, Brown v. Board of Education, the Nuremberg trials,
+  the Liancourt Rocks dispute, the Russification of Finland), 46 to cultures and periods, 33 to disasters,
+  25 to discovery and exploration (the Mercury, Apollo, Soyuz and Artemis programmes; the Cavendish,
+  Geiger–Marsden and pitch drop experiments), 17 to new and ended states (the dissolution of
+  Austria-Hungary, the partition of India, the handover of Hong Kong), 17 to the economy (tulip mania, the
+  Soviet five-year plans, Đổi Mới, the Japanese asset price bubble), 14 to revolts and protests, 12 to
+  massacres and attacks (the expulsion of the Jews from Spain, the expulsion of the Moriscos, the Nakba),
+  11 to religion (papal encyclicals, Our Lady of Fátima), 6 to treaties, 5 to foundings, 5 to epidemics
+  and 1 to wars (Canada's declaration of war on Germany in 1939). 104 more were set by hand against the
+  lead of their Wikipedia article or their description: 15 conflicts to wars (the Spanish–Moro conflict,
+  the pacification of Algeria, the Fatah–Hamas conflict, the Korean DMZ Conflict); 30 to politics and law
+  (the Moscow and Dachau trials, the Cod Wars, the fall of the Berlin Wall, the Marian reforms); the Galileo
+  affair, the Investiture Controversy, the Miracle of the Sun and the Dissolution of the Monasteries to
+  religion; the Revolutions of 1989 to revolts; the Salem witch trials, the Great Purge and the Inner
+  Mongolia incident, in which tens of thousands were killed, to massacres and attacks; the January 28
+  incident and the defence of Beijing to battles; the Michelson–Morley experiment and the Space Shuttle
+  program to discovery; the Second Industrial Revolution and the Soviet sale of Hermitage paintings to the
+  economy; the Degenerate Art Exhibition and the Muromachi period to cultures and periods. Seven
+  year-page sentences of ships lost in storms (Mardonius's fleet off Mount Athos in 492 BC) go from battles
+  to disasters, three crashes of markets and banks (the South Sea Bubble, the Creditanstalt, Long-Term
+  Capital Management) from disasters to the economy, and what other governments said and did about the
+  Russo-Georgian War, the two Gaza wars and the Russian invasion of Ukraine from revolts to politics and law.
+- 28 resolutions of the UN Security Council, numbers 1422 to 1747 (2002 to 2007), were dated by their
+  number (Resolution 1546 in the year 1546); each is now dated by the lead of its Wikipedia article (as
+  stored with the event), and General Assembly Resolution 1761 by its description (1962). 53 records are
+  left out: 26 meetings, conferences, edit-a-thons and writing contests of Wikipedia's volunteers (five
+  Wikimanias among them), a change to Wikipedia's page design and a page of Wikinews; 23 list pages (the
+  candidates of 14 New South Wales elections, three lists of members of the Knesset, a list of the wars of
+  Saudi Arabia dated 1747, results by department or region of three elections, the elections of Woodrow
+  Wilson, the storms named Fernand); a disambiguation page; and a duplicate of the Siege of Leningrad,
+  whose three operations (the Sinyavino and Mga offensives, Operation Nordlicht) are now filed under the
+  siege. 14 descriptions that say only what kind of wiki page an item is ("Wikinews article", "Wikimedia
+  list article", "jawiki") are left out.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

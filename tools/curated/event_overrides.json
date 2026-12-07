@@ -1099,9 +1099,10 @@
     "y": 2023,
     "m": 10,
     "dd": 7,
-    "ya": null
+    "ya": null,
+    "t": "politics"
    },
-   "note": "Wikidata gives only the decade, the 2020s; the war began on 7 October 2023.",
+   "note": "Wikidata gives only the decade, the 2020s; the war began on 7 October 2023. Filed under revolts and protests; the item gathers what governments and international bodies said and did about the Gaza war, so under politics and law.",
    "source": "https://en.wikipedia.org/wiki/International_reactions_to_the_Gaza_war",
    "verified": true
   },
@@ -17261,6 +17262,1788 @@
    },
    "note": "More than a million people in the streets of São Paulo demanding direct presidential elections, a protest; the word \"occupy\" in it had filed it under battles.",
    "source": "https://en.wikipedia.org/wiki/1984",
+   "verified": true
+  },
+  {
+   "q": "yp-492-5f1c654d",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Some 300 ships of Mardonius lost in a storm off Mount Athos, so under disasters; the words \"forces him to abandon\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/492_BC",
+   "verified": true
+  },
+  {
+   "q": "yp1591-4008ebcc",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A storm near the Azores that sank many Spanish ships, so under disasters; the word \"captured\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1591",
+   "verified": true
+  },
+  {
+   "q": "yp1615-4c588b04",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A storm in the Gulf of Mexico that sank a ship of the Spanish treasure fleet, so under disasters; the words \"sinks the\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1615",
+   "verified": true
+  },
+  {
+   "q": "yp1653-834a906c",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A storm off the west coast of Scotland that sank an English warship and two merchantmen, so under disasters, not battles.",
+   "source": "https://en.wikipedia.org/wiki/1653",
+   "verified": true
+  },
+  {
+   "q": "yp1664-00cd54de",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Two English warships wrecked in a storm at Gibraltar, so under disasters, not battles.",
+   "source": "https://en.wikipedia.org/wiki/1664",
+   "verified": true
+  },
+  {
+   "q": "yp1892-afd76aee",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A snowstorm in Tennessee, so under disasters; the word \"besieges\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1892",
+   "verified": true
+  },
+  {
+   "q": "yp1925-d1a8b7e9",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "A Finnish torpedo boat sunk with all hands in a storm, so under disasters; the words \"torpedo boat\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1925",
+   "verified": true
+  },
+  {
+   "q": "yp1720-051a5fee",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The crash of the South Sea Bubble on the English stock market, so under the economy; the word \"crashes\" in it had filed it under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1720",
+   "verified": true
+  },
+  {
+   "q": "yp1931-968fac41",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The bankruptcy of the Creditanstalt and the banking collapse in Central Europe, so under the economy; the word \"collapse\" in it had filed it under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1931",
+   "verified": true
+  },
+  {
+   "q": "yp1998-b0d6f827",
+   "set": {
+    "t": "economy"
+   },
+   "note": "The re-capitalization of the hedge fund Long-Term Capital Management, so under the economy; the word \"collapse\" in it had filed it under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1998",
+   "verified": true
+  },
+  {
+   "q": "Q759837",
+   "set": {
+    "t": "religion"
+   },
+   "note": "The disbanding of the monasteries and other religious houses by Henry VIII (its description: \"disbanding of religious residences\"), so under religion.",
+   "source": "https://en.wikipedia.org/wiki/Dissolution_of_the_Monasteries",
+   "verified": true
+  },
+  {
+   "q": "Q219698",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under general events; its description (\"series of hearings and prosecutions of people accused of witchcraft in colonial Massachusetts\") makes it the witch trials of Salem, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q219698",
+   "verified": true
+  },
+  {
+   "q": "Q17034772",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"a series of conflicts waged from 1527 to 1658 against the Portuguese Empire\") makes it a series of wars, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q17034772",
+   "verified": true
+  },
+  {
+   "q": "Q48734923",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under general events; its description (\"series of major financial loans arranged between the Rothschild family and the Holy See of the Catholic Church\") makes it a series of loans, so under the economy.",
+   "source": "https://www.wikidata.org/wiki/Q48734923",
+   "verified": true
+  },
+  {
+   "q": "Q6355746",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"Series of battles in the Philippines 1565–1898\") makes it a war of three centuries, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q6355746",
+   "verified": true
+  },
+  {
+   "q": "Q1136965",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under general events; its description (\"1986-1994 series of free trade negotiations\") makes it trade negotiations, so under the economy.",
+   "source": "https://www.wikidata.org/wiki/Q1136965",
+   "verified": true
+  },
+  {
+   "q": "Q1352880",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of controversies between Greece and Turkey over the Aegean Sea\") makes it a dispute between states, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1352880",
+   "verified": true
+  },
+  {
+   "q": "Q117320",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of three trials held in the Soviet Union at the instigation of Joseph Stalin between 1936 and 1938 against so-called Trotskyists and members of Right Opp\") makes it a series of trials, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q117320",
+   "verified": true
+  },
+  {
+   "q": "Q329154",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under general events; its description (\"Series of propaganda exhibitions with defamed art by German Nazis, e.g. in Munich 1937\") makes it an exhibition of art, so under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q329154",
+   "verified": true
+  },
+  {
+   "q": "Q382861",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; its description (\"series of protests during 1989 overthrowing communist governments in Eastern Europe\") makes it a series of protests that overthrew governments, so under revolts and protests.",
+   "source": "https://www.wikidata.org/wiki/Q382861",
+   "verified": true
+  },
+  {
+   "q": "Q3399699",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"series of alleged cases of demonic possession occurring in Aix-en-Provence, 1611\") makes it cases of alleged demonic possession, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q3399699",
+   "verified": true
+  },
+  {
+   "q": "Q115921501",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under general events; its description (\"a series of poisonings that resulted in the deaths of 20 children in Uzbekistan\") makes it a series of poisonings, so under disasters.",
+   "source": "https://www.wikidata.org/wiki/Q115921501",
+   "verified": true
+  },
+  {
+   "q": "Q1065867",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"series of conflicts between China and Russia\") makes it a series of armed conflicts, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q1065867",
+   "verified": true
+  },
+  {
+   "q": "Q7122811",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"series of military operations after the French conquest of the Regency of Algiers\") makes it a series of military operations, a war of conquest, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q7122811",
+   "verified": true
+  },
+  {
+   "q": "Q133864996",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of negotiations aimed at reaching a nuclear peace agreement\") makes it negotiations between states, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q133864996",
+   "verified": true
+  },
+  {
+   "q": "Q565682",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of war crimes trials by U.S. military tribunal\") makes it a series of war crimes trials, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q565682",
+   "verified": true
+  },
+  {
+   "q": "Q6453098",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"Series of conflicts in 15th century Japan\") makes it a series of armed conflicts, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q6453098",
+   "verified": true
+  },
+  {
+   "q": "Q2302161",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"series of events reported to have occurred miraculously on 13 October 1917 in Portugal\") makes it a reported miracle, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q2302161",
+   "verified": true
+  },
+  {
+   "q": "Q940618",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of confrontations between the United Kingdom and Iceland in 1958–1976 over cod fisheries\") makes it confrontations between states over fisheries, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q940618",
+   "verified": true
+  },
+  {
+   "q": "Q1817764",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of criminal cases in the Soviet Union\") makes it a series of criminal cases, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1817764",
+   "verified": true
+  },
+  {
+   "q": "Q1886033",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"Series of consecutive war crime trials held in Poland and in West Germany during and after World War II\") makes it a series of war crimes trials, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1886033",
+   "verified": true
+  },
+  {
+   "q": "Q3497146",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"series of political, economical, military, cultural and educational reforms that were implemented in the last decade of the Qing dynasty to keep the dynasty in \") makes it a series of reforms, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q3497146",
+   "verified": true
+  },
+  {
+   "q": "Q106421156",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"conflict between Afar Region and Somali region in Ethiopia\") makes it an armed conflict between two regions, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q106421156",
+   "verified": true
+  },
+  {
+   "q": "Q108084997",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"conflict between Gangs and the Nigerian government\") makes it an armed conflict between gangs and the government, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q108084997",
+   "verified": true
+  },
+  {
+   "q": "Q7427167",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"1924–1925 conflict between the Sultanate of Nejd and the Kingdom of Hejaz\") makes it a war between two kingdoms, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q7427167",
+   "verified": true
+  },
+  {
+   "q": "Q1397949",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"conflict between the secular left-wing and the islamic fundamentalist forces in the State of Palestine\") makes it an armed conflict between two forces, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q1397949",
+   "verified": true
+  },
+  {
+   "q": "Q2517983",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"17th century conflict between Galileo Galilei and the Roman Catholic Church\") makes it a conflict between Galileo and the Catholic Church, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q2517983",
+   "verified": true
+  },
+  {
+   "q": "Q136526023",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a series of social movements, so under revolts and protests.",
+   "source": "https://en.wikipedia.org/wiki/Montceau-les-Mines_troubles",
+   "verified": true
+  },
+  {
+   "q": "Q131238621",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a protracted ethnic and political struggle against Russian rule, so under wars.",
+   "source": "https://en.wikipedia.org/wiki/Russo-Caucasian_conflict",
+   "verified": true
+  },
+  {
+   "q": "Q10883153",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a defensive battle, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Defense_of_Beijing",
+   "verified": true
+  },
+  {
+   "q": "Q154764",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"conflict between church and state in medieval Europe over the ability to appoint local church officials\") makes it a conflict between church and state over the appointment of church officials, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q154764",
+   "verified": true
+  },
+  {
+   "q": "Q1503280",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; its description (\"1997 conflict in Europe\") makes it civil unrest, so under revolts and protests.",
+   "source": "https://www.wikidata.org/wiki/Q1503280",
+   "verified": true
+  },
+  {
+   "q": "Q6431825",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"Conflict in Korea Demitilarized Zone started in 1966-1969\") makes it an armed conflict, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q6431825",
+   "verified": true
+  },
+  {
+   "q": "Q14625613",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it an armed resistance movement, so under revolts and protests.",
+   "source": "https://en.wikipedia.org/wiki/Post-unification_Italian_brigandage",
+   "verified": true
+  },
+  {
+   "q": "Q2572004",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its name makes it a war and its description (\"conflict in Latter Day Saint history\") an armed conflict, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q2572004",
+   "verified": true
+  },
+  {
+   "q": "Q1791261",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a political conflict, so under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Twingherrenstreit",
+   "verified": true
+  },
+  {
+   "q": "Q1068493",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; its name makes it a battle and its description (\"conflict in 543 CE\") does not say otherwise, so under battles and sieges.",
+   "source": "https://www.wikidata.org/wiki/Q1068493",
+   "verified": true
+  },
+  {
+   "q": "Q5948504",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; its description (\"conflict in 546 CE\") makes it the defence of a fortress, so under battles and sieges.",
+   "source": "https://www.wikidata.org/wiki/Q5948504",
+   "verified": true
+  },
+  {
+   "q": "Q131986088",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"1539–1666 conflict in Asia\") makes it a series of armed conflicts, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q131986088",
+   "verified": true
+  },
+  {
+   "q": "Q135703781",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"1528–1629 conflict\") makes it a series of armed conflicts, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q135703781",
+   "verified": true
+  },
+  {
+   "q": "Q1455019",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a bloodless revolution, a march on Aarau, so under revolts and protests.",
+   "source": "https://en.wikipedia.org/wiki/Freiämtersturm",
+   "verified": true
+  },
+  {
+   "q": "Q286436",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed under general events; its description (\"ongoing conflict\") makes it an ongoing armed conflict, so under wars.",
+   "source": "https://www.wikidata.org/wiki/Q286436",
+   "verified": true
+  },
+  {
+   "q": "Q17058688",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"international conflict\") makes it a dispute between states, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q17058688",
+   "verified": true
+  },
+  {
+   "q": "Q515545",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it heavy fighting between China and Japan, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/January_28_incident",
+   "verified": true
+  },
+  {
+   "q": "Q1362130",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"event in Latter Day Saint history\") makes it an event in Latter Day Saint history, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q1362130",
+   "verified": true
+  },
+  {
+   "q": "Q69163529",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"historical event in November 1989 where the Berlin Wall was opened and demolished\") makes it the opening of the Berlin Wall, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q69163529",
+   "verified": true
+  },
+  {
+   "q": "Q624309",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"1498 event in Korean history in which members of the Sarim faction were purged\") makes it a purge of a political faction, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q624309",
+   "verified": true
+  },
+  {
+   "q": "Q5037023",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it a battle of the First World War, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Jericho",
+   "verified": true
+  },
+  {
+   "q": "Q4304561",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "Filed under general events; its description (\"event in 1990 by demonstrators who advocated for the unification of Romania and Moldova\") makes it a demonstration, so under revolts and protests.",
+   "source": "https://www.wikidata.org/wiki/Q4304561",
+   "verified": true
+  },
+  {
+   "q": "Q26869586",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it the demolition of an Islamic cemetery, so under religion.",
+   "source": "https://en.wikipedia.org/wiki/Demolition_of_al-Baqi",
+   "verified": true
+  },
+  {
+   "q": "Q115172927",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) calls it the recapture of a city, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Liberation_of_Kherson",
+   "verified": true
+  },
+  {
+   "q": "Q7395297",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"1915 event during Shackleton's antarctic expedition\") makes it an event of an Antarctic expedition, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q7395297",
+   "verified": true
+  },
+  {
+   "q": "Q109310820",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under general events; its description (\"event that came before the International Congress of Mathematicians\") makes it a congress of mathematicians, so under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q109310820",
+   "verified": true
+  },
+  {
+   "q": "Q3062714",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under general events; its description (\"major event of the French Revolution\") makes it an execution, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q3062714",
+   "verified": true
+  },
+  {
+   "q": "Q56085201",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under general events; its description (\"collapse of a bridge in Genoa, Italy on 14 August 2018\") makes it the collapse of a bridge, so under disasters.",
+   "source": "https://www.wikidata.org/wiki/Q56085201",
+   "verified": true
+  },
+  {
+   "q": "Q62018034",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under general events; its description (\"flight between Addis Ababa and Nairobi crashed on 10 March 2019\") makes it a flight that crashed, so under disasters.",
+   "source": "https://www.wikidata.org/wiki/Q62018034",
+   "verified": true
+  },
+  {
+   "q": "Q2784101",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"flight between Portugal and Brazil occurred in 1922\") makes it the first flight across the South Atlantic, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q2784101",
+   "verified": true
+  },
+  {
+   "q": "Q174450",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"division of power in the Roman Empire under Diocletian until Constantine the Great (ca. 293 to 324 AD)\") makes it a division of power in the Roman Empire, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q174450",
+   "verified": true
+  },
+  {
+   "q": "Q3025374",
+   "set": {
+    "t": "state"
+   },
+   "note": "Filed under general events; its description (\"1793 division of Poland\") makes it a partition of Poland, so under new and ended states.",
+   "source": "https://www.wikidata.org/wiki/Q3025374",
+   "verified": true
+  },
+  {
+   "q": "Q334845",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under general events; its description (\"division of Japanese history running from approximately 1336 to 1573\") makes it a period of Japanese history, so under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q334845",
+   "verified": true
+  },
+  {
+   "q": "Q1521636",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"part of England's switch to Protestantism\") makes it part of England's switch to Protestantism, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q1521636",
+   "verified": true
+  },
+  {
+   "q": "Q6670686",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under general events; its description (\"part of Atatürk's reforms in Turkey\") makes it a reform of the alphabet, so under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q6670686",
+   "verified": true
+  },
+  {
+   "q": "Q1128962",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"group of military reforms initiated by Gaius Marius\") makes it a group of military reforms, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1128962",
+   "verified": true
+  },
+  {
+   "q": "Q9385195",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"attempt to end 2nd Sino-Japanese War\") makes it an attempt to end a war by mediation, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q9385195",
+   "verified": true
+  },
+  {
+   "q": "Q154844",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"attempt to detect the relative motion of matter through the stationary luminiferous aether\") makes it a scientific experiment, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q154844",
+   "verified": true
+  },
+  {
+   "q": "Q21711340",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under general events; its description (\"attempt to kill the Mexican president\") makes it an attempt to kill a president, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q21711340",
+   "verified": true
+  },
+  {
+   "q": "Q4240182",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"1935 attempt to assassinate Stalin\") makes it a trial, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q4240182",
+   "verified": true
+  },
+  {
+   "q": "Q30682397",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"United States investigation into Russian interference in the 2016 elections\") makes it an investigation into interference in an election, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q30682397",
+   "verified": true
+  },
+  {
+   "q": "Q1775296",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"United States government's crewed launch vehicle program, administered by NASA from 1972 to 2011\") makes it a crewed spaceflight programme, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q1775296",
+   "verified": true
+  },
+  {
+   "q": "Q931575",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"1955-1958 United States Air Force aero-medical research program\") makes it a research programme of high-altitude flights, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q931575",
+   "verified": true
+  },
+  {
+   "q": "Q748015",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"process of Chile moving away from dictatorship\") makes it a country's move from dictatorship to democracy, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q748015",
+   "verified": true
+  },
+  {
+   "q": "Q19801088",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"process of decommunization in Ukraine\") makes it a process of decommunization, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q19801088",
+   "verified": true
+  },
+  {
+   "q": "Q217200",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under general events; its description (\"phase of rapid industrialization in the final third of the 19th century and the beginning of the 20th\") makes it a phase of rapid industrialization, so under the economy.",
+   "source": "https://www.wikidata.org/wiki/Q217200",
+   "verified": true
+  },
+  {
+   "q": "Q835568",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"return of power to the emperor in 1868\") makes it the return of power to the emperor, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q835568",
+   "verified": true
+  },
+  {
+   "q": "Q711993",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"Return of lands and registers to the emperor in 1869\") makes it the return of lands and registers to the emperor, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q711993",
+   "verified": true
+  },
+  {
+   "q": "Q122927660",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"2023 removal of the 55th speaker of the U.S. House of Representatives\") makes it the removal of a speaker of a parliament, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q122927660",
+   "verified": true
+  },
+  {
+   "q": "Q7312198",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"Removal of 'Iron Curtain' from the border of Austria and Hungary\") makes it the removal of a border fence, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q7312198",
+   "verified": true
+  },
+  {
+   "q": "Q569487",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"1858-60 removal of internal opposition in Tokugawa Japan\") makes it the removal of political opposition, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q569487",
+   "verified": true
+  },
+  {
+   "q": "Q15207500",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under general events; its description (\"capture of a castle as part of the Jacobite rising of 1719, in Scotland\") makes it the capture of a castle, so under battles and sieges.",
+   "source": "https://www.wikidata.org/wiki/Q15207500",
+   "verified": true
+  },
+  {
+   "q": "Q276441",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"2010–2011 release of 251,287 exchanges by WikiLeaks\") makes it the release of diplomatic cables, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q276441",
+   "verified": true
+  },
+  {
+   "q": "Q1516738",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "Filed under general events; its description (\"aspect of history relating to the invention of radio\") makes it the invention of radio, so under discovery and exploration.",
+   "source": "https://www.wikidata.org/wiki/Q1516738",
+   "verified": true
+  },
+  {
+   "q": "Q1853526",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"aspect of Czechoslovak history\") makes it a period of Czechoslovak politics, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1853526",
+   "verified": true
+  },
+  {
+   "q": "Q4564096",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"parliamentary revolt in Canada\") makes it a revolt of members of a parliament, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q4564096",
+   "verified": true
+  },
+  {
+   "q": "Q495053",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under general events; its description (\"social welfare policy of grain distribution in ancient Rome\") makes it a policy of grain distribution, so under the economy.",
+   "source": "https://www.wikidata.org/wiki/Q495053",
+   "verified": true
+  },
+  {
+   "q": "Q5033721",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under general events; its description (\"medieval dispute between Archbishops of Canterbury and York\") makes it a dispute between archbishops, so under religion.",
+   "source": "https://www.wikidata.org/wiki/Q5033721",
+   "verified": true
+  },
+  {
+   "q": "Q7888397",
+   "set": {
+    "y": 1962
+   },
+   "note": "Dated 1761, the number of the resolution; its description says it was adopted in 1962.",
+   "source": "https://www.wikidata.org/wiki/Q7888397",
+   "verified": true
+  },
+  {
+   "q": "Q3619309",
+   "drop": true,
+   "note": "Left out: Wikimania 2005, the yearly conference of the volunteers who write Wikipedia and its sister projects (Wikidata: \"first annual international conference for users of the wiki projects operated by the Wikimedia Foundation held in Frankfurt, Germany\"); a meeting about the encyclopedia, not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q3619309",
+   "verified": true
+  },
+  {
+   "q": "Q13375018",
+   "drop": true,
+   "note": "Left out: Wikimania 2013, the yearly conference of the volunteers who write Wikipedia and its sister projects (Wikidata: \"held 7-11 August 2013 in Hong Kong SAR, China\"); a meeting about the encyclopedia, not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q13375018",
+   "verified": true
+  },
+  {
+   "q": "Q14506843",
+   "drop": true,
+   "note": "Left out: Wikimania 2014, the yearly conference of the volunteers who write Wikipedia and its sister projects (Wikidata: \"held 8-10 August 2014 in London, England\"); a meeting about the encyclopedia, not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q14506843",
+   "verified": true
+  },
+  {
+   "q": "Q28914449",
+   "drop": true,
+   "note": "Left out: Wikimania 2018, the yearly conference of the volunteers who write Wikipedia and its sister projects (Wikidata: \"held 18-22 July 2018 in Cape Town, South Africa\"); a meeting about the encyclopedia, not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q28914449",
+   "verified": true
+  },
+  {
+   "q": "Q48010913",
+   "drop": true,
+   "note": "Left out: Wikimania 2019, the yearly conference of the volunteers who write Wikipedia and its sister projects (Wikidata: \"held 16-18 August 2019 in Stockholm, Sweden\"); a meeting about the encyclopedia, not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q48010913",
+   "verified": true
+  },
+  {
+   "q": "Q46999256",
+   "drop": true,
+   "note": "Left out: Wikivoyage:Wikivoyage edit-a-thon 2018 is an edit-a-thon of the travel guide Wikivoyage; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q46999256",
+   "verified": true
+  },
+  {
+   "q": "Q66397145",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Saint Petersburg 2019-08-11 is a meeting of Wikipedia volunteers in Saint Petersburg on 11 August 2019; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q66397145",
+   "verified": true
+  },
+  {
+   "q": "Q77723423",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Saint Petersburg 2019-12-01 is a meeting of Wikipedia volunteers in Saint Petersburg on 1 December 2019; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q77723423",
+   "verified": true
+  },
+  {
+   "q": "Q97997372",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Saint Petersburg 2020-07-29 is a meeting of Wikipedia volunteers in Saint Petersburg on 29 July 2020; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q97997372",
+   "verified": true
+  },
+  {
+   "q": "Q106891280",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Saint Petersburg 2021-05-15 is a meeting of Wikipedia volunteers in Saint Petersburg on 15 May 2021; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q106891280",
+   "verified": true
+  },
+  {
+   "q": "Q106892338",
+   "drop": true,
+   "note": "Left out: Wikiexpedition of UG EZY to Serafimovskoe Cemetery 2021-05-16 is an outing of Wikipedia volunteers to the Serafimovskoe Cemetery in Saint Petersburg; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q106892338",
+   "verified": true
+  },
+  {
+   "q": "Q104884159",
+   "drop": true,
+   "note": "Left out: Feminism and Folklore 2021 is a Wikipedia writing contest (Wikidata: \"editathon on women and folklore\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q104884159",
+   "verified": true
+  },
+  {
+   "q": "Q115147919",
+   "drop": true,
+   "note": "Left out: Feminism and Folklore 2023 is a Wikipedia writing contest (Wikidata: \"Wikimedia campaign\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q115147919",
+   "verified": true
+  },
+  {
+   "q": "Q123701358",
+   "drop": true,
+   "note": "Left out: Feminism and Folklore 2024 is a Wikipedia writing contest (Wikidata: \"Article writing Contest\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q123701358",
+   "verified": true
+  },
+  {
+   "q": "Q105826204",
+   "drop": true,
+   "note": "Left out: International Roma Day Edit-a-thon 2021 is a Wikipedia edit-a-thon (Wikidata: \"editathon\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q105826204",
+   "verified": true
+  },
+  {
+   "q": "Q117352704",
+   "drop": true,
+   "note": "Left out: International Roma Day Edit-a-thon 2023 is a Wikipedia edit-a-thon for International Roma Day; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q117352704",
+   "verified": true
+  },
+  {
+   "q": "Q133697768",
+   "drop": true,
+   "note": "Left out: International Roma Day Edit-a-thon 2025 is a Wikipedia edit-a-thon for International Roma Day; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q133697768",
+   "verified": true
+  },
+  {
+   "q": "Q122104745",
+   "drop": true,
+   "note": "Left out: Kazakh Wiki conference 2023 is a conference of Wikipedia volunteers (Wikidata: \"Wikimedia conference in Astana, Kazakhstan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q122104745",
+   "verified": true
+  },
+  {
+   "q": "Q131300812",
+   "drop": true,
+   "note": "Left out: Central Asian WikiCon 2025 is a conference of Wikipedia volunteers (Wikidata: \"Wikimedia conference in Tashkent, Uzbekistan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q131300812",
+   "verified": true
+  },
+  {
+   "q": "Q134314356",
+   "drop": true,
+   "note": "Left out: North-West Russian Wiki-historians at Central Asian Wikicon is a visit of Wikipedia volunteers from north-west Russia to a Wikimedia conference in Tashkent; not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q134314356",
+   "verified": true
+  },
+  {
+   "q": "Q125400460",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Uzbekistan 2024-04-02/08 is a meeting of Wikipedia volunteers (Wikidata: \"wikimedia meetup in Uzbekistan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q125400460",
+   "verified": true
+  },
+  {
+   "q": "Q134314410",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Almaty 2025-04-21/25 is a meeting of Wikipedia volunteers (Wikidata: \"wikimedia meetup in Almaty, Kazakhstan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q134314410",
+   "verified": true
+  },
+  {
+   "q": "Q134314514",
+   "drop": true,
+   "note": "Left out: Wikimeetup in Bishkek 2025-04-25/27 is a meeting of Wikipedia volunteers (Wikidata: \"wikimedia meetup in Bishkek, Kyrgyzstan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q134314514",
+   "verified": true
+  },
+  {
+   "q": "Q125365440",
+   "drop": true,
+   "note": "Left out: Wiki Photo Workshop 2024 in Tashkent is a photography workshop of Wikipedia volunteers (Wikidata: \"wikimedia photographic workshop in Tashkent, Uzbekistan\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q125365440",
+   "verified": true
+  },
+  {
+   "q": "Q134165135",
+   "drop": true,
+   "note": "Left out: Wiki Photo Workshop 2025 in Bishkek is a photography workshop of Wikipedia volunteers (Wikidata: \"wikimedia photographic workshop\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q134165135",
+   "verified": true
+  },
+  {
+   "q": "Q136960366",
+   "drop": true,
+   "note": "Left out: Wiki-expedition in Central Macedonia 2025 is a photography trip of Wikipedia volunteers (Wikidata: \"wiki-expedition in Greece in September and October 2025\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q136960366",
+   "verified": true
+  },
+  {
+   "q": "Q69649455",
+   "drop": true,
+   "note": "Left out: Desktop Improvements is a change to the page design of Wikipedia (Wikidata: \"Wikimedia Foundation project to improve the desktop skin\"); not an event of world history.",
+   "source": "https://www.wikidata.org/wiki/Q69649455",
+   "verified": true
+  },
+  {
+   "q": "Q114728704",
+   "drop": true,
+   "note": "Left out: Wikinews:2022/September is a page of the news site Wikinews (the news of September 2022), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q114728704",
+   "verified": true
+  },
+  {
+   "q": "Q6644998",
+   "drop": true,
+   "note": "Left out: the item is a list of wars (Wikidata: \"Wikimedia list article\"; the lead of its Wikipedia article, as stored with the event: \"This is a list of wars involving the Kingdom of Saudi Arabia and its predecessor states\"), not one event; it was dated 1747.",
+   "source": "https://en.wikipedia.org/wiki/List_of_wars_involving_Saudi_Arabia",
+   "verified": true
+  },
+  {
+   "q": "Q5031832",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1971 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031832",
+   "verified": true
+  },
+  {
+   "q": "Q5031833",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1973 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031833",
+   "verified": true
+  },
+  {
+   "q": "Q5031834",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1976 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031834",
+   "verified": true
+  },
+  {
+   "q": "Q5031835",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1978 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031835",
+   "verified": true
+  },
+  {
+   "q": "Q5031836",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1981 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031836",
+   "verified": true
+  },
+  {
+   "q": "Q5031837",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031837",
+   "verified": true
+  },
+  {
+   "q": "Q5031839",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031839",
+   "verified": true
+  },
+  {
+   "q": "Q5031840",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event; the 1991 New South Wales state election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q5031840",
+   "verified": true
+  },
+  {
+   "q": "Q5031841",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031841",
+   "verified": true
+  },
+  {
+   "q": "Q5031843",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031843",
+   "verified": true
+  },
+  {
+   "q": "Q5031844",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031844",
+   "verified": true
+  },
+  {
+   "q": "Q5031845",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031845",
+   "verified": true
+  },
+  {
+   "q": "Q5031846",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q5031846",
+   "verified": true
+  },
+  {
+   "q": "Q19871907",
+   "drop": true,
+   "note": "Left out: the item is the list of the candidates (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q19871907",
+   "verified": true
+  },
+  {
+   "q": "Q1401979",
+   "drop": true,
+   "note": "Left out: the item is the list of the members of the thirteenth Knesset (Wikidata: \"Wikimedia list article\"), not an event; the 1992 Israeli legislative election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q1401979",
+   "verified": true
+  },
+  {
+   "q": "Q1337753",
+   "drop": true,
+   "note": "Left out: the item is the list of the members of the fifteenth Knesset (Wikidata: \"Wikimedia list article\"), not an event.",
+   "source": "https://www.wikidata.org/wiki/Q1337753",
+   "verified": true
+  },
+  {
+   "q": "Q843240",
+   "drop": true,
+   "note": "Left out: the item is the list of the members of the sixteenth Knesset (Wikidata: \"Wikimedia list article\"), not an event; the 2003 Israeli legislative election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q843240",
+   "verified": true
+  },
+  {
+   "q": "Q19766176",
+   "drop": true,
+   "note": "Left out: Wikidata marks the item as a duplicate (\"1941 Wikimedia duplicated page\"); the Siege of Leningrad has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q19766176",
+   "verified": true
+  },
+  {
+   "q": "Q6781330",
+   "drop": true,
+   "note": "Left out: the item is a disambiguation page (Wikidata: \"Wikimedia disambiguation page\"), not one event; the 2010 Maryland House of Delegates election and the 2010 Maryland elections have records of their own.",
+   "source": "https://www.wikidata.org/wiki/Q6781330",
+   "verified": true
+  },
+  {
+   "q": "Q106131163",
+   "drop": true,
+   "note": "Left out: the item is a list of the elections in which Woodrow Wilson stood (Wikidata: \"List of elections featuring Woodrow Wilson as a candidate\"), not one event.",
+   "source": "https://www.wikidata.org/wiki/Q106131163",
+   "verified": true
+  },
+  {
+   "q": "Q126485556",
+   "drop": true,
+   "note": "Left out: the results of the 2024 French legislative election in one department (Isère); the election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q126485556",
+   "verified": true
+  },
+  {
+   "q": "Q126501816",
+   "drop": true,
+   "note": "Left out: the results of the 2024 French legislative election in one department (Var); the election has a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q126501816",
+   "verified": true
+  },
+  {
+   "q": "Q136432136",
+   "drop": true,
+   "note": "Left out: the results of the 2025 New Zealand territorial authority elections in one region (the West Coast), not an event of its own.",
+   "source": "https://www.wikidata.org/wiki/Q136432136",
+   "verified": true
+  },
+  {
+   "q": "Q28155391",
+   "drop": true,
+   "note": "Left out: the item is a list of the storms named Fernand (Wikidata: \"list of storms with the same or similar names\"; the lead of its Wikipedia article, as stored with the event: \"The name Fernand has been used for three tropical cyclones in the Atlantic Ocean\"), not one storm.",
+   "source": "https://en.wikipedia.org/wiki/List_of_storms_named_Fernand",
+   "verified": true
+  },
+  {
+   "q": "Q2655604",
+   "set": {
+    "t": "politics",
+    "d": null
+   },
+   "note": "Filed under revolts and protests; the item gathers what governments and international bodies said and did about the Russo-Georgian War, so under politics and law. Its description, \"Wikimedia list article\", is left out.",
+   "source": "https://en.wikipedia.org/wiki/International_reaction_to_the_Russo-Georgian_War",
+   "verified": true
+  },
+  {
+   "q": "Q2986988",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under revolts and protests; the item gathers what governments and international bodies said and did about the Gaza War of 2008–2009, so under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/International_reactions_to_the_Gaza_War_(2008–2009)",
+   "verified": true
+  },
+  {
+   "q": "Q111012672",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under revolts and protests; the item gathers what governments and international bodies said and did about the Russian invasion of Ukraine, so under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Reactions_to_the_2022_Russian_invasion_of_Ukraine",
+   "verified": true
+  },
+  {
+   "q": "Q18402076",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"list of diplomatic recognitions of the 2 Ukrainian breakaway states\") makes it a matter of diplomacy, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q18402076",
+   "verified": true
+  },
+  {
+   "q": "Q2026377",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under general events; the lead of its Wikipedia article (as stored with the event) tells of about 250 paintings of the State Hermitage Museum sold to the West between 1928 and 1931, so under the economy.",
+   "source": "https://en.wikipedia.org/wiki/Soviet_sale_of_Hermitage_paintings",
+   "verified": true
+  },
+  {
+   "q": "Q622182",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikinews article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q622182",
+   "verified": true
+  },
+  {
+   "q": "Q891864",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikinews article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q891864",
+   "verified": true
+  },
+  {
+   "q": "Q981711",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikinews article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q981711",
+   "verified": true
+  },
+  {
+   "q": "Q29354759",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikinews Article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q29354759",
+   "verified": true
+  },
+  {
+   "q": "Q115102751",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikinews article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q115102751",
+   "verified": true
+  },
+  {
+   "q": "Q2100579",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia list article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q2100579",
+   "verified": true
+  },
+  {
+   "q": "Q16685943",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia list article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q16685943",
+   "verified": true
+  },
+  {
+   "q": "Q3271940",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia list article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q3271940",
+   "verified": true
+  },
+  {
+   "q": "Q3062376",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia list article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q3062376",
+   "verified": true
+  },
+  {
+   "q": "Q24052008",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia list article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q24052008",
+   "verified": true
+  },
+  {
+   "q": "Q1772809",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"list in Wikimedia\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q1772809",
+   "verified": true
+  },
+  {
+   "q": "Q1864290",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"jawiki\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q1864290",
+   "verified": true
+  },
+  {
+   "q": "Q1204808",
+   "set": {
+    "d": null
+   },
+   "note": "Its description on Wikidata, \"Wikimedia history article\", says what kind of wiki page the item is, not what happened; left out.",
+   "source": "https://www.wikidata.org/wiki/Q1204808",
+   "verified": true
+  },
+  {
+   "q": "Q478881",
+   "set": {
+    "po": "Siege of Leningrad",
+    "pq": "Q151860"
+   },
+   "note": "Filed under \"Battle for Leningrad\", an item that Wikidata marks as a duplicated page (left out); the lead of its Wikipedia article (as stored with the event) makes it an operation \"with the aim of breaking the siege of Leningrad\", so it goes under the Siege of Leningrad.",
+   "source": "https://en.wikipedia.org/wiki/Sinyavino_offensive_(1942)",
+   "verified": true
+  },
+  {
+   "q": "Q19766211",
+   "set": {
+    "po": "Siege of Leningrad",
+    "pq": "Q151860"
+   },
+   "note": "Filed under \"Battle for Leningrad\", an item that Wikidata marks as a duplicated page (left out); the lead of its Wikipedia article (as stored with the event) makes it a final assault on the besieged city \"to bring an end to the siege\", so it goes under the Siege of Leningrad.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Nordlicht_(1942)",
+   "verified": true
+  },
+  {
+   "q": "Q830792",
+   "set": {
+    "po": "Siege of Leningrad",
+    "pq": "Q151860"
+   },
+   "note": "Filed under \"Battle for Leningrad\", an item that Wikidata marks as a duplicated page (left out); the lead of its Wikipedia article (as stored with the event) makes it an offensive \"to break the siege of Leningrad\", so it goes under the Siege of Leningrad.",
+   "source": "https://en.wikipedia.org/wiki/Mga_offensive",
+   "verified": true
+  },
+  {
+   "q": "Q3284288",
+   "set": {
+    "y": 2002,
+    "m": 7,
+    "dd": 12
+   },
+   "note": "Dated 1422, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 12 July 2002.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1422",
+   "verified": true
+  },
+  {
+   "q": "Q2607325",
+   "set": {
+    "y": 2003,
+    "m": 5,
+    "dd": 22
+   },
+   "note": "Dated 1483, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 22 May 2003.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1483",
+   "verified": true
+  },
+  {
+   "q": "Q1325446",
+   "set": {
+    "y": 2004,
+    "m": 6,
+    "dd": 8
+   },
+   "note": "Dated 1546, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 8 June 2004.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1546",
+   "verified": true
+  },
+  {
+   "q": "Q284551",
+   "set": {
+    "y": 2004,
+    "m": 9,
+    "dd": 2
+   },
+   "note": "Dated 1559, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 2 September 2004.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1559",
+   "verified": true
+  },
+  {
+   "q": "Q2405355",
+   "set": {
+    "y": 2004,
+    "m": 9,
+    "dd": 18
+   },
+   "note": "Dated 1564, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 18 September 2004.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1564",
+   "verified": true
+  },
+  {
+   "q": "Q1811455",
+   "set": {
+    "y": 2004,
+    "m": 10,
+    "dd": 8
+   },
+   "note": "Dated 1566, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 8 October 2004.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1566",
+   "verified": true
+  },
+  {
+   "q": "Q1601645",
+   "set": {
+    "y": 2005,
+    "m": 1,
+    "dd": 28
+   },
+   "note": "Dated 1583, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 28 January 2005.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1583",
+   "verified": true
+  },
+  {
+   "q": "Q2386228",
+   "set": {
+    "y": 2005,
+    "m": 3,
+    "dd": 29
+   },
+   "note": "Dated 1591, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 29 March 2005.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1591",
+   "verified": true
+  },
+  {
+   "q": "Q2200814",
+   "set": {
+    "y": 2005,
+    "m": 3,
+    "dd": 31
+   },
+   "note": "Dated 1593, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 March 2005.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1593",
+   "verified": true
+  },
+  {
+   "q": "Q2750870",
+   "set": {
+    "y": 2005,
+    "m": 7,
+    "dd": 26
+   },
+   "note": "Dated 1612, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 26 July 2005.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1612",
+   "verified": true
+  },
+  {
+   "q": "Q2000750",
+   "set": {
+    "y": 2005,
+    "m": 10,
+    "dd": 31
+   },
+   "note": "Dated 1636, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 October 2005.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1636",
+   "verified": true
+  },
+  {
+   "q": "Q2422670",
+   "set": {
+    "y": 2006,
+    "m": 4,
+    "dd": 25
+   },
+   "note": "Dated 1672, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 25 April 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1672",
+   "verified": true
+  },
+  {
+   "q": "Q2403044",
+   "set": {
+    "y": 2006,
+    "m": 4,
+    "dd": 28
+   },
+   "note": "Dated 1674, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 28 April 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1674",
+   "verified": true
+  },
+  {
+   "q": "Q2782371",
+   "set": {
+    "y": 2006,
+    "m": 4,
+    "dd": 28
+   },
+   "note": "Dated 1675, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 28 April 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1675",
+   "verified": true
+  },
+  {
+   "q": "Q3236641",
+   "set": {
+    "y": 2006,
+    "m": 5,
+    "dd": 16
+   },
+   "note": "Dated 1679, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 16 May 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1679",
+   "verified": true
+  },
+  {
+   "q": "Q2095023",
+   "set": {
+    "y": 2006,
+    "m": 5,
+    "dd": 17
+   },
+   "note": "Dated 1680, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 17 May 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1680",
+   "verified": true
+  },
+  {
+   "q": "Q988133",
+   "set": {
+    "y": 2006,
+    "m": 7,
+    "dd": 15
+   },
+   "note": "Dated 1695, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 15 July 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1695",
+   "verified": true
+  },
+  {
+   "q": "Q2355256",
+   "set": {
+    "y": 2006,
+    "m": 7,
+    "dd": 31
+   },
+   "note": "Dated 1696, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 July 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1696",
+   "verified": true
+  },
+  {
+   "q": "Q2006576",
+   "set": {
+    "y": 2006,
+    "m": 7,
+    "dd": 31
+   },
+   "note": "Dated 1697, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 July 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1697",
+   "verified": true
+  },
+  {
+   "q": "Q2201110",
+   "set": {
+    "y": 2006,
+    "m": 8,
+    "dd": 10
+   },
+   "note": "Dated 1700, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 10 August 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1700",
+   "verified": true
+  },
+  {
+   "q": "Q1661372",
+   "set": {
+    "y": 2006,
+    "m": 8,
+    "dd": 31
+   },
+   "note": "Dated 1706, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 August 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1706",
+   "verified": true
+  },
+  {
+   "q": "Q589320",
+   "set": {
+    "y": 2006,
+    "m": 10,
+    "dd": 14
+   },
+   "note": "Dated 1718, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 14 October 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1718",
+   "verified": true
+  },
+  {
+   "q": "Q1559679",
+   "set": {
+    "y": 2006,
+    "m": 10,
+    "dd": 31
+   },
+   "note": "Dated 1720, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 31 October 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1720",
+   "verified": true
+  },
+  {
+   "q": "Q1788764",
+   "set": {
+    "y": 2006,
+    "m": 11,
+    "dd": 28
+   },
+   "note": "Dated 1723, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 28 November 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1723",
+   "verified": true
+  },
+  {
+   "q": "Q678547",
+   "set": {
+    "y": 2006,
+    "m": 12,
+    "dd": 23
+   },
+   "note": "Dated 1737, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 23 December 2006.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1737",
+   "verified": true
+  },
+  {
+   "q": "Q1361643",
+   "set": {
+    "y": 2007,
+    "m": 1,
+    "dd": 30
+   },
+   "note": "Dated 1741, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 30 January 2007.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1741",
+   "verified": true
+  },
+  {
+   "q": "Q1835633",
+   "set": {
+    "y": 2007,
+    "m": 3,
+    "dd": 23
+   },
+   "note": "Dated 1746, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 23 March 2007.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1746",
+   "verified": true
+  },
+  {
+   "q": "Q2145803",
+   "set": {
+    "y": 2007,
+    "m": 3,
+    "dd": 24
+   },
+   "note": "Dated 1747, the number of the resolution; the lead of its Wikipedia article (as stored with the event) says it was adopted on 24 March 2007.",
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council_Resolution_1747",
+   "verified": true
+  },
+  {
+   "q": "bQ102870",
+   "set": {
+    "y": 1822,
+    "ya": 1
+   },
+   "note": "Wikidata had 1821; the lead of the Wikipedia article (as stored with the event) gives c. March 1822, and her description (1822–1913).",
+   "source": "https://en.wikipedia.org/wiki/Harriet_Tubman",
+   "verified": true
+  },
+  {
+   "q": "Q187650",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under general events; its description (\"Soviet campaign of political repression, imprisonment, and execution\") makes it a campaign of state terror, so under massacres and attacks, as the Red Terror is.",
+   "source": "https://www.wikidata.org/wiki/Q187650",
+   "verified": true
+  },
+  {
+   "q": "Q10894714",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under politics and law as a \"political purge\"; the lead of its Wikipedia article (as stored with the event) tells of tens of thousands of people, most of them Mongols, lynched and massacred, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/Inner_Mongolia_incident",
+   "verified": true
+  },
+  {
+   "q": "Q30324200",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"public purge of the Iraqi Ba'ath Party by Saddam Hussein\") makes it a purge of a ruling party, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q30324200",
+   "verified": true
+  },
+  {
+   "q": "Q7261217",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under general events; its description (\"prohibition of designated Japanese from public service\") makes it a measure of the occupation government, so under politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q7261217",
    "verified": true
   }
  ]

@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 130997,
+  "events": 130944,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83393,
-  "coordinatesFromLocation": 43894,
+  "withCoordinates": 83379,
+  "coordinatesFromLocation": 43885,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109187,
+  "placedInModernCountry": 109150,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,10 +94,10 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 1633,
+  "handCorrections": 1783,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
-  "leftOutByHand": 236,
+  "leftOutByHand": 289,
   "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2860,
-  "battle": 26203,
-  "revolt": 4551,
-  "violence": 5375,
-  "treaty": 2991,
-  "state": 7507,
+  "war": 2875,
+  "battle": 26202,
+  "revolt": 4560,
+  "violence": 5392,
+  "treaty": 2997,
+  "state": 7525,
   "ruler": 17724,
-  "politics": 19585,
-  "economy": 1184,
-  "epidemic": 933,
-  "disaster": 7118,
-  "discovery": 2285,
-  "religion": 3056,
-  "founding": 6068,
-  "culture": 2657,
+  "politics": 19684,
+  "economy": 1209,
+  "epidemic": 938,
+  "disaster": 7157,
+  "discovery": 2310,
+  "religion": 3076,
+  "founding": 6073,
+  "culture": 2707,
   "birth": 5902,
   "death": 5787,
-  "other": 9211
+  "other": 8826
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
   "500 BC to AD 500": 9147,
-  "500 to 1500": 23664,
-  "1500 to 1800": 21282,
+  "500 to 1500": 23662,
+  "1500 to 1800": 21254,
   "1800 to 1900": 19094,
-  "1900 to today": 56350
+  "1900 to today": 56327
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -166,7 +166,7 @@
    "1500-1700": 37,
    "1700s": 31,
    "1800s": 106,
-   "1900-today": 490
+   "1900-today": 482
   },
   "East Asia": {
    "before 500 BC": 54,
@@ -176,7 +176,7 @@
    "1500-1700": 791,
    "1700s": 111,
    "1800s": 626,
-   "1900-today": 3099
+   "1900-today": 3098
   },
   "Europe": {
    "before 500 BC": 195,
@@ -186,7 +186,7 @@
    "1500-1700": 5115,
    "1700s": 2993,
    "1800s": 4790,
-   "1900-today": 15587
+   "1900-today": 15578
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -204,7 +204,7 @@
    "500-1000": 973,
    "1000-1500": 1387,
    "1500-1700": 415,
-   "1700s": 232,
+   "1700s": 231,
    "1800s": 415,
    "1900-today": 3916
   },
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1119,
    "1800s": 3228,
-   "1900-today": 6816
+   "1900-today": 6814
   },
   "Oceania": {
    "before 500 BC": 2,
@@ -236,7 +236,7 @@
    "1500-1700": 30,
    "1700s": 43,
    "1800s": 1076,
-   "1900-today": 1363
+   "1900-today": 1348
   },
   "Seven seas (open ocean)": {
    "1500-1700": 1,
@@ -272,17 +272,17 @@
    "1500-1700": 251,
    "1700s": 131,
    "1800s": 705,
-   "1900-today": 3632
+   "1900-today": 3631
   },
   "unplaced": {
    "before 500 BC": 314,
    "500 BC-AD 500": 1808,
    "500-1000": 1131,
-   "1000-1500": 2935,
-   "1500-1700": 2391,
-   "1700s": 1381,
+   "1000-1500": 2933,
+   "1500-1700": 2374,
+   "1700s": 1371,
    "1800s": 2636,
-   "1900-today": 8467
+   "1900-today": 8480
   }
  },
  "yearRange": {

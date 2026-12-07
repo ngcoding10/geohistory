@@ -238,20 +238,45 @@ _HEAD = (r'^(?:(?:an?|the) )?(?:\d{3,4}s?(?:[–-]\d{2,4})? |\d+(?:st|nd|rd|th)(
 _OTHER_DESC = [
     # (type, head of the description, words that rule it out)
     ('disaster', r'(?:hurricane|typhoon|cyclone|tropical cyclone|storm) season\b', None),
-    ('economy', r'(?:trade|price|customs|economic|tariff|currency) war\b|hyperinflation\b|(?:food|adulterated food|meat adulteration|accounting) scandal\b', None),
+    ('economy', r'(?:trade|price|customs|economic|tariff|currency) war\b|hyperinflation\b|(?:food|adulterated food|meat adulteration|accounting) scandal\b|'
+                r'economic bubble\b|economic plans?\b|economic (?:reforms?|liberali[sz]ation|boom|downturn|conflict)\b|'
+                r'trade (?:dispute|conflict)\b|'
+                r'short squeeze\b', None),
+    ('treaty', r'(?:peace )?agreements? between\b|peace agreement\b', None),
+    ('epidemic', r'(?:viral )?pandemic\b|lockdown\b', None),
+    ('state', r'transfer of sovereignty\b', None),
+    ('discovery', r'(?:american |nasa |soviet |russian |european |chinese |indian )?(?:uncrewed |unmanned |crewed |manned |'
+                  r'robotic |human )?(?:space ?flight|space|spaceflight|lunar|planetary) (?:missions?|programs?|programmes?|'
+                  r'probes?)\b|nasa program\b',
+                  r'\b(?:weapons?|military|reconnaissance|spy|cancell?ed|proposed)\b'),
+    ('discovery', r'(?:series of )?(?:scientific )?experiments?\b(?! (?:station|farm|theat\w+))',
+                  r'\b(?:weapons?|nuclear|bomb\w*|military|thought|social|psycholog\w*|human|medical|prison|unethical|'
+                  r'eugenic\w*|children|assimilation)\b'),
+    ('founding', r'(?:city|town|village|municipality|borough|county seat) (?:in|and county seat of)\b',
+                 r'\b(?:renam\w+|name change|merg\w+)\b'),
     ('war', None, None),        # _OTHER_WAR below: the description must start with the war itself
     ('battle', r'(?:military conflict|battle|naval battle|naval duel|siege|military operation|military campaign|'
                r'military engagement|raid|invasion|offensive)\b',
                r'\b(?:frogs|virtual|video game|proposed|planned|cancell?ed|fictional|musical|philosoph\w*)\b'),
     ('religion', r'(?:catholic youth event|eucharistic miracle|marian apparition|biblical episode|pilgrimage|synod|ecumenical council|'
-                 r'church council|papal conclave|canoni[sz]ation|beatification|ecclesiastical trial)\b', None),
-    ('violence', r'(?:execution|mass execution|public execution|witchcraft trial|witch trials?|witch-hunt|witch hunt)\b', None),
+                 r'church council|papal conclave|canoni[sz]ation|beatification|ecclesiastical trial|'
+                 r'event in the (?:new testament|old testament|christian faith)|title for the virgin mary|'
+                 r'(?:papal )?encyclical)\b', None),
+    ('violence', r'(?:execution|mass execution|public execution|witchcraft trial|witch trials?|witch-hunt|witch hunt|'
+                 r'violence|violent event|gang rape|expulsions?|deportations?)\b',
+                 r'\b(?:political violence|alleg\w+|case against|lawsuit)\b'),
+    ('revolt', r'(?:revolt|uprising|rebellion|riots?|civil unrest|self-coup|coup(?: d.\u00e9tat)?|political upheavals?)\b',
+               r'\b(?:art|arts|music|musical|film|literary|fashion|cancell?ed|fictional|video game)\b'),
     ('politics', r'(?:diplomatic relations|bilateral relations|describes the diplomatic relations|trial|show trial|'
                  r'staged trial|war crimes? trial|criminal trial|murder trial|treason trial|military trial|defamation trial|'
                  r'legal case|court case|lawsuit|(?:political |corruption |arms |royal |political-religious )?scandal|'
                  r'political event|political crisis|government crisis|constitutional crisis|(?:presidential )?impeachment'
                  r'(?: proceedings| inquiry| trial)?|arrest|mass arrest|martial law|vote of no confidence|legislation|'
-                 r'marriage law|legal recognition|referendum|election|political conference|party congress)\b',
+                 r'marriage law|legal recognition|referendum|election|political conference|party congress|'
+                 r'(?:security council|general assembly) resolution|(?:u\.s\. )?supreme court case|territorial dispute|'
+                 r'border dispute|political controversy|political purges?|military tribunals?|(?:political|diplomatic) '
+                 r'incident|crackdown|policy of|abolition of|proposed (?:legislative|legislation|law|bill)|'
+                 r'(?:maritime |border |territorial )?dispute between)\b',
                  r'\b(?:sports?|match-fixing|football|f\.?c\.?|racing|formula one|gambling|baccarat|k-pop|tv show|'
                  r'television|overview|physics|mathematic\w*|esperanto|ufo)\b'),
     ('disaster', r'(?:plane crash|aviation accident|aviation incident|aircraft accident|aircraft fire|airliner crash|'
@@ -262,15 +287,17 @@ _OTHER_DESC = [
                  r'building collapse|bridge collapse|canopy collapse|tornado outbreak|wildfires?|wildfire season|'
                  r'fire season|forest fires?|cold wave|heat wave|sea flood|floods?|avalanche|gas leak accident|'
                  r'radiation accident|nuclear accident|launch disaster|engineering accident|civil disaster|disaster|'
-                 r'deadliest accident|accident|fire)\b',
-                 r'\b(?:ufo|investigation|inquiry|fire and marine|private jet|parade)\b'),
+                 r'deadliest accident|accident|fire|aircraft crash|airplane crash|crash of an?|avalanches)\b',
+                 r'\b(?:ufo|investigation|inquiry|fire and marine|private jet|parade|purposeful|deliberate|intentional|'
+                 r'experiment)\b'),
     ('culture', r'(?:film festival|music festival|song contest|festival edition|edition of the (?:festival|parisian salon)|'
                 r'edition of the parisian salon|art exhibition|exhibition|exposition|world.s fair|literary award|'
                 r'literary prizes?|(?:film|cinema|movie|music|poetry|journalism|photograph\w*|television|tv)(?: and '
                 r'(?:film|television|tv|movie|music))? awards?|awards?|prizes?|dance competition|'
                 r'music competition(?: edition)?|documenta edition|'
                 r'period|historical period|historic period|time period|era|historical era|calendar era|'
-                r'archaeological culture|cultural period|cultural movement|golden age|iron age)\b',
+                r'archaeological culture|cultural period|cultural movement|golden age|iron age|academic dispute|'
+                r'first episode)\b',
                 r'\b(?:solar|minimum|inflation|military rule|martial law|revolutionary|clash|hurricane|cyclone|typhoon|'
                 r'draft|archery|vuelta|championships?|cold epoch|climat\w*|weather|temperatures?|volcanic|glacial|'
                 r'warming|cancell?ed)\b'),
@@ -288,9 +315,26 @@ _OTHER_NAME = [
     ('culture', _R(r'\b(?:film festival|music festival|song contest|world.s fair|expo \d{2,4}|exposition|salon of \d{4}|'
                    r'eurovision young (?:musicians|dancers))\b')),
     ('religion', _R(r'^world youth day\b')),
+    ('state', _R(r'^(?:dissolution|partition|breakup|break-up) of\b(?!.*\b(?:monaster\w*|abbeys?|chantr\w*|religious|'
+                 r'orders?|society|jesuits|templars?|church|parliament|assembly|duma|diet|congress|cortes|company|guilds?|'
+                 r'band|marriage)\b)')),
+    ('culture', _R(r'^[\w-]+ dynasty of egypt$|^history of (?!.*\b(?:radio|science|technology|medicine)\b)')),
     ('culture', _R(r'^golden age of\b')),
     ('politics', _R(r'^same-sex marriage in\b|^\d+(?:st|nd|rd|th) national congress of the chinese communist party\b|'
                     r'\bcongress of the league of communists\b')),
+]
+# a general event with no description at all (or only "event"), by its name where it says plainly what happened
+_NO_DESC = _R(r'^(?:(?:an?|the) )?(?:\d{1,4}(?:st|nd|rd|th)?(?:-century| century)? )?(?:historical |historic )?event$')
+_OTHER_BARE = [
+    ('epidemic', _R(r'\boutbreak\b')),
+    ('disaster', _R(r'\b(?:disaster|crash|oil spill|slurry spill|fire accident|explosion|poisonings|storm)\b|'
+                    r'^sinking of\b|^loss of (?:the )?(?:MV|SS|HMS|RMS|USS|MS)\b|\bfire$')),
+    ('war', _R(r'\bdeclaration of war\b')),
+    ('treaty', _R(r'\b(?:agreement|treaty)\b|^convention (?:for|of|between)\b')),
+    ('politics', _R(r'\btrial\b|\bnational convention\b|\baffair\b|\bdeclaration\b')),
+    ('economy', _R(r'\beconomic reform\b')),
+    ('culture', _R(r'\bexhibition\b|\bconcert\b|\b(?:award|prize)\b|\bsong festival\b|\besperanto congress\b')),
+    ('religion', _R(r'\bmiracle of\b')),
 ]
 
 
@@ -324,6 +368,9 @@ def other_type(e):
     for t, rx in _OTHER_NAME:
         if rx.search(name):
             return t
+    if not desc.strip() or _NO_DESC.search(desc):
+        if not e.get('wx'):
+            return next((t for t, rx in _OTHER_BARE if rx.search(name)), None)
     if _OTHER_WAR.search(desc) and not _OTHER_NOT_WAR.search(desc):
         return 'war'
     # the kind named first wins ("trial and execution" is a trial, "witchcraft trial" a witch trial)
