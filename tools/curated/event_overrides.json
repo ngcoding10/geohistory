@@ -117,9 +117,10 @@
    "q": "Q12989672",
    "set": {
     "m": 7,
-    "dd": 27
+    "dd": 27,
+    "t": "revolt"
    },
-   "note": "Wikidata dates this 26 July 1794 (8 Thermidor, Robespierre's last speech); the Convention ordered his arrest on 9 Thermidor Year II, 27 July 1794.",
+   "note": "Wikidata dates this 26 July 1794 (8 Thermidor, Robespierre's last speech); the Convention ordered his arrest on 9 Thermidor Year II, 27 July 1794. A coup, so under revolts and protests.",
    "source": "https://www.larousse.fr/encyclopedie/divers/journ%c3%a9es_des_9_et_10_thermidor_an_II/146561",
    "source2": "https://www.herodote.net/27_juillet_1794-evenement-17940727.php",
    "verified": false
@@ -16924,6 +16925,342 @@
    },
    "note": "A sentence on a struggle between two kings of Essex, filed under disasters because the conflict \"erupts\"; the sentence names no fighting, so under politics.",
    "source": "https://en.wikipedia.org/wiki/665",
+   "verified": true
+  },
+  {
+   "q": "Q186899",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A quarrel in Paris over French and Italian opera (\"a battle of musical philosophies\"), so under cultures and periods, not battles.",
+   "source": "https://en.wikipedia.org/wiki/Querelle_des_Bouffons",
+   "verified": true
+  },
+  {
+   "q": "Q152646",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "A period of competitive fossil hunting and discovery, so under discovery and exploration.",
+   "source": "https://en.wikipedia.org/wiki/Bone_Wars",
+   "verified": true
+  },
+  {
+   "q": "Q133641",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "The period in which European seafarers explored the world, so under discovery and exploration.",
+   "source": "https://en.wikipedia.org/wiki/Age_of_Discovery",
+   "verified": true
+  },
+  {
+   "q": "Q701542",
+   "set": {
+    "t": "other"
+   },
+   "note": "A proposed campaign to seize Gibraltar that did not take place, so not under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Felix",
+   "verified": true
+  },
+  {
+   "q": "Q6348029",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A biological attack with plague on a street of Ningbo, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/Ningbo_plague_attack",
+   "verified": true
+  },
+  {
+   "q": "Q65270011",
+   "set": {
+    "t": "battle"
+   },
+   "note": "The occupation of the Gilbert Islands by Japanese forces in the Second World War, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Japanese_occupation_of_the_Gilbert_Islands",
+   "verified": true
+  },
+  {
+   "q": "Q2157450",
+   "set": {
+    "t": "battle"
+   },
+   "note": "An attack by Israeli aircraft and torpedo boats on a United States Navy ship in the Six-Day War, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/USS_Liberty_incident",
+   "verified": true
+  },
+  {
+   "q": "Q2726232",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A state of emergency declared by the prime minister, with rule by decree, so under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/The_Emergency_(India)",
+   "verified": true
+  },
+  {
+   "q": "Q6860084",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A grenade and gun attack on a funeral, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/Milltown_Cemetery_attack",
+   "verified": true
+  },
+  {
+   "q": "Q2026122",
+   "set": {
+    "t": "battle"
+   },
+   "note": "A cross-border raid on an Israeli army patrol, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/2006_Hezbollah_cross-border_raid",
+   "verified": true
+  },
+  {
+   "q": "Q64590471",
+   "set": {
+    "t": "violence"
+   },
+   "note": "An attack on two oil tankers, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/June_2019_Gulf_of_Oman_incident",
+   "verified": true
+  },
+  {
+   "q": "Q80615034",
+   "set": {
+    "t": "battle"
+   },
+   "note": "A rocket attack on an air base, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/2019_K-1_Air_Base_attack",
+   "verified": true
+  },
+  {
+   "q": "Q107721138",
+   "set": {
+    "t": "violence"
+   },
+   "note": "An attack on an oil tanker, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/July_2021_Gulf_of_Oman_incident",
+   "verified": true
+  },
+  {
+   "q": "Q111244470",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A missile that hit the centre of Donetsk and killed civilians, so under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/March_2022_Donetsk_attack",
+   "verified": true
+  },
+  {
+   "q": "Q117121762",
+   "set": {
+    "t": "other"
+   },
+   "note": "A Russian fighter that intercepted and damaged an American drone: neither a disaster nor a battle.",
+   "source": "https://en.wikipedia.org/wiki/2023_Black_Sea_drone_incident",
+   "verified": true
+  },
+  {
+   "q": "Q3769089",
+   "set": {
+    "t": "war"
+   },
+   "note": "The second civil war in the early Umayyad Caliphate, so under wars.",
+   "source": "https://en.wikipedia.org/wiki/Second_Fitna",
+   "verified": true
+  },
+  {
+   "q": "Q97193641",
+   "set": {
+    "t": "battle"
+   },
+   "note": "A military campaign of the Kingdom of Jerusalem against Damascus, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Crusade_of_1129",
+   "verified": true
+  },
+  {
+   "q": "Q28155290",
+   "set": {
+    "t": "battle"
+   },
+   "note": "The capture and sack of Shamakhi by Lezgin tribesmen, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Sack_of_Shamakhi",
+   "verified": true
+  },
+  {
+   "q": "Q7784989",
+   "set": {
+    "t": "battle"
+   },
+   "note": "An attack by Chaytor's Force on the Ottoman Fourth Army, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Third_Transjordan_attack",
+   "verified": true
+  },
+  {
+   "q": "Q81690",
+   "set": {
+    "t": "battle"
+   },
+   "note": "The Russian Baltic Fleet firing on British trawlers it took for Japanese torpedo boats, so under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Dogger_Bank_incident",
+   "verified": true
+  },
+  {
+   "q": "Q577539",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A period of political turmoil in Egypt after the revolution of 2011, so under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Egyptian_Crisis_(2011–2014)",
+   "verified": true
+  },
+  {
+   "q": "Q4872780",
+   "drop": true,
+   "note": "The item is a painting: the lead of its Wikipedia article calls the Battle of Yesil Kol Nor an 18th-century war painting commissioned by the Qianlong Emperor to commemorate battles of February 1759, not the battle itself.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Yesil_Kol_Nor",
+   "verified": true
+  },
+  {
+   "q": "Q141629483",
+   "drop": true,
+   "note": "Left out: the 8th edition of the African musical meetings in Ouagadougou is dated October AD 16 to AD 18, a date that cannot be right for it, and the record gives no other year.",
+   "source": "https://www.wikidata.org/wiki/Q141629483",
+   "verified": true
+  },
+  {
+   "q": "Q141629507",
+   "drop": true,
+   "note": "Left out: the 9th edition of the African musical meetings in Ouagadougou is dated October AD 22 to AD 24, a date that cannot be right for it, and the record gives no other year.",
+   "source": "https://www.wikidata.org/wiki/Q141629507",
+   "verified": true
+  },
+  {
+   "q": "yp-470-099265da",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The making of the Charioteer of Delphi, a statue that commemorates a victory in the Pythian Games, so under cultures and periods; the word \"victory\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/470_BC",
+   "verified": true
+  },
+  {
+   "q": "yp-441-f870022c",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Euripides's first victory at a dramatic festival, so under cultures and periods; the word \"victory\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/441_BC",
+   "verified": true
+  },
+  {
+   "q": "yp1662-48731c73",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "The publication of the law of gases that bears Boyle's name, a scientific discovery; the word \"law\" in it had filed it under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1662",
+   "verified": true
+  },
+  {
+   "q": "yp1684-52f87be1",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "A conversation on the inverse-square law and the laws of planetary motion, a matter of science; the word \"law\" in it had filed it under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1684",
+   "verified": true
+  },
+  {
+   "q": "yp1827-df437db0",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "The first publication of Ohm's law, a scientific discovery; the word \"law\" in it had filed it under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1827",
+   "verified": true
+  },
+  {
+   "q": "yp1908-68578022",
+   "set": {
+    "t": "other"
+   },
+   "note": "The Olympic marathon of 1908; the word \"victory\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1908",
+   "verified": true
+  },
+  {
+   "q": "yp-468-5a6732ab",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Sophocles's victory over Aeschylus in the drama competition at Athens, so under cultures and periods; the word \"defeats\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/468_BC",
+   "verified": true
+  },
+  {
+   "q": "yp629-4b5c5bce",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Heraclius takes the titles Basileus and King of Kings, so under politics; the words \"after his victory over Persia\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/629",
+   "verified": true
+  },
+  {
+   "q": "yp1323-b4ddd973",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A claim of Pope John XXII over the election of the King of the Romans, so under politics; the word \"surrender\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1323",
+   "verified": true
+  },
+  {
+   "q": "yp1356-73f38ffc",
+   "set": {
+    "t": "ruler"
+   },
+   "note": "Edward Balliol gives up his title as King of Scotland to Edward III, so under rulers; the word \"surrenders\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1356",
+   "verified": true
+  },
+  {
+   "q": "yp1490-6c132f3d",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Lord Lyle is restored to his title by James IV, so under politics; the word \"fighting\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1490",
+   "verified": true
+  },
+  {
+   "q": "yp1971-ebbf74b7",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A sentence passed by a court in Brussels, so under politics with the other trials; the word \"fled\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1971",
+   "verified": true
+  },
+  {
+   "q": "yp1979-d409ebf4",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "A clash between protesters of the Anti-Nazi League and the police in which the protester Blair Peach was fatally injured, so under revolts and protests; the words \"fighting breaks out\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1979",
+   "verified": true
+  },
+  {
+   "q": "yp1984-96a93027",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "More than a million people in the streets of São Paulo demanding direct presidential elections, a protest; the word \"occupy\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1984",
    "verified": true
   }
  ]

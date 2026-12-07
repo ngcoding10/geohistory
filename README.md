@@ -567,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (1,831 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (1,869 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -634,6 +634,44 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   hospital in Kabul in 2020) and 2 exchanges of fire to battles and sieges. Three are set by hand: a
   sentencing stays under politics, a demonstration in Bucharest in 1945 under revolts and protests, and a
   struggle between two kings of Essex in 665 goes to politics.
+- Events that Wikidata's classes give no type for were filed under the general "Other events". 1,232 of
+  them are now filed by the head of their own Wikidata description (`classify.other_type`): 622 to
+  cultures and periods (editions of film festivals, the Paris Salons, world's fairs and exhibitions,
+  literary and film awards, periods and eras such as the Edo period or the Victorian era), 283 to politics
+  and law (trials, scandals, impeachments, diplomatic relations, the legal recognition of same-sex
+  marriage, party congresses, political crises), 233 to disasters (plane and bus crashes, building
+  collapses, hurricane and typhoon seasons, wildfires, mining disasters), 28 to religion (World Youth Days,
+  Eucharistic miracles), 23 to the economy (gold rushes, hyperinflations, trade and price wars, economic
+  miracles), 20 to battles and sieges (the Battle of Tsushima among them), 15 to massacres and attacks
+  (executions and witch trials) and 8 to wars. A period of political violence or state terror goes to
+  massacres and attacks (the Reign of Terror, the Dirty War), a period of politics to politics and law.
+  Sports drafts and championships, eclipses, solar cycles, military exercises and cancelled events stay
+  general. A creative work whose description says what it is (a novel, a comic, a film, a television
+  series, a photograph) goes to cultures and periods: 37 light novels, graphic novels and game conventions
+  were filed under politics and law, and a reality television series, the Battle of the Ex Besties, under
+  battles. The builder's rule that files a "strike" as a strike of workers also leaves alone a strike on
+  or against a country (the Iranian strikes on Israel of October 2024 go from revolts to battles). 22 more
+  were read by hand against the lead of their Wikipedia article: the USS Liberty incident, the Crusade of
+  1129 and six more to battles and sieges; the Milltown Cemetery attack, the Ningbo plague attack, two
+  attacks on tankers in the Gulf of Oman and the missile that hit Donetsk on 14 March 2022 to massacres
+  and attacks; the Age of Discovery and the Bone Wars to discovery and exploration; the Second Fitna to
+  wars; the Emergency in India and the Egyptian crisis of 2011 to 2014 to politics and law; the Querelle
+  des Bouffons, "a battle of musical philosophies", to cultures and periods; the coup of 9 Thermidor to
+  revolts; Operation Felix, a campaign that did not take place, and the interception of an American drone
+  over the Black Sea in 2023 stay general. Three records are left out: the Battle of Yesil Kol Nor, whose
+  item is the war painting of it, and two editions of a music festival in Ouagadougou dated AD 16 and
+  AD 22.
+- Year-page sentences: a win or a defeat in an election or a match is not a battle. The keyword rules
+  filed "Glafcos Clerides defeats incumbent George Vasiliou in the Cypriot presidential election", a
+  boxer's knockout and an FA Cup final under battles, and a "landslide victory" in an election under
+  disasters. Two rules ahead of the battle rule (`classify._ELECTION`, `classify._SPORT`, the second only
+  where the sentence names no army, fleet or fortress) file 11 sentences under politics and law and 7
+  under general events. 14 more are set by hand: the victories of Euripides and Sophocles at the drama
+  festivals of Athens and the Charioteer of Delphi to cultures and periods; Boyle's law, Ohm's law and a
+  conversation on the inverse-square law to discovery and exploration (the word "law" had filed them
+  under politics and law); the Olympic marathon of 1908 to general events; Edward Balliol's surrender
+  of his title as King of Scotland to rulers; four more to politics and law; a protest in São Paulo in
+  1984 and the clash in London in 1979 in which Blair Peach was killed to revolts and protests.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

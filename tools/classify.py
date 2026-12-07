@@ -5,6 +5,29 @@ general. A sentence that matches nothing stays "other"."""
 import re
 
 _R = lambda p: re.compile(p, re.I)
+# a win or a defeat: in an election or a match these are not battles
+_WIN = (r'(?:defeats?|defeated|defeating|defeat|victory|victorious|victories|wins?|won|winning|beats?|beaten|routs?|'
+        r'unseats?|ousts?)')
+_ELECTION = _R(r'\b' + _WIN + r'\b[^.;]{0,90}\b(?:(?:general|presidential|parliamentary|legislative|federal|state|local|'
+               r'municipal|mayoral|gubernatorial|senate|congressional|national|regional|leadership|party|primary|run-?off|'
+               r're-?)?elections?|by-elections?|primar(?:y|ies)|ballots?|run-?off|caucus(?:es)?|leadership (?:contest|'
+               r'challenge|spill|vote)|party leadership|nomination|referendum|landslide|re-?election bid|bid for '
+               r're-?election)\b|\b(?:elections?|electoral|parliamentary|presidential|landslide|by-election|primary|'
+               r'leadership|re-?election) (?:victory|victories|defeat|win)\b|\belections?\b[^.;]{0,80}\b(?:defeats?|'
+               r'defeated)\b')
+# a match, a race or a title fight, in a sentence that names no army, fleet or fortress
+_MIL = (r'(?:battle|siege|army|armies|troops|fleet|forces|wars?|navy|naval|soldiers|rebels?|invasion|invad\w*|besieg\w*|'
+        r'cavalry|infantry|legions?|garrison|warships?|fortress|castle)')
+_SPORT = _R(r'^(?!.*\b' + _MIL + r'\b)(?:.*\b' + _WIN + r'\b[^.;]{0,90}\b(?:(?:FA|World|Stanley|Davis|America.s|Ryder|'
+            r'European|MLS|League|Asian|African|Gold|Copa|Super|Grey|Melbourne|Uber|Thomas|Fed|Heineken|Champions|UEFA|'
+            r'Intercontinental|Libertadores|Challenge|Scottish|Irish|Welsh|DFB|Emperor.s) Cup|Coupe de France|cup final|'
+            r'cup tie|world series|super bowl|grand prix|grand slam|title fight|world title|(?:heavyweight|middleweight|'
+            r'lightweight|bantamweight|featherweight|welterweight|boxing|chess) (?:title|champion\w*|crown)|knockout|'
+            r'world champion\w*|championships?|olympics?|olympic \w+|regatta|boat race|horse race|(?:Epsom|Kentucky|'
+            r'English) Derby|tour de france|wimbledon|chess|tournament|(?:test|football|cricket|tennis|boxing|chess|rugby|'
+            r'prize|title|championship) match|semi-?finals?|(?:cup|grand) final|(?<!arms )(?<!space )races?\b|innings|'
+            r'wickets?|on penalties|play-?offs?|pennant|typing contest|stakes)\b|.*\b(?:FA Cup|World Cup|Super Bowl|'
+            r'World Series|Stanley Cup)\b[^.;]{0,60}\b' + _WIN + r'\b)')
 RULES = [
     # works of the mind and spaceflight first: their sentences borrow the words of war and disaster
     # ("writes a poem on the battle", "the lander crashes", "a solar flare erupts")
@@ -34,7 +57,7 @@ RULES = [
                     r'\bviolence (?:breaks out|flares)\b')),
     ('death', _R(r'\b(?:poisons|kills|hangs|stabs|drowns) (?:himself|herself)\b|\bcommits? suicide\b')),
     ('epidemic', _R(r'\b(plague|epidemic|pandemic|cholera|smallpox|outbreak of (?:the )?(?:disease|influenza|yellow fever|typhus|measles|ebola)|black death|pestilence|influenza|yellow fever)\b')),
-    ('disaster', _R(r'\b(earthquake|erupts?|eruption|tsunami|hurricane|cyclone|typhoon|tornado|floods?|flooding|famine|drought|avalanche|(?<!in a )(?<!by a )landslide|burns? down|'
+    ('disaster', _R(r'\b(earthquake|erupts?|eruption|tsunami|hurricane|cyclone|typhoon|tornado|floods?|flooding|famine|drought|avalanche|(?<!in a )(?<!by a )landslide(?! (?:victory|victories|win|wins|election|majority|defeat|vote))|burns? down|'
                     r'great fire|fire (?:destroys|breaks out|kills|sweeps|devastates|burns|begins|starts|rages)|destroyed by (?:a )?fire|shipwreck|is wrecked|runs aground|capsizes|sinks (?:in|off|after|during|with)|'
                     r'crash(?:es|ed)|derails?|train (?:wreck|collision|disaster)|explosion|explodes|mine disaster|hailstorm|(?:a|great|major|large|huge) fire (?:in|at)|strikes? an? (?:rock|reef|iceberg|sandbank)|glacier|dam (?:bursts|breaks|fails)|sinks (?:at|near|on)|collapses?,? (?:[^.]{0,60} )?killing|collapses? (?:in|into|onto|on|during|under)|meteorite|wildfires?|blizzard|heat wave|volcano)\b')),
     ('treaty', _R(r'\b(treaty|(?-i:Peace of [A-Z])|truces?\b|(?:sign|conclude|agree to|make)s? (?:a|an) (?:[\w-]+ )?truce|armistice|concordat|peace (?:is|was) (?:signed|concluded|made)|peace agreement|ceasefire|makes? peace with|signs? a peace|convention of|convention (?:comes|enters) into (?:effect|force)|agreement (?:is|was) signed|sign(?:s|ed)? an? (?:\w+ ){0,3}(?:agreement|convention|protocol)|defen[cs]e rights|accords?\b|pact\b|capitulations? of|peace treaty|(?:forms?|concludes?|signs?|makes?|enters? into|renews?) (?:an? |the )?(?:\w+ ){0,2}alliance|alliance (?:is|was) (?:formed|concluded|signed|made|renewed)|allies (?:himself|herself|itself|themselves) with|sign an? (?:alliance|agreement))')),
@@ -46,6 +69,8 @@ RULES = [
     ('revolt', _R(r'\b(revolts?|rebellion|rebels?|uprising|insurrection|mutiny|mutinies|coup\b|coup d|riots?|rioting|insurgents?|rises? (?:up )?against|strike (?:begins|ends|by)|general strike|protests?|demonstrations?|demonstrators|peasants. war|secedes?)\b')),
     ('violence', _R(r'\b(massacres?|massacred|bloodbath|shoot-?outs?|gunfights?|^(?!.*\b(?:besieg\w*|siege|battle)\b).*\bis (?:fatally )?(?:shot|stabbed|poisoned|strangled)(?! down)|assassinat\w+|is murdered|are murdered|murders?|pogrom|bombing|bomb (?:explodes|kills)|terrorist|lynch\w+|is executed|are executed|executed|beheaded|burned at the stake|hanged|genocide|slaughter\w*|burn\w* (?:[\w,]+ ){0,5}alive|extermination camp|concentration camp|death camp|deport\w+|holocaust|shot dead|shoots|hijack\w+|kidnap\w+|(?:takes?|taken|seizes?) (?:\w+ ){0,3}hostages?|hostage crisis)\b')),
     ('politics', _R(r'\b(?:abolish(?:es|ed)|(?:is|are|was|were) banned|bans (?:the|a|an|all|\w+ing)|lifts the ban|ends (?:its|the) ban|outlaws (?:the|a|an|all)|legali[sz]es?|enacts?|passes (?:a |an |the )?(?:\w+ ){0,2}(?:law|act|bill))\b(?! (?:the )?(?:monarchy|sultanate|caliphate|empire|kingdom|republic))|\bgives? (?:a |an |his |her |the )?(?:\w+ ){0,3}(?:address|speech)\b|\b(?:is|are) (?:charged|indicted|convicted|acquitted)\b|\bsecurity council\b')),
+    ('politics', _ELECTION),    # "defeats Vasiliou in the presidential election", "a landslide victory"
+    ('other', _SPORT),          # "defeat Luton Town 2-1 in the FA Cup Final", a knockout, a yacht race
     ('battle', _R(r'\b(battle|siege|besieges?|besieged|defeats?|defeated|is routed|routs|victory|victorious|sacks?|sacked|captures?|captured|conquers?|conquered|invades?|invasion|raids?|army|armies|troops|forces (?:take|capture|enter|occupy|attack|defeat|land|cross)|'
                   r'fleet (?:defeats|attacks|destroys|captures|is destroyed|is defeated|sails against)|storms (?:the|a|an|into|[A-Z])|is stormed|campaign against|expedition against|sends? an expedition|military expedition|expedition under|skirmish|surrenders?|naval|(?<!heart )attack(?:s|ing|ed)?|force[sd]? [^.]{2,60} to (?:abandon|retreat|withdraw|surrender|flee|lift the siege|evacuate)|fights? (?:against|a battle)|fighting (?:breaks out|between|against)|retakes?|recaptures?|operations against|defeating|go(?:es)? to war|seizes?|seized|clash(?:es)?|is sunk|sunk by|sinks the|torpedoe?[sd]?|razes?|razed|overrun?s?|marche?s (?:on|towards?|against|into|north|south|east|west|up|down|along|through)|relief force|reconquer\w*|fights? (?:\w+ ){0,2}(?:against|with)\b|tries to land|land(?:s|ing)? (?:\w+ ){0,3}from (?:a|an|the) (?:\w+ ){0,2}fleet|expeditionary force|bombard\w*|offensive|counter-?attack|ambush\w*|occup(?:y|ies|ied)|falls to|is taken by|plunders?|pillages?|lays? siege|crush(?:es|ed)|destroys? (?:areas|the (?:town|city|fleet|castle|fortress|village))|burns? (?:down )?(?:the |\w+ )?(?:castle|town|city|fleet|village)|lands? (?:with|at [\w ]{2,30} with) (?:an? |his |her |the |some |about |over |\d[\d,]* )*(?:\w+ )?(?:army|forces?|men|soldiers|troops|expeditionary)|(?:destroyed|sunk|torpedoed) by a (?:\w+ )?(?:u-boat|submarine)|takes? [^.]{2,40} prisoner|u-boat)\b')),
     ('war', _R(r'\b(war (?:begins|ends|breaks out|is declared)|declares? war|outbreak of (?:the )?(?:\w+ )*war|end of the (?:\w+ )*war|start of the (?:\w+ )*war|civil war (?:begins|breaks out|ends))\b')),
@@ -168,7 +193,8 @@ _LABOUR = _R(r'\b(?:general strike|hunger strike|strikers?|labou?r|workers?|unio
 def military_strike(name, desc=''):
     """A "strike" in an event's name that is an attack from the air or by missiles, not workers' strike."""
     s = f'{name} | {desc}'
-    return bool(_STRIKE.search(name) and _MILITARY.search(s) and not _LABOUR.search(s))
+    return bool(_STRIKE.search(name) and (_MILITARY.search(s) or re.search(r'\bstrikes? (?:on|against)\b', name, re.I))
+                and not _LABOUR.search(s))
 
 
 def retype(e):
@@ -192,4 +218,128 @@ def retype(e):
         return 'violence'         # nor is a pogrom or a murder a war
     if t == 'revolt' and _ARTS.search(s) and not _NOT_ARTS.search(s):
         return 'culture'          # a movement in the arts or in thought, not a protest
+    if t in ('politics', 'battle', 'war', 'revolt', 'other') and not e.get('wx') and _WORK.search(desc) \
+            and not _NOT_WORK.search(desc):
+        return 'culture'          # a novel, a comic book, a television series: the publication of a work
+    if t == 'other':
+        return other_type(e)      # a film festival, a plane crash, a trial: what its description says it is
     return None
+
+
+# ---- a general event ("other") whose own description or name says what kind of event it was ------------------------
+# Wikidata classes the build has no type for (a film festival edition, a plane crash, a trial, a hurricane season, a
+# historical period) leave an item "other"; its description, which starts with what the item is, gives the type. Only
+# the head of the description counts (its first few words), and only a description from Wikidata (wx: the sentence of a
+# year article is not one).
+_HEAD = (r'^(?:(?:an?|the) )?(?:\d{3,4}s?(?:[–-]\d{2,4})? |\d+(?:st|nd|rd|th)(?:-century| century)? |'
+         r'(?:annual|annually|biennial|international|national|regional|world|european|asian|american|african|ancient|'
+         r'former|major|large|deadly|fatal|historic(?:al)?|notable|first|second|third) )*(?:edition of (?:the |an? )?)?'
+         r'(?:[\w’-]+ ){0,3}?')
+_OTHER_DESC = [
+    # (type, head of the description, words that rule it out)
+    ('disaster', r'(?:hurricane|typhoon|cyclone|tropical cyclone|storm) season\b', None),
+    ('economy', r'(?:trade|price|customs|economic|tariff|currency) war\b|hyperinflation\b|(?:food|adulterated food|meat adulteration|accounting) scandal\b', None),
+    ('war', None, None),        # _OTHER_WAR below: the description must start with the war itself
+    ('battle', r'(?:military conflict|battle|naval battle|naval duel|siege|military operation|military campaign|'
+               r'military engagement|raid|invasion|offensive)\b',
+               r'\b(?:frogs|virtual|video game|proposed|planned|cancell?ed|fictional|musical|philosoph\w*)\b'),
+    ('religion', r'(?:catholic youth event|eucharistic miracle|marian apparition|biblical episode|pilgrimage|synod|ecumenical council|'
+                 r'church council|papal conclave|canoni[sz]ation|beatification|ecclesiastical trial)\b', None),
+    ('violence', r'(?:execution|mass execution|public execution|witchcraft trial|witch trials?|witch-hunt|witch hunt)\b', None),
+    ('politics', r'(?:diplomatic relations|bilateral relations|describes the diplomatic relations|trial|show trial|'
+                 r'staged trial|war crimes? trial|criminal trial|murder trial|treason trial|military trial|defamation trial|'
+                 r'legal case|court case|lawsuit|(?:political |corruption |arms |royal |political-religious )?scandal|'
+                 r'political event|political crisis|government crisis|constitutional crisis|(?:presidential )?impeachment'
+                 r'(?: proceedings| inquiry| trial)?|arrest|mass arrest|martial law|vote of no confidence|legislation|'
+                 r'marriage law|legal recognition|referendum|election|political conference|party congress)\b',
+                 r'\b(?:sports?|match-fixing|football|f\.?c\.?|racing|formula one|gambling|baccarat|k-pop|tv show|'
+                 r'television|overview|physics|mathematic\w*|esperanto|ufo)\b'),
+    ('disaster', r'(?:plane crash|aviation accident|aviation incident|aircraft accident|aircraft fire|airliner crash|'
+                 r'air disaster|helicopter crash|bus crash|bus accident|bus disaster|coach crash|road accident|road crash|'
+                 r'traffic accident|transit accident|vehicle accident|car accident|level crossing disaster|crossing disaster|'
+                 r'rail(?:way)? disaster|rail(?:way)? accident|train crash|ferry accident|ship accident|boat sinking|'
+                 r'maritime disaster|lifeboat disaster|colliery disaster|mining disaster|mine disaster|mountaineering disaster|'
+                 r'building collapse|bridge collapse|canopy collapse|tornado outbreak|wildfires?|wildfire season|'
+                 r'fire season|forest fires?|cold wave|heat wave|sea flood|floods?|avalanche|gas leak accident|'
+                 r'radiation accident|nuclear accident|launch disaster|engineering accident|civil disaster|disaster|'
+                 r'deadliest accident|accident|fire)\b',
+                 r'\b(?:ufo|investigation|inquiry|fire and marine|private jet|parade)\b'),
+    ('culture', r'(?:film festival|music festival|song contest|festival edition|edition of the (?:festival|parisian salon)|'
+                r'edition of the parisian salon|art exhibition|exhibition|exposition|world.s fair|literary award|'
+                r'literary prizes?|(?:film|cinema|movie|music|poetry|journalism|photograph\w*|television|tv)(?: and '
+                r'(?:film|television|tv|movie|music))? awards?|awards?|prizes?|dance competition|'
+                r'music competition(?: edition)?|documenta edition|'
+                r'period|historical period|historic period|time period|era|historical era|calendar era|'
+                r'archaeological culture|cultural period|cultural movement|golden age|iron age)\b',
+                r'\b(?:solar|minimum|inflation|military rule|martial law|revolutionary|clash|hurricane|cyclone|typhoon|'
+                r'draft|archery|vuelta|championships?|cold epoch|climat\w*|weather|temperatures?|volcanic|glacial|'
+                r'warming|cancell?ed)\b'),
+]
+_OTHER_DESC = [(t, re.compile(_HEAD + '(?P<k>' + p + ')', re.I) if p else None, _R(x) if x else None)
+               for t, p, x in _OTHER_DESC]
+_OTHER_WAR = _R(r'^(?:(?:an?|the) )?(?:\d{3,4}(?:[–-]\d{2,4})? |\d+(?:st|nd|rd|th)(?:-century| century) )?'
+                r'(?:guerrilla |internecine |civil )?(?:war|armed conflict)\b(?! (?:games?|crimes?|council|department))')
+_OTHER_NOT_WAR = _R(r'\b(?:turf|trade|price|customs|economic)\b')
+_OTHER_NAME = [
+    ('disaster', _R(r'\b(?:hurricane|typhoon|cyclone) season\b|\bvolcanic winter\b|\b(?:cold|heat) wave\b')),
+    ('economy', _R(r'\bgold rush\b|\b(?:hyper)?inflation\b|\beconomic miracle\b|^miracle on the\b|'
+                   r'\b(?:financial|economic|debt|banking|oil|energy|currency|housing|fiscal|food price|supply chain|coffee|'
+                   r'butter|fuel) crisis\b')),
+    ('culture', _R(r'\b(?:film festival|music festival|song contest|world.s fair|expo \d{2,4}|exposition|salon of \d{4}|'
+                   r'eurovision young (?:musicians|dancers))\b')),
+    ('religion', _R(r'^world youth day\b')),
+    ('culture', _R(r'^golden age of\b')),
+    ('politics', _R(r'^same-sex marriage in\b|^\d+(?:st|nd|rd|th) national congress of the chinese communist party\b|'
+                    r'\bcongress of the league of communists\b')),
+]
+
+
+# a creative work (its description starts with what kind of work it is), not an event of politics or war
+_WORK = re.compile(_HEAD + r'(?:(?:japanese )?light novel|graphic novel|novel|comic book|comics?|manga|anime|short story|poem|'
+                   r'painting|photograph|sculpture|film|movie|documentary|(?:reality )?television series|tv series|'
+                   r'television film|song|album|video game|board game|opera|ballet|symphony|musical)'
+                   r'(?: (?:series|limited series|magazine|convention|industry event))?\b', re.I)
+_NOT_WORK = _R(r'\b(?:festival|awards?|prizes?|ceremony|cancell?ed|company|companies|studio|movement|style|school|theat(?:re|er)|'
+               r'fire|cinema hall|ship|single-ship|war painting|dynasty|rebellion|revolt|uprising|war|battle|siege|controvers\w*)\b')
+
+
+_PERIOD = [
+    ('violence', _R(r'\bpolitical violence\b|\bstate terrorism\b|\bterror\b')),
+    ('politics', _R(r'\b(?:political|politics|dictatorship|direct rule|democrati[sz]ation|liberali[sz]ation|destalini[sz]ation|'
+                    r'repression|censorship|constitutional monarchy|reform period)\b')),
+    ('religion', _R(r'\bchurch history\b|\bchristianity\b')),
+    ('economy', _R(r'\beconomic growth\b|\bcurrency\b')),
+]
+
+
+_CRISIS = _R(r'\b(?:political|government|constitutional|succession|diplomatic|international relations|border|migrant|'
+             r'refugee|standoff|conflict between|dispute|territorial)\b')
+
+
+def other_type(e):
+    """The type of a general event ("other") that its own name or description gives, or None."""
+    name, desc = e['l'], ('' if e.get('wx') else (e.get('d') or '').strip())
+    if re.search(r'\bcancell?ed\b', desc, re.I):
+        return None               # it did not take place
+    for t, rx in _OTHER_NAME:
+        if rx.search(name):
+            return t
+    if _OTHER_WAR.search(desc) and not _OTHER_NOT_WAR.search(desc):
+        return 'war'
+    # the kind named first wins ("trial and execution" is a trial, "witchcraft trial" a witch trial)
+    found = []
+    for n, (t, rx, no) in enumerate(_OTHER_DESC):
+        m = rx and rx.search(desc)
+        if m and not (no and (no.search(desc) or no.search(name))):
+            found.append((m.start('k'), n, t))
+    t = min(found)[2] if found else None
+    if t == 'battle' and re.search(r'\bwar\b', name, re.I):
+        return 'war'              # a civil war described as a "military conflict"
+    if t == 'culture':            # a period of political violence, of politics, of the church, of growth
+        for t2, rx in _PERIOD:
+            if rx.search(desc):
+                return t2
+    if t in ('culture', None) and re.search(r'\bcrisis\b', name, re.I) and _CRISIS.search(f'{name} | {desc}') \
+            and not re.search(r'\bsocial conflict\b', desc, re.I):
+        return 'politics'         # a political, diplomatic or border crisis
+    return t

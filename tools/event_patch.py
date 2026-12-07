@@ -262,7 +262,10 @@ def main(check=False):
     # override sets it by hand
     first = {}        # id -> the record before that, for one an override changes too
     by_hand = {o['q'] for o in overrides}
+    typed_by_hand = {o['q'] for o in overrides if o.get('drop') or 't' in (o.get('set') or {})}
     for e in by_id.values():
+        if e['i'] in typed_by_hand:
+            continue          # its hand correction sets the type (or leaves it out), and wins
         t, why = retype(e), 'by its own name and description'
         if not t and e['i'] not in by_hand and e['i'][:2] in ('yp', 'wp'):
             t = rule_type(e.get('d') or e['l']) if e['i'].startswith('yp') else rule_type(e.get('d') or '', e['l'])
