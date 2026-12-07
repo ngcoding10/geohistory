@@ -216,6 +216,16 @@ back, and for that frame (a fifth of a second in the slow test browser) the map 
 played from, with that year's badge, battles and occupations, then the year again. The clock now never goes back
 (`js/travel.js` `_startClock()`); a test watches every year shown while playing from 1989.
 
+**Round 25: land being taken keeps its old colour until the front reaches it.** When a change began, the layer that
+keeps the slices not taken yet in their old colour over the new map was switched on in the frame the new map came
+on, and MapLibre draws nothing for a layer just switched on until it has cut its tiles again: for a frame or two
+the land showed the taker's colour, then its old colour came back before the front swept across it (the
+Kimek-Kipchak steppe, which the Mongol Empire takes in 1227, in play from 1222). The six layers of the sweep now stay
+on from the moment a change's advance is loaded until the change is over, and feature states alone say what they
+show, 'n' before the change and 'o' while it runs (`js/map.js`, the 'sw' layers and `_swApply()`). Read in every
+frame drawn, the colour at two points of that steppe now turns from the old colour to the taker's once, as the
+front passes.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of

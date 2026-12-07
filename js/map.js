@@ -345,17 +345,23 @@ export class HistoryMap extends EventTarget {
     // and the piece's other edges drawn again over the new colour ('sw-keep'). During the change, over the new
     // map: the slices not taken yet in their old colour ('sw-old') with their old outline ('sw-edge'). Either way
     // a border line runs along the front ('sw-front', state 'f'). The animation only changes feature states.
+    // The six are on from the moment a change's advance is loaded until the change is over, and the feature states
+    // choose what shows: 'n' (the part taken, before the change) for sw-new, sw-cover and sw-keep, 'o' (the part not
+    // taken yet, while it runs) for sw-old and sw-edge; with no state set nothing shows. (A layer switched on has
+    // nothing to draw until MapLibre has cut its tiles again: sw-old, switched on in the frame the new map came on,
+    // let the new colour show for a frame or two, then the old colour came back before the sweep went across it,
+    // the Kimek-Kipchak steppe taken by the Mongols in 1227.)
     // (not simplified: slices simplified one by one would no longer meet, and the new map would show through)
     m.addSource('sw', { type: 'geojson', data: EMPTY, tolerance: 0, buffer: 8 });
-    const sn = ['coalesce', ['feature-state', 'n'], 0];
+    const sn = ['coalesce', ['feature-state', 'n'], 0], so = ['coalesce', ['feature-state', 'o'], 0];
     const oldColor = ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, ['to-color', ['get', 'oc']], Z_SPLIT + 0.3, ['to-color', ['get', 'oc2']]];
     const swT = (t) => ['==', ['get', 't'], t];
     const swLine = () => ({ 'line-join': 'round', 'line-cap': 'round', visibility: 'none' });
     m.addLayer({ id: 'sw-new', type: 'fill', source: 'sw', filter: swT('s'), layout: { visibility: 'none' }, paint: { 'fill-color': fillColor, 'fill-opacity': sn, 'fill-antialias': false } });
-    m.addLayer({ id: 'sw-old', type: 'fill', source: 'sw', filter: swT('s'), layout: { visibility: 'none' }, paint: { 'fill-color': oldColor, 'fill-opacity': ['-', 1, sn], 'fill-antialias': false } });
+    m.addLayer({ id: 'sw-old', type: 'fill', source: 'sw', filter: swT('s'), layout: { visibility: 'none' }, paint: { 'fill-color': oldColor, 'fill-opacity': so, 'fill-antialias': false } });
     m.addLayer({ id: 'sw-cover', type: 'line', source: 'sw', filter: swT('ct'), layout: swLine(), paint: { 'line-color': fillColor, 'line-width': COVER_W, 'line-opacity': sn } });
     m.addLayer({ id: 'sw-keep', type: 'line', source: 'sw', filter: swT('ck'), layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': sn } });
-    m.addLayer({ id: 'sw-edge', type: 'line', source: 'sw', filter: ['in', ['get', 't'], ['literal', ['ct', 'ck']]], layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': ['-', 1, sn] } });
+    m.addLayer({ id: 'sw-edge', type: 'line', source: 'sw', filter: ['in', ['get', 't'], ['literal', ['ct', 'ck']]], layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': so } });
     m.addLayer({ id: 'sw-front', type: 'line', source: 'sw', filter: swT('f'), layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': ['coalesce', ['feature-state', 'f'], 0] } });
 
     // US states (filled 1783 to 1912) and colonial counties, below the sea. us-old and us-vis draw the fills (the
@@ -891,8 +897,10 @@ export class HistoryMap extends EventTarget {
           // on across them (each piece in turn, by its distance from the taker's side), the arrows growing with it
           if (sweepOn && this._sw?.al.key === al.key) {
             const st = this._sw, Wsw = Math.max(240, dur * 0.78), lag = Math.max(0, dur * 0.9 - Wsw);
+            st.leaving = false; st.done = null;       // (a preview easing away is taken over by the change)
             this._swMode('run');
             this._swGo(1, Wsw, { delay: (p) => (d.t.get('o' + st.sw.pieces[p].i) || 0) * lag, alpha: 1, adur: 260 });
+            this._swApply();                          // the states now, not in the next frame: this one shows the new map
           }
           const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
           const q = (v) => Math.round(v * 32) / 32;      // stepped: a feature state is set only when its step changes
@@ -987,7 +995,7 @@ export class HistoryMap extends EventTarget {
     if (!m.hasImage('hatch-' + g)) m.addImage('hatch-' + g, hatch(g, this.dark), { pixelRatio: 2 });
     const data = { fx: [f(0, { oc: g, lc: g, ce: g })], arr: [f(0, { c: g })], sw: [f(0, { t: 's', c: g, c2: g, oc: g, oc2: g }), f(1, { t: 'ct', c: g, c2: g })],
       occwarm: [f(0, { pat: 'hatch-' + g, ce: g })] };
-    // (the sweep's layers are off while no change is on: these two go on first, so that their tiles are cut with them)
+    // (the sweep's layers are off while no advance is loaded: these two go on first, so that their tiles are cut with them)
     const on = this._sw ? [] : ['sw-new', 'sw-cover'];
     for (const l of on) m.setLayoutProperty(l, 'visibility', 'visible');
     // (_load counts at once, before its first await: the count read right after the call is this load's)
@@ -1020,7 +1028,7 @@ export class HistoryMap extends EventTarget {
       const nx = this._advNext, st = this._sw;
       this._advNext = null;
       if (st && st.mode === 'run') {
-        st.P.fill(1); st.tw = [];
+        st.P.fill(1); st.tw = []; st.fin = true;
         this._swMode('off');
         this._swGo(1, 1, { alpha: 0, adur: 380 });
         st.done = () => { if (this._sw === st) this._swClear(); if (nx && !this._run) this.setAdvance(nx.al, nx.frac); };
@@ -1157,13 +1165,20 @@ export class HistoryMap extends EventTarget {
   _swLoad(al) {
     if (this._sw?.al.key === al.key) return this._sw.ready;
     const sw = this._sweepOf(al), n = sw.pieces.length;
-    this._swMode('off');
     const st = this._sw = { al, sw, mode: 'off', P: new Float64Array(n), tw: [], k: new Int16Array(n).fill(-1), alpha: 0, atw: null, nS: new Map(), fS: new Map(), aS: new Map(), target: null };
+    // (the layers go on now, before the data, so that its tiles are cut with them; the states of what the sources
+    // still hold are cleared first: with none, nothing shows)
+    this.map.removeFeatureState({ source: 'sw' });
+    this.map.removeFeatureState({ source: 'arr' });
+    this._swMode('off');
     st.ready = this._swChain = (this._swChain || Promise.resolve()).catch(() => {}).then(async () => {
       if (this._sw !== st) return;
       this.map.removeFeatureState({ source: 'sw' });
       this.map.removeFeatureState({ source: 'arr' });
+      st.nS.clear(); st.fS.clear(); st.aS.clear(); st.k.fill(-1);
       await Promise.all([this._load('sw', sw.fs), this._load('arr', sw.ar)]);
+      // (a preview set again while this loaded may have moved already: its states go in with the data)
+      if (this._sw === st && st.mode !== 'off') this._swApply();
     });
     return st.ready;
   }
@@ -1180,13 +1195,15 @@ export class HistoryMap extends EventTarget {
     });
   }
 
-  /** Which advance layers show: 'pre' (over the old map), 'run' (over the new map) or 'off'. */
+  /** The advance's mode: 'pre' (over the old map), 'run' (over the new map) or 'off'. Its layers are on while an
+   *  advance is loaded and its change is not over, whatever the mode; the feature states set by _swApply for the
+   *  mode choose what they show (see the layers). */
   _swMode(mode) {
+    if (this._sw) this._sw.mode = mode;
     const m = this.map;
     if (!m.getLayer('sw-new')) return;
-    const on = { 'sw-new': mode === 'pre', 'sw-cover': mode === 'pre', 'sw-keep': mode === 'pre', 'sw-old': mode === 'run', 'sw-edge': mode === 'run', 'sw-front': mode !== 'off' };
-    for (const [l, v] of Object.entries(on)) if ((m.getLayoutProperty(l, 'visibility') !== 'none') !== v) m.setLayoutProperty(l, 'visibility', v ? 'visible' : 'none');
-    if (this._sw) this._sw.mode = mode;
+    const v = this._sw && !this._sw.fin ? 'visible' : 'none';
+    for (const l of SW_LAYERS) if (m.getLayoutProperty(l, 'visibility') !== v) m.setLayoutProperty(l, 'visibility', v);
   }
 
   /** Move each piece's front (0: nothing taken, 1: all of it) to `to` over `dur` ms (from `delay(p)` ms on for
@@ -1235,11 +1252,23 @@ export class HistoryMap extends EventTarget {
       cache.set(id, q);
       m.setFeatureState({ source: src, id }, { [key]: q });
     };
+    // a slice and its edges: before the change 'n', the part taken (in the taker's colour over the old map); while
+    // it runs 'o', the part not taken yet (in its old colour over the new map), with 'n' at 0. Once the change is
+    // over ('off') only the arrows move.
+    const run = st.mode === 'run', on = st.mode !== 'off';
+    const band = (id, v) => {
+      const q = Math.round(v * Q) / Q, c = run ? 2 + q : q;
+      if (st.nS.get(id) === c) return;
+      st.nS.set(id, c);
+      m.setFeatureState({ source: 'sw', id }, run ? { n: 0, o: 1 - q } : { n: q });
+    };
     let arrows = 0, bites = 0;
     st.sw.pieces.forEach((pc, p) => {
       const x = st.P[p] * N_SL;
-      pc.band.forEach((ids, j) => { const v = Math.max(0, Math.min(1, x - j)); for (const id of ids) set('sw', st.nS, 'n', id, v); });
-      pc.front.forEach((id, j) => set('sw', st.fS, 'f', id, Math.max(0, Math.min(1, 1 - Math.abs(x - (j + 1))))));
+      if (on) {
+        pc.band.forEach((ids, j) => { const v = Math.max(0, Math.min(1, x - j)); for (const id of ids) band(id, v); });
+        pc.front.forEach((id, j) => set('sw', st.fS, 'f', id, Math.max(0, Math.min(1, 1 - Math.abs(x - (j + 1))))));
+      }
       const span = pc.hi - pc.lo, tip = pc.lo + st.P[p] * span + span * 0.12;
       const k = Math.round(Math.max(0, Math.min(1, (tip - pc.minTip) / ((pc.maxTip - pc.minTip) || 1))) * (K_AR - 1));
       if (st.k[p] !== k && st.k[p] >= 0) set('arr', st.aS, 'a', pc.arrows[st.k[p]], 0);
@@ -2043,6 +2072,7 @@ const ADV = new Map();       // 'old map > next map' -> the advance list of that
 const docKey = (d) => `${d.key ?? d.year}@${d.fy}#${d.features.length}#${d.sig}`;
 const ADV_MAX = 14;          // arrows (and swept pieces) per change: the largest pieces of land taken
 const N_SL = 28;             // a piece of land taken is swept across in this many slices
+const SW_LAYERS = ['sw-new', 'sw-old', 'sw-cover', 'sw-keep', 'sw-edge', 'sw-front'];
 const K_AR = 48;             // lengths of each arrow (it grows with the front, a step every frame or two)
 const easeInOutSine = (u) => (1 - Math.cos(Math.PI * Math.max(0, Math.min(1, u)))) / 2;
 const easeOutCubic = (u) => 1 - (1 - Math.max(0, Math.min(1, u))) ** 3;
