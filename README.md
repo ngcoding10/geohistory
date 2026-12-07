@@ -504,8 +504,14 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   its date, and every event dated only to its decade whose name, description or Wikipedia text gives the
   year, was read by hand against its Wikipedia text (in most cases the excerpt in `data/writeups/`):
   about 210 events. 140 were wrong and are corrected (100 dates; the rest a wrong year or wrong words in
-  the name or description, or a wrong place, the date being right). `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (412 in all), each with its source, and the app shows each
+  the name or description, or a wrong place, the date being right). Later passes read the same way the
+  events whose description gives a year one off from the date (often a year before Christ counted with a
+  year 0: "88 BCE battle" for a battle of 89 BC) and those whose name or description gives one month and
+  year that the date does not have (Pioneer 10's launch dated 1973, the Zhuhai car attack of 11 November
+  2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
+  1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
+  a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
+  holds them with the other hand corrections (452 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

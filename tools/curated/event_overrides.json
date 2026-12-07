@@ -4170,6 +4170,373 @@
    "note": "Wikidata had 31 January 1559; the Miyoshi Three attacked the shogun Ashikaga Yoshiaki at Honkoku-ji on 31 January – 1 February 1569 (Eiroku 12, first month, days 5–6), as Japanese Wikipedia dates it and the description had it. Yoshiaki became shogun only in 1568.",
    "source": "https://ja.wikipedia.org/wiki/%E6%9C%AC%E5%9C%80%E5%AF%BA%E3%81%AE%E5%A4%89",
    "verified": true
+  },
+  {
+   "q": "Q59103",
+   "set": {
+    "y": 1972
+   },
+   "note": "Wikidata had 3 March 1973; Pioneer 10 was launched in 1972 (Wikipedia), in March 1972 as the description says.",
+   "source": "https://en.wikipedia.org/wiki/Pioneer_10",
+   "verified": true
+  },
+  {
+   "q": "Q1659789",
+   "set": {
+    "y": 1768
+   },
+   "note": "Wikidata had June 1769; Wikipedia says the rebellion broke out in June 1768, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Koliivshchyna",
+   "verified": true
+  },
+  {
+   "q": "Q131152711",
+   "set": {
+    "m": 11,
+    "dd": 11
+   },
+   "note": "Wikidata had 27 December 2024; Wikipedia dates the attack to 11 November 2024, as the description had it (the driver was sentenced in December).",
+   "source": "https://en.wikipedia.org/wiki/2024_Zhuhai_car_attack",
+   "verified": true
+  },
+  {
+   "q": "Q5037002",
+   "set": {
+    "m": 10,
+    "dd": 1
+   },
+   "note": "Wikidata had 26 September 1918; Wikipedia dates the capture of Damascus to 1 October 1918, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Damascus_(1918)",
+   "verified": true
+  },
+  {
+   "q": "Q23609046",
+   "set": {
+    "d": "accession of Bulgaria and Romania to the European Union on 1 January 2007"
+   },
+   "note": "Wikidata's description said 1 July 2007; Bulgaria and Romania joined the European Union on 1 January 2007, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2007_enlargement_of_the_European_Union",
+   "verified": true
+  },
+  {
+   "q": "Q1827444",
+   "set": {
+    "m": 7,
+    "dd": 1
+   },
+   "note": "Wikidata had 30 June 2011; Wikipedia says the wedding took place on 1 and 2 July 2011 (the civil ceremony on the 1st), as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Wedding_of_Albert_II_of_Monaco_and_Charlene_Wittstock",
+   "verified": true
+  },
+  {
+   "q": "Q4046233",
+   "set": {
+    "d": "British Arctic convoy of March–April 1942"
+   },
+   "note": "Wikidata's description said March 1943; Wikipedia dates the convoy 20 March – 2 April 1942, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Convoy_PQ_13",
+   "verified": true
+  },
+  {
+   "q": "Q3510577",
+   "set": {
+    "d": "earthquake in Washington, USA, on 28 February 2001"
+   },
+   "note": "Wikidata's description said March 2001; Wikipedia dates the earthquake to 28 February 2001, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2001_Nisqually_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q84082377",
+   "set": {
+    "d": "general election in Fiji on 14 December 2022"
+   },
+   "note": "Wikidata's description said November 2022; Wikipedia says the election was held on 14 December 2022, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2022_Fijian_general_election",
+   "verified": true
+  },
+  {
+   "q": "Q4886961",
+   "set": {
+    "m": 9,
+    "dd": 21
+   },
+   "note": "Wikidata had 30 October 1920, when the Faroe Islands voted; Wikipedia says the election was held on 21 September 1920 everywhere else, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/September_1920_Danish_Folketing_election",
+   "verified": true
+  },
+  {
+   "q": "Q959365",
+   "set": {
+    "m": 11
+   },
+   "note": "Wikidata had 9 September 1932; Wikipedia dates the shooting to 9 November 1932, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/November_1932_Geneva_shooting",
+   "verified": true
+  },
+  {
+   "q": "Q54919183",
+   "set": {
+    "m": 3,
+    "dd": 8
+   },
+   "note": "Wikidata had 20 February 2008; Wikipedia says the election was held on 8 March 2008, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/2008_Penang_state_election",
+   "verified": true
+  },
+  {
+   "q": "Q20716211",
+   "set": {
+    "m": 5,
+    "dd": 9
+   },
+   "note": "Wikidata had 21 August 2018; Wikipedia says the election was held on 9 May 2018, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/2018_Selangor_state_election",
+   "verified": true
+  },
+  {
+   "q": "Q66310380",
+   "set": {
+    "d": "earthquake in the Sunda Strait, Indonesia, on 2 August 2019"
+   },
+   "note": "Wikidata's description said 7 July 2019; Wikipedia dates the earthquake to 2 August 2019, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2019_Sunda_Strait_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q17022401",
+   "set": {
+    "m": 3
+   },
+   "note": "Wikidata had 27 April 1971; Wikipedia dates the massacre to 27 March 1971, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Sutrapur_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q4873066",
+   "set": {
+    "m": 5
+   },
+   "note": "Wikidata had November 1862; Wikipedia says the engagement was fought in May 1862, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_off_Mukah",
+   "verified": true
+  },
+  {
+   "q": "Q7011880",
+   "set": {
+    "d": "state election in New South Wales, Australia, on 25 May 1991"
+   },
+   "note": "Wikidata's description said March 1991; Wikipedia says the election was held on 25 May 1991, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/1991_New_South_Wales_state_election",
+   "verified": true
+  },
+  {
+   "q": "Q24908783",
+   "set": {
+    "m": 6,
+    "dd": 7
+   },
+   "note": "Wikidata had 8 November 2016, the day of the general election; the June elections, the primaries, were held on 7 June 2016 (Wikipedia, on that year's California elections).",
+   "source": "https://en.wikipedia.org/wiki/2016_California_elections",
+   "verified": true
+  },
+  {
+   "q": "Q30638408",
+   "set": {
+    "d": "election to Monmouthshire County Council on 4 May 2017"
+   },
+   "note": "Wikidata's description said May 2012 (the election before); Wikipedia dates this one to 4 May 2017, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2017_Monmouthshire_County_Council_election",
+   "verified": true
+  },
+  {
+   "q": "Q444003",
+   "set": {
+    "d": "July 1932 political clash in Altona, Germany"
+   },
+   "note": "Wikidata's description said April 1932; Wikipedia dates the clashes to 17 July 1932, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Altona_Bloody_Sunday",
+   "verified": true
+  },
+  {
+   "q": "Q25063988",
+   "set": {
+    "d": "presidential election in Serbia on 2 April 2017"
+   },
+   "note": "Wikidata's description said May 2017; Wikipedia says the election was held on 2 April 2017, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2017_Serbian_presidential_election",
+   "verified": true
+  },
+  {
+   "q": "Q133309815",
+   "set": {
+    "d": "Israeli attack on the Gaza Strip of 18 March 2025 that ended the January 2025 ceasefire"
+   },
+   "note": "Wikidata's description said January 2025; Wikipedia dates the attack to 18 March 2025, as the record has it; it ended the ceasefire of January 2025.",
+   "source": "https://en.wikipedia.org/wiki/March_2025_Israeli_attacks_on_the_Gaza_Strip",
+   "verified": true
+  },
+  {
+   "q": "Q56044878",
+   "set": {
+    "d": "floods in Kerala, India, in August 2018"
+   },
+   "note": "Wikidata's description said August 2019; Wikipedia dates the floods to August 2018, as the record and the name have it.",
+   "source": "https://en.wikipedia.org/wiki/2018_Kerala_floods",
+   "verified": true
+  },
+  {
+   "q": "Q3577534",
+   "set": {
+    "l": "August 2008 lunar eclipse"
+   },
+   "note": "Wikidata's English name said September 2008; the item's Wikipedia article is the partial lunar eclipse of 16 August 2008, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/August_2008_lunar_eclipse",
+   "verified": true
+  },
+  {
+   "q": "Q252698",
+   "set": {
+    "dd": 18
+   },
+   "note": "Wikidata had 28 February 1268; Wikipedia dates the battle to 18 February 1268, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Wesenberg_(1268)",
+   "verified": true
+  },
+  {
+   "q": "Q30149289",
+   "set": {
+    "d": "crash of a Myanmar Air Force aircraft on 7 June 2017"
+   },
+   "note": "Wikidata's description said 6 June 2017; Wikipedia dates the crash to 7 June 2017, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2017_Myanmar_Air_Force_Shaanxi_Y-8_crash",
+   "verified": true
+  },
+  {
+   "q": "Q578858",
+   "set": {
+    "dd": 17
+   },
+   "note": "Wikidata had 4 April 1912, the date in Russia's Julian calendar of the time; Wikipedia dates the shooting to 17 April 1912 (New Style; Old Style 4 April), as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Lena_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q122998566",
+   "set": {
+    "dd": 9
+   },
+   "note": "Wikidata had 12 October 2023, the day of the second strike; Wikipedia dates the first airstrike on the camp to 9 October 2023, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Al-Shati_refugee_camp_airstrikes",
+   "verified": true
+  },
+  {
+   "q": "Q2040773",
+   "set": {
+    "dd": 6
+   },
+   "note": "Wikidata had 9 November 1772; Wikipedia says the battle took place on 6, 7 and 8 November 1772, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Patras_(1772)",
+   "verified": true
+  },
+  {
+   "q": "Q3606777",
+   "set": {
+    "dd": 22
+   },
+   "note": "Wikidata had 10 July 1713, the first day in the Julian calendar; Wikipedia dates the battle 21–22 July 1713 (New Style), as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Hogland_(1713)",
+   "verified": true
+  },
+  {
+   "q": "Q2377625",
+   "set": {
+    "dd": 19
+   },
+   "note": "Wikidata had 8 July 1717, the Julian date; Wikipedia dates the battle to 19 July 1717 (New Style), as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Strömstad",
+   "verified": true
+  },
+  {
+   "q": "Q4871684",
+   "set": {
+    "d": "battle outside Marrakesh, Morocco, on 19 August 1908"
+   },
+   "note": "Wikidata's description said 23 August 1908; Wikipedia dates the battle to 19 August 1908, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Marrakesh",
+   "verified": true
+  },
+  {
+   "q": "Q7263080",
+   "set": {
+    "dd": 24
+   },
+   "note": "Wikidata had 25 February 1781; Wikipedia dates the engagement to 24 February 1781, as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/Pyle's_Massacre",
+   "verified": true
+  },
+  {
+   "q": "Q2196069",
+   "set": {
+    "d": "battle of the American Civil War on 26 August 1861"
+   },
+   "note": "Wikidata's description said 21 August 1861; Wikipedia dates the battle to 26 August 1861, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kessler's_Cross_Lanes",
+   "verified": true
+  },
+  {
+   "q": "Q6064353",
+   "set": {
+    "d": "Democratic presidential caucuses held in Iowa on 19 January 2004"
+   },
+   "note": "Wikidata's description said 11 January 2004; Wikipedia says the caucuses were held on 19 January, as the record has it.",
+   "source": "https://en.wikipedia.org/wiki/2004_Iowa_Democratic_presidential_caucuses",
+   "verified": true
+  },
+  {
+   "q": "Q4677382",
+   "set": {
+    "dd": 7
+   },
+   "note": "Wikidata had 5 May 1794; Wikipedia's article is the action of 7 May 1794, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_7_May_1794",
+   "verified": true
+  },
+  {
+   "q": "Q20036668",
+   "set": {
+    "dd": 30
+   },
+   "note": "Wikidata had 29 June 1798; Wikipedia's article is the action of 30 June 1798, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_30_June_1798",
+   "verified": true
+  },
+  {
+   "q": "Q4677225",
+   "set": {
+    "dd": 10
+   },
+   "note": "Wikidata had 8 February 1809; Wikipedia's article is the action of 10 February 1809, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_10_February_1809",
+   "verified": true
+  },
+  {
+   "q": "Q19871518",
+   "set": {
+    "dd": 15
+   },
+   "note": "Wikidata had 12 November 1810; Wikipedia's article is the action of 15 November 1810, as the name has it.",
+   "source": "https://en.wikipedia.org/wiki/Action_of_15_November_1810",
+   "verified": true
+  },
+  {
+   "q": "Q16000614",
+   "set": {
+    "dd": 23
+   },
+   "note": "Wikidata had 11 January 1838, the Julian date; Wikipedia dates the earthquake to 23 January 1838 (Old Style 11 January), as the description had it.",
+   "source": "https://en.wikipedia.org/wiki/1838_Vrancea_earthquake",
+   "verified": true
   }
  ]
 }
