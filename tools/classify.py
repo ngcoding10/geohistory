@@ -190,6 +190,15 @@ _LABOUR = _R(r'\b(?:general strike|hunger strike|strikers?|labou?r|workers?|unio
              r'lockout)\b')
 
 
+# a coup or a plot classed as a war, an attempted coup classed as a battle (not one named a war, battle or operation,
+# nor one described as an armed conflict)
+_COUP = _R(r'\bcoups?\b(?! de main)|\bputsch\b|\bconspirac(?:y|ies)\b|\bplots?\b')
+_COUP_TRY = _R(r'\bcoup(?: d\W?[ée]tat)? attempt|\battempted (?:military )?coup|\bputsch\b')
+_NOT_COUP = _R(r'\bconflicts?\b|\bcivil war\b|\bwar between\b|\binsurgency\b')
+_WAR_NAME = _R(r'\bwars?\b')
+_FIGHT_NAME = _R(r'(?:battle|siege|operation|raid)\b')
+
+
 def military_strike(name, desc=''):
     """A "strike" in an event's name that is an attack from the air or by missiles, not workers' strike."""
     s = f'{name} | {desc}'
@@ -216,6 +225,9 @@ def retype(e):
     if t in ('war', 'battle', 'revolt') and _ATTACK_STRICT.search(s) and not _FIGHT.search(s) \
             and not _NOT_ATTACK.search(s):
         return 'violence'         # nor is a pogrom or a murder a war
+    if t == 'war' and _COUP.search(s) and not _WAR_NAME.search(name) and not _NOT_COUP.search(desc) \
+            or t == 'battle' and _COUP_TRY.search(s) and not _FIGHT_NAME.match(name) and not _NOT_COUP.search(desc):
+        return 'revolt'           # a coup, a coup attempt or a plot is not a war (as the coups classed so)
     if t == 'revolt' and _ARTS.search(s) and not _NOT_ARTS.search(s):
         return 'culture'          # a movement in the arts or in thought, not a protest
     if t in ('politics', 'battle', 'war', 'revolt', 'other') and not e.get('wx') and _WORK.search(desc) \

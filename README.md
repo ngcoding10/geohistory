@@ -567,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,072 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,154 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -714,6 +714,30 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   whose three operations (the Sinyavino and Mga offensives, Operation Nordlicht) are now filed under the
   siege. 14 descriptions that say only what kind of wiki page an item is ("Wikinews article", "Wikimedia
   list article", "jawiki") are left out.
+- Plans, hoaxes and legends. A coup, a coup attempt, a conspiracy or a plot that Wikidata classes as a war,
+  or an attempted coup classed as a battle, goes to revolts and protests, where some 400 coups already
+  were (`classify.retype`), unless it is named a war or described as an armed conflict: 81 are re-filed
+  (the Kapp and Beer Hall Putsches, the February 26 Incident, the Soviet coup attempt of 1991 and the
+  Turkish one of 2016, the Catilinarian and Oster conspiracies, the Ladder Plot). 73 more are set by hand
+  against the lead of their Wikipedia article or their description. Plans that were never carried out go
+  from battles and sieges to other events, as Operation Felix already had (the French invasions of Britain
+  planned in 1744 and 1759, Plan Rubber, Operations Tracer, Unthinkable and Nordlicht, and Operation
+  Downfall, which moves from 1946 to 1945, the year it was cancelled). UFO stories and hoaxes go to other
+  events (the Betty and Barney Hill and Travis Walton abductions from disasters; the Varginha UFO, the Mars
+  hoax email, the Momo challenge and the sawing-off of Manhattan, now c. 1824, from politics and law). The
+  Trojan War goes from battles to wars, its dates approximate; the Nativity, the crucifixion, miracle
+  stories (Calanda, Lourdes, the cruse of oil) and the Great Disappointment to religion; the Bargain of
+  Judas, dated c. 100 from its century, to c. 30, and the riot and the book burning at Ephesus to c. 55;
+  proposals, missions and bills to politics and law (the Spanish match, the Albany Plan, the Hoare–Laval
+  Pact, Roosevelt's court-packing bill, the Indiana pi bill, the Cripps Mission). The Royal African
+  Company goes to the economy and to London; the Auld Alliance (John Balliol's refusal of Edward I's
+  demands in 1294) to politics and law and from Oslo to Scotland; the Frunze Military Academy incident, an
+  alleged plot against Kim Il Sung, from c. 1980–1994 to 1992. 9 records are left out: the reign of Pope
+  Joan, a story most modern scholars regard as fictional; the Bombay cyclone of 1882, which its own
+  sentence calls a hoax; Gustav III's coffee experiment, of questioned authenticity and dated only by its
+  century; a theory of where the Battle of Catraeth was fought; a parable, a Gospel miracle dated only by
+  its century and an apocryphal subject of art; conspiracy theories about a pope's death; and a planned
+  invasion of Silla dated 600, 164 years before the rebellion that its planner led.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

@@ -18676,9 +18676,10 @@
    "q": "Q19766211",
    "set": {
     "po": "Siege of Leningrad",
-    "pq": "Q151860"
+    "pq": "Q151860",
+    "t": "other"
    },
-   "note": "Filed under \"Battle for Leningrad\", an item that Wikidata marks as a duplicated page (left out); the lead of its Wikipedia article (as stored with the event) makes it a final assault on the besieged city \"to bring an end to the siege\", so it goes under the Siege of Leningrad.",
+   "note": "Filed under \"Battle for Leningrad\", an item that Wikidata marks as a duplicated page (left out); the lead of its Wikipedia article (as stored with the event) makes it a final assault on the besieged city \"to bring an end to the siege\", so it goes under the Siege of Leningrad. A proposed operation (its Wikidata description: 'proposed artillery bombardment of Leningrad in 1942'), so under other events, not battles and sieges.",
    "source": "https://en.wikipedia.org/wiki/Operation_Nordlicht_(1942)",
    "verified": true
   },
@@ -19044,6 +19045,746 @@
    },
    "note": "Filed under general events; its description (\"prohibition of designated Japanese from public service\") makes it a measure of the occupation government, so under politics and law.",
    "source": "https://www.wikidata.org/wiki/Q7261217",
+   "verified": true
+  },
+  {
+   "q": "Q7201333",
+   "set": {
+    "t": "other"
+   },
+   "note": "An invasion of Britain that France prepared in 1744: the force put to sea and was partly wrecked and driven back into harbour by storms (the lead of its Wikipedia article, as stored with the event). No battle was fought, so it is not under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Planned_French_invasion_of_Britain_(1744)",
+   "verified": true
+  },
+  {
+   "q": "Q7201334",
+   "set": {
+    "t": "other"
+   },
+   "note": "A French invasion of Britain planned in 1759 that was never launched (the lead of its Wikipedia article, as stored with the event), so not under battles and sieges.",
+   "source": "https://en.wikipedia.org/wiki/Planned_French_invasion_of_Britain_(1759)",
+   "verified": true
+  },
+  {
+   "q": "Q3062404",
+   "set": {
+    "t": "other"
+   },
+   "note": "A British plan to take Louisbourg in 1757 that was cancelled (its Wikidata description: 'cancelled British plan'), so not under battles and sieges.",
+   "source": "https://www.wikidata.org/wiki/Q3062404",
+   "verified": true
+  },
+  {
+   "q": "Q7097653",
+   "set": {
+    "t": "other"
+   },
+   "note": "A secret stay-behind plan for Gibraltar, prompted by the German scheme to take it, Operation Felix (the lead of its Wikipedia article, as stored with the event), and 'planned' (its Wikidata description): not a battle or siege.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Tracer",
+   "verified": true
+  },
+  {
+   "q": "Q7200903",
+   "set": {
+    "t": "other",
+    "y": 1941,
+    "m": 12,
+    "dd": 21
+   },
+   "note": "A plan for a US invasion of north-eastern Brazil, part of a joint plan dated 21 December 1941, that 'would have been' an invasion (the lead of its Wikipedia article, as stored with the event): it did not take place, so it is not under battles and sieges, and it goes to the date of the plan (it had 1942).",
+   "source": "https://en.wikipedia.org/wiki/Plan_Rubber",
+   "verified": true
+  },
+  {
+   "q": "Q1052720",
+   "set": {
+    "t": "other"
+   },
+   "note": "Churchill's request for plans of war against the Soviet Union, plans that were never carried out (the lead of its Wikipedia article, as stored with the event): not a battle.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Unthinkable",
+   "verified": true
+  },
+  {
+   "q": "Q300879",
+   "set": {
+    "t": "other",
+    "y": 1945
+   },
+   "note": "The Allied plan to invade Japan, cancelled when Japan surrendered in 1945 (the lead of its Wikipedia article, as stored with the event): not a battle, and in 1945, not 1946, when its second part was to have begun.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Downfall",
+   "verified": true
+  },
+  {
+   "q": "Q10307032",
+   "drop": true,
+   "note": "Left out: a planned invasion that did not take place, with no description and no English article, dated 600; the man who planned it, Fujiwara no Nakamaro, led a rebellion in 764 (the Fujiwara no Nakamaro Rebellion is in the data), so 600 cannot be the date of his plan.",
+   "source": "https://www.wikidata.org/wiki/Q10307032",
+   "verified": true
+  },
+  {
+   "q": "Q878528",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "A failed communist uprising (the lead of its Wikipedia article, as stored with the event), under revolts, not wars.",
+   "source": "https://en.wikipedia.org/wiki/March_Action",
+   "verified": true
+  },
+  {
+   "q": "Q10855109",
+   "set": {
+    "t": "politics",
+    "ya": 1
+   },
+   "note": "An unsuccessful attempt to undermine Kim Il Sung's power from within the party, around 1967 (the lead of its Wikipedia article, as stored with the event): politics and law, not a war, and the date is approximate.",
+   "source": "https://en.wikipedia.org/wiki/Kapsan_faction_incident",
+   "verified": true
+  },
+  {
+   "q": "Q2296891",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A socialist revolution that was called for and expected in the Netherlands from 9 to 16 November 1918 (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Red_Week_(Netherlands)",
+   "verified": true
+  },
+  {
+   "q": "Q891808",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Navy and air force planes bombed and strafed the Plaza de Mayo while a large crowd demonstrated there for Perón (the lead of its Wikipedia article, as stored with the event): under massacres and attacks, not battles.",
+   "source": "https://en.wikipedia.org/wiki/Bombing_of_Plaza_de_Mayo",
+   "verified": true
+  },
+  {
+   "q": "Q111653302",
+   "set": {
+    "t": "politics",
+    "m": 3,
+    "dd": 27
+   },
+   "note": "A government crackdown on gangs under a state of emergency, with mass arrests, from 27 March 2022 (the lead of its Wikipedia article, as stored with the event): politics and law, not a battle.",
+   "source": "https://en.wikipedia.org/wiki/Salvadoran_gang_crackdown",
+   "verified": true
+  },
+  {
+   "q": "Q4872153",
+   "drop": true,
+   "note": "Left out: E. W. B. Nicholson's theory that the Battle of Catraeth was fought at Raith (the lead of its Wikipedia article, as stored with the event), not a battle of its own; the Battle of Catraeth is in the data (around 600).",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Raith",
+   "verified": true
+  },
+  {
+   "q": "Q42937",
+   "set": {
+    "t": "war",
+    "ya": 1
+   },
+   "note": "A legendary war of Greek mythology, set around the thirteenth or early twelfth century BC (the lead of its Wikipedia article, as stored with the event): a war, not a battle, and its dates are approximate.",
+   "source": "https://en.wikipedia.org/wiki/Trojan_War",
+   "verified": true
+  },
+  {
+   "q": "Q11590444",
+   "set": {
+    "t": "war"
+   },
+   "note": "A series of legends of Emperor Jimmu's conquest (the lead of its Wikipedia article, as stored with the event), a 'mythical war' (its Wikidata description): under wars, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Jimmu's_Eastern_Expedition",
+   "verified": true
+  },
+  {
+   "q": "Q1956967",
+   "set": {
+    "t": "other"
+   },
+   "note": "A myth made of the fighting at Langemarck in November 1914 (its Wikidata description: '1914 myth'), not a battle of its own.",
+   "source": "https://www.wikidata.org/wiki/Q1956967",
+   "verified": true
+  },
+  {
+   "q": "Q1247524",
+   "set": {
+    "t": "other"
+   },
+   "note": "The legend of Rome's founding by Romulus, a 'mythical tale' (its Wikidata description), not an act of government; the founding itself is under cities founded (Rome founded, 753 BC).",
+   "source": "https://www.wikidata.org/wiki/Q1247524",
+   "verified": true
+  },
+  {
+   "q": "Q850529",
+   "set": {
+    "t": "other"
+   },
+   "note": "A couple's claim that they were abducted by extraterrestrials (the lead of its Wikipedia article, as stored with the event): under other events, with the other UFO stories, not disasters.",
+   "source": "https://en.wikipedia.org/wiki/Barney_and_Betty_Hill_incident",
+   "verified": true
+  },
+  {
+   "q": "Q96631084",
+   "set": {
+    "t": "other"
+   },
+   "note": "An alleged alien abduction (the lead of its Wikipedia article, as stored with the event): under other events, with the other UFO stories, not disasters.",
+   "source": "https://en.wikipedia.org/wiki/Travis_Walton_incident",
+   "verified": true
+  },
+  {
+   "q": "Q3313678",
+   "set": {
+    "t": "other"
+   },
+   "note": "Reports of strange humanoids and a UFO, and claims that the authorities captured extraterrestrial beings (the lead of its Wikipedia article, as stored with the event): under other events, with the other UFO stories, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Varginha_UFO_incident",
+   "verified": true
+  },
+  {
+   "q": "Q2599447",
+   "set": {
+    "t": "other"
+   },
+   "note": "An email hoax (the lead of its Wikipedia article, as stored with the event): under other events, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Mars_hoax_email",
+   "verified": true
+  },
+  {
+   "q": "Q56239871",
+   "set": {
+    "t": "other"
+   },
+   "note": "An internet hoax and urban legend (the lead of its Wikipedia article, as stored with the event): under other events, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Momo_Challenge_hoax",
+   "verified": true
+  },
+  {
+   "q": "Q111181356",
+   "set": {
+    "t": "other"
+   },
+   "note": "An urban legend (the lead of its Wikipedia article, as stored with the event): under other events, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Vanishing_Hotel_Room",
+   "verified": true
+  },
+  {
+   "q": "Q40114",
+   "set": {
+    "t": "other"
+   },
+   "note": "An urban legend of a curse on a baseball team (the lead of its Wikipedia article, as stored with the event): under other events, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Curse_of_the_Colonel",
+   "verified": true
+  },
+  {
+   "q": "Q7428644",
+   "set": {
+    "t": "other",
+    "y": 1824
+   },
+   "note": "An urban legend of a practical joke said to have been played in 1824 (the lead of its Wikipedia article, as stored with the event): under other events, not politics and law, and c. 1824, not c. 1800 from its century.",
+   "source": "https://en.wikipedia.org/wiki/Sawing-off_of_Manhattan_Island",
+   "verified": true
+  },
+  {
+   "q": "yp1882-0e0f1d76",
+   "drop": true,
+   "note": "Left out: its own sentence says the cyclone was 'proved a hoax'.",
+   "source": "https://en.wikipedia.org/wiki/1882",
+   "verified": true
+  },
+  {
+   "q": "Q1281398",
+   "drop": true,
+   "note": "Left out: a purported study whose authenticity has been questioned, 'supposedly conducted in the second half of the 18th century' (the lead of its Wikipedia article, as stored with the event), dated c. 1700 from its century.",
+   "source": "https://en.wikipedia.org/wiki/Gustav_III_of_Sweden's_coffee_experiment",
+   "verified": true
+  },
+  {
+   "q": "rQ243811-855",
+   "drop": true,
+   "note": "Left out: a woman who 'purportedly reigned' as pope, a story that most modern scholars regard as fictional (the lead of its Wikipedia article, as stored with the event).",
+   "source": "https://en.wikipedia.org/wiki/Pope_Joan",
+   "verified": true
+  },
+  {
+   "q": "Q384903",
+   "drop": true,
+   "note": "Left out: conspiracy theories that followed the Pope's death (the lead of its Wikipedia article, as stored with the event), not an event; his death on 28 September 1978 is in the data.",
+   "source": "https://en.wikipedia.org/wiki/Pope_John_Paul_I_conspiracy_theories",
+   "verified": true
+  },
+  {
+   "q": "Q1518676",
+   "drop": true,
+   "note": "Left out: a miracle story of the Gospel of John (the lead of its Wikipedia article, as stored with the event), dated only by its century (c. 100).",
+   "source": "https://en.wikipedia.org/wiki/Healing_the_man_blind_from_birth",
+   "verified": true
+  },
+  {
+   "q": "Q1125125",
+   "drop": true,
+   "note": "Left out: a parable, a story told by Jesus (the lead of its Wikipedia article, as stored with the event), not an event.",
+   "source": "https://en.wikipedia.org/wiki/Parable_of_the_Ten_Virgins",
+   "verified": true
+  },
+  {
+   "q": "Q65214503",
+   "drop": true,
+   "note": "Left out: a narrative of the apocryphal accounts and a subject in art, not in the New Testament (the lead of its Wikipedia article, as stored with the event), with no date of its own.",
+   "source": "https://en.wikipedia.org/wiki/Joachim_and_Anne_Meeting_at_the_Golden_Gate",
+   "verified": true
+  },
+  {
+   "q": "Q4860530",
+   "set": {
+    "y": 30
+   },
+   "note": "A Gospel episode, Judas's bargain to betray Jesus (the lead of its Wikipedia article, as stored with the event), dated c. 100 from its century; it goes to c. 30, the date of the crucifixion here.",
+   "source": "https://en.wikipedia.org/wiki/Bargain_of_Judas",
+   "verified": true
+  },
+  {
+   "q": "Q139855603",
+   "set": {
+    "y": 55
+   },
+   "note": "The lead of its Wikipedia article (as stored with the event) puts the riot in the mid-50s AD; it had c. 50.",
+   "source": "https://en.wikipedia.org/wiki/Riot_in_Ephesus",
+   "verified": true
+  },
+  {
+   "q": "Q30682782",
+   "set": {
+    "y": 55
+   },
+   "note": "An event of chapter 19 of the Acts of the Apostles (the lead of its Wikipedia article, as stored with the event), the chapter of the riot in Ephesus, which took place in the mid-50s AD (the lead of that article): c. 55, not c. 100 from its century.",
+   "source": "https://en.wikipedia.org/wiki/Book_burning_at_Ephesus",
+   "verified": true
+  },
+  {
+   "q": "Q51628",
+   "set": {
+    "t": "religion"
+   },
+   "note": "The birth of Jesus (its Wikidata description: 'birth of Jesus'), under religion, not other events.",
+   "source": "https://www.wikidata.org/wiki/Q51628",
+   "verified": true
+  },
+  {
+   "q": "Q51636",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Jesus' crucifixion as the four Gospels describe it (its Wikidata description), under religion, not other events.",
+   "source": "https://www.wikidata.org/wiki/Q51636",
+   "verified": true
+  },
+  {
+   "q": "Q13510036",
+   "set": {
+    "t": "religion"
+   },
+   "note": "An event of the life of Jesus in the Gospel of Luke (the lead of its Wikipedia article, as stored with the event): religion, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Circumcision_of_Jesus",
+   "verified": true
+  },
+  {
+   "q": "Q3315815",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A story of the Talmud, one of the reasons for Hanukkah (its Wikidata description): religion, not politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q3315815",
+   "verified": true
+  },
+  {
+   "q": "Q1652197",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A miracle story of the pilgrims of the Way of Saint James (its name and its participants on Wikidata; the record has no description): religion, not politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q1652197",
+   "verified": true
+  },
+  {
+   "q": "Q2533647",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A farmer's leg 'miraculously restored', as 17th-century documents say (the lead of its Wikipedia article, as stored with the event): religion.",
+   "source": "https://en.wikipedia.org/wiki/Miracle_of_Calanda",
+   "verified": true
+  },
+  {
+   "q": "Q21532387",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A title of the Virgin Mary that commemorates the apparitions reported at Lourdes from 11 February 1858 (the lead of its Wikipedia article, as stored with the event): religion.",
+   "source": "https://en.wikipedia.org/wiki/Our_Lady_of_Lourdes",
+   "verified": true
+  },
+  {
+   "q": "Q1214667",
+   "set": {
+    "t": "religion"
+   },
+   "note": "The day William Miller's followers expected Christ's return (its Wikidata description): religion.",
+   "source": "https://www.wikidata.org/wiki/Q1214667",
+   "verified": true
+  },
+  {
+   "q": "yp1182-47035d89",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A Marian miracle and the sanctuary it inspired (its sentence in the year article, as stored with the event): religion.",
+   "source": "https://en.wikipedia.org/wiki/1182",
+   "verified": true
+  },
+  {
+   "q": "yp1439-a3a59c1f",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A miracle, as Russian hagiographers tell it (its sentence in the year article, as stored with the event): religion.",
+   "source": "https://en.wikipedia.org/wiki/1439",
+   "verified": true
+  },
+  {
+   "q": "yp1522-522b5266",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Lautrec spares Treviglio, apparently after witnessing a miracle (its sentence in the year article, as stored with the event): no fighting, so under religion, not battles.",
+   "source": "https://en.wikipedia.org/wiki/1522",
+   "verified": true
+  },
+  {
+   "q": "yp1889-eaf8dcfd",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A vision that started the Ghost Dance movement (its sentence in the year article, as stored with the event): religion.",
+   "source": "https://en.wikipedia.org/wiki/1889",
+   "verified": true
+  },
+  {
+   "q": "Q7573241",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A proposed marriage between Prince Charles and the Infanta Maria Anna (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Spanish_match",
+   "verified": true
+  },
+  {
+   "q": "Q4709364",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Franklin's plan of union for the colonies, which Pennsylvania took up first (its sentence in the year article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1754",
+   "verified": true
+  },
+  {
+   "q": "Q2841552",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A constitution passed by the Cortes but never put in force (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Spanish_Draft_Constitution_of_1856",
+   "verified": true
+  },
+  {
+   "q": "Q18479704",
+   "set": {
+    "t": "politics"
+   },
+   "note": "An anti-corruption investigation (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Operation_Car_Wash",
+   "verified": true
+  },
+  {
+   "q": "Q1364972",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A geopolitical plan of Józef Piłsudski's (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Intermarium",
+   "verified": true
+  },
+  {
+   "q": "Q30904761",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A proposed state (its Wikidata description: 'proposed state in South America'): politics and law.",
+   "source": "https://www.wikidata.org/wiki/Q30904761",
+   "verified": true
+  },
+  {
+   "q": "Q709660",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A secret pact between the French and British foreign ministers to end the Second Italo-Ethiopian War by partitioning Abyssinia (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Hoare–Laval_Pact",
+   "verified": true
+  },
+  {
+   "q": "Q6302931",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A failed legislative initiative of President Roosevelt's (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Judicial_Procedures_Reform_Bill_of_1937",
+   "verified": true
+  },
+  {
+   "q": "Q715282",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A proposed law, introduced on 12 May 2011 (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/PROTECT_IP_Act",
+   "verified": true
+  },
+  {
+   "q": "Q55594243",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A plan to resolve the Israeli–Palestinian conflict, unveiled by President Trump on 28 January 2020 (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/2020_Israel–Palestine_peace_plan",
+   "verified": true
+  },
+  {
+   "q": "Q86750805",
+   "set": {
+    "t": "politics"
+   },
+   "note": "American proposals to obtain Greenland from Denmark (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Proposed_United_States_acquisition_of_Greenland",
+   "verified": true
+  },
+  {
+   "q": "Q13053942",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A reform programme proposed by the European Powers and never put in force (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1895_Armenian_reforms",
+   "verified": true
+  },
+  {
+   "q": "Q532335",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A bill of the Indiana General Assembly that never became law (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Indiana_pi_bill",
+   "verified": true
+  },
+  {
+   "q": "Q262096",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Emperor Charles I's failed attempt at a negotiated peace (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Sixtus_Affair",
+   "verified": true
+  },
+  {
+   "q": "Q2512311",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A British government mission to secure India's support in the Second World War (the lead of its Wikipedia article, as stored with the event): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Cripps_Mission",
+   "verified": true
+  },
+  {
+   "q": "Q695296",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Russia's change of sides in 1762, which saved Prussia (the lead of its Wikipedia article, as stored with the event, which gives the name to that as well as to 1759): politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Miracle_of_the_House_of_Brandenburg",
+   "verified": true
+  },
+  {
+   "q": "Q1319101",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A papal bull approving a plan to conquer Ireland (its sentence in the year article, as stored with the event): politics and law, not a battle.",
+   "source": "https://en.wikipedia.org/wiki/1155",
+   "verified": true
+  },
+  {
+   "q": "Q771662",
+   "set": {
+    "t": "politics",
+    "lo": -3.188,
+    "la": 55.953,
+    "mc": "GB"
+   },
+   "note": "John Balliol's refusal of Edward I's demands, which led to the alliance with France (its sentence in the year article, as stored with the event): politics and law, not a battle, and placed in Scotland (at Edinburgh), not at Oslo, where the mention of Norway had put it.",
+   "source": "https://en.wikipedia.org/wiki/1294",
+   "verified": true
+  },
+  {
+   "q": "yp2020-5570a15c",
+   "set": {
+    "t": "politics",
+    "lo": 7.589,
+    "la": 50.357,
+    "mc": "DE"
+   },
+   "note": "A trial in Koblenz, Germany (its sentence in the year article, as stored with the event): politics and law, not a battle, and placed in Koblenz, not in Syria.",
+   "source": "https://en.wikipedia.org/wiki/2020",
+   "verified": true
+  },
+  {
+   "q": "Q769519",
+   "set": {
+    "t": "economy",
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "An English trading company, established by the House of Stuart and City of London merchants, receives its charter (the lead of its Wikipedia article, as stored with the event): the economy, not a battle, and placed in London, not in West Africa, where it traded.",
+   "source": "https://en.wikipedia.org/wiki/Royal_African_Company",
+   "verified": true
+  },
+  {
+   "q": "Q106848404",
+   "set": {
+    "t": "economy"
+   },
+   "note": "A fictional country with which Gregor MacGregor drew investors and settlers, 1821 to 1837 (the lead of the Wikipedia article on him, as stored with the event): a fraud, under the economy.",
+   "source": "https://en.wikipedia.org/wiki/Gregor_MacGregor",
+   "verified": true
+  },
+  {
+   "q": "Q44547",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "The collapse of the Arecibo Telescope (its sentence in the year article, as stored with the event): a disaster, not a discovery.",
+   "source": "https://en.wikipedia.org/wiki/2020",
+   "verified": true
+  },
+  {
+   "q": "Q320059",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Eleven miners rescued after 14 days from a collapsed mine (its sentence in the year article, as stored with the event): a disaster.",
+   "source": "https://en.wikipedia.org/wiki/1963",
+   "verified": true
+  },
+  {
+   "q": "Q3449489",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A mass rape by a unit of the Indian security forces (the lead of its Wikipedia article, as stored with the event): under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1991_Kunan_Poshpora_incident",
+   "verified": true
+  },
+  {
+   "q": "Q116949656",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A series of chemical attacks on students in schools across Iran (the lead of its Wikipedia article, as stored with the event): under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/Iranian_schoolgirls_mass_poisoning",
+   "verified": true
+  },
+  {
+   "q": "Q30599085",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Witch trials in the Kingdom of Navarre, 1525 to 1526 (the lead of its Wikipedia article, as stored with the event): under massacres and attacks, with the other witch trials.",
+   "source": "https://en.wikipedia.org/wiki/Navarre_witch_trials_(1525–1526)",
+   "verified": true
+  },
+  {
+   "q": "yp1978-267ecfe5",
+   "set": {
+    "t": "violence"
+   },
+   "note": "The poisoning of a defector in London (its sentence in the year article, as stored with the event): under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1978",
+   "verified": true
+  },
+  {
+   "q": "Q333006",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Film and television awards, announced at a press conference when the ceremony did not take place during a writers' strike (the lead of its Wikipedia article, as stored with the event): culture, not politics and law.",
+   "source": "https://en.wikipedia.org/wiki/65th_Golden_Globe_Awards",
+   "verified": true
+  },
+  {
+   "q": "Q1410968",
+   "set": {
+    "t": "culture"
+   },
+   "note": "An ideal city designed by the Renaissance architect Filarete (the lead of its Wikipedia article, as stored with the event): culture.",
+   "source": "https://en.wikipedia.org/wiki/Sforzinda",
+   "verified": true
+  },
+  {
+   "q": "Q1467214",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A film first shown in theatres (its sentence in the year article, as stored with the event): culture.",
+   "source": "https://en.wikipedia.org/wiki/1947",
+   "verified": true
+  },
+  {
+   "q": "yp1905-ac582bcd",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A fictional character introduced in France (its sentence in the year article, as stored with the event): culture.",
+   "source": "https://en.wikipedia.org/wiki/1905",
+   "verified": true
+  },
+  {
+   "q": "yp1965-fcd94be1",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A concert (its sentence in the year article, as stored with the event): culture.",
+   "source": "https://en.wikipedia.org/wiki/1965",
+   "verified": true
+  },
+  {
+   "q": "Q115826714",
+   "set": {
+    "t": "discovery"
+   },
+   "note": "A scientific research project (the lead of its Wikipedia article, as stored with the event): discovery and exploration.",
+   "source": "https://en.wikipedia.org/wiki/The_Galileo_Project",
+   "verified": true
+  },
+  {
+   "q": "Q11401900",
+   "set": {
+    "y": 1992,
+    "ya": null,
+    "y2": null
+   },
+   "note": "An alleged plot to kill Kim Il Sung at the military parade of 25 April 1992 (the lead of its Wikipedia article, as stored with the event), a '1992 alleged coup attempt' (its Wikidata description); it was dated c. 1980 to 1994.",
+   "source": "https://en.wikipedia.org/wiki/1992_North_Korean_coup_attempt",
    "verified": true
   }
  ]
