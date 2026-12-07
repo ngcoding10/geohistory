@@ -20968,6 +20968,16 @@
    "note": "Wikidata places it in the British Isles, at a point the map of 1688 draws in Scotland; filed under the Kingdom of England, the country Wikidata gives it.",
    "source": "https://www.wikidata.org/wiki/Q189508",
    "verified": true
+  },
+  {
+   "q": "Q113954021",
+   "set": {
+    "p": "Armenia",
+    "pw": "armenia"
+   },
+   "note": "Filed under Armenia: Azerbaijan's attack was on positions inside the Republic of Armenia (the lead of its Wikipedia article). Wikidata's point for the Armenia–Azerbaijan border lies where the map of 2020 to today draws Turkey.",
+   "source": "https://en.wikipedia.org/wiki/September_2022_Armenia–Azerbaijan_clashes",
+   "verified": true
   }
  ]
 }

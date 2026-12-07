@@ -50,7 +50,7 @@ from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small at
 as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` from `data/flags/b/*.png` and
 `data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
 `tools/context/writeup_patch.py` (no Wikipedia dump needed). A curated change of the yearly maps
-(`tools/curated/clio_dates.json`, `ohm_patches.json`) goes into the data without the full run:
+(`tools/curated/clio_dates.json`, `clio_parts.json`, `ohm_patches.json`) goes into the data without the full run:
 `tools/build_clio.py` (from its cache), `tools/build_history.py` (who held each territory, map notes),
 `tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
 (the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
@@ -81,7 +81,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (234 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (237 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -398,10 +398,10 @@ the part, which says "Part of ...". No outline is merged or changed: the edges b
 inner lines (`js/outline.js`) and drawn thin and grey only when zoomed in (`js/groups.js`, `js/map.js`).
 
 A part belongs to an empire only in the years a source says so (`tools/build_empires.py`,
-`data/empires.json`): 419 dated memberships, of which 232 are confirmed by Wikidata (the part's item names
+`data/empires.json`): 423 dated memberships, of which 232 are confirmed by Wikidata (the part's item names
 an item of the empire as its country, as what it is part of, as its administrative parent, owner, jurisdiction
 or what it is a member of, in a statement of any rank but deprecated, or one "part of" step further up).
-- 138 come from Cliopatria's member-of field (the Holy Roman Empire and its states, the fiefs of the French
+- 142 come from Cliopatria's member-of field (the Holy Roman Empire and its states, the fiefs of the French
   crown, the Portuguese, Dutch and British possessions before 1886).
 - 158 are the CShapes dependencies of 1886 to 2019 with the owners in `tools/curated/dependency_owners.json`,
   and 12 come from the sketch maps.
@@ -497,8 +497,14 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
 ## Known limits
 
 - Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July; later years show its map of 1 July
-  2019 (changes since then are not drawn). 3400 BC to 1885 come from
-  Cliopatria: a map is stored for each of the 508 years in which the map changes, and every other year
+  2019 (changes since then are not drawn). Events of 2020 and later had been filed under the states of an older
+  sketch map of 2010 (without South Sudan, Kosovo or East Timor, and with the World Health Organization's seat in
+  Geneva inside France): `tools/event_patch.py`
+  gives one at its own point the state drawn there now where that state is in its modern country (41 events: the
+  World Health Organization's announcements in Geneva, fighting in Kosovo, South Sudan, Humera and Qamishli, the
+  Dili protests of 2025); the Armenia–Azerbaijan clashes of September 2022, whose border point falls in Turkey,
+  are filed under Armenia by hand. 3400 BC to 1885 come from
+  Cliopatria: a map is stored for each of the 527 years in which the map changes, and every other year
   uses the latest one before it. These are approximate (a state is redrawn every few years, in antiquity
   every few decades). Outlines keep the detail of the sources (simplified to about 1.3 km, coordinates to
   0.001 degrees); the sources themselves generalise inland borders to several kilometres, so a border looks
@@ -542,7 +548,21 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   under England), and 51 of 1660 to 1661, 1707 to 1708 and 1801 to 1802 to the state of the new name; the flags,
   the state context, the personal union with England (1603 to 1648 and 1660 to 1707, `tools/curated/empires.json`)
   and the before-and-after lists follow. England's population estimate for those years still counts Scotland's
-  land, which the source's outline of England takes in. Known source errors are listed in
+  land, which the source's outline of England takes in. `tools/curated/clio_parts.json` splits 11 Cliopatria rows
+  that hold the land of more than one state, or whose label point falls in a far colony; every polygon is still the
+  source's own, drawn under the name of the state it belongs to, or left out. Cliopatria's "Duchy of Styria" of
+  1260 to 1501 lies in Tyrol and on the Isonzo, not in Styria: it is now the County of Tyrol (to 1271) and the
+  County of Gorizia. Its "New Netherland" takes in Pernambuco from 1632 to 1658 and had its label on the Essequibo
+  or in Pernambuco: Dutch Brazil is drawn under its own name until 1653 (Recife surrendered in January 1654), and
+  New Netherland's label is on the Hudson. Its "Netherlands Antilles" of 1820 to 1885 takes in Suriname (now
+  Surinam); its "New Caledonia" of 1856 to 1859 and "French Indochina" of 1860 to 1885 put New Caledonia, Réunion,
+  the French settlements in India and Cochinchina under one name (each is now drawn under its own); and it draws
+  the Comoros inside French India before 1842 and all four islands as French from 1842, while France took Mayotte
+  in 1841 and the other three only in 1886 (they are left out until the source's row that runs into 1886). The
+  Dutch Republic's and the Batavian Republic's labels move from Suriname to the Netherlands, French India's from
+  Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
+  in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
+  Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
   `tools/curated/map_notes.json` (49 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
   the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
@@ -601,7 +621,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,267 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,268 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -894,10 +914,10 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   founding and end of a "Free State of Chukotka" that Wikidata itself calls fictional and non-existent. They are
   left out ("drop" overrides); real events about fiction (a novel published, a hoax country sold to investors)
   stay.
-- `tools/audit.py` checks 1,393 hand-written well-known facts (who held a city in a given year; dates of
+- `tools/audit.py` checks 1,402 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
-  parties, religions, movements and where discoveries were made); 1,381 pass. One context failure: HYDE gives
+  parties, religions, movements and where discoveries were made); 1,390 pass. One context failure: HYDE gives
   the French Consulate of 1801 36.2 million against a checked range of 24 to 34 million. The other 11 failures are listed in `data/audit.json`: all are map points
   where the border source is wrong, late or blank (three of them blank in every source) (see the map notes); no check was removed or
   loosened, and the six checks that were themselves corrected say so in `tools/audit/facts.txt`.

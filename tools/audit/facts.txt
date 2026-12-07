@@ -749,6 +749,17 @@ C|-4.25|55.86|1620|Scotland
 C|-0.12|51.5|1661|Kingdom of England
 C|-0.12|51.5|1707|Great Britain
 C|-0.12|51.5|1801|United Kingdom
+# added with tools/curated/clio_parts.json: Cliopatria files several colonies under one name, or a county under another
+# (the source's outlines are rough at this scale: points a few km inland of the towns)
+C|13.47|45.96|1460|Gorizia
+C|11.4|47.27|1265|Tyrol
+C|-35.0|-7.56|1640|Dutch Brazil
+C|-74.01|40.72|1640|New Netherland
+C|-55.17|5.85|1850|Surinam
+C|166.45|-22.27|1870|New Caledonia
+C|55.45|-20.88|1870|Réunion
+C|106.7|10.78|1870|French Indochina
+C|79.81|11.92|1870|French India
 C|-4.78|37.88|950|Cordoba;Umayyad
 C|-4.78|37.88|100|Roman
 C|-3.6|37.18|1400|Granada;Nasrid

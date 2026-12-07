@@ -246,6 +246,22 @@ async function waitEvents(page) {
     await waitH1(page, 'Kingdom of Scotland');
     const scot = await page.locator('#panelBody').innerText();
     ok(/drawn again for 1660 to 1706/.test(scot), 'Scotland is a kingdom of its own on the map of 1680 (Cliopatria merges it into England), and its panel says where the outline comes from');
+    // Cliopatria rows that hold more than one state, or whose label point fell in a colony (curated/clio_parts.json)
+    const labelsAt = async (y) => {
+      await page.goto(BASE + '?y=' + y);
+      await waitH1(page, 'The world in ' + y);
+      await page.waitForFunction((yy) => window.__geo?.state.year === yy && window.__geo.state.snapDoc && window.__geo.map?.ready, y, { timeout: 60000 });
+      await page.waitForTimeout(600);
+      return page.evaluate(() => window.__geo.state.snapDoc.polities.map((p) => ({ n: p.n, l: p.l })));
+    };
+    const p1700 = await labelsAt(1700);
+    const dutch = p1700.find((p) => p.n === 'Dutch Republic');
+    ok(dutch && dutch.l[0] > 0 && dutch.l[1] > 50, `1700: the Dutch Republic's name sits in the Netherlands, not in Suriname (${dutch && dutch.l})`);
+    const p1640 = await labelsAt(1640);
+    const nn = p1640.find((p) => p.n === 'New Netherland');
+    ok(p1640.some((p) => p.n === 'Dutch Brazil') && nn && nn.l[1] > 35, `1640: Dutch Brazil is drawn under its own name and New Netherland's name sits on the Hudson (${nn && nn.l})`);
+    const p1460 = await labelsAt(1460);
+    ok(p1460.some((p) => p.n === 'County of Gorizia') && !p1460.some((p) => p.n === 'Duchy of Styria'), '1460: the shape around Gorizia is the County of Gorizia, not a Duchy of Styria drawn in Friuli');
     await page.goto(BASE + '?y=1800&c=' + encodeURIComponent('Danish India'));
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});

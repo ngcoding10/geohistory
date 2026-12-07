@@ -66,6 +66,26 @@ CLIO_KEYS = {
 CLIO_FIXES = read_json(os.path.join(TOOLS, 'curated', 'names.json')).get('clio_rows', [])
 # years and names of single source shapes, corrected (curated/clio_dates.json)
 CLIO_DATES = {(r['name'], r['row'][0], r['row'][1]): r for r in read_json(os.path.join(TOOLS, 'curated', 'clio_dates.json'))['rows']}
+# source rows whose polygons belong to more than one state, or whose label point falls in a colony (curated/clio_parts.json)
+CLIO_PARTS = read_json(os.path.join(TOOLS, 'curated', 'clio_parts.json'))['rows']
+
+
+def parts_rule(name, a, b):
+    """The clio_parts.json entry for a source row called `name` drawn from year a to b, or None."""
+    return next((r for r in CLIO_PARTS if r['name'] == name and r['from'] <= a and b <= r['to']), None)
+
+
+def select_parts(g, keep=None, omit=None):
+    """The polygons of an outline that lie wholly inside one of the `keep` boxes [west, south, east, north] (all
+    when there is none) and inside none of the `omit` boxes, or None when no polygon is left."""
+    def inside(poly, b):
+        return all(b[0] <= x <= b[2] and b[1] <= y <= b[3] for x, y, *_ in poly[0])
+    polys = polys_of(g)
+    out = [poly for poly in polys
+           if (not keep or any(inside(poly, b) for b in keep)) and not any(inside(poly, b) for b in omit or [])]
+    if len(out) == len(polys):
+        return g   # nothing left out: the source's outline and area stand
+    return {'type': 'MultiPolygon', 'coordinates': out} if out else None
 
 
 def strip(name):
@@ -121,6 +141,7 @@ def build():
     src = load()
     shapes = []
     used_fixes = set()
+    used_parts = set()
     for f in src['features']:
         p = f['properties']
         if p.get('Type') != 'POLITY' or p['Name'].startswith('('):
@@ -146,15 +167,29 @@ def build():
         else:   # the shape is drawn only in the curated spans, each optionally under another name
             segs = fix['segments']
             used_fixes.add((p['Name'], p['FromYear'], p['ToYear']))
-        for sg in segs:
-            if sg['to'] < FIRST or sg['from'] > LAST:
+        rule = parts_rule(p['Name'], p['FromYear'], p['ToYear'])
+        if rule:
+            used_parts.add(id(rule))
+        for sg, pt in [(sg, pt) for sg in segs for pt in (rule.get('parts') or [{}] if rule else [{}])]:
+            if sg['to'] < FIRST or sg['from'] > LAST or sg['from'] > pt.get('to', sg['to']):
+                continue   # (a part with 'to' is drawn only until that year)
+            gp = select_parts(g, pt.get('keep'), pt.get('omit')) if pt.get('keep') or pt.get('omit') else g
+            if gp is None:   # no polygon of this part in this row
                 continue
-            renamed = 'as' in sg
-            shapes.append(dict(base, n=sg.get('as', shown), m=display(sg.get('member', member)),
+            renamed = 'as' in sg or 'as' in pt
+            shapes.append(dict(base, n=pt.get('as', sg.get('as', shown)), m=display(pt.get('member', sg.get('member', member))),
                                q='' if renamed else p.get('Wikidata') or '', w='' if renamed else p.get('Wikipedia') or ''))
-            shapes[-1]['from'], shapes[-1]['to'] = sg['from'], sg['to']
+            if gp is not g:
+                shapes[-1].update(g=gp, a=round(sum(polygon_area_km2(q) for q in polys_of(gp))), l=label_point(gp),
+                                  bb=[round(v, 1) for v in bbox_of(gp)])
+            box = pt.get('label') or (rule or {}).get('label')
+            if box:   # the label point in the largest polygon inside the box, not in a larger colony far away
+                home = select_parts(shapes[-1]['g'], [box])
+                if home:
+                    shapes[-1]['l'] = label_point(home)
+            shapes[-1]['from'], shapes[-1]['to'] = sg['from'], min(sg['to'], pt.get('to', sg['to']))
             if sg.get('omit'):   # parts of the outline left out in this span, each named by a box that holds all of it
-                g2 = omit_parts(g, sg['omit'])
+                g2 = omit_parts(shapes[-1]['g'], sg['omit'])
                 shapes[-1].update(g=g2, a=round(sum(polygon_area_km2(q) for q in polys_of(g2))), l=label_point(g2),
                                   bb=[round(v, 1) for v in bbox_of(g2)])
             if sg.get('over'):   # a state the source merges into a larger shape in these years: drawn over it,
@@ -162,6 +197,9 @@ def build():
                 shapes[-1]['src'] = [p['FromYear'], p['ToYear']]
     for k in set(CLIO_DATES) - used_fixes:
         log('  curated/clio_dates.json: no source shape', k)
+    for r in CLIO_PARTS:
+        if id(r) not in used_parts:
+            log('  curated/clio_parts.json: no source shape', r['name'], r['from'], r['to'])
     # the larger shape a state is drawn over ('over') keeps its outline, but its area leaves out the land drawn over
     # it: a shape of those years (within them) that holds the state's label point
     for o in [s for s in shapes if s.get('src')]:

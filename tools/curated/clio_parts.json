@@ -1,0 +1,133 @@
+{
+ "_about": "Cliopatria rows whose outline holds land of more than one state, or whose label point falls in a far colony. Every source row called 'name' whose years lie within 'from'..'to' is drawn once for each entry of 'parts' (none: one part, the whole outline), with the polygons that lie wholly inside one of its 'keep' boxes [west, south, east, north] (all when it has none) and none of those inside an 'omit' box, under the name 'as' (else the row's own) and counted as part of 'member' (else the row's), until the year 'to' if it has one. A part that keeps no polygon of a row is not drawn in that row's years. 'label' (a box, for the row or one part) puts the label point in the largest polygon inside that box. Every polygon is the source's own: none is drawn or moved by hand. 'verified' says whether the note has been checked against the cited article as fetched.",
+ "rows": [
+  {
+   "name": "Duchy of Styria",
+   "from": 1260,
+   "to": 1271,
+   "parts": [
+    {"as": "County of Tyrol", "keep": [[10.0, 46.3, 13.0, 47.8]]},
+    {"as": "County of Gorizia", "keep": [[13.2, 45.7, 14.0, 46.6]]}
+   ],
+   "note": "The source's 'Duchy of Styria' of 1260 to 1271 lies in Tyrol and around Gorizia, not in Styria (around Graz, which is drawn inside the Kingdom of Bohemia in these years): the lands of the counts of Gorizia, who also held Tyrol until the brothers Meinhard and Albert divided them in 1271.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/County_of_Gorizia",
+   "verified": false
+  },
+  {
+   "name": "Duchy of Styria",
+   "from": 1272,
+   "to": 1501,
+   "parts": [
+    {"as": "County of Gorizia"}
+   ],
+   "note": "From 1272 to 1501 the source's 'Duchy of Styria' is a shape around Gorizia and the upper Isonzo: the County of Gorizia, which passed to the Habsburgs when its last count died in 1500.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/County_of_Gorizia",
+   "verified": false
+  },
+  {
+   "name": "French India",
+   "from": 1673,
+   "to": 1847,
+   "parts": [
+    {"omit": [[43.0, -13.2, 45.5, -11.2]]}
+   ],
+   "label": [68.0, 5.0, 92.0, 26.0],
+   "note": "The source counts the Comoros as part of French India from 1677 to 1841, and from 1791 to 1819 they are all it draws of it; France took Mayotte in 1841 and the other islands only from 1886. They are left out, and the label is put on the settlements in India, not on Réunion.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
+   "verified": false
+  },
+  {
+   "name": "Bourbon Kingdom of France",
+   "from": 1842,
+   "to": 1845,
+   "parts": [
+    {"omit": [[43.0, -13.0, 44.7, -11.2]]}
+   ],
+   "note": "France bought Mayotte in 1841; Grande Comore, Mohéli and Anjouan became French protectorates only in 1886. The source draws all four islands as French from 1842; the three are left out until its row that runs into 1886.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
+   "verified": false
+  },
+  {
+   "name": "French Africa",
+   "from": 1846,
+   "to": 1884,
+   "parts": [
+    {"omit": [[43.0, -13.0, 44.7, -11.2]]}
+   ],
+   "note": "France bought Mayotte in 1841; Grande Comore, Mohéli and Anjouan became French protectorates only in 1886. The source draws all four islands as French from 1842; the three are left out until its row that runs into 1886.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Comoros",
+   "verified": false
+  },
+  {
+   "name": "New Caledonia",
+   "from": 1856,
+   "to": 1859,
+   "parts": [
+    {"keep": [[163.0, -23.0, 169.0, -19.5]], "member": "Second French Empire"},
+    {"as": "French India", "keep": [[68.0, 5.0, 92.0, 26.0]], "member": "Second French Empire"},
+    {"as": "Réunion", "keep": [[55.0, -21.6, 56.0, -20.7]], "member": "Second French Empire"},
+    {"as": "French Indochina", "keep": [[102.0, 8.0, 110.0, 24.0]], "member": "Second French Empire"}
+   ],
+   "note": "From 1856 the source files France's colonies east of Africa under one name ('New Caledonia', from 1860 'French Indochina'): New Caledonia, Réunion, the French settlements in India and, from 1859, Cochinchina, where the name stood in 1859. Each is drawn under its own name, as part of the French colonial empire.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/New_Caledonia",
+   "verified": false
+  },
+  {
+   "name": "French Indochina",
+   "from": 1860,
+   "to": 1889,
+   "parts": [
+    {"keep": [[102.0, 8.0, 110.0, 24.0]]},
+    {"as": "New Caledonia", "keep": [[163.0, -23.0, 169.0, -19.5]]},
+    {"as": "French India", "keep": [[68.0, 5.0, 92.0, 26.0]]},
+    {"as": "Réunion", "keep": [[55.0, -21.6, 56.0, -20.7]]}
+   ],
+   "note": "The source's 'French Indochina' of 1860 to 1885 also takes in New Caledonia, Réunion and the French settlements in India, and a 440 km² shape at Tianjin; the first three are drawn under their own names and the Tianjin shape is left out.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/French_Indochina",
+   "verified": false
+  },
+  {
+   "name": "New Netherland",
+   "from": 1622,
+   "to": 1669,
+   "parts": [
+    {"omit": [[-48.0, -12.0, -34.0, 0.0]]},
+    {"as": "Dutch Brazil", "keep": [[-48.0, -12.0, -34.0, 0.0]], "to": 1653}
+   ],
+   "label": [-76.0, 38.0, -70.0, 44.0],
+   "note": "The source files the Dutch West India Company's American lands under 'New Netherland', so that from 1632 the name stood over Pernambuco, and until 1658. Dutch Brazil is drawn under its own name until 1653 (Recife surrendered to the Portuguese in January 1654), and New Netherland's label is put on the Hudson.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Dutch_Brazil",
+   "verified": false
+  },
+  {
+   "name": "Netherlands Antilles",
+   "from": 1820,
+   "to": 1939,
+   "parts": [
+    {"omit": [[-58.5, 1.5, -53.8, 6.3]]},
+    {"as": "Surinam", "keep": [[-58.5, 1.5, -53.8, 6.3]]}
+   ],
+   "note": "The source's 'Netherlands Antilles' of 1820 to 1885 takes in Suriname, a Dutch colony of its own; it is drawn as Surinam.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
+   "verified": false
+  },
+  {
+   "name": "Dutch Republic",
+   "from": 1670,
+   "to": 1795,
+   "label": [3.0, 50.5, 7.5, 54.0],
+   "note": "The source draws Suriname as part of the Dutch Republic from 1670; its polygon is the larger, so the label is put in the Netherlands.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
+   "verified": false
+  },
+  {
+   "name": "Batavian Republic",
+   "from": 1795,
+   "to": 1810,
+   "label": [3.0, 50.5, 7.5, 54.0],
+   "note": "As for the Dutch Republic: the label is put in the Netherlands, not in Suriname.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Surinam_(Dutch_colony)",
+   "verified": false
+  }
+ ]
+}

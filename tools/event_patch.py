@@ -16,6 +16,9 @@ Before the overrides, a Wikidata item whose classes gave it the wrong type gets 
 give it, as build_events.py does (classify.retype: a school shooting filed as a disaster, a film movement as a revolt,
 a pogrom as a war), and a sentence from a year article the type classify.py's rules give it now where a rule
 matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow.
+After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
+longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
+its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was).
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
 its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
 build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
@@ -46,6 +49,10 @@ from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
 from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
+
+# CShapes' names that data/modern_names.json spells otherwise, with the modern country they are part of
+CSHAPES_ISO = {'DR Congo': 'CD', 'Congo (Brazzaville)': 'CG', 'Bosnia-Herzegovina': 'BA', 'New Caledonia and Dependencies': 'NC',
+               'Reunion': 'FR', 'Guadeloupe': 'FR', 'Martinique': 'FR', 'French Guiana': 'FR'}
 
 EV = os.path.join(DATA, 'events')
 WU = os.path.join(DATA, 'writeups')
@@ -279,25 +286,54 @@ def main(check=False):
     # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
     # which Cliopatria draws inside the Kingdom of England from 1609 to 1706, curated/clio_dates.json 'over'),
     # and an event whose state is no longer drawn in its year (a name the curated corrections change, 'as') takes
-    # the state drawn there now. Foundings and endings name their own state, drawn or not; a state set by hand wins.
+    # the state drawn there now. So does one under a name that curated/clio_parts.json splits or trims in its year
+    # (Dutch Brazil drawn out of New Netherland, the Comoros left out of French India): it takes the part drawn at
+    # its point, or no state where none is drawn. Foundings and endings name their own state, drawn or not (one
+    # under a split name that is not its own is placed again); a state set by hand wins.
+    # Events of the years after CShapes' last map (2020 to today) were placed on the sketch map of 2010, which no
+    # longer shows for those years (CShapes' map of 2019 does): one at its own point takes the state drawn there now
+    # when that state is in its modern country (mc), as build_events.py places it now. A point that falls in a third
+    # country (Wikidata's point for a border or a river) keeps its state, and a ruler the state of the office.
     placed_by_hand = {o['q'] for o in overrides if 'p' in o['set']}
+    parts_rules = [r for r in read_json(os.path.join(TOOLS, 'curated', 'clio_parts.json'))['rows'] if r.get('parts')]
+    now_from = read_json(os.path.join(DATA, 'cshapes', 'index.json'))['to'] + 1
+    iso_of = {x: iso for n, iso, al in read_json(os.path.join(DATA, 'modern_names.json')) for x in [n] + al}
+    iso_of.update(CSHAPES_ISO)
+
+    def split_names(y):
+        return {n for r in parts_rules if r['from'] <= y <= r['to'] for n in [r['name']] + [pt.get('as', r['name']) for pt in r['parts']]}
+
     for e in by_id.values():
-        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p') or e['i'][0] in 'fx':
+        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p'):
+            continue
+        cut = e['p'] in split_names(e['y']) and not (e['i'][0] in 'fx' and e['p'] in e['l'])
+        if e['i'][0] in 'fx' and not cut:
             continue
         si = snap(e['y'])
         if not si:
             continue
         drawn = {p['n'] for p in si[1]}
-        if e['p'] in drawn and not any(p.get('o', 0) > 0 for p in si[1]):
+        recent = e['y'] >= now_from and e['i'][0] != 'r' and not e.get('mi')
+        if e['p'] in drawn and not cut and not recent and not any(p.get('o', 0) > 0 for p in si[1]):
             continue
         t = territory(e['lo'], e['la'], e['y'])
-        if not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
+        if cut:
+            if (t['n'] if t else None) == e['p'] or (t and not t.get('p')):
+                continue
+        elif recent and e['p'] in drawn:
+            if not t or t['n'] == e['p'] or not t.get('p') or iso_of.get(t['n']) != e.get('mc'):
+                continue
+        elif not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
             continue
         before = copy.deepcopy(e)
         first.setdefault(e['i'], before)
-        e['p'], e['pw'] = t['n'], t['p']
+        if t:
+            e['p'], e['pw'] = t['n'], t['p']
+        else:
+            del e['p']
+            e.pop('pw', None)
         meta_pairs.append((before, copy.deepcopy(e)))
-        log.append(f'{e["i"]} {e["l"]}: p {before["p"]!r} -> {e["p"]!r} (the state at its point on the map of {e["y"]})')
+        log.append(f'{e["i"]} {e["l"]}: p {before["p"]!r} -> {e.get("p")!r} (the state at its point on the map of {e["y"]})')
     for o in overrides:
         e = by_id.get(o['q'])
         if e is None:
