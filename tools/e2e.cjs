@@ -614,6 +614,20 @@ async function waitEvents(page) {
     const calm = await page.evaluate(() => { const m = window.__geo.map.map; return { pop: !!m.getLayer('fx-pop') || !!m.getLayer('fx-line'), us: m.getPaintProperty('us-flash', 'line-color'), edge: JSON.stringify(m.getPaintProperty('fx-edge', 'line-color')) }; });
     ok(!calm.pop && !/^#fff/i.test(calm.us) && calm.edge === '["get","ce"]', `no white flash layers; the outline of changed land is in the new owner's colour (${calm.edge}, US ${calm.us})`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
+    // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
+    // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
+    await page.goto(BASE + '?y=1840');
+    await waitH1(page, 'The world in 1840');
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.groups?.length, null, { timeout: 60000 });
+    const cols = [];
+    for (const y of await page.evaluate(() => [1840, ...window.__geo.stopsBetween(1840, 1870)])) {
+      await page.evaluate((y) => window.__geo.goToYear(y), y);
+      await page.waitForFunction((y) => { const s = window.__geo.state; return s.year === y && s.snapDoc?.fy === y && s.snapDoc.groups.every((g) => g.kind === 'region' || g.color); }, y, { timeout: 60000 });
+      cols.push(await page.evaluate(() => { const d = window.__geo.state.snapDoc; const c = (pk) => d.groups.filter((g) => g.pk === pk).sort((a, b) => b.area - a.area)[0]?.color; return [d.fy, c('britain'), c('russia')]; }));
+    }
+    const brC = new Set(cols.map((c) => c[1])), ruC = new Set(cols.map((c) => c[2]));
+    ok(cols.length >= 20 && brC.size === 1 && ruC.size === 1 && [...brC][0] !== [...ruC][0],
+      `1840 to 1870 (${cols.length} maps): the British Empire keeps one colour (${[...brC].join(', ')}) and the Russian Empire another (${[...ruC].join(', ')}); they used to trade red and blue six times`);
     // round 17: a state about to take land is announced (arrows, and the edge of that land in its colour), and
     // the land is then taken slice by slice from the taker's side
     await page.goto(BASE + '?y=1939&v=flat');

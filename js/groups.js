@@ -145,16 +145,19 @@ export function fillCandidates(key, stored, flagCols) {
 }
 
 /** Colour the groups of one map. adj: Map(group index -> Set of neighbouring group indices). cands[i]: the
- *  fill candidates of group i, best first (null for regions, which keep their own pale tints). Larger groups
- *  (an empire by its ruling state's own land) choose first; a group takes its first candidate unless a neighbour that chose before is too close to it,
+ *  fill candidates of group i, best first (null for regions, which keep their own pale tints). Larger powers
+ *  choose first (g.rk: the largest a power ever is, data/ranks.json; else its size this year); a group takes its
+ *  first candidate unless a neighbour that chose before is too close to it,
  *  then its next (its flag's second colour, then a lightness shift), else the nearest palette entry that is
  *  clear of every such neighbour. Neighbours always differ. Deterministic: the same map always gets the
  *  same colours, whatever year was shown before. */
 export const MIN_FILL_DIST = 0.085;
 // the size that decides who chooses first: an empire's ruling state (its homeland), not its colonies
 const sz = (g) => g.carea ?? g.area;
+const rank = (g) => g.rk ?? sz(g);
 export function colorGroups(groups, adj, cands) {
-  const order = groups.map((g, i) => i).filter((i) => cands[i] != null).sort((a, b) => sz(groups[b]) - sz(groups[a]) || a - b);
+  const order = groups.map((g, i) => i).filter((i) => cands[i] != null)
+    .sort((a, b) => rank(groups[b]) - rank(groups[a]) || sz(groups[b]) - sz(groups[a]) || a - b);
   const pick = new Map();
   for (const i of order) {
     const nb = [...(adj.get(i) || [])].filter((j) => pick.has(j)).map((j) => pick.get(j));
@@ -169,6 +172,33 @@ export function colorGroups(groups, adj, cands) {
     pick.set(i, c);
   }
   return pick;
+}
+
+/** The power a group's colour is remembered by (a key of data/powers.json): an empire's own key (or the one it
+ *  is coloured as, `ck`), else its ruling state's; a state's own. Sets g.id on an empire. */
+export function powerKey(g, pols, emp, powers) {
+  if (g.kind === 'empire') {
+    const id = g.key.slice(2);
+    const ck = emp.empires[id]?.ck || id;
+    g.id = id;
+    if (powers[ck]) return ck;
+    const core = g.members.map((k) => pols[k]).find((p) => p.core) || pols[g.members[0]];
+    return core.p;
+  }
+  return pols[g.members[0]].p;
+}
+
+/** The size by which a group chooses its colour: a state's land; an empire's ruling state's own land, or a quarter
+ *  of the whole when that is more (a colonial empire counts a quarter of its colonies). The ruling state is also
+ *  found by its name when the sources list it as a member as well (the United Kingdom in Cliopatria's British
+ *  Empire, 1801-1885): counted by all its land, the British Empire was now larger and now smaller than the Russian
+ *  Empire from one map to the next, and the two traded red and blue six times between 1846 and 1868. */
+export function groupSize(g, pols, emp) {
+  if (g.kind !== 'empire') return g.area;
+  const ms = g.members.map((k) => pols[k]);
+  const names = emp?.empires?.[g.key.slice(2)]?.core || [];
+  const core = ms.find((p) => p.core) || ms.find((p) => names.includes(p.n));
+  return core ? Math.max(core.a || 0, g.area * 0.25) : g.area;
 }
 
 const memo = new Map();

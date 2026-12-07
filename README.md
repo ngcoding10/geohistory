@@ -51,7 +51,8 @@ as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` 
 `data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
 `tools/context/writeup_patch.py` (no Wikipedia dump needed). A curated change of the yearly maps
 (`tools/curated/clio_dates.json`, `clio_parts.json`, `ohm_patches.json`) goes into the data without the full run:
-`tools/build_clio.py` (from its cache), `tools/build_history.py` (who held each territory, map notes),
+`tools/build_clio.py` (from its cache), `tools/build_ranks.mjs` (the order in which the powers choose their
+colours: the largest each ever is), `tools/build_history.py` (who held each territory, map notes),
 `tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
 (the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
 drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
@@ -81,7 +82,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (240 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (241 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -278,6 +279,25 @@ then its flag's second colour, then the same two in the other lightness band, an
 only on the map, not on the year shown before. Powers with no country (none of the sample points fell on land
 today's countries hold) keep their round-8 palette colour. Peoples and sketch-map regions stay pale with italic
 names.
+
+**Round 22: the same order of choosing in every year.** "Larger" was the size in the year shown, and two
+neighbours of about the same size took turns to choose first from one map to the next, so both changed colour
+while the years ran: the British Empire, counted by all its land (its ruling state is also listed as a member in
+Cliopatria, 1801-1885, and was not found), was now larger and now smaller than the Russian Empire, and the two
+traded red and blue six times between 1846 and 1868; the United States, the Ottoman Empire and the Qing Empire did
+the same with their neighbours. The powers now choose in the order of the largest each ever is
+(`data/ranks.json`, written by `tools/build_ranks.mjs`, which groups every year of the yearly maps with the map's
+own code), so the order between two powers never changes; an empire's size counts its ruling state also when the
+source lists it as a member (`js/groups.js` `groupSize`). Only a power's largest group of the year has that rank:
+another of its groups, a dependency drawn as a state in its ruler's colour (Egypt under British occupation, British
+Togoland, Eritrea and Libya under British administration), chooses by its own size, or each would choose before
+France and the French Empire change colour whenever one came or went. A power then changes colour only when a
+neighbour that chooses before it comes or goes. Measured over the 234 maps from 1700 to today: colour changes from one map to the
+next of a power on both went from 1,173 to 870 (by area from 2.8% to 1.6%); from 1815 to 1885 the British Empire
+changes colour once instead of six times, the Russian Empire never instead of five, the United States twice
+instead of seven times and the Ottoman Empire three times instead of seven. What is left comes with the borders: a
+neighbour that appears (India and Pakistan in 1947), the change of source in 1886, or a small piece that comes and
+goes (the American concession at Tianjin made the United States a neighbour of the Qing Empire in 1879 only).
 
 **Lines: one rule for the whole map** (`js/outline.js`, rounds 15 and 16). Each edge of each state's outline is
 classed by what lies just beyond it (a point a little outside the middle of the edge): another state, land of no

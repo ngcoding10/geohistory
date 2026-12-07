@@ -1,10 +1,14 @@
 // Turns a loaded border snapshot into what the map draws for one year: groups (empires, states, regions of
 // peoples), draw slots, colours, and labels (points, and lines across the largest states for spaced lettering).
-import { attachGroups, slotSteps, tones, empireName, colorGroups, fillCandidates } from './groups.js';
+import { attachGroups, slotSteps, tones, empireName, colorGroups, fillCandidates, powerKey, groupSize } from './groups.js';
 
 // today's countries' flag colours (data/flags/colors.json): {p: power key -> ISO, c: ISO -> [first, second]}
 let FC = null;
 export function setFlagColors(fc) { FC = fc; }
+// the largest each power ever is, in thousands of km² (data/ranks.json, tools/build_ranks.mjs): the order in which
+// the powers choose their colours. Without it they choose by their size in the year shown.
+let RANKS = null;
+export function setRanks(r) { RANKS = r?.z || null; }
 /** The present-day country a power's fill comes from (ISO code), or null. */
 export const modernOf = (pk) => FC?.p?.[pk] || null;
 import { makeAreaTest, bboxOf } from './geo.js';
@@ -128,23 +132,26 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
   const adj = yield* slotSteps(doc, groups, 7);
   doc.adj = adj;
   const colorOf = (key) => powers[key]?.color || '#c9c1b0';
-  // each group's power key: what its colour is remembered by from year to year
-  const keyOf = (g) => {
-    if (g.kind === 'empire') {
-      const id = g.key.slice(2);
-      const core = g.members.map((k) => pols[k]).find((p) => p.core) || pols[g.members[0]];
-      g.id = id;
-      return powers[emp.empires[id]?.ck || id] ? (emp.empires[id]?.ck || id) : core.p;
-    }
-    return pols[g.members[0]].p;
-  };
   const prefs = groups.map((g) => {
     if (g.kind === 'region') return null;
-    g.pk = keyOf(g);
+    g.pk = powerKey(g, pols, emp, powers);   // what its colour is remembered by from year to year
     g.iso = modernOf(g.pk);
-    const core = g.kind === 'empire' ? g.members.map((k) => pols[k]).find((p) => p.core) : null;
-    g.carea = core ? Math.max(core.a, g.area * 0.25) : g.area;   // a colonial empire counts a quarter of its colonies
+    g.carea = groupSize(g, pols, emp);
     return fillCandidates(g.pk || g.name, powers[g.pk]?.color, g.iso ? FC.c[g.iso] : null);
+  });
+  // the order in which the powers choose their colours: by the largest each ever is, the same in every year (by this
+  // year's size, two neighbours of about the same size took turns to choose first, and traded colours). Only a
+  // power's largest group of the year has its rank; another of its groups (a dependency drawn as a state in its
+  // ruler's colour, as Egypt under British occupation) chooses by its own size: with the ruler's rank each chose
+  // before France, and the French Empire changed colour whenever one came or went.
+  const main = new Map();
+  groups.forEach((g, i) => {
+    if (g.kind !== 'region' && g.pk && !(main.has(g.pk) && groups[main.get(g.pk)].carea >= g.carea)) main.set(g.pk, i);
+  });
+  groups.forEach((g, i) => {
+    if (g.kind === 'region') return;
+    const r = RANKS?.[g.pk];
+    g.rk = r != null && main.get(g.pk) === i ? r * 1000 : g.carea;
   });
   const pick = colorGroups(groups, adj, prefs);
   yield;

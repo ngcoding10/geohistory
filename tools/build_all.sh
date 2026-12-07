@@ -22,6 +22,7 @@ python3 build_underlay_spans.py # tools/curated/underlay_auto.json: sketch-map n
 python3 build_clio.py         # second pass, with those spans
 python3 link_wikidata.py      # again: the years each name is drawn have changed
 python3 build_empires.py      # data/empires.json (empires and their parts, checked against Wikidata)
+node build_ranks.mjs          # data/ranks.json (the largest each power ever is: the order they choose colours in)
 python3 build_occupations.py  # data/occupations.json (dated occupations on existing outlines)
 python3 build_succession.py   # data/succession.json (before and after: Wikidata and the maps)
 python3 build_curated.py      # check tools/curated/* against Wikidata; data/decades.json, data/polities.json

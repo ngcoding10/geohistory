@@ -1,12 +1,12 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
-import { prepareDoc, prepareDocAsync, setFlagColors, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
+import { prepareDoc, prepareDocAsync, setFlagColors, setRanks, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
 import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
 import {
   loadBordersIndex, snapshotFor, nextSnapshotAfter, datedRange, clioRange, loadSnapshot, loadEventsIndex, eventsBetween, nearestYearsWithEvents,
-  loadPowers, loadEntities, getJSON, loadUS, loadModern, loadSea, loadMeta, countFor, findEvent, loadEmpires, loadSuccession, loadOccupations, loadShape, decodeGeom,
+  loadPowers, loadRanks, loadEntities, getJSON, loadUS, loadModern, loadSea, loadMeta, countFor, findEvent, loadEmpires, loadSuccession, loadOccupations, loadShape, decodeGeom,
   storedYears, dataUrl,
 } from './data.js';
 import { DATA_VERSION } from './data-version.js';
@@ -160,11 +160,12 @@ async function init() {
     showStatus('This browser cannot draw the map (it needs WebGL). You can still read each year in the panel.', true);
   });
 
-  const [, , pw, em, oc, fc] = await Promise.all([loadBordersIndex(), loadEventsIndex(), loadPowers(), loadEmpires(), loadOccupations(),
-    loadFlagColors().catch(() => null),
+  const [, , pw, em, oc, fc, rk] = await Promise.all([loadBordersIndex(), loadEventsIndex(), loadPowers(), loadEmpires(), loadOccupations(),
+    loadFlagColors().catch(() => null), loadRanks().catch(() => null),
     // the flags of the time and of today, before the first map is prepared: its names carry today's flags
     loadFlags().catch(() => null), loadNow().catch(() => null)]);
   setFlagColors(fc);
+  setRanks(rk);
   powers = pw;
   empires = em;
   occupations = oc;
