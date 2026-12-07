@@ -1,0 +1,410 @@
+{
+ "_about": "Today's flags of the countries that no power's flag fill comes from (tools/build_flag_fills.py puts only those in data/flags/fill.png), for the small flag after a name and the Then / Today strip (tools/make_now_flags.cjs). Each names its Commons file, licence and author as the file's Commons page gives them, and its image: a flag of the time in data/flags/b/ when that is the same file, else a rendering of the Commons file 240 pixels wide (tools/rasterize_flags.cjs) in tools/curated/now_flags/. The file is the one Commons names the country's flag (Flag of ...); for Afghanistan, whose flag changed in 2021, the current one on Wikidata (flag image, P41), as 'why' says. 'none': countries shown with no flag, and why.",
+ "flags": {
+  "AF": {
+   "file": "Flag of the Taliban.svg",
+   "lic": "Public domain",
+   "by": "Original: Taliban; vector: Lexicon",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Taliban.svg",
+   "img": "tools/curated/now_flags/AF.png",
+   "why": "Wikidata (https://www.wikidata.org/wiki/Q889), flag image (P41): the preferred value, used from 15 August 2021, with no end"
+  },
+  "AG": {
+   "file": "Flag of Antigua and Barbuda.svg",
+   "lic": "Public domain",
+   "by": "Original: Sir Reginald Samuel; vector: David Benbennick",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg",
+   "img": "tools/curated/now_flags/AG.png"
+  },
+  "AI": {
+   "file": "Flag of Anguilla.svg",
+   "lic": "Public domain",
+   "by": "Dbenbenn; vectorization: Froztbyte",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Anguilla.svg",
+   "img": "tools/curated/now_flags/AI.png"
+  },
+  "AS": {
+   "file": "Flag of American Samoa.svg",
+   "lic": "Public domain",
+   "by": "Tobias Jakobs",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_American_Samoa.svg",
+   "img": "tools/curated/now_flags/AS.png"
+  },
+  "AW": {
+   "file": "Flag of Aruba.svg",
+   "lic": "Public domain",
+   "by": "Original: Whitney Smith; vector: Wester",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Aruba.svg",
+   "img": "tools/curated/now_flags/AW.png"
+  },
+  "AX": {
+   "file": "Flag of Åland.svg",
+   "lic": "Public domain",
+   "by": "Zscout370",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_%C3%85land.svg",
+   "img": "tools/curated/now_flags/AX.png"
+  },
+  "BM": {
+   "file": "Flag of Bermuda.svg",
+   "lic": "Public domain",
+   "by": "Caleb Moore (Open Clip Art, uploaded by Nightstallion); version 2: Nameneko, with the coat of arms by Cronholm144",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Bermuda.svg",
+   "img": "tools/curated/now_flags/BM.png"
+  },
+  "CK": {
+   "file": "Flag of the Cook Islands.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Cook_Islands.svg",
+   "img": "tools/curated/now_flags/CK.png"
+  },
+  "CW": {
+   "file": "Flag of Curaçao.svg",
+   "lic": "Public domain",
+   "by": "Original: unknown; vector: David Benbennick",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Cura%C3%A7ao.svg",
+   "img": "tools/curated/now_flags/CW.png"
+  },
+  "CYN": {
+   "file": "Flag of the Turkish Republic of Northern Cyprus.svg",
+   "lic": "Public domain; CC BY-SA 4.0",
+   "by": "Wikimedia Commons contributors (see the file history)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Turkish_Republic_of_Northern_Cyprus.svg",
+   "img": "tools/curated/now_flags/CYN.png"
+  },
+  "DM": {
+   "file": "Flag of Dominica.svg",
+   "lic": "Public domain",
+   "by": "Alwin Bully",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Dominica.svg",
+   "img": "tools/curated/now_flags/DM.png"
+  },
+  "FK": {
+   "file": "Flag of the Falkland Islands.svg",
+   "lic": "Public domain",
+   "by": "Original: Government of the United Kingdom; vector: Nightstallion and Echando una mano",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Falkland_Islands.svg",
+   "img": "tools/curated/now_flags/FK.png"
+  },
+  "FM": {
+   "file": "Flag of the Federated States of Micronesia.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Federated_States_of_Micronesia.svg",
+   "img": "tools/curated/now_flags/FM.png"
+  },
+  "FO": {
+   "file": "Flag of the Faroe Islands.svg",
+   "lic": "Public domain",
+   "by": "User:IceKarma (Jeffrey Connell)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Faroe_Islands.svg",
+   "img": "tools/curated/now_flags/FO.png"
+  },
+  "GD": {
+   "file": "Flag of Grenada.svg",
+   "lic": "Public domain",
+   "by": "see the file history",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Grenada.svg",
+   "img": "tools/curated/now_flags/GD.png"
+  },
+  "GG": {
+   "file": "Flag of Guernsey.svg",
+   "lic": "CC0",
+   "by": "User:Nightstallion",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Guernsey.svg",
+   "img": "tools/curated/now_flags/GG.png"
+  },
+  "GS": {
+   "file": "Flag of South Georgia and the South Sandwich Islands.svg",
+   "lic": "CC0",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Georgia_and_the_South_Sandwich_Islands.svg",
+   "img": "tools/curated/now_flags/GS.png"
+  },
+  "GU": {
+   "file": "Flag of Guam.svg",
+   "lic": "Public domain",
+   "by": "Xrmap",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Guam.svg",
+   "img": "tools/curated/now_flags/GU.png"
+  },
+  "HK": {
+   "file": "Flag of Hong Kong.svg",
+   "lic": "Public domain",
+   "by": "Designed by Tao Ho; drawn from Open Clip Art (2005), by Alkari (2011) and Mike Rohsopht (2021)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Hong_Kong.svg",
+   "img": "tools/curated/now_flags/HK.png"
+  },
+  "JE": {
+   "file": "Flag of Jersey.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Jersey.svg",
+   "img": "tools/curated/now_flags/JE.png"
+  },
+  "KI": {
+   "file": "Flag of Kiribati.svg",
+   "lic": "Public domain",
+   "by": "User:Hanzlan",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Kiribati.svg",
+   "img": "tools/curated/now_flags/KI.png"
+  },
+  "KN": {
+   "file": "Flag of Saint Kitts and Nevis.svg",
+   "lic": "Public domain",
+   "by": "Edrice Lewis",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Kitts_and_Nevis.svg",
+   "img": "tools/curated/now_flags/KN.png"
+  },
+  "KY": {
+   "file": "Flag of the Cayman Islands.svg",
+   "lic": "Public domain",
+   "by": "unknown",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Cayman_Islands.svg",
+   "img": "tools/curated/now_flags/KY.png"
+  },
+  "LC": {
+   "file": "Flag of Saint Lucia.svg",
+   "lic": "Public domain",
+   "by": "Dunstan St Omer",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Lucia.svg",
+   "img": "tools/curated/now_flags/LC.png"
+  },
+  "MC": {
+   "file": "Flag of Monaco.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Monaco.svg",
+   "img": "data/flags/b/ea2b9b1c.png"
+  },
+  "MH": {
+   "file": "Flag of the Marshall Islands.svg",
+   "lic": "Public domain",
+   "by": "SKopp (as Commons assumes)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Marshall_Islands.svg",
+   "img": "tools/curated/now_flags/MH.png"
+  },
+  "MO": {
+   "file": "Flag of Macau.svg",
+   "lic": "Public domain",
+   "by": "see the file history",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Macau.svg",
+   "img": "tools/curated/now_flags/MO.png"
+  },
+  "MP": {
+   "file": "Flag of the Northern Mariana Islands.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Northern_Mariana_Islands.svg",
+   "img": "tools/curated/now_flags/MP.png"
+  },
+  "MS": {
+   "file": "Flag of Montserrat.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Montserrat.svg",
+   "img": "tools/curated/now_flags/MS.png"
+  },
+  "MV": {
+   "file": "Flag of Maldives.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Maldives.svg",
+   "img": "data/flags/b/a8ec059f.png"
+  },
+  "NF": {
+   "file": "Flag of Norfolk Island.svg",
+   "lic": "CC0",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Norfolk_Island.svg",
+   "img": "tools/curated/now_flags/NF.png"
+  },
+  "NR": {
+   "file": "Flag of Nauru.svg",
+   "lic": "Public domain",
+   "by": "User:Skimel",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Nauru.svg",
+   "img": "tools/curated/now_flags/NR.png"
+  },
+  "NU": {
+   "file": "Flag of Niue.svg",
+   "lic": "Public domain",
+   "by": "SKopp",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Niue.svg",
+   "img": "tools/curated/now_flags/NU.png"
+  },
+  "NZ": {
+   "file": "Flag of New Zealand.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_New_Zealand.svg",
+   "img": "data/flags/b/969a9880.png"
+  },
+  "PF": {
+   "file": "Flag of French Polynesia.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_French_Polynesia.svg",
+   "img": "data/flags/b/cf815538.png"
+  },
+  "PN": {
+   "file": "Flag of the Pitcairn Islands.svg",
+   "lic": "Public domain",
+   "by": "User:Dbenbenn",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Pitcairn_Islands.svg",
+   "img": "tools/curated/now_flags/PN.png"
+  },
+  "PR": {
+   "file": "Flag of Puerto Rico.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Puerto_Rico.svg",
+   "img": "data/flags/b/7f9dd7d0.png"
+  },
+  "PW": {
+   "file": "Flag of Palau.svg",
+   "lic": "Public domain",
+   "by": "Original: John Blau Skebong; vector: Nightstallion",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Palau.svg",
+   "img": "tools/curated/now_flags/PW.png"
+  },
+  "SB": {
+   "file": "Flag of the Solomon Islands.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Solomon_Islands.svg",
+   "img": "data/flags/b/8ac69d61.png"
+  },
+  "SC": {
+   "file": "Flag of Seychelles.svg",
+   "lic": "Public domain",
+   "by": "User:Vxb83",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Seychelles.svg",
+   "img": "tools/curated/now_flags/SC.png"
+  },
+  "SH": {
+   "file": "Flag of Saint Helena.svg",
+   "lic": "Public domain",
+   "by": "Patricia Fidi",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Helena.svg",
+   "img": "tools/curated/now_flags/SH.png"
+  },
+  "SM": {
+   "file": "Flag of San Marino.svg",
+   "lic": "Public domain",
+   "by": "Zscout370",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_San_Marino.svg",
+   "img": "tools/curated/now_flags/SM.png"
+  },
+  "SOL": {
+   "file": "Flag of Somaliland.svg",
+   "lic": "Public domain",
+   "by": "Government of Somaliland",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Somaliland.svg",
+   "img": "tools/curated/now_flags/SOL.png"
+  },
+  "ST": {
+   "file": "Flag of São Tomé and Príncipe.svg",
+   "lic": "Public domain",
+   "by": "see the file history",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg",
+   "img": "tools/curated/now_flags/ST.png"
+  },
+  "SX": {
+   "file": "Flag of Sint Maarten.svg",
+   "lic": "Public domain",
+   "by": "User:Shervinafshar, based on work of User:Washiucho",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Sint_Maarten.svg",
+   "img": "tools/curated/now_flags/SX.png"
+  },
+  "TC": {
+   "file": "Flag of the Turks and Caicos Islands.svg",
+   "lic": "Public domain",
+   "by": "unknown",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Turks_and_Caicos_Islands.svg",
+   "img": "tools/curated/now_flags/TC.png"
+  },
+  "TF": {
+   "file": "Flag of the French Southern and Antarctic Lands.svg",
+   "lic": "Public domain",
+   "by": "Académie de Grenoble",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_French_Southern_and_Antarctic_Lands.svg",
+   "img": "tools/curated/now_flags/TF.png"
+  },
+  "TG": {
+   "file": "Flag of Togo.svg",
+   "lic": "Public domain",
+   "by": "",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Togo.svg",
+   "img": "data/flags/b/058167a9.png"
+  },
+  "TO": {
+   "file": "Flag of Tonga.svg",
+   "lic": "Public domain",
+   "by": "Uelingatoni Ngu Tupoumalohi",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tonga.svg",
+   "img": "tools/curated/now_flags/TO.png"
+  },
+  "TV": {
+   "file": "Flag of Tuvalu.svg",
+   "lic": "Public domain",
+   "by": "unknown",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Tuvalu.svg",
+   "img": "tools/curated/now_flags/TV.png"
+  },
+  "VA": {
+   "file": "Flag of Vatican City (2023–present).svg",
+   "lic": "Public domain",
+   "by": "Goran_tek-en",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Vatican_City_%282023%E2%80%93present%29.svg",
+   "img": "tools/curated/now_flags/VA.png"
+  },
+  "VC": {
+   "file": "Flag of Saint Vincent and the Grenadines.svg",
+   "lic": "Public domain",
+   "by": "SKopp (as Commons assumes)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Saint_Vincent_and_the_Grenadines.svg",
+   "img": "tools/curated/now_flags/VC.png"
+  },
+  "VG": {
+   "file": "Flag of the British Virgin Islands.svg",
+   "lic": "Public domain",
+   "by": "Dbenbenn (as Commons assumes)",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_British_Virgin_Islands.svg",
+   "img": "tools/curated/now_flags/VG.png"
+  },
+  "VI": {
+   "file": "Flag of the United States Virgin Islands.svg",
+   "lic": "Public domain",
+   "by": "Percival Wilson Sparks",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_United_States_Virgin_Islands.svg",
+   "img": "tools/curated/now_flags/VI.png"
+  },
+  "VU": {
+   "file": "Flag of Vanuatu.svg",
+   "lic": "Public domain",
+   "by": "Kalontas Mahlon",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Vanuatu.svg",
+   "img": "tools/curated/now_flags/VU.png"
+  },
+  "WS": {
+   "file": "Flag of Samoa.svg",
+   "lic": "Public domain",
+   "by": "Original: Malietoa Tanumafili II and Tupua Tamasese Meaʻole; vector: see the file history",
+   "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Samoa.svg",
+   "img": "tools/curated/now_flags/WS.png"
+  }
+ },
+ "none": {
+  "AQ": "Antarctica: no state holds it, and it has no official flag.",
+  "BL": "Saint Barthélemy: its official flag is France's.",
+  "MF": "Saint Martin: its official flag is France's.",
+  "PM": "Saint Pierre and Miquelon: its official flag is France's (its own is not official).",
+  "WF": "Wallis and Futuna: its official flag is France's.",
+  "NC": "New Caledonia: two flags fly side by side, France's and the Kanak flag, and neither alone is its flag.",
+  "HM": "Heard Island and McDonald Islands: Australia's flag.",
+  "IO": "British Indian Ocean Territory: its handover to Mauritius was agreed in 2025; left out.",
+  "EH": "Western Sahara: disputed between Morocco, which holds most of it, and the Sahrawi Arab Democratic Republic; either flag would take a side.",
+  "KAS": "Siachen Glacier: disputed between India and Pakistan; no flag of its own."
+ }
+}

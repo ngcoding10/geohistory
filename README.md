@@ -45,10 +45,15 @@ home-screen web apps) pick up a deploy. Add `?debug=1` to the address to see how
 (`?fill=pattern` forces the tiled-flag fallback).
 The map label glyphs in `fonts/Atlas Sans */` are not part of that run: `tools/make_glyphs.cjs` draws them
 from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small atlas of today's flags
-(`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py`. The site loads the flags
+(`data/flags/now.png`): run `tools/make_now_flags.cjs` after `tools/build_flag_fills.py` (it adds the flags of
+`tools/curated/now_flags.json`). The site loads the flags
 as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` from `data/flags/b/*.png` and
 `data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
-`tools/context/writeup_patch.py` (no Wikipedia dump needed). Their sources are fetched with
+`tools/context/writeup_patch.py` (no Wikipedia dump needed). `tools/context/excerpt_clean.py` cleans the
+Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
+into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
+"[citation needed]" marks; `tools/context/build_writeups.py` runs it on every excerpt it builds. The hand-written
+write-ups' sources are fetched with
 `tools/context/fetch_pages.py`, which reads each site's robots.txt first and refuses pages whose site declares
 `ai-input=no`, blocks Claude's agents or refuses an honest User-Agent; `tools/context/writeup_sources.py` lists
 entries that still cite such a page (rule 9 in `tools/curated/writeups/about.json`). The era and region pages (`pages/`, see "Era and
@@ -191,9 +196,12 @@ now a dependency drawn as a state took its ruler's flag (Egypt under British occ
 United Kingdom's, Haiti under American occupation the United States', the Congo Free State Belgium's, the Soviet
 zone of Germany Russia's) and every colony's panel named its ruler ("Belgian Congo: today, mostly Belgium"). The small flag is left out when the name already says
 it (Russia, West Germany) or the flag of the time is that country's own (the British Empire under the Union
-Jack). Today's flags come from a small atlas, `data/flags/now.png` (48 px high, `tools/make_now_flags.cjs`), of
-the countries that some power's fill comes from: Togo and Afghanistan are not in it, so the panel of German
-Togoland, whose land is mostly Togo's, has no small flag. A territory panel opens with a pair: "In 1953: Soviet
+Jack). Today's flags come from a small atlas, `data/flags/now.png` (48 px high, `tools/make_now_flags.cjs`): the
+countries that some power's fill comes from, and 56 more from `tools/curated/now_flags.json` (Togo, New Zealand,
+Afghanistan's flag since 2021, Vanuatu, Samoa, the small island states and territories), each with its Commons
+file, licence and author. That file's `none` lists the places left without one, and why: Antarctica, the
+territories whose official flag is France's or Australia's, New Caledonia with two, Western Sahara and other
+disputed land. A territory panel opens with a pair: "In 1953: Soviet
 Union" beside "Today, mostly: Russia" (a button that shows that country). There the country of today is measured
 on the land drawn in the year shown (`landShares` in `js/main.js`, the same points as the panel's "Today this is"
 line): the one country that holds half of it or more, else "Today, largely in" those that hold a sixth or more (or,
@@ -464,15 +472,17 @@ government, party, religion, population and discoveries and none for movements. 
 is in `tools/cache/context/coverage.json` when built; thin before 1000 (population and government) and for
 parties before 1900.
 
-Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 19 MB, loaded when an event is
-opened): 482 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 20 MB, loaded when an event is
+opened): 504 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
 sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
 AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
 from pages fetched again, or the claims that rested on them reworded or left out), and lead
 excerpts of the event's English Wikipedia article for the rest (labelled "From Wikipedia", with a link and the
-CC BY-SA licence; from the CirrusSearch dump of 22 November 2026). Events with neither say "No detailed source
-found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
+CC BY-SA licence; from the CirrusSearch dump of 22 November 2026; on 7 December 2026 7,690 of their paragraphs
+were cleaned of reference lists, boxes and coordinates the dump's text had run on into, 118 sections that held
+nothing else were dropped, and 9 excerpts whose lead held nothing else were taken out). Events with neither say
+"No detailed source found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
 
 ## Known limits
 
@@ -567,7 +577,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,253 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,263 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

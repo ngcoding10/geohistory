@@ -7,7 +7,8 @@ Three kinds, best first:
   t2  for the next 30,000 events by notability: the lead of the event's English Wikipedia article and the
       opening of its background and aftermath sections, quoted with attribution (CC BY-SA 4.0).
   t3  for every other event with an article: the opening of the lead, quoted with attribution.
-Text comes from Wikimedia's CirrusSearch dump (tools/context/fetch_cirrus.py), never rewritten by a model.
+Text comes from Wikimedia's CirrusSearch dump (tools/context/fetch_cirrus.py), never rewritten by a model; what the
+dump's plain text runs on into (references, boxes, coordinates) is cut by tools/context/excerpt_clean.py.
 A Wikipedia excerpt that names years but not the event's year is marked (the dates may differ from the
 event record). An event without a write-up shows "no detailed source found".
 
@@ -25,6 +26,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, DATA, TOOLS, log, read_json, write_json  # noqa: E402
 from writeup_prep import article, index  # noqa: E402
+from excerpt_clean import clean as xclean  # noqa: E402
 
 DEST = os.path.join(DATA, 'writeups')
 DUMP_DATE = '2026-11-22'
@@ -94,18 +96,20 @@ def main():
                     stats['t1'] += 1
                     continue
             a = article(e['w'], idx) if e.get('w') else None
-            if not a or not a['sec'] or len(a['sec'][0][2]) < 80:
+            # without the reference list, boxes and coordinates the dump's text can run on into
+            lead = xclean(a['sec'][0][2], a['title']) if a and a['sec'] else ''
+            if len(lead) < 80:
                 stats['none'] += 1
                 continue
-            lead = a['sec'][0][2]
             src = [[f"{a['title']}", 'https://en.wikipedia.org/wiki/' + a['title'].replace(' ', '_'),
                     f"Wikipedia (CC BY-SA 4.0), revision {a['rev']}", DUMP_DATE]]
             if tier.get(i) in (1, 2):
                 paras = [sentences(lead, 750)]
                 for rx, label in ((BG, 'Background'), (AFTER, 'Aftermath')):
                     sec = next((s for s in a['sec'][1:] if rx.match(s[0].strip())), None)
-                    if sec and len(sec[2]) > 120:
-                        paras.append(f'{label}: ' + sentences(sec[2], 380))
+                    body = xclean(sec[2], section=True) if sec else ''
+                    if len(body) > 120:
+                        paras.append(f'{label}: ' + sentences(body, 380))
                 k = 2
             else:
                 paras = [sentences(lead, 420)]

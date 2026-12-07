@@ -1,0 +1,424 @@
+"""Cut what a Wikipedia excerpt picked up from beyond the article's prose. The plain text of the CirrusSearch dump
+runs a lead on into the reference list, "See also" titles, external links and sister-project and navigation boxes
+when the article has no section the splitter could find (tools/context/fetch_cirrus.py), puts a location map's scale
+and labels or a sister-project box in front of the lead, and keeps coordinates, "[citation needed]", interlanguage
+marks and the labels of pronunciations it dropped ("(French pronunciation:; 8 June 1783"). clean(text, title)
+returns the excerpt without them ('' when no prose is left). tools/context/build_writeups.py cleans each lead and
+section with it before cutting it to length.
+
+Run on its own, it cleans the excerpts already in data/writeups/ in place (no dump needed): paragraphs left empty
+are dropped, an excerpt whose lead is left empty is dropped (the event then has no write-up), the "dates may
+differ" mark is worked out again, and data/writeups/index.json is updated. Hand-written write-ups are not touched.
+
+Usage: python3 tools/context/excerpt_clean.py [--check]   (--check: report what would change, write nothing)
+"""
+import re
+import unicodedata
+from difflib import SequenceMatcher
+
+# where the prose has certainly ended: a citation's own parts, navigation and sister-project boxes, links
+JUNK = re.compile(
+    r'\b(?:ISBN|ISSN|OCLC|S2CID|JSTOR|PMID|LCCN|ProQuest)(?=:?\s*[\dX])|\bdoi:\s*10\.|'
+    r'\bRetrieved (?:on )?(?:\d|[A-Z][a-z]+ \d)|\bArchived from\b|\bAccessed \d|'
+    r'\baccessed (?:on )?(?:\d{4}-\d|\d{1,2} [A-Z][a-z]+ \d{4}|[A-Z][a-z]+ \d{1,2}, \d{4})|'
+    r'\bpp?\.\s*(?:\d|[xivl]+\b)|\bv t e\b|https?://|\{\{|'
+    r'\bWiki(?:quote|source|media Commons|books|voyage|species|news|versity) has\b|'
+    r'\bportal\b(?= [A-Z"“]| v t e|$)|\bOne or more of the preceding sentences\b|\bThis article incorporates\b|'
+    r'\bExternal links\b|\bFurther reading\b|\bSee also\b|\(disambiguation\)')
+# markers inside a citation: the sentence just before one belongs to it (the title, work or publisher)
+MID = re.compile(r'ISBN|ISSN|OCLC|S2CID|JSTOR|PMID|LCCN|ProQuest|doi|Retrieved|Archived|Accessed|pp?\.')
+# no sentence ends after an initial or a usual abbreviation
+NOSPLIT = re.compile(r'(?:\b[A-HJ-UWYZ]|\b[A-Z][a-z]?\.[A-Z]|\b(?:c|ca|fl|r|b|d|St|Ste|Mt|Ft|Dr|Mr|Mrs|Ms|Gen|Col|Lt|Capt|Maj|'
+                     r'Adm|Cmdr|Gov|Sen|Rep|Pres|Hon|Rev|Fr|Br|Jr|Sr|No|Nos|vs|etc|ed|eds|trans|vol|vols|pp?|Nat|Natl|'
+                     r'Univ|Dept|Inst|Bros|Co|Ltd|Inc|Assoc|Soc|Acad|Hist|Ann|Bull|Proc|Jan|Feb|Mar|Apr|Jun|Jul|Aug|'
+                     r'Sep|Sept|Oct|Nov|Dec|approx|est|lit|cf|al|op|cit|ibid|Ch|ch|Fig|fig|Art|art|Sec|sec|pl|sg|Op|op|'
+                     r'BWV|K|Hob|i\.e|e\.g|viz|Ph|Mme|Mlle|Messrs|Bd|Bp|Abp|Cdl|Card|Prof|Sgt|Cpl|Pvt|Brig|'
+                     r'Lieut|Ens|Mgr|Msgr|Ave|Blvd|Rd|Sq|Pt|Pte|Ltd|Corp|Bros|Mfg|ft|km|mi|lb|oz|hr|min|sec|cm|mm))\.$')
+FUNC = set('''a an the and or but nor of in on at to for from with by as into onto upon via per than then
+de la le les des du von van der den del della dei degli delle dello di da do dos das y e et und al el il lo
+bin ibn bint ben ap ab ad ar ud ul mac fitz zu zur ter ten het op aus im am vom zum mit auf über unter für sur
+pour avec dans par en au aux sous entre sobre con por para los las una uno un une ein eine einer'''.split())
+VERB = re.compile(
+    r"\b(?:is|was|were|are|be|been|being|has|had|have|became|become|becomes|did|does|do|made|makes|took|takes|won|"
+    r"wins|lost|led|leads|fell|falls|began|begins|came|comes|went|goes|saw|sees|held|holds|left|met|ran|runs|rose|"
+    r"fought|gave|gives|kept|set|sent|built|brought|fled|found|wrote|writes|said|says|sought|grew|knew|laid|paid|"
+    r"struck|stood|stands|told|thought|chose|drove|broke|spoke|swore|threw|withdrew|overthrew|lay|lies|remains|"
+    r"contains|includes|consists|refers|means|describes|tells|shows|marks|lasts|ends|covers|forms|lives|dies|"
+    r"reigns|rules|serves|can|could|would|will|may|might|must|shall|should|got|gets|let|put|bore|born|known|given|"
+    r"taken|seen|done|gone|shown|chosen|driven|spoken|sworn|thrown|written|broken|fallen|risen|begun|notes|states|"
+    r"argues|claims|regards|considers|suggests|believes|recalls|concludes|observes|exists|stands|remain|lie|"
+    r"writing|saying|calling|noting|stating|arguing|describing|claiming|bought|sold|caught|taught|spent|lent|"
+    r"meant|dealt|felt|heard|hid|hung|lit|slew|slain|shot|sank|sunk|sang|swam|wept|wound|tore|torn|woke|rode|"
+    r"forbade|forgave|froze|drew|drawn|dug|fed|flew|flown|overcame|overran|overtook|rebuilt|retook|spread|"
+    r"sprang|stole|stolen|strove|swept|swung|undertook|upheld|withstood|ate|arose|arisen|beat|bent|bound|bred|"
+    r"cast|clung|cost|dwelt|grown|hurt|quit|rang|shook|shone|shut|sat|slept|understood|wore|reads|read|hit|hits)\b|"
+    r"\b[a-z]{2,}ed\b")
+AUTHOR_DATE = re.compile(r'\((?:c\. )?(?:\d{1,2} )?(?:[A-Z][a-z]+\.? )?(?:\d{1,2}, )?\d{4}[a-z]?\)(?: \[[^\]]*\])?\.$')
+PUBLISHER = re.compile(r'\b(?:Press|Publishing|Publishers|Publications|Verlag|Verlagsgesellschaft|Éditions|Presses|Books)\.$')
+LANGS = 'English|French|German|Spanish|Italian|Portuguese|Russian|Polish|Dutch|Swedish|Norwegian|Danish|Finnish|Czech|Slovak|Hungarian|Romanian|Bulgarian|Serbian|Croatian|Slovene|Slovenian|Greek|Turkish|Arabic|Persian|Hebrew|Chinese|Japanese|Korean|Vietnamese|Thai|Indonesian|Malay|Hindi|Urdu|Bengali|Tamil|Telugu|Marathi|Lithuanian|Latvian|Estonian|Ukrainian|Belarusian|Georgian|Armenian|Azerbaijani|Kazakh|Kyrgyz|Uzbek|Mongolian|Catalan|Basque|Galician|Icelandic|Latin|Albanian|Macedonian|Bosnian|Irish|Welsh|Afrikaans|Swahili|Amharic|Tagalog|Filipino|Burmese|Khmer|Lao|Nepali|Sinhala|Pashto|Kurdish|Tajik|Turkmen|Tatar|Faroese|Luxembourgish|Maltese'
+LANG_END = re.compile(r'\((?:PDF|in (?:' + LANGS + r')(?:(?:,| and) (?:' + LANGS + r'))*)\)\.$')
+QEND = re.compile(r'["“][A-Z0-9][^"“”]{0,300}["”][.,]?$')
+INTRO = re.compile(r'(?:[,:]|\b(?:that|as|called|named|titled|entitled|reads?|wrote|writes|said|says))\s*["“][^"“”]*["”][.,]?$')
+AUTHOR_END = re.compile(r"\b[A-Z][\w'’-]+, (?:[A-Z][\w'’-]*\.? ?){1,3}\.?$")
+
+
+def has_verb(s):
+    return bool(VERB.search(s))
+
+
+def clause(s):
+    """True when this sentence has a verb outside quotes and brackets (or an infinitive, or is a question)."""
+    bare = re.sub(r'["“][^"“”]*["”]|\([^()]*\)', '', s).strip()
+    return bool(has_verb(bare) or re.search(r'\bto [a-z]{3,}\b', bare) or bare.endswith('?')
+                or re.search(r'\b(?:dates|agree|agrees|belongs|depicts|derives|occurs|houses|hosts|features|borders|'
+                             r'flows|runs|lies|sits|stretches|remains|serves|uses|follows|precedes|appears|survives)\b', bare))
+
+
+def citation(s):
+    """True when this sentence is plainly part of a citation."""
+    s = s.strip()
+    if re.match(r'(?:It|He|She|They|We|This|These|There|His|Her|Its|Their)\s+[a-z]', s):
+        return False                      # 'It concerns the settlements in "Palestinian territories ..."'
+    if re.search(r'["“][^"“”]{8,}["”] \(PDF\)\.$', s):
+        return True                       # '... Assembly "STATISTICAL REPORT ON GENERAL ELECTION ..." (PDF).'
+    if LANG_END.search(s) and ': ' in s and not has_verb(re.sub(r'["“][^"“”]*["”]', '', s.rsplit(': ', 1)[1])):
+        return True                       # 'The results were: <see-also title> <Russian title> (in Russian).'
+    q = re.match(r'^["“]([^"“”]{2,250})["”](?:[.,]?$|[.,]? \((?:in [A-Z]|PDF)|\. )', s)
+    if q and ';' not in q.group(1) and (len(q.group(1).split()) <= 12 or not has_verb(q.group(1))):
+        return True                       # '"Title".', '"Title" (in German).'
+    bare = re.sub(r'["“][^"“”]*["”]|\[[^\]]*\]', '', s)
+    if has_verb(bare):
+        return False                      # 'It is also known as ... the First Intercolonial War (in French).'
+    if LANG_END.search(s):
+        return True
+    n = len(s.split())
+    return bool((AUTHOR_DATE.search(s) and n <= 16) or PUBLISHER.search(s) or (AUTHOR_END.search(s) and n <= 8)
+                or (QEND.search(s) and not INTRO.search(s) and not re.match(r'["“‘]', s)))
+
+
+def balanced(s):
+    return (s.count('"') + s.count('“') + s.count('”')) % 2 == 0 and s.count('(') == s.count(')')
+
+
+def prose(s):
+    """True when this sentence reads as the article's prose rather than a citation, caption or list."""
+    s = s.strip()
+    words = s.split()
+    if len(words) < 3 or re.search(r'\b[A-HJ-UWYZ]\.$', s) or citation(s) or not balanced(s):
+        return False
+    if (' | ' in s or ' / ' in s) and not has_verb(s):
+        return False
+    # a lowercase word that is not a particle: titles and names of works have none
+    return any(re.fullmatch(r'[a-zà-ÿ][a-zà-ÿ\'’-]{2,}[,;:]?', w) and w.strip(',;:') not in FUNC for w in words)
+
+
+def split(t):
+    """Sentences, and the unfinished rest: a sentence ends at . ! ? (and closing quotes or brackets) before a capital,
+    a digit, a quote or a bracket, but not after an initial or a usual abbreviation (c., St., Gen., ed.)."""
+    out, st = [], 0
+    for m in re.finditer(r'[.!?](?:["”’)\]]+)?(?=\s|$)', t):
+        nxt = t[m.end():].lstrip()[:1]
+        if nxt and not (nxt.isdigit() or nxt in '"“‘([¿¡,;' or (nxt.isalpha() and not nxt.islower())):
+            continue
+        seg = t[max(st, m.start() - 12):m.start() + 1]
+        if t[m.start()] == '.' and NOSPLIT.search(seg) and not re.search(r'\d (?!(?:No|Nos|p|pp|vol|vols|Vol|Op|op|K|BWV|Hob)\.$)[A-Za-z]{1,5}\.$', seg):
+            continue                   # but '8.3 Ms.' and '5 km.' end one
+        out.append(t[st:m.end()])
+        st = m.end()
+    merged = []
+    for s in out:              # a quotation or a bracket that runs on over a sentence end stays in one piece
+        if merged and not balanced(merged[-1]) and balanced(merged[-1] + s) and len(merged[-1]) < 600:
+            merged[-1] += s
+        else:
+            merged.append(s)
+    return merged, t[st:]
+
+
+def trail(sents):
+    """The sentences without those at the end that are not prose."""
+    sents = list(sents)
+    while sents and not prose(sents[-1]):
+        sents.pop()
+    return ''.join(sents).strip()
+
+
+def first_junk(t):
+    """The first junk marker, past page numbers inside brackets ('(1989, p. 83)')."""
+    for m in JUNK.finditer(t):
+        if m.group(0).startswith('p') and t.rfind('(', max(0, m.start() - 60), m.start()) > t.rfind(')', 0, m.start()) \
+                and ')' in t[m.end():m.end() + 40]:
+            continue
+        return m
+    return None
+
+
+def cut(t, m):
+    """Cut at the junk marker m: back to the start of the citation it is in, then to the last sentence of prose."""
+    sents, tail = split(t[:m.start()])
+    pos = 0
+    for k, s in enumerate(sents):    # the citation block starts at its first plain citation (in the 400 characters before)
+        if pos >= m.start() - 400 and citation(s):
+            return trail(sents[:k])
+        pos += len(s)
+    if MID.match(m.group(0)) and not tail.strip() and sents and not has_verb(sents[-1]):
+        sents.pop()                  # 'Work. Publisher.' just before 'Retrieved', 'ISBN', 'p. 12'
+    sents = split(trail(sents))[0]
+    while len(sents) > 1 and not clause(sents[-1]):
+        sents.pop()                  # a "See also" title or the start of a citation run on to the last sentence
+    return ''.join(sents).strip()
+
+
+def cite_end(t):
+    """An excerpt that stops inside the reference list, before any marker: drop from the first of its last three
+    sentences that is plainly a citation."""
+    sents, tail = split(t)
+    if tail.strip():
+        return t
+    for k in range(max(1, len(sents) - 3), len(sents)):
+        if citation(sents[k]):
+            if any(prose(x) and clause(x) and not citation(x) for x in sents[k + 1:]):
+                return t                  # prose follows: not the reference list
+            return trail(sents[:k])
+    return t
+
+
+LEAD_BOX = re.compile(
+    r'^(?:[A-Z][\w\'’-]*(?: (?:and|of|the) [A-Z][\w\'’-]*| [A-Z][\w\'’-]*)* portal ?)+(?=[A-Z])|'
+    r'^(?:[A-Z][a-z]+ )?Wiki(?:media Commons has media related to|voyage has a travel guide for) [^.]+?\.\s+(?=[A-Z])|'
+    r'^See also [^()]{1,80} \(disambiguation\)\s+|^v t e\s+|^\{\{\{1\}\}\}\s*|'
+    r'^This (?:page|article) is about [^.]{1,150}\.\s+(?:For [^.]{1,150}, see [^.]{1,150}\.\s+)?(?=[A-Z])')
+# a sister-project box whose own title runs on into the lead: "Wikinews has related news: <headline> <lead>"
+SISTER = re.compile(r'^(?:[A-Z][a-z]+ )?Wiki(?:source|news|quote|books|species|versity) has (?:[^:]{0,90}?: |(?=an? |the |original |related ))')
+LEADVERB = re.compile(r' (?:is|was|were|are|has been|had been|refers to|took place|occurred|struck|began)\b')
+
+
+OPEN = re.compile(r'(?:On|In|During|After|Before|From|Between|At|By|Following|Since|Until|Around|Early|Late|Throughout|Over)$')
+DATE = re.compile(r'(?:January|February|March|April|May|June|July|August|September|October|November|December|the\b|early|late|mid|\d)')
+
+
+def fold(s):
+    return ''.join(c for c in unicodedata.normalize('NFKD', s.lower()) if not unicodedata.combining(c))
+
+
+MAPSCALE = re.compile(r'^\d+(?:\.\d+)?\s?k?m \d+(?:\.\d+)?\s?(?:miles|yds)\s+')
+
+
+def strip_box(t, title):
+    """The lead after what a box put in front of it: a sister-project box whose own title runs on into the lead
+    ("Wikinews has related news: <headline> <lead>"), or a location map's scale and labels ("120km 75miles Port of
+    Tobruk. The siege of Tobruk took place ..."). Before the lead's first verb, outside brackets, and not just after a
+    full stop (unless what comes before has no verb), the lead starts at the last date opener or article that follows
+    a word other than a particle ('... in Egypt The El Ayyat train collision', '... Hudson River On August 8, 2009,');
+    else at the last mention of the article's title that does not follow a particle; else where a name is given twice
+    ('Kadashman-Enlil I Kadašman-Enlil I (...)'); else at the last 'After', 'In' ... opener; else at the first capital
+    after a lowercase word or a number (after a run of numbers under a map), or at the first capitalised word the text
+    has elsewhere in lowercase. A sister box with no such start gives '', a map gives the text after its scale."""
+    m = SISTER.match(t)
+    mp = None if m else MAPSCALE.match(t)
+    if not m and not mp:
+        return t
+    rest = ('| ' + t[mp.end():]) if mp else t[m.end():]
+    ends = [v.start() for v in LEADVERB.finditer(rest[:400])][:3] or [min(len(rest), 400)]
+    for end in ends:           # a verb inside the box ('Attack began', 'Van stopped'): try up to the next one
+        p = _lead(rest, end, title, t, bool(mp))
+        if p is not None:
+            return rest[p:] if isinstance(p, int) else p
+    return rest[2:] if mp else ''
+
+
+def _lead(rest, end, title, t, mp):
+    """Where the lead starts in rest, looking before position end (see strip_box); None when nowhere."""
+    words, depth = [], 0
+    for w in re.finditer(r'\S+', rest[:end]):
+        words.append((w.start(), w.group(0), depth))
+        depth = max(0, depth + w.group(0).count('(') + w.group(0).count('[') - w.group(0).count(')') - w.group(0).count(']'))
+
+    def ok(k):
+        if k == 0 or words[k][2]:
+            return False
+        return not re.search(r'[.!?]["”’)]*$', words[k - 1][1]) or not clause(rest[:words[k][0]])
+
+    def nxt(k):
+        return words[k + 1][1] if k + 1 < len(words) else ''
+
+    def solo(k):
+        return words[k - 1][1].lower().strip(',;:') not in FUNC
+
+    a = [p for k, (p, w, d) in enumerate(words) if ok(k) and solo(k) and (
+        (OPEN.match(w) and DATE.match(nxt(k))) or (w in ('The', 'A', 'An', 'This', 'These') and nxt(k)[:1].isalnum()))]
+    if a:
+        return a[-1]
+    name = re.sub(r'\s*\([^)]*\)$', '', title or '').strip()
+    if name:
+        c = [x.start() for x in re.finditer(r'(?<![\w-])' + re.escape(name) + r'(?![\w-])', rest[:end])
+             if x.start() > 0 and not re.search(r'(?<![\w-])(?:' + '|'.join(sorted(FUNC)) +
+                                                r'|known|called|named|titled|launched)\s+$', rest[:x.start()], re.I)]
+        if c:
+            b = re.search(r'(?:The|A|An) $', rest[:c[-1]])
+            return b.start() if b else c[-1]
+    br = rest.find('(')
+    if 0 < br < end:
+        ws = rest[:br].split()
+        best = None
+        for k in range(1, len(ws)):
+            if ws[k][:1].isupper():
+                r = SequenceMatcher(None, fold(' '.join(ws[:k])), fold(' '.join(ws[k:]))).ratio()
+                if r >= 0.75 and (best is None or r > best[0]):
+                    best = (r, k)
+        if best:
+            return ' '.join(ws[best[1]:]) + ' ' + rest[br:]
+    a = [p for k, (p, w, d) in enumerate(words) if ok(k) and solo(k) and OPEN.match(w)]
+    if a:
+        return a[-1]
+    for k, (p, w, d) in enumerate(words):
+        if ok(k) and w[:1].isupper():
+            prev = words[k - 1][1]
+            if mp:
+                if re.fullmatch(r'\d', prev) and k >= 2 and re.fullmatch(r'\d|[A-Z]\S*', words[k - 2][1]):
+                    return p
+            elif prev[-1:].isdigit() or (prev[:1].islower() and prev.strip(',;:') not in FUNC):
+                return p
+    if mp:
+        return None
+    for k, (p, w, d) in enumerate(words):
+        if ok(k) and w[:1].isupper() and len(w) > 3 and re.search(r'(?<![\w-])' + re.escape(w.lower()) + r'(?![\w-])', t):
+            return p
+    return None
+
+
+COORD = re.compile(
+    r'\s*\(?\d{1,3}°(?:\s?\d{1,2}(?:\.\d+)?′)?(?:\s?\d{1,2}(?:\.\d+)?″)?\s?[NS]\s+\d{1,3}°(?:\s?\d{1,2}(?:\.\d+)?′)?(?:\s?\d{1,2}(?:\.\d+)?″)?\s?[EW]'
+    r'(?:﻿?\s*/\s*﻿?-?\d+(?:\.\d+)?°\s?[NS]\s+-?\d+(?:\.\d+)?°\s?[EW])?'
+    r'(?:﻿?\s*/\s*-?\d+(?:\.\d+)?;\s*-?\d+(?:\.\d+)?)?(?:\s*\([^)]{1,40}\))?\)?﻿?')
+COORD_DEC = re.compile(r'\s*-?\d+(?:\.\d+)?°[NS]\s+-?\d+(?:\.\d+)?°[EW]﻿?\s*/\s*-?\d+(?:\.\d+)?;\s*-?\d+(?:\.\d+)?﻿?')
+LOC_ONLY = re.compile(r'(?:^|(?<=[.!?] ))(?:It|Its [\w ]{1,30}?|The [\w ]{1,40}?) (?:is|was|are|were|stands|stood|lies|lay)'
+                      r'(?: (?:located|situated|found))?(?: at| in)?(?: (?:the )?coordinates)?\s*\x00\s*'
+                      r'(?:, while [^.!?\x00]{0,60}?\x00\s*)?[.;]\s*')
+LOC_EPI = re.compile(r',? and (?:its|the) (?:epicent(?:er|re)|hypocent(?:er|re)) was (?:located )?(?:approximately )?at\s*\x00\s*,\s*'
+                     r'with a depth of [^.,;]*')
+LOC_COP = re.compile(r'\b(is|was|are|were) (?:(?:located|situated) )?(?:approximately )?(?:at|on)\s*\x00\s*,\s*(?:and\s+)?'
+                     r'(?=(?:at|about|approximately|on|in|near|some)\b)')
+LOC_AT = re.compile(r',?\s*(?:(?:located|situated) )?(?:approximately )?(?:at|on)(?: (?:the )?coordinates)?\s*\x00')
+INLINE = re.compile(r'(?<![A-Z]\. )\[\d{1,3}\]|\[(?:citation needed|clarification needed|unreliable source\?|dead link|failed verification|'
+                    r'better source needed|page needed|when\?|who\?|which\?|where\?|why\?|according to whom\?|by whom\?|'
+                    r'original research\?|dubious[^\]]{0,30}|not in citation given|verification needed|relevant\? – discuss|'
+                    r'[a-z]|[A-Z]|note \d+|nb \d+|[a-z]{2,3}(?:-[a-z]+)?)\]')
+
+
+def clean(text, title=None, section=False):
+    """The excerpt without what came from beyond the prose; '' when no prose is left. title: the article's title
+    (finds where a lead starts after a box); section: the text is a section's (a "Background: " or "Aftermath: "
+    paragraph is one too), which is dropped when it lost its first words (a name in a template)."""
+    pre = ''
+    m = re.match(r'^(Background|Aftermath): ', text)
+    if m:
+        pre, text = m.group(0), text[m.end():]
+    t = COORD_DEC.sub('\x00', COORD.sub('\x00', text))
+    t = LOC_ONLY.sub('', t)             # 'It is located at <coordinates>.'
+    t = LOC_EPI.sub('', t)              # ', and its epicenter was at <coordinates>, with a depth of 40 km'
+    t = LOC_COP.sub(r'\1 ', t)          # 'Its epicenter was located at <coordinates>, at a depth of 30 km'
+    t = LOC_AT.sub('', t).replace('\x00', '')   # '..., 297 km east of Jakarta, at <coordinates>.'
+    t = INLINE.sub('', t)
+    t = re.sub(r'\{\{efn\|[^(]*', ' ', t)
+    for _ in range(3):    # 'Polish: Troki Polish:;' takes two
+        t2 = re.sub(r'\s*(?:(?:[A-Z][\w-]+ ){0,3}(?:[A-Z][\w-]+|pronunciation)|local pronunciation|short|listen):\s*(?=[;),])', '', t)
+        if t2 == t:
+            break
+        t = t2
+    # 'Latin American Spanish:;' where the name or its sound was a template
+    t = re.sub(r'\s*([;,])(?:\s*[;,])+', r'\1', t)             # ';;' and ',;' left behind
+    t = re.sub(r'\(\s*[;,]\s*', '(', t)
+    t = re.sub(r'\s*[;,]\s*\)', ')', t)
+    t = re.sub(r'\s*\(\s*\)', '', t)                           # an empty pair of brackets, after pronunciations
+    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'(?<=[\w)\]"”’]) +([.,;:!?])(?=\s|$)', r'\1', t)  # 'Salduie .' where an interlanguage mark was
+    t = re.sub(r'[;,:]\s*(?=\.(?:\s|$))', '', t)               # 'local time;.'
+    t = re.sub(r'([)\]]);\s+(?=(?:was|is|were|are)\b)', r'\1 ', t)  # '(1868 – 1929); was' after a label went
+    t = strip_box(t, title)
+    for _ in range(3):
+        t2 = LEAD_BOX.sub('', t)
+        if t2 == t:
+            break
+        t = t2
+    t = re.sub(r'^\[[^\]]{20,400}\]\s*', '', t)              # an editor's note opening a section
+    m = first_junk(t)
+    if m:
+        t = cut(t, m)
+    elif not t.endswith('…'):
+        for _ in range(3):    # a list of honours: '... Finland (1969). Empire of Iran: Commemorative Medal ...'
+            t2 = cite_end(t)
+            if t2 == t:
+                break
+            t = t2
+    if not t or ((pre or section) and not (t[0].isupper() or t[0].isdigit() or t[0] in '"“(‘\'¿¡#')):
+        return ''                        # nothing left, or a section that lost its first words (a name in a template)
+    return pre + t
+
+
+def main(check=False):
+    import glob
+    import gzip
+    import json
+    import os
+    import sys
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from common import DATA, read_json, write_json
+    from build_writeups import date_flag
+    dest = os.path.join(DATA, 'writeups')
+    idx = read_json(os.path.join(dest, 'index.json'))
+    n_par = n_drop = n_emptied = n_yd = 0
+    changed = []
+    for b in read_json(os.path.join(DATA, 'events', 'index.json'))['blocks']:
+        path = os.path.join(dest, b['f'].replace('.json', '.json.gz'))
+        if not os.path.exists(path):
+            continue
+        raw0 = gzip.decompress(open(path, 'rb').read())
+        out = json.loads(raw0)
+        events = {e['i']: e for e in read_json(os.path.join(DATA, 'events', b['f']))['events']}
+        for i in list(out):
+            r = out[i]
+            if r.get('k') == 1:
+                continue
+            paras = r['p'] if isinstance(r['p'], list) else [r['p']]
+            new = [clean(t, r['s'][0][0], section=k > 0) for k, t in enumerate(paras)]
+            if new == paras:
+                continue
+            n_par += sum(1 for x, y in zip(paras, new) if x != y)
+            n_emptied += sum(1 for k, y in enumerate(new) if k and not y)
+            if not new[0]:
+                del out[i]
+                n_drop += 1
+                continue
+            r['p'] = [y for y in new if y]
+            yd = i in events and date_flag(' '.join(r['p']), events[i])
+            if bool(r.get('yd')) != bool(yd):
+                n_yd += 1
+            if yd:
+                r['yd'] = 1
+            else:
+                r.pop('yd', None)
+        raw = json.dumps(out, ensure_ascii=False, separators=(',', ':')).encode()
+        if raw == raw0:
+            continue
+        changed.append(os.path.basename(path))
+        if check:
+            continue
+        if out:
+            gz = gzip.compress(raw, compresslevel=9, mtime=0)
+            with open(path, 'wb') as g:
+                g.write(gz)
+            idx[b['f']] = {'n': len(out), 'kb': len(gz) // 1024}
+        else:
+            os.remove(path)
+            idx.pop(b['f'], None)
+    if changed and not check:
+        write_json(os.path.join(dest, 'index.json'), idx)
+    print(f'excerpts: {n_par} paragraph(s) cleaned, {n_emptied} section(s) left empty and dropped, '
+          f'{n_drop} excerpt(s) dropped (no prose left in the lead), {n_yd} "dates may differ" mark(s) changed; '
+          f'{len(changed)} block(s) {"would change" if check else "changed"}')
+
+
+if __name__ == '__main__':
+    import sys
+    main(check='--check' in sys.argv)

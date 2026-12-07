@@ -20828,6 +20828,107 @@
    "note": "This sentence of the year article (as stored with the event) is about Takeda Shingen being made governor of Shinano, but it was filed under Eiroku, the Japanese era of its date, and carried its name, Wikipedia link and excerpt. It now goes by its own sentence, without that link, and only the year article dates it (unverified).",
    "source": "https://en.wikipedia.org/wiki/1558",
    "verified": true
+  },
+  {
+   "q": "Q1363982",
+   "set": {
+    "lo": 37.6175,
+    "la": 55.7506,
+    "mc": "RU"
+   },
+   "note": "The election was held across the Russian SFSR; the point is put at its capital, Moscow (55°45′2″N, 37°37′3″E, from Moscow's Wikidata item). It was in Kazakhstan, outside the republic.",
+   "source": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "cp17-01",
+   "set": {
+    "lo": 67.4282,
+    "la": 37.2278,
+    "mc": "UZ"
+   },
+   "note": "The last Soviet troops crossed the Friendship Bridge over the Amu Darya from Hairatan to Termez; the point is put on the bridge (37.2278°N, 67.4282°E). It was east of it, in Tajikistan.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Afghanistan–Uzbekistan_Friendship_Bridge",
+   "verified": true
+  },
+  {
+   "q": "Q2822795",
+   "set": {
+    "mc": "LU"
+   },
+   "note": "Signed aboard the Princesse Marie-Astrid, moored at Schengen in Luxembourg, where the borders of Luxembourg, Germany and France meet.",
+   "source": "https://luxembourg.public.lu/en/society-and-culture/international-openness/schengen-agreements.html",
+   "verified": true
+  },
+  {
+   "q": "Q131969",
+   "set": {
+    "m": null,
+    "dd": null
+   },
+   "note": "The day of the battle is not known: Wikipedia gives 21-23 July, 20 August or 8-10 September 480 BC, Livius 17-19 September (or a day later); the date 11 August is left out.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_Thermopylae",
+   "verified": true
+  },
+  {
+   "q": "cp18-112",
+   "set": {
+    "m": 8,
+    "dd": 31
+   },
+   "note": "Uzbekistan's Supreme Soviet declared the republic independent on 31 August 1991.",
+   "source": "https://countrystudies.us/uzbekistan/14.htm",
+   "verified": true
+  },
+  {
+   "q": "cp18-113",
+   "set": {
+    "m": 8,
+    "dd": 31
+   },
+   "note": "Kyrgyzstan's Supreme Council adopted the Declaration of State Independence on 31 August 1991, its Independence Day (the Library of Congress country study dates the declaration to 30 August).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Kyrgyzstan",
+   "verified": true
+  },
+  {
+   "q": "cp18-114",
+   "set": {
+    "m": 9,
+    "dd": 9
+   },
+   "note": "Tajikistan declared its independence on 9 September 1991, celebrated as Independence Day.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Tajikistan",
+   "verified": true
+  },
+  {
+   "q": "cp18-115",
+   "set": {
+    "m": 10,
+    "dd": 27
+   },
+   "note": "Turkmenistan's Supreme Soviet declared independence on 27 October 1991.",
+   "source": "https://countrystudies.us/turkmenistan/5.htm",
+   "verified": true
+  },
+  {
+   "q": "cp18-116",
+   "set": {
+    "m": 12,
+    "dd": 16
+   },
+   "note": "Kazakhstan proclaimed its independence on 16 December 1991, the last of the Soviet republics to do so.",
+   "source": "https://countrystudies.us/kazakstan/8.htm",
+   "verified": true
+  },
+  {
+   "q": "cp18-119",
+   "set": {
+    "m": 9,
+    "dd": 2
+   },
+   "note": "Uzbek state television announced on the evening of 2 September 2016 that Karimov had died at 8:55 p.m. local time.",
+   "source": "https://www.rferl.org/a/uzbekistan-karimov-death-announced/27963980.html",
+   "verified": true
   }
  ]
 }

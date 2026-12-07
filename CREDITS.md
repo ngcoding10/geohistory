@@ -138,6 +138,15 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   not an endorsement (the swastika flag of 1935 to 1945 is shown for Germany as its national flag of the time).
 - **Fill colours:** today's flags (Wikidata P41 of each country with an ISO 3166 code, P297), from the same
   images; the colours are measured, not copied.
+- **Today's flags of the other countries:** `tools/curated/now_flags.json` names, for the 56 countries and
+  territories that no power's fill comes from (Togo, New Zealand, Afghanistan, Vanuatu, Samoa, the island
+  territories...), the Commons file of today's flag (the one Commons calls "Flag of ..."; for Afghanistan,
+  Wikidata's preferred flag image, P41, used from 15 August 2021, https://www.wikidata.org/wiki/Q889), with its
+  licence and author as the file's Commons page gives them: 52 public domain, 3 CC0, and the flag of the Turkish
+  Republic of Northern Cyprus, a public-domain design drawn under CC BY-SA 4.0 by Wikimedia Commons contributors
+  (see the file history). The images are the flag of the time in `data/flags/b/` where that is the same file (7),
+  else the Commons SVG rendered 240 pixels wide with headless Chromium (`tools/rasterize_flags.cjs`) into
+  `tools/curated/now_flags/`; `tools/make_now_flags.cjs` scales them into `data/flags/now.png`.
 
 ### Curated American Revolution events
 - `tools/supplement_events.json`: 76 events from 1763 to 1789, written for GeoHistory and checked against
