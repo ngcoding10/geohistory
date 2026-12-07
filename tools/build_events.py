@@ -62,8 +62,16 @@ def julian_from_jdn(j):
     return year, month, day
 
 
+def astro_year(y):
+    """Historical year (no year 0, 1 BC = -1) -> astronomical year (1 BC = 0)."""
+    return y + 1 if y < 0 else y
+
+
 def to_date(v, prec, cal):
-    """Wikidata RDF time (Gregorian-normalised) -> (hist_year, month, day, approx) or None."""
+    """Wikidata RDF time (Gregorian-normalised) -> (hist_year, month, day, approx) or None.
+    A date BC known only to the decade, century or millennium comes out one year early here (Sumer, which
+    Wikidata dates from 5500 BC, comes out founded in 5501 BC; the Minoan eruption of c. 1600 BC in 1601 BC):
+    tools/curated/event_overrides.json moves the ones in the data to the round year."""
     t = parse_time(v)
     if not t:
         return None
@@ -641,7 +649,9 @@ def main():
     # A founding or end "in 800" is often Wikidata's way of writing "8th or 9th century" (Denmark). Ask for
     # the precision of the dates that fall on a round century; anything coarser than a year is marked
     # approximate, shown with "c." and kept out of the top of the year's list.
-    round_q = sorted(q for q, v in pol.items() if any(y % 100 == 0 for y in v['start'] + v['end']))
+    # (a round century BC comes out as 801 BC here, the astronomical year -800, see to_date: this test used to
+    # miss every year BC, and 159 ancient states founded or ended "in 801 BC" were shown without "c.")
+    round_q = sorted(q for q, v in pol.items() if any(astro_year(y) % 100 == 0 for y in v['start'] + v['end']))
     coarse = set()
     for prop, kind in (('P571', 'start'), ('P576', 'end')):
         for i in range(0, len(round_q), 80):
@@ -664,7 +674,7 @@ def main():
                 continue
             ev = {'i': f'{"f" if f == "start" else "x"}{q}', 'l': f'{name} {verb}', 'y': y, 't': 'state',
                   's': max(1, int(v['sl'] * 0.6)), 'w': r.get('enwiki')}
-            if (q, f) in coarse and y % 100 == 0:
+            if (q, f) in coarse and astro_year(y) % 100 == 0:
                 ev['ya'] = 1
             if r.get('desc'):
                 ev['d'] = r['desc'][:160]

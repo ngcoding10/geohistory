@@ -8,6 +8,7 @@
 // slowly (a slow device), a jump goes straight to its end in one change and play skips the maps it cannot
 // keep up with.
 import { MAX_YEAR } from './year.js';
+import { framesSlow } from './steps.js';
 
 const astro = (y) => (y < 0 ? y + 1 : y);
 const hist = (a) => (a <= 0 ? a - 1 : a);
@@ -273,5 +274,6 @@ export class Travel {
         this.slow = false; this.fastRuns = 0; this.recoveries++;
       }
     }
+    framesSlow(this.slow);   // (sliced work: js/steps.js)
   }
 }

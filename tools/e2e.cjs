@@ -809,10 +809,11 @@ async function waitEvents(page) {
       ok(yh.y === yh.year && dateYear === label && yh.first >= 0 && (yh.ctx < 0 || yh.ctx > yh.first),
         `${label}: the first headline is dated in ${label} itself ("${yh.date}"), and the overview comes after it under "${yh.ctxText}"`);
     }
-    await fp.goto(BASE + '?y=5000%20BC');
-    await waitH1(fp, 'The world in 5,000 BC');
+    // (5000 BC has the Samara and Khvalynsk cultures since rough dates BC are no longer a year early)
+    await fp.goto(BASE + '?y=4999%20BC');
+    await waitH1(fp, 'The world in 4,999 BC');
     await fp.waitForSelector('#panelBody .yearhead', { timeout: 60000 });
-    ok(/No major recorded events for 5,000 BC in this dataset/.test(await fp.locator('#panelBody .yearhead').innerText()), 'a year with no events of its own says so plainly before any overview');
+    ok(/No major recorded events for 4,999 BC in this dataset/.test(await fp.locator('#panelBody .yearhead').innerText()), 'a year with no events of its own says so plainly before any overview');
     await fCtx.close();
 
     // ---------------- round 17: era and region pages, links to them, ?at= views, the Sources dialog ----------------

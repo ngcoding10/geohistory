@@ -99,9 +99,8 @@
     "m": 9,
     "dd": 5
    },
-   "note": "Wikidata dates this 8 September 1914, in the middle of the battle; the battle began on 5 September 1914 (Wikipedia: 5-12 September; EBSCO: 5-9 September).",
+   "note": "Wikidata dates this 8 September 1914, in the middle of the battle; the battle began on 5 September 1914 (Wikipedia: 5-12 September).",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/First_Battle_of_the_Marne",
-   "source2": "https://www.ebsco.com/research-starters/military-history-and-science/first-battle-marne",
    "verified": false
   },
   {
@@ -132,9 +131,9 @@
     "m": 9,
     "dd": 5
    },
-   "note": "Wikidata dates the start 2 September 1793; EBSCO and Larousse both date the (second) Terror from 5 September 1793, when the Convention made terror 'the order of the day'.",
-   "source": "https://www.ebsco.com/research-starters/history/reign-terror",
-   "source2": "https://www.larousse.fr/encyclopedie/divers/la_Terreur/146370",
+   "note": "Wikidata dates the start 2 September 1793; Larousse dates the (second) Terror from 5 September 1793, when the Convention made terror 'the order of the day'.",
+   "source": "https://www.larousse.fr/encyclopedie/divers/la_Terreur/146370",
+   "source2": "https://en.wikipedia.org/wiki/Reign_of_Terror",
    "verified": false
   },
   {
@@ -13429,6 +13428,2818 @@
    "note": "Wikidata had 574; Wikipedia gives c. 577.",
    "source": "https://en.wikipedia.org/wiki/Pope_Agatho",
    "verified": true
+  },
+  {
+   "q": "bQ7294",
+   "set": {
+    "y": 1833
+   },
+   "note": "Wikidata had 7 May 1834; Wikipedia gives 7 May 1833.",
+   "source": "https://en.wikipedia.org/wiki/Johannes_Brahms",
+   "verified": true
+  },
+  {
+   "q": "Q1759232",
+   "set": {
+    "y": -9750
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (9750 BC as 9751 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1759232",
+   "verified": false
+  },
+  {
+   "q": "nQ5687",
+   "set": {
+    "y": -9600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (9600 BC as 9601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5687",
+   "verified": false
+  },
+  {
+   "q": "Q3485378",
+   "set": {
+    "y": -9050,
+    "y2": -8850,
+    "dn": "c. 9050 BC to c. 8850 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (9050 BC as 9051 BC, 8850 BC as 8851 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3485378",
+   "verified": false
+  },
+  {
+   "q": "fQ173532",
+   "set": {
+    "y": -8000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (8000 BC as 8001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q173532",
+   "verified": false
+  },
+  {
+   "q": "Q223385",
+   "set": {
+    "y": -7350
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (7350 BC as 7351 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q223385",
+   "verified": false
+  },
+  {
+   "q": "Q139546640",
+   "set": {
+    "y": -7040,
+    "dn": "c. 7040 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (7040 BC as 7041 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q139546640",
+   "verified": false
+  },
+  {
+   "q": "Q6818046",
+   "set": {
+    "y": -6940
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (6940 BC as 6941 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q6818046",
+   "verified": false
+  },
+  {
+   "q": "Q844750",
+   "set": {
+    "y": -6700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (6700 BC as 6701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q844750",
+   "verified": false
+  },
+  {
+   "q": "Q714601",
+   "set": {
+    "y": -6500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (6500 BC as 6501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q714601",
+   "verified": false
+  },
+  {
+   "q": "Q1785837",
+   "set": {
+    "y": -6200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (6200 BC as 6201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1785837",
+   "verified": false
+  },
+  {
+   "q": "fQ191369",
+   "set": {
+    "y": -6000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (6000 BC as 6001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q191369",
+   "verified": false
+  },
+  {
+   "q": "Q806348",
+   "set": {
+    "y": -5600,
+    "y2": -4900,
+    "dn": "c. 5600 BC to c. 4900 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5600 BC as 5601 BC, 4900 BC as 4901 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q806348",
+   "verified": false
+  },
+  {
+   "q": "fQ35355",
+   "set": {
+    "y": -5500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5500 BC as 5501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q35355",
+   "verified": false
+  },
+  {
+   "q": "Q34168",
+   "set": {
+    "y": -5500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5500 BC as 5501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q34168",
+   "verified": false
+  },
+  {
+   "q": "Q668742",
+   "set": {
+    "y2": -4000,
+    "dn": "6th millennium BC to c. 4000 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4000 BC as 4001 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q668742",
+   "verified": false
+  },
+  {
+   "q": "Q1509262",
+   "set": {
+    "y": -5250,
+    "dn": "c. 5250 BC to 46th century BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5250 BC as 5251 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1509262",
+   "verified": false
+  },
+  {
+   "q": "Q1362485",
+   "set": {
+    "y": -5100,
+    "y2": -4100,
+    "dn": "c. 5100 BC to c. 4100 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5100 BC as 5101 BC, 4100 BC as 4101 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1362485",
+   "verified": false
+  },
+  {
+   "q": "Q80641",
+   "set": {
+    "y": -5000
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5000 BC as 5001 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q80641",
+   "verified": false
+  },
+  {
+   "q": "Q113965",
+   "set": {
+    "y": -5000,
+    "y2": -4500,
+    "dn": "c. 5000 BC to c. 4500 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (5000 BC as 5001 BC, 4500 BC as 4501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q113965",
+   "verified": false
+  },
+  {
+   "q": "Q1153575",
+   "set": {
+    "y": -4750,
+    "dn": "c. 4750 BC to c. 3700 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4750 BC as 4751 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1153575",
+   "verified": false
+  },
+  {
+   "q": "Q137177308",
+   "set": {
+    "y2": -4250,
+    "dn": "46th century BC to c. 4250 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4250 BC as 4251 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q137177308",
+   "verified": false
+  },
+  {
+   "q": "Q3508671",
+   "set": {
+    "y": -4350,
+    "dn": "c. 4350 BC to c. 3950 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4350 BC as 4351 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3508671",
+   "verified": false
+  },
+  {
+   "q": "Q1886212",
+   "set": {
+    "y": -4300,
+    "y2": -3500,
+    "dn": "c. 4300 BC to c. 3500 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4300 BC as 4301 BC, 3500 BC as 3501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1886212",
+   "verified": false
+  },
+  {
+   "q": "Q875115",
+   "set": {
+    "y": -4200,
+    "y2": -2800,
+    "dn": "c. 4200 BC to c. 2800 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4200 BC as 4201 BC, 2800 BC as 2801 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q875115",
+   "verified": false
+  },
+  {
+   "q": "fQ11768",
+   "set": {
+    "y": -4000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4000 BC as 4001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q11768",
+   "verified": false
+  },
+  {
+   "q": "Q575396",
+   "set": {
+    "y": -4000,
+    "y2": -3200,
+    "dn": "c. 4000 BC to c. 3200 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4000 BC as 4001 BC, 3200 BC as 3201 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q575396",
+   "verified": false
+  },
+  {
+   "q": "fQ262432",
+   "set": {
+    "y": -4000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (4000 BC as 4001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q262432",
+   "verified": false
+  },
+  {
+   "q": "Q869095",
+   "set": {
+    "y": -3500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3500 BC as 3501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q869095",
+   "verified": false
+  },
+  {
+   "q": "Q468739",
+   "set": {
+    "y": -3500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3500 BC as 3501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q468739",
+   "verified": false
+  },
+  {
+   "q": "Q85762783",
+   "set": {
+    "y": -3500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3500 BC as 3501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q85762783",
+   "verified": false
+  },
+  {
+   "q": "Q97317472",
+   "set": {
+    "y": -3500,
+    "y2": -2800,
+    "dn": "c. 3500 BC to c. 2800 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3500 BC as 3501 BC, 2800 BC as 2801 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97317472",
+   "verified": false
+  },
+  {
+   "q": "rQ314809--3201",
+   "set": {
+    "y": -3200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3200 BC as 3201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q314809",
+   "verified": false
+  },
+  {
+   "q": "Q218257",
+   "set": {
+    "y": -3100,
+    "y2": -2600,
+    "dn": "c. 3100 BC to c. 2600 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3100 BC as 3101 BC, 2600 BC as 2601 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q218257",
+   "verified": false
+  },
+  {
+   "q": "Q933996",
+   "set": {
+    "y2": -2000,
+    "dn": "31st century BC to c. 2000 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q933996",
+   "verified": false
+  },
+  {
+   "q": "fQ748846",
+   "set": {
+    "y": -3000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3000 BC as 3001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q748846",
+   "verified": false
+  },
+  {
+   "q": "xQ262432",
+   "set": {
+    "y": -3000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3000 BC as 3001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q262432",
+   "verified": false
+  },
+  {
+   "q": "fQ1330881",
+   "set": {
+    "y": -3000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3000 BC as 3001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1330881",
+   "verified": false
+  },
+  {
+   "q": "xQ1330881",
+   "set": {
+    "y": -3000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3000 BC as 3001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1330881",
+   "verified": false
+  },
+  {
+   "q": "fQ246690",
+   "set": {
+    "y": -3000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (3000 BC as 3001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q246690",
+   "verified": false
+  },
+  {
+   "q": "fQ244762",
+   "set": {
+    "y": -2900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2900 BC as 2901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q244762",
+   "verified": false
+  },
+  {
+   "q": "Q3204978",
+   "set": {
+    "y": -2700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2700 BC as 2701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3204978",
+   "verified": false
+  },
+  {
+   "q": "Q470867",
+   "set": {
+    "y": -2600,
+    "y2": -1800,
+    "dn": "c. 2600 BC to c. 1800 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2600 BC as 2601 BC, 1800 BC as 1801 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q470867",
+   "verified": false
+  },
+  {
+   "q": "Q113677759",
+   "set": {
+    "y": -2600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2600 BC as 2601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q113677759",
+   "verified": false
+  },
+  {
+   "q": "Q238623",
+   "set": {
+    "y": -2510
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2510 BC as 2511 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q238623",
+   "verified": false
+  },
+  {
+   "q": "fQ5780",
+   "set": {
+    "y": -2500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2500 BC as 2501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5780",
+   "verified": false
+  },
+  {
+   "q": "fQ207330",
+   "set": {
+    "y": -2500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2500 BC as 2501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q207330",
+   "verified": false
+  },
+  {
+   "q": "Q2407681",
+   "set": {
+    "y": -2500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2500 BC as 2501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2407681",
+   "verified": false
+  },
+  {
+   "q": "fQ282350",
+   "set": {
+    "y": -2400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2400 BC as 2401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q282350",
+   "verified": false
+  },
+  {
+   "q": "rQ25202951--2401",
+   "set": {
+    "y": -2400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2400 BC as 2401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q25202951",
+   "verified": false
+  },
+  {
+   "q": "Q773818",
+   "set": {
+    "y": -2300,
+    "y2": -1550,
+    "dn": "c. 2300 BC to c. 1550 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2300 BC as 2301 BC, 1550 BC as 1551 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q773818",
+   "verified": false
+  },
+  {
+   "q": "fQ5684",
+   "set": {
+    "y": -2200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2200 BC as 2201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5684",
+   "verified": false
+  },
+  {
+   "q": "Q1291515",
+   "set": {
+    "y": -2200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2200 BC as 2201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1291515",
+   "verified": false
+  },
+  {
+   "q": "Q1471923",
+   "set": {
+    "y": -2200,
+    "y2": -1100,
+    "dn": "c. 2200 BC to c. 1100 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2200 BC as 2201 BC, 1100 BC as 1101 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1471923",
+   "verified": false
+  },
+  {
+   "q": "fQ28567",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q28567",
+   "verified": false
+  },
+  {
+   "q": "xQ207330",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q207330",
+   "verified": false
+  },
+  {
+   "q": "fQ1047069",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1047069",
+   "verified": false
+  },
+  {
+   "q": "xQ1047069",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1047069",
+   "verified": false
+  },
+  {
+   "q": "xQ483421",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q483421",
+   "verified": false
+  },
+  {
+   "q": "fQ1193806",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1193806",
+   "verified": false
+  },
+  {
+   "q": "fQ1760729",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1760729",
+   "verified": false
+  },
+  {
+   "q": "fQ1582792",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1582792",
+   "verified": false
+  },
+  {
+   "q": "xQ1582792",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1582792",
+   "verified": false
+  },
+  {
+   "q": "xQ21075369",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q21075369",
+   "verified": false
+  },
+  {
+   "q": "fQ552241",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q552241",
+   "verified": false
+  },
+  {
+   "q": "fQ631780",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q631780",
+   "verified": false
+  },
+  {
+   "q": "xQ631780",
+   "set": {
+    "y": -2000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (2000 BC as 2001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q631780",
+   "verified": false
+  },
+  {
+   "q": "xQ35355",
+   "set": {
+    "y": -1900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1900 BC as 1901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q35355",
+   "verified": false
+  },
+  {
+   "q": "fQ47690",
+   "set": {
+    "y": -1900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1900 BC as 1901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q47690",
+   "verified": false
+  },
+  {
+   "q": "fQ283680",
+   "set": {
+    "y": -1900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1900 BC as 1901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q283680",
+   "verified": false
+  },
+  {
+   "q": "rQ2618883--1901",
+   "set": {
+    "y": -1900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1900 BC as 1901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2618883",
+   "verified": false
+  },
+  {
+   "q": "fQ425405",
+   "set": {
+    "y": -1800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1800 BC as 1801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q425405",
+   "verified": false
+  },
+  {
+   "q": "Q630276",
+   "set": {
+    "y": -1800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1800 BC as 1801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q630276",
+   "verified": false
+  },
+  {
+   "q": "fQ183150",
+   "set": {
+    "y": -1700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1700 BC as 1701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q183150",
+   "verified": false
+  },
+  {
+   "q": "xQ425405",
+   "set": {
+    "y": -1700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1700 BC as 1701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q425405",
+   "verified": false
+  },
+  {
+   "q": "Q1144693",
+   "set": {
+    "y": -1600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1600 BC as 1601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1144693",
+   "verified": false
+  },
+  {
+   "q": "Q603383",
+   "set": {
+    "y": -1600,
+    "y2": -1300,
+    "dn": "c. 1600 BC to c. 1300 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1600 BC as 1601 BC, 1300 BC as 1301 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q603383",
+   "verified": false
+  },
+  {
+   "q": "fQ337767",
+   "set": {
+    "y": -1600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1600 BC as 1601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q337767",
+   "verified": false
+  },
+  {
+   "q": "fQ1179763",
+   "set": {
+    "y": -1600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1600 BC as 1601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1179763",
+   "verified": false
+  },
+  {
+   "q": "Q927291",
+   "set": {
+    "y2": 0,
+    "dn": "16th century BC to c. 0 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (0 BC as 1 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q927291",
+   "verified": false
+  },
+  {
+   "q": "Q213376",
+   "set": {
+    "y": -1500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q213376",
+   "verified": false
+  },
+  {
+   "q": "xQ5780",
+   "set": {
+    "y": -1500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5780",
+   "verified": false
+  },
+  {
+   "q": "Q215262",
+   "set": {
+    "y": -1500,
+    "y2": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC, 500 BC as 501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q215262",
+   "verified": false
+  },
+  {
+   "q": "nQ47492",
+   "set": {
+    "y": -1500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q47492",
+   "verified": false
+  },
+  {
+   "q": "fQ1489916",
+   "set": {
+    "y": -1500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1489916",
+   "verified": false
+  },
+  {
+   "q": "xQ552241",
+   "set": {
+    "y": -1500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q552241",
+   "verified": false
+  },
+  {
+   "q": "fQ5520664",
+   "set": {
+    "y": -1500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5520664",
+   "verified": false
+  },
+  {
+   "q": "fQ4064872",
+   "set": {
+    "y": -1500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4064872",
+   "verified": false
+  },
+  {
+   "q": "Q11908709",
+   "set": {
+    "y": -1500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1500 BC as 1501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q11908709",
+   "verified": false
+  },
+  {
+   "q": "Q513097",
+   "set": {
+    "y": -1400
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1400 BC as 1401 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q513097",
+   "verified": false
+  },
+  {
+   "q": "Q110264330",
+   "set": {
+    "y": -1400
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1400 BC as 1401 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q110264330",
+   "verified": false
+  },
+  {
+   "q": "Q13341477",
+   "set": {
+    "y": -1300,
+    "y2": -500,
+    "dn": "c. 1300 BC to c. 500 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC, 500 BC as 501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q13341477",
+   "verified": false
+  },
+  {
+   "q": "fQ208475",
+   "set": {
+    "y": -1300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q208475",
+   "verified": false
+  },
+  {
+   "q": "fQ326304",
+   "set": {
+    "y": -1300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q326304",
+   "verified": false
+  },
+  {
+   "q": "Q611017",
+   "set": {
+    "y": -1300,
+    "y2": -500,
+    "dn": "c. 1300 BC to c. 500 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC, 500 BC as 501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q611017",
+   "verified": false
+  },
+  {
+   "q": "xQ649262",
+   "set": {
+    "y": -1300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q649262",
+   "verified": false
+  },
+  {
+   "q": "Q1758757",
+   "set": {
+    "y": -1300,
+    "y2": -800,
+    "dn": "c. 1300 BC to c. 800 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC, 800 BC as 801 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1758757",
+   "verified": false
+  },
+  {
+   "q": "xQ337767",
+   "set": {
+    "y": -1300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q337767",
+   "verified": false
+  },
+  {
+   "q": "Q2900968",
+   "set": {
+    "y": -1300,
+    "y2": -1000
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC, 1000 BC as 1001 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2900968",
+   "verified": false
+  },
+  {
+   "q": "fQ878726",
+   "set": {
+    "y": -1300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q878726",
+   "verified": false
+  },
+  {
+   "q": "Q134882960",
+   "set": {
+    "y": -1300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1300 BC as 1301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q134882960",
+   "verified": false
+  },
+  {
+   "q": "fQ234009",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q234009",
+   "verified": false
+  },
+  {
+   "q": "fQ335070",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q335070",
+   "verified": false
+  },
+  {
+   "q": "fQ1068408",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1068408",
+   "verified": false
+  },
+  {
+   "q": "fQ625649",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q625649",
+   "verified": false
+  },
+  {
+   "q": "fQ770281",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q770281",
+   "verified": false
+  },
+  {
+   "q": "fQ154853",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q154853",
+   "verified": false
+  },
+  {
+   "q": "xQ1068171",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1068171",
+   "verified": false
+  },
+  {
+   "q": "fQ143737",
+   "set": {
+    "y": -1200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1200 BC as 1201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q143737",
+   "verified": false
+  },
+  {
+   "q": "Q202165",
+   "set": {
+    "y2": -450,
+    "dn": "c. 1200 BC to c. 450 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (450 BC as 451 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q202165",
+   "verified": false
+  },
+  {
+   "q": "Q2588933",
+   "set": {
+    "y2": -900,
+    "dn": "c. 1200 BC to c. 900 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2588933",
+   "verified": false
+  },
+  {
+   "q": "fQ767089",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q767089",
+   "verified": false
+  },
+  {
+   "q": "fQ1155818",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1155818",
+   "verified": false
+  },
+  {
+   "q": "fQ1065073",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1065073",
+   "verified": false
+  },
+  {
+   "q": "fQ1137403",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1137403",
+   "verified": false
+  },
+  {
+   "q": "fQ1757296",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1757296",
+   "verified": false
+  },
+  {
+   "q": "fQ1039325",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1039325",
+   "verified": false
+  },
+  {
+   "q": "xQ4064872",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4064872",
+   "verified": false
+  },
+  {
+   "q": "fQ5949183",
+   "set": {
+    "y": -1100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1100 BC as 1101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5949183",
+   "verified": false
+  },
+  {
+   "q": "Q481062",
+   "set": {
+    "y2": -850,
+    "dn": "c. 1100 BC to c. 850 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (850 BC as 851 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q481062",
+   "verified": false
+  },
+  {
+   "q": "fQ200969",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q200969",
+   "verified": false
+  },
+  {
+   "q": "fQ552328",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q552328",
+   "verified": false
+  },
+  {
+   "q": "fQ12660335",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q12660335",
+   "verified": false
+  },
+  {
+   "q": "fQ727710",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q727710",
+   "verified": false
+  },
+  {
+   "q": "Q543549",
+   "set": {
+    "y": -1000
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q543549",
+   "verified": false
+  },
+  {
+   "q": "fQ878717",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q878717",
+   "verified": false
+  },
+  {
+   "q": "fQ1329990",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1329990",
+   "verified": false
+  },
+  {
+   "q": "xQ1329990",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1329990",
+   "verified": false
+  },
+  {
+   "q": "fQ1486262",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1486262",
+   "verified": false
+  },
+  {
+   "q": "xQ1486262",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1486262",
+   "verified": false
+  },
+  {
+   "q": "fQ1292383",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1292383",
+   "verified": false
+  },
+  {
+   "q": "fQ575247",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q575247",
+   "verified": false
+  },
+  {
+   "q": "fQ1633698",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1633698",
+   "verified": false
+  },
+  {
+   "q": "fQ4495225",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4495225",
+   "verified": false
+  },
+  {
+   "q": "fQ1254491",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1254491",
+   "verified": false
+  },
+  {
+   "q": "xQ1254491",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1254491",
+   "verified": false
+  },
+  {
+   "q": "fQ1437302",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1437302",
+   "verified": false
+  },
+  {
+   "q": "fQ1314592",
+   "set": {
+    "y": -1000,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (1000 BC as 1001 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1314592",
+   "verified": false
+  },
+  {
+   "q": "Q10671392",
+   "set": {
+    "y": -220
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (220 BC as 221 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q10671392",
+   "verified": false
+  },
+  {
+   "q": "fQ1627675",
+   "set": {
+    "y": -200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1627675",
+   "verified": false
+  },
+  {
+   "q": "Q184427",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q184427",
+   "verified": false
+  },
+  {
+   "q": "Q746783",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q746783",
+   "verified": false
+  },
+  {
+   "q": "fQ1057551",
+   "set": {
+    "y": -200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1057551",
+   "verified": false
+  },
+  {
+   "q": "fQ1378584",
+   "set": {
+    "y": -200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1378584",
+   "verified": false
+  },
+  {
+   "q": "xQ2287491",
+   "set": {
+    "y": -200,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2287491",
+   "verified": false
+  },
+  {
+   "q": "nQ650053",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q650053",
+   "verified": false
+  },
+  {
+   "q": "nQ856590",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q856590",
+   "verified": false
+  },
+  {
+   "q": "Q123602725",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q123602725",
+   "verified": false
+  },
+  {
+   "q": "Q130329121",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q130329121",
+   "verified": false
+  },
+  {
+   "q": "Q97186969",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97186969",
+   "verified": false
+  },
+  {
+   "q": "Q97278952",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97278952",
+   "verified": false
+  },
+  {
+   "q": "Q97186063",
+   "set": {
+    "y": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (200 BC as 201 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97186063",
+   "verified": false
+  },
+  {
+   "q": "Q16683525",
+   "set": {
+    "y": -260
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (260 BC as 261 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q16683525",
+   "verified": false
+  },
+  {
+   "q": "Q485459",
+   "set": {
+    "y": -400
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q485459",
+   "verified": false
+  },
+  {
+   "q": "fQ139377",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q139377",
+   "verified": false
+  },
+  {
+   "q": "fQ11029653",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q11029653",
+   "verified": false
+  },
+  {
+   "q": "xQ558603",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q558603",
+   "verified": false
+  },
+  {
+   "q": "xQ1785592",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1785592",
+   "verified": false
+  },
+  {
+   "q": "xQ605199",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q605199",
+   "verified": false
+  },
+  {
+   "q": "Q830912",
+   "set": {
+    "y": -400,
+    "y2": -50
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC, 50 BC as 51 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q830912",
+   "verified": false
+  },
+  {
+   "q": "fQ2528503",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2528503",
+   "verified": false
+  },
+  {
+   "q": "xQ2528503",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2528503",
+   "verified": false
+  },
+  {
+   "q": "Q3417663",
+   "set": {
+    "y": -400
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3417663",
+   "verified": false
+  },
+  {
+   "q": "fQ2014166",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2014166",
+   "verified": false
+  },
+  {
+   "q": "fQ267256",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q267256",
+   "verified": false
+  },
+  {
+   "q": "Q18404941",
+   "set": {
+    "y": -400,
+    "y2": -390
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC, 390 BC as 391 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q18404941",
+   "verified": false
+  },
+  {
+   "q": "fQ31723",
+   "set": {
+    "y": -400,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (400 BC as 401 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q31723",
+   "verified": false
+  },
+  {
+   "q": "Q476078",
+   "set": {
+    "y": -90
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (90 BC as 91 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q476078",
+   "verified": false
+  },
+  {
+   "q": "Q97278887",
+   "set": {
+    "y": -90
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (90 BC as 91 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97278887",
+   "verified": false
+  },
+  {
+   "q": "Q13053468",
+   "set": {
+    "y": -90
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (90 BC as 91 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q13053468",
+   "verified": false
+  },
+  {
+   "q": "Q97278895",
+   "set": {
+    "y": -140,
+    "y2": -70
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (140 BC as 141 BC, 70 BC as 71 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97278895",
+   "verified": false
+  },
+  {
+   "q": "Q182324",
+   "set": {
+    "y": -100
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q182324",
+   "verified": false
+  },
+  {
+   "q": "fQ1741",
+   "set": {
+    "y": -100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1741",
+   "verified": false
+  },
+  {
+   "q": "fQ136884",
+   "set": {
+    "y": -100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q136884",
+   "verified": false
+  },
+  {
+   "q": "fQ20973653",
+   "set": {
+    "y": -100,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q20973653",
+   "verified": false
+  },
+  {
+   "q": "Q1376093",
+   "set": {
+    "y": -150
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (150 BC as 151 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1376093",
+   "verified": false
+  },
+  {
+   "q": "Q4122568",
+   "set": {
+    "y": -330
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (330 BC as 331 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4122568",
+   "verified": false
+  },
+  {
+   "q": "fQ188836",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q188836",
+   "verified": false
+  },
+  {
+   "q": "fQ309272",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q309272",
+   "verified": false
+  },
+  {
+   "q": "nQ79808",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q79808",
+   "verified": false
+  },
+  {
+   "q": "nQ172415",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q172415",
+   "verified": false
+  },
+  {
+   "q": "fQ1150706",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1150706",
+   "verified": false
+  },
+  {
+   "q": "Q435",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q435",
+   "verified": false
+  },
+  {
+   "q": "xQ4827705",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4827705",
+   "verified": false
+  },
+  {
+   "q": "xQ1329944",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1329944",
+   "verified": false
+  },
+  {
+   "q": "fQ1155101",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1155101",
+   "verified": false
+  },
+  {
+   "q": "xQ1330149",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1330149",
+   "verified": false
+  },
+  {
+   "q": "xQ1376303",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1376303",
+   "verified": false
+  },
+  {
+   "q": "xQ2665398",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2665398",
+   "verified": false
+  },
+  {
+   "q": "xQ1331184",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1331184",
+   "verified": false
+  },
+  {
+   "q": "fQ713397",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q713397",
+   "verified": false
+  },
+  {
+   "q": "fQ3446126",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3446126",
+   "verified": false
+  },
+  {
+   "q": "fQ10921824",
+   "set": {
+    "y": -300,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q10921824",
+   "verified": false
+  },
+  {
+   "q": "Q135397398",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q135397398",
+   "verified": false
+  },
+  {
+   "q": "Q97199989",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97199989",
+   "verified": false
+  },
+  {
+   "q": "Q97305989",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97305989",
+   "verified": false
+  },
+  {
+   "q": "Q97191289",
+   "set": {
+    "y": -300,
+    "y2": -200
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC, 200 BC as 201 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97191289",
+   "verified": false
+  },
+  {
+   "q": "Q97305706",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97305706",
+   "verified": false
+  },
+  {
+   "q": "Q97306131",
+   "set": {
+    "y": -300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (300 BC as 301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q97306131",
+   "verified": false
+  },
+  {
+   "q": "Q1497675",
+   "set": {
+    "y": -20650,
+    "y2": -19650,
+    "dn": "c. 20650 BC to c. 19650 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (20650 BC as 20651 BC, 19650 BC as 19651 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1497675",
+   "verified": false
+  },
+  {
+   "q": "Q28855",
+   "set": {
+    "y": -12300
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (12300 BC as 12301 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q28855",
+   "verified": false
+  },
+  {
+   "q": "Q402743",
+   "set": {
+    "y": -10760,
+    "y2": -9650,
+    "dn": "c. 10760 BC to c. 9650 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (10760 BC as 10761 BC, 9650 BC as 9651 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q402743",
+   "verified": false
+  },
+  {
+   "q": "Q646206",
+   "set": {
+    "y": -900
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q646206",
+   "verified": false
+  },
+  {
+   "q": "xQ283680",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q283680",
+   "verified": false
+  },
+  {
+   "q": "xQ1068408",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1068408",
+   "verified": false
+  },
+  {
+   "q": "nQ35484",
+   "set": {
+    "y": -900
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q35484",
+   "verified": false
+  },
+  {
+   "q": "fQ558603",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q558603",
+   "verified": false
+  },
+  {
+   "q": "xQ878717",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q878717",
+   "verified": false
+  },
+  {
+   "q": "fQ823862",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q823862",
+   "verified": false
+  },
+  {
+   "q": "fQ11909456",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q11909456",
+   "verified": false
+  },
+  {
+   "q": "xQ1633698",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1633698",
+   "verified": false
+  },
+  {
+   "q": "xQ17080982",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q17080982",
+   "verified": false
+  },
+  {
+   "q": "xQ1392452",
+   "set": {
+    "y": -900,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (900 BC as 901 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1392452",
+   "verified": false
+  },
+  {
+   "q": "fQ845909",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q845909",
+   "verified": false
+  },
+  {
+   "q": "fQ13527812",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q13527812",
+   "verified": false
+  },
+  {
+   "q": "nQ8851",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q8851",
+   "verified": false
+  },
+  {
+   "q": "nQ5753",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5753",
+   "verified": false
+  },
+  {
+   "q": "nQ13666",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q13666",
+   "verified": false
+  },
+  {
+   "q": "nQ8471",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q8471",
+   "verified": false
+  },
+  {
+   "q": "Q180212",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q180212",
+   "verified": false
+  },
+  {
+   "q": "xQ552328",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q552328",
+   "verified": false
+  },
+  {
+   "q": "fQ748595",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q748595",
+   "verified": false
+  },
+  {
+   "q": "fQ777779",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q777779",
+   "verified": false
+  },
+  {
+   "q": "fQ1568260",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1568260",
+   "verified": false
+  },
+  {
+   "q": "fQ2287491",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2287491",
+   "verified": false
+  },
+  {
+   "q": "xQ727710",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q727710",
+   "verified": false
+  },
+  {
+   "q": "xQ143737",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q143737",
+   "verified": false
+  },
+  {
+   "q": "fQ1332370",
+   "set": {
+    "y": -800,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1332370",
+   "verified": false
+  },
+  {
+   "q": "Q21660897",
+   "set": {
+    "y": -800
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (800 BC as 801 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q21660897",
+   "verified": false
+  },
+  {
+   "q": "Q2888491",
+   "set": {
+    "y": -740
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (740 BC as 741 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2888491",
+   "verified": false
+  },
+  {
+   "q": "Q2888236",
+   "set": {
+    "y": -730
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (730 BC as 731 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2888236",
+   "verified": false
+  },
+  {
+   "q": "Q21660664",
+   "set": {
+    "y": -730
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (730 BC as 731 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q21660664",
+   "verified": false
+  },
+  {
+   "q": "fQ756854",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q756854",
+   "verified": false
+  },
+  {
+   "q": "Q12501",
+   "set": {
+    "y": -700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q12501",
+   "verified": false
+  },
+  {
+   "q": "nQ569766",
+   "set": {
+    "y": -700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q569766",
+   "verified": false
+  },
+  {
+   "q": "fQ4827705",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4827705",
+   "verified": false
+  },
+  {
+   "q": "fQ605199",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q605199",
+   "verified": false
+  },
+  {
+   "q": "fQ1330149",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1330149",
+   "verified": false
+  },
+  {
+   "q": "xQ770281",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q770281",
+   "verified": false
+  },
+  {
+   "q": "fQ2665398",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2665398",
+   "verified": false
+  },
+  {
+   "q": "fQ1194906",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1194906",
+   "verified": false
+  },
+  {
+   "q": "fQ1331184",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1331184",
+   "verified": false
+  },
+  {
+   "q": "xQ777779",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q777779",
+   "verified": false
+  },
+  {
+   "q": "fQ1376731",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1376731",
+   "verified": false
+  },
+  {
+   "q": "xQ823862",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q823862",
+   "verified": false
+  },
+  {
+   "q": "fQ16084290",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q16084290",
+   "verified": false
+  },
+  {
+   "q": "Q2415073",
+   "set": {
+    "y": -700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2415073",
+   "verified": false
+  },
+  {
+   "q": "xQ1332370",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1332370",
+   "verified": false
+  },
+  {
+   "q": "Q3636430",
+   "set": {
+    "y": -700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3636430",
+   "verified": false
+  },
+  {
+   "q": "Q124607608",
+   "set": {
+    "y": -700
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q124607608",
+   "verified": false
+  },
+  {
+   "q": "Q862788",
+   "set": {
+    "y": -700,
+    "y2": -500,
+    "dn": "c. 700 BC to c. 500 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC, 500 BC as 501 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q862788",
+   "verified": false
+  },
+  {
+   "q": "Q21661042",
+   "set": {
+    "y": -700,
+    "y2": -600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC, 600 BC as 601 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q21661042",
+   "verified": false
+  },
+  {
+   "q": "fQ63055602",
+   "set": {
+    "y": -700,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (700 BC as 701 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q63055602",
+   "verified": false
+  },
+  {
+   "q": "Q595650",
+   "set": {
+    "y": -600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q595650",
+   "verified": false
+  },
+  {
+   "q": "Q41931",
+   "set": {
+    "y": -600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q41931",
+   "verified": false
+  },
+  {
+   "q": "Q384102",
+   "set": {
+    "y": -600
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q384102",
+   "verified": false
+  },
+  {
+   "q": "fQ1329944",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1329944",
+   "verified": false
+  },
+  {
+   "q": "fQ1376303",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1376303",
+   "verified": false
+  },
+  {
+   "q": "xQ12660335",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q12660335",
+   "verified": false
+  },
+  {
+   "q": "xQ477900",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q477900",
+   "verified": false
+  },
+  {
+   "q": "xQ1039325",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1039325",
+   "verified": false
+  },
+  {
+   "q": "fQ2337275",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q2337275",
+   "verified": false
+  },
+  {
+   "q": "fQ10888424",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q10888424",
+   "verified": false
+  },
+  {
+   "q": "fQ6427080",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q6427080",
+   "verified": false
+  },
+  {
+   "q": "xQ450736",
+   "set": {
+    "y": -600,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (600 BC as 601 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q450736",
+   "verified": false
+  },
+  {
+   "q": "Q500099",
+   "set": {
+    "y2": 0,
+    "dn": "c. 600 BC to c. 0 BC"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (0 BC as 1 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q500099",
+   "verified": false
+  },
+  {
+   "q": "Q207808",
+   "set": {
+    "y": -550
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (550 BC as 551 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q207808",
+   "verified": false
+  },
+  {
+   "q": "Q4872912",
+   "set": {
+    "y": -550
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (550 BC as 551 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q4872912",
+   "verified": false
+  },
+  {
+   "q": "Q943600",
+   "set": {
+    "y": -550
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (550 BC as 551 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q943600",
+   "verified": false
+  },
+  {
+   "q": "Q126009463",
+   "set": {
+    "y": -540
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (540 BC as 541 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q126009463",
+   "verified": false
+  },
+  {
+   "q": "nQ373808",
+   "set": {
+    "y": -530
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (530 BC as 531 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q373808",
+   "verified": false
+  },
+  {
+   "q": "Q854618",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q854618",
+   "verified": false
+  },
+  {
+   "q": "xQ748846",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q748846",
+   "verified": false
+  },
+  {
+   "q": "Q1358851",
+   "set": {
+    "y": -500,
+    "dn": "c. 500 BC to c. 625"
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1358851",
+   "verified": false
+  },
+  {
+   "q": "xQ756854",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q756854",
+   "verified": false
+  },
+  {
+   "q": "nQ1479",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1479",
+   "verified": false
+  },
+  {
+   "q": "Q10288",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q10288",
+   "verified": false
+  },
+  {
+   "q": "Q242741",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q242741",
+   "verified": false
+  },
+  {
+   "q": "xQ1155818",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q1155818",
+   "verified": false
+  },
+  {
+   "q": "Q9268",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q9268",
+   "verified": false
+  },
+  {
+   "q": "Q9232",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q9232",
+   "verified": false
+  },
+  {
+   "q": "fQ11266977",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q11266977",
+   "verified": false
+  },
+  {
+   "q": "xQ3359147",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q3359147",
+   "verified": false
+  },
+  {
+   "q": "Q15078648",
+   "set": {
+    "y": -500,
+    "y2": -100
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC, 100 BC as 101 BC); moved to the round years, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q15078648",
+   "verified": false
+  },
+  {
+   "q": "fQ8050331",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q8050331",
+   "verified": false
+  },
+  {
+   "q": "Q12279474",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q12279474",
+   "verified": false
+  },
+  {
+   "q": "xQ5171759",
+   "set": {
+    "y": -500,
+    "ya": 1
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year and marked \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q5171759",
+   "verified": false
+  },
+  {
+   "q": "Q126489275",
+   "set": {
+    "y": -500
+   },
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
+   "source": "https://www.wikidata.org/wiki/Q126489275",
+   "verified": false
   }
  ]
 }

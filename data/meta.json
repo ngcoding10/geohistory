@@ -94,14 +94,14 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 1245,
+  "handCorrections": 1533,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 221,
-  "outsideWar": 236,
+  "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
-  "outsideWar:detached and date marked doubtful (more than 20 years off)": 50,
+  "outsideWar:detached and date marked doubtful (more than 20 years off)": 49,
   "outsideWar:kept (started earlier, overlaps the war)": 25,
   "outsideWar:kept, date marked doubtful (within 20 years)": 107,
   "placedByFormerState": 911,
@@ -144,9 +144,9 @@
   "other": 10546
  },
  "eventsByEra": {
-  "before 3000 BC": 210,
-  "3000 BC to 500 BC": 1270,
-  "500 BC to AD 500": 9132,
+  "before 3000 BC": 205,
+  "3000 BC to 500 BC": 1258,
+  "500 BC to AD 500": 9149,
   "500 to 1500": 23669,
   "1500 to 1800": 21284,
   "1800 to 1900": 19095,
@@ -179,8 +179,8 @@
    "1900-today": 3101
   },
   "Europe": {
-   "before 500 BC": 200,
-   "500 BC-AD 500": 3570,
+   "before 500 BC": 195,
+   "500 BC-AD 500": 3575,
    "500-1000": 3056,
    "1000-1500": 7549,
    "1500-1700": 5115,
@@ -245,8 +245,8 @@
    "1900-today": 4
   },
   "South Asia": {
-   "before 500 BC": 76,
-   "500 BC-AD 500": 267,
+   "before 500 BC": 73,
+   "500 BC-AD 500": 270,
    "500-1000": 214,
    "1000-1500": 552,
    "1500-1700": 567,
@@ -275,8 +275,8 @@
    "1900-today": 3633
   },
   "unplaced": {
-   "before 500 BC": 323,
-   "500 BC-AD 500": 1799,
+   "before 500 BC": 314,
+   "500 BC-AD 500": 1808,
    "500-1000": 1131,
    "1000-1500": 2936,
    "1500-1700": 2391,

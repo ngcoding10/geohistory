@@ -8,7 +8,7 @@
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
-import { runSliced, runSync } from './steps.js';
+import { runSliced, runSync, wantFrames, holdFrames } from './steps.js';
 import { direction, arrow, sweepSteps, areaIndex, mercY as amercY, unmercY } from './advance.js';
 import { loadFills, fillsReady, fillsOf, ensureImages, extentFor, extentOk, paint, flagTile, setCanvasCap, canvasCap, setFlagPaper, mx, my } from './flagfill.js';
 
@@ -198,6 +198,9 @@ export class HistoryMap extends EventTarget {
     });
     this.map.touchZoomRotate.disableRotation();
     this.map.keyboard.disableRotation?.();
+    // sliced work (js/steps.js) leaves each frame its time while the map moves: dragged or zoomed here, a change, a
+    // sweep or a fade below (wantFrames); otherwise it gets more of the time between frames and is done sooner
+    holdFrames(() => this.map.isMoving());
     this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     this.map.addControl(new maplibregl.AttributionControl({
       compact: true,
@@ -766,6 +769,7 @@ export class HistoryMap extends EventTarget {
    *  Normal speed). `lite` (a slow device): the old land just eases away. Resolves when the change is over. */
   show(id, doc, { dur = 0, lite = false } = {}) {
     const m = this.map;
+    if (dur > 0 && !lite) wantFrames(dur + 150);   // (lite: a slow device, where keeping pace comes first)
     this._held?.delete(id);
     this._finish();
     const prev = this.active;
@@ -1154,6 +1158,7 @@ export class HistoryMap extends EventTarget {
     const now = performance.now(), still = reduceMotion();   // reduced motion: every move ends at once
     st.sw.pieces.forEach((pc, p) => { st.tw[p] = { from: st.P[p], to, t0: still ? now : now + (delay ? delay(p) : 0), dur: still ? 1 : Math.max(1, dur), ease }; });
     if (alpha != null) st.atw = { from: st.alpha, to: alpha, t0: now, dur: still ? 1 : Math.max(1, adur) };
+    if (!still) wantFrames(Math.max(dur, alpha != null ? adur : 0) + 150);
     if (!this._swRaf) this._swRaf = requestAnimationFrame(() => this._swStep());
   }
 
@@ -1742,6 +1747,7 @@ export class HistoryMap extends EventTarget {
     const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
     const q = (v) => Math.round(v * 32) / 32;
     const fd = (o.fade = { t0: performance.now(), inIds, outIds, last: -1, raf: 0 });
+    wantFrames(a + w + 150);
     const tick = () => {
       if (o.fade !== fd) return;
       const u = q(ease((performance.now() - fd.t0 - a) / w));

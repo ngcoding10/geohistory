@@ -155,6 +155,21 @@ year played; an occupation that begins or ends now eases in or out over the midd
 Measured in a software-rendered test browser while playing 1938 to 1950: no script run longer than about 15 ms,
 and no GL program compiled after the page settled.
 
+**Round 20: the next map's work leaves each frame its time.** A pause at a task boundary did not give the browser
+its frame: Chrome lets queued tasks run ahead of a frame for up to about 100 ms, so the next map's preparation, in
+slices of 6 ms, ran back to back into frames of 100 to 150 ms while a change was on screen. All sliced work now
+rests until the next frame once it has used part of the time between two frames (55 %, 8 to 25 ms: 9 ms at 60
+frames a second) while something moves on the map (a change, a sweep, a fade or a drag: `js/map.js` says when, with
+`wantFrames()` and `holdFrames()`), and after 40 ms while nothing moves (`js/steps.js`). The time between frames is
+measured while frames are wanted (the fourth shortest of the last 16, so that frames the work itself held up do not
+count); where frames come more than 50 ms apart, or `js/travel.js` has judged the device slow, a rest would cost a
+whole frame and the work could not keep pace, so there it pauses at task boundaries only, as before. Measured with
+the test browser's software renderer in a 480 × 300 window, where it draws a frame about as fast as a graphics
+chip, over 15 s of play at Normal speed from 1500, 1750, 1900 and 1985: frames longer than 100 ms went from 1, 2,
+27 and 36 to none, and the slowest frame in a hundred from 83 to 150 ms to 67 to 83 ms; play got as far as before
+from 500 BC, 1500 and 1750, and two thirds to three quarters as far from 1900 and 1985, where each next map takes
+the most work. In a 1280 × 800 window (frames of about 230 ms) play keeps its pace. Not yet measured on real phones.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
@@ -511,7 +526,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (1,466 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (1,754 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -582,9 +597,10 @@ found for this event." The work queue for more hand-written ones is `tools/curat
 - Births and deaths (the 12 most notable per year) are off by default; turn them on under "Event types".
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
-  7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected: among them
+  7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
   Rafael Nadal born in 1892, Muhammad dead in 634, Constantine the Great born in 300, Matthew Flinders dead in
-  1840, Hermann Göring dead in 1945 and Tennessee Williams born in 1914 and dead in 1985. The descriptions of 14
+  1840, Hermann Göring dead in 1945 and Tennessee Williams born in 1914 and dead in 1985); Johannes Brahms, whose
+  lead gives no date, is born in 1833 as his article's infobox has it, not 1834. The descriptions of 14
   people whose life years were off ("Italian operatic tenor (1935–2006)") are corrected with them. Five of the 153
   were Old Style dates at the turn of a year (Jacob Bernoulli, born 27 December 1654 Old Style, is 6 January 1655
   in the Gregorian calendar): they now carry the Gregorian date, as Wikipedia does, and so do six more people of
@@ -609,6 +625,15 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   Wikidata's own description gives (Galen dead c. 216, Tutankhamun c. 1342 – c. 1323 BC), and 509 whose lead (in
   two cases Wikidata's description) gives the same year as approximate are now shown with "c." (Cyrus the Great
   born c. 600 BC, Confucius dead c. 479 BC).
+- Rough dates before Christ. A date BC that Wikidata knows only to the decade, century or millennium came out one
+  year early (Sumer, which Wikidata dates from 5500 BC, was founded in 5501 BC; the Minoan eruption of c. 1600 BC
+  was dated 1601 BC), and the 159 ancient states founded or ended on such a date were shown without "c.": the
+  build's test for a round century missed every year BC (fixed in `tools/build_events.py`). 287 events are moved
+  to the round year (279 by their start, 8 by their end only) and shown with "c." (Scythia founded c. 800 BC, the
+  Pyramid of Menkaure built c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
+  exact (Roman consuls of 501 BC, the end of the Macedonian Empire at Ipsus in 301 BC) is left. The century names
+  of archaeological cultures ("31st century BC") come from the same kind of date and were left as they are: the
+  built data cannot tell whether Wikidata meant that century or the one after it.
 - `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
