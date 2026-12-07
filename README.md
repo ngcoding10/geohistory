@@ -49,7 +49,13 @@ from the Inter fonts in `fonts/src/` with headless Chromium. Nor is the small at
 `tools/curated/now_flags.json`). The site loads the flags
 as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` from `data/flags/b/*.png` and
 `data/flags/now.webp`), then `tools/build_version.py`. Hand-written event write-ups go into the data with
-`tools/context/writeup_patch.py` (no Wikipedia dump needed). `tools/context/excerpt_clean.py` cleans the
+`tools/context/writeup_patch.py` (no Wikipedia dump needed). A curated change of the yearly maps
+(`tools/curated/clio_dates.json`, `ohm_patches.json`) goes into the data without the full run:
+`tools/build_clio.py` (from its cache), `tools/build_history.py` (who held each territory, map notes),
+`tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
+(the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
+drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
+population model in the full run. `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
 "[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
@@ -75,7 +81,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (230 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (234 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -392,14 +398,14 @@ the part, which says "Part of ...". No outline is merged or changed: the edges b
 inner lines (`js/outline.js`) and drawn thin and grey only when zoomed in (`js/groups.js`, `js/map.js`).
 
 A part belongs to an empire only in the years a source says so (`tools/build_empires.py`,
-`data/empires.json`): 418 dated memberships, of which 231 are confirmed by Wikidata (the part's item names
+`data/empires.json`): 419 dated memberships, of which 232 are confirmed by Wikidata (the part's item names
 an item of the empire as its country, as what it is part of, as its administrative parent, owner, jurisdiction
 or what it is a member of, in a statement of any rank but deprecated, or one "part of" step further up).
-- 136 come from Cliopatria's member-of field (the Holy Roman Empire and its states, the fiefs of the French
+- 138 come from Cliopatria's member-of field (the Holy Roman Empire and its states, the fiefs of the French
   crown, the Portuguese, Dutch and British possessions before 1886).
 - 158 are the CShapes dependencies of 1886 to 2019 with the owners in `tools/curated/dependency_owners.json`,
   and 12 come from the sketch maps.
-- 110 are written for GeoHistory in `tools/curated/empires.json`, each with a source article: the British
+- 111 are written for GeoHistory in `tools/curated/empires.json`, each with a source article: the British
   dominions until the Statute of Westminster (1931), the Ottoman vassals, personal unions, and 71 parts that
   no source draws (New Spain and Peru, the two halves of Austria-Hungary, the Crown and Lithuania, the Soviet
   republics, the four Mongol khanates of 1260 to 1293). These are listed in the empire's panel and never drawn.
@@ -521,10 +527,24 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   name.) Three states that no source draws, or that Cliopatria merges into another, are drawn from OpenHistoricalMap
   (public domain, `tools/curated/ohm_patches.json`): the Malwa Sultanate (1401 to 1561, only where no source draws
   a state), the Dominion of Canada (1867 to 1885, as a part of the British Empire) and Portuguese Goa (1543 to
-  1763). `tools/curated/clio_dates.json` re-dates or renames 16 single Cliopatria shapes that outlive their
+  1763). `tools/curated/clio_dates.json` re-dates or renames 20 single Cliopatria shapes that outlive their
   state or carry a later name (Khwarezm after 1221, France and Germany in 1870 to 1872, Tang in 907 to 910,
-  Mitanni, Great Moravia before 833, Hoysala after 1346, Congress Poland). Known source errors are listed in
-  `tools/curated/map_notes.json` (46 notes) and shown in the panel of the territory concerned (round 17's spot
+  Mitanni, Great Moravia before 833, Hoysala after 1346, Congress Poland, the Commonwealth of England after the
+  Restoration of 1660, England in 1707 and 1708, Great Britain in 1801 and 1802), and draws the Kingdom of
+  Scotland again where Cliopatria merges it into England. Scotland kept its own crown, parliament and laws after
+  its king became King of England in 1603 (the Union of the Crowns) until the Acts of Union of 1707, but for the
+  Commonwealth of the 1650s; Cliopatria draws it inside the Kingdom of England from 1609 to 1639 and from 1660 to
+  1706, and leaves it out from 1640 to 1652 (an older sketch map's Scotland, without the islands, showed there).
+  Its own outline of 1595 to 1608 is now drawn over England's in 1609 to 1652 and 1660 to 1706, without the part
+  of Ulster it takes in ('over' and 'omit' in `clio_dates.json`; the panel says which years of Cliopatria the
+  outline comes from); the Commonwealth ends in 1660, Great Britain begins in 1707 and the United Kingdom in 1801
+  (Cliopatria: 1662, 1709, 1803). 88 events in Scotland in those years now belong to Scotland (55 had been filed
+  under England), and 51 of 1660 to 1661, 1707 to 1708 and 1801 to 1802 to the state of the new name; the flags,
+  the state context, the personal union with England (1603 to 1648 and 1660 to 1707, `tools/curated/empires.json`)
+  and the before-and-after lists follow. England's population estimate for those years still counts Scotland's
+  land, which the source's outline of England takes in. Known source errors are listed in
+  `tools/curated/map_notes.json` (49 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
   western Hispaniola in 1807 to 1820; 1914 and 1945 matched CShapes, which counts Outer Mongolia as part of China
@@ -581,7 +601,7 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,263 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,267 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -874,10 +894,10 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   founding and end of a "Free State of Chukotka" that Wikidata itself calls fictional and non-existent. They are
   left out ("drop" overrides); real events about fiction (a novel published, a hoax country sold to investors)
   stay.
-- `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
+- `tools/audit.py` checks 1,393 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
-  parties, religions, movements and where discoveries were made); 1,376 pass. One context failure: HYDE gives
+  parties, religions, movements and where discoveries were made); 1,381 pass. One context failure: HYDE gives
   the French Consulate of 1801 36.2 million against a checked range of 24 to 34 million. The other 11 failures are listed in `data/audit.json`: all are map points
   where the border source is wrong, late or blank (three of them blank in every source) (see the map notes); no check was removed or
   loosened, and the six checks that were themselves corrected say so in `tools/audit/facts.txt`.

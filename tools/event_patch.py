@@ -275,6 +275,29 @@ def main(check=False):
             e['t'] = t
             meta_pairs.append((first[e['i']], copy.deepcopy(e)))
             log.append(f'{e["i"]} {e["l"]}: t {first[e["i"]]["t"]!r} -> {t!r} ({why})')
+    # the state at an event's point, after a change of the maps, as build_events.py places it: a point on a part
+    # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
+    # which Cliopatria draws inside the Kingdom of England from 1609 to 1706, curated/clio_dates.json 'over'),
+    # and an event whose state is no longer drawn in its year (a name the curated corrections change, 'as') takes
+    # the state drawn there now. Foundings and endings name their own state, drawn or not; a state set by hand wins.
+    placed_by_hand = {o['q'] for o in overrides if 'p' in o['set']}
+    for e in by_id.values():
+        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p') or e['i'][0] in 'fx':
+            continue
+        si = snap(e['y'])
+        if not si:
+            continue
+        drawn = {p['n'] for p in si[1]}
+        if e['p'] in drawn and not any(p.get('o', 0) > 0 for p in si[1]):
+            continue
+        t = territory(e['lo'], e['la'], e['y'])
+        if not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
+            continue
+        before = copy.deepcopy(e)
+        first.setdefault(e['i'], before)
+        e['p'], e['pw'] = t['n'], t['p']
+        meta_pairs.append((before, copy.deepcopy(e)))
+        log.append(f'{e["i"]} {e["l"]}: p {before["p"]!r} -> {e["p"]!r} (the state at its point on the map of {e["y"]})')
     for o in overrides:
         e = by_id.get(o['q'])
         if e is None:
@@ -504,6 +527,20 @@ def main(check=False):
                 t[2] = True
                 if before is e:
                     resynced.add(e['i'])
+    # who held each territory: a territory's timeline gives its runs from data/history/ruledby.json, as
+    # tools/build_timelines.py writes them (tools/build_history.py makes them again after a change of the maps)
+    ruled_changed = []
+    for key in sorted(ti):
+        if key.startswith('iso:') or key not in ruled:
+            continue
+        t = tl(key)
+        if t[1] is not None and t[1].get('ruledBy') != (ruled[key] or []):
+            t[1]['ruledBy'] = ruled[key] or []
+            t[2] = True
+            ruled_changed.append(key)
+    if ruled_changed:
+        log.append(f'timelines: who held the territory brought in line with data/history/ruledby.json for '
+                   f'{len(ruled_changed)}: {", ".join(ruled_changed[:12])}{" ..." if len(ruled_changed) > 12 else ""}')
 
     # the search list: [label, id, year, '', score, aliases]
     sp = os.path.join(DATA, 'search.json')
@@ -547,7 +584,7 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not meta_diff and \
+    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return

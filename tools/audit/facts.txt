@@ -741,6 +741,14 @@ C|-0.12|51.5|200|Roman
 C|-0.12|51.5|1400|England
 C|-0.12|51.5|1600|England
 C|-3.19|55.95|1400|Scotland
+# added with the Scotland correction: Scotland kept its own crown, parliament and laws from the Union of the Crowns
+# (1603) to the Acts of Union (1707), apart from the Commonwealth; Cliopatria draws it inside England
+C|-3.19|55.95|1680|Scotland
+C|-4.25|55.86|1620|Scotland
+# the Restoration of 1660 ended the Commonwealth; Great Britain from 1 May 1707; the United Kingdom from 1 January 1801
+C|-0.12|51.5|1661|Kingdom of England
+C|-0.12|51.5|1707|Great Britain
+C|-0.12|51.5|1801|United Kingdom
 C|-4.78|37.88|950|Cordoba;Umayyad
 C|-4.78|37.88|100|Roman
 C|-3.6|37.18|1400|Granada;Nasrid

@@ -241,6 +241,11 @@ async function waitEvents(page) {
     const qing = await page.locator('#panelBody').innerText();
     ok(/Kangxi Emperor/.test(qing) && /curated/i.test(qing), 'the Qing panel in 1700 names the Kangxi Emperor, tagged curated');
     ok(/Also called/i.test(qing) && /Manchu Empire/.test(qing), 'the Qing panel lists its aliases (Manchu Empire)');
+    ok(/Cliopatria gives this shape for/.test(qing) && !/undefined|\(CShapes\)/.test(qing), 'the Qing panel in 1700 says which years Cliopatria gives its shape for (not CShapes dates)');
+    await page.goto(BASE + '?y=1680&c=' + encodeURIComponent('Kingdom of Scotland'));
+    await waitH1(page, 'Kingdom of Scotland');
+    const scot = await page.locator('#panelBody').innerText();
+    ok(/drawn again for 1660 to 1706/.test(scot), 'Scotland is a kingdom of its own on the map of 1680 (Cliopatria merges it into England), and its panel says where the outline comes from');
     await page.goto(BASE + '?y=1800&c=' + encodeURIComponent('Danish India'));
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});

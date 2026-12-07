@@ -155,8 +155,12 @@ async function loadCsYear(y, src) {
     features.push({ type: 'Feature', geometry: sh.g, properties: { k, c: null, p } });
     const pol = { n, p, a: sh.a, l: sh.l, bb: sh.bb, pr: 3 };
     if (clio) pol.clio = [sh.s, sh.e];
-    if (sh.o) { pol.o = sh.o; pol.ohm = sh.ohm; }   // an OpenHistoricalMap outline the sources lack (tools/curated/ohm_patches.json)
-    else {
+    if (sh.o) {   // an OpenHistoricalMap outline the sources lack (tools/curated/ohm_patches.json), or a Cliopatria
+      pol.o = sh.o;   // outline drawn again where Cliopatria merges that land into a larger state (curated/clio_dates.json)
+      if (sh.ohm) pol.ohm = sh.ohm;
+      if (sh.src) pol.src = sh.src;
+    }
+    else if (!clio) {   // CShapes: the dates (YYYYMMDD) these borders held
       pol.dated = [sh.s, sh.e];
       if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
       if (extra) pol.cur = 1;

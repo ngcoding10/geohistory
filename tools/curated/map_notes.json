@@ -469,6 +469,16 @@
    "to": 1979,
    "note": "CShapes draws the south of Western Sahara inside Mauritania from 1976 to 1979: the area of Western Sahara under Mauritanian control between 1975 and 1979, known as Tiris al-Gharbiyya. From 1980 the map draws it inside Morocco.",
    "source": "https://en.wikipedia.org/wiki/Tiris_al-Gharbiyya"
+  },
+  {
+   "names": [
+    "Kingdom of England",
+    "Kingdom of Great Britain"
+   ],
+   "from": 1542,
+   "to": 1800,
+   "note": "Cliopatria draws Ireland inside the Kingdom of England (from 1707, Great Britain). From 1542 Ireland was a kingdom of its own under the English, later British, crown, with its own parliament in Dublin, until the Acts of Union 1800 joined it to Great Britain as the United Kingdom on 1 January 1801.",
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_Ireland"
   }
  ]
 }

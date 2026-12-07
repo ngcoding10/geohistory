@@ -22,7 +22,7 @@ from collections import defaultdict, Counter
 from common import fetch, write_json, read_json, DATA, CACHE, TOOLS, log
 from fetch_sources import CLIO
 from names import display
-from geo import simplify_geom, label_point, bbox_of, polygon_area_km2, polys_of, PolyIndex, encode_geom, decode_geom
+from geo import simplify_geom, label_point, bbox_of, polygon_area_km2, polys_of, point_in_polys, PolyIndex, encode_geom, decode_geom
 from build_borders import power_key, PALETTE, CURATED
 
 FIRST, LAST = -3400, 1885   # Cliopatria's first polity is dated 3400 BC; CShapes takes over in 1886
@@ -84,6 +84,16 @@ def load():
         return json.loads(z.read(name))
 
 
+def omit_parts(g, boxes):
+    """The outline without the polygons that lie wholly inside one of the boxes [west, south, east, north]."""
+    def inside(poly, b):
+        return all(b[0] <= x <= b[2] and b[1] <= y <= b[3] for x, y, *_ in poly[0])
+    keep = [poly for poly in polys_of(g) if not any(inside(poly, b) for b in boxes)]
+    if len(keep) == len(polys_of(g)):
+        raise ValueError(f'clio_dates.json: no part of the outline lies inside {boxes}')
+    return {'type': 'MultiPolygon', 'coordinates': keep}
+
+
 def sample_points(g, lab):
     """A few points inside a shape (its label point and points on three horizontal lines)."""
     pts = [tuple(lab)] if lab else []
@@ -143,8 +153,22 @@ def build():
             shapes.append(dict(base, n=sg.get('as', shown), m=display(sg.get('member', member)),
                                q='' if renamed else p.get('Wikidata') or '', w='' if renamed else p.get('Wikipedia') or ''))
             shapes[-1]['from'], shapes[-1]['to'] = sg['from'], sg['to']
+            if sg.get('omit'):   # parts of the outline left out in this span, each named by a box that holds all of it
+                g2 = omit_parts(g, sg['omit'])
+                shapes[-1].update(g=g2, a=round(sum(polygon_area_km2(q) for q in polys_of(g2))), l=label_point(g2),
+                                  bb=[round(v, 1) for v in bbox_of(g2)])
+            if sg.get('over'):   # a state the source merges into a larger shape in these years: drawn over it,
+                shapes[-1]['o'] = 1   # as an OpenHistoricalMap 'over' patch is; the source's own years are kept
+                shapes[-1]['src'] = [p['FromYear'], p['ToYear']]
     for k in set(CLIO_DATES) - used_fixes:
         log('  curated/clio_dates.json: no source shape', k)
+    # the larger shape a state is drawn over ('over') keeps its outline, but its area leaves out the land drawn over
+    # it: a shape of those years (within them) that holds the state's label point
+    for o in [s for s in shapes if s.get('src')]:
+        for s in shapes:
+            if s is not o and not s.get('o') and o['from'] <= s['from'] and s['to'] <= o['to'] \
+                    and point_in_polys(o['l'][0], o['l'][1], polys_of(s['g'])):
+                s['a'] = max(0, s['a'] - o['a'])
     # states the sources leave blank or merge into a larger shape, from OpenHistoricalMap (curated/ohm_patches.json)
     from ohm import ohm_shape
     for r in read_json(os.path.join(TOOLS, 'curated', 'ohm_patches.json'))['rows']:
@@ -436,7 +460,11 @@ def main():
     def rec(s):
         r = {'g': encode_geom(s['g']), 'a': s['a'], 'l': s['l'], 'bb': s['bb'], 's': s['from'], 'e': s['to']}
         if 'o' in s:   # an OpenHistoricalMap patch: drawn over (1) or under (-1) the source's states
-            r['o'], r['ohm'] = s['o'], s['ohm']
+            r['o'] = s['o']
+            if s.get('ohm'):
+                r['ohm'] = s['ohm']
+            else:          # a Cliopatria outline drawn again over the larger shape it is merged into
+                r['src'] = s['src']   # (curated/clio_dates.json 'over'): the years Cliopatria gives it
         return r
     size = {s['id']: len(json.dumps(rec(s), ensure_ascii=False, separators=(',', ':'))) + 8 for s in shapes}
     # Shape files: consecutive stored years share one file ("b1450.json": every shape used from 1450 until

@@ -584,6 +584,19 @@
    "empire": "britain",
    "part": "Kingdom of Scotland",
    "from": 1603,
+   "to": 1648,
+   "kind": "personal union",
+   "source": "https://en.wikipedia.org/wiki/Union_of_the_Crowns",
+   "verified": true,
+   "rows": [
+    "Kingdom of Scotland"
+   ],
+   "note": "One king from 1603 (Union of the Crowns), but for the republican interregnum that followed the execution of Charles I in 1649 and ended with the Restoration of 1660; two kingdoms, each with its own parliament, until the Acts of Union of 1707."
+  },
+  {
+   "empire": "britain",
+   "part": "Kingdom of Scotland",
+   "from": 1660,
    "to": 1707,
    "kind": "personal union",
    "source": "https://en.wikipedia.org/wiki/Union_of_the_Crowns",
@@ -591,7 +604,7 @@
    "rows": [
     "Kingdom of Scotland"
    ],
-   "note": "One king from 1603 (Union of the Crowns); two kingdoms until the Acts of Union of 1707."
+   "note": "One king from 1603 (Union of the Crowns), but for the republican interregnum that followed the execution of Charles I in 1649 and ended with the Restoration of 1660; two kingdoms, each with its own parliament, until the Acts of Union of 1707."
   },
   {
    "empire": "britain",

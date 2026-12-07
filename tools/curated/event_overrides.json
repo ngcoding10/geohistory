@@ -20929,6 +20929,45 @@
    "note": "Uzbek state television announced on the evening of 2 September 2016 that Karimov had died at 8:55 p.m. local time.",
    "source": "https://www.rferl.org/a/uzbekistan-karimov-death-announced/27963980.html",
    "verified": true
+  },
+  {
+   "q": "yp1961-9626e08e",
+   "drop": true,
+   "note": "Left out: a sentence of the year article 1961, about the ceasefire in the Algerian War of Independence, which took effect at noon on 19 March 1962 under the Évian Accords (in the data on 18 March 1962).",
+   "source": "https://en.wikipedia.org/wiki/%C3%89vian_Accords",
+   "verified": true
+  },
+  {
+   "q": "Q5174694",
+   "set": {
+    "d": "series of military conflicts, 1591–1855"
+   },
+   "note": "Wikidata's description ends the series in 1775; the article's list of uprisings runs from the Kosiński uprising (1591–1593) to the Kyiv Cossacks insurrection (1855), the end the record gives.",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Cossack_uprisings",
+   "verified": true
+  },
+  {
+   "q": "yp1646-3cbdf22f",
+   "set": {
+    "loc": "Southwell",
+    "lo": -0.956,
+    "la": 53.077,
+    "ap": 1,
+    "mc": "GB"
+   },
+   "note": "The sentence names the place, Southwell in Nottinghamshire, England; its link to the Scottish army had put the point in the Scottish Highlands.",
+   "source": "https://en.wikipedia.org/wiki/1646",
+   "verified": true
+  },
+  {
+   "q": "Q189508",
+   "set": {
+    "p": "Kingdom of England",
+    "pw": "britain"
+   },
+   "note": "Wikidata places it in the British Isles, at a point the map of 1688 draws in Scotland; filed under the Kingdom of England, the country Wikidata gives it.",
+   "source": "https://www.wikidata.org/wiki/Q189508",
+   "verified": true
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "about": "Corrections to the years in which a Cliopatria shape is drawn, and to the name it is drawn under. Cliopatria redraws a state every few years, so a shape can outlive its state or carry a later name. 'name' and 'row' (the source row's first and last year) pick one source shape; 'segments' replaces its years: the shape is drawn only in the listed spans, each optionally under another name ('as') and as part of another state ('member'). A span may reach outside the source row's years when the note says why. No outline is changed. 'check' is the year that tools/build_clio.py compares with the Wikidata item of the article in 'source' (inception, dissolution, start or end); 'verified' is set from that comparison.",
+ "about": "Corrections to the years in which a Cliopatria shape is drawn, and to the name it is drawn under. Cliopatria redraws a state every few years, so a shape can outlive its state or carry a later name. 'name' and 'row' (the source row's first and last year) pick one source shape; 'segments' replaces its years: the shape is drawn only in the listed spans, each optionally under another name ('as') and as part of another state ('member'). A span may reach outside the source row's years when the note says why. 'over': in that span the source merges the state into a larger shape, and the outline is drawn over it (as an OpenHistoricalMap 'over' patch is). 'omit': parts of the outline left out in that span, each given by a box [west, south, east, north] that holds all of the part; no outline is otherwise changed. 'check' is the year that tools/build_clio.py compares with the Wikidata item of the article in 'source' (inception, dissolution, start or end); 'verified' is set from that comparison.",
  "rows": [
   {
    "name": "Khwarezmid Empire",
@@ -294,6 +294,116 @@
    "source": "https://en.wikipedia.org/wiki/November_Uprising",
    "check": 1831,
    "verified": true
+  },
+  {
+   "name": "Commonwealth of England",
+   "row": [
+    1659,
+    1661
+   ],
+   "segments": [
+    {
+     "from": 1659,
+     "to": 1659
+    },
+    {
+     "from": 1660,
+     "to": 1661,
+     "as": "Kingdom of England"
+    }
+   ],
+   "note": "The Commonwealth ended with the Restoration of Charles II in May 1660; the source keeps its name until 1661.",
+   "source": "https://en.wikipedia.org/wiki/Stuart_Restoration",
+   "check": 1660,
+   "verified": false
+  },
+  {
+   "name": "Kingdom of Scotland",
+   "row": [
+    1595,
+    1608
+   ],
+   "segments": [
+    {
+     "from": 1595,
+     "to": 1608
+    },
+    {
+     "from": 1609,
+     "to": 1652,
+     "over": true,
+     "omit": [
+      [
+       -6.6,
+       54.1,
+       -5.3,
+       55.35
+      ]
+     ]
+    },
+    {
+     "from": 1660,
+     "to": 1706,
+     "over": true,
+     "omit": [
+      [
+       -6.6,
+       54.1,
+       -5.3,
+       55.35
+      ]
+     ]
+    }
+   ],
+   "note": "The source draws Scotland inside the Kingdom of England from 1609 to 1639 and from 1660 to 1706, and leaves it out from 1640 to 1652 (an older sketch map's outline, without the islands, was drawn there). Scotland kept its own crown, parliament and laws after its king James VI also became King of England in 1603 (the Union of the Crowns), until the Acts of Union made the two kingdoms one, Great Britain, on 1 May 1707; only under the Commonwealth, from 1652 to 1660, was it joined to England. The source's outline of 1595 to 1608 is drawn in those years, over England's, without the part of Ulster (in Antrim and Down) that it includes, which belonged to the Kingdom of Ireland.",
+   "source": "https://en.wikipedia.org/wiki/Union_of_the_Crowns",
+   "check": 1603,
+   "verified": false
+  },
+  {
+   "name": "Kingdom of England",
+   "row": [
+    1706,
+    1708
+   ],
+   "segments": [
+    {
+     "from": 1706,
+     "to": 1706
+    },
+    {
+     "from": 1707,
+     "to": 1708,
+     "as": "Kingdom of Great Britain"
+    }
+   ],
+   "note": "The Acts of Union joined England and Scotland as the Kingdom of Great Britain on 1 May 1707; the source keeps the name Kingdom of England until 1708 (and files Great Britain under the British Empire from 1709).",
+   "source": "https://en.wikipedia.org/wiki/Acts_of_Union_1707",
+   "check": 1707,
+   "verified": false
+  },
+  {
+   "name": "Kingdom of Great Britain",
+   "row": [
+    1800,
+    1802
+   ],
+   "segments": [
+    {
+     "from": 1800,
+     "to": 1800
+    },
+    {
+     "from": 1801,
+     "to": 1802,
+     "as": "United Kingdom",
+     "member": "British Empire"
+    }
+   ],
+   "note": "The Acts of Union 1800 joined Great Britain and Ireland as the United Kingdom on 1 January 1801; the source keeps the name Kingdom of Great Britain until 1802.",
+   "source": "https://en.wikipedia.org/wiki/Acts_of_Union_1800",
+   "check": 1801,
+   "verified": false
   }
  ]
 }
