@@ -505,18 +505,20 @@ export class HistoryMap extends EventTarget {
     const bigSize = ['interpolate', ['linear'], ['zoom'], 1, ['interpolate', ['linear'], ['get', 'a'], 1300000, 9.8, 12000000, 12], 5, ['interpolate', ['linear'], ['get', 'a'], 1300000, 12.5, 12000000, 15.5]];   // Inter runs wider than the earlier face
     const fits = ['>=', ['zoom'], ['get', 'zf']];
     const bigPt = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'text-letter-spacing': 0.04, 'text-padding': 2, 'text-max-width': 7, 'text-line-height': 1.1,
-      'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
+      'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right', 'top-left', 'top-right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
     const bigLine = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'symbol-placement': 'line-center', 'text-max-angle': 28, 'text-padding': 2, 'text-max-width': 100,
       'text-letter-spacing': ['interpolate', ['linear'], ['zoom'], 1, ['get', 's1'], 2, ['get', 's2'], 3, ['get', 's3'], 4, ['get', 's4'], 5, ['get', 's5'], 6, ['get', 's6'], 7, ['get', 's7'], 8, ['get', 's8']] };
     // the point label stays as a fallback: where the spaced name along the line is blocked (an event marker on
-    // its path) the compact name is placed instead; where the line name is placed, the point name collides with it
+    // its path) the compact name is placed instead; where the line name is placed, the point name collides with it.
+    // Where the line is not drawn (zoomed out further than it fits) the point name moves aside from a marker like
+    // any other name: fixed there, an event on the label point hid the Russian Empire's name from 1903 on.
     const bigFixed = { ...bigPt }; delete bigFixed['text-variable-anchor']; delete bigFixed['text-radial-offset'];
-    const hasLine = ['<', ['get', 'zf'], 90];
-    sym('lbl-l', ['all', kind('s'), ...ar(AREA.l, null), ['!', hasLine]], bigPt, big);
-    sym('lbl-l-fb', ['all', kind('s'), ...ar(AREA.l, null), hasLine], bigFixed, big);
+    const lineOn = ['all', ['<', ['get', 'zf'], 90], fits];
+    sym('lbl-l', ['all', kind('s'), ...ar(AREA.l, null), ['!', lineOn]], bigPt, big);
+    sym('lbl-l-fb', ['all', kind('s'), ...ar(AREA.l, null), lineOn], bigFixed, big);
     sym('lbl-l-line', ['all', kind('s'), fits], bigLine, big, { source: 'label-lines' });
-    sym('lbl-emp', ['all', kind('e'), ['!', hasLine]], bigPt, big, { maxzoom: Z_SPLIT });
-    sym('lbl-emp-fb', ['all', kind('e'), hasLine], bigFixed, big, { maxzoom: Z_SPLIT });
+    sym('lbl-emp', ['all', kind('e'), ['!', lineOn]], bigPt, big, { maxzoom: Z_SPLIT });
+    sym('lbl-emp-fb', ['all', kind('e'), lineOn], bigFixed, big, { maxzoom: Z_SPLIT });
     sym('lbl-emp-line', ['all', kind('e'), fits], bigLine, big, { source: 'label-lines', maxzoom: Z_SPLIT });
 
     m.addSource('us-lbl', { type: 'geojson', data: EMPTY });
@@ -1385,6 +1387,14 @@ export class HistoryMap extends EventTarget {
       set(ft, toneOf(ft.properties, pts));
     }
     if (changed && !quiet) { this._setData('labels', doc.labels); this._setData('label-lines', doc.labelLines || EMPTY); }
+  }
+
+  /** While the years play the names keep their places: the event markers, which change every few seconds, do not
+   *  push them aside (each change of markers moved some names and hid others); they do again when the map rests. */
+  setNameHold(on) {
+    if (this._nameHold === on) return;
+    this._nameHold = on;
+    for (const l of ['ev-pad', 'ev-count']) if (this.map.getLayer(l)) this.map.setLayoutProperty(l, 'text-ignore-placement', on);
   }
 
   /** While the years play, flags are not drawn (each map would take a canvas redraw): plain colours, then flags

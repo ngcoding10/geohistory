@@ -562,6 +562,18 @@ async function waitEvents(page) {
     const n1570 = await mapNames();
     ok(plc.year === 1570 && plc.shown.includes(1569) && n1570.includes(PLC) && !n1570.includes(JAG),
       `1568 -> 1570 shows the change of 1569, in which Poland and Lithuania become the Polish–Lithuanian Commonwealth on the same border map (seen ${plc.seen.join(',')}, animated ${plc.shown.join(',')})`);
+    // at world zoom a large name moves aside from an event marker on its label point (it was fixed there, and hidden)
+    await page.goto(BASE + '?y=1903&v=flat');
+    await waitH1(page, 'The world in 1903');
+    await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc && window.__geo.map?.ready, null, { timeout: 60000 });
+    await page.waitForTimeout(4000);
+    const ru03 = await page.evaluate(() => {
+      const m = window.__geo.map.map;
+      const big = ['lbl-l', 'lbl-l-fb', 'lbl-l-line', 'lbl-emp', 'lbl-emp-fb', 'lbl-emp-line'];
+      return { z: Math.round(m.getZoom() * 100) / 100, names: [...new Set(m.queryRenderedFeatures({ layers: big }).map((f) => f.properties.n))] };
+    });
+    ok(ru03.z < 1 && ru03.names.includes('Russian Empire') && ru03.names.length >= 12,
+      `1903 in the world view (zoom ${ru03.z}): the Russian Empire's name is drawn beside the event marker by its label point (${ru03.names.length} large names: ${ru03.names.slice(0, 8).join(', ')})`);
     // play and pause
     await page.goto(BASE + '?y=1989&v=flat');
     await waitH1(page, 'The world in 1989');
@@ -575,9 +587,13 @@ async function waitEvents(page) {
     });
     await page.click('#playBtn');
     await page.waitForFunction(() => window.__geo.state.year >= 1992, null, { timeout: 120000 });
+    const holdOn = await page.evaluate(() => window.__geo.map.map.getLayoutProperty('ev-pad', 'text-ignore-placement'));
     ok((await page.getAttribute('#playBtn', 'aria-pressed')) === 'true', 'play runs (the button shows pause)');
     await page.click('#playBtn');
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 60000 });
+    const holdOff = await page.evaluate(() => window.__geo.map.map.getLayoutProperty('ev-pad', 'text-ignore-placement'));
+    ok(holdOn === true && holdOff === false,
+      `while the years play the names keep their places, over the event markers (${holdOn}), and move aside from them again when the map rests (${holdOff})`);
     const seenY = await page.evaluate(() => window.__seenYears.slice());
     ok(seenY.length >= 3 && seenY.every((y, i) => y > 1989 && (i === 0 || y >= seenY[i - 1])),
       `playing from 1989 the year only moves forward (${seenY.slice(0, 8).join(', ')}); a frame's time from before the press of Play used to show 1988 for a moment`);

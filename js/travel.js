@@ -66,7 +66,7 @@ export class Travel {
     if (wasPlay) { this._stopClock(); this._restYear = hist(Math.floor(this.clock)); }
     this.mode = null;
     if (this._running) return;     // the loop ends after the change on screen and calls onRest
-    if (wasPlay) { this.map.setTravel(false); this.map.setFlagHold?.(false); this.onRest(this._restYear); }
+    if (wasPlay) { this.map.setTravel(false); this.map.setFlagHold?.(false); this.map.setNameHold?.(false); this.onRest(this._restYear); }
   }
 
   /** Stop without onRest (the caller goes elsewhere itself). */
@@ -182,6 +182,7 @@ export class Travel {
     this._key = this.keyNow();
     this.map.setTravel(true);
     this.map.setFlagHold?.(this.mode === 'play' || this.scrub);
+    this.map.setNameHold?.(this.mode === 'play');
     let pending = null;
     let prevDoc = null;
     let restYear = this.cur;
@@ -240,6 +241,7 @@ export class Travel {
         this.mode = null;
         this.map.setTravel(false);
         this.map.setFlagHold?.(false);
+        this.map.setNameHold?.(false);
         if (!silent) this.onRest(end);
       }
     }
