@@ -4,7 +4,9 @@ which of today's countries each power maps to.
 
 Writes
   data/flags/index.json    states -> dated flag runs, flag files (Commons name, licence, author), sheets
-  data/flags/colors.json   power key -> today's country (ISO), and each country's flag colours (fills)
+  data/flags/colors.json   power key -> today's country (ISO), each country's flag colours (fills), and the
+                           country of today that holds a dependency's land ('d': Egypt under British occupation
+                           is Egypt; --land rewrites only this and the hand-set power keys, without fetching)
   data/flags/s<i>.png/json badge sprite sheets, one per era (loaded when a year of that era is shown)
   data/flags/b/<id>.png    the larger flag shown in the click panel (loaded on click)
 
@@ -354,6 +356,17 @@ def emblems(states, ent, claims, flagged):
 
 def main():
     cur = read_json(CUR)
+    if '--land' in sys.argv:
+        # only what needs no fetching: the dependencies' countries of today ('d') and the hand-set power keys
+        # ('modern' in the curated file, as the full build applies them); the rest of colors.json is kept
+        cp = os.path.join(OUT, 'colors.json')
+        out = read_json(cp)
+        pm = {**out['p'], **cur.get('modern', {})}
+        out['p'] = {k: v for k, v in sorted(pm.items()) if v in out['c']}
+        out['d'] = land_map(cur)
+        write_json(cp, out)
+        log(f"colors.json: {len(out['p'])} power keys, {len(out['d'])} dependencies with a country of today")
+        return
     ent = read_json(os.path.join(DATA, 'entities.json'))
     states = map_states()
     log(f'{len(states)} map names')
@@ -422,9 +435,82 @@ def power_countries():
     return out
 
 
-# ---------------------------------------------------------------- images, colours, outputs
-ERAS = [(-99999, 1599), (1600, 1699), (1700, 1799), (1800, 1849), (1850, 1885), (1886, 1913), (1914, 1938), (1939, 1960), (1961, 2019)]
-STD_FILE = re.compile(r'royal|standard|banner|estandarte|bandera de|vessillo', re.I)
+def land_countries():
+    """Dependency name -> [(ISO, share)] of the land drawn for it, averaged over the years it is drawn, from the yearly maps:
+    the rows drawn with a ruler of another name ('s'), whose power key is their ruler's (Egypt under British
+    occupation is coloured as Britain, but its land is Egypt's). Each piece of a shape is sampled on its own grid
+    and weighed by its area: many are small or scattered (Cochinchina with New Caledonia). Cached in
+    tools/cache/flags_land.json."""
+    from geo import PolyIndex, bbox_of, polys_of, polygon_area_km2, point_in_polys
+    import yearly
+    cp = os.path.join(TOOLS, 'cache', 'flags_land.json')
+    if os.path.exists(cp):
+        return read_json(cp)
+    modern = read_json(os.path.join(DATA, 'base', 'modern.json'))
+    pi = PolyIndex([(f['properties']['iso'], f['geometry']) for f in modern['features']])
+
+    def piece(poly, n=10):
+        """{ISO: km2} of one polygon: an n by n grid over its box, else its first vertex."""
+        a = polygon_area_km2(poly)
+        r = poly[0]
+        w, e = min(q[0] for q in r), max(q[0] for q in r)
+        s_, nn = min(q[1] for q in r), max(q[1] for q in r)
+        pts = [(x, y) for i in range(n) for j in range(n)
+               for x, y in [(w + (e - w) * (i + 0.5) / n, s_ + (nn - s_) * (j + 0.5) / n)] if point_in_polys(x, y, [poly])]
+        pts = pts or [tuple(r[0][:2])]
+        c = Counter()
+        for x, y in pts:
+            iso = pi.nearest(x, y, 0.5)
+            if iso:
+                c[iso] += a / len(pts)
+        return c
+
+    acc = defaultdict(Counter)
+    shares = {}       # (name, area, box) -> {ISO: share of that shape}: a shape is drawn for many years
+    years = []
+    for src in ('clio', 'cshapes'):
+        idx = read_json(os.path.join(DATA, src, 'index.json'))
+        ys = sorted(int(f[:-5]) for f in os.listdir(os.path.join(DATA, src, 'years')))
+        for i, y in enumerate(ys):
+            years.append((y, (ys[i + 1] if i + 1 < len(ys) else idx['to'] + 1) - y))
+    for n, (y, w) in enumerate(years):
+        if n % 100 == 0:
+            log(f'  dependencies: {n}/{len(years)}')
+        for p in yearly.year_doc(y) or []:
+            if not p.get('s') or p.get('u') or p['s'] == p.get('n'):
+                continue
+            key = (p['n'], round(p['a']), tuple(round(v, 2) for v in (bbox_of(p['g']) or ())))
+            if key not in shares:
+                c = Counter()
+                for poly in polys_of(p['g']):
+                    c.update(piece(poly))
+                tot = sum(c.values())
+                shares[key] = {i: v / tot for i, v in c.items()} if tot else {}
+            for iso, sh in shares[key].items():
+                acc[p['n']][iso] += sh * w        # each year counts the same: a large shape drawn for one year
+                                                  # (British Gold Coast with the Niger coast in 1885) does not
+                                                  # outweigh the years before it
+    out = {}
+    for k, c in acc.items():
+        tot = sum(c.values())
+        out[k] = [[iso, round(v / tot, 3)] for iso, v in c.most_common(4)]
+    write_json(cp, out)
+    return out
+
+
+def land_map(cur):
+    """'d' in colors.json: dependency name -> the country of today that holds at least half its land (ISO), or the
+    largest ones ([ISO, ...], each at least a sixth) when none does; 'land' in tools/curated/flags.json sets one
+    by hand, or none (null). The site shows a country only where it has its flag (data/flags/now.json)."""
+    out = {}
+    for n, lst in sorted(land_countries().items()):
+        if lst and lst[0][1] >= 0.5:
+            out[n] = lst[0][0]
+        elif lst:
+            out[n] = [i for i, s in lst[:3] if s >= 1 / 6] or [lst[0][0]]
+    for n, iso in cur.get('land', {}).items():
+        out[n] = iso          # null: no country shown (a shape drawn in the wrong place, land in dispute)
+    return out
 
 
 def thumb(file, width=330):
@@ -712,7 +798,8 @@ def build_outputs(states, ent, claims, cur, flags):
     pmap.update(cur.get('modern', {}))
     isos = {f['properties']['iso'] for f in modern}
     cc, cflag = country_colours(cur, isos)
-    write_json(os.path.join(OUT, 'colors.json'), {'p': {k: v for k, v in sorted(pmap.items()) if v in cc}, 'c': cc})
+    write_json(os.path.join(OUT, 'colors.json'), {'p': {k: v for k, v in sorted(pmap.items()) if v in cc}, 'c': cc,
+                                                   'd': land_map(cur)})
     log(f'flags: {len(st_out)} states with a dated flag, {len(used)} flag images, {len(emb_out)} emblems; licences {dict(lic)}')
     log('coverage (states with a flag / states drawn as their own, by era): ' + json.dumps(cov))
 

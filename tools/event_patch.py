@@ -13,7 +13,8 @@ build_events.py applies the same overrides). For each override not yet in the da
   - the date it corrects is no longer marked doubtful ('dq') unless the event still falls outside the war it is filed
     under, judged by the rule of build_events.py.
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
-its timeline rows, its search entry and its counts.
+its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
+build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
 The timeline rows and search entries of every corrected event, including ones corrected earlier, are checked as well:
 a row left under a state it no longer belongs to, or one with an old label or year, is put right (one corrected by
 hand before this script existed may have kept one).
@@ -24,6 +25,7 @@ needed then).
 Usage: python3 tools/event_patch.py [--check]   (--check: report what would change, write nothing)
 """
 import copy
+import datetime
 import gzip
 import hashlib
 import json
@@ -199,6 +201,9 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
             del d[k]
 
     for before, e in pairs:
+        if before is not None and e is not None and before['t'] != e['t']:   # a record filed under another type
+            add(meta['eventsByType'], before['t'], -1)
+            add(meta['eventsByType'], e['t'], 1)
         for rec, n, ids in ((before, -1, by_id_before), (e, 1, by_id_after)):
             if rec is None:     # a record left out (or added)
                 continue
@@ -292,6 +297,18 @@ def main(check=False):
         removed.append(e)
         meta_pairs.append((copy.deepcopy(e), None))
         log.append(f'{e["i"]} {e["l"]}: left out')
+    # records dated after today: build_events.py leaves them out (an election to come is not history yet, nor is a
+    # hypothetical war), but data built before it had that rule kept some; an event under way (begun, with an end to
+    # come) stays
+    today = datetime.date.today()
+    for e in list(by_id.values()):
+        if e in removed or (e['y'], e.get('m') or 0, e.get('dd') or 0) <= (today.year, today.month, today.day):
+            continue
+        if any(c.get('pq') == e['i'] for c in by_id.values()):
+            sys.exit(f'event_patch: {e["i"]}: dated after today, but other events are filed under it; run the full build')
+        removed.append(e)
+        meta_pairs.append((copy.deepcopy(e), None))
+        log.append(f'{e["i"]} {e["l"]} ({e["y"]}): left out, dated after today')
     gone = {e['i'] for e in removed}
     for e in removed:
         del by_id[e['i']]
@@ -308,7 +325,8 @@ def main(check=False):
         per_year[e['y']] += 1
     for e in removed:
         per_year[e['y']] -= 1
-    per_year = Counter({y: n for y, n in per_year.items() if n > 0})
+    # (a count beyond the last block, of a year to come, goes too: the build would leave that record out now)
+    per_year = Counter({y: n for y, n in per_year.items() if n > 0 and y <= today.year})
     cut = cut_blocks(per_year)
     if cut != cut0:
         sys.exit('event_patch: with these years build_events.py would cut the event blocks differently; run the full build')
@@ -494,7 +512,8 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not meta_diff:
+    if not changed and not removed and not resynced and not meta_diff and \
+            {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return
     log += ['data/meta.json ' + d for d in meta_diff]

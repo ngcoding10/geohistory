@@ -18,19 +18,37 @@ const crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
 const OUT = path.join(ROOT, 'pages');
 const IMG = path.join(OUT, 'img');
-const TMP = path.join(OUT, '.tmp');
+const TMP = path.join(OUT, '.tmp-' + process.pid);   // one each: several years can be built at once (by year lists)
 // the site's address, from its one place (tools/site_url.py SITE_URL)
 const SITE = fs.readFileSync(path.join(ROOT, 'tools', 'site_url.py'), 'utf8').match(/^SITE_URL = '([^']+)'/m)[1];
 const PORT = 8600 + Math.floor(Math.random() * 300);
 
+// Each region is an outline (lon, lat): its `in` rings less its `out` rings. Europe ends at the Urals, the Ural
+// River, the Caspian, the main ridge of the Caucasus, the Black Sea, the Bosphorus and the Dardanelles, the eastern
+// Aegean and the middle of the Mediterranean; Africa at Suez, the Red Sea and the Gulf of Aden. A state belongs to a
+// region by the land the map draws for it there (see `regionShare` below), not by where its name is written: the
+// Russian Empire, whose name stands in Siberia, holds most of the land of Europe in 1815.
+const box = (w, s, e, n) => [[w, s], [w, n], [e, n], [e, s]];
+const EUROPE = [[-25, 36.5], [-25, 72], [-11, 72], [-11, 76], [-5, 82], [70, 82], [66.5, 69], [65.5, 67.5], [60, 65], [59.5, 60],
+  [59, 55], [58.5, 51.5], [55, 51.5], [51.4, 51.2], [51.5, 49], [51.9, 47.1], [49, 41.3], [47, 41.8], [45, 42.5], [43.5, 42.9],
+  [42, 43.2], [40.5, 43.6], [39, 44.2], [37.4, 44.9], [36, 43.5], [29.12, 41.23], [29.02, 41], [28.9, 40.85], [27.5, 40.75],
+  [26.75, 40.42], [26.2, 40.03], [26.6, 39.5], [26.8, 38.6], [27.1, 37.9], [27.3, 37.1], [27.9, 36.65], [28.4, 36.3],
+  [28.5, 34.3], [23, 34.3], [15, 34.8], [12.2, 35], [11.4, 37.3], [10.3, 37.9], [8, 37.6], [3, 37.6], [-2, 36.2], [-6, 35.95]];
+const AFRICA = [[-20, -36], [-20, 38], [11.5, 38], [32.3, 31.6], [32.55, 30], [33.9, 27.6], [35.4, 25.5], [36.7, 24], [38.6, 20],
+  [40.5, 16], [42.7, 13.5], [43.4, 12.6], [45, 12], [51.6, 12.4], [52, 11], [52, -36]];
+// Central Asia, north of Iran (Turkmenistan): not the Middle East
+const TURAN = [[53.5, 37.4], [53.5, 43], [63, 43], [63, 35.6], [61, 36.6], [59.5, 37.4], [57, 38.2], [55, 37.9]];
 const REGIONS = [
-  { slug: 'world', name: 'The world', in: 'the world', bbox: [-180, -60, 180, 85], view: [15, 22, 1.15] },
-  { slug: 'europe', name: 'Europe', in: 'Europe', bbox: [-25, 34, 45, 72], view: [15, 51, 2.95] },
-  { slug: 'middle-east', name: 'The Middle East and North Africa', in: 'the Middle East and North Africa', bbox: [-18, 12, 63, 43], view: [24, 29, 2.75] },
-  { slug: 'africa', name: 'Africa', in: 'Africa', bbox: [-20, -36, 52, 38], view: [17, 2, 2.2] },
-  { slug: 'asia', name: 'Asia', in: 'Asia', bbox: [60, -11, 150, 56], view: [100, 27, 2.15] },
-  { slug: 'americas', name: 'The Americas', in: 'the Americas', bbox: [-170, -56, -30, 72], view: [-78, 12, 1.5] },
+  { slug: 'world', name: 'The world', in: 'the world', shape: { all: true, in: [], out: [] }, view: [15, 22, 1.15] },
+  { slug: 'europe', name: 'Europe', in: 'Europe', shape: { in: [EUROPE], out: [] }, view: [15, 51, 2.95] },
+  { slug: 'middle-east', name: 'The Middle East and North Africa', in: 'the Middle East and North Africa', shape: { in: [box(-18, 12, 63, 43)], out: [EUROPE, TURAN] }, view: [24, 29, 2.75] },
+  { slug: 'africa', name: 'Africa', in: 'Africa', shape: { in: [AFRICA], out: [EUROPE] }, view: [17, 2, 2.2] },
+  { slug: 'asia', name: 'Asia', in: 'Asia', shape: { in: [box(60, -11, 150, 56)], out: [EUROPE] }, view: [100, 27, 2.15] },
+  { slug: 'americas', name: 'The Americas', in: 'the Americas', shape: { in: [box(-170, -56, -30, 72)], out: [] }, view: [-78, 12, 1.5] },
 ];
+// a point in a ring (even-odd), and in a region's outline; the same two functions run in the page (below)
+const inRing = (x, y, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+const inShape = (sh, x, y) => (sh.all || sh.in.some((r) => inRing(x, y, r))) && !sh.out.some((r) => inRing(x, y, r));
 const YEARS = [1, 500, 800, 1000, 1200, 1300, 1400, 1453, 1500, 1600, 1648, 1700, 1789, 1815, 1871, 1914, 1939, 1945, 1989, 2000];
 
 const read = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
@@ -52,6 +70,8 @@ const ENT = read('data/entities.json');
 const DEC = read('data/decades.json').decades;
 const CEN = read('data/centuries.json').centuries;
 const NOW = read('data/flags/now.json');
+// names of today's countries (the flag atlas has only those some state of the map is given)
+const MODERN = Object.fromEntries(read('data/base/modern.json').features.map((f) => [f.properties.iso, f.properties.n]));
 const EVIDX = read('data/events/index.json').blocks;
 const evCache = new Map();
 function eventsOf(y) {
@@ -83,10 +103,22 @@ const THE = /\b(Empire|Kingdom|Union|Republic|Dynasty|Sultanate|Khanate|Caliphat
 const the = (n) => (/^the /i.test(n) || !THE.test(n) ? n : 'the ' + n);
 const norm = (t) => String(t || '').toLowerCase().replace(/^the /, '');
 function today(iso, name) {
-  const n = iso && NOW.n[iso];
+  const n = iso && (NOW.n[iso] || MODERN[iso]);
   if (!n) return null;
   if (norm(name).includes(norm(n)) || norm(n).includes(norm(name))) return null;
   return { iso, n };
+}
+// the today line of a listed state (see `now` above): an empire where it was ruled from; any other state the
+// country that holds half of its land or more, else those that hold large parts of it; nothing when today's country
+// has the state's own name (Sweden, Russia and the Russian Empire)
+function todayText(s) {
+  const n = s.now || {};
+  if (n.seat || n.iso) {
+    const t = today(n.seat || n.iso, s.name);
+    return t ? `${n.seat ? 'ruled from today\'s' : 'today mostly'} ${nowFlag(t.iso)} ${esc(t.n)}`.replace(/ {2,}/g, ' ') : '';
+  }
+  const sp = (n.split || []).filter((i) => NOW.n[i] || MODERN[i]);
+  return sp.length ? `today largely in ${list(sp.map((i) => `${nowFlag(i)} ${esc(NOW.n[i] || MODERN[i])}`.trim()))}` : '';
 }
 function nowFlag(iso, px = 14) {
   const r = NOW.a[iso];
@@ -160,27 +192,99 @@ async function main() {
           await settle(page);
           await page.screenshot({ path: path.join(TMP, slug + '.png') });
         }
-        const info = await page.evaluate(({ y: yy, bbox }) => {
+        const info = await page.evaluate(async ({ y: yy, shape }) => {
           const g = window.__geo, d = g.state.snapDoc;
-          const inBox = (l) => l && l[0] >= bbox[0] && l[0] <= bbox[2] && l[1] >= bbox[1] && l[1] <= bbox[3];
+          // today's country as the app gives it (the same module, through the page's import map)
+          const { nowIsoOf, ruledFrom, landOf, landSplit } = await import('/js/prepare.js');
+          // (as inRing above: the page cannot be handed a function)
+          const inRing = (x, y, ring) => { let c = false; for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) { const xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1]; if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) c = !c; } return c; };
+          const inShape = (x, y) => (shape.all || shape.in.some((r) => inRing(x, y, r))) && !shape.out.some((r) => inRing(x, y, r));
+          // regionShare: the share of a polity's land inside the region, from points in a grid over each of its
+          // polygons (about 160 a polygon, weighted by the cosine of the latitude), sampled once a year
+          if (window.__sampled !== d) {
+            const pts = new Map();
+            for (const f of d.features) {
+              const gm = f.geometry, k = f.properties.k;
+              const polys = gm.type === 'Polygon' ? [gm.coordinates] : gm.type === 'MultiPolygon' ? gm.coordinates : [];
+              if (!pts.has(k)) pts.set(k, []);
+              const out = pts.get(k);
+              for (const poly of polys) {
+                let w = 180, s = 90, e = -180, n = -90;
+                for (const [x, y] of poly[0]) { if (x < w) w = x; if (x > e) e = x; if (y < s) s = y; if (y > n) n = y; }
+                if (!(e > w && n > s)) continue;
+                const step = Math.max(0.01, Math.sqrt(((e - w) * (n - s)) / 160));
+                for (let x = w + step / 2; x < e; x += step) {
+                  for (let y = s + step / 2; y < n; y += step) {
+                    if (inRing(x, y, poly[0]) && !poly.slice(1).some((h) => inRing(x, y, h))) out.push([x, y, step * step * Math.cos((y * Math.PI) / 180)]);
+                  }
+                }
+              }
+            }
+            window.__samples = pts;
+            window.__sampled = d;
+          }
+          const regionShare = (k, p) => {
+            const ps = window.__samples.get(k) || [];
+            let all = 0, inr = 0, cx = 0, cy = 0;
+            for (const [x, y, w] of ps) { all += w; if (inShape(x, y)) { inr += w; cx += x * w; cy += y * w; } }
+            const label = !!p.l && inShape(p.l[0], p.l[1]);
+            const frac = all ? inr / all : label ? 1 : 0;
+            return { frac, label, ar: (p.a || 0) * frac, at: label ? p.l : inr ? [cx / inr, cy / inr] : p.l };
+          };
           const states = [], peoples = [];
           for (const gr of d.groups) {
             const ms = gr.members.map((k) => d.polities[k]);
-            const inside = ms.filter((p) => inBox(p.l));
+            // a polity with its name in the region, or with half its land or 25,000 km² there
+            const inside = gr.members.map((k) => ({ p: d.polities[k], ...regionShare(k, d.polities[k]) })).filter((x) => x.label || x.frac >= 0.5 || x.ar >= 25000);
             if (!inside.length) continue;
-            const area = inside.reduce((a, p) => a + (p.a || 0), 0);
-            if (gr.kind === 'region') { for (const p of inside) peoples.push({ n: p.ln || p.n, a: p.a || 0 }); continue; }
+            const area = inside.reduce((a, x) => a + x.ar, 0);
+            if (gr.kind === 'region') { for (const x of inside) peoples.push({ n: x.p.ln || x.p.n, a: x.ar }); continue; }
             const core = gr.kind === 'empire' ? (ms.find((p) => p.core) || ms[0]) : ms[0];
-            const big = inside.reduce((a, p) => ((p.a || 0) > (a.a || 0) ? p : a));
+            const big = inside.reduce((a, x) => (x.ar > a.ar ? x : a));
             const f = g.flagFor(core.n, yy);
+            // today: an empire where it was ruled from (its power's country); a state ruled from elsewhere by its own
+            // land over the years (Egypt in 1914 is Egypt, not the United Kingdom); any other state by its land in
+            // this year, measured below for the states the page lists
+            const now = gr.kind === 'empire' ? { seat: gr.iso || null } : ruledFrom(ms[0]) ? { iso: landOf(ms[0]), split: landSplit(ms[0].n) } : null;
             states.push({ name: gr.kind === 'empire' && ms.length > 1 ? gr.name : (ms[0].ln || ms[0].n), key: ms[0].n, kind: gr.kind, flagName: core.n,
-              flag: f ? f.id : null, flagFile: f ? f.file : null, area, total: gr.area, iso: gr.iso || null, parts: inside.length, at: big.l });
+              flag: f ? f.id : null, flagFile: f ? f.file : null, area, total: gr.area,
+              // the small flag after its name on the map (js/prepare.js chipOf)
+              chip: (gr.kind === 'empire' ? gr.iso : nowIsoOf(ms[0], gr)) || null, now, k: now ? null : gr.members[0], parts: inside.length, at: big.at });
           }
           states.sort((a, b) => b.area - a.area);
+          // a state's land in this year by today's countries (the grid points above, by area), as the panel's
+          // (js/main.js nowOfLand): the country with half of it or more, else those with a sixth or more (or a
+          // tenth, at most three) when together they hold half, else none; one too small for the grid keeps the
+          // country of its power, as its small flag
+          if (!window.__modern) {
+            const fc = await (await fetch('/data/base/modern.json')).json();
+            window.__modern = fc.features.map((f) => {
+              const gm = f.geometry, polys = gm.type === 'Polygon' ? [gm.coordinates] : gm.type === 'MultiPolygon' ? gm.coordinates : [];
+              let w = 180, s = 90, e = -180, n = -90;
+              for (const poly of polys) for (const [x, y] of poly[0]) { if (x < w) w = x; if (x > e) e = x; if (y < s) s = y; if (y > n) n = y; }
+              return { iso: f.properties.iso, bb: [w, s, e, n], polys };
+            });
+          }
+          const modernAt = (x, y) => window.__modern.find((m) => x >= m.bb[0] && x <= m.bb[2] && y >= m.bb[1] && y <= m.bb[3]
+            && m.polys.some((poly) => inRing(x, y, poly[0]) && !poly.slice(1).some((h) => inRing(x, y, h))))?.iso || null;
+          for (const st of states.slice(0, 8)) {
+            if (st.k == null) continue;
+            const c = new Map();
+            let tot = 0;
+            for (const [x, y, w] of window.__samples.get(st.k) || []) { const iso = modernAt(x, y); if (iso) { c.set(iso, (c.get(iso) || 0) + w); tot += w; } }
+            const sh = [...c.entries()].sort((a, b) => b[1] - a[1]);
+            if (!tot) { st.now = { iso: st.chip }; continue; }
+            if (sh[0][1] / tot >= 0.5) { st.now = { iso: sh[0][0] }; continue; }
+            const take = (min) => sh.filter(([, v]) => v / tot >= min).slice(0, 3);
+            let out = take(1 / 6);
+            if (out.reduce((a, [, v]) => a + v, 0) / tot < 0.5) out = take(0.1);
+            st.now = { split: out.reduce((a, [, v]) => a + v, 0) / tot >= 0.5 ? out.map(([i]) => i) : [] };
+          }
+          for (const st of states) delete st.k;
           peoples.sort((a, b) => b.a - a.a);
           const s = g.state.snap;
           return { snapYear: d.year, src: s?.src || '', cs: !!s?.cs, states, peoples: peoples.slice(0, 12) };
-        }, { y, bbox: r.bbox });
+        }, { y, shape: r.shape });
         // the close-up: the largest state, nearer
         const top = info.states.slice(0, 15).find((s) => s.flag) || info.states[0];
         if (top?.at) {
@@ -274,7 +378,7 @@ function pageHtml(slug, d, manifest) {
   const mapUrl = `../?y=${y}&v=flat&at=${r.view.join(',')}`;
   const st = info.states.slice(0, 8);
   const ev = eventsOf(y);
-  const inBox = (e) => e.lo != null && e.lo >= r.bbox[0] && e.lo <= r.bbox[2] && e.la >= r.bbox[1] && e.la <= r.bbox[3];
+  const inBox = (e) => e.lo != null && inShape(r.shape, e.lo, e.la);
   const minor = (e) => ['birth', 'death', 'founding', 'culture'].includes(e.t);
   const byS = (a, b) => (b.s || 0) - (a.s || 0);
   const here = ev.events.filter(inBox);
@@ -285,10 +389,10 @@ function pageHtml(slug, d, manifest) {
   const desc = `${title}: who held which land on the map, the flags they flew, and what happened that year. ${st.length ? 'The largest powers were ' + list(st.slice(0, 3).map((s) => the(s.name))) + '.' : ''}`.trim();
   const powers = st.map((s) => {
     const ab = about(s.name, y) || about(s.flagName, y) || (s.kind !== 'empire' ? about(s.key, y) : null);
-    const td = today(s.iso, s.name);
+    const td = todayText(s);
     return `<li class="power">
       <div class="ph">${s.flag ? `<img src="../data/flags/w/${s.flag}.webp" alt="${esc(`Flag of ${s.flagName} in ${fy(y)}`)}" width="45" height="30" loading="lazy" decoding="async">` : ''}
-        <div><h3>${esc(s.name)}</h3><p class="meta">${s.kind === 'empire' && s.parts > 1 ? `an empire, ${s.parts} parts drawn here; ` : ''}${fmtArea(s.total)} in all${td ? `; today mostly ${nowFlag(td.iso)} ${esc(td.n)}` : ''}</p></div></div>
+        <div><h3>${esc(s.name)}</h3><p class="meta">${s.kind === 'empire' && s.parts > 1 ? `an empire, ${s.parts} parts drawn here; ` : ''}${fmtArea(s.total)} in all${td ? `; ${td}` : ''}</p></div></div>
       ${ab ? `<p>${esc(ab.text)} <span class="src">${esc(ab.src)}</span></p>` : ''}
       <p class="go"><a href="../?y=${y}&v=flat&c=${encodeURIComponent(s.key)}">${esc(s.name)} on the map</a></p>
     </li>`;
@@ -300,7 +404,10 @@ function pageHtml(slug, d, manifest) {
   const sameRegion = others('region', r.slug);
   const idx = sameRegion.findIndex(([s]) => s === slug);
   const prev = sameRegion[idx - 1], next = sameRegion[idx + 1];
-  const td = top ? today(top.iso, top.name) : null;
+  const td = top ? today(top.chip, top.name) : null;
+  // what the small flag after the name stands for: where an empire was ruled from; for a state, the country most
+  // of its land is in now when it is that one
+  const tdWhat = !td ? '' : top.kind === 'empire' ? ', where it was ruled from' : top.now?.iso === td.iso ? ', the country most of that land is in now' : '';
   const built = manifest[slug]?.built || new Date().toISOString().slice(0, 10);
   const ld = [
     { '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: [`${SITE}pages/img/${slug}.webp`], mainEntityOfPage: canonical,
@@ -333,7 +440,7 @@ ${powers}
   ${top && info.detail ? `<section class="closeup">
     <figure><img src="img/${slug}-detail.webp" width="600" height="400" alt="${esc(`Close-up of ${top.name} on the map in ${fy(y)}`)}" loading="lazy" decoding="async"></figure>
     <div><h2>Close up: ${esc(top.name)}</h2>
-      <p>On the map each state is one solid colour. ${top.flag ? `Under the name of ${esc(top.name)} is the flag it flew in ${esc(fy(y))}` : `No flag is recorded for ${esc(top.name)} in ${esc(fy(y))}, so none is shown`}${td ? `; after the name, the small flag of today's ${esc(td.n)}, the country most of that land is in now` : ''}.</p>
+      <p>On the map each state is one solid colour. ${top.flag ? `Under the name of ${esc(top.name)} is the flag it flew in ${esc(fy(y))}` : `No flag is recorded for ${esc(top.name)} in ${esc(fy(y))}, so none is shown`}${td ? `; after the name, the small flag of today's ${esc(td.n)}${tdWhat}` : ''}.</p>
       <p><a href="../?y=${y}&v=flat&c=${encodeURIComponent(top.key)}">Open ${esc(top.name)} in ${esc(fy(y))}</a> for its rulers, what came before and after it, and its events.</p></div>
   </section>` : ''}
   <section>

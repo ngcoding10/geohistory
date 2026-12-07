@@ -2249,63 +2249,64 @@
    "On 24 February 2022 Russia, under President Vladimir Putin, launched a full-scale invasion of Ukraine, led by President Volodymyr Zelenskyy, turning the war that Russia and its proxies had fought in Crimea and the Donbas since 2014 into the largest conflict in Europe since the Second World War. Putin called it a 'special military operation' to 'demilitarise and denazify' Ukraine; its aim was to topple Ukraine's Western-aligned government. Russian forces attacked on three fronts: from Belarus towards Kyiv in the north, from occupied Crimea in the south and from the Donbas towards Kharkiv in the east. Belarus let Russia use its territory and airspace, and in 2024 North Korean soldiers were sent to help Russia in the Kursk region.",
    "Analysts concluded that Putin had expected to take Kyiv within days, but Ukrainian resistance was fierce: Russia was repulsed at Irpin, Hostomel and Bucha and gave up its attempt on the capital in early April, after which the Bucha massacre came to light. Russia then concentrated on the Donbas and took Mariupol after a destructive siege. From late August Ukraine counter-attacked and retook thousands of square miles in the Kharkiv and Kherson regions; amid the retreat Putin ordered the mobilisation of some 300,000 more men and in September declared four partly occupied Ukrainian provinces annexed, a step condemned internationally. After that the front moved little: Russian offensives and Ukrainian counter-offensives gained only small areas, Russia struck cities and civilian infrastructure far from the front, and in August 2024 Ukraine launched a cross-border offensive into Russia's Kursk region.",
    "Putin had demanded that Ukraine be barred from ever joining NATO, voiced expansionist views and challenged Ukraine's right to exist as a state. A Russian military build-up around Ukraine through 2021, including in Belarus, preceded the attack, and in early 2022 Russia recognised the separatist Donetsk and Luhansk republics.",
-   "The invasion was widely condemned; many countries imposed sanctions on Russia and sent aid and weapons to Ukraine. It caused the largest refugee crisis in Europe since the Second World War: by February 2025, 6.9 million Ukrainians were refugees and 3.7 million internally displaced. On 17 March 2023 the International Criminal Court issued an arrest warrant for Putin, and one for his children's rights commissioner Maria Lvova-Belova, over the unlawful deportation of children. Deaths number in the hundreds of thousands; in February 2026 the BBC reported Zelenskyy's figure of some 55,000 Ukrainian soldiers killed and said it had confirmed the names of almost 160,000 people killed fighting on Russia's side, while US-led talks on a settlement had not ended the war."
+   "The invasion was widely condemned; many countries imposed sanctions on Russia and sent aid and weapons to Ukraine. It caused the largest refugee crisis in Europe since the Second World War: by February 2025, according to Wikipedia, 6.9 million Ukrainians were refugees and 3.7 million internally displaced (the CFR counts some eight million refugees a year after the invasion). On 17 March 2023 the International Criminal Court issued an arrest warrant for Putin, and one for his children's rights commissioner Maria Lvova-Belova, over the unlawful deportation of children. Casualties run into the hundreds of thousands: at the first anniversary of the invasion, the CFR notes, Western officials estimated that more than 100,000 Ukrainians had been killed or wounded and that Russian losses were probably higher, possibly double."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Russian_invasion_of_Ukraine",
-    "title": "Russo-Ukrainian war (2022–present)",
+    "title": "Russo-Ukrainian war (2022–present) (rev 1389747766)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
-    "supports": [
-     2,
-     3,
-     4,
-     7,
-     9
-    ]
-   },
-   {
-    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
-    "title": "Russo-Ukrainian war",
-    "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
+     2,
+     3,
      4,
      5,
      6,
      7,
-     8
+     8,
+     9,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Russo-Ukrainian_war",
+    "title": "Russo-Ukrainian war (rev 1389955287)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-07",
+    "supports": [
+     1,
+     2,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11
     ]
    },
    {
     "url": "https://www.cfr.org/backgrounder/ukraine-conflict-crossroads-europe-and-russia",
     "title": "Ukraine: Conflict at the Crossroads of Europe and Russia",
     "publisher": "Council on Foreign Relations",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      5,
-     6
+     6,
+     9,
+     11
     ]
    },
    {
     "url": "https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and",
     "title": "Situation in Ukraine: ICC judges issue arrest warrants against Vladimir Vladimirovich Putin and Maria Alekseyevna Lvova-Belova",
     "publisher": "International Criminal Court",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      10
-    ]
-   },
-   {
-    "url": "https://www.bbc.com/news/world-europe-60506682",
-    "title": "Ukraine in maps: Tracking the war with Russia",
-    "publisher": "BBC News",
-    "accessed": "2026-11-28",
-    "supports": [
-     11
     ]
    }
   ],
@@ -2318,11 +2319,11 @@
    "Since then offensives and counteroffensives gained little territory; Russia attacked civilians and civilian infrastructure far from the front; in August 2024 Ukraine launched a cross-border offensive into the Kursk region.",
    "Putin demanded that Ukraine be barred from NATO, voiced expansionist views and challenged Ukraine's right to exist; a Russian build-up from 2021 including in Belarus; Russia recognised the DPR and LPR in early 2022.",
    "The invasion was internationally condemned; many countries imposed sanctions and sent humanitarian and military aid.",
-   "The largest refugee crisis in Europe since WWII; as of February 2025, 6.9 million refugees and 3.7 million internally displaced.",
+   "The largest refugee crisis in Europe since WWII (Wikipedia); as of February 2025, 6.9 million refugees and 3.7 million internally displaced (Wikipedia); some eight million refugees and millions more internally displaced at the first-year mark (CFR).",
    "On 17 March 2023 the ICC issued arrest warrants for Putin and Maria Lvova-Belova over the unlawful deportation of children.",
-   "BBC (February 2026): about 55,000 Ukrainian soldiers killed according to Zelensky; almost 160,000 people killed on Russia's side confirmed by name by the BBC; a US-backed peace plan was put forward in November 2025."
+   "CFR: at the first-year mark Western officials estimated more than 100,000 Ukrainians killed or wounded, with Russian losses likely higher, possibly double; Wikipedia: casualties in the hundreds of thousands."
   ],
-  "disagree": null,
+  "disagree": "Displacement: the body of Wikipedia's article on the 2022 invasion gives 6.9 million refugees and 3.7 million internally displaced as of February 2025, while its opening summary speaks of 6 to 7 million who have fled the country and about 8 million internally displaced; the CFR counted some eight million refugees and millions more internally displaced at the first anniversary of the invasion.",
   "checked": null
  },
  "Q131482": {
@@ -2331,19 +2332,20 @@
   "place": "From Mecca to Medina (Yathrib), Arabia",
   "paras": [
    "The Hijrah ('migration') was the move of the Prophet Muhammad and his followers from Mecca to the oasis town of Yathrib, afterwards known as Medina, in 622. On one side stood the small Muslim community of Mecca; on the other the leaders of Mecca's ruling Quraysh tribe, who opposed Muhammad's preaching. The people who received him in Medina were members of its two main Arab tribes, the Aws and the Khazraj.",
-   "Muhammad began preaching in Mecca after the first revelations of around 610, denouncing the worship of idols and criticising the greed of rich merchants. As his following grew, Meccan leaders turned against him: his clan was boycotted and his followers persecuted. After the death, towards the end of the 610s, of his uncle Abu Talib, who had protected him, Muhammad looked for support outside the city. Men from Medina met him at al-Aqabah near Mecca and pledged themselves to him, the second time, at the pilgrimage of 622, promising to defend him as they would their own families. Muhammad then had his followers leave for Medina in small groups over about three months. When the Meccan leaders learned of the exodus they plotted to kill him; he slipped away with his companion Abu Bakr, hid for three days in a cave on Mount Thawr and then travelled to Medina by little-used paths. The day of his arrival is uncertain: HISTORY.com gives both 24 and 27 September 622, while Wikipedia notes that early historians disagreed on the exact day.",
+   "Muhammad began preaching in Mecca after his first revelations, which HISTORY.com dates to around 610, denouncing the worship of idols and criticising the greed of rich merchants. As his following grew, Meccan leaders turned against him: his clan was boycotted and his followers persecuted. After the death, towards the end of the 610s, of his uncle Abu Talib, who had protected him, Muhammad looked for support outside the city. Men from Medina met him at al-Aqabah near Mecca and pledged themselves to him, the second time, at the pilgrimage of 622, promising to defend him as they would their own families. Muhammad then had his followers leave for Medina in small groups, over about three months according to Wikipedia. When the Meccan leaders learned of the exodus they plotted to kill him; he slipped away with his companion Abu Bakr, hid for three days in a cave on Mount Thawr (as Wikipedia relates) and then travelled to Medina by little-used paths. The dates are uncertain: HISTORY.com gives both 24 and 27 September 622 for his arrival, and Wikipedia quotes the remark that historians do not agree on the precise day he left Mecca.",
    "The migration was driven by the persecution in Mecca and by the invitation of the Medinans, whose Aws and Khazraj tribes had fought each other for many years and hoped that Muhammad could unite them.",
-   "In Medina Muhammad became the leader of an organised community; the agreement known as the Constitution of Medina made him the chief arbiter of disputes among its groups, including the Jewish tribes. From 623 he led raids on Meccan caravans, and within ten years of the Hijrah he was strong enough to return to Mecca and take the city. The Hijrah came to mark the beginning of Islamic history: in 638, the 17th year after it, the caliph Umar made the year of the Hijrah the first year of the Islamic calendar, whose first day corresponds to 16 July 622 in the Julian calendar."
+   "In Medina Muhammad became the leader of an organised community; the agreement known as the Constitution of Medina made him the chief arbiter of disputes among its groups, including the Jewish tribes. He led raids on Meccan caravans, from January 623 according to Wikipedia, and in January 630, according to HISTORY.com, he returned to Mecca with an army and took the city. The Hijrah came to mark the beginning of the Muslim calendar: according to Wikipedia, in 638, the 17th year of the Hijrah era, the caliph Umar made the year of the Hijrah the first year of the Islamic calendar, whose first day corresponds to 16 July 622 in the Julian calendar."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Hijrah",
-    "title": "Hijrah",
+    "title": "Hijrah (rev 1386297476)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-06",
     "supports": [
      1,
      2,
+     3,
      4,
      5,
      6,
@@ -2359,7 +2361,7 @@
     "url": "https://www.history.com/this-day-in-history/september-27/muhammad-completes-hegira",
     "title": "Muhammad completes Hegira",
     "publisher": "HISTORY.com",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      3,
@@ -2368,29 +2370,8 @@
      6,
      7,
      8,
-     10,
-     11
-    ]
-   },
-   {
-    "url": "https://www.bbc.co.uk/religion/religions/islam/history/muhammad_1.shtml",
-    "title": "Prophet Muhammad (570-632)",
-    "publisher": "BBC Religions (archived)",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     3,
      9,
      11,
-     12
-    ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/ethnic-and-cultural-studies/start-islamic-calendar",
-    "title": "Start of the Islamic Calendar",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
-    "supports": [
      12
     ]
    }
@@ -2398,18 +2379,18 @@
   "claims": [
    "The Hijrah was the journey of Muhammad and his followers from Mecca to Medina (Yathrib) in 622.",
    "The Medinan supporters came from the Aws and Khazraj tribes; Meccan (Quraysh) leaders opposed Muhammad.",
-   "First revelation around 610; Muhammad denounced idol worship and criticised rich merchants; Meccan leaders became hostile.",
+   "First revelation around 610 (HISTORY.com); Muhammad denounced idol worship and criticised rich merchants (HISTORY.com); Meccan leaders became hostile (HISTORY.com; Wikipedia: strong opposition from Abu Lahab, Abu Jahl and other Quraysh leaders).",
    "Muslims faced a boycott of Muhammad's clan and persecution; Abu Talib, his protector uncle, died toward the end of the 610s (619 according to HISTORY.com).",
    "The pledges at al-Aqabah; the second in the pilgrimage season of 622, a promise to protect him as their own families.",
-   "Muhammad sent his followers to Medina (departure spanning about three months; in small groups per HISTORY.com).",
-   "The Meccan leaders plotted to kill him; he left with Abu Bakr, hid three days in a cave on Mount Thawr, then travelled to Medina (by unfrequented paths per HISTORY.com).",
-   "The arrival date: HISTORY.com gives 27 September 622 in its heading and 24 September 622 in its text; Wikipedia says historians do not agree on the precise day.",
-   "The migration escaped persecution (BBC: his popularity was seen as threatening by those in power in Mecca).",
+   "Muhammad sent his followers to Medina (Wikipedia: the departure spanned about three months; HISTORY.com: in small groups).",
+   "The Meccan leaders plotted to kill him; he left with Abu Bakr (Wikipedia; HISTORY.com: with a chief disciple), hid three days in a cave on Mount Thawr (Wikipedia), then travelled to Medina (by unfrequented paths per HISTORY.com).",
+   "The dates: HISTORY.com gives 27 September 622 in its heading and 24 September 622 in its text for the completion of the journey; Wikipedia's introduction says Muhammad left Mecca in May 622, and it quotes Burnaby that historians do not agree on the precise day of his flight.",
+   "The migration was an escape from persecution in Mecca (Wikipedia; HISTORY.com: Muhammad fled to Medina to escape persecution).",
    "The Aws and Khazraj had been fighting for many years and hoped Muhammad would unite them.",
-   "In Medina he organised a community; the Constitution of Medina made him the foremost judicial authority, unifying tribal groups including Jewish tribes; raids on Meccan caravans from January 623 (Wikipedia; HISTORY.com mentions raids); return to and conquest of Mecca within ten years (BBC; HISTORY.com: January 630).",
-   "Umar made the year of the Hijrah year one of the Islamic calendar in 638 (17 AH); its first day is 16 July 622 (Julian)."
+   "In Medina he organised a community (HISTORY.com; Wikipedia); the Constitution of Medina made him the foremost judicial authority, unifying tribal groups including Jewish tribes (Wikipedia); he led raids on Meccan caravans (Wikipedia: from January 623; HISTORY.com); in January 630 he returned to Mecca with an army and took the city (HISTORY.com).",
+   "The Hijrah marks the beginning (year 1) of the Muslim calendar (HISTORY.com; Wikipedia); Wikipedia: Umar made the year of the Hijrah year one in 638 (17 AH), and the epoch equates to 16 July 622 (Julian)."
   ],
-  "disagree": "The date of Muhammad's arrival in Medina: HISTORY.com gives both 24 and 27 September 622; Wikipedia says early historians disagree on the exact day; the event record gives 13 September 622.",
+  "disagree": "The dates of the journey: HISTORY.com gives both 24 and 27 September 622 for Muhammad's arrival in Medina; Wikipedia's introduction says he left Mecca in May 622, and it quotes the remark that historians do not agree on the precise day; the event record gives 13 September 622.",
   "checked": null
  },
  "Q134949": {
@@ -2418,16 +2399,16 @@
   "place": "Finland (Karelian Isthmus, Ladoga Karelia, Kainuu, Lapland)",
   "paras": [
    "The Winter War was fought between the Soviet Union under Joseph Stalin and Finland, whose army was commanded by Marshal Carl Gustaf Emil Mannerheim. The Soviet Union invaded on 30 November 1939, three months after the start of the Second World War, and the war ended with the Moscow Peace Treaty in March 1940.",
-   "Stalin, free to act in the east after the Molotov–Ribbentrop Pact with Germany in August 1939, demanded that Finland give up border territory, including land on the Karelian Isthmus and islands, in exchange for land elsewhere, arguing that Leningrad, about 32 km from the border, needed protection. Finland refused. On 26 November 1939 Soviet reports claimed that a border post at Mainila had been shelled; historians later concluded that the shelling was a false-flag action by an NKVD unit on the Soviet side, and four days later the Red Army attacked. Most sources conclude that the Soviet Union meant to conquer all of Finland, pointing to the puppet Finnish communist government it set up, though some historians disagree.",
-   "The Red Army was far stronger, especially in tanks and aircraft, but its officer corps had been weakened by Stalin's purges, and it fared badly in temperatures as low as −43 °C against Finns who moved fast on skis. For more than two months the Finns held the Mannerheim Line on the Karelian Isthmus and inflicted heavy losses in battles at Taipale, Kollaa and the Raate Road. The League of Nations declared the attack illegal and expelled the Soviet Union. Britain and France planned to help Finland, but no help arrived. In February 1940, after reorganising and changing tactics, the Soviets broke through on the Karelian Isthmus, and Mannerheim urged peace while Finland could still bargain. The treaty was signed in Moscow late on 12 March, and the fighting ended on 13 March 1940.",
-   "Finland kept its independence but gave up about a tenth of its territory, including much of Karelia and the city of Viipuri (Vyborg); the share is given as 9 percent by Wikipedia, 10 percent by History UK and 11 percent by The Moscow Times. Some 422,000 to 450,000 Karelians, about 12 per cent of Finland's population, were evacuated from the ceded lands (History UK says around half a million). About 26,000 Finns were dead or missing, against roughly 127,000 to 168,000 Soviet soldiers. The Red Army's poor performance encouraged Hitler to believe that an invasion of the Soviet Union would succeed, and when Germany attacked in June 1941 Finland renewed the fight in the Continuation War."
+   "Stalin, free to act in the east after the Molotov–Ribbentrop Pact with Germany in August 1939, demanded that Finland give up border territory, including land on the Karelian Isthmus and islands, in exchange for land elsewhere, arguing that Leningrad, about 32 km from the border, needed protection. Finland refused. On 26 November 1939, according to Wikipedia, Soviet reports claimed that a border post at Mainila had been shelled; historians later concluded that the shelling was a false-flag action by an NKVD unit on the Soviet side, and four days later the Red Army attacked. Most sources conclude that the Soviet Union meant to conquer all of Finland, pointing to the puppet Finnish communist government it set up, though some historians disagree.",
+   "The Red Army was far stronger, especially in tanks and aircraft, but its officer corps had been weakened by Stalin's purges, and it fared badly in temperatures as low as −43 °C against Finns who moved fast on skis. For more than two months the Finns held the Mannerheim Line on the Karelian Isthmus and inflicted heavy losses in battles at Taipale, Kollaa and the Raate Road. The League of Nations declared the attack illegal and expelled the Soviet Union. Britain and France planned to help Finland, but no help arrived. In February 1940, after reorganising and changing tactics, the Soviets broke through on the Karelian Isthmus (History UK dates the breakthrough to early March), and Mannerheim urged peace while Finland could still bargain. The treaty was signed in Moscow on 12 March 1940, and the fighting ended the next day.",
+   "Finland kept its independence but gave up about a tenth of its territory, including much of Karelia and the city of Viipuri (Vyborg); the share is given as 9 percent by Wikipedia and 10 percent by History UK. According to Wikipedia some 422,000 to 450,000 Karelians, about 12 per cent of Finland's population, were evacuated from the ceded lands (History UK says around half a million), and about 26,000 Finns were dead or missing, against roughly 127,000 to 168,000 Soviet soldiers (History UK: around 25,000 Finns killed and 120,000 to 160,000 Soviet soldiers lost). The Red Army's poor performance encouraged Hitler to believe that an invasion of the Soviet Union would succeed, and when Germany attacked in June 1941 Finland renewed the fight in the Continuation War."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Winter_War",
-    "title": "Winter War",
+    "title": "Winter War (rev 1387035589)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -2447,15 +2428,14 @@
    {
     "url": "https://www.history.co.uk/articles/how-finland-protected-its-ww2-independence-during-the-winter-war",
     "title": "How Finland protected its WW2 independence during the Winter War",
-    "publisher": "History UK (A+E Networks UK)",
-    "accessed": "2026-11-28",
+    "publisher": "Sky HISTORY UK (Hearst Networks UK)",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
      3,
-     4,
+     5,
      6,
-     7,
      8,
      9,
      10,
@@ -2463,35 +2443,24 @@
      12,
      13
     ]
-   },
-   {
-    "url": "https://www.themoscowtimes.com/2020/03/13/on-this-day-in-1940-the-winter-war-ended-a69614",
-    "title": "On This Day in 1940, the Winter War Ended",
-    "publisher": "The Moscow Times",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     2,
-     11
-    ]
    }
   ],
   "claims": [
-   "The Soviet Union invaded Finland on 30 November 1939, three months after WWII began; the war ended with the Moscow Peace Treaty in March 1940; Mannerheim was Finnish commander-in-chief.",
-   "The Soviets demanded Finnish border territories (including islands) in exchange for land elsewhere, citing Leningrad's security, 32 km (20 miles) from the border; Finland refused; the Molotov–Ribbentrop Pact of August 1939 preceded it.",
-   "The Mainila shelling of 26 November 1939 was reported by the Soviets; historians concluded it was a false-flag operation by an NKVD unit.",
+   "The Soviet Union invaded Finland on 30 November 1939, three months after WWII began; the war ended with the Moscow Peace Treaty in March 1940 (Wikipedia; History UK); Mannerheim was Finnish commander-in-chief (Wikipedia).",
+   "The Soviets demanded Finnish border territories (including islands) in exchange for land elsewhere, citing Leningrad's security, 32 km (20 miles) from the border; Finland refused; the Molotov-Ribbentrop Pact of August 1939 preceded it (Wikipedia; History UK).",
+   "The Mainila shelling of 26 November 1939 (Wikipedia) was reported by the Soviets; historians concluded it was a false-flag operation by an NKVD unit (Wikipedia; History UK).",
    "Most sources conclude the Soviets intended to conquer all of Finland, citing the puppet communist government; other sources argue against.",
    "Soviet superiority in tanks and aircraft; temperatures as low as −43 °C; Red Army weakened by purges; Finns on skis.",
    "Finland repelled attacks for more than two months; battles at Taipale, Kollaa and Raate Road; the Mannerheim Line on the Karelian Isthmus.",
    "The League of Nations deemed the attack illegal and expelled the Soviet Union.",
    "Britain and France did not come to Finland's aid (plans for intervention).",
-   "In February 1940 the reorganised Soviets broke through the Karelian Isthmus defences; Mannerheim urged peace while Finland retained bargaining power.",
-   "The Moscow Peace Treaty was signed on 12 March 1940 and the ceasefire took effect on 13 March.",
-   "Finland ceded 9% (Wikipedia), 10% (History UK) or 11% (Moscow Times) of its territory, including Karelian land and Viipuri/Vyborg; Finland retained its sovereignty.",
-   "422,000–450,000 Karelians (12% of the population) evacuated (Wikipedia; History UK: around half a million); 25,904 Finns dead or missing (about 25,000 killed per History UK); Soviet 126,875–167,976 dead or missing (120,000–160,000 per History UK).",
+   "The reorganised Soviets broke through the Karelian Isthmus defences in February 1940 (Wikipedia; History UK: in early March); Mannerheim urged peace while Finland retained bargaining power (Wikipedia).",
+   "The Moscow Peace Treaty was signed on 12 March 1940 and the ceasefire took effect on 13 March (Wikipedia; History UK: the next day).",
+   "Finland ceded 9% (Wikipedia) or 10% (History UK) of its territory, including Karelian land and Viipuri/Vyborg; Finland retained its sovereignty (Wikipedia; History UK).",
+   "Wikipedia: 422,000-450,000 Karelians (12% of the population) evacuated, 25,904 Finns and 126,875-167,976 Soviet soldiers dead or missing; History UK: around half a million Finns evacuated, around 25,000 Finns killed and 120,000-160,000 Soviet soldiers lost.",
    "The Red Army's poor performance encouraged Hitler; Operation Barbarossa in June 1941 and the Continuation War followed."
   ],
-  "disagree": "The share of territory ceded: 9% (Wikipedia), 10% (History UK), 11% (The Moscow Times). People evacuated: 422,000 to 450,000 (Wikipedia), around half a million (History UK).",
+  "disagree": "The share of territory ceded: 9% (Wikipedia), 10% (History UK). People evacuated: 422,000 to 450,000 (Wikipedia), around half a million (History UK). Losses: 25,904 Finns and 126,875 to 167,976 Soviet soldiers dead or missing (Wikipedia), around 25,000 Finns killed and 120,000 to 160,000 Soviet soldiers lost (History UK). The Soviet breakthrough on the Karelian Isthmus: February 1940 (Wikipedia), early March (History UK).",
   "checked": {
    "by": "https://www.worldatlas.com/articles/what-was-the-winter-war.html",
    "result": "8 claims checked: the invasion of 30 November 1939, the Nazi-Soviet pact, Leningrad and the land-swap demand, Mannerheim, the artillery breach of the Mannerheim Line, no Franco-British help, the treaty signed in Moscow on 12 March 1940 and the effect on Hitler and the Continuation War agree; none contradicted",
@@ -2510,10 +2479,10 @@
   ],
   "sources": [
    {
-    "url": "https://en.wikipedia.org/wiki/Munich_Agreement",
-    "title": "Munich Agreement",
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Munich_Agreement",
+    "title": "Munich Agreement (rev 1386478296)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-06",
     "supports": [
      1,
      2,
@@ -2531,17 +2500,17 @@
     "url": "https://avalon.law.yale.edu/imt/munich1.asp",
     "title": "Munich Pact, September 29, 1938",
     "publisher": "The Avalon Project, Yale Law School",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      7
     ]
    },
    {
-    "url": "https://winstonchurchill.org/resources/speeches/1930-1938-the-wilderness/the-munich-agreement/",
-    "title": "The Munich Agreement (speech in the House of Commons, 5 October 1938)",
-    "publisher": "International Churchill Society",
-    "accessed": "2026-11-28",
+    "url": "https://api.parliament.uk/historic-hansard/commons/1938/oct/05/policy-of-his-majestys-government",
+    "title": "Policy of His Majesty's Government (House of Commons debate, 5 October 1938, vol. 339 cc. 337-454)",
+    "publisher": "Hansard (UK Parliament)",
+    "accessed": "2026-12-05",
     "supports": [
      10
     ]
@@ -2557,11 +2526,11 @@
    "Terms: occupation in four zones from 1 October; evacuation completed by 10 October; an international commission to fix the frontier and plebiscite areas.",
    "On 30 September Beneš submitted to military and diplomatic pressure and accepted.",
    "Much of Europe celebrated the agreement; Hitler announced it was his last territorial claim; Chamberlain's 'peace for our time' speech on 30 September. Today regarded as a failed act of appeasement.",
-   "Churchill told the Commons on 5 October 1938 that Britain had sustained 'a total and unmitigated defeat'.",
+   "Churchill told the Commons on 5 October 1938 that Britain had sustained 'a total and unmitigated defeat' (Hansard).",
    "Known as the Munich Betrayal because of the 1924 alliance and the 1925 military pact between France and Czechoslovakia; the borderland's fortifications were of strategic importance.",
    "The First Vienna Award (2 November 1938) gave southern Slovakia and southern Subcarpathian Rus' to Hungary; Poland received small areas (30 November); in March 1939 Slovakia proclaimed independence and Hitler occupied the rest, creating the Protectorate of Bohemia and Moravia; Germany gained Czechoslovak armaments."
   ],
-  "disagree": "The date: Wikipedia says the agreement was reached on 30 September 1938 (the conference ran over the night of 29–30 September); the text in the Avalon Project is dated 29 September 1938.",
+  "disagree": "The date: Wikipedia says the agreement was reached on 30 September 1938 (the conference ran over the night of 29–30 September); the text in the Avalon Project is dated 29 September 1938. Churchill's words: Hansard records 'we have sustained a total and unmitigated defeat', the wording used here; Wikipedia quotes him as saying 'We have suffered a total and unmitigated defeat'.",
   "checked": null
  },
  "Q15860072": {
@@ -2627,37 +2596,22 @@
   "y": 2011,
   "place": "Syria",
   "paras": [
-   "The Syrian Civil War lasted from March 2011 to December 2024. On one side stood the government of President Bashar al-Assad, backed by Russia, Iran and Shia militias armed by Iran, above all Lebanon's Hezbollah. Against it fought a fragmented opposition: the Free Syrian Army, formed by army defectors in July 2011, and a growing number of Islamist brigades, supported to varying degrees by Turkey, Western powers and Gulf Arab states. Jihadist groups, al-Qaeda's Syrian branch Jabhat al-Nusra and the Islamic State, pursued their own aims, while Kurdish-led forces, later the Syrian Democratic Forces, fought the Islamic State with the help of a US-led coalition.",
-   "In March 2011, as uprisings spread across the Arab world, teenagers in the southern city of Deraa wrote 'The people want the fall of the regime' on a school wall and were arrested and tortured. Protests followed and spread to Damascus, Homs and Hama; the government answered with shooting, mass arrests and, from late April, a siege of Deraa by tanks, and some opponents took up arms. Jabhat al-Nusra announced itself in January 2012, and in 2013 the Islamic State seized territory across eastern Syria and western Iraq. In 2013 a chemical attack in Ghouta, near Damascus, was the deadliest use of chemical weapons since the Iran–Iraq War. From 2014 a US-led coalition struck the Islamic State, and in September 2015 Russia's air force entered the war, helping Assad regain the upper hand; government forces retook eastern Aleppo in December 2016 after a long siege, and the rebels were pushed back mainly to Idlib in the north-west. In late 2024 rebels led by Hayat Tahrir al-Sham (HTS) launched a rapid offensive, took the main cities in days, and on 8 December 2024 Assad fled to Moscow as rebels entered Damascus.",
-   "The uprising grew out of four decades of autocratic rule by the Assad family, which had brutally crushed a revolt in Hama in 1982, together with corruption, unemployment and lack of political freedom, made worse by economic reforms that favoured regime insiders and by a record drought from 2006 to 2010. Assad met the protests with force rather than reform, and outside powers then turned the war into a contest between themselves. The regime's final collapse came when its allies were weakened: Hezbollah by Israel's campaign in Lebanon in 2024, Iran by Israeli strikes, and Russia by its war in Ukraine.",
-   "The toll is disputed. The UN Human Rights Office estimated that 306,887 civilians were killed between March 2011 and March 2021; the Syrian Observatory for Human Rights had documented 503,064 deaths by March 2023 and estimated more than 613,400 (both as reported by the BBC). Nearly fourteen million people, more than half of the pre-war population, were driven from their homes, many of them as refugees to Turkey, Lebanon and Jordan. After Assad's fall a transitional government was formed and HTS's former leader Ahmed al-Sharaa became president, but clashes in parts of the country continued."
+   "The Syrian Civil War lasted from March 2011 to December 2024. On one side stood the government of President Bashar al-Assad, backed by Russia, Iran and Shia militias armed by Iran, above all Lebanon's Hezbollah. Against it fought a fragmented opposition: the Free Syrian Army, which according to the CFR was formed by army defectors in July 2011, and a growing number of Islamist brigades, supported to varying degrees by Turkey, Western powers and Gulf Arab states. Jihadist groups, al-Qaeda's Syrian branch Jabhat al-Nusra and the Islamic State, pursued their own aims, while Kurdish-led forces, later the Syrian Democratic Forces, fought the Islamic State with the help of a US-led coalition.",
+   "In March 2011, as uprisings spread across the Arab world, boys in the southern city of Deraa wrote 'The people want the fall of the regime' on a school wall and were arrested and tortured. Protests followed and spread to Damascus, Homs and Hama; the government answered with shooting, mass arrests and, from late April according to the CFR, a siege of Deraa by tanks, and some opponents took up arms. According to the CFR, Jabhat al-Nusra announced itself in January 2012 and the Islamic State seized territory across eastern Syria and western Iraq in 2013; Wikipedia dates the Islamic State's conquest to 2014. In 2013 a chemical attack in Ghouta, near Damascus, was the deadliest use of chemical weapons since the Iran–Iraq War. From 2014 a US-led coalition struck the Islamic State, and in September 2015 Russia's air force entered the war, helping Assad regain the upper hand; government forces retook eastern Aleppo in December 2016 after a long siege, and the rebels were pushed back mainly to Idlib in the north-west. In late 2024 rebels led by Hayat Tahrir al-Sham (HTS) launched a rapid offensive, took the main cities in days, and on 8 December 2024 Assad fled to Moscow as rebels entered Damascus.",
+   "The uprising grew out of four decades of autocratic rule by the Assad family, which had brutally crushed a revolt in Hama in 1982, together with corruption, unemployment and lack of political freedom, made worse by economic reforms that favoured regime insiders and by a record drought, which lasted from 2006 to 2010 according to the CFR and to 2011 according to Wikipedia. Assad met the protests with force rather than reform, and outside powers then turned the war into a contest between themselves. The regime's final collapse came, in the CFR's view, when its allies were weakened: Hezbollah by Israel's campaign in Lebanon in 2024, Iran by Israeli strikes, and Russia by its war in Ukraine.",
+   "The toll is disputed: the CFR speaks of hundreds of thousands of Syrians killed, while Wikipedia cites the UN Human Rights Office's count of at least 306,887 civilians killed between March 2011 and March 2021, which left out indirect and non-civilian deaths, and gives about 656,493 deaths in all as of March 2025. According to the CFR, nearly fourteen million people, more than half of the pre-war population, were driven from their homes, many of them as refugees to Turkey, Lebanon and Jordan; Wikipedia gives 6.7 million internally displaced and 6.6 million refugees as of March 2021. After Assad's fall a transitional government was formed and HTS's former leader Ahmed al-Sharaa became president, but clashes in parts of the country continued."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Syrian_civil_war",
-    "title": "Syrian civil war",
+    "title": "Syrian civil war (rev 1389249882)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     6,
-     7,
-     8,
-     9,
-     12
-    ]
-   },
-   {
-    "url": "https://www.cfr.org/article/syrias-civil-war",
-    "title": "Syria's Civil War",
-    "publisher": "Council on Foreign Relations",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
-     3,
      4,
-     5,
+     6,
      7,
      8,
      9,
@@ -2667,33 +2621,41 @@
     ]
    },
    {
-    "url": "https://www.bbc.com/news/world-middle-east-35806229",
-    "title": "Why has the Syrian war lasted so long?",
-    "publisher": "BBC News",
-    "accessed": "2026-11-28",
+    "url": "https://www.cfr.org/article/syrias-civil-war",
+    "title": "Syria's Civil War",
+    "publisher": "Council on Foreign Relations",
+    "accessed": "2026-12-05",
     "supports": [
+     1,
      2,
+     3,
      4,
+     5,
+     6,
+     7,
+     8,
+     9,
      10,
-     11
+     11,
+     12
     ]
    }
   ],
   "claims": [
    "The war lasted from (15) March 2011 to 8 December 2024.",
    "Government backers: Russia, Iran, Iranian-armed Shia militias, mostly Hezbollah; Turkey, Western powers and Gulf Arab states backed the opposition to varying degrees.",
-   "The Free Syrian Army was formed by army defectors in July 2011; fighters drifted to Islamist brigades.",
+   "The Free Syrian Army was formed by army defectors in July 2011 (CFR); fighters drifted to Islamist brigades.",
    "Jihadist groups (Jabhat al-Nusra, Islamic State) had their own aims; the US-led coalition helped the Kurdish-led SDF against IS.",
-   "Deraa: boys arrested and tortured for graffiti 'The people want the fall of the regime'; protests spread to Damascus, Hama and Homs; firing on protesters, mass arrests; late April 2011 tank siege of Deraa; opponents took up arms.",
-   "Jabhat al-Nusra announced in January 2012; the Islamic State took territory across eastern Syria and western Iraq from 2013.",
+   "Deraa: boys arrested and tortured for graffiti 'The people want the fall of the regime'; protests spread to Damascus, Hama and Homs; firing on protesters, mass arrests; late April 2011 tank siege of Deraa (CFR); opponents took up arms.",
+   "Jabhat al-Nusra announced itself in January 2012 (CFR); the Islamic State took territory across eastern Syria and western Iraq in 2013 (CFR) or 2014 (Wikipedia).",
    "The 2013 Ghouta chemical attack was the deadliest chemical attack since the Iran–Iraq War (CFR: some 1,400 civilians killed by chemical weapons in summer 2013).",
    "The US-led coalition from 2014; Russian air force from September 2015, strengthening Assad.",
    "Eastern Aleppo retaken in December 2016; rebels confined mainly to Idlib; HTS-led offensive in late 2024; Assad fled to Moscow on 8 December 2024.",
-   "Causes: four decades of Assad rule; Hama 1982 crushed; corruption, unemployment, lack of freedom; reforms favouring the well-connected; the 2006–2010 drought; Assad responded with force.",
-   "Casualties: OHCHR 306,887 civilians killed March 2011–March 2021; SOHR 503,064 documented by March 2023, estimated over 613,400 (BBC); nearly fourteen million displaced, more than half the pre-war population (CFR); refugees hosted by Lebanon, Jordan and Turkey (BBC).",
-   "Allies weakened in 2024 (Hezbollah by Israel's Lebanon campaign, Iran by Israeli strikes, Russia); a transitional government; Ahmed al-Sharaa became president; clashes continued."
+   "Causes: four decades of Assad rule; Hama 1982 crushed; corruption, unemployment, lack of freedom; reforms favouring the well-connected; a record drought, 2006–2010 (CFR) or 2006–2011 (Wikipedia); Assad responded with force.",
+   "Casualties: hundreds of thousands of Syrians killed (CFR); at least 306,887 civilians killed March 2011–March 2021 (UN Human Rights Office, cited by Wikipedia) and about 656,493 deaths in all as of March 2025 (Wikipedia); nearly fourteen million displaced, more than half the pre-war population, many as refugees in Turkey, Lebanon and Jordan (CFR); 6.7 million internally displaced and 6.6 million refugees as of March 2021 (Wikipedia).",
+   "Allies weakened in 2024 (Hezbollah by Israel's Lebanon campaign, Iran by Israeli strikes, Russia), in the CFR's view; a transitional government; Ahmed al-Sharaa became president; clashes continued."
   ],
-  "disagree": "Death tolls differ widely: the UN Human Rights Office estimated 306,887 civilian deaths to March 2021; the Syrian Observatory for Human Rights documented 503,064 deaths and estimated over 613,400 by March 2023; the BBC (2023) speaks of half a million dead.",
+  "disagree": "Death toll: the CFR speaks of hundreds of thousands killed; Wikipedia cites the UN Human Rights Office's at least 306,887 civilians killed to March 2021 and the UN Commission of Inquiry's more than 580,000 killed to May 2021, and gives an estimated 470,000–610,000 violent deaths by the end of the 2010s and about 656,493 deaths in all as of March 2025. Displaced: nearly fourteen million in the CFR; 6.7 million internally displaced and 6.6 million refugees as of March 2021 in Wikipedia's infobox, and 13 million displaced and 6.7 million refugees in the UN Commission of Inquiry's figures cited by Wikipedia. The Islamic State's seizure of eastern Syria and western Iraq: 2013 in the CFR, 2014 in Wikipedia. The drought: 2006 to 2010 in the CFR, 2006 to 2011 in Wikipedia.",
   "checked": null
  },
  "Q182524": {
@@ -2701,17 +2663,17 @@
   "y": 1961,
   "place": "Baikonur, Kazakh SSR, Soviet Union, and Earth orbit",
   "paras": [
-   "On 12 April 1961 the Soviet Union launched Vostok 1, the first spaceflight to carry a human being. Its pilot was Yuri Gagarin, a young Soviet air force officer who had been chosen in 1960, with about twenty others, for cosmonaut training; Gherman Titov and Grigori Nelyubov were his backups. The flight was part of the space race between the Soviet Union and the United States, whose Project Mercury was preparing its own first crewed flights.",
-   "Vostok 1 lifted off from the Baikonur Cosmodrome at 9:07 a.m. Moscow time on a rocket adapted from the R-7, the world's first intercontinental ballistic missile, which had launched Sputnik in 1957. The spherical Vostok 3KA capsule made a single orbit of the Earth at a height of between about 181 and 327 km. On the way down Gagarin ejected from the capsule at about 7,000 m and landed separately by parachute, as the design required; early Soviet reports left this detail out. He came down in the Saratov region, south-west of the town of Engels. The flight took 108 minutes; NASA's StarChild page describes this as time in orbit, the other sources as the time from launch to landing.",
-   "The Soviet programme had been pursued in secret, and a series of uncrewed test flights between May 1960 and March 1961, the last two fully successful, cleared the way for a crewed launch. Both Cold War superpowers wanted to develop spaceflight quickly, and above all to be first to launch a human successfully.",
-   "Gagarin became an international hero. Less than a month later, on 5 May 1961, Alan Shepard became the first American in space with a 15-minute suborbital flight, and John Glenn made the first American orbital flight on 20 February 1962."
+   "On 12 April 1961 the Soviet Union launched Vostok 1, the first spaceflight to carry a human being. Its pilot was Yuri Gagarin; Gherman Titov and Grigori Nelyubov were his backups. The flight was part of the space race between the Soviet Union and the United States, whose Project Mercury was preparing its own first crewed flights.",
+   "Vostok 1 lifted off from the Baikonur Cosmodrome at 9:07 a.m. Moscow time on a Vostok-K rocket. The spherical Vostok 3KA capsule made a single orbit of the Earth, at a height of between about 181 and 327 km according to Wikipedia. On the way down Gagarin ejected from the capsule, at about 7 km according to Wikipedia, and landed separately by parachute; Wikipedia adds that the Soviet Union officially maintained that he had landed with the capsule and admitted the ejection only in 1971. He came down in the Saratov region, south-west of the town of Engels. The flight took 108 minutes; NASA's StarChild page describes this as time in orbit, Wikipedia as the time from launch to landing.",
+   "The Soviet programme had been pursued in secret, and, Wikipedia notes, a series of uncrewed test flights between May 1960 and March 1961, the last two fully successful, cleared the way for a crewed launch. Both Cold War superpowers wanted to develop spaceflight quickly, and above all to be first to launch a human successfully.",
+   "Gagarin was made a Hero of the Soviet Union and became an international celebrity. According to NASA's NSSDCA catalogue, Alan Shepard became the first American in space twenty-three days later, on 5 May 1961, with a suborbital flight of about 15 minutes, and John Glenn made the first American orbital flight on 20 February 1962."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Vostok_1",
-    "title": "Vostok 1",
+    "title": "Vostok 1 (rev 1389952309)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -2719,33 +2681,19 @@
      4,
      5,
      6,
-     7
-    ]
-   },
-   {
-    "url": "https://airandspace.si.edu/explore/stories/gagarin-vs-shepard",
-    "title": "Racing to Space: Yuri Gagarin and Alan Shepard",
-    "publisher": "Smithsonian National Air and Space Museum",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     6,
-     8,
-     9
+     7,
+     8
     ]
    },
    {
     "url": "https://starchild.gsfc.nasa.gov/docs/StarChild/space_level2/vostok1.html",
     "title": "The launch of Vostok 1",
     "publisher": "NASA Goddard Space Flight Center (StarChild)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      3,
+     4,
      5,
      6
     ]
@@ -2754,28 +2702,46 @@
     "url": "https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/",
     "title": "Yuri Gagarin: First Human in Space",
     "publisher": "NASA Science",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      6
+    ]
+   },
+   {
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=MERCR3",
+    "title": "Mercury Redstone 3 (NSSDCA Master Catalog)",
+    "publisher": "NASA Space Science Data Coordinated Archive (NSSDCA)",
+    "accessed": "2026-12-05",
+    "supports": [
+     9
+    ]
+   },
+   {
+    "url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1962-003A",
+    "title": "Mercury Atlas 6 (NSSDCA Master Catalog)",
+    "publisher": "NASA Space Science Data Coordinated Archive (NSSDCA)",
+    "accessed": "2026-12-05",
+    "supports": [
+     9
     ]
    }
   ],
   "claims": [
    "On 12 April 1961 Vostok 1 carried Yuri Gagarin, the first human in (orbital) space.",
-   "Gagarin was a Soviet air force pilot selected with 20 others in 1960 (NASM); backups Titov and Nelyubov (Wikipedia).",
+   "Gagarin was chosen as the prime pilot, with Gherman Titov and Grigori Nelyubov as backups (Wikipedia).",
    "Launched from Baikonur at 9:07 a.m. Moscow time (StarChild; Wikipedia 06:07 UTC).",
-   "The launcher was a modified R-7 ICBM, which had launched Sputnik in 1957; the Vostok 3KA capsule; one orbit at 181–327 km altitude.",
-   "Gagarin ejected at about 7 km/7,000 m and parachuted separately; early Soviet reports omitted this (NASM); landed in the Saratov region south-west of Engels (StarChild).",
-   "The flight lasted 108 minutes (launch to landing: Wikipedia, NASM; 'in orbit': StarChild; NASA Science: the flight lasted 108 minutes).",
-   "The Space Race context; the programme pursued secretly; uncrewed tests May 1960 – March 1961, the last two successful.",
-   "Gagarin became an international hero.",
-   "Shepard on 5 May 1961 made a 15-minute suborbital flight; Glenn's orbital flight on 20 February 1962."
+   "The launcher was a Vostok-K rocket (Wikipedia); the spherical Vostok 3KA capsule made one orbit (Wikipedia; StarChild) at 181-327 km altitude (Wikipedia).",
+   "Gagarin ejected at about 7 km and parachuted separately; the Soviet Union officially insisted that he had landed with the capsule and admitted the ejection only in 1971 (Wikipedia); he landed in the Saratov region south-west of Engels (StarChild).",
+   "The flight lasted 108 minutes (launch to landing: Wikipedia; 'in orbit': StarChild; NASA Science: the flight lasted 108 minutes).",
+   "The Space Race context; the programme pursued secretly; uncrewed tests May 1960 – March 1961, the last two successful (Wikipedia).",
+   "Gagarin was made a Hero of the Soviet Union and became an international celebrity (Wikipedia).",
+   "Alan Shepard, the first American in space, flew on 5 May 1961, twenty-three days after Gagarin, for 15 minutes 22 seconds (NSSDCA, Mercury Redstone 3, which lists NASA's report on the first US manned suborbital flight); John Glenn made the first American orbital flight on 20 February 1962 (NSSDCA, Mercury Atlas 6)."
   ],
-  "disagree": "NASA's StarChild page says Gagarin spent 108 minutes in orbit; Wikipedia and the National Air and Space Museum give 108 minutes as the time from launch to landing. Launch time: 9:07 a.m. Moscow time (StarChild; 06:07 UTC in Wikipedia), 9.06 a.m. according to ESA.",
+  "disagree": "NASA's StarChild page says Gagarin spent 108 minutes in orbit; Wikipedia gives 108 minutes as the time from launch to landing. Launch time: 9:07 a.m. Moscow time (StarChild; 06:07 UTC in Wikipedia), 9.06 a.m. according to ESA.",
   "checked": {
    "by": "https://www.esa.int/About_Us/Corporate_news/Forty_years_on",
-   "result": "5 claims checked: the date, the launch from Baikonur on an R-7 that had launched the first satellite, the single orbit, the parachute landing and the 108 minutes from lift-off to landing agree; none contradicted. ESA gives the launch time as 9.06 am Moscow time, against 9:07 in the sources used; added to the disagreements",
+   "result": "ESA's 'Forty years on...' (12 April 2001, not used for writing), checked again against the claims as they now stand: 6 claims checked: the date (claim 1), the launch from Baikonur (3), the single orbit (4), the separate parachute landing (5), the 108 minutes from lift-off to landing (6) and Gagarin's fame as a 'world hero' (8) agree; none contradicted. ESA gives the launch time as 9.06 am Moscow time, against 9:07 in the sources used; added to the disagreements",
    "errors": 0
   }
  },
@@ -2855,19 +2821,20 @@
   "y": 2015,
   "place": "Paris and Saint-Denis, France",
   "paras": [
-   "On the evening of Friday 13 November 2015 a team of ten Islamic State militants, organised from a terrorist cell based in Brussels, attacked Paris and its northern suburb of Saint-Denis. Most of the attackers had been born and raised in France or Belgium. The Islamic State group claimed the attacks, which are considered the deadliest in peacetime French history.",
-   "From 21:16, three suicide bombers blew themselves up outside the Stade de France in Saint-Denis during an international football match, having failed to get into the stadium. A second group fired on crowded cafés and restaurants in central Paris, and one of them detonated his explosive vest. A third group opened fire at an Eagles of Death Metal concert attended by about 1,500 people at the Bataclan theatre and took hostages; when police stormed the building the attackers were shot or set off their vests. In all 130 people were killed, 90 of them at the Bataclan, and 416 were physically injured. On 18 November the suspected ringleader, Abdelhamid Abaaoud, was killed in a police raid in Saint-Denis. Accounts of the attackers' fate differ slightly: Wikipedia says seven died at the scenes and two in the Saint-Denis raid, while the Associated Press, as published by NPR, says the nine others all died that night. The tenth, Salah Abdeslam, who had driven the stadium bombers, escaped.",
+   "On the evening of Friday 13 November 2015 a team of ten Islamic State militants, organised from a terrorist cell based in Brussels, attacked Paris and its northern suburb of Saint-Denis. Most of the attackers had been born in France or Belgium. The Islamic State group claimed the attacks, which Wikipedia calls the deadliest terrorist attack in France's history and French Wikipedia the worst attacks on French soil since the Second World War.",
+   "From 21:16, three suicide bombers blew themselves up outside the Stade de France in Saint-Denis during an international football match, having failed to get into the stadium. A second group fired on crowded cafés and restaurants in Paris, and one of them detonated his explosive vest. A third group opened fire at an Eagles of Death Metal concert attended by about 1,500 people at the Bataclan theatre and took hostages; when police stormed the building the attackers were shot or set off their vests. In all 130 people were killed, 90 of them at the Bataclan; Wikipedia counts 416 people physically injured, French Wikipedia 413 injured taken to hospital. On 18 November, according to Wikipedia, the suspected ringleader, Abdelhamid Abaaoud, was killed in a police raid in Saint-Denis. Seven of the attackers had died at the scenes, and one more was killed with Abaaoud in the raid. The tenth, Salah Abdeslam, who had driven the stadium bombers, escaped.",
    "The attackers were motivated by Islamist extremism, and their stated aim was retaliation for French air strikes on the Islamic State in Syria and Iraq; France had been on high alert since the Charlie Hebdo shooting and related attacks in January 2015.",
-   "France declared a state of emergency, which lasted until 2017, when many of its measures were written into ordinary law; armed patrols became a permanent sight in public places. On 15 November France carried out its biggest air strike yet against the Islamic State. After a nine-month trial, a special terrorism court on 29 June 2022 convicted Abdeslam, the only surviving attacker, of murder and sentenced him to life without parole, France's most severe sentence; nineteen other men were convicted of helping the attackers."
+   "France declared a state of emergency; extended several times, it was lifted in 2017, according to French Wikipedia, after a new law had taken over some of its measures. On 15 November, Wikipedia says, France carried out the biggest air strike of its campaign against the Islamic State, on Raqqa in Syria. The trial of twenty men opened, according to Wikipedia, on 8 September 2021, before what French Wikipedia describes as a special court of professional judges, and ended on 29 June 2022 with all of them convicted: Abdeslam, the only surviving attacker, was sentenced to life without parole, and of his nineteen co-defendants, suspected mostly of logistical support or of plotting other attacks, eighteen were convicted on terrorism-related charges and one of fraud."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/November_2015_Paris_attacks",
-    "title": "November 2015 Paris attacks",
+    "title": "November 2015 Paris attacks (rev 1389090767)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
+     2,
      3,
      4,
      5,
@@ -2875,55 +2842,46 @@
      7,
      8,
      9,
-     10
-    ]
-   },
-   {
-    "url": "https://www.npr.org/2022/06/29/1108715478/paris-attacks-2015-conviction-life-sentence",
-    "title": "20 men are convicted in the 2015 Paris terror attacks; one sentenced to life in prison",
-    "publisher": "NPR (Associated Press)",
-    "accessed": "2026-11-28",
-    "supports": [
-     2,
-     3,
-     5,
-     6,
-     7,
+     10,
      11
     ]
    },
    {
-    "url": "https://www.pbs.org/newshour/world/lone-surviving-attacker-in-2015-paris-attacks-gets-life-in-prison-no-parole",
-    "title": "Lone surviving attacker in 2015 Paris attacks gets life in prison, no parole",
-    "publisher": "PBS NewsHour (Associated Press)",
-    "accessed": "2026-11-28",
+    "url": "https://fr.wikipedia.org/api/rest_v1/page/html/Attentats_du_13_novembre_2015_%C3%A0_Paris_et_Saint-Denis",
+    "title": "Attentats du 13 novembre 2015 à Paris et Saint-Denis (rev 241885336)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-06",
     "supports": [
-     1,
      2,
      3,
+     4,
      5,
+     6,
+     7,
+     8,
      9,
+     10,
      11
     ]
    }
   ],
   "claims": [
-   "Ten participants; the Brussels terror cell of the Islamic State; most attackers were born and raised in France or Belgium; the IS group claimed the attacks.",
-   "The attacks were the deadliest peacetime attacks in French history.",
+   "Ten participants; the Brussels terror cell of the Islamic State; most attackers were born in France or Belgium; the IS group claimed the attacks.",
+   "The attacks were the deadliest terrorist attack in France's history (Wikipedia); the worst attacks on French soil since the Second World War and the deadliest under the Fifth Republic (French Wikipedia).",
    "Beginning at 21:16 on 13 November 2015, three suicide bombers struck outside the Stade de France during an international football match; a second group fired on cafés and restaurants and one detonated a vest; a third group attacked the Eagles of Death Metal concert at the Bataclan (about 1,500 people) and took hostages; attackers shot or blew themselves up when police raided.",
-   "130 killed, 90 at the Bataclan; 416 physically injured.",
-   "Abaaoud was killed in the Saint-Denis raid on 18 November; Wikipedia: seven perpetrators died at the scenes and two in the raid; NPR/AP: the other nine died that night.",
+   "130 killed, 90 of them at the Bataclan (Wikipedia; French Wikipedia); 416 physically injured (Wikipedia); 413 injured taken to hospital (French Wikipedia).",
+   "Abaaoud was killed in the Saint-Denis raid on 18 November (Wikipedia; French Wikipedia); seven perpetrators died at the scenes and two, Abaaoud among them, in the raid (Wikipedia).",
    "Salah Abdeslam drove the Stade de France bombers and survived.",
    "Motive: Islamic extremism and retaliation against French airstrikes on ISIL; France on high alert since the January 2015 Charlie Hebdo attacks.",
    "A state of emergency was declared.",
-   "France emerged from the state of emergency in 2017 after incorporating many measures into law; armed officers patrol public spaces.",
-   "On 15 November France launched the biggest airstrike of Opération Chammal.",
-   "On 29 June 2022, after a nine-month trial, Abdeslam was convicted of murder and sentenced to life without parole; 19 other men were convicted (18 terrorism-related, one fraud)."
+   "The state of emergency was extended several times (Wikipedia; French Wikipedia) and lifted in 2017 after a new law took over some of its measures (French Wikipedia).",
+   "On 15 November France launched the biggest airstrike of Opération Chammal, on Raqqa (Wikipedia; French Wikipedia: ten fighter jets dropped twenty bombs on Raqqa on the evening of 15 November).",
+   "The trial of 20 men opened on 8 September 2021 (Wikipedia; French Wikipedia) before a special court of professional judges (French Wikipedia) and ended on 29 June 2022 with all of them convicted; Abdeslam was sentenced to life without parole; of his 19 co-defendants, 18 were convicted on terrorism-related charges and one of fraud (Wikipedia; French Wikipedia: twenty sentences, all defendants found guilty, one of them only of a conspiracy to commit fraud)."
   ],
-  "disagree": "Wikipedia says seven attackers died at the scenes and two in the Saint-Denis raid five days later; the AP report published by NPR says the nine attackers other than Abdeslam died that night. AP reports also give the number of co-defendants convicted as 19 or 20 with Abdeslam.",
+  "disagree": "Injured: 416 physically injured (Wikipedia), 413 injured taken to hospital (French Wikipedia); the German Wikipedia, used for the re-check, gives the French government's count of 683 injured. Dead: 130, 90 of them at the Bataclan (Wikipedia; French Wikipedia), but French Wikipedia also counts two survivors' later suicides as victims (132 dead, 92 of them from the Bataclan), and the German Wikipedia has at least 89 dead at the Bataclan. Defendants: twenty in Wikipedia; French Wikipedia's lead says eighteen were tried from 8 September 2021, while the court passed twenty sentences. Length of the trial: 8 September 2021 to 29 June 2022 in both Wikipedias, 'more than ten months of hearings' in French Wikipedia. End of the state of emergency: lifted on 31 October 2017 and extended until 1 November 2017, both in French Wikipedia; officially ended on 1 November 2017 in the German Wikipedia.",
   "checked": {
-   "by": "https://www.aljazeera.com/news/2022/6/29/french-court-convicts-19-men-in-2015-paris-attacks-trial",
-   "result": "3 claims checked: Abdeslam's murder conviction and life sentence without parole on 29 June 2022 after a nine-month trial, and the state of emergency lifted in 2017, agree; none contradicted",
+   "by": "https://de.wikipedia.org/api/rest_v1/page/html/Terroranschl%C3%A4ge_am_13._November_2015_in_Paris",
+   "result": "German Wikipedia's 'Terroranschläge am 13. November 2015 in Paris' (rev 272469029, not used for writing): 5 claims checked: the Islamic State's claim of responsibility (claim 1); 130 dead (4); seven attackers dead at the scenes and Abaaoud killed a few days later in a police raid in Saint-Denis (5); the state of emergency, extended six times and officially ended on 1 November 2017 (9); the trial, opened on 8 September 2021, and the sentences of 29 June 2022, from two years to life, with early release ruled out for Abdeslam, and 19 defendants found guilty, 18 of terrorism offences and one of fraud (11). All agree; none contradicted. It counts 683 injured, by the French government's figures, and at least 89 dead at the Bataclan (416 or 413 injured and 90 dead in the sources used); added to 'disagree'.",
    "errors": 0
   }
  },
@@ -3270,41 +3228,27 @@
   "y": 1917,
   "place": "Former Russian Empire",
   "paras": [
-   "The Russian Civil War was fought across the former Russian Empire after the Bolsheviks under Vladimir Lenin seized power in the October Revolution of 1917. On one side stood the Bolsheviks' Red Army; on the other the Whites, led mainly by former imperial officers such as Alexander Kolchak in Siberia, Anton Denikin and later Pyotr Wrangel in the south and Nikolai Yudenich in the north-west. Anarchists such as Nestor Makhno's army in Ukraine, Left Socialist-Revolutionaries, peasant 'green armies' and national independence movements fought as well, and foreign states intervened, most of them against the Reds.",
-   "Resistance to the Bolsheviks grew into full-scale war in May–June 1918, when the Czechoslovak Legion, formed from captured Austro-Hungarian soldiers, revolted in Siberia; the Allies then landed forces in northern Russia and Siberia, hoping to restore the Eastern Front against Germany, which Russia had left by the Treaty of Brest-Litovsk. Leon Trotsky reorganised the Red Guards into the Workers' and Peasants' Red Army. In November 1918 Kolchak was named 'Supreme Ruler' of the anti-Bolshevik government at Omsk. In 1919 the Whites attacked from the east in March, the south in July and the west in October, but each offensive was beaten back, and by early 1920 they had been defeated on all three fronts; Kolchak was handed over by the Czechoslovaks and executed. The remnants of Denikin's armies under Wrangel were evacuated from Crimea in November 1920. Sporadic fighting went on in the Far East until the capture of Vladivostok in October 1922.",
-   "The war arose because the seizure of power by one party was not accepted by many groups: landowners and factory owners who lost their property, officers, liberals and other socialists, and many opponents of the harsh Brest-Litovsk peace, which cost Russia about a third of its population and a third of its factories. The Whites never united politically or co-ordinated their armies, while the Bolsheviks held the industrial heartland, had more men and a single ideology.",
-   "The Bolshevik victory produced the Russian Soviet republic and later the Soviet Union, though Estonia, Latvia, Lithuania and Poland kept their independence and the Peace of Riga of March 1921 divided Ukraine and Belarus with Poland. The human cost was enormous: Wikipedia gives an estimated 7 to 12 million casualties, mostly civilians, while David Bullock, author of The Russian Civil War (2008), as quoted by Spartacus Educational, put the deaths at 7 to 14 million, including about 5 million in the famines of 1921–22 caused by the war's economic disruption. Sources also differ on the end date: 1920, 1921 or October 1922."
+   "The Russian Civil War was fought across the former Russian Empire after the Bolsheviks under Vladimir Lenin seized power in the October Revolution of 1917. On one side stood the Bolsheviks' Red Army; on the other the Whites, led mainly by former imperial officers such as Alexander Kolchak in Siberia, Anton Denikin and later Pyotr Wrangel in the south and Nikolai Yudenich in the north-west. Anarchists such as Nestor Makhno's army in Ukraine, Left Socialist-Revolutionaries, non-ideological 'green armies' and national independence movements fought as well, and foreign states intervened, most of them against the Reds.",
+   "Resistance to the Bolsheviks grew into full-scale war, Wikipedia says, in May–June 1918, when the Czechoslovak Legion revolted in Siberia; the Allies then landed forces in northern Russia and Siberia, hoping to restore the Eastern Front against Germany, which Russia had left by the Treaty of Brest-Litovsk. Leon Trotsky reorganised the Red Guards into the Workers' and Peasants' Red Army. In November 1918 Kolchak was named 'Supreme Ruler' of the anti-Bolshevik government at Omsk. In 1919, according to Wikipedia, the Whites attacked from the east in March, the south in July and the west in October, but each offensive was beaten back, and by early 1920 they had been defeated on all three fronts; Kolchak was handed over by the Czechoslovaks and executed. The remnants of Denikin's armies under Wrangel were evacuated from Crimea in November 1920. After that, Wikipedia says, fighting was sporadic until the capture of Vladivostok in the Far East in October 1922, which it takes as the end of the war, though anti-Bolshevik resistance went on in Central Asia for years afterwards.",
+   "The war arose because the seizure of power by one party was not accepted by many groups: landowners and factory owners who lost their property, officers, liberals and other socialists, and many opponents of the harsh Brest-Litovsk peace, which according to Spartacus Educational cost Russia a third of its population and a third of its factories. The Whites themselves, according to Wikipedia, had no universally accepted leader or doctrine; the Right Socialist-Revolutionaries and Mensheviks went into opposition to them after Kolchak's coup, and their slogan of a 'united and indivisible Russia', which denied the right to self-determination, set them against the movements for national independence.",
+   "The Bolshevik victory produced the Russian Soviet republic and later the Soviet Union, though Estonia, Latvia, Lithuania and Poland kept their independence and, Wikipedia notes, the Peace of Riga of March 1921 divided Ukraine and Belarus with Poland. The human cost was enormous: Wikipedia gives an estimated 7 to 12 million casualties, mostly civilians, while David Bullock, author of The Russian Civil War (2008), as quoted by Spartacus Educational, put the deaths at 7 to 14 million, including about 5 million in the famines of 1921–22 caused by the war's economic disruption."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Russian_Civil_War",
-    "title": "Russian Civil War",
+    "title": "Russian Civil War (rev 1388750292)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
      3,
      4,
+     5,
      6,
      7,
      8,
      9,
-     10,
-     12
-    ]
-   },
-   {
-    "url": "https://ebsco.com/research-starters/history/russian-civil-war",
-    "title": "Russian Civil War",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
-    "supports": [
-     2,
-     3,
-     4,
-     7,
-     8,
      11,
      12
     ]
@@ -3313,14 +3257,13 @@
     "url": "https://spartacus-educational.com/RUScivilwar.htm",
     "title": "Russian Civil War",
     "publisher": "Spartacus Educational",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
      5,
      7,
      8,
-     9,
      10,
      12
     ]
@@ -3330,20 +3273,20 @@
    "The civil war followed the Bolshevik seizure of power under Lenin in the October Revolution of 1917.",
    "The Whites were led mainly by former imperial officers: Kolchak in Siberia, Denikin and Wrangel in the south, Yudenich in the north-west.",
    "Makhno's anarchists, Left SRs, green armies and national movements also fought; foreign states intervened, mostly against the Reds.",
-   "Full-scale war began in May–June 1918 with the revolt of the Czechoslovak Legion (recruited from captured Austro-Hungarian soldiers) in Siberia; Allied North Russian and Siberian interventions followed, aiming to restore the Eastern Front; Brest-Litovsk peace with Germany.",
+   "Full-scale war began in May–June 1918 (Wikipedia) with the revolt of the Czechoslovak Legion in Siberia; Allied North Russian and Siberian interventions followed, aiming to restore the Eastern Front; Brest-Litovsk peace with Germany.",
    "Kolchak was named Supreme Ruler at Omsk in November 1918.",
    "Trotsky reorganised the Red Guards into the Workers' and Peasants' Red Army.",
-   "White offensives in 1919 from the east (March), south (July) and west (October) were checked; by early 1920 the Whites were defeated on all three fronts; the Czechoslovaks handed Kolchak over and he was executed.",
+   "White offensives in 1919 from the east (March), south (July) and west (October) were checked, and by early 1920 the Whites were defeated on all three fronts (Wikipedia); the Czechoslovaks handed Kolchak over and he was executed.",
    "Wrangel took over the remnants of Denikin's armies in Crimea; evacuation from Crimea in November 1920.",
-   "Sporadic fighting until the capture of Vladivostok in October 1922.",
-   "Opponents included landowners and factory owners who lost property and opponents of the Brest-Litovsk terms (a third of the population and a third of factories lost).",
-   "The Whites never united politically or co-ordinated militarily; the Bolsheviks prevailed through superior manpower, control of industrial resources and a unified ideology.",
-   "Outcome: the Russian SFSR and later the Soviet Union; Baltic states repelled Soviet invasions; the Peace of Riga of March 1921 divided Ukraine and Belarus; 7–12 million casualties, mostly civilians (Wikipedia); David Bullock: 7–14 million deaths including about 5 million in the 1921–22 famines (Spartacus); end dates 1920–1922 differ (EBSCO dates the war 1918–1921 and 1917–1922)."
+   "Fighting was sporadic until the capture of Vladivostok in October 1922, which Wikipedia takes as the end of the war; anti-Bolshevik resistance went on in Central Asia for years afterwards (Wikipedia).",
+   "Opponents included landowners and factory owners who lost property and opponents of the Brest-Litovsk terms (a third of the population and a third of factories lost, according to Spartacus).",
+   "The Whites had no universally accepted leader or doctrine; after Kolchak's coup the Right SRs and Mensheviks went into opposition to them; their slogan of a 'united and indivisible Russia' denied the right to self-determination and set them against the national independence movements (Wikipedia).",
+   "Outcome: the Russian SFSR and later the Soviet Union; Baltic states repelled Soviet invasions; the Peace of Riga of March 1921 divided Ukraine and Belarus; 7–12 million casualties, mostly civilians (Wikipedia); David Bullock: 7–14 million deaths including about 5 million in the 1921–22 famines (Spartacus)."
   ],
-  "disagree": "Deaths: Wikipedia gives 7 to 12 million casualties; Spartacus Educational quotes David Bullock's 7 to 14 million dead. End date: Wikipedia ends the war with the capture of Vladivostok in October 1922; EBSCO's entry gives both 1918–1921 and 1917–1922 and says the Soviet victory was secure by 1920.",
+  "disagree": "Deaths: Wikipedia gives 7 to 12 million casualties; Spartacus Educational quotes David Bullock's 7 to 14 million dead. End of the war: Wikipedia ends it with the capture of Vladivostok in October 1922 (25 October 1922 in its infobox) but has anti-Bolshevik resistance in Central Asia lasting into 1923, until the late 1920s and, in its lead, until 1934; History Hit (the re-check source) says the Reds had defeated most of their enemies by 1921, with sporadic fighting until 1923 in the Far East and into the 1930s in Central Asia.",
   "checked": {
    "by": "https://www.historyhit.com/facts-about-the-russian-civil-war/",
-   "result": "3 claims checked: the Bolshevik seizure of power in November 1917, Trotsky's Red Army, and the White commanders (Kolchak, Denikin, Wrangel, Yudenich) and their failure to co-ordinate agree; none contradicted",
+   "result": "History Hit's '10 Facts About the Russian Civil War' (Harry Sherrin, 20 January 2022; not used for writing), checked again against the claims as they now stand: 7 claims checked: the Bolshevik seizure of power in early November 1917 (claim 1), the White commanders Kolchak, Denikin, Wrangel and Yudenich (2), the revolt of the Czech Legion (4), the defeat of Kolchak and of the Whites in the south in 1919 (7), Wrangel driven out of Crimea in 1920 (8), the Whites' fractured leadership (11) and the founding of the Soviet Union (12) agree; none contradicted. History Hit has sporadic fighting in the Far East until 1923, against October 1922 in Wikipedia; added to the disagreements",
    "errors": 0
   }
  },

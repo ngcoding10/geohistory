@@ -1,5 +1,5 @@
 {
- "about": "Flags for tools/build_flags.py. 'flags': rows that replace whatever Wikidata gives for a state in a span of years (file = Wikimedia Commons file name; flags: u = uncertain or not an official national flag, s = a royal banner or standard rather than a national flag; note is shown in the panel). 'drop': spans in which a state shows no flag although Wikidata gives one, each with the reason. 'checked': states whose undated Wikidata flag was read and holds for all the years the state is on the map. 'early': states whose flags before 1600 were read and are kept (other pre-1600 flags are dropped: most are modern drawings of arms or reconstructions). 'qid': map names that have no item in data/entities.json. 'standard': states whose flag in the given years is a royal banner or standard, not a national flag (also any file whose name says royal, standard or banner). 'modern': power keys whose present-day country (for the fill colour) is set by hand instead of measured from the maps. 'colors': present-day flag colours set by hand (first: the fill; second: the neighbour fallback). 'same_design': a file Commons would not serve to the build, and a file of the same design (a shade or proportion apart) shown in its place.",
+ "about": "Flags for tools/build_flags.py. 'flags': rows that replace whatever Wikidata gives for a state in a span of years (file = Wikimedia Commons file name; flags: u = uncertain or not an official national flag, s = a royal banner or standard rather than a national flag; note is shown in the panel). 'drop': spans in which a state shows no flag although Wikidata gives one, each with the reason. 'checked': states whose undated Wikidata flag was read and holds for all the years the state is on the map. 'early': states whose flags before 1600 were read and are kept (other pre-1600 flags are dropped: most are modern drawings of arms or reconstructions). 'qid': map names that have no item in data/entities.json. 'standard': states whose flag in the given years is a royal banner or standard, not a national flag (also any file whose name says royal, standard or banner). 'modern': power keys whose present-day country (for the fill colour and the flag of today after the name) is set by hand instead of measured from the maps: where the measure by area misleads (the German Confederation and the Confederation of the Rhine are drawn with Polish land, the Polish-Lithuanian Commonwealth is split three ways, a homeland is outweighed by conquests: the Nabataeans' Petra is in Jordan, the Vandals' Carthage in Tunisia, Palmyra in Syria), where a name rule picks the smaller part (Serbia and Montenegro), where a state is too small for the measure (San Marino, Monaco, Ragusa), or where Cliopatria draws the shape in the wrong place (the Duchy of Styria by Gorizia, New Netherland with Dutch Brazil); null for none (French India in the Comoros, the Netherlands Antilles over Suriname). 'land': dependencies (drawn with a ruler of another name) whose present-day country is set by hand instead of measured from the land drawn for them: French India (drawn as France's Indian Ocean islands with the Indian trading posts) and Spanish Sahara (land in dispute) get none (null); Gaza is Palestine (the outline of today's Palestine has only the West Bank). 'colors': present-day flag colours set by hand (first: the fill; second: the neighbour fallback). 'same_design': a file Commons would not serve to the build, and a file of the same design (a shade or proportion apart) shown in its place.",
  "qid": {
   "Kingdom of Spain": "Q29",
   "Persia": "Q794"
@@ -368,7 +368,31 @@
   "mughal": "IN",
   "russia": "RU",
   "britain": "GB",
-  "byzantium": "TR"
+  "byzantium": "TR",
+  "german confederation": "DE",
+  "confederation of the rhine": "DE",
+  "brandenburg-prussia": "DE",
+  "serbia and montenegro": "RS",
+  "serbian empire": "RS",
+  "polish-lithuanian commonwealth": "PL",
+  "muhammad ali dynasty": "EG",
+  "palmyrene empire": "SY",
+  "nabataeans": "JO",
+  "vandal kingdom": "TN",
+  "republic of ragusa": "HR",
+  "republic of san marino": "SM",
+  "principality of monaco": "MC",
+  "kingdom of monaco": "MC",
+  "duchy of styria": "AT",
+  "new netherland": "US",
+  "french india": null,
+  "netherlands antilles": null
+ },
+ "land": {
+  "French India": null,
+  "Spanish Sahara": null,
+  "Spanish West Africa": null,
+  "Gaza": "PS"
  },
  "colors": {},
  "same_design": {

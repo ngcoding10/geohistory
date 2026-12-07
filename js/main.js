@@ -1,6 +1,6 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
-import { prepareDoc, prepareDocAsync, setFlagColors, setModernAt, modernOf, nowChip } from './prepare.js';
+import { prepareDoc, prepareDocAsync, setFlagColors, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
 import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
@@ -70,23 +70,21 @@ async function eraPagesFor(y) {
 }
 
 /** Once today's countries are known (they load after the page): the flag of today after each part of an empire
- *  on the map shown, as js/prepare.js gives it to the maps prepared from then on. */
+ *  or dependency on the map shown that is not measured in colors.json, as js/prepare.js gives it to the maps
+ *  prepared from then on. */
 function addPartChips() {
   const doc = state.snapDoc;
   if (!doc?.labels || !mapOk) return;
   let n = 0;
   for (const f of doc.labels.features) {
     const pr = f.properties;
-    if (pr.t !== 'p' || pr.mf) continue;
+    if ((pr.t !== 'p' && pr.t !== 's') || pr.mf) continue;
     const p = doc.polities[pr.k];
-    if (!p?.l || p.core) continue;
-    const mf = nowChip(modernAtPoint(p.l[0], p.l[1]), pr.n, p.n, state.year);
+    if (!p?.l || !ruledFrom(p)) continue;
+    const mf = nowChip(landOf(p), pr.n, p.n, state.year);
     if (mf) { pr.mf = mf; n++; }
   }
   if (n) map.refreshLabels(doc);
-}
-function modernAtPoint(x, y) {
-  return modernTests?.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y))?.iso || null;
 }
 
 /** In a list: a state's flag in the year shown (small), or nothing. */
@@ -1055,20 +1053,48 @@ async function renderSelection() {
 }
 
 /** Then and today, at the top of a territory or empire panel: the state's own flag in the year shown beside its
- *  name, and the flag and name of the country that holds most of that land now (data/flags/colors.json; the
- *  full list by overlap is the "Today this is" line further down). `flagName`: the map state whose flag it is. */
-function thenNow(name, flagName, pk) {
-  const iso = modernOf(pk);
+ *  name, and today's country of that land: `iso` when one country holds at least half of it ("Today, mostly"),
+ *  else `split`, the countries that hold large parts of it ("Today, largely in"). For an empire `seat` is set: `iso`
+ *  is then where its ruling state is ("Ruled from today's": the British Empire's land is not mostly the United
+ *  Kingdom). `flagName`: the map state whose flag it is. See nowOfLand for how a territory's are chosen; the full
+ *  list by overlap is the "Today this is" line further down. */
+function thenNow(name, flagName, iso, split = null, seat = false) {
   const f = flagName ? flagFor(flagName, state.year) : null;
   const then = h('div.tn', null,
     f ? h('img.tn-flag', { src: dataUrl(`flags/w/${f.id}.webp`), alt: `Flag of ${flagName} in ${formatYear(state.year)}`, decoding: 'async', width: 47, height: 30 }) : null,   // no flag recorded: none shown
     h('span.tn-text', null, h('span.tn-lbl', null, `In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
-  const mn = iso && nowName(iso);
+  const mn = iso && isoName(iso);
+  const many = !mn && split ? split.filter((i) => isoName(i)) : [];
+  if (state.year < 2010 && many.length) {
+    const names = many.map((i, j) => [j ? (j === many.length - 1 ? ' and ' : ', ') : '',
+      h('button.link', { type: 'button', title: `Show ${isoName(i)}`, onclick: () => selectModern(i, { fly: true }) }, isoName(i))]);
+    return h('div.thennow', null, then, h('span.tn-arrow', { 'aria-hidden': 'true' }, '→'),
+      h('div.tn', null, h('span.tn-text', null, h('span.tn-lbl', null, 'Today, largely in'), h('span.tn-name', null, names))));
+  }
   if (!mn || state.year >= 2010) return h('div.thennow.solo', null, then);
-  const now = h('button.tn', { type: 'button', title: `Most of this land is in ${mn} today. Show ${mn}.`, onclick: () => selectModern(iso, { fly: true }) },
+  const now = h('button.tn', { type: 'button', title: seat ? `Ruled from what is today ${mn}. Show ${mn}.` : `Most of this land is in ${mn} today. Show ${mn}.`, onclick: () => selectModern(iso, { fly: true }) },
     nowFlag(iso, 30),
-    h('span.tn-text', null, h('span.tn-lbl', null, 'Today, mostly'), h('span.tn-name', null, mn)));
+    h('span.tn-text', null, h('span.tn-lbl', null, seat ? 'Ruled from today\'s' : 'Today, mostly'), h('span.tn-name', null, mn)));
   return h('div.thennow', null, then, h('span.tn-arrow', { 'aria-hidden': 'true' }, '→'), now);
+}
+
+/** Today's country of a territory, for thenNow: a dependency or a part of an empire by its own land over the years
+ *  (data/flags/colors.json 'd', some set by hand: see nowIsoOf in js/prepare.js); any other state by its land as
+ *  drawn in the year shown: the country that holds half of it or more, else those that hold a sixth or more (or, if
+ *  they do not make half, a tenth or more; at most three) when together they hold half, else none (the Ottoman
+ *  Empire of 1600: a fifth in Turkey, the rest spread wide). A
+ *  state too small to measure keeps the country of its power, as its small flag on the map. */
+async function nowOfLand(s, p) {
+  const g = state.snapDoc?.groups?.[p.g];
+  if (ruledFrom(p)) return [nowIsoOf(p, g), landSplit(p.n)];
+  const sh = await landShares(s);
+  const tot = sh.reduce((a, x) => a + x.c, 0);
+  if (!tot) return [nowIsoOf(p, g), null];
+  if (sh[0].c / tot >= 0.5) return [sh[0].iso, null];
+  const take = (min) => sh.filter((x) => x.c / tot >= min).slice(0, 3);
+  let out = take(1 / 6);
+  if (out.reduce((a, x) => a + x.c, 0) / tot < 0.5) out = take(0.1);
+  return [null, out.reduce((a, x) => a + x.c, 0) / tot >= 0.5 ? out.map((x) => x.iso) : null];
 }
 
 async function selectionHeader(s) {
@@ -1077,7 +1103,7 @@ async function selectionHeader(s) {
   if (s.kind === 'polity') {
     const p = s.p;
     box.append(h('p.kicker', null, 'Territory'), h('h1', null, s.name));
-    if (!s.missing && (!p.under || p.s)) box.append(thenNow(s.name, s.name, p.p, p.color));
+    if (!s.missing && (!p.under || p.s)) box.append(thenNow(s.name, s.name, ...(await nowOfLand(s, p))));
     box.append(historyLine(s.name));
     if (s.missing) {
       box.append(h('p.lead', null, `${s.name} is not on the ${state.snap ? formatYear(state.snap.y) : ''} map. Events below are inside its last outline.`));
@@ -1193,7 +1219,7 @@ async function selectionHeader(s) {
     const coreP = drawn.find(({ p }) => p.core)?.p;
     const coreName = coreP?.n || (e.core || [])[0];
     const grp = doc?.groups?.[(coreP || drawn[0]?.p)?.g];
-    if (grp?.pk) box.insertBefore(thenNow(s.name, coreName, grp.pk, (coreP || drawn[0]?.p)?.color), facts);
+    if (grp?.pk) box.insertBefore(thenNow(s.name, coreName, grp.iso ?? modernOf(grp.pk), null, true), facts);
     if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
     box.append(h('p.note', null, 'At world zoom the parts are drawn as one power. Zoom in to see each part, or choose one below.'));
     if (drawn.length) {
@@ -1308,28 +1334,45 @@ function samplePoints(bb, test, n = 26) {
   }
   return pts;
 }
+/** How much of a territory's (or an empire's) land, as drawn in the year shown, each of today's countries holds,
+ *  counted at points on a grid over it (approximate): [{ iso, n, c, f }] (c: points, f: share of the points inside
+ *  it), largest first; [] when the shape is too small for the grid. One measure for "Today this is" and for
+ *  "Today, mostly" at the top of the panel. */
+const sharesMemo = new Map();
+function landShares(s) {
+  const key = `${state.year}|${state.snap?.y}|${s.kind}|${s.kind === 'empire' ? s.id : s.k}`;
+  if (!sharesMemo.has(key)) {
+    if (sharesMemo.size > 40) sharesMemo.clear();
+    sharesMemo.set(key, (async () => {
+      if (!s.test) return [];
+      const idx = await modernIndex();
+      const bb = s.kind === 'empire' ? s.bb : s.p?.bb || (state.snapDoc ? bboxOf(state.snapDoc.features.filter((f) => f.properties.k === s.k).map((f) => f.geometry)) : null);
+      const pts = samplePoints(bb, s.test);
+      if (pts.length < 3) return [];
+      const c = new Map();
+      for (const [x, y] of pts) {
+        const m = idx.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y));
+        if (m) c.set(m, (c.get(m) || 0) + 1);
+      }
+      return [...c.entries()].sort((a, b) => b[1] - a[1]).map(([m, v]) => ({ iso: m.iso, n: m.n, c: v, f: v / pts.length }));
+    })().catch(() => []));
+  }
+  return sharesMemo.get(key);
+}
+/** A name for one of today's countries: from the flag atlas, else from today's map once it is loaded. */
+const isoName = (iso) => nowName(iso) || modernTests?.find((t) => t.iso === iso)?.n || null;
 /** "Today this is: ..." for a territory or an empire. */
 function todayBlock(s) {
   const box = h('p.note.today');
   if (state.year >= 2010 || !s.test) return box;
-  const bb = s.kind === 'empire' ? null : s.p?.bb;
-  (async () => {
-    const idx = await modernIndex();
-    const geomsBB = s.kind === 'empire' ? s.bb : bb || (state.snapDoc ? bboxOf(state.snapDoc.features.filter((f) => f.properties.k === s.k).map((f) => f.geometry)) : null);
-    const pts = samplePoints(geomsBB, s.test);
-    if (pts.length < 3) return;
-    const c = new Map();
-    for (const [x, y] of pts) {
-      const m = idx.find((t) => x >= t.bb[0] && x <= t.bb[2] && y >= t.bb[1] && y <= t.bb[3] && t.test(x, y));
-      if (m) c.set(m, (c.get(m) || 0) + 1);
-    }
-    const list = [...c.entries()].sort((a, b) => b[1] - a[1]).filter(([, v]) => v / pts.length >= 0.03);
+  landShares(s).then((sh) => {
+    const list = sh.filter((x) => x.f >= 0.03);
     if (!list.length) return;
     box.append(h('b', null, 'Today this is: '));
-    list.slice(0, 10).forEach(([m], i) => box.append(i ? ', ' : '', h('button.link', { type: 'button', onclick: () => selectModern(m.iso, { fly: true }) }, m.n)));
+    list.slice(0, 10).forEach((m, i) => box.append(i ? ', ' : '', h('button.link', { type: 'button', onclick: () => selectModern(m.iso, { fly: true }) }, m.n)));
     if (list.length > 10) box.append(` and ${list.length - 10} more`);
     box.append(h('span.muted', null, ' (by overlap with today\'s borders, approximate)'));
-  })().catch(() => {});
+  }).catch(() => {});
   return box;
 }
 /** "In <year> this was: ..." for one of today's countries. */

@@ -15,6 +15,22 @@ import { flagFor, nowName } from './flags.js';
 // today's country at a point (set by main.js once data/base/modern.json is in): (lon, lat) -> ISO code or null
 let modernAt = null;
 export function setModernAt(fn) { modernAt = fn; }
+/** Whether a polity is ruled from elsewhere: a dependency drawn with a ruler of another name (Egypt under British
+ *  occupation, Haiti under American occupation) or a part of an empire that is not its ruling state (British
+ *  India). Its power key, and so its colour, is its ruler's; its land is its own. */
+export const ruledFrom = (p) => !!((p.s && p.s !== p.n) || (p.e && !p.core));
+/** Today's country of a polity's own land (ISO), measured over all the land drawn for its name in the yearly maps
+ *  (colors.json 'd', tools/build_flags.py), else the country at its label point once today's countries are in.
+ *  Null when no one country holds half of it (French West Africa: see landSplit) or none is shown. */
+export function landOf(p) {
+  const v = FC?.d?.[p.n];
+  if (v !== undefined) return typeof v === 'string' ? v : null;
+  return modernAt && p.l ? modernAt(p.l[0], p.l[1]) : null;
+}
+/** The countries of today a dependency is split between, largest first ([ISO, ...]), or null. */
+export const landSplit = (n) => (Array.isArray(FC?.d?.[n]) ? FC.d[n] : null);
+/** Today's country for a polity: of its own land when it is ruled from elsewhere, else of its power (g: its group). */
+export const nowIsoOf = (p, g) => (ruledFrom(p) ? landOf(p) : g?.iso ?? modernOf(p.p));
 const norm = (t) => String(t || '').toLowerCase().replace(/^the /, '');
 /** Today's flag to show after a name on the map ('now-XX'): the country that holds most of that land today.
  *  Null when the name already says it (Russia, West Germany) or the flag of the time shown under the name is
@@ -161,9 +177,10 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     if (t !== 's' && t !== 'e' && t !== 'p') return {};
     const g = groups[p.g];
     const core = t === 'e' && g ? g.members.map((k) => pols[k]).find((q) => q.core) : null;
-    // a state or an empire: the country that holds most of its land (by its power); a part of an empire: the
-    // country its own land is in now (British India is India, not the United Kingdom)
-    const iso = t === 'p' ? (p.core ? g?.iso : modernAt && p.l ? modernAt(p.l[0], p.l[1]) : null) : g?.iso;
+    // a state or an empire: the country that holds most of its land (by its power); a part of an empire or a
+    // dependency: the country its own land is in now (British India is India and Egypt under British occupation
+    // Egypt, not the United Kingdom)
+    const iso = t === 'e' ? g?.iso : nowIsoOf(p, g);
     const mf = nowChip(iso, n, core?.n || p.n, year);
     return mf ? { mf } : {};
   };

@@ -4,17 +4,17 @@
   "y": 2020,
   "place": "United States",
   "paras": [
-   "The 2020 US presidential election, held on 3 November 2020, set the Democratic ticket of former vice president Joe Biden and Senator Kamala Harris of California against the Republican incumbents, President Donald Trump and Vice President Mike Pence. Harris was the first African American and first Asian American to be nominated for vice president by a major party. The Libertarian Jo Jorgensen and the Green Howie Hawkins also ran.",
-   "The campaign was dominated by the COVID-19 pandemic and its economic effects, the protests after the police killing of George Floyd, the Supreme Court seat filled by Amy Coney Barrett after Ruth Bader Ginsburg's death, and the future of the Affordable Care Act. Because of the pandemic a record number of people voted early or by post: the Council on Foreign Relations counts about 65.6 million mail ballots and over 100 million early votes. Counting the mail ballots took days in some swing states, and the major news organisations did not project Biden the winner until the morning of 7 November.",
+   "The 2020 US presidential election, held on 3 November 2020 according to Wikipedia, set the Democratic ticket of former vice president Joe Biden and Senator Kamala Harris of California against the Republican incumbents, President Donald Trump and Vice President Mike Pence. Harris was the first African American and first Asian American to be nominated for vice president by a major party. The Libertarian Jo Jorgensen and the Green Howie Hawkins also ran.",
+   "The campaign was dominated by the COVID-19 pandemic and its economic effects, the protests after the police killing of George Floyd, the Supreme Court seat filled by Amy Coney Barrett after Ruth Bader Ginsburg's death, and the future of the Affordable Care Act. Because of the pandemic a record number of people voted early or by post: the Council on Foreign Relations counts about 65.6 million mail ballots and over 100 million early votes. Counting the mail ballots took days in some swing states, and the major news organisations did not project Biden the winner until the morning of 7 November, according to Wikipedia.",
    "Biden won 306 electoral votes to Trump's 232, and about 51.3% of the popular vote to 46.8%. His more than 81 million votes were the most ever cast for a presidential candidate, and turnout, about two-thirds of eligible voters, was the highest since 1900. He took back Michigan, Pennsylvania and Wisconsin, which Trump had narrowly won in 2016, and also won Arizona and Georgia. The race was closer than the national margin suggests: by the CFR's count a shift of under 43,000 votes in Arizona, Georgia and Wisconsin would have produced a 269–269 tie.",
-   "Trump refused to accept the result, claimed without evidence that it had been stolen by fraud, pressed state officials and lost a series of court cases. The electors voted on 14 December 2020. When Congress met on 6 January 2021 to count their votes, a crowd of his supporters stormed the Capitol and interrupted the session; the count was completed and the result certified in the early hours of 7 January. Trump was impeached for a second time over the attack. He was the first president to lose a re-election bid since George H. W. Bush in 1992."
+   "Trump refused to accept the result, claimed without evidence that it had been stolen by fraud, pressed state officials and lost a series of court cases. The electors voted on 14 December 2020. When Congress met on 6 January 2021 to count their votes, a crowd of his supporters stormed the Capitol and interrupted the session; the count was completed and the result certified in the early hours of 7 January. Trump was impeached for a second time over the attack. Wikipedia notes that he was the first president to lose a re-election bid since George H. W. Bush in 1992."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/2020_United_States_presidential_election",
-    "title": "2020 United States presidential election",
+    "title": "2020 United States presidential election (rev 1389614115)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -34,10 +34,9 @@
     "url": "https://www.cfr.org/blog/2020-election-numbers",
     "title": "The 2020 Election by the Numbers",
     "publisher": "Council on Foreign Relations",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      4,
-     5,
      6,
      7,
      8,
@@ -48,7 +47,7 @@
     "url": "https://www.archives.gov/electoral-college/2020",
     "title": "2020 Electoral College Results",
     "publisher": "US National Archives",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      6,
@@ -70,10 +69,10 @@
    "Trump refused to accept the result, made disproven claims of fraud and lost lawsuits; the electors voted on 14 December 2020; the joint session of 6 January 2021 was interrupted by the attack on the Capitol and the result was certified early on 7 January (National Archives: 3:44 a.m.).",
    "Trump was impeached a second time over the 6 January attack; he was the first president to lose re-election since George H. W. Bush in 1992."
   ],
-  "disagree": "The exact popular-vote totals differ slightly between sources (Wikipedia gives Biden 81,283,501, the CFR 81,283,098; turnout 66.6% or 66.7%); the text uses rounded figures.",
+  "disagree": "The exact popular-vote totals differ slightly between sources (Wikipedia gives Biden 81,283,501, the CFR 81,283,098); turnout is given as 66.6% (Wikipedia) or 66.7% (CFR) of eligible voters, and as 66.2% by the Miller Center, used for the re-check. The text uses rounded figures.",
   "checked": {
-   "by": "https://www.270towin.com/2020_Election/index.html",
-   "result": "2 claims checked: 306 electoral votes to 232 and Biden's more than 81 million votes (270toWin: 81,268,867) agree; none contradicted",
+   "by": "https://millercenter.org/president/biden/campaigns-and-elections",
+   "result": "The Miller Center's 'Joe Biden: Campaigns and Elections' (University of Virginia, not used for writing): 6 claims checked: the many early and mail ballots cast because of the pandemic, the major news networks' declaration of Biden's victory on 7 November 2020, the 306 electoral votes to 232, Biden's 81 million votes, turnout the highest since 1900, and the electors' vote on 14 December after Trump's unfounded fraud claims and failed lawsuits agree; none contradicted. It gives turnout as 66.2 per cent of eligible voters (66.6 or 66.7 per cent in the sources used); added to the disagreements",
    "errors": 0
   }
  },
@@ -163,21 +162,23 @@
   "y": 1903,
   "place": "Russian Empire (Moscow to Vladivostok, with a branch across Manchuria)",
   "paras": [
-   "The Trans-Siberian Railway was built by the Russian imperial government to tie European Russia to Siberia and the Pacific coast. Before it, Siberia had few roads; goods moved by river in the few ice-free months and by sledge in winter. Tsar Alexander III ordered the line in March 1891, and the heir to the throne, the future Nicholas II, inaugurated the work at Vladivostok that May. The finance minister Sergei Witte backed the project as a driver of economic development.",
-   "The line was laid in sections, worked on simultaneously, by tens of thousands of labourers (Wikipedia gives 62,000; EBSCO says convicts made up most of the workforce, and Chinese and Korean workers helped on the Amur section). To shorten the route, an 1896 treaty with China allowed Russia to build the Chinese Eastern Railway straight across Manchuria to Vladivostok; it opened in 1903, the year the map uses, giving a rail route from Europe to the Pacific. Lake Baikal remained a gap: trains were carried across by an icebreaking ferry built in Britain, and in winter rails were even laid on the frozen lake, until a line around its southern shore was finished.",
-   "The single-track line could carry too little to supply Russia's armies in Manchuria in the Russo-Japanese War of 1904–1905, which contributed to Russia's defeat. Afterwards Russia built the Amur line through its own territory north of the Chinese border, completed in 1916; since then the railway has run entirely within Russia, about 9,289 km from Moscow to Vladivostok across eight time zones, the longest railway line in the world.",
-   "The railway carried millions of peasant settlers east: Wikipedia counts about four million arriving in Siberia in the peak years 1906–1914, and EBSCO says the government paid for the resettlement of more than one million between 1892 and 1914. It also became a military artery, used by the Czechoslovak Legion and the Allied intervention in the Russian Civil War, and in the Second World War to move Soviet troops and industry and to bring in Lend-Lease supplies through Vladivostok."
+   "The Trans-Siberian Railway was built by the Russian imperial government between 1891 and 1916 to connect European Russia with the Russian Far East. Before it, roads fit for wheeled transport were rare in Siberia; for about five months of the year rivers were the main means of transport, and in winter cargo and passengers travelled by horse-drawn sledge over winter roads. According to Wikipedia, the government announced the railway in an imperial rescript in March 1891, and the heir to the throne, the future Nicholas II, inaugurated the work at Vladivostok that May. High-ranking officials such as Count Sergei Witte were, in the Encyclopedia of Russian History's word, fanatical supporters of the project.",
+   "The line was begun at several points at once and built in sections worked on simultaneously by tens of thousands of labourers (Wikipedia gives 62,000; the Encyclopedia of Russian History says the builders were mostly exiles and convicts). Instead of following the Amur, the 1911 Britannica records, Russia arranged with the Chinese government in 1896 to build a line across Manchuria to Vladivostok, which it says was opened in 1902, though not quite completed; the concession under which Russia built and ran this Chinese Eastern Railway, Wikipedia adds, gave it extraterritorial control in part of Manchuria until the 1920s. Lake Baikal remained a gap: the icebreaking train ferry Baikal and the smaller Angara, built in Britain, carried trains between the railheads, and in winter sleighs took passengers and cargo across, until a line round the southern end of the lake was completed, in 1904 according to Wikipedia and in 1905 according to the 1911 Britannica.",
+   "In the Russo-Japanese War the single-track line had too little capacity to supply Russia's forces, which, Wikipedia says, contributed to Russia's defeat. In 1916 the Amur line, north of the Chinese border, was completed, giving a continuous railway to Vladivostok. Wikipedia and the Encyclopedia of Russian History both call it the longest railway in the world, though another passage of Wikipedia's article calls it the second longest; Wikipedia gives its length from Moscow to Vladivostok as 9,289 km, across eight time zones, and the Encyclopedia of Russian History as 5,776 miles.",
+   "The railway carried millions of peasant settlers east: Wikipedia counts about four million arriving in Siberia in the peak years 1906–1914, while the Encyclopedia of Russian History counts 2.5 million land-poor peasants who migrated there between 1895 and 1916. It also became a military artery, used by the Czechoslovak Legion and the Allied intervention in the Russian Civil War, and in the Second World War to move Soviet troops and industry and to bring in Lend-Lease supplies through Vladivostok."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Trans-Siberian_Railway",
-    "title": "Trans-Siberian Railway",
+    "title": "Trans-Siberian Railway (rev 1387364707)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
+     3,
      4,
+     5,
      6,
      7,
      8,
@@ -186,35 +187,43 @@
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/history/completion-trans-siberian-railroad",
-    "title": "Completion of the Trans-Siberian Railroad",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/trans-siberian-railway",
+    "title": "Trans-Siberian Railway (Encyclopedia of Russian History)",
+    "publisher": "Encyclopedia.com (Gale)",
+    "accessed": "2026-12-05",
     "supports": [
      2,
      3,
      4,
-     5,
-     6,
-     7,
      8,
      9
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siberia",
+    "title": "Siberia (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     4,
+     5,
+     6
     ]
    }
   ],
   "claims": [
-   "Before the railway Siberia had few roads; transport was by river in summer and by sledge on winter roads.",
-   "The government announced the railway by an imperial rescript in March 1891 (Wikipedia 9 March, EBSCO 17 March); Tsarevich Nicholas inaugurated construction at Vladivostok in May 1891.",
-   "Sergei Witte, as finance minister, backed the railway as a driver of economic development.",
-   "The line was built in sections worked on simultaneously (Wikipedia: 62,000 workers); EBSCO: convicts were most of the labour force; Chinese and Korean labourers helped on the Amur section.",
-   "An 1896 treaty with China authorised a line across Manchuria to Vladivostok; the Chinese Eastern Railway opened in 1903.",
-   "Trains crossed Lake Baikal by a train ferry bought from Britain (Wikipedia: SS Baikal, built by Armstrong Whitworth); in winter rails were laid across the frozen lake to move troops; later a line round the lake closed the gap.",
+   "Before the railway roads fit for wheeled transport were rare in Siberia; transport was by river for about five months of the year and by horse-drawn sledge on winter roads.",
+   "The government announced the railway in an imperial rescript in March 1891 (Wikipedia: 9 March); Tsarevich Nicholas inaugurated construction at Vladivostok in May 1891 (Wikipedia: 19 May; Encyclopedia of Russian History: 31 May 1891); the railway was built between 1891 and 1916 (Wikipedia; Encyclopedia of Russian History).",
+   "High-ranking tsarist officials such as Count Sergei Witte fanatically supported the railway (Encyclopedia of Russian History); Wikipedia: ministers personally appointed by Alexander III and Nicholas II supervised its building.",
+   "The line was begun at several points at once (1911 Britannica: in 1892, and a year earlier in the Usuri section) and built in sections worked on simultaneously (Wikipedia: seven sections, 62,000 workers); Encyclopedia of Russian History: the builders were mostly exiles and convicts.",
+   "Arrangements were made with the Chinese government in 1896 for a trans-Manchurian railway to Vladivostok, opened in 1902 though not quite completed (1911 Britannica); the concession under which Russia built and administered this Chinese Eastern Railway gave it extraterritorial control in part of Manchuria until the 1920s (Wikipedia).",
+   "Until the Circum-Baikal line was built, the icebreaking train ferry Baikal and the smaller Angara, built in Britain by Armstrong Whitworth, linked the railheads on either side of Lake Baikal, and in winter sleighs carried passengers and cargo across (Wikipedia); the line round the southern end of the lake was completed in 1904 (Wikipedia) or 1905 (1911 Britannica).",
    "The line's single track limited capacity in the Russo-Japanese War of 1904–1905 and contributed to Russia's defeat.",
-   "After the war Russia built the Amur section; the all-Russian route was completed in 1916; the Moscow–Vladivostok line is 9,289 km, spans eight time zones and is the longest railway line in the world.",
-   "Wikipedia: about four million peasants arrived in Siberia 1906–1914; EBSCO: the government paid for more than one million people to resettle in Siberia 1892–1914.",
+   "The Amur line north of the Chinese border was completed in 1916, giving a continuous railway to Vladivostok (Wikipedia; Encyclopedia of Russian History: completion of the Amur River Bridge at Khabarovsk in 1916); it is the longest railway in the world (Wikipedia, in its opening; Encyclopedia of Russian History), though another passage of Wikipedia calls it the second longest; length 9,289 km across eight time zones (Wikipedia) or 5,776 miles (Encyclopedia of Russian History).",
+   "Wikipedia: about four million peasants arrived in Siberia 1906-1914; Encyclopedia of Russian History: 2.5 million land-poor peasants migrated to Siberia and the Russian Far East 1895-1916.",
    "The railway was used by the Czechoslovak Legion and the Allied intervention in the Civil War, and in the Second World War to move troops and industry and carry Lend-Lease supplies via Vladivostok."
   ],
-  "disagree": "Sources give different dates for the 1891 rescript (9 or 17 March, probably a calendar difference) and different milestones for 'completion': Wikipedia's infobox gives the line's opening as 21 June 1904, EBSCO dates the Manchurian line's opening to 1903, and the all-Russian route was finished in 1916. Settlement figures differ because they count different things (all arrivals 1906–1914, or state-paid resettlement 1892–1914).",
+  "disagree": "Sources give different milestones: the 1911 Britannica says the Manchurian line was opened, though not quite completed, in 1902, and dates the opening of the railway to 1902-1905; the line round Lake Baikal was completed in 1904 according to Wikipedia, in 1905 according to the 1911 Britannica; the all-Russian route was finished in 1916 (Wikipedia; Encyclopedia of Russian History). The inauguration at Vladivostok is dated 19 May 1891 by Wikipedia and 31 May 1891 by the Encyclopedia of Russian History. Settlement figures differ because they count different periods: about four million arrivals in 1906-1914 (Wikipedia), 2.5 million peasant migrants in 1895-1916 (Encyclopedia of Russian History), about a million and a half free immigrants in 1890-1905 (1911 Britannica). The length is given as 9,289 km (Wikipedia) or 5,776 miles, about 9,296 km (Encyclopedia of Russian History). Wikipedia's opening calls it the longest railway line in the world, while its section on construction calls the line completed in 1916 the world's second longest.",
   "checked": null
  },
  "Q101534": {
@@ -986,17 +995,17 @@
   "y": 1947,
   "place": "British India, above all the Punjab and Bengal",
   "paras": [
-   "The partition of India in August 1947 divided British India into two independent dominions, India and Pakistan (whose eastern wing later became Bangladesh). It ended British rule and split the provinces of the Punjab and Bengal by district, according to whether Muslims or non-Muslims (mostly Hindus and Sikhs) were the majority. The main parties were the British government, represented in India by the viceroy Lord Mountbatten; the Indian National Congress; and the Muslim League, which since its Lahore Resolution of 1940 had demanded sovereign Muslim-majority states.",
-   "Communal tension had grown through the 1940s. After the British Cabinet Mission's plan for a loose federation failed in 1946, the Muslim League's 'Direct Action Day' on 16 August 1946 set off the Great Calcutta Killings, in which about 4,000 people died by official count. On 3 June 1947 Mountbatten announced a plan for partition and set independence for August; Indian leaders accepted it, and the British Parliament passed the Indian Independence Act on 18 July. In July Sir Cyril Radcliffe, a British lawyer who had never been to India, was given about five weeks to draw the new borders, using population figures and undefined 'other factors'. Pakistan came into being on 14 August and India became independent on 15 August 1947, but the Radcliffe Line was only published on 17 August.",
-   "The division set off one of the largest and most violent migrations in history. Some 12 to 20 million people crossed the new borders in both directions (the 1951 censuses of India and Pakistan counted about 7.3 and 7.2 million refugees), most in the Punjab, where Muslims fled west and Hindus and Sikhs east. Massacres killed between 200,000 and 2 million people; Wikipedia notes that most scholars accept a figure of about one million, and Al Jazeera puts it at more than one million. Tens of thousands of women were abducted on both sides.",
-   "Violence spread beyond the two provinces, to Jammu and Kashmir from September 1947, and partition reshaped the populations of the Punjab, Bengal and cities such as Delhi, which about 330,000 Muslims left and about 500,000 Hindu and Sikh refugees entered."
+   "The partition of India in August 1947 divided British India into two independent dominions, India and Pakistan (whose eastern wing later became Bangladesh). It ended British rule and split the provinces of the Punjab and Bengal by district, according to whether Muslims or non-Muslims (mostly Hindus and Sikhs) were the majority. The main parties were the British government, represented in India by the viceroy Lord Mountbatten; the Indian National Congress; and the Muslim League, which had demanded sovereign Muslim-majority states since its Lahore Resolution (of 1940, according to Wikipedia).",
+   "Wikipedia traces the road to partition through the 1940s: after the British Cabinet Mission's plan for a loose federation failed in 1946, the Muslim League's 'Direct Action Day' on 16 August 1946 set off the Great Calcutta Killings, in which about 4,000 people died by official count, and on 3 June 1947 Mountbatten announced a plan for partition with independence in August, which Indian leaders accepted. The British Parliament's Indian Independence Act, dated 18 July 1947, set up the two dominions as from 15 August 1947 and left the borders in the Punjab and Bengal to boundary commissions. According to Wikipedia, each commission had two Muslim and two non-Muslim judges under a common chairman, the London barrister Sir Cyril Radcliffe, and was to divide its province by contiguous Muslim and non-Muslim majority areas while taking 'other factors' into account; it dates the creation of Pakistan to 14 August, a day before India's independence, and says the boundary line was only revealed on 17 August, two days after partition.",
+   "The division set off one of the largest and most violent migrations in history. According to Wikipedia, some 12 to 20 million people crossed the new borders in both directions (the 1951 censuses of India and Pakistan counted about 7.3 and 7.2 million refugees), most in the Punjab, where Muslims fled west and Hindus and Sikhs east; massacres killed between 200,000 and 2 million people, and most scholars accept a figure of about one million. Tens of thousands of women were abducted on both sides.",
+   "Violence spread beyond the two provinces, to Jammu and Kashmir from September 1947, and partition reshaped the populations of the Punjab, Bengal and cities such as Delhi, which, according to Wikipedia, about 330,000 Muslims left and about 500,000 Hindu and Sikh refugees entered."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Partition_of_India",
-    "title": "Partition of India",
+    "title": "Partition of India (rev 1389067957)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -1014,34 +1023,34 @@
     ]
    },
    {
-    "url": "https://www.aljazeera.com/news/2017/8/17/how-were-the-india-pakistan-partition-borders-drawn",
-    "title": "How were the India-Pakistan partition borders drawn?",
-    "publisher": "Al Jazeera",
-    "accessed": "2026-11-28",
+    "url": "https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/enacted",
+    "title": "Indian Independence Act 1947 (as enacted)",
+    "publisher": "legislation.gov.uk (The National Archives)",
+    "accessed": "2026-12-05",
     "supports": [
-     8,
-     9,
-     10,
-     11
+     1,
+     6,
+     7,
+     8
     ]
    }
   ],
   "claims": [
-   "Partition in 1947 divided British India into the dominions of India and Pakistan (today India, Pakistan and Bangladesh), dividing Bengal and the Punjab by district-wide Muslim or non-Muslim majorities, and ended British rule.",
+   "Partition in August 1947 divided British India into the dominions of India and Pakistan (today India, Pakistan and Bangladesh), dividing Bengal and the Punjab by district-wide Muslim or non-Muslim majorities, and ended British rule (Wikipedia; Indian Independence Act 1947: two independent dominions as from 15 August 1947, the provinces of Bengal and the Punjab each replaced by two new provinces, the UK government no longer responsible for the government of British India).",
    "The Muslim League's Lahore Resolution of March 1940 called for sovereign Muslim-majority states; Congress and the League were the main Indian parties.",
    "The Cabinet Mission Plan of 1946 proposed a federal arrangement with groupings of provinces.",
    "Direct Action Day, 16 August 1946, led to the Great Calcutta Killings, about 4,000 deaths by official accounts.",
    "On 3 June 1947 Mountbatten announced the partition plan with independence in August; Indian leaders accepted it.",
-   "The Indian Independence Act was passed on 18 July 1947.",
-   "Pakistan came into being on 14 August 1947 and India became independent on 15 August 1947.",
-   "Radcliffe, a British lawyer who had never been to India, was commissioned in July 1947, about five weeks before the British left, to draw the borders using population figures and undefined 'other factors'.",
-   "The Radcliffe Line was announced on 17 August 1947.",
-   "Displacement: 12–20 million (Wikipedia; Al Jazeera about 14 million); the 1951 censuses counted 7,295,870 displaced in India and 7,226,600 in Pakistan.",
-   "Deaths: estimates 200,000 to 2 million, most scholars accept about 1 million (Wikipedia); Al Jazeera: more than one million.",
+   "The Indian Independence Act was passed on 18 July 1947 (the Act; Wikipedia).",
+   "Wikipedia: Pakistan came into being on 14 August 1947 and India became independent on 15 August 1947; the Act set up both dominions as from 15 August 1947.",
+   "The boundary commissions for the Punjab and Bengal, each of two Muslim and two non-Muslim judges, were chaired by Sir Cyril Radcliffe, a London barrister; the Punjab commission was to demarcate contiguous Muslim and non-Muslim majority areas, taking into account 'other factors' (Wikipedia); the Act left the boundaries of the new provinces in Bengal and the Punjab to the award of boundary commissions.",
+   "Wikipedia: the boundary line was revealed on 17 August 1947, two days after partition.",
+   "Wikipedia: displacement of 12-20 million; the 1951 censuses counted 7,295,870 displaced in India and 7,226,600 in Pakistan.",
+   "Wikipedia: death estimates from 200,000 to 2 million; most scholars accept about 1 million.",
    "In the Punjab about 6.5 million Muslims moved west and 4.7 million Hindus and Sikhs east; India claimed 33,000 Hindu and Sikh women abducted and Pakistan 50,000 Muslim women.",
    "Violence also struck Jammu and Kashmir from September 1947; about 330,000 Muslims left Delhi and about 500,000 Hindus and Sikhs arrived."
   ],
-  "disagree": "Estimates vary widely: 12 to 20 million displaced (Al Jazeera about 14 million) and 200,000 to 2 million killed (most scholars, per Wikipedia, about one million; Al Jazeera more than one million).",
+  "disagree": "Creation of Pakistan: 14 August 1947 according to Wikipedia; the Indian Independence Act set up both dominions as from 15 August 1947. The scale is uncertain: Wikipedia gives 12 to 20 million displaced and 200,000 to 2 million dead, with most scholars accepting about one million.",
   "checked": null
  },
  "Q164348": {
@@ -1050,62 +1059,84 @@
   "place": "Budapest and the rest of Hungary",
   "paras": [
    "The Hungarian Revolution of 23 October to early November 1956 was a nationwide uprising against Hungary's communist government and the Soviet domination behind it. On one side were students, workers, armed insurgents and, for a few days, a reforming communist government under Imre Nagy; on the other the State Protection Authority (ÁVH, the security police), hard-line communists, and the Soviet army, which crushed the revolt.",
-   "Under Mátyás Rákosi Hungary had been a Stalinist police state. After Stalin's death Nagy was prime minister from 1953 until Rákosi ousted him in 1955, and in 1956 Khrushchev's criticism of Stalin and concessions won by Poland encouraged hopes of change. On 22 October students drew up demands that included the withdrawal of Soviet troops, free multi-party elections and the removal of Stalin's statue in Budapest. On 23 October a mass demonstration followed; when a delegation tried to broadcast the demands from the radio building, the ÁVH fired on the crowd, and fighting spread. The party named Nagy prime minister and called in Soviet troops already in Hungary, but this first intervention was limited. Insurgents formed militias and freed political prisoners, workers' councils took over local government, and some communist officials and ÁVH men were killed. By the end of October fighting had largely stopped: Nagy's government disbanded the ÁVH on 28 October, on 30 October announced a return to a multi-party system, and on 1 November declared Hungary neutral and leaving the Warsaw Pact, informing the UN.",
-   "But Soviet troops were entering Hungary rather than leaving it. On 4 November Soviet forces attacked Budapest in strength, and János Kádár, who had left Budapest for the Soviet side, was put at the head of a new government. Nagy took refuge in the Yugoslav embassy. The last organised resistance ended around 10–11 November, though fighting went on in places after that. About 2,000–3,000 Hungarians and about 700 Soviet soldiers were killed. The United States and the UN protested but did not intervene, their attention divided by the Suez crisis at the same time.",
-   "More than 200,000 Hungarians fled abroad, most to Austria. Thousands were arrested and many deported to the Soviet Union. Nagy left the embassy on 22 November and was arrested; he was tried in secret and executed in 1958. Kádár stayed in power and later pursued a gradual reconciliation, including the economic reforms of 1968."
+   "Under Mátyás Rákosi Hungary had been a Stalinist police state. After Stalin's death Nagy was prime minister from 1953 until Rákosi, still party leader, brought about his fall in 1955, and in 1956 Khrushchev's criticism of Stalin and the concessions won by Poland encouraged hopes of change. On 22 October, according to Wikipedia, students in Budapest drew up demands that included the withdrawal of Soviet troops, free elections with several parties and the removal of Stalin's statue. On 23 October a mass demonstration followed; when a delegation tried to broadcast the demands from the radio building, the ÁVH fired on the crowd, and fighting spread. The party leader, Ernő Gerő, called in Soviet troops stationed in Hungary, but the tanks that entered Budapest the next morning could not control the situation, and Nagy was made prime minister. Insurgents formed militias and freed political prisoners, workers' councils took over local government, and some communist officials and ÁVH men were killed. By the end of October the fighting had largely stopped and most Soviet troops had left Budapest. Nagy's government announced the dissolution of the ÁVH (on 28 October according to Wikipedia, 27 October according to German Wikipedia) and ended one-party rule, on 30 October by German Wikipedia's account, and on 1 November it declared Hungary neutral and leaving the Warsaw Pact and appealed to the United Nations.",
+   "But Soviet troops were entering Hungary rather than leaving it: the Soviet leadership, the National Security Archive's briefing book notes, had decided on 31 October to crush the revolt. At 4:15 a.m. on 4 November, by the same account, Soviet forces launched a major attack. Nagy took refuge in the Yugoslav embassy, while János Kádár, who had been flown secretly from Moscow, formed a new government at Szolnok with Moscow's backing. By 7 November, the NSA says, Soviet forces were firmly enough in control for Kádár to take the oath of office in the parliament building, though pockets of resistance remained; Wikipedia gives 7, 10 and 11 November for the Soviet victory, with fighting outside Budapest until at least 12 November, and German Wikipedia has heavy fighting until 15 November. Wikipedia counts 2,000 to 3,000 Hungarians and 722 Soviet soldiers killed, German Wikipedia about 2,500 Hungarians and, by the Soviets' own figures, 720 Soviet soldiers. The Soviet Union vetoed a Security Council resolution criticising the invasion, and the United States did not intervene: Eisenhower, according to the NSA, had concluded that there was little it could do short of risking global war, and the Suez crisis, which had begun on 29 October, divided the Western powers.",
+   "According to Wikipedia some 200,000 Hungarians fled abroad, most of them crossing into Austria; German Wikipedia says over 200,000. Many thousands were arrested: Wikipedia counts 22,000 sentenced and imprisoned, 13,000 interned and 229 executed, while German Wikipedia speaks of tens of thousands imprisoned or interned and of 350 executions besides those of the leaders. Nagy left the Yugoslav embassy on 22 November after assurances of safe passage, but was arrested at once and taken to Romania; after a secret trial he was executed in June 1958, together with Pál Maléter. Kádár, according to German Wikipedia, remained party leader until 1988 and, after a period of restoration, carried out domestic reforms; by 1963, Wikipedia notes, most of the political prisoners of 1956 had been released."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1956",
-    "title": "Hungarian Revolution of 1956",
+    "title": "Hungarian Revolution of 1956 (rev 1389073075)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
+     3,
      4,
      5,
      6,
      7,
      8,
+     9,
      10,
-     11
+     11,
+     12,
+     13
     ]
    },
    {
-    "url": "https://ebsco.com/research-starters/history/soviets-crush-hungarian-uprising",
-    "title": "Soviets Crush Hungarian Uprising",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB76/",
+    "title": "The 1956 Hungarian Revolution (Electronic Briefing Book, ed. Malcolm Byrne, 2002)",
+    "publisher": "National Security Archive, George Washington University",
+    "accessed": "2026-12-05",
     "supports": [
+     1,
+     8,
+     9,
+     10,
+     12,
+     13
+    ]
+   },
+   {
+    "url": "https://de.wikipedia.org/api/rest_v1/page/html/Ungarischer_Volksaufstand",
+    "title": "Ungarischer Volksaufstand (rev 272302888)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
      2,
      3,
      4,
      5,
+     6,
      7,
      8,
      9,
      10,
      11,
-     12
+     12,
+     13
     ]
    }
   ],
   "claims": [
    "The revolution (from 23 October 1956) was a countrywide revolt against the communist government and Soviet domination; the ÁVH was the security police.",
-   "Under Rákosi Hungary was a repressive Stalinist state; Nagy was prime minister 1953–1955 until ousted by Rákosi; Khrushchev's 1956 de-Stalinisation and the Polish concessions encouraged reform demands.",
-   "On 22 October students drew up demands including Soviet troop withdrawal, free multi-party elections and removal of Stalin's statue.",
-   "On 23 October a delegation tried to broadcast demands from the radio building; the ÁVH fired on the crowd.",
-   "Nagy was named premier and the government called on Soviet forces already in Hungary; EBSCO: the first intervention was limited.",
+   "Under Rákosi Hungary was a repressive Stalinist state; Nagy was prime minister 1953–1955 until Rákosi brought about his fall; Khrushchev's 1956 de-Stalinisation and the Polish concessions encouraged reform demands.",
+   "On 22 October students in Budapest drew up demands including Soviet troop withdrawal, free multi-party elections and removal of Stalin's statue (Wikipedia; German Wikipedia).",
+   "On 23 October a delegation tried to broadcast the demands from the radio building; the ÁVH fired on the crowd.",
+   "Gerő called on the Soviet forces stationed in Hungary; the tanks that entered Budapest the next morning could not control the situation (German Wikipedia); Nagy was made prime minister.",
    "Revolutionaries formed militias, freed political prisoners, local councils took over; some communist officials and ÁVH men were killed.",
-   "The Nagy government disbanded the ÁVH on 28 October and on 1 November announced withdrawal from the Warsaw Pact and neutrality (informing the UN Secretary-General); fighting had largely subsided by the end of October.",
-   "On 30 October Nagy announced restoration of a multi-party system (EBSCO); Wikipedia: he pledged free elections.",
-   "On 4 November the Soviet army launched a massive intervention; Kádár, who had disappeared from Budapest and gone over to the Soviet side, headed the new government; Nagy took refuge in the Yugoslav embassy.",
-   "Organised resistance ended around 10 November (EBSCO) or 7–11 November (Wikipedia), with fighting outside Budapest until at least 12 November; Hungarian deaths about 2,000–3,000 (Wikipedia 2,000–3,000; EBSCO about 3,000), Soviet about 700 (722).",
-   "About 200,000 Hungarians fled, mostly to Austria.",
-   "The US and UN protested but did not intervene, overshadowed by the Suez crisis; Nagy left the embassy on 22 November, was arrested and executed in 1958; thousands were arrested and deported to the USSR; Kádár later pursued gradual reconciliation (New Economic Mechanism, 1968)."
+   "Fighting had largely subsided by the end of October and most Soviet troops left Budapest; the Nagy government announced the dissolution of the ÁVH (28 October, Wikipedia; 27 October, German Wikipedia) and ended one-party rule (30 October, German Wikipedia).",
+   "On 1 November Nagy's government declared Hungary's neutrality and withdrawal from the Warsaw Pact and appealed to the United Nations.",
+   "The Soviet leadership decided on 31 October to crush the revolt, and Soviet forces attacked at 4:15 a.m. on 4 November (NSA); Nagy took refuge in the Yugoslav embassy; Kádár, flown secretly from Moscow, formed a new government at Szolnok.",
+   "End of the fighting: Soviet forces firmly in control by 7 November, when Kádár took the oath of office, with pockets of resistance remaining (NSA); Soviet victory on 7, 10 or 11 November, fighting outside Budapest until at least 12 November (Wikipedia); heavy fighting until 15 November (German Wikipedia). Deaths: 2,000 to 3,000 Hungarians and 722 Soviet soldiers (Wikipedia); about 2,500 Hungarians and 720 Soviet soldiers by Soviet figures (German Wikipedia).",
+   "Some 200,000 Hungarians fled abroad, most of them into Austria (Wikipedia; German Wikipedia: over 200,000).",
+   "The Soviet Union vetoed a Security Council resolution criticising the invasion (Wikipedia); the United States did not intervene, Eisenhower having concluded that it could do little short of risking global war (NSA); the Suez crisis, begun on 29 October, divided the West.",
+   "Many thousands were arrested: 22,000 imprisoned, 13,000 interned and 229 executed (Wikipedia); tens of thousands imprisoned or interned and 350 executed besides the leaders (German Wikipedia); Nagy left the Yugoslav embassy on 22 November after assurances of safe passage, was arrested and taken to Romania, and was executed after a secret trial in June 1958, with Maléter; Kádár remained party leader until 1988 and carried out reforms after a period of restoration (German Wikipedia); most political prisoners were released by 1963 (Wikipedia)."
   ],
-  "disagree": "Death tolls differ: Wikipedia gives about 2,000 (2,000–3,000 in its infobox) Hungarian dead, EBSCO about 3,000. The end of the fighting is dated variously from 7 to 11 November.",
+  "disagree": "End of the fighting: the NSA has Soviet forces firmly in control by 7 November, when Kádár took the oath of office, with pockets of resistance remaining; Wikipedia gives 7, 10 and 11 November for the Soviet victory, fighting outside Budapest until at least 12 November, and Kádár becoming prime minister with most of Budapest under Soviet control by 8 November; German Wikipedia has heavy fighting until 15 November and practically the whole country under Soviet control by 16 November. Deaths: Wikipedia gives 2,000–3,000 Hungarians (about 2,000 in its summary) and 722 Soviet soldiers (about 700); German Wikipedia about 2,500 Hungarians (2,500–3,000 in its infobox) and 720 Soviet soldiers by Soviet figures (722 in its infobox). Refugees: about 200,000 and nearly a quarter of a million in Wikipedia, over 200,000 in German Wikipedia. Executions after the revolution: 229 in Wikipedia; 350 besides Nagy and the other leaders in German Wikipedia. Dissolution of the ÁVH: 28 October in Wikipedia; announced on 27 October in German Wikipedia.",
   "checked": null
  },
  "Q163891": {
@@ -1249,16 +1280,16 @@
   "y": 1884,
   "place": "Berlin (Reich Chancellery, Wilhelmstraße 77), German Empire",
   "paras": [
-   "The Berlin Conference of 1884–1885, also called the Berlin West Africa or Congo Conference, was a meeting of fourteen states that set rules for European colonisation and trade in Africa. Germany's chancellor Otto von Bismarck hosted it in his official residence on the Wilhelmstraße, at the request of King Leopold II of Belgium. The participants were Germany, Austria-Hungary, Belgium, Denmark, France, Britain, Italy, the Netherlands, Portugal, Russia, Spain, Sweden-Norway, the Ottoman Empire and the United States; Leopold's International Association of the Congo also sought recognition. No African state or ruler took part, and a request from the Sultan of Zanzibar to attend was turned down.",
-   "The powers were competing for African territory and wanted to avoid war among themselves. The conference met from 15 November 1884 to 26 February 1885 and ended with the General Act of Berlin, which Al Jazeera describes as having 38 clauses. It declared freedom of trade in the Congo basin and freedom of navigation on the Congo and Niger rivers, required the basin to be neutral, and committed the signatories to suppress the slave trade. Under Articles 34 and 35, a power taking African coastal territory had to notify the others, and claims would be recognised only if backed by 'effective occupation', an administration able to exercise authority, not just a raised flag. Leopold's association was recognised alongside the Act as his private holding, which became the Congo Free State in August 1885.",
-   "The conference did not itself draw most of Africa's borders, which were settled later in many bilateral agreements, and historians caution against seeing it as the moment Africa was divided; the German Foreign Office describes it as speeding up a process already under way. But it gave the 'Scramble for Africa' a set of shared rules. Al Jazeera puts the share of Africa claimed by Europeans before the conference at about 20%; by 1914, Wikipedia notes, about 90% of the continent was under European control, with only Ethiopia and Liberia independent. Leopold's Congo Free State became notorious for forced labour and atrocities in the rubber trade."
+   "The Berlin Conference of 1884–1885, also called the Berlin West Africa or Congo Conference, was a meeting of fourteen states that set rules for European colonisation and trade in Africa. Germany's chancellor Otto von Bismarck hosted it at Wilhelmstraße 77 in Berlin, at the request of King Leopold II of Belgium. The participants were Germany, Austria-Hungary, Belgium, Denmark, France, Britain, Italy, the Netherlands, Portugal, Russia, Spain, Sweden-Norway, the Ottoman Empire and the United States; Leopold's International Association of the Congo also sought recognition. No African state or ruler took part, and a request from the Sultan of Zanzibar to attend was turned down.",
+   "The powers were competing for African territory and wanted to avoid war among themselves. The conference met from 15 November 1884 to 26 February 1885 and ended with the signing of the General Act of Berlin. It declared freedom of trade in the Congo basin and freedom of navigation on the Congo and Niger rivers, required the basin to be neutral, and committed the signatories to suppress the slave trade. Under Articles 34 and 35, a power taking African coastal territory had to notify the others, and claims would be recognised only if backed by 'effective occupation', an administration able to exercise authority, not just a raised flag. Leopold's association also had its holdings recognised, though the sources describe this differently: according to the German Foreign Office, as his private property, agreed at a side event and not recorded in the Act; according to Wikipedia, as one of the outcomes of the Act. In August 1885 the territory was proclaimed the Independent State of the Congo, the Congo Free State, with Leopold as its sovereign.",
+   "The conference did not itself draw most of Africa's borders, which were settled later in many bilateral agreements, and historians caution against seeing it as the moment Africa was divided; the German Foreign Office describes it as speeding up a process already under way. But it gave the 'Scramble for Africa' a set of shared rules. By 1914, Wikipedia notes, about 90% of the continent was under European control, with only Ethiopia and Liberia independent. Leopold's Congo Free State became notorious for forced labour and grave abuses in the rubber trade."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
-    "title": "Berlin Conference",
+    "title": "Berlin Conference (rev 1389504916)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -1269,58 +1300,54 @@
      7,
      8,
      9,
-     10,
-     12
+     10
     ]
    },
    {
     "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414",
     "title": "General Act of the Berlin West Africa Conference, 26 February 1885",
     "publisher": "German Federal Foreign Office, Political Archive",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
+     3,
      4,
      5,
      6,
      7,
      8,
-     10
+     9
     ]
    },
    {
-    "url": "https://www.aljazeera.com/news/2025/2/26/colonising-africa-what-happened-at-the-berlin-conference-of-1884-1885",
-    "title": "Colonising Africa: What happened at the Berlin Conference of 1884-1885?",
-    "publisher": "Al Jazeera",
-    "accessed": "2026-11-28",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Congo_Free_State",
+    "title": "Congo Free State (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
     "supports": [
      1,
-     2,
      3,
-     9,
-     11,
-     12,
-     13
+     5,
+     8,
+     11
     ]
    }
   ],
   "claims": [
-   "The conference (1884–1885) was hosted by Bismarck in Berlin at Wilhelmstraße 77 and produced the General Act regulating colonisation and trade in Africa.",
+   "The conference (1884-1885) was hosted by Bismarck in Berlin at Wilhelmstraße 77 and produced the General Act regulating colonisation and trade in Africa (Wikipedia; German Foreign Office; 1911 Britannica: Bismarck issued the invitations).",
    "Fourteen states took part: Germany, the US, the Ottoman Empire, Austria-Hungary, Belgium, Denmark, France, the UK, Italy, the Netherlands, Portugal, Russia, Spain and Sweden-Norway.",
-   "Bismarck organised it at Leopold II's request; Leopold sought recognition of his International Congo Society/Association; the aim was to avoid conflict between the rival European powers.",
-   "No Africans were represented; Zanzibar's request to attend was rejected.",
-   "The conference ran from 15 November 1884 to 26 February 1885.",
+   "Bismarck organised it at Leopold II's request; Leopold sought recognition of his International Congo Society/Association; the aim was to avoid conflict between the rival European powers (Wikipedia; German Foreign Office: rules for claiming territory so as to avoid violent conflict; 1911 Britannica: the Association had no recognised status).",
+   "No Africans were represented (Wikipedia; German Foreign Office: no African representatives were consulted); Zanzibar's request to attend was rejected (Wikipedia).",
+   "The conference ran from 15 November 1884 to 26 February 1885 (Wikipedia; German Foreign Office; 1911 Britannica).",
    "The Act declared free trade in the Congo basin and free navigation of the Congo and Niger, required neutrality of the basin and prohibited the slave trade.",
    "Articles 34 and 35: notification of coastal acquisitions and 'effective occupation' (structures of authority, not a flag).",
-   "Leopold's holding was recognised separately from the Act as his private property; the name Congo Free State appeared in August 1885.",
-   "Al Jazeera: the General Act had 38 clauses.",
+   "Leopold's association had its holdings recognised (German Foreign Office: as his private property, agreed at a side event and not recorded in the General Act; Wikipedia: the General Act confirmed the properties occupied by the International Congo Society as belonging to it; 1911 Britannica: the powers recognised the Association's flag as that of a sovereign state and it adhered to the General Act); in August 1885 the territory was proclaimed the 'Independent State of the Congo', the Congo Free State, with Leopold as sovereign (1911 Britannica: Leopold's circular of 1 August 1885; Wikipedia: announced on 1 August 1885, a name that does not appear in the General Act).",
    "The conference did not draw most borders, which were set later by bilateral agreements; it accelerated a process already under way; historians caution against overstating its role.",
-   "Al Jazeera: about 20% of Africa had been claimed by Europeans before the conference.",
    "Wikipedia: about 90% of Africa was under European control by 1914; Ethiopia and Liberia remained independent.",
-   "The Congo Free State saw severe brutality, with people worked to death or mutilated in the rubber trade."
+   "The Congo Free State became notorious for forced labour and abuses in the rubber trade (1911 Britannica: natives treated with the utmost severity in the richest rubber region; the commission of inquiry that visited the Congo in 1904-1905 confirmed grave abuses and saw forced labour as the only means of exploiting the country)."
   ],
-  "disagree": "Al Jazeera says about 90% of Africa was colonised by 1890; Wikipedia gives about 90% by 1914, which is the figure used here.",
+  "disagree": "Recognition of Leopold's association: as his private property, agreed at a side event and not recorded in the General Act (German Foreign Office); as a sovereign state, whose flag all the powers except the Ottoman Empire recognised before the conference closed, after which it adhered to the General Act (1911 Britannica); as an outcome of the General Act, which confirmed the properties occupied by the International Congo Society as belonging to it, though the name Congo Free State does not appear in the Act and Leopold's sovereignty was not determined at the conference (Wikipedia). Borders: the German Foreign Office says the conference drew no specific borders, while Wikipedia cites a 2024 study finding that the only borders it set were those of the Congo region, later revised.",
   "checked": null
  },
  "Q130847": {
@@ -1721,34 +1748,16 @@
   "place": "Off Actium, at the mouth of the Ambracian Gulf, western Greece",
   "paras": [
    "The Battle of Actium, fought at sea on 2 September 31 BC off western Greece, decided the last civil war of the Roman Republic. Octavian, Julius Caesar's heir and later the emperor Augustus, whose fleet was commanded by Marcus Agrippa, defeated Mark Antony and his ally and partner Cleopatra VII, queen of Egypt.",
-   "After Caesar's murder in 44 BC Octavian and Antony had shared power, but their alliance broke down. Antony openly attached himself to Cleopatra and repudiated his wife, Octavian's sister, and Octavian's supporters published what was claimed to be Antony's will, which gave eastern territories to Cleopatra and her children. In 32 BC the two consuls and some 300 senators joined Antony in the east, and Rome declared war on Cleopatra, in effect on Antony. Antony gathered his fleet in the Ambracian Gulf with his army camped on the Actium promontory. From early 31 BC Agrippa crossed the Ionian Sea, took strongpoints on the Greek coast, among them Methone, and then sealed the gulf, while Octavian's army cut Antony's communications by land. Antony's forces suffered hunger, disease and desertion.",
-   "On 2 September Antony's fleet of large, heavy warships came out of the narrow mouth of the gulf, with Cleopatra's squadron of sixty ships, carrying the treasure, in the rear. Agrippa's lighter, more manoeuvrable ships blocked the way. After hours of waiting and indecisive fighting, Cleopatra's squadron broke through the line and sailed south; Antony transferred to a smaller ship and followed her with part of his fleet. The rest was trapped: more than 5,000 of Antony's men were killed, and within about a week his remaining ships and his army surrendered. The sources disagree widely on the size of the fleets.",
+   "After Caesar's murder in 44 BC Octavian and Antony had shared power, but their alliance broke down. Antony openly attached himself to Cleopatra and repudiated his wife, Octavian's sister, and Octavian published Antony's will, which, in the words of the 1911 Britannica, gave clear proofs of Cleopatra's dangerous ascendancy. In 32 BC both consuls and, according to Wikipedia, a third of the Senate sided with Antony, and Rome declared war on Cleopatra, in effect on Antony. Antony gathered his fleet in the Ambracian Gulf with his army camped on the Actium promontory. Agrippa's fleet took strongpoints on the Greek coast, among them Methone, cutting Antony's supply lines. Antony's forces suffered hunger, disease and desertion.",
+   "On 2 September Antony's fleet of large, heavy warships came out of the narrow mouth of the gulf, with Cleopatra's squadron, which carried the treasure. Agrippa's lighter, more manoeuvrable ships blocked the way. After hours of waiting and indecisive fighting, Cleopatra's squadron broke through the line and sailed south; Antony followed her with part of his fleet. The rest was trapped and destroyed, much of it by fire; Wikipedia gives more than 5,000 of Antony's men killed. His army surrendered soon after. The sources disagree widely on the size of the fleets.",
    "Antony and Cleopatra escaped to Egypt. When Octavian invaded the next year, Antony was defeated at Alexandria in 30 BC and killed himself, and Cleopatra died soon after. Egypt became a Roman province, and Octavian, left as the sole ruler of the Roman world, received the title Augustus in 27 BC, the date usually taken as the beginning of the Roman Empire."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Battle_of_Actium",
-    "title": "Battle of Actium",
+    "title": "Battle of Actium (rev 1389919017)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     7,
-     8,
-     10,
-     11,
-     12
-    ]
-   },
-   {
-    "url": "https://www.ebsco.com/research-starters/history/battle-actium/",
-    "title": "Battle of Actium",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -1758,27 +1767,72 @@
      6,
      7,
      8,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Actium",
+    "title": "Actium (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     7,
+     8,
+     10,
+     11
+    ]
+   },
+   {
+    "url": "https://www.livius.org/articles/battle/actium-31-bce/",
+    "title": "Actium (31 BCE)",
+    "publisher": "Livius.org (Jona Lendering)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
      9,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Augustus",
+    "title": "Augustus (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-06",
+    "supports": [
+     1,
+     3,
+     4,
      11,
      12
     ]
    }
   ],
   "claims": [
-   "The battle was fought on 2 September 31 BC near Actium; Octavian's fleet under Agrippa defeated Antony and Cleopatra.",
-   "Caesar was assassinated in 44 BC; a decade of rivalry between Antony and Octavian followed (Second Triumvirate broke down).",
-   "Antony attached himself to Cleopatra and repudiated his wife, Octavian's sister; Octavian's supporters published a purported will giving eastern territories to Cleopatra and her children.",
-   "In 32 BC the two consuls and 300 senators went east to Antony; war was declared on Cleopatra, effectively targeting Antony.",
-   "Antony's fleet lay in the Ambracian Gulf and his army on the Actium promontory; Agrippa captured Methone (Wikipedia).",
-   "EBSCO: in midwinter 31 BC Agrippa crossed the Ionian Sea from Italy and seized strong points on the Greek coast; his fleet sealed the gulf; Octavian cut Antony's land communications.",
-   "Antony's army suffered desertion, disease (and hunger).",
-   "Antony's ships were larger and heavier; Octavian's (Agrippa's) smaller and more manoeuvrable; fighting was inconclusive for hours.",
-   "EBSCO: Cleopatra's squadron of sixty ships carried the treasure in the rear.",
-   "Cleopatra's squadron withdrew/fled; Antony followed with part of his fleet (EBSCO: after transferring to a smaller ship).",
-   "More than 5,000 of Antony's men were killed; the remaining ships and army surrendered (EBSCO: within about a week); fleet sizes differ widely in the sources.",
-   "Antony was defeated at Alexandria in 30 BC and killed himself; Cleopatra died soon after; Egypt became a Roman province; Octavian received the title Augustus in 27 BC, often taken as the start of the Roman Empire."
+   "The battle was fought on 2 September 31 BC near Actium; Octavian's fleet under Agrippa defeated Antony and Cleopatra (Wikipedia; 1911 Britannica; Livius).",
+   "Caesar was assassinated in 44 BC; rivalry between Antony and Octavian followed (Second Triumvirate broke down) (Wikipedia; Livius).",
+   "Antony attached himself to Cleopatra and repudiated his wife, Octavian's sister (Wikipedia; 1911 Britannica, Augustus: his repudiation of his wife Octavia in 32 BC; Livius: after marrying Octavia he returned to Cleopatra); Octavian published Antony's will (Wikipedia: the publication of the will, which Plancus had put into Octavian's hands; 1911 Britannica, Augustus: the discovery of his will, with its clear proofs of Cleopatra's dangerous ascendancy; Livius: a probably forged document showing that Antony wanted to give her Roman land).",
+   "In 32 BC both consuls and one-third of the Senate allied with Antony, and both consuls left Rome to join him (Wikipedia); war was declared on Cleopatra, effectively targeting Antony (Wikipedia; 1911 Britannica, Augustus: war declared not against Antony but against Cleopatra).",
+   "Antony's fleet lay in the Ambracian Gulf and his army on the Actium promontory (Wikipedia; Livius); Agrippa captured Methone (Wikipedia).",
+   "Agrippa's fleet occupied positions on the Greek coast and cut Antony's supply lines (Livius: with 300 war galleys in the western Peloponnese; Wikipedia).",
+   "Antony's army suffered desertion, disease and hunger (Wikipedia; Livius: hunger; 1911 Britannica: lack of provisions and growing demoralisation).",
+   "Antony's ships were larger and heavier, Agrippa's smaller and more manoeuvrable (Wikipedia; 1911 Britannica; Livius); fighting was inconclusive for hours (Wikipedia; 1911 Britannica: the conflict remained undecided).",
+   "Cleopatra's squadron carried the treasure (Livius: Cleopatra's ships contained the treasury).",
+   "Cleopatra's squadron broke through and sailed south; Antony followed with part of his fleet (Wikipedia; Livius; 1911 Britannica).",
+   "Antony's remaining fleet was destroyed, largely by fire (1911 Britannica; Livius; Wikipedia); Wikipedia: more than 5,000 of Antony's men were killed; his army surrendered (Wikipedia; Livius: immediately; 1911 Britannica, Augustus); the sources differ widely on the size of the fleets (1911 Britannica: the totals given by ancient authorities are very conflicting; Wikipedia gives several different figures).",
+   "Antony was defeated at Alexandria in 30 BC and killed himself; Cleopatra died soon after; Egypt became a Roman province; Octavian received the title Augustus in 27 BC, often taken as the start of the Roman Empire (Wikipedia; Livius: Alexandria and suicide in 30; 1911 Britannica, Augustus: capture of Alexandria on 1 August 30 BC, title Augustus on 17 January 27 BC)."
   ],
-  "disagree": "The ancient and modern figures for the fleets differ widely: Wikipedia cites both about 500 against 400 ships and about 140 against 260 for Antony and Octavian; EBSCO says only that Antony's fleet may at first have been slightly larger. Whether Cleopatra's and Antony's breakout was a planned escape or a flight is also debated.",
+  "disagree": "The figures for the fleets differ widely, and Wikipedia itself gives several: 500 ships for Antony and 400 for Octavian at the start of 31 BC, 250 larger galleys against 400 galleys in its order of battle, and an estimate of around 140 ships against 260 in the fighting, since Antony could not man all of his; its summary table has ranges of 250 to 500 galleys for Antony and 250 to 400 for Octavian. The 1911 Britannica says each fleet was over 200 strong and that the totals given by ancient authorities are very conflicting; Livius gives Antony and Cleopatra 230 vessels, Octavian about 100 ships when he crossed to Dalmatia, and Agrippa 300 war galleys. The sources also see the breakout differently: according to the 1911 Britannica, Antony is said to have been persuaded by Cleopatra to retire to Egypt and to give battle to mask his retreat, and Livius calls it a tactical victory for Antony, who broke out of the gulf, while in Wikipedia's account Antony, who had not seen the signal, followed Cleopatra's fleeing squadron believing that all was lost.",
   "checked": null
  },
  "Q488278": {
@@ -1962,35 +2016,17 @@
   "y": 1598,
   "place": "Nantes, Kingdom of France",
   "paras": [
-   "The Edict of Nantes, issued by King Henry IV of France at Nantes in April 1598, gave the Huguenots, France's Calvinist Protestant minority, legal rights and a measure of religious freedom in a kingdom that stayed officially Catholic. It ended the French Wars of Religion, some 36 years of civil war between Catholics and Protestants.",
-   "The settlement, a compromise, was made up of four texts: the edict proper of 92 articles, which declared itself permanent and irrevocable; 56 secret articles on local matters; and two royal warrants (brevets). It granted freedom of conscience, but allowed Protestant worship only in specified places, and banned it at court, in the army, and in Paris and within five leagues of it. Protestants were made equal before the law, with access to public offices and schools, and lawsuits involving them could go to courts with both Catholic and Protestant judges. They still had to pay tithes to the Catholic Church, and Catholic worship was restored everywhere. One warrant paid the Protestant pastors; the other gave the Huguenots places of refuge for eight years, about 150 by the Musée protestant's count (51 of them fortified strongholds with their own garrisons), though some accounts give 100.",
-   "Some of the regional parlements opposed the edict. Henry had to force the Parlement of Paris to register it in 1599, and the Parlement of Rouen held out until 1609. After the siege of La Rochelle, the Peace of Alès of 1629 took away their strongholds, leaving them dependent on the king's goodwill.",
-   "Louis XIV applied the edict ever more narrowly and from 1680 persecuted Protestants, including by quartering dragoons on their households. In October 1685 he revoked it by the Edict of Fontainebleau, banning Protestant worship and banishing the pastors. Although emigration was forbidden, as many as 400,000 Huguenots fled abroad in Wikipedia's estimate. Toleration was restored only by Louis XVI's Edict of Versailles in 1787."
+   "The Edict of Nantes, issued by King Henry IV of France at Nantes in April 1598, gave the Huguenots, France's Calvinist Protestant minority, legal rights and a measure of religious freedom in a kingdom that stayed officially Catholic. It ended the French Wars of Religion, more than three decades of civil war between Catholics and Protestants.",
+   "The settlement was a compromise. According to Wikipedia it was made up of four texts: the edict proper of 92 articles, which called itself perpetual and irrevocable; 56 secret articles on Protestant rights and obligations; and two royal warrants (brevets) with the clauses on the pastors and on military matters. The 1911 Britannica counts 95 general and 56 particular articles, the Catholic Encyclopedia 93 public and 36 secret ones. The edict granted freedom of conscience, but allowed Protestant worship only in specified places, and banned it at the court and in the king's retinue, and in Paris and within five leagues of it. Protestants received full civil rights, with access to public offices and schools, and special chambers with both Catholic and Protestant judges were set up in the parlements to hear disputes arising from the edict. They still had to pay tithes to the Catholic Church, and Catholic worship was restored wherever it had lapsed. The state was to pay the Protestant pastors, and the Huguenots were given places of safety for eight years, garrisoned at the king's expense: a hundred, according to the 1911 Britannica and the Catholic Encyclopedia, while Wikipedia names strongholds such as La Rochelle, for which the king paid 180,000 écus a year, and a further 150 emergency forts kept up at the Huguenots' own expense.",
+   "Some of the regional parlements opposed the edict. Henry had to force the Parlement of Paris to register it in 1599, and the Parlement of Rouen held out until 1609. After the siege of La Rochelle the warrants were withdrawn, and the Peace of Alès of 1629 renewed the edict but took the Huguenots' towns from them; Protestantism, in the Catholic Encyclopedia's words, then disappeared from the stage of politics.",
+   "Louis XIV applied the edict ever more narrowly and persecuted Protestants, among other ways through the dragonnades, in which dragoons were used to force them to convert. In October 1685 he revoked it by the Edict of Fontainebleau, banning Protestant worship and ordering the pastors to leave the kingdom. Although emigration was forbidden, as many as 400,000 Huguenots fled abroad in Wikipedia's estimate (Vauban, quoted by the Catholic Encyclopedia, wrote of 100,000). Toleration was restored only by Louis XVI's Edict of Versailles in 1787."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
-    "title": "Edict of Nantes",
+    "title": "Edict of Nantes (rev 1384777395)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
-    "supports": [
-     1,
-     2,
-     4,
-     5,
-     6,
-     7,
-     8,
-     9,
-     10,
-     12
-    ]
-   },
-   {
-    "url": "https://museeprotestant.org/en/notice/the-edict-of-nantes-1598/",
-    "title": "The Edict of Nantes (1598)",
-    "publisher": "Musée protestant (Fondation pasteur Eugène Bersier)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -2002,28 +2038,65 @@
      8,
      9,
      10,
-     11
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nantes,_Edict_of",
+    "title": "Nantes, Edict of (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     8,
+     10
+    ]
+   },
+   {
+    "url": "https://www.newadvent.org/cathen/07527b.htm",
+    "title": "Huguenots (Catholic Encyclopedia, 1910)",
+    "publisher": "New Advent",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
     ]
    }
   ],
   "claims": [
-   "Henry IV signed/promulgated the edict in April 1598, giving the Huguenots substantial rights while Catholicism remained the state religion.",
-   "It ended the Wars of Religion (Musée protestant: 36 years of civil war).",
-   "It consisted of four texts: the edict of 92 articles declaring itself permanent and irrevocable, 56 secret articles, and two warrants (brevets).",
-   "It granted freedom of conscience; Protestant worship was allowed only in specified places and banned at court, in the armed forces, in Paris and within five leagues of it.",
-   "Protestants gained civil equality, access to public offices and schools, and courts with Catholic and Protestant officers.",
-   "Protestants still paid tithes; Catholic worship was restored throughout the kingdom.",
-   "One warrant funded Protestant pastors; the other granted 150 places of refuge for 8 years, 51 of them fortified strongholds.",
-   "The Parlement of Paris registered the edict in 1599 (Henry had to force it); Rouen not until 1609.",
-   "In 1629, after the siege of La Rochelle, the strongholds were withdrawn (Peace of Alès), leaving Protestants dependent on the king's goodwill.",
-   "Louis XIV applied the edict restrictively; from 1680 persecution resumed (dragonnades); in October 1685 the Edict of Fontainebleau revoked it.",
-   "The Edict of Fontainebleau banned Protestant worship and emigration and banished pastors.",
-   "As many as 400,000 Huguenots fled France (Wikipedia); Louis XVI's Edict of Versailles (1787) restored worship and civil rights for non-Catholics."
+   "Henry IV signed the edict in April 1598, giving the Huguenots substantial rights while Catholicism remained the established religion (Wikipedia: signed April 1598, on 18 April in its opening sentence; 1911 Britannica: the general articles signed by Henry at Nantes on 13 April 1598; Catholic Encyclopedia: April-May 1598, the Catholic religion re-established).",
+   "It ended the Wars of Religion (Wikipedia; 1911 Britannica: thirty-five years of civil war preceded it; Catholic Encyclopedia: the king was anxious to end the civil war).",
+   "Wikipedia: four texts, the main text of 92 articles, which calls itself a perpetual and irrevocable edict, 56 particular (secret) articles on Protestant rights and obligations, and two brevets with the military and pastoral clauses; 1911 Britannica: 95 general and 56 particular articles; Catholic Encyclopedia: 93 public and 36 secret articles.",
+   "Freedom of conscience; Protestant worship allowed only in specified places (Wikipedia; 1911 Britannica; Catholic Encyclopedia) and forbidden at the court and in the king's retinue, in Paris and within five leagues of it (Wikipedia, quoting article XIV of the edict).",
+   "Protestants received full civil rights and access to public offices and schools (Wikipedia; 1911 Britannica; Catholic Encyclopedia); special chambers of Catholic and Protestant judges were set up in the parlements for disputes arising from the edict (1911 Britannica: the chambre de l'édit in Paris and chambers with equal numbers in the provinces; Catholic Encyclopedia).",
+   "Protestants still paid tithes (Wikipedia); Catholic worship was restored where it had lapsed (Wikipedia; Catholic Encyclopedia).",
+   "The state was to pay the Protestant pastors (1911 Britannica; Catholic Encyclopedia: 45,000 crowns a year for worship and schools); places of safety, garrisoned at the king's expense, were granted for eight years (Wikipedia; 1911 Britannica; Catholic Encyclopedia): a hundred (1911 Britannica; Catholic Encyclopedia); Wikipedia: strongholds such as La Rochelle, for which the king paid 180,000 écus a year, and a further 150 emergency forts kept up at the Huguenots' own expense.",
+   "The Parlement of Paris registered the edict in 1599 after Henry pressed it (Wikipedia: after a delay of ten months; 1911 Britannica: on 25 February 1599, cajoled and threatened by Henry; Catholic Encyclopedia: Henry imposed his will on the parliaments); Rouen not until 1609 (Wikipedia; 1911 Britannica).",
+   "In 1629, after the siege of La Rochelle, the brevets were withdrawn (Wikipedia) and the Peace of Alès (Alais) renewed the edict but took the Huguenots' cities from them, after which Protestantism disappeared from the stage of politics (Catholic Encyclopedia).",
+   "Louis XIV applied the edict restrictively and persecuted Protestants, among other ways with dragonnades (1911 Britannica: proclamations depriving them of their rights, persecutions culminating in the dragonnades; Catholic Encyclopedia: dragoons used to make converts by force); in October 1685 the Edict of Fontainebleau revoked it (Wikipedia; 1911 Britannica: 18 October 1685; Catholic Encyclopedia: 18 October 1685).",
+   "The revocation banned Protestant worship and ordered pastors to leave, and emigration was forbidden (Catholic Encyclopedia: ministers to leave within fifteen days, emigration forbidden under pain of the galleys; Wikipedia: Protestantism declared illegal, ministers given two weeks to leave, all other Protestants prohibited from leaving).",
+   "As many as 400,000 Huguenots fled (Wikipedia; Catholic Encyclopedia: Vauban wrote of 100,000); Louis XVI's Edict of Versailles (1787) restored rights to non-Catholics (Wikipedia; Catholic Encyclopedia: the Edict of Toleration, 1787)."
   ],
-  "disagree": "Sources give different days in April 1598 for the edict; the text uses the month only. The number of Huguenot security towns is given as about 150 places of refuge, 51 of them fortified (Musée protestant), or 100 (New Catholic Encyclopedia, via Encyclopedia.com).",
+  "disagree": "Sources give different days for the edict: 18 April 1598 (Wikipedia), 13 April (1911 Britannica, and the encyclopedia entries on Encyclopedia.com used for the re-check), April-May 1598 (Catholic Encyclopedia); the text uses the month only. Article counts: 92 general and 56 secret articles (Wikipedia, and both encyclopedia entries on Encyclopedia.com), 95 general and 56 particular (1911 Britannica), 93 public and 36 secret (Catholic Encyclopedia); the New Catholic Encyclopedia on Encyclopedia.com counts three brevets rather than two. Places of safety: a hundred (1911 Britannica; Catholic Encyclopedia; New Catholic Encyclopedia), while Wikipedia gives no total for the strongholds and adds 150 emergency forts (places de refuge) kept up by the Huguenots themselves. Emigrants after the revocation: as many as 400,000 (Wikipedia); Vauban wrote of 100,000 (Catholic Encyclopedia). The 1911 Britannica's text says that the Protestants 'could conduct worship within five leagues' of Paris, evidently a slip for 'could not', as its next words ('previously this prohibition had extended to a distance of ten leagues') show.",
   "checked": {
    "by": "https://www.encyclopedia.com/history/modern-europe/french-history/edict-nantes",
-   "result": "6 claims checked: April 1598 (13 April there), freedom of conscience with worship only in designated places and not within five leagues of Paris, fortified towns, access to public office, revocation by the Edict of Fontainebleau in October 1685, and the loss of military privileges at Alès in 1629 agree; none contradicted. The New Catholic Encyclopedia entry there counts 100 security towns, against the Musée protestant's 150 places of refuge (51 strongholds); noted under 'disagree'",
+   "result": "11 claims checked: April 1598 (13 April there); the end of the Wars of Religion; four documents (92 general articles, 56 secret articles and royal brevets); freedom of conscience, with worship only in designated places and not within five leagues of Paris; public office and courts with both Catholic and Protestant judges; Catholic worship everywhere; the brevets' funds for the Protestant church and fortified towns (100 security towns for eight years in the New Catholic Encyclopedia); registration in Paris in 1599 and in Rouen in 1609; the loss of the Huguenots' military independence at Alès in 1629 after the fall of La Rochelle; the revocation by the Edict of Fontainebleau in October 1685; public Protestant worship allowed again in 1787. All agree; none contradicted. The New Catholic Encyclopedia entry there counts three brevets rather than two; noted under 'disagree'",
    "errors": 0
   }
  },
@@ -2392,21 +2465,43 @@
   "y": 1885,
   "place": "Africa",
   "paras": [
-   "The Scramble for Africa was the invasion, conquest and division of almost the whole African continent by seven Western European states, Belgium, France, Germany, Italy, Portugal, Spain and the United Kingdom, from about 1880 to the First World War. In the 1870s Europeans held only around a tenth of Africa, mostly on the coasts: Portuguese Angola and Mozambique, the British Cape Colony and French Algeria. By 1914 only Ethiopia and Liberia were still independent.",
-   "The opening moves came at the start of the 1880s. Henry Morton Stanley made treaties with rulers in the Congo basin for King Leopold II of Belgium, while the explorer Pierre de Brazza raised the French flag at the new settlement of Brazzaville in 1881. In 1882 Britain occupied Egypt after the Urabi revolt. To keep these rivalries from turning into war, the German chancellor Otto von Bismarck hosted a conference in Berlin from 15 November 1884 to 26 February 1885. Fourteen states took part and no African ruler was present; a request from the Sultan of Zanzibar to attend was refused. The conference agreed on free trade and navigation on the Congo and Niger rivers, recognised Leopold's huge Congo state, and set the rule that a power claiming new coastal territory must notify the others and actually occupy it ('effective occupation').",
-   "Conquest and bargaining followed for three decades. Britain and Germany divided the East African coast, and in 1890 Zanzibar became a British protectorate. Britain sought a line of territory from Cairo to the Cape and France one from Dakar to the Red Sea; the two met in 1898 at Fashoda in Sudan, where a French force under Jean-Baptiste Marchand withdrew in the face of Kitchener's army. Ethiopia defeated Italy at Adwa and had its independence recognised in 1896. Britain absorbed the Boer republics after the Second Boer War (1899–1902), and German challenges to France in Morocco in 1905 and 1911 ended with a French and Spanish protectorate there in 1912.",
-   "Africans resisted throughout, and conquest was often brutal. The Somali Dervish movement held out against Britain and Italy from 1899 to 1920. In German South West Africa the suppression of the Herero and Nama rising of 1904–1908 became a genocide in which, by the estimates Wikipedia cites, up to about 65,000 Herero and 10,000 Nama died, and forced rubber collection in Leopold's Congo Free State (1885–1908) killed people in their millions.",
-   "Historians disagree about how much the Berlin Conference itself decided: many borders were fixed later in bilateral treaties and after the First World War, and the partition was already under way when it met. Most African colonies became independent during the Cold War, and in 1964 the Organisation of African Unity agreed to keep the colonial borders to avoid wars between the new states."
+   "The Scramble for Africa was the invasion, conquest and colonisation of most of Africa by seven Western European powers, Belgium, France, Germany, Italy, Portugal, Spain and the United Kingdom, in the late 19th and early 20th centuries. As late as the 1870s, according to Wikipedia, Europeans controlled only about a tenth of the continent, all of it near the coasts; the most important holdings were Portuguese Angola and Mozambique, the British Cape Colony and French Algeria. By 1914 only Ethiopia and Liberia remained outside European control.",
+   "The opening moves came in the early 1880s. Henry Morton Stanley made treaties with chiefs along the Congo River for King Leopold II of Belgium, while Pierre de Brazza, exploring for France, raised the French flag over the newly founded Brazzaville in 1881. In 1882, after the Urabi revolt, Britain took over the administration of Egypt. To set rules for claiming territory and so avoid war among the colonial powers, the German chancellor Otto von Bismarck hosted a conference in Berlin from 15 November 1884 to 26 February 1885. Fourteen states took part; no African state was invited, and a request from the Sultan of Zanzibar to send a representative was rejected. The conference agreed on free trade and navigation on the Congo and Niger rivers and on the principle of effective occupation: a power had to notify the others of a new claim and actually occupy the territory. Leopold's Congo state was recognised as well, though the sources describe this differently: according to the German Foreign Office, as his private property, at a side event and not in the General Act; according to the 1911 Britannica, as a sovereign state, by all the powers but Turkey before the conference closed; according to Wikipedia, as one of the outcomes of the General Act.",
+   "Conquest and bargaining followed. According to Wikipedia, Britain and Germany partitioned the Swahili coast of the Sultanate of Zanzibar, and in 1890 the Zanzibar archipelago itself became a British protectorate; British plans for a line of territory from Cairo to the Cape and French plans for one from Dakar to the Red Sea crossed near Fashoda in eastern Sudan, where in 1898 a French force under Jean-Baptiste Marchand withdrew after a standoff with a British force under Lord Kitchener. Ethiopia fended off an Italian invasion, and after the Battle of Adwa its independence from Italy was recognised in the Treaty of Addis Ababa of 1896. Britain conquered the Boer republics in the Second Boer War (1899–1902), and after German challenges to France in Morocco, in 1905 and 1911 in Wikipedia's account, France and Spain divided Morocco between them in 1912.",
+   "Conquest met armed resistance and was often brutal. The Somali Dervish movement fought British, Italian and Ethiopian forces from 1899 until its defeat in 1920. According to Wikipedia, risings against German rule in South West Africa and East Africa between 1904 and 1908 were defeated, and in South West Africa German efforts to clear the bush of civilians became a genocide, in which as many as 65,000 Herero and 10,000 Nama died of hunger, thirst or forced labour in camps such as Shark Island; another of its passages gives between 24,000 and 100,000 Herero dead. In Leopold's Congo Free State a regime of terror, with mass killings and forced labour, lasted until Belgium ended his rule and annexed the territory in 1908; according to Wikipedia, up to 8 million of an estimated 16 million inhabitants died between 1885 and 1908.",
+   "Scholars debate how much the Berlin Conference itself decided. Some, Wikipedia notes, warn against overstating its role, pointing to the many bilateral agreements made before and after it; the German Foreign Office writes that the conference drew no specific borders and catalysed a process that had begun before it, and that most borders were demarcated afterwards in bilateral negotiations based on its General Act. Most African colonies became independent during the Cold War, and in 1964, according to Wikipedia, they decided at a conference of the Organisation of African Unity to keep their colonial borders, for fear of civil wars and regional instability."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Scramble_for_Africa",
-    "title": "Scramble for Africa",
+    "title": "Scramble for Africa (rev 1389744482)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     19
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Berlin_Conference",
+    "title": "Berlin Conference (rev 1389504916)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-07",
+    "supports": [
      3,
      4,
      5,
@@ -2416,64 +2511,63 @@
      9,
      10,
      11,
-     12,
-     13,
      14,
      15,
      16,
-     17
+     18
     ]
    },
    {
-    "url": "https://www.aljazeera.com/news/2025/2/26/colonising-africa-what-happened-at-the-berlin-conference-of-1884-1885",
-    "title": "Colonising Africa: What happened at the Berlin Conference of 1884-1885?",
-    "publisher": "Al Jazeera",
-    "accessed": "2026-11-28",
+    "url": "https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414",
+    "title": "General Act of the Berlin West Africa Conference, 26 February 1885",
+    "publisher": "German Federal Foreign Office, Political Archive",
+    "accessed": "2026-12-05",
     "supports": [
-     3,
      7,
      8,
      9,
      10,
-     16,
-     17
+     11,
+     18
     ]
    },
    {
-    "url": "https://ebsco.com/research-starters/history/berlin-conference-and-partition-africa",
-    "title": "Berlin Conference and the Partition of Africa",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Congo_Free_State",
+    "title": "Congo Free State (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
     "supports": [
-     3,
      4,
+     5,
      7,
-     8,
      10,
-     16
+     11,
+     17
     ]
    }
   ],
   "claims": [
-   "The Scramble for Africa was the colonisation of most of Africa by seven Western European powers (Belgium, France, Germany, Italy, Portugal, Spain, UK) in the late 19th and early 20th centuries.",
-   "In the 1870s Europeans controlled about 10% of Africa, near the coasts (Portuguese Angola and Mozambique, British Cape Colony, French Algeria).",
-   "By 1914 only Ethiopia and Liberia remained outside European control.",
-   "Stanley made treaties with African rulers in the Congo for Leopold II.",
-   "Brazza raised the French flag over newly founded Brazzaville in 1881.",
-   "Britain took over Egypt in 1882 after the Urabi revolt.",
-   "Bismarck convened the Berlin Conference to prevent war among the European powers; it ran from 15 November 1884 to 26 February 1885.",
-   "Fourteen states were represented at the Berlin Conference.",
-   "No African leader was present; the Sultan of Zanzibar's request to attend was dismissed.",
-   "The conference dealt with free commerce and navigation on the Congo and Niger, recognised Leopold's Congo state, and required notification and 'effective occupation' for new claims.",
-   "The Swahili coast was partitioned between Germany and Britain; Zanzibar became a British protectorate in 1890 (Heligoland–Zanzibar Treaty).",
-   "British Cape-to-Cairo and French Dakar-to-Red-Sea ambitions met at Fashoda in 1898, where Marchand's French force withdrew after a standoff with Kitchener's force.",
-   "Ethiopia's independence from Italy was recognised after the Battle of Adwa, in the Treaty of Addis Ababa of 1896.",
-   "The Boer republics were defeated and absorbed in the Second Boer War (1899–1902); the Moroccan crises of 1905 and 1911 were followed by a French and Spanish protectorate over Morocco on 30 March 1912.",
-   "The Dervish movement resisted Britain and Italy from 1899 to 1920; the Herero and Nama rising of 1904–1908 was suppressed in a genocide in which as many as 65,000 Herero and 10,000 Nama died.",
-   "Atrocities in the Congo Free State (1885–1908) caused deaths in the millions (Wikipedia: up to 8 million); many borders were finalised in later bilateral agreements and after the First World War, and some historians doubt the conference was decisive since the scramble had already begun.",
-   "Most African colonies gained independence during the Cold War; the OAU decided in 1964 to keep colonial borders."
+   "The Scramble for Africa was the invasion, conquest and colonisation of most of Africa by seven Western European powers (Belgium, France, Germany, Italy, Portugal, Spain, UK) in the late 19th and early 20th centuries.",
+   "As late as the 1870s Europeans controlled about 10% of Africa, all of it near the coasts; the most important holdings were Portuguese Angola and Mozambique, the British Cape Colony and French Algeria.",
+   "By 1914 only Ethiopia and Liberia remained outside European control (Wikipedia; Wikipedia, Berlin Conference).",
+   "In the early 1880s Brazza explored the Congo region for France while Stanley did so for Leopold II, making treaties with African chiefs along the Congo River (Wikipedia; Wikipedia, Berlin Conference: Stanley returned to the Congo as Leopold's agent; 1911 Britannica: as agent of Leopold's association he spent four years in the country, from February 1880, founding stations and making treaties with chiefs).",
+   "Brazza raised the French flag over the newly founded Brazzaville in 1881 (Wikipedia; Wikipedia, Berlin Conference; 1911 Britannica: Brazza's posts on the northern bank of the Congo included the site of Brazzaville).",
+   "In 1882, after the Urabi revolt, Britain took over the administration of Egypt (Wikipedia; Wikipedia, Berlin Conference: in 1882 Britain intervened in Egypt after a mutiny).",
+   "Bismarck hosted the Berlin Conference to set rules for claiming territory and avoid war among the colonial powers (Wikipedia: the primary concern was preventing war between the European powers; Wikipedia, Berlin Conference; German Foreign Office); it ran from 15 November 1884 to 26 February 1885 (Wikipedia, Berlin Conference; German Foreign Office; 1911 Britannica).",
+   "Fourteen states took part (Wikipedia, Berlin Conference; German Foreign Office).",
+   "No African state was invited (Wikipedia, Berlin Conference; German Foreign Office: no African representatives were consulted at any point); the Sultan of Zanzibar's request to send a representative was rejected (Wikipedia, Berlin Conference).",
+   "The conference agreed on free trade and navigation on the Congo and Niger (Wikipedia, Berlin Conference; German Foreign Office; Wikipedia and 1911 Britannica: free trade and navigation in the Congo region) and on the principle of effective occupation, under which a new claim had to be notified to the other powers and the territory actually occupied (Wikipedia; Wikipedia, Berlin Conference; German Foreign Office).",
+   "Leopold's Congo state was recognised: as his private property, at a side event and not in the General Act (German Foreign Office); as a sovereign state, by all the powers but Turkey before the conference closed (1911 Britannica); as one of the outcomes of the General Act (Wikipedia, Berlin Conference; Wikipedia: the powers agreed that the area along the Congo River was to be administered by Leopold II as a neutral area).",
+   "The Swahili coast of the Sultanate of Zanzibar was partitioned between Germany and Britain, and in 1890 the Zanzibar archipelago became a British protectorate under the Heligoland–Zanzibar Treaty (Wikipedia).",
+   "British Cape-to-Cairo and French Dakar-to-Red-Sea ambitions crossed near Fashoda in eastern Sudan, where in 1898 a French force under Marchand withdrew after a standoff with a British force under Kitchener (Wikipedia).",
+   "Ethiopia fended off an Italian invasion (Wikipedia, Berlin Conference: the First Italo-Ethiopian War of 1895–1896); its independence from Italy was recognised after the Battle of Adwa in the Treaty of Addis Ababa of 1896 (Wikipedia).",
+   "The Boer republics were conquered in the Second Boer War, 1899–1902 (Wikipedia; Wikipedia, Berlin Conference); after the Moroccan crises of 1905 and 1911 (Wikipedia), France and Spain divided Morocco in 1912 (Wikipedia: protectorate established on 30 March 1912; Wikipedia, Berlin Conference).",
+   "The Dervish movement fought British, Italian and Ethiopian forces from 1899 until its defeat in 1920 (Wikipedia; Wikipedia, Berlin Conference); risings against German rule in South West and East Africa between 1904 and 1908 were defeated, and German efforts to clear the bush of civilians in South West Africa became a genocide in which as many as 65,000 Herero and 10,000 Nama died (Wikipedia; another passage: between 24,000 and 100,000 Herero, 10,000 Nama and an unknown number of San).",
+   "The Congo Free State imposed a regime of terror, with mass killings and forced labour, until Belgium annexed it in 1908 (Wikipedia: on 20 August 1908; 1911 Britannica: annexed to Belgium in 1908); up to 8 million of an estimated 16 million inhabitants died between 1885 and 1908 (Wikipedia).",
+   "Some scholars warn against overstating the Berlin Conference's role, pointing to the many bilateral agreements made before and after it (Wikipedia, Berlin Conference); German Foreign Office: the conference drew no specific borders and catalysed a process that had begun before it, and most borders were demarcated later through bilateral negotiations based on its General Act.",
+   "Most African colonies gained independence during the Cold War; Wikipedia: they decided at the Organisation of African Unity conference of 1964 to keep their colonial borders, for fear of civil wars and regional instability."
   ],
-  "disagree": "Al Jazeera puts European-held territory at about 20 percent of Africa just before the Berlin Conference, against Wikipedia's 'approximately 10%' in the 1870s; EBSCO lists Morocco with Ethiopia and Liberia as still independent in the early 20th century, which fits Morocco's loss of independence only in 1912. Al Jazeera quotes researcher Jack Paine, and EBSCO says the conference did not formally partition Africa, against the common view of Berlin as the moment of partition.",
+  "disagree": "How Leopold's Congo state was recognised: as his private property, agreed at a side event and not recorded in the General Act (German Foreign Office); as a sovereign state, whose flag all the powers but Turkey recognised before the conference closed (1911 Britannica); as one of the major outcomes of the General Act, which confirmed the properties of Leopold's International Congo Society as the Society's (Wikipedia, Berlin Conference). Borders: the German Foreign Office says the conference drew no specific borders, while Wikipedia's Berlin Conference article cites a 2024 study finding that the only borders set there were those of the Congo region. Herero dead: as many as 65,000 in one passage of Wikipedia's article, between 24,000 and 100,000 in another. Stanley's mission for Leopold: from 1869 to 1874 in Wikipedia's Scramble for Africa article, from 1878 to 1885 in its Berlin Conference article, and from February 1880 (the first station) to August 1884 in the 1911 Britannica.",
   "checked": null
  },
  "Q215112": {
@@ -2874,23 +2968,22 @@
   "y": 1974,
   "place": "Lisbon, Portugal",
   "paras": [
-   "The Carnation Revolution was the military coup of 25 April 1974 that overthrew Portugal's Estado Novo dictatorship, founded by António de Oliveira Salazar and led since 1968 by Marcelo Caetano. It was carried out by the Armed Forces Movement (MFA), a group of mostly junior officers including Otelo Saraiva de Carvalho, Vítor Alves, Vasco Lourenço and Captain Salgueiro Maia, worn down by more than a decade of colonial wars in Angola, Guinea and Mozambique that Caetano refused to end.",
-   "The coup was launched by two radio signals. At 22:55 on 24 April a Lisbon station played Paulo de Carvalho's song 'E Depois do Adeus', telling the troops to get ready; at 00:20 on 25 April Rádio Renascença broadcast Zeca Afonso's banned 'Grândola, Vila Morena', the sign that the operation was going ahead. Rebel units occupied key points in Lisbon, and in the early morning the MFA read its first statement on the radio. Caetano took refuge in the headquarters of the National Republican Guard at the Largo do Carmo, which Salgueiro Maia's troops surrounded while crowds poured into the streets despite appeals to stay at home. That evening Caetano handed power to General António de Spínola, who had recently been dismissed for criticising the colonial wars.",
-   "Almost no shots were fired. The one bloodshed came at the headquarters of the political police (PIDE/DGS), whose agents fired on the crowd outside, killing four people. The revolution took its name from the carnations that people, starting with the restaurant worker Celeste Caeiro, gave to soldiers, who put them in the muzzles of their rifles.",
-   "A turbulent revolutionary period followed until a failed far-left coup on 25 November 1975. Portugal held its first free election on 25 April 1975, to a constituent assembly, adopted a new constitution and in 1976 elected the first constitutional government under the socialist Mário Soares. The new regime negotiated with the African liberation movements: Guinea-Bissau became independent in 1974, and Cape Verde, Mozambique, São Tomé and Príncipe and Angola in 1975, while more than a million Portuguese settlers returned from Africa. 25 April is a national holiday in Portugal."
+   "The Carnation Revolution was the military coup of 25 April 1974 that overthrew Portugal's Estado Novo dictatorship, founded by António de Oliveira Salazar and led since 1968 by Marcelo Caetano. It was carried out by the Armed Forces Movement (MFA), made up mostly of captains and headed by Vítor Alves, Otelo Saraiva de Carvalho and Vasco Lourenço, later joined by Salgueiro Maia; its officers had concluded that the colonial war in Angola, Guinea and Mozambique was unsustainable and could be ended only by political means.",
+   "The coup was launched by two radio signals. At 22:55 on 24 April a Lisbon station played Paulo de Carvalho's song 'E Depois do Adeus', the signal for the troops to set out; at 00:20 on 25 April Rádio Renascença broadcast 'Grândola, Vila Morena' by Zeca Afonso, many of whose songs were banned from the radio, the sign that the operation was going ahead as planned. Rebel units took over strategic points, and in the early morning the MFA read its first statement on the radio. Caetano took refuge in the headquarters of the National Republican Guard at the Largo do Carmo, which Salgueiro Maia's troops surrounded while crowds poured into the streets despite the MFA's appeals to stay at home. That evening Caetano handed power to General António de Spínola, who had recently been dismissed after disagreeing with the government's colonial policy.",
+   "Almost no shots were fired. The worst bloodshed came at the headquarters of the political police (PIDE/DGS), whose agents fired on the crowd outside, killing four civilians and wounding dozens; according to the English and Portuguese Wikipedias, a member of the political police's staff and a riot policeman were also shot dead by MFA forces. The revolution took its name from the carnations that people, starting with the restaurant worker Celeste Caeiro, gave to soldiers, who put them in the muzzles of their rifles.",
+   "A turbulent revolutionary period followed until a failed coup by far-left officers in November 1975. Portugal's first free election, to a constituent assembly, was held, according to the English and Portuguese Wikipedias, on 25 April 1975, the revolution's first anniversary, and in 1976 the first constitutional government took office under the socialist Mário Soares. After negotiations with the African independence movements, Guinea-Bissau became independent in 1974 and Cape Verde, Mozambique, São Tomé and Príncipe and Angola in 1975, according to Wikipedia, which counts more than a million Portuguese displaced from the African territories. 25 April is a national holiday in Portugal."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Carnation_Revolution",
-    "title": "Carnation Revolution",
+    "title": "Carnation Revolution (rev 1386502401)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
      3,
      4,
-     5,
      6,
      7,
      8,
@@ -2905,44 +2998,51 @@
     "url": "https://museudoaljube.pt/en/2023/04/25/april-25-1974",
     "title": "April 25, 1974",
     "publisher": "Museu do Aljube – Resistência e Liberdade (Lisbon)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-05",
     "supports": [
      4,
      5,
      6,
      7,
-     8,
-     9
+     8
     ]
    },
    {
-    "url": "https://theconversation.com/the-50th-anniversary-of-portugals-carnation-revolution-the-peaceful-uprising-that-toppled-a-dictatorship-and-ended-a-decade-of-colonial-war-228536",
-    "title": "The 50th anniversary of Portugal's Carnation Revolution",
-    "publisher": "The Conversation",
-    "accessed": "2026-11-28",
+    "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Revolu%C3%A7%C3%A3o_de_25_de_Abril_de_1974",
+    "title": "Revolução de 25 de Abril de 1974 (rev 73117694)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-06",
     "supports": [
      1,
      2,
-     3
+     3,
+     4,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     13
     ]
    }
   ],
   "claims": [
    "On 25 April 1974 a military coup overthrew Marcelo Caetano and the Estado Novo founded by Salazar.",
    "Caetano had succeeded Salazar in 1968.",
-   "The coup was organised by the MFA (Otelo Saraiva de Carvalho, Vítor Alves, Vasco Lourenço, later Salgueiro Maia) against the background of the Colonial War, which Caetano would not end.",
-   "At 22:55 on 24 April 'E Depois do Adeus' was broadcast as the first signal; at 00:20 on 25 April Rádio Renascença broadcast 'Grândola, Vila Morena' (a banned Zeca Afonso song) as the second.",
-   "The MFA read its first statement on Rádio Clube Português (04:20, per Aljube).",
+   "The coup was organised by the MFA, made up mostly of captains (Portuguese Wikipedia) and headed by Vítor Alves, Otelo Saraiva de Carvalho and Vasco Lourenço, later joined by Salgueiro Maia (Wikipedia); its officers had concluded that the colonial war was unsustainable and could only be ended politically (Wikipedia; Portuguese Wikipedia: the regime's intransigence delayed decolonisation).",
+   "At 22:55 on 24 April 'E Depois do Adeus' was broadcast as the first signal (Museu do Aljube: the signal for the troops to set out); at 00:20 on 25 April Rádio Renascença broadcast Zeca Afonso's 'Grândola, Vila Morena' as the second (Wikipedia: many of Afonso's songs were banned from Portuguese radio at the time).",
+   "The MFA read its first statement on Rádio Clube Português (04:20, per the Museu do Aljube).",
    "Caetano took refuge in the GNR headquarters at the Largo do Carmo, which was surrounded by the MFA under Salgueiro Maia; crowds came out despite MFA advice to stay home.",
-   "Caetano handed power to Spínola, who had been removed from his Guinea command in February 1974 after disagreeing with colonial policy.",
-   "Almost no shots were fired; shots from the PIDE/DGS headquarters killed four civilians.",
+   "Caetano handed power to Spínola (Wikipedia; Museu do Aljube: at 18:00), who had been dismissed after disagreeing with the colonial policy (Wikipedia: removed from his Guinea command in February 1974; Portuguese Wikipedia: dismissed as deputy chief of the general staff on 14 March 1974, the real cause being his book).",
+   "Almost no shots were fired (Wikipedia); shots from the PIDE/DGS headquarters killed four civilians (Wikipedia; Museu do Aljube; Portuguese Wikipedia) and wounded 45 (Wikipedia; Portuguese Wikipedia; Museu do Aljube: several dozen); a DGS staff member and a riot policeman were shot dead by MFA forces (Wikipedia; Portuguese Wikipedia).",
    "The name comes from carnations given to soldiers, first by Celeste Caeiro, and placed in gun muzzles.",
-   "The revolutionary process (PREC) lasted until the failed coup of 25 November 1975.",
-   "The first free election was held on 25 April 1975 to write a new constitution; after the 1976 election Mário Soares led the first constitutional government.",
-   "Guinea-Bissau became independent by the end of 1974; Cape Verde, Mozambique, São Tomé and Príncipe and Angola in 1975; over 1 million retornados left Africa.",
+   "The revolutionary process (PREC) lasted until the failed coup of 25 November 1975, led by far-left officers (Wikipedia; Portuguese Wikipedia: it ended with 25 November 1975).",
+   "The first free election was held on 25 April 1975 to elect a constituent assembly (Wikipedia; Portuguese Wikipedia); after the 1976 election Mário Soares led the first constitutional government (Wikipedia; Portuguese Wikipedia: from 23 July 1976).",
+   "Guinea-Bissau became independent by the end of 1974; Cape Verde, Mozambique, São Tomé and Príncipe and Angola in 1975; over 1 million Portuguese were displaced from the African territories (Wikipedia).",
    "25 April is a national holiday in Portugal."
   ],
-  "disagree": "Wikipedia dates the shooting at the PIDE/DGS headquarters to 20:15 on 25 April; the Museu do Aljube's timeline places it in the late morning. Both give four dead.",
+  "disagree": "The English Wikipedia dates the shooting at the PIDE/DGS headquarters to 20:15 on 25 April; the Museu do Aljube's timeline places it in the late morning. Both give four dead. The Portuguese Wikipedia dates Caetano's succession to 1968 in its background section, but says in another passage that he succeeded Salazar in 1970. Spínola's dismissal: from the command in Guinea in February 1974 (English Wikipedia); as deputy chief of the general staff of the armed forces on 14 March 1974 (Portuguese Wikipedia).",
   "checked": {
    "by": "https://politicsabroad.com/article-carnation-revolution-portugal-1974.html",
    "result": "5 claims checked: 'E Depois do Adeus' at 22:55 on 24 April, the banned 'Grândola, Vila Morena' at 00:20 on 25 April, Caetano's refuge at the GNR headquarters at Carmo, his handover of power to Spínola, and the failed coup of 25 November 1975 agree",
@@ -3097,17 +3197,17 @@
   "y": 636,
   "place": "Yarmouk River, on today's borders of Syria with Jordan and Israel",
   "paras": [
-   "The Battle of the Yarmouk in August 636 was fought between the army of the Rashidun Caliphate, the early Muslim state led from Medina by Caliph Umar, and the army of the Byzantine Empire under Emperor Heraclius. The Muslim forces were nominally under Abu Ubayda ibn al-Jarrah, who handed field command to Khalid ibn al-Walid. The Byzantine army, drawn from many peoples including Armenians, Slavs and the Christian Arab Ghassanids of Jabala ibn al-Ayham, was led in the field by the Armenian general Vahan, with the treasurer Theodore Trithyrius as joint commander, while Heraclius stayed at Antioch.",
-   "After the Prophet Muhammad's death in 632, Arab armies had invaded Byzantine Syria and Palestine, taking Damascus and then Emesa (Homs); Wikipedia dates these to September 634 and early 636, EBSCO to September and November 635. Heraclius gathered a large new army at Antioch and sent it south in the summer of 636. Rather than be destroyed piecemeal, the Muslim forces withdrew from the towns they held and concentrated near the Yarmouk River, south-east of the Sea of Galilee, where reinforcements could reach them. The Byzantine army, troubled by desertions and quarrels between its commanders, camped opposite them.",
-   "The fighting lasted for several days, from about 15 to 20 August. In the first days the Byzantines attacked and at times drove back the Muslim wings. On the last day Khalid used his massed cavalry to drive the Byzantine horsemen off the field, cutting them off from their infantry, while his troops seized the bridge over the Wadi al-Ruqqad gorge, the main line of retreat. Trapped between the gorges, the Byzantine army was destroyed; many soldiers fell to their deaths in the ravines. Theodore was killed and Vahan probably died soon after. The size of the armies is uncertain: early accounts give the Byzantines 60,000 or more men, while many modern historians suggest far smaller and more nearly equal forces.",
-   "The battle ended Byzantine rule in Syria. Heraclius left for Constantinople, taking the relic of the True Cross from Jerusalem, and Byzantine defence was pulled back to Anatolia and Egypt. Within a few years Syria, Palestine and then Egypt (639–642) fell to the Muslims, and the victory became the basis of the later Umayyad caliphate's power in Damascus."
+   "The Battle of the Yarmouk, in August 636, was fought between the army of the Rashidun Caliphate, the early Muslim state led from Medina by Caliph Umar, and the army of the Byzantine Empire under Emperor Heraclius. Abu Ubayda ibn al-Jarrah, commander-in-chief of the Muslim army, transferred command to Khalid ibn al-Walid. The Byzantine army, drawn from many peoples including Armenians, Slavs and the Christian Arab Ghassanids of Jabala ibn al-Ayham, was led in the field by the Armenian Vahan, with Theodore Trithyrius as joint leader, while Heraclius supervised the operation from Antioch.",
+   "After the death of the Prophet Muhammad, in 632 according to Wikipedia, Arab armies invaded Byzantine Syria and Palestine, taking Damascus and then Emesa (Homs); Wikipedia dates these to September 634 and early 636, while the 1911 Britannica says that Damascus fell late in the summer of 635. Heraclius gathered a large new army at Antioch and in 636 sent it south, in May according to the opening of Wikipedia's article and in the middle of June according to its account of the campaign. He planned to destroy the divided Muslim forces one by one; instead they withdrew from the territory they held and concentrated near the Yarmouk River, south-east of the Sea of Galilee, where they were reinforced. The Byzantine army, troubled by tensions and a struggle for power among its commanders, set up fortified camps opposite them.",
+   "The fighting lasted for several days, six in Wikipedia's account, from 15 to 20 August; the 1911 Britannica dates the decisive battle to 20 August. In the first days the Byzantines attacked and at times pushed back the Muslim flanks. On the last day Khalid used his massed cavalry to drive the Byzantine horsemen off the field, leaving their infantry exposed; the night before, his troops had seized the bridge over the Wadi-ur-Ruqqad gorge on the Byzantines' line of retreat. Surrounded, the Byzantines broke: some fell into the deep ravines and others were killed in flight, though many escaped. Theodore was killed, and Vahan was probably killed in the fighting that followed. The size of the armies is uncertain: according to Wikipedia, most early accounts give the Byzantines 60,000 to 70,000 men and the Muslims 36,000 to 40,000, while modern estimates for the Byzantine army range from 15,000–20,000 to about 40,000, and Warren Treadgold suggests 80,000 to 100,000 or more.",
+   "The battle effectively ended Byzantine rule in Syria. Heraclius left for Constantinople, taking with him the relic of the True Cross from Jerusalem, and concentrated on the defence of Anatolia and Egypt. In the following years the Muslims conquered all Syria, Palestine and Egypt (Egypt between 639 and 642 according to Wikipedia; the 1911 Britannica dates its conquest to 640), and, in the 1911 Britannica's account, Damascus became one of the centres of the new empire."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Battle_of_the_Yarmuk",
-    "title": "Battle of the Yarmuk",
+    "title": "Battle of the Yarmuk (rev 1388881996)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -3125,41 +3225,45 @@
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/military-history-and-science/battle-yarmuk",
-    "title": "Battle of Yarmūk",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Caliphate",
+    "title": "Caliphate (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
-     3,
-     5,
-     6,
-     7,
+     4,
      8,
-     9,
-     10,
-     11,
-     12
+     13
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Heraclius",
+    "title": "Heraclius (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     13
     ]
    }
   ],
   "claims": [
-   "The battle was fought in August 636 between the Rashidun Caliphate and the Byzantine Empire near the Yarmouk River.",
-   "Umar was caliph; Abu Ubayda was commander in Syria and transferred command to Khalid.",
-   "The Byzantine army included Armenians, Slavs and Jabala's Christian Arab Ghassanids; Vahan was field commander; Theodore Trithyrius was joint leader; Heraclius stayed at Antioch.",
-   "Damascus and Emesa fell to the Muslims before the battle (Wikipedia: Damascus September 634, Emesa early 636; EBSCO: September and November 635).",
-   "Heraclius assembled a large army at Antioch; it moved south in June 636.",
-   "The Muslims withdrew and concentrated their forces near the Yarmouk, where they were reinforced.",
-   "The Byzantine army suffered from desertions and command rivalries.",
-   "The battle lasted from 15 to 20 August 636 (Wikipedia: six days; EBSCO: four days of fighting).",
-   "On the second day the Byzantines attacked at dawn and drove back the Muslim wings.",
-   "On the final day Khalid's cavalry drove off the Byzantine cavalry, separating it from the infantry, and the bridge over the Wadi al-Ruqqad was seized; trapped Byzantines fell into the gorges.",
-   "Theodore Trithyrius was killed; Vahan was probably killed soon after (EBSCO: only Jabala escaped among the leaders).",
-   "Army sizes are uncertain: early accounts give the Byzantines 60,000–70,000; modern estimates are much lower (EBSCO: the armies were probably near equal).",
-   "The defeat ended Byzantine rule in Syria; Heraclius left for Constantinople with the True Cross; defence shifted to Anatolia and Egypt; Egypt fell in 639–642; Syria became the centre of later Umayyad expansion."
+   "The battle was fought in August 636 between the Rashidun Caliphate and the Byzantine Empire near the Yarmouk River (Wikipedia; 1911 Britannica, Caliphate: on 20 August 636 on the Hieromax (Yarmuk); 1911 Britannica, Heraclius: 636).",
+   "Umar was caliph, ruling from Medina (Wikipedia; 1911 Britannica, Caliphate); Abu Ubayda, commander-in-chief of the Muslim army, transferred command to Khalid (Wikipedia).",
+   "The Byzantine army included Armenians, Slavs and Jabala's Christian Arab Ghassanids; Vahan was overall field commander; Theodore Trithyrius was joint leader; Heraclius supervised the operation from Antioch.",
+   "Damascus and Emesa fell to the Muslims before the battle (Wikipedia: Damascus September 634, Emesa early 636; 1911 Britannica, Caliphate: Damascus late in the summer of 635).",
+   "Heraclius assembled a large army at Antioch by May 636; Wikipedia's opening says he sent the expedition in May 636, its account of the campaign that the army moved out in the middle of June 636.",
+   "Heraclius planned to destroy the divided Muslim forces separately; the Muslims withdrew from the areas they held and concentrated near the Yarmouk, where they were reinforced.",
+   "The Byzantine army suffered from tensions and a struggle for power among its commanders.",
+   "The battle lasted from 15 to 20 August 636, six days (Wikipedia, which notes that some accounts have it last one day); the 1911 Britannica, Caliphate, dates the decisive battle to 20 August 636.",
+   "On the second day the Byzantines attacked just before dawn and drove back the Muslim wings.",
+   "On the final day Khalid's massed cavalry drove the Byzantine cavalry off the battlefield, leaving the infantry without cavalry support; the bridge over the Wadi-ur-Ruqqad had been captured the night before; surrounded, some Byzantines fell into the ravines and others were killed in flight, though many escaped.",
+   "Theodore Trithyrius was killed; Vahan was probably killed in the ensuing fighting (Wikipedia).",
+   "Army sizes are uncertain (Wikipedia): most early accounts give 36,000-40,000 Muslims and 60,000-70,000 Byzantines; modern estimates for the Byzantine army range from 15,000-20,000 to about 40,000; Warren Treadgold suggests 80,000-100,000 or more.",
+   "The battle effectively ended Byzantine rule in Syria (Wikipedia; 1911 Britannica, Caliphate: it caused Heraclius finally to abandon Syria); Heraclius left for Constantinople with the True Cross and concentrated on the defence of Anatolia and Egypt (Wikipedia); Syria, Palestine and Egypt were conquered in the following years (1911 Britannica, Heraclius); Egypt in 639-642 (Wikipedia) or 640 (1911 Britannica, Caliphate); the new empire had its centres at Damascus and at Kufa and Basra (1911 Britannica, Caliphate)."
   ],
-  "disagree": "Wikipedia describes a six-day battle; EBSCO's summary says four days of fighting but dates the battle 15–20 August 636. Wikipedia says Vahan probably died in the fighting near Damascus after the battle; EBSCO says only Jabala escaped among the Byzantine leaders. Army sizes vary widely between early accounts and modern estimates. Wikipedia dates the fall of Damascus to September 634 and of Emesa to early 636; EBSCO dates them to September and November 635.",
+  "disagree": "Wikipedia describes a six-day battle from 15 to 20 August 636, noting that some accounts have it last a single day; the 1911 Britannica gives only 20 August, the day of the decisive battle. Wikipedia dates the fall of Damascus to September 634 and of Emesa to early 636; the 1911 Britannica says Damascus fell late in the summer of 635. Wikipedia's opening has Heraclius send his expedition in May 636, its account of the campaign has the army leave Antioch in the middle of June. Army sizes, all as reported by Wikipedia: most early accounts give 60,000 to 70,000 Byzantines and 36,000 to 40,000 Muslims, while its summary table gives 100,000 to 200,000 Byzantines from the primary Arab sources; modern estimates for the Byzantine army range from 15,000-20,000 to about 40,000, and Warren Treadgold suggests 80,000 to 100,000 or more. Egypt was conquered in 639-642 according to Wikipedia, in 640 according to the 1911 Britannica.",
   "checked": null
  },
  "Q626058": {
@@ -3168,16 +3272,16 @@
   "place": "Karbala, in present-day southern Iraq",
   "paras": [
    "The Battle of Karbala was fought on 10 October 680 (10 Muharram 61 AH) between the forces of the second Umayyad caliph, Yazid I, and a small band led by Husayn ibn Ali, son of the fourth caliph Ali and grandson of the Prophet Muhammad. The Umayyad troops came from Kufa and were sent by its governor, Ubayd Allah ibn Ziyad, under the command of Umar ibn Sa'd, with Shimr ibn Dhi al-Jawshan among his commanders. With Husayn were members of his family and a few dozen companions; tradition counts 72 fighting men.",
-   "The quarrel was over the leadership of the Muslim community. The caliph Mu'awiya had named his son Yazid as his successor, making the caliphate hereditary, and when Mu'awiya died in 680, Husayn refused to swear allegiance to Yazid and went to Mecca. The people of Kufa, Ali's former capital, wrote inviting him to lead them against the Umayyads. Husayn sent his cousin Muslim ibn Aqil ahead, then set out for Kufa in September 680 with his family. Ibn Ziyad meanwhile suppressed support for him in the city.",
-   "On the road Husayn's party was stopped by a vanguard of about 1,000 Umayyad horsemen under al-Hurr ibn Yazid and forced to camp on the plain of Karbala on 2 October; an army of about 4,000 under Umar ibn Sa'd arrived the next day and cut Husayn off from the Euphrates, leaving his camp short of water. Negotiations failed because Ibn Ziyad demanded that Husayn submit, which he refused. On 10 October the Umayyad force attacked. Al-Hurr went over to Husayn's side; Husayn and nearly all the men with him, including his half-brother Abbas, were killed, and Husayn was beheaded. The women and Husayn's sick son Ali, later called Zayn al-Abidin, were taken captive to Kufa and then to Yazid in Damascus.",
-   "Husayn's death helped spark the Second Fitna, the civil war in which Kufan movements, first the Tawwabin and then Mukhtar al-Thaqafi, sought to avenge him. It gave the supporters of Ali's family a distinct religious identity and became central to Shi'a Islam. Shi'a Muslims mourn Husayn each year in the first ten days of Muharram, culminating on the day of Ashura, and his shrine at Karbala draws millions of pilgrims."
+   "The quarrel was over the leadership of the Muslim community. The caliph Mu'awiya had named his son Yazid as his successor, making the caliphate hereditary, and when Mu'awiya died in 680, Husayn refused to swear allegiance to Yazid and went to Mecca. The people of Kufa, Ali's former capital, wrote inviting him to lead them against the Umayyads. Husayn sent his cousin Muslim ibn Aqil ahead, then, in September 680 according to Wikipedia, set out for Kufa with his family. Ibn Ziyad meanwhile suppressed support for him in the city.",
+   "On the road Husayn's party was stopped by an Umayyad vanguard under al-Hurr ibn Yazid, about 1,000 horsemen according to Wikipedia, and forced to camp on the plain of Karbala on 2 October (2 Muharram); an army of about 4,000 under Umar ibn Sa'd arrived the next day and cut Husayn off from the Euphrates, leaving his camp short of water. Negotiations failed because Ibn Ziyad demanded that Husayn submit, which he refused. On 10 October the Umayyad force attacked. Al-Hurr went over to Husayn's side; Husayn and nearly all the men with him, including his half-brother Abbas, were killed, and Husayn was beheaded. The women and Husayn's sick son Ali, later called Zayn al-Abidin, were taken captive to Kufa and then to Yazid in Damascus.",
+   "Husayn's death helped spark the Second Fitna, the civil war in which Kufan movements, first the Tawwabin and then Mukhtar al-Thaqafi, sought to avenge him. It gave the supporters of Ali's family a distinct religious identity and became central to Shi'a Islam. Shi'a Muslims mourn Husayn each year in the first ten days of Muharram, culminating on the day of Ashura, and his shrine at Karbala, which some 200,000 pilgrims were said to visit each year in the 1911 Britannica's time, now draws millions according to Wikipedia."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/Battle_of_Karbala",
-    "title": "Battle of Karbala",
+    "title": "Battle of Karbala (rev 1385691860)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -3196,44 +3300,54 @@
     ]
    },
    {
-    "url": "https://www.ebsco.com/research-starters/military-history-and-science/martyrdom-prophets-grandson-husayn",
-    "title": "Martyrdom of Prophet's Grandson Ḥusayn",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://www.iranicaonline.org/articles/karbala",
+    "title": "Karbala (Meir Litvak, Encyclopaedia Iranica)",
+    "publisher": "Encyclopaedia Iranica",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
      3,
-     4,
      5,
-     6,
      7,
      8,
      9,
      10,
+     11,
      12,
      13,
+     14
+    ]
+   },
+   {
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Kerbela",
+    "title": "Kerbela (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     10,
      14
     ]
    }
   ],
   "claims": [
-   "The battle was fought on 10 October 680 (10 Muharram 61 AH) between Yazid I's forces and Husayn ibn Ali, grandson of Muhammad, at Karbala.",
-   "The Umayyad force from Kufa was sent by Ubayd Allah ibn Ziyad under Umar ibn Sa'd; Shimr was among its commanders.",
-   "Husayn had a small force; tradition gives 72 men.",
+   "The battle was fought on 10 October 680 (10 Muharram 61 AH) between the forces of Yazid I and Husayn ibn Ali, grandson of Muhammad, at Karbala (Wikipedia; Encyclopaedia Iranica; 1911 Britannica, Kerbela).",
+   "The Umayyad force from Kufa was sent by Ubayd Allah ibn Ziyad under Umar ibn Sa'd (Wikipedia; Encyclopaedia Iranica); Shimr was among its commanders (Wikipedia).",
+   "Husayn had a small force; tradition gives 72 men (Wikipedia; Encyclopaedia Iranica: seventy-two armed men).",
    "Mu'awiya named Yazid his successor; after Mu'awiya's death in 680 Husayn refused allegiance and went to Mecca.",
-   "The Kufans invited Husayn; he sent Muslim ibn Aqil and then set out for Kufa (Wikipedia: left Mecca on 9 September 680).",
+   "The Kufans invited Husayn to lead them (Wikipedia; Encyclopaedia Iranica); he sent Muslim ibn Aqil and then set out for Kufa (Wikipedia: left Mecca on 9 September 680).",
    "Ibn Ziyad suppressed Husayn's support in Kufa.",
-   "Husayn's party was intercepted by about 1,000 men under al-Hurr and camped at Karbala on 2 October (2 Muharram).",
-   "About 4,000 men under Umar ibn Sa'd arrived the next day and cut off access to the Euphrates.",
-   "Negotiations failed because Ibn Ziyad demanded submission, which Husayn refused.",
-   "On 10 October the Umayyads attacked; al-Hurr defected to Husayn; Husayn and most of his men were killed and Husayn was beheaded.",
-   "Husayn's half-brother Abbas was among the dead.",
-   "The women and Ali Zayn al-Abidin, who had not fought because of illness, were taken captive to Kufa and Damascus.",
-   "The killing sparked the Second Fitna, including the Tawwabin and Mukhtar al-Thaqafi's revenge campaigns, and gave the pro-Alid party a distinct religious identity.",
-   "Shi'a Muslims commemorate Husayn in the first ten days of Muharram, culminating on Ashura; his shrine at Karbala draws millions of pilgrims."
+   "Husayn's party was intercepted by an Umayyad force (Wikipedia: about 1,000 men under al-Hurr) and reached Karbala on 2 Muharram (2 October) (Wikipedia; Encyclopaedia Iranica).",
+   "About 4,000 men under Umar ibn Sa'd surrounded Husayn at Karbala and cut off access to the Euphrates (Wikipedia; Encyclopaedia Iranica: a 4,000-strong force).",
+   "Negotiations failed because Ibn Ziyad demanded submission, which Husayn refused (Wikipedia; Encyclopaedia Iranica: Husayn was not to be let go unless he pledged allegiance to Yazid).",
+   "On 10 October (10 Muharram, Ashura) the Umayyads attacked; al-Hurr defected to Husayn (Wikipedia); Husayn and his men were killed and beheaded (Wikipedia; Encyclopaedia Iranica: all his able male companions were killed and the bodies decapitated; 1911 Britannica: Husayn was slain there).",
+   "Husayn's half-brother Abbas was among the dead (Wikipedia; Encyclopaedia Iranica: Husayn and Abbas were buried on the battlefield).",
+   "The women and Ali Zayn al-Abidin, who had not fought because of illness, were taken captive to Kufa and Damascus (Wikipedia; Encyclopaedia Iranica: the women and children were taken prisoner, among them Ali, later the fourth Shiite imam Zayn al-Abidin).",
+   "The killing sparked the Second Fitna, including the Tawwabin and Mukhtar al-Thaqafi's revenge campaigns (Wikipedia), and gave the pro-Alid party a distinct religious identity (Wikipedia; Encyclopaedia Iranica: the constitutive event of Shiism as a religion).",
+   "Shi'a Muslims commemorate Husayn in the first ten days of Muharram, culminating on Ashura (Wikipedia; Encyclopaedia Iranica: the Ashura commemorations and the visitation of his tomb on 10 Muharram); his shrine at Karbala draws millions of pilgrims (Wikipedia; 1911 Britannica: some 200,000 pilgrims a year were said to visit it)."
   ],
-  "disagree": "Sources differ on the size of the Umayyad army: Wikipedia's narrative has a vanguard of about 1,000 followed by 4,000 men, but its infobox cites estimates from 4,000 to 30,000. EBSCO, following tradition, adds details such as Husayn's infant son being killed by an arrow, which the text does not repeat.",
+  "disagree": "Sources differ on the size of the Umayyad army: Wikipedia's narrative has a vanguard of about 1,000 followed by 4,000 men (Encyclopaedia Iranica also gives 4,000), but its infobox cites estimates from 4,000 to 30,000. Husayn's force: 72 men in most accounts (Wikipedia; Encyclopaedia Iranica: seventy-two armed men), though Wikipedia notes that some sources report 145 or a few hundred.",
   "checked": null
  },
  "Q673175": {
@@ -3241,17 +3355,17 @@
   "y": 1562,
   "place": "Kingdom of France",
   "paras": [
-   "The French Wars of Religion were a series of eight civil wars fought between French Catholics and Protestants, known as Huguenots, from 1562 to 1598. Calvinism had spread quickly in France in the 1550s, winning perhaps a tenth of the population and many nobles. Religious division merged with a struggle for power after King Henry II died in 1559, leaving his widow Catherine de' Medici and their young sons Francis II, Charles IX and Henry III on the throne. The ultra-Catholic Guise family led one side; the Protestant princes of the House of Bourbon, Condé and the Navarre royal family, with Admiral Gaspard de Coligny, led the other. Spain and Savoy backed the Catholics, England and the Dutch the Protestants.",
-   "The wars began after Catherine's Edict of Saint-Germain of January 1562 gave the Huguenots limited freedom of worship. On 1 March 1562 the Duke of Guise's men attacked a Protestant service at Vassy in Champagne, killing many worshippers, and on 2 April Condé seized Orléans. Fighting alternated with short-lived peace edicts that granted the Huguenots some rights and were then withdrawn. The worst bloodshed came in August 1572: days after the Protestant Henry of Navarre married the king's sister Margaret in Paris, Coligny was murdered on 24 August, St Bartholomew's Day, and Catholic mobs killed thousands of Protestants in Paris and other towns; estimates for France as a whole run from 5,000 to 30,000.",
-   "In 1576 Catholic hardliners formed the Catholic League under Henry, Duke of Guise, backed by Philip II of Spain, to keep the Protestant Henry of Navarre, who became heir to the throne in 1584, from becoming king. In the final 'War of the Three Henrys' Henry III fled Paris after the Day of the Barricades in May 1588, had Guise and his brother killed at Blois in December, and was himself stabbed by the friar Jacques Clément in 1589. Henry of Navarre, now Henry IV, fought the League for years, converted to Catholicism in 1593 and was then accepted by Paris.",
-   "In 1598 the Peace of Vervins was signed and Henry issued the Edict of Nantes (13 April), which kept Catholicism as the state religion but gave the Huguenots freedom of worship in many places and civil rights. Between two and four million people are estimated to have died from the fighting, famine and disease. Louis XIV revoked the Edict of Nantes in 1685."
+   "The French Wars of Religion were a series of civil wars, sometimes called the Eight Wars of Religion though historians still debate their number, fought between French Catholics and Protestants, known as Huguenots, from 1562 to 1598. Calvinism had spread quickly in France in the 1550s, winning perhaps a tenth of the population and many nobles. Religious division merged with a struggle for power after King Henry II died in 1559, leaving his widow Catherine de' Medici and their young sons Francis II, Charles IX and Henry III on the throne. The ultra-Catholic Guise family led one side; the Protestant princes of the House of Bourbon, Condé and the Navarre royal family, with Admiral Gaspard de Coligny, led the other. Spain and Savoy backed the Catholics, England and the Dutch the Protestants.",
+   "The wars began after Catherine's Edict of Saint-Germain of January 1562 gave the Huguenots limited freedom of worship. On 1 March 1562 the Duke of Guise's men attacked a Protestant service at Vassy in Champagne, killing many worshippers, and in April Condé seized Orléans (on 2 April according to Wikipedia). Fighting alternated with short-lived peace edicts that granted the Huguenots some rights and were then withdrawn. The worst bloodshed came in August 1572: days after the Protestant Henry of Navarre married the king's sister Margaret in Paris, Coligny was murdered on 24 August, St Bartholomew's Day, and Catholic mobs killed thousands of Protestants in Paris and other towns. Wikipedia gives estimates of 5,000 to 30,000 dead for France as a whole; the Catholic Encyclopedia puts the victims at about 2,000 in Paris and 6,000 to 8,000 in the rest of France.",
+   "In 1576 Catholic hardliners formed the Catholic League under Henry, Duke of Guise. When the Protestant Henry of Navarre became heir to the throne in 1584, the League, now backed by Philip II of Spain, set out to keep him from becoming king. In the 'War of the Three Henrys' that followed, Henry III fled Paris after the Day of the Barricades in May 1588, had Guise and his brother killed at Blois in December, and was himself stabbed by the friar Jacques Clément in 1589. Henry of Navarre, now Henry IV, fought the League for years, converted to Catholicism in 1593 and was then accepted by Paris.",
+   "In 1598 the Peace of Vervins was signed and Henry issued the Edict of Nantes, which kept Catholicism as the state religion but gave the Huguenots freedom of worship in many places and civil rights. According to Wikipedia, between two and four million people died from the fighting, famine and disease. Louis XIV revoked the Edict of Nantes in 1685."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/French_Wars_of_Religion",
-    "title": "French Wars of Religion",
+    "title": "French Wars of Religion (rev 1383290017)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -3271,42 +3385,77 @@
     ]
    },
    {
-    "url": "https://ebsco.com/research-starters/religion-and-philosophy/french-wars-religion",
-    "title": "French Wars of Religion",
-    "publisher": "EBSCO Research Starters",
-    "accessed": "2026-11-28",
+    "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Huguenots",
+    "title": "Huguenots (Encyclopaedia Britannica, 11th edition, 1911, on Wikisource)",
+    "publisher": "Encyclopaedia Britannica 1911 (public domain), Wikisource",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
      3,
+     4,
+     5,
      6,
+     7,
      8,
      9,
      10,
+     11,
      12,
      13,
-     14
+     15
+    ]
+   },
+   {
+    "url": "https://www.newadvent.org/cathen/07527b.htm",
+    "title": "Huguenots (Catholic Encyclopedia, 1910)",
+    "publisher": "New Advent",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     15
+    ]
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Edict_of_Nantes",
+    "title": "Edict of Nantes (rev 1384777395)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-07",
+    "supports": [
+     13,
+     15
     ]
    }
   ],
   "claims": [
-   "The French Wars of Religion were eight civil wars between Catholics and Huguenots from 1562 to 1598.",
-   "Calvinism spread in France in the 1550s; about 10 percent of the population became Huguenots.",
-   "After Henry II's death in 1559 Catherine de' Medici and her sons Francis II, Charles IX and Henry III held the throne amid a power struggle.",
-   "The Guise led the Catholic faction; Condé, the Navarre royal family and Coligny led the Protestants; Spain and Savoy backed the Catholics, England and the Dutch the Protestants.",
-   "Catherine's Edict of Saint-Germain of January 1562 was followed by fighting.",
-   "On 1 March 1562 Guise retainers attacked a Calvinist service at Vassy (several hundred killed or wounded per EBSCO).",
-   "Condé seized Orléans on 2 April 1562; truces and edicts granting rights alternated with renewed war.",
-   "Henry of Navarre married Margaret of Valois in Paris in August 1572; Coligny was killed on 24 August; Catholic mobs killed 5,000–30,000 Protestants across France.",
-   "The Catholic League was formed under Henry, Duke of Guise, and supported by Philip II, to keep Henry of Navarre from the throne.",
-   "Henry III fled Paris after the Day of the Barricades (12 May 1588) and had Guise and his brother killed at Blois on 23 December 1588.",
-   "Henry III was stabbed by Jacques Clément in 1589; Henry of Navarre became Henry IV.",
-   "Henry IV converted to Catholicism in 1593 and Paris accepted him.",
-   "In 1598 the Peace of Vervins was made and the Edict of Nantes issued (13 April 1598), granting Huguenots rights.",
-   "Two to four million people died from violence, famine or disease.",
-   "Louis XIV revoked the Edict of Nantes in 1685; the League was formed in 1576 and Navarre became heir after Anjou's death in 1584."
+   "The French Wars of Religion were civil wars between Catholics and Huguenots from 1562 to 1598 (Wikipedia; 1911 Britannica, Huguenots: civil war from 1562, the Edict of Nantes in 1598 after forty years of strife; Catholic Encyclopedia: militant period 1559-98); they are sometimes called the Eight Wars of Religion, but their number is debated (Wikipedia, which lists a count of nine by Kiser, Drass and Brustein, followed by Kohn and Clodfelter).",
+   "Calvinism spread quickly in France in the 1550s and won over many nobles (Wikipedia: numbers increased markedly under Henry II, and by 1562 there were around two million Calvinists, including more than half of the nobility; 1911 Britannica: 15 churches at the synod of 1559, 2,150 in 1561; Catholic Encyclopedia: churches organized from 1547-1555 and a first national synod in 1559); the Huguenots were about a tenth of the population (Wikipedia: 10 percent before St Bartholomew's Day, Hans Hillerbrand's estimate; 1911 Britannica: more than one-tenth in the 16th century).",
+   "After Henry II's death in 1559 Catherine de' Medici and her sons Francis II, Charles IX and Henry III held the throne amid a power struggle (Wikipedia; 1911 Britannica; Catholic Encyclopedia).",
+   "The Guise led the Catholic faction; Condé, the Navarre royal family and Coligny led the Protestants (Wikipedia; 1911 Britannica: the Guises led the anti-Reform party, the Bourbons and Chatillons the Huguenots); Spain and Savoy backed the Catholics, England and the Dutch the Protestants (Wikipedia).",
+   "Catherine's edict of January 1562 (the Edict of Saint-Germain) granted the Huguenots limited freedom of worship and was followed by war (Wikipedia; 1911 Britannica; Catholic Encyclopedia).",
+   "On 1 March 1562 the Duke of Guise and his men attacked Huguenots at worship at Vassy, killing many (Wikipedia; 1911 Britannica: the Guises slaughtered Huguenots assembled for worship in a barn at Vassy on 1 March 1562; Catholic Encyclopedia: a quarrel after mutual provocations on 1 March 1562, 23 Huguenots killed and more than a hundred wounded).",
+   "Condé seized Orléans in April 1562 (Wikipedia: on 2 April; 1911 Britannica: Condé and the Huguenot leaders issued their call to arms at Orléans on 11 April); short-lived peace edicts granting rights alternated with renewed war (Wikipedia; 1911 Britannica; Catholic Encyclopedia).",
+   "Henry of Navarre married Margaret of Valois in Paris in August 1572; Coligny was killed on 24 August and thousands of Protestants were killed in Paris and other towns (Wikipedia; 1911 Britannica; Catholic Encyclopedia); estimates: 5,000-30,000 across France (Wikipedia), about 2,000 in Paris and 6,000-8,000 elsewhere (Catholic Encyclopedia).",
+   "The Catholic League was formed in 1576 under Henry, Duke of Guise (Wikipedia: Guise formed it against the Edict of Beaulieu; 1911 Britannica: Henry of Guise became chief of the League; Catholic Encyclopedia: the League was formed in answer to the concessions of 1576); after Navarre became heir in 1584 it set out to keep him from the throne, with Spanish support (Wikipedia: Treaty of Joinville with Philip II, 31 December 1584, and a large annual grant from him over the following decade; 1911 Britannica: the Guise party declared it would never accept a heretical monarch, and the Guises made overtures to Spain; Catholic Encyclopedia: the League called on Henry III to declare Navarre incapable of succeeding).",
+   "In the War of the Three Henrys (Wikipedia) Henry III fled Paris after the Day of the Barricades (12 May 1588) (Wikipedia) and had Guise and his brother killed at Blois on 23 December 1588 (Wikipedia; 1911 Britannica: Guise murdered at Blois on 23 December 1588 together with 'the cardinal of Lorraine'; Catholic Encyclopedia: the assassination of the Guises at Blois on 23 December 1588).",
+   "Henry III was stabbed by the monk Jacques Clément in 1589; Henry of Navarre became Henry IV (Wikipedia; 1911 Britannica: assassinated by Clément on 1 August 1589; Catholic Encyclopedia: Henry III died on 1 August 1589 and Navarre succeeded as Henry IV).",
+   "Henry IV converted to Catholicism in 1593 and Paris accepted him (Wikipedia; 1911 Britannica: declared himself a Catholic on 25 July 1593, entered Paris on 22 March 1594; Catholic Encyclopedia: conversion in July 1593).",
+   "In 1598 the Peace of Vervins was made (Wikipedia: 2 May 1598) and the Edict of Nantes issued, keeping Catholicism as the established religion but granting the Huguenots freedom of worship in specified places and civil rights (Wikipedia, French Wars of Religion: 13 April 1598; Wikipedia, Edict of Nantes: signed in April 1598, on 18 April in its opening sentence, Catholicism upheld as the established religion; 1911 Britannica: 13 April 1598; Catholic Encyclopedia: April-May 1598, worship where it existed and in two places in every bailiwick, eligibility for all public offices).",
+   "Wikipedia: two to four million people died from violence, famine or disease.",
+   "Louis XIV revoked the Edict of Nantes in 1685 (Wikipedia, both articles: October 1685; 1911 Britannica and Catholic Encyclopedia: 18 October 1685); Navarre became heir after the death of the Duke of Anjou in 1584 (Wikipedia; 1911 Britannica and Catholic Encyclopedia: Anjou died on 10 June 1584)."
   ],
-  "disagree": "Historians disagree on how many wars there were and when they ended: some end them with the Edict of Nantes and the Peace of Vervins in 1598, others with the Peace of Alès in 1629 after the Huguenot rebellions of the 1620s.",
+  "disagree": "Historians disagree on how many wars there were and when they ended: some end them with the Edict of Nantes and the Peace of Vervins in 1598, others with the Peace of Alès in 1629 after the Huguenot rebellions of the 1620s. The 1911 Britannica, for one, says the peace of Alais of 28 June 1629 marks the end of the civil wars. The Catholic Encyclopedia describes Vassy as a quarrel that broke out after mutual provocations, with 23 Huguenots killed and more than a hundred wounded. Estimates of the dead of St Bartholomew's Day range from 5,000 to 30,000 for all of France (Wikipedia) to about 2,000 in Paris and 6,000 to 8,000 elsewhere (Catholic Encyclopedia). Wikipedia notes that the wars are sometimes called the Eight Wars of Religion, while the American military historians Kiser, Drass and Brustein, followed by Kohn and Clodfelter, count nine. The 1911 Britannica counts 2,150 Reformed churches in 1561; Wikipedia gives 1,200 to 1,250 by 1562. The Edict of Nantes is dated 13 April 1598 by Wikipedia's article on the wars and by the 1911 Britannica, 18 April by the opening sentence of Wikipedia's article on the edict (which elsewhere gives only April 1598), and April-May 1598 by the Catholic Encyclopedia; the text gives the year only.",
   "checked": null
  },
  "Q689128": {
@@ -3389,17 +3538,17 @@
   "y": 1812,
   "place": "United States, British North America (Canada), the Great Lakes and the Atlantic",
   "paras": [
-   "The War of 1812 was fought between the United States and the United Kingdom, with its British North American colonies (the future Canada) and many Indigenous nations as allies, during the last years of the Napoleonic Wars. The United States declared war on 18 June 1812. It objected to British restrictions on its trade with Napoleonic France and to the Royal Navy's impressment of sailors from American ships, and resented British ties to the Indigenous peoples resisting American expansion in the Old Northwest. Congress was split along party lines, and New England largely opposed the war.",
-   "The Americans tried repeatedly to conquer Upper and Lower Canada and failed. In 1812 General William Hull surrendered Detroit on 16 August to Isaac Brock and the Shawnee leader Tecumseh, and another invasion was defeated at Queenston Heights on 13 October, where Brock was killed. In 1813 American forces raided York (Toronto), burning its public buildings; Oliver Hazard Perry's victory on Lake Erie on 10 September gave the United States control of the lake, and on 5 October William Henry Harrison won the Battle of the Thames, where Tecumseh was killed. The 1814 Niagara campaign peaked in the bloody, indecisive Battle of Lundy's Lane on 25 July.",
-   "After Napoleon's abdication in April 1814 Britain sent more troops. In August a British force routed the militia at Bladensburg and burned Washington, but it failed at Baltimore, where the defence of Fort McHenry inspired 'The Star-Spangled Banner', and a British invasion of New York turned back after its fleet was beaten at Plattsburgh on 11 September 1814. At sea the Royal Navy blockaded the American coast, while American frigates and privateers won notable single-ship actions.",
-   "Peace was signed at Ghent in December 1814 and restored the pre-war borders, leaving the maritime disputes unresolved. News travelled slowly: Andrew Jackson defeated a British attack on New Orleans in January 1815, after the treaty was signed, and the war officially ended when the US Senate ratified it on 17 February 1815. The Indigenous nations allied with Britain were the clear losers; British attempts at Ghent to secure a protected Indigenous territory failed, and they could no longer halt American westward expansion."
+   "The War of 1812 was fought between the United States and the United Kingdom, with its British North American colonies (the future Canada) and many Indigenous nations as allies, during the last years of the Napoleonic Wars. The United States declared war in June 1812, on 18 June according to Wikipedia (the National Army Museum gives 19 June). It objected to British restrictions on its trade with Napoleonic France and to the Royal Navy's impressment of sailors from American ships, and resented British ties to the Indigenous peoples resisting American expansion in the Old Northwest. Congress was split along party lines, and New England largely opposed the war.",
+   "The Americans tried repeatedly to conquer Upper and Lower Canada and failed. In 1812 General William Hull surrendered Detroit in mid-August to Isaac Brock (on 16 August according to Wikipedia; the National Army Museum dates its capture 15-16 August), and another invasion was defeated at Queenston Heights on 13 October, where Brock was killed. In 1813 American forces raided York (Toronto), the capital of Upper Canada, and set fire to its legislature building; Oliver Hazard Perry's victory on Lake Erie on 10 September gave the United States control of the lake, and on 5 October William Henry Harrison won the Battle of the Thames, where the Shawnee leader Tecumseh was killed. The 1814 Niagara campaign peaked in the bloody, indecisive Battle of Lundy's Lane, fought on 25 July according to Wikipedia (the National Army Museum has 25 June).",
+   "After Napoleon's defeat in 1814 Britain sent more troops. In August a British force routed the militia at Bladensburg and burned Washington, but it failed at Baltimore, where the defence of Fort McHenry inspired 'The Star-Spangled Banner', and a British invasion of New York turned back after its fleet was beaten at Plattsburgh on 11 September 1814. At sea the Royal Navy blockaded the American coast, while American warships won several single-ship duels and privateers captured British merchant ships.",
+   "Peace was signed at Ghent in December 1814 and restored the pre-war borders, leaving the maritime disputes unresolved. News travelled slowly: Andrew Jackson defeated a British attack on New Orleans in January 1815, after the treaty was signed, and the war officially ended when the US Senate ratified it on 17 February 1815. The Indigenous nations allied with Britain were the clear losers; British attempts at Ghent to secure a protected Indigenous territory failed, and they could no longer halt American expansion."
   ],
   "sources": [
    {
     "url": "https://en.wikipedia.org/wiki/War_of_1812",
-    "title": "War of 1812",
+    "title": "War of 1812 (rev 1389515822)",
     "publisher": "Wikipedia (CC BY-SA 4.0)",
-    "accessed": "2026-11-28",
+    "accessed": "2026-12-07",
     "supports": [
      1,
      2,
@@ -3419,10 +3568,10 @@
     ]
    },
    {
-    "url": "https://www.thecanadianencyclopedia.ca/en/article/war-of-1812",
+    "url": "https://www.nam.ac.uk/explore/war-1812",
     "title": "War of 1812",
-    "publisher": "The Canadian Encyclopedia (Historica Canada)",
-    "accessed": "2026-11-28",
+    "publisher": "National Army Museum",
+    "accessed": "2026-12-05",
     "supports": [
      1,
      2,
@@ -3435,29 +3584,46 @@
      9,
      10,
      11,
+     12,
      13,
+     14,
      15
+    ]
+   },
+   {
+    "url": "https://history.state.gov/milestones/1801-1829/war-of-1812",
+    "title": "War of 1812–1815 (Milestones in the History of U.S. Foreign Relations)",
+    "publisher": "Office of the Historian, US Department of State",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     3,
+     4,
+     5,
+     11,
+     13,
+     14
     ]
    }
   ],
   "claims": [
-   "The War of 1812 was fought between the United States and the United Kingdom (with British North America and Indigenous allies) during the Napoleonic Wars.",
-   "The United States declared war on 18 June 1812.",
-   "US grievances were British trade restrictions, impressment of sailors and British relations with Indigenous peoples resisting US expansion.",
-   "The war vote divided along party lines (Democratic-Republicans for, Federalists against); New England opposed the war.",
-   "Repeated US invasions of Upper and Lower Canada failed.",
-   "Hull surrendered Detroit on 16 August 1812 to Brock, with Tecumseh at his side.",
-   "The Americans were defeated at Queenston Heights on 13 October 1812, where Brock was killed.",
-   "In 1813 the Americans occupied York and burned its public buildings.",
-   "Perry won the Battle of Lake Erie on 10 September 1813; Harrison won the Battle of the Thames on 5 October 1813, where Tecumseh was killed.",
-   "Lundy's Lane (25 July 1814) was the bloodiest battle of the Niagara campaign.",
-   "After Napoleon's exile in April 1814 Britain reinforced North America; the British won at Bladensburg and burned Washington in August 1814.",
-   "The British failed at Baltimore (Fort McHenry, 'The Star-Spangled Banner'); the British invasion of New York was called off after the naval defeat at Plattsburgh on 11 September 1814.",
-   "The Royal Navy blockaded the US coast; American privateers and naval victories inflicted limited damage on British commerce.",
-   "The Treaty of Ghent (December 1814) restored the pre-war status quo and did not settle the maritime issues; Jackson repulsed the British at New Orleans in January 1815; the war officially ended with Senate ratification on 17 February 1815.",
-   "British attempts at Ghent to secure a protected region for Indigenous allies failed; Indigenous peoples lost hope of halting US expansion."
+   "The War of 1812 was fought between the United States and the United Kingdom (with British North America and Indigenous allies) during the Napoleonic Wars (Wikipedia; National Army Museum; Office of the Historian).",
+   "The United States declared war on 18 June 1812 (Wikipedia: Madison signed the declaration that day and proclaimed it the next; National Army Museum: 19 June 1812).",
+   "US grievances were British trade restrictions, impressment of sailors and British relations with Indigenous peoples resisting US expansion (Wikipedia; National Army Museum; Office of the Historian).",
+   "The war vote divided along party lines (Democratic-Republicans for, Federalists against); New England opposed the war (Wikipedia; Office of the Historian: Federalists outraged at Republican favouritism toward France; National Army Museum: uncooperative New England militias).",
+   "Repeated US invasions of Upper and Lower Canada failed (Wikipedia; National Army Museum; Office of the Historian: Canadians defeated an American invasion of Lower Canada).",
+   "Hull surrendered Detroit to Brock in August 1812 (Wikipedia: on 16 August; National Army Museum: Brock's force took Detroit on 15-16 August).",
+   "The Americans were defeated at Queenston Heights on 13 October 1812, where Brock was killed (Wikipedia; National Army Museum).",
+   "In 1813 the Americans attacked York, the capital of Upper Canada, and set fire to its Legislature building (Wikipedia: on 27 April 1813; National Army Museum: temporary foothold at York in April-May 1813).",
+   "Perry won the Battle of Lake Erie on 10 September 1813, giving the United States control of the lake (Wikipedia); Harrison won the Battle of the Thames on 5 October 1813, where the Shawnee leader Tecumseh was killed (Wikipedia; National Army Museum).",
+   "Lundy's Lane (Wikipedia: 25 July 1814; National Army Museum: 25 June) was a bloody, indecisive battle of the Niagara campaign (Wikipedia; National Army Museum).",
+   "After Napoleon's defeat in 1814 Britain reinforced North America; the British won at Bladensburg and burned Washington in August 1814 (Wikipedia; National Army Museum; Office of the Historian).",
+   "The British failed at Baltimore (Fort McHenry, 'The Star-Spangled Banner'); the British invasion of New York was called off after the naval defeat at Plattsburgh on 11 September 1814 (Wikipedia; National Army Museum).",
+   "The Royal Navy blockaded the US coast; American warships won single-ship actions and privateers took merchant ships (Wikipedia; National Army Museum; Office of the Historian).",
+   "The Treaty of Ghent (December 1814) restored the pre-war status quo (Wikipedia; National Army Museum: signed on 24 December 1814; Office of the Historian) and did not settle the maritime issues (Wikipedia); Jackson repulsed the British at New Orleans in January 1815 (Wikipedia; National Army Museum); the war officially ended with ratification on 17 February 1815 (Wikipedia; National Army Museum).",
+   "British attempts at Ghent to secure a protected region for Indigenous allies failed (Wikipedia); Indigenous peoples could no longer halt US expansion (Wikipedia; National Army Museum)."
   ],
-  "disagree": "The Canadian Encyclopedia dates the war 1812–1814, by the signing of the Treaty of Ghent; Wikipedia counts it until the US Senate ratified the treaty on 17 February 1815, after the Battle of New Orleans. The Canadian Encyclopedia calls Lundy's Lane the bloodiest battle of the war.",
+  "disagree": "Declaration of war: 18 June 1812 (Wikipedia, which says that Madison signed it that day and proclaimed it the next) or 19 June (National Army Museum); the Office of the Historian says Madison asked Congress for it on 1 June. Detroit: surrendered on 16 August 1812 (Wikipedia), taken on 15-16 August (National Army Museum). Lundy's Lane: 25 July 1814 (Wikipedia) or 25 June (National Army Museum, which also places it before the battle of Chippawa of 5 July). Peace terms: Wikipedia says the Treaty of Ghent left the maritime issues unsettled; the National Army Museum says the two sides agreed to end all naval interference.",
   "checked": null
  }
 }

@@ -89,9 +89,8 @@
     "dd": 22
    },
    "note": "Wikidata dates the start 21 April 1915; the battle began with the German gas attack of 22 April 1915.",
-   "source": "https://www.canada.ca/en/parks-canada/news/2017/11/the_second_battleofypres22april-25may1915.html",
-   "source2": "https://www.veterans.gc.ca/en/remembrance/military-history/first-world-war/2nd-battle-ypres",
-   "verified": false
+   "source": "https://www.veterans.gc.ca/en/remembrance/military-history/first-world-war/2nd-battle-ypres",
+   "verified": true
   },
   {
    "q": "Q190712",
@@ -14215,10 +14214,10 @@
   {
    "q": "Q927291",
    "set": {
-    "y2": 0,
-    "dn": "16th century BC to c. 0 BC"
+    "y2": -1,
+    "dn": "16th century BC to c. 1 BC"
    },
-   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (0 BC as 1 BC); moved to the round year, shown with \"c.\".",
+   "note": "Wikidata dates the end only roughly (to the century), at the turn of the eras. The rule that moves a rough date BC to the round year would make it 0 BC, a year that does not exist; it stays at 1 BC, shown with \"c.\".",
    "source": "https://www.wikidata.org/wiki/Q927291",
    "verified": false
   },
@@ -16027,10 +16026,10 @@
   {
    "q": "Q500099",
    "set": {
-    "y2": 0,
-    "dn": "c. 600 BC to c. 0 BC"
+    "y2": -1,
+    "dn": "c. 600 BC to c. 1 BC"
    },
-   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (0 BC as 1 BC); moved to the round year, shown with \"c.\".",
+   "note": "Wikidata dates the end only roughly (to the century), at the turn of the eras. The rule that moves a rough date BC to the round year would make it 0 BC, a year that does not exist; it stays at 1 BC, shown with \"c.\".",
    "source": "https://www.wikidata.org/wiki/Q500099",
    "verified": false
   },
@@ -16240,6 +16239,292 @@
    "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (500 BC as 501 BC); moved to the round year, shown with \"c.\".",
    "source": "https://www.wikidata.org/wiki/Q126489275",
    "verified": false
+  },
+  {
+   "q": "bQ6682",
+   "set": {
+    "y": 1832
+   },
+   "note": "Wikidata had 6 January 1833; Wikipedia gives 6 January 1832.",
+   "source": "https://en.wikipedia.org/wiki/Gustave_Dor%C3%A9",
+   "verified": true
+  },
+  {
+   "q": "bQ76564",
+   "set": {
+    "y": 1804
+   },
+   "note": "Wikidata had 10 December 1805; Wikipedia gives 10 December 1804.",
+   "source": "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi",
+   "verified": true
+  },
+  {
+   "q": "bQ106143",
+   "set": {
+    "y": 1633
+   },
+   "note": "Wikidata had 23 February 1632; Wikipedia gives 23 February 1633.",
+   "source": "https://en.wikipedia.org/wiki/Samuel_Pepys",
+   "verified": true
+  },
+  {
+   "q": "bQ60887",
+   "set": {
+    "y": 1748
+   },
+   "note": "Wikidata had 15 February 1749; Wikipedia gives 15 February 1748 (4 February 1747/8 Old Style).",
+   "source": "https://en.wikipedia.org/wiki/Jeremy_Bentham",
+   "verified": true
+  },
+  {
+   "q": "dQ165534",
+   "set": {
+    "y": 1793
+   },
+   "note": "Wikidata had 6 February 1794; Wikipedia gives 6 February 1793.",
+   "source": "https://en.wikipedia.org/wiki/Carlo_Goldoni",
+   "verified": true
+  },
+  {
+   "q": "dQ318769",
+   "set": {
+    "y": 1793,
+    "m": 1,
+    "dd": 1
+   },
+   "note": "Wikidata had 1792; Wikipedia gives 1 January 1793.",
+   "source": "https://en.wikipedia.org/wiki/Francesco_Guardi",
+   "verified": true
+  },
+  {
+   "q": "bQ46706",
+   "set": {
+    "y": 1909,
+    "m": 11,
+    "dd": 26
+   },
+   "note": "Wikidata had 13 November 1912; Wikipedia gives 26 November 1909.",
+   "source": "https://en.wikipedia.org/wiki/Eug%C3%A8ne_Ionesco",
+   "verified": true
+  },
+  {
+   "q": "dQ177692",
+   "set": {
+    "y": 1580,
+    "m": 8,
+    "dd": 19
+   },
+   "note": "Wikidata had 1579; Wikipedia gives 19 August 1580.",
+   "source": "https://en.wikipedia.org/wiki/Andrea_Palladio",
+   "verified": true
+  },
+  {
+   "q": "bQ5571",
+   "set": {
+    "y": 1486
+   },
+   "note": "Wikidata had 16 July 1487; Wikipedia gives 16 July 1486.",
+   "source": "https://en.wikipedia.org/wiki/Andrea_del_Sarto",
+   "verified": true
+  },
+  {
+   "q": "bQ507699",
+   "set": {
+    "y": 1683,
+    "ya": 1
+   },
+   "note": "Wikidata had 1681; Wikipedia gives c. 1683 (baptised on 3 July 1683).",
+   "source": "https://en.wikipedia.org/wiki/Edward_Young",
+   "verified": true
+  },
+  {
+   "q": "Q5452505",
+   "drop": true,
+   "note": "Left out: a battle in a novel (Wikidata: \"fictional battle in the novel The Lion, the Witch, and the Wardrobe by C. S. Lewis\"), dated by the story's own calendar; not an event of history.",
+   "source": "https://www.wikidata.org/wiki/Q5452505",
+   "verified": true
+  },
+  {
+   "q": "yp1710-7b71d5ce",
+   "drop": true,
+   "note": "Left out: an event inside a novel (\"fictional Gulliver sets off on his fourth and final journey\"), not an event of history.",
+   "source": "https://en.wikipedia.org/wiki/1710",
+   "verified": true
+  },
+  {
+   "q": "yp1854-04417ba3",
+   "drop": true,
+   "note": "Left out: the birth of a character in fiction (\"The fictional detective Sherlock Holmes is perhaps born\"), not an event of history.",
+   "source": "https://en.wikipedia.org/wiki/1854",
+   "verified": true
+  },
+  {
+   "q": "fQ122381094",
+   "drop": true,
+   "note": "Left out: Wikidata itself describes the Free State of Chukotka as \"fictional non-existent 1921–1922 unrecognized government\"; a state that did not exist was not founded.",
+   "source": "https://www.wikidata.org/wiki/Q122381094",
+   "verified": true
+  },
+  {
+   "q": "xQ122381094",
+   "drop": true,
+   "note": "Left out: Wikidata itself describes the Free State of Chukotka as \"fictional non-existent 1921–1922 unrecognized government\"; a state that did not exist did not end.",
+   "source": "https://www.wikidata.org/wiki/Q122381094",
+   "verified": true
+  },
+  {
+   "q": "rQ319478-189",
+   "set": {
+    "y": -189
+   },
+   "note": "Dated AD 189, after his death (160 BC): the lead of the Wikipedia article (as stored with the event) gives his reign as 189 BC to 160 BC.",
+   "source": "https://en.wikipedia.org/wiki/Artaxias_I",
+   "verified": true
+  },
+  {
+   "q": "bQ158052",
+   "set": {
+    "y": -1443,
+    "ya": 1
+   },
+   "note": "Dated 1402 BC, after his accession (1425 BC): the lead of the Wikipedia article (as stored with the event) gives c. 1443 BC – c. 1401 BC.",
+   "source": "https://en.wikipedia.org/wiki/Amenhotep_II",
+   "verified": true
+  },
+  {
+   "q": "rQ302-2016",
+   "drop": true,
+   "note": "Left out: a ruler record dated 2016, after his death (AD 30 or 33 by the lead of the Wikipedia article, as stored with the event).",
+   "source": "https://en.wikipedia.org/wiki/Jesus",
+   "verified": true
+  },
+  {
+   "q": "dQ1532",
+   "drop": true,
+   "note": "Left out: dated 1156 BC, before his accession as pharaoh (1154 BC); the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ramesses_IV",
+   "verified": true
+  },
+  {
+   "q": "dQ313223",
+   "drop": true,
+   "note": "Left out: dated 961 BC, before his accession as King of Israel (909 BC); the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Nadab_of_Israel",
+   "verified": true
+  },
+  {
+   "q": "dQ313224",
+   "drop": true,
+   "note": "Left out: dated 961 BC, before his accession as King of Israel (908 BC); the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Baasha_of_Israel",
+   "verified": true
+  },
+  {
+   "q": "bQ332578",
+   "drop": true,
+   "note": "Left out: dated 706 BC, after his accession as King of Media (710 BC); the lead of the Wikipedia article (as stored with the event) gives no year of birth (his rule \"probably covered most of the first half of the 7th century BC\").",
+   "source": "https://en.wikipedia.org/wiki/Deioces",
+   "verified": true
+  },
+  {
+   "q": "fQ481766",
+   "drop": true,
+   "note": "Left out: dated AD 1380 (founded) and AD 1200 (ended), out of order and some 2,500 years after the Bronze Age kingdom that the lead of the Wikipedia article (as stored with the event) describes; the lead gives no years.",
+   "source": "https://en.wikipedia.org/wiki/Amurru_kingdom",
+   "verified": true
+  },
+  {
+   "q": "xQ481766",
+   "drop": true,
+   "note": "Left out: dated AD 1380 (founded) and AD 1200 (ended), out of order and some 2,500 years after the Bronze Age kingdom that the lead of the Wikipedia article (as stored with the event) describes; the lead gives no years.",
+   "source": "https://en.wikipedia.org/wiki/Amurru_kingdom",
+   "verified": true
+  },
+  {
+   "q": "rQ442772-30",
+   "set": {
+    "y": -30
+   },
+   "note": "Dated AD 30: the lead of the Wikipedia article (as stored with the event) gives him as King of Armenia from 34/30 BC until 20 BC.",
+   "source": "https://en.wikipedia.org/wiki/Artaxias_II",
+   "verified": true
+  },
+  {
+   "q": "Q154552",
+   "set": {
+    "y": -229,
+    "y2": -168
+   },
+   "note": "Dated AD 229: its own description gives 229–168 BC, and the lead of the Wikipedia article (as stored with the event) has the First Illyrian War last from 229 BC to 228 BC.",
+   "source": "https://en.wikipedia.org/wiki/Illyrian_Wars",
+   "verified": true
+  },
+  {
+   "q": "Q16966331",
+   "set": {
+    "y": -323,
+    "ya": 1
+   },
+   "note": "Dated AD 400 (and filed under Later Yan, a state of the 4th century AD): its description says the 4th century BC, and the lead of the Wikipedia article (as stored with the event) has the war in the late 4th century BC, Yan attempting to invade Gojoseon around 323 BC.",
+   "source": "https://en.wikipedia.org/wiki/Gojoseon%E2%80%93Yan_War",
+   "verified": true
+  },
+  {
+   "q": "xQ569107",
+   "set": {
+    "y": -675,
+    "ya": 1
+   },
+   "note": "Dated AD 675, under the Umayyad Caliphate: the lead of the Wikipedia article (as stored with the event) says Anshan fell under the rule of the Persians in the 7th century BC; the year is taken as BC (c. 675 BC).",
+   "source": "https://en.wikipedia.org/wiki/Anshan_(Persia)",
+   "verified": true
+  },
+  {
+   "q": "Q87779",
+   "set": {
+    "d": "battle between a coalition of Germanic peoples and an Imperial Roman army, AD 9"
+   },
+   "note": "Its description (from Wikidata) said 9 BCE; the lead of the Wikipedia article (as stored with the event) has the battle between 8 and 11 September 9 AD, as the record's date does.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest",
+   "verified": true
+  },
+  {
+   "q": "dQ312420",
+   "set": {
+    "y": 50,
+    "ya": 1
+   },
+   "note": "Dated AD 25: the lead of the Wikipedia article (as stored with the event) gives c. 25 BC – c. 50 AD.",
+   "source": "https://en.wikipedia.org/wiki/Aulus_Cornelius_Celsus",
+   "verified": true
+  },
+  {
+   "q": "bQ312420",
+   "set": {
+    "ya": 1
+   },
+   "note": "The lead of the Wikipedia article (as stored with the event) gives the year of birth as approximate (c. 25 BC – c. 50 AD).",
+   "source": "https://en.wikipedia.org/wiki/Aulus_Cornelius_Celsus",
+   "verified": true
+  },
+  {
+   "q": "nQ5103701",
+   "set": {
+    "y": 400,
+    "ya": 1
+   },
+   "note": "Dated 400 BC: the lead of the Wikipedia article (as stored with the event) says the site dates back to c. 400 CE.",
+   "source": "https://en.wikipedia.org/wiki/Choquepuquio",
+   "verified": true
+  },
+  {
+   "q": "fQ1255614",
+   "set": {
+    "y": 19
+   },
+   "note": "Dated 19 BC: its own description gives AD 19–226, and the lead of the Wikipedia article (as stored with the event) has the kingdom founded in 19/20, when Gondophares I declared independence from the Parthian Empire.",
+   "source": "https://en.wikipedia.org/wiki/Indo-Parthian_kingdom",
+   "verified": true
   }
  ]
 }

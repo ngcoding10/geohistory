@@ -180,13 +180,33 @@ about 32 px zoomed in, with rounded corners and a white frame; images from `data
 the states that show one). After the name comes a small flag of the country that land is today, where that is
 another country: the Soviet Union's name is followed by Russia's flag, the Belgian Congo's by the Democratic
 Republic of the Congo's (`js/prepare.js` `nowChip`). For a state or an empire that is the country holding most of
-its land (`data/flags/colors.json`); for a part of an empire it is the country its own land lies in now (the
-label point tested against `data/base/modern.json`), so British India is followed by India's flag, not the
-United Kingdom's. The small flag is left out when the name already says it (Russia, West Germany) or the flag of
-the time is that country's own (the British Empire under the Union Jack). Today's flags come from a small atlas,
-`data/flags/now.png` (48 px high, `tools/make_now_flags.cjs`). A territory or empire panel opens with the same
-pair, "In 1953: Soviet Union" beside "Today, mostly: Russia" (a button that shows that country), and the list of
-the largest territories in the year panel carries both flags too. On the flat map the world cannot be zoomed out
+its land (`data/flags/colors.json`). A part of an empire, or a dependency drawn as a state of its own in its
+ruler's colour (Egypt under British occupation, Haiti under American occupation, the Soviet zone of Germany),
+takes the country its own land lies in now (`nowIsoOf`): measured over all the land drawn for that name in the
+yearly maps, each piece of each shape on its own grid and every year counted the same (`colors.json` `d`,
+`tools/build_flags.py --land`, 288 names), else its label point tested against `data/base/modern.json`. So British
+India is followed by India's flag, not the United Kingdom's, and Egypt in 1914 by none (the name says it), not the
+Union Jack; a dependency that no one country holds half of (French West Africa, Rwanda-Urundi) gets none. Until
+now a dependency drawn as a state took its ruler's flag (Egypt under British occupation and Libya in 1945 the
+United Kingdom's, Haiti under American occupation the United States', the Congo Free State Belgium's, the Soviet
+zone of Germany Russia's) and every colony's panel named its ruler ("Belgian Congo: today, mostly Belgium"). The small flag is left out when the name already says
+it (Russia, West Germany) or the flag of the time is that country's own (the British Empire under the Union
+Jack). Today's flags come from a small atlas, `data/flags/now.png` (48 px high, `tools/make_now_flags.cjs`), of
+the countries that some power's fill comes from: Togo and Afghanistan are not in it, so the panel of German
+Togoland, whose land is mostly Togo's, has no small flag. A territory panel opens with a pair: "In 1953: Soviet
+Union" beside "Today, mostly: Russia" (a button that shows that country). There the country of today is measured
+on the land drawn in the year shown (`landShares` in `js/main.js`, the same points as the panel's "Today this is"
+line): the one country that holds half of it or more, else "Today, largely in" those that hold a sixth or more (or,
+if they do not make half, a tenth or more; at most three) when together they hold half (the Ottoman Empire of 1914:
+Turkey and Saudi Arabia; the Polish-Lithuanian Commonwealth of 1600: Ukraine, Belarus and Poland), else nothing
+(the Ottoman Empire of 1600, a fifth of it in Turkey and the rest spread wide); a dependency by its own land over
+the years, as its small flag ("Today, largely in: Algeria, Mali and Niger" for French West Africa); a state too
+small for the grid by the country of its power. Until now the pair took the
+country of the state's power, measured over all its years, and said "mostly" of it: the Spanish Empire of 1789
+(its American lands) was "today, mostly Spain", the Ottoman Empire of 1600 Turkey (a fifth of its land),
+Denmark-Norway Denmark. An empire's panel says where it was ruled from: "Ruled from today's United Kingdom" for
+the British Empire, whose land is not mostly the United Kingdom's. The list of the largest territories in the year
+panel carries both flags too. On the flat map the world cannot be zoomed out
 further than once across the free width, so it is never drawn twice side by side. The interface and the map
 labels are set in Inter. The flag fill described below (each state painted with a flag) is no longer shown; it is
 kept behind `?fill=flag`, and the paragraphs on it describe that mode.
@@ -198,7 +218,13 @@ on the yearly maps (sample points in every shape the power draws as a state of i
 years, not its colonies), except that a power named after one of today's countries that holds some of that
 country is that country (Denmark, not Norway; Spain, not Argentina), and a few are set by hand
 (`tools/curated/flags.json` `modern`: Rome, the Mongols, the Abbasids, the Umayyads, the Seljuks, the Timurids,
-Macedon, the Holy Roman Empire, the Ottomans, the Mughals, the Byzantine Empire). The flag's colours come from
+Macedon, the Holy Roman Empire, the Ottomans, the Mughals, the Byzantine Empire; and where the measure misled:
+the German Confederation, the Confederation of the Rhine and Brandenburg-Prussia, drawn with land now in Poland,
+are Germany, the Polish-Lithuanian Commonwealth, split three ways, Poland, the Serbian Empire and Serbia and
+Montenegro Serbia, the Muhammad Ali dynasty Egypt, the Palmyrene Empire Syria, the Nabataeans Jordan, the Vandal
+kingdom Tunisia, Ragusa Croatia, San Marino and Monaco themselves; the Duchy of Styria and New Netherland, which
+Cliopatria draws in the wrong place (a small shape in Friuli; with Dutch Brazil), Austria and the United States;
+French India and the Netherlands Antilles, drawn in the Comoros and over Suriname, none). The flag's colours come from
 its current image on Wikimedia Commons: the most distinctive colour first (its share of the flag, counted for
 less when many flags share that hue, as red, white and blue do; white, grey and black are never a fill), then
 the next colour of another hue. Each is set into one of two lightness bands so that names stay readable.
@@ -329,14 +355,23 @@ Middle East and North Africa, Africa, Asia and the Americas in 20 famous years f
 (`pages/europe-1500.html`), with an index (`pages/index.html`, also the "Eras" link of the top bar and the year
 panel's "region by region" line). `tools/build_pages.cjs` makes them with the site itself (headless Chromium on a
 local server): for each year and region it draws the map (1200 by 750, and a close-up of the largest state that has
-a flag), and takes the states drawn there from the map's own data. The text is put together only from the site's
-data: the largest states by the area the map draws for them, with the flag they flew that year, the country most of
-their land is in today, and the curated description (`data/polities.json`) or else Wikidata's; the year's events in
+a flag), and takes the states drawn there from the map's own data. A region is an outline (Europe ends at the Urals,
+the Caspian, the ridge of the Caucasus, the Bosphorus, the eastern Aegean and the middle of the Mediterranean;
+Africa at Suez and the Red Sea), and a state belongs to it by the land the map draws for it there (points in a
+grid over each of its shapes); the first pages counted a state only where its name was written, so the Europe
+and Asia pages left out the Russian Empire and the Soviet Union (named in Siberia) and Africa in 1945 listed Saudi
+Arabia. The text is put together only from the site's data: the largest states by the area the map draws for them
+in the region, with the flag they flew that year, the country of today of their land as in the panel (the one
+that holds half of it or more, else "today largely in" those that together hold half; a dependency by its own land:
+Egypt in 1914 is not the United Kingdom; an empire "ruled from today's" its seat), and the curated description (`data/polities.json`) or else Wikidata's; the year's events in
 the region (births, deaths and foundings only to fill up; wars under way); and the decade's or century's curated
 summary. Every page links into the live map (`?at=lon,lat,zoom` opens a view) and to the next and previous years,
 and names its sources. There is room for one or two ads per page (`<div class="ad-slot">`, shown only with
 `<body class="ads">`); no ad code is included. Pictures already made are kept unless `--force`; the text is always
-made again. The pages and their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
+made again (all 120 in about two minutes). Years can be given (`node tools/build_pages.cjs --force 1914 1945`),
+and several such runs can go at once (with `--force` a year takes several minutes with software rendering; pages
+are written when a run ends). The pages and
+their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
 ## Empires and their parts
 
@@ -432,7 +467,9 @@ parties before 1900.
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 19 MB, loaded when an event is
 opened): 482 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
-sources are being fixed can be held back with `tools/curated/writeups/held.json`), and lead
+sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
+AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
+from pages fetched again, or the claims that rested on them reworded or left out), and lead
 excerpts of the event's English Wikipedia article for the rest (labelled "From Wikipedia", with a link and the
 CC BY-SA licence; from the CirrusSearch dump of 22 November 2026). Events with neither say "No detailed source
 found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
@@ -447,6 +484,10 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   0.001 degrees); the sources themselves generalise inland borders to several kilometres, so a border looks
   angular, not blocky, when you zoom far in. Coasts are sharper than that: the sea is drawn above the
   territories from Natural Earth's 1:10m coastline.
+- Today's countries on the map (`data/base/modern.json`: the overlay and "today, mostly") are
+  Natural Earth's 1:50m outlines, simplified, with pieces under 600 km² left out: the Gaza Strip is missing from
+  Palestine's outline (its dependency of 1948 to 1966 is set to Palestine by hand), and the outline of Morocco
+  takes in the west of Western Sahara, whose own outline is the land east of it.
 - Peoples without a state, and states Cliopatria lacks, are filled in from the nearest earlier
   historical-basemaps sketch map, drawn pale and without outlines, with italic names. At world zoom they are
   merged into 41 named regions ("Great Plains", "Amazonia and the Guianas"); the peoples themselves appear
@@ -526,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (1,754 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (1,787 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -600,7 +641,23 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
   Rafael Nadal born in 1892, Muhammad dead in 634, Constantine the Great born in 300, Matthew Flinders dead in
   1840, Hermann Göring dead in 1945 and Tennessee Williams born in 1914 and dead in 1985); Johannes Brahms, whose
-  lead gives no date, is born in 1833 as his article's infobox has it, not 1834. The descriptions of 14
+  lead gives no date, is born in 1833 as his article's infobox has it, not 1834, and so, read from the infobox
+  or the lead, are nine more a year or more off (Gustave Doré born in 1832, Carl Jacobi in 1804, Samuel Pepys in
+  1633, Jeremy Bentham in 1748, Andrea del Sarto in 1486 and Eugène Ionesco on 26 November 1909, not in 1912;
+  Carlo Goldoni dead in 1793, Francesco Guardi on 1 January 1793 and Andrea Palladio on 19 August 1580), and
+  Edward Young, baptised on 3 July 1683, is born c. 1683, not in 1681. Rulers whose accession fell before their
+  own birth or after their death in the data were checked against the same leads: Artaxias I became King of
+  Armenia in 189 BC, not AD 189, and Amenhotep II was born c. 1443 BC, not in 1402 BC, after he came to the throne;
+  where the lead gives no year, the date that contradicts the reign is left out (the deaths of Ramesses IV, Nadab
+  and Baasha, dated before their accessions, and the birth of Deioces, dated after his), and so is "Jesus becomes
+  King of Poland" in 2016. The Amurru kingdom, a Bronze Age state, was founded in AD 1380 and ended in AD 1200 in
+  the data (under the Mamluks and the Ayyubids); with no years in the lead, both records are left out. Records
+  dated AD whose own description or lead gives the year BC, or the other way round, are moved: Artaxias II King
+  of Armenia in 30 BC, not AD 30; the Illyrian Wars 229 to 168 BC, not from AD 229; the Gojoseon–Yan War c. 323 BC,
+  not AD 400 under Later Yan; Anshan taken by the Persians c. 675 BC, not AD 675 under the Umayyads; Aulus
+  Cornelius Celsus dead c. AD 50, not AD 25; Choquepuquio first occupied c. AD 400, not 400 BC; the Indo-Parthian
+  kingdom founded in AD 19, not 19 BC. The Battle of the Teutoburg Forest was rightly dated AD 9, but its
+  description said "9 BCE". The descriptions of 14
   people whose life years were off ("Italian operatic tenor (1935–2006)") are corrected with them. Five of the 153
   were Old Style dates at the turn of a year (Jacob Bernoulli, born 27 December 1654 Old Style, is 6 January 1655
   in the Gregorian calendar): they now carry the Gregorian date, as Wikipedia does, and so do six more people of
@@ -628,12 +685,25 @@ found for this event." The work queue for more hand-written ones is `tools/curat
 - Rough dates before Christ. A date BC that Wikidata knows only to the decade, century or millennium came out one
   year early (Sumer, which Wikidata dates from 5500 BC, was founded in 5501 BC; the Minoan eruption of c. 1600 BC
   was dated 1601 BC), and the 159 ancient states founded or ended on such a date were shown without "c.": the
-  build's test for a round century missed every year BC (fixed in `tools/build_events.py`). 287 events are moved
-  to the round year (279 by their start, 8 by their end only) and shown with "c." (Scythia founded c. 800 BC, the
+  build's test for a round century missed every year BC (fixed in `tools/build_events.py`). 285 events are moved
+  to the round year (279 by their start, 6 by their end only) and shown with "c." (Scythia founded c. 800 BC, the
   Pyramid of Menkaure built c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
-  exact (Roman consuls of 501 BC, the end of the Macedonian Empire at Ipsus in 301 BC) is left. The century names
+  exact (Roman consuls of 501 BC, the end of the Macedonian Empire at Ipsus in 301 BC) is left. Two cultures that
+  end at the turn of the eras (Nok, Jastorf) were moved by that rule to "c. 0 BC", a year that does not exist; they
+  end c. 1 BC. The century names
   of archaeological cultures ("31st century BC") come from the same kind of date and were left as they are: the
   built data cannot tell whether Wikidata meant that century or the one after it.
+- Events still to come. `tools/build_events.py` leaves out a record dated after the day it runs (an election to
+  come is not history yet), but the event data had been built before it had that rule: 15 such records, the
+  elections of 2027 to 2030, the 77th FIFA Congress of 2027 and a "Chinese invasion of Taiwan" dated 2030 and
+  filed as a battle, were in the event blocks, out of the timeline's reach only until those years came.
+  `tools/event_patch.py` now leaves out every record dated after the day it runs, as the build does; one under
+  way, with an end still to come (the Green Wall of China, planted from 1978 to 2050), stays.
+- Fiction. Five records were events of fiction: a battle of a Narnia novel dated by the story's own calendar to
+  the year 1000, the fourth voyage of Gulliver (1710), the "perhaps" birth of Sherlock Holmes (1854) and the
+  founding and end of a "Free State of Chukotka" that Wikidata itself calls fictional and non-existent. They are
+  left out ("drop" overrides); real events about fiction (a novel published, a hoax country sold to investors)
+  stay.
 - `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling

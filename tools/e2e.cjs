@@ -776,6 +776,22 @@ async function waitEvents(page) {
     const parts = await atYear(1914, { center: [20, 5], zoom: 3.6 });
     const pmf = await fp.evaluate(() => { const d = window.__geo.state.snapDoc; const mf = (n) => d.labels.features.find((f) => f.properties.n === n && f.properties.t === 'p')?.properties.mf || null; return [mf('Belgian Congo'), mf('India'), mf('French Sudan')]; });
     ok(pmf[0] === 'now-CD' && pmf[1] == null && pmf[2] === 'now-ML' && parts.length >= 0, `1914: a colony's name is followed by the flag of the country its land is today (Belgian Congo ${pmf[0]}, French Sudan ${pmf[2]}; India, the same name, none)`);
+    // a dependency drawn as a state of its own, in its ruler's colour: today's country of its land, not its ruler's
+    const egMf = await fp.evaluate(() => { const f = window.__geo.state.snapDoc.labels.features.find((x) => x.properties.n === 'Egypt' && x.properties.t === 's'); return f ? f.properties.mf || null : 'missing'; });
+    await fp.evaluate(() => window.__geo.selectPolityByName('Belgian Congo', { fly: false }));
+    await fp.waitForSelector('#panelBody .thennow', { timeout: 30000 }).catch(() => {});
+    const bcNow = await fp.evaluate(() => document.querySelector('#panelBody .thennow')?.textContent || '');
+    // a state of its own: today's country by its land in the year shown; an empire: where it was ruled from
+    const tnOf = async (sel) => {
+      await fp.evaluate(sel);
+      await fp.waitForFunction(() => document.querySelector('#panelBody .thennow'), null, { timeout: 30000 }).catch(() => {});
+      return fp.evaluate(() => document.querySelector('#panelBody .thennow')?.textContent.replace(/\s+/g, ' ') || '');
+    };
+    const otNow = await tnOf(() => window.__geo.selectPolityByName('Ottoman Empire', { fly: false }));
+    const brNow = await tnOf(() => window.__geo.selectEmpire('britain', { fly: false }));
+    ok(/Today, largely in ?Turkey and Saudi Arabia/.test(otNow) && /Ruled from today's ?United Kingdom/.test(brNow),
+      `1914: the Ottoman Empire's land is today largely in Turkey and Saudi Arabia (not "mostly Turkey": ${otNow}); the British Empire is ruled from today's United Kingdom (${brNow})`);
+    ok(egMf === null && /Today, mostly\s*Democratic Republic of the Congo/.test(bcNow), `1914: Egypt under British occupation has no flag of today after its name (not the United Kingdom's: ${egMf}), and the Belgian Congo's panel says today mostly DR Congo, not Belgium (${bcNow})`);
 
     // ---------------- round 11: flag fill (today's successor's flag over the land), kept behind ?fill=flag ----------------
     const fillAt = (lon, lat) => fp.evaluate(([x, y]) => window.__geo.map.fillAt(x, y), [lon, lat]);
