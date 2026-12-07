@@ -81,7 +81,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (238 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (240 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -182,6 +182,32 @@ chip, over 15 s of play at Normal speed from 1500, 1750, 1900 and 1985: frames l
 27 and 36 to none, and the slowest frame in a hundred from 83 to 150 ms to 67 to 83 ms; play got as far as before
 from 500 BC, 1500 and 1750, and two thirds to three quarters as far from 1900 and 1985, where each next map takes
 the most work. In a 1280 × 800 window (frames of about 230 ms) play keeps its pace. Not yet measured on real phones.
+
+**Round 21: each next map prepared once, and what depends on the shapes alone kept with them.** While playing from
+1985 the next map was prepared up to three times per change: the preview's arrows asked for it with the names of the
+map on screen, the change with those of the map staged before it, and each replaced the other's copy (72
+preparations for 17 changes in 20 s of play, 3.7 s of work in all). The preview now takes the prepared map whatever
+names it followed (`js/main.js` `preparedFor()`, `anyPrev`). And what depends only on the shapes, which the maps of
+many years share (`js/data.js`), is now worked out once and kept: which states lie near which, for the draw slots
+(`js/groups.js` `nearSteps()`, kept per map rows, and the grid cells of each shape), each piece's edges sorted into
+bands for the outlines (`js/outline.js`, for the shapes used last, up to 600,000 edges), each shape's box and point
+test (`js/geo.js`), and the JSON text of each shape sent to the map (`js/map.js` `jsonParts()`, a large shape's as a
+Blob, up to 12 million characters). A piece at the date line keeps its outline from year to year like any other (it
+now looks across the line for its neighbours): before, Russia's outline was worked out again for every map. A
+document prepared again for another year also no longer keeps an earlier year's empire chain (`attachGroups()`).
+Measured in the test browser over 20 s of play at Normal speed from 1985: preparing went from 3.7 s to 0.7 s of work
+and writing the maps out from 1.0 s to 0.5 s; the last map, prepared again for the present at the end of the run,
+took one block of 53 ms and now takes 9 ms. In a 320 × 240 window (fast frames) frames whose scripts ran 50 ms or
+more went from 3 to none, the slowest from 56 to 44 ms, and none at all from 500 BC, 1000, 1500, 1750, 1850 and 1900
+(before: one of 77 ms from 1750 and one of 43 ms from 1000); play from 1900 got through 35 changes in 20 s instead
+of 26. The prepared maps are the same as before (groups, slots, colours, outlines and names compared for twelve
+years from 2000 BC to today, also after visiting other years first). One thing more is drawn again: the signature
+that says when the map must be sent again (`doc.sig`) took in the groups but not what the names say, so an empire
+renamed in a year that keeps the border map of the year before kept its old name on the map, and while the years ran
+that year was skipped as the same map: Poland and Lithuania stayed "Poland and Lithuania (Jagiellon union)" from
+1569 until Cliopatria's next map, of 1572. The signature now includes the names and the flags after them. (An empire
+with a single drawn member shows that member's own name, the map row's, by design: the Habsburg Monarchy is named so
+on the map of 1803 also in 1804.)
 
 ## Colours and flags
 

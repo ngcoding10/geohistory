@@ -42,11 +42,31 @@ const blobProtocol = () => (blobProto ||= (async () => {
 // one long step); the Blob of those Blobs is quick. A large country is written a ring at a time, and a long ring
 // a few thousand points at a time (one empire's outline as one string was a step of 15 ms and more).
 const RUN = 4000;
-function* jsonParts(features) {
+// The text of a shape's coordinates is kept with the shape: shapes are shared by the maps of many years (js/data.js),
+// and so are the lines of a piece (js/outline.js), so the next year's map writes only what is new (playing from
+// 1985, writing the maps out was half the work of the changes). Kept for the shapes written last, up to TEXT_KEEP
+// characters (the shapes of one map of the 1990s are about 4 million). The text of a large shape is kept as a Blob:
+// a Blob made of Blobs refers to them, and copying the text into Blobs again was most of what was left; a small
+// one as text (a Blob each for thousands of small shapes would cost more than it saves).
+const TEXT_KEEP = 12e6, BLOB_OWN = 16384;
+const texts = new Map();   // coordinates -> [their text (Blob, or the pieces of it), its length]; written last at the end
+let textChars = 0;
+function keepText(c, pieces, len) {
+  texts.set(c, [len >= BLOB_OWN ? new Blob(pieces) : pieces, len]);
+  textChars += len;
+  for (const [q, v] of texts) {
+    if (textChars <= TEXT_KEEP || q === c) break;
+    texts.delete(q);
+    textChars -= v[1];
+  }
+}
+function* jsonParts(features, keep = false) {
   const blobs = [];
   let parts = ['{"type":"FeatureCollection","features":['];
   let n = 0;
-  const put = (t) => { parts.push(t); n += t.length; };
+  let cap = null, capLen = 0;   // (the text of the shape being written, to keep)
+  const put = (t) => { parts.push(t); n += t.length; if (cap) { cap.push(t); capLen += t.length; } };
+  const putKept = (k) => { if (k[0] instanceof Blob) { parts.push(k[0]); n += k[1]; } else for (const t of k[0]) put(t); };
   const full = () => {
     if (n <= 100000) return false;
     blobs.push(new Blob(parts)); parts = []; n = 0;
@@ -73,8 +93,22 @@ function* jsonParts(features) {
     const f = features[i], g = f.geometry;
     put((i ? ',' : '') + '{"type":"Feature"' + (f.id != null ? ',"id":' + JSON.stringify(f.id) : '')
       + ',"properties":' + JSON.stringify(f.properties ?? {}) + ',"geometry":');
-    if (g?.coordinates) { put('{"type":' + JSON.stringify(g.type) + ',"coordinates":'); yield* coords(g.coordinates); put('}}'); }
-    else put(JSON.stringify(g ?? null) + '}');
+    if (g?.coordinates) {
+      const c = g.coordinates;
+      put('{"type":' + JSON.stringify(g.type) + ',"coordinates":');
+      const kept = keep && typeof c[0] !== 'number' ? texts.get(c) : null;
+      if (kept) {
+        texts.delete(c); texts.set(c, kept);
+        putKept(kept);
+      } else if (!keep || typeof c[0] === 'number') yield* coords(c);
+      else {
+        cap = []; capLen = 0;
+        yield* coords(c);
+        keepText(c, cap, capLen);
+        cap = null;
+      }
+      put('}}');
+    } else put(JSON.stringify(g ?? null) + '}');
     if (full()) yield;
   }
   put(']}');
@@ -89,9 +123,10 @@ const bigger = (features, n) => {
   for (const f of features) { if (f.geometry?.coordinates) walk(f.geometry.coordinates); if (k >= n) return true; }
   return false;
 };
-async function setFeatures(src, features) {
+/** `keep`: the shapes are a map's own (shared from year to year), and the text of each is kept for the next time. */
+async function setFeatures(src, features, keep = false) {
   if (!bigger(features, BLOB_MIN) || !(await blobProtocol())) return src.setData({ type: 'FeatureCollection', features }, true);
-  const url = URL.createObjectURL(new Blob(await runSliced(jsonParts(features)), { type: 'application/json' }));
+  const url = URL.createObjectURL(new Blob(await runSliced(jsonParts(features, keep)), { type: 'application/json' }));
   try { await src.setData('ghblob://' + url, true); } finally { setTimeout(() => URL.revokeObjectURL(url), 1000); }
 }
 
@@ -629,7 +664,7 @@ export class HistoryMap extends EventTarget {
     if (doc?.outlines) doc.outlines.forEach((f, j) => { f.id = n0 + j; });   // the lines of the states (js/outline.js)
     this.map.removeFeatureState({ source: 't' + id });
     // only the features go to the worker (the document also holds polities, groups and label places)
-    try { await setFeatures(src, doc ? (doc.outlines ? doc.features.concat(doc.outlines) : doc.features) : []); } catch { /* the source reports errors itself */ }
+    try { await setFeatures(src, doc ? (doc.outlines ? doc.features.concat(doc.outlines) : doc.features) : [], true); } catch { /* the source reports errors itself */ }
     const t0 = performance.now();
     await new Promise((res) => {
       const poll = () => (this.map.isSourceLoaded('t' + id) || performance.now() - t0 > 8000 ? res() : setTimeout(poll, 16));

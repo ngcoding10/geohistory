@@ -200,7 +200,9 @@ export function tones(hex, name, dark) {
  *  and returns {groups, sig}: groups[i] = {key, name, kind: 'empire'|'state'|'region', members: [k...], area}. */
 export function attachGroups(doc, emp, year) {
   const pols = doc.polities;
-  for (const p of pols) { p.e = null; p.mem = null; p.core = false; p.reg = null; }
+  // (all of it again: a document is prepared for one year after another, and what was so in an earlier one, such as
+  // being the ruling state of an empire that is itself a part of another, must not carry over)
+  for (const p of pols) { p.e = null; p.mem = null; p.core = false; p.reg = null; p.coreOf = null; p.via = null; }
   const states = pols.filter((p) => !p.under || p.s);
   for (const p of states) {
     p.mem = membershipOf(emp, p.n, year);
@@ -251,43 +253,86 @@ export function attachGroups(doc, emp, year) {
  *  along its outer border. Greedy colouring over a grid of outline samples. */
 export const assignSlots = (doc, groups, nSlots) => runSync(slotSteps(doc, groups, nSlots));
 
-/** The same as assignSlots, as a generator that yields now and then (js/steps.js). */
-export function* slotSteps(doc, groups, nSlots) {
-  const cell = 0.5;
-  const grid = new Map();
-  const put = (x, y, g) => {
-    const key = Math.floor(x / cell) * 4096 + Math.floor(y / cell);
-    let s = grid.get(key);
-    if (!s) grid.set(key, (s = new Set()));
-    s.add(g);
-  };
-  let ne = 0;
-  for (const f of doc.features) {
-    const p = doc.polities[f.properties.k];
-    if (!p || (p.under && !p.s)) continue;
-    const g = p.g;
-    const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
-    for (const poly of polys) for (const ring of poly) {
-      for (let i = 0; i < ring.length - 1; i++) {
-        const [x0, y0] = ring[i], [x1, y1] = ring[i + 1];
-        const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (cell * 0.8)));
-        for (let j = 0; j < n; j++) put(x0 + ((x1 - x0) * j) / n, y0 + ((y1 - y0) * j) / n, g);
-        // (by the samples put: a long edge of a simplified outline puts many)
-        if ((ne += n + 2) > 3000) { ne = 0; yield; }
+// Which drawn states lie near which: states whose outlines pass through the same cell of a grid of CELL degrees, or
+// through cells next to each other. Worked out from the shapes alone, so it is kept: the cells of each shape (shapes
+// are shared by the maps of many years, js/data.js), and the neighbours of the states of the maps prepared last (a
+// map's key names its rows, and the same rows are the same states on the same shapes). While playing from 1985 a
+// map was prepared up to ten times, and this was a third of the work each time.
+const CELL = 0.5;
+const shapeCells = new WeakMap();      // geometry -> the cells its outline passes through
+const nearKept = new Map();            // map key -> state (polity index) -> the states near it; oldest first
+const NEAR_KEEP = 24;
+
+function* cellsOf(geom) {
+  const cells = new Set();
+  const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.type === 'MultiPolygon' ? geom.coordinates : [];
+  let ne = 0, last = NaN;
+  for (const poly of polys) for (const ring of poly) {
+    for (let i = 0; i < ring.length - 1; i++) {
+      const x0 = ring[i][0], y0 = ring[i][1], x1 = ring[i + 1][0], y1 = ring[i + 1][1];
+      const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (CELL * 0.8)));
+      for (let j = 0; j < n; j++) {
+        const c = Math.floor((x0 + ((x1 - x0) * j) / n) / CELL) * 4096 + Math.floor((y0 + ((y1 - y0) * j) / n) / CELL);
+        if (c !== last) { cells.add(c); last = c; }
       }
+      // (by the samples taken: a long edge of a simplified outline takes many)
+      if ((ne += n + 2) > 2000) { ne = 0; yield; }
     }
   }
+  return Int32Array.from(cells);
+}
+
+function* nearSteps(doc) {
+  const key = doc.key;
+  let near = key != null ? nearKept.get(key) : doc._near;
+  if (near) {
+    if (key != null) { nearKept.delete(key); nearKept.set(key, near); }
+    return near;
+  }
+  const grid = new Map();   // cell -> the states whose outlines pass through it
+  let work = 0;
+  for (const f of doc.features) {
+    const k = f.properties.k;
+    const p = doc.polities[k];
+    if (!p || (p.under && !p.s) || !f.geometry) continue;
+    let cells = shapeCells.get(f.geometry);
+    if (!cells) { cells = yield* cellsOf(f.geometry); shapeCells.set(f.geometry, cells); }
+    for (const c of cells) {
+      let t = grid.get(c);
+      if (!t) grid.set(c, (t = new Set()));
+      t.add(k);
+    }
+    if ((work += cells.length + 16) > 3000) { work = 0; yield; }
+  }
+  yield;
+  near = new Map();
+  const link = (a, b) => { let t = near.get(a); if (!t) near.set(a, (t = new Set())); t.add(b); };
+  let nc = 0;
+  for (const [c, t] of grid) {
+    if (++nc % 400 === 0) yield;
+    // neighbours: the same cell and the cells to the east and north (and both diagonals)
+    const all = new Set(t);
+    for (const d of [4096, 1, 4097, 4095]) { const u = grid.get(c + d); if (u) for (const k of u) all.add(k); }
+    if (all.size < 2) continue;
+    for (const a of t) for (const b of all) if (a !== b) { link(a, b); link(b, a); }
+  }
+  if (key != null) {
+    nearKept.set(key, near);
+    if (nearKept.size > NEAR_KEEP) nearKept.delete(nearKept.keys().next().value);
+  } else doc._near = near;
+  return near;
+}
+
+/** The same as assignSlots, as a generator that yields now and then (js/steps.js). */
+export function* slotSteps(doc, groups, nSlots) {
+  const near = yield* nearSteps(doc);
+  // groups that touch: groups with states near each other
   const adj = new Map();
   const link = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); adj.get(a).add(b); };
-  yield;
-  let nc = 0;
-  for (const [key, s] of grid) {
-    if (++nc % 512 === 0) yield;
-    // neighbours: same cell and the cells to the east and north (and both diagonals)
-    const all = new Set(s);
-    for (const d of [4096, 1, 4097, 4095]) { const t = grid.get(key + d); if (t) for (const g of t) all.add(g); }
-    if (all.size < 2) continue;
-    for (const a of s) for (const b of all) if (a !== b) { link(a, b); link(b, a); }
+  for (const [ka, t] of near) {
+    const a = doc.polities[ka]?.g;
+    if (a == null) continue;
+    for (const kb of t) { const b = doc.polities[kb]?.g; if (b != null && b !== a) link(a, b); }
   }
   const order = groups.map((g, i) => i).filter((i) => groups[i].kind !== 'region').sort((a, b) => groups[b].area - groups[a].area);
   const slot = new Map();

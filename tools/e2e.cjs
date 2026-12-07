@@ -267,6 +267,22 @@ async function waitEvents(page) {
     const inRing = (r, x, y) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; };
     const isoAt = (x, y) => modern.find((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).some((pl) => inRing(pl[0], x, y) && !pl.slice(1).some((h) => inRing(h, x, y))))?.properties.iso;
     ok(isoAt(34.45, 31.5) === 'PS' && isoAt(113.95, 22.26) === 'HK', `today's map: Gaza City is in Palestine and Lantau in Hong Kong (${isoAt(34.45, 31.5)}, ${isoAt(113.95, 22.26)})`);
+    // an empire renamed in a year that keeps the year before's border map (Cliopatria's map of 1564 serves 1569, when
+    // Poland and Lithuania under the Jagiellons become the Polish–Lithuanian Commonwealth): the name on the map
+    // follows the year (round 21: the map was not sent again, its signature took in the groups but not their names)
+    // (the names of empires: a member's own name, a row of the map, is a label too)
+    const mapNames = () => page.evaluate(() => window.__geo.map.map.querySourceFeatures('labels').filter((f) => f.properties.t === 'e').map((f) => f.properties.n));
+    const PLC = 'Polish–Lithuanian Commonwealth', JAG = 'Poland and Lithuania (Jagiellon union)';
+    await page.goto(BASE + '?y=1568');
+    await waitH1(page, 'The world in 1568');
+    await page.waitForFunction(() => window.__geo?.state.snapDoc && window.__geo.map?.ready && window.__geo.map.map.querySourceFeatures('labels').length > 20, null, { timeout: 60000 }).catch(() => {});
+    const n1568 = await mapNames();
+    await page.evaluate(() => window.__geo.goToYear(1569));
+    await waitH1(page, 'The world in 1569');
+    await page.waitForFunction((n) => window.__geo.map.map.querySourceFeatures('labels').some((f) => f.properties.t === 'e' && f.properties.n === n), PLC, { timeout: 15000 }).catch(() => {});
+    const n1569 = await mapNames();
+    ok(n1568.includes(JAG) && n1569.includes(PLC) && !n1569.includes(JAG),
+      `stepping from 1568 to 1569 (the same border map) renames Poland and Lithuania the Polish–Lithuanian Commonwealth on the map (${n1568.includes(JAG)}, ${n1569.includes(PLC)}, ${n1569.includes(JAG)})`);
     await page.goto(BASE + '?y=1800&c=' + encodeURIComponent('Danish India'));
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
@@ -536,6 +552,16 @@ async function waitEvents(page) {
     ok(rome.year === 1480 && rome.seen.length === romeStops && rome.seen.length >= 10 && rome.seen.every((y, i) => !i || y < rome.seen[i - 1]),
       `1600 -> 1480 passes all ${rome.seen.length} change years of the Cliopatria maps in order (${rome.shown.length} animated) and rests on 1480`);
     await waitH1(page, 'The world in 1480');
+    // a rename on an unchanged border map is a change of its own while the years run (the Polish–Lithuanian
+    // Commonwealth from 1569, on the map of 1564): it is shown, not skipped as the same map
+    await page.goto(BASE + '?y=1568&v=flat');
+    await waitH1(page, 'The world in 1568');
+    await page.waitForFunction(() => window.__geo?.travel && window.__geo.state.snapDoc && window.__geo.map?.ready, null, { timeout: 60000 });
+    const plc = await runTo(() => window.__geo.travelTo(1570));
+    await page.waitForFunction((n) => window.__geo.map.map.querySourceFeatures('labels').some((f) => f.properties.t === 'e' && f.properties.n === n), PLC, { timeout: 15000 }).catch(() => {});
+    const n1570 = await mapNames();
+    ok(plc.year === 1570 && plc.shown.includes(1569) && n1570.includes(PLC) && !n1570.includes(JAG),
+      `1568 -> 1570 shows the change of 1569, in which Poland and Lithuania become the Polish–Lithuanian Commonwealth on the same border map (seen ${plc.seen.join(',')}, animated ${plc.shown.join(',')})`);
     // play and pause
     await page.goto(BASE + '?y=1989&v=flat');
     await waitH1(page, 'The world in 1989');

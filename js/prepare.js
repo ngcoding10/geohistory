@@ -147,11 +147,14 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     return fillCandidates(g.pk || g.name, powers[g.pk]?.color, g.iso ? FC.c[g.iso] : null);
   });
   const pick = colorGroups(groups, adj, prefs);
+  yield;
   doc.powerColor = new Map();
-  for (const g of groups) {
+  for (let gi = 0; gi < groups.length; gi++) {
+    const g = groups[gi];
+    if (gi % 40 === 39) yield;
     if (g.kind === 'region') g.color = REGION_HUES[hash(g.name) % REGION_HUES.length];
     else {
-      g.color = pick.get(groups.indexOf(g));
+      g.color = pick.get(gi);
       if (g.pk && !doc.powerColor.has(g.pk)) doc.powerColor.set(g.pk, g.color);
     }
     const tg = tones(g.color, g.name, dark);
@@ -255,7 +258,15 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
   doc.labels = { type: 'FeatureCollection', features: labels };
   doc.labelLines = { type: 'FeatureCollection', features: lines };
   doc._lbl = placed;
-  doc.sig = sig + '|' + dark;
+  // the signature says when the map must be drawn again: the groups, and what the names say (an empire renamed in a
+  // year that keeps the border map of the year before kept its old name on the map: the Habsburg Monarchy in 1804,
+  // the Swedish Empire in 1611), and the flags after them
+  let nh = 0;
+  for (const f of labels) {
+    const t = f.properties.t + f.properties.n + '|' + (f.properties.mf || '');
+    for (let i = 0; i < t.length; i++) nh = (Math.imul(nh, 31) + t.charCodeAt(i)) >>> 0;
+  }
+  doc.sig = sig + '|' + dark + '|' + nh.toString(36);
   // the lines of the map (js/outline.js): they depend on the groups only
   if (doc._olSig !== sig) {
     const t0 = performance.now();
@@ -264,9 +275,10 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     doc._olMs = Math.round(performance.now() - t0);
   }
   // the boxes the war layer finds a battle's land by (main.js updateWar): here, in slices, not as the year shows
+  // (a shape's box is worked out once, js/geo.js: a few shapes at a time, for those not seen before)
   for (let i = 0; i < doc.features.length; i++) {
     const f = doc.features[i];
-    if (!f._bb) { f._bb = bboxOf([f.geometry]); if (i % 50 === 49) yield; }
+    if (!f._bb) { f._bb = bboxOf([f.geometry]); if (i % 12 === 11) yield; }
   }
   return doc.sig;
 }

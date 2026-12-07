@@ -23,8 +23,27 @@ export const outlineStats = { pieces: 0, reused: 0 };
 const polysOf = (g) => (g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []);
 const mercY = (lat) => { const l = Math.max(-85.05, Math.min(85.05, lat)) * Math.PI / 180; return (0.5 - Math.log(Math.tan(Math.PI / 4 + l / 2)) / (2 * Math.PI)) * 512; };
 
-/** A piece (polygon with its holes) prepared for fast point tests: its edges sorted into horizontal bands. */
+/** A piece (polygon with its holes) prepared for fast point tests: its edges sorted into horizontal bands. The
+ *  bands depend on the shape only: those of the shapes used last are kept (a map is prepared again for each
+ *  year it is shown in, and the next year's map shares most of its shapes), up to INDEX_KEEP edges in all. */
+const INDEX_KEEP = 600000;
+const indexed = new Map();   // the rings of a piece -> its bands; oldest first
+let indexedEdges = 0;
 function indexPiece(poly, fi, k, g) {
+  let ix = indexed.get(poly);
+  if (ix) { indexed.delete(poly); indexed.set(poly, ix); }
+  else {
+    indexed.set(poly, (ix = indexShape(poly)));
+    indexedEdges += ix.ne;
+    for (const [q, old] of indexed) {
+      if (indexedEdges <= INDEX_KEEP || q === poly) break;
+      indexed.delete(q);
+      indexedEdges -= old.ne;
+    }
+  }
+  return { fi, k, g, poly, bb: ix.bb, bands: ix.bands, bh: ix.bh, nb: ix.nb, ex: ix.ex };
+}
+function indexShape(poly) {
   let w = Infinity, s = Infinity, e = -Infinity, n = -Infinity, ne = 0;
   for (const r of poly) { ne += r.length - 1; for (const p of r) { if (p[0] < w) w = p[0]; if (p[0] > e) e = p[0]; if (p[1] < s) s = p[1]; if (p[1] > n) n = p[1]; } }
   const nb = Math.max(1, Math.min(256, Math.ceil(ne / 12)));
@@ -41,7 +60,7 @@ function indexPiece(poly, fi, k, g) {
       for (let q = b0; q <= b1; q++) bands[q].push(j);
     }
   }
-  return { fi, k, g, poly, bb: [w, s, e, n], bands, bh, nb, ex };
+  return { bb: [w, s, e, n], bands, bh, nb, ex, ne };
 }
 
 function inside(pc, x, y) {
@@ -69,9 +88,9 @@ export function* outlineSteps(doc) {
     if (p.u === 1 || !(p.k >= 0)) continue;
     for (const poly of polysOf(doc.features[fi].geometry)) {
       if (!(poly[0]?.length > 3)) continue;
+      if (!indexed.has(poly)) for (const r of poly) work += r.length;   // (a shape indexed before costs nothing)
       pieces.push(indexPiece(poly, fi, p.k, p.g));
-      for (const r of poly) work += r.length;
-      if (work > 12000) { work = 0; yield; }
+      if (work > 5000) { work = 0; yield; }
     }
   }
   const grid = new Map();
@@ -116,18 +135,27 @@ export function* outlineSteps(doc) {
       const [w0, s0, e0, n0] = self.bb, pad = EPS[1] + 0.01;
       const padX = pad / Math.max(0.05, Math.cos((Math.max(Math.abs(s0), Math.abs(n0)) * Math.PI) / 180));
       const near = new Set();
-      for (let cx = Math.floor((w0 - padX) / CELL); cx <= Math.floor((e0 + padX) / CELL); cx++) {
-        for (let cy = Math.floor((s0 - pad) / CELL); cy <= Math.floor((n0 + pad) / CELL); cy++) {
-          for (const j of grid.get(cellKey(cx, cy)) || []) near.add(j);
+      const gather = (w, e) => {
+        for (let cx = Math.floor(w / CELL); cx <= Math.floor(e / CELL); cx++) {
+          for (let cy = Math.floor((s0 - pad) / CELL); cy <= Math.floor((n0 + pad) / CELL); cy++) {
+            for (const j of grid.get(cellKey(cx, cy)) || []) near.add(j);
+          }
         }
-      }
+      };
+      gather(w0 - padX, e0 + padX);
+      // a piece at the date line looks across it (what() wraps its points): the pieces just across count too
+      const wrapE = e0 + padX > 180 ? e0 + padX - 360 : null, wrapW = w0 - padX < -180 ? w0 - padX + 360 : null;
+      if (wrapE != null) gather(-180, wrapE);
+      if (wrapW != null) gather(wrapW, 180);
       const sig = [];
       for (const j of near) {
         const o = pieces[j];
-        if (o === self || o.bb[0] > e0 + padX || o.bb[2] < w0 - padX || o.bb[1] > n0 + pad || o.bb[3] < s0 - pad) continue;
+        if (o === self || o.bb[1] > n0 + pad || o.bb[3] < s0 - pad) continue;
+        const across = (wrapE != null && o.bb[0] <= wrapE) || (wrapW != null && o.bb[2] >= wrapW);
+        if (!across && (o.bb[0] > e0 + padX || o.bb[2] < w0 - padX)) continue;
         sig.push(idOf(o.poly) + (o.k === self.k ? 'x' : o.g === self.g && self.g != null ? 'i' : 'b'));
       }
-      const key = sig.sort().join(',') + (w0 < -179.5 || e0 > 179.5 ? '|w' + Math.random() : '');
+      const key = sig.sort().join(',');
       outlineStats.pieces++;
       const known = memo.get(poly);
       if (known && known.sig === key) {
@@ -154,7 +182,7 @@ export function* outlineSteps(doc) {
         const left = (ri === 0) === (sa > 0);
         const cls = [];
         for (let i = 0; i < ring.length - 1; i++) {
-          if (i % 500 === 499) yield;
+          if (i % 200 === 199) yield;
           const a = ring[i], b = ring[i + 1];
           const mxp = (a[0] + b[0]) / 2, myp = (a[1] + b[1]) / 2;
           const cos = Math.max(0.05, Math.cos((myp * Math.PI) / 180));

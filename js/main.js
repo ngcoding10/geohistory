@@ -707,14 +707,17 @@ async function updateWar(y, data = null) {
 // The next map, loaded and prepared for its year once: for the arrows of the preview (updateAdvance) and again
 // for the change itself (travel's docFor) the same document serves. It is prepared in slices (prepareDocAsync), so
 // a change running on screen keeps its frames. A document re-prepared since for another year (the same stored
-// map shown for a later year) is not reused.
+// map shown for a later year) is not reused. The change places its names after those of the map before it
+// (`prev`); the preview does not show the names and takes the document whatever they followed (anyPrev): asking
+// with the names of the map on screen while the change had asked with those of the map staged before it, the
+// two prepared the same map again and again, three times a change while playing from 1985.
 const prepped = new Map();
-function preparedFor(snap, year, prev) {
+function preparedFor(snap, year, prev, { anyPrev = false } = {}) {
   const dark = isDark();
   const key = `${snap.src || ''}|${snap.y}|${snap.f || ''}|${year}|${dark}`;
   const hit = prepped.get(key);
-  if (hit && hit.prev === prev) {
-    return hit.p.then((r) => (r.doc.fy === year && r.doc.sig === r.full ? r : (prepped.get(key) === hit && prepped.delete(key), preparedFor(snap, year, prev))));
+  if (hit && (anyPrev || hit.prev === prev)) {
+    return hit.p.then((r) => (r.doc.fy === year && r.doc.sig === r.full ? r : (prepped.get(key) === hit && prepped.delete(key), preparedFor(snap, year, prev, { anyPrev }))));
   }
   const p = (async () => {
     const doc = await loadSnapshot(snap);
@@ -747,7 +750,7 @@ async function updateAdvance() {
       if (dy > ADV_YEARS) break;
       const snap = snapshotFor(next);
       if (!snap) continue;
-      const nd = (await preparedFor(snap, next, doc._lbl)).doc;
+      const nd = (await preparedFor(snap, next, doc._lbl, { anyPrev: true })).doc;
       if (tok !== advTok || y !== state.year || doc !== state.snapDoc) return;
       if (!nd || nd === doc) continue;         // the same stored map: only memberships change that year
       // (worked out in slices: the clock and any change on screen keep their frames)
