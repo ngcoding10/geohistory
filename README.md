@@ -280,6 +280,23 @@ the same ten eras as in round 28, colours that changed, went back and changed ag
 colours that changed and went back from 689 to 173; from 1989 none of either are left. A test plays 1992 to 1993
 slowly and checks that the land 1992's change took away stays hidden until 1993's own leaving land is in.
 
+**Round 30: land keeps its colour while a change runs.** Read at the points where colours still went back and
+forth, with the layers drawn there listed in every frame, two causes remained in the animation. A state that gains
+land is held in the colour its land had on the old map until its moment comes, so that a large state breaking up
+does not change all at once. That colour was read at its label point only, so where its land had been partly
+another state's, that land took the colour too: from -328, land that was blue before and after a change went green
+for 0.15 s. It is now held only where a grid of points in its land all had that colour (`js/map.js`
+`_diffSteps()`). And a people's land, drawn under the states, that changed with a change was laid over the new map
+whole, over states that had covered it and were still there: in 1281, -298 and 1717 a state's land went pale for
+0.15 to 0.2 s. The states drawn over such land now go with it, drawn over it in the old map's order, and once it is
+gone they go too, unseen, as they are the same on both maps (`show()`, 'leave-fill' sorted like the stacks).
+Playing the same ten eras, colours that changed and went back fell from 173 to 106. Colours that changed, went back
+and changed again went from 26 to 30: read one by one, what is left of both is mostly land that changes hands and
+back in the data, occupation hatching that comes and goes with the years, the outline drawn round new US states and
+territories, and the one-pixel edge of a border, where the changing land is drawn without the stacks' smoothing. A
+test plays -331 to -326 and 1718 to 1721 slowly and reads the colour in every frame at points of both kinds: with
+the code before this round they took the wrong colour in 49 frames, now in none.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of

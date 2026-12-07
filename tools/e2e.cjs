@@ -50,6 +50,125 @@ async function waitEvents(page) {
   await page.waitForSelector('#panelBody .events li, #panelBody .empty', { timeout: 60000 });
 }
 
+// round 30 (in the page): points where, on a change, land of one colour before and after it would take another's
+// while it runs, if a state gaining land were held in its label point's old colour over land that was not that colour,
+// or a people's land that leaves were laid over the states that covered it
+function r30Lib() {
+  const bbs = new WeakMap();
+  const bbOf = (g) => {
+    let b = bbs.get(g);
+    if (b) return b;
+    b = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : []) for (const [x, y] of p[0] || []) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }
+    bbs.set(g, b);
+    return b;
+  };
+  const inGeom = (g, x, y) => {
+    const b = bbOf(g);
+    if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) return false;
+    let ins = false;
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) {
+      for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+        const [xi, yi] = r[i], [xj, yj] = r[j];
+        if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) ins = !ins;
+      }
+    }
+    return ins;
+  };
+  // the state drawn at a point (the higher slot where two overlap)
+  const topAt = (doc, x, y) => {
+    let best = null;
+    for (const f of doc.features) {
+      const p = f.properties;
+      if (p.u === 1 || !(p.k >= 0) || (best && (best.properties.s || 0) >= (p.s || 0))) continue;
+      if (inGeom(f.geometry, x, y)) best = f;
+    }
+    return best;
+  };
+  const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const dist = (a, b) => { const A = typeof a === 'string' ? rgb(a) : a, B = typeof b === 'string' ? rgb(b) : b; return Math.max(...A.map((v, i) => Math.abs(v - B[i]))); };
+  // well inside: the same answer a little way off in each direction
+  const inside = (test, x, y, e = 0.6) => test(x, y) && test(x + e, y) && test(x - e, y) && test(x, y + e) && test(x, y - e);
+  const grid = (b, fn) => { for (let gx = 0; gx < 9; gx++) for (let gy = 0; gy < 9; gy++) if (fn(b[0] + ((b[2] - b[0]) * (gx + 0.37)) / 9, b[1] + ((b[3] - b[1]) * (gy + 0.61)) / 9) === false) return; };
+  // (1) land of a state that gains land, of other colours than its label point had on the old map, before and after
+  const cover = (old, doc, d) => {
+    const out = [];
+    for (const i of d.gained) {
+      const f = doc.features[i], l = doc.polities[f.properties.k]?.l, at = l && topAt(old, l[0], l[1]);
+      if (!at || at.properties.c === f.properties.c) continue;
+      const bad = at.properties.c;
+      grid(bbOf(f.geometry), (x, y) => {
+        if (!inside((a, b) => inGeom(f.geometry, a, b), x, y)) return;
+        const o = topAt(old, x, y), n = topAt(doc, x, y);
+        if (!o || !n || dist(o.properties.c, bad) <= 60 || dist(n.properties.c, bad) <= 60) return;
+        if (!inside((a, b) => topAt(old, a, b) === o && topAt(doc, a, b) === n, x, y)) return;
+        out.push({ x, y, bad, kind: 'cover' });
+        return false;
+      });
+    }
+    return out;
+  };
+  // (2) a state's land over a people's land that leaves, the state the same on both maps
+  const under = (old, doc, d) => {
+    const out = [], lost = new Set(d.lost);
+    for (const i of d.lost) {
+      const u = old.features[i];
+      if (u.properties.u !== 1) continue;
+      grid(bbOf(u.geometry), (x, y) => {
+        if (!inside((a, b) => inGeom(u.geometry, a, b), x, y)) return;
+        const o = topAt(old, x, y), n = topAt(doc, x, y);
+        if (!o || !n || lost.has(old.features.indexOf(o)) || dist(o.properties.c, n.properties.c) > 8 || dist(o.properties.c, u.properties.c) <= 50) return;
+        if (!inside((a, b) => topAt(old, a, b) === o && topAt(doc, a, b) === n, x, y)) return;
+        out.push({ x, y, bad: u.properties.c, kind: 'under' });
+        return false;
+      });
+    }
+    return out;
+  };
+  return { cover, under, dist };
+}
+// play from `from` to `to` slowly; at each point found on the first change that has some, read the pixel in every frame
+async function r30Run(page, from, to) {
+  await page.evaluate((y) => window.__geo.goToYear(y), from);
+  await page.waitForFunction(() => !window.__geo.map._run && window.__geo.map.map.loaded(), null, { timeout: 60000 });
+  await page.waitForTimeout(800);
+  return page.evaluate(async (to) => {
+    const G = window.__geo, M = G.map, m = M.map, gl = m.painter.context.gl, L = window.__r30;
+    // (names, markers, arrows, the war edge and occupation hatching are not land colour)
+    const hide = () => { for (const l of m.getStyle().layers) if ((l.type === 'symbol' || l.type === 'circle' || /^(arr|war|occ)/.test(l.id)) && m.getLayoutProperty(l.id, 'visibility') !== 'none') m.setLayoutProperty(l.id, 'visibility', 'none'); };
+    hide();
+    let pts = null;
+    const px = new Uint8Array(4);
+    const onRender = () => {
+      if (!pts) return;
+      const cv = m.getCanvas(), r = cv.width / cv.clientWidth, H = gl.drawingBufferHeight;
+      for (const p of pts) {
+        const q = m.project([p.x, p.y]);
+        gl.readPixels(Math.round(q.x * r), Math.round(H - 1 - q.y * r), 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+        p.cols.push([px[0], px[1], px[2]]);
+      }
+    };
+    m.on('render', onRender);
+    const show0 = M.show;
+    M.show = function (id, doc, opts) {
+      const old = this._docs?.[this.active];
+      if (!pts && old && doc && old !== doc && opts?.dur) {
+        const d = this.advanceList(old, doc)?.d;
+        const c = d ? [...L.cover(old, doc, d), ...L.under(old, doc, d)] : [];
+        if (c.length) pts = c.map((p) => ({ ...p, cols: [] }));   // (read from its first frame: outside a frame the canvas is blank)
+      }
+      return show0.call(this, id, doc, opts);
+    };
+    const t = G.travel; t.full = true; t.durScale = 4;
+    G.travelTo(to);
+    const t0 = performance.now();
+    await new Promise((r) => setTimeout(r, 300));
+    while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
+    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    return (pts || []).map((p) => ({ kind: p.kind, bad: p.bad, n: p.cols.length, base: p.cols[0], near: p.cols.filter((c) => L.dist(c, p.bad) <= 24).length, far: L.dist(p.cols[0] || [0, 0, 0], p.bad) > 40 }));
+  }, to);
+}
+
 (async () => {
   const server = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });
   fs.mkdirSync(SHOTS, { recursive: true });
@@ -686,6 +805,15 @@ async function waitEvents(page) {
     await page.waitForFunction(() => !window.__geo.travel.running && !window.__geo.map._run, null, { timeout: 120000 });
     ok(stale.n > 0 && stale.atEnd.every((o) => o === 0) && stale.seen?.length === stale.n && stale.seen.every((o) => o === 0),
       `1992 -> 1993: the land 1992's change took away is hidden when that change ends (${stale.atEnd.filter((o) => o === 0).length} of ${stale.n} pieces), and stays hidden as the next change is set up (${(stale.seen || []).filter((o) => o === 0).length} of ${stale.n}) until that change's own land is in`);
+    // round 30: land of one colour before and after a change keeps it while the change runs. A state that gains land
+    // is held in the colour its label point had on the old map until its moment; read there only, land that had been
+    // another state's took that colour too (-328: blue land went green for 0.15 s). And a people's land that changed
+    // was laid over the new map whole, over states that covered it before and after (1717: land went pale)
+    await page.evaluate(`window.__r30 = (${r30Lib.toString()})();`);
+    const r30 = [...await r30Run(page, -331, -326), ...await r30Run(page, 1718, 1721)];
+    const cov = r30.filter((p) => p.kind === 'cover' && p.far), und = r30.filter((p) => p.kind === 'under' && p.far);
+    ok(cov.length >= 1 && und.length >= 1 && [...cov, ...und].every((p) => p.n >= 5 && p.near === 0),
+      `-331 -> -326 and 1718 -> 1721: land of one colour before and after a change never takes another's while it runs: ${cov.length} points where a state gaining land was held in its label point's old colour (${cov.reduce((s, p) => s + p.near, 0)} frames in it), ${und.length} where a people's land that left lay under a state (${und.reduce((s, p) => s + p.near, 0)} frames in its colour), ${r30.reduce((s, p) => s + p.n, 0)} frames read`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
