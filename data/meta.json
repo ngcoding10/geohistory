@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 1554,
+  "handCorrections": 1598,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 233,
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2859,
-  "battle": 26180,
-  "revolt": 4723,
-  "violence": 4826,
+  "war": 2851,
+  "battle": 26203,
+  "revolt": 4549,
+  "violence": 5355,
   "treaty": 2991,
   "state": 7507,
   "ruler": 17723,
-  "politics": 19326,
-  "economy": 1160,
+  "politics": 19325,
+  "economy": 1161,
   "epidemic": 933,
-  "disaster": 7268,
+  "disaster": 6886,
   "discovery": 2280,
-  "religion": 3026,
-  "founding": 6070,
-  "culture": 1896,
+  "religion": 3028,
+  "founding": 6068,
+  "culture": 1993,
   "birth": 5902,
   "death": 5787,
-  "other": 10543
+  "other": 10458
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
   "500 BC to AD 500": 9149,
-  "500 to 1500": 23665,
+  "500 to 1500": 23664,
   "1500 to 1800": 21283,
   "1800 to 1900": 19094,
-  "1900 to today": 56349
+  "1900 to today": 56350
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -192,11 +192,11 @@
    "before 500 BC": 25,
    "500 BC-AD 500": 48,
    "500-1000": 120,
-   "1000-1500": 137,
+   "1000-1500": 136,
    "1500-1700": 872,
    "1700s": 342,
    "1800s": 2379,
-   "1900-today": 3672
+   "1900-today": 3673
   },
   "Middle East": {
    "before 500 BC": 378,

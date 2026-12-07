@@ -25,6 +25,13 @@ RULES = [
     ('ruler', _R(r'\bis succeeded (?:\w+ ){0,6}by\b(?! (?:in|at|during) (?:the )?(?:battle|siege))|\bdies (?:childless|without (?:an? )?(?:heirs?|issue)|after a(?:n)? [\w-]+ reign|and is succeeded)|is succeeded (?:\w+ ){0,6}by\b|succeeds (?:the |his |her |\w+ ){0,5}as\b|is installed [^.]{0,60}as (?:the )?new|becomes? the first (?:chieftain|king|emperor|sultan|khan|ruler|president|shogun)|returns to the throne|takes office as (?:the )?(?:new )?(?:doge|king|president|pope|emperor|sultan|governor)|returns? [^.]{0,40}to claim the [\w ]{0,20}throne|claims? the throne|elects? [^.]{2,60} as (?:the )?(?:new )?(?:general secretary|first secretary|pope|king|emperor|doge|president|chairman)|is elected [^.]{0,60}(?:as )?(?:the )?(?:new )?(?:chief executive|doge|general secretary)')),
     ('death', _R(r'^[^.;]{0,100}?\bdies (?:at the age|aged|of (?!(?:his |her )?wounds)|from|after (?!(?:a|the) (?:battle|siege))|peacefully|suddenly|childless|without|in (?:his|her) sleep)')),
     ('violence', _R(r'\b(bombings?|(?:car|van|truck|suicide|time|letter) bomb\w*|terrorist attacks?)\b')),
+    # gunmen who kill or open fire, a shooting spree, troops or police firing into a crowd, communal violence
+    ('violence', _R(r'\bgunm[ae]n (?:\w+ ){0,2}(?:open(?:s|ed)? fire|kill(?:s|ed)?|storm(?:s|ed)?|attack(?:s|ed)?|shoot(?:s)?|shot|massacre\w*|seize\w*)\b|'
+                    r'\bshooting (?:incident|occurs|takes place|rampage|spree)\b|\b(?:killing|shooting) spree\b|\bspree kill\w*|\bmass shooting\b|'
+                    r'\bopen(?:s|ed)? fire (?:on|at|into|against|in) (?:\w+ ){0,5}(?:crowds?|mourners|protest\w*|demonstrators|passers-by|students|'
+                    r'worshippers|civilians|procession|congregation|villagers|shoppers|customers|pedestrians)\b|'
+                    r'\b(?:communal|sectarian|ethnic|inter-?communal|religious|racial|street) violence (?:breaks out|flares|between)\b|'
+                    r'\bviolence (?:breaks out|flares)\b')),
     ('death', _R(r'\b(?:poisons|kills|hangs|stabs|drowns) (?:himself|herself)\b|\bcommits? suicide\b')),
     ('epidemic', _R(r'\b(plague|epidemic|pandemic|cholera|smallpox|outbreak of (?:the )?(?:disease|influenza|yellow fever|typhus|measles|ebola)|black death|pestilence|influenza|yellow fever)\b')),
     ('disaster', _R(r'\b(earthquake|erupts?|eruption|tsunami|hurricane|cyclone|typhoon|tornado|floods?|flooding|famine|drought|avalanche|(?<!in a )(?<!by a )landslide|burns? down|'
@@ -54,7 +61,7 @@ RULES = [
                    r'gold rush|strike gold|\bcompany\b|work(?:ing)? week|wages?|railway|railroad|canal (?:opens|is)|factory|corporation|merger|market crash|recession|depression|price of|monopoly|guilds?|oil prices?|prices? (?:rise|fall|soar|collapse))\b')),
     ('politics', _R(r'\b(parliament|elections?|elected|referendum|constitution\w*|edict|decree|(?<!-)laws?|act of|acts?\b|bill|statute|charter|diet of|senate|consuls?|tribune|congress|assembly|estates[- ]general|legislat\w+|cabinet|minister|government|supreme court|verdict|trial|'
                     r'impeach\w+|resigns?|motion|deputies|state visit|code noir|code of|ratif\w+|appoints?|appointed|ambassador|embassy|envoys?|diplomatic|summit (?:meeting|conference|talks)|conference|polic(?:y|ies)|amend\w+|united nations|league of nations|vote[sd]?|veto\w*|census|reforms?|abolish\w+|proclamation|ultimatum|sanctions|governor|viceroy|exiled?|banish\w+|imprison\w+|arrests?|arrested|recogni[sz]es?|immunity|inspectors|is accused)\b')),
-    ('founding', _R(r'\b(is founded|are founded|founded by|founds|foundation of|is established|establish(?:es|ed) (?:a|an|the)|opens|is opened|is inaugurated|is chartered|is built|is constructed|'
+    ('founding', _R(r'\b(is founded|are founded|founded by|founds|foundation of|is established|establish(?:es|ed) (?:a|an|the)|opens(?! fire)|is opened|is inaugurated|is chartered|is built|is constructed|'
                     r'construction (?:of|begins|starts)|is completed|cornerstone|foundation stone|is consecrated|is dedicated|first (?:\w+ ){0,2}(?:university|college|school|hospital|library)|moves? (?:the|his|her|its) (?:\w+ )?capital)\b')),
     ('culture', _R(r'\b(publish\w*|writes?|written|wrote|poets?|poems?|novel|book|printed|printing|paints?|painting|sculpt\w+|compos\w+|opera|symphony|play\b|theatre|theater|newspaper|magazine|dictionary|encyclop\w+|manuscript|chronicle|historian|philosopher|architect|museum|exhibition|world.s fair|calendar|alphabet|script)\b')),
     ('culture', _R(r'\b(?:period|era)\b[^.;]{0,50}\b(?:ends|begins)\b')),
@@ -68,18 +75,37 @@ RULES = [
     ('politics', _R(r'\b(announces?|asks? (?:\w+ ){0,5}for (?:aid|help|assistance|support)|sends? (?:an? )?(?:envoy|embassy|delegation|ambassador)|(?:to|at|in) a meeting|denies (?:reports|rumou?rs|claims)|meets? with|meeting (?:of|between|with)|delegation|state of emergency|apolog\w+|accuses?|accused|privileges|is granted|grants?|revoked?|revokes|court (?:finds|rules|convicts)|guilty|convict\w+|sentenced|talks|negotiat\w+|summons|pardons?|advisers?|counsell?ors?|petition|deprives?|claims?|era (?:begins|ends)|comes? into (?:effect|force))\b')),
     ('religion', _R(r'\b(brothers travel|becomes? a (?:nun|monk)|shrine|priests?|nuns?|friars?|sermon|preach\w*|theolog\w+|is stoned)\b')),
     ('battle', _R(r'\b(armada|a fleet of \d+|regains?|recovers? (?:the )?(?:city|town|province|fortress)|loses? (?:ground|control of)|(?-i:Operation [A-Z]\w+)|launch(?:es)? (?:an? |the )?(?:\w+ ){0,2}(?:offensive|operation|assault|raid))\b')),
-    ('battle', _R(r'\b(flees?|fled|retreats?|warships?|flotilla|mercenar\w+|(?:is|are) burned by|burns? the (?:city|town)|sails? with a (?:large )?fleet|supreme commander|sent on an expedition)\b')),
+    ('battle', _R(r'\b(exchanges? (?:\w+ ){0,2}(?:gunfire|fire)|exchange of (?:gun)?fire|open(?:s|ed)? fire|flees?|fled|retreats?|warships?|flotilla|mercenar\w+|(?:is|are) burned by|burns? the (?:city|town)|sails? with a (?:large )?fleet|supreme commander|sent on an expedition)\b')),
     ('ruler', _R(r'\b(?:king|queen|emperor|empress|sultan|khan|duke|prince|count|ruler|emir|lord)\b[^.;]{0,80}\b(?:dies|death of)\b|\bdies\b[^.;]{0,40}\b(?:reign|throne)\b')),
 ]
+
+
+# "riots erupt", "civil war erupts", "fighting erupts": these break out; only a volcano (or a fire) erupts
+_ERUPT = _R(r'\b((?:riots?|rioting|violence|fighting|wars?|conflicts?|protests?|unrest|uprisings?|revolts?|clashes|'
+            r'rebellions?|gunfights?|hostilities|tensions?|crisis|disputes?|demonstrations?|revolution|controversy|'
+            r'scandal|feuds?|strikes?|mutiny|insurrection|battles?|skirmish\w*|quarrels?|schism|struggles?|disturbances?|'
+            r'turmoil|panic|brawls?|fights?)\b[^.;:]{0,60}?\b)erupt(s|ed|ing)?\b')
+_BREAK = {'': 'break out', 's': 'breaks out', 'ed': 'broke out', 'ing': 'breaking out'}
+_VOLCANIC = _R(r'\b(?:volcan\w*|lava|ash|crater|caldera|geysers?|magma|mount|mt|eruptions?)\b')
+
+
+def rule_type(text, title=''):
+    """The type of the first rule that matches the sentence, or None (classify then falls back on the heading)."""
+    s = f'{title}. {text}' if title else text
+    if not _VOLCANIC.search(s):
+        s = _ERUPT.sub(lambda m: m.group(1) + _BREAK[(m.group(2) or '').lower()], s)
+    for t, rx in RULES:
+        if rx.search(s):
+            return t
+    return None
 
 
 def classify(text, title='', head=''):
     """Event type for a sentence (with the article title and section heading it came under)."""
     h = head.lower()
-    s = f'{title}. {text}' if title else text
-    for t, rx in RULES:
-        if rx.search(s):
-            return t
+    t = rule_type(text, title)
+    if t:
+        return t
     if 'religion' in h:
         return 'religion'
     if re.search(r'science|technology|astronomy|exploration', h):
@@ -89,3 +115,81 @@ def classify(text, title='', head=''):
     if re.search(r'econom|commerce|trade', h):
         return 'economy'
     return 'other'
+
+
+# ---- the type of a Wikidata item where its classes mislead ----------------------------------------------------------
+# tools/build_events.py types a Wikidata item by its classes (fetch_events.py TYPE_ROOTS, fetch_extra.py DEEP,
+# fetch_famous.py PERIODS), and some classes mislead: a school shooting, a hijacking or a murder is an "incident" or an
+# "accident", so a disaster; an art, film or thought movement is a "social movement", so a revolt. retype() reads the
+# item's own name and description instead; tools/event_patch.py applies it to the built data too.
+_ATTACK_NAME = _R(r'\b(?:shootings?|shoot-?outs?|gunfights?|bombings?|car bomb\w*|suicide (?:attacks?|bomb\w*)|'
+                  r'terror(?:ist)? attacks?|massacres?|murders?|murdered|assassinat\w+|hijack\w*|kidnap\w*|hostages?|'
+                  r'lynch(?:ing|ings|ed)|pogroms?|stabbings?|stabbing attacks?|arson|spree|ramming attack|killings?|'
+                  r'femicide|homicide|familicide)\b')
+_ATTACK_DESC = _R(r'\b(?:shootings?|shoot-?outs?|gunfights?|bombings?|car bomb\w*|suicide (?:attacks?|bomb\w*)|'
+                  r'terror(?:ist)? (?:attacks?|bombings?)|massacres?|murders?|murdered|murderers?|assassinat\w+|hijack\w*|'
+                  r'kidnap\w*|hostage-taking|taken hostage|lynch(?:ing|ings|ed)|lynch mob|pogroms?|stabbings?|'
+                  r'stabbing attacks?|arson attacks?|arson fire|killing spree|mass killings?|killing of|honou?r killing|'
+                  r'femicide|homicide|familicide|filicide)\b')
+# not an attack: a fire at a shooting range, a storm that is a "bomb cyclone", an accident, a trial or commission about
+# a murder, a deal to free hostages, the sport of shooting, a hijacked account or broadcast signal
+_NOT_ATTACK = _R(r'shooting range|bomb cyclone|accidental|\btrials?\b|\bexits? of\b|account hijacking|signal intrusion|'
+                 r'exchange of|\bconvention\b|\btreaty\b|commission|scandal|suspected hijack|^shooting at the\b')
+_ARTS = _R(r'\b(?:art|arts|artistic|artists?|painting|painters?|sculpture|sculptors?|architectur(?:e|al)|design|'
+           r'literary|literature|poetry|poets?|film|films|filmmaking|cinema|cinematic|cinematograph\w*|music|musical|'
+           r'philosoph\w*|fashion|rhetorical|cultural|manuscript illumination)\b')
+_NOT_ARTS = _R(r'\b(?:political|military|nationalis\w*|independence|revolution\w*|protests?|uprisings?|revolts?|'
+               r'riots?|strikes?|airstrikes?|rebel\w*|demonstrat\w*|labou?r|workers?|disputes?|attacks?|resistance|'
+               r'guerrill\w*|coup|rights|campaign|boycott|insurrection|mutiny|unrest|march|activis\w*)\b')
+_STRIKE = _R(r'\b(?:air)?strikes?\b')
+_MILITARY = _R(r'\b(?:air ?strikes?|airstrikes?|missiles?|drones?|rockets?|bomb\w*|military|attacks?|operation|'
+               r'offensive|retaliat\w*|shelling|navy|naval|armed forces|air force|warplanes?)\b')
+# a strike on civilians or a civilian place (the ones classed as massacres are under massacres and attacks already)
+_CIVILIAN = _R(r'\b(?:civilians?|villagers|war crimes?|hospitals?|schools?|refugee camps?|churche?s?|mosques?|residential|'
+               r'apartments?|restaurants?|pizzeria|caf[eé]s?|theat(?:re|er)|migrant cent(?:er|re)|prison|markets?|'
+               r'aid workers?|world central kitchen|shelter)\b')
+# a war, battle or revolt whose own name or description makes it a pogrom, massacre, murder or terrorist attack (an air
+# raid or a shoot-out between armed men stays where it is) ...
+_ATTACK_STRICT = _R(r'\b(?:pogroms?|massacres?|murders?|murdered|night of murder|assassinat\w+|hijack\w*|kidnap\w*|'
+                    r'hostage-taking|hostage crisis|taken hostage|lynch(?:ing|ings|ed)|lynch mob|terror(?:ist)? attacks?|'
+                    r'terrorist action|suicide (?:attacks?|bombings?)|mass killings?|killings? of|mass murder|arson attacks?|'
+                    r'mass shootings?|shootings? of)\b')
+# ... unless there was fighting too: a battle, raid or siege in which people were also massacred stays a battle, a
+# protest a protest
+_FIGHT = _R(r'\b(?:battles?|sieges?|raids?|operation|capture|expedition|invasion|wars?|campaign|missions?|'
+            r'fight(?:s|ing)?|assault|insurgen\w+|offensive|counter-?terror\w*|commando|rising|uprisings?|revolts?|'
+            r'rebel\w*|conflict|rescue|contain|protests?|riots?|demonstrat\w*|rall(?:y|ies)|march(?:es)?|unrest|coup|'
+            r'insurrection|mutiny|strikes?)\b')
+_BOMBING = _R(r'\b(?:bombings?|bombardment|shelling)\b')
+_LABOUR = _R(r'\b(?:general strike|hunger strike|strikers?|labou?r|workers?|unions?|wages?|miners?|employees|walkout|'
+             r'lockout)\b')
+
+
+def military_strike(name, desc=''):
+    """A "strike" in an event's name that is an attack from the air or by missiles, not workers' strike."""
+    s = f'{name} | {desc}'
+    return bool(_STRIKE.search(name) and _MILITARY.search(s) and not _LABOUR.search(s))
+
+
+def retype(e):
+    """The type a Wikidata item should have where its classes mislead, read from its own name and description, or
+    None. Records made from year articles (yp...), people, rulers and states are typed otherwise."""
+    if not re.match(r'Q\d+$', e['i']):
+        return None
+    t, name, desc = e['t'], e['l'], e.get('d') or ''
+    s = f'{name} | {desc}'
+    strike = t in ('revolt', 'battle') and military_strike(name, desc)
+    if strike or t in ('war', 'battle') and _BOMBING.search(name):
+        if _CIVILIAN.search(s):
+            return 'violence'     # a strike on civilians or a civilian place, as those classed so
+        if strike and t == 'revolt':
+            return 'battle'       # an air or missile strike is not a strike of workers
+    if t in ('disaster', 'other', 'founding') and (_ATTACK_NAME.search(name) or _ATTACK_DESC.search(desc)) \
+            and not _NOT_ATTACK.search(s):
+        return 'violence'         # a deliberate killing, attack or hijacking is not a disaster
+    if t in ('war', 'battle', 'revolt') and _ATTACK_STRICT.search(s) and not _FIGHT.search(s) \
+            and not _NOT_ATTACK.search(s):
+        return 'violence'         # nor is a pogrom or a murder a war
+    if t == 'revolt' and _ARTS.search(s) and not _NOT_ARTS.search(s):
+        return 'culture'          # a movement in the arts or in thought, not a protest
+    return None

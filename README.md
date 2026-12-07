@@ -567,7 +567,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (1,787 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (1,831 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -602,6 +602,38 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   events, 3 Danish and 15 French elections held in the colonies or overseas are filed under the place
   they were held; and the 2022 Querétaro–Atlas riot, which Wikidata dated AD 40 and put at Camp Nou, is
   at the Estadio Corregidora in Querétaro on 5 March 2022.
+- An event's type comes from the classes Wikidata gives it, and some mislead: school shootings, hijackings
+  and lynchings were filed as disasters or general events, movements in art, film and thought (Art
+  Nouveau, Dada, the Pre-Raphaelites) as revolts, pogroms and murders as wars or battles, and air and
+  missile strikes as strikes of workers. `tools/classify.py` (`retype`) files a Wikidata item by its own
+  name and description where they say plainly what it was; `tools/build_events.py` and
+  `tools/event_patch.py` both apply it. 629 events moved: 342 disasters, 80 general events, 32 revolts, 26
+  battles, 8 wars and 2 foundings to massacres and attacks; 90 revolts to cultures and periods; 49 air or
+  missile strikes from revolts to battles and sieges. A bombing or an air strike is an attack only where
+  its name or description names civilians or a civilian place (the Qana airstrike of 2006); the Blitz and
+  the bombing of Dresden stay battles, as do raids, sieges and operations that name no such place. The
+  builder's rule that filed a battle with "strike" in its name as a revolt now leaves an air or missile
+  strike alone. 41 more were read by hand: the Beslan school siege, the Nord-Ost hostage-taking, the
+  Kashmir Princess bombing, the sabotage of the Nord Stream pipelines and 21 more to massacres and attacks
+  (among them an attack in Bogotá on 30 January 1993, as its name says, dated 1222); the Grand Siècle, the
+  Danish Golden Age, the Gilded Age, agitprop and the Modern Greek Enlightenment to cultures and periods;
+  Operation Auca to religion, the Chollima Movement to the economy; the Burning of Edinburgh (1544), a
+  Taliban attack on a military base and Operation Cactus-Lilly (1971) to battles and sieges; and year-page
+  entries filed by a stray word ("naval" in the founding of Istanbul Technical University, "Allied-occupied
+  Vienna" in the release of The Third Man, "mutiny" in the opening of the play The Caine Mutiny
+  Court-Martial, a bomb in the Soviet break with Israel in 1953, "erupts" in the fighting between SWAPO
+  and the police in South West Africa in 1989). Two descriptions that belonged to other things are left out: the Battle of
+  Bothwell Bridge was "1679 musical work/composition", and Operation Cactus-Lilly carried that of the
+  Maldives operation of 1988. Aircraft shot down stay disasters. The keyword rules for year-page sentences
+  filed riots, wars and fights that "erupt" as volcanic eruptions and a gunman who "opens fire" as an
+  opening; with the rules corrected (`classify.rule_type`, which `tools/event_patch.py` applies to the
+  year-page entries no override sets), 31 sentences are re-filed: 19 "eruptions" (10 to revolts and
+  protests, among them the Klågerup riots of 1811; 4 to massacres and attacks, among them the violence in
+  Manipur in 2023; 2 to wars, 2 to battles and sieges, 1 to religion), 10 shootings by gunmen or into a
+  crowd to massacres and attacks (the shooting of mourners at Sebokeng in 1991, the attack on a maternity
+  hospital in Kabul in 2020) and 2 exchanges of fire to battles and sieges. Three are set by hand: a
+  sentencing stays under politics, a demonstration in Bucharest in 1945 under revolts and protests, and a
+  struggle between two kings of Essex in 665 goes to politics.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads

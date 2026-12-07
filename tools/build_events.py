@@ -23,7 +23,7 @@ from fetch_sources import NE
 from geo import PolyIndex, decode_geom
 import yearly
 import names as names_mod
-from classify import classify
+from classify import classify, military_strike, retype
 from ruler_titles import is_ruler_title
 
 JULIAN = 'Q1985786'
@@ -506,7 +506,9 @@ def main():
             ev['al'] = sorted(set(al), key=lambda a: (len(a), a))[:4]
         # fix obvious type slips from Wikidata classes (a riot classed under "armed conflict" is not a war)
         low = ev['l'].lower()
-        if ev['t'] in ('war', 'battle') and any(w in low for w in ('riot', 'uprising', 'revolt', 'rebellion', 'insurrection', 'mutiny', 'protest', 'strike')):
+        # (a "strike" only when it is one of workers: an air or missile strike stays where its classes put it)
+        if ev['t'] in ('war', 'battle') and (any(w in low for w in ('riot', 'uprising', 'revolt', 'rebellion', 'insurrection', 'mutiny', 'protest'))
+                                            or 'strike' in low and not military_strike(ev['l'], ev.get('d') or '')):
             ev['t'] = 'revolt'
         if ev['t'] in ('war', 'battle', 'revolt') and any(w in low for w in ('massacre', 'genocide', 'pogrom')):
             ev['t'] = 'violence'
@@ -1337,6 +1339,17 @@ def main():
         if e['l'] in extra_names and e['t'] not in ('ruler', 'birth', 'death'):
             e['al'] = sorted(set(e.get('al', [])) | set(extra_names[e['l']]))
             stats['curatedAliases'] += 1
+
+    # ---------- types the classes got wrong, by the item's own name and description (classify.retype) ----------
+    # a school shooting, hijacking or murder classed as an "incident" or "accident" (so a disaster) is under massacres
+    # and attacks; an art, film or thought movement classed as a "social movement" (so a revolt) under cultures and
+    # periods; a pogrom classed as a war, or an air strike on a hospital or refugee camp, under massacres and attacks
+    for e in events.values():
+        t = retype(e)
+        if t:
+            e['t'] = t
+            stats['retypedByName'] += 1
+    log(f'{stats["retypedByName"]} Wikidata items given the type their own name and description give them')
 
     # ---------- hand corrections (tools/curated/event_overrides.json) ----------
     # An override with "drop" leaves the event out. A field set to None is removed. An override that moves an

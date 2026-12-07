@@ -12,6 +12,10 @@ build_events.py applies the same overrides). For each override not yet in the da
     modern country: that needs the Natural Earth map, which only the full build has). A field set to None is removed;
   - the date it corrects is no longer marked doubtful ('dq') unless the event still falls outside the war it is filed
     under, judged by the rule of build_events.py.
+Before the overrides, a Wikidata item whose classes gave it the wrong type gets the one its own name and description
+give it, as build_events.py does (classify.retype: a school shooting filed as a disaster, a film movement as a revolt,
+a pogrom as a war), and a sentence from a year article the type classify.py's rules give it now where a rule
+matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow.
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
 its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
 build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
@@ -41,6 +45,7 @@ import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
 from build_writeups import date_flag  # noqa: E402
+from classify import retype, rule_type  # noqa: E402
 
 EV = os.path.join(DATA, 'events')
 WU = os.path.join(DATA, 'writeups')
@@ -250,6 +255,23 @@ def main(check=False):
 
     changed, moved, log = [], [], []
     meta_pairs = []   # (record before, record after) in the order the changes were made, for data/meta.json
+    # types the Wikidata classes got wrong, as build_events.py gives them now (classify.retype), before the overrides
+    # as there: a school shooting filed as a disaster, a film movement as a revolt, a pogrom as a war
+    # and a sentence from a year article gets the type classify.py's rules give it now, where a rule matches (the
+    # build falls back on the article's section heading where none does, which the data does not keep), unless an
+    # override sets it by hand
+    first = {}        # id -> the record before that, for one an override changes too
+    by_hand = {o['q'] for o in overrides}
+    for e in by_id.values():
+        t, why = retype(e), 'by its own name and description'
+        if not t and e['i'] not in by_hand and e['i'][:2] in ('yp', 'wp'):
+            t = rule_type(e.get('d') or e['l']) if e['i'].startswith('yp') else rule_type(e.get('d') or '', e['l'])
+            t, why = (t if t != e['t'] else None), "by its sentence, as classify.py's rules give it now"
+        if t:
+            first[e['i']] = copy.deepcopy(e)
+            e['t'] = t
+            meta_pairs.append((first[e['i']], copy.deepcopy(e)))
+            log.append(f'{e["i"]} {e["l"]}: t {first[e["i"]]["t"]!r} -> {t!r} ({why})')
     for o in overrides:
         e = by_id.get(o['q'])
         if e is None:
@@ -280,12 +302,13 @@ def main(check=False):
                             f'{k} {c0.get(k)!r} -> {c.get(k)!r}' for k in sorted(set(c0) | set(c)) if c0.get(k) != c.get(k)))
         before = copy.deepcopy(e)
         replace(e, new)
-        changed.append((before, e))
+        changed.append((first.pop(e['i'], before), e))
         meta_pairs.append((before, copy.deepcopy(e)))
         if e['y'] != before['y']:
             moved.append(e['i'])
         log.append(f'{e["i"]} {e["l"]}: ' + ', '.join(f'{k} {before.get(k)!r} -> {e.get(k)!r}' for k in sorted(set(before) | set(e))
                                                        if k != 'on' and before.get(k) != e.get(k)))
+    changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []
     for o in drops:
@@ -310,6 +333,7 @@ def main(check=False):
         meta_pairs.append((copy.deepcopy(e), None))
         log.append(f'{e["i"]} {e["l"]} ({e["y"]}): left out, dated after today')
     gone = {e['i'] for e in removed}
+    changed = [(b, e) for b, e in changed if e['i'] not in gone]
     for e in removed:
         del by_id[e['i']]
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]

@@ -16525,6 +16525,406 @@
    "note": "Dated 19 BC: its own description gives AD 19–226, and the lead of the Wikipedia article (as stored with the event) has the kingdom founded in 19/20, when Gondophares I declared independence from the Parthian Empire.",
    "source": "https://en.wikipedia.org/wiki/Indo-Parthian_kingdom",
    "verified": true
+  },
+  {
+   "q": "Q16489119",
+   "set": {
+    "y": 1993,
+    "m": 1,
+    "dd": 30,
+    "t": "violence"
+   },
+   "note": "Dated 1222; its own name gives the date, 30 January 1993. An attack, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q16489119",
+   "verified": true
+  },
+  {
+   "q": "Q256664",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A year-article entry: the Soviet Union breaks off relations with Israel after a bomb explodes at the Soviet embassy. It was filed as a disaster because of the bomb.",
+   "source": "https://en.wikipedia.org/wiki/1953",
+   "verified": true
+  },
+  {
+   "q": "Q344334",
+   "set": {
+    "t": "founding"
+   },
+   "note": "A year-article entry on the founding of the school (as the Royal School of Naval Engineering); the word \"naval\" had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1773",
+   "verified": true
+  },
+  {
+   "q": "Q271830",
+   "set": {
+    "t": "culture"
+   },
+   "note": "A year-article entry on the release of the film; \"Allied-occupied Vienna\" in it had filed it under battles.",
+   "source": "https://en.wikipedia.org/wiki/1949",
+   "verified": true
+  },
+  {
+   "q": "yp1953-50bc84fc",
+   "set": {
+    "t": "culture"
+   },
+   "note": "The opening of a play; the word \"mutiny\" in its title had filed it under revolts.",
+   "source": "https://en.wikipedia.org/wiki/1953",
+   "verified": true
+  },
+  {
+   "q": "Q2747",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A year-article entry on the taking of the theatre audience as hostages, so under massacres and attacks, not revolts.",
+   "source": "https://en.wikipedia.org/wiki/2002",
+   "verified": true
+  },
+  {
+   "q": "Q891870",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A year-article entry on an explosion set off by the Fenians, an attack, not a disaster.",
+   "source": "https://en.wikipedia.org/wiki/1867",
+   "verified": true
+  },
+  {
+   "q": "Q7568828",
+   "set": {
+    "t": "battle"
+   },
+   "note": "A year-article entry on fighting between SWAPO insurgents and the police, so under battles, not disasters.",
+   "source": "https://en.wikipedia.org/wiki/1989",
+   "verified": true
+  },
+  {
+   "q": "Q2888187",
+   "set": {
+    "d": null
+   },
+   "note": "Its description, \"1679 musical work/composition\", was that of a musical work of the same name; the record is the battle of 22 June 1679 that its Wikipedia link names.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Bothwell_Bridge",
+   "verified": false
+  },
+  {
+   "q": "Q16258121",
+   "set": {
+    "d": null,
+    "t": "battle"
+   },
+   "note": "Its description was that of Operation Cactus, India's defence of the Maldivian government against a coup attempt; this record is an operation of December 1971 in East Pakistan (its date and place), so under battles.",
+   "source": "https://www.wikidata.org/wiki/Q16258121",
+   "verified": false
+  },
+  {
+   "q": "Q2683146",
+   "set": {
+    "t": "religion"
+   },
+   "note": "Filed under revolts; its description calls it a Christian proselytizing attempt, so it is under religion.",
+   "source": "https://www.wikidata.org/wiki/Q2683146",
+   "verified": true
+  },
+  {
+   "q": "Q705131",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under revolts; its description calls it a state-sponsored movement for rapid economic development, so it is under the economy.",
+   "source": "https://www.wikidata.org/wiki/Q705131",
+   "verified": true
+  },
+  {
+   "q": "Q374278",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under revolts; its description calls it political art, so it is under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q374278",
+   "verified": true
+  },
+  {
+   "q": "Q3424747",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under revolts; its description calls it a national revival and educational movement, so it is under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q3424747",
+   "verified": true
+  },
+  {
+   "q": "Q1434013",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under revolts; its description calls it a period of French history, so it is under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q1434013",
+   "verified": true
+  },
+  {
+   "q": "Q934618",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under revolts; its description calls it a period in Denmark, so it is under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q934618",
+   "verified": true
+  },
+  {
+   "q": "Q1753636",
+   "set": {
+    "t": "culture"
+   },
+   "note": "Filed under revolts; its description calls it an era in the history of the United States, so it is under cultures and periods.",
+   "source": "https://www.wikidata.org/wiki/Q1753636",
+   "verified": true
+  },
+  {
+   "q": "Q130336323",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under revolts; its description gives attacks on Muslims by mobs and police, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q130336323",
+   "verified": true
+  },
+  {
+   "q": "Q428506",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under revolts; mob attacks, by its name, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q428506",
+   "verified": true
+  },
+  {
+   "q": "Q4550238",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under wars; its description calls it a pogrom, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q4550238",
+   "verified": true
+  },
+  {
+   "q": "Q1409271",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under wars; its description calls it an antisemitic pogrom, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q1409271",
+   "verified": true
+  },
+  {
+   "q": "Q153325",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under battles; its description calls it a massacre of Jews during the Holocaust, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q153325",
+   "verified": true
+  },
+  {
+   "q": "Q193733",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under battles; its description calls it a terrorist attack, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q193733",
+   "verified": true
+  },
+  {
+   "q": "Q4594554",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under battles; its description calls it a terrorist attack, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q4594554",
+   "verified": true
+  },
+  {
+   "q": "Q118875453",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under battles; its description calls it a terrorist attack, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q118875453",
+   "verified": true
+  },
+  {
+   "q": "Q2031421",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; an attack, by its name, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q2031421",
+   "verified": true
+  },
+  {
+   "q": "Q5032419",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack on a congressman, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q5032419",
+   "verified": true
+  },
+  {
+   "q": "Q757982",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attempt on De Gaulle's life, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q757982",
+   "verified": true
+  },
+  {
+   "q": "Q110797840",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack by IRA members, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q110797840",
+   "verified": true
+  },
+  {
+   "q": "Q12760314",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack on a wedding, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q12760314",
+   "verified": true
+  },
+  {
+   "q": "Q18204694",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack on a ship by pirates, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q18204694",
+   "verified": true
+  },
+  {
+   "q": "Q3272384",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack on a person, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q3272384",
+   "verified": true
+  },
+  {
+   "q": "Q16947161",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description says members of AKB48 were attacked, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q16947161",
+   "verified": true
+  },
+  {
+   "q": "Q55966144",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it a drone attack, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q55966144",
+   "verified": true
+  },
+  {
+   "q": "Q835929",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description gives a bomb, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q835929",
+   "verified": true
+  },
+  {
+   "q": "Q114245504",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; sabotage, by its name, so under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q114245504",
+   "verified": true
+  },
+  {
+   "q": "Q117382123",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it the execution of a prisoner of war, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q117382123",
+   "verified": true
+  },
+  {
+   "q": "Q543259",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it an attack by a terrorist, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q543259",
+   "verified": true
+  },
+  {
+   "q": "Q4578912",
+   "set": {
+    "t": "violence"
+   },
+   "note": "Filed under disasters; its description calls it a terrorist incident, so it is under massacres and attacks.",
+   "source": "https://www.wikidata.org/wiki/Q4578912",
+   "verified": true
+  },
+  {
+   "q": "Q4999914",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under disasters; its description calls it an amphibious attack and sack in the Rough Wooing, so it is under battles.",
+   "source": "https://www.wikidata.org/wiki/Q4999914",
+   "verified": true
+  },
+  {
+   "q": "Q29546985",
+   "set": {
+    "t": "battle"
+   },
+   "note": "Filed under disasters; its description calls it a Taliban attack on a military base, so it is under battles.",
+   "source": "https://www.wikidata.org/wiki/Q29546985",
+   "verified": true
+  },
+  {
+   "q": "yp1996-7c69aa8f",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A sentence on the sentencing of Martin Bryant, so under politics with the other trials; the words \"shooting spree\" in it would file it under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1996",
+   "verified": true
+  },
+  {
+   "q": "yp1945-3da339d5",
+   "set": {
+    "t": "revolt"
+   },
+   "note": "A sentence on a demonstration in Bucharest during which shots were fired, so under revolts and protests; the words \"opens fire on the army and protesters\" in it would file it under massacres and attacks.",
+   "source": "https://en.wikipedia.org/wiki/1945",
+   "verified": true
+  },
+  {
+   "q": "yp665-2801546f",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A sentence on a struggle between two kings of Essex, filed under disasters because the conflict \"erupts\"; the sentence names no fighting, so under politics.",
+   "source": "https://en.wikipedia.org/wiki/665",
+   "verified": true
   }
  ]
 }
