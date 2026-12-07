@@ -333,7 +333,9 @@ export class HistoryMap extends EventTarget {
     m.addSource('leave', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
     // per-feature opacity 'o' (1 until its moment, then easing to 0), stepped by show()
     const gone = ['coalesce', ['feature-state', 'o'], 1];
+    // (drawn in the order the stacks draw them: a people's land under the states, the states by slot)
     m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave', filter: ['!=', ['get', 'ol'], 1],   // (a fill layer fills lines too)
+      layout: { 'fill-sort-key': ['case', ['==', ['get', 'u'], 1], 0, ['+', 1, ['coalesce', ['get', 's'], 0]]] },
       paint: { 'fill-color': fillColor, 'fill-antialias': false, 'fill-opacity': ['*', gone, ['case', ['==', ['get', 'u'], 1], this.dark ? 0.85 : 0.9, 1]] } });
     // over it, the old map's own lines of that land (its outlines from js/outline.js, under the same feature id, so
     // the same state 'o'), drawn as the stacks draw them. They stay at full strength until the land is two thirds
@@ -803,20 +805,40 @@ export class HistoryMap extends EventTarget {
     }
     for (const [k, d] of raw) out.t.set(k, d < 0 ? 0.15 + 0.6 * (-1 - d) : Math.min(1, d / dMax) * 0.85);
     // the colour each gained feature had on the old map (at its label point): it is shown in that colour until
-    // its moment comes, so that a large state breaking up does not change all at once
+    // its moment comes, so that a large state breaking up does not change all at once. Only where the old map
+    // had that colour all over the feature's land, read on a grid of points in it: held in the colour of its
+    // label point, a feature whose land was partly another state's or no state's painted that land too, and land
+    // of one colour before and after the change took the other for a moment (from -324: the land of one state
+    // went green for 0.15 s; 1721: orange land blue for 0.3 s)
     out.oc = new Map();
     if (!many) {
-      const olds = oldDoc.features.filter((f) => f.properties.u !== 1);
+      const olds = [];
+      for (const o of oldDoc.features) { const bb = o.properties.u !== 1 && bbOf(o.geometry); if (bb) olds.push({ o, bb }); }
+      // (the state drawn at a point: where two overlap, the one in the higher slot, as the stacks draw them)
+      const oldAt = (x, y) => {
+        let best = null;
+        for (const { o, bb } of olds) {
+          if (x < bb[0] || x > bb[2] || y < bb[1] || y > bb[3] || (best && (best.properties.s || 0) >= (o.properties.s || 0))) continue;
+          if (testOf(o.geometry)(x, y)) best = o;
+        }
+        return best;
+      };
+      const G = 8;
       for (const i of out.gained) {
         yield;
         const f = newDoc.features[i];
         const l = lp(newDoc, f);
-        if (!l) continue;
-        for (const o of olds) {
-          const bb = bbOf(o.geometry);
-          if (!bb || l[0] < bb[0] || l[0] > bb[2] || l[1] < bb[1] || l[1] > bb[3]) continue;
-          if (testOf(o.geometry)(l[0], l[1])) { if (o.properties.c !== f.properties.c) out.oc.set(i, o.properties.c); break; }
+        const o = l && oldAt(l[0], l[1]);
+        if (!o || o.properties.c === f.properties.c) continue;
+        const c = o.properties.c, bb = bbOf(f.geometry), inF = testOf(f.geometry);
+        let same = !!bb;
+        for (let gx = 0; same && gx < G; gx++) {
+          for (let gy = 0; gy < G; gy++) {
+            const x = bb[0] + ((bb[2] - bb[0]) * (gx + 0.5)) / G, y = bb[1] + ((bb[3] - bb[1]) * (gy + 0.5)) / G;
+            if (inF(x, y) && oldAt(x, y)?.properties.c !== c) { same = false; break; }
+          }
         }
+        if (same) out.oc.set(i, c);
       }
     }
     return out;
@@ -879,6 +901,36 @@ export class HistoryMap extends EventTarget {
             jOf.set(i, leave.length);
             items.push([d.t.get('o' + i) * span, 'o', leave.length, i]);
             leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
+          }
+          // a people's land ('u', drawn under the states) that leaves goes with the states drawn over it on the old
+          // map, though they stay: laid over the new map alone, it covered them for a moment in its pale colour
+          // (-298, 1281: a state's land went pale for 0.15 to 0.2 s). They are the same on both maps, so they go
+          // unseen, once that land is gone ('leave-fill' draws them over it).
+          const ub = [];
+          for (const i of jOf.keys()) {
+            const f = oldDoc.features[i], b = f.properties.u === 1 && bbOf(f.geometry);
+            if (!b) continue;
+            // (points of that land, on a grid: a state is taken along when one of them lies in it, or when its box
+            // meets the land's where the land is too small for the grid)
+            const inU = testOf(f.geometry), pts = [];
+            for (let gx = 0; gx < 8; gx++) for (let gy = 0; gy < 8; gy++) {
+              const x = b[0] + ((b[2] - b[0]) * (gx + 0.5)) / 8, y = b[1] + ((b[3] - b[1]) * (gy + 0.5)) / 8;
+              if (inU(x, y)) pts.push([x, y]);
+            }
+            ub.push({ i, b, pts });
+          }
+          if (ub.length) {
+            oldDoc.features.forEach((f, k) => {
+              if (jOf.has(k) || swept.has(k) || f.properties.u === 1 || !(f.properties.k >= 0)) return;
+              const b = bbOf(f.geometry);
+              if (!b) return;
+              const hit = ub.find((u) => b[0] < u.b[2] && b[2] > u.b[0] && b[1] < u.b[3] && b[3] > u.b[1]
+                && (!u.pts.length || u.pts.some(([x, y]) => x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3] && testOf(f.geometry)(x, y))));
+              if (!hit) return;
+              jOf.set(k, leave.length);
+              items.push([d.t.get('o' + hit.i) * span + W * 0.4, 'o', leave.length, k]);
+              leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
+            });
           }
           // and its lines on the old map, with the id of their land ('leave-line')
           for (const ol of oldDoc.outlines || []) {
