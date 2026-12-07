@@ -2091,5 +2091,245 @@
    "result": "10 claims re-checked against two Congressional Research Service reports not used for writing, 'U.S. Military Withdrawal and Taliban Takeover in Afghanistan: Frequently Asked Questions' (R46879, 17 September 2021) and 'Taliban Establish Control Over Afghanistan Amid Government Collapse and U.S. Withdrawal' (IN11725, 16 August 2021): the Taliban's refusal of the US demands to hand over bin Laden and close the training camps; US military action beginning with air strikes on 7 October 2001; the Taliban leaving Kabul by 13 November; Mullah Omar's flight as the anti-Taliban forces closed on Kandahar; the UN-convened meeting at Bonn in December 2001 choosing Hamid Karzai to head an interim government; the US-Taliban agreement of 29 February 2020; Biden's announcement of 14 April 2021 of a withdrawal to be completed by 11 September; the Taliban entering Kabul on 15 August 2021, the day President Ghani left the country; the evacuation (around 124,000 people, against the entry's 'more than 120,000'); the attack of 26 August claimed by the Islamic State affiliate (CRS counts thirteen US service members and more than 100 Afghans killed; the entry gives the Council on Foreign Relations figure of at least 170 Afghans, attributed) and the departure of the last US forces on 30 August 2021. 0 errors.",
    "errors": 0
   }
+ },
+ "Q11146": {
+  "title": "The Maastricht Treaty",
+  "y": 1992,
+  "place": "Maastricht, the Netherlands",
+  "paras": [
+   "On 7 February 1992 representatives of the twelve member states of the European Communities signed the Treaty on European Union in the Dutch city of Maastricht, the Netherlands having chaired the Communities' Council during the last six months of negotiation. The treaty was negotiated against the background of the end of the Cold War and German reunification; according to the Europalexikon of Germany's Federal Agency for Civic Education (bpb), it was above all to secure and extend the economic reforms begun with the Single European Act of 1987, especially in monetary policy. The bpb traces the negotiations back to a group of experts under Jacques Delors, set up by the European Council at Hanover in June 1988 to propose steps towards economic union; two intergovernmental conferences convened in December 1990 completed their work at the Maastricht summit of 9-10 December 1991.",
+   "The treaty created the European Union, resting on three 'pillars': the existing European Communities (the European Economic Community, the European Coal and Steel Community and Euratom), a common foreign and security policy, and cooperation between governments on justice and home affairs. In the second and third pillars the Commission, the European Parliament and the Court of Justice had little say, and foreign-policy decisions required unanimity. Within the Community, majority voting in the Council was extended and the Parliament gained the right to adopt some laws together with the Council. A Committee of the Regions was set up, the principle of subsidiarity laid down, and the Community given new powers, among them trans-European networks, consumer protection, education and culture. The treaty also created citizenship of the Union, giving every national of a member state the right to move and live freely anywhere in the Union, to vote and stand in European and local elections in the member state where they live, to consular protection abroad by other member states, and to petition the European Parliament and complain to a European Ombudsman.",
+   "The treaty further laid the foundations of economic and monetary union and the single currency, the later euro. It fixed a transition in three stages - free movement of capital first, closer coordination of economic policies from 1 January 1994, and from 1 January 1999 the single currency and a European Central Bank - and the convergence criteria a country had to meet to adopt it: an inflation rate no more than 1.5 percentage points above that of the three best-performing member states, a budget deficit of no more than 3 per cent of gross domestic product and public debt of no more than 60 per cent, long-term interest rates no more than 2 points above those of the three best performers, and at least two years within the fluctuation margins of the exchange-rate mechanism. The United Kingdom obtained an opt-out from the third stage and from the treaty's social protocol, and Denmark's participation in the single currency was made subject to a referendum.",
+   "Each member state then had to ratify the treaty, and Denmark, France and Ireland held referendums. According to Wikipedia, Danish voters rejected it in June 1992 and approved it in May 1993, after concessions agreed at Edinburgh had given Denmark an exemption from the single currency like Britain's; in France it passed narrowly in September 1992. The treaty came into force on 1 November 1993, when the European Union was formally established. Since then, the European Central Bank notes, sixteen more countries have joined the Union, the United Kingdom has left it, and the treaties of Amsterdam, Nice and Lisbon have amended the rules first set out at Maastricht."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/Maastricht_Treaty",
+    "title": "Maastricht Treaty (rev 1386137988)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.en.html",
+    "title": "Five things you need to know about the Maastricht Treaty",
+    "publisher": "European Central Bank",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     11,
+     12,
+     13,
+     14,
+     16,
+     18
+    ]
+   },
+   {
+    "url": "https://eur-lex.europa.eu/EN/legal-content/summary/treaty-of-maastricht-on-european-union.html",
+    "title": "Treaty of Maastricht on European Union (Summaries of EU legislation, last update 21 March 2018)",
+    "publisher": "EUR-Lex, Publications Office of the European Union",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     6,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18
+    ]
+   },
+   {
+    "url": "https://www.bpb.de/kurz-knapp/lexika/das-europalexikon/177346/vertrag-von-maastricht/",
+    "title": "Vertrag von Maastricht (A. Maurer, in: Das Europalexikon, 3rd ed., 2020)",
+    "publisher": "Bundeszentrale für politische Bildung (bpb)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     16
+    ]
+   }
+  ],
+  "claims": [
+   "The Treaty on European Union was signed in Maastricht on 7 February 1992 (ECB, EUR-Lex, bpb; Wikipedia).",
+   "It was signed by the twelve member states of the European Communities: Belgium, Denmark, France, Germany, Greece, Ireland, Italy, Luxembourg, the Netherlands, Portugal, Spain and the United Kingdom (ECB; Wikipedia).",
+   "Because of the Dutch Presidency of the Council of the European Communities during the previous six months of negotiation, the treaty was signed in the Netherlands, in the city of Maastricht (Wikipedia); Maastricht is a Dutch city (ECB).",
+   "The end of the Cold War and German reunification contributed to the EC leaders' agreement to strengthen the Community's international role; the treaty was to secure and develop the economic reforms begun with the Single European Act (1987), especially in monetary policy (bpb, attributed in the text); the treaty was negotiated against the background of the end of the Cold War and the re-unification of Germany (Wikipedia).",
+   "Hanover European Council of 28 June 1988: expert group under Jacques Delors to propose concrete steps towards economic union; Rome European Council of 15 December 1990: convening of the two intergovernmental conferences; work concluded at the Maastricht summit of 9-10 December 1991 (bpb, attributed in the text; the Dublin European Council of 28 April 1990, which called for political union to be examined, is left out); the treaty was signed after six months of negotiation under the Dutch Presidency (Wikipedia).",
+   "The treaty created the European Union with three pillars: the European Communities (EEC, ECSC, Euratom), a common foreign and security policy, and cooperation on justice and home affairs (EUR-Lex; bpb); it established the EU on the foundation of the three European Communities, and foreign and security policy and justice and home affairs were characterised as its second and third pillars (Wikipedia).",
+   "In the second and third pillars the Commission, Parliament and Court of Justice had little role; foreign-policy decisions were unanimous and not subject to the Court of Justice (bpb); in these pillars member states were to inform and consult one another within the Council but otherwise cooperate independently of Community institutions, a Council decision requiring unanimity (Wikipedia).",
+   "The treaty brought more majority voting in the Council and increased legislative powers for the European Parliament (EUR-Lex; Wikipedia: more majority voting on the Council of Ministers, a strengthening of the Parliament's powers and co-decision on some categories of legislation); bpb: Parliament co-deciding in 15 policy fields (its counts of policy areas, found in no other source, are left out).",
+   "It created a Committee of the Regions and applied the principle of subsidiarity (EUR-Lex; bpb on the Committee of the Regions; Wikipedia on subsidiarity).",
+   "Six new policy areas: trans-European networks, industrial policy, consumer protection, education and vocational training, youth, culture (EUR-Lex; bpb); Wikipedia: broadened Community competences in education, culture, public health, consumer protection, trans-European networks, industry and the environment; the text names those common to both lists (see disagree).",
+   "European citizenship: the right to move and reside freely, to vote and stand in European and local elections in the country of residence, to diplomatic and consular protection by other member countries, to petition the European Parliament and complain to the European Ombudsman (EUR-Lex; bpb; ECB on free movement and residence); every national of a member state a citizen of the Union, with the right to take up residence and to vote and stand in local and European elections, and the office of European Ombudsman created (Wikipedia).",
+   "The treaty paved the way for the single currency, the euro, and established the ECB and the European System of Central Banks (ECB); it lays the foundations for economic and monetary union (EUR-Lex); it provided for the eventual introduction of a single currency (Wikipedia).",
+   "Three stages: liberalisation of capital movements (stage 1; ECB: from 1 July 1990, EUR-Lex: from 1 January 1990, see disagree), convergence of economic policies from 1 January 1994, single currency and ECB from 1 January 1999 (ECB; EUR-Lex 'at the latest'); the ECB began exercising its full powers with the introduction of the euro on 1 January 1999 (Wikipedia).",
+   "Convergence criteria: inflation no more than 1.5 percentage points above the three best-performing member states; deficit no more than 3% and debt no more than 60% of GDP; long-term interest rates no more than 2 percentage points above the three best; at least two years within the exchange-rate mechanism's margins (ECB; EUR-Lex lists the four areas; Wikipedia gives the same four criteria and thresholds).",
+   "The UK obtained an opt-out from the third stage and from the social protocol; Danish participation was subjected to a national referendum (EUR-Lex); the UK secured opt-outs from the protocol on social policy and from the single-currency stage of monetary union (Wikipedia).",
+   "The parliaments ratified the treaty, some holding referendums; it entered into force on 1 November 1993 and the European Union was officially established (ECB; EUR-Lex; bpb); ratification required referendums in Denmark, France and Ireland, and the treaty came into force on 1 November 1993 (Wikipedia).",
+   "In the first Danish referendum, on 2 June 1992, the treaty was rejected; concessions secured at Edinburgh by the end of the year, including the exemption from the single currency secured by Britain, allowed a second referendum, which endorsed it on 18 May 1993; a French referendum in September 1992 narrowly supported ratification (Wikipedia, attributed in the text; the text gives the months).",
+   "Since then 16 further countries have joined the EU (ECB, attributed in the text); the United Kingdom has left, leaving 27 member states (ECB; EUR-Lex on the UK's withdrawal as of 1 February 2020); the treaty was amended by the treaties of Amsterdam (1997), Nice (2001) and Lisbon (2007) (Wikipedia)."
+  ],
+  "disagree": "Start of the first stage of economic and monetary union: 1 July 1990 (ECB) or 1 January 1990 (EUR-Lex summary). Policy areas added: six new ones - trans-European networks, industrial policy, consumer protection, education and vocational training, youth and culture - according to EUR-Lex and the bpb, while Wikipedia lists broadened competences in education, culture, public health, consumer protection, trans-European networks, industry and the environment; the text names only areas found in both.",
+  "checked": {
+   "by": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+   "result": "5 claims re-checked against the European Union's page 'History of the European Union 1990-99' (not used for writing this entry): the signature of the Treaty on European Union in Maastricht on 7 February 1992; its rules for the future single currency, for foreign and security policy and for closer cooperation in justice and home affairs (the entry's three pillars); the official creation of the European Union by the treaty; its entry into force on 1 November 1993; and the start of the euro on 1 January 1999 (the entry's third stage). 0 errors.",
+   "errors": 0
+  }
+ },
+ "Q43777": {
+  "title": "The Haiti earthquake of 2010",
+  "y": 2010,
+  "place": "Near Léogâne, west of Port-au-Prince, Haiti",
+  "paras": [
+   "On the afternoon of 12 January 2010, at 21:53 UTC, a magnitude 7.0 earthquake struck southern Haiti. The US Geological Survey (USGS) places its epicentre 10 km south-east of the town of Léogâne, west of the capital, Port-au-Prince, at a depth of about 13 km. It was caused by shallow faulting on the boundary between the Caribbean and North American plates, a combination of reverse and left-lateral strike-slip motion on the Enriquillo-Plantain Garden fault system; according to the USGS the rupture did not break the surface along the fault's mapped main strand but ran along one or more separate faults, lifting the Léogâne delta, and a field team found no surface faulting on the fault south of Léogâne. The same fault zone is the likely source of the great earthquakes of 1751, 1770 and 1860, two of which destroyed Port-au-Prince, yet Haiti had no seismograph station in operation when the 2010 earthquake struck.",
+   "The shaking devastated Port-au-Prince, Léogâne and much of southern Haiti. Estimates of the death toll differ widely: the USGS's 'Today in Earthquake History' cites official estimates of 222,570 killed, while its event summary cites official estimates of 316,000 and notes that other estimates are as low as fewer than 100,000; UN News speaks of about 220,000 reported dead, and Wikipedia of estimates from 100,000 to about 160,000, calling the Haitian government's figures of 220,000 to 316,000 disputed. Both USGS pages count 300,000 injured, 1.3 million displaced, 97,294 houses destroyed and 188,383 damaged, while UN News reports 1.5 million left homeless by a tremor that lasted 35 seconds (less than 30 seconds, according to Wikipedia). A local tsunami killed at least four people near Léogâne, according to the USGS (at least three, according to Wikipedia). For the United Nations it was, in the words of its Secretary-General, Ban Ki-moon, 'the single greatest loss the UN has suffered in its history': 102 of its staff died according to UN News in 2020, while the memorial ceremony at UN headquarters in March 2010 honoured 101. Many of them were killed in the collapse of the Christopher Hotel, headquarters of the UN stabilisation mission MINUSTAH, among them the head of the mission, Hédi Annabi.",
+   "A USGS/EERI reconnaissance team that surveyed the damage in late January and early February 2010 attributed the massive loss of life above all to a lack of earthquake-resistant design and to the poor quality of much of the construction: reinforced-concrete frames filled in with concrete blocks performed particularly badly, while buildings with light timber or sheet-metal roofs fared better. According to its report, 28 per cent of the 107 buildings it surveyed in downtown Port-au-Prince had collapsed and another 33 per cent needed repairs, while in Léogâne 62 per cent of 52 buildings had collapsed; the main port of Port-au-Prince was badly damaged, which held up the delivery of relief supplies, and about 30 people working on a pier at the Varreux terminal died when it collapsed. The loss of staff, records and buildings - clinics, hospitals, police stations, schools, universities, palaces, ministries and churches - seriously weakened the government and the country's recovery."
+  ],
+  "sources": [
+   {
+    "url": "https://en.wikipedia.org/api/rest_v1/page/html/2010_Haiti_earthquake",
+    "title": "2010 Haiti earthquake (rev 1388574991)",
+    "publisher": "Wikipedia (CC BY-SA 4.0)",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     10,
+     11,
+     12
+    ]
+   },
+   {
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usp000h60h&format=geojson",
+    "title": "M 7.0 - 10 km SE of Léogâne, Haiti (event usp000h60h: origin, tectonic summary and impact text)",
+    "publisher": "U.S. Geological Survey, Earthquake Hazards Program",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     7,
+     9,
+     11
+    ]
+   },
+   {
+    "url": "https://earthquake.usgs.gov/learn/today/index.php?day=12&month=1",
+    "title": "Today in Earthquake History: January 12 (M7.0 - Haiti, 2010)",
+    "publisher": "U.S. Geological Survey, Earthquake Hazards Program",
+    "accessed": "2026-12-05",
+    "supports": [
+     7,
+     8,
+     11
+    ]
+   },
+   {
+    "url": "https://pubs.usgs.gov/of/2010/1048/",
+    "title": "The MW 7.0 Haiti Earthquake of January 12, 2010: USGS/EERI Advance Reconnaissance Team Report (Open-File Report 2010-1048)",
+    "publisher": "U.S. Geological Survey",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     4,
+     5,
+     6,
+     7,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   },
+   {
+    "url": "https://news.un.org/en/story/2020/01/1055161",
+    "title": "UN committed to helping Haiti build better future, says Guterres, marking 10-year anniversary of devastating earthquake (12 January 2020)",
+    "publisher": "UN News",
+    "accessed": "2026-12-05",
+    "supports": [
+     1,
+     10,
+     12
+    ]
+   },
+   {
+    "url": "https://news.un.org/en/node/331902",
+    "title": "Secretary-General leads UN tribute to colleagues killed in Haitian quake (9 March 2010)",
+    "publisher": "UN News",
+    "accessed": "2026-12-05",
+    "supports": [
+     13
+    ]
+   }
+  ],
+  "claims": [
+   "A magnitude 7.0 earthquake struck Haiti on 12 January 2010 (USGS event and OFR; UN News; Wikipedia).",
+   "Origin time 21:53:10 UTC; epicentre 10 km SE of Léogâne; depth 13 km (USGS event record, the epicentre attributed in the text); 21:53 UTC (16:53 local time), epicentre near Léogâne, about 25 km west of Port-au-Prince, depth 13 km (Wikipedia).",
+   "The earthquake resulted from shallow faulting in the boundary region between the Caribbean and North America plates, a combination of reverse and left-lateral strike-slip faulting on the Enriquillo-Plantain Garden fault system (USGS tectonic summary); the quake occurred near the boundary between the Caribbean and North American plates, on blind thrust faults associated with the Enriquillo-Plantain Garden fault system (Wikipedia).",
+   "The mainshock produced no observable surface displacement on the mapped main strand of the fault system but appears to have ruptured a distinct fault or faults, causing substantial uplift of the Léogâne delta (USGS); the reconnaissance team found no evidence of surface faulting on the mapped Enriquillo fault south of Léogâne (OFR); there is no evidence of surface rupture, and the earthquake is thought not to have involved significant lateral slip on the main Enriquillo fault (Wikipedia).",
+   "The fault zone is the likely source of large historical earthquakes in 1751, 1770 and 1860; earthquakes of November 1751 and June 1770 destroyed Port-au-Prince (USGS tectonic summary); the OFR lists devastating earthquakes in 1701, 1751, 1770 and 1860; Wikipedia, citing Moreau de Saint-Méry, describes Port-au-Prince's collapse in the earthquakes of 1751 and 1770.",
+   "Haiti had no seismograph stations during the main earthquake (OFR).",
+   "Damage in the Port-au-Prince area and much of southern Haiti; Léogâne heavily damaged (USGS; OFR); major damage in Port-au-Prince, Jacmel and other cities in the region (Wikipedia).",
+   "USGS 'Today in Earthquake History': according to official estimates 222,570 killed, 300,000 injured, 1.3 million displaced, 97,294 houses destroyed and 188,383 damaged.",
+   "USGS event impact text: according to official estimates 316,000 killed, 300,000 injured, 1.3 million displaced, 97,294 houses destroyed and 188,383 damaged; other estimates suggest substantially lower numbers, perhaps fewer than 100,000.",
+   "UN News (2020): about 220,000 people reportedly killed, some 300,000 injured and 1.5 million made homeless during the 35-second tremor; Wikipedia: death-toll estimates range from 100,000 to about 160,000, the Haitian government's estimates of 220,000 to 316,000 being disputed, and the shaking lasted less than 30 seconds (attributed in the text).",
+   "At least 4 people were killed by a local tsunami in the Petit Paradis area near Léogâne (both USGS pages, attributed in the text); at Petit Paradis at least three people were swept out to sea by a localised tsunami and reported dead (Wikipedia, attributed in the text).",
+   "102 UN staff died when the building housing MINUSTAH collapsed (UN News, 2020); the headquarters was the Christopher Hotel and the head of the mission, Hedi Annabi, died in its collapse (UN News, 2020); the MINUSTAH headquarters at the Christopher Hotel was destroyed, killing many, including the mission's chief, Hédi Annabi (Wikipedia; its count of at least 85 UN personnel killed is given in disagree).",
+   "On 9 March 2010 Ban Ki-moon led a memorial ceremony at UN Headquarters honouring the 101 personnel who died, 'the single greatest loss the UN has suffered in its history'; the quake brought down the Christopher Hotel, which housed the UN headquarters in Port-au-Prince, and other UN buildings; Hédi Annabi, head of MINUSTAH, was among those killed (UN News, March 2010).",
+   "The reconnaissance team's field study ran from 26 January to 3 February 2010 (OFR).",
+   "The massive losses are attributed to a lack of earthquake-resistant design and construction practice and the poor quality of much construction; reinforced-concrete frames with concrete-block infill performed particularly poorly, and structures with light (timber or sheet-metal) roofs performed better (OFR).",
+   "Of 107 buildings surveyed in downtown Port-au-Prince 28 per cent had collapsed and 33 per cent required repairs; of 52 in Léogâne 62 per cent had collapsed (OFR).",
+   "The main port suffered extensive damage, inhibiting the delivery of relief supplies; the collapse of a pier at the Varreux Terminal killed about 30 people working on it (OFR).",
+   "The loss of personnel, records and facilities in clinics, hospitals, police stations, schools, universities, palaces, ministries and churches seriously deteriorated the functioning of government and compromised recovery (OFR)."
+  ],
+  "disagree": "Deaths: 222,570 by official estimates in the USGS's 'Today in Earthquake History', 316,000 by official estimates in the USGS event summary (which adds that other estimates go below 100,000), about 220,000 in UN News, and 100,000 to about 160,000 in Wikipedia, which calls the Haitian government's estimates of 220,000 to 316,000 disputed. Homeless or displaced: 1.3 million displaced (USGS), 1.5 million homeless (UN News, 2020). Buildings: 97,294 houses destroyed and 188,383 damaged (USGS), or 250,000 residences and 30,000 commercial buildings collapsed or severely damaged by the Haitian government's estimate cited by Wikipedia. Duration of the shaking: 35 seconds (UN News) or less than 30 seconds (Wikipedia). Tsunami deaths: at least four (USGS) or at least three (Wikipedia). United Nations personnel killed: 102 (UN News, 2020), the 101 honoured at the UN's memorial ceremony of 9 March 2010 (UN News, 2010), or at least 85 working with MINUSTAH (Wikipedia).",
+  "checked": {
+   "by": "https://news.un.org/en/story/2010/01/327912-haiti-un-staff-remember-their-fallen-colleagues",
+   "result": "4 claims re-checked against UN News, 'In Haiti, UN staff remember their fallen colleagues' (28 January 2010; not used for writing): the magnitude of 7.0; the earthquake in January 2010; the death of the head of MINUSTAH, Hédi Annabi; Léogâne lying just west of Port-au-Prince. 0 errors. A further UN News report, of the memorial of 9 March 2010, put the UN's dead at 101 against the 102 of UN News in 2020; the entry now gives both.",
+   "errors": 0
+  }
  }
 }
