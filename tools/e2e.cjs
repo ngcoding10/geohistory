@@ -664,6 +664,28 @@ async function waitEvents(page) {
     ok(ez.e === 0 && ez.f >= 1 && mid(fxSeen.e) + mid(fxSeen.a) === 0, `1992: the leaving land eases away in steps (${ez.f} in-between values) and nothing flashes: no lighter tint, no outline blinking in and out (${mid(fxSeen.e) + mid(fxSeen.a)} seen)`);
     const calm = await page.evaluate(() => { const m = window.__geo.map.map; return { pop: !!m.getLayer('fx-pop') || !!m.getLayer('fx-line'), us: m.getPaintProperty('us-flash', 'line-color'), edge: JSON.stringify(m.getPaintProperty('fx-edge', 'line-color')) }; });
     ok(!calm.pop && !/^#fff/i.test(calm.us) && calm.edge === '["get","ce"]', `no white flash layers; the outline of changed land is in the new owner's colour (${calm.edge}, US ${calm.us})`);
+    // round 29: the next change does not bring back the land the last one took away. That land is hidden when its
+    // change ends, and its states are cleared only once the next change's own leaving land is in: cleared when the
+    // next change was set up, the last change's land, still in the source's tiles, came back at full strength, in
+    // its colours of two maps ago, for a frame or more (playing from 1989: at the start of 1991 and of 1993)
+    const stale = await page.evaluate(async () => {
+      const M = window.__geo.map, m = M.map, S = (j) => m.getFeatureState({ source: 'leave', id: j }).o;
+      const ids = [];
+      for (let j = 0; j < 400; j++) if (S(j) !== undefined) ids.push(j);
+      const atEnd = ids.map(S);
+      const show0 = M.show;
+      let seen = null;
+      M.show = function (...a) { const r = show0.apply(this, a); if (!seen) seen = ids.map(S); return r; };
+      const t = window.__geo.travel; t.full = true; t.durScale = 6;
+      window.__geo.travelTo(1993);
+      const t0 = performance.now();
+      while (!seen && performance.now() - t0 < 60000) await new Promise((r) => setTimeout(r, 50));
+      M.show = show0;
+      return { n: ids.length, atEnd, seen };
+    });
+    await page.waitForFunction(() => !window.__geo.travel.running && !window.__geo.map._run, null, { timeout: 120000 });
+    ok(stale.n > 0 && stale.atEnd.every((o) => o === 0) && stale.seen?.length === stale.n && stale.seen.every((o) => o === 0),
+      `1992 -> 1993: the land 1992's change took away is hidden when that change ends (${stale.atEnd.filter((o) => o === 0).length} of ${stale.n} pieces), and stays hidden as the next change is set up (${(stale.seen || []).filter((o) => o === 0).length} of ${stale.n}) until that change's own land is in`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first

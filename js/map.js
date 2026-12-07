@@ -868,6 +868,7 @@ export class HistoryMap extends EventTarget {
         // the leaving land. Land that another state takes is swept ('sw' layers, below); the rest (a state that is
         // new as a whole, land of no state) eases away in one piece.
         const leave = [];
+        let nleave = 0;      // (its pieces; their lines take the same ids)
         if (flagged) d.lost.forEach((i, j) => items.push([d.t.get('o' + i) * span, 'o', j, i]));
         else {
           const swept = sweepOn ? new Set(this._sweepOf(al).pieces.map((pc) => pc.i)) : new Set();
@@ -884,6 +885,7 @@ export class HistoryMap extends EventTarget {
             const j = jOf.get(ol.properties.fi);
             if (j != null) leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: ol.properties });
           }
+          nleave = jOf.size;
         }
         const light = (hex) => { try { const [L, C, H] = hexToLch(hex); return lchToHex([Math.min(0.97, L + (1 - L) * 0.45), C * 0.7, H]); } catch { return hex; } };
         const paper = this.dark ? '#3a352c' : '#f6f1e4';
@@ -892,12 +894,15 @@ export class HistoryMap extends EventTarget {
           return { type: 'Feature', id: j, geometry: doc.features[i].geometry,
             properties: { ce: p.ce, oc: d.oc.get(i) || p.c, lc: flagged && this._fc[id].fills?.has(i) ? paper : light(p.c) } };
         });
-        m.removeFeatureState({ source: 'leave' });
+        // (the leaving land's states are cleared only when its new data is in, below: until the source has cut its
+        // tiles again it still draws the last change's land, which its states hold faded out; cleared here, that
+        // land came back at full strength, in its colours of two maps ago, for a frame or more of each change
+        // that followed another closely: from 1990 and from 1992 in the test browser)
         m.removeFeatureState({ source: 'fx' });
         // (with flags the leaving land is already in the 'X' canvas in its old flags: no plain-colour cover)
         d.gained.forEach((i, j) => items.push([d.t.get('n' + i) * span, 'n', j, i, !flagged && d.oc.has(i) && d.t.get('n' + i) > 0]));
         items.sort((a, b) => a[0] - b[0]);
-        const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx: fx.length, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
+        const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx: fx.length, nleave, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
         const loads = [this._load('leave', leave), this._load('fx', fx)];
         if (sweepOn) loads.push(this._swLoad(al));
         if (ffx) {
@@ -915,6 +920,7 @@ export class HistoryMap extends EventTarget {
         }
         Promise.all(loads).then(() => {
           if (this._run !== run) return;
+          m.removeFeatureState({ source: 'leave' });   // (its data is in: the land of this change, all of it drawn)
           if (!flagged) d.gained.forEach((i, j) => { if (d.oc.has(i) && d.t.get('n' + i) > 0) m.setFeatureState({ source: 'fx', id: j }, { c: 1 }); });
           run.on = true;
           this._mode(id, 'on');
@@ -1044,6 +1050,8 @@ export class HistoryMap extends EventTarget {
       if (!r.on) { r.on = true; this._mode(r.id, 'on'); }   // (ended before its leaving land was in)
       this._mode(r.prev, 'off');
       for (let j = 0; j < r.nfx; j++) this.map.setFeatureState({ source: 'fx', id: j }, { c: 0, a: 0, e: 0 });
+      // (the leaving land goes now: emptying the source takes effect only when its tiles are cut again)
+      for (let j = 0; j < r.nleave; j++) this.map.setFeatureState({ source: 'leave', id: j }, { o: 0 });
       this.map.getSource('leave').setData(EMPTY);
       this.map.getSource('fx').setData(EMPTY);
       if (r.ffx) {

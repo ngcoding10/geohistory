@@ -269,6 +269,17 @@ page can be busy that long while a map is prepared: in the test browser one tap 
 late click closed it again. The tap now marks its button, and its own click is left alone however late it comes
 (`js/main.js`). The next press clears the mark, and a mark older than 3 s is ignored.
 
+**Round 29: the last change's land stays gone.** The old map's changed land, laid over the new map during a change,
+has its own source ('leave'), and each piece fades out through its feature state. When the next change was set up,
+those states were cleared at once. But a source goes on drawing its old tiles until it has cut its new data, so for
+a frame or more the last change's land came back at full strength, in the colours of the map before it: a point
+turned to its new colour, back to the colour of two maps ago, and on again. This happened wherever changes came
+close together, which at the normal speed is most eras. The states are now cleared only once the new land is in,
+and when a change ends its land is hidden as its source is emptied (`js/map.js` `show()`, `_finish()`). Playing
+the same ten eras as in round 28, colours that changed, went back and changed again fell from 257 to 26, and
+colours that changed and went back from 689 to 173; from 1989 none of either are left. A test plays 1992 to 1993
+slowly and checks that the land 1992's change took away stays hidden until 1993's own leaving land is in.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
