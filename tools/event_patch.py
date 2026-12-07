@@ -12,6 +12,8 @@ build_events.py applies the same overrides). For each override not yet in the da
     modern country: that needs the Natural Earth map, which only the full build has). A field set to None is removed;
   - the date it corrects is no longer marked doubtful ('dq') unless the event still falls outside the war it is filed
     under, judged by the rule of build_events.py.
+An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
+its timeline rows, its search entry and its counts.
 The timeline rows and search entries of every corrected event, including ones corrected earlier, are checked as well:
 a row left under a state it no longer belongs to, or one with an old label or year, is put right (one corrected by
 hand before this script existed may have kept one).
@@ -198,6 +200,8 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
 
     for before, e in pairs:
         for rec, n, ids in ((before, -1, by_id_before), (e, 1, by_id_after)):
+            if rec is None:     # a record left out (or added)
+                continue
             add(meta['eventsByEra'], next(lab for lab, a, b in ERAS if a <= rec['y'] < b), n)
             add(c, 'withCoordinates', n * (rec.get('lo') is not None))
             add(c, 'coordinatesFromLocation', n * bool(rec.get('ap')))
@@ -209,10 +213,10 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
                 add(cons, k, n)
                 add(cons, 'outsideWar', n)
         if region_of is None:
-            unknown.append(e['i'])
+            unknown.append((e or before)['i'])
             continue
         for rec, n in ((before, -1), (e, 1)):
-            if rec['t'] in ('birth', 'death'):
+            if rec is None or rec['t'] in ('birth', 'death'):
                 continue
             rg = region_of.get(rec.get('mc'), 'unplaced')
             era = next(lab for a, b, lab in GRID_ERAS if a <= rec['y'] < b)
@@ -222,6 +226,8 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
 
 def main(check=False):
     overrides = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    drops = [o for o in overrides if o.get('drop')]
+    overrides = [o for o in overrides if not o.get('drop')]
     index = read_json(os.path.join(EV, 'index.json'))
     blocks = {b['f']: read_json(os.path.join(EV, b['f'])) for b in index['blocks']}
     raw0 = {f: json.dumps(d, ensure_ascii=False, separators=(',', ':')) for f, d in blocks.items()}
@@ -275,6 +281,21 @@ def main(check=False):
             moved.append(e['i'])
         log.append(f'{e["i"]} {e["l"]}: ' + ', '.join(f'{k} {before.get(k)!r} -> {e.get(k)!r}' for k in sorted(set(before) | set(e))
                                                        if k != 'on' and before.get(k) != e.get(k)))
+    # records left out by hand
+    removed = []
+    for o in drops:
+        e = by_id.get(o['q'])
+        if e is None:
+            continue
+        if any(c.get('pq') == e['i'] for c in by_id.values()):
+            sys.exit(f'event_patch: {o["q"]}: other events are filed under it; leave it out with a full build')
+        removed.append(e)
+        meta_pairs.append((copy.deepcopy(e), None))
+        log.append(f'{e["i"]} {e["l"]}: left out')
+    gone = {e['i'] for e in removed}
+    for e in removed:
+        del by_id[e['i']]
+        blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
     # events corrected earlier: their timeline rows and search entries are checked too (one patched by hand may still
     # show the old label or year there)
     done = {e['i'] for _, e in changed}
@@ -285,6 +306,8 @@ def main(check=False):
     for before, e in changed:
         per_year[before['y']] -= 1
         per_year[e['y']] += 1
+    for e in removed:
+        per_year[e['y']] -= 1
     per_year = Counter({y: n for y, n in per_year.items() if n > 0})
     cut = cut_blocks(per_year)
     if cut != cut0:
@@ -317,7 +340,7 @@ def main(check=False):
     evs = [e for ab in order for e in blocks[fname[ab]]['events']]
     evs.sort(key=sort_key)
     long_events = [e for e in evs if e.get('y2') and e['y2'] > e['y'] and e['s'] >= 8]
-    touched = {b['i'] for b, _ in changed}
+    touched = {b['i'] for b, _ in changed} | gone
     surprise = []
     for ab in order:
         d = blocks[fname[ab]]
@@ -343,6 +366,10 @@ def main(check=False):
             gz[f] = [json.loads(gzip.decompress(open(p, 'rb').read())) if os.path.exists(p) else {}, False]
         return gz[f]
 
+    for e in removed:
+        w = wu(where[e['i']])
+        if w[0].pop(e['i'], None) is not None:
+            w[1] = True
     for before, e in changed:
         old_f, new_f = block_of(before['y']), where[e['i']]
         if old_f != new_f:
@@ -375,7 +402,7 @@ def main(check=False):
         return tdocs[key]
 
     # where the corrected events have rows now (a correction made by hand earlier may have left one behind)
-    ids = {e['i'] for _, e in changed + synced}
+    ids = {e['i'] for _, e in changed + synced} | gone
     file_key = {f: k for k, f in ti.items()}
     pat = re.compile(r'\["(' + '|'.join(re.escape(i) for i in sorted(ids)) + r')",')
     found = defaultdict(set)
@@ -386,6 +413,14 @@ def main(check=False):
                     found[i].add(file_key[f])
 
     tl_note, resynced = [], set()
+    for i in sorted(gone):
+        for k in found[i]:
+            t = tl(k)
+            rows = [r for r in t[1]['events'] if r[0] != i]
+            if rows != t[1]['events']:
+                t[1]['events'] = rows
+                t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
+                t[2] = True
     for before, e in changed + synced:
         if e['t'] in ('birth', 'death'):
             new_keys = set()
@@ -421,6 +456,11 @@ def main(check=False):
     sp = os.path.join(DATA, 'search.json')
     search = read_json(sp)
     s_changed = False
+    if gone:
+        kept = [r for r in search['events'] if r[1] not in gone]
+        if len(kept) != len(search['events']):
+            search['events'] = kept
+            s_changed = True
     for before, e in changed + synced:
         for r in search['events']:
             if r[1] == e['i'] and (r[0] != e['l'] or r[2] != e['y']):
@@ -438,7 +478,14 @@ def main(check=False):
     for b, _ in reversed(meta_pairs):
         by_id_before[b['i']] = b      # the earliest state of each changed record
     no_region = meta_delta(meta, meta_pairs, by_id_before, by_id)
+    for e in removed:
+        meta['counts']['events'] -= 1
+        meta['eventsByType'][e['t']] -= 1
+        if e['t'] in ('birth', 'death'):
+            meta['counts']['birthsDeaths'] -= 1
     meta['consistency']['handCorrections'] = sum(1 for o in overrides if o['q'] in by_id)
+    if drops:
+        meta['consistency']['leftOutByHand'] = len(drops)
     meta['consistency'] = dict(sorted(meta['consistency'].items()))
     if no_region:
         log.append(f'note: data/meta.json has no regionOf table, so the region-by-era counts of {", ".join(no_region)} '
@@ -447,7 +494,7 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not resynced and not meta_diff:
+    if not changed and not removed and not resynced and not meta_diff:
         print('event_patch: every override is already in the data')
         return
     log += ['data/meta.json ' + d for d in meta_diff]
@@ -511,6 +558,7 @@ def main(check=False):
             write_json(meta_p, meta, pretty=True)
             wrote.append('meta.json')
     print(f'event_patch: {len(changed)} event(s) corrected, {len(moved)} moved to another year'
+          + (f', {len(removed)} left out' if removed else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
           + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
 

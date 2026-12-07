@@ -6267,6 +6267,7168 @@
    "note": "Wikidata's description gave the years 1911–1982; Wikipedia gives 1913–1982.",
    "source": "https://en.wikipedia.org/wiki/Khalid_of_Saudi_Arabia",
    "verified": true
+  },
+  {
+   "q": "dQ191940",
+   "set": {
+    "m": 5,
+    "dd": 31
+   },
+   "note": "Wikidata had 22 April 455; Wikipedia gives 31 May 455.",
+   "source": "https://en.wikipedia.org/wiki/Petronius_Maximus",
+   "verified": true
+  },
+  {
+   "q": "dQ67841",
+   "set": {
+    "m": 11,
+    "dd": 17
+   },
+   "note": "Wikidata had 17 December 594; Wikipedia gives 17 November 594.",
+   "source": "https://en.wikipedia.org/wiki/Gregory_of_Tours",
+   "verified": true
+  },
+  {
+   "q": "dQ299612",
+   "set": {
+    "m": 2,
+    "dd": 28
+   },
+   "note": "Wikidata had 22 June 1105; Wikipedia gives 28 February 1105.",
+   "source": "https://en.wikipedia.org/wiki/Raymond_IV_of_Toulouse",
+   "verified": true
+  },
+  {
+   "q": "dQ294439",
+   "set": {
+    "m": 10
+   },
+   "note": "Wikidata had August 1207; Wikipedia gives October 1207.",
+   "source": "https://en.wikipedia.org/wiki/Kaloyan_of_Bulgaria",
+   "verified": true
+  },
+  {
+   "q": "dQ271104",
+   "set": {
+    "m": 9,
+    "dd": 21
+   },
+   "note": "Wikidata had 26 October 1235; Wikipedia gives 21 September 1235.",
+   "source": "https://en.wikipedia.org/wiki/Andrew_II_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "dQ315149",
+   "set": {
+    "m": 8,
+    "dd": 1
+   },
+   "note": "Wikidata had 1 April 1252; Wikipedia gives 1 August 1252.",
+   "source": "https://en.wikipedia.org/wiki/Giovanni_da_Pian_del_Carpine",
+   "verified": true
+  },
+  {
+   "q": "bQ193752",
+   "set": {
+    "m": 3,
+    "dd": 6
+   },
+   "note": "Wikidata had 24 June 1340; Wikipedia gives 6 March 1340.",
+   "source": "https://en.wikipedia.org/wiki/John_of_Gaunt",
+   "verified": true
+  },
+  {
+   "q": "dQ1402",
+   "set": {
+    "dd": 21
+   },
+   "note": "Wikidata had 31 December 1375; Wikipedia gives 21 December 1375.",
+   "source": "https://en.wikipedia.org/wiki/Giovanni_Boccaccio",
+   "verified": true
+  },
+  {
+   "q": "bQ47412",
+   "set": {
+    "dd": 27
+   },
+   "note": "Wikidata had 2 November 1380; Wikipedia gives 27 November 1380.",
+   "source": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Aragon",
+   "verified": true
+  },
+  {
+   "q": "dQ96261",
+   "set": {
+    "dd": 15
+   },
+   "note": "Wikidata had 28 June 1389; Wikipedia gives 15 June 1389.",
+   "source": "https://en.wikipedia.org/wiki/Murad_I",
+   "verified": true
+  },
+  {
+   "q": "bQ229286",
+   "set": {
+    "m": 11,
+    "dd": 16
+   },
+   "note": "Wikidata had 7 January 1528; Wikipedia gives 16 November 1528.",
+   "source": "https://en.wikipedia.org/wiki/Jeanne_d'Albret",
+   "verified": true
+  },
+  {
+   "q": "dQ7321",
+   "set": {
+    "dd": 1
+   },
+   "note": "Wikidata had 24 September 1557; Wikipedia gives 1 September 1557.",
+   "source": "https://en.wikipedia.org/wiki/Jacques_Cartier",
+   "verified": true
+  },
+  {
+   "q": "bQ8963",
+   "set": {
+    "dd": 27
+   },
+   "note": "Wikidata had 21 December 1571; Wikipedia gives 27 December 1571.",
+   "source": "https://en.wikipedia.org/wiki/Johannes_Kepler",
+   "verified": true
+  },
+  {
+   "q": "bQ153643",
+   "set": {
+    "dd": 18
+   },
+   "note": "Wikidata had 14 October 1585; Wikipedia gives 18 October 1585 (Old Style 8 October).",
+   "source": "https://en.wikipedia.org/wiki/Heinrich_Schütz",
+   "verified": true
+  },
+  {
+   "q": "bQ7731",
+   "set": {
+    "dd": 19
+   },
+   "note": "Wikidata had 10 March 1629; Wikipedia gives 19 March 1629 (Old Style 9 March).",
+   "source": "https://en.wikipedia.org/wiki/Alexis_of_Russia",
+   "verified": true
+  },
+  {
+   "q": "dQ52940",
+   "set": {
+    "dd": 30
+   },
+   "note": "Wikidata had 19 April 1632; Wikipedia gives 30 April 1632.",
+   "source": "https://en.wikipedia.org/wiki/Sigismund_III_Vasa",
+   "verified": true
+  },
+  {
+   "q": "dQ193344",
+   "set": {
+    "dd": 13
+   },
+   "note": "Wikidata had 5 June 1645; Wikipedia gives 13 June 1645.",
+   "source": "https://en.wikipedia.org/wiki/Miyamoto_Musashi",
+   "verified": true
+  },
+  {
+   "q": "bQ133108",
+   "set": {
+    "dd": 7
+   },
+   "note": "Wikidata had 16 April 1652; Wikipedia gives 7 April 1652.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Clement_XII",
+   "verified": true
+  },
+  {
+   "q": "bQ310326",
+   "set": {
+    "dd": 16
+   },
+   "note": "Wikidata had 10 April 1660; Wikipedia gives 16 April 1660.",
+   "source": "https://en.wikipedia.org/wiki/Hans_Sloane",
+   "verified": true
+  },
+  {
+   "q": "dQ60469",
+   "set": {
+    "m": 7,
+    "dd": 9
+   },
+   "note": "Wikidata had 9 June 1677; Wikipedia gives 9 July 1677.",
+   "source": "https://en.wikipedia.org/wiki/Angelus_Silesius",
+   "verified": true
+  },
+  {
+   "q": "bQ108555",
+   "set": {
+    "dd": 8
+   },
+   "note": "Wikidata had 12 April 1692; Wikipedia gives 8 April 1692.",
+   "source": "https://en.wikipedia.org/wiki/Giuseppe_Tartini",
+   "verified": true
+  },
+  {
+   "q": "bQ182664",
+   "set": {
+    "dd": 18
+   },
+   "note": "Wikidata had 7 October 1697; Wikipedia gives 18 October 1697.",
+   "source": "https://en.wikipedia.org/wiki/Canaletto",
+   "verified": true
+  },
+  {
+   "q": "bQ81130",
+   "set": {
+    "dd": 27
+   },
+   "note": "Wikidata had 11 November 1701; Wikipedia gives 27 November 1701.",
+   "source": "https://en.wikipedia.org/wiki/Anders_Celsius",
+   "verified": true
+  },
+  {
+   "q": "bQ208338",
+   "set": {
+    "dd": 18
+   },
+   "note": "Wikidata had 26 October 1706; Wikipedia gives 18 October 1706.",
+   "source": "https://en.wikipedia.org/wiki/Baldassare_Galuppi",
+   "verified": true
+  },
+  {
+   "q": "dQ43522",
+   "set": {
+    "dd": 26
+   },
+   "note": "Wikidata had 30 August 1723; Wikipedia gives 26 August 1723.",
+   "source": "https://en.wikipedia.org/wiki/Antonie_van_Leeuwenhoek",
+   "verified": true
+  },
+  {
+   "q": "bQ162296",
+   "set": {
+    "dd": 29
+   },
+   "note": "Wikidata had 25 September 1725; Wikipedia gives 29 September 1725.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Clive",
+   "verified": true
+  },
+  {
+   "q": "dQ15208",
+   "set": {
+    "dd": 17
+   },
+   "note": "Wikidata had 5 May 1727; Wikipedia gives 17 May 1727 (Old Style 6 May).",
+   "source": "https://en.wikipedia.org/wiki/Catherine_I_of_Russia",
+   "verified": true
+  },
+  {
+   "q": "dQ212085",
+   "set": {
+    "m": 12,
+    "dd": 29
+   },
+   "note": "Wikidata had 30 November 1731; Wikipedia gives 29 December 1731.",
+   "source": "https://en.wikipedia.org/wiki/Brook_Taylor",
+   "verified": true
+  },
+  {
+   "q": "dQ50186",
+   "set": {
+    "m": 9,
+    "dd": 11
+   },
+   "note": "Wikidata had 11 October 1733; Wikipedia gives 11 September 1733.",
+   "source": "https://en.wikipedia.org/wiki/François_Couperin",
+   "verified": true
+  },
+  {
+   "q": "bQ490381",
+   "set": {
+    "dd": 14
+   },
+   "note": "Wikidata had 17 September 1737; Wikipedia gives 14 September 1737.",
+   "source": "https://en.wikipedia.org/wiki/Michael_Haydn",
+   "verified": true
+  },
+  {
+   "q": "bQ70538",
+   "set": {
+    "dd": 9
+   },
+   "note": "Wikidata had 29 December 1742; Wikipedia gives 9 December 1742.",
+   "source": "https://en.wikipedia.org/wiki/Carl_Wilhelm_Scheele",
+   "verified": true
+  },
+  {
+   "q": "bQ153408",
+   "set": {
+    "dd": 24
+   },
+   "note": "Wikidata had 2 February 1743; Wikipedia gives 24 February 1743 (Old Style 13 February 1742).",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Banks",
+   "verified": true
+  },
+  {
+   "q": "dQ76336",
+   "set": {
+    "dd": 9
+   },
+   "note": "Wikidata had 4 May 1760; Wikipedia gives 9 May 1760.",
+   "source": "https://en.wikipedia.org/wiki/Nicolaus_Zinzendorf",
+   "verified": true
+  },
+  {
+   "q": "dQ182664",
+   "set": {
+    "dd": 19
+   },
+   "note": "Wikidata had 10 April 1768; Wikipedia gives 19 April 1768.",
+   "source": "https://en.wikipedia.org/wiki/Canaletto",
+   "verified": true
+  },
+  {
+   "q": "bQ312305",
+   "set": {
+    "dd": 19
+   },
+   "note": "Wikidata had 14 August 1777; Wikipedia gives 19 August 1777.",
+   "source": "https://en.wikipedia.org/wiki/Francis_I_of_the_Two_Sicilies",
+   "verified": true
+  },
+  {
+   "q": "bQ77122",
+   "set": {
+    "dd": 29
+   },
+   "note": "Wikidata had 19 April 1785; Wikipedia gives 29 April 1785.",
+   "source": "https://en.wikipedia.org/wiki/Karl_Drais",
+   "verified": true
+  },
+  {
+   "q": "bQ184212",
+   "set": {
+    "dd": 26
+   },
+   "note": "Wikidata had 21 September 1791; Wikipedia gives 26 September 1791.",
+   "source": "https://en.wikipedia.org/wiki/Théodore_Géricault",
+   "verified": true
+  },
+  {
+   "q": "dQ223723",
+   "set": {
+    "dd": 28
+   },
+   "note": "Wikidata had 20 November 1794; Wikipedia gives 28 November 1794.",
+   "source": "https://en.wikipedia.org/wiki/Cesare_Beccaria",
+   "verified": true
+  },
+  {
+   "q": "bQ181261",
+   "set": {
+    "m": 10,
+    "dd": 2
+   },
+   "note": "Wikidata had 4 March 1798; Wikipedia gives 2 October 1798.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Albert_of_Sardinia",
+   "verified": true
+  },
+  {
+   "q": "dQ205485",
+   "set": {
+    "dd": 10
+   },
+   "note": "Wikidata had 12 May 1798; Wikipedia gives 10 May 1798.",
+   "source": "https://en.wikipedia.org/wiki/George_Vancouver",
+   "verified": true
+  },
+  {
+   "q": "bQ12306",
+   "set": {
+    "dd": 7
+   },
+   "note": "Wikidata had 17 January 1800; Wikipedia gives 7 January 1800.",
+   "source": "https://en.wikipedia.org/wiki/Millard_Fillmore",
+   "verified": true
+  },
+  {
+   "q": "bQ157040",
+   "set": {
+    "dd": 19
+   },
+   "note": "Wikidata had 16 September 1802; Wikipedia gives 19 September 1802.",
+   "source": "https://en.wikipedia.org/wiki/Lajos_Kossuth",
+   "verified": true
+  },
+  {
+   "q": "bQ16571",
+   "set": {
+    "dd": 12
+   },
+   "note": "Wikidata had 10 May 1803; Wikipedia gives 12 May 1803.",
+   "source": "https://en.wikipedia.org/wiki/Justus_von_Liebig",
+   "verified": true
+  },
+  {
+   "q": "dQ212476",
+   "set": {
+    "m": 9,
+    "dd": 5
+   },
+   "note": "Wikidata had 5 November 1803; Wikipedia gives 5 September 1803.",
+   "source": "https://en.wikipedia.org/wiki/Pierre_Choderlos_de_Laclos",
+   "verified": true
+  },
+  {
+   "q": "dQ44645",
+   "set": {
+    "dd": 21
+   },
+   "note": "Wikidata had 25 August 1814; Wikipedia gives 21 August 1814.",
+   "source": "https://en.wikipedia.org/wiki/Benjamin_Thompson",
+   "verified": true
+  },
+  {
+   "q": "dQ311447",
+   "set": {
+    "m": 7,
+    "dd": 14
+   },
+   "note": "Wikidata had 14 June 1816; Wikipedia gives 14 July 1816.",
+   "source": "https://en.wikipedia.org/wiki/Francisco_de_Miranda",
+   "verified": true
+  },
+  {
+   "q": "dQ313067",
+   "set": {
+    "m": 11,
+    "dd": 15
+   },
+   "note": "Wikidata had 15 December 1819; Wikipedia gives 15 November 1819.",
+   "source": "https://en.wikipedia.org/wiki/Daniel_Rutherford",
+   "verified": true
+  },
+  {
+   "q": "dQ150471",
+   "set": {
+    "m": 6,
+    "dd": 25
+   },
+   "note": "Wikidata had 24 July 1822; Wikipedia gives 25 June 1822.",
+   "source": "https://en.wikipedia.org/wiki/E._T._A._Hoffmann",
+   "verified": true
+  },
+  {
+   "q": "bQ315176",
+   "set": {
+    "dd": 20
+   },
+   "note": "Wikidata had 27 August 1827; Wikipedia gives 20 August 1827.",
+   "source": "https://en.wikipedia.org/wiki/Charles_De_Coster",
+   "verified": true
+  },
+  {
+   "q": "dQ166234",
+   "set": {
+    "dd": 10
+   },
+   "note": "Wikidata had 14 September 1827; Wikipedia gives 10 September 1827.",
+   "source": "https://en.wikipedia.org/wiki/Ugo_Foscolo",
+   "verified": true
+  },
+  {
+   "q": "bQ192331",
+   "set": {
+    "m": 7,
+    "dd": 24
+   },
+   "note": "Wikidata had 12 June 1828; Wikipedia gives 24 July 1828 (Old Style 12 July).",
+   "source": "https://en.wikipedia.org/wiki/Nikolay_Chernyshevsky",
+   "verified": true
+  },
+  {
+   "q": "dQ123089",
+   "set": {
+    "dd": 8
+   },
+   "note": "Wikidata had 10 December 1830; Wikipedia gives 8 December 1830.",
+   "source": "https://en.wikipedia.org/wiki/Benjamin_Constant",
+   "verified": true
+  },
+  {
+   "q": "dQ355751",
+   "set": {
+    "m": 1,
+    "dd": 12
+   },
+   "note": "Wikidata had 1 March 1833; Wikipedia gives 12 January 1833.",
+   "source": "https://en.wikipedia.org/wiki/Marie-Antoine_Carême",
+   "verified": true
+  },
+  {
+   "q": "bQ164004",
+   "set": {
+    "m": 11,
+    "dd": 12
+   },
+   "note": "Wikidata had 13 October 1833; Wikipedia gives 12 November 1833.",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Borodin",
+   "verified": true
+  },
+  {
+   "q": "bQ311459",
+   "set": {
+    "m": 2,
+    "dd": 5
+   },
+   "note": "Wikidata had 29 January 1836; Wikipedia gives 5 February 1836 (Old Style 24 January).",
+   "source": "https://en.wikipedia.org/wiki/Nikolay_Dobrolyubov",
+   "verified": true
+  },
+  {
+   "q": "dQ66075",
+   "set": {
+    "dd": 27
+   },
+   "note": "Wikidata had 17 May 1840; Wikipedia gives 27 May 1840.",
+   "source": "https://en.wikipedia.org/wiki/Niccolò_Paganini",
+   "verified": true
+  },
+  {
+   "q": "dQ366765",
+   "set": {
+    "m": 11,
+    "dd": 2
+   },
+   "note": "Wikidata had 2 February 1846; Wikipedia gives 2 November 1846.",
+   "source": "https://en.wikipedia.org/wiki/Esaias_Tegnér",
+   "verified": true
+  },
+  {
+   "q": "dQ43734",
+   "set": {
+    "dd": 1
+   },
+   "note": "Wikidata had 9 June 1846; Wikipedia gives 1 June 1846.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Gregory_XVI",
+   "verified": true
+  },
+  {
+   "q": "bQ36184",
+   "set": {
+    "m": 11,
+    "dd": 8
+   },
+   "note": "Wikidata had 8 March 1847; Wikipedia gives 8 November 1847.",
+   "source": "https://en.wikipedia.org/wiki/Bram_Stoker",
+   "verified": true
+  },
+  {
+   "q": "bQ217706",
+   "set": {
+    "dd": 21
+   },
+   "note": "Wikidata had 29 May 1851; Wikipedia gives 21 May 1851.",
+   "source": "https://en.wikipedia.org/wiki/Léon_Bourgeois",
+   "verified": true
+  },
+  {
+   "q": "dQ312389",
+   "set": {
+    "dd": 14
+   },
+   "note": "Wikidata had 24 August 1856; Wikipedia gives 14 August 1856.",
+   "source": "https://en.wikipedia.org/wiki/William_Buckland",
+   "verified": true
+  },
+  {
+   "q": "bQ42323",
+   "set": {
+    "m": 5,
+    "dd": 31
+   },
+   "note": "Wikidata had 31 March 1857; Wikipedia gives 31 May 1857.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Pius_XI",
+   "verified": true
+  },
+  {
+   "q": "bQ233976",
+   "set": {
+    "dd": 20
+   },
+   "note": "Wikidata had 22 June 1861; Wikipedia gives 20 June 1861.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Gowland_Hopkins",
+   "verified": true
+  },
+  {
+   "q": "bQ61064",
+   "set": {
+    "m": 12,
+    "dd": 16
+   },
+   "note": "Wikidata had 22 November 1866; Wikipedia gives 16 December 1866 (Old Style 4 December).",
+   "source": "https://en.wikipedia.org/wiki/Wassily_Kandinsky",
+   "verified": true
+  },
+  {
+   "q": "dQ27645",
+   "set": {
+    "m": 7,
+    "dd": 1
+   },
+   "note": "Wikidata had 13 June 1876; Wikipedia gives 1 July 1876.",
+   "source": "https://en.wikipedia.org/wiki/Mikhail_Bakunin",
+   "verified": true
+  },
+  {
+   "q": "bQ217477",
+   "set": {
+    "m": 1,
+    "dd": 9
+   },
+   "note": "Wikidata had 20 April 1878; Wikipedia gives 9 January 1878.",
+   "source": "https://en.wikipedia.org/wiki/John_B._Watson",
+   "verified": true
+  },
+  {
+   "q": "bQ164765",
+   "set": {
+    "m": 11,
+    "dd": 28
+   },
+   "note": "Wikidata had 28 January 1880; Wikipedia gives 28 November 1880 (Old Style 16 November).",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Blok",
+   "verified": true
+  },
+  {
+   "q": "dQ278825",
+   "set": {
+    "dd": 31
+   },
+   "note": "Wikidata had 13 January 1892; Wikipedia gives 31 January 1892.",
+   "source": "https://en.wikipedia.org/wiki/Charles_Spurgeon",
+   "verified": true
+  },
+  {
+   "q": "bQ83174",
+   "set": {
+    "m": 10,
+    "dd": 12
+   },
+   "note": "Wikidata had 12 January 1896; Wikipedia gives 12 October 1896.",
+   "source": "https://en.wikipedia.org/wiki/Eugenio_Montale",
+   "verified": true
+  },
+  {
+   "q": "bQ165823",
+   "set": {
+    "m": 3,
+    "dd": 13
+   },
+   "note": "Wikidata had 29 February 1900, an Old Style date; Wikipedia gives 13 March 1900 (Old Style 28 February).",
+   "source": "https://en.wikipedia.org/wiki/Giorgos_Seferis",
+   "verified": true
+  },
+  {
+   "q": "bQ53783",
+   "set": {
+    "m": 10,
+    "dd": 16
+   },
+   "note": "Wikidata had 12 May 1908; Wikipedia gives 16 October 1908.",
+   "source": "https://en.wikipedia.org/wiki/Enver_Hoxha",
+   "verified": true
+  },
+  {
+   "q": "bQ82104",
+   "set": {
+    "m": 5,
+    "dd": 28
+   },
+   "note": "Wikidata had 28 December 1908; Wikipedia gives 28 May 1908.",
+   "source": "https://en.wikipedia.org/wiki/Ian_Fleming",
+   "verified": true
+  },
+  {
+   "q": "bQ93188",
+   "set": {
+    "m": 6,
+    "dd": 20
+   },
+   "note": "Wikidata had 20 September 1909; Wikipedia gives 20 June 1909.",
+   "source": "https://en.wikipedia.org/wiki/Errol_Flynn",
+   "verified": true
+  },
+  {
+   "q": "dQ7243",
+   "set": {
+    "dd": 20
+   },
+   "note": "Wikidata had 10 November 1910; Wikipedia gives 20 November 1910 (Old Style 7 November).",
+   "source": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+   "verified": true
+  },
+  {
+   "q": "dQ312555",
+   "set": {
+    "m": 8,
+    "dd": 1
+   },
+   "note": "Wikidata had 1 September 1920; Wikipedia gives 1 August 1920.",
+   "source": "https://en.wikipedia.org/wiki/Bal_Gangadhar_Tilak",
+   "verified": true
+  },
+  {
+   "q": "dQ4605",
+   "set": {
+    "dd": 26
+   },
+   "note": "Wikidata had 23 March 1923; Wikipedia gives 26 March 1923.",
+   "source": "https://en.wikipedia.org/wiki/Sarah_Bernhardt",
+   "verified": true
+  },
+  {
+   "q": "dQ192278",
+   "set": {
+    "m": 7,
+    "dd": 20
+   },
+   "note": "Wikidata had 20 June 1923; Wikipedia gives 20 July 1923.",
+   "source": "https://en.wikipedia.org/wiki/Pancho_Villa",
+   "verified": true
+  },
+  {
+   "q": "dQ905",
+   "set": {
+    "m": 6,
+    "dd": 3
+   },
+   "note": "Wikidata had 3 July 1924; Wikipedia gives 3 June 1924.",
+   "source": "https://en.wikipedia.org/wiki/Franz_Kafka",
+   "verified": true
+  },
+  {
+   "q": "dQ187192",
+   "set": {
+    "m": 7,
+    "dd": 1
+   },
+   "note": "Wikidata had 1 June 1925; Wikipedia gives 1 July 1925.",
+   "source": "https://en.wikipedia.org/wiki/Erik_Satie",
+   "verified": true
+  },
+  {
+   "q": "dQ298827",
+   "set": {
+    "m": 4,
+    "dd": 15
+   },
+   "note": "Wikidata had 6 May 1927; Wikipedia gives 15 April 1927.",
+   "source": "https://en.wikipedia.org/wiki/Gaston_Leroux",
+   "verified": true
+  },
+  {
+   "q": "dQ44323",
+   "set": {
+    "m": 8,
+    "dd": 23
+   },
+   "note": "Wikidata had 28 March 1933; Wikipedia gives 23 August 1933.",
+   "source": "https://en.wikipedia.org/wiki/Adolf_Loos",
+   "verified": true
+  },
+  {
+   "q": "bQ153761",
+   "set": {
+    "m": 8,
+    "dd": 7
+   },
+   "note": "Wikidata had 7 September 1933; Wikipedia gives 7 August 1933.",
+   "source": "https://en.wikipedia.org/wiki/Elinor_Ostrom",
+   "verified": true
+  },
+  {
+   "q": "dQ180819",
+   "set": {
+    "m": 6,
+    "dd": 11
+   },
+   "note": "Wikidata had 11 July 1934; Wikipedia gives 11 June 1934.",
+   "source": "https://en.wikipedia.org/wiki/Lev_Vygotsky",
+   "verified": true
+  },
+  {
+   "q": "dQ123026",
+   "set": {
+    "m": 6,
+    "dd": 13
+   },
+   "note": "Wikidata had 13 May 1938; Wikipedia gives 13 June 1938.",
+   "source": "https://en.wikipedia.org/wiki/Charles-Édouard_Guillaume",
+   "verified": true
+  },
+  {
+   "q": "dQ44007",
+   "set": {
+    "m": 6,
+    "dd": 29
+   },
+   "note": "Wikidata had 29 May 1940; Wikipedia gives 29 June 1940.",
+   "source": "https://en.wikipedia.org/wiki/Paul_Klee",
+   "verified": true
+  },
+  {
+   "q": "dQ8003",
+   "set": {
+    "m": 2,
+    "dd": 11
+   },
+   "note": "Wikidata had 23 July 1948; Wikipedia gives 11 February 1948.",
+   "source": "https://en.wikipedia.org/wiki/Sergei_Eisenstein",
+   "verified": true
+  },
+  {
+   "q": "dQ78477",
+   "set": {
+    "m": 1,
+    "dd": 8
+   },
+   "note": "Wikidata had 21 June 1950; Wikipedia gives 8 January 1950.",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Schumpeter",
+   "verified": true
+  },
+  {
+   "q": "dQ141829",
+   "set": {
+    "m": 12,
+    "dd": 23
+   },
+   "note": "Wikidata had 26 June 1953; Wikipedia gives 23 December 1953.",
+   "source": "https://en.wikipedia.org/wiki/Lavrentiy_Beria",
+   "verified": true
+  },
+  {
+   "q": "dQ217477",
+   "set": {
+    "dd": 25
+   },
+   "note": "Wikidata had 11 September 1958; Wikipedia gives 25 September 1958.",
+   "source": "https://en.wikipedia.org/wiki/John_B._Watson",
+   "verified": true
+  },
+  {
+   "q": "dQ862",
+   "set": {
+    "dd": 28
+   },
+   "note": "Wikidata had 25 January 1996; Wikipedia gives 28 January 1996.",
+   "source": "https://en.wikipedia.org/wiki/Joseph_Brodsky",
+   "verified": true
+  },
+  {
+   "q": "dQ1768",
+   "set": {
+    "m": 6,
+    "dd": 15
+   },
+   "note": "Wikidata had 15 August 1996; Wikipedia gives 15 June 1996.",
+   "source": "https://en.wikipedia.org/wiki/Ella_Fitzgerald",
+   "verified": true
+  },
+  {
+   "q": "bQ151817",
+   "drop": true,
+   "note": "Left out: dated 2901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Hotepsekhemwy",
+   "verified": true
+  },
+  {
+   "q": "dQ151817",
+   "drop": true,
+   "note": "Left out: dated 2901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Hotepsekhemwy",
+   "verified": true
+  },
+  {
+   "q": "bQ152751",
+   "drop": true,
+   "note": "Left out: dated 2901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Nebra_(pharaoh)",
+   "verified": true
+  },
+  {
+   "q": "bQ131171",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Imhotep",
+   "verified": true
+  },
+  {
+   "q": "bQ174367",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Djoser",
+   "verified": true
+  },
+  {
+   "q": "bQ294266",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Khasekhemwy",
+   "verified": true
+  },
+  {
+   "q": "bQ220256",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sekhemkhet",
+   "verified": true
+  },
+  {
+   "q": "bQ297704",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Senedj",
+   "verified": true
+  },
+  {
+   "q": "dQ297704",
+   "drop": true,
+   "note": "Left out: dated 2801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Senedj",
+   "verified": true
+  },
+  {
+   "q": "bQ161904",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Khufu",
+   "verified": true
+  },
+  {
+   "q": "dQ131171",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Imhotep",
+   "verified": true
+  },
+  {
+   "q": "dQ174367",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Djoser",
+   "verified": true
+  },
+  {
+   "q": "bQ189371",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sneferu",
+   "verified": true
+  },
+  {
+   "q": "dQ294266",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Khasekhemwy",
+   "verified": true
+  },
+  {
+   "q": "bQ220320",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Khaba",
+   "verified": true
+  },
+  {
+   "q": "dQ220256",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Sekhemkhet",
+   "verified": true
+  },
+  {
+   "q": "dQ220320",
+   "drop": true,
+   "note": "Left out: dated 2701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Khaba",
+   "verified": true
+  },
+  {
+   "q": "bQ243692",
+   "drop": true,
+   "note": "Left out: dated 2601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sahure",
+   "verified": true
+  },
+  {
+   "q": "bQ220252",
+   "drop": true,
+   "note": "Left out: dated 2601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shepseskaf",
+   "verified": true
+  },
+  {
+   "q": "bQ268614",
+   "drop": true,
+   "note": "Left out: dated 2601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Userkaf",
+   "verified": true
+  },
+  {
+   "q": "dQ200986",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 2503 BC.",
+   "source": "https://en.wikipedia.org/wiki/Menkaure",
+   "verified": true
+  },
+  {
+   "q": "bQ269200",
+   "drop": true,
+   "note": "Left out: dated 2501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Nyuserre_Ini",
+   "verified": true
+  },
+  {
+   "q": "bQ269247",
+   "drop": true,
+   "note": "Left out: dated 2501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Djedkare_Isesi",
+   "verified": true
+  },
+  {
+   "q": "bQ269257",
+   "drop": true,
+   "note": "Left out: dated 2501 BC, a round century year with no month; the dates in the lead of the Wikipedia article are those of the reign.",
+   "source": "https://en.wikipedia.org/wiki/Menkauhor_Kaiu",
+   "verified": true
+  },
+  {
+   "q": "bQ269265",
+   "drop": true,
+   "note": "Left out: dated 2401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pepi_I_Meryre",
+   "verified": true
+  },
+  {
+   "q": "dQ573606",
+   "drop": true,
+   "note": "Left out: dated 2401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ptahhotep",
+   "verified": true
+  },
+  {
+   "q": "bQ244985",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 2375 BC.",
+   "source": "https://en.wikipedia.org/wiki/Unas",
+   "verified": true
+  },
+  {
+   "q": "dQ199461",
+   "drop": true,
+   "note": "Left out: dated 2301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Sargon_of_Akkad",
+   "verified": true
+  },
+  {
+   "q": "bQ232505",
+   "drop": true,
+   "note": "Left out: dated 2301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Enheduanna",
+   "verified": true
+  },
+  {
+   "q": "dQ232505",
+   "drop": true,
+   "note": "Left out: dated 2301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Enheduanna",
+   "verified": true
+  },
+  {
+   "q": "bQ6198",
+   "drop": true,
+   "note": "Left out: dated 2301 BC, a round century year with no month; the dates in the lead of the Wikipedia article are those of the reign.",
+   "source": "https://en.wikipedia.org/wiki/Pepi_II_Neferkare",
+   "verified": true
+  },
+  {
+   "q": "dQ269285",
+   "drop": true,
+   "note": "Left out: dated 2300 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Teti",
+   "verified": true
+  },
+  {
+   "q": "bQ310336",
+   "drop": true,
+   "note": "Left out: dated 2201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Gudea",
+   "verified": true
+  },
+  {
+   "q": "bQ310881",
+   "drop": true,
+   "note": "Left out: dated 2201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Intef_I",
+   "verified": true
+  },
+  {
+   "q": "dQ310336",
+   "drop": true,
+   "note": "Left out: dated 2201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Gudea",
+   "verified": true
+  },
+  {
+   "q": "bQ296439",
+   "drop": true,
+   "note": "Left out: dated 2101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Mentuhotep_II",
+   "verified": true
+  },
+  {
+   "q": "bQ297417",
+   "drop": true,
+   "note": "Left out: dated 2001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ur-Nammu",
+   "verified": true
+  },
+  {
+   "q": "bQ18763",
+   "drop": true,
+   "note": "Left out: dated 2001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Senusret_I",
+   "verified": true
+  },
+  {
+   "q": "bQ18722",
+   "drop": true,
+   "note": "Left out: dated 2001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Senusret_II",
+   "verified": true
+  },
+  {
+   "q": "bQ18734",
+   "drop": true,
+   "note": "Left out: dated 2001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Amenemhat_II",
+   "verified": true
+  },
+  {
+   "q": "bQ19244",
+   "drop": true,
+   "note": "Left out: dated 1901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Amenemhat_III",
+   "verified": true
+  },
+  {
+   "q": "bQ228951",
+   "drop": true,
+   "note": "Left out: dated 1901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sobekneferu",
+   "verified": true
+  },
+  {
+   "q": "dQ18722",
+   "drop": true,
+   "note": "Left out: dated 1901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Senusret_II",
+   "verified": true
+  },
+  {
+   "q": "bQ157962",
+   "drop": true,
+   "note": "Left out: dated 1601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Thutmose_I",
+   "verified": true
+  },
+  {
+   "q": "bQ19327",
+   "drop": true,
+   "note": "Left out: dated 1601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Kamose",
+   "verified": true
+  },
+  {
+   "q": "bQ157985",
+   "set": {
+    "y": -1420,
+    "ya": 1
+   },
+   "note": "Wikidata had 1501 BC, a round century year; Wikipedia gives c. 1420 BC.",
+   "source": "https://en.wikipedia.org/wiki/Thutmose_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ81794",
+   "drop": true,
+   "note": "Left out: dated 1401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Akhenaten",
+   "verified": true
+  },
+  {
+   "q": "bQ146029",
+   "drop": true,
+   "note": "Left out: dated 1401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ay_(pharaoh)",
+   "verified": true
+  },
+  {
+   "q": "bQ158003",
+   "drop": true,
+   "note": "Left out: dated 1401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Smenkhkare",
+   "verified": true
+  },
+  {
+   "q": "dQ158052",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1401 BC.",
+   "source": "https://en.wikipedia.org/wiki/Amenhotep_II",
+   "verified": true
+  },
+  {
+   "q": "bQ295194",
+   "drop": true,
+   "note": "Left out: dated 1401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Adad-nirari_I",
+   "verified": true
+  },
+  {
+   "q": "bQ310142",
+   "drop": true,
+   "note": "Left out: dated 1401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shalmaneser_I",
+   "verified": true
+  },
+  {
+   "q": "bQ42606",
+   "set": {
+    "y": -1401,
+    "ya": 1
+   },
+   "note": "Wikidata had 1400 BC, a round century year; Wikipedia gives c. 1401 BC.",
+   "source": "https://en.wikipedia.org/wiki/Amenhotep_III",
+   "verified": true
+  },
+  {
+   "q": "bQ152230",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1398 BC.",
+   "source": "https://en.wikipedia.org/wiki/Tiye",
+   "verified": true
+  },
+  {
+   "q": "bQ230863",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1348 BC.",
+   "source": "https://en.wikipedia.org/wiki/Ankhesenamun",
+   "verified": true
+  },
+  {
+   "q": "dQ152230",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1338 BC.",
+   "source": "https://en.wikipedia.org/wiki/Tiye",
+   "verified": true
+  },
+  {
+   "q": "bQ1526",
+   "drop": true,
+   "note": "Left out: dated 1301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ramesses_I",
+   "verified": true
+  },
+  {
+   "q": "bQ158043",
+   "drop": true,
+   "note": "Left out: dated 1301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Merneptah",
+   "verified": true
+  },
+  {
+   "q": "bQ297588",
+   "drop": true,
+   "note": "Left out: dated 1301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ḫattušili_III",
+   "verified": true
+  },
+  {
+   "q": "dQ297588",
+   "drop": true,
+   "note": "Left out: dated 1301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ḫattušili_III",
+   "verified": true
+  },
+  {
+   "q": "dQ310142",
+   "drop": true,
+   "note": "Left out: dated 1301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Shalmaneser_I",
+   "verified": true
+  },
+  {
+   "q": "bQ296295",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month; the dates in the lead of the Wikipedia article are those of the reign.",
+   "source": "https://en.wikipedia.org/wiki/Tiglath-Pileser_I",
+   "verified": true
+  },
+  {
+   "q": "bQ1532",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ramesses_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ12610",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Nebuchadnezzar_I",
+   "verified": true
+  },
+  {
+   "q": "bQ313121",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ramesses_XI",
+   "verified": true
+  },
+  {
+   "q": "bQ336395",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Smendes",
+   "verified": true
+  },
+  {
+   "q": "bQ4064",
+   "drop": true,
+   "note": "Left out: dated 1201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ramesses_V",
+   "verified": true
+  },
+  {
+   "q": "bQ193290",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ashurnasirpal_II",
+   "verified": true
+  },
+  {
+   "q": "bQ311811",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shoshenq_I",
+   "verified": true
+  },
+  {
+   "q": "bQ313219",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Jeroboam",
+   "verified": true
+  },
+  {
+   "q": "bQ313223",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Nadab_of_Israel",
+   "verified": true
+  },
+  {
+   "q": "bQ313224",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Baasha_of_Israel",
+   "verified": true
+  },
+  {
+   "q": "bQ313230",
+   "drop": true,
+   "note": "Left out: dated 1001 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Zimri_(king)",
+   "verified": true
+  },
+  {
+   "q": "bQ211928",
+   "drop": true,
+   "note": "Left out: dated 901 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shalmaneser_III",
+   "verified": true
+  },
+  {
+   "q": "bQ193912",
+   "drop": true,
+   "note": "Left out: dated 801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Esarhaddon",
+   "verified": true
+  },
+  {
+   "q": "bQ312032",
+   "drop": true,
+   "note": "Left out: dated 801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Achaemenes",
+   "verified": true
+  },
+  {
+   "q": "bQ315695",
+   "drop": true,
+   "note": "Left out: dated 801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Piye",
+   "verified": true
+  },
+  {
+   "q": "bQ434535",
+   "drop": true,
+   "note": "Left out: dated 801 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Tantamani",
+   "verified": true
+  },
+  {
+   "q": "dQ44233",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Hesiod",
+   "verified": true
+  },
+  {
+   "q": "bQ271527",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Astyages",
+   "verified": true
+  },
+  {
+   "q": "bQ297855",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Cyaxares",
+   "verified": true
+  },
+  {
+   "q": "bQ325026",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Anacharsis",
+   "verified": true
+  },
+  {
+   "q": "bQ212671",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Priscus",
+   "verified": true
+  },
+  {
+   "q": "bQ328793",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Periander",
+   "verified": true
+  },
+  {
+   "q": "bQ316094",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Tyrtaeus",
+   "verified": true
+  },
+  {
+   "q": "dQ45053",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Joel_(prophet)",
+   "verified": true
+  },
+  {
+   "q": "dQ316094",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Tyrtaeus",
+   "verified": true
+  },
+  {
+   "q": "bQ125102",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month; the dates in the lead of the Wikipedia article are those of the reign.",
+   "source": "https://en.wikipedia.org/wiki/Necho_II",
+   "verified": true
+  },
+  {
+   "q": "dQ312032",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Achaemenes",
+   "verified": true
+  },
+  {
+   "q": "bQ332557",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Phraortes",
+   "verified": true
+  },
+  {
+   "q": "bQ373521",
+   "drop": true,
+   "note": "Left out: dated 701 BC, a round century year with no month; the dates in the lead of the Wikipedia article are those of the reign.",
+   "source": "https://en.wikipedia.org/wiki/Psamtik_II",
+   "verified": true
+  },
+  {
+   "q": "bQ242270",
+   "set": {
+    "y": -550,
+    "ya": 1
+   },
+   "note": "Wikidata had 601 BC, a round century year; its description gives c. 550 BC.",
+   "source": "https://www.wikidata.org/wiki/Q242270",
+   "verified": true
+  },
+  {
+   "q": "bQ464777",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Tomyris",
+   "verified": true
+  },
+  {
+   "q": "dQ464777",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Tomyris",
+   "verified": true
+  },
+  {
+   "q": "bQ193047",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus",
+   "verified": true
+  },
+  {
+   "q": "bQ28988",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ānanda",
+   "verified": true
+  },
+  {
+   "q": "bQ192998",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Servius_Tullius",
+   "verified": true
+  },
+  {
+   "q": "dQ28626",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Draco_(legislator)",
+   "verified": true
+  },
+  {
+   "q": "dQ325026",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Anacharsis",
+   "verified": true
+  },
+  {
+   "q": "dQ271527",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Astyages",
+   "verified": true
+  },
+  {
+   "q": "dQ135106",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Habakkuk",
+   "verified": true
+  },
+  {
+   "q": "bQ188332",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Alcmaeon_of_Croton",
+   "verified": true
+  },
+  {
+   "q": "bQ298860",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Hippasus",
+   "verified": true
+  },
+  {
+   "q": "bQ877831",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Maya_(mother_of_the_Buddha)",
+   "verified": true
+  },
+  {
+   "q": "dQ877831",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Maya_(mother_of_the_Buddha)",
+   "verified": true
+  },
+  {
+   "q": "bQ313728",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pheidippides",
+   "verified": true
+  },
+  {
+   "q": "bQ316278",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Psamtik_III",
+   "verified": true
+  },
+  {
+   "q": "dQ316129",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Mimnermus",
+   "verified": true
+  },
+  {
+   "q": "bQ332802",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ibycus",
+   "verified": true
+  },
+  {
+   "q": "dQ332802",
+   "drop": true,
+   "note": "Left out: dated 601 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ibycus",
+   "verified": true
+  },
+  {
+   "q": "bQ8423",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 600 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cyrus_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ365977",
+   "drop": true,
+   "note": "Left out: dated 600 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Bias_of_Priene",
+   "verified": true
+  },
+  {
+   "q": "bQ34601",
+   "drop": true,
+   "note": "Left out: dated 600 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Chilon_of_Sparta",
+   "verified": true
+  },
+  {
+   "q": "bQ299428",
+   "drop": true,
+   "note": "Left out: dated 600 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Cambyses_I",
+   "verified": true
+  },
+  {
+   "q": "bQ383027",
+   "drop": true,
+   "note": "Left out: dated 600 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sushruta",
+   "verified": true
+  },
+  {
+   "q": "bQ317765",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 558 BC.",
+   "source": "https://en.wikipedia.org/wiki/Bimbisara",
+   "verified": true
+  },
+  {
+   "q": "bQ44387",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 550 BC.",
+   "source": "https://en.wikipedia.org/wiki/Darius_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ309637",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 519 BC.",
+   "source": "https://en.wikipedia.org/wiki/Lucius_Quinctius_Cincinnatus",
+   "verified": true
+  },
+  {
+   "q": "bQ218102",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 510 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cimon",
+   "verified": true
+  },
+  {
+   "q": "dQ207634",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 508 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cleisthenes",
+   "verified": true
+  },
+  {
+   "q": "bQ165589",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Leucippus",
+   "verified": true
+  },
+  {
+   "q": "dQ165589",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Leucippus",
+   "verified": true
+  },
+  {
+   "q": "bQ189689",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Artaxerxes_I",
+   "verified": true
+  },
+  {
+   "q": "dQ28988",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ānanda",
+   "verified": true
+  },
+  {
+   "q": "bQ192211",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Myron",
+   "verified": true
+  },
+  {
+   "q": "dQ192211",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Myron",
+   "verified": true
+  },
+  {
+   "q": "bQ272043",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Xerxes_II",
+   "verified": true
+  },
+  {
+   "q": "dQ188332",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Alcmaeon_of_Croton",
+   "verified": true
+  },
+  {
+   "q": "dQ191964",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Diogenes_of_Apollonia",
+   "verified": true
+  },
+  {
+   "q": "bQ215852",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Tollund_Man",
+   "verified": true
+  },
+  {
+   "q": "bQ296325",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ctesias",
+   "verified": true
+  },
+  {
+   "q": "bQ314911",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Brennus_(leader_of_the_Senones)",
+   "verified": true
+  },
+  {
+   "q": "dQ298860",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Hippasus",
+   "verified": true
+  },
+  {
+   "q": "dQ479645",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Obadiah",
+   "verified": true
+  },
+  {
+   "q": "bQ297960",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Cyrus_the_Younger",
+   "verified": true
+  },
+  {
+   "q": "bQ298631",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sogdianus",
+   "verified": true
+  },
+  {
+   "q": "bQ379242",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Ajatashatru",
+   "verified": true
+  },
+  {
+   "q": "bQ232128",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Artemisia_I_of_Caria",
+   "verified": true
+  },
+  {
+   "q": "bQ298220",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Cleon",
+   "verified": true
+  },
+  {
+   "q": "dQ232128",
+   "drop": true,
+   "note": "Left out: dated 501 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Artemisia_I_of_Caria",
+   "verified": true
+  },
+  {
+   "q": "bQ83041",
+   "drop": true,
+   "note": "Left out: dated 500 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Anaxagoras",
+   "verified": true
+  },
+  {
+   "q": "dQ383027",
+   "drop": true,
+   "note": "Left out: dated 500 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Sushruta",
+   "verified": true
+  },
+  {
+   "q": "bQ296478",
+   "drop": true,
+   "note": "Left out: dated 500 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Hanno_the_Navigator",
+   "verified": true
+  },
+  {
+   "q": "bQ26825",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 484 BC.",
+   "source": "https://en.wikipedia.org/wiki/Herodotus",
+   "verified": true
+  },
+  {
+   "q": "dQ4604",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 479 BC.",
+   "source": "https://en.wikipedia.org/wiki/Confucius",
+   "verified": true
+  },
+  {
+   "q": "bQ228564",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 470 BC.",
+   "source": "https://en.wikipedia.org/wiki/Aspasia",
+   "verified": true
+  },
+  {
+   "q": "bQ312629",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 470 BC.",
+   "source": "https://en.wikipedia.org/wiki/Hippocrates_of_Chios",
+   "verified": true
+  },
+  {
+   "q": "dQ26825",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 425 BC.",
+   "source": "https://en.wikipedia.org/wiki/Herodotus",
+   "verified": true
+  },
+  {
+   "q": "bQ28935",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Porus",
+   "verified": true
+  },
+  {
+   "q": "bQ296434",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Bessus",
+   "verified": true
+  },
+  {
+   "q": "bQ312425",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Berossus",
+   "verified": true
+  },
+  {
+   "q": "bQ313126",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Nectanebo_II",
+   "verified": true
+  },
+  {
+   "q": "dQ296325",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ctesias",
+   "verified": true
+  },
+  {
+   "q": "dQ297960",
+   "drop": true,
+   "note": "Left out: dated 401 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Cyrus_the_Younger",
+   "verified": true
+  },
+  {
+   "q": "bQ59180",
+   "drop": true,
+   "note": "Left out: dated 400 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Diogenes",
+   "verified": true
+  },
+  {
+   "q": "dQ228564",
+   "drop": true,
+   "note": "Left out: dated 400 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Aspasia",
+   "verified": true
+  },
+  {
+   "q": "bQ313791",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikidata's description gives c. 400 BC.",
+   "source": "https://www.wikidata.org/wiki/Q313791",
+   "verified": true
+  },
+  {
+   "q": "bQ351345",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 390 BC.",
+   "source": "https://en.wikipedia.org/wiki/Shang_Yang",
+   "verified": true
+  },
+  {
+   "q": "bQ102865",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 380 BC.",
+   "source": "https://en.wikipedia.org/wiki/Darius_III",
+   "verified": true
+  },
+  {
+   "q": "bQ223134",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 375 BC.",
+   "source": "https://en.wikipedia.org/wiki/Olympias",
+   "verified": true
+  },
+  {
+   "q": "bQ310739",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 356 BC.",
+   "source": "https://en.wikipedia.org/wiki/Hephaestion",
+   "verified": true
+  },
+  {
+   "q": "bQ313286",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 350 BC.",
+   "source": "https://en.wikipedia.org/wiki/Demetrius_of_Phalerum",
+   "verified": true
+  },
+  {
+   "q": "bQ39962",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 340 BC.",
+   "source": "https://en.wikipedia.org/wiki/Berenice_I",
+   "verified": true
+  },
+  {
+   "q": "bQ40234",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 316 BC.",
+   "source": "https://en.wikipedia.org/wiki/Arsinoe_II",
+   "verified": true
+  },
+  {
+   "q": "dQ219484",
+   "drop": true,
+   "note": "Left out: dated 301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Theocritus",
+   "verified": true
+  },
+  {
+   "q": "dQ297783",
+   "drop": true,
+   "note": "Left out: dated 301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Appius_Claudius_Caecus",
+   "verified": true
+  },
+  {
+   "q": "dQ312425",
+   "drop": true,
+   "note": "Left out: dated 301 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Berossus",
+   "verified": true
+  },
+  {
+   "q": "dQ192222",
+   "drop": true,
+   "note": "Left out: dated 300 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Lysippos",
+   "verified": true
+  },
+  {
+   "q": "dQ335156",
+   "drop": true,
+   "note": "Left out: dated 300 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Aristoxenus",
+   "verified": true
+  },
+  {
+   "q": "dQ188903",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 289 BC.",
+   "source": "https://en.wikipedia.org/wiki/Mencius",
+   "verified": true
+  },
+  {
+   "q": "bQ152919",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 280 BC.",
+   "source": "https://en.wikipedia.org/wiki/Li_Si",
+   "verified": true
+  },
+  {
+   "q": "bQ185101",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 275 BC.",
+   "source": "https://en.wikipedia.org/wiki/Hamilcar_Barca",
+   "verified": true
+  },
+  {
+   "q": "bQ40010",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 267 BC.",
+   "source": "https://en.wikipedia.org/wiki/Berenice_II",
+   "verified": true
+  },
+  {
+   "q": "bQ7210",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 256 BC.",
+   "source": "https://en.wikipedia.org/wiki/Emperor_Gaozu_of_Han",
+   "verified": true
+  },
+  {
+   "q": "bQ47130",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 239 BC.",
+   "source": "https://en.wikipedia.org/wiki/Ennius",
+   "verified": true
+  },
+  {
+   "q": "bQ314685",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 238 BC.",
+   "source": "https://en.wikipedia.org/wiki/Masinissa",
+   "verified": true
+  },
+  {
+   "q": "bQ382816",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 234 BC.",
+   "source": "https://en.wikipedia.org/wiki/Modu_Chanyu",
+   "verified": true
+  },
+  {
+   "q": "bQ182266",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 232 BC.",
+   "source": "https://en.wikipedia.org/wiki/Xiang_Yu",
+   "verified": true
+  },
+  {
+   "q": "bQ3356",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 215 BC.",
+   "source": "https://en.wikipedia.org/wiki/Antiochus_IV_Epiphanes",
+   "verified": true
+  },
+  {
+   "q": "bQ207363",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 212 BC.",
+   "source": "https://en.wikipedia.org/wiki/Perseus_of_Macedon",
+   "verified": true
+  },
+  {
+   "q": "bQ40252",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 204 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cleopatra_I_Syra",
+   "verified": true
+  },
+  {
+   "q": "dQ182266",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 202 BC.",
+   "source": "https://en.wikipedia.org/wiki/Xiang_Yu",
+   "verified": true
+  },
+  {
+   "q": "bQ29049",
+   "drop": true,
+   "note": "Left out: dated 201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Kaṇāda",
+   "verified": true
+  },
+  {
+   "q": "dQ212667",
+   "drop": true,
+   "note": "Left out: dated 201 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Gnaeus_Naevius",
+   "verified": true
+  },
+  {
+   "q": "dQ193058",
+   "drop": true,
+   "note": "Left out: dated 200 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Livius_Andronicus",
+   "verified": true
+  },
+  {
+   "q": "bQ205704",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 180 BC.",
+   "source": "https://en.wikipedia.org/wiki/Apollodorus_of_Athens",
+   "verified": true
+  },
+  {
+   "q": "bQ298729",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 180 BC.",
+   "source": "https://en.wikipedia.org/wiki/Gaius_Lucilius",
+   "verified": true
+  },
+  {
+   "q": "dQ47130",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 169 BC.",
+   "source": "https://en.wikipedia.org/wiki/Ennius",
+   "verified": true
+  },
+  {
+   "q": "bQ231682",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 164 BC.",
+   "source": "https://en.wikipedia.org/wiki/Cleopatra_Thea",
+   "verified": true
+  },
+  {
+   "q": "bQ297183",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 154 BC.",
+   "source": "https://en.wikipedia.org/wiki/Gaius_Gracchus",
+   "verified": true
+  },
+  {
+   "q": "bQ43982",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Bartholomew_the_Apostle",
+   "verified": true
+  },
+  {
+   "q": "bQ363375",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Publilius_Syrus",
+   "verified": true
+  },
+  {
+   "q": "dQ363375",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Publilius_Syrus",
+   "verified": true
+  },
+  {
+   "q": "bQ379991",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Valerius_Maximus",
+   "verified": true
+  },
+  {
+   "q": "bQ310584",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Gamaliel",
+   "verified": true
+  },
+  {
+   "q": "bQ316119",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Gnaeus_Pompeius_Trogus",
+   "verified": true
+  },
+  {
+   "q": "dQ316119",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Gnaeus_Pompeius_Trogus",
+   "verified": true
+  },
+  {
+   "q": "bQ312430",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Phraates_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ316867",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Sosigenes_(astronomer)",
+   "verified": true
+  },
+  {
+   "q": "dQ316867",
+   "drop": true,
+   "note": "Left out: dated 101 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Sosigenes_(astronomer)",
+   "verified": true
+  },
+  {
+   "q": "bQ109594",
+   "set": {
+    "y": -110,
+    "ya": 1
+   },
+   "note": "Wikidata had 100 BC, a round century year; its description gives c. 110 BC.",
+   "source": "https://www.wikidata.org/wiki/Q109594",
+   "verified": true
+  },
+  {
+   "q": "dQ39996",
+   "drop": true,
+   "note": "Left out: dated 100 BC, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Ptolemy_XI_Alexander_II",
+   "verified": true
+  },
+  {
+   "q": "bQ33923",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1 BC.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Peter",
+   "verified": true
+  },
+  {
+   "q": "bQ43999",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/James_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ43669",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Thomas_the_Apostle",
+   "verified": true
+  },
+  {
+   "q": "bQ161775",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Stephen",
+   "verified": true
+  },
+  {
+   "q": "bQ185856",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Barnabas",
+   "verified": true
+  },
+  {
+   "q": "bQ196653",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Veronica",
+   "verified": true
+  },
+  {
+   "q": "dQ196653",
+   "drop": true,
+   "note": "Left out: dated AD 1, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Veronica",
+   "verified": true
+  },
+  {
+   "q": "bQ42887",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Clement_of_Rome",
+   "verified": true
+  },
+  {
+   "q": "dQ43982",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Bartholomew_the_Apostle",
+   "verified": true
+  },
+  {
+   "q": "dQ134461",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 100.",
+   "source": "https://en.wikipedia.org/wiki/Josephus",
+   "verified": true
+  },
+  {
+   "q": "bQ47746",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Evaristus",
+   "verified": true
+  },
+  {
+   "q": "bQ80028",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Alexander_I",
+   "verified": true
+  },
+  {
+   "q": "bQ546590",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Anicetus",
+   "verified": true
+  },
+  {
+   "q": "bQ5959",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Quintus_Curtius_Rufus",
+   "verified": true
+  },
+  {
+   "q": "bQ185117",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Justin_Martyr",
+   "verified": true
+  },
+  {
+   "q": "bQ26925",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/James,_brother_of_Jesus",
+   "verified": true
+  },
+  {
+   "q": "dQ297040",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Apollonius_of_Tyana",
+   "verified": true
+  },
+  {
+   "q": "dQ379991",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Valerius_Maximus",
+   "verified": true
+  },
+  {
+   "q": "bQ28928",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Decebalus",
+   "verified": true
+  },
+  {
+   "q": "bQ211246",
+   "set": {
+    "y": -14,
+    "ya": 1
+   },
+   "note": "Wikidata had AD 100, a round century year; its description gives c. 14 BC.",
+   "source": "https://www.wikidata.org/wiki/Q211246",
+   "verified": true
+  },
+  {
+   "q": "dQ211246",
+   "set": {
+    "y": 46,
+    "ya": 1
+   },
+   "note": "Wikidata had AD 100, a round century year; its description gives c. AD 46.",
+   "source": "https://www.wikidata.org/wiki/Q211246",
+   "verified": true
+  },
+  {
+   "q": "bQ310686",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Dionysius_the_Areopagite",
+   "verified": true
+  },
+  {
+   "q": "bQ352684",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Marcus_Manilius",
+   "verified": true
+  },
+  {
+   "q": "dQ297515",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Pomponius_Mela",
+   "verified": true
+  },
+  {
+   "q": "dQ310686",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Dionysius_the_Areopagite",
+   "verified": true
+  },
+  {
+   "q": "dQ319219",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Hillel_the_Elder",
+   "verified": true
+  },
+  {
+   "q": "bQ317055",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 100.",
+   "source": "https://en.wikipedia.org/wiki/Marcus_Cornelius_Fronto",
+   "verified": true
+  },
+  {
+   "q": "dQ319947",
+   "drop": true,
+   "note": "Left out: dated AD 100, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Longinus",
+   "verified": true
+  },
+  {
+   "q": "bQ210853",
+   "drop": true,
+   "note": "Left out: dated AD 101, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Justin_(historian)",
+   "verified": true
+  },
+  {
+   "q": "bQ294800",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 125.",
+   "source": "https://en.wikipedia.org/wiki/Aulus_Gellius",
+   "verified": true
+  },
+  {
+   "q": "bQ201053",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 135.",
+   "source": "https://en.wikipedia.org/wiki/Pescennius_Niger",
+   "verified": true
+  },
+  {
+   "q": "bQ171195",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 150.",
+   "source": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "verified": true
+  },
+  {
+   "q": "bQ237960",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 150.",
+   "source": "https://en.wikipedia.org/wiki/Clodius_Albinus",
+   "verified": true
+  },
+  {
+   "q": "bQ317014",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 160.",
+   "source": "https://en.wikipedia.org/wiki/Sextus_Julius_Africanus",
+   "verified": true
+  },
+  {
+   "q": "dQ317055",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 160.",
+   "source": "https://en.wikipedia.org/wiki/Marcus_Cornelius_Fronto",
+   "verified": true
+  },
+  {
+   "q": "bQ313056",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 170.",
+   "source": "https://en.wikipedia.org/wiki/Herodian",
+   "verified": true
+  },
+  {
+   "q": "bQ1777",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 173.",
+   "source": "https://en.wikipedia.org/wiki/Maximinus_Thrax",
+   "verified": true
+  },
+  {
+   "q": "bQ1805",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 178.",
+   "source": "https://en.wikipedia.org/wiki/Balbinus",
+   "verified": true
+  },
+  {
+   "q": "bQ170472",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. AD 185.",
+   "source": "https://en.wikipedia.org/wiki/Origen",
+   "verified": true
+  },
+  {
+   "q": "dQ41523",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Plutarch",
+   "verified": true
+  },
+  {
+   "q": "dQ177847",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Lucian",
+   "verified": true
+  },
+  {
+   "q": "bQ170512",
+   "set": {
+    "y": 124,
+    "ya": 1
+   },
+   "note": "Wikidata had 200, a round century year; Wikipedia gives c. AD 124.",
+   "source": "https://en.wikipedia.org/wiki/Apuleius",
+   "verified": true
+  },
+  {
+   "q": "dQ193800",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Juvenal",
+   "verified": true
+  },
+  {
+   "q": "bQ131162",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Dionysius",
+   "verified": true
+  },
+  {
+   "q": "bQ101280",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Soter",
+   "verified": true
+  },
+  {
+   "q": "bQ131159",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Fabian",
+   "verified": true
+  },
+  {
+   "q": "bQ132793",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Lucius_I",
+   "verified": true
+  },
+  {
+   "q": "bQ134666",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Stephen_I",
+   "verified": true
+  },
+  {
+   "q": "bQ46750",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Valerian_(emperor)",
+   "verified": true
+  },
+  {
+   "q": "bQ190240",
+   "set": {
+    "y": 210,
+    "ya": 1
+   },
+   "note": "Wikidata had 200, a round century year; its description gives c. 210.",
+   "source": "https://www.wikidata.org/wiki/Q190240",
+   "verified": true
+  },
+  {
+   "q": "bQ177988",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Tacitus_(emperor)",
+   "verified": true
+  },
+  {
+   "q": "dQ314949",
+   "drop": true,
+   "note": "Left out: dated 200, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Longus",
+   "verified": true
+  },
+  {
+   "q": "bQ178217",
+   "drop": true,
+   "note": "Left out: dated 201, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Diophantus",
+   "verified": true
+  },
+  {
+   "q": "bQ1830",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 201.",
+   "source": "https://en.wikipedia.org/wiki/Decius",
+   "verified": true
+  },
+  {
+   "q": "bQ244380",
+   "drop": true,
+   "note": "Left out: dated 201, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Denis_of_Paris",
+   "verified": true
+  },
+  {
+   "q": "bQ1817",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 204.",
+   "source": "https://en.wikipedia.org/wiki/Philip_the_Arab",
+   "verified": true
+  },
+  {
+   "q": "bQ171023",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 206.",
+   "source": "https://en.wikipedia.org/wiki/Trebonianus_Gallus",
+   "verified": true
+  },
+  {
+   "q": "dQ188883",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 215.",
+   "source": "https://en.wikipedia.org/wiki/Clement_of_Alexandria",
+   "verified": true
+  },
+  {
+   "q": "bQ313798",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 227.",
+   "source": "https://en.wikipedia.org/wiki/Paul_of_Thebes",
+   "verified": true
+  },
+  {
+   "q": "dQ313782",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 235.",
+   "source": "https://en.wikipedia.org/wiki/Claudius_Aelianus",
+   "verified": true
+  },
+  {
+   "q": "bQ189705",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 240.",
+   "source": "https://en.wikipedia.org/wiki/Zenobia",
+   "verified": true
+  },
+  {
+   "q": "dQ317014",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 240.",
+   "source": "https://en.wikipedia.org/wiki/Sextus_Julius_Africanus",
+   "verified": true
+  },
+  {
+   "q": "dQ1812",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 244.",
+   "source": "https://en.wikipedia.org/wiki/Gordian_III",
+   "verified": true
+  },
+  {
+   "q": "dQ171195",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 250.",
+   "source": "https://en.wikipedia.org/wiki/Nagarjuna",
+   "verified": true
+  },
+  {
+   "q": "bQ131195",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 250.",
+   "source": "https://en.wikipedia.org/wiki/Constantius_Chlorus",
+   "verified": true
+  },
+  {
+   "q": "bQ209102",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 250.",
+   "source": "https://en.wikipedia.org/wiki/Lactantius",
+   "verified": true
+  },
+  {
+   "q": "bQ170547",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 251.",
+   "source": "https://en.wikipedia.org/wiki/Anthony_the_Great",
+   "verified": true
+  },
+  {
+   "q": "dQ171023",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 253.",
+   "source": "https://en.wikipedia.org/wiki/Trebonianus_Gallus",
+   "verified": true
+  },
+  {
+   "q": "bQ183332",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 255.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Sebastian",
+   "verified": true
+  },
+  {
+   "q": "dQ222890",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 258.",
+   "source": "https://en.wikipedia.org/wiki/Novatian",
+   "verified": true
+  },
+  {
+   "q": "dQ192151",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 270.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Valentine",
+   "verified": true
+  },
+  {
+   "q": "bQ189095",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 270.",
+   "source": "https://en.wikipedia.org/wiki/Maximinus_Daza",
+   "verified": true
+  },
+  {
+   "q": "dQ189705",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 274.",
+   "source": "https://en.wikipedia.org/wiki/Zenobia",
+   "verified": true
+  },
+  {
+   "q": "bQ183240",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 283.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Lucy",
+   "verified": true
+  },
+  {
+   "q": "dQ187004",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 283.",
+   "source": "https://en.wikipedia.org/wiki/Carus",
+   "verified": true
+  },
+  {
+   "q": "dQ8778",
+   "set": {
+    "y": 216,
+    "ya": 1
+   },
+   "note": "Wikidata had 300, a round century year; Wikipedia gives c. 216.",
+   "source": "https://en.wikipedia.org/wiki/Galen",
+   "verified": true
+  },
+  {
+   "q": "bQ47149",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Sylvester_I",
+   "verified": true
+  },
+  {
+   "q": "bQ132797",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Mark",
+   "verified": true
+  },
+  {
+   "q": "bQ162972",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Eutychian",
+   "verified": true
+  },
+  {
+   "q": "bQ134687",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Felix_I",
+   "verified": true
+  },
+  {
+   "q": "bQ210096",
+   "set": {
+    "y": 291,
+    "ya": 1
+   },
+   "note": "Wikidata had 300, a round century year; Wikipedia gives c. 291.",
+   "source": "https://en.wikipedia.org/wiki/Agnes_of_Rome",
+   "verified": true
+  },
+  {
+   "q": "bQ191455",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shapur_I",
+   "verified": true
+  },
+  {
+   "q": "dQ236594",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Sextus_Empiricus",
+   "verified": true
+  },
+  {
+   "q": "bQ46814",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Severus_II",
+   "verified": true
+  },
+  {
+   "q": "bQ151967",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Blaise",
+   "verified": true
+  },
+  {
+   "q": "bQ193507",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Christopher",
+   "verified": true
+  },
+  {
+   "q": "bQ316343",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Vasubandhu",
+   "verified": true
+  },
+  {
+   "q": "bQ264903",
+   "drop": true,
+   "note": "Left out: dated 300, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Narseh",
+   "verified": true
+  },
+  {
+   "q": "dQ203445",
+   "drop": true,
+   "note": "Left out: dated 301, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Porphyry_of_Tyre",
+   "verified": true
+  },
+  {
+   "q": "bQ212876",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 303.",
+   "source": "https://en.wikipedia.org/wiki/Magnentius",
+   "verified": true
+  },
+  {
+   "q": "dQ46768",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 310.",
+   "source": "https://en.wikipedia.org/wiki/Maximian",
+   "verified": true
+  },
+  {
+   "q": "bQ107317",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 311.",
+   "source": "https://en.wikipedia.org/wiki/Ulfilas",
+   "verified": true
+  },
+  {
+   "q": "bQ298654",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 313.",
+   "source": "https://en.wikipedia.org/wiki/Cyril_of_Jerusalem",
+   "verified": true
+  },
+  {
+   "q": "dQ189095",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 313.",
+   "source": "https://en.wikipedia.org/wiki/Maximinus_Daza",
+   "verified": true
+  },
+  {
+   "q": "bQ263892",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 314.",
+   "source": "https://en.wikipedia.org/wiki/Libanius",
+   "verified": true
+  },
+  {
+   "q": "bQ275606",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 320.",
+   "source": "https://en.wikipedia.org/wiki/Aurelius_Victor",
+   "verified": true
+  },
+  {
+   "q": "bQ172198",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 330.",
+   "source": "https://en.wikipedia.org/wiki/Ammianus_Marcellinus",
+   "verified": true
+  },
+  {
+   "q": "bQ234689",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 332.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Monica",
+   "verified": true
+  },
+  {
+   "q": "bQ161443",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 334.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Siricius",
+   "verified": true
+  },
+  {
+   "q": "bQ313795",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 360.",
+   "source": "https://en.wikipedia.org/wiki/John_Cassian",
+   "verified": true
+  },
+  {
+   "q": "dQ44344",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 367.",
+   "source": "https://en.wikipedia.org/wiki/Hilary_of_Poitiers",
+   "verified": true
+  },
+  {
+   "q": "bQ205947",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 370.",
+   "source": "https://en.wikipedia.org/wiki/Claudian",
+   "verified": true
+  },
+  {
+   "q": "bQ44079",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 376.",
+   "source": "https://en.wikipedia.org/wiki/Cyril_of_Alexandria",
+   "verified": true
+  },
+  {
+   "q": "bQ159369",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 377.",
+   "source": "https://en.wikipedia.org/wiki/Arcadius",
+   "verified": true
+  },
+  {
+   "q": "dQ44258",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 379.",
+   "source": "https://en.wikipedia.org/wiki/Basil_of_Caesarea",
+   "verified": true
+  },
+  {
+   "q": "bQ336198",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 380.",
+   "source": "https://en.wikipedia.org/wiki/Socrates_of_Constantinople",
+   "verified": true
+  },
+  {
+   "q": "bQ328742",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 380.",
+   "source": "https://en.wikipedia.org/wiki/Peter_Chrysologus",
+   "verified": true
+  },
+  {
+   "q": "bQ152127",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 389.",
+   "source": "https://en.wikipedia.org/wiki/Gaiseric",
+   "verified": true
+  },
+  {
+   "q": "dQ275606",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 390.",
+   "source": "https://en.wikipedia.org/wiki/Aurelius_Victor",
+   "verified": true
+  },
+  {
+   "q": "bQ310987",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 390.",
+   "source": "https://en.wikipedia.org/wiki/Simeon_Stylites",
+   "verified": true
+  },
+  {
+   "q": "bQ317029",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 393.",
+   "source": "https://en.wikipedia.org/wiki/Theodoret",
+   "verified": true
+  },
+  {
+   "q": "bQ134694",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Innocent_I",
+   "verified": true
+  },
+  {
+   "q": "bQ160922",
+   "set": {
+    "y": 359,
+    "ya": 1
+   },
+   "note": "Wikidata had 400, a round century year; Wikipedia gives c. 359.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Celestine_I",
+   "verified": true
+  },
+  {
+   "q": "bQ162571",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Zosimus",
+   "verified": true
+  },
+  {
+   "q": "bQ4298",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Vegetius",
+   "verified": true
+  },
+  {
+   "q": "dQ314694",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of death.",
+   "source": "https://en.wikipedia.org/wiki/Eutropius_(historian)",
+   "verified": true
+  },
+  {
+   "q": "bQ159716",
+   "set": {
+    "y": 370,
+    "ya": 1
+   },
+   "note": "Wikidata had 400, a round century year; Wikipedia gives c. 370.",
+   "source": "https://en.wikipedia.org/wiki/Athaulf",
+   "verified": true
+  },
+  {
+   "q": "bQ209793",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Constantine_III_(Western_Roman_emperor)",
+   "verified": true
+  },
+  {
+   "q": "bQ217290",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Yazdegerd_I",
+   "verified": true
+  },
+  {
+   "q": "bQ309847",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Joannes",
+   "verified": true
+  },
+  {
+   "q": "bQ354350",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 400.",
+   "source": "https://en.wikipedia.org/wiki/Sozomen",
+   "verified": true
+  },
+  {
+   "q": "bQ844536",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Chandragupta_II",
+   "verified": true
+  },
+  {
+   "q": "bQ299410",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Antipope_Felix_II",
+   "verified": true
+  },
+  {
+   "q": "bQ310267",
+   "drop": true,
+   "note": "Left out: dated 400, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shapur_III",
+   "verified": true
+  },
+  {
+   "q": "bQ183776",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 401.",
+   "source": "https://en.wikipedia.org/wiki/Leo_I_(emperor)",
+   "verified": true
+  },
+  {
+   "q": "bQ229307",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikidata's description gives c. 401.",
+   "source": "https://www.wikidata.org/wiki/Q229307",
+   "verified": true
+  },
+  {
+   "q": "bQ335247",
+   "drop": true,
+   "note": "Left out: dated 401, a round century year with no month, and the lead of the Wikipedia article (as stored with the event) gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Buddhaghosa",
+   "verified": true
+  },
+  {
+   "q": "dQ205947",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 404.",
+   "source": "https://en.wikipedia.org/wiki/Claudian",
+   "verified": true
+  },
+  {
+   "q": "bQ191956",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 420.",
+   "source": "https://en.wikipedia.org/wiki/Majorian",
+   "verified": true
+  },
+  {
+   "q": "dQ312978",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 422.",
+   "source": "https://en.wikipedia.org/wiki/Faxian",
+   "verified": true
+  },
+  {
+   "q": "bQ173470",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 430.",
+   "source": "https://en.wikipedia.org/wiki/Anastasius_I_Dicorus",
+   "verified": true
+  },
+  {
+   "q": "bQ103333",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 433.",
+   "source": "https://en.wikipedia.org/wiki/Odoacer",
+   "verified": true
+  },
+  {
+   "q": "dQ313795",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 435.",
+   "source": "https://en.wikipedia.org/wiki/John_Cassian",
+   "verified": true
+  },
+  {
+   "q": "bQ183445",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 450.",
+   "source": "https://en.wikipedia.org/wiki/Justin_I",
+   "verified": true
+  },
+  {
+   "q": "dQ328742",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 450.",
+   "source": "https://en.wikipedia.org/wiki/Peter_Chrysologus",
+   "verified": true
+  },
+  {
+   "q": "bQ80979",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 451.",
+   "source": "https://en.wikipedia.org/wiki/Brigid_of_Kildare",
+   "verified": true
+  },
+  {
+   "q": "dQ110892",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 451.",
+   "source": "https://en.wikipedia.org/wiki/Theodoric_I",
+   "verified": true
+  },
+  {
+   "q": "bQ105105",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 454.",
+   "source": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ82339",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 466.",
+   "source": "https://en.wikipedia.org/wiki/Clovis_I",
+   "verified": true
+  },
+  {
+   "q": "bQ191707",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 467.",
+   "source": "https://en.wikipedia.org/wiki/Leo_II_(emperor)",
+   "verified": true
+  },
+  {
+   "q": "bQ232365",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 474.",
+   "source": "https://en.wikipedia.org/wiki/Clotilde",
+   "verified": true
+  },
+  {
+   "q": "bQ298226",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 474.",
+   "source": "https://en.wikipedia.org/wiki/Anthemius_of_Tralles",
+   "verified": true
+  },
+  {
+   "q": "bQ189660",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 495.",
+   "source": "https://en.wikipedia.org/wiki/Chlodomer",
+   "verified": true
+  },
+  {
+   "q": "bQ274597",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 500.",
+   "source": "https://en.wikipedia.org/wiki/Theudebert_I",
+   "verified": true
+  },
+  {
+   "q": "bQ110895",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 516.",
+   "source": "https://en.wikipedia.org/wiki/Athalaric",
+   "verified": true
+  },
+  {
+   "q": "bQ295086",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 532.",
+   "source": "https://en.wikipedia.org/wiki/Guntram",
+   "verified": true
+  },
+  {
+   "q": "bQ309946",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 535.",
+   "source": "https://en.wikipedia.org/wiki/Sigebert_I",
+   "verified": true
+  },
+  {
+   "q": "bQ67841",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 538.",
+   "source": "https://en.wikipedia.org/wiki/Gregory_of_Tours",
+   "verified": true
+  },
+  {
+   "q": "bQ243118",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 539.",
+   "source": "https://en.wikipedia.org/wiki/Chilperic_I",
+   "verified": true
+  },
+  {
+   "q": "bQ42827",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 540.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Gregory_I",
+   "verified": true
+  },
+  {
+   "q": "dQ274091",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 544.",
+   "source": "https://en.wikipedia.org/wiki/Dionysius_Exiguus",
+   "verified": true
+  },
+  {
+   "q": "bQ337012",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 549.",
+   "source": "https://en.wikipedia.org/wiki/Abu_Lahab",
+   "verified": true
+  },
+  {
+   "q": "bQ166876",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 560.",
+   "source": "https://en.wikipedia.org/wiki/Isidore_of_Seville",
+   "verified": true
+  },
+  {
+   "q": "bQ293599",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 566.",
+   "source": "https://en.wikipedia.org/wiki/Abbas_ibn_Abd_al-Muttalib",
+   "verified": true
+  },
+  {
+   "q": "bQ557378",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 568.",
+   "source": "https://en.wikipedia.org/wiki/Salman_the_Persian",
+   "verified": true
+  },
+  {
+   "q": "bQ770033",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 568.",
+   "source": "https://en.wikipedia.org/wiki/Hamza_ibn_Abd_al-Muttalib",
+   "verified": true
+  },
+  {
+   "q": "bQ9458",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 570.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad",
+   "verified": true
+  },
+  {
+   "q": "bQ232525",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 570.",
+   "source": "https://en.wikipedia.org/wiki/Theodelinda",
+   "verified": true
+  },
+  {
+   "q": "bQ312606",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 570.",
+   "source": "https://en.wikipedia.org/wiki/Childebert_II",
+   "verified": true
+  },
+  {
+   "q": "bQ41852",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 575.",
+   "source": "https://en.wikipedia.org/wiki/Heraclius",
+   "verified": true
+  },
+  {
+   "q": "dQ309946",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 575.",
+   "source": "https://en.wikipedia.org/wiki/Sigebert_I",
+   "verified": true
+  },
+  {
+   "q": "dQ208961",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 577.",
+   "source": "https://en.wikipedia.org/wiki/Brendan_the_Navigator",
+   "verified": true
+  },
+  {
+   "q": "bQ317072",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 579.",
+   "source": "https://en.wikipedia.org/wiki/John_Climacus",
+   "verified": true
+  },
+  {
+   "q": "bQ34418",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 581.",
+   "source": "https://en.wikipedia.org/wiki/Zayd_ibn_Haritha_al-Kalbi",
+   "verified": true
+  },
+  {
+   "q": "bQ312605",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 585.",
+   "source": "https://en.wikipedia.org/wiki/Theudebert_II",
+   "verified": true
+  },
+  {
+   "q": "bQ316869",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 587.",
+   "source": "https://en.wikipedia.org/wiki/Theuderic_II",
+   "verified": true
+  },
+  {
+   "q": "dQ331697",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 589.",
+   "source": "https://en.wikipedia.org/wiki/Saint_David",
+   "verified": true
+  },
+  {
+   "q": "bQ293565",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 594.",
+   "source": "https://en.wikipedia.org/wiki/Zubayr_ibn_al-Awwam",
+   "verified": true
+  },
+  {
+   "q": "bQ423557",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 594.",
+   "source": "https://en.wikipedia.org/wiki/Abd_Allah_ibn_Mas'ud",
+   "verified": true
+  },
+  {
+   "q": "bQ202943",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 598.",
+   "source": "https://en.wikipedia.org/wiki/Brahmagupta",
+   "verified": true
+  },
+  {
+   "q": "bQ2300129",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 601.",
+   "source": "https://en.wikipedia.org/wiki/Ruqayya_bint_Muhammad",
+   "verified": true
+  },
+  {
+   "q": "bQ3595927",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 608.",
+   "source": "https://en.wikipedia.org/wiki/Juwayriya_bint_al-Harith",
+   "verified": true
+  },
+  {
+   "q": "bQ2046261",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 610.",
+   "source": "https://en.wikipedia.org/wiki/Abd_Allah_ibn_Umar_ibn_al-Khattab",
+   "verified": true
+  },
+  {
+   "q": "bQ103328",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 611.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Leo_II",
+   "verified": true
+  },
+  {
+   "q": "bQ4730963",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 614.",
+   "source": "https://en.wikipedia.org/wiki/Aisha",
+   "verified": true
+  },
+  {
+   "q": "bQ298577",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 623.",
+   "source": "https://en.wikipedia.org/wiki/Marwan_I",
+   "verified": true
+  },
+  {
+   "q": "bQ1111208",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 626.",
+   "source": "https://en.wikipedia.org/wiki/Zaynab_bint_Ali",
+   "verified": true
+  },
+  {
+   "q": "bQ316892",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 630.",
+   "source": "https://en.wikipedia.org/wiki/Sigebert_III",
+   "verified": true
+  },
+  {
+   "q": "bQ217442",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 646.",
+   "source": "https://en.wikipedia.org/wiki/Yazid_I",
+   "verified": true
+  },
+  {
+   "q": "bQ173086",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 650.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Sergius_I",
+   "verified": true
+  },
+  {
+   "q": "bQ199496",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 650.",
+   "source": "https://en.wikipedia.org/wiki/Pope_John_VII",
+   "verified": true
+  },
+  {
+   "q": "dQ423557",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 653.",
+   "source": "https://en.wikipedia.org/wiki/Abd_Allah_ibn_Mas'ud",
+   "verified": true
+  },
+  {
+   "q": "dQ295168",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 658.",
+   "source": "https://en.wikipedia.org/wiki/Samo",
+   "verified": true
+  },
+  {
+   "q": "bQ230497",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 670.",
+   "source": "https://en.wikipedia.org/wiki/Tariq_ibn_Ziyad",
+   "verified": true
+  },
+  {
+   "q": "bQ160445",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 675.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Boniface",
+   "verified": true
+  },
+  {
+   "q": "bQ284233",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 675.",
+   "source": "https://en.wikipedia.org/wiki/Sulayman_ibn_Abd_al-Malik",
+   "verified": true
+  },
+  {
+   "q": "bQ14655",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 685.",
+   "source": "https://en.wikipedia.org/wiki/Pelagius_of_Asturias",
+   "verified": true
+  },
+  {
+   "q": "bQ128332",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 691.",
+   "source": "https://en.wikipedia.org/wiki/Hisham_ibn_Abd_al-Malik",
+   "verified": true
+  },
+  {
+   "q": "dQ462966",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 700.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_the_Syrian",
+   "verified": true
+  },
+  {
+   "q": "bQ7071",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 701.",
+   "source": "https://en.wikipedia.org/wiki/Li_Bai",
+   "verified": true
+  },
+  {
+   "q": "bQ170046",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 702.",
+   "source": "https://en.wikipedia.org/wiki/Ja'far_al-Sadiq",
+   "verified": true
+  },
+  {
+   "q": "bQ335210",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 718.",
+   "source": "https://en.wikipedia.org/wiki/Abu_Muslim",
+   "verified": true
+  },
+  {
+   "q": "dQ230497",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 720.",
+   "source": "https://en.wikipedia.org/wiki/Tariq_ibn_Ziyad",
+   "verified": true
+  },
+  {
+   "q": "bQ293482",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 744.",
+   "source": "https://en.wikipedia.org/wiki/Al-Mahdi",
+   "verified": true
+  },
+  {
+   "q": "bQ297584",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 759.",
+   "source": "https://en.wikipedia.org/wiki/Theophanes_the_Confessor",
+   "verified": true
+  },
+  {
+   "q": "bQ41652",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 770.",
+   "source": "https://en.wikipedia.org/wiki/Michael_I_Rangabe",
+   "verified": true
+  },
+  {
+   "q": "bQ41641",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 775.",
+   "source": "https://en.wikipedia.org/wiki/Leo_V_the_Armenian",
+   "verified": true
+  },
+  {
+   "q": "bQ9038",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 780.",
+   "source": "https://en.wikipedia.org/wiki/Al-Khwarizmi",
+   "verified": true
+  },
+  {
+   "q": "dQ297520",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 786.",
+   "source": "https://en.wikipedia.org/wiki/Desiderius",
+   "verified": true
+  },
+  {
+   "q": "bQ184500",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 800.",
+   "source": "https://en.wikipedia.org/wiki/John_Scotus_Eriugena",
+   "verified": true
+  },
+  {
+   "q": "bQ298263",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 810.",
+   "source": "https://en.wikipedia.org/wiki/Kenneth_MacAlpin",
+   "verified": true
+  },
+  {
+   "q": "bQ230001",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 815.",
+   "source": "https://en.wikipedia.org/wiki/Theodora_(wife_of_Theophilos)",
+   "verified": true
+  },
+  {
+   "q": "bQ170499",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 816.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Formosus",
+   "verified": true
+  },
+  {
+   "q": "dQ297584",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 817.",
+   "source": "https://en.wikipedia.org/wiki/Theophanes_the_Confessor",
+   "verified": true
+  },
+  {
+   "q": "dQ25105",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 818.",
+   "source": "https://en.wikipedia.org/wiki/Ali_al-Rida",
+   "verified": true
+  },
+  {
+   "q": "bQ157084",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 830.",
+   "source": "https://en.wikipedia.org/wiki/Carloman_of_Bavaria",
+   "verified": true
+  },
+  {
+   "q": "dQ25088",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 835.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_al-Jawad",
+   "verified": true
+  },
+  {
+   "q": "bQ317457",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 836.",
+   "source": "https://en.wikipedia.org/wiki/Causantín_mac_Cináeda",
+   "verified": true
+  },
+  {
+   "q": "bQ83476",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 849.",
+   "source": "https://en.wikipedia.org/wiki/Alfred_the_Great",
+   "verified": true
+  },
+  {
+   "q": "bQ154936",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 850.",
+   "source": "https://en.wikipedia.org/wiki/Arnulf_of_Carinthia",
+   "verified": true
+  },
+  {
+   "q": "bQ378081",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 862.",
+   "source": "https://en.wikipedia.org/wiki/Donald_II_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ192846",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 866.",
+   "source": "https://en.wikipedia.org/wiki/Carloman_II",
+   "verified": true
+  },
+  {
+   "q": "dQ230001",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 867.",
+   "source": "https://en.wikipedia.org/wiki/Theodora_(wife_of_Theophilos)",
+   "verified": true
+  },
+  {
+   "q": "dQ315377",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 868.",
+   "source": "https://en.wikipedia.org/wiki/Ali_al-Hadi",
+   "verified": true
+  },
+  {
+   "q": "bQ41646",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 870.",
+   "source": "https://en.wikipedia.org/wiki/Romanos_I_Lekapenos",
+   "verified": true
+  },
+  {
+   "q": "bQ235250",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 870.",
+   "source": "https://en.wikipedia.org/wiki/Æthelflæd",
+   "verified": true
+  },
+  {
+   "q": "dQ315920",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 874.",
+   "source": "https://en.wikipedia.org/wiki/Hasan_al-Askari",
+   "verified": true
+  },
+  {
+   "q": "bQ150620",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 876.",
+   "source": "https://en.wikipedia.org/wiki/Henry_the_Fowler",
+   "verified": true
+  },
+  {
+   "q": "dQ184500",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 877.",
+   "source": "https://en.wikipedia.org/wiki/John_Scotus_Eriugena",
+   "verified": true
+  },
+  {
+   "q": "bQ310435",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 880.",
+   "source": "https://en.wikipedia.org/wiki/Louis_the_Blind",
+   "verified": true
+  },
+  {
+   "q": "bQ157121",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 881.",
+   "source": "https://en.wikipedia.org/wiki/Conrad_I_of_Germany",
+   "verified": true
+  },
+  {
+   "q": "bQ273273",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 890.",
+   "source": "https://en.wikipedia.org/wiki/Rudolph_of_France",
+   "verified": true
+  },
+  {
+   "q": "dQ209138",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 910.",
+   "source": "https://en.wikipedia.org/wiki/Ingólfr_Arnarson",
+   "verified": true
+  },
+  {
+   "q": "bQ41625",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 912.",
+   "source": "https://en.wikipedia.org/wiki/Nikephoros_II_Phokas",
+   "verified": true
+  },
+  {
+   "q": "bQ227965",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 915.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Leo_VIII",
+   "verified": true
+  },
+  {
+   "q": "bQ284542",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 915.",
+   "source": "https://en.wikipedia.org/wiki/Al-Mutanabbi",
+   "verified": true
+  },
+  {
+   "q": "bQ191767",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 923.",
+   "source": "https://en.wikipedia.org/wiki/Eadred",
+   "verified": true
+  },
+  {
+   "q": "dQ169234",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 925.",
+   "source": "https://en.wikipedia.org/wiki/Abu_Bakr_al-Razi",
+   "verified": true
+  },
+  {
+   "q": "bQ41603",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 925.",
+   "source": "https://en.wikipedia.org/wiki/John_I_Tzimiskes",
+   "verified": true
+  },
+  {
+   "q": "bQ170248",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 935.",
+   "source": "https://en.wikipedia.org/wiki/Hrotsvitha",
+   "verified": true
+  },
+  {
+   "q": "bQ311495",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 936.",
+   "source": "https://en.wikipedia.org/wiki/Al-Zahrawi",
+   "verified": true
+  },
+  {
+   "q": "bQ191203",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 940.",
+   "source": "https://en.wikipedia.org/wiki/Eadwig",
+   "verified": true
+  },
+  {
+   "q": "bQ272498",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 941.",
+   "source": "https://en.wikipedia.org/wiki/Brian_Boru",
+   "verified": true
+  },
+  {
+   "q": "bQ318912",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 945.",
+   "source": "https://en.wikipedia.org/wiki/Eric_the_Victorious",
+   "verified": true
+  },
+  {
+   "q": "bQ172345",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 950.",
+   "source": "https://en.wikipedia.org/wiki/Erik_the_Red",
+   "verified": true
+  },
+  {
+   "q": "bQ243427",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 956.",
+   "source": "https://en.wikipedia.org/wiki/Adalbert_of_Prague",
+   "verified": true
+  },
+  {
+   "q": "bQ213801",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 960.",
+   "source": "https://en.wikipedia.org/wiki/Olaf_Tryggvason",
+   "verified": true
+  },
+  {
+   "q": "bQ11104",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 965.",
+   "source": "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "verified": true
+  },
+  {
+   "q": "bQ231603",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 966.",
+   "source": "https://en.wikipedia.org/wiki/Sei_Shōnagon",
+   "verified": true
+  },
+  {
+   "q": "bQ53436",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 967.",
+   "source": "https://en.wikipedia.org/wiki/Bolesław_I_the_Brave",
+   "verified": true
+  },
+  {
+   "q": "bQ320078",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 970.",
+   "source": "https://en.wikipedia.org/wiki/Constantine_III_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ58571",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 972.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Gregory_V",
+   "verified": true
+  },
+  {
+   "q": "bQ178918",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 972.",
+   "source": "https://en.wikipedia.org/wiki/Robert_II_of_France",
+   "verified": true
+  },
+  {
+   "q": "bQ11826",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 973.",
+   "source": "https://en.wikipedia.org/wiki/Al-Biruni",
+   "verified": true
+  },
+  {
+   "q": "bQ188943",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 978.",
+   "source": "https://en.wikipedia.org/wiki/Yaroslav_the_Wise",
+   "verified": true
+  },
+  {
+   "q": "bQ41659",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 978.",
+   "source": "https://en.wikipedia.org/wiki/Zoe_Porphyrogenita",
+   "verified": true
+  },
+  {
+   "q": "bQ8011",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 980.",
+   "source": "https://en.wikipedia.org/wiki/Avicenna",
+   "verified": true
+  },
+  {
+   "q": "bQ162102",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 980.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Benedict_VIII",
+   "verified": true
+  },
+  {
+   "q": "bQ313436",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 980.",
+   "source": "https://en.wikipedia.org/wiki/Olof_Skötkonung",
+   "verified": true
+  },
+  {
+   "q": "bQ320150",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 982.",
+   "source": "https://en.wikipedia.org/wiki/Atiśa",
+   "verified": true
+  },
+  {
+   "q": "bQ152256",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 990.",
+   "source": "https://en.wikipedia.org/wiki/Conrad_II,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ208331",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 995.",
+   "source": "https://en.wikipedia.org/wiki/Olaf_Haraldsson",
+   "verified": true
+  },
+  {
+   "q": "dQ318912",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 995.",
+   "source": "https://en.wikipedia.org/wiki/Eric_the_Victorious",
+   "verified": true
+  },
+  {
+   "q": "bQ46090",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1000.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Sylvester_III",
+   "verified": true
+  },
+  {
+   "q": "bQ30594",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1000.",
+   "source": "https://en.wikipedia.org/wiki/Constantine_IX_Monomachos",
+   "verified": true
+  },
+  {
+   "q": "bQ26326",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1001.",
+   "source": "https://en.wikipedia.org/wiki/Duncan_I_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "dQ172345",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1003.",
+   "source": "https://en.wikipedia.org/wiki/Erik_the_Red",
+   "verified": true
+  },
+  {
+   "q": "bQ41660",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1006.",
+   "source": "https://en.wikipedia.org/wiki/Constantine_X_Doukas",
+   "verified": true
+  },
+  {
+   "q": "bQ41643",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1007.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_I_Komnenos",
+   "verified": true
+  },
+  {
+   "q": "bQ258369",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1007.",
+   "source": "https://en.wikipedia.org/wiki/Peter_Damian",
+   "verified": true
+  },
+  {
+   "q": "bQ41654",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1010.",
+   "source": "https://en.wikipedia.org/wiki/Michael_IV_the_Paphlagonian",
+   "verified": true
+  },
+  {
+   "q": "bQ203647",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1015.",
+   "source": "https://en.wikipedia.org/wiki/Harald_Hardrada",
+   "verified": true
+  },
+  {
+   "q": "bQ58563",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1018.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Victor_II",
+   "verified": true
+  },
+  {
+   "q": "bQ190091",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1018.",
+   "source": "https://en.wikipedia.org/wiki/Harthacnut",
+   "verified": true
+  },
+  {
+   "q": "bQ294109",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1018.",
+   "source": "https://en.wikipedia.org/wiki/Michael_Psellos",
+   "verified": true
+  },
+  {
+   "q": "bQ310999",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1024.",
+   "source": "https://en.wikipedia.org/wiki/Magnus_the_Good",
+   "verified": true
+  },
+  {
+   "q": "bQ37594",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1028.",
+   "source": "https://en.wikipedia.org/wiki/William_the_Conqueror",
+   "verified": true
+  },
+  {
+   "q": "bQ315297",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1031.",
+   "source": "https://en.wikipedia.org/wiki/Roger_I_of_Sicily",
+   "verified": true
+  },
+  {
+   "q": "bQ30578",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1035.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Urban_II",
+   "verified": true
+  },
+  {
+   "q": "dQ11104",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1040.",
+   "source": "https://en.wikipedia.org/wiki/Ibn_al-Haytham",
+   "verified": true
+  },
+  {
+   "q": "bQ26456",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1040.",
+   "source": "https://en.wikipedia.org/wiki/Rashi",
+   "verified": true
+  },
+  {
+   "q": "bQ312330",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1040.",
+   "source": "https://en.wikipedia.org/wiki/John_Skylitzes",
+   "verified": true
+  },
+  {
+   "q": "bQ299612",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1041.",
+   "source": "https://en.wikipedia.org/wiki/Raymond_IV_of_Toulouse",
+   "verified": true
+  },
+  {
+   "q": "bQ230507",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1045.",
+   "source": "https://en.wikipedia.org/wiki/Saint_Margaret_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ317916",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1045.",
+   "source": "https://en.wikipedia.org/wiki/Cosmas_of_Prague",
+   "verified": true
+  },
+  {
+   "q": "bQ311845",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1050.",
+   "source": "https://en.wikipedia.org/wiki/Peter_the_Hermit",
+   "verified": true
+  },
+  {
+   "q": "bQ58907",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1052.",
+   "source": "https://en.wikipedia.org/wiki/Philip_I_of_France",
+   "verified": true
+  },
+  {
+   "q": "bQ220806",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1054.",
+   "source": "https://en.wikipedia.org/wiki/Bohemond_I_of_Antioch",
+   "verified": true
+  },
+  {
+   "q": "bQ320935",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1056.",
+   "source": "https://en.wikipedia.org/wiki/Nestor_the_Chronicler",
+   "verified": true
+  },
+  {
+   "q": "bQ102005",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1057.",
+   "source": "https://en.wikipedia.org/wiki/William_II_of_England",
+   "verified": true
+  },
+  {
+   "q": "bQ9546",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1058.",
+   "source": "https://en.wikipedia.org/wiki/Al-Ghazali",
+   "verified": true
+  },
+  {
+   "q": "bQ76721",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1060.",
+   "source": "https://en.wikipedia.org/wiki/Godfrey_of_Bouillon",
+   "verified": true
+  },
+  {
+   "q": "bQ51717",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1060.",
+   "source": "https://en.wikipedia.org/wiki/Baldwin_I_of_Jerusalem",
+   "verified": true
+  },
+  {
+   "q": "bQ366745",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1060.",
+   "source": "https://en.wikipedia.org/wiki/Duncan_II_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ170654",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1065.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Callixtus_II",
+   "verified": true
+  },
+  {
+   "q": "bQ101384",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1068.",
+   "source": "https://en.wikipedia.org/wiki/Henry_I_of_England",
+   "verified": true
+  },
+  {
+   "q": "bQ83066",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1070.",
+   "source": "https://en.wikipedia.org/wiki/Coloman,_King_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "dQ258369",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1072.",
+   "source": "https://en.wikipedia.org/wiki/Peter_Damian",
+   "verified": true
+  },
+  {
+   "q": "bQ36760",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1073.",
+   "source": "https://en.wikipedia.org/wiki/David_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ332140",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1074.",
+   "source": "https://en.wikipedia.org/wiki/Edgar,_King_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ299200",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1075.",
+   "source": "https://en.wikipedia.org/wiki/Judah_Halevi",
+   "verified": true
+  },
+  {
+   "q": "bQ77189",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1075.",
+   "source": "https://en.wikipedia.org/wiki/Lothair_III,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ60843",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1078.",
+   "source": "https://en.wikipedia.org/wiki/Alexander_I_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ216787",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1084.",
+   "source": "https://en.wikipedia.org/wiki/David_I_of_Scotland",
+   "verified": true
+  },
+  {
+   "q": "bQ157133",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1093.",
+   "source": "https://en.wikipedia.org/wiki/Conrad_III_of_Germany",
+   "verified": true
+  },
+  {
+   "q": "bQ345524",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1095.",
+   "source": "https://en.wikipedia.org/wiki/William_of_Malmesbury",
+   "verified": true
+  },
+  {
+   "q": "bQ156041",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1100.",
+   "source": "https://en.wikipedia.org/wiki/Albert_the_Bear",
+   "verified": true
+  },
+  {
+   "q": "bQ5656",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1101.",
+   "source": "https://en.wikipedia.org/wiki/Heloise",
+   "verified": true
+  },
+  {
+   "q": "bQ150872",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1102.",
+   "source": "https://en.wikipedia.org/wiki/Empress_Matilda",
+   "verified": true
+  },
+  {
+   "q": "bQ229592",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1105.",
+   "source": "https://en.wikipedia.org/wiki/Matilda_of_Boulogne",
+   "verified": true
+  },
+  {
+   "q": "bQ205688",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1107.",
+   "source": "https://en.wikipedia.org/wiki/Enrico_Dandolo",
+   "verified": true
+  },
+  {
+   "q": "dQ220806",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1111.",
+   "source": "https://en.wikipedia.org/wiki/Bohemond_I_of_Antioch",
+   "verified": true
+  },
+  {
+   "q": "dQ51720",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1112.",
+   "source": "https://en.wikipedia.org/wiki/Tancred_of_Galilee",
+   "verified": true
+  },
+  {
+   "q": "bQ213385",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1114.",
+   "source": "https://en.wikipedia.org/wiki/Bhāskara_II",
+   "verified": true
+  },
+  {
+   "q": "dQ320935",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1114.",
+   "source": "https://en.wikipedia.org/wiki/Nestor_the_Chronicler",
+   "verified": true
+  },
+  {
+   "q": "dQ311845",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1115.",
+   "source": "https://en.wikipedia.org/wiki/Peter_the_Hermit",
+   "verified": true
+  },
+  {
+   "q": "bQ192236",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1119.",
+   "source": "https://en.wikipedia.org/wiki/Thomas_Becket",
+   "verified": true
+  },
+  {
+   "q": "bQ178525",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1124.",
+   "source": "https://en.wikipedia.org/wiki/Eleanor_of_Aquitaine",
+   "verified": true
+  },
+  {
+   "q": "bQ311822",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1130.",
+   "source": "https://en.wikipedia.org/wiki/William_of_Tyre",
+   "verified": true
+  },
+  {
+   "q": "bQ315076",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1134.",
+   "source": "https://en.wikipedia.org/wiki/Sancho_III_of_Castile",
+   "verified": true
+  },
+  {
+   "q": "dQ220994",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1134.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Curthose",
+   "verified": true
+  },
+  {
+   "q": "bQ229407",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1140.",
+   "source": "https://en.wikipedia.org/wiki/Adela_of_Champagne",
+   "verified": true
+  },
+  {
+   "q": "bQ234908",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1141.",
+   "source": "https://en.wikipedia.org/wiki/Nizami_Ganjavi",
+   "verified": true
+  },
+  {
+   "q": "bQ312594",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1142.",
+   "source": "https://en.wikipedia.org/wiki/William_the_Lion",
+   "verified": true
+  },
+  {
+   "q": "bQ1647182",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1144.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_of_Ghor",
+   "verified": true
+  },
+  {
+   "q": "bQ194091",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1145.",
+   "source": "https://en.wikipedia.org/wiki/Attar_of_Nishapur",
+   "verified": true
+  },
+  {
+   "q": "bQ169329",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1146.",
+   "source": "https://en.wikipedia.org/wiki/Conrad_of_Montferrat",
+   "verified": true
+  },
+  {
+   "q": "bQ86978",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1148.",
+   "source": "https://en.wikipedia.org/wiki/Béla_III_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "bQ106837",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1150.",
+   "source": "https://en.wikipedia.org/wiki/Saxo_Grammaticus",
+   "verified": true
+  },
+  {
+   "q": "bQ294192",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1150.",
+   "source": "https://en.wikipedia.org/wiki/Guy_of_Lusignan",
+   "verified": true
+  },
+  {
+   "q": "bQ5361",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1150.",
+   "source": "https://en.wikipedia.org/wiki/Geoffrey_of_Villehardouin",
+   "verified": true
+  },
+  {
+   "q": "bQ37065",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1153.",
+   "source": "https://en.wikipedia.org/wiki/Alexios_III_Angelos",
+   "verified": true
+  },
+  {
+   "q": "bQ297340",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1155.",
+   "source": "https://en.wikipedia.org/wiki/Niketas_Choniates",
+   "verified": true
+  },
+  {
+   "q": "bQ312938",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1155.",
+   "source": "https://en.wikipedia.org/wiki/Ottokar_I_of_Bohemia",
+   "verified": true
+  },
+  {
+   "q": "bQ234782",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1159.",
+   "source": "https://en.wikipedia.org/wiki/Sibylla_of_Jerusalem",
+   "verified": true
+  },
+  {
+   "q": "bQ234805",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1161.",
+   "source": "https://en.wikipedia.org/wiki/Börte",
+   "verified": true
+  },
+  {
+   "q": "bQ232144",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1161.",
+   "source": "https://en.wikipedia.org/wiki/Eleanor_of_England,_Queen_of_Castile",
+   "verified": true
+  },
+  {
+   "q": "bQ720",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1162.",
+   "source": "https://en.wikipedia.org/wiki/Genghis_Khan",
+   "verified": true
+  },
+  {
+   "q": "dQ307365",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1166.",
+   "source": "https://en.wikipedia.org/wiki/Abdul_Qadir_Gilani",
+   "verified": true
+  },
+  {
+   "q": "bQ235629",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1172.",
+   "source": "https://en.wikipedia.org/wiki/Isabella_I_of_Jerusalem",
+   "verified": true
+  },
+  {
+   "q": "bQ162217",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1175.",
+   "source": "https://en.wikipedia.org/wiki/Subutai",
+   "verified": true
+  },
+  {
+   "q": "bQ271104",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1177.",
+   "source": "https://en.wikipedia.org/wiki/Andrew_II_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "bQ37069",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1182.",
+   "source": "https://en.wikipedia.org/wiki/Alexios_IV_Angelos",
+   "verified": true
+  },
+  {
+   "q": "bQ186581",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1182.",
+   "source": "https://en.wikipedia.org/wiki/Jochi",
+   "verified": true
+  },
+  {
+   "q": "bQ7519",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1186.",
+   "source": "https://en.wikipedia.org/wiki/Ögedei_Khan",
+   "verified": true
+  },
+  {
+   "q": "bQ172928",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1190.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Clement_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ7517",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1191.",
+   "source": "https://en.wikipedia.org/wiki/Tolui",
+   "verified": true
+  },
+  {
+   "q": "bQ37072",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1192.",
+   "source": "https://en.wikipedia.org/wiki/John_III_Doukas_Vatatzes",
+   "verified": true
+  },
+  {
+   "q": "bQ160609",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1195.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Innocent_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ60059",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1200.",
+   "source": "https://en.wikipedia.org/wiki/Albertus_Magnus",
+   "verified": true
+  },
+  {
+   "q": "bQ242436",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1203.",
+   "source": "https://en.wikipedia.org/wiki/Mindaugas",
+   "verified": true
+  },
+  {
+   "q": "bQ316039",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1204.",
+   "source": "https://en.wikipedia.org/wiki/Haakon_IV",
+   "verified": true
+  },
+  {
+   "q": "bQ465076",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1205.",
+   "source": "https://en.wikipedia.org/wiki/Razia_Sultan",
+   "verified": true
+  },
+  {
+   "q": "dQ298896",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1205.",
+   "source": "https://en.wikipedia.org/wiki/Baldwin_I,_Latin_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ7520",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1206.",
+   "source": "https://en.wikipedia.org/wiki/Güyük_Khan",
+   "verified": true
+  },
+  {
+   "q": "bQ310092",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1208.",
+   "source": "https://en.wikipedia.org/wiki/Simon_de_Montfort,_6th_Earl_of_Leicester",
+   "verified": true
+  },
+  {
+   "q": "bQ161740",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1210.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Gregory_X",
+   "verified": true
+  },
+  {
+   "q": "bQ227743",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1210.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Honorius_IV",
+   "verified": true
+  },
+  {
+   "q": "dQ5361",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1213.",
+   "source": "https://en.wikipedia.org/wiki/Geoffrey_of_Villehardouin",
+   "verified": true
+  },
+  {
+   "q": "bQ118081",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1215.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Celestine_V",
+   "verified": true
+  },
+  {
+   "q": "bQ172916",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1215.",
+   "source": "https://en.wikipedia.org/wiki/Pope_John_XXI",
+   "verified": true
+  },
+  {
+   "q": "bQ177320",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1217.",
+   "source": "https://en.wikipedia.org/wiki/Hulegu_Khan",
+   "verified": true
+  },
+  {
+   "q": "bQ27932",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1218.",
+   "source": "https://en.wikipedia.org/wiki/Abel,_King_of_Denmark",
+   "verified": true
+  },
+  {
+   "q": "bQ470293",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1219.",
+   "source": "https://en.wikipedia.org/wiki/Ariq_Böke",
+   "verified": true
+  },
+  {
+   "q": "dQ106837",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1220.",
+   "source": "https://en.wikipedia.org/wiki/Saxo_Grammaticus",
+   "verified": true
+  },
+  {
+   "q": "dQ194091",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1221.",
+   "source": "https://en.wikipedia.org/wiki/Attar_of_Nishapur",
+   "verified": true
+  },
+  {
+   "q": "bQ170871",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1225.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Innocent_V",
+   "verified": true
+  },
+  {
+   "q": "dQ165968",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1230.",
+   "source": "https://en.wikipedia.org/wiki/Manco_Cápac",
+   "verified": true
+  },
+  {
+   "q": "dQ316115",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1230.",
+   "source": "https://en.wikipedia.org/wiki/Alfonso_IX_of_León",
+   "verified": true
+  },
+  {
+   "q": "bQ229419",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1247.",
+   "source": "https://en.wikipedia.org/wiki/Isabella_of_Aragon,_Queen_of_France",
+   "verified": true
+  },
+  {
+   "q": "bQ310065",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1249.",
+   "source": "https://en.wikipedia.org/wiki/John_Balliol",
+   "verified": true
+  },
+  {
+   "q": "bQ6101",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1254.",
+   "source": "https://en.wikipedia.org/wiki/Marco_Polo",
+   "verified": true
+  },
+  {
+   "q": "bQ160101",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1255.",
+   "source": "https://en.wikipedia.org/wiki/Adolf,_King_of_the_Romans",
+   "verified": true
+  },
+  {
+   "q": "bQ76548",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1260.",
+   "source": "https://en.wikipedia.org/wiki/Meister_Eckhart",
+   "verified": true
+  },
+  {
+   "q": "bQ1067",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1265.",
+   "source": "https://en.wikipedia.org/wiki/Dante_Alighieri",
+   "verified": true
+  },
+  {
+   "q": "bQ298056",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1265.",
+   "source": "https://en.wikipedia.org/wiki/Andrew_III_of_Hungary",
+   "verified": true
+  },
+  {
+   "q": "bQ335362",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1266.",
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "verified": true
+  },
+  {
+   "q": "bQ7814",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1267.",
+   "source": "https://en.wikipedia.org/wiki/Giotto",
+   "verified": true
+  },
+  {
+   "q": "bQ312735",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1267.",
+   "source": "https://en.wikipedia.org/wiki/James_II_of_Aragon",
+   "verified": true
+  },
+  {
+   "q": "bQ244852",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1275.",
+   "source": "https://en.wikipedia.org/wiki/Gediminas",
+   "verified": true
+  },
+  {
+   "q": "bQ315357",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1275.",
+   "source": "https://en.wikipedia.org/wiki/Marsilius_of_Padua",
+   "verified": true
+  },
+  {
+   "q": "bQ152717",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1275.",
+   "source": "https://en.wikipedia.org/wiki/Henry_VII,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ309333",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1280.",
+   "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+   "verified": true
+  },
+  {
+   "q": "bQ309635",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1280.",
+   "source": "https://en.wikipedia.org/wiki/Pietro_Lorenzetti",
+   "verified": true
+  },
+  {
+   "q": "bQ229159",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1283.",
+   "source": "https://en.wikipedia.org/wiki/Margaret,_Maid_of_Norway",
+   "verified": true
+  },
+  {
+   "q": "bQ185316",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1288.",
+   "source": "https://en.wikipedia.org/wiki/Ivan_I_of_Moscow",
+   "verified": true
+  },
+  {
+   "q": "bQ336754",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1296.",
+   "source": "https://en.wikipedia.org/wiki/Algirdas",
+   "verified": true
+  },
+  {
+   "q": "bQ200580",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1300.",
+   "source": "https://en.wikipedia.org/wiki/Guillaume_de_Machaut",
+   "verified": true
+  },
+  {
+   "q": "dQ37088",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1305.",
+   "source": "https://en.wikipedia.org/wiki/John_IV_Doukas_Laskaris",
+   "verified": true
+  },
+  {
+   "q": "bQ207303",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1308.",
+   "source": "https://en.wikipedia.org/wiki/Stefan_Dušan",
+   "verified": true
+  },
+  {
+   "q": "bQ171626",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1318.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Urban_VI",
+   "verified": true
+  },
+  {
+   "q": "bQ216630",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1320.",
+   "source": "https://en.wikipedia.org/wiki/Valdemar_IV_of_Denmark",
+   "verified": true
+  },
+  {
+   "q": "dQ312735",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1327.",
+   "source": "https://en.wikipedia.org/wiki/James_II_of_Aragon",
+   "verified": true
+  },
+  {
+   "q": "bQ310197",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1329.",
+   "source": "https://en.wikipedia.org/wiki/Lazar_of_Serbia",
+   "verified": true
+  },
+  {
+   "q": "dQ309333",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1337.",
+   "source": "https://en.wikipedia.org/wiki/Mansa_Musa",
+   "verified": true
+  },
+  {
+   "q": "bQ315000",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1337.",
+   "source": "https://en.wikipedia.org/wiki/Jean_Froissart",
+   "verified": true
+  },
+  {
+   "q": "bQ262884",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1339.",
+   "source": "https://en.wikipedia.org/wiki/Antipope_Alexander_V",
+   "verified": true
+  },
+  {
+   "q": "bQ309585",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1342.",
+   "source": "https://en.wikipedia.org/wiki/Tokhtamysh",
+   "verified": true
+  },
+  {
+   "q": "dQ315357",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1342.",
+   "source": "https://en.wikipedia.org/wiki/Marsilius_of_Padua",
+   "verified": true
+  },
+  {
+   "q": "bQ236699",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1343.",
+   "source": "https://en.wikipedia.org/wiki/Julian_of_Norwich",
+   "verified": true
+  },
+  {
+   "q": "bQ317279",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1359.",
+   "source": "https://en.wikipedia.org/wiki/Owain_Glyndŵr",
+   "verified": true
+  },
+  {
+   "q": "bQ838",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1360.",
+   "source": "https://en.wikipedia.org/wiki/Andrei_Rublev",
+   "verified": true
+  },
+  {
+   "q": "bQ215968",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1360.",
+   "source": "https://en.wikipedia.org/wiki/Jan_Žižka",
+   "verified": true
+  },
+  {
+   "q": "bQ161866",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1367.",
+   "source": "https://en.wikipedia.org/wiki/Henry_IV_of_England",
+   "verified": true
+  },
+  {
+   "q": "bQ57124",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1368.",
+   "source": "https://en.wikipedia.org/wiki/Sigismund,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "bQ312393",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1370.",
+   "source": "https://en.wikipedia.org/wiki/Gentile_da_Fabriano",
+   "verified": true
+  },
+  {
+   "q": "bQ220976",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1380.",
+   "source": "https://en.wikipedia.org/wiki/Thomas_à_Kempis",
+   "verified": true
+  },
+  {
+   "q": "bQ37562",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1386.",
+   "source": "https://en.wikipedia.org/wiki/Donatello",
+   "verified": true
+  },
+  {
+   "q": "bQ309736",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1396.",
+   "source": "https://en.wikipedia.org/wiki/Michelozzo",
+   "verified": true
+  },
+  {
+   "q": "bQ68631",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1399.",
+   "source": "https://en.wikipedia.org/wiki/Rogier_van_der_Weyden",
+   "verified": true
+  },
+  {
+   "q": "bQ313310",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1400.",
+   "source": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+   "verified": true
+  },
+  {
+   "q": "dQ81000",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1400.",
+   "source": "https://en.wikipedia.org/wiki/Richard_II_of_England",
+   "verified": true
+  },
+  {
+   "q": "bQ160614",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1405.",
+   "source": "https://en.wikipedia.org/wiki/Skanderbeg",
+   "verified": true
+  },
+  {
+   "q": "bQ205148",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1406.",
+   "source": "https://en.wikipedia.org/wiki/Filippo_Lippi",
+   "verified": true
+  },
+  {
+   "q": "bQ143059",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1410.",
+   "source": "https://en.wikipedia.org/wiki/Johannes_Ockeghem",
+   "verified": true
+  },
+  {
+   "q": "bQ7226",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1412.",
+   "source": "https://en.wikipedia.org/wiki/Joan_of_Arc",
+   "verified": true
+  },
+  {
+   "q": "bQ313561",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1415.",
+   "source": "https://en.wikipedia.org/wiki/Dieric_Bouts",
+   "verified": true
+  },
+  {
+   "q": "dQ317279",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1416.",
+   "source": "https://en.wikipedia.org/wiki/Owain_Glyndŵr",
+   "verified": true
+  },
+  {
+   "q": "bQ240737",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1419.",
+   "source": "https://en.wikipedia.org/wiki/Andrea_del_Castagno",
+   "verified": true
+  },
+  {
+   "q": "bQ48514",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1420.",
+   "source": "https://en.wikipedia.org/wiki/Sesshū_Tōyō",
+   "verified": true
+  },
+  {
+   "q": "bQ94608",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1422.",
+   "source": "https://en.wikipedia.org/wiki/William_Caxton",
+   "verified": true
+  },
+  {
+   "q": "bQ290407",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1429.",
+   "source": "https://en.wikipedia.org/wiki/Gentile_Bellini",
+   "verified": true
+  },
+  {
+   "q": "dQ234816",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1430.",
+   "source": "https://en.wikipedia.org/wiki/Christine_de_Pizan",
+   "verified": true
+  },
+  {
+   "q": "bQ17169",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1430.",
+   "source": "https://en.wikipedia.org/wiki/Giovanni_Bellini",
+   "verified": true
+  },
+  {
+   "q": "bQ106851",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1430.",
+   "source": "https://en.wikipedia.org/wiki/Hans_Memling",
+   "verified": true
+  },
+  {
+   "q": "dQ838",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1430.",
+   "source": "https://en.wikipedia.org/wiki/Andrei_Rublev",
+   "verified": true
+  },
+  {
+   "q": "bQ108316",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1431.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Alexander_VI",
+   "verified": true
+  },
+  {
+   "q": "bQ229214",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1437.",
+   "source": "https://en.wikipedia.org/wiki/Elizabeth_Woodville",
+   "verified": true
+  },
+  {
+   "q": "bQ5669",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1445.",
+   "source": "https://en.wikipedia.org/wiki/Sandro_Botticelli",
+   "verified": true
+  },
+  {
+   "q": "bQ468432",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1445.",
+   "source": "https://en.wikipedia.org/wiki/Al-Suyuti",
+   "verified": true
+  },
+  {
+   "q": "bQ130531",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1450.",
+   "source": "https://en.wikipedia.org/wiki/Hieronymus_Bosch",
+   "verified": true
+  },
+  {
+   "q": "bQ85642",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1450.",
+   "source": "https://en.wikipedia.org/wiki/John_Cabot",
+   "verified": true
+  },
+  {
+   "q": "bQ204397",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1453.",
+   "source": "https://en.wikipedia.org/wiki/Afonso_de_Albuquerque",
+   "verified": true
+  },
+  {
+   "q": "bQ296265",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1457.",
+   "source": "https://en.wikipedia.org/wiki/Filippino_Lippi",
+   "verified": true
+  },
+  {
+   "q": "bQ141791",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1466.",
+   "source": "https://en.wikipedia.org/wiki/Moctezuma_II",
+   "verified": true
+  },
+  {
+   "q": "bQ174432",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1467.",
+   "source": "https://en.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+   "verified": true
+  },
+  {
+   "q": "bQ317149",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1469.",
+   "source": "https://en.wikipedia.org/wiki/John_Fisher",
+   "verified": true
+  },
+  {
+   "q": "bQ57197",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1470.",
+   "source": "https://en.wikipedia.org/wiki/Martin_Waldseemüller",
+   "verified": true
+  },
+  {
+   "q": "dQ313310",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1470.",
+   "source": "https://en.wikipedia.org/wiki/Jacopo_Bellini",
+   "verified": true
+  },
+  {
+   "q": "bQ191748",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1472.",
+   "source": "https://en.wikipedia.org/wiki/Lucas_Cranach_the_Elder",
+   "verified": true
+  },
+  {
+   "q": "bQ207668",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1475.",
+   "source": "https://en.wikipedia.org/wiki/Diego_de_Almagro",
+   "verified": true
+  },
+  {
+   "q": "bQ1496",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1480.",
+   "source": "https://en.wikipedia.org/wiki/Ferdinand_Magellan",
+   "verified": true
+  },
+  {
+   "q": "bQ153746",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1480.",
+   "source": "https://en.wikipedia.org/wiki/Albrecht_Altdorfer",
+   "verified": true
+  },
+  {
+   "q": "bQ5597",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1483.",
+   "source": "https://en.wikipedia.org/wiki/Raphael",
+   "verified": true
+  },
+  {
+   "q": "bQ164696",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1484.",
+   "source": "https://en.wikipedia.org/wiki/Hans_Baldung",
+   "verified": true
+  },
+  {
+   "q": "bQ7326",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1485.",
+   "source": "https://en.wikipedia.org/wiki/Hernán_Cortés",
+   "verified": true
+  },
+  {
+   "q": "bQ153981",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1489.",
+   "source": "https://en.wikipedia.org/wiki/Thomas_Müntzer",
+   "verified": true
+  },
+  {
+   "q": "bQ44281",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1491.",
+   "source": "https://en.wikipedia.org/wiki/Ignatius_of_Loyola",
+   "verified": true
+  },
+  {
+   "q": "bQ511943",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1495.",
+   "source": "https://en.wikipedia.org/wiki/Pargalı_Ibrahim_Pasha",
+   "verified": true
+  },
+  {
+   "q": "bQ182491",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1497.",
+   "source": "https://en.wikipedia.org/wiki/Juan_Rodríguez_Cabrillo",
+   "verified": true
+  },
+  {
+   "q": "bQ215305",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1499.",
+   "source": "https://en.wikipedia.org/wiki/Giulio_Romano",
+   "verified": true
+  },
+  {
+   "q": "bQ209502",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1499.",
+   "source": "https://en.wikipedia.org/wiki/Mary_Boleyn",
+   "verified": true
+  },
+  {
+   "q": "bQ77239",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1499.",
+   "source": "https://en.wikipedia.org/wiki/Katharina_von_Bora",
+   "verified": true
+  },
+  {
+   "q": "bQ230314",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1500.",
+   "source": "https://en.wikipedia.org/wiki/La_Malinche",
+   "verified": true
+  },
+  {
+   "q": "bQ311405",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1501.",
+   "source": "https://en.wikipedia.org/wiki/Garcilaso_de_la_Vega_(poet)",
+   "verified": true
+  },
+  {
+   "q": "bQ276480",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1510.",
+   "source": "https://en.wikipedia.org/wiki/Ambroise_Paré",
+   "verified": true
+  },
+  {
+   "q": "bQ318192",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1510.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Recorde",
+   "verified": true
+  },
+  {
+   "q": "bQ346502",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1510.",
+   "source": "https://en.wikipedia.org/wiki/Jacopo_Bassano",
+   "verified": true
+  },
+  {
+   "q": "bQ192943",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1512.",
+   "source": "https://en.wikipedia.org/wiki/Catherine_Parr",
+   "verified": true
+  },
+  {
+   "q": "bQ189937",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1514.",
+   "source": "https://en.wikipedia.org/wiki/John_Knox",
+   "verified": true
+  },
+  {
+   "q": "bQ57126",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1515.",
+   "source": "https://en.wikipedia.org/wiki/Anne_of_Cleves",
+   "verified": true
+  },
+  {
+   "q": "bQ9319",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1518.",
+   "source": "https://en.wikipedia.org/wiki/Tintoretto",
+   "verified": true
+  },
+  {
+   "q": "dQ174432",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1520.",
+   "source": "https://en.wikipedia.org/wiki/Pedro_Álvares_Cabral",
+   "verified": true
+  },
+  {
+   "q": "bQ18420",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1522.",
+   "source": "https://en.wikipedia.org/wiki/Joachim_du_Bellay",
+   "verified": true
+  },
+  {
+   "q": "dQ310566",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1524.",
+   "source": "https://en.wikipedia.org/wiki/Diego_Velázquez_de_Cuéllar",
+   "verified": true
+  },
+  {
+   "q": "bQ238091",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1525.",
+   "source": "https://en.wikipedia.org/wiki/Nurbanu_Sultan",
+   "verified": true
+  },
+  {
+   "q": "bQ297457",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1530.",
+   "source": "https://en.wikipedia.org/wiki/Ruy_López_de_Segura",
+   "verified": true
+  },
+  {
+   "q": "bQ312976",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1532.",
+   "source": "https://en.wikipedia.org/wiki/Tulsidas",
+   "verified": true
+  },
+  {
+   "q": "bQ236038",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1532.",
+   "source": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola",
+   "verified": true
+  },
+  {
+   "q": "bQ154792",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1532.",
+   "source": "https://en.wikipedia.org/wiki/Orlando_di_Lasso",
+   "verified": true
+  },
+  {
+   "q": "dQ310922",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1534.",
+   "source": "https://en.wikipedia.org/wiki/Antonio_Pigafetta",
+   "verified": true
+  },
+  {
+   "q": "bQ36517",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1540.",
+   "source": "https://en.wikipedia.org/wiki/Francis_Drake",
+   "verified": true
+  },
+  {
+   "q": "dQ209502",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1543.",
+   "source": "https://en.wikipedia.org/wiki/Mary_Boleyn",
+   "verified": true
+  },
+  {
+   "q": "bQ215128",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1548.",
+   "source": "https://en.wikipedia.org/wiki/Tomás_Luis_de_Victoria",
+   "verified": true
+  },
+  {
+   "q": "bQ437197",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1550.",
+   "source": "https://en.wikipedia.org/wiki/Safiye_Sultan_(mother_of_Mehmed_III)",
+   "verified": true
+  },
+  {
+   "q": "bQ4352055",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1552.",
+   "source": "https://en.wikipedia.org/wiki/Edmund_Spenser",
+   "verified": true
+  },
+  {
+   "q": "bQ342720",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1559.",
+   "source": "https://en.wikipedia.org/wiki/George_Chapman",
+   "verified": true
+  },
+  {
+   "q": "bQ207355",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1563.",
+   "source": "https://en.wikipedia.org/wiki/John_Dowland",
+   "verified": true
+  },
+  {
+   "q": "bQ692",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1564.",
+   "source": "https://en.wikipedia.org/wiki/William_Shakespeare",
+   "verified": true
+  },
+  {
+   "q": "bQ76468",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1570.",
+   "source": "https://en.wikipedia.org/wiki/Hans_Lipperhey",
+   "verified": true
+  },
+  {
+   "q": "bQ2682334",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1570.",
+   "source": "https://en.wikipedia.org/wiki/Handan_Sultan",
+   "verified": true
+  },
+  {
+   "q": "bQ193857",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1572.",
+   "source": "https://en.wikipedia.org/wiki/Ben_Jonson",
+   "verified": true
+  },
+  {
+   "q": "bQ225904",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1578.",
+   "source": "https://en.wikipedia.org/wiki/John_Webster",
+   "verified": true
+  },
+  {
+   "q": "bQ228024",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1579.",
+   "source": "https://en.wikipedia.org/wiki/John_Smith_(explorer)",
+   "verified": true
+  },
+  {
+   "q": "dQ297457",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1580.",
+   "source": "https://en.wikipedia.org/wiki/Ruy_López_de_Segura",
+   "verified": true
+  },
+  {
+   "q": "bQ216695",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1582.",
+   "source": "https://en.wikipedia.org/wiki/Gregorio_Allegri",
+   "verified": true
+  },
+  {
+   "q": "dQ174880",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1582.",
+   "source": "https://en.wikipedia.org/wiki/Teresa_of_Ávila",
+   "verified": true
+  },
+  {
+   "q": "bQ375774",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1583.",
+   "source": "https://en.wikipedia.org/wiki/Iskandar_Muda",
+   "verified": true
+  },
+  {
+   "q": "bQ55807",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1584.",
+   "source": "https://en.wikipedia.org/wiki/William_Baffin",
+   "verified": true
+  },
+  {
+   "q": "bQ203808",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1595.",
+   "source": "https://en.wikipedia.org/wiki/Bohdan_Khmelnytsky",
+   "verified": true
+  },
+  {
+   "q": "bQ333323",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1596.",
+   "source": "https://en.wikipedia.org/wiki/Pietro_da_Cortona",
+   "verified": true
+  },
+  {
+   "q": "bQ214074",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1600.",
+   "source": "https://en.wikipedia.org/wiki/Claude_Lorrain",
+   "verified": true
+  },
+  {
+   "q": "bQ364139",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1605.",
+   "source": "https://en.wikipedia.org/wiki/Adriaen_Brouwer",
+   "verified": true
+  },
+  {
+   "q": "bQ333210",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1605.",
+   "source": "https://en.wikipedia.org/wiki/Semyon_Dezhnev",
+   "verified": true
+  },
+  {
+   "q": "bQ744183",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1611.",
+   "source": "https://en.wikipedia.org/wiki/Charles_de_Batz_de_Castelmore_d'Artagnan",
+   "verified": true
+  },
+  {
+   "q": "dQ312976",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1623.",
+   "source": "https://en.wikipedia.org/wiki/Tulsidas",
+   "verified": true
+  },
+  {
+   "q": "bQ60469",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1624.",
+   "source": "https://en.wikipedia.org/wiki/Angelus_Silesius",
+   "verified": true
+  },
+  {
+   "q": "bQ205863",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1626.",
+   "source": "https://en.wikipedia.org/wiki/Jan_Steen",
+   "verified": true
+  },
+  {
+   "q": "bQ621548",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1627.",
+   "source": "https://en.wikipedia.org/wiki/Turhan_Sultan",
+   "verified": true
+  },
+  {
+   "q": "bQ193175",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1630.",
+   "source": "https://en.wikipedia.org/wiki/Stenka_Razin",
+   "verified": true
+  },
+  {
+   "q": "bQ1192",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1632.",
+   "source": "https://en.wikipedia.org/wiki/Jean-Baptiste_Lully",
+   "verified": true
+  },
+  {
+   "q": "bQ215502",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1635.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Morgan",
+   "verified": true
+  },
+  {
+   "q": "bQ153637",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1637.",
+   "source": "https://en.wikipedia.org/wiki/Dieterich_Buxtehude",
+   "verified": true
+  },
+  {
+   "q": "dQ193857",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1637.",
+   "source": "https://en.wikipedia.org/wiki/Ben_Jonson",
+   "verified": true
+  },
+  {
+   "q": "bQ199660",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1643.",
+   "source": "https://en.wikipedia.org/wiki/Ahmed_II",
+   "verified": true
+  },
+  {
+   "q": "bQ26558",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1645.",
+   "source": "https://en.wikipedia.org/wiki/William_Kidd",
+   "verified": true
+  },
+  {
+   "q": "bQ333148",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1671.",
+   "source": "https://en.wikipedia.org/wiki/Richard_Steele",
+   "verified": true
+  },
+  {
+   "q": "dQ299215",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1676.",
+   "source": "https://en.wikipedia.org/wiki/Sabbatai_Zevi",
+   "verified": true
+  },
+  {
+   "q": "bQ213518",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1680.",
+   "source": "https://en.wikipedia.org/wiki/Blackbeard",
+   "verified": true
+  },
+  {
+   "q": "bQ326449",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1696.",
+   "source": "https://en.wikipedia.org/wiki/Abram_Petrovich_Gannibal",
+   "verified": true
+  },
+  {
+   "q": "bQ332583",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1705.",
+   "source": "https://en.wikipedia.org/wiki/Karim_Khan_Zand",
+   "verified": true
+  },
+  {
+   "q": "bQ1569078",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1720.",
+   "source": "https://en.wikipedia.org/wiki/Hyder_Ali",
+   "verified": true
+  },
+  {
+   "q": "bQ164688",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1721.",
+   "source": "https://en.wikipedia.org/wiki/Bernardo_Bellotto",
+   "verified": true
+  },
+  {
+   "q": "bQ122999",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1728.",
+   "source": "https://en.wikipedia.org/wiki/Johann_Heinrich_Lambert",
+   "verified": true
+  },
+  {
+   "q": "dQ185312",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1736.",
+   "source": "https://en.wikipedia.org/wiki/Giovanni_Battista_Pergolesi",
+   "verified": true
+  },
+  {
+   "q": "bQ154240",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1742.",
+   "source": "https://en.wikipedia.org/wiki/Yemelyan_Pugachev",
+   "verified": true
+  },
+  {
+   "q": "bQ191479",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1746.",
+   "source": "https://en.wikipedia.org/wiki/Tadeusz_Kościuszko",
+   "verified": true
+  },
+  {
+   "q": "bQ151995",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1750.",
+   "source": "https://en.wikipedia.org/wiki/Letizia_Bonaparte",
+   "verified": true
+  },
+  {
+   "q": "bQ257911",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1753.",
+   "source": "https://en.wikipedia.org/wiki/Phillis_Wheatley",
+   "verified": true
+  },
+  {
+   "q": "bQ5586",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1760.",
+   "source": "https://en.wikipedia.org/wiki/Hokusai",
+   "verified": true
+  },
+  {
+   "q": "bQ266715",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1775.",
+   "source": "https://en.wikipedia.org/wiki/Zheng_Yi_Sao",
+   "verified": true
+  },
+  {
+   "q": "bQ220430",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1776.",
+   "source": "https://en.wikipedia.org/wiki/Ioannis_Kapodistrias",
+   "verified": true
+  },
+  {
+   "q": "bQ332620",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1780.",
+   "source": "https://en.wikipedia.org/wiki/Ranjit_Singh",
+   "verified": true
+  },
+  {
+   "q": "bQ27695",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1787.",
+   "source": "https://en.wikipedia.org/wiki/Shaka",
+   "verified": true
+  },
+  {
+   "q": "bQ159542",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1787.",
+   "source": "https://en.wikipedia.org/wiki/Jan_Evangelista_Purkyně",
+   "verified": true
+  },
+  {
+   "q": "dQ294478",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1788.",
+   "source": "https://en.wikipedia.org/wiki/Jean-François_de_Galaup,_comte_de_Lapérouse",
+   "verified": true
+  },
+  {
+   "q": "bQ128702",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1815.",
+   "source": "https://en.wikipedia.org/wiki/John_A._Macdonald",
+   "verified": true
+  },
+  {
+   "q": "bQ215562",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1818.",
+   "source": "https://en.wikipedia.org/wiki/Frederick_Douglass",
+   "verified": true
+  },
+  {
+   "q": "bQ78484",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1861.",
+   "source": "https://en.wikipedia.org/wiki/Rudolf_Steiner",
+   "verified": true
+  },
+  {
+   "q": "bQ296898",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1864.",
+   "source": "https://en.wikipedia.org/wiki/George_Washington_Carver",
+   "verified": true
+  },
+  {
+   "q": "bQ483512",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1877.",
+   "source": "https://en.wikipedia.org/wiki/Isadora_Duncan",
+   "verified": true
+  },
+  {
+   "q": "bQ152441",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1878.",
+   "source": "https://en.wikipedia.org/wiki/Janusz_Korczak",
+   "verified": true
+  },
+  {
+   "q": "dQ187506",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1879.",
+   "source": "https://en.wikipedia.org/wiki/Honoré_Daumier",
+   "verified": true
+  },
+  {
+   "q": "bQ5152",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1881.",
+   "source": "https://en.wikipedia.org/wiki/Mustafa_Kemal_Atatürk",
+   "verified": true
+  },
+  {
+   "q": "dQ102527",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1912.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Falcon_Scott",
+   "verified": true
+  },
+  {
+   "q": "dQ191050",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1914.",
+   "source": "https://en.wikipedia.org/wiki/Ambrose_Bierce",
+   "verified": true
+  },
+  {
+   "q": "bQ34211",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1929.",
+   "source": "https://en.wikipedia.org/wiki/Yasser_Arafat",
+   "verified": true
+  },
+  {
+   "q": "bQ19878",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1942.",
+   "source": "https://en.wikipedia.org/wiki/Muammar_Gaddafi",
+   "verified": true
+  },
+  {
+   "q": "dQ76749",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1942.",
+   "source": "https://en.wikipedia.org/wiki/Edith_Stein",
+   "verified": true
+  },
+  {
+   "q": "dQ2908",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1944.",
+   "source": "https://en.wikipedia.org/wiki/Antoine_de_Saint-Exupéry",
+   "verified": true
+  },
+  {
+   "q": "dQ4583",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1945.",
+   "source": "https://en.wikipedia.org/wiki/Anne_Frank",
+   "verified": true
+  },
+  {
+   "q": "dQ8446",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1994.",
+   "source": "https://en.wikipedia.org/wiki/Kurt_Cobain",
+   "verified": true
+  },
+  {
+   "q": "dQ45575",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 2011.",
+   "source": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+   "verified": true
+  },
+  {
+   "q": "bQ310878",
+   "drop": true,
+   "note": "Left out: dated 2775 BC, 125 years before the death date; the lead of the Wikipedia article gives only the dates of the dynasty (c. 2890 – c. 2686 BC).",
+   "source": "https://en.wikipedia.org/wiki/Seth-Peribsen",
+   "verified": true
+  },
+  {
+   "q": "dQ310878",
+   "drop": true,
+   "note": "Left out: dated 2650 BC, 125 years after the birth date; the lead of the Wikipedia article gives only the dates of the dynasty (c. 2890 – c. 2686 BC).",
+   "source": "https://en.wikipedia.org/wiki/Seth-Peribsen",
+   "verified": true
+  },
+  {
+   "q": "bQ268601",
+   "drop": true,
+   "note": "Left out: dated 2451 BC, after the death date; the lead of the Wikipedia article gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Shepseskare",
+   "verified": true
+  },
+  {
+   "q": "dQ268601",
+   "set": {
+    "y": -2458,
+    "ya": 1
+   },
+   "note": "Wikidata had 2460 BC; Wikipedia gives c. 2458 BC.",
+   "source": "https://en.wikipedia.org/wiki/Shepseskare",
+   "verified": true
+  },
+  {
+   "q": "bQ19248",
+   "drop": true,
+   "note": "Left out: dated 1951 BC, 109 years before the death date; the lead of the Wikipedia article gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Senusret_III",
+   "verified": true
+  },
+  {
+   "q": "dQ19248",
+   "set": {
+    "y": -1839,
+    "ya": 1
+   },
+   "note": "Wikidata had 1842 BC; Wikipedia gives c. 1839 BC.",
+   "source": "https://en.wikipedia.org/wiki/Senusret_III",
+   "verified": true
+  },
+  {
+   "q": "bQ12154",
+   "set": {
+    "y": -1342,
+    "ya": 1
+   },
+   "note": "Wikidata had 1324 BC, after the death date; Wikipedia gives c. 1342 BC.",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+   "verified": true
+  },
+  {
+   "q": "dQ12154",
+   "set": {
+    "y": -1323,
+    "ya": 1
+   },
+   "note": "Wikidata had 1343 BC, before the birth date; Wikipedia gives c. 1323 BC.",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun",
+   "verified": true
+  },
+  {
+   "q": "bQ1061289",
+   "drop": true,
+   "note": "Left out: dated 1151 BC, 108 years before the death date; the lead of the Wikipedia article gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/King_Wu_of_Zhou",
+   "verified": true
+  },
+  {
+   "q": "dQ1061289",
+   "set": {
+    "ya": 1
+   },
+   "note": "Approximate: Wikipedia gives c. 1043 BC.",
+   "source": "https://en.wikipedia.org/wiki/King_Wu_of_Zhou",
+   "verified": true
+  },
+  {
+   "q": "bQ244944",
+   "drop": true,
+   "note": "Left out: dated 302 BC, after the death date (356 BC); the lead of the Wikipedia article gives no year of birth.",
+   "source": "https://en.wikipedia.org/wiki/Herostratus",
+   "verified": true
+  },
+  {
+   "q": "bQ104467",
+   "set": {
+    "y": 577,
+    "ya": 1
+   },
+   "note": "Wikidata had 574; Wikipedia gives c. 577.",
+   "source": "https://en.wikipedia.org/wiki/Pope_Agatho",
+   "verified": true
   }
  ]
 }

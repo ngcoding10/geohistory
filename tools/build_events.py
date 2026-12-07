@@ -975,11 +975,15 @@ def main():
             if (prop == 'P569') != (x['k'] == 'birth') or prop not in ('P569', 'P570'):
                 continue
             dt = to_date(val, prec, cal)
-            if not dt:
+            # a century or a millennium is no year of birth or death (it used to be shown as one: Shapur I born in
+            # 300 and dead in 272, Imhotep born in 2801 BC); a decade is shown as "c. 1820"
+            if not dt or int(prec) < 8:
                 continue
-            y, m, d, _ = dt
+            y, m, d, approx = dt
             ev = {'i': f'{x["k"][0]}{x["p"]}', 'l': f'{"Birth" if x["k"] == "birth" else "Death"} of {r["label"]}', 'y': y,
                   't': x['k'], 's': max(1, x['sl'] // 3)}
+            if approx:
+                ev['ya'] = 1
             if m:
                 ev['m'] = m
             if d:
@@ -1325,10 +1329,15 @@ def main():
             stats['curatedAliases'] += 1
 
     # ---------- hand corrections (tools/curated/event_overrides.json) ----------
-    # A field set to None is removed. An override that moves an event in time or space also moves its state on the
-    # map (p, pw) and its US state or colony (c, ci) to those at its point on the new date, unless it sets them
-    # itself; one that moves the point sets mc too. tools/event_patch.py applies the same rule to the built data.
+    # An override with "drop" leaves the event out. A field set to None is removed. An override that moves an
+    # event in time or space also moves its state on the map (p, pw) and its US state or colony (c, ci) to those
+    # at its point on the new date, unless it sets them itself; one that moves the point sets mc too.
+    # tools/event_patch.py applies the same rule to the built data.
     for o in read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']:
+        if o.get('drop'):   # left out by hand: a date that cannot stand and has no better one
+            if events.pop(o['q'], None) is not None:
+                stats['leftOutByHand'] += 1
+            continue
         e = events.get(o['q'])
         if e:
             fix = o['set']

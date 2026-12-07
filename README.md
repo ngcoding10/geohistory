@@ -511,7 +511,7 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (628 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (1,466 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -593,7 +593,22 @@ found for this event." The work queue for more hand-written ones is `tools/curat
   between 1904 and 1908, most people of antiquity known only within a few years) the date was kept.
   `tools/fetch_extra.py` now leaves deprecated statements out and `tools/build_events.py` takes a preferred one
   first; `tools/fetch_events.py` leaves out deprecated dates of events too (`tools/fetch_famous.py` and
-  `tools/fetch_regions.py` already did).
+  `tools/fetch_regions.py` already did). A second pass read the day and month: 91 more births and deaths whose day
+  or month differs from the lead are corrected where the lead agrees with the standard biographies (Franz Kafka
+  dead on 3 June 1924, not 3 July; Ian Fleming born on 28 May 1908, not 28 December; Lavrentiy Beria shot on 23
+  December 1953, not on the day of his arrest); where the sources differ (Elagabalus dead on 11 or 13 March 222,
+  Daniel Bernoulli dead on 17 or 27 March 1782, Prokofiev born on 23 or 27 April 1891) the date was kept, and so
+  it was where the stored lead itself looked wrong (Marcello Mastroianni born on 26 September, Joseph Black dead
+  on 6 November). The build also dropped the precision of a person's dates: a date that Wikidata knows only to the
+  decade or the century was shown as an exact year, so that Shapur I was born in 300 and died in 272, and Imhotep
+  was born in 2801 BC. `tools/build_events.py` now leaves dates known only to the century or the millennium out of
+  births and deaths and shows one known to the decade as "c. 1820". In the built data, 221 births and deaths of
+  antiquity dated by a round century year with no month, which the lead of the article does not confirm, are left
+  out (an override with "drop"; `tools/event_patch.py` takes the record out with its write-up, timeline rows,
+  search entry and counts); 17 dated by such a year, or born after their death, are moved to the year the lead or
+  Wikidata's own description gives (Galen dead c. 216, Tutankhamun c. 1342 – c. 1323 BC), and 509 whose lead (in
+  two cases Wikidata's description) gives the same year as approximate are now shown with "c." (Cyrus the Great
+  born c. 600 BC, Confucius dead c. 479 BC).
 - `tools/audit.py` checks 1,388 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
