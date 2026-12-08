@@ -21506,6 +21506,132 @@
    "source": "https://www.masshist.org/publications/adams-papers/view/AFC14p432",
    "source2": "https://en.wikipedia.org/api/rest_v1/page/html/White_House",
    "verified": true
+  },
+  {
+   "q": "Q119860532",
+   "set": {
+    "loc": "Rostov-on-Don",
+    "lo": 39.71,
+    "la": 47.2225,
+    "mc": "RU",
+    "ap": null
+   },
+   "note": "The point lay in the middle of European Russia (60°N, 50°E). By early morning on 24 June 2023 Prigozhin and his forces had seized the headquarters of Russia's Southern Military District in Rostov-on-Don, and from there pushed toward Moscow (the Congressional Research Service, in the write-up), so the point is put at Rostov-on-Don (47°13′21″N, 39°42′36″E, from its Wikidata item). The date, 23 June, is the day the mutiny began.",
+   "source": "https://www.everycrsreport.com/reports/IN12186.html",
+   "source2": "https://www.wikidata.org/wiki/Q908",
+   "verified": true
+  },
+  {
+   "q": "Q200485",
+   "set": {
+    "loc": "Pevensey",
+    "lo": 0.3381,
+    "la": 50.8206,
+    "mc": "GB"
+   },
+   "note": "The point lay in the English Midlands (52.067°N, 1.317°W). The record's date, 28 September 1066, is the morning William of Normandy's fleet arrived off the Sussex coast and landed at Pevensey (English Heritage and HISTORY.com, in the write-up), so the point is put at Pevensey (50°49′14″N, 0°20′17″E, from its Wikidata item).",
+   "source": "https://www.english-heritage.org.uk/learn/histories/1066-and-the-norman-conquest/",
+   "source2": "https://www.wikidata.org/wiki/Q734453",
+   "verified": true
+  },
+  {
+   "q": "Q152499",
+   "set": {
+    "t": "war",
+    "d": "1808–1814 conflict during the Napoleonic Wars"
+   },
+   "note": "Filed as a battle; it was a war of six years. Wikidata's description dates it 1807–1814, against the record's 2 May 1808 (the rising in Madrid); the 1911 Encyclopædia Britannica dates the war 1808–14 and the National Army Museum says it was fought between 1808 and 1814.",
+   "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Peninsular_War",
+   "source2": "https://www.nam.ac.uk/explore/peninsular-war",
+   "verified": true
+  },
+  {
+   "q": "Q192408",
+   "set": {
+    "loc": "Jintian, Guiping County, Guangxi",
+    "lo": 110.0782,
+    "la": 23.5899,
+    "mc": "CN"
+   },
+   "note": "It had no place on the map. The record's date, 11 January 1851, is the Jintian Uprising, when more than 10,000 members of the God Worshipping Society gathered in Jintian Village, Guiping County, Guangxi, to raise the standard of rebellion (Chinese Culture, in the write-up), so the point is put at the site of the Jintian Uprising (23°35′23.6″N, 110°4′41.3″E, from its Wikidata item).",
+   "source": "https://chiculture.org.hk/en/photo-story/1186",
+   "source2": "https://www.wikidata.org/wiki/Q17040234",
+   "verified": true
+  },
+  {
+   "q": "Q418151",
+   "set": {
+    "loc": "Canton (Guangzhou)",
+    "lo": 113.26,
+    "la": 23.13,
+    "mc": "CN",
+    "ap": null
+   },
+   "note": "The point lay in the middle of China (38°N, 103°E), labelled Qing dynasty. The war began at Canton: in October 1856 Chinese customs police seized the British ship Arrow at anchor in the Pearl River there (the National Army Museum, in the write-up), so the point is put at Guangzhou (23°7′48″N, 113°15′36″E, from its Wikidata item).",
+   "source": "https://www.nam.ac.uk/explore/second-china-war",
+   "source2": "https://www.wikidata.org/wiki/Q16572",
+   "verified": true
+  },
+  {
+   "q": "Q211674",
+   "set": {
+    "loc": "London",
+    "lo": -0.1275,
+    "la": 51.5072,
+    "mc": "GB"
+   },
+   "note": "It had no place on the map. The secret agreement was concluded in London on 16 May 1916 by Sir Edward Grey, the British foreign secretary, and Paul Cambon, the French ambassador (Herodote.net), so the point is put at London (51°30′26″N, 0°7′39″W, from its Wikidata item).",
+   "source": "https://www.herodote.net/16_mai_1916-evenement-19160516.php",
+   "source2": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "Q49097",
+   "set": {
+    "loc": "Mandatory Palestine",
+    "lo": 35.2367,
+    "la": 31.7544,
+    "mc": "PS",
+    "ap": null
+   },
+   "note": "The point lay in Lebanon (34°N, 36°E), labelled the Levant. The war began within Palestine, where the United Nations resolution on partition sparked fighting between Jewish and Arab groups (the Office of the Historian, in the write-up), so the point is put at Wikidata's point for Mandatory Palestine (31°45′16″N, 35°14′12″E).",
+   "source": "https://history.state.gov/milestones/1945-1952/arab-israeli-war",
+   "source2": "https://www.wikidata.org/wiki/Q193714",
+   "verified": true
+  },
+  {
+   "q": "Q381375",
+   "set": {
+    "loc": "Nagorno-Karabakh",
+    "lo": 46.7519,
+    "la": 39.8153,
+    "mc": "AZ",
+    "ap": null
+   },
+   "note": "The point lay in Azerbaijan east of the region (40.3°N, 47.7°E). The war was fought over Nagorno-Karabakh, and in February 1988 Karabakh called on the Armenian and Azerbaijani Supreme Soviets to approve its transfer to Armenia (the Congressional Research Service, in the write-up), so the point is put at Nagorno-Karabakh (39°48′55″N, 46°45′7″E, from its Wikidata item).",
+   "source": "https://www.everycrsreport.com/reports/IB92109.html",
+   "source2": "https://www.wikidata.org/wiki/Q44302",
+   "verified": true
+  },
+  {
+   "q": "Q117716414",
+   "set": {
+    "m": 4,
+    "dd": 15
+   },
+   "note": "Wikidata gives only the year. The war began on 15 April 2023, when a series of explosions shook Khartoum along with heavy gunfire (the Council on Foreign Relations' Global Conflict Tracker, in the write-up).",
+   "source": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan",
+   "verified": true
+  },
+  {
+   "q": "Q178850",
+   "set": {
+    "dd": null
+   },
+   "note": "Wikidata dates it 27 September 480 BC, a day none of the sources read for the write-up gives: Livius has 29 September, a page hosted by the University of St Andrews 20 September, and Herodotus names no day. The month stays and the day is left out.",
+   "source": "https://www.livius.org/articles/battle/salamis-480-bce",
+   "source2": "https://www.st-andrews.ac.uk/~mnat/~ball0888/salamis/index.html",
+   "verified": true
   }
  ]
 }
