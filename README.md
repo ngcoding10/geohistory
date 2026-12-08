@@ -870,7 +870,7 @@ paragraph). Events with neither say
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
   Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
-  `tools/curated/map_notes.json` (75 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  `tools/curated/map_notes.json` (76 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
   the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
@@ -963,7 +963,8 @@ paragraph). Events with neither say
   instead (`tools/cshapes_patch.py` applies the rules to the stored data):
   - Crimea, which CShapes gives to Russia from 18 March 2014: Ukraine keeps its outline, and the annexation is an
     overlay row (from CShapes' own outline of the peninsula, `cs_gain` in `tools/curated/occupations.json`),
-    hatched in Russia's colour since 18 March 2014.
+    hatched in Russia's colour since 18 March 2014. The other land Russia has held since 2014 (in the Donbas) and
+    since its invasion of 2022 is not drawn, as its front lines move: a map note in Ukraine's panel says so.
   - The West Bank with East Jerusalem, the Gaza Strip, the Golan Heights and the Sinai Peninsula, which CShapes
     draws inside Israel from 10 June 1967 (the Sinai until 25 May 1979): Israel keeps the armistice lines of
     1949, Syria and Egypt their outlines of before the war, the West Bank and Gaza are drawn in CShapes' own

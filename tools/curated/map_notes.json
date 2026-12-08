@@ -747,6 +747,15 @@
    "to": 1930,
    "note": "The zone of the Rhineland round Koblenz was evacuated in November 1929, and French troops held the zone round Mainz until 30 June 1930, which ended the occupation. From December 1929 the map draws no French zone: no source fetched has an outline of the zone round Mainz alone.",
    "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+  },
+  {
+   "names": [
+    "Ukraine"
+   ],
+   "from": 2014,
+   "to": 9999,
+   "note": "Russia has occupied parts of Ukraine since 2014: Crimea, which it annexed in March 2014 (hatched on the map), and parts of Donetsk and Luhansk oblasts in the Donbas, taken in the war in eastern Ukraine. In its full-scale invasion of 24 February 2022 it took more land in the south and east; its forces withdrew from the north in early April 2022, and Ukraine retook most of Kharkiv Oblast in September and Kherson in November. On 30 September 2022 Russia announced the annexation of Donetsk, Luhansk, Zaporizhzhia and Kherson oblasts, though it held only part of them; the UN General Assembly rejected it as illegal. As of 2024 Russia held almost a fifth of Ukraine. The map keeps Ukraine's recognised border and hatches only Crimea: the other occupied areas, whose front lines move, are not drawn.",
+   "source": "https://en.wikipedia.org/wiki/Russian_occupation_of_Ukraine"
   }
  ]
 }
