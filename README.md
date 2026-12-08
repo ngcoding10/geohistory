@@ -802,16 +802,21 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   `tools/build_occupations.py`): the occupied country keeps its own colour, made faint, under diagonal lines in
   the occupier's colour, and the year panel lists the occupiers, each with a swatch of its lines. 39 dated rows
   are whole countries (17 with both years confirmed by Wikidata): Poland, Norway, Denmark, the Low Countries,
-  Greece, Yugoslavia, the Baltic states, the Philippines, the Dutch East Indies, Malaya, Burma and others in
-  1939 to 1945; Belgium, Serbia, Romania in 1914 to 1918. Where only a part was occupied, the part is cut from
-  Cliopatria, which has one outline per calendar year of everything Germany or Japan held: the occupied zone of
-  France (1940 to 1942; all of France after), the occupied west of the Soviet Union (1942 to 1944), the occupied
-  parts of China (1938 to 1945), northern France and western Russia in 1915 to 1918 (24 parts). Manchukuo is
-  OpenHistoricalMap's outline. Limits: Cliopatria does not say which day of a year an outline stands for, and a
-  front moved within a year (the 1942 outline is the front before the summer offensive towards Stalingrad; the
-  1941 outline predates the invasion of the Soviet Union, so 1941 shows only the Baltic states); its outlines are
-  coarse (tens of kilometres); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut to the occupied
-  part; no source found has the front lines themselves.
+  Greece, Yugoslavia, the Baltic states, the Philippines, the Dutch East Indies, Malaya, Burma and others in 1939
+  to 1945; Belgium, Serbia, Romania in 1914 to 1918. Where only a part was occupied, the part is cut from
+  Cliopatria, which has one outline per calendar year of everything a power held: the occupied zone of France
+  (1940 to 1942; all of France after), the German and the Soviet parts of Poland (September 1939 to June 1941;
+  all of Poland after, as no source found has an outline of what Germany still held in 1944 and 1945), the
+  occupied west of the Soviet Union (1942 to 1944), the occupied parts of China (1938 to 1945), northern France
+  and western Russia in 1915 to 1918 (30 parts). A part may use the outline of another year, and its panel names
+  that year: 1940's for Poland in 1939 (Cliopatria's outlines of 1939 have the borders from before the invasion:
+  cut to Poland they leave only slivers of 8 000 and 5 000 km² along the borders). Where two occupiers held a
+  country in parts, the year's legend lists the parts instead of the country (`"quiet": false` in the curated
+  file). Manchukuo is OpenHistoricalMap's outline. Limits: Cliopatria does not say which day of a year an outline
+  stands for, and a front moved within a year (the 1942 outline is the front before the summer offensive towards
+  Stalingrad; the 1941 outline predates the invasion of the Soviet Union, so 1941 shows only the Baltic states);
+  its outlines are coarse (tens of kilometres); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut to
+  the occupied part; no source found has the front lines themselves.
 - One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
   which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
   of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline

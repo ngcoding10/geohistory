@@ -12,7 +12,7 @@
    "to": 19450508,
    "kind": "Occupied",
    "note": "Germany invaded on 1 September 1939 and the Soviet Union on 17 September; the Soviet Union held the east until the German attack of June 1941. The Red Army drove the German forces out between July 1944 and early 1945. Until June 1941 the German and the Soviet parts are hatched apart; after that the whole country is hatched, as the sources have no shape for the part Germany still held in 1944 and 1945.",
-   "source": "https://en.wikipedia.org/wiki/Occupation_of_Poland_(1939–1945)",
+   "source": "https://en.wikipedia.org/wiki/Occupation_of_Poland_during_World_War_II",
    "verified": true
   },
   {
@@ -629,6 +629,21 @@
    "source": "https://en.wikipedia.org/wiki/German-occupied_Europe",
    "over": [
     {
+     "name": "Poland",
+     "label": "the occupied west of Poland",
+     "from": 19390901,
+     "to": 19410621,
+     "clio_years": {
+      "1939": 1940
+     },
+     "covers": [
+      "Poland"
+     ],
+     "quiet": false,
+     "note": "Germany invaded on 1 September 1939. By two decrees of 8 and 12 October 1939 it annexed large areas of western Poland, about 92,500 km², and placed most of the rest under a German administration called the General Government, with its capital at Kraków. The hatched area is what Cliopatria gives to Germany inside Poland in this calendar year (it has none for 1939, so its outline of 1940 is used); from June 1941, when Germany overran the Soviet part as well, the whole country is hatched.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_Poland_during_World_War_II"
+    },
+    {
      "name": "Soviet Union",
      "label": "the occupied west of the Soviet Union",
      "from": 19410622,
@@ -649,6 +664,26 @@
       "France"
      ],
      "note": "Under the armistice of 22 June 1940 Germany occupied the north and the Atlantic coast, and the government at Vichy kept the south until German and Italian troops moved in on 11 November 1942. The hatched area is what Cliopatria gives to Germany inside France in this calendar year; Alsace-Lorraine, annexed in practice, is part of it."
+    }
+   ]
+  },
+  {
+   "clio": "Union of Soviet Socialist Republics",
+   "by": "the Soviet Union",
+   "key": "russia",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Poland",
+   "over": [
+    {
+     "name": "Poland",
+     "label": "the occupied east of Poland",
+     "from": 19390917,
+     "to": 19410621,
+     "clio_years": {
+      "1939": 1940
+     },
+     "note": "The Soviet Union invaded Poland from the east, without a formal declaration of war, on 17 September 1939. It handed the Wilno (Vilnius) area to Lithuania, which held it for several months until the Soviet Union annexed both as the Lithuanian SSR on 3 August 1940, and in November 1939 annexed the rest of the Polish territory under its control to the Ukrainian and Byelorussian Soviet republics. Soviet forces held eastern Poland until Germany attacked the Soviet Union in June 1941. The hatched area is what Cliopatria gives to the Soviet Union inside Poland in this calendar year (it has none for 1939, so its outline of 1940, with the Wilno area, is used).",
+     "source": "https://en.wikipedia.org/wiki/Soviet_invasion_of_Poland"
     }
    ]
   },

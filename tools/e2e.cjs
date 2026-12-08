@@ -1135,6 +1135,33 @@ async function r32Run(page, from, to) {
     const ch33 = r33.calls.filter((c) => c.y === 1917 || c.y === 1918);
     ok(ch33.length >= 2 && ch33.every((c) => c.fade && c.started) && r33.h.length >= 3 && Math.min(...r33.h) >= 0.7,
       `playing 1913 to 1919: the occupations' fades of 1917 and 1918 start with their changes, their outlines loaded ahead (${ch33.map((c) => `${c.y}: ${c.started ? 'at once' : c.fade ? 'waiting' : 'none'}`).join(', ')}), and over occupied Poland the hatching stays (opacity at least ${Math.min(...r33.h)} in ${r33.h.length} frames)`);
+    // round 34: Poland from September 1939 to June 1941 is drawn in two parts, the German and the Soviet, each in
+    // its occupier's colour (Cliopatria's outlines, of 1940 for 1939, which has none), instead of all of it in
+    // Germany's; the year's legend lists the two parts instead of the whole country
+    await page.goto(BASE + '?y=1940&v=flat');
+    await waitH1(page, 'The world in 1940');
+    await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').some((f) => f.properties.by === 'the Soviet Union'), null, { timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => [...document.querySelectorAll('#panelBody .worldnote')].some((e) => /occupied east of Poland/.test(e.innerText)), null, { timeout: 30000 }).catch(() => {});
+    const lg40 = await page.evaluate(() => ({ leg: [...document.querySelectorAll('#panelBody .worldnote')].map((e) => e.innerText).find((t) => /^occupied/.test(t)) || '',
+      by: [...new Set(window.__geo.map.map.querySourceFeatures('occ').filter((f) => /Poland/.test(f.properties.l)).map((f) => `${f.properties.l}/${f.properties.by}`))] }));
+    const lgOf = (who) => ((lg40.leg.match(new RegExp(`by ${who}: ([^;]*)`)) || [])[1] || '').split('. On the map')[0].split(', ');
+    const lgDe = lgOf('Germany'), lgSu = lgOf('the Soviet Union');
+    ok(lgDe.includes('the occupied west of Poland') && !lgDe.includes('Poland') && lgSu.includes('the occupied east of Poland')
+      && lg40.by.some((v) => /east of Poland\/the Soviet Union/.test(v)) && lg40.by.some((v) => /west of Poland\/Germany/.test(v)) && !lg40.by.includes('Poland/Germany'),
+      `1940: Poland is hatched in two parts, German and Soviet (${lg40.by.join(', ')}), and the year's legend lists the parts, not the whole country (by Germany: ${lgDe.join(', ')}; by the Soviet Union: ${lgSu.join(', ')})`);
+    await page.goto(BASE + '?y=1940&v=flat&c=Poland');
+    await waitH1(page, 'Poland');
+    await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => document.querySelectorAll('#panelBody .occ').length >= 3, null, { timeout: 30000 }).catch(() => {});
+    const pl40 = await page.evaluate(() => [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '));
+    ok(/occupied west of Poland: held by Germany/i.test(pl40) && /occupied east of Poland: held by the Soviet Union/i.test(pl40),
+      '1940: the Poland panel describes both parts and who held each');
+    await page.goto(BASE + '?y=1939&d=10-1&v=flat&c=Poland');
+    await waitH1(page, 'Poland');
+    await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => /held by the Soviet Union/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
+    const pl39 = await page.evaluate(() => [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '));
+    ok(/held by the Soviet Union, outline of 1940/.test(pl39), '1 October 1939: the Soviet part of Poland is drawn from Cliopatria\'s outline of 1940, and the panel names that year');
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');
