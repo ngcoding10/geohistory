@@ -20969,11 +20969,17 @@
   {
    "q": "Q189508",
    "set": {
+    "loc": "London",
+    "lo": -0.1275,
+    "la": 51.5072,
+    "mc": "GB",
+    "ap": null,
     "p": "Kingdom of England",
     "pw": "britain"
    },
-   "note": "Wikidata places it in the British Isles, at a point the map of 1688 draws in Scotland; filed under the Kingdom of England, the country Wikidata gives it.",
-   "source": "https://www.wikidata.org/wiki/Q189508",
+   "note": "Wikidata places it in the British Isles, at a point the map of 1688 draws in Scotland (55°N, 4°W). The record's date, 28 December 1688, is the New Style form of 18 December, the day William of Orange entered London (the New Netherland Institute; Wikipedia, which gives English dates in the Old Style), so the point is put at London (51°30′26″N, 0°7′39″W, from its Wikidata item).",
+   "source": "https://newnetherlandinstitute.org/content/when-the-dutch-invaded-england/",
+   "source2": "https://www.wikidata.org/wiki/Q84",
    "verified": true
   },
   {
@@ -21789,6 +21795,88 @@
    },
    "note": "Dated 1848 on Wikidata, and its description said 1713; this record is the kingdom of the article \"Kingdom of Sardinia (1324–1720)\", held by Spain until 1720. The kingdom under Savoy, from 1720, is a record of its own.",
    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Sardinia_(1324%E2%80%931720)",
+   "verified": true
+  },
+  {
+   "q": "Q152004",
+   "set": {
+    "m": 2,
+    "dd": 14,
+    "loc": "Antofagasta",
+    "lo": -70.3981,
+    "la": -23.6464,
+    "mc": "CL",
+    "ap": null
+   },
+   "note": "The record's 5 April 1879 is the day Chile declared war on Peru. The war began on 14 February 1879, the day of the auction of the Chilean nitrate company's assets, when Chilean troops took Antofagasta (Origins; Wikipedia dates the war 14 February 1879 – 4 April 1884), so the date is 14 February and the point, which lay in the middle of Peru, is put at Antofagasta (23°38′47″S, 70°23′53″W, from its Wikidata item).",
+   "source": "https://origins.osu.edu/read/war-pacific-and-fate-south-america",
+   "source2": "https://www.wikidata.org/wiki/Q3612",
+   "verified": true
+  },
+  {
+   "q": "Q184201",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Apollo 8 was launched on 21 December 1968 from Launch Pad 39A at Kennedy Space Center (NASA's mission page), so the point is put there (28°36′30″N, 80°36′16″W, from the Wikidata item of Launch Complex 39A).",
+   "source": "https://www.nasa.gov/mission/apollo-8/",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q180971",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Apollo 17 lifted off from Pad 39A at Kennedy Space Center at 05:33 UT (12:33 a.m. EST) on 7 December 1972, the record's date (NSSDCA), so the point is put there (28°36′30″N, 80°36′16″W, from the Wikidata item of Launch Complex 39A).",
+   "source": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1972-096A",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q46959",
+   "set": {
+    "dd": 17,
+    "t": "revolt",
+    "loc": "Sidi Bouzid",
+    "lo": 9.4858,
+    "la": 35.0381,
+    "mc": "TN",
+    "ap": null
+   },
+   "note": "The revolution began on 17 December 2010, when the street vendor Mohamed Bouazizi set himself on fire in Sidi Bouzid (the Irish Times, Herodote.net, MERIP); the record had the day after, filed it as 'other' and put it at the middle of Tunisia. It is filed as a revolt, dated 17 December and put at Sidi Bouzid (35°2′17″N, 9°29′9″E, from its Wikidata item).",
+   "source": "https://www.merip.org/2011/01/tunisias-wall-has-fallen",
+   "source2": "https://www.wikidata.org/wiki/Q692716",
+   "verified": true
+  },
+  {
+   "q": "Q46333",
+   "set": {
+    "loc": "Yudu County",
+    "lo": 115.4869,
+    "la": 25.9575,
+    "mc": "CN",
+    "ap": null
+   },
+   "note": "The point lay in the middle of China (35.8°N, 103.5°E). The Central Red Army set out on the Long March from Yudu County in Jiangxi, crossing the Yudu River there on the evening of 18 October 1934 (the Academy of Chinese Studies), so the point is put at Yudu County (25°57′27″N, 115°29′13″E, from its Wikidata item).",
+   "source": "https://www.chiculture.org.hk/en/photo-story/2780",
+   "source2": "https://www.wikidata.org/wiki/Q1816748",
+   "verified": true
+  },
+  {
+   "q": "Q180182",
+   "set": {
+    "dd": 19
+   },
+   "note": "The record's 8 February 1945 is in none of the sources; the Marines landed on Iwo Jima on D-day, 19 February 1945 (Closing In; Bartley's chronology; HISTORY.com), and the naval bombardment had begun in December 1944.",
+   "source": "https://www.gutenberg.org/cache/epub/49080/pg49080-images.html",
+   "source2": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/USMC-M-IwoJima-II.html",
    "verified": true
   }
  ]

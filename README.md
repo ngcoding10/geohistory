@@ -739,7 +739,7 @@ is in `tools/cache/context/coverage.json` when built; thin before 1000 (populati
 parties before 1900.
 
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 20 MB, loaded when an event is
-opened): 624 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+opened): 644 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
 sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
 AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
@@ -955,7 +955,14 @@ paragraph). Events with neither say
   islands of Cres, Lošinj and Lastovo, Italian between the two world wars (Treaty of Rapallo, 1920; Rijeka from
   1924), in the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia: the note is in the panels of all three.
   And it moves Bessarabia, which joined Romania in April 1918, from Russia to Romania only on 28 October
-  1920: the note is in the panels of Russia and Romania from 1918 to 1920.
+  1920: the note is in the panels of Russia and Romania from 1918 to 1920. Three more notes cover land that it
+  moves too early or never. Burgenland is drawn in Austria from 1919, as the peace treaties assigned it, though
+  Hungary held it until late 1921 (in the panels of Austria and Hungary, 1919 to 1921). The Klaipėda Region
+  (Memel) is drawn in Lithuania from 1918 to 1939 and in the Soviet Union from 1940 to 1944, though it was German
+  until January 1920, under the Allies' Conference of Ambassadors until January 1923 and German again from March
+  1939 to 1945 (in the panels of Lithuania, Germany and the Soviet Union). The Sanjak of Alexandretta (Hatay) is
+  drawn in the Ottoman Empire and, from 1923, in Turkey, though it was part of French-mandated Syria until it
+  became the Hatay State in September 1938, which joined Turkey in 1939 (in the panels of all three, 1920 to 1938).
 - Colonies carry the name they had at the time (`tools/curated/cshapes_names.json`) and their ruler comes
   from a curated table of 176 dated rules (`tools/curated/dependency_owners.json`), written from general
   knowledge and not checked against a dataset.

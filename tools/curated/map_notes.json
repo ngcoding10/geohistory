@@ -525,6 +525,58 @@
   },
   {
    "names": [
+    "Austria",
+    "Hungary"
+   ],
+   "from": 1919,
+   "to": 1921,
+   "note": "The maps draw Burgenland, then called German West Hungary, inside Austria from 1919, as the treaties of Saint-Germain and Trianon assigned it. Hungary held it until late 1921: the handover was set for 28 August 1921, but on that day sharpshooters backed by Hungary kept the Austrian police and customs out (the Uprising in West Hungary). Under the Venice Protocol of October 1921 Hungary agreed to disarm them by 6 November in exchange for a plebiscite, and from 14 to 16 December Sopron (Ödenburg) and the villages round it voted to stay in Hungary; the rest of the territory went to Austria.",
+   "source": "https://en.wikipedia.org/wiki/Burgenland"
+  },
+  {
+   "names": [
+    "Lithuania",
+    "German Empire",
+    "Germany"
+   ],
+   "from": 1918,
+   "to": 1922,
+   "note": "CShapes draws the Klaipėda Region (the Memel Territory), the part of East Prussia north of the Neman (Memel) River, inside Lithuania from 1918. It was German until the Treaty of Versailles took effect in January 1920; it was then put under the administration of the Entente's Conference of Ambassadors, with French troops sent to protect it, until Lithuania took it in the Klaipėda Revolt of January 1923.",
+   "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
+  },
+  {
+   "names": [
+    "Lithuania",
+    "Germany"
+   ],
+   "from": 1939,
+   "to": 1939,
+   "note": "CShapes leaves the Klaipėda Region (the Memel Territory) inside Lithuania on the map of 1939. In the early hours of 23 March 1939, after an oral German ultimatum, Lithuania signed the Treaty of the Cession of the Memel Territory to Germany, which held it until 1945.",
+   "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
+  },
+  {
+   "names": [
+    "Germany",
+    "Soviet Union"
+   ],
+   "from": 1940,
+   "to": 1944,
+   "note": "The maps of 1940 to 1944 draw the Klaipėda Region (the Memel Territory) in the Soviet Union, with the rest of Lithuania. Lithuania had ceded it to Germany on 23 March 1939, after a German ultimatum, and it stayed German until 1945, when the Soviet Union incorporated it into the Lithuanian SSR.",
+   "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
+  },
+  {
+   "names": [
+    "Ottoman Empire",
+    "Turkey",
+    "Syria"
+   ],
+   "from": 1920,
+   "to": 1938,
+   "note": "These maps draw the Sanjak of Alexandretta, round İskenderun and Antakya (today's Hatay Province), inside the Ottoman Empire and, from 1923, Turkey. France had occupied it at the end of the First World War and it was part of the French Mandate of Syria: an autonomous sanjak from 1921 to 1923 as a result of the Franco-Turkish Treaty of Ankara, then attached to the State of Aleppo and, from 1925, to the State of Syria, with a special status; under a statute of November 1937 it was 'distinct but not separated' from Syria. It became the Hatay State on 2 September 1938 and joined Turkey in 1939.",
+   "source": "https://en.wikipedia.org/wiki/Hatay_State"
+  },
+  {
+   "names": [
     "Ottoman Empire",
     "Kingdom of Hejaz"
    ],
