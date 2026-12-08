@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83368,
-  "coordinatesFromLocation": 43851,
+  "withCoordinates": 83373,
+  "coordinatesFromLocation": 43850,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109127,
+  "placedInModernCountry": 109128,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2066,
+  "handCorrections": 2081,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 331,
@@ -124,14 +124,14 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2797,
-  "battle": 26161,
-  "revolt": 4638,
+  "war": 2798,
+  "battle": 26160,
+  "revolt": 4637,
   "violence": 5392,
   "treaty": 2998,
   "state": 7524,
   "ruler": 17714,
-  "politics": 19701,
+  "politics": 19702,
   "economy": 1218,
   "epidemic": 935,
   "disaster": 7156,
@@ -183,17 +183,17 @@
    "500 BC-AD 500": 3573,
    "500-1000": 3056,
    "1000-1500": 7568,
-   "1500-1700": 5126,
+   "1500-1700": 5127,
    "1700s": 3000,
    "1800s": 4796,
-   "1900-today": 15589
+   "1900-today": 15588
   },
   "Latin America": {
    "before 500 BC": 25,
    "500 BC-AD 500": 48,
    "500-1000": 120,
    "1000-1500": 136,
-   "1500-1700": 872,
+   "1500-1700": 871,
    "1700s": 342,
    "1800s": 2379,
    "1900-today": 3673
@@ -206,7 +206,7 @@
    "1500-1700": 414,
    "1700s": 231,
    "1800s": 413,
-   "1900-today": 3916
+   "1900-today": 3917
   },
   "North Africa": {
    "before 500 BC": 133,
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1115,
    "1800s": 3223,
-   "1900-today": 6815
+   "1900-today": 6816
   },
   "Oceania": {
    "before 500 BC": 2,
@@ -282,7 +282,7 @@
    "1500-1700": 2372,
    "1700s": 1367,
    "1800s": 2635,
-   "1900-today": 8472
+   "1900-today": 8471
   }
  },
  "yearRange": {
