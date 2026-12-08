@@ -732,6 +732,158 @@
      "note": "In the Great Retreat of 1915 Russia lost Poland, Lithuania and Courland to Germany and Austria-Hungary; after the treaty of Brest-Litovsk (3 March 1918) German troops also occupied Ukraine, Belarus and the Baltic provinces until November 1918. The hatched area is what Cliopatria gives to Germany inside Russia, as CShapes draws it, in this calendar year."
     }
    ]
+  },
+  {
+   "clio": "(British Empire)",
+   "by": "the United Kingdom",
+   "key": "britain",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Mesopotamian_campaign",
+   "over": [
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Basra",
+     "from": 19141122,
+     "to": 19170310,
+     "clio_years": {
+      "1914": 1915,
+      "1917": 1916
+     },
+     "omit": [
+      [
+       42,
+       11,
+       46,
+       15
+      ],
+      [
+       32,
+       34.4,
+       34.7,
+       35.8
+      ],
+      [
+       47,
+       29.4,
+       48.4,
+       30.06
+      ]
+     ],
+     "min_km2": 3000,
+     "note": "The British Indian Expeditionary Force D landed at Fao, where the Shatt al-Arab meets the Persian Gulf, in November 1914 and occupied Basra on 22 November. It advanced up the Tigris and the Euphrates until it was stopped at Kut, south of Baghdad, in December 1915; the force besieged there surrendered on 29 April 1916. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in this calendar year, the land around Basra (it has none for 1914, so its outline of 1915 is used, and its outline of 1916 until March 1917)."
+    },
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Mesopotamia and southern Palestine",
+     "from": 19170311,
+     "to": 19180930,
+     "clio_years": {
+      "1918": 1917
+     },
+     "omit": [
+      [
+       42,
+       11,
+       46,
+       15
+      ],
+      [
+       25.5,
+       39.9,
+       26.2,
+       40.4
+      ]
+     ],
+     "note": "British forces entered Baghdad on 11 March 1917. In Mesopotamia they took Hīt and Khan al Baghdadi in March 1918 and Kifri in April. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1917: lower Mesopotamia with Baghdad, and the south of Palestine (its outline of 1918 has the conquests of the autumn, so that of 1917 is used until September 1918)."
+    },
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Palestine, Syria and Mesopotamia",
+     "from": 19181001,
+     "to": 19181231,
+     "omit": [
+      [
+       42,
+       11,
+       46,
+       15
+      ],
+      [
+       25.5,
+       39.9,
+       26.2,
+       40.4
+      ]
+     ],
+     "note": "The Arab and British armies entered Damascus on 1 October 1918. On 23 October Allenby divided Ottoman Syria into three military administrations: OETA South (Palestine), OETA East (Damascus and the south of the Aleppo Vilayet, a joint Arab-British administration) and OETA West, the coast, under French administrators. In Mesopotamia both sides were to stay where they stood under the Armistice of Mudros of 30 October 1918, but British troops went on to Mosul and marched into the city on 14 November. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1918; it includes the coast of Lebanon, which Cliopatria gives to France only from 1919.",
+     "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+    },
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Palestine, Syria, Mesopotamia and the Straits",
+     "from": 19190101,
+     "to": 19191231,
+     "note": "Britain held Palestine (OETA South) and Mesopotamia with Mosul, and shared the military administration of inland Syria (OETA East) with an Arab administration under Faisal until British forces withdrew on 26 November 1919. Allied troops had occupied Constantinople on 13 November 1918. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1919, the Straits included. From 1920 CShapes draws the mandates of Palestine, Transjordan, Iraq, Syria and Lebanon as their own territories.",
+     "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+    }
+   ]
+  },
+  {
+   "clio": "(French Third Republic)",
+   "by": "France",
+   "key": "france",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration",
+   "over": [
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Lebanon, the Syrian coast and Cilicia",
+     "from": 19181023,
+     "to": 19191231,
+     "note": "After the Anglo-French Modus Vivendi of 30 September 1918, the military administration that Allenby announced on 23 October 1918 put the coast (the Beirut Vilayet, Mount Lebanon and the Sanjak of Latakia, with Alexandretta) under French administrators: OETA West. Cilicia, the Adana Vilayet, occupied in December 1918, became OETA North under a French administrator; British troops held much of it until an Anglo-French agreement of September 1919 provided for their replacement, and French troops took over in late 1919. The hatched area is what Cliopatria gives to France inside the Ottoman Empire in 1919 (its outline of 1918 has only small pieces)."
+    },
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Cilicia and Alexandretta",
+     "from": 19200101,
+     "to": 19211020,
+     "min_km2": 5000,
+     "note": "French troops fought Turkish nationalist forces in Cilicia from late 1919; they left Maraş in February 1920 and Urfa in April but held Adana. By the Ankara Agreement of 20 October 1921 France agreed to leave most of Cilicia and kept its Syrian mandate, Alexandretta included. The hatched area is what Cliopatria gives to France inside the Ottoman Empire in this calendar year; CShapes draws Alexandretta and Antioch in the Ottoman Empire, later Turkey, from 1920.",
+     "source": "https://en.wikipedia.org/wiki/Franco-Turkish_War"
+    }
+   ]
+  },
+  {
+   "clio": "Russian Empire",
+   "by": "Russia",
+   "key": "russia",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Caucasus_campaign",
+   "over": [
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied eastern Anatolia",
+     "from": 19160216,
+     "to": 19161231,
+     "note": "Russian forces took Erzurum in February 1916 (the Ottoman Third Army was ordered to leave it on 16 February), Trabzon in April and Erzincan in July; in October 1917 their front still ran from west of Trabzon past Erzincan to Lake Van and Başkale. After the Bolshevik revolution the Russian Caucasus Army fell apart: the armistice of Erzincan was signed on 5 December 1917, and a few thousand Armenian volunteers held the line until the Ottoman offensive of February 1918 retook Erzincan (13 February) and Trabzon (24 February). The hatched area is what Cliopatria gives to Russia inside the Ottoman Empire in this calendar year: the north of the occupied land, with Erzurum, Erzincan and Trabzon, without the land around Lake Van."
+    }
+   ]
+  },
+  {
+   "clio": "Russian Republic",
+   "by": "Russia",
+   "key": "russia",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Caucasus_campaign",
+   "over": [
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied eastern Anatolia",
+     "from": 19170101,
+     "to": 19171205,
+     "note": "Russian forces took Erzurum in February 1916 (the Ottoman Third Army was ordered to leave it on 16 February), Trabzon in April and Erzincan in July; in October 1917 their front still ran from west of Trabzon past Erzincan to Lake Van and Başkale. After the Bolshevik revolution the Russian Caucasus Army fell apart: the armistice of Erzincan was signed on 5 December 1917, and a few thousand Armenian volunteers held the line until the Ottoman offensive of February 1918 retook Erzincan (13 February) and Trabzon (24 February). The hatched area is what Cliopatria gives to Russia inside the Ottoman Empire in this calendar year: the north of the occupied land, with Erzurum, Erzincan and Trabzon, without the land around Lake Van."
+    }
+   ]
   }
  ]
 }

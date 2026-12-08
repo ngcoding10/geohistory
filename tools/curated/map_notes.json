@@ -59,13 +59,24 @@
   {
    "world": true,
    "names": [
+    "Ottoman Empire"
+   ],
+   "from": 1919,
+   "to": 1919,
+   "note": "The borders are the recognised ones on 1 July 1919, before the peace treaties took effect, so the Ottoman Empire still has its Arab provinces. The parts of it that British and French forces held after the Armistice of Mudros (30 October 1918) are hatched in the occupier's colour: Palestine, Mesopotamia and inland Syria (British; inland Syria was a joint Arab-British administration until British forces left on 26 November 1919), and the coast of Lebanon and Syria with Cilicia (French). Each is Cliopatria's outline of what that power held in 1919, cut to the country. From 1920 the map draws the mandates of Palestine, Transjordan, Iraq, Syria and Lebanon as their own territories.",
+   "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+  },
+  {
+   "world": true,
+   "names": [
     "Belgium",
     "Serbia",
-    "Romania"
+    "Romania",
+    "Ottoman Empire"
    ],
    "from": 1914,
    "to": 1918,
-   "note": "The borders are the recognised ones on 1 July. Occupied countries keep their own colour, made faint, under diagonal lines in the occupier's colour (Belgium and Luxembourg from 1914, Serbia from late 1915, Montenegro from 1916, most of Romania from late 1916). Occupied northern France and the occupied west of Russia are Cliopatria's outline of what Germany held in that calendar year (none for 1914), cut to the country: one outline per year, so the front is approximate.",
+   "note": "The borders are the recognised ones on 1 July. Occupied countries keep their own colour, made faint, under diagonal lines in the occupier's colour (Belgium and Luxembourg from 1914, Serbia from late 1915, Montenegro from 1916, most of Romania from late 1916). Occupied northern France and the occupied west of Russia are Cliopatria's outline of what Germany held in that calendar year (none for 1914), cut to the country: one outline per year, so the front is approximate. So are the parts of the Ottoman Empire held by British forces (around Basra from November 1914, Baghdad from March 1917, Syria from October 1918) and by Russia (eastern Anatolia in 1916 and 1917).",
    "source": "https://en.wikipedia.org/wiki/World_War_I"
   },
   {
@@ -511,6 +522,15 @@
    "to": 1920,
    "note": "CShapes moves Bessarabia to Romania only on 28 October 1920, so the maps of 1918 to 1920 draw it in Russia. On the ground it had joined Romania in 1918: with the Romanian Army firmly in control of the region, its parliament, the Sfatul Țării, proclaimed the union on 9 April 1918, and its elected representatives ratified the union on 20 December 1919. The United Kingdom, France and Italy recognised the union in the Treaty of Paris of 1920.",
    "source": "https://en.wikipedia.org/wiki/Union_of_Bessarabia_with_Romania"
+  },
+  {
+   "names": [
+    "Ottoman Empire"
+   ],
+   "from": 1916,
+   "to": 1919,
+   "note": "CShapes has no Kingdom of Hejaz, so these maps draw the Hejaz inside the Ottoman Empire. Hussein bin Ali, Sharif of Mecca, proclaimed the Arab Revolt and declared himself King of the Hejaz in June 1916; Britain, France and Russia recognised him as the lawful independent ruler of the Hejaz in a note handed to him on 10 December 1916. His forces, with the British, drove the Ottomans from most of the Hejaz, but Medina stayed in Ottoman hands throughout the war.",
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
   }
  ]
 }

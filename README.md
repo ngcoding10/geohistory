@@ -839,15 +839,23 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   (1940 to 1942; all of France after), the German and the Soviet parts of Poland (September 1939 to June 1941;
   all of Poland after, as no source found has an outline of what Germany still held in 1944 and 1945), the
   occupied west of the Soviet Union (1942 to 1944), the occupied parts of China (1938 to 1945), northern France
-  and western Russia in 1915 to 1918 (30 parts). A part may use the outline of another year, and its panel names
-  that year: 1940's for Poland in 1939 (Cliopatria's outlines of 1939 have the borders from before the invasion:
-  cut to Poland they leave only slivers of 8 000 and 5 000 km² along the borders). Where two occupiers held a
+  and western Russia in 1915 to 1918, and the parts of the Ottoman Empire, which CShapes draws whole until the
+  mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia and southern
+  Palestine from the fall of Baghdad in March 1917, Palestine, Syria and Mesopotamia from October 1918, with the
+  Straits in 1919), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in
+  1920 and 1921) and by Russia (the east of Anatolia in 1916 and 1917) (43 parts). A part may use the outline of
+  another year, and its panel names that year: 1940's for Poland in 1939 (Cliopatria's outlines of 1939 have the
+  borders from before the invasion: cut to Poland they leave only slivers of 8 000 and 5 000 km² along the
+  borders), 1915's for Basra in November and December 1914, 1917's for the Ottoman lands from January to
+  September 1918 (the outline of 1918 has the land taken from October). Where two occupiers held a
   country in parts, the year's legend lists the parts instead of the country (`"quiet": false` in the curated
   file). Manchukuo is OpenHistoricalMap's outline. Limits: Cliopatria does not say which day of a year an outline
   stands for, and a front moved within a year (the 1942 outline is the front before the summer offensive towards
   Stalingrad; the 1941 outline predates the invasion of the Soviet Union, so 1941 shows only the Baltic states);
-  its outlines are coarse (tens of kilometres); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut to
-  the occupied part; no source found has the front lines themselves.
+  its outlines are coarse (tens of kilometres), and boxes drop the pieces of a cut that do not belong to the part
+  named (`omit` in the curated file: British Aden's hinterland, which CShapes draws in the Ottoman Empire until
+  1918, Cyprus and Kuwait, which it draws there in 1914, and the island of Imbros); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut
+  to the occupied part; no source found has the front lines themselves.
 - One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
   which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
   of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline

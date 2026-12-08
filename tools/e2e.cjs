@@ -1162,6 +1162,20 @@ async function r32Run(page, from, to) {
     await page.waitForFunction(() => /held by the Soviet Union/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
     const pl39 = await page.evaluate(() => [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '));
     ok(/held by the Soviet Union, outline of 1940/.test(pl39), '1 October 1939: the Soviet part of Poland is drawn from Cliopatria\'s outline of 1940, and the panel names that year');
+    // round 37: CShapes draws the Ottoman Empire whole until the mandates of 1920; the parts that British, French
+    // and Russian forces held in and after the First World War are hatched (Cliopatria's outlines cut to it)
+    await page.goto(BASE + '?y=1917&v=flat');
+    await waitH1(page, 'The world in 1917');
+    await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').some((f) => f.properties.by === 'Russia'), null, { timeout: 30000 }).catch(() => {});
+    const ot17 = await page.evaluate(() => [...new Set(window.__geo.map.map.querySourceFeatures('occ').filter((f) => /Mesopotamia|Anatolia/.test(f.properties.l)).map((f) => `${f.properties.l}/${f.properties.by}`))]);
+    ok(ot17.includes('occupied Mesopotamia and southern Palestine/the United Kingdom') && ot17.includes('occupied eastern Anatolia/Russia'),
+      `1917: the British-held south and the Russian-held east of the Ottoman Empire are hatched (${ot17.join(', ')})`);
+    await page.goto(BASE + '?y=1919&v=flat&c=Ottoman+Empire');
+    await waitH1(page, 'Ottoman Empire');
+    await page.waitForFunction(() => document.querySelectorAll('#panelBody .occ').length >= 2, null, { timeout: 30000 }).catch(() => {});
+    const ot19 = await page.evaluate(() => ({ occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), t: document.querySelector('#panelBody').innerText }));
+    ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && /King of the Hejaz/.test(ot19.t),
+      `1919: the Ottoman Empire panel lists the British and the French parts and has the note on the Hejaz (${ot19.occ.slice(0, 200)})`);
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');
