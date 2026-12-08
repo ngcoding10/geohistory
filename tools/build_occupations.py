@@ -27,7 +27,9 @@ Each part of an "areas" entry ("over") may name, in "clio_years", the year of Cl
 of 1940 for 1939: Cliopatria gives each calendar year one outline, and the year in which an occupation began may
 have none), and in "omit" boxes [west, south, east, north]: the parts of the cut that lie wholly inside one are
 left out (land the two sources' borders disagree on, such as British Aden's hinterland, which CShapes draws in
-the Ottoman Empire). A part that covers its own country's row is left out of the year panel's legend, where that
+the Ottoman Empire, or land the outline of the year has that was taken only later in it: the south of Palestine
+before 31 October 1917). A part may name in "source2" a second article, for what its note says that the first
+(its own "source", else its entry's) does not cover; the panel then links both by title. A part that covers its own country's row is left out of the year panel's legend, where that
 row stands for it ("quiet"), unless it says "quiet": false: then the part is listed and the country's row is not
 (Poland from 1939 to 1941, held in two parts by two occupiers).
 
@@ -241,7 +243,8 @@ def main(offline=False):
                 write_json(os.path.join(odir, sid + '.json'), {'g': g, 'km2': km2, 'from': f"Cliopatria, {ar['clio']} {cy}", 'cut': f"CShapes, {vic['n']} on 1 July {y}"})
                 out.append({'label': ov['label'], 'n': [], 'in': [vic['n']], 'covers': ov.get('covers', []), 'quiet': ov.get('quiet', vic['n'] in ov.get('covers', [])),
                             'by': ar['by'], 'key': ar['key'], 'from': max(ov['from'], y * 10000 + 101), 'to': min(ov['to'], y * 10000 + 1231),
-                            'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'], 'v': False,
+                            'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'],
+                            **({'src2': ov['source2']} if ov.get('source2') else {}), 'v': False,
                             'ds': 'Cliopatria, ' + f'{km2:,}'.replace(',', ' ') + ' km²', 'km2': km2, 'shape': {'src': 'area', 'id': sid},
                             **({'oy': cy} if cy != y else {})})   # the year of the outline, when not the row's own
                 n_area += 1

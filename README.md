@@ -849,8 +849,9 @@ paragraph). Events with neither say
   all of Poland after, as no source found has an outline of what Germany still held in 1944 and 1945), the
   occupied west of the Soviet Union (1942 to 1944), the occupied parts of China (1938 to 1945), northern France
   and western Russia in 1915 to 1918, and the parts of the Ottoman Empire, which CShapes draws whole until the
-  mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia and southern
-  Palestine from the fall of Baghdad in March 1917, Palestine, Syria and Mesopotamia from October 1918, with the
+  mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia from the fall
+  of Baghdad in March 1917 and southern Palestine from the capture of Beersheba on 31 October 1917, Palestine, Syria
+  and Mesopotamia from October 1918, with the
   Straits in 1919, then the Allied zone of Constantinople and the Straits in 1920 to 1923, in Turkey from the map
   of 1923 until the last Allied troops left on 4 October 1923: British, French and Italian troops held it
   together, and Cliopatria gives it to the British Empire), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in

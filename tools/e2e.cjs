@@ -1289,8 +1289,16 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'The world in 1917');
     await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').some((f) => f.properties.by === 'Russia'), null, { timeout: 30000 }).catch(() => {});
     const ot17 = await page.evaluate(() => [...new Set(window.__geo.map.map.querySourceFeatures('occ').filter((f) => /Mesopotamia|Anatolia/.test(f.properties.l)).map((f) => `${f.properties.l}/${f.properties.by}`))]);
-    ok(ot17.includes('occupied Mesopotamia and southern Palestine/the United Kingdom') && ot17.includes('occupied eastern Anatolia/Russia'),
-      `1917: the British-held south and the Russian-held east of the Ottoman Empire are hatched (${ot17.join(', ')})`);
+    ok(ot17.includes('occupied Mesopotamia/the United Kingdom') && !ot17.some((l) => /Palestine/.test(l)) && ot17.includes('occupied eastern Anatolia/Russia'),
+      `1 July 1917: British-held Mesopotamia (not yet southern Palestine) and the Russian-held east of the Ottoman Empire are hatched (${ot17.join(', ')})`);
+    // the south of Palestine is in the British part only from the capture of Beersheba (31 October 1917); the note
+    // links its two articles by title
+    await page.goto(BASE + '?y=1917&d=12-15&v=flat&c=Ottoman+Empire');
+    await waitH1(page, 'Ottoman Empire');
+    await page.waitForFunction(() => /southern Palestine: held by/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
+    const ot17d = await page.evaluate(() => [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '));
+    ok(/Mesopotamia and southern Palestine: held by the United Kingdom, outline of 1917\./.test(ot17d) && /Sources: Mesopotamian campaign, Sinai and Palestine campaign/.test(ot17d),
+      `15 December 1917: the British part takes in southern Palestine, and its note links both articles (${ot17d.slice(0, 160)})`);
     await page.goto(BASE + '?y=1919&v=flat&c=Ottoman+Empire');
     await waitH1(page, 'Ottoman Empire');
     await page.waitForFunction(() => document.querySelectorAll('#panelBody .occ').length >= 2, null, { timeout: 30000 }).catch(() => {});

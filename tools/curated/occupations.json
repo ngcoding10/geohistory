@@ -882,8 +882,36 @@
     },
     {
      "name": "Ottoman Empire",
-     "label": "occupied Mesopotamia and southern Palestine",
+     "label": "occupied Mesopotamia",
      "from": 19170311,
+     "to": 19171030,
+     "omit": [
+      [
+       42,
+       11,
+       46,
+       15
+      ],
+      [
+       25.5,
+       39.9,
+       26.2,
+       40.4
+      ],
+      [
+       34,
+       29.3,
+       35.7,
+       32.2
+      ]
+     ],
+     "note": "British forces entered Baghdad on 11 March 1917. In Palestine the Egyptian Expeditionary Force was stopped at the First and Second Battles of Gaza in March and April 1917, and from April to October the Ottoman and British lines ran from Gaza to Beersheba. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1917, lower Mesopotamia with Baghdad, without the south of Palestine that its outline of 1917 also has: that land was taken from 31 October.",
+     "source2": "https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign"
+    },
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied Mesopotamia and southern Palestine",
+     "from": 19171031,
      "to": 19180930,
      "clio_years": {
       "1918": 1917
@@ -902,7 +930,8 @@
        40.4
       ]
      ],
-     "note": "British forces entered Baghdad on 11 March 1917. In Mesopotamia they took Hīt and Khan al Baghdadi in March 1918 and Kifri in April. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1917: lower Mesopotamia with Baghdad, and the south of Palestine (its outline of 1918 has the conquests of the autumn, so that of 1917 is used until September 1918)."
+     "note": "British forces entered Baghdad on 11 March 1917. In Palestine, Allenby's forces captured Beersheba on 31 October 1917 and the Ottoman defences of the Gaza–Beersheba line by 8 November; Jerusalem, which the Ottoman Army had evacuated, was occupied on 9 December. In Mesopotamia they took Hīt and Khan al Baghdadi in March 1918 and Kifri in April. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1917: lower Mesopotamia with Baghdad, and the south of Palestine (its outline of 1918 has the conquests of the autumn, so that of 1917 is used until September 1918).",
+     "source2": "https://en.wikipedia.org/wiki/Sinai_and_Palestine_campaign"
     },
     {
      "name": "Ottoman Empire",
