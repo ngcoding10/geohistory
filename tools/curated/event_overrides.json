@@ -22451,6 +22451,195 @@
    "note": "The item gives its place as near Melilla, and its point is the city's, which is Spanish, so the battle would read 'today Spain'. The item describes a 1909 Spanish colonial battle in Morocco, so the modern country stays Morocco.",
    "source": "https://www.wikidata.org/wiki/Q3027801",
    "verified": true
+  },
+  {
+   "q": "Q19839896",
+   "set": {
+    "loc": "Yeoncheon County",
+    "lo": 126.798,
+    "la": 38.005,
+    "mc": "KR"
+   },
+   "note": "The point (24°47′N, 141°18′E, the item's coordinate) lay at Iwo Jima in the Pacific, and the battle read 'today Japan'. The battle was fought for the Nevada Cities outposts north of the Main Line of Resistance, in Yeoncheon County, Korea, at 38°0′18″N, 126°47′53″E (the article's coordinates), which today's map places in South Korea. The point is put there.",
+   "source": "https://en.wikipedia.org/wiki/Battle_for_Outpost_Vegas",
+   "source2": "https://www.wikidata.org/wiki/Q19839896",
+   "verified": true
+  },
+  {
+   "q": "Q3536736",
+   "set": {
+    "loc": "Hampton Court Palace",
+    "lo": -0.3375,
+    "la": 51.4034,
+    "mc": "GB",
+    "ap": null
+   },
+   "note": "The point lay in Guyana (7°19′N, 58°29′W): the item links as its place Hampton Court, a village in Guyana, and the treaty read 'today Guyana'. The treaty between Elizabeth I and the French Huguenots is named for Hampton Court, the royal palace by London (51°24′N, 0°20′W, from its Wikidata item), and the item's country is the United Kingdom, so the point is put at the palace.",
+   "source": "https://www.wikidata.org/wiki/Q3536736",
+   "source2": "https://www.wikidata.org/wiki/Q205666",
+   "verified": true
+  },
+  {
+   "q": "Q316817",
+   "set": {
+    "loc": "Kuwait City",
+    "lo": 47.98,
+    "la": 29.375,
+    "mc": "KW"
+   },
+   "note": "The record had no point. Its date is 16 October 1973, when, by the Oil & Gas Journal, the Arab oil-exporting states met in Kuwait City at Kuwait's call to discuss using oil in support of Egypt and Syria, and all but Iraq agreed to cut production; the point is put at Kuwait City (29°22′30″N, 47°58′48″E, from its Wikidata item).",
+   "source": "https://www.ogj.com/pipelines-transportation/tankers/article/17235810/the-1973-oil-embargo-its-history-motives-and-consequences",
+   "source2": "https://www.wikidata.org/wiki/Q35178",
+   "verified": true
+  },
+  {
+   "q": "Q17324420",
+   "set": {
+    "t": "war",
+    "loc": "Gaza Strip",
+    "lo": 34.4,
+    "la": 31.45,
+    "mc": "PS"
+   },
+   "note": "Filed as a battle, with its point at 31°N, 35°E (loc 'Israel'), in the Negev, so it read 'today Israel'. The hostilities lasted from 7 July (OCHA) or 8 July (B'Tselem) to the open-ended ceasefire of 26 August 2014, with more than 6,000 Israeli airstrikes in Gaza and a ground operation from 17 July, so they are filed as a war, and the point is put in the Gaza Strip, the item's location (31°27′N, 34°24′E, from its Wikidata item), as for the Gaza War of 2008–2009.",
+   "source": "https://www.ochaopt.org/content/key-figures-2014-hostilities",
+   "source2": "https://www.wikidata.org/wiki/Q39760",
+   "verified": true
+  },
+  {
+   "q": "Q19686631",
+   "set": {
+    "dd": null,
+    "loc": "Sanaa",
+    "lo": 44.2,
+    "la": 15.35,
+    "mc": "YE",
+    "ap": null
+   },
+   "note": "Wikidata dates the start to 16 September 2014, a statement with no reference, and none of the fetched sources gives that day. Human Rights Watch's World Report 2015 dates the fighting in Sanaa to September 2014, a four-day conflict that ended on 21 September with a peace agreement as the Houthis took the capital, and the Council on Foreign Relations dates the war from that taking of the capital; so the day is left out, and the point, Yemen's own (15°30′N, 48°E), is put at Sanaa (15°21′N, 44°12′E, from its Wikidata item).",
+   "source": "https://www.hrw.org/world-report/2015/country-chapters/yemen",
+   "source2": "https://www.wikidata.org/wiki/Q2471",
+   "verified": true
+  },
+  {
+   "q": "Q27145747",
+   "set": {
+    "loc": "Catalonia",
+    "lo": 1.567,
+    "la": 41.85,
+    "ap": 1,
+    "mc": "ES"
+   },
+   "note": "The record had no point. The referendum was held across Catalonia on 1 October 2017; the point is put at Catalonia's (41°51′N, 1°34′E, from the Wikidata item of Catalonia, which the referendum's item names as the jurisdiction it applies to), as for the self-determination referendum of 2014.",
+   "source": "https://www.wikidata.org/wiki/Q27145747",
+   "source2": "https://www.wikidata.org/wiki/Q5705",
+   "verified": true
+  },
+  {
+   "q": "Q105180889",
+   "set": {
+    "loc": "Naypyidaw",
+    "lo": 96.115,
+    "la": 19.7475,
+    "mc": "MM"
+   },
+   "note": "The record had no point. Human Rights Watch reports that on 1 February 2021 the military arrested the civilian leaders, among them Aung San Suu Kyi and President Win Myint, in early morning raids in the capital, Naypyidaw, where they had come for the new lower house to convene; the point is put at Naypyidaw (19°44′51″N, 96°6′54″E, from its Wikidata item).",
+   "source": "https://www.hrw.org/news/2021/02/01/myanmar-military-coup-kills-fragile-democracy",
+   "source2": "https://www.wikidata.org/wiki/Q37400",
+   "verified": true
+  },
+  {
+   "q": "Q214456",
+   "set": {
+    "loc": "Manila",
+    "lo": 120.9772,
+    "la": 14.5958,
+    "mc": "PH"
+   },
+   "note": "The record had no point. The war broke out on 4 February 1899 on the outskirts of Manila, where two American sentries met three armed Filipinos (Oggel, Encyclopedia.com; the Office of the Historian dates the outbreak to 4 February 1899); the point is put at Manila (14°35′45″N, 120°58′38″E, from its Wikidata item).",
+   "source": "https://www.encyclopedia.com/history/culture-magazines/philippine-american-war",
+   "source2": "https://www.wikidata.org/wiki/Q1461",
+   "verified": true
+  },
+  {
+   "q": "Q188433",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 14 November 1969, is the launch, from Kennedy Space Center Launch Complex 39, Pad A, at 16:22 GMT (NASA, Apollo by the Numbers); the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item), as for Apollo 8, 13 and 17.",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q152805",
+   "set": {
+    "dd": 5
+   },
+   "note": "Wikidata dates this 8 June 1992 (a statement imported from the Russian Wikipedia). The agreed text was adopted at Nairobi on 22 May 1992, and the convention was opened for signature at Rio de Janeiro on 5 June 1992, at the United Nations Conference on Environment and Development (the CBD Secretariat; the UN Treaty Collection), so the date is set to 5 June.",
+   "source": "https://www.cbd.int/history",
+   "source2": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-8&chapter=27&clang=_en",
+   "verified": true
+  },
+  {
+   "q": "Q207066",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under revolts and protests. McCarthyism was Senator Joseph McCarthy's anticommunist campaign of accusations, from his speech at Wheeling in February 1950, in which he claimed a list of 205 known members of the Communist Party, through the Senate hearings of 1954 to his censure by the Senate on 2 December 1954 (HISTORY.com; the Senate Historical Office), so under politics and law.",
+   "source": "https://www.senate.gov/about/powers-procedures/censure/133Joseph_McCarthy.htm",
+   "source2": "https://www.history.com/articles/joseph-mccarthy",
+   "verified": true
+  },
+  {
+   "q": "Q154001",
+   "set": {
+    "mc": "DE"
+   },
+   "note": "The council met at Constance, 'present-day Baden, Germany' (The Renaissance, Encyclopedia.com). Its point, at the council building, falls on the Swiss side of the border in Natural Earth's map at 1:50m, so it read 'today Switzerland'.",
+   "source": "https://www.encyclopedia.com/philosophy-and-religion/christianity/roman-catholic-and-orthodox-churches-councils-and-treaties/council-constance",
+   "verified": true
+  },
+  {
+   "q": "Q7837023",
+   "set": {
+    "mc": "DE"
+   },
+   "note": "The treaty was made at Constance, a city in 'present-day Baden, Germany' (The Renaissance, Encyclopedia.com, on the council held there in 1414–1418). Its point falls on the Swiss side of the border in Natural Earth's map at 1:50m, so it read 'today Switzerland'.",
+   "source": "https://www.encyclopedia.com/philosophy-and-religion/christianity/roman-catholic-and-orthodox-churches-councils-and-treaties/council-constance",
+   "verified": true
+  },
+  {
+   "q": "Q1969955",
+   "set": {
+    "m": 10,
+    "loc": "Tuzla Island",
+    "lo": 36.55,
+    "la": 45.2683,
+    "mc": "UA",
+    "p": "Ukraine",
+    "pw": "ukraine"
+   },
+   "note": "The point (45°14′38″N, 36°35′31″E) lay in the Kerch Strait by the Taman Peninsula, so the conflict was filed under Russia and read 'today Russia'. The conflict of 2003 was over Tuzla Island, which its Wikidata item places in the municipality of Kerch, in Crimea, and in Ukraine from 1991 (in Russia from 2014); the point is put on the island (45°16′6″N, 36°33′E, from its item) and filed under Ukraine, and today it is in Ukraine, like the other events in Crimea. The item describes it as a dispute 'in October 2003', so the month is set to October.",
+   "source": "https://www.wikidata.org/wiki/Q1284886",
+   "source2": "https://www.wikidata.org/wiki/Q1969955",
+   "verified": true
+  },
+  {
+   "q": "Q7129580",
+   "set": {
+    "loc": "San Francisco International Airport",
+    "lo": -122.375,
+    "la": 37.6189,
+    "mc": "US"
+   },
+   "note": "The point (16°18′40″N, 61°46′5″W, the item's coordinate) lay in Guadeloupe, and the accident read 'today France'. On 30 July 1971 the Boeing 747 struck approach-light structures past the end of the runway while taking off from San Francisco International Airport for Tokyo (the article); the point is put at the airport (37°37′08″N, 122°22′30″W, from its article).",
+   "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_845",
+   "source2": "https://en.wikipedia.org/wiki/San_Francisco_International_Airport",
+   "verified": true
   }
  ]
 }

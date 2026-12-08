@@ -2,7 +2,8 @@
 sections most write-ups need), from the CirrusSearch dump extract (tools/cache/context/cirrus/enwiki).
 
 Usage: writeup_prep.py [--chars N] id [id ...]   or   writeup_prep.py --next N   (the next N tier-1 events
-of tools/curated/writeups/queue.json that have no write-up yet and are not in resume.skipped or resume.deferred)
+of tools/curated/writeups/queue.json that have no write-up yet, are not in resume.skipped or resume.deferred, and
+are still in data/events)
 """
 import glob
 import json
@@ -95,10 +96,14 @@ def main():
         done = done_ids()
         r = q.get('resume', {})
         skip = {i for v in r.get('skipped', {}).values() for i in v} | set(r.get('deferred', {}))
-        ids = [i for i in q['order'] if q['tier'][i] == 1 and i not in done and i not in skip][:int(args[1])]
+        # an id the build leaves out (dropped by curated/event_overrides.json) has no event to show
+        ids = [i for i in q['order'] if q['tier'][i] == 1 and i not in done and i not in skip and i in ev][:int(args[1])]
     else:
         ids = args
     for i in ids:
+        if i not in ev:
+            print(f'{i}: not in data/events (left out of the build)')
+            continue
         show(ev[i], idx, chars)
 
 
