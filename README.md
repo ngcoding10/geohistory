@@ -768,7 +768,7 @@ is in `tools/cache/context/coverage.json` when built; thin before 1000 (populati
 parties before 1900.
 
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 20 MB, loaded when an event is
-opened): 644 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+opened): 664 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
 sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
 AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
@@ -853,7 +853,7 @@ paragraph). Events with neither say
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
   Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
-  `tools/curated/map_notes.json` (74 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  `tools/curated/map_notes.json` (75 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
   the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
@@ -996,7 +996,10 @@ paragraph). Events with neither say
   became the Hatay State in September 1938, which joined Turkey in 1939 (in the panels of all three, 1920 to 1938).
   And the Dodecanese (Rhodes, Kos and the islands near them) are drawn in Greece from 1914, though Italy held them
   from 1912 (annexed in 1923) until the Treaty of Paris ceded them to Greece in 1947 (in the panels of Greece and
-  Italy, 1914 to 1946). The map of 1 July 1913 leaves blank Macedonia, Epirus, Kosovo, western Thrace and the Aegean
+  Italy, 1914 to 1946). It draws Trieste in Italy and the north-west of Istria in Yugoslavia, as they were divided
+  in 1954, so the maps of 1948 to 1954 leave out the Free Territory of Trieste (from 15 September 1947: Zone A under
+  British and American, Zone B under Yugoslav administration; in the panels of Italy and Yugoslavia). The map of
+  1 July 1913 leaves blank Macedonia, Epirus, Kosovo, western Thrace and the Aegean
   islands, ceded by the Ottoman Empire to the Balkan League in the Treaty of London (30 May 1913) but divided among
   the allies only by the Treaty of Bucharest (10 August 1913), after the Second Balkan War: a note for the whole map
   of 1913 says so. Three notes in China's panel cover land that CShapes draws inside China from 1886: Hong Kong, British from 1841

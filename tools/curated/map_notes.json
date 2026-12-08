@@ -549,6 +549,16 @@
   },
   {
    "names": [
+    "Italy",
+    "Yugoslavia"
+   ],
+   "from": 1948,
+   "to": 1954,
+   "note": "CShapes draws Trieste in Italy and the north-west of Istria round Koper in Yugoslavia, as they were divided in 1954, so the maps of 1948 to 1954 leave out the Free Territory of Trieste. Set up by the peace treaty with Italy under the responsibility of the United Nations Security Council, it came into existence on 15 September 1947: Zone A, the port city of Trieste with a narrow coastal strip to the north-west, was administered by British and American forces, and Zone B, the north-western part of Istria, by the Yugoslav army. The London Memorandum of 5 October 1954 gave Zone A to Italy and Zone B to Yugoslavia; the Treaty of Osimo of 1975 made the border formal.",
+   "source": "https://en.wikipedia.org/wiki/Free_Territory_of_Trieste"
+  },
+  {
+   "names": [
     "Greece",
     "Italy"
    ],

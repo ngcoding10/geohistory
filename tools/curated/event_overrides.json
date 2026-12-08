@@ -21878,6 +21878,50 @@
    "source": "https://www.gutenberg.org/cache/epub/49080/pg49080-images.html",
    "source2": "https://www.ibiblio.org/hyperwar/USMC/USMC-M-IwoJima/USMC-M-IwoJima-II.html",
    "verified": true
+  },
+  {
+   "q": "Q6334",
+   "set": {
+    "loc": "Carthage",
+    "lo": 10.3235,
+    "la": 36.8526,
+    "mc": "TN",
+    "ap": null
+   },
+   "note": "The point lay in the middle of Tunisia (34°N, 10°E), filed under the Kingdom of Numidia. The war was Rome's last against Carthage and ended with the siege and destruction of the city in 146 BC (Fronda, in the Encyclopedia of Genocide and Crimes Against Humanity; Livius.org), so the point is put at Carthage, near modern Tunis (36°51′9″N, 10°19′24″E, from its Wikidata item).",
+   "source": "https://www.encyclopedia.com/history/asia-and-africa/ancient-history-africa/carthage",
+   "source2": "https://www.wikidata.org/wiki/Q6343",
+   "verified": true
+  },
+  {
+   "q": "Q6286",
+   "set": {
+    "loc": "Sicily",
+    "lo": 14.0167,
+    "la": 37.6,
+    "mc": "IT",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The record had no point. Rome and Carthage fought the war mainly in Sicily and the seas round it, and Rome conquered the island in it (Livius.org; Rickard, historyofwar.org), so the point is put in Sicily (37°36′N, 14°1′E, from the Wikidata item of the region).",
+   "source": "https://www.livius.org/articles/concept/first-punic-war",
+   "source2": "https://www.wikidata.org/wiki/Q1460",
+   "verified": true
+  },
+  {
+   "q": "Q17013132",
+   "set": {
+    "t": "treaty",
+    "loc": "White House, Washington, D.C.",
+    "lo": -77.0367,
+    "la": 38.8978,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "Typed 'other', filed under Norway and without a point. The Declaration of Principles, commonly called the Oslo Accord, was signed at the White House on 13 September 1993, the record's date, and its text is dated at Washington, D.C. (the Office of the Historian; PA-X; Hanover College's copy of the text); the secret negotiations before it had begun in Oslo in December 1992. It is filed as a treaty and put at the White House (38°53′52″N, 77°2′12″W, from its Wikidata item).",
+   "source": "https://history.state.gov/milestones/1993-2000/oslo",
+   "source2": "https://www.wikidata.org/wiki/Q35525",
+   "verified": true
   }
  ]
 }
