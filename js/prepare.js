@@ -9,6 +9,20 @@ export function setFlagColors(fc) { FC = fc; }
 // the powers choose their colours. Without it they choose by their size in the year shown.
 let RANKS = null;
 export function setRanks(r) { RANKS = r?.z || null; }
+// the colour each power keeps from one map to the next (data/colorplan.json, tools/build_colors.mjs): power key (or
+// 'power key|group name' for another group of a power) -> [[from year, colour or null], ...]. From that year on (until
+// its next entry) the power tries that colour before its own (null: its own first). Without it every map chooses
+// afresh, and a power whose colour a neighbour took changed colour while they bordered and changed back when the
+// border went.
+let PLAN = null;
+export function setColorPlan(p) { PLAN = p?.p || null; }
+export function plannedColor(pk, year) {
+  const runs = PLAN?.[pk];
+  if (!runs) return null;
+  let c = null;
+  for (const [y, col] of runs) { if (y > year) break; c = col; }
+  return c;
+}
 /** The present-day country a power's fill comes from (ISO code), or null. */
 export const modernOf = (pk) => FC?.p?.[pk] || null;
 import { makeAreaTest, bboxOf } from './geo.js';
@@ -152,6 +166,10 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     if (g.kind === 'region') return;
     const r = RANKS?.[g.pk];
     g.rk = r != null && main.get(g.pk) === i ? r * 1000 : g.carea;
+    // the colour it tries first (data/colorplan.json): the power's planned colour; another group of the power (a
+    // kingdom or a dependency drawn apart: the West Franks, Egypt under British occupation) its own, if it has one
+    const kept = g.pk && ((main.get(g.pk) !== i && plannedColor(g.pk + '|' + g.name, year)) || plannedColor(g.pk, year));
+    if (kept) prefs[i] = [kept, ...prefs[i].filter((c) => c !== kept)];
   });
   const pick = colorGroups(groups, adj, prefs);
   yield;
@@ -273,6 +291,8 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     const t = f.properties.t + f.properties.n + '|' + (f.properties.mf || '');
     for (let i = 0; i < t.length; i++) nh = (Math.imul(nh, 31) + t.charCodeAt(i)) >>> 0;
   }
+  // and the colours (a power's planned colour can change in a year that keeps the groups)
+  for (const g of groups) for (let i = 1; i < 7; i++) nh = (Math.imul(nh, 31) + g.color.charCodeAt(i)) >>> 0;
   doc.sig = sig + '|' + dark + '|' + nh.toString(36);
   // the lines of the map (js/outline.js): they depend on the groups only
   if (doc._olSig !== sig) {

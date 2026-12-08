@@ -1176,6 +1176,34 @@ async function r32Run(page, from, to) {
     const brC = new Set(cols.map((c) => c[1])), ruC = new Set(cols.map((c) => c[2]));
     ok(cols.length >= 20 && brC.size === 1 && ruC.size === 1 && [...brC][0] !== [...ruC][0],
       `1840 to 1870 (${cols.length} maps): the British Empire keeps one colour (${[...brC].join(', ')}) and the Russian Empire another (${[...ruC].join(', ')}); they used to trade red and blue six times`);
+    // round 36: the colour each power keeps from one map to the next (data/colorplan.json, tools/build_colors.mjs).
+    // Choosing afresh in every year, a power whose colour a neighbour took changed colour while they bordered and
+    // changed back when the border went: France 1882 to 1885, Indonesia 1949; and the United States from 1868 to
+    // 1886 for its concession in Tianjin (a tiny part of a shape no longer makes a neighbour for the colours)
+    const keeps = async (y0, y1, pks) => {
+      const seen = {};
+      for (const y of await page.evaluate(([a, b]) => [a, ...window.__geo.stopsBetween(a, b)], [y0, y1])) {
+        await page.evaluate((y) => window.__geo.goToYear(y), y);
+        await page.waitForFunction((y) => { const s = window.__geo.state; return s.year === y && s.snapDoc?.fy === y && s.snapDoc.groups.every((g) => g.kind === 'region' || g.color); }, y, { timeout: 60000 });
+        const c = await page.evaluate((pks) => { const d = window.__geo.state.snapDoc; return pks.map((pk) => d.groups.filter((g) => g.pk === pk).sort((a, b) => b.carea - a.carea)[0]?.color || null); }, pks);
+        pks.forEach((pk, i) => { if (c[i]) (seen[pk] ||= new Set()).add(c[i]); });
+      }
+      return seen;
+    };
+    const k60 = await keeps(1860, 1890, ['usa', 'france']);
+    const k45 = await keeps(1945, 1955, ['indonesia']);
+    ok(k60.usa?.size === 1 && k60.france?.size === 1 && k45.indonesia?.size === 1,
+      `1860 to 1890 the United States (${[...(k60.usa || [])].join(', ')}) and France (${[...(k60.france || [])].join(', ')}), and 1945 to 1955 Indonesia (${[...(k45.indonesia || [])].join(', ')}), keep one colour each`);
+    const colorsAt = () => page.evaluate(() => { const d = window.__geo.state.snapDoc; return d.groups.filter((g) => g.kind !== 'region').map((g) => g.pk + '|' + g.name + '=' + g.color).sort().join(' '); });
+    const atYear36 = async (y) => {
+      await page.evaluate((y) => window.__geo.goToYear(y), y);
+      await page.waitForFunction((y) => { const s = window.__geo.state; return s.year === y && s.snapDoc?.fy === y && s.snapDoc.groups.every((g) => g.kind === 'region' || g.color); }, y, { timeout: 60000 });
+    };
+    await atYear36(1949); await atYear36(1950);
+    const c50a = await colorsAt();
+    await atYear36(1700); await atYear36(1950);
+    const c50b = await colorsAt();
+    ok(c50a === c50b && c50a.length > 500, `1950 has the same colours reached from 1949 and from 1700 (${c50a.split(' ').length} groups)`);
     // round 17: a state about to take land is announced (arrows, and the edge of that land in its colour), and
     // the land is then taken slice by slice from the taker's side
     await page.goto(BASE + '?y=1939&v=flat');

@@ -251,6 +251,8 @@ export async function findEvent(id) {
 export const loadPowers = () => getJSON('powers.json');
 /** The order in which the powers choose their colours (tools/build_ranks.mjs). */
 export const loadRanks = () => getJSON('ranks.json');
+/** The colour each power keeps from one map to the next (tools/build_colors.mjs). */
+export const loadColorPlan = () => getJSON('colorplan.json');
 export const loadEntities = () => getJSON('entities.json');
 export const loadUS = () => getJSON('us/states.json');
 export const loadModern = () => getJSON('base/modern.json');

@@ -7,8 +7,8 @@ are written again, as is the next year's list of changes. tools/build_cshapes.ea
 every unit whose outline changes between 1 July and its date, so the outlines still fit together.
 
 A rule already applied changes nothing, so the script can be run again. Afterwards: tools/build_ranks.mjs (the
-powers' sizes), tools/event_patch.py (events under the listed units take the state now drawn at their point) and
-tools/build_version.py.
+powers' sizes), tools/build_colors.mjs (the colours they keep from year to year), tools/event_patch.py (events under
+the listed units take the state now drawn at their point) and tools/build_version.py.
 
 Usage: python3 tools/cshapes_patch.py [--check]   (--check: report what would change, write nothing)
 """

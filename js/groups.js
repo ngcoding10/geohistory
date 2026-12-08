@@ -145,7 +145,8 @@ export function fillCandidates(key, stored, flagCols) {
 }
 
 /** Colour the groups of one map. adj: Map(group index -> Set of neighbouring group indices). cands[i]: the
- *  fill candidates of group i, best first (null for regions, which keep their own pale tints). Larger powers
+ *  fill candidates of group i, best first (null for regions, which keep their own pale tints; the first can be the
+ *  colour planned for it, data/colorplan.json, so that a power keeps its colour from one map to the next). Larger powers
  *  choose first (g.rk: the largest a power ever is, data/ranks.json; else its size this year); a group takes its
  *  first candidate unless a neighbour that chose before is too close to it,
  *  then its next (its flag's second colour, then a lightness shift), else the nearest palette entry that is
@@ -156,22 +157,28 @@ export const MIN_FILL_DIST = 0.085;
 const sz = (g) => g.carea ?? g.area;
 const rank = (g) => g.rk ?? sz(g);
 export function colorGroups(groups, adj, cands) {
-  const order = groups.map((g, i) => i).filter((i) => cands[i] != null)
-    .sort((a, b) => rank(groups[b]) - rank(groups[a]) || sz(groups[b]) - sz(groups[a]) || a - b);
   const pick = new Map();
-  for (const i of order) {
+  for (const i of colorOrder(groups, cands)) {
     const nb = [...(adj.get(i) || [])].filter((j) => pick.has(j)).map((j) => pick.get(j));
-    const clear = (c) => nb.every((o) => o !== c && hexDist(c, o) >= MIN_FILL_DIST);
-    const own = cands[i];
-    let c = own.find(clear);
-    if (c == null) {
-      const rest = [...PALETTE].sort((a, b) => hexDist(a, own[0]) - hexDist(b, own[0]));
-      c = rest.find(clear);
-      if (c == null) c = rest.reduce((a, b) => (Math.min(...nb.map((o) => hexDist(b, o))) > Math.min(...nb.map((o) => hexDist(a, o))) ? b : a));
-    }
-    pick.set(i, c);
+    pick.set(i, chooseColor(cands[i], nb));
   }
   return pick;
+}
+/** The order in which the groups choose (those with candidates): larger powers first. */
+export const colorOrder = (groups, cands) => groups.map((g, i) => i).filter((i) => cands[i] != null)
+  .sort((a, b) => rank(groups[b]) - rank(groups[a]) || sz(groups[b]) - sz(groups[a]) || a - b);
+/** Whether a colour is clear of the colours `nb` (none the same or too close). */
+export const clearOf = (c, nb) => nb.every((o) => o !== c && hexDist(c, o) >= MIN_FILL_DIST);
+/** One group's colour: its first candidate clear of the neighbours that chose before (`nb`), else the nearest
+ *  palette entry to its first that is clear, else the palette entry farthest from them. */
+export function chooseColor(own, nb) {
+  let c = own.find((x) => clearOf(x, nb));
+  if (c == null) {
+    const rest = [...PALETTE].sort((a, b) => hexDist(a, own[0]) - hexDist(b, own[0]));
+    c = rest.find((x) => clearOf(x, nb));
+    if (c == null) c = rest.reduce((a, b) => (Math.min(...nb.map((o) => hexDist(b, o))) > Math.min(...nb.map((o) => hexDist(a, o))) ? b : a));
+  }
+  return c;
 }
 
 /** The power a group's colour is remembered by (a key of data/powers.json): an empire's own key (or the one it
@@ -289,53 +296,51 @@ export const assignSlots = (doc, groups, nSlots) => runSync(slotSteps(doc, group
 // map's key names its rows, and the same rows are the same states on the same shapes). While playing from 1985 a
 // map was prepared up to ten times, and this was a third of the work each time.
 const CELL = 0.5;
-const shapeCells = new WeakMap();      // geometry -> the cells its outline passes through
-const nearKept = new Map();            // map key -> state (polity index) -> the states near it; oldest first
+const shapeCells = new WeakMap();      // geometry -> the cells its outline passes through ({ all, major })
+const nearKept = new Map();            // map key -> { all, major }: state (polity index) -> the states near it; oldest first
 const NEAR_KEEP = 24;
-
-function* cellsOf(geom) {
-  const cells = new Set();
-  const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.type === 'MultiPolygon' ? geom.coordinates : [];
-  let ne = 0, last = NaN;
-  for (const poly of polys) for (const ring of poly) {
-    for (let i = 0; i < ring.length - 1; i++) {
-      const x0 = ring[i][0], y0 = ring[i][1], x1 = ring[i + 1][0], y1 = ring[i + 1][1];
-      const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (CELL * 0.8)));
-      for (let j = 0; j < n; j++) {
-        const c = Math.floor((x0 + ((x1 - x0) * j) / n) / CELL) * 4096 + Math.floor((y0 + ((y1 - y0) * j) / n) / CELL);
-        if (c !== last) { cells.add(c); last = c; }
-      }
-      // (by the samples taken: a long edge of a simplified outline takes many)
-      if ((ne += n + 2) > 2000) { ne = 0; yield; }
-    }
-  }
-  return Int32Array.from(cells);
+// A part of a shape that is tiny beside the whole of it (a concession in a Chinese port drawn with the United States,
+// an islet off another country's coast) does not make its state a neighbour for the colours ('major' leaves its
+// cells out; the draw slots still count it): the United States changed colour from 1868 to 1886 for its concession
+// in Tianjin, as it bordered the Qing Empire there.
+const TINY_PART = 1500;   // km², and under a hundredth of the shape
+function partArea(poly) {   // km², of the outer ring, roughly (enough to tell a speck from a country)
+  const r = poly[0] || [];
+  let s = 0, lat = 0;
+  for (let i = 0; i < r.length - 1; i++) { s += r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1]; lat += r[i][1]; }
+  return (Math.abs(s) / 2) * 12392 * Math.cos(((lat / Math.max(1, r.length - 1)) * Math.PI) / 180);
 }
 
-function* nearSteps(doc) {
-  const key = doc.key;
-  let near = key != null ? nearKept.get(key) : doc._near;
-  if (near) {
-    if (key != null) { nearKept.delete(key); nearKept.set(key, near); }
-    return near;
-  }
-  const grid = new Map();   // cell -> the states whose outlines pass through it
-  let work = 0;
-  for (const f of doc.features) {
-    const k = f.properties.k;
-    const p = doc.polities[k];
-    if (!p || (p.under && !p.s) || !f.geometry) continue;
-    let cells = shapeCells.get(f.geometry);
-    if (!cells) { cells = yield* cellsOf(f.geometry); shapeCells.set(f.geometry, cells); }
-    for (const c of cells) {
-      let t = grid.get(c);
-      if (!t) grid.set(c, (t = new Set()));
-      t.add(k);
+function* cellsOf(geom) {
+  const cells = new Set(), minor = new Set();
+  const polys = geom.type === 'Polygon' ? [geom.coordinates] : geom.type === 'MultiPolygon' ? geom.coordinates : [];
+  const areas = polys.length > 1 ? polys.map(partArea) : [1];
+  const total = areas.reduce((a, b) => a + b, 0);
+  let ne = 0;
+  for (let pi = 0; pi < polys.length; pi++) {
+    const into = areas[pi] < TINY_PART && areas[pi] < total / 100 ? minor : cells;
+    let last = NaN;
+    for (const ring of polys[pi]) {
+      for (let i = 0; i < ring.length - 1; i++) {
+        const x0 = ring[i][0], y0 = ring[i][1], x1 = ring[i + 1][0], y1 = ring[i + 1][1];
+        const n = Math.max(1, Math.ceil(Math.max(Math.abs(x1 - x0), Math.abs(y1 - y0)) / (CELL * 0.8)));
+        for (let j = 0; j < n; j++) {
+          const c = Math.floor((x0 + ((x1 - x0) * j) / n) / CELL) * 4096 + Math.floor((y0 + ((y1 - y0) * j) / n) / CELL);
+          if (c !== last) { into.add(c); last = c; }
+        }
+        // (by the samples taken: a long edge of a simplified outline takes many)
+        if ((ne += n + 2) > 2000) { ne = 0; yield; }
+      }
     }
-    if ((work += cells.length + 16) > 3000) { work = 0; yield; }
   }
-  yield;
-  near = new Map();
+  const major = Int32Array.from(cells);
+  if (!minor.size) return { all: major, major };
+  for (const c of minor) cells.add(c);
+  return { all: Int32Array.from(cells), major };
+}
+
+function* linkSteps(grid) {
+  const near = new Map();
   const link = (a, b) => { let t = near.get(a); if (!t) near.set(a, (t = new Set())); t.add(b); };
   let nc = 0;
   for (const [c, t] of grid) {
@@ -346,6 +351,31 @@ function* nearSteps(doc) {
     if (all.size < 2) continue;
     for (const a of t) for (const b of all) if (a !== b) { link(a, b); link(b, a); }
   }
+  return near;
+}
+
+function* nearSteps(doc) {
+  const key = doc.key;
+  let near = key != null ? nearKept.get(key) : doc._near;
+  if (near) {
+    if (key != null) { nearKept.delete(key); nearKept.set(key, near); }
+    return near;
+  }
+  const grid = new Map(), gridMajor = new Map();   // cell -> the states whose outlines pass through it
+  const put = (g, c, k) => { let t = g.get(c); if (!t) g.set(c, (t = new Set())); t.add(k); };
+  let work = 0;
+  for (const f of doc.features) {
+    const k = f.properties.k;
+    const p = doc.polities[k];
+    if (!p || (p.under && !p.s) || !f.geometry) continue;
+    let cells = shapeCells.get(f.geometry);
+    if (!cells) { cells = yield* cellsOf(f.geometry); shapeCells.set(f.geometry, cells); }
+    for (const c of cells.all) put(grid, c, k);
+    for (const c of cells.major) put(gridMajor, c, k);
+    if ((work += cells.all.length + cells.major.length + 16) > 3000) { work = 0; yield; }
+  }
+  yield;
+  near = { all: yield* linkSteps(grid), major: yield* linkSteps(gridMajor) };
   if (key != null) {
     nearKept.set(key, near);
     if (nearKept.size > NEAR_KEEP) nearKept.delete(nearKept.keys().next().value);
@@ -353,17 +383,22 @@ function* nearSteps(doc) {
   return near;
 }
 
-/** The same as assignSlots, as a generator that yields now and then (js/steps.js). */
+/** The same as assignSlots, as a generator that yields now and then (js/steps.js). Returns the neighbours for the
+ *  colours: group index -> the indices of the groups near it. */
 export function* slotSteps(doc, groups, nSlots) {
   const near = yield* nearSteps(doc);
   // groups that touch: groups with states near each other
-  const adj = new Map();
-  const link = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); adj.get(a).add(b); };
-  for (const [ka, t] of near) {
-    const a = doc.polities[ka]?.g;
-    if (a == null) continue;
-    for (const kb of t) { const b = doc.polities[kb]?.g; if (b != null && b !== a) link(a, b); }
-  }
+  const groupsNear = (nr) => {
+    const adj = new Map();
+    const link = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); adj.get(a).add(b); };
+    for (const [ka, t] of nr) {
+      const a = doc.polities[ka]?.g;
+      if (a == null) continue;
+      for (const kb of t) { const b = doc.polities[kb]?.g; if (b != null && b !== a) link(a, b); }
+    }
+    return adj;
+  };
+  const adj = groupsNear(near.all);
   const order = groups.map((g, i) => i).filter((i) => groups[i].kind !== 'region').sort((a, b) => groups[b].area - groups[a].area);
   const slot = new Map();
   // OpenHistoricalMap patches (polity.o): a part drawn over a larger shape goes in the top slot, a filled
@@ -384,5 +419,6 @@ export function* slotSteps(doc, groups, nSlots) {
     slot.set(i, best);
   }
   groups.forEach((g, i) => { g.slot = slot.get(i) ?? 0; });
-  return adj;
+  // the neighbours for the colours: without those that only a tiny part of a shape makes
+  return near.major === near.all ? adj : groupsNear(near.major);
 }

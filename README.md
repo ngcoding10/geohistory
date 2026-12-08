@@ -52,13 +52,14 @@ as WebP: run `tools/make_webp.py` after either (it writes `data/flags/w/*.webp` 
 `tools/context/writeup_patch.py` (no Wikipedia dump needed). A curated change of the yearly maps
 (`tools/curated/clio_dates.json`, `clio_parts.json`, `ohm_patches.json`) goes into the data without the full run:
 `tools/build_clio.py` (from its cache), `tools/build_ranks.mjs` (the order in which the powers choose their
-colours: the largest each ever is), `tools/build_history.py` (who held each territory, map notes),
+colours: the largest each ever is), `tools/build_colors.mjs` (the colour each power keeps from one map to the
+next), `tools/build_history.py` (who held each territory, map notes),
 `tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
 (the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
 drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
 population model in the full run. A curated change of the CShapes maps (`tools/curated/cshapes_early.json`) goes in
-with `tools/cshapes_patch.py` (the year maps, without the CShapes source), then `tools/build_ranks.mjs` and
-`tools/event_patch.py`. `tools/context/excerpt_clean.py` cleans the
+with `tools/cshapes_patch.py` (the year maps, without the CShapes source), then `tools/build_ranks.mjs`,
+`tools/build_colors.mjs` and `tools/event_patch.py`. `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
 "[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
@@ -458,7 +459,37 @@ States 3 instead of 8, and the Russian Empire and the Soviet Union, the Ottoman 
 and after) never (6, 9 and 4 times before). Over the 364 maps from 1000 BC to 1500: from 2,016 to 1,631 (by area
 from 4.3% to 3.1%). What is left comes with the borders: a neighbour that appears (India and Pakistan in 1947), the
 change of source in 1886, or a small piece that comes and goes (the American concession at Tianjin made the United
-States a neighbour of the Qing Empire in 1879 only).
+States a neighbour of the Qing Empire from 1868 to 1879; round 36 leaves such pieces out).
+
+**Round 36: each power keeps its colour from one map to the next.** Choosing afresh for every year, a power whose
+colour a neighbour that chooses before it had taken changed colour for as long as they bordered and changed back
+when the border went, and the change could pass on to the next neighbour. Played from 1700 to today, 798 whole
+countries changed colour from one map to the next, 158 of them back again within five years (Indonesia went from
+red to salmon for 1949 only, France from blue to red from 1882 to 1885); before 1700, 1,918 (132 back). The colours
+are now planned once for all of history by `tools/build_colors.mjs`, which walks every map from the first to today,
+in order, with the map's own code (`js/data.js` and `js/prepare.js`, run in Node), as a viewer sees them one year
+after another. A power keeps the colour it had on the map before as long as no neighbour that chooses before it
+has one too close. One that must give up its colour, or a new one, takes the first of its own colours (then the
+palette's, nearest its first) that no neighbour has or keeps, unless the neighbours it would push off theirs are
+small beside it (together under a quarter of its size). One away from its own first colour goes back to it once
+that has been free for 25 years (no neighbour that chooses before it has it, and those after it that do are small
+beside it); a return that would be undone within five years is left out, and the walk is made again without it. A
+kingdom or dependency drawn apart from its power (the West Franks of the Carolingian Empire, Egypt under British
+occupation) keeps a colour of its own the same way. The plan, `data/colorplan.json` (43 KB: for each power, from
+which year it tries which colour first), is read by `js/prepare.js` `plannedColor()`: the planned colour comes
+before a power's own, and the map otherwise chooses exactly as before (`js/groups.js` `colorGroups`), so a year
+still gets the same colours whatever year was shown before. The build checks that the map chooses the planned
+colour for every group of its 682 maps; in the page, the 18,061 groups of the years 880 to 920, 1840 to 1960 and
+1860 to 1890 had the build's colours. The map's signature now includes the colours, so a new planned colour in a
+year that keeps its groups is drawn. The neighbours for the colours also leave out a part of a shape that is tiny
+beside the whole (under 1,500 km² and a hundredth of the shape; `js/groups.js` `cellsOf`): the concession at
+Tianjin is part of the United States' outline in Cliopatria (the draw slots still count such parts). Measured by
+the build over the 682 maps: from 1700 to today 150 colour changes instead of 798 (2 back within five years instead
+of 158; 32 instead of 193 million km² changing colour), before 1700 597 instead of 1,918 (4 back instead of 132);
+22% of the coloured land since 1700 is away from its own first colour (20% before). What is left is a change a
+neighbour forces, a new power, or a return to a power's own colour. A test plays 1860 to 1890 and 1945 to 1955 (the
+United States, France and Indonesia keep one colour each) and checks that 1950 has the same colours reached from
+1949 and from 1700.
 
 **Lines: one rule for the whole map** (`js/outline.js`, rounds 15 and 16). Each edge of each state's outline is
 classed by what lies just beyond it (a point a little outside the middle of the edge): another state, land of no
