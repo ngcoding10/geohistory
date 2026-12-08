@@ -11,7 +11,7 @@
    ],
    "note": "The source's 'Duchy of Styria' of 1260 to 1271 lies in Tyrol and around Gorizia, not in Styria (around Graz, which is drawn inside the Kingdom of Bohemia in these years): the lands of the counts of Gorizia, who also held Tyrol until the brothers Meinhard and Albert divided them in 1271.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/County_of_Gorizia",
-   "verified": false
+   "verified": true
   },
   {
    "name": "Duchy of Styria",
@@ -22,7 +22,7 @@
    ],
    "note": "From 1272 to 1501 the source's 'Duchy of Styria' is a shape around Gorizia and the upper Isonzo: the County of Gorizia, which passed to the Habsburgs when its last count died in 1500.",
    "source": "https://en.wikipedia.org/api/rest_v1/page/html/County_of_Gorizia",
-   "verified": false
+   "verified": true
   },
   {
    "name": "French India",
