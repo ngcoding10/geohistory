@@ -637,6 +637,11 @@ async function r32Run(page, from, to) {
     const yalta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', '1945_1946.json'), 'utf8')).events.find((e) => e.i === 'Q161227');
     ok(isoAt(34.1, 44.95) === 'UA' && isoAt(35.69, 32.99) === 'SY' && isoAt(35.53, 32.79) === 'IL' && yalta?.mc === 'UA',
       `today's map: Simferopol is in Ukraine, Katzrin on the Golan Heights in Syria, Tiberias in Israel, and the Yalta Conference is today in Ukraine (${isoAt(34.1, 44.95)}, ${isoAt(35.69, 32.99)}, ${isoAt(35.53, 32.79)}, ${yalta?.mc})`);
+    // territories the 1:50m map leaves out ('area' rules): an event there has the territory's country, not the neighbour's
+    const evIn = (block, id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', `${block}.json`), 'utf8')).events.find((e) => e.i === id)?.mc;
+    const enclaves = [evIn('1775_1780', 'Q815145'), evIn('1410_1420', 'Q2888296'), evIn('1490_1500', 'Q556776'), evIn('1908_1910', 'Q3027801')];
+    ok(enclaves.join() === 'GB,ES,ES,MA',
+      `today's map: the Great Siege of Gibraltar is today in the United Kingdom, the conquests of Ceuta and Melilla in Spain, the Battle of Wolf Ravine near Melilla in Morocco (${enclaves.join(', ')})`);
     // an empire renamed in a year that keeps the year before's border map (Cliopatria's map of 1564 serves 1569, when
     // Poland and Lithuania under the Jagiellons become the Polish–Lithuanian Commonwealth): the name on the map
     // follows the year (round 21: the map was not sent again, its signature took in the groups but not their names)

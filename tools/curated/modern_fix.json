@@ -1,5 +1,5 @@
 {
- "about": "Today's map (data/base/modern.json, made from Natural Earth's countries at 1:50m) draws the line of control: Crimea inside Russia, the Golan Heights inside Israel. The yearly maps keep Ukraine's and Syria's recognised borders there and hatch the occupation (tools/curated/cshapes_keep.json, occupations.json), so today's map and the 'today' of an event keep them too. tools/modern_patch.py applies these rules to data/base/modern.json (tools/build_borders.py when it writes the file) and gives the events there the country the redrawn map has at their point (tools/event_patch.py, tools/build_events.py). A 'move' rule takes the pieces of 'from' that lie inside 'box' to 'to', joined to it along the border they share. A 'cut' rule cuts 'from' along 'line' (from north to south, its ends on the border of 'from'): the part without the point 'keep' goes to 'to', whose border between the two points of 'between' (its own corners, where the line of control met the borders of its other neighbours) becomes the line, then 'after'. 'box' bounds the events looked at again: an event whose modern country is 'from' takes 'to' when the redrawn map has its point in 'to', or nearer to 'to' (a point off the coast).",
+ "about": "Today's map (data/base/modern.json, made from Natural Earth's countries at 1:50m) draws the line of control: Crimea inside Russia, the Golan Heights inside Israel. The yearly maps keep Ukraine's and Syria's recognised borders there and hatch the occupation (tools/curated/cshapes_keep.json, occupations.json), so today's map and the 'today' of an event keep them too. tools/modern_patch.py applies these rules to data/base/modern.json (tools/build_borders.py when it writes the file) and gives the events there the country the redrawn map has at their point (tools/event_patch.py, tools/build_events.py). A 'move' rule takes the pieces of 'from' that lie inside 'box' to 'to', joined to it along the border they share. A 'cut' rule cuts 'from' along 'line' (from north to south, its ends on the border of 'from'): the part without the point 'keep' goes to 'to', whose border between the two points of 'between' (its own corners, where the line of control met the borders of its other neighbours) becomes the line, then 'after'. An 'area' rule does not redraw the map: it names a territory that Natural Earth's map at 1:50m leaves out, inside 'box', where the nearest country put an event in the neighbour 'from'; such an event is in 'to' today. 'box' bounds the events looked at again: an event whose modern country is 'from' takes 'to' when the redrawn map has its point in 'to', or nearer to 'to' (a point off the coast).",
  "rules": [
   {
    "name": "Crimea",
@@ -22,6 +22,51 @@
    "box": [35.5, 32.6, 36.0, 33.5],
    "why": "Israel took the Golan Heights from Syria in 1967; the UN Security Council declared its annexation of 1981 null and void (Resolution 497), and the yearly maps keep Syria's border and hatch the Heights. The line is Syria's border of before the war as CShapes draws it (the western edge of the hatched area, data/occupations/israel-golan-heights.json), its ends carried to the borders of Lebanon and Jordan on this map.",
    "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
+  },
+  {
+   "name": "Gibraltar",
+   "kind": "area",
+   "from": "ES",
+   "to": "GB",
+   "box": [-5.37, 36.105, -5.32, 36.157],
+   "why": "Gibraltar, British since 1704 and ceded by the Peace of Utrecht in 1713, is a British Overseas Territory; Natural Earth's map at 1:50m leaves it out, so an event there was placed in Spain. The box holds the Rock and the isthmus up to the border, not the Bay of Algeciras to the west.",
+   "source": "https://www.wikidata.org/wiki/Q1410"
+  },
+  {
+   "name": "Ceuta",
+   "kind": "area",
+   "from": "MA",
+   "to": "ES",
+   "box": [-5.365, 35.87, -5.27, 35.92],
+   "why": "Ceuta, Portuguese from 1415 and Spanish since 1640 (confirmed by the Treaty of Lisbon of 1668), is a Spanish city on the African shore of the Strait of Gibraltar; Natural Earth's map at 1:50m leaves it out, so an event there was placed in Morocco.",
+   "source": "https://www.wikidata.org/wiki/Q5823"
+  },
+  {
+   "name": "Melilla",
+   "kind": "area",
+   "from": "MA",
+   "to": "ES",
+   "box": [-2.96, 35.265, -2.92, 35.32],
+   "why": "Melilla, Spanish since 1497, is a Spanish city on the coast of Morocco; Natural Earth's map at 1:50m leaves it out, so an event there was placed in Morocco.",
+   "source": "https://www.wikidata.org/wiki/Q5831"
+  },
+  {
+   "name": "Peñón de Vélez de la Gomera",
+   "kind": "area",
+   "from": "MA",
+   "to": "ES",
+   "box": [-4.303, 35.169, -4.297, 35.175],
+   "why": "The Peñón de Vélez de la Gomera, a rock off the coast of Morocco, has been Spanish since 1564 and is governed from Melilla; Natural Earth's map at 1:50m leaves it out, so an event there was placed in Morocco.",
+   "source": "https://www.wikidata.org/wiki/Q191146"
+  },
+  {
+   "name": "Alboran Island",
+   "kind": "area",
+   "from": "MA",
+   "to": "ES",
+   "box": [-3.06, 35.925, -3.02, 35.95],
+   "why": "Alboran Island, in the western Mediterranean, belongs to the Spanish province of Almería; Natural Earth's map at 1:50m leaves it out, and the nearest coast is Morocco's.",
+   "source": "https://www.wikidata.org/wiki/Q743570"
   }
  ]
 }

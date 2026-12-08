@@ -841,6 +841,13 @@ neither say
   Kaffa) and 18 on the Golan Heights "today Israel" (Gamla, Banias, the Valley of Tears); the modern country of an
   event (`mc`) is now looked up on the redrawn map (`modern_patch.today`, used by `tools/build_events.py` and by
   `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
+  The 1:50m map also leaves out Gibraltar, Ceuta, Melilla, the Peñón de Vélez de la Gomera and Alboran
+  Island, so an event there was given the nearest country: until 8 December 2026 the 44 events at Gibraltar
+  (the sieges, Operation Flavius, the referendum of 2002) read "today Spain" and the 39 at Ceuta,
+  Melilla and the Peñón "today Morocco". An 'area' rule in the same file names each of them, with a box and
+  its Wikidata item as the source, and the events inside take the territory's country (the United Kingdom,
+  Spain). The Battle of Wolf Ravine of 1909, whose point is Melilla's but whose item places it near the city
+  and calls it a battle in Morocco, keeps Morocco by hand.
 - Peoples without a state, and states Cliopatria lacks, are filled in from the nearest earlier
   historical-basemaps sketch map, drawn pale and without outlines, with italic names. At world zoom they are
   merged into 41 named regions ("Great Plains", "Amazonia and the Guianas"); the peoples themselves appear
@@ -1095,7 +1102,7 @@ neither say
   event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
   ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,392 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,397 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

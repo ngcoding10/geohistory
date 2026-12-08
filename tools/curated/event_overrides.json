@@ -22403,6 +22403,54 @@
    "source": "https://www.wikidata.org/wiki/Q13437113",
    "source2": "https://www.wikidata.org/wiki/Q2735908",
    "verified": true
+  },
+  {
+   "q": "Q10671364",
+   "set": {
+    "mc": "NO"
+   },
+   "note": "Its modern country was given as Sweden, the country nearest the point on today's map, which does not draw the islands of Hvaler. The battle was fought at Hvaler (58°56′N, 11°7′E), the item's place, and the item's country is Norway, so the modern country is Norway.",
+   "source": "https://www.wikidata.org/wiki/Q10671364",
+   "verified": true
+  },
+  {
+   "q": "Q2091661",
+   "set": {
+    "mc": "BE"
+   },
+   "note": "Its modern country was given as the Netherlands: the item's point (51°20′N, 3°23′E) lies on the coast by the Dutch border at the scale of today's map. The battle was fought at Damme, the port of Bruges, the item's place, and the item's country is Belgium, so the modern country is Belgium.",
+   "source": "https://www.wikidata.org/wiki/Q2091661",
+   "verified": true
+  },
+  {
+   "q": "Q17622618",
+   "set": {
+    "mc": "GB"
+   },
+   "note": "Its modern country was given as France, the country nearest the item's point (51°17′N, 2°13′E) in the North Sea. The battle is named for Margate in Kent, the item's place is the English Channel, and the item gives the United Kingdom as its present-day country, so the modern country is the United Kingdom (the point stays where the item puts it).",
+   "source": "https://www.wikidata.org/wiki/Q17622618",
+   "verified": true
+  },
+  {
+   "q": "Q939570",
+   "set": {
+    "lo": 26.2127,
+    "la": 41.7202,
+    "mc": "GR"
+   },
+   "note": "The point (40°44′N, 26°2′E, the item's coordinate) lay at the mouth of the Evros by Enez, given as Turkey, and the battle was filed under the Republic of Genoa. The item's place is Ormenio, the village of Chernomen named in its description, which its own item puts at 41°43′N, 26°13′E, a degree further north, and the item's country is Greece. The point is put at Ormenio.",
+   "source": "https://www.wikidata.org/wiki/Q939570",
+   "source2": "https://www.wikidata.org/wiki/Q1786624",
+   "verified": true
+  },
+  {
+   "q": "Q3027801",
+   "set": {
+    "mc": "MA"
+   },
+   "note": "The item gives its place as near Melilla, and its point is the city's, which is Spanish, so the battle would read 'today Spain'. The item describes a 1909 Spanish colonial battle in Morocco, so the modern country stays Morocco.",
+   "source": "https://www.wikidata.org/wiki/Q3027801",
+   "verified": true
   }
  ]
 }

@@ -8,7 +8,9 @@ the occupation (tools/curated/cshapes_keep.json, occupations.json), so today's m
     share (Crimea to Ukraine, at the Perekop isthmus, the Chonhar peninsula and the Arabat Spit);
   - a 'cut' rule cuts a country along a line and gives the part beyond it to another, whose border there becomes
     the line (the Golan Heights to Syria, along Syria's border of before 1967 as CShapes draws it).
-The patched file lists the rules it has had ('fixed'), so a rule is applied once.
+The patched file lists the rules it has had ('fixed'), so a rule is applied once. An 'area' rule does not redraw
+the map: it names a territory that Natural Earth leaves out at 1:50m (Gibraltar, Ceuta, Melilla), so that an event
+there, which the nearest country placed in its neighbour, has its own country today.
 
 apply(fc) redraws a FeatureCollection in place (tools/build_borders.py calls it before it writes the file).
 today(mc, lon, lat) is the modern country of an event that Natural Earth's own map gave 'mc', as the redrawn map
@@ -233,7 +235,7 @@ def apply(fc):
     """Redraw the FeatureCollection fc in place by the rules it has not had yet; the names of those applied."""
     done = []
     for r in rules():
-        if r['name'] in fc.get('fixed', []):
+        if r['kind'] == 'area' or r['name'] in fc.get('fixed', []):
             continue
         before = {iso: feature(fc, iso)['properties']['bb'] for iso in (r['from'], r['to'])}
         changed = move(fc, r) if r['kind'] == 'move' else cut(fc, r)
@@ -259,7 +261,8 @@ _fc = None
 def today(mc, lon, lat):
     """The modern country of a point that Natural Earth's own map gave mc, on the redrawn map (data/base/modern.json):
     within a rule's box, a point of 'from' that the redrawn map has in 'to', or nearer to 'to' than to what is left of
-    'from' (a point off the coast, within 0.8 degrees as tools/build_events.py looks), is in 'to'."""
+    'from' (a point off the coast, within 0.8 degrees as tools/build_events.py looks), is in 'to'; within the box of
+    an 'area' rule, a point of 'from' is in 'to'."""
     global _fc
     if mc is None or lon is None:
         return mc
@@ -267,9 +270,11 @@ def today(mc, lon, lat):
         b = r['box']
         if mc != r['from'] or not (b[0] <= lon <= b[2] and b[1] <= lat <= b[3]):
             continue
+        if r['kind'] == 'area':
+            return r['to']
         if _fc is None:
             _fc = read_json(MODERN)
-            missing = [x['name'] for x in rules() if x['name'] not in _fc.get('fixed', [])]
+            missing = [x['name'] for x in rules() if x['kind'] != 'area' and x['name'] not in _fc.get('fixed', [])]
             if missing:
                 raise SystemExit(f'modern_patch: data/base/modern.json has not had {", ".join(missing)}: run tools/modern_patch.py')
         src, dst = feature(_fc, r['from']), feature(_fc, r['to'])
