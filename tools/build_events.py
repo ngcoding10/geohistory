@@ -18,7 +18,7 @@ import os
 import re
 from collections import defaultdict, Counter
 
-from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read_json
+from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read_json, short_desc
 from fetch_sources import NE
 from geo import PolyIndex, decode_geom
 import yearly
@@ -476,7 +476,7 @@ def main():
         if ends and max(ends) > y:
             ev['y2'] = max(ends)
         if r.get('desc'):
-            ev['d'] = r['desc'][:160]
+            ev['d'] = short_desc(r['desc'])
         if r.get('enwiki'):
             ev['w'] = r['enwiki']
         pt = parse_point(r.get('coord'))
@@ -558,7 +558,7 @@ def main():
         if prop in ('P585', 'P580') and ends and max(ends) > y:
             ev['y2'] = max(ends)
         if r.get('desc'):
-            ev['d'] = r['desc'][:160]
+            ev['d'] = short_desc(r['desc'])
         if r.get('enwiki'):
             ev['w'] = r['enwiki']
         pt = parse_point(r.get('coord'))
@@ -614,7 +614,7 @@ def main():
                                        (b[4] or (f'c. {abs(b[0])}' + (' BC' if b[0] < 0 else ''))) if b else None) if x)
         ev['dn'] = note
         if r.get('desc'):
-            ev['d'] = r['desc'][:160]
+            ev['d'] = short_desc(r['desc'])
         if r.get('enwiki'):
             ev['w'] = r['enwiki']
         pt = parse_point(r.get('coord'))
@@ -679,7 +679,7 @@ def main():
             if (q, f) in coarse and astro_year(y) % 100 == 0:
                 ev['ya'] = 1
             if r.get('desc'):
-                ev['d'] = r['desc'][:160]
+                ev['d'] = short_desc(r['desc'])
             if not ev['w']:
                 del ev['w']
             place(ev, [(q, name)])
@@ -716,7 +716,7 @@ def main():
         if d:
             ev['dd'] = d
         if pr.get('desc'):
-            ev['d'] = pr['desc'][:160]
+            ev['d'] = short_desc(pr['desc'])
         if pr.get('enwiki'):
             ev['w'] = pr['enwiki']
         place(ev, [])
@@ -1001,7 +1001,7 @@ def main():
             if d:
                 ev['dd'] = d
             if r.get('desc'):
-                ev['d'] = r['desc'][:160]
+                ev['d'] = short_desc(r['desc'])
             if r.get('enwiki'):
                 ev['w'] = r['enwiki']
             pt = parse_point(pc)
@@ -1034,7 +1034,7 @@ def main():
         if approx:
             ev['ya'] = 1
         if r.get('desc'):
-            ev['d'] = r['desc'][:160]
+            ev['d'] = short_desc(r['desc'])
         if r.get('enwiki'):
             ev['w'] = r['enwiki']
         pt = parse_point(r.get('coord'))
@@ -1070,7 +1070,7 @@ def main():
         if note:
             ev['dn'] = note
         if r.get('desc'):
-            ev['d'] = r['desc'][:160]
+            ev['d'] = short_desc(r['desc'])
         if r.get('enwiki'):
             ev['w'] = r['enwiki']
         pt = parse_point(r.get('coord'))
@@ -1117,7 +1117,7 @@ def main():
             r = det.get(q)
             if r:
                 if r.get('desc'):
-                    ev['d'] = r['desc'][:160]
+                    ev['d'] = short_desc(r['desc'])
                 pt = parse_point(r.get('coord'))
                 if pt:
                     ev['lo'], ev['la'] = pt

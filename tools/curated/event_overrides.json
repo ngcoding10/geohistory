@@ -21697,6 +21697,53 @@
    "note": "Left out: the founding of the Kingdom of Hungary in 1000 is already on the map (fQ171150); this item is the kingdom's Árpád period of 1000 to 1301, and its founding showed as a second \"Kingdom of Hungary founded\".",
    "source": "https://www.wikidata.org/wiki/Q1470101",
    "verified": true
+  },
+  {
+   "q": "Q2355467",
+   "set": {
+    "m": 10,
+    "dd": 22,
+    "d": "battle between the British East India Company and the armies of the Mughal Emperor Shah Alam II, Mir Qasim and Shuja-ud-Daula"
+   },
+   "note": "The record had 6 November 1764; the article dates the battle 22–23 October 1764. Wikidata's description had stray marks (\"Shah Alam || )\"); this one is from the article.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Buxar",
+   "verified": true
+  },
+  {
+   "q": "Q623621",
+   "set": {
+    "d": "unsuccessful Korean and Chinese attempt to take the Japanese castle of Suncheon, late in the Japanese invasions of Korea"
+   },
+   "note": "Its description on Wikidata was that of the attack on the Russian embassy in Tehran in 1829; this one is from the article.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Suncheon",
+   "verified": true
+  },
+  {
+   "q": "Q4999449",
+   "set": {
+    "d": "three Burmese invasions of Assam between 1817 and 1826"
+   },
+   "note": "Wikidata's description ran on with an opinion (\"The most critical time of Assam history\"); this one is from the article.",
+   "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam",
+   "verified": true
+  },
+  {
+   "q": "Q15645579",
+   "set": {
+    "d": "clash of the January Uprising near Depułtycze Królewskie, in Russian-controlled Congress Poland"
+   },
+   "note": "Its description on Wikidata was unrelated text about a person; this one is from the article.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Depu%C5%82tycze",
+   "verified": true
+  },
+  {
+   "q": "Q16978085",
+   "set": {
+    "d": "election to the Chamber of Deputies, won by the Institutional Revolutionary Party with 172 of the 178 seats"
+   },
+   "note": "Its description on Wikidata was the title of an unrelated study; this one is from the article.",
+   "source": "https://en.wikipedia.org/wiki/1961_Mexican_legislative_election",
+   "verified": true
   }
  ]
 }

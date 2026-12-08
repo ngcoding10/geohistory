@@ -6,6 +6,7 @@ and caches the raw response under tools/cache/ so a rebuild does not hit the net
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 import urllib.error
@@ -111,3 +112,36 @@ def write_json(path, obj, pretty=False):
 def read_json(path):
     with open(path, encoding='utf-8') as f:
         return json.load(f)
+
+
+DESC_MAX = 160   # characters of a description kept in the event data (tools/build_events.py)
+
+
+def tidy_text(t):
+    """A description's spacing and stops made regular: runs of spaces (and line breaks) made one; no space before a
+    comma, semicolon, colon, full stop, question or exclamation mark, or inside brackets; no stray underscore at the
+    start; a doubled full stop at the end (not an ellipsis) made one. Words are left as they are."""
+    t = re.sub(r'\s+', ' ', t).strip().lstrip('_').strip()
+    t = re.sub(r' +([,;:!?])(?= |$)', r'\1', t)
+    t = re.sub(r' +\.(?= |$)', '.', t)
+    t = re.sub(r'\( +', '(', t)
+    t = re.sub(r' +\)', ')', t)
+    return re.sub(r'(?<!\.)\.\.$', '.', t)
+
+
+def cut_words(t, n=DESC_MAX):
+    """A text of at most n characters: one that is longer is cut after its last whole word that fits, with "…"
+    (not in the middle of a word, and without a comma or an opening bracket left hanging)."""
+    if len(t) <= n:
+        return t
+    cut = t[:n - 1]
+    if t[n - 1] != ' ':   # the last word does not end there: back to the space before it
+        sp = cut.rfind(' ')
+        if sp >= n * 0.6:
+            cut = cut[:sp]
+    return cut.rstrip(' ,;:–—-(') + '…'
+
+
+def short_desc(t, n=DESC_MAX):
+    """A description for the event data: tidied (tidy_text) and cut after a whole word (cut_words)."""
+    return cut_words(tidy_text(t), n)

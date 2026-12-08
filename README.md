@@ -1287,6 +1287,15 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   founding and end of a "Free State of Chukotka" that Wikidata itself calls fictional and non-existent. They are
   left out ("drop" overrides); real events about fiction (a novel published, a hoax country sold to investors)
   stay.
+- Descriptions cut short. `tools/build_events.py` kept the first 160 characters of a Wikidata description, so
+  317 longer ones stopped in the middle of a word ("… and of María Teresa de Austria, Quee"). It now cuts a long
+  one at its last whole word, with an ellipsis, and tidies stray spaces and marks: a space before a comma,
+  "( 1167- )", a leading underscore, a doubled full stop, non-breaking spaces (`common.short_desc`).
+  `tools/event_patch.py` does the same to the built data (471 descriptions). Five that belonged to other things
+  or ran on now have a line from the event's own Wikipedia article. The Siege of Suncheon (1598) carried the attack
+  on the Russian embassy in Tehran in 1829, the Battle of Depułtycze unrelated text about a person, and the Mexican
+  legislative election of 1961 the title of a study. The Battle of Buxar had stray marks, and a date of 6 November
+  1764 for 22–23 October. The Burmese invasions of Assam ran on with an opinion.
 - `tools/audit.py` checks 1,402 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling

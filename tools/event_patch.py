@@ -15,7 +15,9 @@ build_events.py applies the same overrides). For each override not yet in the da
 Before the overrides, a Wikidata item whose classes gave it the wrong type gets the one its own name and description
 give it, as build_events.py does (classify.retype: a school shooting filed as a disaster, a film movement as a revolt,
 a pogrom as a war), and a sentence from a year article the type classify.py's rules give it now where a rule
-matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow.
+matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow. A description
+is tidied as build_events.py makes it now (common.short_desc: stray spaces and marks; one the build cut at 160
+characters, often in the middle of a word, goes back to the last whole word, with an ellipsis).
 After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
 longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
 its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was),
@@ -45,7 +47,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DATA, TOOLS, read_json, write_json  # noqa: E402
+from common import DATA, DESC_MAX, TOOLS, read_json, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
@@ -64,6 +66,22 @@ TL = os.path.join(DATA, 'timelines')
 
 def sort_key(e):
     return (e['y'], e.get('m') or 0, e.get('dd') or 0, -e['s'])
+
+
+def tidy_desc(t):
+    """A description of the built data as build_events.py makes it now from the full text (common.short_desc): spaces
+    and stray marks tidied, and a longer text cut at a word with an ellipsis. The build used to keep the first DESC_MAX
+    characters, so a description of exactly that length that does not end a sentence or a bracket was cut there, often
+    in the middle of a word: it goes back to the last whole word, as short_desc cuts the full text."""
+    new = tidy_text(t)
+    if len(t) != DESC_MAX or re.search(r'[.!?…)\]"\'”’]$', t):
+        return new
+    cut = new[:DESC_MAX - 1]
+    if not t.endswith(' '):
+        sp = cut.rfind(' ')
+        if sp >= DESC_MAX * 0.6:
+            cut = cut[:sp]
+    return cut.rstrip(' ,;:–—-(') + '…'
 
 
 def cut_blocks(per_year):
@@ -351,6 +369,21 @@ def main(check=False):
             e.pop('pw', None)
         meta_pairs.append((before, copy.deepcopy(e)))
         log.append(f'{e["i"]} {e["l"]}: p {before["p"]!r} -> {e.get("p")!r} (the state at its point on the map of {e["y"]})')
+    # descriptions as build_events.py makes them now (tidy_desc), the copies in the blocks' 'ongoing' lists too; one
+    # that an override sets is left to the override
+    d_by_hand = {o['q'] for o in overrides if 'd' in o['set']}
+    tidied, cut_back = set(), set()
+    for d in blocks.values():
+        for e in d['events'] + d['ongoing']:
+            t = e.get('d')
+            if t and e['i'] not in d_by_hand and tidy_desc(t) != t:
+                e['d'] = tidy_desc(t)
+                tidied.add(e['i'])
+                if e['d'].endswith('…') and not t.endswith('…'):
+                    cut_back.add(e['i'])
+    if tidied:
+        log.append(f'descriptions tidied: {len(tidied)}, of which {len(cut_back)} cut in the middle of a word were taken '
+                   'back to the last whole word')
     for o in overrides:
         e = by_id.get(o['q'])
         if e is None:
@@ -637,7 +670,7 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and \
+    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and not tidied and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return
@@ -703,6 +736,7 @@ def main(check=False):
             wrote.append('meta.json')
     print(f'event_patch: {len(changed)} event(s) corrected, {len(moved)} moved to another year'
           + (f', {len(removed)} left out' if removed else '')
+          + (f', {len(tidied)} description(s) tidied' if tidied else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
           + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
 
