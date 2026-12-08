@@ -81,8 +81,8 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83365,
-  "coordinatesFromLocation": 43854,
+  "withCoordinates": 83367,
+  "coordinatesFromLocation": 43853,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2016,
+  "handCorrections": 2019,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 331,
@@ -106,7 +106,7 @@
   "outsideWar:kept, date marked doubtful (within 20 years)": 107,
   "placedByFormerState": 911,
   "placedByLocation": 489,
-  "placedByParent": 1131,
+  "placedByParent": 1130,
   "rankDemotedAsDuplicateNews": 6,
   "rulerEventsLeftOutAsNotRulers": 927,
   "rulerTermEndsInferredFromSuccessor": 65,
@@ -128,7 +128,7 @@
   "battle": 26162,
   "revolt": 4638,
   "violence": 5392,
-  "treaty": 2996,
+  "treaty": 2997,
   "state": 7524,
   "ruler": 17714,
   "politics": 19701,
@@ -141,7 +141,7 @@
   "culture": 2722,
   "birth": 5902,
   "death": 5789,
-  "other": 8787
+  "other": 8786
  },
  "eventsByEra": {
   "before 3000 BC": 205,
@@ -186,7 +186,7 @@
    "1500-1700": 5116,
    "1700s": 2993,
    "1800s": 4791,
-   "1900-today": 15585
+   "1900-today": 15584
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1118,
    "1800s": 3226,
-   "1900-today": 6814
+   "1900-today": 6815
   },
   "Oceania": {
    "before 500 BC": 2,
