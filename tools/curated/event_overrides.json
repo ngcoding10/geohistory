@@ -22185,6 +22185,129 @@
    "source": "https://www.wikidata.org/wiki/Q30898126",
    "source2": "https://www.wikidata.org/wiki/Q212",
    "verified": true
+  },
+  {
+   "q": "Q122976243",
+   "set": {
+    "d": "2023 attack by Hamas and other Palestinian armed groups on communities in southern Israel"
+   },
+   "note": "Its description, from Wikidata, read 'terrorist attack and massacre in southern Israel on October 7, 2023 carried out by the Islamic Fundamentalist Terrorist Group Hamas', an epithet rather than a description. It is replaced with a plain one in the words of UN News's report of the UN commission of inquiry (12 June 2024): 'the brutal attack of 7 October by Hamas on communities in southern Israel', carried out by 'members of the military wings of Hamas and other Palestinian armed groups'.",
+   "source": "https://news.un.org/en/story/2024/06/1150946",
+   "verified": true
+  },
+  {
+   "q": "Q20009178",
+   "set": {
+    "d": "277 BCE siege in Pyrrhus's campaign in Sicily"
+   },
+   "note": "Its description said 276 BCE and its date is 277 BC. The article on the Pyrrhic War says that at the outset of the campaigning season of 277 BC Pyrrhus captured numerous towns in central Sicily, including the fortress at Mount Eryx (rev 1385868407); the article on the battle gives 278 BC, the summer in which Pyrrhus crossed into Sicily (rev 1370440114). The date stays at 277 BC and the description gives that year.",
+   "source": "https://en.wikipedia.org/wiki/Pyrrhic_War",
+   "source2": "https://en.wikipedia.org/wiki/Battle_of_Eryx",
+   "verified": true
+  },
+  {
+   "q": "Q110969055",
+   "set": {
+    "lo": -1.5667,
+    "la": 54.7833,
+    "mc": "GB",
+    "ap": null
+   },
+   "note": "The point lay in Durham, North Carolina, and the treaty was filed under the Mississippian and Woodland peoples. The treaty of 2 February 1212 has the kingdoms of England and Scotland as its countries; its Wikidata item links the North Carolina city as its place by mistake. The point is put at Durham in England (54°47′N, 1°34′W, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q110969055",
+   "source2": "https://www.wikidata.org/wiki/Q179815",
+   "verified": true
+  },
+  {
+   "q": "Q12756567",
+   "set": {
+    "lo": 20.4569,
+    "la": 44.8178,
+    "mc": "RS"
+   },
+   "note": "The point (44°29′N, 10°17′E) lay in northern Italy. The item's place is Belgrade and its country the Serbian Despotate, so the point is put at Belgrade (44°49′N, 20°27′E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12756567",
+   "source2": "https://www.wikidata.org/wiki/Q3711",
+   "verified": true
+  },
+  {
+   "q": "Q1537392",
+   "set": {
+    "lo": 2.135,
+    "la": 48.805,
+    "mc": "FR",
+    "ap": null
+   },
+   "note": "The point lay in Versailles, Kentucky, and the treaty was filed under the Shawnee. The item's place is Versailles in France (the treaty between France and Austria), so the point is put there (48°48′N, 2°8′E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1537392",
+   "source2": "https://www.wikidata.org/wiki/Q621",
+   "verified": true
+  },
+  {
+   "q": "Q7837279",
+   "set": {
+    "lo": 2.135,
+    "la": 48.805,
+    "mc": "FR",
+    "ap": null
+   },
+   "note": "The point lay in Versailles, Kentucky, and the treaty was filed under the United States. The item is the 1787 alliance between France and Vietnam and its place is Versailles in France, so the point is put there (48°48′N, 2°8′E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q7837279",
+   "source2": "https://www.wikidata.org/wiki/Q621",
+   "verified": true
+  },
+  {
+   "q": "Q172313",
+   "set": {
+    "loc": "New Orleans",
+    "lo": -90.0783,
+    "la": 29.9761,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "The point (40°N, 100°W) was the middle of French Louisiana, in Nebraska, and the revolt was filed under the Arapaho. The item describes an attempt by settlers around New Orleans to stop the handover of Louisiana to Spain, and the item for French Louisiana gives New Orleans as its capital, so the point is put at New Orleans (29°59′N, 90°5′W, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q172313",
+   "source2": "https://www.wikidata.org/wiki/Q34404",
+   "verified": true
+  },
+  {
+   "q": "Q2422375",
+   "set": {
+    "lo": -4.35,
+    "la": 40.21,
+    "mc": "ES",
+    "ap": 1
+   },
+   "note": "The point (42°N, 14°E) lay in central Italy. The item's place is Hispania and its countries Spain and Portugal, so the point is put at the middle of Hispania (40°13′N, 4°21′W, from its Wikidata item) and marked as placed at the nearest known location.",
+   "source": "https://www.wikidata.org/wiki/Q2422375",
+   "source2": "https://www.wikidata.org/wiki/Q186513",
+   "verified": true
+  },
+  {
+   "q": "Q65164620",
+   "set": {
+    "lo": 28.0467,
+    "la": 53.5283,
+    "mc": "BY",
+    "ap": 1
+   },
+   "note": "The point (51°48′N, 15°2′E) lay in western Poland, then Habsburg Silesia, and the battle was filed under the Habsburg Monarchy. The item is a battle between the Polish–Lithuanian Commonwealth and the Tsardom of Russia in the Russo-Polish War, and its place and country are Belarus, so the point is put at the geographic centre of Belarus (53°32′N, 28°3′E, from its Wikidata item) and marked as placed at the nearest known location.",
+   "source": "https://www.wikidata.org/wiki/Q65164620",
+   "source2": "https://www.wikidata.org/wiki/Q184",
+   "verified": true
+  },
+  {
+   "q": "Q105298180",
+   "set": {
+    "lo": 32.0,
+    "la": 15.0,
+    "mc": "SD",
+    "ap": 1
+   },
+   "note": "The point (30°31′N, 30°52′E) lay in the Nile Delta, in Egypt. The item is a battle of 1848 in the Ethiopian–Ottoman border conflict, its participants the Ethiopian Empire, Tewodros II and the Egypt eyalet, and its place and country are Sudan, so the point is put at Sudan's point (15°N, 32°E, from its Wikidata item) and marked as placed at the nearest known location.",
+   "source": "https://www.wikidata.org/wiki/Q105298180",
+   "source2": "https://www.wikidata.org/wiki/Q1049",
+   "verified": true
   }
  ]
 }

@@ -1081,7 +1081,7 @@ neither say
   event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
   ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,373 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,383 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
