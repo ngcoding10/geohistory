@@ -22046,6 +22046,15 @@
    "source": "https://www.wikidata.org/wiki/Q3536746",
    "source2": "https://www.wikidata.org/wiki/Q134674",
    "verified": true
+  },
+  {
+   "q": "Q8244028",
+   "set": {
+    "d": "1818 battle in the Portuguese conquest of the Banda Oriental"
+   },
+   "note": "Its description said 1819 and its date is 28 October 1818; the article dates the battle 28 October 1818 (rev 1383441524), so the date stays and the description gives 1818.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Arroyo_Grande_(1818)",
+   "verified": true
   }
  ]
 }

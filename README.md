@@ -801,7 +801,14 @@ paragraph; then 399 more, of the notice above an article in a script that may no
 rendering support, you may see question marks, boxes, or other symbols instead of Burmese script.", in 330 leads;
 5 excerpts held nothing else and were taken out), a template's note that it may be merged, the legend of a
 population chart, the dates a template writes before a date ("Henry II ((1133-March-05) (1189-July-06)5 March
-1133"), labels of pronunciations left without them, an audio link's "listen" and a bracket doubled). Events with
+1133"), labels of pronunciations left without them, an audio link's "listen" and a bracket doubled; then 268
+more: 113 that stopped inside a bracket where the dump or the builder had cut them ("... at 4 a.m. local time (5
+a.m.": cut before the bracket, with " …", or without that sentence when what was left of it had no verb; 7
+excerpts were then only a name and were taken out, and the builder no longer ends a sentence inside a bracket),
+151 that stopped inside a quotation cut after one of its sentences (141 closed: '... the general replied: "What
+the hell's it look like happened, boy?"'; 10 cut after an abbreviation, as a bracket is), and 4 that ran on into a
+citation ("archived from the original", "retrieved") or a list of links ("See: 2005 Hidalgo state election")).
+Events with
 neither say
 "No detailed source found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
 
@@ -875,8 +882,10 @@ neither say
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
   Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
-  `tools/curated/map_notes.json` (76 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
-  the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
+  `tools/curated/map_notes.json` (79 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  the English crown from 1542, inside England until 1800, and one that both sources draw the princely states, 565
+  in 1947 and ruled by their own princes under British paramountcy, inside the East India Company, the British Raj
+  and, from 1886, India) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
   western Hispaniola in 1807 to 1820; 1914 and 1945 matched CShapes, which counts Outer Mongolia as part of China
@@ -1021,7 +1030,14 @@ neither say
   from 1912 (annexed in 1923) until the Treaty of Paris ceded them to Greece in 1947 (in the panels of Greece and
   Italy, 1914 to 1946). It draws Trieste in Italy and the north-west of Istria in Yugoslavia, as they were divided
   in 1954, so the maps of 1948 to 1954 leave out the Free Territory of Trieste (from 15 September 1947: Zone A under
-  British and American, Zone B under Yugoslav administration; in the panels of Italy and Yugoslavia). The map of
+  British and American, Zone B under Yugoslav administration; in the panels of Italy and Yugoslavia). The Saar,
+  round Saarbrücken, is drawn in Germany, though from 10 January 1920 it was the Territory of the Saar Basin,
+  governed by a commission under the League of Nations, until it rejoined Germany on 1 March 1935 after its
+  plebiscite (in Germany's panel, 1920 to 1934). Vilnius is drawn in Lithuania on the maps of 1919 and 1920 and in
+  Poland from 1921, though it changed hands in the Polish–Soviet War, was Lithuanian from late August 1920 and was
+  taken in Żeligowski's mutiny in October 1920, to be the seat of the Republic of Central Lithuania, a Polish
+  puppet state, until Poland incorporated it on 18 April 1922 (in the panels of Lithuania and Poland, 1919 to
+  1921). The map of
   1 July 1913 leaves blank Macedonia, Epirus, Kosovo, western Thrace and the Aegean
   islands, ceded by the Ottoman Empire to the Balkan League in the Treaty of London (30 May 1913) but divided among
   the allies only by the Treaty of Bucharest (10 August 1913), after the Second Balkan War: a note for the whole map
@@ -1065,7 +1081,7 @@ neither say
   event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
   ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,332 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,362 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

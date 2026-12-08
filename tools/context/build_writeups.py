@@ -47,8 +47,13 @@ def sentences(t, limit):
     if len(t) <= limit:
         return t
     cut = t[:limit]
+
+    def inside(s):     # in a bracket opened in the sentence: '... at 4 a.m. local time (5 a.m.', '(German: Spiele der VII.'
+        o = s.rfind('(')
+        return o > s.rfind(')') and len(s) - o < 250
     m = [x for x in re.finditer(r'(?<=[.!?])\s+(?=[A-Z0-9"\'(])', cut)
-         if not NOSPLIT.search(cut[max(0, x.start() - 12):x.start()])]   # not after 'St.', 'U.S.', 'John F.'
+         if not NOSPLIT.search(cut[max(0, x.start() - 12):x.start()])     # not after 'St.', 'U.S.', 'John F.'
+         and not inside(cut[:x.start()])]
     if m and m[-1].start() > limit * 0.4:
         return cut[:m[-1].start()].strip()
     return cut.rsplit(' ', 1)[0] + ' …'

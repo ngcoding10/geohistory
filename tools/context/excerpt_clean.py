@@ -19,7 +19,8 @@ from difflib import SequenceMatcher
 # where the prose has certainly ended: a citation's own parts, navigation and sister-project boxes, links
 JUNK = re.compile(
     r'\b(?:ISBN|ISSN|OCLC|S2CID|JSTOR|PMID|LCCN|ProQuest)(?=:?\s*[\dX])|\bdoi:\s*10\.|'
-    r'\bRetrieved (?:on )?(?:\d|[A-Z][a-z]+ \d)|\bArchived from\b|\bAccessed \d|'
+    r'\bRetrieved (?:on )?(?:\d|[A-Z][a-z]+ \d)|\bArchived from\b|\bAccessed \d|\barchived from the original\b|'
+    r'(?<=, )retrieved (?:on )?(?:\d|[A-Z][a-z]+ \d)|\bSee: (?=\d{4} )|'
     r'\baccessed (?:on )?(?:\d{4}-\d|\d{1,2} [A-Z][a-z]+ \d{4}|[A-Z][a-z]+ \d{1,2}, \d{4})|'
     r'\bpp?\.\s*(?:\d|[xivl]+\b)|\bv t e\b|https?://|\{\{|'
     r'\bWiki(?:quote|source|media Commons|books|voyage|species|news|versity) has\b|'
@@ -225,6 +226,83 @@ def trunc_end(t):
     if sents:
         return ''.join(sents).strip()
     return re.sub(r'[\s,;:(\[–-]*$', '', t[:m.start()]) + ' …'
+
+
+# a name with its other names is no sentence: 'The 1928 Winter Olympics, officially known as the II Olympic Winter Games'
+NAMED = re.compile(r'\b(?:(?:also|officially|commonly|better|simply|formerly|often|sometimes|usually) )?'
+                   r'(?:known|referred to|called|styled|born|nicknamed)\b')
+# the end of a sentence cut short inside a bracket: an abbreviation, a Roman numeral or a time ('(German: Spiele der
+# VII.', '(5 a.m.', '(prepared by the U.S.', '(... etc.', '(榮德帝姬; b.'), or an exclamation inside a quotation
+CUT_IN = re.compile(r'(?:\b[IVXLC]{1,7}|\b[a-z]\.[a-z])\.$')
+
+
+def open_tail(t):
+    """An excerpt that stops inside a bracket opened in its last sentence, where the dump or the builder cut it
+    ('... the Icelandic sagas Heimskringla (by …', '... at 4 a.m. local time (5 a.m.', '... uttered "Vive Montréal!
+    Vive le Québec !" ("Long live Montreal!'): cut before the bracket, with ' …', when what is left of the sentence has
+    a verb; else without that sentence ('... former state senator (accepted a job in the U.S.'), or nothing at all
+    when it was the only one ('Mehmed VI Vahideddin (Ottoman Turkish: ...; Turkish: VI.'). A bracket that opens a
+    sentence of its own goes with it ('... 1264. (The spelling ... in various texts.'). Brackets the article itself
+    never closed ('Thado (Arakanese: ..., was a king of Arakan from 1645 to 1652.') stay."""
+    o = t.rfind('(')
+    if o < 0 or t.rfind(')') > o or len(t) - o > 200:
+        return t
+    inner = t[o + 1:].strip()
+    sents, rest = split(inner)
+    if sents[:-1] or (sents and rest.strip()):
+        return t                      # a sentence ends inside: the article's own open bracket, the text runs on
+    head = t[:o]
+    sents, rest = split(head)
+    if not rest.strip():              # the bracket is a sentence of its own: an aside, which goes
+        return ''.join(sents).strip() if sents else t
+    if not t.endswith('…'):
+        quote = (inner.count('"') + inner.count('“') + inner.count('”')) % 2
+        if not ((NOSPLIT.search(inner[-13:]) or CUT_IN.search(inner)) and inner.endswith('.')
+                or quote and re.search(r'[!?]$', inner)):
+            return t                  # a whole sentence: '... 8,000 men (Giuseppe Marcotti places ... 1,600 horse.'
+    return cut_before(sents, rest)
+
+
+def cut_before(sents, rest):
+    """The whole sentences, and the start of the last one with ' …' when it has a verb (see open_tail)."""
+    if clause(NAMED.sub('', rest)) or re.match(r'\s*(?:It|He|She|They|We|This|These|There)\s+[a-z]', rest):
+        words = rest.rstrip().split(' ')
+        while len(words) > 1 and words[-1].strip(',;:–-') in FUNC:
+            words.pop()               # '... voivode of Bratslav in the (Polish–Lithuanian ...'
+        return re.sub(r'[\s,;:–-]*$', '', ''.join(sents) + ' '.join(words)).strip() + ' …'
+    return ''.join(sents).strip()
+
+
+# abbreviations a quotation is cut after ('Geisel adopted the name "Dr.'), not words such as 'art.' that end one
+QABBR = re.compile(r'(?:\b[A-Z]|\b[A-Z][a-z]?\.[A-Z]|\b(?:Dr|Mr|Mrs|Ms|Mme|St|Ste|Mt|Gen|Col|Lt|Capt|Maj|Adm|Gov|Sen|'
+                   r'Rep|Pres|Prof|Rev|Fr|Jr|Sr|No|Nos|vs|etc|Co|Inc|Ltd|ca|c|nr))\.$')
+
+
+def close_quote(t):
+    """An excerpt that ends inside a quotation, where the builder cut it after one of its sentences ('... the
+    general replied: "What the hell's it look like happened, boy?'): the quotation is closed. One cut after an
+    abbreviation inside it ('Geisel adopted the name "Dr.') goes as a cut bracket does (open_tail). A mark that
+    opens no quotation ('Hazm Al-"Udain.', '... known as "The Great flood of "99". The rain ...') is left."""
+    if t.endswith('…'):
+        return t
+    if t.count('"') % 2:
+        q, close = t.rfind('"'), '"'
+    elif t.count('“') == t.count('”') + 1 and t.rfind('“') > t.rfind('”'):
+        q, close = t.rfind('“'), '”'
+    else:
+        return t
+    if not ((q == 0 or t[q - 1] in ' ([') and q + 1 < len(t) and (t[q + 1].isalnum() or t[q + 1] in "'‘[(")):
+        return t
+    inner = t[q + 1:]
+    if not re.search(r'[.!?]$', inner) or len(inner) > 600 or (close == '"' and '”' in inner) \
+            or re.search(r'[.!?,;:][\'’](?:\s|$)|[\'’][.!?]$', inner):
+        return t                      # not a quotation's end, or one closed by another mark ('"ABC Region” of ...')
+    if (QABBR.search(inner) or CUT_IN.search(inner) or re.search(r'\b\d{1,2}\.$', inner)) and inner.endswith('.'):
+        sents, rest = split(t[:q])
+        if not rest.strip():
+            return ''.join(sents).strip() if sents else t
+        return cut_before(sents, rest)
+    return t + close
 
 
 # words no sentence ends with ('... on 28 October 1859 because', '... was signed on November 18, 1667, between')
@@ -444,6 +522,9 @@ def scrub(t):
         t = t2 if re.search(r'[.!?]$', t2) else t2[:max(t2.rfind('. '), 0) + 1]
     t = PRON.sub('', DATE_TPL.sub('', t))
     t = re.sub(r'(?<=\w) listen(?= \()', '', t)    # 'Johan Anthoniszoon van Riebeeck listen (21 April 1619'
+    # a list of links to each election: 'A number of local elections took place in Mexico during 2005: Governor, five
+    # mayors, and 21 (15+6) local deputies See: 2005 Baja California Sur state election Governor, ...'
+    t = re.sub(r':\s[^:]{0,80}?\.?\s+See: \d{4} .*$', '.', t)
     if t.count('(') == t.count(')') + 1:        # 'Maria Mitchell ((August 1, 1818', 'Battle of Morat ((French:'
         t = re.sub(rf'\(\((?=(?:{MONTHS}) \d|[A-Z][a-z]+: )', '(', t, count=1)
     return t
@@ -505,7 +586,7 @@ def clean(text, title=None, section=False):
                lambda m: m.group(1).capitalize() + ' ', t)  # 'the Battle of Lorca (1042) was'
     for _ in range(5):            # each cut can leave a new end to look at
         t0 = t
-        t = trunc_end(t)
+        t = close_quote(open_tail(trunc_end(t)))
         m = first_junk(t)
         if m:
             t = cut(t, m)
@@ -524,7 +605,6 @@ def clean(text, title=None, section=False):
 
 
 def main(check=False):
-    import glob
     import gzip
     import json
     import os
