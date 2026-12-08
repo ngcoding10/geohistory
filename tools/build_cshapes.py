@@ -57,7 +57,8 @@ def day_before(d):
 
 def keep_rules(shapes):
     """{shape id: id of the shape drawn instead} from tools/curated/cshapes_keep.json: from a rule's date the unit
-    keeps the outline it had on the day before."""
+    keeps the outline it had on the day before, in the outlines CShapes starts on that date or later, up to the
+    rule's 'to' when it has one (Egypt: CShapes gives Sinai back on 26 May 1979, and its outline from then is its own)."""
     out = {}
     for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_keep.json'))['rules']:
         d0 = day_before(r['from'])
@@ -65,7 +66,7 @@ def keep_rules(shapes):
         if len(before) != 1:
             raise SystemExit(f"cshapes_keep: {r['cs']} has {len(before)} outlines on {d0}")
         for s in shapes:
-            if s['cs'] == r['cs'] and s['s'] >= r['from']:
+            if s['cs'] == r['cs'] and r['from'] <= s['s'] <= r.get('to', 99991231):
                 out[s['id']] = before[0]['id']
     return out
 

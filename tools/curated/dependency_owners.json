@@ -751,9 +751,10 @@
   },
   {
    "name": "East Timor",
-   "owner": "Indonesia",
+   "owner": "Occupied by Indonesia",
    "from": 19751207,
    "until": 19991024,
+   "self": true,
    "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor",
    "verified": false
   },

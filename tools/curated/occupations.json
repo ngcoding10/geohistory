@@ -618,6 +618,114 @@
    "note": "Russia invaded and occupied the Crimean Peninsula of Ukraine in February and March 2014 and annexed it after a referendum held under occupation; CShapes dates the change 18 March 2014. Ukraine and most states do not recognise the annexation, so the map keeps Ukraine's border and hatches the peninsula, Sevastopol included.",
    "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea",
    "verified": false
+  },
+  {
+   "label": "West Bank",
+   "names": [
+    "West Bank"
+   ],
+   "by": "Israel",
+   "key": "israel",
+   "from": 19670610,
+   "to": 99991231,
+   "kind": "Occupied",
+   "note": "Israel took the West Bank, East Jerusalem included, from Jordan in the Six-Day War of 1967; Jordan, which had annexed it in 1950 (recognised only by the United Kingdom and Pakistan), renounced its claim on 31 July 1988. Israel extended its law to East Jerusalem on 27 June 1967 and declared the whole city its capital in 1980, which the UN Security Council declared null and void; the international community regards East Jerusalem as occupied. Since the Israeli–PLO recognition of 1993 most Palestinian towns have been under the Palestinian Authority, with partial Israeli military control. Israel's Supreme Court has ruled that Israel holds the West Bank in belligerent occupation, while Israeli governments call it disputed territory; in 2024 the International Court of Justice found in an advisory opinion that the occupation is unlawful. CShapes dates the change 10 June 1967.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
+   "verified": false
+  },
+  {
+   "label": "Gaza Strip",
+   "names": [
+    "Gaza"
+   ],
+   "by": "Israel",
+   "key": "israel",
+   "from": 19670610,
+   "to": 99991231,
+   "kind": "Occupied",
+   "note": "Israel took the Gaza Strip from Egypt, which had administered it since 1948 without annexing it, in the Six-Day War of 1967; since 1993 it has been under the Palestinian Authority's jurisdiction. Israel removed its settlers and soldiers between 15 August and 12 September 2005 and declared its military occupation over, and its position is that it no longer occupies Gaza; the International Court of Justice, the UN General Assembly and the UN Security Council still regard Israel as the occupying power because of its blockade. Hamas has held the Strip since 2007. In the war that began in October 2023 Israeli forces took much of it again. CShapes dates the change 10 June 1967.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
+   "verified": false
+  },
+  {
+   "label": "Golan Heights",
+   "names": [],
+   "within": [
+    "Syria"
+   ],
+   "cs_loss": {
+    "cs": "Syria",
+    "date": 19670610,
+    "box": [
+     35.5,
+     32.5,
+     36.1,
+     33.4
+    ]
+   },
+   "by": "Israel",
+   "key": "israel",
+   "from": 19670610,
+   "to": 99991231,
+   "kind": "Occupied",
+   "note": "Israel took the Golan Heights from Syria in the Six-Day War of 1967; a ceasefire was signed on 11 June. The disengagement agreement of May 1974, after the Yom Kippur War, left almost all of the Heights under Israeli control, with a UN force between the two sides. On 14 December 1981 Israel extended its law and administration to the territory; the UN Security Council declared this null and void (Resolution 497), and only the United States recognises it. In December 2024, after the fall of the Assad government, Israel also took the UN buffer zone to the east. CShapes dates the change 10 June 1967.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
+   "verified": false
+  },
+  {
+   "label": "Sinai Peninsula",
+   "names": [],
+   "within": [
+    "Egypt"
+   ],
+   "cs_loss": {
+    "cs": "Egypt",
+    "date": 19670610,
+    "box": [
+     32.0,
+     27.5,
+     35.0,
+     31.5
+    ]
+   },
+   "by": "Israel",
+   "key": "israel",
+   "from": 19670610,
+   "to": 19820425,
+   "kind": "Occupied",
+   "note": "Israel took the Sinai Peninsula from Egypt in the Six-Day War, which began on 5 June 1967; it had held it once before, from October 1956 to March 1957, in the Suez Crisis. Egypt fought the War of Attrition (1967–1970) and the Yom Kippur War of October 1973 to win it back, and ended the latter holding most of the east bank of the Suez Canal. In the peace treaty of 1979 Egypt recognised Israel and Israel agreed to return the whole peninsula; it withdrew in stages, the last on 25 April 1982, and kept only Taba, which it returned on 19 March 1989. CShapes dates the change 10 June 1967 and draws the peninsula in Egypt again from 26 May 1979.",
+   "source": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula",
+   "verified": false
+  },
+  {
+   "label": "East Timor",
+   "names": [
+    "East Timor"
+   ],
+   "by": "Indonesia",
+   "key": "indonesia",
+   "from": 19751207,
+   "to": 19991031,
+   "kind": "Occupied",
+   "note": "Indonesian forces invaded East Timor on 7 December 1975, nine days after Fretilin declared the Democratic Republic of East Timor independent, and on 17 July 1976 Indonesia annexed it as its 27th province. The UN General Assembly and Security Council condemned the invasion and called for Indonesia's withdrawal; only Australia recognised the annexation, from 1978. After a vote held by the UN on 30 August 1999, in which 78.5% voted for independence, Indonesia withdrew its soldiers, and a UN transitional administration ran the territory from the end of October 1999 until independence on 20 May 2002.",
+   "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor",
+   "verified": false
+  },
+  {
+   "label": "Northern Cyprus",
+   "names": [],
+   "within": [
+    "Cyprus"
+   ],
+   "ne": "Northern Cyprus",
+   "by": "Turkey",
+   "key": "turkey",
+   "from": 19740720,
+   "to": 99991231,
+   "kind": "Occupied",
+   "note": "Turkey invaded Cyprus on 20 July 1974, five days after a coup against President Makarios ordered by the military junta in Greece; after peace talks broke down, Turkish forces enlarged their hold in August to about 36% of the island, and around 150,000 people were displaced from the north. The ceasefire line of August 1974 became the UN buffer zone (the Green Line). The Turkish Republic of Northern Cyprus, declared in 1983, is recognised only by Turkey; the international community regards its territory as Turkish-occupied territory of the Republic of Cyprus. The outline is Natural Earth's.",
+   "source": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
+   "verified": false
   }
  ],
  "areas": [

@@ -12,7 +12,9 @@ Africa and Arabia from 1885 to 1886. Two layers fill it, as tools/build_clio.py 
     its ruler, or the CShapes state it is part of ('part': the app draws it in that state's colour and under its
     name, as Ethiopia's land beyond the CShapes outline in 1886-1896). An entry with 'cs' instead draws CShapes' own
     outline of a unit on a day before a gap in its dates ('cs_date': French West Africa, which CShapes ends on
-    7 April 1904 and whose interior it gives to French Sudan and Niger from 1 January 1905), and one with 'modern'
+    7 April 1904 and whose interior it gives to French Sudan and Niger from 1 January 1905) or after its end ('fits':
+    the West Bank and Gaza from 1967 and East Timor from 1977, whose neighbours tools/curated/cshapes_keep.json keeps
+    in the outlines they had beside them, so the outline is drawn whole, not cut), and one with 'modern'
     today's outline of a country (Natural Earth, data/base/modern.json) where no source draws the land (Svalbard,
     Norway's from 1926: the Svalbard Treaty came into force in August 1925). In each year the part of the state's
     Cliopatria outline (of that year, or of the year the entry names) that no CShapes unit covers is drawn, and
@@ -159,12 +161,18 @@ def main(check=False):
             earlier = tuple(sorted(r[0] for r in rows_add[y] if bbox_hit(shapes[r[0] - BASE]['bb'], gb)))
             key = (tuple(src), json.dumps(e.get('keep')), json.dumps(e.get('omit')), minus_ids, earlier)
             if key not in shape_of:
-                minus = multi([cs[i]['g'] for i in minus_ids] + [shapes[i - BASE]['g'] for i in earlier])
-                vis = clip_geom(g, g, minus, step=STEP, decimals=3) if minus else g
-                if vis is not None:
-                    # pieces left along a border where the two sources draw it apart are not land CShapes leaves out
-                    pcs = [p for p in polys_of(vis) if polygon_area_km2(p) >= e.get('min_piece', 1000)]
-                    vis = {'type': 'MultiPolygon', 'coordinates': pcs} if pcs else None
+                if e.get('cs') and e.get('fits'):
+                    # CShapes' own outline beside the CShapes units it bordered, kept on the map past its end (the West
+                    # Bank and Gaza beside Israel's outline of 1948 to 1967, tools/curated/cshapes_keep.json): the
+                    # outlines fit together, and a cut at STEP would fray a strip a few km wide
+                    vis = g
+                else:
+                    minus = multi([cs[i]['g'] for i in minus_ids] + [shapes[i - BASE]['g'] for i in earlier])
+                    vis = clip_geom(g, g, minus, step=STEP, decimals=3) if minus else g
+                    if vis is not None:
+                        # pieces left along a border where the two sources draw it apart are not land CShapes leaves out
+                        pcs = [p for p in polys_of(vis) if polygon_area_km2(p) >= e.get('min_piece', 1000)]
+                        vis = {'type': 'MultiPolygon', 'coordinates': pcs} if pcs else None
                 a = round(area_of(vis))
                 if vis is None or a < e.get('min_km2', 3000):
                     shape_of[key] = None
@@ -357,7 +365,8 @@ def main(check=False):
             pk = r[2]
             if pk not in powers or pk in added:
                 h = sum(ord(c) * (i + 1) for i, c in enumerate(pk))
-                powers[pk] = {'name': r[3] or r[1], 'color': CURATED.get(pk) or PALETTE[h % len(PALETTE)],
+                # a row in its own colour names its own power, whatever its status (the West Bank, 'Occupied by Israel')
+                powers[pk] = {'name': r[1] if pk == power_key(r[1]) else r[3] or r[1], 'color': CURATED.get(pk) or PALETTE[h % len(PALETTE)],
                               'years': [powers[pk]['years'][0] if pk in added else y, y]}
                 added.add(pk)
     write_json(os.path.join(OUT, 'index.json'), idx)

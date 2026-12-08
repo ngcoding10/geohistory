@@ -875,6 +875,32 @@ async function r32Run(page, from, to) {
     });
     ok(ua15.at === 'Ukraine' && /Crimea: annexed by Russia since 18 March 2014/.test(ua15.occ) && ua15.hatch,
       `2015: Simferopol is inside Ukraine on the map (${ua15.at}), Crimea is hatched in Russia's colour, and the Ukraine panel says "Crimea: annexed by Russia since 18 March 2014"`);
+    // round 41: the territories Israel took in 1967, East Timor from 1976 and northern Cyprus, which CShapes draws inside
+    // Israel and Indonesia (Cyprus whole): the map keeps the recognised borders and hatches them (tools/curated/cshapes_keep.json)
+    const at41 = async (url, h1) => {
+      await page.goto(BASE + url);
+      await waitH1(page, h1);
+      await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
+      await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').length > 0, null, { timeout: 30000 }).catch(() => {});
+      return page.evaluate((pts) => {
+        const doc = window.__geo.state.snapDoc;
+        const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+        const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((hl) => inRing(x, y, hl)));
+        const at = Object.fromEntries(Object.entries(pts).map(([k, [x, y]]) => { const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry)); return [k, f ? doc.polities[f.properties.k].n : null]; }));
+        return { at, by: [...new Set(window.__geo.map.map.querySourceFeatures('occ').map((ft) => ft.properties.by))],
+          occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), facts: document.querySelector('#panelBody .facts')?.innerText || '' };
+      }, { ramallah: [35.2034, 31.9038], oldCity: [35.2354, 31.7781], westJm: [35.2053, 31.7767], gaza: [34.4668, 31.5017], arish: [33.80, 31.13], quneitra: [35.824, 33.125], dili: [125.57, -8.56], kupang: [123.6, -10.17], kyrenia: [33.32, 35.34] });
+    };
+    const wb75 = await at41('?y=1975&v=flat&c=West%20Bank', 'West Bank');
+    ok(wb75.at.ramallah === 'West Bank' && wb75.at.oldCity === 'West Bank' && wb75.at.westJm === 'Israel' && wb75.at.gaza === 'Gaza' && wb75.at.arish === 'Egypt' && wb75.at.quneitra === 'Syria'
+      && wb75.by.includes('Israel') && /Occupied by Israel since 10 June 1967/.test(wb75.occ) && /Status\s*Occupied by Israel/.test(wb75.facts),
+      `1975: the map keeps Israel's border of before June 1967 (Ramallah and the Old City in ${wb75.at.ramallah}/${wb75.at.oldCity}, West Jerusalem in ${wb75.at.westJm}, Gaza City in ${wb75.at.gaza}, El Arish in ${wb75.at.arish}, Quneitra in ${wb75.at.quneitra}), hatches what Israel holds (${wb75.by.join(', ')}), and the West Bank panel says "Occupied by Israel since 10 June 1967"`);
+    const et90 = await at41('?y=1990&v=flat&c=East%20Timor', 'East Timor');
+    ok(et90.at.dili === 'East Timor' && et90.at.kupang === 'Indonesia' && et90.by.includes('Indonesia') && /Occupied by Indonesia from 7 December 1975 to 31 October 1999/.test(et90.occ) && /Status\s*Occupied by Indonesia/.test(et90.facts),
+      `1990: East Timor is drawn apart from Indonesia (Dili in ${et90.at.dili}, Kupang in ${et90.at.kupang}), hatched in Indonesia's colour (${et90.by.join(', ')}), and its panel says "Occupied by Indonesia from 7 December 1975 to 31 October 1999"`);
+    const cy90 = await at41('?y=1990&v=flat&c=Cyprus', 'Cyprus');
+    ok(cy90.at.kyrenia === 'Cyprus' && cy90.by.includes('Turkey') && /Northern Cyprus: occupied by Turkey since 20 July 1974/.test(cy90.occ),
+      `1990: Kyrenia is inside Cyprus on the map (${cy90.at.kyrenia}), the north is hatched in Turkey's colour (${cy90.by.join(', ')}), and the Cyprus panel says "Northern Cyprus: occupied by Turkey since 20 July 1974"`);
     // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
     // the six units that change that day as on that day (tools/curated/cshapes_early.json)
     await page.goto(BASE + '?y=1919&v=flat&c=Austria');

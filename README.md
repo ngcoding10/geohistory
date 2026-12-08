@@ -833,10 +833,11 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   "Western Jin" for the Eastern Jin after 317).
 - 1886 to 2019 shows recognised borders. Wartime occupation is an overlay (`tools/curated/occupations.json`,
   `tools/build_occupations.py`): the occupied country keeps its own colour, made faint, under diagonal lines in
-  the occupier's colour, and the year panel lists the occupiers, each with a swatch of its lines. 39 dated rows
-  are whole countries (17 with both years confirmed by Wikidata): Poland, Norway, Denmark, the Low Countries,
-  Greece, Yugoslavia, the Baltic states, the Philippines, the Dutch East Indies, Malaya, Burma and others in 1939
-  to 1945; Belgium, Serbia, Romania in 1914 to 1918. Where only a part was occupied, the part is cut from
+  the occupier's colour, and the year panel lists the occupiers, each with a swatch of its lines. 40 dated rows
+  are whole countries or territories (17 with both years confirmed by Wikidata): Poland, Norway, Denmark, the Low
+  Countries, Greece, Yugoslavia, the Baltic states, the Philippines, the Dutch East Indies, Malaya, Burma and
+  others in 1939 to 1945; Belgium, Serbia, Romania in 1914 to 1918; the West Bank and the Gaza Strip since 1967,
+  East Timor in 1975 to 1999. Where only a part was occupied, the part is cut from
   Cliopatria, which has one outline per calendar year of everything a power held: the occupied zone of France
   (1940 to 1942; all of France after), the German and the Soviet parts of Poland (September 1939 to June 1941;
   all of Poland after, as no source found has an outline of what Germany still held in 1944 and 1945), the
@@ -889,12 +890,26 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   CShapes' own: it ends French West Africa on 7 April 1904 and starts French Sudan and Niger on 1 January 1905,
   so its map of 1 July 1904 had 2.9 million km² of West Africa blank; its outline of 7 April 1904 is drawn there
   in the French Empire's colour (an entry with `cs` in the curated file).
-- One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
-  which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
-  of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline
-  of the peninsula, `cs_gain` in `tools/curated/occupations.json`), hatched in Russia's colour since 18 March
-  2014. Western Sahara is drawn inside Morocco from 1976 (its southern third inside Mauritania until August
-  1979), as CShapes has it; a map note in those panels says that its status is disputed.
+- Some changes that CShapes draws are not drawn as borders, because most states do not recognise them.
+  `tools/curated/cshapes_keep.json` keeps a state's outline of the day before on the map from the date of the
+  change (until the rule's `to`, where CShapes gives the land back), and the land taken is an occupation overlay
+  instead (`tools/cshapes_patch.py` applies the rules to the stored data):
+  - Crimea, which CShapes gives to Russia from 18 March 2014: Ukraine keeps its outline, and the annexation is an
+    overlay row (from CShapes' own outline of the peninsula, `cs_gain` in `tools/curated/occupations.json`),
+    hatched in Russia's colour since 18 March 2014.
+  - The West Bank with East Jerusalem, the Gaza Strip, the Golan Heights and the Sinai Peninsula, which CShapes
+    draws inside Israel from 10 June 1967 (the Sinai until 25 May 1979): Israel keeps the armistice lines of
+    1949, Syria and Egypt their outlines of before the war, the West Bank and Gaza are drawn in CShapes' own
+    outlines of 1948 to 1967 (`tools/curated/cs_fill.json`), and all four are hatched in Israel's colour, the
+    Sinai until Israel's withdrawal was completed on 25 April 1982 (`cs_loss` rows cut the Golan Heights and the
+    Sinai from CShapes' outlines of Syria and Egypt).
+  - East Timor, which CShapes draws inside Indonesia from 17 July 1976 until its independence on 20 May 2002:
+    it keeps its own outline and is hatched in Indonesia's colour from the invasion of 7 December 1975 to the end
+    of October 1999, and its panel's status reads "Occupied by Indonesia".
+  Northern Cyprus, which CShapes leaves inside Cyprus, is an overlay row from Natural Earth's outline (`ne`),
+  hatched in Turkey's colour since 20 July 1974. Western Sahara is drawn inside Morocco from 1976 (its southern
+  third inside Mauritania until August 1979), as CShapes has it; a map note in those panels says that its status
+  is disputed.
 - CShapes dates a change of borders to the treaty that made it law, which can come long after the land changed
   hands. On 1 July 1919 it still drew Austria with Galicia, Slovenia, Dalmatia, South Tyrol, Trentino and Trieste,
   and Bukovina inside Hungary; it moves them to Poland, the Kingdom of Serbs, Croats and Slovenes, Italy and

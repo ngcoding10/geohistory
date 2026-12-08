@@ -1,5 +1,5 @@
 {
- "about": "Border changes that CShapes 2.0 draws but most states do not recognise. From the date of a rule, tools/build_cshapes.py gives the unit named 'cs' (CShapes' own name) the outline it had on the day before, so the map keeps the recognised border; the change itself is drawn as an overlay, hatched in the other state's colour (tools/curated/occupations.json), as for wartime occupations and annexations. A later real change to the same unit would be hidden too: check the rule when CShapes is updated.",
+ "about": "Border changes that CShapes 2.0 draws but most states do not recognise. From the date of a rule (up to its 'to', when it has one), tools/build_cshapes.py gives the unit named 'cs' (CShapes' own name) the outline it had on the day before, so the map keeps the recognised border; the change itself is drawn as an overlay, hatched in the other state's colour (tools/curated/occupations.json), as for wartime occupations and annexations. Land the kept outlines leave out (the West Bank and Gaza after June 1967, East Timor after July 1976) is drawn from CShapes' own earlier outline of it (tools/curated/cs_fill.json, 'fits'). tools/cshapes_patch.py applies the rules to the data without the CShapes source. A later real change to the same unit would be hidden too: check the rule when CShapes is updated.",
  "rules": [
   {
    "cs": "Russia (Soviet Union)",
@@ -12,6 +12,32 @@
    "from": 20140318,
    "why": "The same change: CShapes draws Ukraine without Crimea from 18 March 2014.",
    "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea"
+  },
+  {
+   "cs": "Israel",
+   "from": 19670610,
+   "why": "The West Bank with East Jerusalem, the Gaza Strip, the Golan Heights and the Sinai Peninsula, which Israel took in the Six-Day War of 1967; CShapes draws them inside Israel from 10 June 1967 (the Sinai until 25 May 1979). The UN Security Council calls them 'the Arab territories occupied since 1967, including Jerusalem'; no other state recognises Israel's annexation of East Jerusalem, and only the United States its annexation of the Golan Heights. So the map keeps Israel's border of before the war, the line of the 1949 armistice agreements.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
+  },
+  {
+   "cs": "Egypt",
+   "from": 19670610,
+   "to": 19790525,
+   "why": "The same change: CShapes draws Egypt without the Sinai from 10 June 1967 until it gives it back on 26 May 1979.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
+  },
+  {
+   "cs": "Syria",
+   "from": 19670610,
+   "why": "The same change: CShapes draws Syria without the Golan Heights from 10 June 1967.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
+  },
+  {
+   "cs": "Indonesia",
+   "from": 19760717,
+   "to": 20020519,
+   "why": "East Timor, which Indonesia invaded on 7 December 1975 and annexed as its 27th province on 17 July 1976; the UN General Assembly and Security Council condemned the invasion, and only Australia recognised the annexation. CShapes draws East Timor inside Indonesia from 17 July 1976 until its independence on 20 May 2002.",
+   "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor"
   }
  ]
 }

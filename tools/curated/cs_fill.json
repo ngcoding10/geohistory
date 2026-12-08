@@ -1,5 +1,5 @@
 {
- "about": "States that Cliopatria draws and the CShapes maps (1886-2019) leave out, drawn where no CShapes unit is (tools/build_cs_fill.py). Each row: name shown, Cliopatria polity name(s) (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in, keep/omit boxes [west, south, east, north] that pick polygons, colour key and ruler, or part: the CShapes state it belongs to (drawn in that state's colour and under its name). An entry with cs instead draws CShapes' own outline of that unit on cs_date, and one with modern today's outline of the country with that ISO code (Natural Earth), its polygons inside the keep boxes. A note says why where a row goes beyond Cliopatria. Rows listed earlier win where two overlap. Names and dates beyond Cliopatria's are from the source.",
+ "about": "States that Cliopatria draws and the CShapes maps (1886-2019) leave out, drawn where no CShapes unit is (tools/build_cs_fill.py). Each row: name shown, Cliopatria polity name(s) (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in, keep/omit boxes [west, south, east, north] that pick polygons, colour key and ruler, or part: the CShapes state it belongs to (drawn in that state's colour and under its name). An entry with cs instead draws CShapes' own outline of that unit on cs_date (with fits, whole: the outline of a unit CShapes ends, beside neighbours that tools/curated/cshapes_keep.json keeps in the outlines they had beside it), and one with modern today's outline of the country with that ISO code (Natural Earth), its polygons inside the keep boxes. A note says why where a row goes beyond Cliopatria. Rows listed earlier win where two overlap. Names and dates beyond Cliopatria's are from the source.",
  "rows": [
   {
    "name": "Mahdist State",
@@ -328,6 +328,55 @@
    "part": "Norway",
    "note": "neither CShapes nor Cliopatria draws Svalbard; the Svalbard Treaty, signed on 9 February 1920, recognised Norway's sovereignty over the archipelago and came into force on 14 August 1925, so today's outline is drawn in Norway from the map of 1926",
    "source": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
+  },
+  {
+   "name": "West Bank",
+   "cs": "West Bank",
+   "cs_date": 19670609,
+   "fits": true,
+   "from": 1967,
+   "to": 2019,
+   "key": "west bank",
+   "ruler": "Occupied by Israel",
+   "note": "CShapes ends the West Bank on 9 June 1967 and draws it inside Israel from 10 June; the map keeps Israel's border of before the war and draws CShapes' own outline of the West Bank of 1948 to 1967, East Jerusalem included",
+   "source": "https://en.wikipedia.org/wiki/West_Bank"
+  },
+  {
+   "name": "Gaza",
+   "cs": "Gaza",
+   "cs_date": 19670609,
+   "fits": true,
+   "from": 1967,
+   "to": 2019,
+   "key": "gaza",
+   "ruler": "Occupied by Israel",
+   "min_km2": 100,
+   "note": "CShapes ends Gaza on 9 June 1967 and draws it inside Israel from 10 June; the map keeps Israel's border of before the war and draws CShapes' own outline of the Gaza Strip of 1948 to 1967",
+   "source": "https://en.wikipedia.org/wiki/Gaza_Strip"
+  },
+  {
+   "name": "East Timor",
+   "cs": "East Timor",
+   "cs_date": 19760716,
+   "fits": true,
+   "from": 1977,
+   "to": 1999,
+   "key": "east timor",
+   "ruler": "Occupied by Indonesia",
+   "note": "CShapes draws East Timor inside Indonesia from 17 July 1976 until its independence on 20 May 2002; the map keeps Indonesia's border of before and draws CShapes' own outline of East Timor of before that date",
+   "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor"
+  },
+  {
+   "name": "East Timor",
+   "cs": "East Timor",
+   "cs_date": 19760716,
+   "fits": true,
+   "from": 2000,
+   "to": 2001,
+   "key": "east timor",
+   "ruler": "United Nations (transitional administration)",
+   "note": "the United Nations Transitional Administration in East Timor ran the territory from the end of October 1999 until its independence on 20 May 2002; CShapes still draws it inside Indonesia, and the map draws CShapes' own outline of East Timor of before 17 July 1976",
+   "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor"
   }
  ]
 }

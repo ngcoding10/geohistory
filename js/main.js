@@ -1138,7 +1138,12 @@ async function selectionHeader(s) {
     } else if (p.fill?.part) {   // land CShapes leaves out of a state it draws (Svalbard, Ethiopia's south: tools/build_cs_fill.py)
       facts.append(h('dt', null, 'Status'), h('dd', null, 'Part of ',
         h('button.link', { type: 'button', onclick: () => selectPolityByName(p.fill.part, { fly: true }) }, p.fill.part), ' on this map'));
-    } else if (p.s && p.s !== p.n) facts.append(h('dt', null, 'Ruled by'), h('dd', null, p.s, p.cur ? h('span.unver', { title: 'From a curated list, not checked against Wikidata' }, ' unverified') : null));
+    } else if (p.s && p.s !== p.n) {
+      // a CShapes-era unit in its own colour whose text is its status, not a ruler (Kashmir 'Disputed between India and
+      // Pakistan', the West Bank 'Occupied by Israel': tools/curated/dependency_owners.json 'self', cs_fill.json)
+      const own = (p.dated || p.fill?.cs) && p.p === p.n.trim().toLowerCase().replace(/\s+/g, ' ');
+      facts.append(h('dt', null, own ? 'Status' : 'Ruled by'), h('dd', null, p.s, p.cur ? h('span.unver', { title: 'From a curated list, not checked against Wikidata' }, ' unverified') : null));
+    }
     else facts.append(h('dt', null, 'Status'), h('dd', null, p.under ? 'A people, culture or region without a state on this map' : 'Independent or self-ruling on this map'));
     facts.append(h('dt', null, 'Area'), h('dd', null, `about ${fmtArea(p.a)}`));
     if (p.dated) {
@@ -1160,7 +1165,10 @@ async function selectionHeader(s) {
       const f = p.fill, yrs = f.y ? formatYear(f.y[0]) + (f.y[1] > f.y[0] ? ` to ${formatYear(f.y[1])}` : '') : '';
       const whose = f.ne ? `Natural Earth's outline of today's ${f.n}` : `Cliopatria's outline of ${f.n}`;
       facts.append(h('dt', null, 'Map'), h('dd', null, f.cs
-        ? `Not in CShapes on this date, between two of its dates: its own outline of ${f.n} of ${yrs}, drawn where it has no state (approximate)`
+        ? (f.y && state.year > f.y[1]
+          // after the unit's end: CShapes draws its land inside a neighbour that the map keeps in its recognised border
+          ? `CShapes draws this land inside a neighbour after ${formatYear(f.y[1])}, a change most states do not recognise; the map draws CShapes' own outline of ${f.n} of ${yrs} (approximate)`
+          : `Not in CShapes on this date, between two of its dates: its own outline of ${f.n} of ${yrs}, drawn where it has no state (approximate)`)
         : `Not in CShapes${f.part ? `, which draws ${f.part} without it` : ''}: ${whose}${f.box ? ' (its part in this area)' : ''}${yrs ? ` for ${yrs}` : ''}, drawn where CShapes has no state${f.part ? ` and in the colour of ${f.part}` : ''} (approximate)`));
     }
     else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state ${state.snapDoc?.src === 'cshapes' ? 'on the CShapes map' : 'in Cliopatria'}: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
