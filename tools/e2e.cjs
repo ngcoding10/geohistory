@@ -1959,9 +1959,12 @@ async function r32Run(page, from, to) {
         `when the canvas check fails the pattern fill takes over (${fb.d.impl}, ${fb.d.why}; Moscow ${fb.at?.key} ${fb.at?.on ? 'shown' : 'not shown'}; canvases freed: ${fb.d.canvasMB} MB)`);
       await pf.evaluate(() => window.__geo.goToYear(1950));
       await waitH1(pf, 'The world in 1950');
-      await pf.waitForFunction(() => window.__geo.state.snapDoc?.year === 1950 && window.__geo.map.fillAt(37.6, 55.75)?.on, null, { timeout: 60000 }).catch(() => {});
+      // (the year's title changes before the new map is in: wait for the 1950 map itself, the Soviet Union at Moscow,
+      // not only the title, or the old map's fill passes for the new one, or the switch's own frames read as a failure)
+      await pf.waitForFunction(() => window.__geo.state.snapDoc?.year === 1950 && !window.__geo.map._run
+        && window.__geo.map.fillAt(37.6, 55.75)?.name === 'Soviet Union' && window.__geo.map.fillAt(37.6, 55.75)?.on, null, { timeout: 60000 }).catch(() => {});
       const fb2 = await pf.evaluate(() => window.__geo.map.fillAt(37.6, 55.75));
-      ok(fb2?.on && fb2.impl === 'pattern', `the pattern fill follows a change of year (1950: ${fb2?.key})`);
+      ok(fb2?.on && fb2.impl === 'pattern' && fb2.name === 'Soviet Union', `the pattern fill follows a change of year (1950: ${fb2?.name}, ${fb2?.key} ${fb2?.on ? 'shown' : 'not shown'})`);
       await ctxF.close();
     }
     }   // end of the phone checks
