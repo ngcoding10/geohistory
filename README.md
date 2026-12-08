@@ -846,11 +846,14 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia and southern
   Palestine from the fall of Baghdad in March 1917, Palestine, Syria and Mesopotamia from October 1918, with the
   Straits in 1919), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in
-  1920 and 1921) and by Russia (the east of Anatolia in 1916 and 1917) (43 parts). A part may use the outline of
-  another year, and its panel names that year: 1940's for Poland in 1939 (Cliopatria's outlines of 1939 have the
-  borders from before the invasion: cut to Poland they leave only slivers of 8 000 and 5 000 km² along the
-  borders), 1915's for Basra in November and December 1914, 1917's for the Ottoman lands from January to
-  September 1918 (the outline of 1918 has the land taken from October). Where two occupiers held a
+  1920 and 1921), by Russia (the east of Anatolia in 1916 and 1917) and by Greece (the west of Anatolia and
+  eastern Thrace in 1920 to 1922; Cliopatria gives Greece no land in Anatolia in 1919, the first year of the Zone of
+  Smyrna) (46 parts). A part may use the outline of another year, and its panel names that year: 1940's for Poland
+  in 1939 (Cliopatria's outlines of 1939 have the borders from before the invasion: cut to Poland they leave only
+  slivers of 8 000 and 5 000 km² along the borders), 1915's for Basra in November and December 1914, 1917's for
+  the Ottoman lands from January to September 1918 (the outline of 1918 has the land taken from October), 1921's
+  for the Greek-held land in 1922 (the outline of 1922 keeps only a small area around Smyrna, while the Greek army
+  held its lines until the Turkish offensive of 26 August 1922). Where two occupiers held a
   country in parts, the year's legend lists the parts instead of the country (`"quiet": false` in the curated
   file). Manchukuo is OpenHistoricalMap's outline. Limits: Cliopatria does not say which day of a year an outline
   stands for, and a front moved within a year (the 1942 outline is the front before the summer offensive towards

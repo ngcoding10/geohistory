@@ -901,6 +901,27 @@ async function r32Run(page, from, to) {
     const cy90 = await at41('?y=1990&v=flat&c=Cyprus', 'Cyprus');
     ok(cy90.at.kyrenia === 'Cyprus' && cy90.by.includes('Turkey') && /Northern Cyprus: occupied by Turkey since 20 July 1974/.test(cy90.occ),
       `1990: Kyrenia is inside Cyprus on the map (${cy90.at.kyrenia}), the north is hatched in Turkey's colour (${cy90.by.join(', ')}), and the Cyprus panel says "Northern Cyprus: occupied by Turkey since 20 July 1974"`);
+    // round 42: the Greek-held west of Anatolia and eastern Thrace, 1920 to 1922 (Cliopatria's outline of Greece cut to
+    // CShapes' Ottoman Empire, which keeps them): hatched in Greece's colour over the Ottoman Empire; Ankara is not
+    await page.goto(BASE + '?y=1921&v=flat&c=Ottoman%20Empire');
+    await waitH1(page, 'Ottoman Empire');
+    await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
+    await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').some((ft) => ft.properties.by === 'Greece'), null, { timeout: 30000 }).catch(() => {});
+    const gr21 = await page.evaluate((pts) => {
+      const doc = window.__geo.state.snapDoc;
+      const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+      const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((hl) => inRing(x, y, hl)));
+      const greek = window.__geo.map.map.querySourceFeatures('occ').filter((ft) => ft.properties.by === 'Greece');
+      const out = {};
+      for (const [k, [x, y]] of Object.entries(pts)) {
+        const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry));
+        out[k] = { at: f ? doc.polities[f.properties.k].n : null, gr: greek.some((ft) => inGeom(x, y, ft.geometry)) };
+      }
+      return { pts: out, occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | ') };
+    }, { izmir: [27.14, 38.42], edirne: [26.56, 41.68], ankara: [32.86, 39.93] });
+    ok(gr21.pts.izmir.at === 'Ottoman Empire' && gr21.pts.edirne.at === 'Ottoman Empire' && gr21.pts.izmir.gr && gr21.pts.edirne.gr && !gr21.pts.ankara.gr
+      && /western Anatolia and eastern Thrace: held by Greece/i.test(gr21.occ),
+      `1921: Smyrna and Edirne are inside the Ottoman Empire on the map (${gr21.pts.izmir.at}, ${gr21.pts.edirne.at}) and hatched in Greece's colour (${gr21.pts.izmir.gr}, ${gr21.pts.edirne.gr}; Ankara ${gr21.pts.ankara.gr}), and the panel says "western Anatolia and eastern Thrace: held by Greece"`);
     // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
     // the six units that change that day as on that day (tools/curated/cshapes_early.json)
     await page.goto(BASE + '?y=1919&v=flat&c=Austria');

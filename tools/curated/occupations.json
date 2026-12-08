@@ -992,6 +992,26 @@
      "note": "Russian forces took Erzurum in February 1916 (the Ottoman Third Army was ordered to leave it on 16 February), Trabzon in April and Erzincan in July; in October 1917 their front still ran from west of Trabzon past Erzincan to Lake Van and Başkale. After the Bolshevik revolution the Russian Caucasus Army fell apart: the armistice of Erzincan was signed on 5 December 1917, and a few thousand Armenian volunteers held the line until the Ottoman offensive of February 1918 retook Erzincan (13 February) and Trabzon (24 February). The hatched area is what Cliopatria gives to Russia inside the Ottoman Empire in this calendar year: the north of the occupied land, with Erzurum, Erzincan and Trabzon, without the land around Lake Van."
     }
    ]
+  },
+  {
+   "clio": "Kingdom of Greece",
+   "by": "Greece",
+   "key": "greece",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Greco-Turkish_War_(1919%E2%80%931922)",
+   "over": [
+    {
+     "name": "Ottoman Empire",
+     "label": "occupied western Anatolia and eastern Thrace",
+     "from": 19190515,
+     "to": 19221015,
+     "clio_years": {
+      "1922": 1921
+     },
+     "note": "Greek troops landed at Smyrna on 15 May 1919, under cover of the Greek, French and British navies, and took control of the city and its surroundings, which Greece held with the Allies' authority as the Zone of Smyrna. In its summer offensive of 1920 the Greek army advanced inland and took Manisa, Balıkesir, Aydın, Bursa and Uşak. The Treaty of Sèvres, signed on 10 August 1920, ceded eastern Thrace up to the Chatalja lines to Greece and put Smyrna under a Greek administration for five years, but early in 1922 Britain, France and Italy decided that it could not be enforced. In 1921 the Greek army advanced to the Sakarya River, less than 100 km from Ankara, and after the Battle of the Sakarya (23 August to 13 September 1921) withdrew to the lines it had held in June, where it stayed until the Turkish offensive of 26 August 1922. Turkish forces took Smyrna on 9 September 1922, and under the Armistice of Mudanya, concluded on 11 October and in force from 15 October 1922, the Greeks were to leave eastern Thrace. The hatched area is what Cliopatria gives to Greece inside the Ottoman Empire in this calendar year; for 1922 its outline of 1921 is used, as its outline of 1922 keeps only a small area around Smyrna. Cliopatria gives Greece no land in Anatolia in 1919, so the map of 1919 shows none.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_Smyrna"
+    }
+   ]
   }
  ]
 }
