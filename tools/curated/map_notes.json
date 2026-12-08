@@ -90,6 +90,40 @@
   },
   {
    "names": [
+    "China"
+   ],
+   "from": 1886,
+   "to": 1997,
+   "note": "CShapes draws Hong Kong inside China. It was a British colony from 1841, when British forces took Hong Kong Island in the First Opium War; the Kowloon Peninsula was added in 1860, and the New Territories, leased for 99 years, in 1898. Japan occupied it from 1941 to 1945. The handover to the People's Republic of China took place at midnight on 1 July 1997.",
+   "source": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
+  },
+  {
+   "names": [
+    "China"
+   ],
+   "from": 1886,
+   "to": 1999,
+   "note": "CShapes draws Macau inside China. Portuguese merchants settled there in 1557, during the Ming dynasty, and it was under Portuguese rule, in various degrees, until its handover to the People's Republic of China at midnight on 20 December 1999.",
+   "source": "https://en.wikipedia.org/wiki/Handover_of_Macau"
+  },
+  {
+   "names": [
+    "China"
+   ],
+   "from": 1898,
+   "to": 1945,
+   "note": "CShapes also draws inside China the ports that foreign powers held on lease from 1898: Kiautschou Bay, with Qingdao, German from 1898 to 1914 (Japan and the United Kingdom besieged Qingdao from 27 August to 7 November 1914); Weihaiwei, British from 1898 until 1930; Guangzhouwan, leased to France and governed from French Indochina, which Japan occupied in February 1943 and France gave up to the Republic of China after the surrender of Japan in 1945; and Port Arthur (Lüshun), leased to Russia by a convention of 27 March 1898: the Treaty of Portsmouth gave Russia's lease on the Liaodong Peninsula to Japan in 1905, as the Kwantung Leased Territory.",
+   "source": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Siege_of_Tsingtao",
+    "https://en.wikipedia.org/wiki/British_Weihaiwei",
+    "https://en.wikipedia.org/wiki/Guangzhouwan",
+    "https://en.wikipedia.org/wiki/Convention_for_the_Lease_of_the_Liaotung_Peninsula",
+    "https://en.wikipedia.org/wiki/Treaty_of_Portsmouth"
+   ]
+  },
+  {
+   "names": [
     "Mongol Empire"
    ],
    "from": 1260,

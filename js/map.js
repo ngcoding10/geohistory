@@ -333,10 +333,16 @@ export class HistoryMap extends EventTarget {
     m.addSource('leave', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
     // per-feature opacity 'o' (1 until its moment, then easing to 0), stepped by show()
     const gone = ['coalesce', ['feature-state', 'o'], 1];
-    // (drawn in the order the stacks draw them: a people's land under the states, the states by slot)
-    m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave', filter: ['!=', ['get', 'ol'], 1],   // (a fill layer fills lines too)
-      layout: { 'fill-sort-key': ['case', ['==', ['get', 'u'], 1], 0, ['+', 1, ['coalesce', ['get', 's'], 0]]] },
-      paint: { 'fill-color': fillColor, 'fill-antialias': false, 'fill-opacity': ['*', gone, ['case', ['==', ['get', 'u'], 1], this.dark ? 0.85 : 0.9, 1]] } });
+    // (drawn as the stacks draw them: a people's land under the states, without a rim, then the states, a layer
+    // for each slot. A fill layer draws the soft rim of its land after all of its land, and over it: in one layer,
+    // the rim of a people's land and of a state of a lower slot lay over the states drawn over them, a pale line
+    // across the Golden Horde and Mali for half a second as the map of 1281 came on)
+    const below = (f) => ['all', f, ['!=', ['get', 'top'], 1]], above = (f) => ['all', f, ['==', ['get', 'top'], 1]];   // ('top': leave-top, below)
+    const LAND = ['!=', ['get', 'ol'], 1];   // (a fill layer fills lines too)
+    const inSlot = (s) => ['all', LAND, ['!=', ['get', 'u'], 1], [s === SLOTS - 1 ? '>=' : '==', ['coalesce', ['get', 's'], 0], s]];
+    m.addLayer({ id: 'leave-fill', type: 'fill', source: 'leave', filter: below(['all', LAND, ['==', ['get', 'u'], 1]]),
+      paint: { 'fill-color': fillColor, 'fill-opacity': ['*', gone, this.dark ? 0.85 : 0.9], 'fill-antialias': false } });
+    for (let s = 0; s < SLOTS; s++) m.addLayer({ id: 'leave-fill' + s, type: 'fill', source: 'leave', filter: below(inSlot(s)), paint: { 'fill-color': fillColor, 'fill-opacity': gone } });
     // over it, the old map's own lines of that land (its outlines from js/outline.js, under the same feature id, so
     // the same state 'o'), drawn as the stacks draw them. They stay at full strength until the land is two thirds
     // gone and then fade with it. (The land covered the new map's lines with it, and a state that changed anywhere
@@ -346,10 +352,19 @@ export class HistoryMap extends EventTarget {
     // both maps dimmed to three quarters halfway through; this way it dims by at most a twelfth.)
     const olGone = ['case', ['==', ['get', 'w'], 1], 0, ['min', 1, ['*', 3, gone]]];   // w: _warmUp's line, never seen
     const olOf = (inner) => ['all', ['==', ['get', 'ol'], 1], [inner ? '==' : '!=', ['get', 'e'], 'i']];
-    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: olOf(false), layout: { 'line-join': 'round', 'line-cap': 'round' },
+    m.addLayer({ id: 'leave-line', type: 'line', source: 'leave', filter: below(olOf(false)), layout: { 'line-join': 'round', 'line-cap': 'round' },
       paint: { 'line-color': c.line, 'line-opacity': olGone, 'line-width': LINE_W } });
-    m.addLayer({ id: 'leave-inner', type: 'line', source: 'leave', filter: olOf(true), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
+    m.addLayer({ id: 'leave-inner', type: 'line', source: 'leave', filter: below(olOf(true)), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
       paint: { 'line-color': c.inner, 'line-opacity': ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, ['*', 0.7, olGone]], 'line-width': INNER_W } });
+    const leaveTop = () => {
+      // the states drawn over the leaving land on the old map, along where they meet it, with their lines (show()):
+      // over the leaving land and the sweep, by slot as the stacks draw them
+      for (let s = 0; s < SLOTS; s++) m.addLayer({ id: 'leave-top-fill' + s, type: 'fill', source: 'leave', filter: above(inSlot(s)), paint: { 'fill-color': fillColor, 'fill-opacity': gone } });
+      m.addLayer({ id: 'leave-top-line', type: 'line', source: 'leave', filter: above(olOf(false)), layout: { 'line-join': 'round', 'line-cap': 'round' },
+        paint: { 'line-color': c.line, 'line-opacity': olGone, 'line-width': LINE_W } });
+      m.addLayer({ id: 'leave-top-inner', type: 'line', source: 'leave', filter: above(olOf(true)), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
+        paint: { 'line-color': c.inner, 'line-opacity': ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, ['*', 0.7, olGone]], 'line-width': INNER_W } });
+    };
 
     // a state taking land from another (js/advance.js; setAdvance() before the change, show() during it): the land
     // taken, cut into thin slices across the direction of advance, each with the feature state 'n' (0 not taken
@@ -376,6 +391,7 @@ export class HistoryMap extends EventTarget {
     m.addLayer({ id: 'sw-keep', type: 'line', source: 'sw', filter: swT('ck'), layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': sn } });
     m.addLayer({ id: 'sw-edge', type: 'line', source: 'sw', filter: ['in', ['get', 't'], ['literal', ['ct', 'ck']]], layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': so } });
     m.addLayer({ id: 'sw-front', type: 'line', source: 'sw', filter: swT('f'), layout: swLine(), paint: { 'line-color': c.line, 'line-width': BORDER_W, 'line-opacity': ['coalesce', ['feature-state', 'f'], 0] } });
+    leaveTop();
 
     // US states (filled 1783 to 1912) and colonial counties, below the sea. us-vis draws the fills; us-old, under it,
     // holds the date before while a new one eases in (setUSDate); us-fill is the invisible layer clicks are tested on.
@@ -934,7 +950,7 @@ export class HistoryMap extends EventTarget {
           // a people's land ('u', drawn under the states) that leaves goes with the states drawn over it on the old
           // map, though they stay: laid over the new map alone, it covered them for a moment in its pale colour
           // (-298, 1281: a state's land went pale for 0.15 to 0.2 s). They are the same on both maps, so they go
-          // unseen, once that land is gone ('leave-fill' draws them over it).
+          // unseen, once that land is gone (the leave layers draw them over it).
           const ub = [];
           for (const i of jOf.keys()) {
             const f = oldDoc.features[i], b = f.properties.u === 1 && bbOf(f.geometry);
@@ -961,6 +977,34 @@ export class HistoryMap extends EventTarget {
               leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
             });
           }
+          // the states drawn over the leaving land on the old map, along where they meet it ('leave-top' layers, over
+          // the sweep too). Each state's land is simplified for the screen on its own, so neighbours overlap by a
+          // pixel or two along their borders, and the one drawn on top covers that strip; laid over the new map
+          // alone, the leaving land (or the sweep's slices of it) covered its neighbour's side of the border in its
+          // own colour until it was gone (Moghulistan's border with the Kazakh Khanate went from yellow to blue for
+          // 0.3 s in each change of the khanate from 1483 to 1490), and an enclave in its shape whole (the Comtat
+          // Venaissin in each change of France from 1600 to 1769, Tver in Moscow's of 1475 and 1482). That land is
+          // drawn again over it, with its lines, and goes once the land under it has gone; a state over it in turn
+          // the same (by slot, from the lowest).
+          const gone = new Map();   // the land that goes: feature -> the moment it has gone
+          for (const it of items) if (it[1] === 'o') gone.set(it[3], Math.max(gone.get(it[3]) ?? 0, it[0] + W * 0.4));
+          if (sweepOn) {
+            const Wsw = Math.max(240, dur * 0.78), lag = Math.max(0, dur * 0.9 - Wsw);   // (as the sweep goes, below)
+            for (const i of swept) gone.set(i, (d.t.get('o' + i) || 0) * lag + Wsw);
+          }
+          // (6 pixels out from each stretch of border: what the two simplified outlines can differ by at this zoom)
+          const pad = (6 * 360) / (512 * 2 ** m.getZoom());
+          const tops = overLeaving(oldDoc, gone, new Set([...d.lost, ...jOf.keys()]), pad, W * 0.4);
+          const topJ = new Map();   // state -> the id of its land drawn again
+          for (const tp of tops) {
+            const f = oldDoc.features[tp.k], g = partsInBoxes(f.geometry, tp.boxes);
+            if (!g) continue;
+            tp.parts = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).map((poly) => boxOf(poly[0]));
+            topJ.set(tp.k, leave.length);
+            items.push([tp.t, 'o', leave.length, tp.k]);
+            leave.push({ type: 'Feature', id: leave.length, geometry: g, properties: { ...f.properties, top: 1 } });
+          }
+          stats.top = topJ.size;
           // and its lines on the old map, with the id of their land ('leave-line'). A border between two pieces that
           // both leave is drawn by each of them, the two copies apart by up to a pixel or two where the map is cut
           // for the screen: each copy takes the id of the piece that goes last (js/outline.js gives the piece
@@ -976,7 +1020,39 @@ export class HistoryMap extends EventTarget {
             if (jn != null && tl.get(jn) > tl.get(j)) j = jn;
             leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: ol.properties });
           }
-          nleave = jOf.size;
+          // the lines of the land drawn again over it: its own round the parts drawn, and the leaving land's along
+          // their border (round an enclave whose larger neighbour has no hole for it, only the enclave has a line)
+          if (topJ.size) {
+            const { own, across } = bordersOf(oldDoc);
+            const put = (ol, j) => {
+              const jn = ol.properties.nb >= 0 ? topJ.get(ol.properties.nb) : null;
+              if (jn != null && tl.get(jn) > tl.get(j)) j = jn;
+              leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: { ...ol.properties, top: 1 } });
+            };
+            const inside = (b, r) => b[0] >= r[0] - 1e-9 && b[1] >= r[1] - 1e-9 && b[2] <= r[2] + 1e-9 && b[3] <= r[3] + 1e-9;
+            for (const tp of tops) {
+              const j = topJ.get(tp.k);
+              if (j == null) continue;
+              // (each line lies along one part, within its box)
+              for (const ol of own.get(tp.k) || []) { const b = boxOf(ol.geometry.coordinates.flat()); if (tp.parts.some((r) => inside(b, r))) put(ol, j); }
+              for (const lo of new Set(tp.lows)) {
+                const jl = topJ.get(lo) ?? jOf.get(lo);   // (swept land: its edges are the sweep's)
+                if (jl != null) for (const ol of across.get(lo)?.get(tp.k) || []) if (ol.properties.fi === lo) put(ol, jl);
+              }
+              // and the other states' copies of its borders with them: each border is drawn from both sides, and
+              // the land drawn again covered the copy of a state that stays on its own side (Persia's border with
+              // Russia went thin for 0.3 s in each change of Persia's neighbours from 1890 to 1895)
+              for (const [z, ls] of across.get(tp.k) || []) {
+                if (topJ.has(z) || jOf.has(z) || swept.has(z) || tp.lows.includes(z)) continue;
+                for (const ol of ls) {
+                  if (ol.properties.fi !== z) continue;
+                  const b = boxOf(ol.geometry.coordinates.flat());
+                  if (tp.parts.some((r) => inside(b, [r[0] - pad, r[1] - pad, r[2] + pad, r[3] + pad]))) put(ol, j);
+                }
+              }
+            }
+          }
+          nleave = jOf.size + topJ.size;
         }
         const light = (hex) => { try { const [L, C, H] = hexToLch(hex); return lchToHex([Math.min(0.97, L + (1 - L) * 0.45), C * 0.7, H]); } catch { return hex; } };
         const paper = this.dark ? '#3a352c' : '#f6f1e4';
@@ -1010,6 +1086,8 @@ export class HistoryMap extends EventTarget {
         d.gained.forEach((i, j) => items.push([d.t.get('n' + i) * span, 'n', j, i, !flagged && d.oc.has(i) && d.t.get('n' + i) > 0]));
         items.sort((a, b) => a[0] - b[0]);
         const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx, nleave, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
+        const tLoad = performance.now();
+        stats.leaveN = leave.length;
         const loads = [this._load('leave', leave), this._load('fx', fx)];
         if (sweepOn) loads.push(this._swLoad(al));
         if (ffx) {
@@ -1027,6 +1105,7 @@ export class HistoryMap extends EventTarget {
         }
         Promise.all(loads).then(() => {
           if (this._run !== run) return;
+          stats.loadMs = Math.round(performance.now() - tLoad);   // (how long the change waited for its layers: checks)
           m.removeFeatureState({ source: 'leave' });   // (its data is in: the land of this change, all of it drawn)
           if (!flagged) d.gained.forEach((i, j) => { if (d.oc.has(i) && d.t.get('n' + i) > 0) m.setFeatureState({ source: 'fx', id: j }, { c: 1 }); });
           run.on = true;
@@ -2461,6 +2540,97 @@ function bbOf(g) {
   return BB.get(g);
 }
 function testOf(g) { if (!TEST.has(g)) TEST.set(g, makeAreaTest([g])); return TEST.get(g); }
+
+// The borders of a map's states with each other, from its outlines (js/outline.js): across, feature -> Map(the
+// feature across -> the lines of their border, both copies); own, feature -> its lines. Kept with the outlines.
+const BORDERS = new WeakMap();
+function bordersOf(doc) {
+  const ols = doc.outlines || [];
+  let ix = BORDERS.get(ols);
+  if (ix) return ix;
+  ix = { across: new Map(), own: new Map() };
+  const put = (m, a, v) => { let l = m.get(a); if (!l) m.set(a, (l = [])); l.push(v); };
+  for (const ol of ols) {
+    const p = ol.properties;
+    put(ix.own, p.fi, ol);
+    if (p.e !== 'b' || !(p.nb >= 0) || p.nb === p.fi) continue;
+    for (const [a, b] of [[p.fi, p.nb], [p.nb, p.fi]]) {
+      let m = ix.across.get(a);
+      if (!m) ix.across.set(a, (m = new Map()));
+      put(m, b, ol);
+    }
+  }
+  BORDERS.set(ols, ix);
+  return ix;
+}
+
+/** The states drawn over a change's leaving land on the old map (show()), and where: [{k, t, boxes, lows}]: k the
+ *  state, boxes its land near its borders with the land under it ([w, s, e, n], `pad` degrees out from each
+ *  stretch of border), t the moment the land under it there has gone, lows that land. `gone`: the leaving land,
+ *  feature -> the moment it has gone; `skip`: the features that change (they keep their own moments); `fade`: how
+ *  long the land taken along takes to go. A state taken along can lie under another in turn (from the lowest slot
+ *  up: by the time a slot is reached, all that lies under it is known). */
+function overLeaving(doc, gone, skip, pad, fade) {
+  const fs = doc.features, { across } = bordersOf(doc);
+  const isState = (k) => !!fs[k] && fs[k].properties.u !== 1 && fs[k].properties.k >= 0;
+  const sl = (k) => Math.min(SLOTS - 1, fs[k].properties.s || 0);
+  const meets = (b, r) => b[0] <= r[2] && b[2] >= r[0] && b[1] <= r[3] && b[3] >= r[1];
+  const within = (b, r) => r[0] <= b[0] && r[1] <= b[1] && r[2] >= b[2] && r[3] >= b[3];
+  const slots = Array.from({ length: SLOTS }, () => []);
+  for (const [k, g] of gone) if (isState(k)) slots[sl(k)].push({ k, g, boxes: null });
+  const out = new Map();
+  for (let s = 0; s < SLOTS; s++) {
+    for (const o of slots[s]) {
+      if (!o.lows) continue;
+      o.g = o.t + fade;
+      o.boxes = o.boxes.filter((b, i) => !o.boxes.some((r, j) => j !== i && within(b, r) && (j < i || !within(r, b))));
+    }
+    for (const lo of slots[s]) {
+      for (const [k, lines] of across.get(lo.k) || []) {
+        if (skip.has(k) || !isState(k) || sl(k) <= s) continue;
+        let bx = [];
+        for (const ol of lines) {
+          for (const part of ol.geometry.coordinates) {
+            let w = Infinity, so = Infinity, e = -Infinity, n = -Infinity;
+            for (const [x, y] of part) { if (x < w) w = x; if (x > e) e = x; if (y < so) so = y; if (y > n) n = y; }
+            if (w <= e) bx.push([w - pad, so - pad, e + pad, n + pad]);
+          }
+        }
+        if (lo.boxes) bx = bx.filter((b) => lo.boxes.some((r) => meets(b, r)));
+        if (!bx.length) continue;
+        let o = out.get(k);
+        if (!o) { o = { k, t: 0, boxes: [], lows: [] }; out.set(k, o); slots[sl(k)].push(o); }
+        o.t = Math.max(o.t, lo.g);
+        o.lows.push(lo.k);
+        for (const b of bx) o.boxes.push(b);
+      }
+    }
+  }
+  return [...out.values()];
+}
+
+/** The parts of a shape that reach into any of `boxes`, whole: the shape itself when they all do, else a
+ *  MultiPolygon of them. (Whole, so that MapLibre simplifies them as it does on the map: it simplifies each ring on
+ *  its own, and a ring cut to a box came out up to a pixel or two away from the map's own, its edge smoothing over
+ *  the land beside it: at the border of Russia and Sweden in Lapland, a grey line in each change of Russia.) */
+function partsInBoxes(g, boxes) {
+  const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates || [];
+  const meet = (bb) => boxes.some((b) => bb[0] <= b[2] && bb[2] >= b[0] && bb[1] <= b[3] && bb[3] >= b[1]);
+  const out = polys.filter((poly) => {
+    let w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
+    for (const [x, y] of poly[0]) { if (x < w) w = x; if (x > e) e = x; if (y < s) s = y; if (y > n) n = y; }
+    return meet([w, s, e, n]);
+  });
+  if (!out.length) return null;
+  return out.length === polys.length ? g : { type: 'MultiPolygon', coordinates: out };
+}
+
+// the box [w, s, e, n] of a list of points
+function boxOf(pts) {
+  let w = Infinity, s = Infinity, e = -Infinity, n = -Infinity;
+  for (const [x, y] of pts) { if (x < w) w = x; if (x > e) e = x; if (y < s) s = y; if (y > n) n = y; }
+  return [w, s, e, n];
+}
 const hash01 = (s) => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return (h >>> 0) / 4294967296; };
 
 export { TYPES };

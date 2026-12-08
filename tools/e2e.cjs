@@ -653,6 +653,20 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
     ok(/Serampore/.test(await page.locator('#panelBody').innerText()), 'the Danish India panel in 1800 carries the map note about Serampore and Calcutta');
+    // China: the Hong Kong, Macau and leased-ports notes while each applies; the last links all six of its articles by title
+    const cnNotes = async (y) => {
+      await page.goto(BASE + `?y=${y}&c=China`);
+      await waitH1(page, 'China');
+      await page.waitForFunction(() => /CShapes draws Macau/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
+      return page.evaluate(() => [...document.querySelectorAll('#panelBody p.note')].map((e) => e.innerText).filter((t) => /^map note/.test(t)));
+    };
+    const cn1900 = await cnNotes(1900), cn1998 = await cnNotes(1998);
+    const ports = cn1900.find((t) => /Kiautschou Bay/.test(t)) || '';
+    ok(cn1900.some((t) => /draws Hong Kong/.test(t)) && cn1900.some((t) => /draws Macau/.test(t))
+      && /Sources: Kiautschou Bay Leased Territory, Siege of Tsingtao, British Weihaiwei, Guangzhouwan, Convention for the Lease of the Liaotung Peninsula, Treaty of Portsmouth$/.test(ports.trim()),
+    `the China panel in 1900 has the Hong Kong, Macau and leased-ports notes, the last with its six sources by title (${cn1900.length} notes; ${ports.slice(-120)})`);
+    ok(cn1998.some((t) => /draws Macau/.test(t)) && !cn1998.some((t) => /draws Hong Kong|Kiautschou/.test(t)),
+      `the China panel in 1998 keeps the Macau note and drops Hong Kong (handed over in 1997) and the leased ports (${cn1998.length} notes)`);
     await page.click('#q');
     await page.fill('#q', 'Manchu Empire');
     await page.waitForSelector('#results li[data-i]', { timeout: 30000 });
@@ -1155,6 +1169,17 @@ async function r32Run(page, from, to) {
     ok(leaveSeen.lines > 0 && leaveSeen.orphan === 0 && lvOrder[0] >= 0 && lvOrder[0] < lvOrder[1] && lvOrder[1] < lvOrder[2] && lvOrder[2] < lvOrder[3],
       `1992: the leaving land carries its own lines from the old map, over it and under the sweep, with the id of their land (${leaveSeen.lines} line pieces on ${leaveSeen.land} pieces of land, ${leaveSeen.orphan} without; layers ${lvOrder.join(' < ')})`);
     ok(lc.gained >= 10 && lc.lost >= 1 && lc.gained < lc.n / 3, `1992: only the changed territories animate (${lc.lost} old shapes leave, ${lc.gained} of ${lc.n} new shapes settle in)`);
+    // round 45: the leaving land in layers as the stacks draw it (a people's land without a rim, then a layer per
+    // slot), and over it and the sweep the states drawn over it on the old map, drawn again with their lines
+    const lvLayers = await page.evaluate(() => {
+      const m = window.__geo.map.map, ids = m.getStyle().layers.map((l) => l.id), at = (id) => ids.indexOf(id);
+      const slots = [0, 1, 2, 3, 4, 5, 6];
+      return { fill: [at('leave-fill'), ...slots.map((s) => at('leave-fill' + s)), at('leave-line')], top: [at('sw-front'), ...slots.map((s) => at('leave-top-fill' + s)), at('leave-top-line'), at('leave-top-inner')],
+        aa: [m.getPaintProperty('leave-fill', 'fill-antialias'), m.getPaintProperty('leave-fill3', 'fill-antialias'), m.getPaintProperty('leave-top-fill3', 'fill-antialias')] };
+    });
+    const rising = (a) => a.every((v, i) => v >= 0 && (i === 0 || v > a[i - 1]));
+    ok(rising(lvLayers.fill) && rising(lvLayers.top) && lvLayers.aa[0] === false && lvLayers.aa[1] !== false && lvLayers.aa[2] !== false,
+      `the leaving land is drawn a layer per slot, a people's land under it without a rim, and the states drawn again over it above the sweep (${lvLayers.fill.join('<')}; ${lvLayers.top.join('<')}; rims ${lvLayers.aa.join('/')})`);
     const mid = (set) => [...set].filter((v) => v > 0 && v < 1).length;
     const ez = await page.evaluate(() => { const c = window.__geo.map.lastChange; return { e: c.eases?.size || 0, f: c.fades?.size || 0, seen: 0 }; });
     ok(ez.e === 0 && ez.f >= 1 && mid(fxSeen.e) + mid(fxSeen.a) === 0, `1992: the leaving land eases away in steps (${ez.f} in-between values) and nothing flashes: no lighter tint, no outline blinking in and out (${mid(fxSeen.e) + mid(fxSeen.a)} seen)`);
@@ -1217,6 +1242,31 @@ async function r32Run(page, from, to) {
     const pts32 = r32.filter((p) => p.n >= 5 && p.same <= 12);
     ok(pts32.length >= 10 && pts32.every((p) => p.ex <= 20),
       `1718 -> 1721 and 1517 -> 1519: the borders round land held in its old colour stay whole while it is held: at ${pts32.length} points on them the colour stays within ${Math.max(0, ...pts32.map((p) => p.ex))} of its colour before or after the change (${pts32.map((p) => p.ex).join(' ')})`);
+    // round 45: the states drawn over a change's leaving land on the old map are drawn again over it, where they meet
+    // it, with their lines and the other side's copy of each of their borders (laid over the new map alone, the
+    // leaving land covered its neighbour's side of the border, 1483 to 1490, and enclaves whole). 1486 -> 1487: some
+    // are, and each line drawn again goes with its land
+    await page.goto(BASE + '?y=1486&v=flat');
+    await page.waitForFunction(() => window.__geo?.map?.ready && window.__geo.state.snapDoc?.groups, null, { timeout: 90000 });
+    await page.waitForTimeout(1500);
+    const top45 = await page.evaluate(async () => {
+      const M = window.__geo.map, t = window.__geo.travel, load0 = M._load;
+      let data = null;
+      M._load = function (id, fs) { if (id === 'leave' && fs.length && !data) data = fs; return load0.call(this, id, fs); };
+      t.full = true; t.durScale = 6;
+      window.__geo.travelTo(1487);
+      const t0 = performance.now();
+      while (!data && performance.now() - t0 < 30000) await new Promise((r) => setTimeout(r, 50));
+      M._load = load0;
+      if (!data) return { land: 0, lines: 0, orphan: 0, stat: 0 };
+      // (a line drawn again goes with its land, or with the leaving land under it along their border)
+      const ids = new Set(data.filter((f) => f.properties.ol !== 1).map((f) => f.id)), top = data.filter((f) => f.properties.top === 1);
+      const ls = top.filter((f) => f.properties.ol === 1);
+      return { land: top.length - ls.length, lines: ls.length, orphan: ls.filter((f) => !ids.has(f.id)).length, stat: M.lastChange?.top || 0 };
+    });
+    await page.waitForFunction(() => !window.__geo.travel.running && !window.__geo.map._run, null, { timeout: 120000 });
+    ok(top45.land >= 3 && top45.lines > top45.land && top45.orphan === 0 && top45.stat >= 3,
+      `1486 -> 1487: the states drawn over the leaving land are drawn again over it, with their lines (${top45.stat} states, ${top45.land} pieces of land, ${top45.lines} line pieces, ${top45.orphan} without their land)`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
     // round 33: playing, the occupations of the coming years are loaded ahead, hidden, so that an occupation's fade
     // starts with its change. Loaded at the change, its outlines came in up to a second late, and an occupation
@@ -1973,7 +2023,7 @@ async function r32Run(page, from, to) {
         } catch { return false; }
       })();
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.lw === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-(line|inner)|fx-cover-(line|inner)|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-(top-)?(line|inner)|fx-cover-(line|inner)|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
         `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);

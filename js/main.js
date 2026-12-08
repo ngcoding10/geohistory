@@ -591,7 +591,7 @@ async function renderYear() {
   if (eras.length) nodes.push(h('p.note.era-links', null, `${formatYear(y)} region by region: `, eras.map(([slug, label], i) => [i ? ' · ' : '', h('a', { href: `pages/${slug}.html` }, label)])));
   for (const nt of await worldNotes(y)) {
     nodes.push(h('p.note.worldnote', null, h('span.unver', { title: 'A known limit of the border source, written for GeoHistory' }, 'map note'), ' ', nt.note, ' ',
-      h('a', { href: nt.source, target: '_blank', rel: 'noopener' }, 'Source')));
+      sourceLinks(nt.source, nt.sources)));
   }
   const occ = occupiedNow();
   if (occ.length) {
@@ -1190,7 +1190,7 @@ async function selectionHeader(s) {
       for (const nt of mn.notes) {
         if (!(nt.names || []).includes(s.name) || state.year < nt.from || state.year > nt.to) continue;
         box.append(h('p.note', null, h('span.unver', { title: 'A known problem of the border source, written for GeoHistory' }, 'map note'), ' ', nt.note, ' ',
-          h('a', { href: nt.source, target: '_blank', rel: 'noopener' }, 'Source')));
+          sourceLinks(nt.source, nt.sources)));
       }
     } catch { /* optional */ }
     try {
@@ -1509,15 +1509,20 @@ function occColors(rows) {
 }
 // the title of a Wikipedia article from its /wiki/ link ('' for any other link)
 const wikiTitleOf = (u) => { try { return decodeURIComponent((String(u).split('/wiki/')[1] || '').split('#')[0]).replace(/_/g, ' '); } catch { return ''; } };
+// a note's source, or, when it draws on more articles, all of them, each linked by its title
+const sourceLinks = (src, more) => {
+  const all = [src, ...(more || [])].filter(Boolean);
+  const link = (u, t) => h('a', { href: u, target: '_blank', rel: 'noopener' }, t);
+  return all.length > 1 ? ['Sources: ', all.map((u, i) => [i ? ', ' : '', link(u, wikiTitleOf(u) || 'Source')])] : link(all[0], 'Source');
+};
 function occupationNote(o) {
   const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
   const what = o.kind === 'Annexed' ? 'annexation' : 'occupation';
   const when = o.to >= OCC_OPEN ? ` since ${f(o.from)}. ` : ` from ${f(o.from)} to ${f(o.to)}. `;
-  const link = (u, t) => h('a', { href: u, target: '_blank', rel: 'noopener' }, t);
   return h('p.note.occ', null, h('span.unver', { title: o.ds ? `The outline is Cliopatria's for ${o.oy ? o.oy : 'this calendar year'}, cut to the country; the dates are from GeoHistory's list` : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? what : what + ', unverified'), ' ',
     h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? `${o.kind || 'Occupied'} by ${o.by}` : `${o.label}: ${(o.kind || 'Occupied').toLowerCase()} by ${o.by}`), o.ds ? `, outline of ${o.oy || Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
     // a part whose note also draws on a second article: both linked, each by its title
-    o.src2 ? ['Sources: ', link(o.src, wikiTitleOf(o.src) || 'Source'), ', ', link(o.src2, wikiTitleOf(o.src2) || 'Source')] : link(o.src, 'Source'));
+    sourceLinks(o.src, o.src2 ? [o.src2] : null));
 }
 let occToken = 0;
 let occShapesP = null;
