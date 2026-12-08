@@ -81,8 +81,8 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83367,
-  "coordinatesFromLocation": 43853,
+  "withCoordinates": 83368,
+  "coordinatesFromLocation": 43852,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2031,
+  "handCorrections": 2052,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 331,
@@ -124,11 +124,11 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2796,
-  "battle": 26162,
+  "war": 2797,
+  "battle": 26161,
   "revolt": 4638,
   "violence": 5392,
-  "treaty": 2997,
+  "treaty": 2998,
   "state": 7524,
   "ruler": 17714,
   "politics": 19701,
@@ -141,7 +141,7 @@
   "culture": 2722,
   "birth": 5902,
   "death": 5789,
-  "other": 8786
+  "other": 8785
  },
  "eventsByEra": {
   "before 3000 BC": 205,
@@ -175,17 +175,17 @@
    "1000-1500": 745,
    "1500-1700": 789,
    "1700s": 111,
-   "1800s": 627,
+   "1800s": 626,
    "1900-today": 3096
   },
   "Europe": {
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
    "500-1000": 3054,
-   "1000-1500": 7546,
+   "1000-1500": 7548,
    "1500-1700": 5116,
-   "1700s": 2994,
-   "1800s": 4794,
+   "1700s": 2996,
+   "1800s": 4795,
    "1900-today": 15585
   },
   "Latin America": {
@@ -202,11 +202,11 @@
    "before 500 BC": 378,
    "500 BC-AD 500": 1054,
    "500-1000": 973,
-   "1000-1500": 1387,
+   "1000-1500": 1386,
    "1500-1700": 415,
    "1700s": 231,
    "1800s": 414,
-   "1900-today": 3915
+   "1900-today": 3916
   },
   "North Africa": {
    "before 500 BC": 133,
@@ -216,15 +216,15 @@
    "1500-1700": 244,
    "1700s": 115,
    "1800s": 256,
-   "1900-today": 1254
+   "1900-today": 1253
   },
   "North America": {
    "before 500 BC": 6,
    "500 BC-AD 500": 13,
    "500-1000": 16,
-   "1000-1500": 28,
+   "1000-1500": 27,
    "1500-1700": 429,
-   "1700s": 1117,
+   "1700s": 1115,
    "1800s": 3222,
    "1900-today": 6815
   },
@@ -250,7 +250,7 @@
    "500-1000": 213,
    "1000-1500": 552,
    "1500-1700": 567,
-   "1700s": 480,
+   "1700s": 481,
    "1800s": 357,
    "1900-today": 2929
   },
@@ -270,7 +270,7 @@
    "500-1000": 42,
    "1000-1500": 207,
    "1500-1700": 250,
-   "1700s": 131,
+   "1700s": 130,
    "1800s": 705,
    "1900-today": 3630
   },
