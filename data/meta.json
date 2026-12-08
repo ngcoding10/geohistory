@@ -82,11 +82,11 @@
   "curatedAdded": 204,
   "curatedMerged": 371,
   "withCoordinates": 83368,
-  "coordinatesFromLocation": 43852,
+  "coordinatesFromLocation": 43851,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109128,
+  "placedInModernCountry": 109127,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2052,
+  "handCorrections": 2061,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 331,
@@ -182,8 +182,8 @@
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
    "500-1000": 3054,
-   "1000-1500": 7548,
-   "1500-1700": 5116,
+   "1000-1500": 7549,
+   "1500-1700": 5117,
    "1700s": 2996,
    "1800s": 4795,
    "1900-today": 15585
@@ -203,9 +203,9 @@
    "500 BC-AD 500": 1054,
    "500-1000": 973,
    "1000-1500": 1386,
-   "1500-1700": 415,
+   "1500-1700": 414,
    "1700s": 231,
-   "1800s": 414,
+   "1800s": 413,
    "1900-today": 3916
   },
   "North Africa": {
@@ -222,10 +222,10 @@
    "before 500 BC": 6,
    "500 BC-AD 500": 13,
    "500-1000": 16,
-   "1000-1500": 27,
+   "1000-1500": 26,
    "1500-1700": 429,
    "1700s": 1115,
-   "1800s": 3222,
+   "1800s": 3223,
    "1900-today": 6815
   },
   "Oceania": {
@@ -262,7 +262,7 @@
    "1500-1700": 445,
    "1700s": 170,
    "1800s": 364,
-   "1900-today": 2318
+   "1900-today": 2317
   },
   "Sub-Saharan Africa": {
    "before 500 BC": 9,
@@ -282,7 +282,7 @@
    "1500-1700": 2372,
    "1700s": 1367,
    "1800s": 2635,
-   "1900-today": 8471
+   "1900-today": 8472
   }
  },
  "yearRange": {
