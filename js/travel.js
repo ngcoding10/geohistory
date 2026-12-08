@@ -63,7 +63,9 @@ export class Travel {
   /** Stop after the change being shown; onRest gets the year reached. */
   pause() {
     const wasPlay = this.mode === 'play';
-    if (wasPlay) { this._stopClock(); this._restYear = hist(Math.floor(this.clock)); }
+    // (never a year before the map on screen: the clock waits just short of a map's year until that map is shown,
+    // so a pause in the moment after it came in rested on the year before, and that year's map came back)
+    if (wasPlay) { this._stopClock(); this._restYear = hist(Math.max(Math.floor(this.clock), astro(this.cur))); }
     this.mode = null;
     if (this._running) return;     // the loop ends after the change on screen and calls onRest
     if (wasPlay) { this.map.setTravel(false); this.map.setFlagHold?.(false); this.map.setNameHold?.(false); this.onRest(this._restYear); }

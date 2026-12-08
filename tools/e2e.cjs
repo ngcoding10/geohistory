@@ -1001,6 +1001,20 @@ async function r32Run(page, from, to) {
     const scrub = await runTo(() => { const s = document.querySelector('#slider'); s.value = 2560; s.dispatchEvent(new Event('input')); });
     const scrubY = await page.evaluate(() => (window.__geo.state.year));
     ok(scrub.seen.length >= 1 && scrub.seen.length <= 5 && scrubY === scrub.year, `dragging the timeline from ${paused.y} to ${scrubY} animates ${scrub.seen.length} steps (coarser when far) and ends on the thumb's year`);
+    // round 40: Pause pressed in the very moment a map is shown rests on that map's year (the play clock waits just
+    // short of a map's year until the map is in; a pause then rested on the year before, and its map came back)
+    const inStep = await page.evaluate(async () => {
+      const t = window.__geo.travel, s = window.__geo.state, orig = t.onStep;
+      const shown = new Promise((res) => {
+        t.onStep = (y, st) => { orig(y, st); t.onStep = orig; if (t.playing) document.querySelector('#playBtn').click(); res(y); };
+      });
+      document.querySelector('#playBtn').click();
+      const y = await shown;
+      await new Promise((r) => { const c = () => (t.running ? setTimeout(c, 50) : r()); c(); });
+      return { y, rest: s.year, snap: s.snap?.y ?? null };
+    });
+    if (inStep.rest > 0) await waitH1(page, `The world in ${inStep.rest}`);
+    ok(inStep.rest === inStep.y, `Pause pressed as the map of ${inStep.y} comes in rests on ${inStep.rest} (map ${inStep.snap}); it rested on the year before, whose map came back`);
 
     {
     // ---------------- round 8: only changed land animates; next/previous change; timeline ticks ----------------
