@@ -22055,6 +22055,136 @@
    "note": "Its description said 1819 and its date is 28 October 1818; the article dates the battle 28 October 1818 (rev 1383441524), so the date stays and the description gives 1818.",
    "source": "https://en.wikipedia.org/wiki/Battle_of_Arroyo_Grande_(1818)",
    "verified": true
+  },
+  {
+   "q": "Q233568",
+   "set": {
+    "dd": 4
+   },
+   "note": "Its date was 3 July 1187, the day the Crusader army set out from Sephoria towards the spring at Turan (Lacey). The Columbia Encyclopedia and Lacey date the battle 4 July 1187, and John France (Medievalists.net) counts it as 3–4 July from that march, so the date is set to 4 July.",
+   "source": "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/hattin-battle",
+   "source2": "https://www.historynet.com/crushed-horns-hattin/",
+   "verified": true
+  },
+  {
+   "q": "Q26189",
+   "set": {
+    "loc": "Rome",
+    "lo": 12.4828,
+    "la": 41.8931,
+    "mc": "IT"
+   },
+   "note": "The point was at Constantinople, filed under the Byzantine Empire, from Wikidata's unreferenced 'location' statement (the item 'follows' the East–West Schism). The Western Schism began in Rome: Gregory XI died there on 27 March 1378, the first papal election held in Rome for 75 years followed, and Urban VI was elected on 8 April 1378; Clement VII, chosen later that year by the same cardinals, ruled from Avignon (Ullmann, New Catholic Encyclopedia). The point is put at Rome (41°53′35″N, 12°28′58″E, from its Wikidata item).",
+   "source": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/western-schism",
+   "source2": "https://www.wikidata.org/wiki/Q220",
+   "verified": true
+  },
+  {
+   "q": "Q815436",
+   "set": {
+    "y": 1968,
+    "m": 10,
+    "dd": 5,
+    "ya": null
+   },
+   "note": "Its start was 'c. 1960', from Wikidata's unreferenced '1960s'. CAIN says most commentators take 5 October 1968, when the police broke up the civil rights march in Derry, as the start of the Troubles; History.com says some historians prefer August 1969. The start is set to 5 October 1968; the end, the agreement of 10 April 1998, stays 1998.",
+   "source": "https://cain.ulster.ac.uk/events/derry/sum.htm",
+   "source2": "https://www.history.com/articles/the-troubles-northern-ireland",
+   "verified": true
+  },
+  {
+   "q": "Q170682",
+   "set": {
+    "t": "war"
+   },
+   "note": "Typed 'battle'. B'Tselem describes a three-week operation (Operation Cast Lead) in which, by its count, Israeli forces killed 1,387 Palestinians and Palestinians killed 9 Israelis, and the item's own 'instance of' is war, so it is filed as a war, as its label says.",
+   "source": "https://www.btselem.org/press_releases/20090909",
+   "source2": "https://www.wikidata.org/wiki/Q170682",
+   "verified": true
+  },
+  {
+   "q": "Q193155",
+   "set": {
+    "t": "treaty",
+    "loc": "Paris",
+    "lo": 2.3522,
+    "la": 48.8567,
+    "mc": "FR",
+    "ap": null
+   },
+   "note": "Typed 'other' and without a point. The record's date, 30 April 1803, is that of the treaty of cession, which was 'Done at Paris the tenth day of Floreal in the eleventh year of the French Republic; and the 30th of April 1803' (its text in the Avalon Project; the National Archives' Milestone Documents). It is filed as a treaty and put at Paris (48°51′24″N, 2°21′8″E, from its Wikidata item).",
+   "source": "https://avalon.law.yale.edu/19th_century/louis1.asp",
+   "source2": "https://www.wikidata.org/wiki/Q90",
+   "verified": true
+  },
+  {
+   "q": "Q58947",
+   "set": {
+    "loc": "Asunción",
+    "lo": -57.6344,
+    "la": -25.28,
+    "mc": "PY"
+   },
+   "note": "The point (39.1°S, 67.9°W) lay in northern Patagonia, where no fighting took place; it came from Wikidata's 'Southern Cone'. The war was Paraguay's against Brazil, Argentina and Uruguay, who vowed in the treaty of May 1865 to destroy Solano López's government; allied troops entered Asunción in January 1869 and López held out in the north until he died in 1870 (the Library of Congress country study). The point is put at Asunción, the capital (25°16′48″S, 57°38′4″W, from its Wikidata item); Paraguay's own item point (23°30′S, 58°W) lies west of the Paraguay River, in the Chaco that the map of 1864 draws as Bolivian.",
+   "source": "https://countrystudies.us/paraguay/11.htm",
+   "source2": "https://www.wikidata.org/wiki/Q2933",
+   "verified": true
+  },
+  {
+   "q": "Q2288195",
+   "set": {
+    "lo": -85.354,
+    "la": 35.045,
+    "mc": "US"
+   },
+   "note": "The point had 85.354°E for 85.354°W, a sign slip that put the battle in Tibet under the Qing. The article places the engagement of 27 October 1863 in Hamilton County, Tennessee, at 35°02′42″N 85°21′14″W (rev 1381591272), so the longitude is made west.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Brown%27s_Ferry",
+   "verified": true
+  },
+  {
+   "q": "Q4870477",
+   "set": {
+    "lo": 77.417,
+    "la": 23.25,
+    "mc": "IN"
+   },
+   "note": "The point (23°N, 15°E) lay in Chad. The article says the battle was fought on 24 December 1737 in Bhopal and gives 23°15′N 77°25′E (rev 1375622617), so the point is put there.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Bhopal",
+   "verified": true
+  },
+  {
+   "q": "Q4871431",
+   "set": {
+    "d": "1916 World War I battle in the East African Campaign"
+   },
+   "note": "Its description said 1917 and its date is 6 December 1916; the article dates the battle 6–15 December 1916, from the day the main German troops under Lettow-Vorbeck advanced on Kibata, north-west of Kilwa, which the British had taken in October (rev 1382490460), so the date stays and the description gives 1916.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kibata",
+   "verified": true
+  },
+  {
+   "q": "Q16851705",
+   "set": {
+    "lo": 44.0333,
+    "la": 32.6167,
+    "mc": "IQ"
+   },
+   "note": "The point had 4°1′53″E, a slip for 44°, which put it in Algeria. The article says that from 5 to 19 March 1991 the city of Karbala, Iraq, was a battlefield between the insurgents and the Republican Guard (rev 1370444801; its own coordinates carry the same slip), so the point is put at Karbala (32°37′N, 44°2′E, from its Wikidata item).",
+   "source": "https://en.wikipedia.org/wiki/1991_uprising_in_Karbala",
+   "source2": "https://www.wikidata.org/wiki/Q199909",
+   "verified": true
+  },
+  {
+   "q": "Q30898126",
+   "set": {
+    "loc": "Ukraine",
+    "lo": 32.0,
+    "la": 49.0,
+    "mc": "UA"
+   },
+   "note": "The point lay in Spain, one of the item's several locations (Ukraine, the United States, Russia, Poland and others), and the event was filed under Spain. The item is the cyberattacks of 27 June 2017 on Ukraine and its country is Ukraine, so the point is put in Ukraine (49°N, 32°E, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q30898126",
+   "source2": "https://www.wikidata.org/wiki/Q212",
+   "verified": true
   }
  ]
 }
