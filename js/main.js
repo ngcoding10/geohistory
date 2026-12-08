@@ -595,7 +595,9 @@ async function renderYear() {
   if (occ.length) {
     // one group per occupier, each led by a swatch of its hatch colour: this is the legend of the hatching
     const by = new Map();
-    for (const o of occ) { if (o.quiet) continue; if (!by.has(o.by)) by.set(o.by, []); by.get(o.by).push(o); }
+    // a part that covers its own country's row and is not quiet stands in for that row (Poland 1939-1941, in two parts)
+    const parted = new Set(occ.filter((o) => !o.quiet).flatMap((o) => (o.covers || []).filter((c) => (o.in || []).includes(c))));
+    for (const o of occ) { if (o.quiet || parted.has(o.label)) continue; if (!by.has(o.by)) by.set(o.by, []); by.get(o.by).push(o); }
     const onMap = (o) => state.snapDoc?.polities.find((p) => o.n.includes(p.n) || (o.in || []).includes(p.n));
     nodes.push(h('div.note.worldnote', null, h('span.unver', { title: 'From GeoHistory\'s dated list of occupations; drawn hatched on the map' }, 'occupied'), ' ',
       [...by.entries()].map(([who, lst], i) => [i ? '; ' : '',
