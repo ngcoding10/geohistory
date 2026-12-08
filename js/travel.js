@@ -110,6 +110,9 @@ export class Travel {
   }
 
   // ---- which map comes next
+  /** The year of the map that comes next (null: none). */
+  nextStop() { return this._nextStop(); }
+
   _nextStop() {
     if (this.mode === 'to') {
       const stops = this.stopsBetween(this.cur, this.target);

@@ -19,11 +19,22 @@ its outline from that day that lie outside its outline of the day before (Crimea
 from 18 March 2014). tools/curated/cshapes_keep.json keeps the recognised border on the map itself; this row
 hatches the part in the other state's colour, written to data/occupations/<key>-<label>.json like the parts of
 countries above. A row whose "to" is 99991231 has not ended.
+
+Each part of an "areas" entry ("over") may name, in "clio_years", the year of Cliopatria's outline to cut for a map year (its outline
+of 1940 for 1939: Cliopatria gives each calendar year one outline, and the year in which an occupation began may
+have none), and in "omit" boxes [west, south, east, north]: the parts of the cut that lie wholly inside one are
+left out (land the two sources' borders disagree on, such as British Aden's hinterland, which CShapes draws in
+the Ottoman Empire).
+
+--offline: no Wikidata check (each row keeps the "verified" it has in tools/curated/occupations.json) and no
+OpenHistoricalMap fetch (its outlines are those data/occupation_shapes.json has already); Cliopatria's file must
+be in tools/cache.
 """
 import json
 import urllib.parse
 import os
 import re
+import sys
 
 from common import DATA, TOOLS, read_json, write_json, sparql, qid, log, fetch
 from geo import simplify_geom, polygon_area_km2, polys_of
@@ -56,8 +67,13 @@ def cs_gain(spec, idx):
     return {'type': 'MultiPolygon', 'coordinates': part} if part else None
 
 
-def main():
+def main(offline=False):
     path = os.path.join(TOOLS, 'curated', 'occupations.json')
+    if offline:
+        stored = read_json(os.path.join(DATA, 'occupation_shapes.json'))
+        ohm_of = lambda rel: (stored[str(rel)]['g'], None)   # noqa: E731  (minus_ohm must be a row's relation too)
+    else:
+        ohm_of = ohm_shape
     cur = read_json(path)
     idx = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
     names = {}
@@ -69,7 +85,10 @@ def main():
             shapes.setdefault(s['cs'], []).append((s['s'], s['e'], c['f'], int(sid)))
     titles = [re.sub('_', ' ', r['source'].rsplit('/wiki/', 1)[-1]) for r in cur['rows']]
     dates = {}
+    t2q = {}
     try:
+        if offline:
+            raise RuntimeError('offline')
         t2q = titles_to_q(titles)
         qs = sorted(set(t2q.values()))
         for i in range(0, len(qs), 100):
@@ -81,15 +100,20 @@ def main():
                 if r.get('b'):
                     d[1].add(year_of(r['b']))
     except Exception as ex:
-        log('  Wikidata not reachable, occupations stay unverified:', ex)
+        if offline:
+            log('  offline: each row keeps its curated "verified"')
+        else:
+            log('  Wikidata not reachable, occupations stay unverified:', ex)
         t2q = {}
     out = []
     missing = []
     ohm = {}
     gains = {}
     for r, t in zip(cur['rows'], titles):
-        d = dates.get(t2q.get(t))
-        r['verified'] = bool(d and r['from'] // 10000 in d[0] and (r['to'] // 10000 in d[1] if r['to'] != OPEN else not d[1]))
+        if not offline:
+            d = dates.get(t2q.get(t))
+            r['verified'] = bool(d and r['from'] // 10000 in d[0] and (r['to'] // 10000 in d[1] if r['to'] != OPEN else not d[1]))
+        r['verified'] = bool(r.get('verified'))
         ya, yb = max(r['from'] // 10000, idx['from']), min(r['to'] // 10000, idx['to'])
         on_map = sorted({n for y in range(ya, yb + 1) for n in r['names'] if n in names[y]})
         row = {'label': r['label'], 'n': on_map, 'in': r.get('within', []), 'covers': r.get('covers', []), 'by': r['by'], 'key': r['key'], 'from': r['from'], 'to': r['to'], 'kind': r['kind'],
@@ -98,7 +122,14 @@ def main():
             hit = [s for s in shapes.get(r['shape']['cs'], []) if s[0] <= r['shape']['date'] <= s[1]]
             if hit:
                 row['shape'] = {'f': hit[0][2], 'id': hit[0][3]}
-        if r.get('ohm'):
+        if r.get('ohm') and offline:
+            if str(r['ohm']) in stored:   # (checked against the row when it was fetched)
+                ohm[str(r['ohm'])] = stored[str(r['ohm'])]
+                row['shape'] = {'src': 'ohm', 'id': str(r['ohm'])}
+                row['n'] = []
+            else:
+                log('  offline: no stored OpenHistoricalMap outline for', r['label'])
+        elif r.get('ohm'):
             g, info = ohm_shape(r['ohm'])
             # the relation's own years must contain the row's years (a row may end earlier: see its note)
             ya_, yb_ = int(info['start'][:4]), int(info['end'][:4])
@@ -134,28 +165,37 @@ def main():
         write_json(os.path.join(odir, sid + '.json'), doc)
     clio = None
     n_area = 0
+    written = set(gains)
     for ar in cur.get('areas', []):
         if clio is None:
             clio = build_clio.load()['features']
-        minus = ohm_shape(ar['minus_ohm'])[0] if ar.get('minus_ohm') else None
+        minus = ohm_of(ar['minus_ohm'])[0] if ar.get('minus_ohm') else None
         prow = sorted((f['properties']['FromYear'], f['properties']['ToYear'], f['geometry']) for f in clio
                       if f['properties']['Name'] == ar['clio'] and f['properties'].get('Type') == 'POLITY' and f.get('geometry'))
         for ov in ar['over']:
             for y in range(max(ov['from'] // 10000, idx['from']), min(ov['to'] // 10000, idx['to']) + 1):
-                pg = next((g for a, b, g in prow if a <= y <= b), None)
+                cy = ov.get('clio_years', {}).get(str(y), y)   # the year of Cliopatria's outline cut for this map year
+                pg = next((g for a, b, g in prow if a <= cy <= b), None)
                 vic = next((p for p in yearly.year_doc(y) if p['n'] in [ov['name']] + ov.get('alt', [])), None)
                 if pg is None or vic is None:
                     continue
                 g = clip_geom(pg, vic['g'], minus)
+                if g and ov.get('omit'):   # parts the two sources' borders disagree on, each wholly inside a box [w, s, e, n]
+                    keep = [q for q in polys_of(g) if not any(all(b[0] <= x <= b[2] and b[1] <= y <= b[3] for x, y, *_ in q[0]) for b in ov['omit'])]
+                    g = {'type': 'MultiPolygon', 'coordinates': keep} if keep else None
                 km2 = round(sum(polygon_area_km2(q) for q in polys_of(g))) if g else 0
                 if km2 < ov.get('min_km2', 15000):
                     continue   # nothing held inside that country in Cliopatria's outline of the year (slivers where the two sources' borders differ)
                 sid = f"{ar['key']}-{vic['n'].lower().replace(' ', '-').replace('(', '').replace(')', '')}-{y}"
-                write_json(os.path.join(odir, sid + '.json'), {'g': g, 'km2': km2, 'from': f"Cliopatria, {ar['clio']} {y}", 'cut': f"CShapes, {vic['n']} on 1 July {y}"})
+                while sid in written:   # two parts of one year (an "over" that ends within the year and the next that starts)
+                    sid += 'b'
+                written.add(sid)
+                write_json(os.path.join(odir, sid + '.json'), {'g': g, 'km2': km2, 'from': f"Cliopatria, {ar['clio']} {cy}", 'cut': f"CShapes, {vic['n']} on 1 July {y}"})
                 out.append({'label': ov['label'], 'n': [], 'in': [vic['n']], 'covers': ov.get('covers', []), 'quiet': vic['n'] in ov.get('covers', []),
                             'by': ar['by'], 'key': ar['key'], 'from': max(ov['from'], y * 10000 + 101), 'to': min(ov['to'], y * 10000 + 1231),
-                            'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'], 'v': False, 'ds': f'Cliopatria, {km2:,} km²'.replace(',', ' '),
-                            'shape': {'src': 'area', 'id': sid}})
+                            'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'], 'v': False,
+                            'ds': 'Cliopatria, ' + f'{km2:,}'.replace(',', ' ') + ' km²', 'shape': {'src': 'area', 'id': sid},
+                            **({'oy': cy} if cy != y else {})})   # the year of the outline, when not the row's own
                 n_area += 1
     write_json(path, cur, pretty=True)
     write_json(os.path.join(DATA, 'occupations.json'), {'rows': out})
@@ -164,4 +204,4 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    main(offline='--offline' in sys.argv)

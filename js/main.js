@@ -1420,21 +1420,20 @@ function occupationNote(o) {
   const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
   const what = o.kind === 'Annexed' ? 'annexation' : 'occupation';
   const when = o.to >= OCC_OPEN ? ` since ${f(o.from)}. ` : ` from ${f(o.from)} to ${f(o.to)}. `;
-  return h('p.note.occ', null, h('span.unver', { title: o.ds ? 'The outline is Cliopatria\'s for this calendar year, cut to the country; the dates are from GeoHistory\'s list' : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? what : what + ', unverified'), ' ',
-    h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? `${o.kind || 'Occupied'} by ${o.by}` : `${o.label}: ${(o.kind || 'Occupied').toLowerCase()} by ${o.by}`), o.ds ? `, outline of ${Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
+  return h('p.note.occ', null, h('span.unver', { title: o.ds ? `The outline is Cliopatria's for ${o.oy ? o.oy : 'this calendar year'}, cut to the country; the dates are from GeoHistory's list` : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? what : what + ', unverified'), ' ',
+    h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? `${o.kind || 'Occupied'} by ${o.by}` : `${o.label}: ${(o.kind || 'Occupied').toLowerCase()} by ${o.by}`), o.ds ? `, outline of ${o.oy || Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
     h('a', { href: o.src, target: '_blank', rel: 'noopener' }, 'Source'));
 }
 let occToken = 0;
 let occShapesP = null;
-async function updateOccupied(dur = 0) {
-  if (!mapOk) return;
-  const token = ++occToken;
-  const doc = state.snapDoc;
-  const feats = [];
-  const now = occupiedNow();
+let occCur = Promise.resolve();
+/** The occupations on a date drawn on a map document: the occupied states' outlines on it, or an outline of the
+ *  occupation's own; each feature {by, c (occupier colour), a (1: an outline of its own), l (its row's label)}. */
+async function occFeatures(date, doc) {
+  const now = (occupations.rows || []).filter((o) => o.from <= date && date <= o.to);
   const covered = new Set(now.flatMap((o) => o.covers || []));   // drawn by a wider row's own outline instead
-  for (const o of now) {
-    if (covered.has(o.label)) continue;
+  // (the outlines of their own are loaded side by side: one after another they took a second while playing)
+  const parts = await Promise.all(now.filter((o) => !covered.has(o.label)).map(async (o) => {
     const c = pcolor(o.key);
     const ks = new Set((doc?.polities || []).map((p, k) => (o.n.includes(p.n) ? k : -1)).filter((k) => k >= 0));
     let geoms = ks.size ? doc.features.filter((f) => ks.has(f.properties.k)).map((f) => f.geometry) : [];
@@ -1445,9 +1444,40 @@ async function updateOccupied(dur = 0) {
             : [(await loadShape('cshapes', o.shape.f, o.shape.id)).g];
       } catch { geoms = []; }
     }
-    for (const g of geoms) feats.push({ type: 'Feature', geometry: g, properties: { by: o.by, c, a: o.shape?.src === 'area' ? 1 : 0, l: o.label } });
-  }
-  if (token === occToken) map.setOccupied(feats, { dur });
+    return geoms.map((g) => ({ type: 'Feature', geometry: g, properties: { by: o.by, c, a: o.shape?.src === 'area' ? 1 : 0, l: o.label } }));
+  }));
+  return parts.flat();
+}
+function updateOccupied(dur = 0) {
+  if (!mapOk) return;
+  const token = ++occToken;
+  occCur = occFeatures(occDate(), state.snapDoc).then((feats) => { if (token === occToken) map.setOccupied(feats, { dur }); })
+    .catch((e) => console.warn(e));
+}
+let stageTok = 0;
+/** While the years run, a year shown: the occupations of the years shown next (playing: the next two; a jump: its
+ *  next map), on those years' maps as stored, are loaded into the map ahead and hidden (js/map.js stageOccupied),
+ *  so that their change starts with the map's. Loaded at the change, they came in up to a second late while
+ *  playing; loaded a year ahead, now and then still after the change. (A stored map has the outlines its prepared
+ *  copy draws: the same objects, js/data.js.) */
+function stageNextYear(y) {
+  if (!mapOk || reducedMotion() || !travel.running || (travel.playing && travel.speed > 20)) return;
+  const ys = (travel.playing ? [addYears(y, 1), addYears(y, 2)] : [travel.nextStop()]).filter((v) => v != null && v <= MAX_YEAR);
+  if (!ys.length) return;
+  const tok = ++stageTok;
+  const cur = occCur;
+  // the small files of the occupations' own outlines a few years on: fetched now, ready when their turn comes
+  const a = ys[0] * 10000, b = addYears(ys[ys.length - 1], 3) * 10000 + 1231;
+  for (const o of occupations.rows || []) if (o.shape?.src === 'area' && o.from <= b && a <= o.to) getJSON(`occupations/${o.shape.id}.json`).catch(() => {});
+  (async () => {
+    const lists = await Promise.all(ys.map(async (y1) => {
+      const snap = snapshotFor(y1);
+      const doc = !snap ? null : snap === state.snap ? state.snapDoc : await loadSnapshot(snap);
+      return occFeatures(y1 * 10000 + 701, doc);
+    }));
+    await cur;   // (after the year shown has asked for its own occupations)
+    if (tok === stageTok && travel.running) map.stageOccupied(...lists);
+  })().catch(() => {});
 }
 
 let changesP = null;
@@ -1780,8 +1810,9 @@ function setupTravel() {
       // (an unchanged map, st.same: the drawn features are the same rows, so the new document fits them)
       state.snap = st.snap; state.snapDoc = st.doc; state.sig = st.sig;
       travelShow(st.dur);
+      stageNextYear(y);
     },
-    onTick: (y) => { state.year = y; state.month = 0; state.day = 0; travelShow(400); },
+    onTick: (y) => { state.year = y; state.month = 0; state.day = 0; travelShow(400); stageNextYear(y); },
     onRest: (y) => { playUI(travel.playing); document.body.classList.remove('travelling'); goToYear(y, { fromTravel: true }); },
   });
   travel.speed = els.speed._sp();

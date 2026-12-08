@@ -610,20 +610,32 @@ export class HistoryMap extends EventTarget {
 
   /** setData that never overlaps another setData on the same source: when a second update arrives while the
    *  first is still being tiled, MapLibre can keep the older one. The latest data waits its turn instead. */
-  _setData(id, data) {
-    const st = ((this._sd ||= {})[id] ||= { busy: false, next: null });
-    if (st.busy) { st.next = data; return; }
+  _setData(id, data, onIn) {
+    const st = ((this._sd ||= {})[id] ||= { busy: false, next: null, wait: [] });
+    // (onIn: called once this data, or newer data given while it waited its turn, is in the map)
+    if (st.busy) { st.next = data; if (onIn) st.wait.push(onIn); return; }
     st.busy = true;
+    const cbs = (st.cbs = st.wait);
+    st.wait = [];
+    if (onIn) cbs.push(onIn);
     const finish = () => {
       if (!st.busy) return;
       clearTimeout(timer);
       st.busy = false;
       if (st.next) { const d = st.next; st.next = null; this._setData(id, d); } else this.map.triggerRepaint();
+      for (const f of cbs) f();
     };
     const timer = setTimeout(finish, 6000);
     // the next update may follow once the worker has taken this one and its tiles are in
     const poll = () => { if (!st.busy) return; if (this.map.isSourceLoaded(id)) finish(); else setTimeout(poll, 80); };
     Promise.resolve(this.map.getSource(id).setData(data, true)).catch(() => {}).then(() => setTimeout(poll, 80));
+  }
+
+  /** cb once the newest data given to source id (_setData) is in the map: at once if it is. */
+  _whenIn(id, cb) {
+    const st = this._sd?.[id];
+    if (!st?.busy) cb();
+    else (st.next ? st.wait : st.cbs).push(cb);
   }
 
   _stateLayers(id) { return Array.from({ length: SLOTS }, (_, s) => `fill${s}${id}`); }
@@ -1813,6 +1825,7 @@ export class HistoryMap extends EventTarget {
       this.map.setPaintProperty(l, 'text-opacity', on ? 0 : 1);
     }
     this._warLayers();
+    if (!on) this._occTrim();
   }
 
   /** War on the map: markers [{id, kind: 'battle'|'war', lo, la, label, minor}] and the polity indices (of the
@@ -1979,34 +1992,30 @@ export class HistoryMap extends EventTarget {
    *  screen, ms) an occupation that begins eases in and one that ends eases out over the change, instead of the
    *  hatching standing over the old map from the change's first frame; one that goes on is left alone, and one
    *  that goes on with another shape (`l`, its row, the same) keeps its wash and hatching where both shapes lie.
-   *  The same occupations as those drawn change nothing (this is called for every year played). */
+   *  The same occupations as those asked for last change nothing (this is called for every year played).
+   *  The fade starts when every new outline is in the map: at once when it was loaded ahead (stageOccupied, while
+   *  the years run), else once it is in (the source can be busy, and while the map changes its worker is too: a
+   *  second while playing). Started before, an occupation that goes on with another shape lost its hatching until
+   *  its new shape came in (the occupied west of Russia, 1916 to 1918). Until then what is drawn stays as it is;
+   *  a change asked for in the meantime takes the waiting one's place. */
   setOccupied(features, { dur = 0 } = {}) {
     const m = this.map;
-    const o = (this._occ ||= { ids: new Map(), feats: new Map(), next: 1, fade: null });
-    const want = new Map();
-    for (const f of features) {
-      let k = `${f.properties.by}|${f.properties.c}|${f.properties.a}|${this.dark ? 1 : 0}|${f.properties.l ?? ''}|${geomKey(f.geometry)}`;
-      while (want.has(k)) k += '+';
-      want.set(k, f);
-    }
-    if (want.size === o.feats.size && [...want.keys()].every((k) => o.feats.has(k))) return;
-    this._occSnap();
-    const fresh = [], gone = [];
-    for (const [k, f] of want) {
-      const pat = 'hatch-' + f.properties.c;
-      if (!m.hasImage(pat)) m.addImage(pat, hatch(f.properties.c, this.dark), { pixelRatio: 2 });
-      f.properties.pat = pat;
-      f.properties.ce = hatchColor(f.properties.c, this.dark);
-      if (!o.ids.has(k)) { o.ids.set(k, o.next++); fresh.push(k); }   // (ids are never used again: see below)
-      f.id = o.ids.get(k);
-    }
-    for (const k of o.feats.keys()) if (!want.has(k)) gone.push(k);
-    const fc = (fs) => ({ type: 'FeatureCollection', features: fs });
-    const fade = dur > 0 && !reduceMotion() && (fresh.length || gone.length);
-    if (!fade) {
-      for (const k of gone) o.ids.delete(k);
-      o.feats = want;
-      this._setData('occ', fc([...want.values()]));
+    const o = this._occInit();
+    const want = this._occKeyed(features);
+    const last = o.target || o.shown;
+    if (want.size === last.size && [...want.keys()].every((k) => last.has(k))) return;
+    this._occSnap(false);   // a fade on screen ends at once; one still waiting for its outlines is dropped
+    o.target = want;
+    o.staged = null;
+    const fresh = [...want.keys()].filter((k) => !o.shown.has(k));
+    const gone = [...o.shown.keys()].filter((k) => !want.has(k));
+    const st = (k, v) => m.setFeatureState({ source: 'occ', id: o.ids.get(k) }, v);
+    if (!(dur > 0 && !reduceMotion() && (fresh.length || gone.length))) {
+      // at once: a new one is drawn as soon as it is in (at once if it was loaded ahead), the old ones go with the
+      // old data
+      for (const k of fresh) st(k, OCC_ON);
+      o.shown = want;
+      this._occLoad();
       return;
     }
     // an occupation that goes on with another shape (some are drawn with an outline of their own for each year:
@@ -2018,20 +2027,15 @@ export class HistoryMap extends EventTarget {
     const inIds = [], outIds = [], pairIn = [], pairOut = [];
     for (const k of fresh) (goneRows.has(row(k)) ? pairIn : inIds).push(o.ids.get(k));
     for (const k of gone) (freshRows.has(row(k)) ? pairOut : outIds).push(o.ids.get(k));
-    // the new ones go in at 0 (a state set before the data is applied when its tiles come in; a new id never
-    // stands for a feature still drawn, so nothing on screen changes until the fade moves it)
-    for (const id of inIds) m.setFeatureState({ source: 'occ', id }, { o: 0 });
-    for (const id of pairIn) m.setFeatureState({ source: 'occ', id }, occPair(0).in);
-    const old = o.feats;
-    this._setData('occ', fc([...want.values(), ...gone.map((k) => old.get(k))]));
-    for (const k of gone) o.ids.delete(k);
-    o.feats = want;
+    // the new ones go in hidden (a state set before its feature is in the map applies when it comes in)
+    for (const id of inIds) m.setFeatureState({ source: 'occ', id }, OCC_HID);
+    for (const id of pairIn) m.setFeatureState({ source: 'occ', id }, { o: 1, ...occPair(0).in });
     // over the middle of the change, when most of its land changes hands
     const a = dur * 0.1, w = Math.max(200, dur * 0.6);
     const ease = (x) => (x <= 0 ? 0 : x >= 1 ? 1 : x * x * (3 - 2 * x));
     const q = (v) => Math.round(v * 32) / 32;
-    const fd = (o.fade = { t0: performance.now(), inIds, outIds, pairIn, pairOut, last: -1, raf: 0 });
-    wantFrames(a + w + 150);
+    const t1 = performance.now();
+    const fd = (o.fade = { started: false, t0: t1, want, inIds, outIds, pairIn, pairOut, last: -1, raf: 0 });
     const tick = () => {
       if (o.fade !== fd) return;
       const u = q(ease((performance.now() - fd.t0 - a) / w));
@@ -2046,19 +2050,96 @@ export class HistoryMap extends EventTarget {
       if (u < 1) fd.raf = requestAnimationFrame(tick);
       else this._occSnap();
     };
-    fd.raf = requestAnimationFrame(tick);
+    const go = () => {
+      if (o.fade !== fd) return;
+      fd.started = true;
+      fd.t0 = Math.max(t1, performance.now() - a);   // (the time waited counts toward the fade's delay)
+      wantFrames(a + w + 150);
+      fd.raf = requestAnimationFrame(tick);
+    };
+    // in the map already, and staying (no newer data on its way without them): at once; on their way: once in
+    if (fresh.every((k) => o.req.has(k))) {
+      if (fresh.every((k) => o.inMap.has(k))) go();
+      else this._whenIn('occ', go);
+    } else this._occLoad(go);
   }
 
-  /** The occupations' fade (setOccupied) ends at once: what was coming in is in, what was going is taken away. */
-  _occSnap() {
+  /** The occupations of the changes that come next (lists of features as for setOccupied, one for each), loaded
+   *  into the map now and hidden, while the years run: when such a change comes its fade starts at once. */
+  stageOccupied(...lists) {
+    if (!this._travel) return;
+    const o = this._occInit();
+    const st = new Map();
+    for (const l of lists) for (const [k, f] of this._occKeyed(l)) if (!st.has(k)) st.set(k, f);
+    for (const k of st.keys()) {
+      if (!o.shown.has(k) && !o.target?.has(k)) this.map.setFeatureState({ source: 'occ', id: o.ids.get(k) }, OCC_HID);
+    }
+    o.staged = st;
+    if (![...st.keys()].every((k) => o.req.has(k))) this._occLoad();
+  }
+
+  _occInit() {
+    // ids: key -> feature id, for good (a key keeps its id, and its feature state, while the page is open)
+    // shown: the occupations drawn (key -> feature); target: the last asked for (setOccupied); staged: the next
+    // change's, loaded ahead (stageOccupied); req: the keys of the newest data given to the source, inMap: of the
+    // data in it
+    return (this._occ ||= { ids: new Map(), next: 1, shown: new Map(), target: null, staged: null, req: new Set(), inMap: new Set(), fade: null });
+  }
+
+  /** Occupation features by key (occupier, colour, kind, dark, row, outline), each given its id and hatching. */
+  _occKeyed(features) {
+    const o = this._occ, m = this.map;
+    const out = new Map();
+    for (const f of features) {
+      let k = `${f.properties.by}|${f.properties.c}|${f.properties.a}|${this.dark ? 1 : 0}|${f.properties.l ?? ''}|${geomKey(f.geometry)}`;
+      while (out.has(k)) k += '+';
+      const pat = 'hatch-' + f.properties.c;
+      if (!m.hasImage(pat)) m.addImage(pat, hatch(f.properties.c, this.dark), { pixelRatio: 2 });
+      f.properties.pat = pat;
+      f.properties.ce = hatchColor(f.properties.c, this.dark);
+      if (!o.ids.has(k)) o.ids.set(k, o.next++);
+      f.id = o.ids.get(k);
+      out.set(k, f);
+    }
+    return out;
+  }
+
+  /** Gives the occupation source what is drawn, asked for and loaded ahead (then: onIn). */
+  _occLoad(onIn) {
+    const o = this._occ;
+    const all = new Map([...o.shown, ...(o.target || []), ...(o.staged || [])]);
+    const keys = new Set(all.keys());
+    o.req = keys;
+    this._setData('occ', { type: 'FeatureCollection', features: [...all.values()] }, () => { o.inMap = keys; onIn?.(); });
+  }
+
+  /** The occupations' fade (setOccupied) ends at once: what was coming in is in, what was going is hidden. One
+   *  still waiting for its outlines is dropped: what is drawn stays as it is. (trim: see _occTrim) */
+  _occSnap(trim = true) {
     const o = this._occ, fd = o?.fade;
     if (!fd) return;
     o.fade = null;
     cancelAnimationFrame(fd.raf);
-    for (const id of fd.inIds) this.map.setFeatureState({ source: 'occ', id }, { o: 1 });
+    if (!fd.started) return;
+    const m = this.map;
+    for (const id of fd.inIds) m.setFeatureState({ source: 'occ', id }, { o: 1 });
     // (a shape that came in for another is then drawn as any other: by 'o', for when its occupation ends)
-    for (const id of fd.pairIn) for (const k of ['w', 'h', 'l']) this.map.removeFeatureState({ source: 'occ', id }, k);
-    if (fd.outIds.length || fd.pairOut.length) this._setData('occ', { type: 'FeatureCollection', features: [...o.feats.values()] });
+    for (const id of fd.pairIn) m.setFeatureState({ source: 'occ', id }, { w: null, h: null, l: null });
+    for (const id of fd.outIds) m.setFeatureState({ source: 'occ', id }, { o: 0 });
+    for (const id of fd.pairOut) m.setFeatureState({ source: 'occ', id }, { w: 0, h: 0, l: 0 });
+    o.shown = fd.want;
+    // (what went out stays in the source, hidden, while the years run: loading the source again to take it away
+    // kept it busy when the next change came; after, the source keeps only what is drawn)
+    if (trim && !this._travel) this._occTrim();
+  }
+
+  /** The occupation source keeps only what is drawn (the years stopped: nothing is loaded ahead any more). */
+  _occTrim() {
+    const o = this._occ;
+    if (!o || o.fade) return;
+    o.staged = null;
+    const keys = new Set([...o.shown.keys(), ...(o.target || new Map()).keys()]);
+    if (keys.size !== o.req.size || [...keys].some((k) => !o.req.has(k))) this._occLoad();
   }
 
   setUS(fc) {
@@ -2336,6 +2417,9 @@ const usOp = (m, l, v, duration = 0, delay = 0) => { m.setPaintProperty(l, 'fill
 
 // an occupation's wash (OCC_WASH of the land colour over the state's) and line (OCC_LINE)
 const OCC_WASH = 0.6, OCC_LINE = 0.8;
+// the feature states of an occupation drawn in full, and hidden ('w', 'h', 'l' null: by 'o')
+const OCC_ON = { o: 1, w: null, h: null, l: null };
+const OCC_HID = { o: 0, w: null, h: null, l: null };
 /** The opacities of an occupation's old and new shapes at u (0 to 1) of their change (setOccupied). Drawn over each
  *  other at opacities a and b, the same colour covers 1 - (1 - a)(1 - b). The wash keeps its full value there all
  *  the way: the new shape's rises evenly, the old one's is whatever makes up the rest. The hatching's lines have

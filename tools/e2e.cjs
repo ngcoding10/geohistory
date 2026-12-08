@@ -1097,6 +1097,44 @@ async function r32Run(page, from, to) {
     ok(pts32.length >= 10 && pts32.every((p) => p.ex <= 20),
       `1718 -> 1721 and 1517 -> 1519: the borders round land held in its old colour stay whole while it is held: at ${pts32.length} points on them the colour stays within ${Math.max(0, ...pts32.map((p) => p.ex))} of its colour before or after the change (${pts32.map((p) => p.ex).join(' ')})`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
+    // round 33: playing, the occupations of the coming years are loaded ahead, hidden, so that an occupation's fade
+    // starts with its change. Loaded at the change, its outlines came in up to a second late, and an occupation
+    // drawn with an outline of its own for each year lost its hatching between its two outlines (over Poland, in
+    // the occupied west of Russia, around the changes of 1917 and 1918)
+    await page.goto(BASE + '?y=1913&v=flat');
+    await page.waitForFunction(() => window.__geo?.map?.ready && window.__geo.state.snapDoc?.groups && window.__geo.travel, null, { timeout: 90000 });
+    await page.waitForTimeout(1500);
+    await page.evaluate(() => {
+      const G = window.__geo, M = G.map, m = M.map, so = M.setOccupied;
+      G.travel.full = true;
+      const r = (window.__r33 = { calls: [], h: [] });
+      M.setOccupied = function (feats, opt) {
+        const out = so.apply(this, arguments);
+        r.calls.push({ y: G.state.year, fade: !!this._occ?.fade, started: !!this._occ?.fade?.started });
+        return out;
+      };
+      // in every frame of 1917 and 1918: the hatching's opacity at a point in occupied Poland (the larger of the
+      // two outlines' while one takes the other's place; 'occ' layer: coalesce(h, o, 1))
+      m.on('render', () => {
+        if (G.state.year < 1917 || G.state.year > 1918) return;
+        const p = m.project([21.2, 51.4]);
+        let h = 0;
+        for (const f of m.queryRenderedFeatures([p.x, p.y], { layers: ['occ'] })) {
+          const s = m.getFeatureState({ source: 'occ', id: f.id });
+          h = Math.max(h, s.h ?? s.o ?? 1);
+        }
+        r.h.push(Math.round(h * 100) / 100);
+      });
+    });
+    await page.selectOption('#speedSel', '5');
+    await page.click('#playBtn');
+    await page.waitForFunction(() => window.__geo.state.year >= 1919, null, { timeout: 120000 }).catch(() => {});
+    await page.click('#playBtn');
+    await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 60000 }).catch(() => {});
+    const r33 = await page.evaluate(() => { window.__geo.travel.full = false; return window.__r33; });
+    const ch33 = r33.calls.filter((c) => c.y === 1917 || c.y === 1918);
+    ok(ch33.length >= 2 && ch33.every((c) => c.fade && c.started) && r33.h.length >= 3 && Math.min(...r33.h) >= 0.7,
+      `playing 1913 to 1919: the occupations' fades of 1917 and 1918 start with their changes, their outlines loaded ahead (${ch33.map((c) => `${c.y}: ${c.started ? 'at once' : c.fade ? 'waiting' : 'none'}`).join(', ')}), and over occupied Poland the hatching stays (opacity at least ${Math.min(...r33.h)} in ${r33.h.length} frames)`);
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');

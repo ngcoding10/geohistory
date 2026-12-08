@@ -349,6 +349,26 @@ points on the borders round land held in its old colour, away from land an advan
 its colour before or after the change (the test allows 20). With the code before this round it went up to 126,
 and with the cover moved alone up to 47.
 
+**Round 33: occupations keep their hatching while they change shape.** The occupations have a source of their own,
+and while the years play it is loaded when the map's own change keeps its worker busy: an occupation's new outlines
+came into the map 0.6 to 1.1 s after its change had begun. The fade did not wait for them. An occupation drawn with
+an outline of its own for each year faded its old outline out from the change's first frame, before the new one was
+in, so over Poland, in the occupied west of Russia, the wash and hatching went away and came back around the
+changes of 1917 and 1918, for up to 0.54 s. Each fade also ended by loading the source again to take away what had
+gone out, which kept it busy when the next change came. While the years run, the occupations of the next two years
+(playing) or of the next map (a jump) are now worked out from those years' maps as stored and loaded into the map
+ahead, hidden (`js/main.js` `stageNextYear()`, `js/map.js` `stageOccupied()`; a stored map holds the same outline
+objects as its prepared copy, `js/data.js`). When the change comes its outlines are in, and its fade starts with
+it. A fade whose outlines are not in yet (the first change after Play) waits for them, and what is drawn stays as it
+is until then; a change asked for meanwhile takes the waiting one's place. What went out stays in the source,
+hidden, until the years stop. The outlines of their own are loaded side by side and fetched a few years ahead (one
+after another they took over a second while playing). Feature states are now always set with values, never
+removed: in MapLibre 5.23 a feature's state removed and set again in the same frame throws if the source has no
+state yet, and loses a value of 0 otherwise. Played from 1914 at Normal speed, with the colour read in every frame
+at a point in occupied Poland, 7 of the 18 frames between the changes of 1916 and 1919 showed the land unhatched
+before this round, and none do now. A test plays 1913 to 1919: the fades of 1917 and 1918 must start with their
+changes, and over occupied Poland the hatching must keep an opacity of at least 0.7 in every frame of those years.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of
@@ -819,6 +839,12 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   Kingdom of Serbs, Croats and Slovenes says so. (Moving them too would mean drawing the map of 4 June 1920,
   with every other change of that year.) Hungary's largest outline is now its outline of 10 September 1919
   without Bukovina, so it chooses its colour a little later (`data/ranks.json`: 270 to 258 thousand km²).
+  Two more map notes cover land that CShapes moves later still, or never. It gives Italy its eastern border of
+  today from 10 September 1919, so every map from 1919 to 1946 draws Istria with Pula, Rijeka, Zadar and the
+  islands of Cres, Lošinj and Lastovo, Italian between the two world wars (Treaty of Rapallo, 1920; Rijeka from
+  1924), in the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia: the note is in the panels of all three.
+  And it moves Bessarabia, which joined Romania in April 1918, from Russia to Romania only on 28 October
+  1920: the note is in the panels of Russia and Romania from 1918 to 1920.
 - Colonies carry the name they had at the time (`tools/curated/cshapes_names.json`) and their ruler comes
   from a curated table of 176 dated rules (`tools/curated/dependency_owners.json`), written from general
   knowledge and not checked against a dataset.

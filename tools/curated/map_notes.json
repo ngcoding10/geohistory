@@ -490,6 +490,27 @@
    "to": 1800,
    "note": "Cliopatria draws Ireland inside the Kingdom of England (from 1707, Great Britain). From 1542 Ireland was a kingdom of its own under the English, later British, crown, with its own parliament in Dublin, until the Acts of Union 1800 joined it to Great Britain as the United Kingdom on 1 January 1801.",
    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Ireland"
+  },
+  {
+   "names": [
+    "Italy",
+    "Kingdom of Serbs, Croats and Slovenes",
+    "Yugoslavia"
+   ],
+   "from": 1919,
+   "to": 1946,
+   "note": "CShapes draws Italy from 10 September 1919 with the eastern border it has today, so these maps put in the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia, land that was Italian between the two world wars. Italian troops held Istria and Rijeka from the end of 1918, and the Treaty of Rapallo of 12 November 1920 gave Italy Istria with Pula and the land north of it to a line east of Idrija and Postojna, the city of Zadar (Zara) and the islands of Cres, Lošinj, Lastovo and Palagruža. Rijeka (Fiume), made a free state by the same treaty, was annexed by Italy in 1924 (Treaty of Rome).",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
+  },
+  {
+   "names": [
+    "Russia",
+    "Romania"
+   ],
+   "from": 1918,
+   "to": 1920,
+   "note": "CShapes moves Bessarabia to Romania only on 28 October 1920, so the maps of 1918 to 1920 draw it in Russia. On the ground it had joined Romania in 1918: with the Romanian Army firmly in control of the region, its parliament, the Sfatul Țării, proclaimed the union on 9 April 1918, and its elected representatives ratified the union on 20 December 1919. The United Kingdom, France and Italy recognised the union in the Treaty of Paris of 1920.",
+   "source": "https://en.wikipedia.org/wiki/Union_of_Bessarabia_with_Romania"
   }
  ]
 }
