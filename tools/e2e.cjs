@@ -930,7 +930,9 @@ async function r32Run(page, from, to) {
     // round 43: where two occupiers' lines would look alike in one country at the same time, the occupation with less
     // land takes another hue for all its years (js/main.js occColors): Britain's, France's and Greece's map colours
     // are all blue, and their lines in Anatolia are drawn apart; Britain's and France's are the same in 1919
-    const lineCols = () => { const ce = {}; for (const ft of window.__geo.map.map.querySourceFeatures('occ')) ce[ft.properties.by] = ft.properties.ce; return ce; };
+    // (the zones of Anatolia and the Levant only: in these years the United Kingdom and France also hold zones of the
+    // Rhineland, in other colours)
+    const lineCols = () => { const ce = {}; for (const ft of window.__geo.map.map.querySourceFeatures('occ')) if (/Straits|Cilicia|Anatolia|Lebanon|Palestine/.test(ft.properties.l || '')) ce[ft.properties.by] = ft.properties.ce; return ce; };
     const ce21 = await page.evaluate(lineCols);
     const dist21 = await page.evaluate((ce) => [['the United Kingdom', 'France'], ['the United Kingdom', 'Greece'], ['France', 'Greece']]
       .map(([a, b]) => (ce[a] && ce[b] ? window.__geo.hexDist(ce[a], ce[b]) : -1)), ce21);
