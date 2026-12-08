@@ -241,8 +241,14 @@ export function attachGroups(doc, emp, year) {
   // being the ruling state of an empire that is itself a part of another, must not carry over)
   for (const p of pols) { p.e = null; p.mem = null; p.core = false; p.reg = null; p.coreOf = null; p.via = null; }
   const states = pols.filter((p) => !p.under || p.s);
+  // land filled in where CShapes has no state, with a curated ruler (tools/curated/cs_fill.json: Kuwait, Aden,
+  // Greenland, French West Africa in 1904) and no membership of its own: a dependency of the empire whose ruling
+  // state that is, as tools/build_empires.py makes of the map rows that name a ruler, so that it keeps that colour
+  const coreEmp = new Map();
+  for (const [id, e] of Object.entries(emp?.empires || {})) for (const n of e.core || []) if (!coreEmp.has(n)) coreEmp.set(n, id);
   for (const p of states) {
     p.mem = membershipOf(emp, p.n, year);
+    if (!p.mem && p.fill && !p.fill.part && p.s && coreEmp.has(p.s)) p.mem = { id: coreEmp.get(p.s), kind: 'dependency', flags: 'd', note: null, part: p.n };
     if (p.mem && !p.mem.flags.includes('n') && emp.empires[p.mem.id]) p.e = p.mem.id;
   }
   // the ruling state joins its empire when the empire has drawn or listed parts this year
@@ -269,10 +275,19 @@ export function attachGroups(doc, emp, year) {
     g.members.push(k);
     g.area += pols[k].a || 0;
   };
+  // land CShapes leaves out of a state it draws (Ethiopia's south, 1886-1896; tools/build_cs_fill.py 'part') joins
+  // that state's group, after it: one colour and one name, as the state's own land
+  const partOf = new Map();
   pols.forEach((p, k) => {
+    const host = p.fill?.part ? pols.findIndex((q) => q.n === p.fill.part && !q.fill && !q.under) : -1;
+    if (host >= 0) { partOf.set(k, host); return; }
     if (p.under && !p.s) { p.reg = regionOf(p.l[0], p.l[1]); add('r:' + p.reg, 'region', p.reg, k); } else if (p.e) add('e:' + p.e, 'empire', empireName(emp, p.e, year), k);
     else add('p:' + k, 'state', p.n, k);
   });
+  for (const [k, host] of partOf) {
+    const h = pols[host];
+    if (h.e) { pols[k].e = h.e; pols[k].mem = h.mem; add('e:' + h.e, 'empire', empireName(emp, h.e, year), k); } else add('p:' + host, 'state', h.n, k);
+  }
   const groups = [...byKey.values()];
   // an "empire" with a single drawn member and nothing listed is just that state
   for (const g of groups) {
@@ -282,7 +297,7 @@ export function attachGroups(doc, emp, year) {
     }
   }
   groups.forEach((g, i) => { for (const k of g.members) pols[k].g = i; });
-  const sig = groups.filter((g) => g.kind === 'empire').map((g) => g.key + ':' + g.members.join(',')).join('|');
+  const sig = groups.filter((g) => g.kind === 'empire' || g.members.length > 1).map((g) => g.key + ':' + g.members.join(',')).join('|');
   return { groups, sig };
 }
 

@@ -1678,7 +1678,7 @@ def main():
         'yearRange': {'events': [evs[0]['y'], evs[-1]['y']], 'borders': [snap_years[0], snap_years[-1]]},
         'gaps': [
             'Before 3400 BC borders are snapshots: only a handful of sketch maps, so most years show the nearest earlier map.',
-            'From 3400 BC to 1885 borders come from Cliopatria and are approximate (a state is redrawn every few years, in antiquity every few decades; territories it lacks come from the nearest earlier sketch map); from 1886 to 2019 from CShapes (dated).',
+            'From 3400 BC to 1885 borders come from Cliopatria and are approximate (a state is redrawn every few years, in antiquity every few decades; territories it lacks come from the nearest earlier sketch map); from 1886 to 2019 from CShapes (dated), and the land it leaves blank (inland Africa until about 1898, the Arabian interior until 1932, Greenland) from Cliopatria and the sketch maps in the same way.',
             'No border map after 2019: later years show the map of 1 July 2019 (changes since then are not drawn).',
             'US colony outlines for 1763-1783 reuse the 1783 state borders; the Newberry data starts in 1783.',
             'Event coverage follows Wikipedia: thin for Africa, Asia, the Americas before 1500 and the distant past.',

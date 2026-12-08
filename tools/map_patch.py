@@ -49,7 +49,8 @@ def yearly_years():
                 area[r[1]] = max(area[r[1]], shape_a.get(r[0], 0))
     cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
     for y in range(cs['from'], cs['to'] + 1):
-        for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']:
+        yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))
+        for r in yd['rows'] + yd.get('under', []):   # (under: sketch-map territories, tools/build_cs_fill.py)
             out[r[1]].add(y)
     return out, (ci['from'], cs['to']), area
 

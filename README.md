@@ -59,7 +59,9 @@ next), `tools/build_history.py` (who held each territory, map notes),
 drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
 population model in the full run. A curated change of the CShapes maps (`tools/curated/cshapes_early.json`) goes in
 with `tools/cshapes_patch.py` (the year maps, without the CShapes source), then `tools/build_ranks.mjs`,
-`tools/build_colors.mjs` and `tools/event_patch.py`. `tools/context/excerpt_clean.py` cleans the
+`tools/build_colors.mjs` and `tools/event_patch.py`. A change of the filled land (`tools/curated/cs_fill.json`)
+goes in with `tools/build_cs_fill.py`, then `tools/build_ranks.mjs`, `tools/build_colors.mjs`,
+`tools/build_history.py`, `tools/event_patch.py` and `tools/map_patch.py`. `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
 "[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
@@ -856,6 +858,28 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   named (`omit` in the curated file: British Aden's hinterland, which CShapes draws in the Ottoman Empire until
   1918, Cyprus and Kuwait, which it draws there in 1914, and the island of Imbros); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut
   to the occupied part; no source found has the front lines themselves.
+- CShapes draws the states of the Gleditsch–Ward list and their dependencies, each from the day it was
+  established, so land in neither was blank on its maps (1886 to 2019): most of inland Africa until the colonial
+  borders were agreed (the map lost about 8 million km² of Africa and Arabia from 1885 to 1886), the Arabian
+  interior until Saudi Arabia in 1932, the Aden Protectorate until 1937, Greenland and Svalbard throughout.
+  `tools/build_cs_fill.py` fills it as the maps before 1886 are filled. 30 states that Cliopatria draws and
+  CShapes lacks (`tools/curated/cs_fill.json`: the Mahdist State, the Sokoto Caliphate, Wadai, Bornu, Ashanti,
+  Hobyo, Zanzibar, Swaziland, Zululand, the Emirates of Nejd and Jabal Shammar, Ibn Saud's state under the name
+  of each year, the Kingdom of Hejaz, Asir, Kuwait, Qatar, the Trucial States, the Aden Protectorate, Hawaii,
+  Sarawak, Brunei, Pahang, Greenland) are drawn with Cliopatria's outline of the year where no CShapes unit is;
+  peoples and regions of the nearest earlier sketch map are drawn where neither covers more than 40% of them
+  (the underlay rule of the Cliopatria years: 207 rows in 33 years, the Great Lakes kingdoms and the Saharan
+  peoples among them). The panel names the source and the years of the outline. Where CShapes draws a state over
+  part of the land only the rest is filled: the Kingdom of Hejaz in 1916 to 1919 is the land inland of the
+  Ottoman Hejaz, and Menelik's Ethiopia beyond CShapes' outline (about 270 000 km² until May 1897) is drawn in
+  Ethiopia's colour under its name. Names and dates beyond Cliopatria's come from the cited articles (the second
+  Saudi state ends at the Battle of Mulayda in January 1891, and its land, which Cliopatria keeps apart until
+  1894, is drawn in Jabal Shammar from then; Jabal Shammar ends with the Saudi conquest of November 1921).
+  Svalbard stays blank: no source draws it. Cliopatria starts Ibn Saud's state in 1905, so the maps of 1902 to
+  1904 show Riyadh in Jabal Shammar although he retook it in January 1902 (a map note says so). One gap is
+  CShapes' own: it ends French West Africa on 7 April 1904 and starts French Sudan and Niger on 1 January 1905,
+  so its map of 1 July 1904 had 2.9 million km² of West Africa blank; its outline of 7 April 1904 is drawn there
+  (an entry with `cs` in the curated file).
 - One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
   which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
   of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline

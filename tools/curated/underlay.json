@@ -532,11 +532,11 @@
    "name": "Tuareg",
    "snap": 1279,
    "from": 1300,
-   "to": 1885,
+   "to": 1899,
    "as": "Tuareg and other Saharan peoples",
    "source": "https://en.wikipedia.org/wiki/Tuareg_people",
    "verified": false,
-   "note": "The outline is the sketch map's of 1279. The Sahara between the states of the Maghreb and the Sahel was held by Tuareg, Arab and Toubou nomads until the French conquest around 1900."
+   "note": "The outline is the sketch map's of 1279. The Sahara between the states of the Maghreb and the Sahel was held by Tuareg, Arab and Toubou nomads until the French conquest around 1900 (on the CShapes maps from 1886, where no state is drawn: tools/build_cs_fill.py)."
   },
   {
    "name": "Arabs",

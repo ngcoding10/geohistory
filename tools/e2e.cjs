@@ -1176,6 +1176,37 @@ async function r32Run(page, from, to) {
     const ot19 = await page.evaluate(() => ({ occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), t: document.querySelector('#panelBody').innerText }));
     ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && /King of the Hejaz/.test(ot19.t),
       `1919: the Ottoman Empire panel lists the British and the French parts and has the note on the Hejaz (${ot19.occ.slice(0, 200)})`);
+    // round 38: the land CShapes leaves blank (inland Africa in 1886, Arabia until 1932, Greenland) is filled as the
+    // maps before 1886 are: states Cliopatria has (tools/curated/cs_fill.json) and the sketch maps' peoples and regions
+    await page.goto(BASE + '?y=1886&v=flat');
+    await waitH1(page, 'The world in 1886');
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'cshapes', null, { timeout: 60000 }).catch(() => {});
+    const s86 = await page.evaluate(() => { const d = window.__geo.state.snapDoc; return { fill: d.polities.filter((p) => p.fill).map((p) => p.n), under: d.polities.filter((p) => p.under).map((p) => p.n) }; });
+    ok(['Sokoto Caliphate', 'Mahdist State', 'Emirate of Jabal Shammar', 'Greenland'].every((n) => s86.fill.includes(n)) && ['Buganda', 'Tuareg and other Saharan peoples'].every((n) => s86.under.includes(n)),
+      `1886: the states CShapes lacks are drawn from Cliopatria (${s86.fill.length}: ${s86.fill.slice(0, 6).join(', ')} …) and the sketch map's regions under them (${s86.under.length})`);
+    await page.goto(BASE + '?y=1890&v=flat&c=Mahdist+State');
+    await waitH1(page, 'Mahdist State');
+    const md90 = await page.evaluate(() => document.querySelector('#panelBody').innerText);
+    ok(/Not in CShapes: Cliopatria's outline of Mahdist State/.test(md90), `1890: the Mahdist State's panel says the outline is Cliopatria's, where CShapes has no state (${(md90.match(/Not in CShapes[^\n]*/) || [''])[0]})`);
+    // Ethiopia's land beyond CShapes' outline (Menelik's south, 1886-1896) is drawn as Ethiopia: one group, one colour
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.groups?.length, null, { timeout: 60000 }).catch(() => {});
+    const et90 = await page.evaluate(() => {
+      const d = window.__geo.state.snapDoc;
+      const e = d.polities.find((p) => p.n === 'Ethiopian Empire'), h = d.polities.find((p) => p.n === 'Ethiopia' && !p.fill);
+      return { same: !!e && !!h && e.g === h.g, c: [e?.color, h?.color], n: h ? d.groups?.[h.g]?.name : null };
+    });
+    ok(et90.same && et90.c[0] === et90.c[1] && et90.n === 'Ethiopia', `1890: Ethiopia's land beyond CShapes' outline is drawn in Ethiopia's group and colour (${et90.c.join(' ')}, ${et90.n})`);
+    // the months of 1904 between two CShapes dates (French West Africa ends on 7 April 1904, French Sudan and Niger begin
+    // on 1 January 1905): its own outline of the day before is drawn, not blank land under old sketch-map names
+    await page.goto(BASE + '?y=1904&v=flat');
+    await waitH1(page, 'The world in 1904');
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'cshapes' && window.__geo.state.snapDoc.polities.some((p) => p.fill), null, { timeout: 60000 }).catch(() => {});
+    const fw04 = await page.evaluate(() => { const d = window.__geo.state.snapDoc; return { a: d.polities.find((p) => p.n === 'French West Africa' && p.fill?.cs)?.a || 0, tk: d.polities.some((p) => p.n === 'Tukular Caliphate') }; });
+    ok(fw04.a > 2e6 && !fw04.tk, `1904: French West Africa is drawn across CShapes' gap (${Math.round(fw04.a / 1000)}k km²; Tukular Caliphate gone: ${!fw04.tk})`);
+    await page.goto(BASE + '?y=1950&v=flat&c=Greenland');
+    await waitH1(page, 'Greenland');
+    const gl50 = await page.evaluate(() => document.querySelector('#panelBody').innerText);
+    ok(/Part of\s*Danish Realm/.test(gl50) && /Not in CShapes/.test(gl50), '1950: Greenland is on the map, part of the Danish Realm');
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');

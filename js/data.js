@@ -124,33 +124,33 @@ async function loadCsYear(y, src) {
   }));
   const features = [];
   const clio = src === 'clio';
-  // Cliopatria years: territories without a state point at a polity of an older world snapshot
+  // territories without a state point at a polity of an older world snapshot: rows with a snapshot year in the
+  // Cliopatria years, the 'under' rows in the CShapes years (tools/build_cs_fill.py)
   const under = new Map();
-  if (clio) {
-    const snaps = [...new Set(yr.rows.filter((r) => r[4]).map((r) => r[4]))];
-    await Promise.all(snaps.map(async (sy) => {
-      // the outlines come from small extracts: of a snapshot borrowed from (u), or of the year's own (o) (tools/build_clio.py)
-      const d = await getJSON(yr.ux?.includes(sy) ? `clio/u${sy}.json` : yr.ox?.includes(sy) ? `clio/o${sy}.json` : `borders/${sy}.json`);
-      if (!d._byK) {
-        d._byK = new Map();
-        for (const f of d.features) {
-          if (!d._byK.has(f.properties.k)) d._byK.set(f.properties.k, []);
-          d._byK.get(f.properties.k).push(f.geometry);
-        }
+  const uRows = clio ? yr.rows.filter((r) => r[4]) : yr.under || [];
+  await Promise.all([...new Set(uRows.map((r) => r[4]))].map(async (sy) => {
+    // the outlines come from small extracts: of a snapshot borrowed from (u), or of the year's own (o) (tools/build_clio.py)
+    const d = await getJSON(yr.ux?.includes(sy) ? `${src}/u${sy}.json` : yr.ox?.includes(sy) ? `${src}/o${sy}.json` : `borders/${sy}.json`);
+    if (!d._byK) {
+      d._byK = new Map();
+      for (const f of d.features) {
+        if (!d._byK.has(f.properties.k)) d._byK.set(f.properties.k, []);
+        d._byK.get(f.properties.k).push(f.geometry);
       }
-      under.set(sy, d);
-    }));
-  }
-  const polities = yr.rows.map(([id, n, p, s, extra, alt], k) => {
-    if (clio && extra) {
-      const d = under.get(extra);
-      const src0 = d.polities[id];
-      for (const g of d._byK.get(id) || []) features.push({ type: 'Feature', geometry: g, properties: { k, c: null, p, u: 1 } });
-      const pol = { n, p, a: src0.a, l: alt || src0.l, bb: src0.bb, pr: 3, under: extra };   // alt: a label point outside the states that cover part of it
-      if (src0.ln && n === src0.n) pol.ln = src0.ln;   // the sketch map's label text, unless the row is renamed
-      if (s) pol.s = s;
-      return pol;
     }
+    under.set(sy, d);
+  }));
+  const underPol = (id, n, p, s, sy, alt, k) => {
+    const d = under.get(sy);
+    const src0 = d.polities[id];
+    for (const g of d._byK.get(id) || []) features.push({ type: 'Feature', geometry: g, properties: { k, c: null, p, u: 1 } });
+    const pol = { n, p, a: src0.a, l: alt || src0.l, bb: src0.bb, pr: 3, under: sy };   // alt: a label point outside the states that cover part of it
+    if (src0.ln && n === src0.n) pol.ln = src0.ln;   // the sketch map's label text, unless the row is renamed
+    if (s) pol.s = s;
+    return pol;
+  };
+  const polities = yr.rows.map(([id, n, p, s, extra, alt], k) => {
+    if (clio && extra) return underPol(id, n, p, s, extra, alt, k);
     const sh = shapeStore.get(src + ':' + id);
     features.push({ type: 'Feature', geometry: sh.g, properties: { k, c: null, p } });
     const pol = { n, p, a: sh.a, l: sh.l, bb: sh.bb, pr: 3 };
@@ -160,7 +160,10 @@ async function loadCsYear(y, src) {
       if (sh.ohm) pol.ohm = sh.ohm;
       if (sh.src) pol.src = sh.src;
     }
-    else if (!clio) {   // CShapes: the dates (YYYYMMDD) these borders held
+    else if (sh.fill) {   // land CShapes leaves blank: a Cliopatria state's outline (tools/build_cs_fill.py)
+      pol.fill = sh.fill;
+      if (extra) pol.cur = 1;
+    } else if (!clio) {   // CShapes: the dates (YYYYMMDD) these borders held
       pol.dated = [sh.s, sh.e];
       if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
       if (yr.early?.ids.includes(id)) pol.early = yr.early;   // drawn as on a later day of the year (curated/cshapes_early.json)
@@ -169,8 +172,9 @@ async function loadCsYear(y, src) {
     if (s) pol.s = s;
     return pol;
   });
+  if (!clio) for (const [id, n, p, s, sy, alt] of uRows) polities.push(underPol(id, n, p, s, sy, alt, polities.length));
   // what is drawn, independent of the year: consecutive years with the same rows look the same
-  const key = src + ':' + yr.rows.map((r) => r.slice(0, 5).join(',')).join('|');
+  const key = src + ':' + yr.rows.map((r) => r.slice(0, 5).join(',')).join('|') + (clio ? '' : '|' + uRows.map((r) => r.slice(0, 5).join(',')).join('|'));
   return { type: 'FeatureCollection', year: y, cs: true, src, date: yr.date, features, polities, largest: yr.largest, changes: yr.changes, early: yr.early || null, key };
 }
 

@@ -222,14 +222,23 @@ def build():
 
 
 def year_doc(y, shapes=None, years=None):
-    """Assembled polity table + geometries for one year (used by build_events for event placement)."""
+    """Assembled polity table + geometries for one year (used by build_events for event placement). The sketch-map
+    regions that tools/build_cs_fill.py draws on land CShapes leaves blank come after the states (a point lookup
+    takes the first hit)."""
+    under = []
     if shapes is None:
         shapes, years = _cache()
+        under = _C['u'].get(y, [])
     byid = {s['id']: s for s in shapes}
     pols = []
     for sid, name, pk, ruler, *_ in years[y]:
         s = byid[sid]
         pols.append({'n': name, 'p': pk, 's': ruler, 'a': s['a'], 'g': s['g']})
+    if under:
+        import build_clio
+        for k, name, pk, ruler, sy, *_ in under:
+            g, a = build_clio.under_geom(sy, k)
+            pols.append({'n': name, 'p': pk, 's': ruler, 'a': a, 'g': g, 'u': sy})
     return pols
 
 
@@ -243,10 +252,13 @@ def _cache():
         for c in idx['chunks']:
             for sid, s in read_json(os.path.join(DATA, 'cshapes', c['f'])).items():
                 shapes.append({'id': int(sid), 'a': s['a'], 'g': decode_geom(s['g'])})
-        years = {}
+        years, under = {}, {}
         for y in range(idx['from'], idx['to'] + 1):
-            years[y] = read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']
+            d = read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))
+            years[y] = d['rows']
+            under[y] = d.get('under', [])
         _C['v'] = (shapes, years)
+        _C['u'] = under
     return _C['v']
 
 

@@ -20,6 +20,7 @@ python3 build_yearpages.py     # year-article bullets -> dated events and unveri
 python3 link_wikidata.py      # data/entities.json
 python3 build_underlay_spans.py # tools/curated/underlay_auto.json: sketch-map names limited to their Wikidata years
 python3 build_clio.py         # second pass, with those spans
+python3 build_cs_fill.py      # data/cshapes/fill-*.json, u*.json: land the CShapes maps leave blank (Cliopatria states, sketch-map peoples)
 python3 link_wikidata.py      # again: the years each name is drawn have changed
 python3 build_empires.py      # data/empires.json (empires and their parts, checked against Wikidata)
 node build_ranks.mjs          # data/ranks.json (the largest each power ever is: the order they choose colours in)

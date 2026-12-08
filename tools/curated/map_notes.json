@@ -525,12 +525,31 @@
   },
   {
    "names": [
-    "Ottoman Empire"
+    "Ottoman Empire",
+    "Kingdom of Hejaz"
    ],
    "from": 1916,
    "to": 1919,
-   "note": "CShapes has no Kingdom of Hejaz, so these maps draw the Hejaz inside the Ottoman Empire. Hussein bin Ali, Sharif of Mecca, proclaimed the Arab Revolt and declared himself King of the Hejaz in June 1916; Britain, France and Russia recognised him as the lawful independent ruler of the Hejaz in a note handed to him on 10 December 1916. His forces, with the British, drove the Ottomans from most of the Hejaz, but Medina stayed in Ottoman hands throughout the war.",
+   "note": "CShapes has no Kingdom of Hejaz, so these maps draw the Hejaz coast inside the Ottoman Empire, and the Kingdom (Cliopatria's outline) only inland of it, where CShapes leaves the land blank. Hussein bin Ali, Sharif of Mecca, proclaimed the Arab Revolt and declared himself King of the Hejaz in June 1916; Britain, France and Russia recognised him as the lawful independent ruler of the Hejaz in a note handed to him on 10 December 1916. His forces, with the British, drove the Ottomans from most of the Hejaz, but Medina stayed in Ottoman hands throughout the war.",
    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+  },
+  {
+   "names": [
+    "Emirate of Jabal Shammar"
+   ],
+   "from": 1891,
+   "to": 1894,
+   "note": "The Rashidi emir of Ha'il, Muhammad bin Abdullah Al Rashid, drove the last imam of the second Saudi state, Abdul Rahman bin Faisal, from Najd after the Battle of Mulayda in January 1891. Cliopatria still draws Riyadh and the land around it as the Emirate of Nejd until 1894; these maps draw it inside Jabal Shammar from 1891.",
+   "source": "https://en.wikipedia.org/wiki/Second_Saudi_state"
+  },
+  {
+   "names": [
+    "Emirate of Jabal Shammar"
+   ],
+   "from": 1902,
+   "to": 1904,
+   "note": "Ibn Saud retook Riyadh from the Rashidis in January 1902, the start of the third Saudi state. Cliopatria draws his state, the Emirate of Riyadh, only from 1905, so these maps still show Riyadh inside Jabal Shammar.",
+   "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia"
   }
  ]
 }

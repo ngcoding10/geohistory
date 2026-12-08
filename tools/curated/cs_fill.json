@@ -1,0 +1,311 @@
+{
+ "about": "States that Cliopatria draws and the CShapes maps (1886-2019) leave out, drawn where no CShapes unit is (tools/build_cs_fill.py). Each row: name shown, Cliopatria polity name(s) (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in, keep/omit boxes [west, south, east, north] that pick polygons, colour key and ruler, or part: the CShapes state it belongs to (drawn in that state's colour and under its name). A note says why where a row goes beyond Cliopatria. Rows listed earlier win where two overlap. Names and dates beyond Cliopatria's are from the source.",
+ "rows": [
+  {
+   "name": "Mahdist State",
+   "clio": "Mahdist State",
+   "from": 1886,
+   "to": 1898,
+   "clio_years": {
+    "1886": 1890,
+    "1887": 1890,
+    "1888": 1890,
+    "1889": 1890
+   },
+   "source": "https://en.wikipedia.org/wiki/Mahdist_State"
+  },
+  {
+   "name": "Sokoto Caliphate",
+   "clio": "Sokoto Caliphate",
+   "from": 1886,
+   "to": 1898,
+   "source": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+  },
+  {
+   "name": "Wadai Empire",
+   "clio": "Wadai Empire",
+   "from": 1886,
+   "to": 1897,
+   "source": "https://en.wikipedia.org/wiki/Wadai_Empire"
+  },
+  {
+   "name": "Bornu Empire",
+   "clio": "Bornu Empire",
+   "from": 1886,
+   "to": 1894,
+   "source": "https://en.wikipedia.org/wiki/Kanem%E2%80%93Bornu_Empire"
+  },
+  {
+   "name": "Ashanti Empire",
+   "clio": "Ashanti Empire",
+   "from": 1886,
+   "to": 1888,
+   "source": "https://en.wikipedia.org/wiki/Ashanti_Empire"
+  },
+  {
+   "name": "Ethiopian Empire",
+   "clio": "Ethiopian Empire",
+   "from": 1886,
+   "to": 1896,
+   "key": "ethiopia",
+   "part": "Ethiopia",
+   "source": "https://en.wikipedia.org/wiki/Ethiopian_Empire"
+  },
+  {
+   "name": "Sultanate of Hobyo",
+   "clio": "Sultanate of Hobyo",
+   "from": 1886,
+   "to": 1894,
+   "source": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+  },
+  {
+   "name": "Majeerteen Sultanate",
+   "clio": "Majeerteen Sultanate",
+   "from": 1886,
+   "to": 1889,
+   "source": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+  },
+  {
+   "name": "Sultanate of Zanzibar",
+   "clio": "Sultanate of Zanzibar",
+   "from": 1886,
+   "to": 1889,
+   "source": "https://en.wikipedia.org/wiki/Sultanate_of_Zanzibar"
+  },
+  {
+   "name": "Swaziland",
+   "clio": "Swaziland",
+   "from": 1886,
+   "to": 1894,
+   "source": "https://en.wikipedia.org/wiki/Eswatini"
+  },
+  {
+   "name": "Zululand",
+   "clio": "Zululand",
+   "from": 1886,
+   "to": 1886,
+   "source": "https://en.wikipedia.org/wiki/Zulu_Kingdom"
+  },
+  {
+   "name": "Nieuwe Republiek",
+   "clio": "Nieuwe Republiek",
+   "from": 1886,
+   "to": 1888,
+   "source": "https://en.wikipedia.org/wiki/Nieuwe_Republiek"
+  },
+  {
+   "name": "Kingdom of Sarawak",
+   "clio": "Kingdom of Sarawak",
+   "from": 1886,
+   "to": 1887,
+   "source": "https://en.wikipedia.org/wiki/Raj_of_Sarawak"
+  },
+  {
+   "name": "Pahang Kingdom",
+   "clio": "Pahang Kingdom",
+   "from": 1886,
+   "to": 1887,
+   "source": "https://en.wikipedia.org/wiki/Pahang_Kingdom"
+  },
+  {
+   "name": "Sultanate of Brunei",
+   "clio": "Sultanate of Brunei",
+   "from": 1886,
+   "to": 1888,
+   "source": "https://en.wikipedia.org/wiki/Bruneian_Sultanate_(1368%E2%80%931888)"
+  },
+  {
+   "name": "Kingdom of Hawaiʻi",
+   "clio": "Kingdom of Hawaï'i",
+   "from": 1886,
+   "to": 1892,
+   "source": "https://en.wikipedia.org/wiki/Hawaiian_Kingdom"
+  },
+  {
+   "name": "Provisional Government of Hawaii",
+   "clio": "Kingdom of Hawaï'i",
+   "from": 1893,
+   "to": 1894,
+   "key": "republic of hawaii",
+   "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
+  },
+  {
+   "name": "Republic of Hawaii",
+   "clio": "Republic of Hawai'i",
+   "from": 1895,
+   "to": 1898,
+   "clio_years": {
+    "1898": 1897
+   },
+   "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
+  },
+  {
+   "name": "Emirate of Riyadh",
+   "clio": "Third Saudi State",
+   "from": 1905,
+   "to": 1921,
+   "key": "saudi arabia",
+   "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia"
+  },
+  {
+   "name": "Sultanate of Nejd",
+   "clio": "Third Saudi State",
+   "from": 1922,
+   "to": 1925,
+   "key": "saudi arabia",
+   "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia"
+  },
+  {
+   "name": "Kingdom of Hejaz and Nejd",
+   "clio": "Kingdom of Hejaz and Nejd",
+   "from": 1926,
+   "to": 1932,
+   "key": "saudi arabia",
+   "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia"
+  },
+  {
+   "name": "Emirate of Nejd",
+   "clio": "Emirate of Nejd",
+   "from": 1886,
+   "to": 1890,
+   "source": "https://en.wikipedia.org/wiki/Second_Saudi_state"
+  },
+  {
+   "name": "Emirate of Jabal Shammar",
+   "clio": "Emirate of Jabal Shammar",
+   "from": 1886,
+   "to": 1890,
+   "source": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+  },
+  {
+   "name": "Emirate of Jabal Shammar",
+   "clio": [
+    "Emirate of Jabal Shammar",
+    "Emirate of Nejd"
+   ],
+   "from": 1891,
+   "to": 1894,
+   "note": "with Riyadh and the rest of Nejd, which the Rashidis took from the second Saudi state at the Battle of Mulayda (January 1891) and Cliopatria still calls the Emirate of Nejd until 1894",
+   "source": "https://en.wikipedia.org/wiki/Second_Saudi_state"
+  },
+  {
+   "name": "Emirate of Jabal Shammar",
+   "clio": "Emirate of Jabal Shammar",
+   "from": 1895,
+   "to": 1921,
+   "source": "https://en.wikipedia.org/wiki/Emirate_of_Jabal_Shammar"
+  },
+  {
+   "name": "Kingdom of Hejaz",
+   "clio": "Kingdom of Hejaz",
+   "from": 1916,
+   "to": 1925,
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
+  },
+  {
+   "name": "Emirate of Asir",
+   "clio": "Emirate of Asir",
+   "from": 1917,
+   "to": 1923,
+   "source": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+  },
+  {
+   "name": "Kuwait",
+   "clio": "Emirate of Kuwait",
+   "from": 1915,
+   "to": 1960,
+   "key": "britain",
+   "ruler": "United Kingdom",
+   "source": "https://en.wikipedia.org/wiki/History_of_Kuwait"
+  },
+  {
+   "name": "Qatar",
+   "clio": "Qatar",
+   "from": 1913,
+   "to": 1915,
+   "source": "https://en.wikipedia.org/wiki/Qatar"
+  },
+  {
+   "name": "Qatar",
+   "clio": "Qatar",
+   "from": 1916,
+   "to": 1916,
+   "key": "britain",
+   "ruler": "United Kingdom",
+   "source": "https://en.wikipedia.org/wiki/Qatar"
+  },
+  {
+   "name": "Trucial States",
+   "clio": "Trucial States",
+   "from": 1886,
+   "to": 1891,
+   "key": "britain",
+   "ruler": "United Kingdom",
+   "source": "https://en.wikipedia.org/wiki/Trucial_States"
+  },
+  {
+   "name": "Aden Protectorate",
+   "clio": [
+    "British Colonial Empire",
+    "British Empire"
+   ],
+   "from": 1886,
+   "to": 1936,
+   "keep": [
+    [
+     42,
+     12,
+     56,
+     20
+    ]
+   ],
+   "key": "britain",
+   "ruler": "United Kingdom",
+   "source": "https://en.wikipedia.org/wiki/Aden_Protectorate"
+  },
+  {
+   "name": "Greenland",
+   "clio": "Greenland",
+   "from": 1886,
+   "to": 1945,
+   "clio_years": {
+    "1941": 1940,
+    "1942": 1940,
+    "1943": 1940,
+    "1944": 1940,
+    "1945": 1940
+   },
+   "key": "denmark",
+   "ruler": "Denmark",
+   "source": "https://en.wikipedia.org/wiki/History_of_Greenland"
+  },
+  {
+   "name": "Greenland",
+   "clio": "Denmark",
+   "from": 1946,
+   "to": 2019,
+   "keep": [
+    [
+     -75,
+     58,
+     -10,
+     84
+    ]
+   ],
+   "key": "denmark",
+   "ruler": "Denmark",
+   "source": "https://en.wikipedia.org/wiki/History_of_Greenland"
+  },
+  {
+   "name": "French West Africa",
+   "cs": "French West Africa",
+   "cs_date": 19040407,
+   "from": 1904,
+   "to": 1904,
+   "key": "france",
+   "ruler": "France",
+   "note": "CShapes ends French West Africa on 7 April 1904 and gives its interior to French Sudan and Niger only from 1 January 1905; its outline of 7 April 1904 is drawn where the map of 1 July 1904 has no state",
+   "source": "https://en.wikipedia.org/wiki/French_West_Africa"
+  }
+ ]
+}

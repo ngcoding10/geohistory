@@ -179,9 +179,10 @@ def clip_geom(a, b, minus=None, step=0.04, decimals=2):
     """The part of geometry a that lies inside geometry b (and outside 'minus'), as a MultiPolygon.
 
     Both are cut along horizontal lines every 'step' degrees; on each line the x-intervals of a and b are
-    intersected, and intervals that continue from one line to the next are joined into one polygon whose
-    sides run through the interval ends. The result follows the source outlines to within 'step' (about
-    4 km), which is finer than the generalisation of the wartime outlines it is used for."""
+    intersected, and intervals that continue from one line to the next are joined into one band whose
+    sides run through the interval ends. Bands that meet where an area splits or joins are then merged
+    (_join_bands), so the result has no seams across it. It follows the source outlines to within 'step'
+    (about 4 km), which is finer than the generalisation of the outlines it is used for."""
     def edges(g):
         out = []
         for poly in polys_of(g):
@@ -226,23 +227,114 @@ def clip_geom(a, b, minus=None, step=0.04, decimals=2):
                 c[0].append((lo, y))
                 c[1].append((hi, y))
             else:
-                c = [[(lo, y)], [(hi, y)]]
+                c = [[(lo, y)], [(hi, y)], i]
             nxt.append(c)
         for c in open_:
             if id(c) not in used:
                 polys.append(c)
         open_ = nxt
     polys += open_
-    out = []
-    for left, right in polys:
-        h = step / 2
-        # each chain covers half a step above and below its first and last line
-        ring = [(left[0][0], left[0][1] - h)] + left + [(left[-1][0], left[-1][1] + h), (right[-1][0], right[-1][1] + h)] + right[::-1] + [(right[0][0], right[0][1] - h)]
-        ring.append(ring[0])
-        out.append([[list(pt) for pt in ring]])
-    if not out:
+    if not polys:
         return None
+
+    def yb(k):
+        # the line between scan lines k - 1 and k, computed one way so that bands meeting there share it exactly
+        return y0 + step * k + 1e-7
+    out = _join_bands(polys, yb)
+    if out is None:
+        out = []
+        for left, right, i0 in polys:
+            # each chain covers half a step above and below its first and last line
+            b, t = yb(i0), yb(i0 + len(left))
+            ring = [(left[0][0], b)] + left + [(left[-1][0], t), (right[-1][0], t)] + right[::-1] + [(right[0][0], b)]
+            ring.append(ring[0])
+            out.append([[list(pt) for pt in ring]])
     return simplify_geom({'type': 'MultiPolygon', 'coordinates': out}, step / 3, decimals, min_area_km2=60.0)
+
+
+def _planar_area(ring):
+    return sum(ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1] for i in range(len(ring) - 1)) / 2
+
+
+def _outside(lo, hi, cuts):
+    """The parts of the interval (lo, hi) outside the union of the intervals 'cuts'."""
+    out = []
+    for c0, c1 in sorted(cuts):
+        if c1 <= lo or c0 >= hi:
+            continue
+        if c0 > lo:
+            out.append((lo, c0))
+        lo = max(lo, c1)
+        if lo >= hi:
+            break
+    if lo < hi:
+        out.append((lo, hi))
+    return out
+
+
+def _join_bands(chains, yb):
+    """Polygons of clip_geom's bands, merged where one band ends on a line and another starts on it
+    (where an area splits in two, or two join): the parts of their top and bottom edges that lie on each
+    other are removed and the rest is linked into rings. Every band ring runs clockwise (interior on the
+    right), so the merged outer rings do too and holes run the other way. Returns MultiPolygon
+    coordinates, or None if the merged area does not equal the bands' total (then the bands are used)."""
+    edges = []
+    flat = {}        # y -> ([top edges, run left to right], [bottom edges, run right to left]) as (lo, hi)
+    total = 0.0
+    for left, right, i0 in chains:
+        b, t = yb(i0), yb(i0 + len(left))
+        side = [(left[0][0], b)] + left + [(left[-1][0], t)]
+        down = [(right[-1][0], t)] + right[::-1] + [(right[0][0], b)]
+        for pts in (side, down):
+            edges += [(p, q) for p, q in zip(pts, pts[1:]) if p != q]
+        flat.setdefault(t, ([], []))[0].append((left[-1][0], right[-1][0]))
+        flat.setdefault(b, ([], []))[1].append((left[0][0], right[0][0]))
+        total += _planar_area(side + down + [side[0]])
+    for y, (tops, bottoms) in flat.items():
+        for lo, hi in tops:
+            edges += [((x0, y), (x1, y)) for x0, x1 in _outside(lo, hi, bottoms)]
+        for lo, hi in bottoms:
+            edges += [((x1, y), (x0, y)) for x0, x1 in _outside(lo, hi, tops)]
+    starts = {}
+    for k, (p, q) in enumerate(edges):
+        starts.setdefault(p, []).append(k)
+    used = [False] * len(edges)
+    rings = []
+    for k0 in range(len(edges)):
+        if used[k0]:
+            continue
+        ring, k = [edges[k0][0]], k0
+        while True:
+            used[k] = True
+            p, q = edges[k]
+            ring.append(q)
+            if q == ring[0]:
+                break
+            nxt = [j for j in starts.get(q, ()) if not used[j]]
+            if not nxt:
+                return None
+            if len(nxt) > 1:
+                # where two pieces only touch at a corner, keep them apart: take the sharpest right turn
+                dx, dy = q[0] - p[0], q[1] - p[1]
+
+                def turn(j):
+                    ex, ey = edges[j][1][0] - q[0], edges[j][1][1] - q[1]
+                    a = math.atan2(dx * ey - dy * ex, dx * ex + dy * ey)
+                    return math.pi if a <= -math.pi + 1e-12 else a   # going back the same way: last choice
+                nxt.sort(key=turn)
+            k = nxt[0]
+        rings.append(ring)
+    outer = [[r] for r in rings if _planar_area(r) < 0]
+    for r in rings:
+        if _planar_area(r) > 0:
+            home = [o for o in outer if point_in_ring(r[0][0], r[0][1], o[0])]
+            if not home:
+                return None
+            min(home, key=lambda o: -_planar_area(o[0])).append(r)
+    merged = sum(_planar_area(p[0]) + sum(_planar_area(h) for h in p[1:]) for p in outer)
+    if abs(merged - total) > 1e-9 * max(1.0, abs(total)):
+        return None
+    return [[[list(pt) for pt in r] for r in p] for p in outer]
 
 
 def bbox_of(geom):

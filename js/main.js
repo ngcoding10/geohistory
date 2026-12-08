@@ -1151,7 +1151,14 @@ async function selectionHeader(s) {
       h('a', { href: `https://www.openhistoricalmap.org/relation/${p.ohm}`, target: '_blank', rel: 'noopener' }, 'relation ' + p.ohm), ' (approximate)'));
     else if (p.src && p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria's outline of ${formatYear(p.src[0])} to ${formatYear(p.src[1])}, drawn again for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])}, when Cliopatria leaves this land out or merges it into a larger state (approximate)`));
     else if (p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria gives this shape for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} (approximate)`));
-    else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state in Cliopatria: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
+    else if (p.fill) {
+      // land the CShapes map leaves blank (tools/build_cs_fill.py): a Cliopatria outline, or CShapes' own across a gap in its dates
+      const f = p.fill, yrs = formatYear(f.y[0]) + (f.y[1] > f.y[0] ? ` to ${formatYear(f.y[1])}` : '');
+      facts.append(h('dt', null, 'Map'), h('dd', null, f.cs
+        ? `Not in CShapes on this date, between two of its dates: its own outline of ${f.n} of ${yrs}, drawn where it has no state (approximate)`
+        : `Not in CShapes${f.part ? `, which draws ${f.part} without it` : ''}: Cliopatria's outline of ${f.n}${f.box ? ' (its part in this area)' : ''} for ${yrs}, drawn where CShapes has no state${f.part ? ` and in the colour of ${f.part}` : ''} (approximate)`));
+    }
+    else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state ${state.snapDoc?.src === 'cshapes' ? 'on the CShapes map' : 'in Cliopatria'}: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
     else facts.append(h('dt', null, 'Map'), h('dd', null, `Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? ', approximate' : ''}`));
     box.append(facts);
     if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
