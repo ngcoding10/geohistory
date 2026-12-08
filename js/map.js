@@ -2344,7 +2344,8 @@ export class HistoryMap extends EventTarget {
       this.map.easeTo({ center: [(w + e) / 2, (s + n) / 2], zoom: 1.6, duration: reduceMotion() ? 0 : 900 });
       return;
     }
-    this.map.fitBounds([[w, s], [e, n]], { maxZoom, duration: reduceMotion() ? 0 : 900, padding: 40 });
+    const left = this.leftInset ? this.leftInset() : 0;   // an open map key over the left side (js/main.js keyInset)
+    this.map.fitBounds([[w, s], [e, n]], { maxZoom, duration: reduceMotion() ? 0 : 900, padding: { top: 40, bottom: 40, right: 40, left: 40 + left } });
   }
 
   flyTo(lon, lat, zoom = 5) {

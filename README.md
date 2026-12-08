@@ -833,7 +833,11 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   "Western Jin" for the Eastern Jin after 317).
 - 1886 to 2019 shows recognised borders. Wartime occupation is an overlay (`tools/curated/occupations.json`,
   `tools/build_occupations.py`): the occupied country keeps its own colour, made faint, under diagonal lines in
-  the occupier's colour, and the year panel lists the occupiers, each with a swatch of its lines. 40 dated rows
+  the occupier's colour, and the year panel lists the occupiers, each with a swatch of its lines. Most map colours
+  are blue or red, from the flags, and the lines keep only the hue: where two occupiers' lines would look alike in
+  one country at the same time, the occupation with less land takes another hue for all its years (`occColors` in
+  `js/main.js`), so that in Anatolia in 1919 to 1922 the United Kingdom's lines are blue, Greece's green and
+  France's purple. 40 dated rows
   are whole countries or territories (17 with both years confirmed by Wikidata): Poland, Norway, Denmark, the Low
   Countries, Greece, Yugoslavia, the Baltic states, the Philippines, the Dutch East Indies, Malaya, Burma and
   others in 1939 to 1945; Belgium, Serbia, Romania in 1914 to 1918; the West Bank and the Gaza Strip since 1967,
@@ -845,10 +849,14 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   and western Russia in 1915 to 1918, and the parts of the Ottoman Empire, which CShapes draws whole until the
   mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia and southern
   Palestine from the fall of Baghdad in March 1917, Palestine, Syria and Mesopotamia from October 1918, with the
-  Straits in 1919), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in
+  Straits in 1919, then the Allied zone of Constantinople and the Straits in 1920 to 1923, in Turkey from the map
+  of 1923 until the last Allied troops left on 4 October 1923: British, French and Italian troops held it
+  together, and Cliopatria gives it to the British Empire), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in
   1920 and 1921), by Russia (the east of Anatolia in 1916 and 1917) and by Greece (the west of Anatolia and
   eastern Thrace in 1920 to 1922; Cliopatria gives Greece no land in Anatolia in 1919, the first year of the Zone of
-  Smyrna) (46 parts). A part may use the outline of another year, and its panel names that year: 1940's for Poland
+  Smyrna) (50 parts). The Italian-held coast of southern Anatolia is not drawn: Cliopatria gives Italy only small
+  coastal pieces there (around Antalya, between Marmaris and Fethiye, and at Bodrum), and no source fetched dates
+  them. A part may use the outline of another year, and its panel names that year: 1940's for Poland
   in 1939 (Cliopatria's outlines of 1939 have the borders from before the invasion: cut to Poland they leave only
   slivers of 8 000 and 5 000 km² along the borders), 1915's for Basra in November and December 1914, 1917's for
   the Ottoman lands from January to September 1918 (the outline of 1918 has the land taken from October), 1921's

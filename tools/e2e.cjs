@@ -912,16 +912,33 @@ async function r32Run(page, from, to) {
       const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
       const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((hl) => inRing(x, y, hl)));
       const greek = window.__geo.map.map.querySourceFeatures('occ').filter((ft) => ft.properties.by === 'Greece');
+      const uk = window.__geo.map.map.querySourceFeatures('occ').filter((ft) => ft.properties.by === 'the United Kingdom');
       const out = {};
       for (const [k, [x, y]] of Object.entries(pts)) {
         const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry));
-        out[k] = { at: f ? doc.polities[f.properties.k].n : null, gr: greek.some((ft) => inGeom(x, y, ft.geometry)) };
+        out[k] = { at: f ? doc.polities[f.properties.k].n : null, gr: greek.some((ft) => inGeom(x, y, ft.geometry)), uk: uk.some((ft) => inGeom(x, y, ft.geometry)) };
       }
       return { pts: out, occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | ') };
-    }, { izmir: [27.14, 38.42], edirne: [26.56, 41.68], ankara: [32.86, 39.93] });
+    }, { izmir: [27.14, 38.42], edirne: [26.56, 41.68], ankara: [32.86, 39.93], esenler: [28.85, 41.05], ezine: [26.34, 39.79] });
     ok(gr21.pts.izmir.at === 'Ottoman Empire' && gr21.pts.edirne.at === 'Ottoman Empire' && gr21.pts.izmir.gr && gr21.pts.edirne.gr && !gr21.pts.ankara.gr
       && /western Anatolia and eastern Thrace: held by Greece/i.test(gr21.occ),
       `1921: Smyrna and Edirne are inside the Ottoman Empire on the map (${gr21.pts.izmir.at}, ${gr21.pts.edirne.at}) and hatched in Greece's colour (${gr21.pts.izmir.gr}, ${gr21.pts.edirne.gr}; Ankara ${gr21.pts.ankara.gr}), and the panel says "western Anatolia and eastern Thrace: held by Greece"`);
+    // round 43: the Allied zone of Constantinople and the Straits, 1920 to 1923, as Cliopatria draws it (British)
+    ok(gr21.pts.esenler.at === 'Ottoman Empire' && gr21.pts.ezine.at === 'Ottoman Empire' && gr21.pts.esenler.uk && gr21.pts.ezine.uk && !gr21.pts.esenler.gr
+      && !gr21.pts.ankara.uk && !gr21.pts.edirne.uk && /Constantinople and the Straits: held by the United Kingdom/i.test(gr21.occ),
+      `1921: Constantinople's European side and the Asian shore of the Dardanelles are hatched in the United Kingdom's colour (${gr21.pts.esenler.uk}, ${gr21.pts.ezine.uk}; Ankara ${gr21.pts.ankara.uk}, Edirne ${gr21.pts.edirne.uk}), and the panel says "Constantinople and the Straits: held by the United Kingdom"`);
+    // round 43: where two occupiers' lines would look alike in one country at the same time, the occupation with less
+    // land takes another hue for all its years (js/main.js occColors): Britain's, France's and Greece's map colours
+    // are all blue, and their lines in Anatolia are drawn apart; Britain's and France's are the same in 1919
+    const lineCols = () => { const ce = {}; for (const ft of window.__geo.map.map.querySourceFeatures('occ')) ce[ft.properties.by] = ft.properties.ce; return ce; };
+    const ce21 = await page.evaluate(lineCols);
+    const dist21 = await page.evaluate((ce) => [['the United Kingdom', 'France'], ['the United Kingdom', 'Greece'], ['France', 'Greece']]
+      .map(([a, b]) => (ce[a] && ce[b] ? window.__geo.hexDist(ce[a], ce[b]) : -1)), ce21);
+    await page.evaluate(() => window.__geo.goToYear(1919));
+    await page.waitForFunction(() => window.__geo.state.year === 1919 && window.__geo.map.map.querySourceFeatures('occ').some((ft) => /Lebanon/.test(ft.properties.l || '')), null, { timeout: 30000 }).catch(() => {});
+    const ce19 = await page.evaluate(lineCols);
+    ok(Math.min(...dist21) >= 0.12 && ce19['the United Kingdom'] === ce21['the United Kingdom'] && ce19.France === ce21.France,
+      `1919 to 1921: the lines of the United Kingdom, France and Greece in Anatolia are of clearly different colours (${JSON.stringify(ce21)}; distances ${dist21.map((v) => v.toFixed(3)).join(', ')}), and Britain's and France's are the same in 1919 (${ce19['the United Kingdom']}, ${ce19.France})`);
     // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
     // the six units that change that day as on that day (tools/curated/cshapes_early.json)
     await page.goto(BASE + '?y=1919&v=flat&c=Austria');

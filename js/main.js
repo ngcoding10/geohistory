@@ -3,7 +3,7 @@ import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
 import { prepareDoc, prepareDocAsync, setFlagColors, setRanks, setColorPlan, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
 import { Travel, SPEEDS, reducedMotion } from './travel.js';
-import { membershipOf, empireName, listedParts, tones, vividColor, hexDist } from './groups.js';
+import { membershipOf, empireName, listedParts, tones, vividColor, hexDist, lchToHex } from './groups.js';
 import {
   loadBordersIndex, snapshotFor, nextSnapshotAfter, datedRange, clioRange, loadSnapshot, loadEventsIndex, eventsBetween, nearestYearsWithEvents,
   loadPowers, loadRanks, loadColorPlan, loadEntities, getJSON, loadUS, loadModern, loadSea, loadMeta, countFor, findEvent, loadEmpires, loadSuccession, loadOccupations, loadShape, decodeGeom,
@@ -136,6 +136,7 @@ async function init() {
   const view = at.length === 3 && at.every(Number.isFinite) ? { center: [at[0], Math.max(-80, Math.min(80, at[1]))], zoom: Math.max(0, Math.min(8, at[2])) } : { zoom: startZoom() };
   const mapReady = map.init({ projection: state.projection, ...view }).then(() => {
     mapOk = true;
+    map.leftInset = keyInset;
     showStatus('');
     map.addEventListener('polity', (e) => selectPolityByIndex(e.detail.k, { fly: false, whole: e.detail.whole }));
     map.addEventListener('usstate', (e) => selectUS(e.detail.id, { fly: false }));
@@ -544,7 +545,7 @@ function yearHead(y, ranked) {
   const open = (e) => () => openEvent(e.i, { fly: true });
   return h('div.yearhead', null,
     h('p.lead.century', null, h('button.link.yh-top', { type: 'button', onclick: open(top), 'data-y': top.y }, top.l), ' ', h('span.yh-date', null, eventDate(top)),
-      top.d && !['ruler', 'birth', 'death'].includes(top.t) ? h('span.yh-d', null, top.d.replace(/^./, (c) => c.toUpperCase()) + '.') : null),
+      top.d && !['ruler', 'birth', 'death'].includes(top.t) ? h('span.yh-d', null, stop(cap(top.d))) : null),
     rest.length ? h('p.lead.yh-also-h', null, `Also in ${formatYear(y)}`) : null,
     rest.length ? h('ul.yh-also', null, rest.map((e) => h('li', null, h('button.link', { type: 'button', onclick: open(e) }, e.l),
       e.m ? h('span.yh-date', null, ' ' + formatDate(null, e.m, e.dd).trim()) : null))) : null);
@@ -600,11 +601,16 @@ async function renderYear() {
     const parted = new Set(occ.filter((o) => !o.quiet).flatMap((o) => (o.covers || []).filter((c) => (o.in || []).includes(c))));
     for (const o of occ) { if (o.quiet || parted.has(o.label)) continue; if (!by.has(o.by)) by.set(o.by, []); by.get(o.by).push(o); }
     const onMap = (o) => state.snapDoc?.polities.find((p) => o.n.includes(p.n) || (o.in || []).includes(p.n));
+    const occCol = occColors(occ);   // the colours of the lines on the map (occFeatures)
     nodes.push(h('div.note.worldnote', null, h('span.unver', { title: 'From GeoHistory\'s dated list of occupations; drawn hatched on the map' }, 'occupied'), ' ',
-      [...by.entries()].map(([who, lst], i) => [i ? '; ' : '',
-        h('span.hatchsw', { style: `--hc:${hatchColor(pcolor(lst[0].key), isDark())}`, title: `Lines of this colour on the map: ${lst[0].kind === 'Annexed' ? 'annexed' : 'occupied or controlled'} by ${who}` }),
-        h('b', null, `by ${who}: `), lst.map((o, j) => [j ? ', ' : '',
-          onMap(o) ? h('button.link', { type: 'button', onclick: () => selectPolityByName(onMap(o).n, { fly: true }) }, o.label) : o.label])]),
+      [...by.entries()].map(([who, lst], i) => {
+        // one swatch for an occupier, or one for each of its rows when their lines are not all of one colour
+        const cs = lst.map((o) => hatchColor(occCol.get(o), isDark()));
+        const one = cs.every((c) => c === cs[0]);
+        const sw = (c, o) => h('span.hatchsw', { style: `--hc:${c}`, title: `Lines of this colour on the map: ${o.kind === 'Annexed' ? 'annexed' : 'occupied or controlled'} by ${who}` });
+        return [i ? '; ' : '', one ? sw(cs[0], lst[0]) : null, h('b', null, `by ${who}: `), lst.map((o, j) => [j ? ', ' : '', one ? null : sw(cs[j], o),
+          onMap(o) ? h('button.link', { type: 'button', onclick: () => selectPolityByName(onMap(o).n, { fly: true }) }, o.label) : o.label])];
+      }),
       '. On the map each keeps its own colour, made faint, under lines in the occupier\'s colour; the borders are still the recognised ones.'));
   }
   const strip = await changeStrip(y);
@@ -1233,7 +1239,7 @@ async function selectionHeader(s) {
         box.append(links);
       }
       const rulerInfo = p.s && p.s !== p.n ? entities[p.s] : null;
-      if (rulerInfo?.d) box.append(h('p.note', null, `${p.s}: ${rulerInfo.d}.`));
+      if (rulerInfo?.d) box.append(h('p.note', null, stop(`${p.s}: ${rulerInfo.d}`)));
     } catch { /* descriptions are optional */ }
     return box;
   }
@@ -1306,6 +1312,8 @@ async function selectionHeader(s) {
 }
 
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+/** A text as a sentence: its own full stop kept, one added when it has none (many descriptions end with one). */
+const stop = (t) => (/[.!?…]["'”’)\]]*$/.test(t) ? t : t + '.');
 
 /** The small tag after a membership: where it comes from and whether Wikidata confirms it. */
 function memTag(flags = '') {
@@ -1439,6 +1447,66 @@ function occupiedNow(name) {
   return (occupations.rows || []).filter((o) => o.from <= d && d <= o.to && (!name || o.n.includes(name) || (o.in || []).includes(name)));
 }
 const OCC_OPEN = 99991231;   // the "to" of a row that has not ended (Crimea)
+// Hues the lines of an occupation can take when its occupier's own would look like another's in the same country
+// (occColors), tried in this order
+// (green, a purple halfway between the blues and the reds of most map colours, teal, olive, brown)
+const OCC_ALT_HUES = [145, 320, 195, 100, 60];
+const OCC_MIN_DIST = 0.12;   // two occupiers' lines this close (OKLab) look alike
+const dayNo = (d) => Date.UTC(Math.floor(d / 10000), (Math.floor(d / 100) % 100) - 1, d % 100) / 864e5;
+let occEps = null, occEpsOf = null;   // the episodes, and the rows they were made from
+/** The rows of the occupations as episodes: an occupier's rows in one country, each starting at most a day after
+ *  the one before ends (Britain in the Ottoman Empire from 1919 to 1922, a row a year), with the most land of any
+ *  of them (an outline of its own is measured; a whole country outweighs any part). Row -> episode. */
+function occEpisodes() {
+  if (occEps && occEpsOf === occupations.rows) return occEps;
+  occEps = new Map();
+  occEpsOf = occupations.rows;
+  const groups = new Map();
+  for (const o of occupations.rows || []) {
+    const id = o.key + '|' + [...o.n, ...(o.in || [])].sort().join('|');
+    if (!groups.has(id)) groups.set(id, []);
+    groups.get(id).push(o);
+  }
+  for (const rows of groups.values()) {
+    let ep = null;
+    for (const o of rows.sort((x, y) => x.from - y.from)) {
+      if (!ep || dayNo(o.from) - dayNo(ep.to) > 1) ep = { key: o.key, vict: new Set([...o.n, ...(o.in || [])]), from: o.from, to: o.to, land: 0 };
+      ep.to = Math.max(ep.to, o.to);
+      ep.land = Math.max(ep.land, o.km2 ?? (o.shape?.src === 'area' ? 0 : Infinity));
+      occEps.set(o, ep);
+    }
+  }
+  return occEps;
+}
+/** The colours of the lines of occupation rows, as map colours (the lines are hatchColor of these): each its
+ *  occupier's own map colour (pcolor), unless those lines would look like the lines of an occupation in the same
+ *  country at the same time with more land (Britain's, France's and Greece's in Anatolia in 1919 to 1922, all blue:
+ *  most map colours are blue or red, from the flags, and the lines keep only the hue); then the first of a few set
+ *  hues that stands apart from theirs and from the occupied country's own colour. Decided for the whole episode, so
+ *  that the lines of an occupation keep one colour from year to year. The map and the year panel's legend use the
+ *  same colours. Row -> colour. */
+function occColors(rows) {
+  const eps = occEpisodes();
+  const all = [...new Set(eps.values())];
+  const before = (a, b) => (b.land - a.land) || (a.key < b.key ? -1 : a.key > b.key ? 1 : a.from - b.from);   // < 0: a first
+  const meets = (a, b) => a.key !== b.key && a.from <= b.to && b.from <= a.to && [...a.vict].some((n) => b.vict.has(n));
+  const line = (c) => hatchColor(c, false);
+  const memo = new Map();
+  const colorOf = (ep) => {
+    if (memo.has(ep)) return memo.get(ep);
+    const rivals = all.filter((r) => meets(ep, r) && before(r, ep) < 0).map((r) => line(colorOf(r)));
+    let c = pcolor(ep.key);
+    if (rivals.some((r) => hexDist(line(c), r) < OCC_MIN_DIST)) {
+      const under = [...ep.vict].map((n) => state.snapDoc?.polities.find((p) => p.n === n)?.color).filter(Boolean).map(line);
+      const score = (cc) => Math.min(...[...rivals, ...under].map((r) => hexDist(line(cc), r)));
+      const cands = OCC_ALT_HUES.map((hh) => lchToHex([0.62, 0.1, hh]));
+      c = cands.find((cc) => score(cc) >= OCC_MIN_DIST) || cands.reduce((x, y) => (score(y) > score(x) ? y : x));
+    }
+    memo.set(ep, c);
+    return c;
+  };
+  return new Map(rows.map((o) => [o, eps.has(o) ? colorOf(eps.get(o)) : pcolor(o.key)]));
+}
 function occupationNote(o) {
   const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
   const what = o.kind === 'Annexed' ? 'annexation' : 'occupation';
@@ -1455,9 +1523,10 @@ let occCur = Promise.resolve();
 async function occFeatures(date, doc) {
   const now = (occupations.rows || []).filter((o) => o.from <= date && date <= o.to);
   const covered = new Set(now.flatMap((o) => o.covers || []));   // drawn by a wider row's own outline instead
+  const cols = occColors(now);
   // (the outlines of their own are loaded side by side: one after another they took a second while playing)
   const parts = await Promise.all(now.filter((o) => !covered.has(o.label)).map(async (o) => {
-    const c = pcolor(o.key);
+    const c = cols.get(o);
     const ks = new Set((doc?.polities || []).map((p, k) => (o.n.includes(p.n) ? k : -1)).filter((k) => k >= 0));
     let geoms = ks.size ? doc.features.filter((f) => ks.has(f.properties.k)).map((f) => f.geometry) : [];
     if (!geoms.length && o.shape) {
@@ -1613,7 +1682,7 @@ async function renderEvent() {
   nodes.push(links);
   if (e.vt) nodes.push(h('p', null, e.vt, ' ', h('span.unver', { title: 'Written for GeoHistory from the source linked; checked against Wikidata where it has the date' }, 'AI-written'), ' ',
     h('a.ext', { href: e.vs, target: '_blank', rel: 'noopener' }, 'Source')), e.vn ? h('p.note', null, e.vn) : null);
-  if (e.iv) nodes.push(h('p.note', null, `On the map: ${e.iv}.`));
+  if (e.iv) nodes.push(h('p.note', null, stop(`On the map: ${e.iv}`)));
   const wuSlot = h('div.wu-slot');
   nodes.push(wuSlot);
   const blk = (await loadEventsIndex().catch(() => null))?.blocks?.find((b) => b.a <= e.y && e.y < b.b);
@@ -2128,6 +2197,13 @@ function setSheet(size, byUser = false) {
 
 function expandSheet() {
   if (isPhone() && els.panel.dataset.size === 'collapsed') setSheet('half');
+}
+
+/** How far the open map key reaches over the map's left side on a wide screen (0 when it is closed): a selection
+ *  is framed beside it, not under it (js/map.js fitBBox). */
+function keyInset() {
+  if (window.innerWidth < 900 || !els.key || $('#keyBody')?.hidden !== false) return 0;
+  return Math.max(0, Math.round(els.key.getBoundingClientRect().right) - 20);
 }
 
 function applyPadding() {

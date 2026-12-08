@@ -933,6 +933,26 @@
      "to": 19191231,
      "note": "Britain held Palestine (OETA South) and Mesopotamia with Mosul, and shared the military administration of inland Syria (OETA East) with an Arab administration under Faisal until British forces withdrew on 26 November 1919. Allied troops had occupied Constantinople on 13 November 1918. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1919, the Straits included. From 1920 CShapes draws the mandates of Palestine, Transjordan, Iraq, Syria and Lebanon as their own territories.",
      "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
+    },
+    {
+     "name": "Ottoman Empire",
+     "alt": [
+      "Turkey"
+     ],
+     "label": "occupied Constantinople and the Straits",
+     "from": 19200101,
+     "to": 19231004,
+     "omit": [
+      [
+       43,
+       37,
+       44.5,
+       37.6
+      ]
+     ],
+     "min_km2": 5000,
+     "note": "French troops entered Constantinople on 12 November 1918 and British troops the next day; Italian troops landed on 7 February 1919, and on 10 February the city was divided into French, British and Italian zones for police matters. On 16 March 1920 the Allies declared the military occupation of the city. Turkish forces later threatened the Allied troops at Chanak, in the neutral zone of the Straits, until the Armistice of Mudanya of 11 October 1922. Under the Treaty of Lausanne, signed on 24 July 1923, the Allies began to leave the city on 23 August 1923, and the last troops left on 4 October 1923. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire (Turkey from the map of 1923) in this calendar year: Constantinople and the European shore of the Sea of Marmara, the tip of the Gallipoli peninsula and the Asian shore of the Dardanelles; British, French and Italian troops held the zone together.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_Constantinople"
     }
    ]
   },

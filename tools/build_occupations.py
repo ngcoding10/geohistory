@@ -242,7 +242,7 @@ def main(offline=False):
                 out.append({'label': ov['label'], 'n': [], 'in': [vic['n']], 'covers': ov.get('covers', []), 'quiet': ov.get('quiet', vic['n'] in ov.get('covers', [])),
                             'by': ar['by'], 'key': ar['key'], 'from': max(ov['from'], y * 10000 + 101), 'to': min(ov['to'], y * 10000 + 1231),
                             'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'], 'v': False,
-                            'ds': 'Cliopatria, ' + f'{km2:,}'.replace(',', ' ') + ' km²', 'shape': {'src': 'area', 'id': sid},
+                            'ds': 'Cliopatria, ' + f'{km2:,}'.replace(',', ' ') + ' km²', 'km2': km2, 'shape': {'src': 'area', 'id': sid},
                             **({'oy': cy} if cy != y else {})})   # the year of the outline, when not the row's own
                 n_area += 1
     write_json(path, cur, pretty=True)
