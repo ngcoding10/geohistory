@@ -18,7 +18,7 @@ import os
 import re
 from collections import defaultdict, Counter
 
-from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read_json, short_desc
+from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read_json, short_desc, tidy_label
 from fetch_sources import NE
 from geo import PolyIndex, decode_geom
 import yearly
@@ -1350,6 +1350,12 @@ def main():
             e['t'] = t
             stats['retypedByName'] += 1
     log(f'{stats["retypedByName"]} Wikidata items given the type their own name and description give them')
+
+    # ---------- names: stray spaces and wiki marks (common.tidy_label), before the hand corrections ----------
+    for e in events.values():
+        if tidy_label(e['l']) != e['l']:
+            e['l'] = tidy_label(e['l'])
+            stats['labelsTidied'] += 1
 
     # ---------- hand corrections (tools/curated/event_overrides.json) ----------
     # An override with "drop" leaves the event out. A field set to None is removed. An override that moves an

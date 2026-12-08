@@ -749,7 +749,9 @@ CC BY-SA licence; from the CirrusSearch dump of 22 November 2026; on 7 December 
 were cleaned of reference lists, boxes and coordinates the dump's text had run on into, 118 sections that held
 nothing else were dropped, and 9 excerpts whose lead held nothing else were taken out; then 3,482 more, of
 campaign-map legends, captions given twice, labels of dropped pronunciations, maintenance tags such as "[update]",
-and sentences cut off after an abbreviation or left without their full stop). Events with neither say
+and sentences cut off after an abbreviation or left without their full stop; and on 8 December 368 more, of
+pronunciations left in slashes or square brackets, with their respellings, and full stops doubled inside a
+paragraph). Events with neither say
 "No detailed source found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
 
 ## Known limits
@@ -1295,7 +1297,14 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   or ran on now have a line from the event's own Wikipedia article. The Siege of Suncheon (1598) carried the attack
   on the Russian embassy in Tehran in 1829, the Battle of Depułtycze unrelated text about a person, and the Mexican
   legislative election of 1961 the title of a study. The Battle of Buxar had stray marks, and a date of 6 November
-  1764 for 22–23 October. The Burmese invasions of Assam ran on with an opinion.
+  1764 for 22–23 October. The Burmese invasions of Assam ran on with an opinion. 26 names had doubled or
+  non-breaking spaces, a space inside a bracket, or wiki italics marks ("capsize of the ferry ''Pearl''"); the
+  build tidies names too (`common.tidy_label`), and `tools/event_patch.py` tidies them in the built data along with
+  their rows in the timelines. Four foundings and endings took a Wikidata date that belongs to another period of
+  the state. The Principality of Transylvania was founded in 1570, not 1111, as the title of its article
+  ("Principality of Transylvania (1570–1711)") has it. Portuguese Angola dates from 1575, not 1655. The Kingdom of
+  the Two Sicilies dates from 1816, not 1738. The Kingdom of Sardinia of 1324–1720 ended in 1720, not 1848 (the
+  kingdom under Savoy is a record of its own).
 - `tools/audit.py` checks 1,402 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling

@@ -17,7 +17,8 @@ give it, as build_events.py does (classify.retype: a school shooting filed as a 
 a pogrom as a war), and a sentence from a year article the type classify.py's rules give it now where a rule
 matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow. A description
 is tidied as build_events.py makes it now (common.short_desc: stray spaces and marks; one the build cut at 160
-characters, often in the middle of a word, goes back to the last whole word, with an ellipsis).
+characters, often in the middle of a word, goes back to the last whole word, with an ellipsis), and so is a name
+(common.tidy_label: stray spaces, wiki italics marks), with its rows in the timelines and the search index.
 After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
 longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
 its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was),
@@ -47,7 +48,7 @@ import sys
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from common import DATA, DESC_MAX, TOOLS, read_json, tidy_text, write_json  # noqa: E402
+from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
@@ -369,10 +370,12 @@ def main(check=False):
             e.pop('pw', None)
         meta_pairs.append((before, copy.deepcopy(e)))
         log.append(f'{e["i"]} {e["l"]}: p {before["p"]!r} -> {e.get("p")!r} (the state at its point on the map of {e["y"]})')
-    # descriptions as build_events.py makes them now (tidy_desc), the copies in the blocks' 'ongoing' lists too; one
-    # that an override sets is left to the override
+    # descriptions and names as build_events.py makes them now (tidy_desc, common.tidy_label), the copies in the
+    # blocks' 'ongoing' lists too; one that an override sets is left to the override. A name's rows in the timelines
+    # and its search entry follow (below)
     d_by_hand = {o['q'] for o in overrides if 'd' in o['set']}
-    tidied, cut_back = set(), set()
+    l_by_hand = {o['q'] for o in overrides if 'l' in o['set']}
+    tidied, cut_back, renamed = set(), set(), set()
     for d in blocks.values():
         for e in d['events'] + d['ongoing']:
             t = e.get('d')
@@ -381,6 +384,10 @@ def main(check=False):
                 tidied.add(e['i'])
                 if e['d'].endswith('…') and not t.endswith('…'):
                     cut_back.add(e['i'])
+            if e['i'] not in l_by_hand and tidy_label(e['l']) != e['l']:
+                log.append(f'{e["i"]}: name {e["l"]!r} -> {tidy_label(e["l"])!r} (spacing, wiki marks)')
+                e['l'] = tidy_label(e['l'])
+                renamed.add(e['i'])
     if tidied:
         log.append(f'descriptions tidied: {len(tidied)}, of which {len(cut_back)} cut in the middle of a word were taken '
                    'back to the last whole word')
@@ -564,7 +571,7 @@ def main(check=False):
         return tdocs[key]
 
     # where the corrected events have rows now (a correction made by hand earlier may have left one behind)
-    ids = {e['i'] for _, e in changed + synced} | gone
+    ids = {e['i'] for _, e in changed + synced} | gone | renamed
     file_key = {f: k for k, f in ti.items()}
     pat = re.compile(r'\["(' + '|'.join(re.escape(i) for i in sorted(ids)) + r')",')
     found = defaultdict(set)
@@ -613,6 +620,16 @@ def main(check=False):
                 t[2] = True
                 if before is e:
                     resynced.add(e['i'])
+    # a tidied name: the rows it already has in the timelines take it (in their year, in the order of the names)
+    for i in sorted(renamed - gone):
+        for k in found[i]:
+            t = tl(k)
+            rows = sorted(([r[0], r[1], by_id[i]['l'], *r[3:]] if r[0] == i else r for r in t[1]['events']),
+                          key=lambda r: (r[1], r[2]))
+            if rows != t[1]['events']:
+                t[1]['events'] = rows
+                t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
+                t[2] = True
     # who held each territory: a territory's timeline gives its runs from data/history/ruledby.json, as
     # tools/build_timelines.py writes them (tools/build_history.py makes them again after a change of the maps)
     ruled_changed = []
@@ -644,6 +661,10 @@ def main(check=False):
                 s_changed = True
                 if before is e:
                     resynced.add(e['i'])
+    for r in search['events']:
+        if r[1] in renamed and r[1] in by_id and r[0] != by_id[r[1]]['l']:
+            r[0] = by_id[r[1]]['l']
+            s_changed = True
     log += [f'{i} {by_id[i]["l"]}: timeline rows or search entry brought in line with the event' for i in sorted(resynced)]
     # data/meta.json: the counts the build makes (events by era and region, placement, events outside their war, hand
     # corrections) follow the changed records
@@ -670,7 +691,7 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and not tidied and \
+    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and not tidied and not renamed and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return
@@ -737,6 +758,7 @@ def main(check=False):
     print(f'event_patch: {len(changed)} event(s) corrected, {len(moved)} moved to another year'
           + (f', {len(removed)} left out' if removed else '')
           + (f', {len(tidied)} description(s) tidied' if tidied else '')
+          + (f', {len(renamed)} name(s) tidied' if renamed else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
           + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
 

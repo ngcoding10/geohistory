@@ -397,6 +397,28 @@ INLINE = re.compile(r'(?<![A-Z]\. )\[\d{1,3}\]|\[(?:citation needed|clarificatio
                     r'undue weight\? – discuss|what language is this\?|tone|'
                     r'[a-z][^\[\]]{0,40}?(?:needed|source|discuss|discussion|verify|verification)\??|'
                     r'[a-z]|[A-Z]|note \d+|nb \d+|[a-z]{2,3}(?:-[a-z]+)?)\]')
+# a pronunciation in the International Phonetic Alphabet: between slashes ("Stockholm (/ˈstɒkhoʊ(l)m/) is"), with its
+# label ("UK:", "US also") and the respelling that may follow it ("/ˌvæsku də ˈɡɑːmə/ VAS-koo də GA(H)M-ə", "(PLAW-tyne)"),
+# or in square brackets after a name or a language ("French: [ɡijom dy fa(j)i]"). A transcription has letters of
+# its own (stress and length marks, schwa, ...) and no digits; what is left of its brackets goes below
+IPA_MARK = 'ˈˌːəɪʊɒɔɑʃʒθðŋɡɛʌɜɐɹʔɲʎɾʁχɕʑɣβɸɨʉ'
+_RC = r'(?:[A-Za-zəɪʊ\u2060-]|\([A-Za-zəɪʊ\u2060-]*\))'     # a respelling's letter, or a part in brackets: ba(h)d
+# a respelling's word (NEB-yuu-kəd-NEZ-ər, (T)SEL-yay, YASH(-ee), or all in brackets: (PLAW-tyne)), not a label ("US:")
+_RESP = rf'(?:\({_RC}*[A-Z]{{2,}}{_RC}*\)|{_RC}*[A-Z]{{2,}}{_RC}*)(?![:\w(])'
+_SLASHED = rf'/(?=[^/]*[{IPA_MARK}])[^/\d\s*][^/\d]{{0,80}}?/(?=[\s,;)])'   # /ˈstɒkhoʊ(l)m/, not /*ja-maB-də̂/ or 3/4
+IPA_SLASH = re.compile(
+    r'\s*(?P<lab>\b(?:UK|US|British|American|Australian|Canadian|Irish|Scottish|locally|commonly|traditionally|also)\b'
+    rf'(?:\s+also)?:?\s*)?(?<![\w/])(?P<ipa>{_SLASHED}(?:\s+or\s+{_SLASHED})*)'
+    rf'(?:\s+{_RESP}(?:\s+(?:[a-zəɪʊ]{{1,4}}\s+)*{_RESP})*(?:,\s*(?=\S*-)-?\u2060?\s*{_RESP}(?:\s+{_RESP})*)*)?')
+IPA_BRACKET = re.compile(rf'\s*\[(?=[^\]]*[{IPA_MARK}])[^\]\[\d]{{1,60}}\]')
+
+
+def _ipa(m):
+    """A pronunciation goes; a sound of three letters or fewer named in the text ('a stress on /ə/') stays unless it
+    follows a bracket or a label, as a pronunciation does ('Shah (/ʃɑː/ SHAH)')."""
+    if not m.group('lab') and len(m.group('ipa')) <= 5 and not m.string[:m.start()].endswith('('):
+        return m.group(0)
+    return ''
 
 
 def clean(text, title=None, section=False):
@@ -417,6 +439,7 @@ def clean(text, title=None, section=False):
     t = re.sub(r'^\|\s*[a-z_]+\s*=\s*(?:[a-z_]+\s*=\s*)*', '', t)              # '|campaignbox = campaignbox = The Battle'
     t = re.sub(r'^([A-Z][^,()]{2,60}?) pronunciation(?=, )', r'\1', t)            # 'San Nicolás de los Garza pronunciation, sometimes'
     t = re.sub(r'[,;]?\s*IPA:\s*\[[^\]]{1,60}\]', '', t)   # '(Russian: Тверь, IPA: [tvʲerʲ])'
+    t = IPA_BRACKET.sub('', IPA_SLASH.sub(_ipa, t))   # 'Stockholm (/ˈstɒkhoʊ(l)m/) is', 'French: [ɡijom dy fa(j)i]'
     t = re.sub(r'\{\{efn\|[^(]*', ' ', t)
     t = re.sub(r',\s*pronounced\)\s+(?=\d)', '; ', t)      # 'Vespasianus, pronounced) 17 November 9 AD – 23 June 79)'
     t = re.sub(r',?\s*\bpronounced\s*(?=[;)])', '', t)      # 'in Welsh as Buddug, pronounced)'
@@ -435,6 +458,7 @@ def clean(text, title=None, section=False):
     t = re.sub(r'(?<=\S) \)', ')', re.sub(r'\( (?=\S)', '(', t))   # '(Romanian: București )'
     t = re.sub(r'(?<=[\w)\]"”’]) +([.,;:!?])(?=\s|$)', r'\1', t)  # 'Salduie .' where an interlanguage mark was
     t = re.sub(r'[;,:]\s*(?=\.(?:\s|$))', '', t)               # 'local time;.'
+    t = re.sub(r'(?<=[^\s.])\.\.(?=\s|$)', '.', t)              # 'the Azekah Inscription.. The battle' (not an ellipsis)
     t = re.sub(r'([)\]]);\s+(?=(?:was|is|were|are)\b)', r'\1 ', t)  # '(1868 – 1929); was' after a label went
     t = strip_box(t, title)
     for _ in range(3):

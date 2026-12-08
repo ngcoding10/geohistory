@@ -129,6 +129,12 @@ def tidy_text(t):
     return re.sub(r'(?<!\.)\.\.$', '.', t)
 
 
+def tidy_label(t):
+    """An event's name with its spacing made regular as tidy_text does, and wiki italics or bold marks taken out
+    ("the ferry ''Pearl''" is "the ferry Pearl")."""
+    return tidy_text(re.sub(r"('{2,3})(.+?)\1", r'\2', t))
+
+
 def cut_words(t, n=DESC_MAX):
     """A text of at most n characters: one that is longer is cut after its last whole word that fits, with "…"
     (not in the middle of a word, and without a comma or an opening bracket left hanging)."""

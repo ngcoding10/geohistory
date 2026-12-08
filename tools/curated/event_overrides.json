@@ -21744,6 +21744,52 @@
    "note": "Its description on Wikidata was the title of an unrelated study; this one is from the article.",
    "source": "https://en.wikipedia.org/wiki/1961_Mexican_legislative_election",
    "verified": true
+  },
+  {
+   "q": "fQ655621",
+   "set": {
+    "y": 1570,
+    "p": "Principality of Transylvania",
+    "pw": null
+   },
+   "note": "Dated 1111 on Wikidata. This record is the principality that its article, \"Principality of Transylvania (1570–1711)\", dates from 1570 to 1711; it ends in 1711, as the record already has.",
+   "source": "https://en.wikipedia.org/wiki/Principality_of_Transylvania_(1570%E2%80%931711)",
+   "verified": true
+  },
+  {
+   "q": "fQ2826232",
+   "set": {
+    "y": 1575,
+    "p": null,
+    "pw": null
+   },
+   "note": "Dated 1655 on Wikidata; the article has Portuguese Angola a colony of the Portuguese Empire from 1575, as the record's description says.",
+   "source": "https://en.wikipedia.org/wiki/Portuguese_Angola",
+   "verified": true
+  },
+  {
+   "q": "fQ180393",
+   "set": {
+    "y": 1816,
+    "p": "Kingdom of the Two Sicilies",
+    "pw": null,
+    "d": "state formed from the kingdoms of Sicily and Naples (1816–1861)"
+   },
+   "note": "Dated 1738 on Wikidata, and its description said 1815; the article has the kingdom from 1816 to 1861.",
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_the_Two_Sicilies",
+   "verified": true
+  },
+  {
+   "q": "xQ55599391",
+   "set": {
+    "y": 1720,
+    "p": "Kingdom of Sardinia",
+    "pw": "kingdom of sardinia",
+    "d": "kingdom held by the Crown of Aragon, then Spain, the Habsburgs and Spain again (1324–1720)"
+   },
+   "note": "Dated 1848 on Wikidata, and its description said 1713; this record is the kingdom of the article \"Kingdom of Sardinia (1324–1720)\", held by Spain until 1720. The kingdom under Savoy, from 1720, is a record of its own.",
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_Sardinia_(1324%E2%80%931720)",
+   "verified": true
   }
  ]
 }
