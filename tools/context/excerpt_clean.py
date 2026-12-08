@@ -421,6 +421,34 @@ def _ipa(m):
     return ''
 
 
+# what the page shows round its text and the dump keeps as text: the note above an article in a script that may not
+# render (its first sentence, "This article contains Burmese text.", goes with the box before the lead), a template's
+# note that it may be merged, a chart's legend (Brandenburg's Ämter: "Development of Population since 1875 within the
+# Current Boundaries (Blue Line: ..."), the date a template writes before a date ("((1683-09-25)25 September 1683"),
+# the label of a pronunciation the dump left out ("Cieszanów (pronounced is a town") and an audio link's "listen"
+NOTICE = re.compile(r'(?:^|(?<=[.!?] ))(?:This article contains [^.]{1,80}\. )?Without proper rendering support, you may '
+                    r'see question marks, boxes,? or other symbols(?: instead of [^.]{1,60})?\.(?:\s+|$)')
+MERGE = re.compile(r'‹\s*The template [^›]{1,60}? is being considered for (?:merging|deletion)\.\s*›\s*')
+CHART = re.compile(r'\s*Development of Population since \d{4} within the Current Boundaries.*$')
+DATE_TPL = re.compile(r'\(\d{3,4}-(?:\d{2}|[A-Z][a-z]+)-\d{2}\)\s?(?=[\d(A-Z])')
+PRON = re.compile(r'\s*\((?:[A-Z][\w-]+ )?(?:pronunciation:|pronounced)(?=\s+(?:is|was|are|were)\b)'   # '(pronounced is a'
+                  r'|\((?:[A-Z][\w-]+ )?pronunciation:\s+(?=\()'                              # '(French pronunciation: (Battle of'
+                  r'|\s*\((?:[A-Z][\w-]+ )?pronunciation:\s*(?=[^()]*[A-Z]{2})(?:[a-zəA-Z-]|\([a-zə]+\)|\s)+\)')  # '(Spanish pronunciation: noo-EV-ə)'
+MONTHS = 'January|February|March|April|May|June|July|August|September|October|November|December'
+
+
+def scrub(t):
+    t = MERGE.sub('', NOTICE.sub('', t))
+    t2 = CHART.sub('', t)
+    if t2 != t:      # (and the list of the Amt's municipalities before it, which has no full stop)
+        t = t2 if re.search(r'[.!?]$', t2) else t2[:max(t2.rfind('. '), 0) + 1]
+    t = PRON.sub('', DATE_TPL.sub('', t))
+    t = re.sub(r'(?<=\w) listen(?= \()', '', t)    # 'Johan Anthoniszoon van Riebeeck listen (21 April 1619'
+    if t.count('(') == t.count(')') + 1:        # 'Maria Mitchell ((August 1, 1818', 'Battle of Morat ((French:'
+        t = re.sub(rf'\(\((?=(?:{MONTHS}) \d|[A-Z][a-z]+: )', '(', t, count=1)
+    return t
+
+
 def clean(text, title=None, section=False):
     """The excerpt without what came from beyond the prose; '' when no prose is left. title: the article's title
     (finds where a lead starts after a box); section: the text is a section's (a "Background: " or "Aftermath: "
@@ -434,7 +462,7 @@ def clean(text, title=None, section=False):
     t = LOC_EPI.sub('', t)              # ', and its epicenter was at <coordinates>, with a depth of 40 km'
     t = LOC_COP.sub(r'\1 ', t)          # 'Its epicenter was located at <coordinates>, at a depth of 30 km'
     t = LOC_AT.sub('', t).replace('\x00', '')   # '..., 297 km east of Jakarta, at <coordinates>.'
-    t = INLINE.sub('', t)
+    t = scrub(INLINE.sub('', t))
     t = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]', r'\1', t).replace('[[', '')   # '[[Kingdom of Hungary |Hungary]]'
     t = re.sub(r'^\|\s*[a-z_]+\s*=\s*(?:[a-z_]+\s*=\s*)*', '', t)              # '|campaignbox = campaignbox = The Battle'
     t = re.sub(r'^([A-Z][^,()]{2,60}?) pronunciation(?=, )', r'\1', t)            # 'San Nicolás de los Garza pronunciation, sometimes'

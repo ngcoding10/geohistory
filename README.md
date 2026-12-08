@@ -797,7 +797,12 @@ nothing else were dropped, and 9 excerpts whose lead held nothing else were take
 campaign-map legends, captions given twice, labels of dropped pronunciations, maintenance tags such as "[update]",
 and sentences cut off after an abbreviation or left without their full stop; and on 8 December 368 more, of
 pronunciations left in slashes or square brackets, with their respellings, and full stops doubled inside a
-paragraph). Events with neither say
+paragraph; then 399 more, of the notice above an article in a script that may not render ("Without proper
+rendering support, you may see question marks, boxes, or other symbols instead of Burmese script.", in 330 leads;
+5 excerpts held nothing else and were taken out), a template's note that it may be merged, the legend of a
+population chart, the dates a template writes before a date ("Henry II ((1133-March-05) (1189-July-06)5 March
+1133"), labels of pronunciations left without them, an audio link's "listen" and a bracket doubled). Events with
+neither say
 "No detailed source found for this event." The work queue for more hand-written ones is `tools/curated/writeups/queue.json`.
 
 ## Known limits
