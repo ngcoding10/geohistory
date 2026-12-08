@@ -10,7 +10,10 @@ independent states, ksgleditsch.com), it rules itself. Otherwise it is a depende
 the ruling power of the historical-basemaps territory under its label point on the nearest earlier map.
 Display names follow tools/curated/cshapes_names.json (e.g. "Ottoman Empire" before 29 Oct 1923). A change that
 most states do not recognise is not drawn (tools/curated/cshapes_keep.json: Crimea, 2014): the units keep the
-outlines of the day before, and the change is an overlay (tools/build_occupations.py).
+outlines of the day before, and the change is an overlay (tools/build_occupations.py). A change that CShapes dates
+to a treaty signed after 1 July, when the land had changed hands long before, is drawn on that year's map already
+(tools/curated/cshapes_early.json: the Treaty of Saint-Germain, 10 September 1919; tools/cshapes_patch.py applies it
+to the data without the CShapes source).
 
 Writes data/cshapes/index.json, shapes-N.json, years/<year>.json and updates data/powers.json for powers
 that only appear here. Also exposes year_doc(year) for build_events.py.
@@ -67,6 +70,40 @@ def keep_rules(shapes):
     return out
 
 
+def early_rules(shapes):
+    """{year: (rule, {shape id on 1 July: id of the shape drawn instead})} from tools/curated/cshapes_early.json: in
+    a rule's year the listed units are drawn as on the rule's date, a later day of that year. CShapes dates a change
+    to the treaty that confirmed it; the rule draws it in the year's map when the land had changed hands long
+    before (the Treaty of Saint-Germain, 10 September 1919). The rule must list every unit whose outline changes
+    between 1 July and its date, so that the outlines still fit together (no gap, no overlap)."""
+    out = {}
+    byid = {s['id']: s for s in shapes}
+    for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_early.json'))['rules']:
+        d0, d1 = dint(r['year'], 7, 1), r['date']
+        if not d0 < d1 < dint(r['year'] + 1, 1, 1):
+            raise SystemExit(f"cshapes_early: {d1} is not after 1 July of {r['year']} in the same year")
+        a = {s['id'] for s in shapes if s['s'] <= d0 <= s['e']}
+        b = {s['id'] for s in shapes if s['s'] <= d1 <= s['e']}
+        changed = {byid[i]['cs'] for i in a ^ b}
+        if changed != set(r['cs']):
+            raise SystemExit(f"cshapes_early: from {d0} to {d1} these units change: {sorted(changed)}; "
+                             f"the rule lists {sorted(r['cs'])} (it must list them all)")
+        swap = {}
+        for cs in r['cs']:
+            old = [i for i in a - b if byid[i]['cs'] == cs]
+            new = [i for i in b - a if byid[i]['cs'] == cs]
+            if len(old) != 1 or len(new) != 1:
+                raise SystemExit(f"cshapes_early: {cs} has {len(old)} outlines that end and {len(new)} that begin")
+            swap[old[0]] = new[0]
+        out[r['year']] = (r, swap)
+    return out
+
+
+def early_field(rule, swap):
+    """What a year file says about a rule of tools/curated/cshapes_early.json (the panel explains it)."""
+    return {'date': rule['date'], 'ids': sorted(swap.values()), 'why': rule['why'], 'source': rule['source']}
+
+
 def name_rules():
     rules = defaultdict(list)
     for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_names.json'))['rules']:
@@ -106,6 +143,7 @@ def build():
     keep = keep_rules(shapes)
     for old_id, kept_id in keep.items():   # the outline drawn on past its own end: from when (the panel says so)
         byid[kept_id]['kept'] = min(byid[kept_id].get('kept', 99999999), byid[old_id]['s'])
+    early = early_rules(shapes)
 
     # coarse maps, for the rulers of dependencies
     bindex = read_json(os.path.join(DATA, 'borders', 'index.json'))['snapshots']
@@ -132,11 +170,13 @@ def build():
     years = {}
     for y in range(FIRST, LAST + 1):
         date = dint(y, 7, 1)
+        swap = early[y][1] if y in early else {}
         rows = []
         for s in shapes:
             if not (s['s'] <= date <= s['e']):
                 continue
             s = byid.get(keep.get(s['id']), s)    # a change most states do not recognise is not drawn
+            s = byid.get(swap.get(s['id']), s)    # drawn as on a later day of the year (curated/cshapes_early.json)
             name = display_name(s['cs'], date, rules)
             indep = any(a <= date <= b for a, b in gw.get(s['gw'], []))
             if indep:
@@ -178,7 +218,7 @@ def build():
                 h = sum(ord(c) * (i + 1) for i, c in enumerate(pk))
                 powers[pk] = {'name': name, 'color': CURATED.get(pk) or PALETTE[h % len(PALETTE)], 'years': [FIRST, LAST]}
     write_json(os.path.join(DATA, 'powers.json'), powers)
-    return shapes, years, powers
+    return shapes, years, powers, early
 
 
 def year_doc(y, shapes=None, years=None):
@@ -210,8 +250,39 @@ def _cache():
     return _C['v']
 
 
+def year_summary(rows, byid, powers):
+    """(rows largest first, the 15 largest powers) of a year's map, as its year file lists them."""
+    parea = defaultdict(float)
+    pcount = Counter()
+    pname = {}
+    for sid, name, pk, ruler, *_ in rows:
+        parea[pk] += byid[sid]['a']
+        pcount[pk] += 1
+        if not ruler:
+            pname[pk] = name
+    largest = [{'p': k, 'name': pname.get(k) or powers.get(k, {}).get('name', k), 'a': round(a), 'n': pcount[k]}
+               for k, a in sorted(parea.items(), key=lambda x: -x[1])[:15]]
+    return sorted(rows, key=lambda r: -byid[r[0]]['a']), largest
+
+
+def year_changes(y, rows, prev_rows, byid):
+    """What a year's map changes since the year before: the names that appear and the names gone (largest first,
+    the first 12 of each) and the units whose ruler changes. None for the first year."""
+    if prev_rows is None:
+        return None
+    names = {r[1]: byid[r[0]]['a'] for r in rows}
+    prev = {r[1]: byid[r[0]]['a'] for r in prev_rows}
+    prev_rulers = {r[1]: bool(r[3]) for r in prev_rows}
+    ap = sorted((n for n in names if n not in prev), key=lambda n: -names[n])
+    gone = sorted((n for n in prev if n not in names), key=lambda n: -prev[n])
+    ruler_changes = sorted(f'{r[1]}: now {r[3] or "independent"}' for r in rows
+                           if r[1] in prev_rulers and prev_rulers[r[1]] != bool(r[3]))
+    return {'since': y - 1, 'appeared': ap[:12], 'gone': gone[:12], 'nAppeared': len(ap), 'nGone': len(gone),
+            'ruler': ruler_changes[:12]}
+
+
 def main():
-    shapes, years, powers = build()
+    shapes, years, powers, early = build()
     out = os.path.join(DATA, 'cshapes')
     os.makedirs(os.path.join(out, 'years'), exist_ok=True)
     chunks = []
@@ -225,35 +296,16 @@ def main():
         total += write_json(os.path.join(out, f), doc)
         chunks.append({'f': f, 'lo': part[0]['id'], 'hi': part[-1]['id']})
     prev = None
+    byid = {s['id']: s for s in shapes}
     for y, rows in years.items():
-        area = {}
-        byid = {s['id']: s for s in shapes}
-        parea = defaultdict(float)
-        pcount = Counter()
-        pname = {}
-        for sid, name, pk, ruler, *_ in rows:
-            parea[pk] += byid[sid]['a']
-            pcount[pk] += 1
-            if not ruler:
-                pname[pk] = name
-        largest = [{'p': k, 'name': pname.get(k) or powers.get(k, {}).get('name', k), 'a': round(a), 'n': pcount[k]}
-                   for k, a in sorted(parea.items(), key=lambda x: -x[1])[:15]]
-        names = {r[1]: byid[r[0]]['a'] for r in rows}
-        changes = None
-        if prev is not None:
-            ap = sorted((n for n in names if n not in prev), key=lambda n: -names[n])
-            gone = sorted((n for n in prev if n not in names), key=lambda n: -prev[n])
-            ruler_changes = sorted(f'{r[1]}: now {r[3] or "independent"}' for r in rows
-                                   if r[1] in prev_rulers and prev_rulers[r[1]] != bool(r[3]))
-            changes = {'since': y - 1, 'appeared': ap[:12], 'gone': gone[:12], 'nAppeared': len(ap), 'nGone': len(gone),
-                       'ruler': ruler_changes[:12]}
-        prev = names
-        prev_rulers = {r[1]: bool(r[3]) for r in rows}
-        rows_sorted = sorted(rows, key=lambda r: -byid[r[0]]['a'])
+        rows_sorted, largest = year_summary(rows, byid, powers)
+        changes = year_changes(y, rows, prev, byid)
+        prev = rows
         need = sorted({c['f'] for c in chunks for r in rows if c['lo'] <= r[0] <= c['hi']})
         total += write_json(os.path.join(out, 'years', f'{y}.json'),
                             {'year': y, 'date': f'{y}-07-01', 'rows': rows_sorted, 'need': need,
-                             'largest': largest, 'changes': changes})
+                             'largest': largest, 'changes': changes,
+                             **({'early': early_field(*early[y])} if y in early else {})})
     write_json(os.path.join(out, 'index.json'), {'from': FIRST, 'to': LAST, 'chunks': chunks, 'shapes': len(shapes)})
     # names for search and Wikidata linking
     names_path = os.path.join(CACHE, 'names.json')

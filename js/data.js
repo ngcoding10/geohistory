@@ -163,6 +163,7 @@ async function loadCsYear(y, src) {
     else if (!clio) {   // CShapes: the dates (YYYYMMDD) these borders held
       pol.dated = [sh.s, sh.e];
       if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
+      if (yr.early?.ids.includes(id)) pol.early = yr.early;   // drawn as on a later day of the year (curated/cshapes_early.json)
       if (extra) pol.cur = 1;
     }
     if (s) pol.s = s;
@@ -170,7 +171,7 @@ async function loadCsYear(y, src) {
   });
   // what is drawn, independent of the year: consecutive years with the same rows look the same
   const key = src + ':' + yr.rows.map((r) => r.slice(0, 5).join(',')).join('|');
-  return { type: 'FeatureCollection', year: y, cs: true, src, date: yr.date, features, polities, largest: yr.largest, changes: yr.changes, key };
+  return { type: 'FeatureCollection', year: y, cs: true, src, date: yr.date, features, polities, largest: yr.largest, changes: yr.changes, early: yr.early || null, key };
 }
 
 export async function loadSnapshot(s) {

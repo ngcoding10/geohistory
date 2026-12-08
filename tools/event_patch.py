@@ -18,7 +18,10 @@ a pogrom as a war), and a sentence from a year article the type classify.py's ru
 matches (riots that "erupt" were filed as eruptions); its timeline rows and the counts by type follow.
 After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
 longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
-its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was).
+its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was),
+or when it is filed under a unit that the map of its year draws as on a later day of that year (curated/
+cshapes_early.json, put into the maps by tools/cshapes_patch.py: Galicia is Poland's on the map of 1919, no longer
+Austria's).
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
 its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
 build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
@@ -303,18 +306,29 @@ def main(check=False):
     def split_names(y):
         return {n for r in parts_rules if r['from'] <= y <= r['to'] for n in [r['name']] + [pt.get('as', r['name']) for pt in r['parts']]}
 
+    # the units a year's map draws as on a later day of that year (curated/cshapes_early.json): an event of that year
+    # under one of them takes the state drawn at its point now, as the full build places it on that map (a founding
+    # or an ending that names the unit as a word of its own label keeps it: "Austrian Littoral ends" does not)
+    early_names = {}
+    for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_early.json'))['rules']:
+        yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{r["year"]}.json'))
+        if 'early' in yd:
+            early_names[r['year']] = {row[1] for row in yd['rows'] if row[0] in yd['early']['ids']}
+
     for e in by_id.values():
         if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p'):
             continue
         cut = e['p'] in split_names(e['y']) and not (e['i'][0] in 'fx' and e['p'] in e['l'])
-        if e['i'][0] in 'fx' and not cut:
+        early = (e['p'] in early_names.get(e['y'], ()) and e['i'][0] != 'r'   # (a ruler is filed under the state of the office)
+                 and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l'])))
+        if e['i'][0] in 'fx' and not cut and not early:
             continue
         si = snap(e['y'])
         if not si:
             continue
         drawn = {p['n'] for p in si[1]}
         recent = e['y'] >= now_from and e['i'][0] != 'r' and not e.get('mi')
-        if e['p'] in drawn and not cut and not recent and not any(p.get('o', 0) > 0 for p in si[1]):
+        if e['p'] in drawn and not cut and not recent and not early and not any(p.get('o', 0) > 0 for p in si[1]):
             continue
         t = territory(e['lo'], e['la'], e['y'])
         if cut:
@@ -322,6 +336,9 @@ def main(check=False):
                 continue
         elif recent and e['p'] in drawn:
             if not t or t['n'] == e['p'] or not t.get('p') or iso_of.get(t['n']) != e.get('mc'):
+                continue
+        elif early:
+            if not t or t['n'] == e['p'] or not t.get('p'):
                 continue
         elif not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
             continue

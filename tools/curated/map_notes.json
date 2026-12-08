@@ -30,6 +30,17 @@
    "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America"
   },
   {
+   "names": [
+    "Hungary",
+    "Kingdom of Serbs, Croats and Slovenes",
+    "Romania"
+   ],
+   "from": 1919,
+   "to": 1919,
+   "note": "CShapes keeps Hungary in its pre-war borders until the Treaty of Trianon of June 1920, which formalized its break-up. So the map of 1919 still draws in Hungary Croatia-Slavonia, Vojvodina, and Transylvania with Partium and parts of the Banat, Crișana and Maramureș, today in Croatia, Serbia and Romania. On the ground the monarchy had come apart in late 1918: on 29 October the South Slavs of both its halves proclaimed the State of Slovenes, Croats and Serbs, meaning to unite with Serbia and Montenegro.",
+   "source": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary"
+  },
+  {
    "world": true,
    "names": [
     "Germany",

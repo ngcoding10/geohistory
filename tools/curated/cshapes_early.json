@@ -1,0 +1,19 @@
+{
+ "about": "Border changes that CShapes 2.0 dates to a treaty signed after 1 July (the day each yearly map shows) when the land had changed hands long before. In the rule's year, tools/build_cshapes.py draws the units named in 'cs' (CShapes' own names) with the outlines they have on the rule's date; tools/cshapes_patch.py applies the rule to the data without the CShapes source. The rule must list every unit whose outline changes between 1 July and its date, so that the outlines still fit together (the build stops otherwise). The panel shows 'why' for those units in that year.",
+ "rules": [
+  {
+   "year": 1919,
+   "date": 19190910,
+   "cs": [
+    "Austria",
+    "Poland",
+    "Rumania",
+    "Yugoslavia",
+    "Hungary",
+    "Italy/Sardinia"
+   ],
+   "why": "CShapes moves them on 10 September 1919, when the Treaty of Saint-Germain formalized the collapse of Austria-Hungary. On the ground the empire had come apart in October and November 1918: by the end of October nothing was left of it but its majority-German Danubian and Alpine provinces.",
+   "source": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary"
+  }
+ ]
+}

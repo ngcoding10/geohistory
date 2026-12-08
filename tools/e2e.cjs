@@ -868,6 +868,22 @@ async function r32Run(page, from, to) {
     });
     ok(ua15.at === 'Ukraine' && /Crimea: annexed by Russia since 18 March 2014/.test(ua15.occ) && ua15.hatch,
       `2015: Simferopol is inside Ukraine on the map (${ua15.at}), Crimea is hatched in Russia's colour, and the Ukraine panel says "Crimea: annexed by Russia since 18 March 2014"`);
+    // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
+    // the six units that change that day as on that day (tools/curated/cshapes_early.json)
+    await page.goto(BASE + '?y=1919&v=flat&c=Austria');
+    await waitH1(page, 'Austria');
+    await page.waitForSelector('#panelBody .facts');
+    const at19 = await page.evaluate(() => {
+      const doc = window.__geo.state.snapDoc;
+      const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+      const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((h) => inRing(x, y, h)));
+      const at = (x, y) => { const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry)); return f ? doc.polities[f.properties.k].n : null; };
+      return { lviv: at(24.03, 49.84), ljubljana: at(14.51, 46.05), bolzano: at(11.35, 46.5), chernivtsi: at(25.94, 48.29), vienna: at(16.37, 48.21),
+        map: [...document.querySelectorAll('#panelBody .facts dt')].find((d) => d.textContent === 'Map')?.nextElementSibling?.innerText || '' };
+    });
+    ok(at19.lviv === 'Poland' && at19.ljubljana === 'Kingdom of Serbs, Croats and Slovenes' && at19.bolzano === 'Italy' && at19.chernivtsi === 'Romania' && at19.vienna === 'Austria'
+      && /Saint-Germain/.test(at19.map),
+      `1919: Lviv is in Poland (${at19.lviv}), Ljubljana in the Kingdom of Serbs, Croats and Slovenes (${at19.ljubljana}), Bolzano in Italy (${at19.bolzano}), Chernivtsi in Romania (${at19.chernivtsi}), Vienna in Austria (${at19.vienna}); the Austria panel names the Treaty of Saint-Germain ("${at19.map.slice(0, 90)}")`);
     const p117 = await polAt(117);
     ok(p117.some((p) => /Irish kingdoms/.test(p.n) && p.u) && p117.some((p) => /Germanic peoples/.test(p.n) && p.u), 'AD 117: Ireland and Germania are labelled as peoples (italic, from the sketch maps), not left blank');
     const p1770 = await polAt(1770);

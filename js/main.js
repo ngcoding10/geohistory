@@ -438,7 +438,11 @@ function badgeText() {
     return out;
   }
   if (s.cs) {
-    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}.`
+    const early = state.snapDoc?.year === s.y && state.snapDoc.early;
+    const earlyNames = early ? state.snapDoc.polities.filter((p) => p.early).map((p) => p.n).sort() : [];
+    const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
+    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map uses CShapes 2.0, which dates every change of state borders. You see the borders as they stood on 1 July ${s.y}`
+      + (earlyNames.length ? `, but ${earlyNames.length > 1 ? earlyNames.slice(0, -1).join(', ') + ' and ' + earlyNames[earlyNames.length - 1] : earlyNames[0]} ${earlyNames.length > 1 ? 'are' : 'is'} drawn as on ${f(early.date)}, when CShapes moves their borders: the land had changed hands before (their panels say more).` : '.')
       + (state.year > datedRange()[1] ? ` CShapes ends there, so later years show that map: changes since then are not drawn.` : '')));
     out.push(h('p', null, 'Rulers of colonies come from the older world maps or from a short curated list, so they can lag a change by a few years.'));
     if (usNote()) out.push(usNote());
@@ -1134,9 +1138,12 @@ async function selectionHeader(s) {
     if (p.dated) {
       const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
       const md = Math.min(state.year, datedRange()[1]) * 10000 + 701;   // the date of the map shown
+      const held = `These borders held from ${f(p.dated[0])} to ${p.dated[1] >= 20191231 ? '2019 or later' : f(p.dated[1])} (CShapes)`;
       facts.append(h('dt', null, 'Map'), h('dd', null, p.kept && md >= p.kept
         ? `CShapes draws these borders from ${f(p.dated[0])} to ${f(p.dated[1])}; the map keeps them after that, because most states do not recognise the change CShapes makes on ${f(p.kept)}`
-        : `These borders held from ${f(p.dated[0])} to ${p.dated[1] >= 20191231 ? '2019 or later' : f(p.dated[1])} (CShapes)`));
+        : p.early && md < p.dated[0]   // drawn as on a later day of the year (tools/curated/cshapes_early.json)
+          ? [`${held}. The map of ${Math.floor(md / 10000)} draws them already: ${p.early.why} `, h('a', { href: p.early.source, target: '_blank', rel: 'noopener' }, 'Source')]
+          : held));
     } else if (p.ohm) facts.append(h('dt', null, 'Map'), h('dd', null, `Not in Cliopatria for this year: outline from OpenHistoricalMap (public domain), drawn for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} `,
       h('a', { href: `https://www.openhistoricalmap.org/relation/${p.ohm}`, target: '_blank', rel: 'noopener' }, 'relation ' + p.ohm), ' (approximate)'));
     else if (p.src && p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria's outline of ${formatYear(p.src[0])} to ${formatYear(p.src[1])}, drawn again for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])}, when Cliopatria leaves this land out or merges it into a larger state (approximate)`));

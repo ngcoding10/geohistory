@@ -56,7 +56,9 @@ colours: the largest each ever is), `tools/build_history.py` (who held each terr
 `tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
 (the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
 drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
-population model in the full run. `tools/context/excerpt_clean.py` cleans the
+population model in the full run. A curated change of the CShapes maps (`tools/curated/cshapes_early.json`) goes in
+with `tools/cshapes_patch.py` (the year maps, without the CShapes source), then `tools/build_ranks.mjs` and
+`tools/event_patch.py`. `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
 "[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
@@ -796,6 +798,27 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   of the peninsula, `cs_gain` in `tools/curated/occupations.json`), hatched in Russia's colour since 18 March
   2014. Western Sahara is drawn inside Morocco from 1976 (its southern third inside Mauritania until August
   1979), as CShapes has it; a map note in those panels says that its status is disputed.
+- CShapes dates a change of borders to the treaty that made it law, which can come long after the land changed
+  hands. On 1 July 1919 it still drew Austria with Galicia, Slovenia, Dalmatia, South Tyrol, Trentino and Trieste,
+  and Bukovina inside Hungary; it moves them to Poland, the Kingdom of Serbs, Croats and Slovenes, Italy and
+  Romania on 10 September 1919, the day of the Treaty of Saint-Germain, which formalized the collapse of
+  Austria-Hungary (on the ground the empire had come apart in October and November 1918). So the map of 1919
+  showed a large Austria that no longer existed, and events in Galicia, such as the Polish–Soviet War, were filed
+  under it. `tools/curated/cshapes_early.json` draws the six units that change that day (Austria, Hungary, Italy,
+  Poland, Romania and the Kingdom of Serbs, Croats and Slovenes) on the map of 1919 as they are on that day
+  (`tools/cshapes_patch.py` puts it into the data). The build stops if any other unit changes between 1 July and
+  that day, so the outlines still fit together (no other unit does: on a 0.1-degree grid over central Europe the
+  map has 2 points covered twice and 1 uncovered where the simplified outlines meet, the map before 1 covered
+  twice). Their panels and the year's note say so and why (from the Wikipedia article Dissolution of
+  Austria-Hungary). Nine events of 1919 take the state now drawn at their point (`tools/event_patch.py`): the
+  Polish–Soviet War, the Battle of Berezhany and the end of the Komańcza Republic go from Austria to Poland;
+  Marburg's Bloody Sunday, the Republic of Vinica and the Fiume enterprise to the Kingdom of Serbs, Croats and
+  Slovenes; the end of the Austrian Littoral and of Gorizia and Gradisca to Italy. Hungary keeps its pre-war
+  borders on the map of 1919, as CShapes has them until the Treaty of Trianon (June 1920): Croatia-Slavonia,
+  Vojvodina and Transylvania are drawn in Hungary, and a map note in the panels of Hungary, Romania and the
+  Kingdom of Serbs, Croats and Slovenes says so. (Moving them too would mean drawing the map of 4 June 1920,
+  with every other change of that year.) Hungary's largest outline is now its outline of 10 September 1919
+  without Bukovina, so it chooses its colour a little later (`data/ranks.json`: 270 to 258 thousand km²).
 - Colonies carry the name they had at the time (`tools/curated/cshapes_names.json`) and their ruler comes
   from a curated table of 176 dated rules (`tools/curated/dependency_owners.json`), written from general
   knowledge and not checked against a dataset.
