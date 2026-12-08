@@ -953,6 +953,24 @@
      "min_km2": 5000,
      "note": "French troops entered Constantinople on 12 November 1918 and British troops the next day; Italian troops landed on 7 February 1919, and on 10 February the city was divided into French, British and Italian zones for police matters. On 16 March 1920 the Allies declared the military occupation of the city. Turkish forces later threatened the Allied troops at Chanak, in the neutral zone of the Straits, until the Armistice of Mudanya of 11 October 1922. Under the Treaty of Lausanne, signed on 24 July 1923, the Allies began to leave the city on 23 August 1923, and the last troops left on 4 October 1923. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire (Turkey from the map of 1923) in this calendar year: Constantinople and the European shore of the Sea of Marmara, the tip of the Gallipoli peninsula and the Asian shore of the Dardanelles; British, French and Italian troops held the zone together.",
      "source": "https://en.wikipedia.org/wiki/Occupation_of_Constantinople"
+    },
+    {
+     "name": "Germany",
+     "alt": [
+      "German Empire"
+     ],
+     "label": "the British zone of the Rhineland, round Cologne",
+     "from": 19181201,
+     "to": 19260131,
+     "clio_years": {
+      "1918": 1919,
+      "1924": 1923,
+      "1925": 1923,
+      "1926": 1923
+     },
+     "min_km2": 2000,
+     "note": "The British Army entered German territory on 1 December 1918; it entered Cologne on 6 December and occupied the bridgehead on 12 December. The British Army of the Rhine, based at Cologne, was established in March 1919. Under the Treaty of Versailles the Cologne zone was to be evacuated after five years, in January 1925, but France delayed it over Germany's compliance with the disarmament terms; after the Locarno Treaties the British troops withdrew in January 1926. The hatched area is what Cliopatria gives to the British Empire inside Germany in this calendar year; for 1924 to January 1926 it is the outline of 1923, as Cliopatria's outline of 1924 leaves out Cologne itself.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
     }
    ]
   },
@@ -978,6 +996,52 @@
      "min_km2": 5000,
      "note": "French troops fought Turkish nationalist forces in Cilicia from late 1919; they left Maraş in February 1920 and Urfa in April but held Adana. By the Ankara Agreement of 20 October 1921 France agreed to leave most of Cilicia and kept its Syrian mandate, Alexandretta included. The hatched area is what Cliopatria gives to France inside the Ottoman Empire in this calendar year; CShapes draws Alexandretta and Antioch in the Ottoman Empire, later Turkey, from 1920.",
      "source": "https://en.wikipedia.org/wiki/Franco-Turkish_War"
+    },
+    {
+     "name": "Germany",
+     "alt": [
+      "German Empire"
+     ],
+     "label": "the French zone of the Rhineland, round Mainz",
+     "from": 19181201,
+     "to": 19230127,
+     "clio_years": {
+      "1918": 1919
+     },
+     "omit": [
+      [
+       7.45,
+       47.55,
+       7.75,
+       48.3
+      ]
+     ],
+     "min_km2": 2000,
+     "note": "The French Eighth Army occupied the Palatinate and the Tenth Army the rest of the French zone, from its headquarters in Mainz; on 21 October 1919 they were combined into the French Army of the Rhine. The Inter-Allied Rhineland High Commission, led by the French high commissioner Paul Tirard, sat at Koblenz. After German troops entered the demilitarised zone east of the Rhine to put down the Ruhr uprising, French troops occupied Frankfurt am Main, Darmstadt and several smaller cities for a time from 6 April 1920 (not drawn). The hatched area is what Cliopatria gives to France inside Germany in this calendar year; it takes in the Saar, which the article's map shows as “also to France, though under the auspices of the League of Nations”.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+    },
+    {
+     "name": "Germany",
+     "alt": [
+      "German Empire"
+     ],
+     "label": "the French zone of the Rhineland, round Mainz and Koblenz",
+     "from": 19230128,
+     "to": 19291130,
+     "clio_years": {
+      "1923": 1924
+     },
+     "omit": [
+      [
+       7.45,
+       47.55,
+       7.75,
+       48.3
+      ]
+     ],
+     "min_km2": 2000,
+     "note": "On 27 January 1923 the Americans handed over their zone round Koblenz to the French. The Koblenz zone was evacuated in November 1929, and the last French troops left the zone round Mainz on 30 June 1930, which ended the occupation; the months from December 1929, when only the zone round Mainz was held, are not drawn, as no source fetched has its outline. The hatched area is what Cliopatria gives to France inside Germany in this calendar year (for 1923, its outline of 1924, the first with the Koblenz zone, of which it takes in about three quarters); it takes in the Saar, which the article's map shows as “also to France, though under the auspices of the League of Nations”.",
+     "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
     }
    ]
   },
@@ -1030,6 +1094,52 @@
      },
      "note": "Greek troops landed at Smyrna on 15 May 1919, under cover of the Greek, French and British navies, and took control of the city and its surroundings, which Greece held with the Allies' authority as the Zone of Smyrna. In its summer offensive of 1920 the Greek army advanced inland and took Manisa, Balıkesir, Aydın, Bursa and Uşak. The Treaty of Sèvres, signed on 10 August 1920, ceded eastern Thrace up to the Chatalja lines to Greece and put Smyrna under a Greek administration for five years, but early in 1922 Britain, France and Italy decided that it could not be enforced. In 1921 the Greek army advanced to the Sakarya River, less than 100 km from Ankara, and after the Battle of the Sakarya (23 August to 13 September 1921) withdrew to the lines it had held in June, where it stayed until the Turkish offensive of 26 August 1922. Turkish forces took Smyrna on 9 September 1922, and under the Armistice of Mudanya, concluded on 11 October and in force from 15 October 1922, the Greeks were to leave eastern Thrace. The hatched area is what Cliopatria gives to Greece inside the Ottoman Empire in this calendar year; for 1922 its outline of 1921 is used, as its outline of 1922 keeps only a small area around Smyrna. Cliopatria gives Greece no land in Anatolia in 1919, so the map of 1919 shows none.",
      "source": "https://en.wikipedia.org/wiki/Occupation_of_Smyrna"
+    }
+   ]
+  },
+  {
+   "clio": "United States of America",
+   "by": "the United States",
+   "key": "usa",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland",
+   "over": [
+    {
+     "name": "Germany",
+     "alt": [
+      "German Empire"
+     ],
+     "label": "the American zone of the Rhineland, round Koblenz",
+     "from": 19181201,
+     "to": 19230127,
+     "clio_years": {
+      "1918": 1919
+     },
+     "min_km2": 2000,
+     "note": "The United States Army occupied the central area of the Rhineland along the Mosel and the Koblenz bridgehead, with its headquarters in Koblenz; the U.S. flag flew over the Ehrenbreitstein Fortress on the Rhine's east bank. The Third Army, some 250,000 men in early 1919, was replaced in July 1919 by the American Forces in Germany, about 20,000 men in a reduced territory by late 1919. After the U.S. Senate passed a resolution on 9 January 1923 withdrawing the troops, the flag was lowered at Ehrenbreitstein on 24 January, and on 27 January General Henry T. Allen handed over control to the French. The hatched area is what Cliopatria gives to the United States inside Germany in this calendar year."
+    }
+   ]
+  },
+  {
+   "clio": "Kingdom of Belgium",
+   "by": "Belgium",
+   "key": "belgium",
+   "kind": "Occupied",
+   "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland",
+   "over": [
+    {
+     "name": "Germany",
+     "alt": [
+      "German Empire"
+     ],
+     "label": "the Belgian zone of the Rhineland, round Aachen",
+     "from": 19181201,
+     "to": 19291231,
+     "clio_years": {
+      "1918": 1919
+     },
+     "min_km2": 2000,
+     "note": "Belgium maintained an army of occupation in the Rhineland from 1918 to 1929: 20,000 soldiers in five divisions under Armand Huyghé, with their headquarters at Aachen and troops stationed in Krefeld. Belgian troops also took part in the occupation of the Ruhr from 1923 to 1925. The hatched area is what Cliopatria gives to Belgium inside Germany in this calendar year."
     }
    ]
   }

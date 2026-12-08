@@ -605,6 +605,25 @@
    "to": 1925,
    "note": "Svalbard (then called Spitsbergen) belonged to no state, and is blank on these maps. The Svalbard Treaty, signed in Paris on 9 February 1920, recognised Norway's sovereignty over the archipelago; it came into force on 14 August 1925, and the maps draw the islands in Norway from 1926, with today's outline (no source of these maps draws them).",
    "source": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
+  },
+  {
+   "world": true,
+   "names": [
+    "Germany"
+   ],
+   "from": 1923,
+   "to": 1925,
+   "note": "French and Belgian troops occupied the industrial Ruhr district east of the Rhine on 11 January 1923, after Germany fell behind in its reparations payments; the evacuation was completed on 25 August 1925. The Ruhr is not hatched: no source fetched has an outline of it. The zones of the Rhineland west of the river are hatched.",
+   "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
+  },
+  {
+   "names": [
+    "Germany"
+   ],
+   "from": 1929,
+   "to": 1930,
+   "note": "The zone of the Rhineland round Koblenz was evacuated in November 1929, and French troops held the zone round Mainz until 30 June 1930, which ended the occupation. From December 1929 the map draws no French zone: no source fetched has an outline of the zone round Mainz alone.",
+   "source": "https://en.wikipedia.org/wiki/Occupation_of_the_Rhineland"
   }
  ]
 }

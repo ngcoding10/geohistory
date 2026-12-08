@@ -939,6 +939,40 @@ async function r32Run(page, from, to) {
     const ce19 = await page.evaluate(lineCols);
     ok(Math.min(...dist21) >= 0.12 && ce19['the United Kingdom'] === ce21['the United Kingdom'] && ce19.France === ce21.France,
       `1919 to 1921: the lines of the United Kingdom, France and Greece in Anatolia are of clearly different colours (${JSON.stringify(ce21)}; distances ${dist21.map((v) => v.toFixed(3)).join(', ')}), and Britain's and France's are the same in 1919 (${ce19['the United Kingdom']}, ${ce19.France})`);
+    // round 44: the Allied occupation of the Rhineland, 1 December 1918 to 30 June 1930 (Cliopatria's outlines of the
+    // four powers cut to Germany): the zones round Cologne (British), Koblenz (American; French from 27 January 1923),
+    // Mainz (French) and Aachen (Belgian), each in lines of its own colour; Frankfurt is not hatched; the Ruhr has a note
+    const rhine = async (y) => {
+      await page.goto(BASE + `?y=${y}&v=flat&c=Germany`);
+      await waitH1(page, 'Germany');
+      await page.waitForSelector('#panelBody .facts', { timeout: 30000 }).catch(() => {});
+      await page.waitForFunction(() => window.__geo?.map?.map.getSource('occ') && window.__geo.map.map.querySourceFeatures('occ').some((ft) => ft.properties.by === 'Belgium'), null, { timeout: 30000 }).catch(() => {});
+      return page.evaluate((pts) => {
+        const occ = window.__geo.map.map.querySourceFeatures('occ');
+        const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+        const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((hl) => inRing(x, y, hl)));
+        const at = {};
+        for (const [k, [x, y]] of Object.entries(pts)) at[k] = [...new Set(occ.filter((ft) => inGeom(x, y, ft.geometry)).map((ft) => ft.properties.by))].join('/');
+        const ce = {};
+        for (const ft of occ) if (['France', 'the United Kingdom', 'the United States', 'Belgium'].includes(ft.properties.by)) ce[ft.properties.by] = ft.properties.ce;
+        const bys = Object.keys(ce);
+        let min = 9;
+        for (let i = 0; i < bys.length; i++) for (let j = i + 1; j < bys.length; j++) min = Math.min(min, window.__geo.hexDist(ce[bys[i]], ce[bys[j]]));
+        return { at, ce, min, text: document.querySelector('#panelBody')?.innerText || '' };
+      }, { cologne: [6.96, 50.94], cochem: [7.17, 50.15], kaisersl: [7.77, 49.44], krefeld: [6.56, 51.33], aachen: [6.08, 50.78], frankfurt: [8.68, 50.11] });
+    };
+    const rh21 = await rhine(1921);
+    ok(rh21.at.cologne === 'the United Kingdom' && rh21.at.cochem === 'the United States' && rh21.at.kaisersl === 'France' && rh21.at.krefeld === 'Belgium'
+      && rh21.at.frankfurt === '' && Object.keys(rh21.ce).length === 4 && rh21.min >= 0.12
+      && /British zone of the Rhineland, round Cologne: held by the United Kingdom/i.test(rh21.text) && /American zone of the Rhineland, round Koblenz: held by the United States/i.test(rh21.text),
+      `1921: Cologne, Cochem, Kaiserslautern and Krefeld are hatched by the United Kingdom, the United States, France and Belgium (${JSON.stringify(rh21.at)}), in four clearly different colours (${JSON.stringify(rh21.ce)}, closest ${rh21.min.toFixed(3)}), and the Germany panel names the zones`);
+    const rh25 = await rhine(1925);
+    ok(rh25.at.cologne === 'the United Kingdom' && rh25.at.cochem === 'France' && rh25.at.krefeld === 'Belgium' && rh25.at.frankfurt === ''
+      && rh25.ce['the United Kingdom'] === rh21.ce['the United Kingdom'] && rh25.ce.France === rh21.ce.France && /Ruhr district/.test(rh25.text),
+      `1925: Cologne is still British (the outline of 1923), the Koblenz zone is French, Krefeld Belgian (${JSON.stringify(rh25.at)}), the colours are those of 1921 (${JSON.stringify(rh25.ce)}), and the Germany panel has the note on the Ruhr`);
+    const rh27 = await rhine(1927);
+    ok(rh27.at.cologne === '' && rh27.at.aachen === 'Belgium' && rh27.at.kaisersl === 'France' && !rh27.ce['the United Kingdom'],
+      `1927: after the British left in January 1926, Cologne is not hatched; Aachen is Belgian and Kaiserslautern French (${JSON.stringify(rh27.at)})`);
     // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
     // the six units that change that day as on that day (tools/curated/cshapes_early.json)
     await page.goto(BASE + '?y=1919&v=flat&c=Austria');

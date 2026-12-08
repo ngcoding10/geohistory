@@ -854,9 +854,15 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   together, and Cliopatria gives it to the British Empire), by France (the coast of Lebanon and Syria with Cilicia in 1919, Cilicia and Alexandretta in
   1920 and 1921), by Russia (the east of Anatolia in 1916 and 1917) and by Greece (the west of Anatolia and
   eastern Thrace in 1920 to 1922; Cliopatria gives Greece no land in Anatolia in 1919, the first year of the Zone of
-  Smyrna) (50 parts). The Italian-held coast of southern Anatolia is not drawn: Cliopatria gives Italy only small
-  coastal pieces there (around Antalya, between Marmaris and Fethiye, and at Bodrum), and no source fetched dates
-  them. A part may use the outline of another year, and its panel names that year: 1940's for Poland
+  Smyrna), and the Allied zones of the Rhineland from 1 December 1918, each power's outline cut to Germany: the
+  United Kingdom round Cologne until January 1926 (its outline of 1923 for 1924 to 1926, as the one of 1924 leaves
+  out Cologne itself), the United States round Koblenz until it handed its zone to France on 27 January 1923,
+  France round Mainz (and round Koblenz from 1923, until the Koblenz zone was evacuated in November 1929; its
+  outline takes in the Saar) and Belgium round Aachen until 1929 (90 parts). The Italian-held coast of southern
+  Anatolia is not drawn: Cliopatria gives Italy only small coastal pieces there (around Antalya, between Marmaris
+  and Fethiye, and at Bodrum), and no source fetched dates them. Nor are the last months of the Rhineland
+  occupation, when France held only the zone round Mainz (to 30 June 1930), and the Franco-Belgian occupation of the
+  Ruhr (11 January 1923 to 25 August 1925): no source fetched has their outlines, and map notes say so. A part may use the outline of another year, and its panel names that year: 1940's for Poland
   in 1939 (Cliopatria's outlines of 1939 have the borders from before the invasion: cut to Poland they leave only
   slivers of 8 000 and 5 000 km² along the borders), 1915's for Basra in November and December 1914, 1917's for
   the Ottoman lands from January to September 1918 (the outline of 1918 has the land taken from October), 1921's
