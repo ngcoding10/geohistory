@@ -549,6 +549,33 @@
   },
   {
    "names": [
+    "Greece",
+    "Italy"
+   ],
+   "from": 1914,
+   "to": 1946,
+   "note": "CShapes draws the Dodecanese (Rhodes, Kos and the islands near them) inside Greece from 1914, so the maps of 1914 to 1946 put in Greece islands that Italy held. Italy occupied them in 1912, during the Italo-Turkish War; Turkey renounced all claims to them in the Treaty of Lausanne of 1923, and Italy formally annexed them that year. They were under German occupation from 1943 and British administration from 1945, until the Treaty of Paris of 10 February 1947 ceded them to Greece.",
+   "source": "https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean"
+  },
+  {
+   "world": true,
+   "names": [
+    "Ottoman Empire",
+    "Greece",
+    "Serbia",
+    "Bulgaria",
+    "Montenegro"
+   ],
+   "from": 1913,
+   "to": 1913,
+   "note": "The map of 1 July 1913 leaves blank most of the land the Ottoman Empire had ceded in the Treaty of London of 30 May 1913: Macedonia, Epirus, Kosovo, western Thrace and the Aegean islands. The treaty ceded all Ottoman territory in Europe west of the Enos–Midia line to the Balkan League, and the Aegean islands except Imbros and Tenedos to Greece, but did not divide the land among the allies; Greece and Serbia held military occupation zones in Macedonia, and the Second Balkan War over it began on 16 June 1913. The Treaty of Bucharest of 10 August 1913 partitioned Macedonia among Serbia, Greece and Bulgaria; Greece also gained southern Epirus, and Bulgaria western Thrace with Alexandroupolis. Adrianople (Edirne), which the Ottomans retook in that war, stayed Ottoman under the Treaty of Constantinople of 30 September 1913, and the map already draws it in the Ottoman Empire. The Dodecanese, also blank, had been occupied by Italy in 1912.",
+   "source": "https://en.wikipedia.org/wiki/Balkan_Wars",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean"
+   ]
+  },
+  {
+   "names": [
     "Russia",
     "Romania"
    ],

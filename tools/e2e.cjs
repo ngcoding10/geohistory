@@ -1245,7 +1245,8 @@ async function r32Run(page, from, to) {
     // round 45: the states drawn over a change's leaving land on the old map are drawn again over it, where they meet
     // it, with their lines and the other side's copy of each of their borders (laid over the new map alone, the
     // leaving land covered its neighbour's side of the border, 1483 to 1490, and enclaves whole). 1486 -> 1487: some
-    // are, and each line drawn again goes with its land
+    // are, and each line drawn again goes with its land. (The round 32 test above covers their lines: in 1517 -> 1519,
+    // without the copy of the leaving land drawn over one of them on the old map, a border there went thin, to 21.)
     await page.goto(BASE + '?y=1486&v=flat');
     await page.waitForFunction(() => window.__geo?.map?.ready && window.__geo.state.snapDoc?.groups, null, { timeout: 90000 });
     await page.waitForTimeout(1500);

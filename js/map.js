@@ -1041,13 +1041,17 @@ export class HistoryMap extends EventTarget {
               }
               // and the other states' copies of its borders with them: each border is drawn from both sides, and
               // the land drawn again covered the copy of a state that stays on its own side (Persia's border with
-              // Russia went thin for 0.3 s in each change of Persia's neighbours from 1890 to 1895)
+              // Russia went thin for 0.3 s in each change of Persia's neighbours from 1890 to 1895), and of leaving
+              // land drawn over it on the old map (it is drawn whole: in 1517 -> 1519 a state over the leaving land
+              // to its north lay over the copy of the land leaving to its south, and that border went thin and
+              // green for 1.5 s). Such a copy goes with its land, or with the land drawn again if that goes later
               for (const [z, ls] of across.get(tp.k) || []) {
-                if (topJ.has(z) || jOf.has(z) || swept.has(z) || tp.lows.includes(z)) continue;
+                if (topJ.has(z) || swept.has(z) || tp.lows.includes(z)) continue;
+                const jz = jOf.get(z) ?? j;
                 for (const ol of ls) {
                   if (ol.properties.fi !== z) continue;
                   const b = boxOf(ol.geometry.coordinates.flat());
-                  if (tp.parts.some((r) => inside(b, [r[0] - pad, r[1] - pad, r[2] + pad, r[3] + pad]))) put(ol, j);
+                  if (tp.parts.some((r) => inside(b, [r[0] - pad, r[1] - pad, r[2] + pad, r[3] + pad]))) put(ol, jz);
                 }
               }
             }

@@ -384,8 +384,11 @@ gone; a state over one of them in turn the same, from the lowest slot up (`js/ma
 in whole parts: a part cut short at a box is simplified differently and its edge moved (cut that way, the coast of
 Lapland turned grey in each change of Russia in the 1790s). They are drawn with all the lines the stacks draw over
 that land: their own, the leaving land's copy of their border with it, and each other neighbour's copy of its
-border with them (each border is drawn from both sides; without the other side's copy, Persia's border with Russia
-went thin for 0.3 s in each change of Persia's neighbours from 1890 to 1895). The leaving land itself had no soft
+border with them, leaving land drawn over them included (each border is drawn from both sides; without the other
+side's copy, Persia's border with Russia went thin for 0.3 s in each change of Persia's neighbours from 1890 to 1895,
+and in the change from 1517 to 1519 a border in the Fergana valley went thin and green for 1.5 s where a state drawn
+again met land leaving to its south that lay over it on the old map; such a copy goes with its land, or with the land
+drawn again if that goes later). The leaving land itself had no soft
 rim and the stacks' land has one, so along the coast of Lapland a grey edge came and went in the changes of Sweden
 and Russia from 1703 to 1712; it has the rim now. A fill layer draws that rim after all of its land, over it, so the leaving
 land is drawn as the stacks draw it, a layer for each slot, with a people's land under it in a layer without a rim
@@ -850,7 +853,7 @@ paragraph). Events with neither say
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
   Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
-  `tools/curated/map_notes.json` (72 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  `tools/curated/map_notes.json` (74 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
   the English crown from 1542, inside England until 1800) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
@@ -991,7 +994,12 @@ paragraph). Events with neither say
   1939 to 1945 (in the panels of Lithuania, Germany and the Soviet Union). The Sanjak of Alexandretta (Hatay) is
   drawn in the Ottoman Empire and, from 1923, in Turkey, though it was part of French-mandated Syria until it
   became the Hatay State in September 1938, which joined Turkey in 1939 (in the panels of all three, 1920 to 1938).
-  Three notes in China's panel cover land that CShapes draws inside China from 1886: Hong Kong, British from 1841
+  And the Dodecanese (Rhodes, Kos and the islands near them) are drawn in Greece from 1914, though Italy held them
+  from 1912 (annexed in 1923) until the Treaty of Paris ceded them to Greece in 1947 (in the panels of Greece and
+  Italy, 1914 to 1946). The map of 1 July 1913 leaves blank Macedonia, Epirus, Kosovo, western Thrace and the Aegean
+  islands, ceded by the Ottoman Empire to the Balkan League in the Treaty of London (30 May 1913) but divided among
+  the allies only by the Treaty of Bucharest (10 August 1913), after the Second Balkan War: a note for the whole map
+  of 1913 says so. Three notes in China's panel cover land that CShapes draws inside China from 1886: Hong Kong, British from 1841
   (Kowloon from 1860, the New Territories leased in 1898), held by Japan from 1941 to 1945 and handed over on
   1 July 1997 (to 1997); Macau, Portuguese until 20 December 1999 (to 1999); and the ports leased to foreign
   powers from 1898 (to 1945): Kiautschou Bay with Qingdao, German until the siege of 1914, Weihaiwei, British until
