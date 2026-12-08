@@ -50,6 +50,7 @@ from collections import Counter, defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
+from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -304,6 +305,28 @@ def main(check=False):
             e['t'] = t
             meta_pairs.append((first[e['i']], copy.deepcopy(e)))
             log.append(f'{e["i"]} {e["l"]}: t {first[e["i"]]["t"]!r} -> {t!r} ({why})')
+    # the modern country at an event's point where today's map keeps the recognised border and Natural Earth's own
+    # map does not (curated/modern_fix.json, tools/modern_patch.py: Crimea in Ukraine, the Golan Heights in Syria),
+    # as build_events.py places it now; one set by hand wins (an override that moves a point sets it). Before the
+    # states below: an event after 2019 takes the state drawn at its point when it is in its modern country
+    mc_by_hand = {o['q'] for o in overrides if 'mc' in o['set']}
+    redrawn = Counter()
+
+    def set_mc(e, mc, why):
+        before = copy.deepcopy(e)
+        if e['i'] not in {x['i'] for _, x in changed}:
+            first.setdefault(e['i'], before)
+        e['mc'] = mc
+        meta_pairs.append((before, copy.deepcopy(e)))
+        redrawn[(before['mc'], mc)] += 1
+        log.append(f'{e["i"]} {e["l"]}: mc {before["mc"]!r} -> {mc!r} ({why})')
+
+    for e in by_id.values():
+        if e['i'] in mc_by_hand or not e.get('mc') or e.get('lo') is None:
+            continue
+        mc = modern_today(e['mc'], e['lo'], e['la'])
+        if mc != e['mc']:
+            set_mc(e, mc, "today's map at the recognised border")
     # the state at an event's point, after a change of the maps, as build_events.py places it: a point on a part
     # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
     # which Cliopatria draws inside the Kingdom of England from 1609 to 1706, curated/clio_dates.json 'over'),
@@ -333,6 +356,21 @@ def main(check=False):
         yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{r["year"]}.json'))
         if 'early' in yd:
             early_names[r['year']] = {row[1] for row in yd['rows'] if row[0] in yd['early']['ids']}
+    # the units the yearly maps draw with their outline of before a change that most states do not recognise
+    # (curated/cshapes_keep.json, put into the maps by tools/cshapes_patch.py: Gaza, the West Bank and the Golan
+    # Heights outside Israel after 1967, Crimea in Ukraine after 2014, East Timor outside Indonesia from 1976 to 1999,
+    # all hatched as occupied): an event of those years under one of them that lies in the land kept out takes the
+    # state drawn there, as the full build places it on those maps. Jerusalem waits: the maps draw the line of 1949
+    # through the city too coarsely to tell its west from its east
+    cs_index = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    kept_ids = {int(sid) for c in cs_index['chunks'] for sid, sh in read_json(os.path.join(DATA, 'cshapes', c['f'])).items()
+                if sh.get('kept')}
+    kept_names = {}
+    for y in range(cs_index['from'], cs_index['to'] + 1):
+        names_kept = {row[1] for row in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows'] if row[0] in kept_ids}
+        if names_kept:
+            kept_names[y] = names_kept
+    JERUSALEM = (35.16, 31.71, 35.27, 31.86)
 
     for e in by_id.values():
         if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p'):
@@ -340,24 +378,27 @@ def main(check=False):
         cut = e['p'] in split_names(e['y']) and not (e['i'][0] in 'fx' and e['p'] in e['l'])
         early = (e['p'] in early_names.get(e['y'], ()) and e['i'][0] != 'r'   # (a ruler is filed under the state of the office)
                  and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l'])))
-        if e['i'][0] in 'fx' and not cut and not early:
+        kept = (e['p'] in kept_names.get(min(e['y'], cs_index['to']), ()) and e['y'] >= cs_index['from'] and e['i'][0] != 'r'
+                and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l']))
+                and not (JERUSALEM[0] <= e['lo'] <= JERUSALEM[2] and JERUSALEM[1] <= e['la'] <= JERUSALEM[3]))
+        if e['i'][0] in 'fx' and not cut and not early and not kept:
             continue
         si = snap(e['y'])
         if not si:
             continue
         drawn = {p['n'] for p in si[1]}
         recent = e['y'] >= now_from and e['i'][0] != 'r' and not e.get('mi')
-        if e['p'] in drawn and not cut and not recent and not early and not any(p.get('o', 0) > 0 for p in si[1]):
+        if e['p'] in drawn and not cut and not recent and not early and not kept and not any(p.get('o', 0) > 0 for p in si[1]):
             continue
         t = territory(e['lo'], e['la'], e['y'])
         if cut:
             if (t['n'] if t else None) == e['p'] or (t and not t.get('p')):
                 continue
+        elif early or kept:
+            if not t or t['n'] == e['p'] or not t.get('p'):
+                continue
         elif recent and e['p'] in drawn:
             if not t or t['n'] == e['p'] or not t.get('p') or iso_of.get(t['n']) != e.get('mc'):
-                continue
-        elif early:
-            if not t or t['n'] == e['p'] or not t.get('p'):
                 continue
         elif not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
             continue
@@ -427,6 +468,19 @@ def main(check=False):
             moved.append(e['i'])
         log.append(f'{e["i"]} {e["l"]}: ' + ', '.join(f'{k} {before.get(k)!r} -> {e.get(k)!r}' for k in sorted(set(before) | set(e))
                                                        if k != 'on' and before.get(k) != e.get(k)))
+    # an event without a point of its own, placed by the war it is filed under ('mi'), takes that war's modern
+    # country again, as the build gives it (after the overrides: one may set the war's)
+    for e in by_id.values():
+        if not e.get('mi') or e.get('lo') is not None or e['i'] in mc_by_hand:
+            continue
+        par, hops = by_id.get(e.get('pq')), 0
+        while par is not None and not par.get('mc') and hops < 3:
+            par, hops = by_id.get(par.get('pq')), hops + 1
+        if par is not None and par.get('mc') and par['mc'] != e['mc'] and (par['mc'], e['mc']) in {
+                (r['to'], r['from']) for r in modern_rules()}:
+            set_mc(e, par['mc'], f'the country of {par["i"]}, the war it is filed under')
+    if redrawn:
+        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in sorted(redrawn.items())))
     changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []

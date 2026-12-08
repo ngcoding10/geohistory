@@ -832,7 +832,15 @@ neither say
   Natural Earth's 1:50m outlines, simplified, with pieces under 600 km² left out unless they are a twentieth of
   their country's land or more (the Gaza Strip, Gozo, Lantau, Anjouan: until 7 December 2026 Palestine was drawn
   without Gaza, and a point there had no country today); the outline of Morocco takes in the west of Western
-  Sahara, whose own outline is the land east of it.
+  Sahara, whose own outline is the land east of it. Natural Earth draws the line of control in two places where
+  the yearly maps keep the recognised border and hatch the occupation, so today's map is redrawn there
+  (`tools/curated/modern_fix.json`, applied by `tools/modern_patch.py`, which `tools/build_borders.py` calls):
+  Crimea is joined to Ukraine along the border the two outlines share, and Israel is cut along Syria's border of
+  before 1967 as CShapes draws it (the western edge of the hatched Golan Heights), the Heights going to Syria.
+  Until 8 December 2026 the 213 events in and off Crimea read "today Russia" (the Yalta Conference, the Battle of
+  Kaffa) and 18 on the Golan Heights "today Israel" (Gamla, Banias, the Valley of Tears); the modern country of an
+  event (`mc`) is now looked up on the redrawn map (`modern_patch.today`, used by `tools/build_events.py` and by
+  `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
 - Peoples without a state, and states Cliopatria lacks, are filled in from the nearest earlier
   historical-basemaps sketch map, drawn pale and without outlines, with italic names. At world zoom they are
   merged into 41 named regions ("Great Plains", "Amazonia and the Guianas"); the peoples themselves appear
@@ -992,6 +1000,12 @@ neither say
   hatched in Turkey's colour since 20 July 1974. Western Sahara is drawn inside Morocco from 1976 (its southern
   third inside Mauritania until August 1979), as CShapes has it; a map note in those panels says that its status
   is disputed.
+  Events are filed under the state the map draws at their point, so an event in the land kept out takes the state
+  drawn there (`tools/event_patch.py`, as the full build places it): until 8 December 2026, 265 events placed
+  before these rules were still under the occupier (179 in Gaza, 39 in the West Bank, 19 in the Sinai of 1967 to
+  1979 and 6 on the Golan Heights under Israel, 13 in East Timor under Indonesia, 9 in Crimea under Russia).
+  Jerusalem waits: the outlines draw the line of 1949 through the city too coarsely to tell its west from its
+  east (a point at Zion Square falls in the West Bank), so events there keep their state for now.
 - CShapes dates a change of borders to the treaty that made it law, which can come long after the land changed
   hands. On 1 July 1919 it still drew Austria with Galicia, Slovenia, Dalmatia, South Tyrol, Trentino and Trieste,
   and Bukovina inside Hungary; it moves them to Poland, the Kingdom of Serbs, Croats and Slovenes, Italy and
@@ -1081,7 +1095,7 @@ neither say
   event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
   ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,383 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,392 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

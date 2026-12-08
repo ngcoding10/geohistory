@@ -21,6 +21,7 @@ from collections import defaultdict, Counter
 from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read_json, short_desc, tidy_label
 from fetch_sources import NE
 from geo import PolyIndex, decode_geom
+from modern_patch import today as modern_today
 import yearly
 import names as names_mod
 from classify import classify, military_strike, retype
@@ -342,7 +343,9 @@ def main():
     stats = Counter()
 
     def mc_at(lon, lat):
-        return mod_index.nearest(lon, lat, 0.8)
+        # Natural Earth's country at the point, else the nearest within 0.8 degrees (a point off the coast), where
+        # today's map keeps the recognised border (tools/modern_patch.py: Crimea in Ukraine, the Golan in Syria)
+        return modern_today(mod_index.nearest(lon, lat, 0.8), lon, lat)
 
     def place_entity(ev, q, mark='ap'):
         """Put an event at a state's own coordinates, else its capital. True when that gave a country."""
@@ -403,7 +406,7 @@ def main():
                     pol = si[1][k]
                     ev['p'] = pol['n']
                     ev['pw'] = pol['p']
-            mc = mod_index.nearest(ev['lo'], ev['la'], 0.8)
+            mc = mc_at(ev['lo'], ev['la'])
             if mc:
                 ev['mc'] = mc
             if not ev.get('c'):

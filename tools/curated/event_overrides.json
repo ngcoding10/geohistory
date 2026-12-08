@@ -22308,6 +22308,101 @@
    "source": "https://www.wikidata.org/wiki/Q105298180",
    "source2": "https://www.wikidata.org/wiki/Q1049",
    "verified": true
+  },
+  {
+   "q": "Q3536784",
+   "set": {
+    "lo": -1.5667,
+    "la": 54.7833,
+    "mc": "GB",
+    "ap": null
+   },
+   "note": "The point lay in Durham, North Carolina, and the treaty was filed under the Mississippian and Woodland peoples. The item is the treaty of 20 February 1136 between England and Scotland; its Wikidata item links the North Carolina city as its place by mistake. The point is put at Durham in England (54°47′N, 1°34′W, from its Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q3536784",
+   "source2": "https://www.wikidata.org/wiki/Q179815",
+   "verified": true
+  },
+  {
+   "q": "Q28834995",
+   "set": {
+    "loc": "Florida",
+    "lo": -81.6,
+    "la": 28.1,
+    "mc": "US"
+   },
+   "note": "The point (42°N, 44°E) lay in the country of Georgia, and the storm was filed under the Russian Empire: among the places of its Wikidata item (Jamaica, Cuba, Florida, the Carolinas, the Mid-Atlantic, New York, the Great Lakes) the item links the country, not the US state. The storm is named for Cedar Keys, Florida, so the point is put at Florida's point (28°6′N, 81°36′W, from its Wikidata item), still marked as placed at the nearest known location.",
+   "source": "https://www.wikidata.org/wiki/Q28834995",
+   "source2": "https://www.wikidata.org/wiki/Q812",
+   "verified": true
+  },
+  {
+   "q": "Q8663",
+   "set": {
+    "loc": "Korean Peninsula",
+    "lo": 127.0,
+    "la": 37.5,
+    "mc": "KR"
+   },
+   "note": "The point (40°N, 135°E) lay in the Sea of Japan, one of the item's places (the Korea Strait, the Sea of Japan and the Korean Peninsula), and the war was given 'today Japan'. The point is put at the Korean Peninsula's point (37°30′N, 127°E, from its Wikidata item), still marked as placed at the nearest known location.",
+   "source": "https://www.wikidata.org/wiki/Q8663",
+   "source2": "https://www.wikidata.org/wiki/Q483134",
+   "verified": true
+  },
+  {
+   "q": "Q784397",
+   "set": {
+    "mc": null
+   },
+   "note": "Its modern country was given as Cambodia. The battle was fought at the Paracel Islands (16°30′N, 111°38′E, the item's place), where today's map draws no country, so none is given.",
+   "source": "https://www.wikidata.org/wiki/Q784397",
+   "verified": true
+  },
+  {
+   "q": "Q135997390",
+   "set": {
+    "mc": "KR"
+   },
+   "note": "Its modern country was given as Japan, the country nearest the point on today's map, which does not draw the Liancourt Rocks. The item's place is the Liancourt Rocks and its country South Korea, so the modern country is South Korea.",
+   "source": "https://www.wikidata.org/wiki/Q135997390",
+   "verified": true
+  },
+  {
+   "q": "Q85977388",
+   "set": {
+    "mc": "GR"
+   },
+   "note": "Its modern country was given as Turkey, the country nearest the point on today's map, which does not draw the island. The item's place is the island of Tilos and its country Greece, and Tilos's own item gives Greece, so the modern country is Greece.",
+   "source": "https://www.wikidata.org/wiki/Q85977388",
+   "source2": "https://www.wikidata.org/wiki/Q898718",
+   "verified": true
+  },
+  {
+   "q": "Q493534",
+   "set": {
+    "mc": "NL"
+   },
+   "note": "Its modern country was given as Denmark. The item describes a storm tide that affected the Netherlands and northern Germany and gives the Netherlands as its country, so the modern country is the Netherlands (the point stays in the German Bight, the item's place).",
+   "source": "https://www.wikidata.org/wiki/Q493534",
+   "verified": true
+  },
+  {
+   "q": "Q702150",
+   "set": {
+    "mc": "KR"
+   },
+   "note": "Its modern country was given as Japan. The battle was fought off Ulsan, the item's place, at 35°4′N, 129°57′E, and the item's country is South Korea, so the modern country is South Korea.",
+   "source": "https://www.wikidata.org/wiki/Q702150",
+   "verified": true
+  },
+  {
+   "q": "Q13437113",
+   "set": {
+    "loc": "Philippine"
+   },
+   "note": "Its place read 'Barcelona': the item links a hamlet of that name in Philippine, Zeeland (51°17′N, 3°46′E, from its Wikidata item), where the point lies. The place is given as Philippine so that it is not read as the Spanish city.",
+   "source": "https://www.wikidata.org/wiki/Q13437113",
+   "source2": "https://www.wikidata.org/wiki/Q2735908",
+   "verified": true
   }
  ]
 }

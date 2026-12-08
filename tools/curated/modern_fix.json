@@ -1,0 +1,27 @@
+{
+ "about": "Today's map (data/base/modern.json, made from Natural Earth's countries at 1:50m) draws the line of control: Crimea inside Russia, the Golan Heights inside Israel. The yearly maps keep Ukraine's and Syria's recognised borders there and hatch the occupation (tools/curated/cshapes_keep.json, occupations.json), so today's map and the 'today' of an event keep them too. tools/modern_patch.py applies these rules to data/base/modern.json (tools/build_borders.py when it writes the file) and gives the events there the country the redrawn map has at their point (tools/event_patch.py, tools/build_events.py). A 'move' rule takes the pieces of 'from' that lie inside 'box' to 'to', joined to it along the border they share. A 'cut' rule cuts 'from' along 'line' (from north to south, its ends on the border of 'from'): the part without the point 'keep' goes to 'to', whose border between the two points of 'between' (its own corners, where the line of control met the borders of its other neighbours) becomes the line, then 'after'. 'box' bounds the events looked at again: an event whose modern country is 'from' takes 'to' when the redrawn map has its point in 'to', or nearer to 'to' (a point off the coast).",
+ "rules": [
+  {
+   "name": "Crimea",
+   "kind": "move",
+   "from": "RU",
+   "to": "UA",
+   "box": [32.3, 44.2, 36.62, 46.3],
+   "why": "Russia annexed Crimea and Sevastopol on 18 March 2014; Ukraine and most states do not recognise the annexation, and the yearly maps keep Ukraine's border and hatch the peninsula.",
+   "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea"
+  },
+  {
+   "name": "Golan Heights",
+   "kind": "cut",
+   "from": "IL",
+   "to": "SY",
+   "keep": [34.78, 32.08],
+   "line": [[35.64, 33.31], [35.64, 33.28], [35.63, 33.26], [35.68, 33.24], [35.62, 32.9], [35.64, 32.82], [35.66, 32.78], [35.65, 32.69], [35.65, 32.67]],
+   "between": [[35.79, 32.73], [36.03, 33.59]],
+   "after": [[35.84, 33.42]],
+   "box": [35.5, 32.6, 36.0, 33.5],
+   "why": "Israel took the Golan Heights from Syria in 1967; the UN Security Council declared its annexation of 1981 null and void (Resolution 497), and the yearly maps keep Syria's border and hatch the Heights. The line is Syria's border of before the war as CShapes draws it (the western edge of the hatched area, data/occupations/israel-golan-heights.json), its ends carried to the borders of Lebanon and Jordan on this map.",
+   "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories"
+  }
+ ]
+}

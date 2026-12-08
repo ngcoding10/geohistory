@@ -4,7 +4,8 @@ Writes:
   data/borders/index.json        snapshot years, polity counts, file names
   data/borders/<year>.json       simplified features + polity table + largest powers + changes
   data/powers.json               every ruling power: display name, colour (stable across years)
-  data/base/modern.json          Natural Earth modern countries, simplified (overlay + search)
+  data/base/modern.json          Natural Earth modern countries, simplified (overlay + search), with Crimea and the
+                                 Golan Heights at the recognised border (tools/modern_patch.py)
   tools/cache/names.json         polity/power names with the years they appear (for Wikidata linking)
 """
 import json
@@ -16,6 +17,7 @@ from common import fetch, write_json, DATA, CACHE, log
 import names as names_mod
 from fetch_sources import HB, NE, hb_index
 from geo import (simplify_geom, polys_of, polygon_area_km2, label_point, bbox_of)
+import modern_patch
 
 # Spellings of the same ruling power in different snapshots -> one colour key.
 # Display names stay as the source gives them (only obvious abbreviations are expanded).
@@ -310,8 +312,12 @@ def main():
         mf.append({'type': 'Feature', 'geometry': g,
                    'properties': {'iso': iso, 'n': p.get('NAME_EN') or p.get('NAME'),
                                   'bb': [round(v, 1) for v in bbox_of(f['geometry'])]}})
-    s = write_json(os.path.join(DATA, 'base', 'modern.json'), {'type': 'FeatureCollection', 'features': mf})
-    log(f'modern countries: {len(mf)}, {s // 1024} KB')
+    # Natural Earth draws the line of control in Crimea and the Golan Heights; today's map keeps the recognised
+    # border there, as the yearly maps do (tools/modern_patch.py, curated/modern_fix.json)
+    fc = {'type': 'FeatureCollection', 'features': mf}
+    done = modern_patch.apply(fc)
+    s = write_json(os.path.join(DATA, 'base', 'modern.json'), fc)
+    log(f'modern countries: {len(mf)}, {s // 1024} KB (redrawn at the recognised border: {", ".join(done)})')
 
 
 if __name__ == '__main__':

@@ -633,6 +633,10 @@ async function r32Run(page, from, to) {
     const inRing = (r, x, y) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { if ((r[i][1] > y) !== (r[j][1] > y) && x < ((r[j][0] - r[i][0]) * (y - r[i][1])) / (r[j][1] - r[i][1]) + r[i][0]) c = !c; } return c; };
     const isoAt = (x, y) => modern.find((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).some((pl) => inRing(pl[0], x, y) && !pl.slice(1).some((h) => inRing(h, x, y))))?.properties.iso;
     ok(isoAt(34.45, 31.5) === 'PS' && isoAt(113.95, 22.26) === 'HK', `today's map: Gaza City is in Palestine and Lantau in Hong Kong (${isoAt(34.45, 31.5)}, ${isoAt(113.95, 22.26)})`);
+    // today's map keeps the recognised border where the yearly maps do and hatch the occupation (tools/modern_patch.py)
+    const yalta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', '1945_1946.json'), 'utf8')).events.find((e) => e.i === 'Q161227');
+    ok(isoAt(34.1, 44.95) === 'UA' && isoAt(35.69, 32.99) === 'SY' && isoAt(35.53, 32.79) === 'IL' && yalta?.mc === 'UA',
+      `today's map: Simferopol is in Ukraine, Katzrin on the Golan Heights in Syria, Tiberias in Israel, and the Yalta Conference is today in Ukraine (${isoAt(34.1, 44.95)}, ${isoAt(35.69, 32.99)}, ${isoAt(35.53, 32.79)}, ${yalta?.mc})`);
     // an empire renamed in a year that keeps the year before's border map (Cliopatria's map of 1564 serves 1569, when
     // Poland and Lithuania under the Jagiellons become the Polish–Lithuanian Commonwealth): the name on the map
     // follows the year (round 21: the map was not sent again, its signature took in the groups but not their names)
