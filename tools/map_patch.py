@@ -36,7 +36,8 @@ def clio_areas():
 
 def yearly_years():
     """{name: set of years it is drawn on the yearly maps}, every year a stored map stands for, and {name: largest
-    area} for the Cliopatria shapes (rows with five fields are sketch-map territories, not shapes)."""
+    area} for the Cliopatria shapes and the filled land of the CShapes years (rows with five fields are sketch-map
+    territories, not shapes)."""
     out, area = defaultdict(set), defaultdict(int)
     ci = read_json(os.path.join(DATA, 'clio', 'index.json'))
     shape_a = clio_areas()
@@ -48,10 +49,19 @@ def yearly_years():
             if len(r) == 4:
                 area[r[1]] = max(area[r[1]], shape_a.get(r[0], 0))
     cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    # the land CShapes leaves blank, filled from Cliopatria and other outlines (tools/build_cs_fill.py): shape ids from
+    # 100000 in data/cshapes/fill-N.json; some of these states are on no other map (the Mahdist State, Svalbard)
+    fill_a = {}
+    for c in cs['chunks']:
+        if c['f'].startswith('fill-'):
+            fill_a.update({int(k): v['a'] for k, v in read_json(os.path.join(DATA, 'cshapes', c['f'])).items()})
     for y in range(cs['from'], cs['to'] + 1):
         yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))
         for r in yd['rows'] + yd.get('under', []):   # (under: sketch-map territories, tools/build_cs_fill.py)
             out[r[1]].add(y)
+        for r in yd['rows']:
+            if r[0] in fill_a:
+                area[r[1]] = max(area[r[1]], fill_a[r[0]])
     return out, (ci['from'], cs['to']), area
 
 

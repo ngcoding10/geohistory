@@ -1135,6 +1135,9 @@ async function selectionHeader(s) {
       const en = empireName(empires, p.e, state.year);
       facts.append(h('dt', null, 'Status'), h('dd', null, en === p.n ? 'Sovereign power; ' : 'Ruling state of ',
         h('button.link', { type: 'button', onclick: () => selectEmpire(p.e, { fly: true }) }, en === p.n ? 'see its parts' : en)));
+    } else if (p.fill?.part) {   // land CShapes leaves out of a state it draws (Svalbard, Ethiopia's south: tools/build_cs_fill.py)
+      facts.append(h('dt', null, 'Status'), h('dd', null, 'Part of ',
+        h('button.link', { type: 'button', onclick: () => selectPolityByName(p.fill.part, { fly: true }) }, p.fill.part), ' on this map'));
     } else if (p.s && p.s !== p.n) facts.append(h('dt', null, 'Ruled by'), h('dd', null, p.s, p.cur ? h('span.unver', { title: 'From a curated list, not checked against Wikidata' }, ' unverified') : null));
     else facts.append(h('dt', null, 'Status'), h('dd', null, p.under ? 'A people, culture or region without a state on this map' : 'Independent or self-ruling on this map'));
     facts.append(h('dt', null, 'Area'), h('dd', null, `about ${fmtArea(p.a)}`));
@@ -1152,11 +1155,13 @@ async function selectionHeader(s) {
     else if (p.src && p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria's outline of ${formatYear(p.src[0])} to ${formatYear(p.src[1])}, drawn again for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])}, when Cliopatria leaves this land out or merges it into a larger state (approximate)`));
     else if (p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria gives this shape for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} (approximate)`));
     else if (p.fill) {
-      // land the CShapes map leaves blank (tools/build_cs_fill.py): a Cliopatria outline, or CShapes' own across a gap in its dates
-      const f = p.fill, yrs = formatYear(f.y[0]) + (f.y[1] > f.y[0] ? ` to ${formatYear(f.y[1])}` : '');
+      // land the CShapes map leaves blank (tools/build_cs_fill.py): a Cliopatria outline, CShapes' own across a gap in its
+      // dates, or today's outline where no source draws the land (Svalbard)
+      const f = p.fill, yrs = f.y ? formatYear(f.y[0]) + (f.y[1] > f.y[0] ? ` to ${formatYear(f.y[1])}` : '') : '';
+      const whose = f.ne ? `Natural Earth's outline of today's ${f.n}` : `Cliopatria's outline of ${f.n}`;
       facts.append(h('dt', null, 'Map'), h('dd', null, f.cs
         ? `Not in CShapes on this date, between two of its dates: its own outline of ${f.n} of ${yrs}, drawn where it has no state (approximate)`
-        : `Not in CShapes${f.part ? `, which draws ${f.part} without it` : ''}: Cliopatria's outline of ${f.n}${f.box ? ' (its part in this area)' : ''} for ${yrs}, drawn where CShapes has no state${f.part ? ` and in the colour of ${f.part}` : ''} (approximate)`));
+        : `Not in CShapes${f.part ? `, which draws ${f.part} without it` : ''}: ${whose}${f.box ? ' (its part in this area)' : ''}${yrs ? ` for ${yrs}` : ''}, drawn where CShapes has no state${f.part ? ` and in the colour of ${f.part}` : ''} (approximate)`));
     }
     else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state ${state.snapDoc?.src === 'cshapes' ? 'on the CShapes map' : 'in Cliopatria'}: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
     else facts.append(h('dt', null, 'Map'), h('dd', null, `Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? ', approximate' : ''}`));

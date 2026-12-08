@@ -1,5 +1,5 @@
 {
- "about": "States that Cliopatria draws and the CShapes maps (1886-2019) leave out, drawn where no CShapes unit is (tools/build_cs_fill.py). Each row: name shown, Cliopatria polity name(s) (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in, keep/omit boxes [west, south, east, north] that pick polygons, colour key and ruler, or part: the CShapes state it belongs to (drawn in that state's colour and under its name). A note says why where a row goes beyond Cliopatria. Rows listed earlier win where two overlap. Names and dates beyond Cliopatria's are from the source.",
+ "about": "States that Cliopatria draws and the CShapes maps (1886-2019) leave out, drawn where no CShapes unit is (tools/build_cs_fill.py). Each row: name shown, Cliopatria polity name(s) (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in, keep/omit boxes [west, south, east, north] that pick polygons, colour key and ruler, or part: the CShapes state it belongs to (drawn in that state's colour and under its name). An entry with cs instead draws CShapes' own outline of that unit on cs_date, and one with modern today's outline of the country with that ISO code (Natural Earth), its polygons inside the keep boxes. A note says why where a row goes beyond Cliopatria. Rows listed earlier win where two overlap. Names and dates beyond Cliopatria's are from the source.",
  "rows": [
   {
    "name": "Mahdist State",
@@ -12,6 +12,7 @@
     "1888": 1890,
     "1889": 1890
    },
+   "note": "Cliopatria draws the Mahdist State from 1890; it held the Sudan from the fall of Khartoum in January 1885 until the Anglo-Egyptian conquest of 1898, so its outline of 1890 stands in for 1886-1889",
    "source": "https://en.wikipedia.org/wiki/Mahdist_State"
   },
   {
@@ -127,6 +128,7 @@
    "from": 1893,
    "to": 1894,
    "key": "republic of hawaii",
+   "note": "Cliopatria keeps the Kingdom of Hawaiʻi until 1894; the Committee of Public Safety overthrew Queen Liliʻuokalani in 1893, and the Provisional Government ruled until the Republic was proclaimed on 4 July 1894",
    "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
   },
   {
@@ -137,6 +139,7 @@
    "clio_years": {
     "1898": 1897
    },
+   "note": "the United States annexed the Republic on 12 August 1898; Cliopatria ends it in 1897, so its outline of 1897 stands in for the map of 1 July 1898",
    "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
   },
   {
@@ -277,6 +280,7 @@
    },
    "key": "denmark",
    "ruler": "Denmark",
+   "note": "Cliopatria draws only Greenland's coasts until 1935, so the inland ice stays blank until then; its outline of 1940 stands in for 1941-1945",
    "source": "https://en.wikipedia.org/wiki/History_of_Greenland"
   },
   {
@@ -306,6 +310,24 @@
    "ruler": "France",
    "note": "CShapes ends French West Africa on 7 April 1904 and gives its interior to French Sudan and Niger only from 1 January 1905; its outline of 7 April 1904 is drawn where the map of 1 July 1904 has no state",
    "source": "https://en.wikipedia.org/wiki/French_West_Africa"
+  },
+  {
+   "name": "Svalbard",
+   "modern": "NO",
+   "from": 1926,
+   "to": 2019,
+   "keep": [
+    [
+     10,
+     74,
+     35,
+     81
+    ]
+   ],
+   "key": "norway",
+   "part": "Norway",
+   "note": "neither CShapes nor Cliopatria draws Svalbard; the Svalbard Treaty, signed on 9 February 1920, recognised Norway's sovereignty over the archipelago and came into force on 14 August 1925, so today's outline is drawn in Norway from the map of 1926",
+   "source": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
   }
  ]
 }

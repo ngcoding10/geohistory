@@ -864,22 +864,31 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   interior until Saudi Arabia in 1932, the Aden Protectorate until 1937, Greenland and Svalbard throughout.
   `tools/build_cs_fill.py` fills it as the maps before 1886 are filled. 30 states that Cliopatria draws and
   CShapes lacks (`tools/curated/cs_fill.json`: the Mahdist State, the Sokoto Caliphate, Wadai, Bornu, Ashanti,
-  Hobyo, Zanzibar, Swaziland, Zululand, the Emirates of Nejd and Jabal Shammar, Ibn Saud's state under the name
-  of each year, the Kingdom of Hejaz, Asir, Kuwait, Qatar, the Trucial States, the Aden Protectorate, Hawaii,
-  Sarawak, Brunei, Pahang, Greenland) are drawn with Cliopatria's outline of the year where no CShapes unit is;
+  Hobyo, the Majeerteen Sultanate, Zanzibar, Swaziland, Zululand, the Nieuwe Republiek, the Emirates of Nejd
+  and Jabal Shammar, Ibn Saud's state under the name of each year, the Kingdom of Hejaz, Asir, Kuwait, Qatar,
+  the Trucial States, the Aden Protectorate, Hawaii, Sarawak, Brunei, Pahang, Greenland) are drawn with
+  Cliopatria's outline of the year where no CShapes unit is;
   peoples and regions of the nearest earlier sketch map are drawn where neither covers more than 40% of them
-  (the underlay rule of the Cliopatria years: 207 rows in 33 years, the Great Lakes kingdoms and the Saharan
-  peoples among them). The panel names the source and the years of the outline. Where CShapes draws a state over
+  (the underlay rule of the Cliopatria years: 204 rows in 33 years, the Great Lakes kingdoms and the Saharan
+  peoples among them). The panel names the source and the years of the outline. A filled state with a ruler in
+  the curated file (Kuwait, Qatar in 1916, the Trucial States, Aden, Greenland) is drawn as a dependency of
+  that ruler's empire, in its colour ("unverified" in the panel), as `tools/build_empires.py` makes of map rows
+  that name a ruler. Cliopatria draws the Mahdist State only from 1890, so its outline of 1890 stands in for
+  1886 to 1889 (it held the Sudan from the fall of Khartoum in January 1885), and Greenland only along its
+  coasts until 1935, so the inland ice is blank until then (map notes say both). Where CShapes draws a state over
   part of the land only the rest is filled: the Kingdom of Hejaz in 1916 to 1919 is the land inland of the
   Ottoman Hejaz, and Menelik's Ethiopia beyond CShapes' outline (about 270 000 km² until May 1897) is drawn in
   Ethiopia's colour under its name. Names and dates beyond Cliopatria's come from the cited articles (the second
   Saudi state ends at the Battle of Mulayda in January 1891, and its land, which Cliopatria keeps apart until
   1894, is drawn in Jabal Shammar from then; Jabal Shammar ends with the Saudi conquest of November 1921).
-  Svalbard stays blank: no source draws it. Cliopatria starts Ibn Saud's state in 1905, so the maps of 1902 to
-  1904 show Riyadh in Jabal Shammar although he retook it in January 1902 (a map note says so). One gap is
+  Svalbard, which no source draws, is drawn in Norway's colour as part of it from 1926 with today's outline
+  (Natural Earth's, an entry with `modern`): the Svalbard Treaty, which recognised Norway's sovereignty, came
+  into force on 14 August 1925; before that the islands belonged to no state and are blank. Cliopatria starts
+  Ibn Saud's state in 1905, so the maps of 1902 to 1904 show Riyadh in Jabal Shammar although he retook it in
+  January 1902 (a map note says so). One gap is
   CShapes' own: it ends French West Africa on 7 April 1904 and starts French Sudan and Niger on 1 January 1905,
   so its map of 1 July 1904 had 2.9 million km² of West Africa blank; its outline of 7 April 1904 is drawn there
-  (an entry with `cs` in the curated file).
+  in the French Empire's colour (an entry with `cs` in the curated file).
 - One change that CShapes draws is not drawn as a border, because most states do not recognise it: Crimea,
   which CShapes gives to Russia from 18 March 2014. `tools/curated/cshapes_keep.json` keeps Ukraine's outline
   of the day before on the map from that date, and the annexation is an overlay row (from CShapes' own outline

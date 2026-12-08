@@ -12,8 +12,11 @@ Africa and Arabia from 1885 to 1886. Two layers fill it, as tools/build_clio.py 
     its ruler, or the CShapes state it is part of ('part': the app draws it in that state's colour and under its
     name, as Ethiopia's land beyond the CShapes outline in 1886-1896). An entry with 'cs' instead draws CShapes' own
     outline of a unit on a day before a gap in its dates ('cs_date': French West Africa, which CShapes ends on
-    7 April 1904 and whose interior it gives to French Sudan and Niger from 1 January 1905). In each year the part of the state's Cliopatria outline (of that year, or of the year the entry names)
-    that no CShapes unit covers is drawn, and nothing where CShapes draws a state. The parts are stored like CShapes
+    7 April 1904 and whose interior it gives to French Sudan and Niger from 1 January 1905), and one with 'modern'
+    today's outline of a country (Natural Earth, data/base/modern.json) where no source draws the land (Svalbard,
+    Norway's from 1926: the Svalbard Treaty came into force in August 1925). In each year the part of the state's
+    Cliopatria outline (of that year, or of the year the entry names) that no CShapes unit covers is drawn, and
+    nothing where CShapes draws a state. The parts are stored like CShapes
     shapes (data/cshapes/fill-N.json, shape ids from 100000, listed in index.json 'chunks') and each year file gets a
     row for each, so that every reader of the year maps sees them; a shape's 'fill' field names its source and the
     app draws these under the CShapes states;
@@ -110,6 +113,7 @@ def main(check=False):
 
     # ---- states Cliopatria has and CShapes lacks (curated/cs_fill.json) ----
     clio = load_clio()
+    modern = {}            # today's countries by ISO code, read when an entry asks for one
     shapes = []            # filled shapes: {'g', 'a', 'l', 'bb', 'src', 'years'}
     shape_of = {}          # cut key -> index in shapes
     same = {}              # (sources, outline) -> index in shapes
@@ -125,6 +129,15 @@ def main(check=False):
                     raise SystemExit(f"cs_fill: {e['name']}: {len(hit)} CShapes outlines of {e['cs']!r} on {e['cs_date']}")
                 v = hit[0][1]
                 parts = [(e['cs'], v['s'] // 10000, v['e'] // 10000, v['g'])]
+            elif e.get('modern'):
+                # today's outline of a country (Natural Earth, data/base/modern.json) where no source draws the land
+                # (Svalbard, Norway's since the Svalbard Treaty came into force in 1925)
+                if not modern:
+                    modern.update((f['properties']['iso'], f) for f in read_json(os.path.join(DATA, 'base', 'modern.json'))['features'])
+                f = modern.get(e['modern'])
+                if f is None:
+                    raise SystemExit(f"cs_fill: {e['name']}: no country {e['modern']!r} in data/base/modern.json")
+                parts = [(f['properties']['n'], None, None, f['geometry'])]
             else:
                 sy = int(e.get('clio_years', {}).get(str(y), y))
                 parts = [(n, a, b, g) for n in names for a, b, g, _ in clio.get(n, []) if a <= sy <= b]
@@ -163,7 +176,7 @@ def main(check=False):
                         same[gk] = len(shapes)
                         shapes.append({'g': vis, 'a': a, 'l': label_point(vis), 'bb': [round(v, 1) for v in bbox_of(vis)],
                                        'src': src, 'years': [], 'part': e.get('part'), 'box': bool(e.get('keep') or e.get('omit')),
-                                       'cs': bool(e.get('cs'))})
+                                       'cs': bool(e.get('cs')), 'ne': bool(e.get('modern'))})
                     shape_of[key] = same[gk]
             i = shape_of[key]
             if i is None:
@@ -303,8 +316,11 @@ def main(check=False):
         src = s['src']
         recs[BASE + i] = {'g': encode_geom(s['g']), 'a': s['a'], 'l': s['l'], 'bb': s['bb'], 'cs': '',
                           's': min(ys) * 10000 + 701, 'e': (max(ys) + 1) * 10000 + 630,
-                          'fill': {'n': ' and '.join(dict.fromkeys(n for n, _, _ in src)),
-                                   'y': [min(a for _, a, _ in src), max(b for _, _, b in src)]}}
+                          'fill': {'n': ' and '.join(dict.fromkeys(n for n, _, _ in src))}}
+        if s.get('ne'):
+            recs[BASE + i]['fill']['ne'] = 1      # today's outline (Natural Earth): no years of its own
+        else:
+            recs[BASE + i]['fill']['y'] = [min(a for _, a, _ in src), max(b for _, _, b in src)]
         if s.get('part'):
             recs[BASE + i]['fill']['part'] = s['part']
         if s.get('box'):

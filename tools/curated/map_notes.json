@@ -550,6 +550,61 @@
    "to": 1904,
    "note": "Ibn Saud retook Riyadh from the Rashidis in January 1902, the start of the third Saudi state. Cliopatria draws his state, the Emirate of Riyadh, only from 1905, so these maps still show Riyadh inside Jabal Shammar.",
    "source": "https://en.wikipedia.org/wiki/Unification_of_Saudi_Arabia"
+  },
+  {
+   "names": [
+    "Mahdist State"
+   ],
+   "from": 1886,
+   "to": 1889,
+   "note": "Cliopatria draws the Mahdist State only from 1890. The Mahdi's forces took Khartoum in January 1885, and from then the Mahdist government held the Sudan until the Anglo-Egyptian conquest of 1898, so these maps draw its outline of 1890 for the years before.",
+   "source": "https://en.wikipedia.org/wiki/Mahdist_State"
+  },
+  {
+   "names": [
+    "Greenland"
+   ],
+   "from": 1886,
+   "to": 1935,
+   "note": "Greenland stayed with Denmark when Norway was ceded to Sweden at the Treaty of Kiel in 1814, and was a Danish colony until 1953. Cliopatria draws only its coasts until 1935, so the inland ice is blank on these maps until then. Norway occupied part of the uninhabited east coast in 1931 and claimed it as Erik the Red's Land; two years later the Permanent Court of International Justice ruled for Denmark.",
+   "source": "https://en.wikipedia.org/wiki/History_of_Greenland"
+  },
+  {
+   "names": [
+    "Provisional Government of Hawaii"
+   ],
+   "from": 1893,
+   "to": 1894,
+   "note": "In 1893 the Committee of Public Safety, led by sugar planters and businessmen, overthrew Queen Liliʻuokalani of the Kingdom of Hawaiʻi after she rejected the Bayonet Constitution of 1887. The Provisional Government it set up ruled until the Republic of Hawaii was proclaimed on 4 July 1894; Cliopatria keeps the name Kingdom of Hawaiʻi until then.",
+   "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
+  },
+  {
+   "names": [
+    "Ottoman Empire"
+   ],
+   "from": 1917,
+   "to": 1919,
+   "note": "Further south on the Red Sea coast, the Idrisid Emirate of Asir, with its capital at Sabya, had risen against the Ottomans from 1907 and was independent from 1916. CShapes draws most of its land inside the Ottoman Empire until 1919, so these maps show the emirate (Cliopatria's outline) only beyond that until 1919, and whole from 1920.",
+   "source": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+  },
+  {
+   "names": [
+    "Sultanate of Nejd",
+    "Kingdom of Hejaz and Nejd"
+   ],
+   "from": 1924,
+   "to": 1930,
+   "note": "Cliopatria draws the Idrisid Emirate of Asir, on the Red Sea coast with its capital at Sabya, only until 1923, so these maps draw its land inside Ibn Saud's state from 1924. The emirate became a protectorate of the Kingdom of Hejaz and Nejd on 20 November 1930 and was annexed by Saudi Arabia in 1934.",
+   "source": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
+  },
+  {
+   "names": [
+    "Norway"
+   ],
+   "from": 1906,
+   "to": 1925,
+   "note": "Svalbard (then called Spitsbergen) belonged to no state, and is blank on these maps. The Svalbard Treaty, signed in Paris on 9 February 1920, recognised Norway's sovereignty over the archipelago; it came into force on 14 August 1925, and the maps draw the islands in Norway from 1926, with today's outline (no source of these maps draws them).",
+   "source": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
   }
  ]
 }

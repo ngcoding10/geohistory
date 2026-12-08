@@ -557,6 +557,13 @@ async function r32Run(page, from, to) {
       const r = await page.locator('#results').innerText();
       ok(/Prussia|Constantinople/.test(r), `fuzzy search "${q}" finds something (${r.split('\n')[0]})`);
     }
+    // states drawn only on the filled land of the CShapes years (tools/build_cs_fill.py, tools/map_patch.py), by an alias too
+    for (const [q, want] of [['mahdist sudan', /Mahdist State/], ['spitsbergen', /Svalbard/]]) {
+      await page.fill('#q', q);
+      await page.waitForSelector('#results li[data-i]', { timeout: 30000 }).catch(() => {});
+      const r = await page.locator('#results').innerText();
+      ok(want.test(r), `search "${q}" finds ${want.source} (${r.split('\n')[0]})`);
+    }
     await page.keyboard.press('Escape');
 
     // URL round trip
@@ -1201,12 +1208,23 @@ async function r32Run(page, from, to) {
     await page.goto(BASE + '?y=1904&v=flat');
     await waitH1(page, 'The world in 1904');
     await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'cshapes' && window.__geo.state.snapDoc.polities.some((p) => p.fill), null, { timeout: 60000 }).catch(() => {});
-    const fw04 = await page.evaluate(() => { const d = window.__geo.state.snapDoc; return { a: d.polities.find((p) => p.n === 'French West Africa' && p.fill?.cs)?.a || 0, tk: d.polities.some((p) => p.n === 'Tukular Caliphate') }; });
-    ok(fw04.a > 2e6 && !fw04.tk, `1904: French West Africa is drawn across CShapes' gap (${Math.round(fw04.a / 1000)}k km²; Tukular Caliphate gone: ${!fw04.tk})`);
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.groups?.length, null, { timeout: 60000 }).catch(() => {});
+    const fw04 = await page.evaluate(() => {
+      const d = window.__geo.state.snapDoc, f = d.polities.find((p) => p.n === 'French West Africa' && p.fill?.cs);
+      return { a: f?.a || 0, tk: d.polities.some((p) => p.n === 'Tukular Caliphate'), g: f ? d.groups?.[f.g]?.name : null };
+    });
+    // with its ruler from the curated list it is a dependency of the French Empire, in its colour as in 1903 and 1905
+    ok(fw04.a > 2e6 && !fw04.tk && fw04.g === 'French Empire', `1904: French West Africa is drawn across CShapes' gap, in the French Empire (${Math.round(fw04.a / 1000)}k km², group ${fw04.g}; Tukular Caliphate gone: ${!fw04.tk})`);
     await page.goto(BASE + '?y=1950&v=flat&c=Greenland');
     await waitH1(page, 'Greenland');
     const gl50 = await page.evaluate(() => document.querySelector('#panelBody').innerText);
     ok(/Part of\s*Danish Realm/.test(gl50) && /Not in CShapes/.test(gl50), '1950: Greenland is on the map, part of the Danish Realm');
+    // Svalbard, which no source draws: today's outline, in Norway's group from 1926 (the Svalbard Treaty came into force in 1925)
+    const sv50 = await page.evaluate(() => {
+      const d = window.__geo.state.snapDoc, s = d.polities.find((p) => p.n === 'Svalbard' && p.fill?.ne), n = d.polities.find((p) => p.n === 'Norway' && !p.fill);
+      return { a: s?.a || 0, same: !!s && !!n && s.g === n.g };
+    });
+    ok(sv50.a > 40000 && sv50.same, `1950: Svalbard is drawn in Norway's group (${Math.round(sv50.a / 1000)}k km²)`);
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');
