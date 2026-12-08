@@ -15116,11 +15116,13 @@
   {
    "q": "Q182324",
    "set": {
-    "y": -100
+    "y": -100,
+    "loc": "Antikythera"
    },
-   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year, shown with \"c.\".",
+   "note": "Wikidata dates this only roughly (to the decade, century or millennium). A rough date BC reached the build one year early (100 BC as 101 BC); moved to the round year, shown with \"c.\". It was labelled with the National Archaeological Museum of Athens, where it is kept today; it was found in an ancient shipwreck in the sea off Antikythera in January 1901 (the Hellenic Ministry of Culture), and is labelled so (the point stays).",
    "source": "https://www.wikidata.org/wiki/Q182324",
-   "verified": false
+   "verified": false,
+   "source2": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html"
   },
   {
    "q": "fQ1741",
@@ -21315,6 +21317,90 @@
    "note": "Filed under battles. It was the storming of the Capitol by rioters while Congress met to count the electoral votes (the write-up, after the staff report of two Senate committees and the House select committee), so it is filed under massacres and attacks, as its own name, an attack, calls it.",
    "source": "https://www.rules.senate.gov/imo/media/doc/Jan%206%20HSGAC%20Rules%20Report.pdf",
    "source2": "https://www.govinfo.gov/content/pkg/GPO-J6-REPORT/html-submitted/ch8.html",
+   "verified": true
+  },
+  {
+   "q": "Q184928",
+   "set": {
+    "loc": "Saint Petersburg",
+    "lo": 30.3167,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The point lay in the middle of Russia (66°25′N, 94°15′E), given for the country as a whole. The revolution began in St. Petersburg, where on 22 January 1905 imperial forces opened fire on workers marching to the Winter Palace (HISTORY.com, in the write-up), so the point is put at Saint Petersburg (59°57′N, 30°19′E, from its Wikidata item).",
+   "source": "https://www.history.com/this-day-in-history/january-22/bloody-sunday-massacre-in-russia",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q6743",
+   "set": {
+    "loc": "Paris",
+    "lo": 2.3522,
+    "la": 48.8567,
+    "mc": "FR"
+   },
+   "note": "The point lay in the middle of France (47°N, 2°E), given for the country as a whole. The events began in Paris: on 3 May 1968 the police cleared the students occupying the Sorbonne, fighting broke out in the Latin Quarter and barricades went up (Hérodote, in the write-up), so the point is put at Paris (48°51′24″N, 2°21′8″E, from its Wikidata item).",
+   "source": "https://www.herodote.net/3_mai_1968-evenement-19680503.php",
+   "source2": "https://www.wikidata.org/wiki/Q90",
+   "verified": true
+  },
+  {
+   "q": "Q169789",
+   "set": {
+    "loc": "St. Peter's Basilica",
+    "lo": 12.4534,
+    "la": 41.9022,
+    "mc": "VA",
+    "p": null,
+    "pw": null
+   },
+   "note": "It had no place on the map. John XXIII opened the council on 11 October 1962 in St. Peter's Basilica, beside the apostle's tomb ('in hac Vaticana Basilica … hic ad Sancti Petri sepulcrum', his opening address), so the point is put there (41°54′8″N, 12°27′12″E, from the basilica's Wikidata item, which gives its country as Vatican City). The map does not draw Vatican City, and the council is filed under no state rather than under Italy, which the map draws round it.",
+   "source": "https://www.vatican.va/content/john-xxiii/la/speeches/1962/documents/hf_j-xxiii_spe_19621011_opening-council.html",
+   "source2": "https://www.wikidata.org/wiki/Q12512",
+   "verified": true
+  },
+  {
+   "q": "Q99659280",
+   "set": {
+    "loc": "Nagorno-Karabakh",
+    "lo": 46.7519,
+    "la": 39.8153,
+    "mc": "AZ"
+   },
+   "note": "It had no place on the map and was filed under Armenia. Wikidata gives its location as Nagorno-Karabakh first, and the war was fought over Nagorno-Karabakh and the territories around it, internationally recognised as part of Azerbaijan (the CRS, in the write-up), so the point is put in Nagorno-Karabakh (39°48′55″N, 46°45′7″E, from its Wikidata item), and the war is filed under Azerbaijan, the state the map of 2020 draws there.",
+   "source": "https://www.wikidata.org/wiki/Q99659280",
+   "source2": "https://www.wikidata.org/wiki/Q44302",
+   "verified": true
+  },
+  {
+   "q": "Q16335075",
+   "set": {
+    "loc": "Donbas"
+   },
+   "note": "Labelled Luhansk Oblast, the last of the places Wikidata gives for it (the Donbas, Donetsk Oblast and Luhansk Oblast); the war was fought in the Donbas, and it is labelled so (the point, Wikidata's 48°N, 38°E, stays).",
+   "source": "https://www.wikidata.org/wiki/Q16335075",
+   "verified": true
+  },
+  {
+   "q": "Q165425",
+   "set": {
+    "loc": "Gulf of Patras"
+   },
+   "note": "Labelled Gulf of Corinth, one of the places Wikidata gives for it (near Nafpaktos, the Gulf of Corinth, the Gulf of Patras); the battle was fought at the mouth of the Gulf of Patras, off Lepanto (Encyclopedia.com), and it is labelled so (the point, Wikidata's 38°12′N, 21°18′E, stays).",
+   "source": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-lepanto",
+   "source2": "https://www.wikidata.org/wiki/Q165425",
+   "verified": true
+  },
+  {
+   "q": "Q133574091",
+   "set": {
+    "lo": 95.9363,
+    "la": 22.011,
+    "mc": "MM"
+   },
+   "note": "The point was the one in Wikidata (22.013°N, 95.922°E); it is put at the epicentre in the catalogue of the US Geological Survey (22.011°N, 95.9363°E).",
+   "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pn9s&format=geojson",
    "verified": true
   }
  ]
