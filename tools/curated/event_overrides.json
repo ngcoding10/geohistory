@@ -21402,6 +21402,110 @@
    "note": "The point was the one in Wikidata (22.013°N, 95.922°E); it is put at the epicentre in the catalogue of the US Geological Survey (22.011°N, 95.9363°E).",
    "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000pn9s&format=geojson",
    "verified": true
+  },
+  {
+   "q": "Q191836",
+   "set": {
+    "loc": "Washington, D.C.",
+    "lo": -77.0367,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "It had no place on the map. The convention was concluded at Washington on 3 March 1973 (the treaty database of the Netherlands, in the write-up; it is also called the Washington Convention), so the point is put at Washington, D.C. (38°53′42″N, 77°2′12″W, from its Wikidata item).",
+   "source": "https://verdragenbank.overheid.nl/en/Treaty/Details/002537.html",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "Q182252",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "It had no place on the map. Its date is the launch, on 11 April 1970 from pad 39A at the Kennedy Space Center (the NSSDCA, in the write-up), so the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item).",
+   "source": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1970-029A",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q180764",
+   "set": {
+    "loc": "Nicomedia",
+    "lo": 29.9175,
+    "la": 40.7625,
+    "mc": "TR",
+    "mi": null
+   },
+   "note": "The point lay at Rome, given for the Roman Empire as a whole; no source places the edict there. Constantine and Licinius agreed its terms at Milan early in 313, and the record's June is when Licinius, having entered Nicomedia, had the letter that preserves them published there, on the Ides (13th) of June 313 (Lactantius, On the Deaths of the Persecutors, ch. 48, and Wikipedia, in the write-up), so the point is put at Nicomedia, now İzmit (40°45′45″N, 29°55′3″E, from its Wikidata item).",
+   "source": "https://www.newadvent.org/fathers/0705.htm",
+   "source2": "https://www.wikidata.org/wiki/Q209349",
+   "verified": true
+  },
+  {
+   "q": "Q190517",
+   "set": {
+    "loc": "Wuchang (Wuhan)",
+    "lo": 114.2975,
+    "la": 30.595,
+    "mc": "CN",
+    "ap": null
+   },
+   "note": "The point lay in the middle of China (38°N, 103°E), labelled Qing dynasty. The revolution began with the Wuchang Uprising of 10 October 1911, the record's date (Wikipedia and the Office of the Historian, in the write-up), so the point is put at Wuhan, which Wuchang is now part of (30°35′42″N, 114°17′51″E, from its Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/1911_Revolution",
+   "source2": "https://www.wikidata.org/wiki/Q11746",
+   "verified": true
+  },
+  {
+   "q": "Q32929",
+   "set": {
+    "loc": "Silesia",
+    "lo": 17.0325,
+    "la": 51.11,
+    "mc": "PL"
+   },
+   "note": "It had no place on the map. The war began with Frederick II's invasion of Silesia in December 1740 (the 1911 Britannica and Rowlands, in the write-up), so the point is put in Silesia, at its capital, Breslau (now Wrocław, 51°6′36″N, 17°1′57″E, from its Wikidata item); the sources name no crossing point.",
+   "source": "https://en.wikisource.org/api/rest_v1/page/html/1911_Encyclop%C3%A6dia_Britannica%2FAustrian_Succession%2C_War_of_the",
+   "source2": "https://www.wikidata.org/wiki/Q1799",
+   "verified": true
+  },
+  {
+   "q": "Q477108",
+   "set": {
+    "loc": "New Delhi",
+    "lo": 77.2089,
+    "la": 28.6139,
+    "mc": "IN"
+   },
+   "note": "It had no place on the map. The members of the Constituent Assembly signed the Constitution in the Constitution Hall of Parliament in New Delhi on 24 January 1950, and it came into force on 26 January (the Press Information Bureau, in the write-up), so the point is put at New Delhi (28°36′50″N, 77°12′32″E, from its Wikidata item).",
+   "source": "https://www.pib.gov.in/FactsheetDetails.aspx?Id=148584&reg=48&lang=2",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "Q836386",
+   "set": {
+    "loc": "Kyiv",
+    "lo": 30.5236,
+    "la": 50.45,
+    "mc": "UA"
+   },
+   "note": "It had no place on the map. The protests were centred on Independence Square (the Maidan) in Kyiv (the Internet Encyclopedia of Ukraine and RFE/RL, in the write-up), so the point is put at Kyiv (50°27′N, 30°31′25″E, from its Wikidata item). The date stays: those sources have the crowds gathering on the evening of 21 November 2004, the record has 22 November, and Wikipedia could not be fetched to compare.",
+   "source": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CO%5CR%5COrangeRevolution.htm",
+   "source2": "https://www.wikidata.org/wiki/Q1899",
+   "verified": true
+  },
+  {
+   "q": "Q35525",
+   "set": {
+    "l": "White House first occupied",
+    "loc": "Washington, D.C."
+   },
+   "note": "Labelled 'White House built' on 1 November 1800, the day John Adams moved in; the house was not yet finished then (Wikipedia and HISTORY.com) and was not completed until 1802 (the editors of the Adams Papers), all in the write-up, so it is labelled 'White House first occupied'. It was labelled Northwest, the quadrant of Washington; it is labelled Washington, D.C. (the point stays).",
+   "source": "https://www.masshist.org/publications/adams-papers/view/AFC14p432",
+   "source2": "https://en.wikipedia.org/api/rest_v1/page/html/White_House",
+   "verified": true
   }
  ]
 }
