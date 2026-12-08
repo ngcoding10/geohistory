@@ -21632,6 +21632,71 @@
    "source": "https://www.livius.org/articles/battle/salamis-480-bce",
    "source2": "https://www.st-andrews.ac.uk/~mnat/~ball0888/salamis/index.html",
    "verified": true
+  },
+  {
+   "q": "Q9172978",
+   "drop": true,
+   "note": "Left out: the same battle as Q16837865, the Battle of Froeschwiller of 18 to 22 December 1793 in the War of the First Coalition; this is a second Wikidata item for it (the Polish Wikipedia's article), with only the year.",
+   "source": "https://www.wikidata.org/wiki/Q9172978",
+   "verified": true
+  },
+  {
+   "q": "Q10600272",
+   "drop": true,
+   "note": "Left out: the same exhibition as Q111526115, the New Zealand Industrial Exhibition held in Wellington in 1885; this is a second Wikidata item for it.",
+   "source": "https://www.wikidata.org/wiki/Q10600272",
+   "verified": true
+  },
+  {
+   "q": "Q109312779",
+   "drop": true,
+   "note": "Left out: the same siege as Q124639433, the Siege of Graciosa of July to 27 August 1489; this is a second Wikidata item for it (the French Wikipedia's article), with only the year.",
+   "source": "https://www.wikidata.org/wiki/Q109312779",
+   "verified": true
+  },
+  {
+   "q": "Q111971790",
+   "drop": true,
+   "note": "Left out: the same campaign as Q699511, the Italian campaign of 1796-1797; this is a second Wikidata item for it (the Catalan Wikipedia's article), with only the years.",
+   "source": "https://www.wikidata.org/wiki/Q111971790",
+   "verified": true
+  },
+  {
+   "q": "Q1495317",
+   "drop": true,
+   "note": "Left out: the Gaspee affair is already on the map as a curated event (cur07, 10 June 1772, at Rhode Island), which this record of the same event duplicated.",
+   "source": "https://www.wikidata.org/wiki/Q1495317",
+   "verified": true
+  },
+  {
+   "q": "Q1612780",
+   "drop": true,
+   "note": "Left out: the Boston Port Act is already on the map as a curated event (cur10, 31 March 1774), which this record of the same act duplicated.",
+   "source": "https://www.wikidata.org/wiki/Q1612780",
+   "verified": true
+  },
+  {
+   "q": "Q119167118",
+   "drop": true,
+   "note": "Left out: the same siege as Q136490463, the Siege of Várad (Oradea) of 29 September to 3 November 1598 in the Long War; this is a second Wikidata item for it (the Turkish Wikipedia's article), and its point lay far from Oradea.",
+   "source": "https://www.wikidata.org/wiki/Q119167118",
+   "verified": true
+  },
+  {
+   "q": "Q133098437",
+   "set": {
+    "l": "Nazi genocides"
+   },
+   "note": "Name corrected: this item is the Russian Wikipedia's article on the Nazi genocides of 1933 to 1945 (Jews, Roma and others); its English label \"Holocaust\" made it a second \"Holocaust\" in 1933, beside The Holocaust (Q2763).",
+   "source": "https://www.wikidata.org/wiki/Q133098437",
+   "verified": true
+  },
+  {
+   "q": "fQ1470101",
+   "drop": true,
+   "note": "Left out: the founding of the Kingdom of Hungary in 1000 is already on the map (fQ171150); this item is the kingdom's Árpád period of 1000 to 1301, and its founding showed as a second \"Kingdom of Hungary founded\".",
+   "source": "https://www.wikidata.org/wiki/Q1470101",
+   "verified": true
   }
  ]
 }

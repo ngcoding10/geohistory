@@ -968,8 +968,12 @@ and sentences cut off after an abbreviation or left without their full stop). Ev
   year that the date does not have (Pioneer 10's launch dated 1973, the Zhuhai car attack of 11 November
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
-  a day that differs only by time zone (an earthquake at night, UTC) is left. `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,323 in all), each with its source, and the app shows each
+  a day that differs only by time zone (an earthquake at night, UTC) is left. Events that the data has twice (a
+  second Wikidata item for the same battle, siege or exhibition, often another language's article, or a curated
+  event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
+  ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
+  `tools/curated/event_overrides.json`
+  holds them with the other hand corrections (2,332 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
