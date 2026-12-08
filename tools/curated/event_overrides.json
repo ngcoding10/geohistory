@@ -21922,6 +21922,130 @@
    "source": "https://history.state.gov/milestones/1993-2000/oslo",
    "source2": "https://www.wikidata.org/wiki/Q35525",
    "verified": true
+  },
+  {
+   "q": "Q4871830",
+   "set": {
+    "d": "battle of 404 or 403 BC at Piraeus, in which Athenian exiles under Thrasybulus defeated the forces of the Thirty Tyrants and the Spartan garrison"
+   },
+   "note": "Its description said 403 BCE and its date is 404 BC; the article dates the battle 404 BC or 403 BC (it followed the exiles' seizure of Phyle in late 404 BC), so the date stays and the description gives both years.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Munychia",
+   "verified": true
+  },
+  {
+   "q": "Q76920937",
+   "set": {
+    "d": "battles of the Korean War for Hill 355 (Kowang-san), in October and November 1951 and in October 1952"
+   },
+   "note": "Its description said 1951 and its date is 24 October 1952; the article describes three battles for the hill, on 3–4 October 1951, 22–25 November 1951 and 23–24 October 1952, so the date (the last of them) stays and the description names all three.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kowang-san",
+   "verified": true
+  },
+  {
+   "q": "Q55605021",
+   "set": {
+    "d": "1700 siege during the Hill States–Sikh wars"
+   },
+   "note": "Its description said 1701 and its date is 29 August 1700; the article dates the siege 29 August – 3 October 1700 (rev 1370619776), so the date stays and the description gives 1700.",
+   "source": "https://en.wikipedia.org/wiki/First_siege_of_Anandpur",
+   "verified": true
+  },
+  {
+   "q": "Q3591475",
+   "set": {
+    "lo": 55.7643,
+    "la": -21.3085,
+    "loc": "Saint-Philippe, Réunion",
+    "mc": "FR"
+   },
+   "note": "The point lay in Oman (21.3°N, 55.8°E): the latitude had lost its sign. The eruption's Wikidata item puts it at 21°18′30″S 55°45′52″E, in Saint-Philippe on Réunion.",
+   "source": "https://www.wikidata.org/wiki/Q3591475",
+   "verified": true
+  },
+  {
+   "q": "Q12857637",
+   "set": {
+    "lo": 4.3814,
+    "la": 50.8414,
+    "mc": "BE"
+   },
+   "note": "The point lay at Sochi in Russia (43°36′N 39°43′E), where the summit was to have met as the G8 (the item names it 'G8 Russia 2014'); it met in Brussels, in the Justus Lipsius building, which the item gives as its location (50°50′29″N 4°22′53″E, from the building's item).",
+   "source": "https://www.wikidata.org/wiki/Q12857637",
+   "source2": "https://www.wikidata.org/wiki/Q1714471",
+   "verified": true
+  },
+  {
+   "q": "Q3555607",
+   "set": {
+    "lo": 48.5163,
+    "la": 34.8065,
+    "mc": "IR"
+   },
+   "note": "The point lay off Somalia (4°47′N 48°31′E): the latitude had lost a digit. The battle was fought at Ecbatana (modern Hamadan, Iran), which its Wikidata item puts at 34°48′23″N 48°30′59″E.",
+   "source": "https://www.wikidata.org/wiki/Q696193",
+   "source2": "https://www.wikidata.org/wiki/Q3555607",
+   "verified": true
+  },
+  {
+   "q": "Q961673",
+   "set": {
+    "lo": 2.135,
+    "la": 48.805,
+    "mc": "FR"
+   },
+   "note": "Placed at Versailles in Kentucky (38.05°N 84.73°W). The treaty's Wikidata item gives its location as Versailles in France, at 48°48′18″N 2°8′6″E (the city's item).",
+   "source": "https://www.wikidata.org/wiki/Q961673",
+   "source2": "https://www.wikidata.org/wiki/Q621",
+   "verified": true
+  },
+  {
+   "q": "Q1368222",
+   "set": {
+    "loc": "Humen (the Bogue)",
+    "lo": 113.6736,
+    "la": 22.8192,
+    "mc": "CN"
+   },
+   "note": "Placed in Kansas (39.36°N 99.69°W), at a place named Bogue that the treaty's Wikidata item gives as its location. The item also puts it in Humen, Dongguan (Guangdong), the town at the Bogue, at 22°49′9″N 113°40′25″E (the town's item).",
+   "source": "https://www.wikidata.org/wiki/Q1368222",
+   "source2": "https://www.wikidata.org/wiki/Q1637048",
+   "verified": true
+  },
+  {
+   "q": "Q3536749",
+   "set": {
+    "lo": -1.4764,
+    "la": 43.4925,
+    "mc": "FR"
+   },
+   "note": "Placed at Bayonne in New Jersey (40.66°N 74.11°W), the place the Wikidata item gives as location; the item describes a 1856 border treaty between France and Spain and gives France as the country. Bayonne in France is at 43°29′33″N 1°28′35″W (the city's item).",
+   "source": "https://www.wikidata.org/wiki/Q3536749",
+   "source2": "https://www.wikidata.org/wiki/Q134674",
+   "verified": true
+  },
+  {
+   "q": "Q3536745",
+   "set": {
+    "lo": -1.4764,
+    "la": 43.4925,
+    "mc": "FR"
+   },
+   "note": "Placed at Bayonne in New Jersey (40.66°N 74.11°W), the place the Wikidata item gives as location; the item describes a 1862 border treaty between France and Spain and gives France as the country. Bayonne in France is at 43°29′33″N 1°28′35″W (the city's item).",
+   "source": "https://www.wikidata.org/wiki/Q3536745",
+   "source2": "https://www.wikidata.org/wiki/Q134674",
+   "verified": true
+  },
+  {
+   "q": "Q3536746",
+   "set": {
+    "lo": -1.4764,
+    "la": 43.4925,
+    "mc": "FR"
+   },
+   "note": "Placed at Bayonne in New Jersey (40.66°N 74.11°W), the place the Wikidata item gives as location; the item describes a 1866 border treaty between France and Spain and gives France as the country. Bayonne in France is at 43°29′33″N 1°28′35″W (the city's item).",
+   "source": "https://www.wikidata.org/wiki/Q3536746",
+   "source2": "https://www.wikidata.org/wiki/Q134674",
+   "verified": true
   }
  ]
 }

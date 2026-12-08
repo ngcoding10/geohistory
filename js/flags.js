@@ -85,6 +85,14 @@ function card(cx, img, sx, sy, sw, sh, hpx, { frame = 2, radius = 5 } = {}) {
 }
 const scratch = () => document.createElement('canvas').getContext('2d', { willReadFrequently: true });
 
+/** The width in CSS pixels of the image 'now-<ISO>' (as card() below draws it), or 0 when there is none. */
+export function nowChipWidth(iso) {
+  const r = NOW?.a?.[iso];
+  if (!r) return 0;
+  const hh = 11 * RATIO;
+  return (Math.round(Math.max(hh * 0.9, Math.min(hh * 2.1, Math.round((r[2] / r[3]) * hh)))) + 4) / RATIO;
+}
+
 /** Add today's flags to the map as images 'now-<ISO>' (once): 13 CSS pixels high with the frame, about the
  *  height of a capital letter of a name (MapLibre draws an image inside a text at its own size). */
 export async function addNowImages(map) {

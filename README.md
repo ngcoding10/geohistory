@@ -563,6 +563,23 @@ marker may lie over a name until the map rests, when the names move aside again.
 1280 × 800, large names that appeared or disappeared: from 1938, 30 before and 2 now (the borders' own changes);
 from 1900, 20 and 10.
 
+**Moved names stay over their land (round 46).** At world zoom a name's move is wide in degrees, and its middle
+could land over a neighbour: in ten sample years (200 BC to 2000), 13 of the 74 large and medium names drawn on a
+phone (390 × 844) and 20 of the 121 in a 1280 × 800 window stood over another state's land (in 1415 the Mamluk
+Sultanate's over the Sahara and the Sayyid dynasty's over the Timurid Empire; in 1950 the French Empire's over Egypt).
+Each name now carries, for each tile zoom from 0 to 4, the places it may take (`text-variable-anchor-offset`, worked
+out in `js/prepare.js` `nameMoves`): only those that keep its middle over its own land (an empire's: any of its
+parts) or over the sea, tried at three zooms across the step, the best first; besides above and beside its point it
+may shift a little about it, and on its point it may always stand. To know where a name's middle falls, its lines
+are laid out as MapLibre lays them out, from the widths of the font's glyphs (`js/glyphw.js`, written by
+`tools/glyph_widths.py`) and of the flag after it: the boxes came within a pixel or two of MapLibre's (counted at an
+average width per letter, the Holy Roman Empire's name of 1100, in four lines, came out as two). Now 79 names are
+drawn on the phone, 6 of them over another's land, and 123 in the window, 4 of them. The places are worked out as
+the map is prepared, a name at a time between frames, and kept while the shapes about a name stay the same: playing
+from 1880, about 7 ms of work for each change (12 ms without keeping them; three in four are looked up), and the
+longest single step of the preparation is as long as before (5 to 11 ms). A ring of many points is now tested by
+the edges in its band of latitude only (`js/geo.js`; the same answers as over all its edges on 200,000 test points).
+
 **Flag fill, faded** (`js/flagfill.js`, round 15). The flags drawn over the land are faded once per flag when it is
 first needed, in pixel code (not `ctx.filter`, which older Safari lacks): each colour keeps 55% of its saturation
 (45% less) and is then mixed 26% of the way towards the paper colour, so a flag reads as a tinted ground and the

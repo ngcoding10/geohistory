@@ -28,7 +28,8 @@ export const modernOf = (pk) => FC?.p?.[pk] || null;
 import { makeAreaTest, bboxOf } from './geo.js';
 import { outlineSteps } from './outline.js';
 import { runSync, runSliced } from './steps.js';
-import { flagFor, nowName } from './flags.js';
+import { flagFor, nowName, nowChipWidth } from './flags.js';
+import { BOLD_ADV } from './glyphw.js';
 
 // today's country at a point (set by main.js once data/base/modern.json is in): (lon, lat) -> ISO code or null
 let modernAt = null;
@@ -125,6 +126,178 @@ function labelLine(geoms, l) {
   return { line, len: (b - a) };
 }
 
+// ---- where a name may move (round 46)
+// A name that cannot stand on its point (an event marker is there) moves above or beside it (round 24). At world zoom
+// such a move is wide in degrees: in ten sample years the middle of a moved name stood over another state's land in
+// 13 of the 74 large and medium names drawn on a phone (390 x 844; in 1415 the Mamluk Sultanate's name over the
+// Sahara, the Polish–Lithuanian union's over the Golden Horde, the Sayyid dynasty's over the Timurid Empire) and in
+// 20 of 121 in a 1280 x 800 window (the French Empire's over Egypt in 1950). So each name is given, for each tile
+// zoom it is laid out at (0 to 4; above that all moves are short), only the places that keep its middle over its own
+// land (an empire's: over any of its parts) or over the sea somewhere in that zoom step, the best first; besides
+// above and beside its point it may shift a little about it, and on its point it may always stand. In the same years
+// 79 names were drawn on the phone, 6 of them over another's land, and 123 in the window, 4 of them.
+// The layers take them as text-variable-anchor-offset (js/map.js), with the offsets text-radial-offset gave.
+const MID = 250000;             // the medium names (js/map.js AREA.m); BIG is the large ones (AREA.l)
+const MOVE = {
+  // big: the large states and the empires (js/map.js bigPt); mid: lbl-m; part: lbl-part, each with the layout its
+  // layer gives it: capitals or not, text-letter-spacing and text-max-width in ems, text-line-height
+  big: { r: 0.9, anchors: ['bottom', 'left', 'right', 'bottom-left', 'bottom-right'], nudges: [[-1.2, 0], [1.2, 0], [0, -0.8], [-1.2, -0.6], [1.2, -0.6], [-2.4, 0], [2.4, 0], [-2.4, -0.9], [2.4, -0.9]], upper: true, sp: 0.04, maxW: 7, lh: 1.1, bands: [0, 1, 2, 3, 4] },
+  mid: { r: 0.8, anchors: ['top', 'bottom', 'left', 'right'], nudges: [[-1.2, 0], [1.2, 0], [0, -0.7], [0, 0.7]], upper: false, sp: 0, maxW: 7.5, lh: 1.2, bands: [1, 2, 3, 4] },
+  part: { r: 0.8, anchors: ['top', 'bottom'], nudges: [[-1.2, 0], [1.2, 0]], upper: false, sp: 0, maxW: 7.5, lh: 1.2, bands: [3, 4] },
+};
+const lerp = (x, x0, x1, y0, y1) => (x <= x0 ? y0 : x >= x1 ? y1 : y0 + ((y1 - y0) * (x - x0)) / (x1 - x0));
+// the text size at a zoom, as js/map.js sets it (bigSize, and zoomIn for lbl-m and lbl-part)
+const sizeAt = (kind, z, a) => (kind === 'big' ? lerp(z, 1, 5, lerp(a, 1300000, 12000000, 9.8, 12), lerp(a, 1300000, 12000000, 12.5, 15.5))
+  : kind === 'mid' ? lerp(z, 1.5, 5, 10.5, 13.5) : lerp(z, 3, 6, 11.5, 14));
+// the offset of each anchor in ems (text-radial-offset r: diagonal anchors r/√2 each way), and the middle of the
+// name from its point in px for a box of w x h px at text size f
+const offsetOf = (an, r) => { const q = r / Math.SQRT2; return { bottom: [0, -r], top: [0, r], left: [r, 0], right: [-r, 0], 'bottom-left': [q, -q], 'bottom-right': [-q, -q] }[an]; };
+const middleOf = (an, off, w, h, f) => [off[0] * f + (an.endsWith('left') ? w / 2 : an.endsWith('right') ? -w / 2 : 0),
+  off[1] * f + (an.startsWith('bottom') ? -h / 2 : an.startsWith('top') ? h / 2 : 0)];
+// The lines of a name as MapLibre lays them out (src/symbol/shaping.ts): it may break after a space, a dash and a few
+// other marks, or after an image, and picks the breaks that bring the lines nearest an even share of the whole width
+// within text-max-width (the last line rather shorter than longer), counting the glyphs' own widths (js/glyphw.js).
+// Worked out like this, the boxes of the big names drawn in four sample years on a phone came within a pixel or two
+// of MapLibre's; counted at 0.72 em a letter and broken at the max width, a name of three words and a flag (the Holy
+// Roman Empire's in 1100, in four lines) was put in two.
+const advOf = (cp) => { const b = BOLD_ADV[cp - (cp % 256)]; return b ? b.charCodeAt(cp % 256) - 48 : 0; };
+const BREAKS = new Set([10, 32, 38, 41, 43, 45, 47, 173, 183, 8203, 8208, 8211, 8231]);
+const IMG = -1;
+/** [[ems of the glyphs, px of the image], ...] for each line of name n in a layer of kind m; chip: the width in px of
+ *  today's flag after the name (0: none); lts: the text size the tile is laid out with (at its zoom + 1). */
+const linesOf = (n, m, chip, lts) => {
+  const cps = Array.from(m.upper ? n.toUpperCase() : n, (c) => c.codePointAt(0));
+  if (chip) cps.push(32, IMG);
+  const adv = (cp) => (cp === IMG ? chip / lts : advOf(cp) / 24) + m.sp;
+  let total = 0;
+  for (const cp of cps) total += adv(cp);
+  const target = total / Math.max(1, Math.ceil(total / m.maxW));
+  const bad = (w, last) => { const r = (w - target) ** 2; return last ? (w < target ? r / 2 : r * 2) : r; };
+  const brk = [];
+  const at = (i, x, last) => {
+    let prior = null, b = bad(x, last);
+    for (const q of brk) { const v = bad(x - q.x, last) + q.b; if (v <= b) { prior = q; b = v; } }
+    return { i, x, prior, b };
+  };
+  let x = 0;
+  cps.forEach((cp, i) => {
+    if (cp !== 32 && cp !== 10) x += adv(cp);    // (a space takes no room at the end of a line)
+    if (i < cps.length - 1 && (BREAKS.has(cp) || cp === IMG)) brk.push(at(i + 1, x, false));
+  });
+  const cuts = [];
+  for (let e = at(cps.length, x, true); e; e = e.prior) cuts.unshift(e.i);
+  const lines = [];
+  let s = 0;
+  for (const c of cuts) {
+    let a = s, b = c;
+    while (a < b && cps[a] === 32) a++;
+    while (b > a && cps[b - 1] === 32) b--;
+    let em = 0, img = 0;
+    for (let i = a; i < b; i++) if (cps[i] === IMG) img = chip; else em += advOf(cps[i]) / 24 + m.sp;
+    lines.push([em, img]);
+    s = c;
+  }
+  return lines;
+};
+// the box of those lines in px at text size f (the flag scales with the text from its size at lts; a line with it is
+// as high as the flag, 13 px, if that is more)
+const boxOf = (lines, m, f, lts) => {
+  let w = 0, h = 0;
+  for (const [em, img] of lines) {
+    w = Math.max(w, em * f + (img * f) / lts);
+    h += img ? Math.max(m.lh * f, (13 * f) / lts) : m.lh * f;
+  }
+  return [w, h];
+};
+// the places a name may take other than its point, as [anchor, offset in ems]: first the whole name shifted a little
+// (still about its point), then the name above or beside its point
+const CANDS = Object.fromEntries(Object.entries(MOVE).map(([k, m]) => [k, [...m.nudges.map((o) => ['center', o]), ...m.anchors.map((an) => [an, offsetOf(an, m.r)])]]));
+export const MOVE_FULL = Object.fromEntries(Object.entries(CANDS).map(([k, c]) => [k, ['center', [0, 0], ...c.flat()]]));
+
+// the places found for a name at a zoom step, by all they depend on (see nameMoves); a shape is known by a number
+const MOVES_SEEN = new Map();
+const GEOM_ID = new WeakMap();
+let geomIds = 0;
+const idOf = (g) => { let i = GEOM_ID.get(g); if (i === undefined) GEOM_ID.set(g, (i = geomIds++)); return i; };
+
+/** For a prepared map: (t, n, a, at, chip, own) => the properties v0 to v4 (the places a name may take at each tile
+ *  zoom, as anchor-offset lists) and vk (a key of them), for the names whose layers move them; chip: the width of the
+ *  flag after the name (0: none); own(feature): is that shape the name's own land. */
+function nameMoves(doc) {
+  // the shapes by 10-degree cells (of longitude and of Mercator y in degrees), to find the land under a point
+  const cells = new Map();
+  const cy = (lat) => Math.min(35, Math.max(0, Math.floor((mercY(lat) + 180) / 10)));
+  const cx = (lon) => Math.min(35, Math.max(0, Math.floor((lon + 180) / 10)));
+  for (const f of doc.features) {
+    const b = f._bb;
+    if (!b) continue;
+    for (let i = cx(b[0]); i <= cx(b[2]); i++) for (let j = cy(b[1]); j <= cy(b[3]); j++) {
+      const c = i * 36 + j;
+      let l = cells.get(c);
+      if (!l) cells.set(c, (l = []));
+      l.push(f);
+    }
+  }
+  // may a name's middle stand at x, y: over the sea (no shape there) or over its own land (`own` says of a shape
+  // whether it is); a shape that is not its own is only tested while no land has been found
+  const free = (x, y, own) => {
+    let land = false;
+    for (const f of cells.get(cx(x) * 36 + cy(y)) || []) {
+      const b = f._bb;
+      if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) continue;
+      if (own(f)) { if (makeAreaTest([f.geometry])(x, y)) return true; }
+      else if (!land && makeAreaTest([f.geometry])(x, y)) land = true;
+    }
+    return !land;
+  };
+  return (t, n, a, at, chip, own) => {
+    const kind = t === 'e' || (t === 's' && a >= BIG) ? 'big' : t === 's' && a >= MID ? 'mid' : t === 'p' && a >= MID ? 'part' : null;
+    if (!kind || !at) return {};
+    const m = MOVE[kind];
+    const out = {};
+    let vk = '';
+    const cands = CANDS[kind];
+    const base = t + kind + '|' + n + '|' + at[0] + ',' + at[1] + '|' + chip + '|';
+    for (const z of m.bands) {
+      // each place is tried at three zooms across the step (a move is widest in degrees at the lower end, the name
+      // largest at the upper): a place whose middle is over another state's land at all three is left out, and those
+      // over the name's own land or the sea at more of them come first, else in the order of the list. (With only
+      // the places above and beside the point, and the box guessed from the number of letters, the Ottoman and
+      // Spanish empires' names had none left on the phone's world view in 1600 and were not drawn.)
+      const lts = sizeAt(kind, z + 1, a), lines = linesOf(n, m, chip, lts);
+      const sz = [z + 0.15, z + 0.5, z + 0.85].map((zz) => { const f = sizeAt(kind, zz, a); return [360 / (512 * 2 ** zz), f, ...boxOf(lines, m, f, lts)]; });
+      // the middle of the name in each place at each zoom
+      const pts = cands.map(([an, off]) => sz.map(([deg, f, w, h]) => {
+        const [dx, dy] = middleOf(an, off, w, h, f);
+        return [((((at[0] + dx * deg + 180) % 360) + 360) % 360) - 180, unmercY(mercY(at[1]) - dy * deg)];
+      }));
+      // the shapes those may fall in, and which of them are the name's own: a name with the same shapes about it as
+      // in a year before has the same places (while the years play, most names are looked up, not worked out again)
+      const near = new Set();
+      for (const ps of pts) {
+        for (const [x, y] of ps) {
+          for (const f of cells.get(cx(x) * 36 + cy(y)) || []) {
+            const b = f._bb;
+            if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) near.add(f);
+          }
+        }
+      }
+      const key = base + z + '|' + sz.map((q) => q[1]).join(',') + '|' + lts + '|' + [...near].map((f) => idOf(f.geometry) * 2 + (own(f) ? 1 : 0)).sort((i, j) => i - j).join(',');
+      let order = MOVES_SEEN.get(key);
+      if (!order) {
+        const bad = pts.map((ps) => ps.reduce((c, [x, y]) => c + (free(x, y, own) ? 0 : 1), 0));
+        order = cands.map((_, i) => i).filter((i) => bad[i] < 3).sort((i, j) => bad[i] - bad[j] || i - j);
+        if (MOVES_SEEN.size >= 8000) MOVES_SEEN.clear();
+        MOVES_SEEN.set(key, order);
+      }
+      out['v' + z] = ['center', [0, 0], ...order.flatMap((i) => cands[i])];
+      vk += order.map((i) => i.toString(36)).join('') + '.';
+    }
+    out.vk = vk;
+    return out;
+  };
+}
+
 /** Prepare a snapshot document for a year. Returns the signature of its empire groups.
  *  `prev`: the label places of the map shown before (doc._lbl of that map). While the years run, a power's
  *  name stays where it was as long as that place is still inside the power, so names do not jump about. */
@@ -195,6 +368,15 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
   }
 
   yield;
+  // the boxes the war layer finds a battle's land by (main.js updateWar), and the names' moves below the land under
+  // a point: here, in slices, not as the year shows (a shape's box is worked out once, js/geo.js: a few shapes at a
+  // time, for those not seen before)
+  for (let i = 0; i < doc.features.length; i++) {
+    const f = doc.features[i];
+    if (!f._bb) { f._bb = bboxOf([f.geometry]); if (i % 12 === 11) yield; }
+  }
+  const movesOf = nameMoves(doc);
+  yield;
   // ---- labels
   const labels = [], lines = [];
   const placed = new Map();
@@ -212,7 +394,19 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     const mf = nowChip(iso, n, core?.n || p.n, year);
     return mf ? { mf } : {};
   };
-  const point = (t, n, a, p, extra = {}, at = p.l) => labels.push({ type: 'Feature', geometry: { type: 'Point', coordinates: at }, properties: { t, n, a, k: kOf.get(p) ?? -1, ...chipOf(t, n, p), ...extra } });
+  // a name that moves aside from a marker (round 46: see nameMoves): an empire's over any of its parts, a state's or
+  // a part's over its own land
+  const ownOf = (t, p) => {
+    const k = kOf.get(p);
+    return t === 'e' && groups[p.g] ? (f) => pols[f.properties.k].g === p.g : (f) => f.properties.k === k;
+  };
+  const moving = [];      // the names whose places are worked out below, in steps
+  const point = (t, n, a, p, extra = {}, at = p.l) => {
+    const chip = chipOf(t, n, p);
+    const f = { type: 'Feature', geometry: { type: 'Point', coordinates: at }, properties: { t, n, a, k: kOf.get(p) ?? -1, ...chip, ...extra } };
+    labels.push(f);
+    moving.push([f, chip.mf ? nowChipWidth(chip.mf.slice(4)) : 0, p]);
+  };
   const big = (t, n, a, p) => {
     const geoms = (featsOf.get(pols.indexOf(p)) || []).map((f) => f.geometry);
     let key = t + '|' + n;
@@ -280,6 +474,12 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
       for (const p of ms) point('u', text(p), p.a, p, { zf: 99 });
     }
   }
+  // where each name may move: a large name over detailed land, worked out afresh, takes a few milliseconds
+  for (const [f, chip, p] of moving) {
+    const q = f.properties;
+    const mv = movesOf(q.t, q.n, q.a, f.geometry.coordinates, chip, ownOf(q.t, p));
+    if (mv.vk !== undefined) { Object.assign(q, mv); yield; }
+  }
   doc.labels = { type: 'FeatureCollection', features: labels };
   doc.labelLines = { type: 'FeatureCollection', features: lines };
   doc._lbl = placed;
@@ -288,7 +488,8 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
   // the Swedish Empire in 1611), and the flags after them
   let nh = 0;
   for (const f of labels) {
-    const t = f.properties.t + f.properties.n + '|' + (f.properties.mf || '');
+    // (and where a name may move: the land round it can change in a year whose groups and names stay)
+    const t = f.properties.t + f.properties.n + '|' + (f.properties.mf || '') + (f.properties.vk || '');
     for (let i = 0; i < t.length; i++) nh = (Math.imul(nh, 31) + t.charCodeAt(i)) >>> 0;
   }
   // and the colours (a power's planned colour can change in a year that keeps the groups)
@@ -300,12 +501,6 @@ function* prepareSteps(doc, { emp, powers, year, dark, prev = null }) {
     doc.outlines = yield* outlineSteps(doc);
     doc._olSig = sig;
     doc._olMs = Math.round(performance.now() - t0);
-  }
-  // the boxes the war layer finds a battle's land by (main.js updateWar): here, in slices, not as the year shows
-  // (a shape's box is worked out once, js/geo.js: a few shapes at a time, for those not seen before)
-  for (let i = 0; i < doc.features.length; i++) {
-    const f = doc.features[i];
-    if (!f._bb) { f._bb = bboxOf([f.geometry]); if (i % 12 === 11) yield; }
   }
   return doc.sig;
 }

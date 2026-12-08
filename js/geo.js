@@ -9,6 +9,40 @@ function inRing(x, y, ring) {
   return inside;
 }
 
+// A ring of many points is tested by the edges in its band of latitude only: its height is cut into bands, each edge
+// listed in every band it reaches (worked out on the ring's first test; the shapes are kept and never changed). The
+// count of crossings is the same as over all the edges: an edge that crosses the point's latitude is in its band.
+const bandsOf = new WeakMap();
+function bandIndex(ring) {
+  const n = ring.length;
+  let s = Infinity, t = -Infinity;
+  for (let i = 0; i < n; i++) { const y = ring[i][1]; if (y < s) s = y; if (y > t) t = y; }
+  const B = Math.max(1, Math.min(512, n >> 3)), h = (t - s) / B || 1;
+  const bands = Array.from({ length: B }, () => []);
+  for (let i = 0, j = n - 1; i < n; j = i++) {
+    let y0 = ring[i][1], y1 = ring[j][1];
+    if (y0 > y1) { const q = y0; y0 = y1; y1 = q; }
+    const b1 = Math.min(B - 1, Math.floor((y1 - s) / h));
+    for (let b = Math.min(B - 1, Math.floor((y0 - s) / h)); b <= b1; b++) bands[b].push(i);
+  }
+  return { s, t, h, B, bands };
+}
+function inRingFast(x, y, ring) {
+  const n = ring.length;
+  if (n < 64) return inRing(x, y, ring);
+  let ix = bandsOf.get(ring);
+  if (!ix) bandsOf.set(ring, (ix = bandIndex(ring)));
+  if (!(y >= ix.s && y < ix.t)) return false;   // (a crossing edge reaches above the point: below the top)
+  const L = ix.bands[Math.min(ix.B - 1, Math.floor((y - ix.s) / ix.h))];
+  let inside = false;
+  for (let k = 0; k < L.length; k++) {
+    const i = L[k], j = i === 0 ? n - 1 : i - 1;
+    const xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi || 1e-12) + xi) inside = !inside;
+  }
+  return inside;
+}
+
 function polysOf(g) {
   if (!g) return [];
   return g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
@@ -37,7 +71,10 @@ export function makeAreaTest(geoms) {
   const test = (x, y) => {
     for (const { p, bb } of polys) {
       if (x < bb[0] || x > bb[2] || y < bb[1] || y > bb[3]) continue;
-      if (inRing(x, y, p[0]) && !p.slice(1).some((h) => inRing(x, y, h))) return true;
+      if (!inRingFast(x, y, p[0])) continue;
+      let hole = false;
+      for (let i = 1; i < p.length && !hole; i++) hole = inRingFast(x, y, p[i]);
+      if (!hole) return true;
     }
     return false;
   };

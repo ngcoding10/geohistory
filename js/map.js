@@ -9,6 +9,7 @@ import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
 import { runSliced, runSync, wantFrames, holdFrames } from './steps.js';
+import { MOVE_FULL } from './prepare.js';
 import { direction, arrow, sweepSteps, areaIndex, mercY as amercY, unmercY } from './advance.js';
 import { loadFills, fillsReady, fillsOf, ensureImages, extentFor, extentOk, paint, flagTile, setCanvasCap, canvasCap, setFlagPaper, mx, my } from './flagfill.js';
 
@@ -555,24 +556,27 @@ export class HistoryMap extends EventTarget {
     // minor states and the parts of empires: upright, smaller
     sym('lbl-xs', ['all', stOrPart, ...ar(null, AREA.s)], { 'text-font': STATE_F, 'text-size': 10, 'text-padding': 2 }, st, { minzoom: 4.4 });
     sym('lbl-s', ['all', stOrPart, ...ar(AREA.s, AREA.m)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 10, 12), 'text-padding': 2 }, st, { minzoom: 3.2 });
+    // where a name may move aside from a marker, at each tile zoom: the moves that keep its middle over its own land or
+    // the sea, worked out with the map (js/prepare.js nameMoves, round 46); above zoom 5 every move is short
+    const moves = (bands, full) => ['step', ['zoom'], ['get', 'v' + bands[0]], ...bands.slice(1).flatMap((z) => [z, ['get', 'v' + z]]), bands[bands.length - 1] + 1, ['literal', full]];
     sym('lbl-part', ['all', kind('p'), ...ar(AREA.m, null)], { 'text-font': STATE_F, 'text-size': zoomIn(3, 6, 11.5, 14), 'text-letter-spacing': 0, 'text-padding': 3,
-      'text-variable-anchor': ['center', 'top', 'bottom'], 'text-radial-offset': 0.8 }, st, { minzoom: Z_SPLIT });
+      'text-variable-anchor-offset': moves([3, 4], MOVE_FULL.part) }, st, { minzoom: Z_SPLIT });
     sym('lbl-m', ['all', kind('s'), ...ar(AREA.m, AREA.l)], { 'text-font': STATE_F, 'text-size': zoomIn(1.5, 5, 10.5, 13.5), 'text-letter-spacing': 0, 'text-padding': 3,
-      'text-variable-anchor': ['center', 'top', 'bottom', 'left', 'right'], 'text-radial-offset': 0.8, 'text-justify': 'center' }, st, { minzoom: 1.6 });
+      'text-variable-anchor-offset': moves([1, 2, 3, 4], MOVE_FULL.mid), 'text-justify': 'center' }, st, { minzoom: 1.6 });
     // major powers and empires: semibold capitals with modest letter-spacing, sized by area; along a line across the state when it fits
     const bigSize = ['interpolate', ['linear'], ['zoom'], 1, ['interpolate', ['linear'], ['get', 'a'], 1300000, 9.8, 12000000, 12], 5, ['interpolate', ['linear'], ['get', 'a'], 1300000, 12.5, 12000000, 15.5]];   // Inter runs wider than the earlier face
     const fits = ['>=', ['zoom'], ['get', 'zf']];
     // (a name that must move goes above or beside its point, never below it, where its flag badge hangs: an anchor
     // names the side of the text that is at the point, so 'bottom' puts the name above it)
     const bigPt = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'text-letter-spacing': 0.04, 'text-padding': 2, 'text-max-width': 7, 'text-line-height': 1.1,
-      'text-variable-anchor': ['center', 'bottom', 'left', 'right', 'bottom-left', 'bottom-right'], 'text-radial-offset': 0.9, 'text-justify': 'center' };
+      'text-variable-anchor-offset': moves([0, 1, 2, 3, 4], MOVE_FULL.big), 'text-justify': 'center' };
     const bigLine = { 'text-font': POWER, 'text-transform': 'uppercase', 'text-size': bigSize, 'symbol-placement': 'line-center', 'text-max-angle': 28, 'text-padding': 2, 'text-max-width': 100,
       'text-letter-spacing': ['interpolate', ['linear'], ['zoom'], 1, ['get', 's1'], 2, ['get', 's2'], 3, ['get', 's3'], 4, ['get', 's4'], 5, ['get', 's5'], 6, ['get', 's6'], 7, ['get', 's7'], 8, ['get', 's8']] };
     // the point label stays as a fallback: where the spaced name along the line is blocked (an event marker on
     // its path) the compact name is placed instead; where the line name is placed, the point name collides with it.
     // Where the line is not drawn (zoomed out further than it fits) the point name moves aside from a marker like
     // any other name: fixed there, an event on the label point hid the Russian Empire's name from 1903 on.
-    const bigFixed = { ...bigPt }; delete bigFixed['text-variable-anchor']; delete bigFixed['text-radial-offset'];
+    const bigFixed = { ...bigPt }; delete bigFixed['text-variable-anchor-offset'];
     const lineOn = ['all', ['<', ['get', 'zf'], 90], fits];
     sym('lbl-l', ['all', kind('s'), ...ar(AREA.l, null), ['!', lineOn]], bigPt, big);
     sym('lbl-l-fb', ['all', kind('s'), ...ar(AREA.l, null), lineOn], bigFixed, big);
