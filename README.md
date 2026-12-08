@@ -1098,11 +1098,12 @@ neither say
   2024 dated 27 December, an election dated by its overseas polling day), or one day (the action of 7 May
   1794 dated 5 May; the Lena massacre and three more dated in the Julian calendar, 13 or 11 days early);
   a day that differs only by time zone (an earthquake at night, UTC) is left. Events that the data has twice (a
-  second Wikidata item for the same battle, siege or exhibition, often another language's article, or a curated
-  event that a Wikidata record repeats) are left out, eight in all, each checked against the items' pages; a
-  ninth, a second "Holocaust" in 1933, is the Russian Wikipedia's article on the Nazi genocides and is named so.
+  second Wikidata item for the same battle, siege or exhibition, often another language's article; a curated
+  event that a Wikidata record repeats; or a flight's record and its shootdown's) are left out, nine in all,
+  each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
+  article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,412 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,486 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1245,6 +1246,12 @@ neither say
   to disasters, three crashes of markets and banks (the South Sea Bubble, the Creditanstalt, Long-Term
   Capital Management) from disasters to the economy, and what other governments said and did about the
   Russo-Georgian War, the two Gaza wars and the Russian invasion of Ukraine from revolts to politics and law.
+  45 air accidents go to disasters, each by its article's lead: 26 ditchings, crash landings and crashes
+  filed as battles (American Airlines Flight 28 of 1942, struck by an army bomber) and 19 filed as general
+  events, discoveries (the R101 airship), revolts or politics. Pan Am Flight 281's hijacking goes to massacres and attacks, the grounding of Evo Morales's
+  aircraft in Europe and the diversion of Ryanair Flight 4978 to politics and law, and Delta Air Lines
+  Flight 89's fuel dump to general events; the Great Depression (filed under Afghanistan) and the financial
+  crisis of 2007–2008 go to the economy, worldwide.
 - 28 resolutions of the UN Security Council, numbers 1422 to 1747 (2002 to 2007), were dated by their
   number (Resolution 1546 in the year 1546); each is now dated by the lead of its Wikipedia article (as
   stored with the event), and General Assembly Resolution 1761 by its description (1962). 53 records are

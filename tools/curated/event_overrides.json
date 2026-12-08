@@ -22640,6 +22640,766 @@
    "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_845",
    "source2": "https://en.wikipedia.org/wiki/San_Francisco_International_Airport",
    "verified": true
+  },
+  {
+   "q": "Q5447551",
+   "set": {
+    "lo": -5.3454,
+    "la": 36.1378,
+    "mc": "GB"
+   },
+   "note": "The point (36°9′37″N, 5°20′49″W, the first of the item's two coordinates) lay just north of the frontier, in Spain, so the siege read 'today Spain'. The item places the siege at Gibraltar, today a British overseas territory; the point is put at the item's second coordinate (36°8′16″N, 5°20′43″W), on the Rock, and today it is in Gibraltar (UK).",
+   "source": "https://www.wikidata.org/wiki/Q5447551",
+   "source2": "https://www.wikidata.org/wiki/Q1410",
+   "verified": true
+  },
+  {
+   "q": "Q3536795",
+   "set": {
+    "loc": "Fribourg",
+    "lo": 7.15,
+    "la": 46.8,
+    "ap": null,
+    "mc": "CH"
+   },
+   "note": "The point (48°57′N, 2°22′E) was that of the Archives nationales of France, one of the two archives the item gives as the treaty's location (the other is the Fribourg State Archives), so the treaty was filed under the Kingdom of France and read 'today France'. The Perpetual Peace between Francis I and the Swiss Confederation was signed in Fribourg (Freiburg) on 29 November 1516 (the article); the point is put on Fribourg (46°48′N, 7°9′E, from its item).",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Fribourg_(1516)",
+   "source2": "https://www.wikidata.org/wiki/Q36378",
+   "verified": true
+  },
+  {
+   "q": "Q1475005",
+   "set": {
+    "m": 10,
+    "dd": 20,
+    "loc": "Ancón, near Lima",
+    "lo": -77.175,
+    "la": -11.775,
+    "ap": null,
+    "mc": "PE"
+   },
+   "note": "The point (8°58′N, 79°33′W) was in Panama: the item links the treaty to Ancón, a corregimiento of Panama, which that place's own item marks as different from Ancón District in Lima, Peru. The treaty was signed by Chile and Peru on 20 October 1883 in Ancón, near Lima (the article); the point is put on Ancón District (11°46′30″S, 77°10′30″W, from its item) and the day, missing before, is added.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Anc%C3%B3n",
+   "source2": "https://www.wikidata.org/wiki/Q2749045",
+   "verified": true
+  },
+  {
+   "q": "Q4093055",
+   "set": {
+    "loc": "Helsinki",
+    "lo": 24.9375,
+    "la": 60.1708,
+    "ap": null,
+    "mc": "FI"
+   },
+   "note": "The point (51°N, 10°E) was Germany's, because the item gives Germany as the raids' location, so the bombing was filed under Germany and read 'today Germany'. Helsinki was bombed repeatedly by the Soviet Union between 1939 and 1944 (the article); the point is put on Helsinki (60°10′15″N, 24°56′15″E, from its item).",
+   "source": "https://en.wikipedia.org/wiki/Bombing_of_Helsinki_in_World_War_II",
+   "source2": "https://www.wikidata.org/wiki/Q1757",
+   "verified": true
+  },
+  {
+   "q": "Q4919422",
+   "set": {
+    "loc": "Cambodia",
+    "lo": 105.0,
+    "la": 12.5,
+    "ap": 1,
+    "mc": "KH"
+   },
+   "note": "The point (21°2′N, 105°51′E, in Hanoi) was given for French Indochina, the item's location, so the occupation was filed under Vietnam and read 'today Vietnam'. This was the Japanese occupation of the Kingdom of Cambodia during the Second World War (the article; the item's country is Cambodia); the point is put at Cambodia's point (12°30′N, 105°E, from its item), marked approximate.",
+   "source": "https://en.wikipedia.org/wiki/Japanese_occupation_of_Cambodia",
+   "source2": "https://www.wikidata.org/wiki/Q424",
+   "verified": true
+  },
+  {
+   "q": "Q125464497",
+   "set": {
+    "loc": "Israel",
+    "lo": 35.0,
+    "la": 31.0,
+    "ap": 1,
+    "mc": "IL"
+   },
+   "note": "The point (33°N, 43°E) was Iraq's, so the strikes were filed under Iraq and read 'today Iraq'. On 13 April 2024 Iran, with allied groups in Iraq, Lebanon and Yemen, launched drones and missiles against Israel and the Israeli-occupied Golan Heights (the article; the item's country is Israel); the point is put at Israel's point (31°N, 35°E, from its item), marked approximate.",
+   "source": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel",
+   "source2": "https://www.wikidata.org/wiki/Q801",
+   "verified": true
+  },
+  {
+   "q": "Q130391800",
+   "set": {
+    "loc": "Israel",
+    "lo": 35.0,
+    "la": 31.0,
+    "ap": 1,
+    "mc": "IL"
+   },
+   "note": "The point (29°10′N, 47°36′E), given for West Asia, the item's location, lay in Kuwait, so the strikes were filed under Kuwait and read 'today Kuwait'. On 1 October 2024 Iran fired about 200 ballistic missiles at targets in Israel (the article; the item's country is Israel); the point is put at Israel's point (31°N, 35°E, from its item), marked approximate.",
+   "source": "https://en.wikipedia.org/wiki/October_2024_Iranian_strikes_on_Israel",
+   "source2": "https://www.wikidata.org/wiki/Q801",
+   "verified": true
+  },
+  {
+   "q": "Q106282753",
+   "set": {
+    "d": "1990 tropical cyclone that damaged the Cook Islands",
+    "loc": "Cook Islands",
+    "lo": -159.8,
+    "la": -21.2,
+    "ap": 1,
+    "mc": "CK"
+   },
+   "note": "The point (45°S, 130°W), given for the South Pacific Ocean, the item's location, lay far out at sea, and Wikidata's description called Peni an Australian cyclone, so it read 'today Australia'. Peni formed near Rakahanga and was the only tropical cyclone of the 1990 South Pacific season to cause significant damage in the Cook Islands (the article; the item's country is the Cook Islands); the point is put at the Cook Islands' point (21°12′S, 159°48′W, from its item), marked approximate, and the description is corrected.",
+   "source": "https://en.wikipedia.org/wiki/Cyclone_Peni",
+   "source2": "https://www.wikidata.org/wiki/Q26988",
+   "verified": true
+  },
+  {
+   "q": "Q43653",
+   "set": {
+    "t": "discovery",
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "Filed under inventions and scientific discoveries, unlike the other Apollo flights, and drawn at 28°34′N, 80°36′W, south of the launch pad. Its date, 16 July 1969, is the launch, from Kennedy Space Center Launch Complex 39, Pad A, at 13:32 GMT (NASA, Apollo by the Numbers); the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item), as for Apollo 8, 12, 13 and 17, and the first crewed Moon landing is filed with them under discovery and exploration.",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q178871",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 31 January 1971, is the launch, from Kennedy Space Center Launch Complex 39, Pad A, at 21:03 GMT (NASA, Apollo by the Numbers); the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item), as for the other Apollo flights.",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q194068",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 26 July 1971, is the launch, from Kennedy Space Center Launch Complex 39, Pad A, at 13:34 GMT (NASA, Apollo by the Numbers); the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item), as for the other Apollo flights.",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q188168",
+   "set": {
+    "loc": "Launch Complex 39A, Kennedy Space Center",
+    "lo": -80.6044,
+    "la": 28.6083,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 16 April 1972, is the launch, from Kennedy Space Center Launch Complex 39, Pad A, at 17:54 GMT (NASA, Apollo by the Numbers); the point is put at Launch Complex 39A (28°36′30″N, 80°36′16″W, from its Wikidata item), as for the other Apollo flights.",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256513",
+   "verified": true
+  },
+  {
+   "q": "Q1759544",
+   "set": {
+    "y": 1919,
+    "m": 11,
+    "y2": 1920,
+    "t": "politics"
+   },
+   "note": "Dated 1918 to 1921 and filed under revolts and protests. The Palmer raids were a series of raids conducted in November 1919 and January 1920 by the United States Department of Justice, under Attorney General A. Mitchell Palmer, to arrest suspected socialists, especially anarchists and communists, and deport them (the article), so they are dated November 1919 to 1920 and filed under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Palmer_raids",
+   "verified": true
+  },
+  {
+   "q": "Q1092510",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under revolts and protests. The first Red Scare was a period of widespread fear of far-left movements, including Bolshevism and anarchism, in the United States, at its height in 1919–1920 (the article), so it is filed under politics and law, like McCarthyism.",
+   "source": "https://en.wikipedia.org/wiki/First_Red_Scare",
+   "verified": true
+  },
+  {
+   "q": "yp1919-64cd26b5",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under battles and sieges. The Palmer raids were arrests of suspected anarchists and communists by the United States Department of Justice for deportation (the Palmer raids article), so the first raid is filed under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/1919",
+   "source2": "https://en.wikipedia.org/wiki/Palmer_raids",
+   "verified": true
+  },
+  {
+   "q": "Q191746",
+   "set": {
+    "loc": "Launch Complex 39B, Kennedy Space Center",
+    "lo": -80.6209,
+    "la": 28.6272,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 18 May 1969, is the launch, from Kennedy Space Center Launch Complex 39, Pad B, at 16:49 GMT, the first piloted launch from that pad (NASA, Apollo by the Numbers); the point is put at Launch Complex 39B (28°37′38″N, 80°37′15″W, from its Wikidata item).",
+   "source": "https://www.nasa.gov/wp-content/uploads/2023/04/sp-4029.pdf",
+   "source2": "https://www.wikidata.org/wiki/Q24256506",
+   "verified": true
+  },
+  {
+   "q": "Q42761",
+   "set": {
+    "loc": "Watergate complex, Washington, D.C.",
+    "lo": -77.0542,
+    "la": 38.8989,
+    "mc": "US"
+   },
+   "note": "The record had no point. Its date, 17 June 1972, is the arrest of five men inside the Democratic National Committee's headquarters in the Watergate hotel and office complex in Washington (the write-up, after the article, the Senate Historical Office and the FBI); the point is put on the Watergate complex (38°53′56″N, 77°3′15″W, from its item, which the scandal's item names it after).",
+   "source": "https://en.wikipedia.org/wiki/Watergate_scandal",
+   "source2": "https://www.wikidata.org/wiki/Q1419538",
+   "verified": true
+  },
+  {
+   "q": "Q47359",
+   "set": {
+    "loc": "Kyoto",
+    "lo": 135.7681,
+    "la": 35.0116,
+    "mc": "JP"
+   },
+   "note": "The record had no point and no country today. The Kyoto Protocol was adopted in Kyoto, Japan, on 11 December 1997, the record's date (the write-up, after the article); the point is put on Kyoto (35°0′42″N, 135°46′5″E, from its item, which the treaty's item names it after).",
+   "source": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+   "source2": "https://www.wikidata.org/wiki/Q34600",
+   "verified": true
+  },
+  {
+   "q": "Q93304",
+   "set": {
+    "loc": "Babylon",
+    "lo": 44.4211,
+    "la": 32.5425,
+    "mc": "IQ",
+    "p": "Babylonia",
+    "pw": "babylonia"
+   },
+   "note": "The record had no point and no country today. The code was issued in the name of Hammurabi, king of Babylon, around 1753 BC (the write-up, after the article and the Louvre), and its Wikidata item gives Babylon as its place of publication; the point is put on Babylon (32°32′33″N, 44°25′16″E, from its item), today in Iraq, and it stays filed under Babylonia.",
+   "source": "https://www.wikidata.org/wiki/Q93304",
+   "source2": "https://www.wikidata.org/wiki/Q5684",
+   "verified": true
+  },
+  {
+   "q": "Q187152",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under other events. The Balfour Declaration was a statement of British policy, given in a letter of 2 November 1917 from the foreign secretary, Arthur James Balfour, to Lord Rothschild (the write-up, after the article and the Avalon Project's text), so it is filed under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Balfour_Declaration",
+   "source2": "https://avalon.law.yale.edu/20th_century/balfour.asp",
+   "verified": true
+  },
+  {
+   "q": "Q8698",
+   "set": {
+    "t": "economy",
+    "mc": null,
+    "cn": null,
+    "p": null,
+    "pw": null
+   },
+   "note": "Filed under Afghanistan, one of three countries (with the German Reich and the British Empire) that its Wikidata item lists, so it read 'today Afghanistan', and filed under politics and law. The Great Depression was the worldwide economic slump of 1929 to 1939, which began in the United States (the write-up, after the article and HISTORY.com), so, like the other worldwide events, it is filed under no single state, and under economy.",
+   "source": "https://en.wikipedia.org/wiki/Great_Depression",
+   "source2": "https://www.history.com/articles/great-depression-history",
+   "verified": true
+  },
+  {
+   "q": "Q896666",
+   "set": {
+    "t": "economy"
+   },
+   "note": "Filed under politics and law. The financial crisis began in the United States housing and mortgage markets and spread to financial markets worldwide (the write-up, after the Federal Reserve's history essays), so it is filed under economy, like the Great Depression.",
+   "source": "https://www.federalreservehistory.org/essays/great-recession-and-its-aftermath",
+   "source2": "https://www.federalreservehistory.org/essays/subprime-mortgage-crisis",
+   "verified": true
+  },
+  {
+   "q": "Q15908324",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Malaysia Airlines Flight MH370, a Boeing 777, disappeared on 8 March 2014 on its way from Kuala Lumpur to Beijing with 239 people on board (the write-up, after the Flight Safety Foundation's summary of the investigators' report), so it is filed under disasters.",
+   "source": "https://flightsafety.org/asw-article/manual-inputs/",
+   "verified": true
+  },
+  {
+   "q": "Q17374096",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Malaysia Airlines Flight MH17 was shot down over eastern Ukraine on 17 July 2014, and all 298 people on board were killed (the write-up, after UN News and the Dutch court's judgment), so it is filed under disasters, like the other airliners shot down.",
+   "source": "https://news.un.org/en/story/2025/05/1163161",
+   "source2": "https://www.rechtspraak.nl/english/high-profile-cases/flight-mh17-trial/2022/summary-17-november-2022",
+   "verified": true
+  },
+  {
+   "q": "Q131584519",
+   "drop": true,
+   "note": "Left out: the shootdown of Malaysia Airlines Flight 17 on 17 July 2014 is already on the map under the flight's own record (Q17374096, with a written account), which this record of the same event duplicated.",
+   "source": "https://en.wikipedia.org/wiki/Malaysia_Airlines_Flight_17",
+   "verified": true
+  },
+  {
+   "q": "Q4742943",
+   "set": {
+    "t": "disaster",
+    "m": 10,
+    "dd": 23
+   },
+   "note": "Filed under battles and sieges. American Airlines Flight 28, a Douglas DC-3, crashed on 23 October 1942 in Chino Canyon near Palm Springs, California, after a United States Army Air Forces bomber struck it (the article), so it is filed under disasters. The day, missing before, is added.",
+   "source": "https://en.wikipedia.org/wiki/American_Airlines_Flight_28",
+   "verified": true
+  },
+  {
+   "q": "Q7129567",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Pan Am Flight 526A, a Douglas DC-4, ditched off Puerto Rico on 11 April 1952 after two engines failed (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_526A",
+   "verified": true
+  },
+  {
+   "q": "Q2452289",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. KLM Flight 633 ditched on a mudbank in the River Shannon just after taking off from Shannon Airport on 5 September 1954, and 28 people were killed (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/KLM_Flight_633",
+   "verified": true
+  },
+  {
+   "q": "Q7060140",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Northwest Orient Airlines Flight 2, a Boeing 377 Stratocruiser, ditched in Puget Sound shortly after taking off from Seattle–Tacoma on 2 April 1956 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Northwest_Orient_Airlines_Flight_2",
+   "verified": true
+  },
+  {
+   "q": "Q7129569",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Pan Am Flight 6 ditched in the Pacific Ocean on 16 October 1956 after two of its four engines failed (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_6",
+   "verified": true
+  },
+  {
+   "q": "Q1995382",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Aeroflot Flight 366, a Tupolev Tu-124, made a water landing on the Neva on 21 August 1963 after its nose gear failed to retract (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Aeroflot_Flight_366",
+   "verified": true
+  },
+  {
+   "q": "Q4071388",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Japan Air Lines Flight 2, a Douglas DC-8, came down in the shallow waters of San Francisco Bay short of the runway on 22 November 1968 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_2",
+   "verified": true
+  },
+  {
+   "q": "Q4652401",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. ALM Flight 980 ran out of fuel after several failed landing attempts and made a forced water landing in the Caribbean Sea on 2 May 1970 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/ALM_Flight_980",
+   "verified": true
+  },
+  {
+   "q": "Q6156488",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Japan Air Lines Flight 471 crashed short of the New Delhi airport on 14 June 1972, killing 86 of the 89 people on board (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Japan_Air_Lines_Flight_471",
+   "verified": true
+  },
+  {
+   "q": "Q85873206",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Pilgrim Airlines Flight 458 was a commuter flight from New York to Boston, and the accident of 21 February 1982 was an in-flight fire and a forced landing away from an airport (its Wikidata description; the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Pilgrim_Airlines_Flight_458",
+   "verified": true
+  },
+  {
+   "q": "Q690883",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Varig Flight 254, a Boeing 737, crashed in the Amazon jungle of Brazil on 3 September 1989 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Varig_Flight_254",
+   "verified": true
+  },
+  {
+   "q": "Q20714105",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Loganair Flight 670A, a Short 360 cargo flight, ditched in the Firth of Forth off Edinburgh on 27 February 2001, and both crew members were killed (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Loganair_Flight_670A",
+   "verified": true
+  },
+  {
+   "q": "Q3608354",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Garuda Indonesia Flight 421, a Boeing 737-300, ditched in a shallow river on 16 January 2002 after both engines flamed out in severe thunderstorms, with one death (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Garuda_Indonesia_Flight_421",
+   "verified": true
+  },
+  {
+   "q": "Q962475",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Tuninter Flight 1153, an ATR 72, ditched in the Mediterranean about 29 km from Palermo on 6 August 2005 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Tuninter_Flight_1153",
+   "verified": true
+  },
+  {
+   "q": "Q251039",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. US Airways Flight 1549 ditched in the Hudson River on 15 January 2009 after a bird strike stopped both engines (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/US_Airways_Flight_1549",
+   "verified": true
+  },
+  {
+   "q": "Q1330826",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. FedEx Express Flight 80, a McDonnell Douglas MD-11, crashed while landing at Narita on 23 March 2009 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/FedEx_Express_Flight_80",
+   "verified": true
+  },
+  {
+   "q": "Q530498",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Angara Airlines Flight 9007, an Antonov An-24, ditched in the Ob River after an engine fire on 11 July 2011, and seven of the 37 people on board died (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Angara_Airlines_Flight_9007",
+   "verified": true
+  },
+  {
+   "q": "Q2054084",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. LOT Polish Airlines Flight 16, a Boeing 767, made an emergency landing without its landing gear at Warsaw on 1 November 2011, and all 231 people on board survived (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/LOT_Polish_Airlines_Flight_16",
+   "verified": true
+  },
+  {
+   "q": "Q10903028",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Lion Air Flight 904, a Boeing 737-800, crashed into the water short of the runway at Bali on 13 April 2013 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Lion_Air_Flight_904",
+   "verified": true
+  },
+  {
+   "q": "Q19693134",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Air Canada Flight 624, an Airbus A320, landed short of the runway at Halifax in heavy snow on 29 March 2015 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Air_Canada_Flight_624",
+   "verified": true
+  },
+  {
+   "q": "Q26212179",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Emirates Flight 521, a Boeing 777, crashed while landing at Dubai on 3 August 2016, and all 300 people on board survived (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Emirates_Flight_521",
+   "verified": true
+  },
+  {
+   "q": "Q50412176",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. US-Bangla Airlines Flight 211 crashed while landing at Kathmandu on 12 March 2018, killing 51 of the 71 people on board (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/US-Bangla_Airlines_Flight_211",
+   "verified": true
+  },
+  {
+   "q": "Q56764495",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Air Niugini Flight 73, a Boeing 737-800, landed short of the runway at Chuuk on 28 September 2018 and came to rest in the lagoon (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Air_Niugini_Flight_73",
+   "verified": true
+  },
+  {
+   "q": "Q63490143",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Aeroflot Flight 1492, a Sukhoi Superjet 100, was struck by lightning after taking off from Sheremetyevo on 5 May 2019 and returned to the airport (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Aeroflot_Flight_1492",
+   "verified": true
+  },
+  {
+   "q": "Q107399844",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. One engine of Transair Flight 810, a Boeing 737-200 freighter, faltered just after it took off from Honolulu on 2 July 2021 (its Wikidata description: an aviation accident in Hawaii; the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Transair_Flight_810",
+   "verified": true
+  },
+  {
+   "q": "Q132494065",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under battles and sieges. Delta Connection Flight 4819 crashed upon landing at Toronto Pearson on 17 February 2025 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Delta_Connection_Flight_4819",
+   "verified": true
+  },
+  {
+   "q": "Q30612660",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. A Short Sunderland flying boat crashed near Dunbeath, Caithness, on 25 August 1942, killing 14 of the 15 people on board, among them Prince George, Duke of Kent (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Dunbeath_air_crash",
+   "verified": true
+  },
+  {
+   "q": "Q7866458",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. A United States Marine Corps R4Q airlifting Naval Reserve Officer Training Corps midshipmen crashed and burned after a refuelling stop in Florida in July 1953 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/USMC_R4Q_NROTC_crash",
+   "verified": true
+  },
+  {
+   "q": "Q1434556",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Flying Tiger Line Flight 923, a military charter, ditched in the North Atlantic on 23 September 1962 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Flying_Tiger_Line_Flight_923",
+   "verified": true
+  },
+  {
+   "q": "Q7895381",
+   "set": {
+    "t": "disaster",
+    "m": 12,
+    "dd": 13
+   },
+   "note": "Filed under other events. Air Indiana Flight 216, a Douglas DC-3 carrying the University of Evansville basketball team, crashed shortly after taking off from Evansville on 13 December 1977 (the article), so it is filed under disasters. The day, missing before, is added.",
+   "source": "https://en.wikipedia.org/wiki/Air_Indiana_Flight_216",
+   "verified": true
+  },
+  {
+   "q": "Q4578177",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Two Iranian Air Force CH-47 Chinooks that strayed into Soviet airspace were shot down on 21 June 1978 (the article), so it is filed under disasters. Like the other aircraft shot down, it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1978_Iranian_Chinook_shootdown",
+   "verified": true
+  },
+  {
+   "q": "Q6555483",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Lionair Flight 602, an Antonov An-24, was shot down into the sea off north-western Sri Lanka by the LTTE on 29 September 1998, and all on board were presumed killed (the article), so it is filed under disasters. Like the other aircraft shot down, it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Lionair_Flight_602",
+   "verified": true
+  },
+  {
+   "q": "Q24251332",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. The left engine of Korean Air Flight 2708, a Boeing 777, failed and caught fire as it took off from Haneda on 27 May 2016, and the take-off was aborted (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Korean_Air_Flight_2708",
+   "verified": true
+  },
+  {
+   "q": "Q53729870",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Cubana de Aviación Flight 0972, a Boeing 737-200, crashed shortly after taking off from Havana on 18 May 2018 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Cubana_de_Aviaci%C3%B3n_Flight_0972",
+   "verified": true
+  },
+  {
+   "q": "Q55972779",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. A Ju-Air Junkers Ju 52 crashed near Piz Segnas, Switzerland, on 4 August 2018, killing all 20 people on board (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/2018_Ju-Air_Junkers_Ju_52_crash",
+   "verified": true
+  },
+  {
+   "q": "Q95092655",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under other events. Pakistan International Airlines Flight 8303 crashed on approach to Karachi on 22 May 2020, killing 97 of the 99 people on board and one person on the ground (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Pakistan_International_Airlines_Flight_8303",
+   "verified": true
+  },
+  {
+   "q": "Q16971150",
+   "set": {
+    "t": "disaster",
+    "dd": 28
+   },
+   "note": "Filed under revolts and protests. A DC-3 carrying 32 people, mostly Mexican farm labourers, crashed in the Diablo Range west of Coalinga, California, on 28 January 1948, killing everyone on board (the article), so it is filed under disasters. The record dated it 29 January (Wikipedia's 1948 page); the article gives 28 January, which is used.",
+   "source": "https://en.wikipedia.org/wiki/1948_Los_Gatos_DC-3_crash",
+   "verified": true
+  },
+  {
+   "q": "Q7388896",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under politics and law. SA de Transport Aérien Flight 730, a Sud Aviation Caravelle, crashed on approach to Funchal Airport, Madeira, on 18 December 1977 (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/SA_de_Transport_A%C3%A9rien_Flight_730",
+   "verified": true
+  },
+  {
+   "q": "Q5704685",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. The Imperial German Navy's first airship, L 1 (LZ 14), was lost in the Helgoland Island air disaster of 9 September 1913 after setting out in bad weather (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Helgoland_Island_air_disaster",
+   "verified": true
+  },
+  {
+   "q": "Q926227",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. The British airship R101 crashed in France in 1930 on its first overseas flight, en route to India, with the loss of 48 lives (the record's own sentence, from Wikipedia's 1930 page), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1930",
+   "source2": "https://en.wikipedia.org/wiki/R101",
+   "verified": true
+  },
+  {
+   "q": "Q18206493",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. Ten people died on Nanga Parbat during the 1934 climbing season, at the time the deadliest mountaineering accident in history (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1934_Nanga_Parbat_climbing_disaster",
+   "verified": true
+  },
+  {
+   "q": "Q7687390",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. On 5 January 1975 the bulk carrier Lake Illawarra struck the pylons of the Tasman Bridge in Hobart and a large section of the deck fell onto the ship and into the river (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Tasman_Bridge_disaster",
+   "verified": true
+  },
+  {
+   "q": "Q4577626",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. A Boeing 707 freighter flying for IAS Cargo crashed at Lusaka, Zambia, in 1977, killing all six on board (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1977_Dan-Air_Boeing_707_crash",
+   "verified": true
+  },
+  {
+   "q": "Q4688261",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. Aeroflot Flight 331, an Ilyushin Il-62M, crashed about 1 km from Havana's airport on 27 May 1977 after hitting power lines on its final approach (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/Aeroflot_Flight_331",
+   "verified": true
+  },
+  {
+   "q": "Q4585026",
+   "set": {
+    "t": "disaster"
+   },
+   "note": "Filed under discovery and exploration. Two hot air balloons collided near Alice Springs on 13 August 1989, and one crashed to the ground, killing thirteen people (the article), so it is filed under disasters.",
+   "source": "https://en.wikipedia.org/wiki/1989_Alice_Springs_hot_air_balloon_crash",
+   "verified": true
+  },
+  {
+   "q": "Q16254676",
+   "set": {
+    "t": "violence",
+    "m": 11,
+    "dd": 24
+   },
+   "note": "Filed under other events. Pan Am Flight 281, a Boeing 707, was hijacked by four men on 24 November 1968 after leaving New York and taken to Havana (the article), so it is filed under massacres and attacks. Like the other hijackings, it is filed under massacres and attacks; the day, missing before, is added.",
+   "source": "https://en.wikipedia.org/wiki/Pan_Am_Flight_281",
+   "verified": true
+  },
+  {
+   "q": "Q14762469",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under battles and sieges. The aircraft of President Evo Morales of Bolivia was grounded in Europe in July 2013, after he had appeared ready to offer asylum to Edward Snowden (its Wikidata description: an aviation incident in Europe; the article), so it is filed under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Evo_Morales_grounding_incident",
+   "verified": true
+  },
+  {
+   "q": "Q106949910",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed under battles and sieges. On 23 May 2021 the Belarusian government diverted Ryanair Flight 4978 to Minsk over a claimed bomb threat and arrested the opposition journalist Roman Protasevich and Sofia Sapega (the article), so it is filed under politics and law.",
+   "source": "https://en.wikipedia.org/wiki/Ryanair_Flight_4978",
+   "verified": true
+  },
+  {
+   "q": "Q83569189",
+   "set": {
+    "t": "other"
+   },
+   "note": "Filed under battles and sieges. Delta Air Lines Flight 89, returning to Los Angeles with engine trouble on 14 January 2020, dumped fuel over populated areas, irritating the skin and lungs of at least 56 people on the ground, and landed safely (the article), so it is filed under other events.",
+   "source": "https://en.wikipedia.org/wiki/Delta_Air_Lines_Flight_89",
+   "verified": true
   }
  ]
 }

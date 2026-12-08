@@ -237,8 +237,11 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
 
     for before, e in pairs:
         if before is not None and e is not None and before['t'] != e['t']:   # a record filed under another type
-            add(meta['eventsByType'], before['t'], -1)
-            add(meta['eventsByType'], e['t'], 1)
+            # the build's counts have no 'invention' (merge_discoveries.py marks those after the build counted them,
+            # under their first type): a record moved to or from it moves no count
+            if before['t'] in meta['eventsByType'] and e['t'] in meta['eventsByType']:
+                add(meta['eventsByType'], before['t'], -1)
+                add(meta['eventsByType'], e['t'], 1)
         for rec, n, ids in ((before, -1, by_id_before), (e, 1, by_id_after)):
             if rec is None:     # a record left out (or added)
                 continue
@@ -731,7 +734,8 @@ def main(check=False):
     no_region = meta_delta(meta, meta_pairs, by_id_before, by_id)
     for e in removed:
         meta['counts']['events'] -= 1
-        meta['eventsByType'][e['t']] -= 1
+        if e['t'] in meta['eventsByType']:     # not 'invention' (see meta_delta)
+            meta['eventsByType'][e['t']] -= 1
         if e['t'] in ('birth', 'death'):
             meta['counts']['birthsDeaths'] -= 1
     meta['consistency']['handCorrections'] = sum(1 for o in overrides if o['q'] in by_id)
