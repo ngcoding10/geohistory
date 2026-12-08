@@ -392,11 +392,26 @@ export class HistoryMap extends EventTarget {
     // land that has just changed hands (show()): drawn a little lighter in its new colour (or over its new
     // flag), settling to the final look, with a thin outline in the new owner's colour that eases in and out.
     // Per-feature values stepped by show(); no white, no blinking.
-    m.addSource('fx', { type: 'geojson', data: EMPTY });
+    // (cut as the stacks are: the cover and its lines lie where the new map's fill and lines of that land do)
+    m.addSource('fx', { type: 'geojson', data: EMPTY, tolerance: TOLERANCE, buffer: 8 });
     const fv = (k) => ['coalesce', ['feature-state', k], 0];
-    m.addLayer({ id: 'fx-cover', type: 'fill', source: 'fx', paint: { 'fill-color': ['get', 'oc'], 'fill-opacity': fv('c'), 'fill-antialias': false } });
-    m.addLayer({ id: 'fx-tint', type: 'fill', source: 'fx', paint: { 'fill-color': ['get', 'lc'], 'fill-opacity': fv('a'), 'fill-antialias': false } });
-    m.addLayer({ id: 'fx-edge', type: 'line', source: 'fx', layout: { 'line-join': 'round' },
+    // land that a change gives a new owner, held in its old colour until its moment: under the old map's leaving
+    // land and the sweep, which show that land as the old map drew it, colour and lines, until their own moments;
+    // the cover holds it on from then until its own (over them, it hid the old map's lines round and inside it,
+    // which came back when it went and the leaving land was still there). Over the cover, the new map's own lines
+    // round that land (js/outline.js, under the same feature id, so the same state 'c'), drawn as the stacks draw
+    // them: the cover, which has no smoothing at its edge, lay over the inner half of the border round it (1518: a
+    // border thinned for 1.3 s). They stay at full strength until the cover is two thirds gone, as the leaving
+    // land's lines do, so that where the cover and the stacks' line meet it dims by at most a twelfth.
+    const cvGone = ['min', 1, ['*', 3, fv('c')]];
+    const olE = (inner) => ['all', ['==', ['get', 'ol'], 1], [inner ? '==' : '!=', ['get', 'e'], 'i']];
+    m.addLayer({ id: 'fx-cover', type: 'fill', source: 'fx', filter: ['!=', ['get', 'ol'], 1], paint: { 'fill-color': ['get', 'oc'], 'fill-opacity': fv('c'), 'fill-antialias': false } }, 'leave-fill');
+    m.addLayer({ id: 'fx-cover-line', type: 'line', source: 'fx', filter: olE(false), layout: { 'line-join': 'round', 'line-cap': 'round' },
+      paint: { 'line-color': c.line, 'line-opacity': cvGone, 'line-width': LINE_W } }, 'leave-fill');
+    m.addLayer({ id: 'fx-cover-inner', type: 'line', source: 'fx', filter: olE(true), minzoom: Z_SPLIT - 0.6, layout: { 'line-join': 'round' },
+      paint: { 'line-color': c.inner, 'line-opacity': ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, ['*', 0.7, cvGone]], 'line-width': INNER_W } }, 'leave-fill');
+    m.addLayer({ id: 'fx-tint', type: 'fill', source: 'fx', filter: ['!=', ['get', 'ol'], 1], paint: { 'fill-color': ['get', 'lc'], 'fill-opacity': fv('a'), 'fill-antialias': false } });
+    m.addLayer({ id: 'fx-edge', type: 'line', source: 'fx', filter: ['!=', ['get', 'ol'], 1], layout: { 'line-join': 'round' },
       paint: { 'line-color': ['get', 'ce'], 'line-width': zoomIn(1, 6, 1.4, 2.4), 'line-opacity': fv('e') } });
 
     // war: the land where this year's shown battles were fought, edged in red. Its own source, a copy of those
@@ -934,10 +949,20 @@ export class HistoryMap extends EventTarget {
               leave.push({ type: 'Feature', id: leave.length, geometry: f.geometry, properties: { ...f.properties } });
             });
           }
-          // and its lines on the old map, with the id of their land ('leave-line')
+          // and its lines on the old map, with the id of their land ('leave-line'). A border between two pieces that
+          // both leave is drawn by each of them, the two copies apart by up to a pixel or two where the map is cut
+          // for the screen: each copy takes the id of the piece that goes last (js/outline.js gives the piece
+          // across, 'nb'). (Each copy went with its own piece: when the first went, its copy went with it, and the
+          // line stepped to the other copy, or under the edge of the land still there, until that went too, the
+          // border of Western Moghulistan and the Kazakh Khanate in 1519.)
+          const tl = new Map();
+          for (const it of items) if (it[1] === 'o') tl.set(it[2], it[0]);
           for (const ol of oldDoc.outlines || []) {
-            const j = jOf.get(ol.properties.fi);
-            if (j != null) leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: ol.properties });
+            let j = jOf.get(ol.properties.fi);
+            if (j == null) continue;
+            const jn = ol.properties.nb >= 0 ? jOf.get(ol.properties.nb) : null;
+            if (jn != null && tl.get(jn) > tl.get(j)) j = jn;
+            leave.push({ type: 'Feature', id: j, geometry: ol.geometry, properties: ol.properties });
           }
           nleave = jOf.size;
         }
@@ -948,6 +973,22 @@ export class HistoryMap extends EventTarget {
           return { type: 'Feature', id: j, geometry: doc.features[i].geometry,
             properties: { ce: p.ce, oc: d.oc.get(i) || p.c, lc: flagged && this._fc[id].fills?.has(i) ? paper : light(p.c) } };
         });
+        const nfx = fx.length;
+        // and the new map's lines of the land held in its old colour, with the id of their land ('fx-cover-line')
+        if (!flagged) {
+          const held = new Map();
+          d.gained.forEach((i, j) => { if (d.oc.has(i) && d.t.get('n' + i) > 0) held.set(i, j); });
+          // (a border between two pieces of it goes with the cover that goes last, as the leaving land's lines do)
+          if (held.size) {
+            for (const ol of doc.outlines || []) {
+              let i = ol.properties.fi;
+              if (!held.has(i)) continue;
+              const n = ol.properties.nb;
+              if (n >= 0 && held.has(n) && d.t.get('n' + n) > d.t.get('n' + i)) i = n;
+              fx.push({ type: 'Feature', id: held.get(i), geometry: ol.geometry, properties: ol.properties });
+            }
+          }
+        }
         // (the leaving land's states are cleared only when its new data is in, below: until the source has cut its
         // tiles again it still draws the last change's land, which its states hold faded out; cleared here, that
         // land came back at full strength, in its colours of two maps ago, for a frame or more of each change
@@ -956,7 +997,7 @@ export class HistoryMap extends EventTarget {
         // (with flags the leaving land is already in the 'X' canvas in its old flags: no plain-colour cover)
         d.gained.forEach((i, j) => items.push([d.t.get('n' + i) * span, 'n', j, i, !flagged && d.oc.has(i) && d.t.get('n' + i) > 0]));
         items.sort((a, b) => a[0] - b[0]);
-        const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx: fx.length, nleave, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
+        const run = this._run = { items, i: 0, act: [], t0: null, id, on: false, prev, nfx, nleave, W, lite: lite || dur < 200, ffx, alpha: new Map(), dirty: false };
         const loads = [this._load('leave', leave), this._load('fx', fx)];
         if (sweepOn) loads.push(this._swLoad(al));
         if (ffx) {

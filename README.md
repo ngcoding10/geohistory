@@ -322,6 +322,31 @@ state's: with the code before this round those borders darkened by up to 31 and 
 where both years' outlines of an occupation lie, the colour moves by at most 5 (the test allows 8). Before this
 round it moved by 16 to 18.
 
+**Round 32: borders stay whole round land that changes hands.** When a change gives land to a new owner, that land
+is held in its old colour until its moment comes (the cover). The cover lay over everything the old map still
+showed of the change, and it has no smoothing at its edge: it covered the inner half of the border line round it,
+so that border thinned for over a second (from 1517 to 1518, for 1.3 s), and it hid the old map's lines round and
+inside it, which came back when it went while the old map's land beside it was still there. The cover now lies
+under the old map's leaving land and the sweep, which show that land as the old map drew it until their own
+moments, and over it come the new map's own lines round that land, the same lines the new map draws there (the
+cover's source is cut for the screen as the maps are, so its lines lie exactly where theirs do; `js/map.js`
+`show()`, layers `fx-cover-line` and `fx-cover-inner`). A border between two pieces that both change is drawn by
+both of them, each as part of its own outline, and the two copies lie up to a pixel or two apart at world zoom,
+where each outline is simplified on its own. Each copy went with its own piece: when the first piece went, its copy
+went with it, and the line stepped to the other copy, or under the edge of the land still there, until that went
+too (the border of Western Moghulistan and the Kazakh Khanate, 1517 to 1519). `js/outline.js` now cuts each piece's
+border lines by the piece across them (`nb`), and each copy goes with whichever of the two pieces goes last, for
+the old map's leaving land and for the cover alike. Cut at the same corners, the two copies of a border are also
+simplified alike and lie on each other: on the still map, borders that looked doubled and uneven in width at world
+zoom are one even line (in Central Asia in 1519, round Switzerland in 1914). The maps have more line
+features (1914: 2,005 instead of 1,746; 1519: 857 instead of 512), the same lines cut into more pieces. Played
+over the same ten eras on the same night, colours that changed, went back and changed again went from 22 to 18,
+and colours that changed and went back from 73 to 67 (the rest are mostly land that changes owner back and forth
+in the sources, year after year). A test plays 1718 to 1721 and 1517 to 1519 slowly and reads the colour at 67
+points on the borders round land held in its old colour, away from land an advance sweeps: it stays within 18 of
+its colour before or after the change (the test allows 20). With the code before this round it went up to 126,
+and with the cover moved alone up to 47.
+
 ## Colours and flags
 
 **The look since round 16: solid colours, one line, two flags.** Each state is one solid colour. Every outline of

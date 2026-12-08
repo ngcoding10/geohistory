@@ -319,6 +319,96 @@ async function r31Run(page, from, to, kind) {
   }, { to, kind, shapes, from });
 }
 
+// round 32 (in the page): points on the borders round land that a change holds in its old colour until its moment,
+// away from land an advance sweeps (its front and the cover of the border it overruns are drawn there on purpose)
+function r32Lib() {
+  const bbs = new WeakMap();
+  const bbOf = (g) => {
+    let b = bbs.get(g);
+    if (b) return b;
+    b = [Infinity, Infinity, -Infinity, -Infinity];
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const [x, y] of p[0] || []) { b[0] = Math.min(b[0], x); b[1] = Math.min(b[1], y); b[2] = Math.max(b[2], x); b[3] = Math.max(b[3], y); }
+    bbs.set(g, b);
+    return b;
+  };
+  const inGeom = (g, x, y) => {
+    const b = bbOf(g);
+    if (x < b[0] || x > b[2] || y < b[1] || y > b[3]) return false;
+    let ins = false;
+    for (const p of g.type === 'Polygon' ? [g.coordinates] : g.coordinates) for (const r of p) {
+      for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+        const [xi, yi] = r[i], [xj, yj] = r[j];
+        if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) ins = !ins;
+      }
+    }
+    return ins;
+  };
+  const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+  const dist = (a, b) => { const A = typeof a === 'string' ? rgb(a) : a, B = typeof b === 'string' ? rgb(b) : b; return Math.max(...A.map((v, i) => Math.abs(v - B[i]))); };
+  const near = (gs, x, y, e) => gs.some((g) => [[0, 0], [e, 0], [-e, 0], [0, e], [0, -e], [e, e], [-e, e], [e, -e], [-e, -e]].some(([dx, dy]) => inGeom(g, x + dx, y + dy)));
+  const held = (doc, d, swept) => {
+    const out = [];
+    for (const i of d.gained) {
+      if (!d.oc?.has(i) || !(d.t.get('n' + i) > 0)) continue;
+      for (const ol of doc.outlines || []) {
+        if (ol.properties.fi !== i || ol.properties.e !== 'b') continue;
+        for (const line of ol.geometry.coordinates) {
+          const step = Math.max(1, Math.floor(line.length / 6));
+          for (let k = step; k < line.length - 1; k += step) if (!near(swept, line[k][0], line[k][1], 1)) out.push({ x: line[k][0], y: line[k][1], i });
+        }
+      }
+    }
+    return out;
+  };
+  return { held, dist };
+}
+// play from `from` to `to` slowly; at the points found on the first change that has some, read a 2 x 2 block in
+// every frame (names, markers, arrows, the war edge and occupation hatching hidden; shown again at the end)
+async function r32Run(page, from, to) {
+  await page.evaluate((y) => window.__geo.goToYear(y), from);
+  await page.waitForFunction(() => !window.__geo.map._run && window.__geo.map.map.loaded(), null, { timeout: 60000 });
+  await page.waitForTimeout(800);
+  return page.evaluate(async (to) => {
+    const G = window.__geo, M = G.map, m = M.map, gl = m.painter.context.gl, L = window.__r32;
+    const hid = [];
+    for (const l of m.getStyle().layers) if ((l.type === 'symbol' || l.type === 'circle' || /^(arr|war|occ)/.test(l.id)) && m.getLayoutProperty(l.id, 'visibility') !== 'none') { m.setLayoutProperty(l.id, 'visibility', 'none'); hid.push(l.id); }
+    let pts = null;
+    const px = new Uint8Array(16);
+    const onRender = () => {
+      if (!pts) return;
+      const cv = m.getCanvas(), r = cv.width / cv.clientWidth, H = gl.drawingBufferHeight;
+      for (const p of pts) {
+        const q = m.project([p.x, p.y]);
+        gl.readPixels(Math.round(q.x * r) - 1, Math.round(H - 1 - q.y * r) - 1, 2, 2, gl.RGBA, gl.UNSIGNED_BYTE, px);
+        p.cols.push([0, 1, 2].map((k) => Math.round((px[k] + px[4 + k] + px[8 + k] + px[12 + k]) / 4)));
+      }
+    };
+    m.on('render', onRender);
+    const show0 = M.show;
+    M.show = function (id, doc, opts) {
+      const old = this._docs?.[this.active];
+      if (!pts && old && doc && old !== doc && opts?.dur) {
+        const al = this.advanceList(old, doc), d = al?.d;
+        const swept = al?.items.length ? this._sweepOf(al).pieces.map((pc) => old.features[pc.i].geometry) : [];
+        const cv = m.getCanvas();
+        const c = d ? L.held(doc, d, swept).filter((p) => { const q = m.project([p.x, p.y]); return q.x > 4 && q.y > 4 && q.x < cv.clientWidth - 4 && q.y < cv.clientHeight - 4; }) : [];
+        if (c.length) pts = c.slice(0, 60).map((p) => ({ ...p, cols: [] }));
+      }
+      return show0.call(this, id, doc, opts);
+    };
+    const t = G.travel; t.full = true; t.durScale = 4;
+    G.travelTo(to);
+    const t0 = performance.now();
+    await new Promise((r) => setTimeout(r, 300));
+    while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
+    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
+    return (pts || []).map((p) => {
+      const c = p.cols, a = c[0], z = c[c.length - 1];
+      return { i: p.i, n: c.length, a, z, same: a && z ? L.dist(a, z) : 999, ex: c.length ? Math.max(...c.map((x) => Math.min(L.dist(x, a), L.dist(x, z)))) : 0 };
+    });
+  }, to);
+}
 (async () => {
   const server = spawn('python3', ['-m', 'http.server', String(PORT), '--bind', '127.0.0.1'], { cwd: ROOT, stdio: 'ignore' });
   fs.mkdirSync(SHOTS, { recursive: true });
@@ -978,6 +1068,18 @@ async function r31Run(page, from, to, kind) {
     const oc31 = (await r31Run(page, 1917, 1918, 'occ')).pts.filter((p) => p.n >= 5);
     ok(oc31.length >= 4 && oc31.every((p) => p.dev <= 8),
       `1917 -> 1918: where both years' outlines of an occupation lie (the occupied north of France, the occupied west of Russia), its wash and hatching stay as they are while it takes its new shape: ${oc31.length} points, colour moved at most ${Math.max(0, ...oc31.map((p) => p.dev))} (${oc31.map((p) => p.dev).join(' ')}; ${JSON.stringify(oc31[0]?.a)} at the first)`);
+    // round 32: the borders round land that a change holds in its old colour stay whole while it is held. The cover
+    // that holds it lay over the inner half of the border round it and over the old map's lines (1518: a border
+    // thinned for 1.3 s), and of the two copies of a border between two pieces that both change, each went with its
+    // own piece (1519: the line stepped aside, then thinned, when the first went; js/outline.js now gives each
+    // border line the piece across it, and the copy goes with whichever goes last)
+    await page.goto(BASE + '?y=1718');
+    await page.waitForFunction(() => window.__geo?.map?.ready && window.__geo.state.snapDoc?.groups, null, { timeout: 90000 });
+    await page.evaluate(`window.__r32 = (${r32Lib.toString()})();`);
+    const r32 = [...await r32Run(page, 1718, 1721), ...await r32Run(page, 1517, 1519)];
+    const pts32 = r32.filter((p) => p.n >= 5 && p.same <= 12);
+    ok(pts32.length >= 10 && pts32.every((p) => p.ex <= 20),
+      `1718 -> 1721 and 1517 -> 1519: the borders round land held in its old colour stay whole while it is held: at ${pts32.length} points on them the colour stays within ${Math.max(0, ...pts32.map((p) => p.ex))} of its colour before or after the change (${pts32.map((p) => p.ex).join(' ')})`);
     await page.evaluate(() => { window.__geo.travel.durScale = 1; });
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
@@ -1577,7 +1679,7 @@ async function r31Run(page, from, to, kind) {
         } catch { return false; }
       })();
       ok(lines.flag.w.every((w) => w === w0) && lines.plain.w === w0 && lines.lw === w0 && oneWidth && lines.flag.op === lines.plain.op && lines.old.length === 0
-        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-(line|inner)|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
+        && lines.bcol === '#ffffff' && lines.black.every((id) => /^(bord[ABC]|open[ABC]|inner[ABC]|leave-(line|inner)|fx-cover-(line|inner)|sw-keep|sw-edge|sw-front|arr1?-line|coast)$/.test(id)),
         `every state border is one line layer of one colour and one width per zoom, in flag and plain mode alike (${lines.bcol}, ${w0}; layers in that colour: ${lines.black.join(', ')})`);
       ok(lines.flag.open === w0 && lines.flag.ocol === lines.bcol && lines.flag.ccol === lines.bcol && lines.c.b > 50 && lines.c.o > 50 && lines.c.i > 5,
         `a state's edge towards the sea or land of no state is the same line as a border (${lines.flag.ocol}); the coast is drawn in the same colour (${lines.flag.ccol}); 1776 outlines: ${lines.c.b} border, ${lines.c.o} open, ${lines.c.i} inner`);

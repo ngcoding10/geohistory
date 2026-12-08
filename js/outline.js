@@ -3,7 +3,9 @@
 //   'b'  another state: a border, drawn as one solid black line (the same width everywhere, flags or not)
 //   'i'  another part of the same empire: a thin grey line, shown only when zoomed in
 //   'o'  no state at all (the sea, or land of peoples or unclaimed): a thin dark line, like the coast
-// Edges between pieces of the same state get no line. The test is a point a little outside the middle of each
+// Edges between pieces of the same state get no line. A border is drawn by the pieces on both sides of it (each
+// finds the other), and each piece's border lines are cut by the piece across them ('nb', its feature index), so
+// that a change can keep each copy as long as either side of it is still drawn (js/map.js show()). The test is a point a little outside the middle of each
 // edge, so neighbours whose outlines were simplified apart (or overlap a little) still find each other.
 // Each line carries the area of its piece at zoom 0 ('pa', square pixels of a 512-pixel world), so the map can
 // leave out the outlines of specks that would be smaller than a few pixels on screen.
@@ -106,7 +108,10 @@ export function* outlineSteps(doc) {
       }
     }
   });
-  // what is at a point, seen from the piece `self`: 'b', 'i', 'x' (the same state) or null (nothing)
+  // the feature index of each piece's shape, for the border lines' 'nb'
+  const fiOf = new Map(pieces.map((pc) => [idOf(pc.poly), pc.fi]));
+  // what is at a point, seen from the piece `self`: 'b' and the id of the shape there (a border), 'i', 'x' (the same
+  // state) or null (nothing)
   const what = (self, x, y) => {
     if (x > 180) x -= 360; else if (x < -180) x += 360;
     const l = grid.get(cellKey(Math.floor(x / CELL), Math.floor(y / CELL)));
@@ -116,12 +121,19 @@ export function* outlineSteps(doc) {
       const pc = pieces[i];
       if (!inside(pc, x, y)) continue;
       if (pc.k === self.k) { res ||= 'x'; continue; }
-      if (pc.g === self.g && self.g != null) { if (res !== 'b') res = 'i'; continue; }
-      return 'b';
+      if (pc.g === self.g && self.g != null) { res = 'i'; continue; }
+      return 'b' + idOf(pc.poly);
     }
     return res;
   };
   const out = [];
+  // a piece's lines as features: its borders one per piece across them, its inner and open edges one each
+  const emit = (runs, pk, pa, fi) => {
+    for (const [pid, lines] of runs.b) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: lines }, properties: { ol: 1, e: 'b', k: -2, pk, pa, fi, nb: fiOf.get(pid) ?? -1 } });
+    for (const e of ['i', 'o']) {
+      if (runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: runs[e] }, properties: { ol: 1, e, k: -2, pk, pa, fi } });
+    }
+  };
   // the features again, in the same order as the pieces were indexed
   let pi = 0, fi = -1;
   for (const f of doc.features) {
@@ -161,9 +173,7 @@ export function* outlineSteps(doc) {
       const known = memo.get(poly);
       if (known && known.sig === key) {
         outlineStats.reused++;
-        for (const e of ['b', 'i', 'o']) {
-          if (known.runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: known.runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa: known.pa, fi } });
-        }
+        emit(known.runs, p.k, known.pa, fi);
         continue;
       }
       // the piece's area at zoom 0, in square pixels (Mercator)
@@ -174,7 +184,14 @@ export function* outlineSteps(doc) {
         pa += x1 * y2 - x2 * y1;
       }
       pa = Math.round(Math.abs(pa / 2) * 1000) / 1000;
-      const runs = { b: [], i: [], o: [] };
+      const runs = { b: new Map(), i: [], o: [] };   // (b: the id of the shape across -> its lines)
+      const add = (c, line) => {
+        if (c === 'x') return;
+        if (c[0] !== 'b') { runs[c].push(line); return; }
+        const pid = +c.slice(1);
+        const l = runs.b.get(pid);
+        if (l) l.push(line); else runs.b.set(pid, [line]);
+      };
       for (let ri = 0; ri < poly.length; ri++) {
         const ring = poly[ri];
         // which side of the ring is inside the piece: the left for a counter-clockwise outer ring
@@ -204,7 +221,7 @@ export function* outlineSteps(doc) {
         if (!n) continue;
         let start = 0;
         if (cls.every((c) => c === cls[0])) {
-          if (cls[0] !== 'x') runs[cls[0]].push(ring);
+          add(cls[0], ring);
           continue;
         }
         while (cls[start] === cls[(start - 1 + n) % n]) start++;
@@ -212,17 +229,15 @@ export function* outlineSteps(doc) {
         for (let s = 0; s < n; s++) {
           const i = (start + s) % n;
           if (cls[i] !== cc) {
-            if (cc !== 'x' && cur.length > 1) runs[cc].push(cur);
+            if (cur.length > 1) add(cc, cur);
             cur = [ring[i]]; cc = cls[i];
           }
           cur.push(ring[i + 1]);
         }
-        if (cc !== 'x' && cur.length > 1) runs[cc].push(cur);
+        if (cur.length > 1) add(cc, cur);
       }
       memo.set(poly, { sig: key, runs, pa });
-      for (const e of ['b', 'i', 'o']) {
-        if (runs[e].length) out.push({ type: 'Feature', geometry: { type: 'MultiLineString', coordinates: runs[e] }, properties: { ol: 1, e, k: -2, pk: p.k, pa, fi } });
-      }
+      emit(runs, p.k, pa, fi);
     }
   }
   return out;
