@@ -30703,6 +30703,340 @@
    "note": "The record dated the start of the war 26 February 2003. Human Rights Watch's report Darfur in Flames (2004) has the SLA emerge in February 2003 and capture the town of Gulu, without a day, so the day is left out.",
    "source": "https://www.hrw.org/reports/2004/sudan0404/3.htm",
    "verified": true
+  },
+  {
+   "q": "yp1941-5ffd5194",
+   "set": {
+    "lo": 50.117,
+    "la": 53.183,
+    "mc": "RU",
+    "mi": null
+   },
+   "note": "The sentence (the Soviet government moves to Kuibyshev, modern Samara, while Stalin stays in Moscow) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Samara, which it names (as Kuibyshev), at 53°11′N, 50°7′E (Samara’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q894",
+   "verified": true
+  },
+  {
+   "q": "yp1959-a2985feb",
+   "set": {
+    "lo": 116.408,
+    "la": 39.904,
+    "mc": "CN",
+    "mi": null
+   },
+   "note": "The sentence (Nikita Khrushchev meets Mao Zedong in Beijing) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Beijing, which it names, at 39°54′15″N, 116°24′27″E (Beijing’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q956",
+   "verified": true
+  },
+  {
+   "q": "yp1961-1dc2cc00",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "mi": null
+   },
+   "note": "The sentence (British authorities uncover the Portland spy ring in London) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at London, which it names, at 51°30′26″N, 0°7′39″W (London’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "yp1732-8ea812da",
+   "set": {
+    "lo": 49.589,
+    "la": 37.274,
+    "mc": "IR",
+    "mi": null
+   },
+   "note": "The sentence (Russia and Persia sign the Treaty of Resht) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. Placed at Rasht, which it names (as Resht), at 37°16′28″N, 49°35′20″E (Rasht’s Wikipedia article).",
+   "source": "https://en.wikipedia.org/wiki/Rasht",
+   "verified": true
+  },
+  {
+   "q": "yp1504-4c615afb",
+   "set": {
+    "lo": 76.283,
+    "la": 9.967,
+    "mc": "IN",
+    "mi": null,
+    "p": null,
+    "pw": null
+   },
+   "note": "The sentence (the siege of Cochin by the forces of Calicut ends) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India. Placed at Kochi, which it names (as Cochin), at 9°58′N, 76°17′E (Kochi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1800",
+   "verified": true
+  },
+  {
+   "q": "yp1635-8c674588",
+   "set": {
+    "lo": 78.02,
+    "la": 27.18,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (Shah Jahan orders the Agra Church demolished) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India. Placed at Agra, which it names, at 27°10′48″N, 78°1′12″E (Agra’s Wikipedia article).",
+   "source": "https://en.wikipedia.org/wiki/Agra",
+   "verified": true
+  },
+  {
+   "q": "yp1681-23f61e8a",
+   "set": {
+    "lo": 72.877,
+    "la": 19.076,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (Sir John Child becomes Governor of Bombay) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under the Mughal Empire. Placed at Mumbai, which it names (as Bombay), at 19°4′34″N, 72°52′39″E (Mumbai’s Wikipedia article).",
+   "source": "https://en.wikipedia.org/wiki/Mumbai",
+   "verified": true
+  },
+  {
+   "q": "yp1538-73bfecac",
+   "set": {
+    "lo": 72.58,
+    "la": 23.03,
+    "mc": "IN",
+    "mi": null,
+    "p": null,
+    "pw": null
+   },
+   "note": "The sentence (Mahmud Khan is enthroned as Mahmud Shah III, Sultan of Gujarat) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India. Placed at the point Wikidata gives for the Gujarat Sultanate, which it names (as Sultan of Gujarat), 23°1′48″N, 72°34′48″E (the Gujarat Sultanate’s item).",
+   "source": "https://www.wikidata.org/wiki/Q507796",
+   "verified": true
+  },
+  {
+   "q": "yp1941-797bd230",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The sentence (Franklin D. Roosevelt, President of the United States, approves Lend-Lease aid to the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "yp1948-e8da615d",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The sentence (President Harry S. Truman issues a peacetime military draft in the United States) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "yp1949-8faa8e94",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The sentence (President Harry S. Truman announces that the Soviet Union has tested the atomic bomb) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "yp1950-ebc0b62b",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The sentence (President Harry S. Truman orders the development of the hydrogen bomb) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "yp1961-53612797",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The sentence (President John F. Kennedy warns the Soviet Union not to interfere in the Congo) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "Q3735409",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US"
+   },
+   "note": "The record (the Welles Declaration, a statement of the United States Under Secretary of State) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Washington, D.C., the United States’ capital from 17 November 1800 (its Wikidata item), at 38°53′42″N, 77°2′12″W (Washington, D.C.’s item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "source2": "https://www.wikidata.org/wiki/Q61",
+   "verified": true
+  },
+  {
+   "q": "yp1946-2981a635",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN"
+   },
+   "note": "The sentence (Jawaharlal Nehru, India’s Prime Minister, appeals for an end to nuclear testing) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at New Delhi, India’s capital (its Wikidata item), at 28°36′50″N, 77°12′32″E (New Delhi’s item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "yp1971-afe5affe",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN"
+   },
+   "note": "The sentence (India signs a 20-year treaty of friendship with the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at New Delhi, India’s capital (its Wikidata item), at 28°36′50″N, 77°12′32″E (New Delhi’s item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "yp1961-92dad01b",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "The sentence (a British court sentences George Blake to 42 years for spying for the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at London, the United Kingdom’s capital (its Wikidata item), at 51°30′26″N, 0°7′39″W (London’s item).",
+   "source": "https://www.wikidata.org/wiki/Q145",
+   "source2": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "yp1976-47b43032",
+   "set": {
+    "lo": 120.977,
+    "la": 14.596,
+    "mc": "PH"
+   },
+   "note": "The sentence (the Philippine government opens relations with the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Placed at Manila, the Philippines’ capital (its Wikidata item), at 14°35′45″N, 120°58′38″E (Manila’s item).",
+   "source": "https://www.wikidata.org/wiki/Q928",
+   "source2": "https://www.wikidata.org/wiki/Q1461",
+   "verified": true
+  },
+  {
+   "q": "Q4417444",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the silver rouble) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Tsardom of Russia. Placed at Moscow, the Tsardom of Russia’s capital from 1547 to 1712 (its Wikidata item), at 55°45′2″N, 37°37′3″E (Moscow’s item).",
+   "source": "https://www.wikidata.org/wiki/Q186096",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q4329290",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (Peter I’s provincial reforms) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Tsardom of Russia. Placed at Moscow, the Tsardom of Russia’s capital from 1547 to 1712 (its Wikidata item), at 55°45′2″N, 37°37′3″E (Moscow’s item).",
+   "source": "https://www.wikidata.org/wiki/Q186096",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1719-18afd36b",
+   "set": {
+    "lo": 77.23,
+    "la": 28.66,
+    "mc": "IN"
+   },
+   "note": "The sentence (the Sayyid brothers depose the Mughal emperor Farrukhsiyar) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under the Mughal Empire. Placed at Old Delhi, the Mughal Empire’s capital from 1648 to 1857 (its Wikidata item), at 28°39′36″N, 77°13′48″E (Old Delhi’s item).",
+   "source": "https://www.wikidata.org/wiki/Q33296",
+   "source2": "https://www.wikidata.org/wiki/Q3242297",
+   "verified": true
+  },
+  {
+   "q": "yp900-267fc1e5",
+   "set": {
+    "lo": 78.119,
+    "la": 9.92,
+    "mc": "IN"
+   },
+   "note": "The sentence (Maravarman Rajasimha II, king of Pandya, begins to rule) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India. Placed at Madurai, the Pandya dynasty’s capital (its Wikidata item), at 9°55′11″N, 78°7′10″E (Madurai’s item).",
+   "source": "https://www.wikidata.org/wiki/Q844910",
+   "source2": "https://www.wikidata.org/wiki/Q228405",
+   "verified": true
+  },
+  {
+   "q": "bQ42992",
+   "set": {
+    "lo": 30.524,
+    "la": 50.45,
+    "mc": "UA",
+    "mi": null
+   },
+   "note": "The record (the birth of Golda Meir) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. Wikidata’s item for Golda Meir gives Kyiv as her place of birth: placed at Kyiv, 50°27′N, 30°31′25″E (Kyiv’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q42992",
+   "source2": "https://www.wikidata.org/wiki/Q1899",
+   "verified": true
+  },
+  {
+   "q": "Q4361469",
+   "set": {
+    "lo": 34.35,
+    "la": 61.783,
+    "mc": "RU",
+    "mi": null
+   },
+   "note": "The record (the Petrozavodsk phenomenon) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Wikidata’s item for the phenomenon gives Petrozavodsk as one of its locations, with Lake Onega: placed at Petrozavodsk, 61°47′N, 34°21′E (Petrozavodsk’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q4361469",
+   "source2": "https://www.wikidata.org/wiki/Q1895",
+   "verified": true
+  },
+  {
+   "q": "Q469733",
+   "set": {
+    "lo": 37.629,
+    "la": 55.76,
+    "mc": "RU",
+    "mi": null,
+    "ap": null
+   },
+   "note": "The record (the Night of the Murdered Poets) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Wikidata’s item for the executions gives the Lubyanka Building as their location: placed at the Lubyanka Building, 55°45′37″N, 37°37′43″E (the Lubyanka Building’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q469733",
+   "source2": "https://www.wikidata.org/wiki/Q646334",
+   "verified": true
+  },
+  {
+   "q": "Q1997447",
+   "set": {
+    "lo": 44.786,
+    "la": 41.708,
+    "mc": "GE",
+    "mi": null
+   },
+   "note": "The record (the Tbilisi Rock Festival) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Wikidata’s item for the festival gives the Georgian National Philharmonic Hall as its location: placed at the Georgian National Philharmonic Hall, 41°42′27″N, 44°47′9″E (the Georgian National Philharmonic Hall’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1997447",
+   "source2": "https://www.wikidata.org/wiki/Q1483282",
+   "verified": true
+  },
+  {
+   "q": "Q2912880",
+   "set": {
+    "lo": -73.967,
+    "la": 40.75,
+    "mc": "US",
+    "mi": null
+   },
+   "note": "The record (Shoe-banging incident) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. Wikidata’s item for the incident gives the United Nations General Assembly as its location: placed at the Headquarters of the United Nations in New York City, whose item lists the General Assembly Building among its parts, at 40°44′59″N, 73°58′3″W (the Headquarters’ Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q2912880",
+   "source2": "https://www.wikidata.org/wiki/Q11297",
+   "verified": true
   }
  ]
 }

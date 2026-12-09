@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,094 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,121 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1367,7 +1367,14 @@ neither say
   Sasanian conquest of Caucasian Albania, Harald Hardrada's return to Norway, the end of the Ostend Company to
   Belgium, a COVID-19 case in a French fishmonger to France, and the Abbasid Caliphate's two cessions of 800
   to the Aghlabids to Kairouan, their capital). Events those points hold that happened elsewhere (uprisings in
-  the provinces, wars, launches into space, famines and epidemics) are left where they are.
+  the provinces, wars, launches into space, famines and epidemics) are left where they are. A second pass
+  moved 27 more: to a place the sentence or the record's Wikidata item names (Kuibyshev, now Samara; Beijing;
+  London; Resht, now Rasht; Cochin; Agra; Bombay; Kyiv, Golda Meir's birthplace; Petrozavodsk; the Lubyanka
+  Building; Tbilisi's Philharmonic Hall; the United Nations Headquarters for Khrushchev's shoe-banging
+  incident; the point Wikidata gives the Gujarat Sultanate for a sultan's enthronement), or, for an act of
+  another state, to that state's capital as its item gives it (Washington for American presidents' acts and
+  the Welles Declaration, New Delhi, London, Manila, Moscow for the Tsardom's silver rouble and Peter I's
+  provincial reforms, Old Delhi for the Mughal deposition of 1719, Madurai for a Pandya king).
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
