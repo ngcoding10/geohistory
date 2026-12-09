@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 130883,
+  "events": 130880,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83363,
-  "coordinatesFromLocation": 43831,
+  "withCoordinates": 83360,
+  "coordinatesFromLocation": 43828,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109112,
+  "placedInModernCountry": 109109,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,10 +94,10 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2199,
+  "handCorrections": 2200,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
-  "leftOutByHand": 350,
+  "leftOutByHand": 353,
   "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
@@ -130,7 +130,7 @@
   "violence": 5393,
   "treaty": 2998,
   "state": 7524,
-  "ruler": 17696,
+  "ruler": 17693,
   "politics": 19705,
   "economy": 1220,
   "epidemic": 935,
@@ -149,8 +149,8 @@
   "500 BC to AD 500": 9138,
   "500 to 1500": 23634,
   "1500 to 1800": 21245,
-  "1800 to 1900": 19090,
-  "1900 to today": 56316
+  "1800 to 1900": 19089,
+  "1900 to today": 56314
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -185,8 +185,8 @@
    "1000-1500": 7566,
    "1500-1700": 5127,
    "1700s": 3000,
-   "1800s": 4796,
-   "1900-today": 15586
+   "1800s": 4795,
+   "1900-today": 15584
   },
   "Latin America": {
    "before 500 BC": 25,
