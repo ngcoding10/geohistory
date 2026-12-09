@@ -1103,12 +1103,15 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,549 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,553 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
   year (and its US state or colony, `tools/us_place.py`); a full build applies the same file by the same
-  rule. Where the other year is another stage of the same event (a treaty signed in one year and in force
+  rule. A move that takes a block of years over 900 events has the blocks cut anew as the build cuts them,
+  with the write-ups and timeline rows of their events: 1948-1950 became 1948 and 1949 when "The Apartheid
+  Regime in South Africa founded", dated by its item's inception of 31 May 1961 (the day South Africa became
+  a republic, a record of its own), went to 1948, the item's start time. Where the other year is another stage of the same event (a treaty signed in one year and in force
   in another, a siege begun in one year and ended in another), the date was kept. Left as they are: the
   Battle of Haram (1125 or 1128), the siege of Thessalonica (614 or 616), the Battle of Covadonga (718 or
   722) and the Battle of the Crimissus (341 or 339 BC), which the sources date either way; the Battle of
@@ -1325,8 +1328,9 @@ neither say
   Porphyrogenita and Irene of Athens) take its title in the form they held it, Queen of the Netherlands
   for King of the Netherlands, each checked against the woman's Wikidata item. Their records of taking office
   follow (45 renamed); the consorts' records (13, with two consorts of Holy Roman Emperors whom Wikidata
-  gives that title) and three titles of heirs (Prince of Orange-Nassau, borne from birth, and Lord of
-  Balaguer) are left out, as the build leaves out queens consort.
+  gives that title) and six titles of heirs (Prince of Orange-Nassau, borne from birth; Lord of Balaguer;
+  and Hereditary Grand Duke of Luxembourg, under which Guillaume V also stood among Luxembourg's rulers in
+  office beside his father from 2000) are left out, as the build leaves out queens consort.
 - Year-article sentences are Wikipedia text (CC BY-SA 4.0), shown with a link to the year article. The
   27,601 entries whose date nothing but the year article confirms are tagged "unverified" and ranked last.
   Their type comes from keyword rules (`tools/classify.py`), rewritten in round 5. Judged strictly by one

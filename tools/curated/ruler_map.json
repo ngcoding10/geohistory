@@ -1,5 +1,5 @@
 {
- "about": "Where Wikidata files rulers under an office or a jurisdiction that is not the state drawn on the map, this table attaches them to the map's territories. 'jurisdictions': the terms Wikidata lists for that item are also shown for each named territory, for the terms that overlap the years the territory is on the map. 'positions': offices with no country on Wikidata; tools/build_rulers.py fetches their holders (start dates from Wikidata) and attaches them the same way. Only used where every holder of the office ruled the territories named in those years. A jurisdiction entry may carry 'title': only terms whose office matches that pattern are attached (the Wikidata item also holds other offices). 'exclude' lists offices that Wikidata files under a state but that did not rule it (the electors of the Holy Roman Empire). 'people' corrects Wikidata's offices person by person (each from the person's Wikidata item): a consort that Wikidata files under the ruler's own office ('consort': the empresses whom it lists as Byzantine emperors, the wives of the emperors, whose item gives a husband) is left out of the rulers, and a woman who held an office that Wikidata names in its masculine form (King of the Netherlands, Emperor of all the Russias) takes the title in the form she held it ('as'). tools/build_events.py applies both when it writes data/rulers/terms.json, and tools/event_patch.py to the built data.",
+ "about": "Where Wikidata files rulers under an office or a jurisdiction that is not the state drawn on the map, this table attaches them to the map's territories. 'jurisdictions': the terms Wikidata lists for that item are also shown for each named territory, for the terms that overlap the years the territory is on the map. 'positions': offices with no country on Wikidata; tools/build_rulers.py fetches their holders (start dates from Wikidata) and attaches them the same way. Only used where every holder of the office ruled the territories named in those years. A jurisdiction entry may carry 'title': only terms whose office matches that pattern are attached (the Wikidata item also holds other offices). 'exclude' lists offices that Wikidata files under a state but that did not rule it (the electors of the Holy Roman Empire). 'people' corrects Wikidata's offices person by person (each from the person's Wikidata item): a consort that Wikidata files under the ruler's own office ('consort': the empresses whom it lists as Byzantine emperors, the wives of the emperors, whose item gives a husband) is left out of the rulers, and a woman who held an office that Wikidata names in its masculine form (King of the Netherlands, Emperor of all the Russias) takes the title in the form she held it ('as'). An heir's title that Wikidata lists as an office ('heir': Hereditary Grand Duke of Luxembourg) is left out too. tools/build_events.py applies these when it writes data/rulers/terms.json, and tools/event_patch.py to the built data.",
  "jurisdictions": [
   {
    "q": "Q1747689",
@@ -1093,6 +1093,14 @@
    "title": "Sultan of Egypt",
    "as": "Sultana of Egypt",
    "source": "https://www.wikidata.org/wiki/Q464920"
+  },
+  {
+   "q": "Q161319",
+   "label": "Guillaume V, Grand Duke of Luxembourg",
+   "title": "Hereditary Grand Duke of Luxembourg",
+   "heir": true,
+   "note": "the heir's title, held while his father reigned (2000-2025)",
+   "source": "https://www.wikidata.org/wiki/Q161319"
   }
  ]
 }

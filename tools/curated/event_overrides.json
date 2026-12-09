@@ -23931,6 +23931,36 @@
    "note": "Name corrected: 'Emperor of China' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'founding empress of Zhou dynasty (r. 690–705); de facto ruler of Tang dynasty from 665 to 690'), so the title is given as Empress of China.",
    "source": "https://www.wikidata.org/wiki/Q9738",
    "verified": true
+  },
+  {
+   "q": "rQ158235-1890",
+   "drop": true,
+   "note": "Left out: 'Hereditary Grand Duke of Luxembourg' is the title of the heir to the throne (one of the item's noble titles), not an office of rule; his reign as Grand Duke is the record of 1905.",
+   "source": "https://www.wikidata.org/wiki/Q158235",
+   "verified": true
+  },
+  {
+   "q": "rQ15988-1939",
+   "drop": true,
+   "note": "Left out: 'Hereditary Grand Duke of Luxembourg' is the title of the heir to the throne (one of the item's noble titles), not an office of rule; his reign as Grand Duke is the record of 1964.",
+   "source": "https://www.wikidata.org/wiki/Q15988",
+   "verified": true
+  },
+  {
+   "q": "rQ161319-2000",
+   "drop": true,
+   "note": "Left out: 'Hereditary Grand Duke of Luxembourg' is the title of the heir to the throne (one of the item's noble titles), not an office of rule; his reign as Grand Duke is the record of 2025.",
+   "source": "https://www.wikidata.org/wiki/Q161319",
+   "verified": true
+  },
+  {
+   "q": "fQ3456382",
+   "set": {
+    "y": 1948
+   },
+   "note": "Date corrected: the item, 'The Apartheid Regime in South Africa' ('state that existed from 1948 to 1994'), gives 1948 as its start time; the inception of 31 May 1961 that dated this record (imported from the Russian Wikipedia, with the causes 'official name change' and 'independence') is the day South Africa became a republic, which is a record of its own.",
+   "source": "https://www.wikidata.org/wiki/Q3456382",
+   "verified": true
   }
  ]
 }

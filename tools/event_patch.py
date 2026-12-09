@@ -33,10 +33,13 @@ a row left under a state it no longer belongs to, or one with an old label or ye
 hand before this script existed may have kept one).
 The rulers in office (data/rulers/terms.json, and each territory's copy in its timeline) take the corrections of
 tools/curated/ruler_map.json "people", as build_events.py writes them: a consort that Wikidata files under the
-ruler's own office is left out, and a woman's term takes the office's title as she held it.
-Overrides already in the data change nothing, so the script can be run again. The event blocks keep their years: if
-the moves would make build_events.py cut the years into other blocks, the script stops and says so (a full run is
-needed then).
+ruler's own office is left out, and so is an heir's title that it lists as an office, and a woman's term takes the
+office's title as she held it.
+Overrides already in the data change nothing, so the script can be run again. When the moves make build_events.py
+cut the years into other blocks (a block over 900 events is cut into shorter ones: 1948-1950 into 1948-1949 and
+1949-1950), the blocks are cut anew in the same way: the events of the blocks that go pass to the new ones in their
+order, the new blocks get the 'ongoing' lists the build gives them, and the write-ups and the timeline rows follow
+their events.
 
 Usage: python3 tools/event_patch.py [--check]   (--check: report what would change, write nothing)
 """
@@ -534,9 +537,42 @@ def main(check=False):
     # (a count beyond the last block, of a year to come, goes too: the build would leave that record out now)
     per_year = Counter({y: n for y, n in per_year.items() if n > 0 and y <= today.year})
     cut = cut_blocks(per_year)
-    if cut != cut0:
-        sys.exit('event_patch: with these years build_events.py would cut the event blocks differently; run the full build')
     fname = {ab: f'{ab[0]}_{ab[1]}.json' for ab in cut}
+    # with these years build_events.py cuts some years into other blocks (one over 900 events into shorter ones): the
+    # blocks that go hand their events to the new ones, in their order, each by the year it had before its correction
+    # (a corrected one then moves to its new place below, as from any block). Both cuts run over the same span, so
+    # the blocks that go cover the years of the new ones.
+    recut_new = [ab for ab in cut if ab not in set(cut0)]
+    recut_old = [f'{a}_{b}.json' for a, b in cut0 if (a, b) not in fname]
+    recut_files = set(recut_old)
+
+    def repoint(rows):
+        """Timeline rows [id, year, label, type, block], each naming the block its event is in now if its block was cut
+        anew."""
+        return [[*r[:4], where.get(r[0]) or block_of(r[1]), *r[5:]] if r[4] in recut_files else r for r in rows]
+    if recut_new:
+        year0 = {}
+        for before, e in changed:
+            year0.setdefault(e['i'], before['y'])
+        year0.update({e['i']: e['y'] for e in removed})
+
+        def new_block(y):
+            for a, b in recut_new:
+                if a <= y < b:
+                    return fname[(a, b)]
+            sys.exit(f'event_patch: the blocks cut anew have no place for the year {y}')
+
+        for a, b in recut_new:
+            blocks[fname[(a, b)]] = {'a': a, 'b': b, 'events': [], 'ongoing': []}
+        for f in recut_old:
+            for e in blocks[f]['events']:
+                blocks[new_block(year0.get(e['i'], e['y']))]['events'].append(e)
+            blocks[f]['events'] = []
+        for i, f in list(where.items()):
+            if f in recut_old:
+                where[i] = new_block(year0[i] if i in year0 else by_id[i]['y'])
+        log.append('event blocks cut anew, as build_events.py cuts them with these years: ' + ', '.join(recut_old)
+                   + ' -> ' + ', '.join(fname[ab] for ab in recut_new))
 
     def block_of(y):
         for a, b in cut:
@@ -569,6 +605,10 @@ def main(check=False):
     for ab in order:
         d = blocks[fname[ab]]
         ong = sorted([e for e in long_events if e['y'] < ab[0] and e['y2'] >= ab[0]], key=lambda e: -e['s'])[:60]
+        if ab in recut_new:
+            # a block cut anew: the list as the build makes it
+            d['ongoing'] = ong
+            continue
         ids, ids0 = [x['i'] for x in ong], [x['i'] for x in d['ongoing']]
         if not touched & (set(ids) | set(ids0)):
             if ids != ids0:
@@ -590,6 +630,22 @@ def main(check=False):
             gz[f] = [json.loads(gzip.decompress(open(p, 'rb').read())) if os.path.exists(p) else {}, False]
         return gz[f]
 
+    # the write-ups of the events of a block cut anew go with them (to the block of the year each had before its
+    # correction; a corrected one then moves on with its event below); one whose event is not in the data goes, as
+    # tools/context/build_writeups.py writes none for it
+    orphan_wu = []
+    for f in recut_old:
+        w0 = wu(f)
+        for i, r in w0[0].items():
+            if i in where:
+                w1 = wu(where[i] if i not in year0 else new_block(year0[i]))
+                w1[0][i] = r
+                w1[1] = True
+            else:
+                orphan_wu.append(i)
+        w0[0], w0[1] = {}, True
+    if orphan_wu:
+        log.append(f'write-ups of {len(orphan_wu)} record(s) not in the data left out: {", ".join(orphan_wu[:5])}')
     for e in removed:
         w = wu(where[e['i']])
         if w[0].pop(e['i'], None) is not None:
@@ -676,11 +732,12 @@ def main(check=False):
                 rows.append(row)
             rows.sort(key=lambda r: (r[1], r[2]))
             if rows != t[1]['events']:
+                # (rows that differ only in naming the new block of a block cut anew were not out of line)
+                if before is e and repoint(rows) != repoint(t[1]['events']):
+                    resynced.add(e['i'])
                 t[1]['events'] = rows
                 t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
                 t[2] = True
-                if before is e:
-                    resynced.add(e['i'])
     # a tidied name: the rows it already has in the timelines take it (in their year, in the order of the names)
     for i in sorted(renamed - gone):
         for k in found[i]:
@@ -691,6 +748,21 @@ def main(check=False):
                 t[1]['events'] = rows
                 t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
                 t[2] = True
+    # a block cut anew: the rows of its events name the block each is in now
+    if recut_old:
+        pat_f = re.compile('|'.join(re.escape(json.dumps(f)) for f in recut_old))
+        for f in sorted(os.listdir(TL)):
+            if f == 'index.json' or f not in file_key:
+                continue
+            with open(os.path.join(TL, f), encoding='utf-8') as fh:
+                if not pat_f.search(fh.read()):
+                    continue
+            t = tl(file_key[f])
+            for lst in (t[1]['events'], t[1].get('wars') or []):
+                for r in lst:
+                    if r[4] in recut_files:
+                        r[4] = where.get(r[0]) or block_of(r[1])
+                        t[2] = True
     # who held each territory: a territory's timeline gives its runs from data/history/ruledby.json, as
     # tools/build_timelines.py writes them (tools/build_history.py makes them again after a change of the maps)
     ruled_changed = []
@@ -828,6 +900,10 @@ def main(check=False):
                 wi[f] = {'n': len(d), 'kb': len(g) // 1024}
             wrote.append('writeups/' + f.replace('.json', '.json.gz'))
         if any(dirty for _, dirty in gz.values()):
+            if recut_new:
+                # in the order of the blocks, as tools/context/build_writeups.py writes it
+                pos = {fname[ab]: k for k, ab in enumerate(cut)}
+                wi = dict(sorted(wi.items(), key=lambda kv: pos.get(kv[0], len(pos))))
             write_json(os.path.join(WU, 'index.json'), wi)
         for key, (f, doc, dirty) in tdocs.items():
             if not dirty:

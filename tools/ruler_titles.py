@@ -18,7 +18,7 @@ RULER = re.compile(
     r'caudillo|chhatrapati|chatrapati|supreme leader|protector|lord of|grand duke|archduke|khedive|mikado|autocrat|khanum|despot|exarch|high king|chief executive)\b', re.I)
 NOT_RULER = re.compile(
     r'\b(mayor|lord mayor|bürgermeister\w*|\w*bürgermeister|consort|haseki|valide|empress of japan|byzantine empress|empress of nicaea|'
-    r'emerita|emeritus|deputy|vice[- ]president|vice[- ]chancellor|vice[- ]premier|local|chiltern|civil governor|regional governor|district|arrondissement|bank|banco|senate|'
+    r'emerita|emeritus|hereditary|deputy|vice[- ]president|vice[- ]chancellor|vice[- ]premier|local|chiltern|civil governor|regional governor|district|arrondissement|bank|banco|senate|'
     r'court|young|youth|imperial house|royal house|head of the house|pretender|titular|claimant|speaker|council vice|municipal|university|'
     r'company|club|association|football|olympic|academy|society|chamber|parliament|assembly|league|trade union|'
     r'party(?! of the soviet| of china| of vietnam| of cuba)|governor of (?:a|the) (?:state|province|region|prefecture|bank)|'
@@ -41,12 +41,13 @@ def person_fixes(rmap):
 
 def fix_terms(terms, people):
     """Terms [name, from, to, title, person id, flags] with the hand corrections of ruler_map.json "people":
-    a consort that Wikidata files under the ruler's own office ("consort") is left out, and a woman's term takes
-    the office's title in the form she held it ("as": Queen of the Netherlands for King of the Netherlands)."""
+    a consort that Wikidata files under the ruler's own office ("consort") and an heir's title that it lists as an
+    office ("heir") are left out, and a woman's term takes the office's title in the form she held it ("as": Queen of
+    the Netherlands for King of the Netherlands)."""
     out = []
     for x in terms:
         p = people.get((x[4] if len(x) > 4 else None, x[3]))
-        if p and p.get('consort'):
+        if p and (p.get('consort') or p.get('heir')):
             continue
         out.append([*x[:3], p['as'], *x[4:]] if p and p.get('as') else list(x))
     return out
