@@ -24044,6 +24044,2383 @@
    "note": "Wikidata dates the start of the war 17 January 1558; Mikhail Krom's account (Encyclopedia of Russian History) has Ivan IV declare war on Livonia in January 1558 without a day, so the day is left out.",
    "source": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/livonian-war",
    "verified": true
+  },
+  {
+   "q": "yp354-a02bcba7",
+   "set": {
+    "lo": 108.858,
+    "la": 34.308,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Former Liang. The sentence is about the Former Qin, whose capital was Chang’an (its Wikidata item): placed there, at 34°18′30″N, 108°51′30″E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1471995",
+   "source2": "https://www.wikidata.org/wiki/Q6501000",
+   "verified": true
+  },
+  {
+   "q": "yp357-7a85cba2",
+   "set": {
+    "lo": 108.858,
+    "la": 34.308,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Former Liang. The sentence is about the Former Qin, whose capital was Chang’an (its Wikidata item): placed there, at 34°18′30″N, 108°51′30″E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1471995",
+   "source2": "https://www.wikidata.org/wiki/Q6501000",
+   "verified": true
+  },
+  {
+   "q": "Q7408",
+   "set": {
+    "lo": 108.858,
+    "la": 34.308,
+    "mc": "CN"
+   },
+   "note": "The year article’s sentence (Emperor Yang of the Sui introduces the imperial examination) names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of 605 draws as the Tuyuhun. Placed at Chang’an, the Sui capital (the Sui dynasty’s Wikidata item), at 34°18′30″N, 108°51′30″E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q7405",
+   "source2": "https://www.wikidata.org/wiki/Q6501000",
+   "verified": true
+  },
+  {
+   "q": "yp422-7ea92727",
+   "set": {
+    "lo": 118.796,
+    "la": 32.058,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Western Qin. The sentence is about the Liu Song dynasty, whose capital was Jiankang (its Wikidata item): placed there, at 32°3′30″N, 118°47′47″E (Jiankang’s item). The map of 422 still draws the land there as the Eastern Jin, which the Liu Song replaced in 420.",
+   "source": "https://www.wikidata.org/wiki/Q49697",
+   "source2": "https://www.wikidata.org/wiki/Q1330294",
+   "verified": true
+  },
+  {
+   "q": "yp517-54260459",
+   "set": {
+    "lo": 118.796,
+    "la": 32.058,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. The sentence is about Emperor Wu of the Liang dynasty, whose capital was Jiankang until 555 (its Wikidata item): placed there, at 32°3′30″N, 118°47′47″E (Jiankang’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1069868",
+   "source2": "https://www.wikidata.org/wiki/Q1330294",
+   "verified": true
+  },
+  {
+   "q": "yp350-81ebba7a",
+   "set": {
+    "lo": 114.4,
+    "la": 36.275,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Former Liang. The war broke out in the Later Zhao, whose capital was Ye (its Wikidata item): placed there, at 36°16′29″N, 114°24′1″E (Ye’s item).",
+   "source": "https://www.wikidata.org/wiki/Q2314907",
+   "source2": "https://www.wikidata.org/wiki/Q1274372",
+   "verified": true
+  },
+  {
+   "q": "Q253774",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "mi": 1,
+    "ap": null,
+    "loc": null
+   },
+   "note": "Wikidata gives only China as its place, so it was drawn at the point Wikidata gives for China as a whole, in Gansu, which the map of 755 draws as the Tibetan Empire. It was a rebellion against the Tang; the rebels’ state, Yan, had its capital at Luoyang in 756–757 and 759–762 (Yan’s Wikidata item). Placed there, at 34°39′31″N, 112°25′28″E (Luoyang’s item), as the capital of the state it names rather than the place of a battle.",
+   "source": "https://www.wikidata.org/wiki/Q1188046",
+   "source2": "https://www.wikidata.org/wiki/Q187136",
+   "verified": true
+  },
+  {
+   "q": "yp-468-97a9f156",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-441-7bbc7a09",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-440-f5c420b9",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-425-e7834555",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-401-01c4fbdc",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-375-81c90cfb",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Proto-Tibetan cultures. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-368-482b33bb",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Proto-Tibetan cultures. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp-314-81d4913e",
+   "set": {
+    "lo": 112.424,
+    "la": 34.659,
+    "mc": "CN",
+    "p": "Eastern Zhou",
+    "pw": "eastern zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. A king of the Zhou reigned from Luoyang, the capital of the Eastern Zhou from 771 BC (the Eastern Zhou’s Wikidata item): placed there, at 34°39′31″N, 112°25′28″E (the same item), and filed under the Eastern Zhou, whose small royal domain the maps of the Warring States period do not draw.",
+   "source": "https://www.wikidata.org/wiki/Q307066",
+   "verified": true
+  },
+  {
+   "q": "yp478-029fe3af",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about a memorial sent by the King of Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp593-b25fd3b9",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about the start of Empress Suiko’s reign in Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp594-b5cfef44",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about Empress Suiko’s edict recognizing Buddhism in Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp600-789ed7e0",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about Buddhist sculpture in Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp653-1caff89c",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about an embassy that Emperor Kōtoku of Japan sent to the Tang court, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tuyuhun. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp715-2ff8e0f9",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about the abdication of Empress Genmei of Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tibetan Empire. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp724-39e1d462",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about an order of Emperor Shōmu on the houses of the Japanese nobility, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tibetan Empire. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp804-f1de716e",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about a Japanese expedition to China, with the monk Kūkai, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tibetan Empire. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "Q855964",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about Tendai Buddhism, which the priest Saichō brought to Japan, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year draws as the Tibetan Empire. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp894-796d4956",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The year article’s sentence is about an order of Emperor Uda of Japan ending the embassies to China, but it also names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of its year leaves blank. Placed at the point Wikidata gives for Japan as a whole, 35°N, 136°E (Japan’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp1361-9053f0d7",
+   "set": {
+    "lo": 126.55,
+    "la": 37.967,
+    "mc": "KP",
+    "p": "Goryeo",
+    "pw": "goryeo"
+   },
+   "note": "The sentence (rebels from China take the capital of Goryeo) names China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, under the Yuan. Goryeo’s capital was Kaesong (Goryeo’s Wikidata item, which gives the kingdom’s point there, 37°58′N, 126°33′E): placed at that point, and filed under Goryeo, whose capital the sentence names (the map of 1361 draws Korea inside the Yuan).",
+   "source": "https://www.wikidata.org/wiki/Q28208",
+   "verified": true
+  },
+  {
+   "q": "rQ181154-661",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ217442-680",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ264210-683",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ298577-684",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ36788-685",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ284003-705",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ284233-715",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ298403-717",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ314791-720",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ128332-724",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ128307-743",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ128413-744",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ128416-744",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "rQ128371-744",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and the accession was placed there. The same item gives Damascus as the Umayyad capital from 661 to 744: placed at Damascus, 33°30′47″N, 36°17′31″E (Damascus’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp687-0a481abd",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp699-76d5e51b",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp713-57385652",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp715-e43ee613",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp717-0ba3fe88",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "yp743-576a3ab5",
+   "set": {
+    "lo": 36.292,
+    "la": 33.513,
+    "mc": "SY"
+   },
+   "note": "The year article’s sentence names the Umayyad Caliphate, and was placed at the point Wikidata gives for it: Baghdad, 33°18′55″N, 44°21′58″E. Placed instead at Damascus, the Umayyad capital from 661 to 744 (the caliphate’s Wikidata item), at 33°30′47″N, 36°17′31″E (Damascus’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q3766",
+   "verified": true
+  },
+  {
+   "q": "xQ8575586",
+   "set": {
+    "lo": 39.025,
+    "la": 36.871,
+    "mc": "TR"
+   },
+   "note": "Wikidata’s item for the Umayyad Caliphate gives it a point at Baghdad, 33°18′55″N, 44°21′58″E, and its end was placed there. The same item gives Harran as the capital from 744 to 750: placed at Harran, 36°52′15″N, 39°1′30″E (Harran’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q8575586",
+   "source2": "https://www.wikidata.org/wiki/Q199547",
+   "verified": true
+  },
+  {
+   "q": "rQ1417881-1261",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ284627-1262",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ285426-1302",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2697944-1336",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2402643-1341",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ198002-1352",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ198038-1362",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210619-1383",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210635-1386",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ198038-1389",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210445-1406",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210713-1414",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210497-1441",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210717-1451",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210614-1455",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ210630-1479",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad, and so filed under whoever held Baghdad that year. Wikidata’s item for the caliphate gives Cairo as its capital from 1261 to 1517, after the fall of Baghdad: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ284585-842",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ220789-847",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ284012-861",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ284157-862",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ281989-866",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ293458-869",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "rQ284721-870",
+   "set": {
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ"
+   },
+   "note": "Placed at the point Wikidata gives for the Abbasid Caliphate, Baghdad. Wikidata’s item for the caliphate gives Samarra as its capital from 836 to 892: placed at Samarra, 34°11′45″N, 43°53′8″E (Samarra’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q12536",
+   "source2": "https://www.wikidata.org/wiki/Q170047",
+   "verified": true
+  },
+  {
+   "q": "yp308-2f2637e8",
+   "set": {
+    "lo": 111.509,
+    "la": 36.081,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of 308 draws as the Western Jin. The Han-Zhao’s capital was Linfen (its Wikidata item): placed there, at 36°4′52″N, 111°30′31″E (Linfen’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1574107",
+   "source2": "https://www.wikidata.org/wiki/Q73156",
+   "verified": true
+  },
+  {
+   "q": "yp958-c81517d2",
+   "set": {
+    "lo": 114.345,
+    "la": 34.795,
+    "mc": "CN",
+    "p": "Later Zhou",
+    "pw": "later zhou"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of 958 leaves blank. The sentence is about the Later Zhou, whose capital was Kaifeng (its Wikidata item): placed there, at 34°47′42″N, 114°20′42″E (Kaifeng’s item), and filed under the Later Zhou (the map draws Kaifeng as the Later Han’s until 960).",
+   "source": "https://www.wikidata.org/wiki/Q1154556",
+   "source2": "https://www.wikidata.org/wiki/Q208471",
+   "verified": true
+  },
+  {
+   "q": "yp1045-f1418ee4",
+   "set": {
+    "lo": 114.34,
+    "la": 34.794,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, on land the map of 1045 leaves blank. Placed at Bianliang (Kaifeng), the capital of the Northern Song (its Wikidata item), whose land the map of 1045 draws around it, at 34°47′37″N, 114°20′25″E (Bianliang’s item).",
+   "source": "https://www.wikidata.org/wiki/Q319460",
+   "source2": "https://www.wikidata.org/wiki/Q7223839",
+   "verified": true
+  },
+  {
+   "q": "Q4446152",
+   "set": {
+    "lo": 114.34,
+    "la": 34.794,
+    "mc": "CN",
+    "mi": 1,
+    "ap": null,
+    "loc": null
+   },
+   "note": "Wikidata gives only China as its place, so it was drawn at the point Wikidata gives for China as a whole, in Gansu, on land the map of 1125 leaves blank. Placed at Bianliang (Kaifeng), the capital of the Northern Song (its Wikidata item), at 34°47′37″N, 114°20′25″E (Bianliang’s item), as the capital of the state it names rather than the place of a battle.",
+   "source": "https://www.wikidata.org/wiki/Q319460",
+   "source2": "https://www.wikidata.org/wiki/Q7223839",
+   "verified": true
+  },
+  {
+   "q": "rQ754629-1568",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1050915-1572",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1064882-1574",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1060753-1577",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1064882-1577",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1064882-1578",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1064517-1579",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1064882-1582",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ220660-1591",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ220660-1592",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ612872-1592",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ912140-1592",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1194935-1595",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ666499-1595",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ118755-1600",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ666499-1600",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ969007-1606",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1127911-1607",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1408493-1607",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2442293-1611",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1638934-1615",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1334276-1616",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2439735-1619",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2470321-1620",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2442293-1621",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1334276-1623",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ633648-1626",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1371087-1629",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2657012-1630",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2470321-1631",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2657012-1633",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ633648-1633",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ220653-1634",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1058297-1653",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ220653-1653",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2657808-1658",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ423360-1659",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ897526-1661",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1060439-1665",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ741307-1666",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1060439-1668",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1163334-1672",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1163334-1673",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ358562-1673",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ358562-1674",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ541714-1675",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1060439-1678",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1163334-1683",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ358562-1684",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ159933-1693",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ591702-1693",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ580764-1695",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ591702-1700",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1377690-1703",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ580764-1705",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1377690-1707",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ927783-1709",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ159933-1710",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ927783-1711",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1377690-1716",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ684953-1726",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1051934-1733",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ684953-1735",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1051934-1741",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ358571-1743",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ684953-1747",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1051934-1748",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ614097-1749",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2585700-1753",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ614097-1756",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2585723-1757",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2976940-1758",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ3118473-1761",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2641192-1764",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ3118473-1767",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1051934-1769",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2641192-1774",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2976077-1777",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2833748-1782",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2833744-1785",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ565628-1786",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2585750-1788",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2833904-1792",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ743969-1793",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1048519-1795",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2272090-1799",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2736708-1801",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ14821790-1802",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2833904-1802",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ15056489-1806",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2833904-1806",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2976924-1806",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2263877-1807",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2976924-1807",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ640117-1807",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2976924-1812",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ2657786-1819",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1250238-1821",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ319700-1821",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1051294-1822",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ715022-1834",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1363670-1849",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ1363670-1854",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ3044637-1856",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ3122626-1857",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO",
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "rQ294832-1859",
+   "set": {
+    "lo": 27.589,
+    "la": 47.162,
+    "mc": "RO"
+   },
+   "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
   }
  ]
 }

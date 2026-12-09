@@ -1680,7 +1680,7 @@ async function renderEvent() {
   if (e.al?.length) facts.append(h('dt', null, 'Also called'), h('dd', null, e.al.join(', ')));
   if (e.dn) facts.append(h('dt', null, 'Dated'), h('dd', null, `${e.dn} (approximate)`));
   if (e.lo == null) facts.append(h('dt', null, 'On the map'), h('dd', null, e.mi ? 'No location recorded; listed under the country of the event it belongs to' : 'No location recorded'));
-  else if (e.mi) facts.append(h('dt', null, 'On the map'), h('dd', null, 'Placed at the centre or capital of the state it is filed under'));
+  else if (e.mi) facts.append(h('dt', null, 'On the map'), h('dd', null, 'Placed at the centre or capital of a country or region it names (the exact place is not recorded)'));
   else if (e.ap) facts.append(h('dt', null, 'On the map'), h('dd', null, 'Placed at the nearest known location'));
   nodes.push(facts);
   const links = h('p.note');

@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,560 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,740 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1310,6 +1310,27 @@ neither say
   in 1580 (not 1584), Liebknecht was killed in 1919 (not 1929), Couture died on 30 March 1879 (not 29
   March). `tools/event_patch.py`: a record that loses its Wikipedia link also loses that article's excerpt,
   as in a full build.
+- Points given for a whole country or state. A sentence that names only China was placed at the point
+  Wikidata gives for China as a whole, in Gansu, so it was filed under whatever the map of its year draws
+  there: the Tuyuhun, the Tibetan Empire, the Former Liang, the Proto-Tibetan cultures ("Tea drinking gains
+  popularity among the Chinese", 708, under the Tibetan Empire). 30 such records go by hand to the capital of
+  the state they are about, each from that state's Wikidata item and the capital's: eight kings of the Zhou to
+  Luoyang, filed under the Eastern Zhou, whose royal domain the maps do not draw; the Former Qin and the Sui
+  to Chang'an; the Liu Song and the Liang to Jiankang; the Ran Wei-Later Zhao war to Ye; the Han-Zhao to
+  Linfen; the Later Zhou and the Northern Song (Bi Sheng's movable type, the Jurchen campaigns) to Kaifeng;
+  the An Lushan Rebellion to Luoyang, the rebels' capital; the capture of the Goryeo capital to Kaesong; and
+  ten sentences about Japan (Empress Suiko, the embassies to the Tang, Tendai) to Japan's own point.
+  Wikidata's item for the Umayyad Caliphate gives it a point at Baghdad, so its caliphs took office there:
+  14 accessions and six sentences move to Damascus, its capital from 661 to 744 by the same item, and its
+  end to Harran (744-750). The Abbasid caliphs all stood at Baghdad, the caliphate's own point: by the
+  capitals and years its item gives, seven of 842-870 move to Samarra (836-892) and the 16 caliphs of
+  1261-1517 to Cairo; those had been filed under whoever held Baghdad, the Ilkhanate, the Jalayirids, the
+  Timurids, the Qara and Aq Qoyunlu. 106 Lords of Moldavia of 1565 to 1859 stood at Suceava, the
+  principality's point and its capital until 1564: they move to Iași, its capital from 1564 to 1859 by its
+  Wikidata item, filed under the principality (ten had been filed under the Austrian or the Russian Empire,
+  which the maps of their years draw at Suceava). The panel says of such a point that it is the centre or
+  capital of a country or region the event names (it said "of the state it is filed under", which these
+  were not).
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
