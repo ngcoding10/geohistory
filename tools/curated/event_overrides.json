@@ -30630,6 +30630,79 @@
    "source": "https://www.wikidata.org/wiki/Q207600",
    "source2": "https://www.wikidata.org/wiki/Q179570",
    "verified": true
+  },
+  {
+   "q": "Q51659",
+   "set": {
+    "y": 1217,
+    "lo": 31.821,
+    "la": 31.417,
+    "ap": null,
+    "mc": "EG",
+    "loc": "Damietta"
+   },
+   "note": "Wikidata gives the crusade's location as the Levant, so it stood at 34°N, 36°E, in Lebanon, and its start as 1213. Thomas Smith (Medievalists.net) dates the Fifth Crusade 1217–21 and describes it as an expedition to invade and conquer Egypt, beginning with the port city of Damietta, where its armies landed in summer 1218, so it is dated from 1217 and placed at Damietta, 31°25′N, 31°49′17″E (Damietta's Wikidata item).",
+   "source": "https://www.medievalists.net/2026/07/fifth-crusade/",
+   "source2": "https://www.wikidata.org/wiki/Q189383",
+   "verified": true
+  },
+  {
+   "q": "Q217197",
+   "set": {
+    "lo": null,
+    "la": null,
+    "ap": null,
+    "mc": null,
+    "p": null,
+    "pw": null
+   },
+   "note": "Its point, 50.117°N, 9.248°E, lay near the coordinate Wikidata gives the European Union (50°6′N, 9°12′E), the crisis's location in its item, and the crisis was filed under Germany. The European Stability Mechanism and its temporary predecessor financed six assistance programmes in five countries, Ireland, Greece, Spain, Cyprus and Portugal (the ESM), so, like the other events of several countries, it is filed under no single state, without a point.",
+   "source": "https://www.esm.europa.eu/about-us/history/10-years",
+   "source2": "https://www.wikidata.org/wiki/Q458",
+   "verified": true
+  },
+  {
+   "q": "Q194082",
+   "set": {
+    "lo": -80.561,
+    "la": 28.522,
+    "mc": "US",
+    "loc": "Launch Complex 34, Cape Canaveral"
+   },
+   "note": "Had no place, so it was not on the map. The crew were in their command module at Cape Kennedy's Launch Complex 34, conducting a countdown simulation, when a flash fire broke out inside the cabin (NASA); Wikidata's item for Apollo 1 gives Cape Canaveral Launch Complex 34 as its start point. Placed at the launch complex's Wikidata coordinate, 28°31′19″N, 80°33′40″W.",
+   "source": "https://www.nasa.gov/history/55-years-ago-the-apollo-1-fire-and-its-aftermath/",
+   "source2": "https://www.wikidata.org/wiki/Q1034347",
+   "verified": true
+  },
+  {
+   "q": "Q203729",
+   "set": {
+    "m": null
+   },
+   "note": "Wikidata dates the battle May 1274 BCE. Ramesses II's account, in Breasted's translation on Fordham's Internet Ancient History Sourcebook, dates the march by his reign (year 5, the second month of the third season), the page's introduction says the battle is generally dated to 1274 BC, and the Biblical Archaeology Society's sidebar has Ramesses assemble his army in 1275 B.C.E.; none gives a month of our calendar, so 'May' is left out.",
+   "source": "https://sourcebooks.web.fordham.edu/ancient/1294BC-egypt-kadesh.asp",
+   "source2": "https://library.biblicalarchaeology.org/sidebar/the-battle-of-kadesh/",
+   "verified": true
+  },
+  {
+   "q": "Q200056",
+   "set": {
+    "m": null,
+    "dd": null
+   },
+   "note": "The record dated the battle 19 October 202 BC. The Dickinson College Commentaries' note on Eutropius puts it in the summer of 202 BCE, and Polybius and Livy, the write-up's other sources, give no day, so the day and month are left out.",
+   "source": "https://dcc.dickinson.edu/eutropius/3-23",
+   "source2": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15*.html",
+   "verified": true
+  },
+  {
+   "q": "Q190758",
+   "set": {
+    "dd": null
+   },
+   "note": "The record dated the start of the war 26 February 2003. Human Rights Watch's report Darfur in Flames (2004) has the SLA emerge in February 2003 and capture the town of Gulu, without a day, so the day is left out.",
+   "source": "https://www.hrw.org/reports/2004/sudan0404/3.htm",
+   "verified": true
   }
  ]
 }
