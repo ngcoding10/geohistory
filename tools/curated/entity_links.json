@@ -1,0 +1,54 @@
+{
+ "_about": "Map names that tools/link_wikidata.py's name search links to the wrong Wikidata item (an item that shares the name's label or alias: a modern district, another state of the same name). link_wikidata.py uses the item given here instead, or leaves the name unlinked where 'q' is null. Each entry says why, from the fetched item pages in 'source' and the years the name is on the maps (data/search.json); 'clio' is the item Cliopatria gives for the polity (tools/cache/clio_links.json).",
+ "links": {
+  "Mamluk Sultanate": {
+   "q": "Q282428",
+   "why": "Wikidata labels two items “Mamluk Sultanate”: the first dynasty of the Delhi Sultanate (Q847420, 1206–1290, capital Delhi), which the name search chose, and the Mamluk Sultanate of Egypt (Q282428, 1250–1517, capital Cairo), the state the maps show from 1241 to 1518.",
+   "clio": "Q282428",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q847420"
+  },
+  "Kastamonu": {
+   "q": "Q2096678",
+   "why": "The name search chose Kastamonu (electoral district), a district of modern Turkey; the Kastamonu of the maps (1305–1343) is the beylik of the Candar dynasty (1291–1461, capitals Sinop, Kastamonu and Eflani), already linked for the Beylik of Isfendiyar and the Beylik of Sinop.",
+   "clio": "Q2096678",
+   "source": "https://www.wikidata.org/wiki/Q2096678"
+  },
+  "Changshan": {
+   "q": "Q11060334",
+   "why": "The name search chose Changshan County, a county of modern Zhejiang; the Changshan of the maps (206–204 BC) is the kingdom, one of the 18 created by Xiang Yu (206–205 BC).",
+   "clio": "Q11060334",
+   "source": "https://www.wikidata.org/wiki/Q11060334"
+  },
+  "Liaodong": {
+   "q": "Q15902270",
+   "why": "The name search chose Liaodong Commandery, a commandery of imperial China; the Liaodong of the maps (206–204 BC) is the kingdom, one of the 18 created by Xiang Yu (206 BC).",
+   "clio": "Q15902270",
+   "source": "https://www.wikidata.org/wiki/Q15902270"
+  },
+  "Cundinamarca": {
+   "q": "Q3591854",
+   "why": "The name search chose Cundinamarca Department, a department of Colombia from 1857; the Cundinamarca of the maps (1814) is the Free and Independent State of Cundinamarca (1810–1815, capital Bogotá).",
+   "clio": "Q3591854",
+   "source": "https://www.wikidata.org/wiki/Q3591854"
+  },
+  "Thessaly": {
+   "q": "Q166919",
+   "why": "The name search chose Thessaly Periphery, an administrative region of modern Greece (capital Larissa); the Thessaly of the maps (1272–1332) is linked to the region itself instead.",
+   "clio": "Q166919",
+   "source": "https://www.wikidata.org/wiki/Q166919"
+  },
+  "Hadhramaut": {
+   "q": null,
+   "why": "The name search chose Hadhramaut Governorate, a governorate of modern Yemen (capital Mukalla). The maps show a Hadhramaut in antiquity and again from 1000 to 1714; the item Cliopatria gives, the Kingdom of Hadhramaut (Q369778), is an ancient kingdom without dates, which would be shown for the later centuries too. Left unlinked.",
+   "clio": "Q369778",
+   "source": "https://www.wikidata.org/wiki/Q369778"
+  },
+  "Kathmandu": {
+   "q": null,
+   "why": "The name search chose Kathmandu District, a district of modern Nepal; the item Cliopatria gives is the city, described as the capital of Nepal (Q3037). Neither is the state the maps show from 1202 to 1761. Left unlinked.",
+   "clio": "Q3037",
+   "source": "https://www.wikidata.org/wiki/Q3037"
+  }
+ }
+}

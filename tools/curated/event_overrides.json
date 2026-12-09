@@ -31037,6 +31037,484 @@
    "source": "https://www.wikidata.org/wiki/Q2912880",
    "source2": "https://www.wikidata.org/wiki/Q11297",
    "verified": true
+  },
+  {
+   "q": "rQ248996-1382",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Barquq becomes Mamluk sultan) was placed at Delhi, under the Tughlaq Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ248996-1390",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Barquq becomes Mamluk sultan) was placed at Delhi, under the Tughlaq Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ286551-1412",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Mu'ayyad Shaykh becomes Mamluk sultan) was placed at Delhi, under the Tughlaq Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2829259-1421",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Muzaffar Ahmad becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2829281-1421",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Nasir al-Din Muhammad becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2875067-1421",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Sayf al-Din Tatar becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ557812-1422",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Barsbay becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ557903-1438",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Aziz Jamal al-Din Yusuf becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ647942-1438",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Sayf al-Din Jaqmaq becomes Mamluk sultan) was placed at Delhi, under the Sayyid Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2829237-1453",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Mansur Fakhr al-Din Uthman becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ286532-1453",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Sayf al-Din Inal becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2086849-1460",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Sayf al-Din Khushqadam becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2829257-1460",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Mu'ayyad Shihab al-Din Ahmad becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2875064-1467",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Sayf al-Din Bilbay becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ301612-1468",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Timurbugha becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ557847-1468",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Qaitbay becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ3042922-1496",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (An-Nasir Muhammad ibn Qaitbay becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2875062-1498",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Abu Sa'id Qansuh becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ2386612-1500",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Ashraf Janbalat becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ257837-1501",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Tuman Bay I becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ286337-1501",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Al-Ashraf Qansuh al-Ghuri becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ557896-1516",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Tuman Bay II becomes Mamluk sultan) was placed at Delhi, under the Lodi Dynasty. Delhi is the capital Wikidata gives for the first dynasty of the Delhi Sultanate, an item it also labels “Mamluk Sultanate”; Wikidata’s item for the title Mamluk sultan (Q48896564) gives the Mamluk Sultanate of Egypt as the state it heads, and that state’s item gives Cairo as its capital: placed at Cairo, 30°2′40″N, 31°14′9″E (Cairo’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q282428",
+   "source2": "https://www.wikidata.org/wiki/Q85",
+   "verified": true
+  },
+  {
+   "q": "rQ223239-1265",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR",
+    "mi": 1
+   },
+   "note": "The accession (Abaqa Khan becomes Khan) had no point and was filed under no state. The Ilkhanate’s Wikipedia article says Abaqa succeeded his father Hulegu in the summer of 1265 and gives Tabriz as the Ilkhanate’s capital from 1265 to 1307: placed at Tabriz, 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/wiki/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "rQ334496-1295",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR",
+    "mi": 1
+   },
+   "note": "The accession (Ghazan becomes Khan) had no point and was filed under no state. The Ilkhanate’s Wikipedia article names Ghazan, from 1295, among the Ilkhanid rulers and gives Tabriz as the Ilkhanate’s capital from 1265 to 1307: placed at Tabriz, 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/wiki/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "rQ654356-1347",
+   "set": {
+    "lo": 26.217,
+    "la": 47.42,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Dragoș, Voivode of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Golden Horde. Wikidata’s item for the Principality of Moldavia gives Baia as its capital from 1343 to 1354, then Siret, and Suceava only from 1388: placed at Baia, 47°25′13″N, 26°13′1″E (Baia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q1044072",
+   "verified": true
+  },
+  {
+   "q": "rQ789380-1359",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Balc of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Golden Horde. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ946073-1363",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Bogdan the Founder becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ267709-1367",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Peter I of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ2914830-1368",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Lațcu of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ2713316-1373",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Costea of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ2633135-1374",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Iuga of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "rQ16203075-1375",
+   "set": {
+    "lo": 26.06,
+    "la": 47.95,
+    "mc": "RO",
+    "mi": 1,
+    "ap": null,
+    "p": "Principality of Moldavia",
+    "pw": "principality of moldavia"
+   },
+   "note": "The accession (Peter II of Moldavia becomes Lord of Moldavia) was placed at Suceava, filed under the Principality of Moldavia. Wikidata’s item for the Principality of Moldavia gives Siret as its capital from 1354 to 1388, and Suceava only from 1388: placed at Siret, 47°57′N, 26°3′36″E (Siret’s Wikidata item), filed under the principality.",
+   "source": "https://www.wikidata.org/wiki/Q10957559",
+   "source2": "https://www.wikidata.org/wiki/Q587746",
+   "verified": true
+  },
+  {
+   "q": "fQ847420",
+   "set": {
+    "l": "Mamluk dynasty (Delhi) founded"
+   },
+   "note": "Named after Wikidata’s English label for this item, “Mamluk Sultanate”, which is also the title of English Wikipedia’s article on the Mamluk Sultanate of Egypt (1250–1517). Wikidata describes this item as the first dynasty in the Delhi Sultanate, and its Wikipedia article is “Mamluk dynasty (Delhi)”: named after that article.",
+   "source": "https://www.wikidata.org/wiki/Q847420",
+   "source2": "https://www.wikidata.org/wiki/Q282428",
+   "verified": true
+  },
+  {
+   "q": "xQ847420",
+   "set": {
+    "l": "Mamluk dynasty (Delhi) ends"
+   },
+   "note": "Named after Wikidata’s English label for this item, “Mamluk Sultanate”, which is also the title of English Wikipedia’s article on the Mamluk Sultanate of Egypt (1250–1517). Wikidata describes this item as the first dynasty in the Delhi Sultanate, and its Wikipedia article is “Mamluk dynasty (Delhi)”: named after that article.",
+   "source": "https://www.wikidata.org/wiki/Q847420",
+   "source2": "https://www.wikidata.org/wiki/Q282428",
+   "verified": true
   }
  ]
 }

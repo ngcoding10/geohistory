@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,121 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,155 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1328,9 +1328,21 @@ neither say
   Timurids, the Qara and Aq Qoyunlu. 106 Lords of Moldavia of 1565 to 1859 stood at Suceava, the
   principality's point and its capital until 1564: they move to Iași, its capital from 1564 to 1859 by its
   Wikidata item, filed under the principality (ten had been filed under the Austrian or the Russian Empire,
-  which the maps of their years draw at Suceava). The panel says of such a point that it is the centre or
-  capital of a country or region the event names (it said "of the state it is filed under", which these
-  were not).
+  which the maps of their years draw at Suceava). The eight Lords of Moldavia of 1347 to 1375 stood at
+  Suceava too, which the same item gives as the capital only from 1388: Dragoș moves to Baia (its capital
+  1343-1354) and the seven of 1359 to 1375 to Siret (1354-1388). The 22 accessions of Mamluk sultans of 1382
+  to 1516 stood at Delhi: the map's Mamluk Sultanate was linked to Wikidata's item for the first dynasty of
+  the Delhi Sultanate, which Wikidata also labels "Mamluk Sultanate". Wikidata's item for the office of
+  Mamluk sultan gives the Mamluk Sultanate of Egypt as the state it heads, and that state's item gives Cairo
+  as its capital: they move to Cairo, filed under the Mamluk Sultanate. `tools/curated/entity_links.json`
+  corrects the link, and seven more that the name search of `tools/link_wikidata.py` got wrong (Kastamonu,
+  Changshan, Liaodong, Cundinamarca and Thessaly to the right item; Hadhramaut and Kathmandu to none); the
+  state's panel now takes its form of government and official religion from the Egyptian state's item, the
+  Delhi dynasty's panel no longer lists the sultans of Egypt as its rulers, and the dynasty's founding and
+  end are named after its Wikipedia article, "Mamluk dynasty (Delhi)". Two Ilkhans' accessions that had no
+  point, Abaqa's (1265) and Ghazan's (1295), go to Tabriz. The panel says of such a point that it is the
+  centre or capital of a country or region the event names (it said "of the state it is filed under", which
+  these were not).
 - Events at another state's point. A year-article sentence that links no smaller place goes to the point
   of the first state it links, and a Wikidata record with no place of its own to the point of its country's
   item, so many stood where the event did not happen: the Berber and Yemeni revolts in al-Andalus at

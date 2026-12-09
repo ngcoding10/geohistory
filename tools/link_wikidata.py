@@ -13,7 +13,7 @@ import json
 import os
 import re
 
-from common import sparql, qid, log, CACHE, DATA, write_json, read_json
+from common import sparql, qid, log, CACHE, DATA, TOOLS, write_json, read_json
 
 ROOTS = ['Q1048835', 'Q3024240', 'Q7275', 'Q41710', 'Q465299', 'Q8432', 'Q2472587', 'Q133311',
          'Q170156', 'Q11514315', 'Q164950', 'Q28171280', 'Q133442', 'Q133156']
@@ -254,6 +254,18 @@ def main():
                 chosen[name] = v['q']
                 n_clio += 1
     log(f'{n_clio} more names linked by the ids Cliopatria gives')
+    # names the search links to the wrong item (an alias or a modern district of the same name; Wikidata labels the
+    # first dynasty of the Delhi Sultanate "Mamluk Sultanate" too): tools/curated/entity_links.json gives the item
+    # to use instead, or none
+    fix_path = os.path.join(TOOLS, 'curated', 'entity_links.json')
+    if os.path.exists(fix_path):
+        for name, v in read_json(fix_path)['links'].items():
+            if name not in names:
+                continue
+            if v.get('q'):
+                chosen[name] = v['q']
+            else:
+                chosen.pop(name, None)
 
     qs = sorted(set(chosen.values()))
     info = {}
