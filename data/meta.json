@@ -82,7 +82,7 @@
   "curatedAdded": 204,
   "curatedMerged": 371,
   "withCoordinates": 83393,
-  "coordinatesFromLocation": 43746,
+  "coordinatesFromLocation": 43745,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
@@ -94,7 +94,7 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2729,
+  "handCorrections": 2756,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
   "leftOutByHand": 365,
@@ -176,7 +176,7 @@
    "1500-1700": 791,
    "1700s": 111,
    "1800s": 630,
-   "1900-today": 3152
+   "1900-today": 3153
   },
   "Europe": {
    "before 500 BC": 195,
@@ -184,9 +184,9 @@
    "500-1000": 3056,
    "1000-1500": 7568,
    "1500-1700": 5119,
-   "1700s": 3000,
+   "1700s": 2999,
    "1800s": 4785,
-   "1900-today": 15532
+   "1900-today": 15520
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -206,7 +206,7 @@
    "1500-1700": 415,
    "1700s": 231,
    "1800s": 415,
-   "1900-today": 3915
+   "1900-today": 3916
   },
   "North Africa": {
    "before 500 BC": 133,
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1113,
    "1800s": 3223,
-   "1900-today": 6816
+   "1900-today": 6823
   },
   "Oceania": {
    "before 500 BC": 2,
@@ -250,9 +250,9 @@
    "500-1000": 212,
    "1000-1500": 559,
    "1500-1700": 567,
-   "1700s": 481,
+   "1700s": 482,
    "1800s": 357,
-   "1900-today": 2930
+   "1900-today": 2932
   },
   "Southeast Asia": {
    "before 500 BC": 6,
@@ -262,7 +262,7 @@
    "1500-1700": 445,
    "1700s": 171,
    "1800s": 365,
-   "1900-today": 2332
+   "1900-today": 2333
   },
   "Sub-Saharan Africa": {
    "before 500 BC": 9,
