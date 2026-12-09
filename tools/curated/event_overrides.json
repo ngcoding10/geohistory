@@ -496,11 +496,16 @@
    "set": {
     "y": 1935,
     "m": 5,
-    "dd": 22
+    "dd": 22,
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
    },
-   "note": "Wikidata dates this 10 December 1933; the election was due on 22 May 1935 (the seat was uncontested).",
+   "note": "Wikidata dates this 10 December 1933; the election was due on 22 May 1935 (the seat was uncontested). The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
    "source": "https://en.wikipedia.org/wiki/1935_Hong_Kong_Sanitary_Board_election",
-   "verified": true
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q8646"
   },
   {
    "q": "Q107008084",
@@ -26420,6 +26425,2348 @@
    "note": "Placed at the point of the Principality of Moldavia, at Suceava, its capital until 1564; Wikidata’s item for the principality gives Iași as its capital from 1564 to 1859: placed at Iași, 47°9′44″N, 27°35′20″E (Iași’s Wikidata item).",
    "source": "https://www.wikidata.org/wiki/Q10957559",
    "source2": "https://www.wikidata.org/wiki/Q46852",
+   "verified": true
+  },
+  {
+   "q": "yp-220-621a9d73",
+   "set": {
+    "lo": 108.858,
+    "la": 34.414,
+    "mc": "CN"
+   },
+   "note": "The sentence names only China, so it was placed at the point Wikidata gives for China as a whole, in Gansu, which the map of its year leaves outside any state. It is about roads begun by Qin Shi Huang; the Qin dynasty’s capital was Xianyang (its Wikidata item): placed there, at 34°24′50″N, 108°51′28″E (Xianyang’s item).",
+   "source": "https://www.wikidata.org/wiki/Q7183",
+   "source2": "https://www.wikidata.org/wiki/Q2360265",
+   "verified": true
+  },
+  {
+   "q": "yp1404-f90b63d1",
+   "set": {
+    "lo": 66.976,
+    "la": 39.655,
+    "mc": "UZ",
+    "t": "other"
+   },
+   "note": "The sentence (Timur falls ill while preparing to invade China) was placed at the point Wikidata gives for China as a whole, in Gansu, under the Ming. It is about Timur, whose Timurid Empire had its capital at Samarkand (the empire’s Wikidata item gives Herat only from 1405): placed at Samarkand, 39°39′17″N, 66°58′33″E (Samarkand’s item). An illness, not a battle, so under other events.",
+   "source": "https://www.wikidata.org/wiki/Q484195",
+   "source2": "https://www.wikidata.org/wiki/Q5753",
+   "verified": true
+  },
+  {
+   "q": "crQ337516-1282",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR"
+   },
+   "note": "Placed at the point Wikidata gives for the Ilkhanate, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Tabriz, its capital in 1282, at 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "crQ220099-1284",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR"
+   },
+   "note": "Placed at the point Wikidata gives for the Ilkhanate, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Tabriz, its capital in 1284, at 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "crQ470322-1291",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR"
+   },
+   "note": "Placed at the point Wikidata gives for the Ilkhanate, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Tabriz, its capital in 1291, at 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "crQ297065-1304",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR"
+   },
+   "note": "Placed at the point Wikidata gives for the Ilkhanate, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Tabriz, its capital in 1304, at 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "crQ335301-1316",
+   "set": {
+    "lo": 48.798,
+    "la": 36.435,
+    "mc": "IR"
+   },
+   "note": "Placed at the point Wikidata gives for the Ilkhanate, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Soltaniyeh, its capital in 1316, at 36°26′5″N, 48°47′51″E (Soltaniyeh’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q4531",
+   "verified": true
+  },
+  {
+   "q": "yp1302-89a96793",
+   "set": {
+    "lo": 46.296,
+    "la": 38.074,
+    "mc": "IR"
+   },
+   "note": "The sentence names the Ilkhanate and was placed at the point Wikidata gives for it, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Tabriz, its capital in 1302, at 38°4′26″N, 46°17′46″E (Tabriz’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q80053",
+   "verified": true
+  },
+  {
+   "q": "yp1317-cca74a6f",
+   "set": {
+    "lo": 48.798,
+    "la": 36.435,
+    "mc": "IR"
+   },
+   "note": "The sentence names the Ilkhanate and was placed at the point Wikidata gives for it, in Baghdad. The Ilkhanate’s Wikipedia article gives its capitals as Maragheh (1258–1265), Tabriz (1265–1307) and Soltaniyeh (1306–1335): placed at Soltaniyeh, its capital in 1317, at 36°26′5″N, 48°47′51″E (Soltaniyeh’s Wikidata item).",
+   "source": "https://en.wikipedia.org/api/rest_v1/page/html/Ilkhanate",
+   "source2": "https://www.wikidata.org/wiki/Q4531",
+   "verified": true
+  },
+  {
+   "q": "yp1743-8ce19282",
+   "drop": true,
+   "note": "Left out: the Treaty of Åbo is already on the map as its own record (Q1141485), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1743",
+   "verified": true
+  },
+  {
+   "q": "yp1861-d5eaf2d0",
+   "drop": true,
+   "note": "Left out: the Battle of Shanghai is already on the map as its own record (Q3493762), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1861",
+   "verified": true
+  },
+  {
+   "q": "yp1564-50748a80",
+   "drop": true,
+   "note": "Left out: the Battle of Ula is already on the map as its own record (Q2623793), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1564",
+   "verified": true
+  },
+  {
+   "q": "yp1619-ed05c7b6",
+   "drop": true,
+   "note": "Left out: the Battle of Sarhu is already on the map as its own record (Q488547), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1619",
+   "verified": true
+  },
+  {
+   "q": "yp774-c0c6707f",
+   "drop": true,
+   "note": "Left out: the Battle of Berzitia is already on the map as its own record (Q1483608), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/774",
+   "verified": true
+  },
+  {
+   "q": "yp-394-8530de16",
+   "drop": true,
+   "note": "Left out: the Battle of Cnidus is already on the map as its own record (Q1151812), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/394_BC",
+   "verified": true
+  },
+  {
+   "q": "yp1467-424f7a21",
+   "drop": true,
+   "note": "Left out: the third Siege of Krujë is already on the map as its own record (Q2348233), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1467",
+   "verified": true
+  },
+  {
+   "q": "yp1641-eee3cba7",
+   "drop": true,
+   "note": "Left out: the Battle of Songjin is already on the map as its own record (Q4872413), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1641",
+   "verified": true
+  },
+  {
+   "q": "yp1806-b6d38186",
+   "drop": true,
+   "note": "Left out: the Battle of Pułtusk is already on the map as its own record (Q1192867), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1806",
+   "verified": true
+  },
+  {
+   "q": "yp-36-7e36aaa8",
+   "drop": true,
+   "note": "Left out: the Battle of Zhizhi is already on the map as its own record (Q870947), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/36_BC",
+   "verified": true
+  },
+  {
+   "q": "yp1449-fc3075f6",
+   "drop": true,
+   "note": "Left out: the Tumu Crisis (the Battle of Tumu Fortress) is already on the map as its own record (Q1196236), at the point Wikidata gives it; this sentence of the year article had been placed at the point of a whole state.",
+   "source": "https://en.wikipedia.org/wiki/1449",
+   "verified": true
+  },
+  {
+   "q": "yp1686-cd285365",
+   "set": {
+    "lo": 19.05,
+    "la": 47.467,
+    "mc": "HU",
+    "mi": null
+   },
+   "note": "The sentence (the Holy League’s forces take Buda from the Ottomans) was placed in Russia, at the point of the Tsardom of Russia, the first state it names. Placed at Buda, the point of the Battle of Buda’s own record (Q697654), which Wikidata dates to the start of the siege on 18 June 1686.",
+   "source": "https://www.wikidata.org/wiki/Q697654",
+   "verified": true
+  },
+  {
+   "q": "Q1141485",
+   "set": {
+    "dd": 18
+   },
+   "note": "Wikidata dates this 7 August 1743, the Old Style date; its own description gives 18 August (O.S. 7 August) 1743.",
+   "source": "https://www.wikidata.org/wiki/Q1141485",
+   "verified": true
+  },
+  {
+   "q": "yp313-92b1c96a",
+   "set": {
+    "lo": 111.509,
+    "la": 36.081,
+    "mc": "CN"
+   },
+   "note": "The sentence (Emperor Huai of Jin is executed by Liu Cong, ruler of the Xiongnu state Han-Zhao) was placed in Mongolia, at a point the map of its year leaves outside any state. The Han-Zhao’s capital was Linfen (its Wikidata item): placed there, at 36°4′52″N, 111°30′31″E (Linfen’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1574107",
+   "source2": "https://www.wikidata.org/wiki/Q73156",
+   "verified": true
+  },
+  {
+   "q": "yp1938-e0325119",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "The sentence (a meeting of Neville Chamberlain with the French premier and foreign minister over the Sudetenland) was placed in Russia, under the Soviet Union. Placed at London, the United Kingdom’s capital (its Wikidata item), at 51°30′26″N, 0°7′39″W (London’s item).",
+   "source": "https://www.wikidata.org/wiki/Q145",
+   "source2": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "yp1952-6e901060",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "The sentence (Princess Elizabeth becomes monarch of the United Kingdom and other realms) was placed in Canada, under Canada. Placed at London, the United Kingdom’s capital (its Wikidata item), at 51°30′26″N, 0°7′39″W (London’s item).",
+   "source": "https://www.wikidata.org/wiki/Q145",
+   "source2": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "yp1041-02da2f83",
+   "set": {
+    "lo": 10.1,
+    "la": 35.683,
+    "mc": "TN"
+   },
+   "note": "The sentence (the Zirid dynasty rejects Fatimid rule and recognizes the Abbasids) was placed in Iraq, under the Buyid Dynasty. Placed at Kairouan, the Zirid dynasty’s capital from 1014 to 1057 (its Wikidata item), at 35°41′N, 10°6′E (Kairouan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q205718",
+   "source2": "https://www.wikidata.org/wiki/Q179570",
+   "verified": true
+  },
+  {
+   "q": "yp645-b37342e0",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Buddhist monk Xuanzang returns to China after a 16-year pilgrimage to India) was placed in China, under the Tuyuhun. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp708-1b01e427",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (tea drinking gains popularity among the Chinese) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp745-cb0b3eed",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (China’s accomplishments in poetry, painting and printing) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp763-d4f92b60",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (Shi Chaoyi hangs himself, ending the An Lushan Rebellion against the Tang dynasty) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp807-066f3443",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (Li Jifu is appointed chancellor under Emperor Xian Zong) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp812-2371f3c3",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Chinese government takes over the issuing of paper bank drafts) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp846-7869a3a1",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (Emperor Wu Zong dies after a six-year reign) was placed in China, under the Tibetan Empire. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp902-e105b5d9",
+   "set": {
+    "lo": 108.9,
+    "la": 34.267,
+    "mc": "CN"
+   },
+   "note": "The sentence (Emperor Zhao Zong appoints Yang Xingmi commander of the Eastern circuits) was placed in China, outside any state on the map of its year. Placed at Chang’an, the Tang dynasty’s capital from 618 to 904 (its Wikidata item), at 34°16′N, 108°54′E (Chang’an’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9683",
+   "source2": "https://www.wikidata.org/wiki/Q10923028",
+   "verified": true
+  },
+  {
+   "q": "yp585-9c1cc2e4",
+   "set": {
+    "lo": 112.411,
+    "la": 30.034,
+    "mc": "CN"
+   },
+   "note": "The sentence (Emperor Xiao Jing Di succeeds his father Xiao Ming Di as ruler of the Liang dynasty) was placed in China, under the Tuyuhun. Placed at Jiangling County, the Western Liang dynasty’s capital (its Wikidata item), at 30°2′3″N, 112°24′39″E (Jiangling County’s item). Wikidata’s Western Liang item gives Emperor Ming of Western Liang as its head of state from 562 to 585, then Emperor Jing of Western Liang.",
+   "source": "https://www.wikidata.org/wiki/Q849770",
+   "source2": "https://www.wikidata.org/wiki/Q1363632",
+   "verified": true
+  },
+  {
+   "q": "yp1371-e654b384",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor introduces the lijia census registration system throughout the Yangzi Valley) was placed in China, under the Yuan Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1377-307d0f61",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor replaces the Office of Reports Inspection with a new Office of Transmission) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1380-82c882f4",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor purges the chancellor Hu Weiyong and abolishes that office) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1380-ea6806ff",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Grand Chancellor Hu Weiyong is accused of treason and executed) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1381-5996a319",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the lijia census registration system is imposed everywhere in Ming China) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1385-53bd8326",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor agrees to invest King U of Goryeo) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1392-1c4a30b7",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor declares that all males must wear the queue hairstyle) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1394-0565ba73",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Hongwu Emperor has the Ministry of Public Works order land set aside for mulberry and jujube trees) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1396-69683144",
+   "set": {
+    "lo": 118.767,
+    "la": 32.05,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Ming court sends two envoys to the Ava Kingdom and the Mong Mao) was placed in China, under the Ming Dynasty. Placed at Yingtian Fu, the Ming dynasty’s capital from 1368 to 1421 (its Wikidata item), at 32°3′N, 118°46′E (Yingtian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q15912502",
+   "verified": true
+  },
+  {
+   "q": "yp1450-06308af3",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Jingtai Era begins under the Emperor Daizong) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "Q10942100",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The record (the Duomen coup in Ming China) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "Q7302105",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The record (the Rebellion of Cao Qin, a day-long uprising in the Ming dynasty) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1492-a2910dec",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (grain carried to the northern border in exchange for salt certificates is monetized) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1498-fc519065",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the royal administrator Li Guang kills himself after the Emperor blames him for a pavilion in the imperial gardens) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1506-d6cf47c9",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the courier system is paid for by a tax in silver on land) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1525-581b45db",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN",
+    "t": "politics"
+   },
+   "note": "The sentence (the Ministry of War orders ships with more than one mast on the southeast coast seized and destroyed) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item). An order of the Ministry of War, so under politics, not battles.",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1527-db476b75",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Ming government cuts the grain quotas of its granaries) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1529-df93f7b6",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN",
+    "t": "politics"
+   },
+   "note": "The sentence (Zhang Qijie becomes the primary wife of the Jiajing Emperor) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item). The wife of an emperor, not a ruler, so under politics.",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1567-2e322802",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Ming government revokes the haijin ban on maritime trade) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1567-81ea9275",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (Zhu Zaiji ascends the throne as the Longqing Emperor) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1573-67ed196e",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Wanli Era begins after Zhu Yijun ascends the throne) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1628-b2405ec5",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Chongzhen Era begins and the Tianqi era ends) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1629-2af01096",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Chongzhen Emperor restates the ban on female infanticide) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1638-cd657c52",
+   "set": {
+    "lo": 116.391,
+    "la": 39.905,
+    "mc": "CN"
+   },
+   "note": "The sentence (the Peking Gazette switches from woodblock printing to movable type) was placed in China, under the Ming Dynasty. Placed at Shuntian Fu, the Ming dynasty’s capital from 1441 to 1644 (its Wikidata item), at 39°54′18″N, 116°23′29″E (Shuntian Fu’s item).",
+   "source": "https://www.wikidata.org/wiki/Q9903",
+   "source2": "https://www.wikidata.org/wiki/Q7334692",
+   "verified": true
+  },
+  {
+   "q": "yp1950-fb4554e1",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Indonesia is admitted to the United Nations) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1952-8a33d50f",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (the 17 October affair: troops surround the presidential palace) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1956-c30c1d77",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (the constitutional union between Indonesia and the Netherlands is dissolved) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1957-b49a2cf4",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (President Sukarno declares martial law in Indonesia) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1957-f6a06da2",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Sukarno announces the nationalization of 246 Dutch businesses) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1957-3fe52f87",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (all Dutch nationals are expelled from Indonesia) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1961-c819823f",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Sukarno announces that he will take West Irian by force if necessary) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "Q5887665",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The record (the Transition to the New Order: the army under Suharto crushes an alleged communist coup attempt) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1965-ab77c0f8",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Sukarno withdraws the Indonesian government from the United Nations) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "Q799299",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the state-sponsored killings in Indonesia of 1965–1966) was placed in Indonesia, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1966-a773badb",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (anti-communist demonstrations at the Indonesian Foreign Ministry) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1966-70808c32",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (China stops economic aid to Indonesia) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1966-5afe6018",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Indonesia asks Malaysia for peace negotiations) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1967-34d062a6",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (Suharto takes power from Sukarno) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1996-8004c185",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (riot police break up a pro-democracy demonstration supporting Megawati Sukarnoputri) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp2017-30ac65dd",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The sentence (a new species of orangutan is identified in Indonesia) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "Q86913546",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID",
+    "mi": 1
+   },
+   "note": "The record (the COVID-19 pandemic in Indonesia) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1950 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "Q1332160",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the Indonesian National Revolution) was placed in Indonesia, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1945 to 4 January 1946 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "Q855515",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID"
+   },
+   "note": "The record (members of the Indonesian People’s Army attack Anglo-Dutch forces) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Jakarta, Indonesia’s capital from 17 August 1945 to 4 January 1946 (its Wikidata item), at 6°10′48″S, 106°49′48″E (Jakarta’s item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1941-62ab5e17",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN"
+   },
+   "note": "The sentence (British India declares war on the Empire of Japan) was placed in Japan, under Japan. Placed at New Delhi, the British Raj’s capital from 1911 to 1947 (its Wikidata item), at 28°36′50″N, 77°12′32″E (New Delhi’s item).",
+   "source": "https://www.wikidata.org/wiki/Q129286",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "Q1881775",
+   "set": {
+    "lo": 24.938,
+    "la": 60.171,
+    "mc": "FI"
+   },
+   "note": "The record (the Senate of Finland declares the country’s independence from Russia) was placed in Russia, under the Russian Empire. Placed at Helsinki, Finland’s capital from 8 April 1812 (its Wikidata item), at 60°10′15″N, 24°56′15″E (Helsinki’s item).",
+   "source": "https://www.wikidata.org/wiki/Q33",
+   "source2": "https://www.wikidata.org/wiki/Q1757",
+   "verified": true
+  },
+  {
+   "q": "Q1994771",
+   "set": {
+    "lo": 24.938,
+    "la": 60.171,
+    "mc": "FI"
+   },
+   "note": "The record (the Finnish Declaration of Independence is recognized by Soviet Russia, Sweden, Germany and France) was placed in Russia, under the Russia. Placed at Helsinki, Finland’s capital from 8 April 1812 (its Wikidata item), at 60°10′15″N, 24°56′15″E (Helsinki’s item).",
+   "source": "https://www.wikidata.org/wiki/Q33",
+   "source2": "https://www.wikidata.org/wiki/Q1757",
+   "verified": true
+  },
+  {
+   "q": "yp1772-c6e3441a",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "mi": null
+   },
+   "note": "The sentence (a London banking house suspends payment, setting off the crisis of 1772) was placed in the United States, under the British Colonial Empire. Placed at London, which it names, at 51°30′26″N, 0°7′39″W (London’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q84",
+   "verified": true
+  },
+  {
+   "q": "yp1797-e44ceaf9",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": null
+   },
+   "note": "The sentence (the treaty of the Third Partition of Poland is signed in St. Petersburg) was placed in Russia, under the Russian Empire. Placed at Saint Petersburg, which it names, at 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "yp1929-46d5a14d",
+   "set": {
+    "lo": 88.37,
+    "la": 22.567,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (the missionary sister later known as Mother Teresa arrives in Calcutta to begin her work in India) was placed in Albania, under Albania. Placed at Kolkata, which it names (as Calcutta), at 22°34′3″N, 88°22′12″E (Kolkata’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1348",
+   "verified": true
+  },
+  {
+   "q": "Q118146585",
+   "set": {
+    "lo": -4.767,
+    "la": 37.883,
+    "mc": "ES"
+   },
+   "note": "The record (the Berber revolt in the Wilayah of al-Andalus) was placed in Iraq, under the Umayyad Caliphate. Its Wikidata item gives its location as the Wilaya of al-Andalus, whose item gives its capital as Qurṭubah: placed at the point Wikidata gives for Qurṭubah, 37°53′N, 4°46′W (Qurṭubah’s item).",
+   "source": "https://www.wikidata.org/wiki/Q6159007",
+   "source2": "https://www.wikidata.org/wiki/Q25528561",
+   "verified": true
+  },
+  {
+   "q": "Q11945470",
+   "set": {
+    "lo": -4.767,
+    "la": 37.883,
+    "mc": "ES"
+   },
+   "note": "The record (the Yemeni revolt in the Wilayah of al-Andalus) was placed in Iraq, under the Umayyad Caliphate. Its Wikidata item gives its location as the Wilaya of al-Andalus, whose item gives its capital as Qurṭubah: placed at the point Wikidata gives for Qurṭubah, 37°53′N, 4°46′W (Qurṭubah’s item).",
+   "source": "https://www.wikidata.org/wiki/Q6159007",
+   "source2": "https://www.wikidata.org/wiki/Q25528561",
+   "verified": true
+  },
+  {
+   "q": "yp267-a98b9057",
+   "set": {
+    "lo": 23.0,
+    "la": 38.5,
+    "mc": "GR"
+   },
+   "note": "The sentence (the Goths and the Sarmatians invade the Balkans and Greece) was placed in Sweden, under the Sámi. Placed at the point Wikidata gives for Greece, 38°30′N, 23°0′E (Greece’s item).",
+   "source": "https://www.wikidata.org/wiki/Q41",
+   "verified": true
+  },
+  {
+   "q": "yp618-bc934339",
+   "set": {
+    "lo": 29.0,
+    "la": 27.0,
+    "mc": "EG"
+   },
+   "note": "The sentence (a Persian force under Shahrbaraz invades Egypt and occupies the province) was placed in Iran, under the Sasanian Empire. Placed at the point Wikidata gives for Egypt, 27°N, 29°E (Egypt’s item).",
+   "source": "https://www.wikidata.org/wiki/Q79",
+   "verified": true
+  },
+  {
+   "q": "yp856-16b6bd7b",
+   "set": {
+    "lo": 10.0,
+    "la": 34.0,
+    "mc": "TN"
+   },
+   "note": "The sentence (an earthquake strikes the Abbasid Caliphate, in modern-day Tunisia) was placed in Iraq, under the Abbasid Caliphate. Placed at the point Wikidata gives for Tunisia, 34°N, 10°E (Tunisia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q948",
+   "verified": true
+  },
+  {
+   "q": "yp1248-b37928e8",
+   "set": {
+    "lo": 33.0,
+    "la": 35.0,
+    "mc": "CY"
+   },
+   "note": "The sentence (Louis IX receives a Mongol embassy during his stay in Cyprus) was placed in Iran, under the Mongol Empire. Placed at the point Wikidata gives for Cyprus, 35°N, 33°E (Cyprus’ item).",
+   "source": "https://www.wikidata.org/wiki/Q229",
+   "verified": true
+  },
+  {
+   "q": "yp1259-ea490739",
+   "set": {
+    "lo": 24.0,
+    "la": 55.2,
+    "mc": "LT"
+   },
+   "note": "The sentence (Nogai Khan leads a Golden Horde attack against Lithuania and Poland) was placed in Mongolia, under the Mongol Empire. Placed at the point Wikidata gives for Lithuania, 55°12′N, 24°0′E (Lithuania’s item).",
+   "source": "https://www.wikidata.org/wiki/Q37",
+   "verified": true
+  },
+  {
+   "q": "yp1285-90e8306d",
+   "set": {
+    "lo": 19.0,
+    "la": 47.0,
+    "mc": "HU"
+   },
+   "note": "The sentence (the Golden Horde attacks Hungary for the second time) was placed in Russia, under the Mongol Empire. Placed at the point Wikidata gives for Hungary, 47°N, 19°E (Hungary’s item).",
+   "source": "https://www.wikidata.org/wiki/Q28",
+   "verified": true
+  },
+  {
+   "q": "yp1409-a3f7eab0",
+   "set": {
+    "lo": 81.0,
+    "la": 7.0,
+    "mc": "LK"
+   },
+   "note": "The sentence (Zheng He deposes the king of Sri Lanka) was placed in China, under the Ming Dynasty. Placed at the point Wikidata gives for Sri Lanka, 7°N, 81°E (Sri Lanka’s item).",
+   "source": "https://www.wikidata.org/wiki/Q854",
+   "verified": true
+  },
+  {
+   "q": "Q7468093",
+   "set": {
+    "lo": -53.0,
+    "la": -14.0,
+    "mc": "BR"
+   },
+   "note": "The record (the Portuguese crown divides colonial Brazil into captaincies) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Brazil, 14°S, 53°W (Brazil’s item).",
+   "source": "https://www.wikidata.org/wiki/Q155",
+   "verified": true
+  },
+  {
+   "q": "yp1544-3a16909a",
+   "set": {
+    "lo": 121.0,
+    "la": 24.0,
+    "mc": "TW"
+   },
+   "note": "The sentence (Portuguese explorers encounter the island of Taiwan) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Taiwan, 24°N, 121°E (Taiwan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q865",
+   "verified": true
+  },
+  {
+   "q": "yp1887-1230ab3a",
+   "set": {
+    "lo": 121.0,
+    "la": 24.0,
+    "mc": "TW"
+   },
+   "note": "The sentence (Taiwan becomes a Chinese province) was placed in China, under China. Placed at the point Wikidata gives for Taiwan, 24°N, 121°E (Taiwan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q865",
+   "verified": true
+  },
+  {
+   "q": "yp1602-19349f5a",
+   "set": {
+    "lo": 50.551,
+    "la": 26.067,
+    "mc": "BH"
+   },
+   "note": "The sentence (the Portuguese are expelled from Bahrain) was placed in Portugal, under the Iberian Union. Placed at the point Wikidata gives for Bahrain, 26°4′3″N, 50°33′4″E (Bahrain’s item).",
+   "source": "https://www.wikidata.org/wiki/Q398",
+   "verified": true
+  },
+  {
+   "q": "yp1603-50f7847e",
+   "set": {
+    "lo": 103.8,
+    "la": 1.3,
+    "mc": "SG"
+   },
+   "note": "The sentence (the Portuguese ship Santa Catarina is seized off Singapore) was placed in Portugal, under the Iberian Union. Placed at the point Wikidata gives for Singapore, 1°18′N, 103°48′E (Singapore’s item).",
+   "source": "https://www.wikidata.org/wiki/Q334",
+   "verified": true
+  },
+  {
+   "q": "yp1616-0b1b3cbf",
+   "set": {
+    "lo": 136.0,
+    "la": 35.0,
+    "mc": "JP"
+   },
+   "note": "The sentence (the first Thai embassy to Japan arrives) was placed in Thailand, under the Ayutthaya Kingdom. Placed at the point Wikidata gives for Japan, 35°N, 136°E (Japan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q17",
+   "verified": true
+  },
+  {
+   "q": "yp1635-dbc111c5",
+   "set": {
+    "lo": 48.0,
+    "la": 15.5,
+    "mc": "YE"
+   },
+   "note": "The sentence (the Ottomans are expelled from Yemen) was placed in Turkey, under the Ottoman Empire. Placed at the point Wikidata gives for Yemen, 15°30′N, 48°0′E (Yemen’s item).",
+   "source": "https://www.wikidata.org/wiki/Q805",
+   "verified": true
+  },
+  {
+   "q": "yp1680-ac8981cc",
+   "set": {
+    "lo": 113.538,
+    "la": 22.19,
+    "mc": "MO"
+   },
+   "note": "The sentence (the first Portuguese governor is appointed to Macau) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Macau, 22°11′24″N, 113°32′17″E (Macau’s item).",
+   "source": "https://www.wikidata.org/wiki/Q14773",
+   "verified": true
+  },
+  {
+   "q": "yp1738-625b4907",
+   "set": {
+    "lo": -6.0,
+    "la": 32.0,
+    "mc": "MA"
+   },
+   "note": "The sentence (Thomas Pellow escapes captivity after 23 years held as a slave in Morocco) was placed in the United Kingdom, under the Kingdom of Great Britain. Placed at the point Wikidata gives for Morocco, 32°N, 6°W (Morocco’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1028",
+   "verified": true
+  },
+  {
+   "q": "Q1773491",
+   "set": {
+    "lo": -59.22,
+    "la": -51.73,
+    "mc": "FK"
+   },
+   "note": "The record (the Falklands Crisis of 1770, a dispute over the Falkland Islands) was placed in the United Kingdom, under the Kingdom of Great Britain. Placed at the point Wikidata gives for the Falkland Islands, 51°43′48″S, 59°13′12″W (the Falkland Islands’ item).",
+   "source": "https://www.wikidata.org/wiki/Q9648",
+   "verified": true
+  },
+  {
+   "q": "Q16370541",
+   "set": {
+    "lo": 44.0,
+    "la": 42.0,
+    "mc": "GE"
+   },
+   "note": "The record (the Imereti Uprising, by its Wikidata description a failed revolution in Georgia) was placed in Russia, under the Russian Empire. Placed at the point Wikidata gives for Georgia, 42°N, 44°E (Georgia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q230",
+   "verified": true
+  },
+  {
+   "q": "yp1824-a88a45f4",
+   "set": {
+    "lo": -9.183,
+    "la": 38.7,
+    "mc": "PT"
+   },
+   "note": "The sentence (the April Revolt in Portugal begins) was placed in Brazil, under the Empire of Brazil. Placed at the point Wikidata gives for Portugal, 39°N, 9°W (Portugal’s item).",
+   "source": "https://www.wikidata.org/wiki/Q45",
+   "verified": true
+  },
+  {
+   "q": "yp1844-e59d7c2f",
+   "set": {
+    "lo": 123.0,
+    "la": 12.0,
+    "mc": "PH"
+   },
+   "note": "The sentence (the Governor-General of the Philippines decrees a change of calendar) was placed in China, under the Qing Dynasty. Placed at the point Wikidata gives for the Philippines, 12°N, 123°E (the Philippines’ item).",
+   "source": "https://www.wikidata.org/wiki/Q928",
+   "verified": true
+  },
+  {
+   "q": "yp1888-2f689246",
+   "set": {
+    "lo": 166.935,
+    "la": -0.527,
+    "mc": "NR"
+   },
+   "note": "The sentence (the German Empire annexes the island of Nauru) was placed in Germany, under the German Empire. Placed at the point Wikidata gives for Nauru, 0°31′39″S, 166°56′6″E (Nauru’s item).",
+   "source": "https://www.wikidata.org/wiki/Q697",
+   "verified": true
+  },
+  {
+   "q": "Q1354928",
+   "set": {
+    "lo": 38.25,
+    "la": 15.483,
+    "mc": "ER"
+   },
+   "note": "The record (the Eritrean tallero, by its Wikidata description the currency of Eritrea) was placed in Italy, under Italy. Placed at the point Wikidata gives for Eritrea, 15°28′60″N, 38°15′E (Eritrea’s item).",
+   "source": "https://www.wikidata.org/wiki/Q986",
+   "verified": true
+  },
+  {
+   "q": "yp1902-f54ef4d0",
+   "set": {
+    "lo": -67.0,
+    "la": 8.0,
+    "mc": "VE"
+   },
+   "note": "The sentence (Britain, Germany and Italy blockade Venezuela in the Venezuelan crisis) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Venezuela, 8°N, 67°W (Venezuela’s item).",
+   "source": "https://www.wikidata.org/wiki/Q717",
+   "verified": true
+  },
+  {
+   "q": "yp1954-3d2669d7",
+   "set": {
+    "lo": 133.0,
+    "la": -25.0,
+    "mc": "AU"
+   },
+   "note": "The sentence (Vladimir Petrov defects from the Soviet Union and asks for asylum in Australia) was placed in Russia, under the Soviet Union. Placed at the point Wikidata gives for Australia, 25°S, 133°E (Australia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q408",
+   "verified": true
+  },
+  {
+   "q": "yp1975-d6ad2cd3",
+   "set": {
+    "lo": 17.35,
+    "la": -12.35,
+    "mc": "AO"
+   },
+   "note": "The sentence (the first Cuban forces arrive in Angola) was placed in the United States, under the United States of America. Placed at the point Wikidata gives for Angola, 12°21′S, 17°21′E (Angola’s item).",
+   "source": "https://www.wikidata.org/wiki/Q916",
+   "verified": true
+  },
+  {
+   "q": "yp1978-c7f7d87d",
+   "set": {
+    "lo": 40.0,
+    "la": 9.0,
+    "mc": "ET"
+   },
+   "note": "The sentence (Ethiopia admits that Cuban soldiers aid its troops against Somali troops) was placed in Cuba, under Cuba. Placed at the point Wikidata gives for Ethiopia, 9°N, 40°E (Ethiopia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q115",
+   "verified": true
+  },
+  {
+   "q": "yp1982-35316bb1",
+   "set": {
+    "lo": 19.0,
+    "la": 52.0,
+    "mc": "PL"
+   },
+   "note": "The sentence (Lech Wałęsa, leader of Poland’s Solidarity, is released from internment) was placed in Russia, under the Soviet Union. Placed at the point Wikidata gives for Poland, 52°N, 19°E (Poland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q36",
+   "verified": true
+  },
+  {
+   "q": "yp1983-ff4e976a",
+   "set": {
+    "lo": -11.0,
+    "la": 10.0,
+    "mc": "GN"
+   },
+   "note": "The sentence (a North Korean airliner crashes into the mountains of Guinea) was placed in North Korea, under North Korea. Placed at the point Wikidata gives for Guinea, 10°N, 11°W (Guinea’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1006",
+   "verified": true
+  },
+  {
+   "q": "yp1988-17277d18",
+   "set": {
+    "lo": 10.0,
+    "la": 34.0,
+    "mc": "TN"
+   },
+   "note": "The sentence (Israeli commandos kill the PLO’s Abu Jihad in Tunisia) was placed in Israel, under Israel. Placed at the point Wikidata gives for Tunisia, 34°N, 10°E (Tunisia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q948",
+   "verified": true
+  },
+  {
+   "q": "yp2008-dce4ed1a",
+   "set": {
+    "lo": -76.0,
+    "la": -9.4,
+    "mc": "PE"
+   },
+   "note": "The sentence (a Peruvian tape about a Norwegian oil company causes the 2008 Peru oil scandal) was placed in Norway, under Norway. Placed at the point Wikidata gives for Peru, 9°24′S, 76°0′W (Peru’s item).",
+   "source": "https://www.wikidata.org/wiki/Q419",
+   "verified": true
+  },
+  {
+   "q": "yp2020-46f4f75a",
+   "set": {
+    "lo": -73.25,
+    "la": 4.0,
+    "mc": "CO"
+   },
+   "note": "The sentence (the La Línea road tunnel is opened in Colombia) was placed in Paraguay, under Paraguay. Placed at the point Wikidata gives for Colombia, 4°0′N, 73°15′W (Colombia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q739",
+   "verified": true
+  },
+  {
+   "q": "yp1517-f32fd85b",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The sentence (Fernão Pires de Andrade meets Ming officials at the Pearl River estuary and lands in what is now Hong Kong) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1958-053098b5",
+   "set": {
+    "lo": 0.0,
+    "la": -90.0,
+    "mc": "AQ"
+   },
+   "note": "The sentence (a Soviet pilot rescues Belgian explorers after a plane crash in Antarctica) was placed in Russia, under the Soviet Union. Placed at the point Wikidata gives for Antarctica, 90°S, 0°E (Antarctica’s item).",
+   "source": "https://www.wikidata.org/wiki/Q51",
+   "verified": true
+  },
+  {
+   "q": "Q2328052",
+   "set": {
+    "lo": 26.0,
+    "la": 64.0,
+    "mc": "FI"
+   },
+   "note": "The record (the Russification of Finland) was placed in Russia, under the Russian Empire. Placed at the point Wikidata gives for the Grand Duchy of Finland, 64°N, 26°E (the Grand Duchy of Finland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q62633",
+   "verified": true
+  },
+  {
+   "q": "Q2273855",
+   "set": {
+    "lo": 45.799,
+    "la": 2.299,
+    "mc": "SO"
+   },
+   "note": "The record (the Italian Somaliland rupia, by its Wikidata description a currency in Italian Somaliland) was placed in Italy, under Italy. Placed at the point Wikidata gives for Italian Somaliland, 2°17′56″N, 45°47′56″E (Italian Somaliland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q319984",
+   "verified": true
+  },
+  {
+   "q": "Q2297932",
+   "set": {
+    "lo": 45.799,
+    "la": 2.299,
+    "mc": "SO"
+   },
+   "note": "The record (the Italian Somaliland lira, by its Wikidata description minted in Italian Somaliland) was placed in Italy, under Italy. Placed at the point Wikidata gives for Italian Somaliland, 2°17′56″N, 45°47′56″E (Italian Somaliland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q319984",
+   "verified": true
+  },
+  {
+   "q": "Q950915",
+   "set": {
+    "lo": -71.2,
+    "la": 46.817,
+    "mc": "CA"
+   },
+   "note": "The record (the 1666 census of New France) was placed in the United States, under the Crow. Placed at the point Wikidata gives for New France, 53°N, 66°W (New France’s item).",
+   "source": "https://www.wikidata.org/wiki/Q170604",
+   "verified": true
+  },
+  {
+   "q": "yp1773-6eed1a9c",
+   "set": {
+    "lo": -0.133,
+    "la": 51.5,
+    "mc": "GB"
+   },
+   "note": "The sentence (the Parliament of Great Britain passes the Tea Act) was placed in the United States, under the Crow. Placed at the point Wikidata gives for the Kingdom of Great Britain, 51°30′N, 0°8′W (the Kingdom of Great Britain’s item).",
+   "source": "https://www.wikidata.org/wiki/Q161885",
+   "verified": true
+  },
+  {
+   "q": "yp380-5b7665dc",
+   "set": {
+    "lo": 88.731,
+    "la": 23.989,
+    "mc": "BD"
+   },
+   "note": "The sentence (Chandragupta II annexes western provinces) was placed in Poland, outside any state on the map of its year. Placed at the point Wikidata gives for the Gupta Empire, 23°59′20″N, 88°43′52″E (the Gupta Empire’s item).",
+   "source": "https://www.wikidata.org/wiki/Q11774",
+   "verified": true
+  },
+  {
+   "q": "yp1462-9cda9e26",
+   "set": {
+    "lo": -23.7,
+    "la": 15.3,
+    "mc": "CV"
+   },
+   "note": "The sentence (Portugal begins to settle the Cape Verde Islands) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Cape Verde, 15°18′N, 23°42′W (Cape Verde’s item).",
+   "source": "https://www.wikidata.org/wiki/Q1011",
+   "verified": true
+  },
+  {
+   "q": "yp1615-ea037dd1",
+   "set": {
+    "lo": -19.0,
+    "la": 65.0,
+    "mc": "IS"
+   },
+   "note": "The sentence (the Spánverjavígin, the last massacre carried out in Iceland, begins) was placed in Spain, under the Iberian Union. Placed at the point Wikidata gives for Iceland, 65°N, 19°W (Iceland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q189",
+   "verified": true
+  },
+  {
+   "q": "Q597506",
+   "set": {
+    "lo": 19.0,
+    "la": 52.0,
+    "mc": "PL"
+   },
+   "note": "The record (the First Partition of Poland) was placed in Russia, under the Russian Empire. Placed at the point Wikidata gives for Poland, 52°N, 19°E (Poland’s item).",
+   "source": "https://www.wikidata.org/wiki/Q36",
+   "verified": true
+  },
+  {
+   "q": "yp1822-7720ccdf",
+   "set": {
+    "lo": -53.0,
+    "la": -14.0,
+    "mc": "BR"
+   },
+   "note": "The sentence (Brazil declares its independence from Portugal) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for Brazil, 14°S, 53°W (Brazil’s item).",
+   "source": "https://www.wikidata.org/wiki/Q155",
+   "verified": true
+  },
+  {
+   "q": "yp1939-e2f37c03",
+   "set": {
+    "lo": 24.0,
+    "la": -29.0,
+    "mc": "ZA"
+   },
+   "note": "The sentence (South Africa declares war on Germany) was placed in Germany, under Germany. Placed at the point Wikidata gives for South Africa, 29°S, 24°E (South Africa’s item).",
+   "source": "https://www.wikidata.org/wiki/Q258",
+   "verified": true
+  },
+  {
+   "q": "yp1952-a3044d9d",
+   "set": {
+    "lo": 6.13,
+    "la": 49.77,
+    "mc": "LU"
+   },
+   "note": "The sentence (reparation negotiations between West Germany and Israel end in Luxembourg) was placed in Israel, under Israel. Placed at the point Wikidata gives for Luxembourg, 49°46′12″N, 6°7′48″E (Luxembourg’s item).",
+   "source": "https://www.wikidata.org/wiki/Q32",
+   "verified": true
+  },
+  {
+   "q": "yp1965-a9ad1275",
+   "set": {
+    "lo": 133.0,
+    "la": -25.0,
+    "mc": "AU"
+   },
+   "note": "The sentence (Australia announces that it is sending an infantry battalion to South Vietnam) was placed in Vietnam, under South Vietnam. Placed at the point Wikidata gives for Australia, 25°S, 133°E (Australia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q408",
+   "verified": true
+  },
+  {
+   "q": "yp1971-67094e89",
+   "set": {
+    "lo": 133.0,
+    "la": -25.0,
+    "mc": "AU"
+   },
+   "note": "The sentence (Australia and New Zealand decide to withdraw their troops from Vietnam) was placed in Vietnam, under South Vietnam. Placed at the point Wikidata gives for Australia, 25°S, 133°E (Australia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q408",
+   "verified": true
+  },
+  {
+   "q": "yp1981-0dc22897",
+   "set": {
+    "lo": -98.579,
+    "la": 39.828,
+    "mc": "US"
+   },
+   "note": "The sentence (President Reagan signs a directive on support for the Contras) was placed in Nicaragua, under Nicaragua. Placed at the point Wikidata gives for the United States, 39°49′41″N, 98°34′46″W (the United States’ item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "verified": true
+  },
+  {
+   "q": "yp2003-126aed90",
+   "set": {
+    "lo": 159.817,
+    "la": -9.467,
+    "mc": "SB"
+   },
+   "note": "The sentence (the Australian-led assistance mission to the Solomon Islands begins) was placed in Australia, under Australia. Placed at the point Wikidata gives for the Solomon Islands, 9°28′S, 159°49′E (the Solomon Islands’ item).",
+   "source": "https://www.wikidata.org/wiki/Q685",
+   "verified": true
+  },
+  {
+   "q": "yp2012-0ecabbfc",
+   "set": {
+    "lo": 44.95,
+    "la": 40.383,
+    "mc": "AM"
+   },
+   "note": "The sentence (Armenia severs diplomatic relations with Hungary) was placed in Azerbaijan, under Azerbaijan. Placed at the point Wikidata gives for Armenia, 40°22′60″N, 44°57′E (Armenia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q399",
+   "verified": true
+  },
+  {
+   "q": "yp2018-f4dd6798",
+   "set": {
+    "lo": -98.579,
+    "la": 39.828,
+    "mc": "US"
+   },
+   "note": "The sentence (the United States extends its tariffs on steel and aluminium) was placed in Mexico, under Mexico. Placed at the point Wikidata gives for the United States, 39°49′41″N, 98°34′46″W (the United States’ item).",
+   "source": "https://www.wikidata.org/wiki/Q30",
+   "verified": true
+  },
+  {
+   "q": "yp2020-ca6aef98",
+   "set": {
+    "lo": 103.452,
+    "la": 35.845,
+    "mc": "CN"
+   },
+   "note": "The sentence (the China Securities Regulatory Commission approves a transaction) was placed in Switzerland, under Italy. Placed at the point Wikidata gives for China, 35°50′41″N, 103°27′7″E (China’s item).",
+   "source": "https://www.wikidata.org/wiki/Q148",
+   "verified": true
+  },
+  {
+   "q": "yp1002-832a9127",
+   "set": {
+    "lo": -4.767,
+    "la": 37.883,
+    "mc": "ES"
+   },
+   "note": "The sentence (al-Mansur dies and his son succeeds him as hajib of the Umayyad Caliphate of Córdoba) was placed in Iraq, under the Buyid Dynasty. Placed at the point Wikidata gives for the Caliphate of Córdoba, 37°53′N, 4°46′W (the Caliphate of Córdoba’s item).",
+   "source": "https://www.wikidata.org/wiki/Q171740",
+   "verified": true
+  },
+  {
+   "q": "Q2598620",
+   "set": {
+    "lo": 40.0,
+    "la": 9.0,
+    "mc": "ET",
+    "t": "other"
+   },
+   "note": "The record (Ethiopia at the 1960 Summer Olympics, where Abebe Bikila wins the marathon) was placed in the Democratic Republic of the Congo, under Congo (Léopoldville). Placed at the point Wikidata gives for Ethiopia, 9°N, 40°E (Ethiopia’s item). A sports record, so under other events, not economy.",
+   "source": "https://www.wikidata.org/wiki/Q115",
+   "verified": true
+  },
+  {
+   "q": "yp1868-f55b3977",
+   "set": {
+    "lo": 121.0,
+    "la": -26.0,
+    "mc": "AU"
+   },
+   "note": "The sentence (penal transportation from Britain ends with the arrival of a convict ship in Western Australia) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Western Australia, 26°S, 121°E (Western Australia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q3206",
+   "verified": true
+  },
+  {
+   "q": "yp1377-c53cd4a5",
+   "set": {
+    "lo": 126.55,
+    "la": 37.967,
+    "mc": "KP"
+   },
+   "note": "The sentence (King U of Goryeo adopts the Ming calendar) was placed in China, under the Ming Dynasty. Placed at the point Wikidata gives for Goryeo, 37°58′N, 126°33′E (Goryeo’s item).",
+   "source": "https://www.wikidata.org/wiki/Q28208",
+   "verified": true
+  },
+  {
+   "q": "yp241-30e7cd53",
+   "set": {
+    "lo": 53.0,
+    "la": 33.0,
+    "mc": "IR"
+   },
+   "note": "The sentence (Shapur I succeeds his father Ardashir I as ruler of the Sassanid Empire) was placed in India, outside any state on the map of its year. Placed at the point Wikidata gives for the Sasanian Empire, 33°N, 53°E (the Sasanian Empire’s item).",
+   "source": "https://www.wikidata.org/wiki/Q83891",
+   "verified": true
+  },
+  {
+   "q": "yp550-15a9a2e7",
+   "set": {
+    "lo": 53.0,
+    "la": 33.0,
+    "mc": "IR"
+   },
+   "note": "The sentence (the Sassanid Empire under Khosrow I controls the trade of silk destined for Europe) was placed in Poland, outside any state on the map of its year. Placed at the point Wikidata gives for the Sasanian Empire, 33°N, 53°E (the Sasanian Empire’s item).",
+   "source": "https://www.wikidata.org/wiki/Q83891",
+   "verified": true
+  },
+  {
+   "q": "Q5895424",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16844655",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895434",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16844658",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895442",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923555",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895445",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923562",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895449",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q18125690",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895453",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923569",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895456",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923580",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923588",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923596",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923610",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895459",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK"
+   },
+   "note": "The record (an election in Hong Kong) was placed in the United Kingdom, under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895462",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895464",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923620",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923627",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895479",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895469",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895522",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895537",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895534",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895540",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895544",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895547",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10843918",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895552",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10843931",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895569",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895558",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10843941",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10843945",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q17030723",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16923504",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895505",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10844043",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10844073",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5895518",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (an election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25859",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the Hong Kong Police Force) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q282592",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the Hong Kong General Chamber of Commerce) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1906-b39feb5d",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a typhoon and tsunami in Hong Kong) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q16056208",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the 1908 Hong Kong typhoon) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1937-bbfb9a14",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the Great Hong Kong Typhoon) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q5894152",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the 1966 Hong Kong riots) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1967-6339522a",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the Hong Kong 1967 riots) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q10486359",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the Hong Kong 1981 riots) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1997-3fddf7f8",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (Hong Kong kills all the chickens in its territory) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp2019-9af6fded",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the 2019–20 Hong Kong protests) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp2019-fcee3eb3",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the 2019–20 Hong Kong protests) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp2019-27a1956b",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (the 2019–20 Hong Kong protests) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp2020-3ab52efb",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (activists jailed in Hong Kong) had no point. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25246083",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a district board election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25246090",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a district board election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25246091",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a district board election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25246081",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a district board election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "Q25246089",
+   "set": {
+    "lo": 114.159,
+    "la": 22.278,
+    "mc": "HK",
+    "mi": 1
+   },
+   "note": "The record (a district board election in Hong Kong) had no point and was filed under the United Kingdom. Placed at the point Wikidata gives for Hong Kong, 22°17′N, 114°10′E (Hong Kong’s item).",
+   "source": "https://www.wikidata.org/wiki/Q8646",
+   "verified": true
+  },
+  {
+   "q": "yp1486-45110ed2",
+   "drop": true,
+   "note": "Left out: the birth of Chaitanya Mahaprabhu is already on the map as its own record (Birth of Chaitanya Mahaprabhu, 1486); this sentence of the year article had been placed in the United States, under the Plain bison hunters.",
+   "source": "https://en.wikipedia.org/wiki/1486",
    "verified": true
   }
  ]

@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,740 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,946 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1331,6 +1331,24 @@ neither say
   which the maps of their years draw at Suceava). The panel says of such a point that it is the centre or
   capital of a country or region the event names (it said "of the state it is filed under", which these
   were not).
+- Events at another state's point. A year-article sentence that links no smaller place goes to the point
+  of the first state it links, and a Wikidata record with no place of its own to the point of its country's
+  item, so many stood where the event did not happen: the Berber and Yemeni revolts in al-Andalus at
+  Baghdad, the Holy League's taking of Buda in Russia (the Tsardom of Russia was the first state the
+  sentence names), the Hong Kong elections in the United Kingdom or with no point at all, records about
+  Indonesia at sea between Borneo and Sulawesi, where Wikidata puts the country, and the Ming court in
+  Sichuan. 194 records move by hand, each to the point Wikidata gives for the place the text names, or to
+  the capital that the named state's item gives for that year: 63 about Hong Kong (the elections, the
+  police force, the typhoons of 1906, 1908 and 1937, the riots of 1966, 1967 and 1981, the protests of 2019)
+  to Hong Kong; 19 about Indonesia to Jakarta; eight sentences about Tang China (among them the tea
+  drinking of 708) to Chang'an; 24 about the Ming court to Yingtian (Nanjing) for 1368-1402 and to Shuntian
+  (Beijing) for 1441-1644 (Wikidata gives Shuntian for 1421-1424 and Yingtian again for 1424-1441, so the
+  records of 1403-1440 are left where they were); the Ilkhans to Tabriz and Soltaniyeh by the Ilkhanate's
+  Wikipedia article; Mother Teresa's arrival in Calcutta to Kolkata, British India's declaration of war on
+  Japan to New Delhi, Finland's independence to Helsinki, the Zirids' break with the Fatimids to Kairouan;
+  and 62 to the point of the country or state they name, from the Sasanian Empire in 241 to China in 2020.
+  12 sentences that repeat an event already on the map as its own record (the Tumu Crisis, the battles of
+  Sarhu, Pułtusk and Zhizhi, the Treaty of Åbo) are left out.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
