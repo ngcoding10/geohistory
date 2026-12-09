@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 130901,
+  "events": 130883,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83379,
-  "coordinatesFromLocation": 43847,
+  "withCoordinates": 83363,
+  "coordinatesFromLocation": 43831,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109128,
+  "placedInModernCountry": 109112,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,10 +94,10 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2154,
+  "handCorrections": 2199,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
-  "leftOutByHand": 332,
+  "leftOutByHand": 350,
   "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
@@ -130,7 +130,7 @@
   "violence": 5393,
   "treaty": 2998,
   "state": 7524,
-  "ruler": 17714,
+  "ruler": 17696,
   "politics": 19705,
   "economy": 1220,
   "epidemic": 935,
@@ -146,11 +146,11 @@
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
-  "500 BC to AD 500": 9143,
-  "500 to 1500": 23644,
+  "500 BC to AD 500": 9138,
+  "500 to 1500": 23634,
   "1500 to 1800": 21245,
   "1800 to 1900": 19090,
-  "1900 to today": 56319
+  "1900 to today": 56316
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -182,11 +182,11 @@
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
    "500-1000": 3056,
-   "1000-1500": 7568,
+   "1000-1500": 7566,
    "1500-1700": 5127,
    "1700s": 3000,
    "1800s": 4796,
-   "1900-today": 15587
+   "1900-today": 15586
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -200,9 +200,9 @@
   },
   "Middle East": {
    "before 500 BC": 379,
-   "500 BC-AD 500": 1054,
-   "500-1000": 973,
-   "1000-1500": 1385,
+   "500 BC-AD 500": 1049,
+   "500-1000": 968,
+   "1000-1500": 1382,
    "1500-1700": 414,
    "1700s": 231,
    "1800s": 413,
@@ -282,7 +282,7 @@
    "1500-1700": 2372,
    "1700s": 1367,
    "1800s": 2635,
-   "1900-today": 8471
+   "1900-today": 8469
   }
  },
  "yearRange": {
