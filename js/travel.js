@@ -19,6 +19,16 @@ export const SPEEDS = [2, 5, 20, 60];   // years per second: slow, normal, fast,
 // instead, and the year waits meanwhile; smaller changes, and every change at Fastest, keep the pace.
 const HOLD = { 5: 640, 20: 340 };
 const SEEN = 40;
+/** After the next frame is drawn, in a task of its own (or after 50 ms if no frame comes: a tab in the background
+ *  draws none). The end of one change and the start of the next, and a change's start and the rest of the page
+ *  catching up with its year, used to run in one task: one long task at every change (18 ms on average in 1850 and
+ *  1938 in our profiles, up to 54 ms; split in two, 12 to 14 ms, up to 20 to 38 ms). */
+const nextFrame = () => new Promise((res) => {
+  let done = false;
+  const go = () => { if (!done) { done = true; res(); } };
+  requestAnimationFrame(() => setTimeout(go, 0));
+  setTimeout(go, 50);
+});
 
 export class Travel {
   /** stopsBetween(a, b): the years between a (exclusive) and b (inclusive) in which the map may change, in
@@ -230,11 +240,16 @@ export class Travel {
         if (this.mode === 'to' && this.scrub) this._budget--;
         if (this.mode === 'play') this._shownYear = stop;
         st.dur = dur;
-        this.onStep(stop, st);
-        // the next map loads while this change is on screen
-        const nx = this._nextStop();
-        if (nx != null) pending = this._stage(nx, st.doc);
+        await nextFrame();                 // (the change's first frame, before the page catches up with its year)
+        // (cancelled in that frame: the caller has shown a year of its own, which this must not overwrite)
+        if (!this._silent) {
+          this.onStep(stop, st);
+          // the next map loads while this change is on screen
+          const nx = this._nextStop();
+          if (nx != null) pending = this._stage(nx, st.doc);
+        }
         await this._watch(shown, dur);
+        await nextFrame();                 // (the change's end on screen, before the next one starts)
       }
     } finally {
       if (pending) this._drop(pending);
