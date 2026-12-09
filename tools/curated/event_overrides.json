@@ -23778,11 +23778,17 @@
   {
    "q": "rQ15208-1725",
    "set": {
-    "l": "Catherine I of Russia becomes Empress of all the Russias"
+    "l": "Catherine I of Russia becomes Empress of all the Russias",
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
    },
-   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'The first Empress of Russia from 1725 to 1727'), so the title is given as Empress of all the Russias.",
+   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'The first Empress of Russia from 1725 to 1727'), so the title is given as Empress of all the Russias. The accession stood at the point Wikidata’s item for the Russian Empire (Q34266) gives it, in western Siberia; the same item gives Saint Petersburg as its de facto capital from 1721 to 1728: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
    "source": "https://www.wikidata.org/wiki/Q15208",
-   "verified": true
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q656"
   },
   {
    "q": "rQ160165-1730",
@@ -23805,20 +23811,32 @@
   {
    "q": "rQ130752-1741",
    "set": {
-    "l": "Elizabeth of Russia becomes Empress of all the Russias"
+    "l": "Elizabeth of Russia becomes Empress of all the Russias",
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
    },
-   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'sixth Empress of Russia from 1741 to 1762 (lived 1709-1762)'), so the title is given as Empress of all the Russias.",
+   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'sixth Empress of Russia from 1741 to 1762 (lived 1709-1762)'), so the title is given as Empress of all the Russias. The accession stood at the point Wikidata’s item for the Russian Empire (Q34266) gives it, in western Siberia; the same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
    "source": "https://www.wikidata.org/wiki/Q130752",
-   "verified": true
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q656"
   },
   {
    "q": "rQ36450-1762",
    "set": {
-    "l": "Catherine the Great becomes Empress of all the Russias"
+    "l": "Catherine the Great becomes Empress of all the Russias",
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
    },
-   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'eighth Emperor of Russia, called the Great, r. 1762–1796 (lived 1729-1796)'), so the title is given as Empress of all the Russias.",
+   "note": "Name corrected: 'Emperor of all the Russias' is Wikidata's name for the office, whoever holds it; she held it as a woman (her item: female; 'eighth Emperor of Russia, called the Great, r. 1762–1796 (lived 1729-1796)'), so the title is given as Empress of all the Russias. The accession stood at the point Wikidata’s item for the Russian Empire (Q34266) gives it, in western Siberia; the same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
    "source": "https://www.wikidata.org/wiki/Q36450",
-   "verified": true
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q656"
   },
   {
    "q": "rQ230525-1762",
@@ -28767,6 +28785,1850 @@
    "drop": true,
    "note": "Left out: the birth of Chaitanya Mahaprabhu is already on the map as its own record (Birth of Chaitanya Mahaprabhu, 1486); this sentence of the year article had been placed in the United States, under the Plain bison hunters.",
    "source": "https://en.wikipedia.org/wiki/1486",
+   "verified": true
+  },
+  {
+   "q": "rQ8479-1721",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Peter the Great becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its de facto capital from 1721 to 1728: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q929093",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Table of Ranks) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its de facto capital from 1721 to 1728: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q2915585",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Supreme Privy Council is established) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its de facto capital from 1721 to 1728: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ160227-1727",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Peter II of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its de facto capital from 1721 to 1728: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ151781-1740",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Ivan VI of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q28666308",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the overthrow of Biron, a coup d’état in Russia) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q4156071",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the palace coup of 1741) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ151789-1761",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Peter III of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "yp1762-46494681",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The sentence (Empress Elisabeth dies and is succeeded by her nephew Peter III) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q4156075",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the coup d’état of 1762) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "yp1765-44911bbe",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The sentence (Catherine II issues a decree on a new way to produce vodka) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q3778763",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the assignation ruble, a paper currency of the Russian Empire) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "yp1785-f56f7653",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The sentence (Catherine the Great issues the Charter to the Towns) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ15189-1796",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Paul I of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ15193-1801",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexander I of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ130734-1825",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nicholas I of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ83171-1855",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexander II of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "yp1860-6b6cff0b",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Russian Empire has about 1,250 miles of railroads) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q1192212",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the emancipation reform of 1861) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q4393846",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the government reforms of Alexander II) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q2635063",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Valuev Circular, a secret edict of the Russian Empire) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q3458307",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Revolt of the Fourteen art students) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q859758",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Trial of the Sixteen members of Narodnaya Volya) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ120180-1881",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexander III of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ40787-1894",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nicholas II becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q4193544",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the gold rouble) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q2221926",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the Stolypin agrarian reform) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "Q4462585",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU"
+   },
+   "note": "The record (the coup of June 1907, which curtailed the elections to the Duma) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ154444-1917",
+   "set": {
+    "lo": 30.317,
+    "la": 59.95,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Grand Duke Michael Alexandrovich of Russia becomes Emperor of all the Russias) stood at the point Wikidata’s item for the Russian Empire gives it, in western Siberia, filed under the Russian Empire. The same item gives Saint Petersburg as its capital from 1730: placed at Saint Petersburg, 59°57′N, 30°19′E (Saint Petersburg’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q34266",
+   "source2": "https://www.wikidata.org/wiki/Q656",
+   "verified": true
+  },
+  {
+   "q": "rQ229828-1922",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Mikhail Kalinin becomes Chairman of the Central Executive Committee of the Congress of Soviets) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under Russia. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ1394-1923",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Vladimir Lenin becomes Chairman of the Council of People's Commissars) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ294339-1924",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexei Rykov becomes Chairman of the Council of People's Commissars) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ165854-1924",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Lev Kamenev becomes President of the Council of Labour and Defence of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q4363147",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the children’s newspaper Pionerskaya Pravda is founded) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ294339-1926",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexei Rykov becomes President of the Council of Labour and Defence of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1927-1479a3bb",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Leon Trotsky is expelled from the Soviet Communist Party) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q161226",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the five-year plans of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q1661958",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (Stalin launches the first five-year plan) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ132899-1930",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Vyacheslav Molotov becomes Chairman of the Council of People's Commissars) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ215705-1931",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Lazar Kaganovich becomes First Secretary of the Moscow Communist Party) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q1985242",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the Ready for Labour and Defence of the USSR programme is introduced) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ35314-1934",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikita Khrushchev becomes First Secretary of the Moscow Communist Party) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1935-dc4924be",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Pravda publishes a letter from Pavel Postyshev reviving the New Year tree) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1937-d84cb3e1",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Soviet industry produces about four times as much as in 1928) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ229828-1938",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Mikhail Kalinin becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1938-5b865097",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union warns Poland not to cross the Czech frontier) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1939-e0f4bf2a",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union issues an ultimatum to Estonia) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1940-090c4e27",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Lithuanian, Latvian and Estonian SSRs are annexed into the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ855-1941",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Joseph Stalin becomes Chairman of the Council of People's Commissars) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1941-9345ba92",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (TASS denies reports of tension between Germany and the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1941-1b269571",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Stalin addresses the Soviet Union for the second time in his rule) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q286471",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the Order of Suvorov) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q201094",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the Order of Bogdan Khmelnitsky is instituted) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q251918",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the State Anthem of the Soviet Union replaces The Internationale) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ855-1946",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Joseph Stalin becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ355639-1946",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikolai Shvernik becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1948-9eaf8760",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union begins to jam Voice of America broadcasts) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1949-1ccc4d59",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union recognizes the People’s Republic of China) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ35314-1949",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikita Khrushchev becomes First Secretary of the Moscow Communist Party) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ180588-1953",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Georgy Malenkov becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ186185-1953",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Kliment Voroshilov becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1954-e9d8f4a2",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union recognises the sovereignty of East Germany) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1955-52647810",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Presidium of the Supreme Soviet announces the end of the war with Germany) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ48093-1955",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikolai Bulganin becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1956-bf33eb9a",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Vyacheslav Molotov resigns as foreign minister) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1957-98ac8c68",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union announces that Raoul Wallenberg had died in a Soviet prison) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1957-36b410b9",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Andrei Gromyko becomes foreign minister) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ35314-1958",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikita Khrushchev becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ765165-1960",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Leonid Brezhnev becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1962-79a91dd9",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet government renames all places honouring Molotov, Kaganovich and Malenkov) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1962-b4f7df05",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union agrees to send arms to Cuba) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ152738-1964",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Anastas Mikoyan becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ202770-1964",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Alexei Kosygin becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ295781-1965",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikolai Podgorny becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1965-e21db2c1",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union announces that it has shipped rockets to North Vietnam) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1966-a8871fca",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union takes away Valery Tarsis’s citizenship while he is abroad) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1966-0cb9168e",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Leonid Brezhnev becomes General Secretary) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1966-55c12bf0",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union orders all Chinese students to leave the country) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1967-a837d264",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Yuri Andropov becomes KGB chief) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ765165-1977",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Leonid Brezhnev becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1978-af35b745",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (the Soviet Union launches a Russification campaign in all union republics) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ315518-1980",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikolai Tikhonov becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ325038-1982",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Vasily Kuznetsov becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ44071-1983",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Yuri Andropov becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1983-d57fb0a5",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The sentence (Soviet authorities pass harsher punishments for drunkenness and absenteeism) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ325038-1984",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Vasily Kuznetsov becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ127442-1984",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Konstantin Chernenko becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ325038-1985",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Vasily Kuznetsov becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ184267-1985",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Andrei Gromyko becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ366524-1985",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Nikolai Ryzhkov becomes Chairman of the Council of Ministers of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ34453-1985",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Boris Yeltsin becomes First Secretary of the Moscow Communist Party) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ30487-1988",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Mikhail Gorbachev becomes Chairman of the Presidium of the Supreme Soviet of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ30487-1990",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Mikhail Gorbachev becomes President of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "Q4393054",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU"
+   },
+   "note": "The record (the RELCOM computer network is created) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ435367-1991",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Valentin Pavlov becomes Premier Minister of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ113173-1991",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Gennady Yanayev becomes President of the Soviet Union) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ714552-1991",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Ivan Silayev becomes Premier Minister of the USSR) stood at the point Wikidata’s item for the Soviet Union gives it, 65°N, 90°E, in Siberia, filed under the Soviet Union. The same item gives Moscow as its capital from 30 December 1922 to 26 December 1991: placed at Moscow, 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "source2": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "rQ1047-1947",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Jawaharlal Nehru becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ317769-1964",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Gulzarilal Nanda becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ244689-1964",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Lal Bahadur Shastri becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ317769-1966",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Gulzarilal Nanda becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ1149-1966",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Indira Gandhi becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ218661-1977",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Morarji Desai becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ319824-1979",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Charan Singh becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ1149-1980",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Indira Gandhi becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ4593-1984",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Rajiv Gandhi becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ315338-1989",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (V. P. Singh becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ334279-1990",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Chandra Shekhar becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ275146-1991",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (P. V. Narasimha Rao becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ233289-1996",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Atal Bihari Vajpayee becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ377870-1996",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (H. D. Deve Gowda becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ248484-1997",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Inder Kumar Gujral becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ233289-1998",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Atal Bihari Vajpayee becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ41914-2004",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Manmohan Singh becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "rQ1058-2014",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The accession (Narendra Modi becomes Prime Minister of India) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "Q10967800",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the 12th Indian presidential election) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "Q27794967",
+   "set": {
+    "lo": 77.209,
+    "la": 28.614,
+    "mc": "IN",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the demonetisation of the 500 and 1000 rupee banknotes) stood at the point Wikidata’s item for India gives it, 22°48′N, 83°E, in central India, filed under India. The same item gives New Delhi as its capital: placed at New Delhi, 28°36′50″N, 77°12′32″E (New Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q668",
+   "source2": "https://www.wikidata.org/wiki/Q987",
+   "verified": true
+  },
+  {
+   "q": "yp1729-52e4d220",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID"
+   },
+   "note": "The sentence (Diederik Durven becomes Governor-General of the Dutch East Indies) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Sultanate of Bone. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q5317278",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (elections in the Dutch East Indies, 1917) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q5317277",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the 1921 Dutch East Indies Volksraad election) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q5317279",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the 1924 Dutch East Indies Volksraad election) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q5317280",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the 1927 Dutch East Indies Volksraad election) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q5317281",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID",
+    "mi": 1,
+    "ap": null
+   },
+   "note": "The record (the 1931 Dutch East Indies Volksraad election) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "yp1859-3c060a64",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID"
+   },
+   "note": "The sentence (the insurance company Nillmij is founded in the Dutch East Indies) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under the Dutch East Indies. The same item gives Batavia as its capital: placed at Batavia, 6°8′5″S, 106°48′48″E (Batavia’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "Q491776",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID",
+    "mi": 1
+   },
+   "note": "The record (the post-Suharto era in Indonesia, from 1998) stood at the point Wikidata’s item for the Dutch East Indies gives it, 5°S, 120°E, in Sulawesi, filed under Indonesia. Wikidata’s item for Indonesia gives Jakarta as its capital from 17 August 1950: placed at Jakarta, 6°10′48″S, 106°49′48″E (Jakarta’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q252",
+   "source2": "https://www.wikidata.org/wiki/Q3630",
+   "verified": true
+  },
+  {
+   "q": "yp1772-9b0ee771",
+   "set": {
+    "lo": 88.37,
+    "la": 22.567,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (Warren Hastings arrives at Fort William, outside Calcutta, as Governor of Bengal) was placed in India, under the Maratha Empire. Placed at Kolkata, which it names (as Calcutta), at 22°34′3″N, 88°22′12″E (Kolkata’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1348",
+   "verified": true
+  },
+  {
+   "q": "yp1961-626e1d6b",
+   "set": {
+    "lo": 88.37,
+    "la": 22.567,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (the Hungry generation movement is launched in Calcutta) was placed in India, under India. Placed at Kolkata, which it names (as Calcutta), at 22°34′3″N, 88°22′12″E (Kolkata’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1348",
+   "verified": true
+  },
+  {
+   "q": "yp1265-67af77fa",
+   "set": {
+    "lo": 77.217,
+    "la": 28.667,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (Ghiyas-ud-din Balban comes to the throne at Delhi and introduces sijdah) was placed in India, under the Mamluk Dynasty. Placed at Delhi, which it names, at 28°42′N, 77°12′E (Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1353",
+   "verified": true
+  },
+  {
+   "q": "yp1394-20c8aa68",
+   "set": {
+    "lo": 77.217,
+    "la": 28.667,
+    "mc": "IN",
+    "mi": null
+   },
+   "note": "The sentence (Ala ud-din Sikandar Shah becomes Sultan of Delhi) was placed in India, under the Sultanate of Delhi. Placed at Delhi, which it names, at 28°42′N, 77°12′E (Delhi’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1353",
+   "verified": true
+  },
+  {
+   "q": "yp1937-924934eb",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": null
+   },
+   "note": "The sentence (the Moscow Trials: the trial of the Anti-Soviet Trotskyist Center) was placed in Russia, under the Soviet Union. Placed at Moscow, which it names, at 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1980-b26f2899",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "mi": null
+   },
+   "note": "The sentence (Andrei Sakharov is arrested in Moscow) was placed in Russia, under the Soviet Union. Placed at Moscow, which it names, at 55°45′2″N, 37°37′3″E (Moscow’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q649",
+   "verified": true
+  },
+  {
+   "q": "yp1911-5d513181",
+   "set": {
+    "lo": 30.524,
+    "la": 50.45,
+    "mc": "UA",
+    "mi": null
+   },
+   "note": "The sentence (Pyotr Stolypin is assassinated in Kiev) was placed in Russia, under the Russian Empire. Placed at Kyiv, which it names (as Kiev), at 50°27′N, 30°31′25″E (Kyiv’s Wikidata item).",
+   "source": "https://www.wikidata.org/wiki/Q1899",
+   "verified": true
+  },
+  {
+   "q": "yp1811-db8c801c",
+   "set": {
+    "lo": 44.0,
+    "la": 42.0,
+    "mc": "GE"
+   },
+   "note": "The sentence (the Russian Empire removes Anton II, Catholicos-Patriarch of All Georgia) was placed in Russia, under the Russian Empire. Placed at the point Wikidata gives for Georgia, 42°N, 44°E (Georgia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q230",
+   "verified": true
+  },
+  {
+   "q": "yp1552-32cfa8b1",
+   "set": {
+    "lo": 24.0,
+    "la": -29.0,
+    "mc": "ZA"
+   },
+   "note": "The sentence (the Portuguese ship São João is wrecked off the coast of South Africa) was placed in Portugal, under the Kingdom of Portugal. Placed at the point Wikidata gives for South Africa, 29°S, 24°E (South Africa’s item).",
+   "source": "https://www.wikidata.org/wiki/Q258",
+   "verified": true
+  },
+  {
+   "q": "yp355-25d61683",
+   "set": {
+    "lo": 32.0,
+    "la": 49.0,
+    "mc": "UA"
+   },
+   "note": "The sentence (the Huns advance into Scythia, modern Ukraine) was placed in Kazakhstan, outside any state on the map of its year. Placed at the point Wikidata gives for Ukraine, 49°N, 32°E (Ukraine’s item).",
+   "source": "https://www.wikidata.org/wiki/Q212",
+   "verified": true
+  },
+  {
+   "q": "yp510-f903a6e2",
+   "set": {
+    "lo": 46.882,
+    "la": 40.365,
+    "mc": "AZ"
+   },
+   "note": "The sentence (the Sasanian Persians conquer the kingdom of Caucasian Albania) was placed in Iran, under the Sasanian Empire. Placed at the point Wikidata gives for Caucasian Albania, 40°21′53″N, 46°52′56″E (Caucasian Albania’s item).",
+   "source": "https://www.wikidata.org/wiki/Q177076",
+   "verified": true
+  },
+  {
+   "q": "yp1042-061948f2",
+   "set": {
+    "lo": 10.683,
+    "la": 59.933,
+    "mc": "NO"
+   },
+   "note": "The sentence (Harald Hardrada returns from the Byzantine Empire to Norway) was placed in Turkey, under the Byzantine Empire. Placed at the point Wikidata gives for Norway, 59°56′N, 10°41′E (Norway’s item).",
+   "source": "https://www.wikidata.org/wiki/Q20",
+   "verified": true
+  },
+  {
+   "q": "yp1734-9ce29f3b",
+   "set": {
+    "lo": 4.668,
+    "la": 50.641,
+    "mc": "BE"
+   },
+   "note": "The sentence (the Ostend Company, established in the Austrian Netherlands, modern-day Belgium, ceases business) was placed in Cuba, under the Spanish Empire. Placed at the point Wikidata gives for Belgium, 50°38′28″N, 4°40′5″E (Belgium’s item).",
+   "source": "https://www.wikidata.org/wiki/Q31",
+   "verified": true
+  },
+  {
+   "q": "yp2020-d255e348",
+   "set": {
+    "lo": 2.0,
+    "la": 47.0,
+    "mc": "FR"
+   },
+   "note": "The sentence (new evidence of a COVID-19 case in a French fishmonger in December 2019) was placed in Algeria, under Algeria. Placed at the point Wikidata gives for France, 47°N, 2°E (France’s item).",
+   "source": "https://www.wikidata.org/wiki/Q142",
+   "verified": true
+  },
+  {
+   "q": "yp1732-7e53823c",
+   "set": {
+    "lo": 106.813,
+    "la": -6.135,
+    "mc": "ID"
+   },
+   "note": "The sentence (Dirck van Cloon becomes Governor-General of the Dutch East Indies) was placed at a point outside any country of today, outside any state on the map of its year. Placed at Batavia, the Dutch East Indies’ capital (its Wikidata item), at 6°8′5″S, 106°48′48″E (Batavia’s item).",
+   "source": "https://www.wikidata.org/wiki/Q188161",
+   "source2": "https://www.wikidata.org/wiki/Q1199713",
+   "verified": true
+  },
+  {
+   "q": "yp800-3fe999d9",
+   "set": {
+    "lo": 10.1,
+    "la": 35.683,
+    "mc": "TN"
+   },
+   "note": "The sentence (the Abbasid Caliphate cedes Ifriqiya to the Aghlabid dynasty) was placed in Iraq, under the Abbasid Caliphate. Placed at Kairouan, the Aghlabid dynasty’s capital (its Wikidata item), at 35°41′N, 10°6′E (Kairouan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q207600",
+   "source2": "https://www.wikidata.org/wiki/Q179570",
+   "verified": true
+  },
+  {
+   "q": "yp800-50c27dc3",
+   "set": {
+    "lo": 10.1,
+    "la": 35.683,
+    "mc": "TN"
+   },
+   "note": "The sentence (the Abbasid Caliphate cedes its holdings in southern Italy to the Aghlabid dynasty) was placed in Iraq, under the Abbasid Caliphate. Placed at Kairouan, the Aghlabid dynasty’s capital (its Wikidata item), at 35°41′N, 10°6′E (Kairouan’s item).",
+   "source": "https://www.wikidata.org/wiki/Q207600",
+   "source2": "https://www.wikidata.org/wiki/Q179570",
    "verified": true
   }
  ]

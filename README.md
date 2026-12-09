@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,946 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,088 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1349,6 +1349,25 @@ neither say
   and 62 to the point of the country or state they name, from the Sasanian Empire in 241 to China in 2020.
   12 sentences that repeat an event already on the map as its own record (the Tumu Crisis, the battles of
   Sarhu, Pułtusk and Zhizhi, the Treaty of Åbo) are left out.
+- Events at a state's own point. Wikidata's items give some states a point far from their capitals (the
+  Russian Empire in western Siberia, the Soviet Union at 65°N, 90°E, India at 22°48′N, 83°E, the Dutch East
+  Indies at 5°S, 120°E in Sulawesi), and records with no place of their own stood there. 145 records move by
+  hand to the capital the same item gives for their date, or to the place they name: the emperors of Russia
+  and the empire's central acts (the Table of Ranks, the overthrow of Biron and the coups of 1741 and 1762,
+  the emancipation reform of 1861) to Saint Petersburg, its de facto capital from 1721 to 1728 and its
+  capital from 1730 (those of 1728-1730 are left); the Soviet leaders and the Soviet government's acts (the
+  five-year plans, the anthem, the recognition of the People's Republic of China) to Moscow, its capital from
+  30 December 1922, 70 in all with the Moscow Trials and Sakharov's arrest, which name it; India's prime
+  ministers, the presidential election of 2002 and the demonetisation of 2016 to New Delhi; the
+  governors-general of the Dutch East Indies, the Volksraad elections and the founding of Nillmij to Batavia,
+  the post-Suharto era to Jakarta; Stolypin's assassination to Kyiv, Warren Hastings' arrival as Governor of
+  Bengal and the Hungry generation to Kolkata, Balban's accession and a sultan of Delhi to Delhi; and nine
+  sentences to the point of the country they name or the capital of the state they name (Anton II's removal
+  to Georgia, the wreck of the São João to South Africa, the Huns' advance into Scythia to Ukraine, the
+  Sasanian conquest of Caucasian Albania, Harald Hardrada's return to Norway, the end of the Ostend Company to
+  Belgium, a COVID-19 case in a French fishmonger to France, and the Abbasid Caliphate's two cessions of 800
+  to the Aghlabids to Kairouan, their capital). Events those points hold that happened elsewhere (uprisings in
+  the provinces, wars, launches into space, famines and epidemics) are left where they are.
 - Rulers need a start date on Wikidata ("position held" or "noble title" with a start); many early and
   minor rulers have none and are missing. For the 150 most significant states on the maps a ruler is known
   for 62.0% of their map years on average; `data/rulers/coverage.json` has the figure per state. Only heads
