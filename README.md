@@ -785,7 +785,7 @@ is in `tools/cache/context/coverage.json` when built; thin before 1000 (populati
 parties before 1900.
 
 Event write-ups (`data/writeups/*.json.gz`, gzipped per event block, about 20 MB, loaded when an event is
-opened): 704 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
+opened): 724 hand-written ones (`tools/curated/writeups/t1/`, 2 to 5 paragraphs from two or more fetched
 sources each, marked "AI-written", with their sources and the points where sources disagree; an entry whose
 sources are being fixed can be held back with `tools/curated/writeups/held.json`; none cites a site that refuses
 AI use: the 29 entries of `t1/002`, `003` and `006` that did, EBSCO research starters among them, were re-sourced
@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,553 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,560 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new

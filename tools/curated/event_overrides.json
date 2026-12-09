@@ -23961,6 +23961,89 @@
    "note": "Date corrected: the item, 'The Apartheid Regime in South Africa' ('state that existed from 1948 to 1994'), gives 1948 as its start time; the inception of 31 May 1961 that dated this record (imported from the Russian Wikipedia, with the causes 'official name change' and 'independence') is the day South Africa became a republic, which is a record of its own.",
    "source": "https://www.wikidata.org/wiki/Q3456382",
    "verified": true
+  },
+  {
+   "q": "Q192660",
+   "set": {
+    "pa": [
+     "Claudius Miller Easley",
+     "Isamu Chō",
+     "Mitsuru Ushijima",
+     "Simon Bolivar Buckner Jr.",
+     "Roy Geiger"
+    ]
+   },
+   "note": "Wikidata lists Eren Yeager, a fictional character (the protagonist of the manga Attack on Titan), among the battle's participants, with no reference; he is left out. Colonel Joseph H. Alexander's USMC monograph and HISTORY.com, the write-up's sources, name the commanders kept here.",
+   "source": "https://www.ibiblio.org/hyperwar/USMC/USMC-C-Okinawa/index.html",
+   "source2": "https://www.wikidata.org/wiki/Q192660",
+   "verified": true
+  },
+  {
+   "q": "Q7813",
+   "set": {
+    "lo": 2.352,
+    "la": 48.857,
+    "mc": "FR",
+    "loc": "Paris"
+   },
+   "note": "Had no place, so it was not on the map. The declaration was adopted in Paris on 10 December 1948, at the third session of the UN General Assembly in the Palais de Chaillot (the UN Audiovisual Library of International Law); its Wikidata item gives Paris as the place of publication. Placed at Paris's Wikidata coordinate.",
+   "source": "https://legal.un.org/avl/ha/udhr/udhr.html",
+   "source2": "https://www.wikidata.org/wiki/Q90",
+   "verified": true
+  },
+  {
+   "q": "Q4916",
+   "set": {
+    "l": "Launch of the euro",
+    "d": "the single currency introduced in 11 EU countries for commercial and financial transactions; notes and coins came later",
+    "loc": "11 EU countries",
+    "cn": null,
+    "p": null,
+    "pw": null,
+    "mc": null
+   },
+   "note": "The record is Wikidata's item for the currency, named 'euro', whose countries are three that use the euro without being EU members (Kosovo, San Marino, Vatican City), so it was filed under Malta and read 'today Kosovo'. On 1 January 1999 the euro was introduced in 11 countries: Austria, Belgium, Finland, France, Germany, Ireland, Italy, Luxembourg, the Netherlands, Portugal and Spain (the EU's history of 1990-99), so, like the other events of several countries, it is filed under no single state.",
+   "source": "https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en",
+   "verified": true
+  },
+  {
+   "q": "Q51657",
+   "set": {
+    "t": "war"
+   },
+   "note": "Filed as a single battle. The Albigensian Crusade was a war of twenty years, from the sack of Béziers in 1209 to the peace of 1229 (the treaty of Meaux, or of Paris), as Herodote.net and the 1911 Britannica put it, so it is filed under wars.",
+   "source": "https://www.herodote.net/12_avril_1229-evenement-12290412.php",
+   "source2": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Albigenses",
+   "verified": true
+  },
+  {
+   "q": "Q157648",
+   "set": {
+    "t": "politics"
+   },
+   "note": "Filed as a treaty. The Fourteen Points were a programme for peace that President Wilson set out in a speech to a joint session of the United States Congress on 8 January 1918 (the Office of the Historian), not a treaty, so it is filed under politics.",
+   "source": "https://history.state.gov/milestones/1914-1920/fourteen-points",
+   "verified": true
+  },
+  {
+   "q": "Q139808",
+   "set": {
+    "l": "Battle of the Catalaunian Plains",
+    "loc": "near Châlons-en-Champagne or Troyes"
+   },
+   "note": "Wikidata's English label, 'Battle of the Maureaco Fields', is a rare name; Jordanes calls the battlefield the Catalaunian Plains, 'which are also called Mauriacian', and the battle is known by that name. Its site is not known for certain: it is placed near Châlons-en-Champagne or near Troyes (the write-up; Wikipedia finds no conclusive site), so the place line names both.",
+   "source": "https://www.gutenberg.org/cache/epub/14809/pg14809-images.html",
+   "source2": "https://en.wikipedia.org/api/rest_v1/page/html/Battle_of_the_Catalaunian_Plains",
+   "verified": true
+  },
+  {
+   "q": "Q246863",
+   "set": {
+    "dd": null
+   },
+   "note": "Wikidata dates the start of the war 17 January 1558; Mikhail Krom's account (Encyclopedia of Russian History) has Ivan IV declare war on Livonia in January 1558 without a day, so the day is left out.",
+   "source": "https://www.encyclopedia.com/history/modern-europe/wars-and-battles/livonian-war",
+   "verified": true
   }
  ]
 }
