@@ -32,3 +32,21 @@ def is_ruler_title(title):
     if re.search(r'presidium', t, re.I):
         return True     # collective heads of state
     return bool(RULER.search(t)) and not NOT_RULER.search(t)
+
+
+def person_fixes(rmap):
+    """{(person's Wikidata id, office title): entry} from tools/curated/ruler_map.json "people"."""
+    return {(x['q'], x['title']): x for x in rmap.get('people', [])}
+
+
+def fix_terms(terms, people):
+    """Terms [name, from, to, title, person id, flags] with the hand corrections of ruler_map.json "people":
+    a consort that Wikidata files under the ruler's own office ("consort") is left out, and a woman's term takes
+    the office's title in the form she held it ("as": Queen of the Netherlands for King of the Netherlands)."""
+    out = []
+    for x in terms:
+        p = people.get((x[4] if len(x) > 4 else None, x[3]))
+        if p and p.get('consort'):
+            continue
+        out.append([*x[:3], p['as'], *x[4:]] if p and p.get('as') else list(x))
+    return out

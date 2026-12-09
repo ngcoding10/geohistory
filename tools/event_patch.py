@@ -31,6 +31,9 @@ build_events.py leaves those out (an election to come, a hypothetical war); one 
 The timeline rows and search entries of every corrected event, including ones corrected earlier, are checked as well:
 a row left under a state it no longer belongs to, or one with an old label or year, is put right (one corrected by
 hand before this script existed may have kept one).
+The rulers in office (data/rulers/terms.json, and each territory's copy in its timeline) take the corrections of
+tools/curated/ruler_map.json "people", as build_events.py writes them: a consort that Wikidata files under the
+ruler's own office is left out, and a woman's term takes the office's title as she held it.
 Overrides already in the data change nothing, so the script can be run again. The event blocks keep their years: if
 the moves would make build_events.py cut the years into other blocks, the script stops and says so (a full run is
 needed then).
@@ -56,6 +59,7 @@ from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
 from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
+from ruler_titles import fix_terms, person_fixes  # noqa: E402
 
 # CShapes' names that data/modern_names.json spells otherwise, with the modern country they are part of
 CSHAPES_ISO = {'DR Congo': 'CD', 'Congo (Brazzaville)': 'CG', 'Bosnia-Herzegovina': 'BA', 'New Caledonia and Dependencies': 'NC',
@@ -701,6 +705,39 @@ def main(check=False):
     if ruled_changed:
         log.append(f'timelines: who held the territory brought in line with data/history/ruledby.json for '
                    f'{len(ruled_changed)}: {", ".join(ruled_changed[:12])}{" ..." if len(ruled_changed) > 12 else ""}')
+    # the rulers in office: tools/curated/ruler_map.json "people" corrects Wikidata's offices person by person, as
+    # build_events.py writes data/rulers/terms.json, and tools/build_timelines.py copies a territory's terms into its
+    # timeline ("rulers")
+    people = person_fixes(read_json(os.path.join(TOOLS, 'curated', 'ruler_map.json')))
+    terms_p = os.path.join(DATA, 'rulers', 'terms.json')
+    terms = read_json(terms_p)
+    terms_fixed, rulers_fixed = [], []
+    for doc in terms.values():
+        lst = fix_terms(doc['terms'], people)
+        if lst != doc['terms']:
+            doc['terms'] = lst
+            terms_fixed.append(doc['n'])
+    if people:
+        pat_p = re.compile(r'"(' + '|'.join(sorted({re.escape(q) for q, _ in people})) + r')"')
+        for f in sorted(os.listdir(TL)):
+            if f == 'index.json' or f not in file_key:
+                continue
+            with open(os.path.join(TL, f), encoding='utf-8') as fh:
+                raw = fh.read()
+            if '"rulers"' not in raw or not pat_p.search(raw):
+                continue
+            t = tl(file_key[f])
+            lst = fix_terms(t[1].get('rulers') or [], people)
+            if lst != (t[1].get('rulers') or []):
+                t[1]['rulers'] = lst
+                t[2] = True
+                rulers_fixed.append(file_key[f])
+    if terms_fixed:
+        log.append(f'data/rulers/terms.json: terms corrected by hand (curated/ruler_map.json "people") for '
+                   f'{len(terms_fixed)}: {", ".join(sorted(terms_fixed)[:12])}{" ..." if len(terms_fixed) > 12 else ""}')
+    if rulers_fixed:
+        log.append(f'timelines: rulers in office brought in line with data/rulers/terms.json for {len(rulers_fixed)}: '
+                   f'{", ".join(rulers_fixed[:12])}{" ..." if len(rulers_fixed) > 12 else ""}')
 
     # the search list: [label, id, year, '', score, aliases]
     sp = os.path.join(DATA, 'search.json')
@@ -749,7 +786,8 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not ruled_changed and not meta_diff and not tidied and not renamed and \
+    if not changed and not removed and not resynced and not ruled_changed and not terms_fixed and not rulers_fixed and \
+            not meta_diff and not tidied and not renamed and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return
@@ -810,6 +848,9 @@ def main(check=False):
         if s_changed:
             write_json(sp, search)
             wrote.append('search.json')
+        if terms_fixed:
+            write_json(terms_p, terms)
+            wrote.append('rulers/terms.json')
         if meta_diff:
             write_json(meta_p, meta, pretty=True)
             wrote.append('meta.json')

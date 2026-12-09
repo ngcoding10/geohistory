@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (2,486 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (2,549 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1316,7 +1316,17 @@ neither say
   khans of the Golden Horde, the Durrani shahs, the main Parthian kings (approximate) and the Maratha
   Chhatrapatis; 291 of the 321 curated reigns have both years confirmed by Wikidata, the rest are tagged
   "curated, unverified". Still empty: the Maya and Sumerian city-states (Wikidata has dated holders only for
-  single cities such as Tikal, which are not territories on the maps), Elam, Champa.
+  single cities such as Tikal, which are not territories on the maps), Elam, Champa. Wikidata names an office
+  in its masculine form whoever holds it, and it lists twelve empresses consort, the wives of Byzantine
+  emperors from Aelia Eudoxia (Arcadius) to Anna of Moscow (John VIII), as Byzantine emperors themselves:
+  `tools/curated/ruler_map.json` ("people") leaves the consorts out of the Byzantine Empire's rulers in
+  office, and 46 women who held an office in their own right (Wilhelmina, Juliana and Beatrix, the four
+  empresses of Russia, Victoria as Empress of India, Tamar of Georgia, Ranavalona I to III, Zoe and Theodora
+  Porphyrogenita and Irene of Athens) take its title in the form they held it, Queen of the Netherlands
+  for King of the Netherlands, each checked against the woman's Wikidata item. Their records of taking office
+  follow (45 renamed); the consorts' records (13, with two consorts of Holy Roman Emperors whom Wikidata
+  gives that title) and three titles of heirs (Prince of Orange-Nassau, borne from birth, and Lord of
+  Balaguer) are left out, as the build leaves out queens consort.
 - Year-article sentences are Wikipedia text (CC BY-SA 4.0), shown with a link to the year article. The
   27,601 entries whose date nothing but the year article confirms are tagged "unverified" and ranked last.
   Their type comes from keyword rules (`tools/classify.py`), rewritten in round 5. Judged strictly by one

@@ -25,7 +25,7 @@ from modern_patch import today as modern_today
 import yearly
 import names as names_mod
 from classify import classify, military_strike, retype
-from ruler_titles import is_ruler_title
+from ruler_titles import fix_terms, is_ruler_title, person_fixes
 
 JULIAN = 'Q1985786'
 TYPE_ORDER = ['war', 'battle', 'revolt', 'violence', 'treaty', 'state', 'ruler', 'politics', 'economy', 'epidemic',
@@ -943,10 +943,13 @@ def main():
         # only heads of state and of government count as "in office" (tools/ruler_titles.py); offices that
         # Wikidata files under a state but that did not rule it are left out (ruler_map.json, "exclude")
         excl = {x_['q']: re.compile(x_['title']) for x_ in rmap.get('exclude', [])}
+        # and person by person ("people"): a consort Wikidata files under the ruler's own office is left out, and a
+        # woman takes the office's title as she held it (Queen of the Netherlands; tools/event_patch.py does the same)
+        people = person_fixes(rmap)
         n_not_ruler = 0
         for j, lst in terms_out.items():
             n0 = len(lst)
-            lst = [x for x in lst if is_ruler_title(x[3]) and not (j in excl and excl[j].search(x[3]))]
+            lst = fix_terms([x for x in lst if is_ruler_title(x[3]) and not (j in excl and excl[j].search(x[3]))], people)
             n_not_ruler += n0 - len(lst)
             if not lst:
                 continue

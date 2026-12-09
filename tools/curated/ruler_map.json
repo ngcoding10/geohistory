@@ -1,5 +1,5 @@
 {
- "about": "Where Wikidata files rulers under an office or a jurisdiction that is not the state drawn on the map, this table attaches them to the map's territories. 'jurisdictions': the terms Wikidata lists for that item are also shown for each named territory, for the terms that overlap the years the territory is on the map. 'positions': offices with no country on Wikidata; tools/build_rulers.py fetches their holders (start dates from Wikidata) and attaches them the same way. Only used where every holder of the office ruled the territories named in those years. A jurisdiction entry may carry 'title': only terms whose office matches that pattern are attached (the Wikidata item also holds other offices). 'exclude' lists offices that Wikidata files under a state but that did not rule it (the electors of the Holy Roman Empire).",
+ "about": "Where Wikidata files rulers under an office or a jurisdiction that is not the state drawn on the map, this table attaches them to the map's territories. 'jurisdictions': the terms Wikidata lists for that item are also shown for each named territory, for the terms that overlap the years the territory is on the map. 'positions': offices with no country on Wikidata; tools/build_rulers.py fetches their holders (start dates from Wikidata) and attaches them the same way. Only used where every holder of the office ruled the territories named in those years. A jurisdiction entry may carry 'title': only terms whose office matches that pattern are attached (the Wikidata item also holds other offices). 'exclude' lists offices that Wikidata files under a state but that did not rule it (the electors of the Holy Roman Empire). 'people' corrects Wikidata's offices person by person (each from the person's Wikidata item): a consort that Wikidata files under the ruler's own office ('consort': the empresses whom it lists as Byzantine emperors, the wives of the emperors, whose item gives a husband) is left out of the rulers, and a woman who held an office that Wikidata names in its masculine form (King of the Netherlands, Emperor of all the Russias) takes the title in the form she held it ('as'). tools/build_events.py applies both when it writes data/rulers/terms.json, and tools/event_patch.py to the built data.",
  "jurisdictions": [
   {
    "q": "Q1747689",
@@ -708,6 +708,391 @@
    "q": "Q12548",
    "label": "Holy Roman Empire",
    "title": "Prince-Elector|Viceroy of Sardinia"
+  }
+ ],
+ "people": [
+  {
+   "q": "Q131706",
+   "label": "Maria Theresa of Austria",
+   "title": "Apostolic King of Hungary",
+   "as": "Apostolic Queen of Hungary",
+   "source": "https://www.wikidata.org/wiki/Q131706"
+  },
+  {
+   "q": "Q154412",
+   "label": "Mary I of Hungary",
+   "title": "Apostolic King of Hungary",
+   "as": "Apostolic Queen of Hungary",
+   "source": "https://www.wikidata.org/wiki/Q154412"
+  },
+  {
+   "q": "Q229307",
+   "label": "Aelia Eudocia",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Theodosius II, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q229307"
+  },
+  {
+   "q": "Q232981",
+   "label": "Aelia Eudoxia",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Arcadius, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q232981"
+  },
+  {
+   "q": "Q4751845",
+   "label": "Anastasia",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Constantine IV, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q4751845"
+  },
+  {
+   "q": "Q2774126",
+   "label": "Anna of Hungary",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Andronikos II Palaiologos, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q2774126"
+  },
+  {
+   "q": "Q2028843",
+   "label": "Anna of Moscow",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of John VIII Palaiologos, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q2028843"
+  },
+  {
+   "q": "Q291756",
+   "label": "Ariadne",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Zeno and Anastasius I, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q291756"
+  },
+  {
+   "q": "Q3695445",
+   "label": "Constantina",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Maurice, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q3695445"
+  },
+  {
+   "q": "Q125493963",
+   "label": "Ino Anastasia",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Tiberius II Constantine, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q125493963"
+  },
+  {
+   "q": "Q3657814",
+   "label": "Irene Gattilusio",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of John VII Palaiologos, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q3657814"
+  },
+  {
+   "q": "Q206737",
+   "label": "Irene of Athens",
+   "title": "Byzantine emperor",
+   "as": "Byzantine empress",
+   "source": "https://www.wikidata.org/wiki/Q206737"
+  },
+  {
+   "q": "Q231919",
+   "label": "Pulcheria",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Marcian, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q231919"
+  },
+  {
+   "q": "Q271671",
+   "label": "Sophia",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Justin II, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q271671"
+  },
+  {
+   "q": "Q204843",
+   "label": "Theodora",
+   "title": "Byzantine emperor",
+   "consort": true,
+   "note": "wife of Justinian I, an empress consort",
+   "source": "https://www.wikidata.org/wiki/Q204843"
+  },
+  {
+   "q": "Q41666",
+   "label": "Theodora Porphyrogenita",
+   "title": "Byzantine emperor",
+   "as": "Byzantine empress",
+   "source": "https://www.wikidata.org/wiki/Q41666"
+  },
+  {
+   "q": "Q41659",
+   "label": "Zoe Porphyrogenita",
+   "title": "Byzantine emperor",
+   "as": "Byzantine empress",
+   "source": "https://www.wikidata.org/wiki/Q41659"
+  },
+  {
+   "q": "Q466311",
+   "label": "Joan, Countess of Flanders",
+   "title": "Count of Flanders",
+   "as": "Countess of Flanders",
+   "source": "https://www.wikidata.org/wiki/Q466311"
+  },
+  {
+   "q": "Q266160",
+   "label": "Countess Ermesinde II, Countess of Luxembourg",
+   "title": "Count of Luxembourg",
+   "as": "Countess of Luxembourg",
+   "source": "https://www.wikidata.org/wiki/Q266160"
+  },
+  {
+   "q": "Q9738",
+   "label": "Wu Zetian",
+   "title": "Emperor of China",
+   "as": "Empress of China",
+   "source": "https://www.wikidata.org/wiki/Q9738"
+  },
+  {
+   "q": "Q9738",
+   "label": "Wu Zetian",
+   "title": "Emperor of China (Tang)",
+   "as": "Empress of China (Tang)",
+   "source": "https://www.wikidata.org/wiki/Q9738"
+  },
+  {
+   "q": "Q148524",
+   "label": "Zewditu I of Ethiopia",
+   "title": "Emperor of Ethiopia",
+   "as": "Empress of Ethiopia",
+   "source": "https://www.wikidata.org/wiki/Q148524"
+  },
+  {
+   "q": "Q9439",
+   "label": "Victoria",
+   "title": "Emperor of India",
+   "as": "Empress of India",
+   "source": "https://www.wikidata.org/wiki/Q9439"
+  },
+  {
+   "q": "Q120564",
+   "label": "Empress Meishō",
+   "title": "Emperor of Japan",
+   "as": "Empress of Japan",
+   "source": "https://www.wikidata.org/wiki/Q120564"
+  },
+  {
+   "q": "Q230525",
+   "label": "Go-Sakuramachi",
+   "title": "Emperor of Japan",
+   "as": "Empress of Japan",
+   "source": "https://www.wikidata.org/wiki/Q230525"
+  },
+  {
+   "q": "Q232026",
+   "label": "Jitō",
+   "title": "Emperor of Japan",
+   "as": "Empress of Japan",
+   "source": "https://www.wikidata.org/wiki/Q232026"
+  },
+  {
+   "q": "Q298057",
+   "label": "Suiko",
+   "title": "Emperor of Japan",
+   "as": "Empress of Japan",
+   "source": "https://www.wikidata.org/wiki/Q298057"
+  },
+  {
+   "q": "Q257804",
+   "label": "Theodora of Trebizond",
+   "title": "Emperor of Trebizond",
+   "as": "Empress of Trebizond",
+   "source": "https://www.wikidata.org/wiki/Q257804"
+  },
+  {
+   "q": "Q160165",
+   "label": "Anna I of Russia",
+   "title": "Emperor of all the Russias",
+   "as": "Empress of all the Russias",
+   "source": "https://www.wikidata.org/wiki/Q160165"
+  },
+  {
+   "q": "Q15208",
+   "label": "Catherine I of Russia",
+   "title": "Emperor of all the Russias",
+   "as": "Empress of all the Russias",
+   "source": "https://www.wikidata.org/wiki/Q15208"
+  },
+  {
+   "q": "Q36450",
+   "label": "Catherine II of Russia",
+   "title": "Emperor of all the Russias",
+   "as": "Empress of all the Russias",
+   "source": "https://www.wikidata.org/wiki/Q36450"
+  },
+  {
+   "q": "Q130752",
+   "label": "Elizabeth I of Russia",
+   "title": "Emperor of all the Russias",
+   "as": "Empress of all the Russias",
+   "source": "https://www.wikidata.org/wiki/Q130752"
+  },
+  {
+   "q": "Q271282",
+   "label": "Azarmidokht",
+   "title": "Emperor of the Sasanian Empire",
+   "as": "Empress of the Sasanian Empire",
+   "source": "https://www.wikidata.org/wiki/Q271282"
+  },
+  {
+   "q": "Q236896",
+   "label": "Catherine of Navarre",
+   "title": "French co-prince of Andorra",
+   "as": "French co-princess of Andorra",
+   "source": "https://www.wikidata.org/wiki/Q236896"
+  },
+  {
+   "q": "Q279418",
+   "label": "Isabella, Countess of Foix",
+   "title": "French co-prince of Andorra",
+   "as": "French co-princess of Andorra",
+   "source": "https://www.wikidata.org/wiki/Q279418"
+  },
+  {
+   "q": "Q229286",
+   "label": "Jeanne d'Albret",
+   "title": "French co-prince of Andorra",
+   "as": "French co-princess of Andorra",
+   "source": "https://www.wikidata.org/wiki/Q229286"
+  },
+  {
+   "q": "Q2309759",
+   "label": "Urraca of Castile, Queen of Navarre",
+   "title": "King of Artaxoa",
+   "as": "Queen of Artaxoa",
+   "source": "https://www.wikidata.org/wiki/Q2309759"
+  },
+  {
+   "q": "Q131706",
+   "label": "Maria Theresa of Austria",
+   "title": "King of Bohemia",
+   "as": "Queen of Bohemia",
+   "source": "https://www.wikidata.org/wiki/Q131706"
+  },
+  {
+   "q": "Q65427889",
+   "label": "Queen Tey",
+   "title": "King of Cambodia",
+   "as": "Queen of Cambodia",
+   "source": "https://www.wikidata.org/wiki/Q65427889"
+  },
+  {
+   "q": "Q149192",
+   "label": "Catherine Cornaro",
+   "title": "King of Cyprus",
+   "as": "Queen of Cyprus",
+   "source": "https://www.wikidata.org/wiki/Q149192"
+  },
+  {
+   "q": "Q244007",
+   "label": "Tamar of Georgia",
+   "title": "King of Georgia",
+   "as": "Queen of Georgia",
+   "source": "https://www.wikidata.org/wiki/Q244007"
+  },
+  {
+   "q": "Q169794",
+   "label": "Ranavalona I",
+   "title": "King of Imerina",
+   "as": "Queen of Imerina",
+   "source": "https://www.wikidata.org/wiki/Q169794"
+  },
+  {
+   "q": "Q240168",
+   "label": "Ranavalona II",
+   "title": "King of Imerina",
+   "as": "Queen of Imerina",
+   "source": "https://www.wikidata.org/wiki/Q240168"
+  },
+  {
+   "q": "Q233326",
+   "label": "Ranavalona III",
+   "title": "King of Imerina",
+   "as": "Queen of Imerina",
+   "source": "https://www.wikidata.org/wiki/Q233326"
+  },
+  {
+   "q": "Q266591",
+   "label": "Salome Alexandra",
+   "title": "King of Judea",
+   "as": "Queen of Judea",
+   "source": "https://www.wikidata.org/wiki/Q266591"
+  },
+  {
+   "q": "Q233989",
+   "label": "Anna Jagiellon",
+   "title": "King of Poland",
+   "as": "Queen of Poland",
+   "source": "https://www.wikidata.org/wiki/Q233989"
+  },
+  {
+   "q": "Q53449",
+   "label": "Jadwiga I of Poland",
+   "title": "King of Poland",
+   "as": "Queen of Poland",
+   "source": "https://www.wikidata.org/wiki/Q53449"
+  },
+  {
+   "q": "Q3610594",
+   "label": "Lilavati of Polonnaruwa",
+   "title": "King of Polonnaruwa",
+   "as": "Queen of Polonnaruwa",
+   "source": "https://www.wikidata.org/wiki/Q3610594"
+  },
+  {
+   "q": "Q171136",
+   "label": "Juana I of Castile",
+   "title": "King of Sardinia",
+   "as": "Queen of Sardinia",
+   "source": "https://www.wikidata.org/wiki/Q171136"
+  },
+  {
+   "q": "Q29574",
+   "label": "Beatrix of the Netherlands",
+   "title": "King of the Netherlands",
+   "as": "Queen of the Netherlands",
+   "source": "https://www.wikidata.org/wiki/Q29574"
+  },
+  {
+   "q": "Q154946",
+   "label": "Juliana of the Netherlands",
+   "title": "King of the Netherlands",
+   "as": "Queen of the Netherlands",
+   "source": "https://www.wikidata.org/wiki/Q154946"
+  },
+  {
+   "q": "Q150747",
+   "label": "Wilhelmina of the Netherlands",
+   "title": "King of the Netherlands",
+   "as": "Queen of the Netherlands",
+   "source": "https://www.wikidata.org/wiki/Q150747"
+  },
+  {
+   "q": "Q464920",
+   "label": "Shajar al-Durr",
+   "title": "Sultan of Egypt",
+   "as": "Sultana of Egypt",
+   "source": "https://www.wikidata.org/wiki/Q464920"
   }
  ]
 }
