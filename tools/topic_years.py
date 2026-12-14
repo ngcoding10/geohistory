@@ -249,6 +249,8 @@ def place(e, links, G):
     text = e['d']
     cands = [m.group(1).strip() for m in PLACE.finditer(text)]
     cands += [t for t, _ in links]
+    # a place named as where something came from ("relocated from Seattle") is not where it happened
+    cands = [c for c in cands if not re.search(r'\bfrom\s+(?:the\s+)?' + re.escape(c.split(',')[0]), text)]
     first_country = None
     for c in cands:
         c = re.sub(r'^the\s+', '', c) if c.startswith('the ') and c not in countries else c

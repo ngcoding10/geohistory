@@ -2,6 +2,169 @@
  "source": "Wikipedia (CC BY-SA 4.0): the \"YEAR in sports\", \"YEAR in music\" and like articles, as tools/topic_years.py reads them",
  "events": [
   {
+   "i": "tp1900-50776cdc",
+   "l": "Davis Cup competition is established, the inaugural competition being called the International Lawn Tennis…",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Davis Cup competition is established, the inaugural competition being called the International Lawn Tennis Challenge and involving only Great Britain and the USA.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 9
+  },
+  {
+   "i": "tp1900-c6343644",
+   "l": "Montreal Shamrocks successfully defends the Stanley Cup, defeating Winnipeg Victorias in a best–of–three…",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Montreal Shamrocks successfully defends the Stanley Cup, defeating Winnipeg Victorias in a best–of–three series 2–1.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 12
+  },
+  {
+   "i": "tp1900-4a9edf36",
+   "l": "Montreal Shamrocks defeats Halifax Crescents in a Cup challenge best–of–three series 2–0",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Montreal Shamrocks defeats Halifax Crescents in a Cup challenge best–of–three series 2–0.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 5
+  },
+  {
+   "i": "tp1900-bd81ac53",
+   "l": "Montreal Shamrocks wins the Canadian Amateur Hockey League (CAHL) championship for the second successive…",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Montreal Shamrocks wins the Canadian Amateur Hockey League (CAHL) championship for the second successive season with a regular season record of 7–1.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 10
+  },
+  {
+   "i": "tp1900-19cf0fa5",
+   "l": "Cambridge wins the 57th Oxford and Cambridge Boat Race",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cambridge wins the 57th Oxford and Cambridge Boat Race.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 31
+  },
+  {
+   "i": "tp1900-d6e15461",
+   "l": "Exposition Universelle in Paris helps popularize Art Nouveau style",
+   "y": 1900,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_art",
+   "srcn": "1900 in art",
+   "uv": 1,
+   "wx": 1,
+   "d": "Exposition Universelle in Paris helps popularize Art Nouveau style. Alphonse Mucha decorates the Bosnia and Herzegovina Pavilion and collaborates on the Austria-Hungary one.",
+   "g": [
+    "art"
+   ],
+   "m": 4,
+   "dd": 14,
+   "lo": 2.352,
+   "la": 48.857,
+   "mc": "FR",
+   "ap": 1,
+   "loc": "Paris"
+  },
+  {
+   "i": "tp1900-c4f50c12",
+   "l": "Dwight F. Davis and Holcombe Ward win the first Davis Cup over Englishmen E.D.Black and H.R.Barett. (3-0…",
+   "y": 1900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1900_in_sports",
+   "srcn": "1900 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dwight F. Davis and Holcombe Ward win the first Davis Cup over Englishmen E.D.Black and H.R.Barett. (3-0, when the last match was halted by rain after Davis won the first set 9–7).",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 15
+  },
+  {
+   "i": "tp1940-c0fad374",
+   "l": "In his final race, Seabiscuit wins the $121,000 Santa Anita Handicap",
+   "y": 1940,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1940_in_sports",
+   "srcn": "1940 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "In his final race, Seabiscuit wins the $121,000 Santa Anita Handicap.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 2
+  },
+  {
+   "i": "tp1940-998ff369",
+   "l": "Henry Armstrong loses the last of his three world titles when defeated by new World Welterweight Champion…",
+   "y": 1940,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1940_in_sports",
+   "srcn": "1940 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Henry Armstrong loses the last of his three world titles when defeated by new World Welterweight Champion Fritzie Zivic over fifteen rounds in New York City.",
+   "g": [
+    "sport"
+   ],
+   "m": 10,
+   "dd": 4,
+   "lo": -74.006,
+   "la": 40.713,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York City"
+  },
+  {
    "i": "tp1950-ad02c03b",
    "l": "Sam Phillips launches Sun Records at 706 Union Avenue in Memphis, Tennessee",
    "y": 1950,
@@ -212,6 +375,1000 @@
     "music"
    ],
    "m": 11
+  },
+  {
+   "i": "tp1970-c37f7879",
+   "l": "Australia commences a controversial tour of South Africa",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Australia commences a controversial tour of South Africa.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 6
+  },
+  {
+   "i": "tp1970-f7a6a87e",
+   "l": "Super Bowl IV: the Kansas City Chiefs (AFL) won 23–7 over the Minnesota Vikings (NFL)",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Super Bowl IV: the Kansas City Chiefs (AFL) won 23–7 over the Minnesota Vikings (NFL).",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 11
+  },
+  {
+   "i": "tp1970-0b9f9441",
+   "l": "Gold Glove outfielder Curt Flood files a civil lawsuit challenging baseball's reserve clause, a suit that…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Gold Glove outfielder Curt Flood files a civil lawsuit challenging baseball's reserve clause, a suit that will have historic implications. Flood refused to report to the Phillies after he was traded by the Cardinals, contending the baseball rule violates federal antitrust laws.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 16
+  },
+  {
+   "i": "tp1970-129e7595",
+   "l": "The Sporting News names Willie Mays as Player of the Decade for the 1960s",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Sporting News names Willie Mays as Player of the Decade for the 1960s.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 17
+  },
+  {
+   "i": "tp1970-780dff37",
+   "l": "Lou Boudreau is elected to the Hall of Fame, receiving 232 of a possible 300 votes from the BBWAA",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Lou Boudreau is elected to the Hall of Fame, receiving 232 of a possible 300 votes from the BBWAA.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 20
+  },
+  {
+   "i": "tp1970-d8691319",
+   "l": "Carlos Cruz, Featherweight Boxing Champion died in a plane crash",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Carlos Cruz, Featherweight Boxing Champion died in a plane crash.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 15
+  },
+  {
+   "i": "tp1970-07222ab1",
+   "l": "Joe Frazier wins the undisputed World Heavyweight title with the knock out of Jimmy Ellis in five rounds",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Joe Frazier wins the undisputed World Heavyweight title with the knock out of Jimmy Ellis in five rounds.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 16
+  },
+  {
+   "i": "tp1970-09e92c98",
+   "l": "South Africa completes a 4–0 series whitewash over Australia at Port Elizabeth",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "South Africa completes a 4–0 series whitewash over Australia at Port Elizabeth. This was to be South Africa's last Test match for 22 years.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 4
+  },
+  {
+   "i": "tp1970-d55c3f73",
+   "l": "The final match of the 1969–70 European Championship is played, with England crowned champions for finishing…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The final match of the 1969–70 European Championship is played, with England crowned champions for finishing on top of the league.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 15
+  },
+  {
+   "i": "tp1970-d366dd02",
+   "l": "The Milwaukee Brewers play their first ever game as the Brewers at Milwaukee County Stadium, after the team…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Milwaukee Brewers play their first ever game as the Brewers at Milwaukee County Stadium, after the team had relocated from Seattle.",
+   "g": [
+    "sport"
+   ],
+   "m": 4,
+   "dd": 7
+  },
+  {
+   "i": "tp1970-2b3a32f2",
+   "l": "Dock Ellis of the Pittsburgh Pirates throws a no-hitter against the San Diego Padres",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dock Ellis of the Pittsburgh Pirates throws a no-hitter against the San Diego Padres. It is later revealed that he did so while under the influence of LSD.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 12
+  },
+  {
+   "i": "tp1970-6a8afb7f",
+   "l": "Death of Brian Piccolo, Chicago Bears player",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Death of Brian Piccolo, Chicago Bears player.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 16
+  },
+  {
+   "i": "tp1970-ad056c23",
+   "l": "1970 Commonwealth Games held at Edinburgh",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "1970 Commonwealth Games held at Edinburgh.",
+   "g": [
+    "sport"
+   ],
+   "m": 7
+  },
+  {
+   "i": "tp1970-c6ccff8a",
+   "l": "Patricia Palinkas becomes the first woman to play in a professional football game for the Orlando Panthers in…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Patricia Palinkas becomes the first woman to play in a professional football game for the Orlando Panthers in the Atlantic Coast Football League.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 15
+  },
+  {
+   "i": "tp1970-c2d64e7e",
+   "l": "US swimmer Mark Spitz breaks his own, nearly three-year-old world record in the men's 200m butterfly (long…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "US swimmer Mark Spitz breaks his own, nearly three-year-old world record in the men's 200m butterfly (long course) with a time of 2:05.4. At the same meet and on the same day in Los Angeles, California he loses it to Gary Hall Sr., who swims 2:05.0.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 22,
+   "lo": -120.0,
+   "la": 37.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "California"
+  },
+  {
+   "i": "tp1970-11563900",
+   "l": "Death of Vince Lombardi, Green Bay Packers coach; subsequently, his name is given to the Super Bowl trophy…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Death of Vince Lombardi, Green Bay Packers coach; subsequently, his name is given to the Super Bowl trophy and the Rotary Lombardi Award.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 3
+  },
+  {
+   "i": "tp1970-77e01207",
+   "l": "The 1970 NSWRFL season culminates with South Sydney's 23–12 Grand Final victory over Manly-Warringah",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 1970 NSWRFL season culminates with South Sydney's 23–12 Grand Final victory over Manly-Warringah.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 19
+  },
+  {
+   "i": "tp1970-eac8d14f",
+   "l": "The 1970 World Cup is won by Australia, who defeated Great Britain 12–7 in the final",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 1970 World Cup is won by Australia, who defeated Great Britain 12–7 in the final.",
+   "g": [
+    "sport"
+   ],
+   "m": 11,
+   "dd": 8
+  },
+  {
+   "i": "tp1970-ea305bb6",
+   "l": "A plane carrying most of the Marshall University team crashes just short of landing near Huntington, West…",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "A plane carrying most of the Marshall University team crashes just short of landing near Huntington, West Virginia, killing all 75 aboard, including 37 players.",
+   "g": [
+    "sport"
+   ],
+   "m": 11,
+   "dd": 14,
+   "lo": -80.5,
+   "la": 39.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "West Virginia"
+  },
+  {
+   "i": "tp1970-5454a478",
+   "l": "1970 Asian Games held at Bangkok",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "1970 Asian Games held at Bangkok.",
+   "g": [
+    "sport"
+   ],
+   "m": 12
+  },
+  {
+   "i": "tp1970-c3646a4f",
+   "l": "Death from cancer of Lillian Board (22), British middle-distance runner",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Death from cancer of Lillian Board (22), British middle-distance runner.",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 26
+  },
+  {
+   "i": "tp1970-d2c50842",
+   "l": "Death of Sonny Liston (38), former heavyweight champion",
+   "y": 1970,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1970_in_sports",
+   "srcn": "1970 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Death of Sonny Liston (38), former heavyweight champion.",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 30
+  },
+  {
+   "i": "tp1980-ad6f34b8",
+   "l": "Canada's Ken Read, the leader of the \"Crazy Canucks\" ski team, wins the Hahnenkamm downhill in Kitzbühel…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Canada's Ken Read, the leader of the \"Crazy Canucks\" ski team, wins the Hahnenkamm downhill in Kitzbühel, Austria, becoming the second North American to ever win the classic race.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 12,
+   "lo": 16.365,
+   "la": 48.208,
+   "mc": "AT",
+   "mi": 1
+  },
+  {
+   "i": "tp1980-3bf26ae5",
+   "l": "USA's Chris Cavanaugh sets a world record in the 50m freestyle (long course) at a swimming meet in…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "USA's Chris Cavanaugh sets a world record in the 50m freestyle (long course) at a swimming meet in Amersfoort, Netherlands, shaving off 0.04 of the previous record (23.70) set by Germany's Klaus Steinbach nearly a year ago: 23.66.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 2,
+   "lo": 5.38,
+   "la": 52.15,
+   "mc": "NL",
+   "ap": 1,
+   "loc": "Amersfoort"
+  },
+  {
+   "i": "tp1980-debe2de2",
+   "l": "Eric Heiden skates Olympics record 1000 meter in 1 15.18",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Eric Heiden skates Olympics record 1000 meter in 1 15.18.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 19
+  },
+  {
+   "i": "tp1980-eb20869d",
+   "l": "Chris Cavanaugh betters his own world record in the 50m freestyle (long course) at a swimming meet in Austin…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Chris Cavanaugh betters his own world record in the 50m freestyle (long course) at a swimming meet in Austin, Texas (USA): 23.12. At the same event (and on the same day), two other swimmers from the United States, Rowdy Gaines and Bruce Stahl, go under his time, clocking 22.96 and 22.83 respectively.",
+   "g": [
+    "sport"
+   ],
+   "m": 4,
+   "dd": 10,
+   "lo": -100.0,
+   "la": 31.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Texas"
+  },
+  {
+   "i": "tp1980-07976400",
+   "l": "Arthur Ashe retires from professional tennis",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Arthur Ashe retires from professional tennis.",
+   "g": [
+    "sport"
+   ],
+   "m": 4,
+   "dd": 16
+  },
+  {
+   "i": "tp1980-cd1d5bcb",
+   "l": "Soviet Union's Nadiya Olizarenko sets the world record in the women's 800 metres, clocking 1:54.85 at Moscow",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Soviet Union's Nadiya Olizarenko sets the world record in the women's 800 metres, clocking 1:54.85 at Moscow.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 12
+  },
+  {
+   "i": "tp1980-c49ac89f",
+   "l": "Roberto Durán defeats Sugar Ray Leonard by a 15-round decision to win boxing's WBC world Welterweight title",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Roberto Durán defeats Sugar Ray Leonard by a 15-round decision to win boxing's WBC world Welterweight title.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 20
+  },
+  {
+   "i": "tp1980-9eef9667",
+   "l": "The inaugural 1980 State of Origin game is won by Queensland who defeat New South Wales 20–10 at Lang Park",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The inaugural 1980 State of Origin game is won by Queensland who defeat New South Wales 20–10 at Lang Park.",
+   "g": [
+    "sport"
+   ],
+   "m": 7,
+   "dd": 8
+  },
+  {
+   "i": "tp1980-4d783b1e",
+   "l": "Nadiya Olizarenko betters her own world record in the women's 800 metres at the 1980 Summer Olympics in…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nadiya Olizarenko betters her own world record in the women's 800 metres at the 1980 Summer Olympics in Moscow, clocking 1:53.43.",
+   "g": [
+    "sport"
+   ],
+   "m": 7,
+   "dd": 27,
+   "lo": 37.617,
+   "la": 55.751,
+   "mc": "RU",
+   "ap": 1,
+   "loc": "Moscow"
+  },
+  {
+   "i": "tp1980-5a09b0f3",
+   "l": "Thomas Hearns defeats José \"Pipino\" Cuevas by a knockout in round 2 to win boxing's WBA world Welterweight…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Thomas Hearns defeats José \"Pipino\" Cuevas by a knockout in round 2 to win boxing's WBA world Welterweight title and Yasutsune Uehara knocks out Samuel Serrano in round six to win the WBA's world Jr. Lightweight title in Detroit.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 2,
+   "lo": -85.58,
+   "la": 44.34,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Michigan"
+  },
+  {
+   "i": "tp1980-55f269d3",
+   "l": "USA's Joe Bottom betters the world record in the 50m freestyle (long course) at a meet in Honolulu, Hawaii…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "USA's Joe Bottom betters the world record in the 50m freestyle (long course) at a meet in Honolulu, Hawaii, shaving off 0.12 of the previous record (22.83) set by Bruce Stahl four months earlier: 22.71.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 15,
+   "lo": -158.0,
+   "la": 21.5,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Hawaii"
+  },
+  {
+   "i": "tp1980-c5e4cac7",
+   "l": "Outfielder Gary Ward become the sixth Minnesota Twins player to hit for the cycle",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Outfielder Gary Ward become the sixth Minnesota Twins player to hit for the cycle. The Twins lose 9–8 to the Milwaukee Brewers, wasting Ward's effort. On May 26, 2004 his son, Daryle Ward, will repeat the feat guiding the Pirates' 11–8 victory over the Cardinals. Ward joined his father to become the first father-son combination in major league history to hit for the cycle.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 18
+  },
+  {
+   "i": "tp1980-e9cdd0c6",
+   "l": "Larry Holmes defeats Muhammad Ali by a knockout in round eleven to retain boxing's WBC world Heavyweight…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Larry Holmes defeats Muhammad Ali by a knockout in round eleven to retain boxing's WBC world Heavyweight title, in what would be Ali's last world title bout.",
+   "g": [
+    "sport"
+   ],
+   "m": 10,
+   "dd": 2
+  },
+  {
+   "i": "tp1980-f4d55eda",
+   "l": "In The No Más Fight, in New Orleans, Louisiana, Sugar Ray Leonard recovers the WBC's world Welterweight…",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "In The No Más Fight, in New Orleans, Louisiana, Sugar Ray Leonard recovers the WBC's world Welterweight championship with an eight-round technical knockout of Roberto Durán.",
+   "g": [
+    "sport"
+   ],
+   "m": 11,
+   "dd": 25,
+   "lo": -92.0,
+   "la": 31.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Louisiana"
+  },
+  {
+   "i": "tp1980-6c2e55bb",
+   "l": "The New Orleans Saints became the NFL's first ever 1–15 team",
+   "y": 1980,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1980_in_sports",
+   "srcn": "1980 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The New Orleans Saints became the NFL's first ever 1–15 team.",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 21
+  },
+  {
+   "i": "tp1990-39fe1e0b",
+   "l": "Buster Douglas defeated Mike Tyson by a knockout in round 10 to win the world's unified Heavyweight title, in…",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Buster Douglas defeated Mike Tyson by a knockout in round 10 to win the world's unified Heavyweight title, in what many consider boxing's biggest upset ever.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 11
+  },
+  {
+   "i": "tp1990-5dea7698",
+   "l": "American player Hank Gathers died after collapsing during the semifinals of a West Coast Conference…",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "American player Hank Gathers died after collapsing during the semifinals of a West Coast Conference tournament game.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 4
+  },
+  {
+   "i": "tp1990-706e0323",
+   "l": "Thunder Meets Lightning: Julio César Chávez defeated Meldrick Taylor to unify boxing's world junior…",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Thunder Meets Lightning: Julio César Chávez defeated Meldrick Taylor to unify boxing's world junior welterweight title.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 17
+  },
+  {
+   "i": "tp1990-a0dff31b",
+   "l": "Taiwan Professional Baseball League, a first official game held",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Taiwan Professional Baseball League, a first official game held.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 17
+  },
+  {
+   "i": "tp1990-2485d462",
+   "l": "Tom Jager betters his own world record (22.12) in the 50m freestyle (long course) twice at a swimming meet in…",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Tom Jager betters his own world record (22.12) in the 50m freestyle (long course) twice at a swimming meet in Nashville, Tennessee, swimming 21.98 in the heats and 21.81 in the final.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 24,
+   "lo": -86.0,
+   "la": 36.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Tennessee"
+  },
+  {
+   "i": "tp1990-165ccaa9",
+   "l": "Nolan Ryan of the Texas Rangers pitched a no-hitter, his 6th, against the Oakland Athletics",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nolan Ryan of the Texas Rangers pitched a no-hitter, his 6th, against the Oakland Athletics.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 11
+  },
+  {
+   "i": "tp1990-0fe14a06",
+   "l": "Derrick Thomas has 7 sacks for Kansas City Chiefs against Seattle Seahawks",
+   "y": 1990,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1990_in_sports",
+   "srcn": "1990 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Derrick Thomas has 7 sacks for Kansas City Chiefs against Seattle Seahawks.",
+   "g": [
+    "sport"
+   ],
+   "m": 11,
+   "dd": 11
+  },
+  {
+   "i": "tp2000-db5a03ed",
+   "l": "Australia's Susie O'Neill breaks her own world record in the 200 m butterfly (short course) again, this time…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Australia's Susie O'Neill breaks her own world record in the 200 m butterfly (short course) again, this time at a meet in Sydney, Australia, clocking 2:04.16.",
+   "g": [
+    "sport"
+   ],
+   "m": 1,
+   "dd": 18,
+   "lo": 151.21,
+   "la": -33.868,
+   "mc": "AU",
+   "ap": 1,
+   "loc": "Sydney"
+  },
+  {
+   "i": "tp2000-78ffcd70",
+   "l": "In Paris, France, US–swimmer Jenny Thompson betters her own world record in the women's 100 m butterfly…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "In Paris, France, US–swimmer Jenny Thompson betters her own world record in the women's 100 m butterfly (short course), from 56:90 to 56:80.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 12,
+   "lo": 2.352,
+   "la": 48.857,
+   "mc": "FR",
+   "ap": 1,
+   "loc": "Paris"
+  },
+  {
+   "i": "tp2000-07bba363",
+   "l": "John Campbell became the first driver in harness racing history to reach $100 million in earnings at one…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "John Campbell became the first driver in harness racing history to reach $100 million in earnings at one track on at the Meadowlands Racetrack.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 18
+  },
+  {
+   "i": "tp2000-7feb0930",
+   "l": "Jenny Thompson again betters her own world record in the women's 100 m butterfly (short course), this time in…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Jenny Thompson again betters her own world record in the women's 100 m butterfly (short course), this time in Athens, Greece, from 56:80 to 56:56.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 18,
+   "lo": 23.728,
+   "la": 37.984,
+   "mc": "GR",
+   "ap": 1,
+   "loc": "Athens"
+  },
+  {
+   "i": "tp2000-d2518363",
+   "l": "Anthony Ervin breaks the world record in the men's 50 m freestyle (short course) at a swimming meet in…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Anthony Ervin breaks the world record in the men's 50 m freestyle (short course) at a swimming meet in Minneapolis, clocking 21.21.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 23,
+   "lo": -93.269,
+   "la": 44.982,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Minneapolis"
+  },
+  {
+   "i": "tp2000-328803df",
+   "l": "At the Russian National Swimming Championships in Moscow, Alexander Popov betters the ten-year-old world…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "At the Russian National Swimming Championships in Moscow, Alexander Popov betters the ten-year-old world record (21.81) in the 50m freestyle (long course), swam by USA's Tom Jager in 1990 – 21.64.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 16,
+   "lo": 37.617,
+   "la": 55.751,
+   "mc": "RU",
+   "ap": 1,
+   "loc": "Moscow"
+  },
+  {
+   "i": "tp2000-51f5e754",
+   "l": "Bangladesh becomes the tenth Test cricket playing nation",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Bangladesh becomes the tenth Test cricket playing nation.",
+   "g": [
+    "sport"
+   ],
+   "m": 6,
+   "dd": 26
+  },
+  {
+   "i": "tp2000-08504786",
+   "l": "Kostya Tszyu defeats Julio César Chávez by a knockout in six to retain the WBC's world Jr. Welterweight title",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Kostya Tszyu defeats Julio César Chávez by a knockout in six to retain the WBC's world Jr. Welterweight title.",
+   "g": [
+    "sport"
+   ],
+   "m": 7,
+   "dd": 29
+  },
+  {
+   "i": "tp2000-68a64b25",
+   "l": "Evander Holyfield defeats John Ruiz by decision in 12 rounds to regain the WBA's world Heavyweight title…",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Evander Holyfield defeats John Ruiz by decision in 12 rounds to regain the WBA's world Heavyweight title, becoming the first boxer to win the world Heavyweight title four times.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 12
+  },
+  {
+   "i": "tp2000-f695fe0d",
+   "l": "Athletics at the 2000 Summer Olympics held at Sydney, Australia",
+   "y": 2000,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/2000_in_sports",
+   "srcn": "2000 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Athletics at the 2000 Summer Olympics held at Sydney, Australia.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "lo": 151.21,
+   "la": -33.868,
+   "mc": "AU",
+   "ap": 1,
+   "loc": "Sydney"
   },
   {
    "i": "tp2020-eb793079",

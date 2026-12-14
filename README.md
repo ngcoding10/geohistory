@@ -1454,7 +1454,8 @@ neither say
   map at its place. The text is the line itself (CC BY-SA), its date is the article's (marked unverified), and
   the panel names the article it came from. A line is placed at the first town our own events already have
   coordinates for (a US town only with its state, a town name only where our events give it one place), else at
-  the centre of the country it names, else not on the map. A calendar line of 2020 or 2021 ("2020 Boston
+  the centre of the country it names, else not on the map; a place it names as where something came from
+  ("relocated from Seattle") is not taken. A calendar line of 2020 or 2021 ("2020 Boston
   Marathon in Boston") goes in only when it says what happened, as many events of those years were called off,
   and a line that names a cancellation or a postponement never does. A line whose article or text is already
   among the events of that year is left out.
