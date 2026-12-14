@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 130982,
+  "events": 131045,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83482,
-  "coordinatesFromLocation": 43758,
+  "withCoordinates": 83500,
+  "coordinatesFromLocation": 43775,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109216,
+  "placedInModernCountry": 109234,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -138,10 +138,10 @@
   "discovery": 2301,
   "religion": 3088,
   "founding": 6074,
-  "culture": 2734,
+  "culture": 2735,
   "birth": 5902,
   "death": 5789,
-  "other": 8875
+  "other": 8937
  },
  "eventsByEra": {
   "before 3000 BC": 205,
@@ -150,7 +150,7 @@
   "500 to 1500": 23630,
   "1500 to 1800": 21241,
   "1800 to 1900": 19087,
-  "1900 to today": 56428
+  "1900 to today": 56491
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -186,7 +186,7 @@
    "1500-1700": 5119,
    "1700s": 2999,
    "1800s": 4785,
-   "1900-today": 15550
+   "1900-today": 15557
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1113,
    "1800s": 3223,
-   "1900-today": 6848
+   "1900-today": 6857
   },
   "Oceania": {
    "before 500 BC": 2,
@@ -236,7 +236,7 @@
    "1500-1700": 30,
    "1700s": 43,
    "1800s": 1077,
-   "1900-today": 1352
+   "1900-today": 1354
   },
   "Seven seas (open ocean)": {
    "1500-1700": 1,
@@ -282,7 +282,7 @@
    "1500-1700": 2372,
    "1700s": 1366,
    "1800s": 2633,
-   "1900-today": 8469
+   "1900-today": 8514
   }
  },
  "yearRange": {
