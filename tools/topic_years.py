@@ -238,6 +238,7 @@ def gazetteer(data):
     from collections import Counter, defaultdict
     locs, centre = defaultdict(Counter), defaultdict(Counter)
     have = set()
+    words = {}
     ev_dir = os.path.join(data, 'events')
     for f in os.listdir(ev_dir):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
@@ -249,6 +250,7 @@ def gazetteer(data):
                 have.add((e['y'], e['w']))
             if e.get('d'):
                 have.add((e['y'], norm(e['d'])))
+                words.setdefault(e['y'], []).append(content_words(e['d'] + ' ' + e['l']))
             if e.get('lo') is None or not e.get('mc'):
                 continue
             if e.get('mi'):
@@ -281,7 +283,20 @@ def gazetteer(data):
     for n in ('European Union', 'Europe', 'Asia', 'Africa', 'North America', 'South America', 'Oceania', 'Americas',
               'Latin America', 'Middle East', 'Scandinavia', 'Caribbean'):
         gaz.pop(n, None)
-    return gaz, countries, cpt, us, have
+    return gaz, countries, cpt, us, have, words
+
+
+def content_words(t):
+    return set(re.findall(r'[a-z]{5,}', t.lower()))
+
+
+def same_as_ours(year, text, G):
+    """Whether one of our events of the year tells the same thing in other words: most of the line's longer words
+    (at least 6 of them) are in it."""
+    w = content_words(text)
+    if len(w) < 6:
+        return False
+    return any(len(w & x) >= max(6, 0.6 * min(len(w), len(x))) for x in G[5].get(year, ()))
 
 
 # "at Wembley Stadium in London", "in Augusta, Georgia", "in Šamorín, Slovakia", "in Germany and Netherlands"
@@ -293,7 +308,7 @@ PLACE = re.compile(r'\b(?:in|at)\s+((?:the\s+)?[A-ZÀ-Þ][\w.\'’ÀÁÂÃÄÅÆ
 def place(e, links, G, cands=None):
     """Put a record at the first place named in its text (or its links) that GAZ knows; else at the centre of the
     first country named (mi); else nowhere. Returns how it was placed."""
-    gaz, countries, cpt, us, _ = G
+    gaz, countries, cpt, us = G[:4]
     text = e['d']
     if cands is None:
         cands = [m.group(1).strip() for m in PLACE.finditer(text)]
@@ -530,6 +545,9 @@ def main():
         src = meta.get('final') or meta['url']        # the address the article was read from
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         def add(body, m, d, gs, label, links, cands=None, sec=''):
+            if G and not re.match(r'(Film|Musical film|Album|Composition|Opera|Musical|Song|Book|Children\'s book|'
+                                  r'Play|Poetry|Writing on music): ', body) and same_as_ours(year, body, G):
+                return None
             if not body.endswith(('.', '!', '?', '…', '”', '"')):
                 body += '.'
             key = (year, body.lower())
