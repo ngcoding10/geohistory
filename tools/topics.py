@@ -70,7 +70,7 @@ E = {
                r'skiing|figure skating|swimming championships|wrestling|sumo|ancient olympic'),
     'music': W(r'music(?:al)?|composer|symphony|symphonic|opera|operetta|orchestra|philharmonic|concert|album|'
                r'cantata|oratorio|sonata|concerto|requiem|jazz|rock and roll|rock band|pop band|hip hop|blues|'
-               r'eurovision|record label|gramophone|phonograph|choir|hymn|national anthem|music festival|'
+               r'eurovision|song (?:festival|contest)|record label|gramophone|phonograph|choir|hymn|national anthem|music festival|'
                r'woodstock|beatles|singer|band\'s|string quartet|ballad opera|premiere of [\w ]*(?:symphony|opera|concerto)|'
                r'(?-i:songs?)'),
     'stage': W(r'theatres?|theaters?|playhouse|opera house|ballet|playwright|stage play|'
@@ -81,13 +81,13 @@ E = {
                 r'broadcasting|radio (?:station|broadcast|programme|program|network)|bbc|cbs|nbc|abc television|'
                 r'animated|cartoon|video game|streaming (?:service|platform)'),
     'books': W(r'novel|novella|poems?|poetry|poet|literature|literary|books?|is published|first published|'
-               r'publishes|encyclopa?edia|dictionary|newspapers?|magazine|gazette|printing press|printed|'
+               r'publishes|(?:are|was|were) (?:first )?published|works? published|encyclop(?:a?e|æ)dia|dictionary|newspapers?|magazine|gazette|printing press|printed|'
                r'library|libraries|nobel prize in literature|pulitzer|booker prize|manuscript|chronicle|epic poem|'
                r'press freedom|journal(?! of)'),
     'art': W(r'paintings?|painter|frescos?|frescoes|mosaics?|sculptures?|sculptor|statue|art|arts|artist|'
              r'art movement|museum|gallery|architect|architecture|architectural|baroque|renaissance art|'
              r'impressionism|cubism|surrealism|expressionism|gothic art|romanesque|photograph(?:y|s)?|exhibition|'
-             r'mona lisa|sistine chapel|louvre'),
+             r'mona lisa|sistine chapel|louvre|(?-i:Salon) (?:of \d{4}|de Paris)|paris salon'),
     'science': W(r'scientists?|scientific|science|physics|chemistry|mathematics|mathematician|astronomy|astronomer|'
                  r'telescope|microscope|theorem|theory of (?:relativity|evolution|gravit\w*)|vaccines?|vaccination|penicillin|antibiotic|'
                  r'chemical element|element [\w ]*discovered|comet|planet|asteroid|moon landing|satellite|spacecraft|'
@@ -96,13 +96,15 @@ E = {
                  r'nobel prize in (?:physics|chemistry|physiology|medicine)|first flight|aircraft|aeroplane|airplane|'
                  r'experiment|laborator(?:y|ies)|observatory|royal society|academy of sciences|dna|genome|evolution|'
                  r'heliocentric|calculus|surgery|anaesthe(?:tic|sia)|anesthe(?:tic|sia)|x-rays?|radioactivity|'
-                 r'nuclear reactor|transistor|smallpox eradicat'),
+                 r'nuclear reactor|transistor|smallpox eradicat|nuclear fission|appendectomy|surgeons?|milky way|supernova|nebulae?|galax(?:y|ies)'),
 }
 # words that make an event's match on these rules wrong
 NOT = {
     'stage': W(r'theatre of (?:war|operations|world war [\w ]+)|theater of (?:war|operations|world war [\w ]+)|pacific theatre|european theatre'),
     'art': W(r'state of the art|art of war|martial arts?|arts and crafts'),
-    'books': W(r'book of (?:the dead|kells|genesis|exodus|common prayer)|powder magazine|magazine explosion'),
+    'books': W(r'book of (?:the dead|kells|genesis|exodus|common prayer)|powder magazine|magazine explosion|'
+               r'ordinances|genome sequences?'),
+    'science': W(r'hitchhiker\'s guide'),
     'sport': W(r'olympic (?:airways|airlines|air|pipeline)|league of nations|holy league|hanseatic league|arab league|delian league|league of'),
 }
 
