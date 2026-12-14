@@ -126,6 +126,286 @@
    "dd": 15
   },
   {
+   "i": "tp1920-9e0b6554",
+   "l": "The Negro National League is formed",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Negro National League is formed.",
+   "g": [
+    "sport"
+   ],
+   "m": 2,
+   "dd": 13
+  },
+  {
+   "i": "tp1920-26f43ff4",
+   "l": "Ottawa Senators (NHL) defeats Seattle Metropolitans (PCHA) in the 1920 Stanley Cup Final by three games to two",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Ottawa Senators (NHL) defeats Seattle Metropolitans (PCHA) in the 1920 Stanley Cup Final by three games to two.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 22
+  },
+  {
+   "i": "tp1920-874da07c",
+   "l": "Cambridge wins the 72nd Oxford and Cambridge Boat Race, contested for the first time since March 1914",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cambridge wins the 72nd Oxford and Cambridge Boat Race, contested for the first time since March 1914.",
+   "g": [
+    "sport"
+   ],
+   "m": 3,
+   "dd": 28
+  },
+  {
+   "i": "tp1920-bdd97226",
+   "l": "The first game of the new league is played at Indianapolis with the Indianapolis ABCs defeating the Chicago…",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The first game of the new league is played at Indianapolis with the Indianapolis ABCs defeating the Chicago Giants (not to be confused with the Chicago American Giants).",
+   "g": [
+    "sport"
+   ],
+   "m": 5,
+   "dd": 2,
+   "lo": -86.158,
+   "la": 39.769,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Indianapolis"
+  },
+  {
+   "i": "tp1920-f09a6ba7",
+   "l": "Johnny Wilson wins the World Middleweight Championship by defeating Mike O'Dowd in 12 rounds at Boston",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Johnny Wilson wins the World Middleweight Championship by defeating Mike O'Dowd in 12 rounds at Boston.",
+   "g": [
+    "sport"
+   ],
+   "m": 5,
+   "dd": 6,
+   "lo": -71.058,
+   "la": 42.36,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Boston"
+  },
+  {
+   "i": "tp1920-cce0e48b",
+   "l": "Ray Chapman of Cleveland Indians is hit on the head by a fastball from Carl Mays of New York Yankees",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Ray Chapman of Cleveland Indians is hit on the head by a fastball from Carl Mays of New York Yankees. He dies early next day, the second fatality of major league play.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 16
+  },
+  {
+   "i": "tp1920-68eb660a",
+   "l": "The National Football League (NFL) is founded as the American Professional Football Association in Canton…",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "The National Football League (NFL) is founded as the American Professional Football Association in Canton, Ohio. Of the teams in the current NFL, only the Decatur Staleys (renamed the Chicago Bears) and the Racine (Chicago) Cardinals (the current Arizona Cardinals) remain in existence.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 17,
+   "lo": -82.5,
+   "la": 40.5,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Ohio"
+  },
+  {
+   "i": "tp1920-f6d6dee8",
+   "l": "North Adelaide defeat Norwood 10.9 (69) to 3.3 (21) to win its fourth SAFL premiership",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "North Adelaide defeat Norwood 10.9 (69) to 3.3 (21) to win its fourth SAFL premiership.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 18
+  },
+  {
+   "i": "tp1920-3f382dd7",
+   "l": "East Perth defeats East Fremantle 6.16 (52) to 4.6 (30) to win its second consecutive premiership",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "East Perth defeats East Fremantle 6.16 (52) to 4.6 (30) to win its second consecutive premiership.",
+   "g": [
+    "sport"
+   ],
+   "m": 9,
+   "dd": 25
+  },
+  {
+   "i": "tp1920-a1eaca8a",
+   "l": "Richmond wins the 24th VFL Premiership, defeating Collingwood 7.10 (52) to 5.5 (35) in the Grand Final",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Richmond wins the 24th VFL Premiership, defeating Collingwood 7.10 (52) to 5.5 (35) in the Grand Final.",
+   "g": [
+    "sport"
+   ],
+   "m": 10,
+   "dd": 2
+  },
+  {
+   "i": "tp1920-7849720c",
+   "l": "Cleveland Indians (AL) defeats Brooklyn Dodgers (NL) by 5 games to 2 to win the 1920 World Series",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cleveland Indians (AL) defeats Brooklyn Dodgers (NL) by 5 games to 2 to win the 1920 World Series.",
+   "g": [
+    "sport"
+   ],
+   "m": 10,
+   "dd": 5
+  },
+  {
+   "i": "tp1920-0df791ab",
+   "l": "Georges Carpentier wins the World Light Heavyweight Championship after he knocks out Battling Levinsky in the…",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Georges Carpentier wins the World Light Heavyweight Championship after he knocks out Battling Levinsky in the 4th round at Jersey City, his victory setting up the first \"million dollar gate\" when he fights Jack Dempsey in 1921.",
+   "g": [
+    "sport"
+   ],
+   "m": 10,
+   "dd": 12
+  },
+  {
+   "i": "tp1920-25df14fe",
+   "l": "Death of Notre Dame player George Gipp (1895–1920), mainly remembered for his deathbed quote to coach Knute…",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Death of Notre Dame player George Gipp (1895–1920), mainly remembered for his deathbed quote to coach Knute Rockne: \"Win just one for the Gipper\".",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 14
+  },
+  {
+   "i": "tp1920-ae5dcd81",
+   "l": "Joe Lynch defeats Pete Herman in 15 rounds at New York to win the World Bantamweight Championship",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Joe Lynch defeats Pete Herman in 15 rounds at New York to win the World Bantamweight Championship.",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 22,
+   "lo": -75.0,
+   "la": 43.0,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York"
+  },
+  {
+   "i": "tp1920-fad4561d",
+   "l": "Hamilton Tigers, the reconstituted Quebec Bulldogs franchise, wins its first-ever NHL game in Hamilton…",
+   "y": 1920,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1920_in_sports",
+   "srcn": "1920 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Hamilton Tigers, the reconstituted Quebec Bulldogs franchise, wins its first-ever NHL game in Hamilton, defeating Montreal Canadiens 5–0.",
+   "g": [
+    "sport"
+   ],
+   "m": 12,
+   "dd": 22,
+   "lo": -4.058,
+   "la": 55.796,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "Hamilton"
+  },
+  {
    "i": "tp1940-c0fad374",
    "l": "In his final race, Seabiscuit wins the $121,000 Santa Anita Handicap",
    "y": 1940,
@@ -163,6 +443,4522 @@
    "mc": "US",
    "ap": 1,
    "loc": "New York City"
+  },
+  {
+   "i": "tp1950-00513141",
+   "l": "Canzoni per le strade (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Canzoni per le strade, starring Luciano Taioli and Antonella Lualdi.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-019d69ca",
+   "l": "Riding High (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Riding High, directed by Frank Capra, starring Bing Crosby.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-01aca764",
+   "l": "Sunday in August (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Sunday in August (Domenica d'agosto) – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-02f56cf5",
+   "l": "Backfire (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Backfire, starring Virginia Mayo and Gordon MacRae.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-03d053ba",
+   "l": "The Breaking Point (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Breaking Point, directed by Michael Curtiz, starring John Garfield and Patricia Neal.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-03f93225",
+   "l": "It's A Lovely Day Today (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"It's A Lovely Day Today\" w.m. Irving Berlin.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-043f8799",
+   "l": "Panic in the Streets (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Panic in the Streets, directed by Elia Kazan, starring Richard Widmark, Jack Palance, Zero Mostel and Barbara Bel Geddes.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-0491cfd4",
+   "l": "Please Believe Me (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Please Believe Me, starring Deborah Kerr, Peter Lawford and Robert Walker.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-053e7965",
+   "l": "No Way Out (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: No Way Out, starring Richard Widmark, Linda Darnell, Stephen McNally and Sidney Poitier.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-05d40966",
+   "l": "The Flowers of St. Francis (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Flowers of St. Francis (Francesco, giullare di Dio), directed by Roberto Rossellini – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-0752890c",
+   "l": "Ella Sings Gershwin (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Ella Sings Gershwin – Ella Fitzgerald.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-095db7cd",
+   "l": "Born to Be Bad (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Born to Be Bad, starring Joan Fontaine and Robert Ryan.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-09bdee7f",
+   "l": "Quicksand (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Quicksand, starring Mickey Rooney and Peter Lorre.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-0ca3f0ad",
+   "l": "The Flame and the Arrow (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Flame and the Arrow, starring Burt Lancaster and Virginia Mayo.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-0caa81b3",
+   "l": "Autumn in New York (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Autumn in New York – Jo Stafford.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-0d1a578e",
+   "l": "Morning Departure (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Morning Departure (aka Operation Disaster), starring John Mills and Richard Attenborough – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-0e344d18",
+   "l": "So Long at the Fair (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: So Long at the Fair, starring Jean Simmons and Dirk Bogarde – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-0e75798c",
+   "l": "Tripoli (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Tripoli, starring Maureen O'Hara and John Payne.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-0fef5681",
+   "l": "Rashomon (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Rashomon, directed by Akira Kurosawa, starring Toshiro Mifune and Masayuki Mori – (Japan).",
+   "g": [
+    "screen"
+   ],
+   "lo": 136.0,
+   "la": 35.0,
+   "mc": "JP",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-105f455f",
+   "l": "El último caballo (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: El último caballo (The Last Horse) – (Spain).",
+   "g": [
+    "screen"
+   ],
+   "lo": -3.5,
+   "la": 40.2,
+   "mc": "ES",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-124da885",
+   "l": "También de Dolor se Canta (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: También de Dolor se Canta (They Also Sing from Sadness), starring Pedro Infante – (Mexico).",
+   "g": [
+    "screen"
+   ],
+   "lo": -102.0,
+   "la": 23.0,
+   "mc": "MX",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-130492e1",
+   "l": "Leith Stevens (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Leith Stevens - Destination Moon.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-13ab694a",
+   "l": "Bhai Bahen (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Bhai Bahen, starring Geeta Bali and Bharat Bhushan.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-14c889b8",
+   "l": "When Willie Comes Marching Home (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: When Willie Comes Marching Home, starring Dan Dailey.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-14f09c35",
+   "l": "The Taming of the Shrew (Vittorio Giannini)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Opera: Vittorio Giannini – The Taming of the Shrew.",
+   "g": [
+    "music",
+    "stage"
+   ]
+  },
+  {
+   "i": "tp1950-14f767a9",
+   "l": "Path of Hope (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Path of Hope (Il Cammino della speranza), directed by Pietro Germi, starring Raf Vallone – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-15992db5",
+   "l": "The Hollywood Ten (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Hollywood Ten, documentary by John Berry.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-15bf9f7f",
+   "l": "Once a Thief (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Once a Thief, starring Cesar Romero and Lon Chaney Jr.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-1652a9fa",
+   "l": "Harriet Craig (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Harriet Craig, starring Joan Crawford and Wendell Corey.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-17bb0eec",
+   "l": "Three Secrets (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Three Secrets, starring Eleanor Parker, Patricia Neal, Ruth Roman.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-1908d2d5",
+   "l": "Sleigh Ride (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Sleigh Ride\" w. Mitchell Parish m. Leroy Anderson.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-19857441",
+   "l": "Tea for Two (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Tea for Two – Doris Day.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-1b5bf69f",
+   "l": "I'm Movin' On (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I'm Movin' On\" w.m. Hank Snow.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-1bac821b",
+   "l": "Variety Lights (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Variety Lights (Luci del varietà), directed by Federico Fellini – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-1ddef731",
+   "l": "The Yellow Cab Man (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Yellow Cab Man, starring Red Skelton and Gloria DeHaven.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-1fae75c7",
+   "l": "If I Were A Bell (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"If I Were A Bell\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-21b7606c",
+   "l": "The Kid (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Kid (Xi lu xiang), starring 10-year-old Bruce Lee – (Hong Kong).",
+   "g": [
+    "screen"
+   ],
+   "lo": 114.159,
+   "la": 22.278,
+   "mc": "HK",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-2255a1bd",
+   "l": "Destination Moon (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Destination Moon, starring John Archer.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-23b6985d",
+   "l": "The Daughter of Rosie O'Grady (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Daughter of Rosie O'Grady, starring June Haver and Gordon MacRae.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-24adbc4b",
+   "l": "The Lawless (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Lawless, directed by Joseph Losey, starring Macdonald Carey.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-26d5b8de",
+   "l": "Mister 880 (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Mister 880, starring Burt Lancaster and Edmund Gwenn.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2763f905",
+   "l": "Guilty of Treason (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Guilty of Treason, starring Charles Bickford and Bonita Granville.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-27c833eb",
+   "l": "The Jackie Robinson Story (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Jackie Robinson Story, starring Robinson as himself, with Ruby Dee.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-287c2671",
+   "l": "Hamara Ghar (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Hamara Ghar, starring Meena Kumari and Durga Khote.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-29fb9c82",
+   "l": "In a Lonely Place (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: In a Lonely Place, directed by Nicholas Ray, starring Humphrey Bogart and Gloria Grahame.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2a1cfd0a",
+   "l": "The Magnificent Yankee (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Magnificent Yankee, starring Louis Calhern.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2b2d2dc3",
+   "l": "The Damned Don't Cry (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Damned Don't Cry, starring Joan Crawford.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2d00e7ef",
+   "l": "Right Cross (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Right Cross, starring June Allyson and Dick Powell.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2edb9039",
+   "l": "Outrage (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Outrage, directed by Ida Lupino, starring Mala Powers.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-2edc8759",
+   "l": "I've Never Been In Love Before (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I've Never Been In Love Before\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-2f4ef5c0",
+   "l": "House by the River (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: House by the River, starring Louis Hayward and Jane Wyatt.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3130ff7f",
+   "l": "Three Little Words (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Three Little Words, starring Fred Astaire and Red Skelton.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-32055f71",
+   "l": "Post Office Box 1001 (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Post Office Box 1001 (Apartado de correos 1001) – (Spain).",
+   "g": [
+    "screen"
+   ],
+   "lo": -3.5,
+   "la": 40.2,
+   "mc": "ES",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-33e2bf68",
+   "l": "There's a Girl in My Heart (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: There's a Girl in My Heart starring Lee Bowman, Elyse Knox, Gloria Jean and Peggy Ryan.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-34156ecc",
+   "l": "I Leave My Heart in an English Garden (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I Leave My Heart in an English Garden\" w.m. Harry Parr-Davies and Christopher Hassall from the musical Dear Miss Phoebe.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-3560ec50",
+   "l": "Concerto for Trumpet and Orchestra (Alexander Arutiunian)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Composition: Alexander Arutiunian – Concerto for Trumpet and Orchestra.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-360985de",
+   "l": "Gun Crazy (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Gun Crazy (aka Deadly is the Female), starring John Dall and Peggy Cummins.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3651e5f8",
+   "l": "Annie Get Your Gun (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Annie Get Your Gun, starring Betty Hutton, Howard Keel, Louis Calhern.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-37500db4",
+   "l": "Rogues of Sherwood Forest (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Rogues of Sherwood Forest, starring John Derek.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3808bd30",
+   "l": "Born Yesterday (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Born Yesterday, directed by George Cukor, starring Broderick Crawford, Judy Holliday and William Holden.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-39eb39e4",
+   "l": "The Second Face (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Second Face, starring Ella Raines.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3a2dbdec",
+   "l": "Patricia (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Patricia\" w.m. Benny Davis.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-3b1efba5",
+   "l": "Orphée (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Orphée, directed by Jean Cocteau, starring Jean Marais – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-3b933b6b",
+   "l": "Father of the Bride (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Father of the Bride, directed by Vincente Minnelli, starring Spencer Tracy, Joan Bennett and Elizabeth Taylor.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3bfd8d3d",
+   "l": "Cheaper by the Dozen (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Cheaper by the Dozen, starring Clifton Webb and Myrna Loy.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3c59139e",
+   "l": "Convicted (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Convicted, starring Glenn Ford and Broderick Crawford.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3c938ee7",
+   "l": "Rocky Mountain (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Rocky Mountain, starring Errol Flynn and Patrice Wymore.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3d62977b",
+   "l": "Gerald McBoing-Boing (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Gerald McBoing-Boing.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3f397939",
+   "l": "Woman on the Run (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Woman on the Run, starring Ann Sheridan and Dennis O'Keefe.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3f43c153",
+   "l": "Nancy Goes to Rio (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Nancy Goes to Rio, starring Ann Sothern, Jane Powell, Barry Sullivan, Carmen Miranda, Louis Calhern, and Scotty Beckett.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-3f81c8d8",
+   "l": "Union Station (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Union Station, starring William Holden.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-4116a351",
+   "l": "No Peace Under the Olive Tree (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: No Peace Under the Olive Tree (Non c'è pace tra gli ulivi), starring Raf Vallone – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-418cb35d",
+   "l": "Voice of the Xtabay (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Voice of the Xtabay – Yma Sumac.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-420eca42",
+   "l": "Nacha Regules (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Nacha Regules, directed by Luis César Amadori (Argentina).",
+   "g": [
+    "screen"
+   ],
+   "lo": -64.0,
+   "la": -34.0,
+   "mc": "AR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-451e4dc6",
+   "l": "Porgy and Bess (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Porgy and Bess – Various Artists.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-456c4338",
+   "l": "Until We Meet Again (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Until We Meet Again (Mata au hi made) – (Japan).",
+   "g": [
+    "screen"
+   ],
+   "lo": 136.0,
+   "la": 35.0,
+   "mc": "JP",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-45eea7bd",
+   "l": "Concerto for Violin and Orchestra (Carlos Chávez)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Composition: Carlos Chávez – Concerto for Violin and Orchestra.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-465a8058",
+   "l": "Justice is Done (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Justice is Done (Justice est faite) – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-46f93178",
+   "l": "Sixty Minute Man (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Sixty Minute Man\" w.m. Billy Ward & Rose Marks.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-47063017",
+   "l": "The Astonished Heart (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Astonished Heart, starring Celia Johnson and Noël Coward – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-471b4a3c",
+   "l": "I'll Get By (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: I'll Get By, starring June Haver, Gloria DeHaven, Steve Allen, Dennis Day.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-481eeee2",
+   "l": "The Miniver Story (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Miniver Story, starring Greer Garson, Walter Pidgeon and John Hodiak.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-4873f943",
+   "l": "No Man of Her Own (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: No Man of Her Own, starring Barbara Stanwyck.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-4b60654e",
+   "l": "One Way Street (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: One Way Street, starring James Mason.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-4bc5ff0e",
+   "l": "Franz Waxman (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Franz Waxman – Sunset Boulevard (film).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-4c5833ae",
+   "l": "Escape at Dawn (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Escape at Dawn (Akatsuki no dasso) – (Japan).",
+   "g": [
+    "screen"
+   ],
+   "lo": 136.0,
+   "la": 35.0,
+   "mc": "JP",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-4e1abe98",
+   "l": "Zhukovsky (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Zhukovsky – (USSR).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-50562a42",
+   "l": "Rio Grande (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Rio Grande, directed by John Ford, starring John Wayne and Maureen O'Hara.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-50a8dc42",
+   "l": "Crisis (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Crisis, starring Cary Grant and Jose Ferrer.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-50c0773c",
+   "l": "Kim (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Kim, starring Errol Flynn.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-51263e63",
+   "l": "Night and the City (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Night and the City, directed by Jules Dassin, starring Richard Widmark and Gene Tierney – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-51b709b7",
+   "l": "Mussorgsky (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Mussorgsky – (USSR).",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-53793127",
+   "l": "The Secret Fury (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Secret Fury, starring Claudette Colbert and Robert Ryan.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-54505b05",
+   "l": "Bitter Springs (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Bitter Springs, starring Tommy Trinder and Chips Rafferty – (Australia/GB).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-555a30a7",
+   "l": "Darah dan Doa (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Darah dan Doa, directed and produced by Usmar Ismail – (Indonesia), first native-produced Indonesian film.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-55a1ed55",
+   "l": "The Toast of New Orleans (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Toast of New Orleans, starring Kathryn Grayson and Mario Lanza.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-55ce3aff",
+   "l": "Mystery Street (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Mystery Street, starring Ricardo Montalbán.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-55de87f1",
+   "l": "The Big Lift (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Big Lift, starring Montgomery Clift and Paul Douglas.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-57ce5b77",
+   "l": "At War with the Army (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: At War with the Army, starring Dean Martin and Jerry Lewis.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-59ae93ec",
+   "l": "To Joy (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: To Joy (Till glädje), directed by Ingmar Bergman – (Sweden).",
+   "g": [
+    "screen"
+   ],
+   "lo": 15.0,
+   "la": 61.0,
+   "mc": "SE",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-5ad69b59",
+   "l": "Sam's Song (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Sam's Song\" w. Jack Elliott m. Lew Quadling.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-5b628fc7",
+   "l": "The Admiral Was a Lady (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Admiral Was a Lady, starring Wanda Hendrix and Edmond O'Brien.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-5b9f790b",
+   "l": "Sierra (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Sierra, starring Wanda Hendrix and Audie Murphy.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-607d74f3",
+   "l": "The Loveliest Night of the Year (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Loveliest Night of the Year\" w. Paul Francis Webster m. Juventino P. Rosas.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-61566d72",
+   "l": "Dark City (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Dark City, directed by William Dieterle, starring Charlton Heston (in his first studio film), Lizabeth Scott, Viveca Lindfors, Dean Jagger, Mike Mazurki, Ed Begley.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-61b836f8",
+   "l": "Gone Fishin' (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Gone Fishin'\" w.m. Nick Kenny & Charles Kenny.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-62194d8d",
+   "l": "Devil's Doorway (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Devil's Doorway, starring Robert Taylor, Louis Calhern, Paula Raymond.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-6263871b",
+   "l": "The Men (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Men, starring Marlon Brando in his film debut, with Teresa Wright, Everett Sloane, Jack Webb and, in a bit part, DeForest Kelley.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-62cad375",
+   "l": "Songs of Faith (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Songs of Faith – Jo Stafford.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-62daa2a1",
+   "l": "Love Happy (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Love Happy, starring the Marx Brothers and, in a small role, Marilyn Monroe.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-63c7144f",
+   "l": "Louisa (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Louisa, starring Ronald Reagan.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-66bf6c98",
+   "l": "I Was a Shoplifter (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: I Was a Shoplifter, starring Scott Brady and Mona Freeman.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-6a3424b5",
+   "l": "Domino (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Domino\" w. (Eng) Don Raye (Fr) Jacques Plante m. Louis Ferrari.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-6aff5b8c",
+   "l": "The Syncopated Clock (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Syncopated Clock\" w. Mitchell Parish m. Leroy Anderson.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-6b7d84b3",
+   "l": "Silver Bells (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Silver Bells\" w.m. Jay Livingston & Ray Evans. Introduced by Bob Hope in the 1951 Musical film The Lemon Drop Kid.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-6b8350d1",
+   "l": "Mirror of Holland (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Mirror of Holland (Spiegel van Holland) – (Netherlands) winner of Short Film Palme d'Or.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-6dd63f33",
+   "l": "Perfect Strangers (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Perfect Strangers, starring Ginger Rogers.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-6eeae7cb",
+   "l": "The Bandit Queen (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Bandit Queen, starring Barbara Britton and Phillip Reed.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-737c8c08",
+   "l": "Drifting and Dreaming (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Drifting and Dreaming – Bing Crosby.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-73daacbd",
+   "l": "Jogan (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Jogan, starring Dilip Kumar and Nargis – (India).",
+   "g": [
+    "screen"
+   ],
+   "lo": 83.0,
+   "la": 22.8,
+   "mc": "IN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-772a5611",
+   "l": "Two Flags West (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Two Flags West, starring Joseph Cotten and Linda Darnell.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7744886f",
+   "l": "My Heart Cries For You (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"My Heart Cries For You\" w.m. Carl Sigman & Percy Faith.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-786c5f6f",
+   "l": "Three Came Home (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Three Came Home, starring Claudette Colbert.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-79041d08",
+   "l": "Beauty and the Devil (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Beauty and the Devil (La Beauté du diable), directed by René Clair, starring Michel Simon – (France/Italy).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-797578ee",
+   "l": "The Devil Is a Woman (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Devil Is a Woman (Doña Diabla) – (Mexico).",
+   "g": [
+    "screen"
+   ],
+   "lo": -102.0,
+   "la": 23.0,
+   "mc": "MX",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-79b31ed8",
+   "l": "Deported (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Deported, starring Jeff Chandler.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-79deee34",
+   "l": "Dial 1119 (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Dial 1119, starring Marshall Thompson, Virginia Field, William Conrad.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7aa5a1c0",
+   "l": "Hunt the Man Down (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Hunt the Man Down, starring Gig Young and Carla Balenda.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7c0554fb",
+   "l": "The Glass Menagerie (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Glass Menagerie, based on the play by Tennessee Williams, starring Jane Wyman, Kirk Douglas, Gertrude Lawrence and Arthur Kennedy.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7c55a568",
+   "l": "The Fuller Brush Girl (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Fuller Brush Girl, starring Lucille Ball and Eddie Albert.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7ed6df96",
+   "l": "Life (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Life (Jeevitham), directed by A. V. Meiyappan, starring Vyjayanthimala in her Telugu film debut – (India).",
+   "g": [
+    "screen"
+   ],
+   "lo": 83.0,
+   "la": 22.8,
+   "mc": "IN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-7f0f2e33",
+   "l": "The Nevadan (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Nevadan, starring Randolph Scott and Dorothy Malone.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-7f56edc6",
+   "l": "The Best Thing For You (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Best Thing For You\" w.m. Irving Berlin.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-7f93b305",
+   "l": "Johnny One-Eye (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Johnny One-Eye, starring Pat O'Brien.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-80023c1e",
+   "l": "Frenchie (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Frenchie, starring Joel McCrea and Shelley Winters.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-80edbf51",
+   "l": "Montana (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Montana, starring Errol Flynn and Alexis Smith.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-814a3782",
+   "l": "The Thing (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Thing\" w.m. Charles R. Grean.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-81d75bf7",
+   "l": "You Don't Have to Be a Baby to Cry (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"You Don't Have to Be a Baby to Cry\" w.m. Bob Merrill & Terry Shand.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-8376c3f7",
+   "l": "The Iroquois Trail (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Iroquois Trail, starring George Montgomery.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-83e930a2",
+   "l": "Sing and Dance with Frank Sinatra (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Sing and Dance with Frank Sinatra – Frank Sinatra.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-85b55a16",
+   "l": "My Friend Irma Goes West (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: My Friend Irma Goes West, starring Dean Martin and Jerry Lewis.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-85d6d5de",
+   "l": "Dedicated to You (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Dedicated to You – Frank Sinatra.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-85da4527",
+   "l": "Mrs. O'Malley and Mr. Malone (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Mrs. O'Malley and Mr. Malone, starring Marjorie Main and James Whitmore.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-87d38419",
+   "l": "La escalinata (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: La escalinata, directed by César Enríquez – (Venezuela).",
+   "g": [
+    "screen"
+   ],
+   "lo": -67.0,
+   "la": 8.0,
+   "mc": "VE",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-894e88e1",
+   "l": "American Folks Songs (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: American Folks Songs – Jo Stafford.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-89d0ab51",
+   "l": "Tomorrow Is Too Late (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Tomorrow Is Too Late (Domani è troppo tardi), starring Pier Angeli and Vittorio De Sica – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-8a529dd0",
+   "l": "Sunset Boulevard (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Sunset Boulevard, directed by Billy Wilder, starring William Holden, Gloria Swanson, Erich Von Stroheim, Nancy Olson.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-8b4d5cbd",
+   "l": "Abbott and Costello in the Foreign Legion (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Abbott and Costello in the Foreign Legion, starring Bud Abbott and Lou Costello.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-8c525925",
+   "l": "Hoop-Dee-Doo (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Hoop-Dee-Doo\" w. Frank Loesser m. Milton De Lugg.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-8c6dff89",
+   "l": "Edge of Doom (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Edge of Doom, starring Farley Granger and Mala Powers.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-8d093673",
+   "l": "State Secret (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: State Secret, starring Douglas Fairbanks Jr. and Jack Hawkins – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-8ecc1df9",
+   "l": "From This Moment On (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"From This Moment On\" w.m. Cole Porter.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-8f382b38",
+   "l": "Trio (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Trio, starring Nigel Patrick, Wilfred Hyde-White, Jean Simmons – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-8f9ae998",
+   "l": "Champagne for Caesar (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Champagne for Caesar, starring Ronald Colman, Celeste Holm, Vincent Price, Art Linkletter.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-91359b8e",
+   "l": "47 morto che parla (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: 47 morto che parla, starring Totò – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-92925dff",
+   "l": "D.O.A. (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: D.O.A., starring Edmond O'Brien.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-93b56fc7",
+   "l": "Watch the Birdie (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Watch the Birdie, starring Red Skelton, Arlene Dahl and Ann Miller.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9446fac0",
+   "l": "The Underworld Story (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Underworld Story, starring Dan Duryea.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-94ea952a",
+   "l": "The Sleeping City (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Sleeping City, starring Richard Conte.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-94f5d4a0",
+   "l": "Highly Dangerous (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Highly Dangerous, starring Margaret Lockwood and Dane Clark – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-96863539",
+   "l": "The Mudlark (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Mudlark, starring Irene Dunne and Alec Guinness – (GB/US).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-992ee6c0",
+   "l": "Dearie (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Dearie\" w.m. Bob Hilliard & David Mann.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-994f45df",
+   "l": "The Famous 1938 Carnegie Hall Jazz Concert (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: The Famous 1938 Carnegie Hall Jazz Concert – Benny Goodman.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-99716705",
+   "l": "Freight Train (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Freight Train\" w. Paul James & Fred Williams m. trad arr. Elizabeth Cotton.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-9b0346da",
+   "l": "Aram Khachaturian (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Aram Khachaturian – Secret Mission (1950 film).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9bc3487e",
+   "l": "Gabriela (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Gabriela, directed by Géza von Cziffra, starring Zarah Leander – (West Germany).",
+   "g": [
+    "screen"
+   ],
+   "lo": 7.1,
+   "la": 50.734,
+   "mc": "DE",
+   "ap": 1,
+   "loc": "West Germany"
+  },
+  {
+   "i": "tp1950-9bd4d142",
+   "l": "Harvey (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Harvey, starring James Stewart and Josephine Hull.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9c1371d9",
+   "l": "Caged (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Caged, starring Eleanor Parker.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9c308d98",
+   "l": "A Lady Without Passport (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: A Lady Without Passport, starring Hedy Lamarr and John Hodiak.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9cb2f902",
+   "l": "Pagan Love Song (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Pagan Love Song starring Esther Williams and Howard Keel.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9daeeee3",
+   "l": "711 Ocean Drive (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: 711 Ocean Drive, starring Edmond O'Brien and Joanne Dru.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9db53c96",
+   "l": "Death is a Caress (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Death is a Caress (Døden er et kjærtegn) – (Norway).",
+   "g": [
+    "screen"
+   ],
+   "lo": 10.683,
+   "la": 59.933,
+   "mc": "NO",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-9db66c9c",
+   "l": "The Happiest Days of Your Life (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Happiest Days of Your Life, starring Alastair Sim and Margaret Rutherford – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-9dcfd165",
+   "l": "Bright Leaf (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Bright Leaf, starring Gary Cooper, Lauren Bacall and Patricia Neal.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9e779bd6",
+   "l": "The Furies (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Furies, directed by Anthony Mann, starring Barbara Stanwyck and Walter Huston.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-9e956662",
+   "l": "The Eagle and the Hawk (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Eagle and the Hawk, starring Rhonda Fleming and John Payne.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a014097a",
+   "l": "Chattanoogie Shoe Shine Boy (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Chattanoogie Shoe Shine Boy\" w.m. Harry Stone & Jack Stapp.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-a01d9129",
+   "l": "Guys and Dolls (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Guys and Dolls\" w.m. Frank Loesser.",
+   "g": [
+    "music",
+    "stage"
+   ]
+  },
+  {
+   "i": "tp1950-a3ef0be5",
+   "l": "The Black Rose (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Black Rose, starring Tyrone Power and Orson Welles – (GB/US).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a4a035ab",
+   "l": "Samsaram (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Samsaram, starring N. T. Rama Rao, Akkineni Nageswara Rao and Lakshmirajyam.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a4effa79",
+   "l": "My Blue Heaven (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: My Blue Heaven, starring Betty Grable.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a53f3316",
+   "l": "Comanche Territory (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Comanche Territory, starring Maureen O'Hara.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a60a0e55",
+   "l": "The File on Thelma Jordon (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The File on Thelma Jordon, starring Barbara Stanwyck.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-a65db07c",
+   "l": "Historical America in Song (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Historical America in Song – Burl Ives.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-a93f8226",
+   "l": "Scandal (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Scandal (Sukyandaru), directed by Akira Kurosawa – (Japan).",
+   "g": [
+    "screen"
+   ],
+   "lo": 136.0,
+   "la": 35.0,
+   "mc": "JP",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-a99cb128",
+   "l": "Shadow on the Wall (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Shadow on the Wall, starring Ann Sothern, Zachary Scott, Nancy Davis.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-aa7cc6e8",
+   "l": "Key to the City (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Key to the City, starring Clark Gable and Loretta Young.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-abe315d6",
+   "l": "If I Knew You Were Comin' I'd've Baked A Cake (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"If I Knew You Were Comin' I'd've Baked A Cake\" w.m. Al Hoffman, Bob Merrill & Clem Watts.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-adc91f9a",
+   "l": "Vendetta (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Vendetta, starring Faith Domergue (filmed in 1946 but not released until 1950 due to delays from Howard Hughes).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-ae9b424d",
+   "l": "Seven Days to Noon (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Seven Days to Noon, directed by the Boulting Brothers, starring Barry Jones – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-af3202af",
+   "l": "Father Is a Bachelor (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Father Is a Bachelor, starring William Holden and Colleen Gray.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-af56e244",
+   "l": "Stromboli (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Stromboli, directed by Roberto Rossellini, starring Ingrid Bergman – (Italy/US).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b088d1df",
+   "l": "The Wooden Horse (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Wooden Horse, starring Leo Genn and Anthony Steel – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-b1265cc6",
+   "l": "Captain China (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Captain China, starring John Payne and Gail Russell.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b15057bf",
+   "l": "A Ticket to Tomahawk (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: A Ticket to Tomahawk, starring Anne Baxter and Dan Dailey.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b1ec7e46",
+   "l": "Kiss Tomorrow Goodbye (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Kiss Tomorrow Goodbye, starring James Cagney.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b25ae31c",
+   "l": "I Tawt I Taw a Puddy Tat (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I Tawt I Taw a Puddy Tat\" w.m. Alan Livingston, Billy May & Warren Foster.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-b2e72429",
+   "l": "La Ronde (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: La Ronde (The Merry-Go-Round), directed by Max Ophüls, starring Simone Signoret and Anton Walbrook – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-b3273f94",
+   "l": "Ambush (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Ambush, starring Robert Taylor and Arlene Dahl.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b3302056",
+   "l": "Songs for Sunday Evening (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Songs for Sunday Evening – Jo Stafford.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-b3942393",
+   "l": "Odette (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Odette, starring Anna Neagle and Trevor Howard – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-b3e8b094",
+   "l": "The Black Forest Girl (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Black Forest Girl, starring Sonja Ziemann and Rudolf Prack – (West Germany).",
+   "g": [
+    "screen"
+   ],
+   "lo": 7.1,
+   "la": 50.734,
+   "mc": "DE",
+   "ap": 1,
+   "loc": "West Germany"
+  },
+  {
+   "i": "tp1950-b5a13493",
+   "l": "Two Weeks With Love (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Two Weeks With Love starring Jane Powell, Ricardo Montalbán, Louis Calhern, Debbie Reynolds and Carleton Carpenter.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b6cb1310",
+   "l": "Rocketship X-M (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Rocketship X-M, starring Lloyd Bridges, Hugh O'Brian and Noah Beery Jr.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b8a3823a",
+   "l": "For Heaven's Sake (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: For Heaven's Sake, starring Clifton Webb and Joan Bennett.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-b8d516c8",
+   "l": "Room to Let (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Room to Let, directed by Godfrey Grayson.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-bb10e0aa",
+   "l": "Story of a Love Affair (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Story of a Love Affair (Cronaca di un amore), directed by Michelangelo Antonioni – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-bc7b463d",
+   "l": "Frosty the Snowman (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Frosty the Snowman\" w.m. Steve Nelson & Jack Rollins.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-bcaa5c51",
+   "l": "Highway 301 (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Highway 301, starring Steve Cochran and Virginia Grey.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-bd4fb091",
+   "l": "I Don't Care If The Sun Don't Shine (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I Don't Care If The Sun Don't Shine\" w.m. Mack David.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-bd8c83d2",
+   "l": "The Asphalt Jungle (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Asphalt Jungle, directed by John Huston, starring Sterling Hayden, Louis Calhern, Sam Jaffe, James Whitmore, Jean Hagen and Marilyn Monroe.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-bdfe8d7c",
+   "l": "The Fireball (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Fireball, starring Mickey Rooney and Pat O'Brien.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-be3b01ef",
+   "l": "Tea for Two (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Tea for Two, starring Doris Day and Gordon MacRae.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-be4f67bb",
+   "l": "The West Point Story (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The West Point Story, starring James Cagney and Doris Day.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c1003a61",
+   "l": "Last Holiday (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Last Holiday, starring Alec Guinness – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-c165f4b7",
+   "l": "Café Paradis (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Café Paradis – (Denmark).",
+   "g": [
+    "screen"
+   ],
+   "lo": 10.0,
+   "la": 56.0,
+   "mc": "DK",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-c1d2a1ae",
+   "l": "Where the Sidewalk Ends (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Where the Sidewalk Ends, directed by Otto Preminger, starring Dana Andrews and Gene Tierney.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c2f4d82d",
+   "l": "The Baron of Arizona (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Baron of Arizona, starring Vincent Price.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c41ae98e",
+   "l": "Stage Fright (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Stage Fright, directed by Alfred Hitchcock, starring Jane Wyman, Marlene Dietrich, Michael Wilding and Richard Todd – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-c5a8df3f",
+   "l": "Woman in Hiding (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Woman in Hiding, starring Ida Lupino, Howard Duff and Stephen McNally.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c5d9917b",
+   "l": "To Please a Lady (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: To Please a Lady, starring Clark Gable and Barbara Stanwyck.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c751909f",
+   "l": "Young Man with a Horn (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Young Man with a Horn, directed by Michael Curtiz, starring Kirk Douglas, Lauren Bacall, Doris Day.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-c845693f",
+   "l": "(Remember Me) I'm the One Who Loves You (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"(Remember Me) I'm the One Who Loves You\" w.m. Stuart Hamblen.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-cbfc782f",
+   "l": "Dieu a besoin des hommes (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Dieu a besoin des hommes (God Needs Man), directed by Jean Delannoy – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-ccc6c94e",
+   "l": "You're Just In Love (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"You're Just In Love\" w.m. Irving Berlin.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-ce0916ee",
+   "l": "Stars in My Crown (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Stars in My Crown, starring Joel McCrea.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d123a965",
+   "l": "Fancy Pants (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Fancy Pants, starring Bob Hope and Lucille Ball.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d34533b5",
+   "l": "Gunman in the Streets (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Gunman in the Streets, starring Simone Signoret – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-d374ba22",
+   "l": "Wagon Master (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Wagon Master, directed by John Ford, starring Ben Johnson, Joanne Dru and Ward Bond.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d3e153e3",
+   "l": "Cyrano de Bergerac (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Cyrano de Bergerac, starring José Ferrer.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d461e88c",
+   "l": "Virtue for Sale (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Virtue for Sale, directed by Mahmoud Zulfikar, starring Mahmoud Zulfikar, Faten Hamama – (Egypt).",
+   "g": [
+    "screen"
+   ],
+   "lo": 29.0,
+   "la": 27.0,
+   "mc": "EG",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-d539643b",
+   "l": "Julius Caesar (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Julius Caesar, starring Charlton Heston.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d721924e",
+   "l": "Be My Love (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Be My Love\" w. Sammy Cahn m. Nicholas Brodszky.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-d7b99543",
+   "l": "Dance Hall (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Dance Hall, directed by Charles Crichton, starring Diana Dors and Petula Clark – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-d7d64d27",
+   "l": "Winchester '73 (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Winchester '73, starring James Stewart, Shelley Winters, Stephen McNally, Dan Duryea, and with early appearances by Rock Hudson and Tony Curtis.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d8362250",
+   "l": "Mr. Music (musical film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical film: Mr. Music starring Bing Crosby and featuring Peggy Lee, Groucho Marx and Dorothy Kirsten.",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d8dd0e6e",
+   "l": "Los Olvidados (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Los Olvidados, directed by Luis Buñuel – photograph of Gabriel Figueroa – (Mexico).",
+   "g": [
+    "screen"
+   ],
+   "lo": -102.0,
+   "la": 23.0,
+   "mc": "MX",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-d8ff2551",
+   "l": "Georges Auric (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Georges Auric - Orpheus.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d9c7f267",
+   "l": "Wabash Avenue (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Wabash Avenue, starring Betty Grable (a remake of Grable's 1943 film Coney Island).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-d9e946dd",
+   "l": "The Fall of Berlin (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Fall of Berlin (Padeniye Berlina) – (USSR).",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-da0b6d8e",
+   "l": "No Other Love (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"No Other Love\" adaptation from Chopin's Étude No. 3 in E major, Op. 10. w.m. Bob Russell & Paul Weston.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-da44b12f",
+   "l": "The Man Who Cheated Himself (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Man Who Cheated Himself, starring Lee J. Cobb and Jane Wyatt.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-da61e42f",
+   "l": "Let's Dance (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Let's Dance, starring Fred Astaire and Betty Hutton.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-db1cf1f7",
+   "l": "Broken Arrow (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Broken Arrow, starring James Stewart and Jeff Chandler.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-dc04ef11",
+   "l": "Summer Stock (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Summer Stock, starring Judy Garland and Gene Kelly, with Phil Silvers.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-dd44920e",
+   "l": "The Sound of Fury (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Sound of Fury, starring Frank Lovejoy and Lloyd Bridges.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-deb70916",
+   "l": "Where Danger Lives (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Where Danger Lives, starring Robert Mitchum and Faith Domergue in her film debut.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-dfd0c4b1",
+   "l": "I Almost Lost My Mind (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I Almost Lost My Mind\" w.m. Ivory Joe Hunter.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-dffe2c4a",
+   "l": "I'll Never Be Free (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"I'll Never Be Free\" w.m. Bennie Benjamin & George David Weiss.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-e09617d3",
+   "l": "Prima comunione (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Prima comunione (aka Father's Dilemma), starring Aldo Fabrizi – (Italy).",
+   "g": [
+    "screen"
+   ],
+   "lo": 12.5,
+   "la": 41.9,
+   "mc": "IT",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-e09f5275",
+   "l": "Young Man with a Horn (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Young Man with a Horn – Doris Day.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-e0b19c1b",
+   "l": "All About Eve (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: All About Eve, directed by Joseph L. Mankiewicz, starring Bette Davis, Anne Baxter, George Sanders, Celeste Holm, Hugh Marlowe, Marilyn Monroe – winner of 6 Oscars.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-e1e82168",
+   "l": "Auld Lang Syne (album)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Album: Auld Lang Syne – Bing Crosby.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-e221254e",
+   "l": "Babul (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Babul (Father's House), starring Dilip Kumar and Nargis – (India).",
+   "g": [
+    "screen"
+   ],
+   "lo": 83.0,
+   "la": 22.8,
+   "mc": "IN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-e4cf9a09",
+   "l": "Luck Be a Lady (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Luck Be a Lady\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-e71af0f2",
+   "l": "Gone to Earth (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Gone to Earth, starring Jennifer Jones – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-e7d5e85c",
+   "l": "Outside the Wall (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Outside the Wall, starring Richard Basehart and Marilyn Maxwell.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-e83e8257",
+   "l": "The Blue Lamp (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Blue Lamp, starring Jack Warner and Dirk Bogarde – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-e84d72cb",
+   "l": "The Consul (Gian Carlo Menotti)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Opera: Gian Carlo Menotti – The Consul.",
+   "g": [
+    "music",
+    "stage"
+   ]
+  },
+  {
+   "i": "tp1950-e9c63260",
+   "l": "Beqasoor (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Beqasoor, starring Madhubala – (India).",
+   "g": [
+    "screen"
+   ],
+   "lo": 83.0,
+   "la": 22.8,
+   "mc": "IN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-ec48bfd3",
+   "l": "Kill the Umpire (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Kill the Umpire, starring William Bendix, William Frawley, Una Merkel.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-ec809bc7",
+   "l": "Les Enfants Terribles (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Les Enfants Terribles, directed by Jean-Pierre Melville – (France).",
+   "g": [
+    "screen"
+   ],
+   "lo": 2.0,
+   "la": 47.0,
+   "mc": "FR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-ee48ea5d",
+   "l": "This Life of Mine (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: This Life of Mine (Wo zhe yi bei zi) – (China).",
+   "g": [
+    "screen"
+   ],
+   "lo": 103.452,
+   "la": 35.845,
+   "mc": "CN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-ee57dce4",
+   "l": "The Trap (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Trap (Past), directed by Martin Frič – (Czechoslovakia).",
+   "g": [
+    "screen"
+   ],
+   "lo": 14.417,
+   "la": 50.083,
+   "mc": "CZ",
+   "ap": 1,
+   "loc": "Czechoslovakia"
+  },
+  {
+   "i": "tp1950-f046d023",
+   "l": "Symphony No.4 (Walter Piston)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Composition: Walter Piston – Symphony No.4.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-f082e1f0",
+   "l": "The Gunfighter (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Gunfighter, starring Gregory Peck.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f14799f7",
+   "l": "Fugue For Tinhorns (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Fugue For Tinhorns\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-f1f0a567",
+   "l": "Side Street (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Side Street, starring Farley Granger and Cathy O'Donnell.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f2121023",
+   "l": "The Roving Kind (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Roving Kind\" adapt. w.m. Jessie Cavanaugh & Arnold Stanton.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-f42a8608",
+   "l": "The Killer That Stalked New York (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Killer That Stalked New York, starring Evelyn Keyes.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f4ed1af0",
+   "l": "King Solomon's Mines (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: King Solomon's Mines, starring Deborah Kerr and Stewart Granger.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f6046a45",
+   "l": "Orange Colored Sky (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"Orange Colored Sky\" w.m. Milton De Lugg & William Stein.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-f72a1f2e",
+   "l": "September Affair (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: September Affair, starring Joan Fontaine and Joseph Cotten.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f91c799e",
+   "l": "Dallas (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Dallas, starring Gary Cooper.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-f94218c9",
+   "l": "The Cry of the Wild Goose (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"The Cry of the Wild Goose\" w.m. Terry Gilkyson.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-fa997488",
+   "l": "A Life of Her Own (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: A Life of Her Own, starring Lana Turner and Ray Milland.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-fabba08f",
+   "l": "Armored Car Robbery (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Armored Car Robbery, starring Charles McGraw and William Talman.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-fad27fcd",
+   "l": "The Life of Wu Xun (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Life of Wu Xun (Wu Xun zhuan) – (China).",
+   "g": [
+    "screen"
+   ],
+   "lo": 103.452,
+   "la": 35.845,
+   "mc": "CN",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-fb92af0e",
+   "l": "Two Weeks with Love (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Two Weeks with Love, starring Jane Powell and Ricardo Montalbán.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-fc0555d4",
+   "l": "More I Cannot Wish You (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"More I Cannot Wish You\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
+  },
+  {
+   "i": "tp1950-fc0e02f1",
+   "l": "The Woman in Question (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: The Woman in Question, directed by Anthony Asquith, starring Jean Kent and Dirk Bogarde – (GB).",
+   "g": [
+    "screen"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-fd806a40",
+   "l": "Caiçara (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Caiçara, directed by and starring Adolfo Celi – (Brazil).",
+   "g": [
+    "screen"
+   ],
+   "lo": -53.0,
+   "la": -14.0,
+   "mc": "BR",
+   "mi": 1
+  },
+  {
+   "i": "tp1950-feafc05c",
+   "l": "Prehistoric Women (film)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_film",
+   "srcn": "1950 in film",
+   "uv": 1,
+   "wx": 1,
+   "d": "Film: Prehistoric Women, directed by Gregg C. Tallas.",
+   "g": [
+    "screen"
+   ]
+  },
+  {
+   "i": "tp1950-ff07e7c9",
+   "l": "A Bushel And A Peck (song)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Song: \"A Bushel And A Peck\" w.m. Frank Loesser.",
+   "g": [
+    "music"
+   ]
   },
   {
    "i": "tp1950-ad02c03b",
@@ -209,6 +5005,29 @@
    "loc": "New York City"
   },
   {
+   "i": "tp1950-a3af2c42",
+   "l": "Alive and Kicking (musical)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical: Alive and Kicking – Broadway revue opened at the Winter Garden Theatre on January 17 and ran for 46 performances.",
+   "g": [
+    "music",
+    "stage"
+   ],
+   "m": 1,
+   "dd": 17,
+   "lo": -74.006,
+   "la": 40.713,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York City"
+  },
+  {
    "i": "tp1950-c62f6dcd",
    "l": "Walt Disney Studios' animated film Cinderella debuts",
    "y": 1950,
@@ -224,6 +5043,28 @@
    ],
    "m": 2,
    "dd": 15
+  },
+  {
+   "i": "tp1950-2544591f",
+   "l": "Cello Sonata (1949) (Sergei Prokofiev)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Sergei Prokofiev's Cello Sonata (1949), Moscow (Rostropovich, Richter).",
+   "g": [
+    "music"
+   ],
+   "m": 3,
+   "dd": 1,
+   "lo": 37.617,
+   "la": 55.751,
+   "mc": "RU",
+   "ap": 1,
+   "loc": "Moscow"
   },
   {
    "i": "tp1950-b41da564",
@@ -243,6 +5084,135 @@
    "dd": 14
   },
   {
+   "i": "tp1950-beaa33c8",
+   "l": "Piano Concerto No. 2 (1948) (Heitor Villa-Lobos)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Heitor Villa-Lobos's Piano Concerto No. 2 (1948), Rio de Janeiro (João de Souza Lima [pt; de; ru] / Rio de Janeiro Municipal Theatre Symphony – Villa-Lobos).",
+   "g": [
+    "music"
+   ],
+   "m": 4,
+   "dd": 21,
+   "lo": -43.206,
+   "la": -22.911,
+   "mc": "BR",
+   "ap": 1,
+   "loc": "Rio de Janeiro"
+  },
+  {
+   "i": "tp1950-589e1fbf",
+   "l": "Piano Sonata No. 2 (1948) (Pierre Boulez)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Pierre Boulez's Piano Sonata No. 2 (1948), Paris (Grimaud).",
+   "g": [
+    "music"
+   ],
+   "m": 4,
+   "dd": 29,
+   "lo": 2.352,
+   "la": 48.857,
+   "mc": "FR",
+   "ap": 1,
+   "loc": "Paris"
+  },
+  {
+   "i": "tp1950-e3207299",
+   "l": "Montanhas de Brasil (Symphony No. 6) (1944) (Heitor Villa-Lobos)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Heitor Villa-Lobos's Montanhas de Brasil (Symphony No. 6) (1944), Rio de Janeiro (Rio de Janeiro Municipal Theatre Symphony – Villa-Lobos).",
+   "g": [
+    "music"
+   ],
+   "m": 4,
+   "dd": 29,
+   "lo": -43.206,
+   "la": -22.911,
+   "mc": "BR",
+   "ap": 1,
+   "loc": "Rio de Janeiro"
+  },
+  {
+   "i": "tp1950-a249b8f5",
+   "l": "The Jumping Frog of Calaveras County (Lukas Foss)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Opera: Lukas Foss – The Jumping Frog of Calaveras County (opera in two scenes, libretto by Jean Karsavina, premiered on May 18, 1950, at Indiana University).",
+   "g": [
+    "music",
+    "stage"
+   ],
+   "m": 5,
+   "dd": 18
+  },
+  {
+   "i": "tp1950-f4c659ca",
+   "l": "Four Last Songs (1948) (Richard Strauss)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Richard Strauss's Four Last Songs (1948), Royal Albert Hall, London (Flagstad / Philharmonia Orchestra – Furtwängler).",
+   "g": [
+    "music"
+   ],
+   "m": 5,
+   "dd": 22,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "London"
+  },
+  {
+   "i": "tp1950-6ba5d054",
+   "l": "Carousel (musical)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical: Carousel (Music: Richard Rodgers Lyrics and Book: Oscar Hammerstein II.) London production opened at the Drury Lane Theatre on June 7 and ran for 566 performances.",
+   "g": [
+    "music",
+    "stage"
+   ],
+   "m": 6,
+   "dd": 7,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "London"
+  },
+  {
    "i": "tp1950-6910d345",
    "l": "Louis Armstrong records the first American version of C'est si bon with the English lyrics by Jerry Seelen",
    "y": 1950,
@@ -258,6 +5228,28 @@
    ],
    "m": 6,
    "dd": 26
+  },
+  {
+   "i": "tp1950-9205f323",
+   "l": "Le Soleil des eaux (2nd version, subsequently withdrawn) (Pierre Boulez)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Pierre Boulez's Le Soleil des eaux (2nd version, subsequently withdrawn), Paris (Joachim, Mollet, Peyron / RTF National Orchestra – Désormière).",
+   "g": [
+    "music"
+   ],
+   "m": 7,
+   "dd": 18,
+   "lo": 2.352,
+   "la": 48.857,
+   "mc": "FR",
+   "ap": 1,
+   "loc": "Paris"
   },
   {
    "i": "tp1950-4c3f37e0",
@@ -277,6 +5269,27 @@
    "dd": 19
   },
   {
+   "i": "tp1950-3256f54e",
+   "l": "Five Flower Songs (Benjamin Britten)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of Benjamin Britten's Five Flower Songs, Darlington Hall, England (Imogen Holst conducting a student choir).",
+   "g": [
+    "music"
+   ],
+   "m": 7,
+   "dd": 23,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
    "i": "tp1950-16ec6359",
    "l": "Herbert Howells' Hymnus Paradisi is premiered at the Three Choirs Festival",
    "y": 1950,
@@ -291,6 +5304,28 @@
     "music"
    ],
    "m": 8
+  },
+  {
+   "i": "tp1950-5b70d445",
+   "l": "String Quartet in Four Parts (John Cage)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Premiere of John Cage's String Quartet in Four Parts, Black Mountain, North Carolina (Summer Session Quartet).",
+   "g": [
+    "music"
+   ],
+   "m": 8,
+   "dd": 12,
+   "lo": -80.0,
+   "la": 35.5,
+   "mc": "US",
+   "ap": 1,
+   "loc": "North Carolina"
   },
   {
    "i": "tp1950-cf51084b",
@@ -361,6 +5396,29 @@
    "dd": 11
   },
   {
+   "i": "tp1950-10cd43fc",
+   "l": "Call Me Madam (musical)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical: Call Me Madam (Music and Lyrics: Irving Berlin Book: Howard Lindsay and Russel Crouse.) Broadway production opened at the Imperial Theatre on October 12 and ran for 644 performances.",
+   "g": [
+    "music",
+    "stage"
+   ],
+   "m": 10,
+   "dd": 12,
+   "lo": -74.006,
+   "la": 40.713,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York City"
+  },
+  {
    "i": "tp1950-2fbd3b00",
    "l": "The Eleanor Steber Award is won by soprano Willabelle Underwood",
    "y": 1950,
@@ -375,6 +5433,29 @@
     "music"
    ],
    "m": 11
+  },
+  {
+   "i": "tp1950-04ac961a",
+   "l": "Out Of This World (musical)",
+   "y": 1950,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1950_in_music",
+   "srcn": "1950 in music",
+   "uv": 1,
+   "wx": 1,
+   "d": "Musical: Out Of This World (Music and Lyrics: Cole Porter Book: Dwight Taylor and Reginald Lawrence) Broadway production opened at the New Century Theatre on December 21 and ran for 157 performances.",
+   "g": [
+    "music",
+    "stage"
+   ],
+   "m": 12,
+   "dd": 21,
+   "lo": -74.006,
+   "la": 40.713,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York City"
   },
   {
    "i": "tp1970-c37f7879",
@@ -594,7 +5675,12 @@
    "g": [
     "sport"
    ],
-   "m": 7
+   "m": 7,
+   "lo": -3.189,
+   "la": 55.953,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "Edinburgh"
   },
   {
    "i": "tp1970-c6ccff8a",
@@ -629,11 +5715,11 @@
    ],
    "m": 8,
    "dd": 22,
-   "lo": -120.0,
-   "la": 37.0,
+   "lo": -118.244,
+   "la": 34.052,
    "mc": "US",
    "ap": 1,
-   "loc": "California"
+   "loc": "Los Angeles"
   },
   {
    "i": "tp1970-11563900",
@@ -702,11 +5788,11 @@
    ],
    "m": 11,
    "dd": 14,
-   "lo": -80.5,
-   "la": 39.0,
+   "lo": -82.578,
+   "la": 38.374,
    "mc": "US",
    "ap": 1,
-   "loc": "West Virginia"
+   "loc": "Huntington"
   },
   {
    "i": "tp1970-5454a478",
@@ -722,7 +5808,12 @@
    "g": [
     "sport"
    ],
-   "m": 12
+   "m": 12,
+   "lo": 100.517,
+   "la": 13.75,
+   "mc": "TH",
+   "ap": 1,
+   "loc": "Bangkok"
   },
   {
    "i": "tp1970-c3646a4f",
@@ -834,11 +5925,11 @@
    ],
    "m": 4,
    "dd": 10,
-   "lo": -100.0,
-   "la": 31.0,
+   "lo": -97.739,
+   "la": 30.36,
    "mc": "US",
    "ap": 1,
-   "loc": "Texas"
+   "loc": "Austin"
   },
   {
    "i": "tp1980-07976400",
@@ -872,7 +5963,12 @@
     "sport"
    ],
    "m": 6,
-   "dd": 12
+   "dd": 12,
+   "lo": 37.617,
+   "la": 55.751,
+   "mc": "RU",
+   "ap": 1,
+   "loc": "Moscow"
   },
   {
    "i": "tp1980-c49ac89f",
@@ -946,11 +6042,11 @@
    ],
    "m": 8,
    "dd": 2,
-   "lo": -85.58,
-   "la": 44.34,
+   "lo": -83.047,
+   "la": 42.332,
    "mc": "US",
    "ap": 1,
-   "loc": "Michigan"
+   "loc": "Detroit"
   },
   {
    "i": "tp1980-55f269d3",
@@ -968,11 +6064,11 @@
    ],
    "m": 8,
    "dd": 15,
-   "lo": -158.0,
-   "la": 21.5,
+   "lo": -157.857,
+   "la": 21.305,
    "mc": "US",
    "ap": 1,
-   "loc": "Hawaii"
+   "loc": "Honolulu"
   },
   {
    "i": "tp1980-c5e4cac7",
@@ -1024,11 +6120,11 @@
    ],
    "m": 11,
    "dd": 25,
-   "lo": -92.0,
-   "la": 31.0,
+   "lo": -90.078,
+   "la": 29.976,
    "mc": "US",
    "ap": 1,
-   "loc": "Louisiana"
+   "loc": "New Orleans"
   },
   {
    "i": "tp1980-6c2e55bb",
@@ -1131,11 +6227,11 @@
    ],
    "m": 3,
    "dd": 24,
-   "lo": -86.0,
-   "la": 36.0,
+   "lo": -86.81,
+   "la": 36.088,
    "mc": "US",
    "ap": 1,
-   "loc": "Tennessee"
+   "loc": "Nashville"
   },
   {
    "i": "tp1990-165ccaa9",
@@ -1385,7 +6481,11 @@
     "sport"
    ],
    "m": 4,
-   "dd": 17
+   "dd": 17,
+   "lo": -98.579,
+   "la": 39.828,
+   "mc": "US",
+   "mi": 1
   },
   {
    "i": "tp2025-304a1c0a",
@@ -1813,11 +6913,11 @@
    ],
    "m": 4,
    "dd": 10,
-   "lo": 44.0,
-   "la": 42.0,
-   "mc": "GE",
+   "lo": -81.975,
+   "la": 33.47,
+   "mc": "US",
    "ap": 1,
-   "loc": "Georgia"
+   "loc": "Augusta"
   },
   {
    "i": "tp2025-fb0b4d72",
@@ -1977,11 +7077,11 @@
    ],
    "m": 5,
    "dd": 15,
-   "lo": -87.993,
-   "la": 30.817,
+   "lo": -86.748,
+   "la": 33.584,
    "mc": "US",
    "ap": 1,
-   "loc": "Alabama"
+   "loc": "Birmingham"
   },
   {
    "i": "tp2025-f8bc1af7",
@@ -1999,11 +7099,11 @@
    ],
    "m": 5,
    "dd": 15,
-   "lo": -80.0,
-   "la": 35.5,
+   "lo": -80.959,
+   "la": 35.218,
    "mc": "US",
    "ap": 1,
-   "loc": "North Carolina"
+   "loc": "Charlotte"
   },
   {
    "i": "tp2025-ab342d92",
@@ -2304,11 +7404,11 @@
    ],
    "m": 6,
    "dd": 19,
-   "lo": -82.5,
-   "la": 40.5,
+   "lo": -81.518,
+   "la": 41.073,
    "mc": "US",
    "ap": 1,
-   "loc": "Ohio"
+   "loc": "Akron"
   },
   {
    "i": "tp2025-31bdd802",
@@ -2386,11 +7486,11 @@
    ],
    "m": 6,
    "dd": 26,
-   "lo": -105.5,
-   "la": 39.0,
+   "lo": -104.712,
+   "la": 38.736,
    "mc": "US",
    "ap": 1,
-   "loc": "Colorado"
+   "loc": "Colorado Springs"
   },
   {
    "i": "tp2025-4db3f91c",
@@ -2451,10 +7551,11 @@
    ],
    "m": 6,
    "dd": 28,
-   "lo": -98.579,
-   "la": 39.828,
+   "lo": -73.767,
+   "la": 42.65,
    "mc": "US",
-   "mi": 1
+   "ap": 1,
+   "loc": "Albany"
   },
   {
    "i": "tp2025-bb726a47",
@@ -2675,12 +7776,7 @@
     "sport"
    ],
    "m": 7,
-   "dd": 15,
-   "lo": -2.917,
-   "la": 55.017,
-   "mc": "GB",
-   "ap": 1,
-   "loc": "Cumberland"
+   "dd": 15
   },
   {
    "i": "tp2025-06d021d6",
@@ -3055,10 +8151,11 @@
    ],
    "m": 8,
    "dd": 23,
-   "lo": -98.579,
-   "la": 39.828,
+   "lo": -110.926,
+   "la": 32.222,
    "mc": "US",
-   "mi": 1
+   "ap": 1,
+   "loc": "Tucson"
   },
   {
    "i": "tp2025-b0f65f9b",

@@ -14,6 +14,11 @@ What goes in:
     month heading and begins with a day; an item with no date goes in only in an "Events" section and with a month
     heading, never with the year alone;
   - its text is a sentence of at least five words.
+  - a line of a list of works (films released, albums, compositions, operas, musicals, musical films, published
+    songs) that links the work's own article: a record of the year (with a day only where the line gives one:
+    "opened … on January 17"), its text the line after the kind of work ("Film: All About Eve, directed by …");
+    and a row of a music article's "Premieres" table (composer, work, date, town). A work in two lists goes in
+    once with both topics; one that a dated line of the article already names is left out.
 Each becomes a record like those of the year articles (build_events.py): 'd' is the item's own text (Wikipedia,
 CC BY-SA), 'wx' 1, 'uv' 1 (the date is the article's, not checked in Wikidata), 'src' the article, 'srcn' its
 title, 'g' the topic. The label is the text cut at the first clause.
@@ -30,9 +35,11 @@ import os
 import re
 import sys
 import hashlib
+import math
 
 TOPIC_OF = {'sports': 'sport', 'music': 'music', 'film': 'screen', 'television': 'screen', 'theatre': 'stage',
             'literature': 'books', 'art': 'art', 'science': 'science'}
+TOPICS_ORDER = ['sport', 'music', 'stage', 'screen', 'books', 'art', 'science']
 TYPE_OF = {'sport': 'other', 'music': 'culture', 'screen': 'culture', 'stage': 'culture', 'books': 'culture',
            'art': 'culture', 'science': 'invention'}
 TITLE_OF = {'sports': '{} in sports', 'music': '{} in music', 'film': '{} in film', 'television': '{} in television',
@@ -44,6 +51,19 @@ SKIP_SEC = re.compile(r'birth|death|died|obituar|reference|see also|external lin
                       r'bibliograph|footnote|citation', re.I)
 EVENT_SEC = re.compile(r'^(events|other events|notable events|events and achievements)$', re.I)
 SKIP_TAGS = {'table', 'style', 'script', 'sup', 'figure', 'figcaption'}
+
+# sections that list works of the year, one to a line: (heading, what each line is, its topics, the title comes
+# after the maker's name "Composer – Title")
+WORK_SECS = [
+    (re.compile(r'^(?:notable |other |selected )?(?:feature )?films?(?: released)?(?: in \d{4})?$|^notable films|'
+                r'^films? released', re.I), 'Film', ['screen'], False),
+    (re.compile(r'^musical films?$', re.I), 'Musical film', ['music', 'screen'], False),
+    (re.compile(r'^albums?(?: released)?$', re.I), 'Album', ['music'], False),
+    (re.compile(r'^(?:classical )?compositions$|^new works$', re.I), 'Composition', ['music'], True),
+    (re.compile(r'^operas?$', re.I), 'Opera', ['music', 'stage'], True),
+    (re.compile(r'^musical theat(?:re|er)$|^musicals$', re.I), 'Musical', ['music', 'stage'], False),
+    (re.compile(r'^(?:published )?popular (?:music|songs)$|^published songs$', re.I), 'Song', ['music'], False),
+]
 
 
 class Page(html.parser.HTMLParser):
@@ -210,6 +230,9 @@ def gazetteer(data):
                 centre[e['mc']][(e['lo'], e['la'])] += 1
             elif e.get('loc'):
                 locs[e['loc']][(e['lo'], e['la'], e['mc'])] += 1
+                if e['mc'] == 'US' and e.get('c') and e['loc'] != e['c']:
+                    # a US town is looked up with its state ("Memphis, Tennessee"), as the build put it in one
+                    locs[e['loc'] + ', ' + e['c']][(e['lo'], e['la'], e['mc'])] += 1
     gaz = {}
     for n, c in locs.items():
         by_iso = {}
@@ -242,21 +265,28 @@ PLACE = re.compile(r'\b(?:in|at)\s+((?:the\s+)?[A-ZÀ-Þ][\w.\'’ÀÁÂÃÄÅÆ
                    r'(?:,\s*[A-ZÀ-Þ][\w.\'’\-]*(?:\s+[A-ZÀ-Þ][\w.\'’\-]*)*)?)')
 
 
-def place(e, links, G):
+def place(e, links, G, cands=None):
     """Put a record at the first place named in its text (or its links) that GAZ knows; else at the centre of the
     first country named (mi); else nowhere. Returns how it was placed."""
     gaz, countries, cpt, us, _ = G
     text = e['d']
-    cands = [m.group(1).strip() for m in PLACE.finditer(text)]
-    cands += [t for t, _ in links]
+    if cands is None:
+        cands = [m.group(1).strip() for m in PLACE.finditer(text)]
+        cands += [t for t, _ in links]
     # a place named as where something came from ("relocated from Seattle") is not where it happened
     cands = [c for c in cands if not re.search(r'\bfrom\s+(?:the\s+)?' + re.escape(c.split(',')[0]), text)]
     first_country = None
     for c in cands:
+        c = re.split(r'(?<![A-Z][a-z])(?<![A-Z])\.\s', c)[0].rstrip('.,;: ')     # "in Canton, Ohio. Of the teams": the sentence ends
         c = re.sub(r'^the\s+', '', c) if c.startswith('the ') and c not in countries else c
         parts = [x.strip() for x in c.split(',')]
         city, region = parts[0], (parts[1] if len(parts) > 1 else None)
-        if region and region in countries:
+        # "Atlanta, Georgia": the US state where the town is one of our US places, not the country
+        us_town = region in us and any(r[2] == 'US' for r in gaz.get(city, []))
+        if region in us and region in countries and not us_town and \
+                not any(r[2] == countries[region] for r in gaz.get(city, [])):
+            continue        # "Cumberland, Georgia" with neither known: the state or the country, not told
+        if region and region in countries and not us_town:
             iso = countries[region]
         elif region and region in us:
             iso = 'US'
@@ -267,6 +297,16 @@ def place(e, links, G):
         # give the name one place (in one country, or two-thirds of the uses at least).
         names = ([c] if region else []) + ([city] if region not in us else
                                           [region] if region not in ('New York', 'Washington') else [])
+        st = [r for r in gaz.get(region, []) if r[2] == 'US'] if iso == 'US' else []
+        if st and city in gaz:
+            # a US town our events have without its state: taken where its point is near that state's
+            slo, sla = st[0][0], st[0][1]
+            near = [r for r in gaz[city] if r[2] == 'US' and abs(r[0] - slo) * math.cos(math.radians(sla)) * 111
+                    + abs(r[1] - sla) * 111 < 700]
+            if near:
+                lo, la, mc, _ = near[0]
+                e['lo'], e['la'], e['mc'], e['ap'], e['loc'] = lo, la, mc, 1, city
+                return 'place'
         for name in names:
             rows = gaz.get(name)
             if not rows:
@@ -295,6 +335,83 @@ def place(e, links, G):
     return None
 
 
+def work_sec(heads):
+    """The WORK_SECS entry of the innermost heading that names a list of works, if any."""
+    for lvl in sorted(heads, reverse=True):
+        for rx, kind, topics, maker_first in WORK_SECS:
+            if rx.match(heads[lvl].strip()):
+                return kind, topics, maker_first
+    return None
+
+
+COUNTRY_TAG = re.compile(r'\((?:[^()]*?,\s*)?(?P<c>[A-Z][\w. ]+?)\)\s*\.?$')
+ON_DATE = re.compile(r'\b(?:on|premiered|opened|released)\s+(?:on\s+)?' + MON + r'\s+(\d{1,2})\b')
+
+
+def work_line(it, text, ws):
+    """(title, link of the work, body, date (m, d) or None, place names) of a line of a list of works, or None."""
+    kind, topics, maker_first = ws
+    if maker_first:
+        m = re.match(r'^(?P<maker>[^–—:]+?)\s+[–—:-]\s+(?P<title>.+)$', text)
+        if not m:
+            return None
+        title = re.split(r'\s*[,(]', m.group('title'), maxsplit=1)[0].strip()
+        maker = m.group('maker').strip()
+    else:
+        t = text.lstrip('"“')
+        title = re.split(r'["”]|,|\s[–—-]\s|\s\(|\sstarring\b|\sdirected\b', t, maxsplit=1)[0].strip()
+        maker = None
+    if not title or len(title) > 90:
+        return None
+    # the work's own article: a link whose text is the title
+    link = next((lt for lt, txt in it['links'] if txt.strip('"“” ') == title), None)
+    if link is None:
+        return None
+    if kind == 'Album' and re.search(r'\s[–—-]\s*' + re.escape(title) + r'\s*$', text):
+        return None         # an album named after its artist: the link is to the artist
+    dt = None
+    m = ON_DATE.search(text)
+    if m:
+        dt = (MONTHS.index(m.group(1).lower()) + 1, int(m.group(2)))
+    places = []
+    if re.search(r'\bBroadway\b', text):
+        places.append('New York City')
+    if re.search(r'\b(?:London|West End) production\b', text):
+        places.append('London')
+    m = COUNTRY_TAG.search(text)
+    if m:
+        c = m.group('c').strip()
+        places.append({'U.S.': 'United States', 'US': 'United States', 'USA': 'United States', 'GB': 'United Kingdom',
+                       'UK': 'United Kingdom', 'U.K.': 'United Kingdom'}.get(c, c))
+    return title, link, maker, dt, places
+
+
+def premieres(raw):
+    """Rows of the "Premieres" tables of a music article: dicts of composer, work, date, place, performers, links."""
+    out = []
+    for sm in re.finditer(r'<h[234][^>]*>\s*Premieres\s*</h[234]>(.*?)(?=<h[234])', raw, re.S):
+        for tm in re.finditer(r'<table[^>]*>(.*?)</table>', sm.group(1), re.S):
+            rows = re.findall(r'<tr[^>]*>(.*?)</tr>', tm.group(1), re.S)
+            if not rows:
+                continue
+            head = [norm(html.unescape(re.sub(r'<[^>]+>', '', c))) for c in re.findall(r'<th[^>]*>(.*?)</th>', rows[0], re.S)]
+            for r in rows[1:]:
+                cells = re.findall(r'<td[^>]*>(.*?)</td>', r, re.S)
+                if len(cells) != len(head):
+                    continue
+                row = {}
+                links = []
+                for h, c in zip(head, cells):
+                    c = re.sub(r'<sup.*?</sup>', '', c, flags=re.S)
+                    for href, txt in re.findall(r'<a[^>]*href="\./([^"#?]+)"[^>]*>(.*?)</a>', c, re.S):
+                        if ':' not in href:
+                            links.append((html.unescape(href).replace('_', ' '), html.unescape(re.sub(r'<[^>]+>', '', txt))))
+                    row[h] = clean(html.unescape(re.sub(r'<[^>]+>', '', c)))
+                row['links'] = links
+                out.append(row)
+    return out
+
+
 def extract(raw):
     p = Page()
     p.feed(raw)
@@ -308,6 +425,8 @@ def main():
     how = {}
     report = '--report' in sys.argv
     recs, seen = [], set()
+    ev_links = set()        # (year, article) of the dated lines' links: a work among them is not listed again
+    work_seen = {}          # (year, article) of the works taken: a work in two lists (or two articles) goes in once
     for f in sorted(os.listdir(pages)):
         if not f.endswith('.meta.json'):
             continue
@@ -323,6 +442,50 @@ def main():
         title = TITLE_OF[kind].format(year)
         src = meta.get('final') or meta['url']        # the address the article was read from
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
+        def add(body, m, d, gs, label, links, cands=None, sec=''):
+            if not body.endswith(('.', '!', '?', '…', '”', '"')):
+                body += '.'
+            key = (year, body.lower())
+            if key in seen:
+                return
+            seen.add(key)
+            rid = 'tp' + str(year) + '-' + hashlib.sha1((gs[0] + '|' + body).encode()).hexdigest()[:8]
+            e = {'i': rid, 'l': label, 'y': year, 't': TYPE_OF[gs[0]], 's': 2, 'src': src, 'srcn': title,
+                 'uv': 1, 'wx': 1, 'd': body, 'g': gs}
+            if m:
+                e['m'] = m
+                if d:
+                    e['dd'] = d
+            if G:
+                k = place(e, links, G, cands)
+                how[k] = how.get(k, 0) + 1
+            if report:
+                e['_sec'] = sec
+            recs.append(e)
+            return e
+
+        # the "Premieres" tables of a music article: a work, its date and its town
+        if kind == 'music':
+            for r in premieres(raw):
+                comp, work = r.get('composer', ''), r.get('composition') or r.get('work', '')
+                when = re.match(r'(\d{4})-(\d{2})-(\d{2})$', r.get('date', ''))
+                if not comp or not work or not when or int(when.group(1)) != year:
+                    continue
+                link = next((lt for lt, txt in r['links'] if txt.strip() and txt.strip() in work), None)
+                if link is None or (G and (year, link) in G[4]) or (year, link) in work_seen:
+                    continue
+                work_seen[(year, link)] = None
+                comp = re.sub(r'\s*\([^)]*\)', '', comp).strip()
+                if ',' in comp and comp.count(',') == 1:
+                    last, first = [x.strip() for x in comp.split(',')]
+                    comp = first + ' ' + last
+                where = r.get('location', '')
+                body = 'Premiere of ' + comp + "'s " + work + (', ' + where if where else '')
+                if r.get('performers'):
+                    body += ' (' + r['performers'] + ')'
+                cands = [where] + [x.strip() for x in where.split(',')] if where else []
+                work_seen[(year, link)] = add(body, int(when.group(2)), int(when.group(3)), ['music'],
+                                              label_of(work + ' (' + comp + ')'), r['links'], cands, 'Premieres')
         for it in extract(raw):
             heads = it['heads']
             sec = ' / '.join(heads[k] for k in sorted(heads))
@@ -333,6 +496,27 @@ def main():
             dt = date_of(text, mh)
             if it['parent']:
                 continue        # a line under a dated item (its winners, its results): the item goes in
+            ws = work_sec(heads) if dt is None else None
+            if ws:
+                w = work_line(it, text, ws)
+                if not w:
+                    continue
+                wtitle, link, maker, wdt, places = w
+                if G and (year, link) in G[4]:
+                    continue
+                kname, gs, _ = ws
+                if (year, link) in work_seen:
+                    # the same work in another list (a film among the musical films): it has both topics
+                    prev = work_seen[(year, link)]
+                    if prev is not None:
+                        prev['g'] = [k for k in TOPICS_ORDER if k in set(prev['g']) | set(gs)]
+                    continue
+                work_seen[(year, link)] = None
+                label = wtitle + ' (' + (maker if maker else kname.lower()) + ')'
+                body = kname + ': ' + text
+                work_seen[(year, link)] = add(body, wdt[0] if wdt else None, wdt[1] if wdt else 0, gs,
+                                              label_of(label), it['links'], places, sec)
+                continue
             if dt is None:
                 if not (mh and any(EVENT_SEC.match(heads[k]) for k in heads)):
                     continue
@@ -357,25 +541,11 @@ def main():
             # the same thing among our events already (its article, in the same year)
             if G and ((it['links'] and (year, it['links'][0][0]) in G[4]) or (year, norm(body)) in G[4]):
                 continue
-            if not body.endswith(('.', '!', '?', '…', '”', '"')):
-                body += '.'
-            key = (year, body.lower())
-            if key in seen:
-                continue
-            seen.add(key)
-            rid = 'tp' + str(year) + '-' + hashlib.sha1((g + '|' + body).encode()).hexdigest()[:8]
-            e = {'i': rid, 'l': label_of(body), 'y': year, 't': TYPE_OF[g], 's': 2, 'src': src, 'srcn': title,
-                 'uv': 1, 'wx': 1, 'd': body, 'g': [g]}
-            if m:
-                e['m'] = m
-                if d:
-                    e['dd'] = d
-            if G:
-                k = place(e, it['links'], G)
-                how[k] = how.get(k, 0) + 1
-            if report:
-                e['_sec'] = sec
-            recs.append(e)
+            ev_links.update((year, lt) for lt, _ in it['links'])
+            add(body, m, d, [g], label_of(body if body.endswith(('.', '!', '?', '…', '”', '"')) else body + '.'),
+                it['links'], None, sec)
+    drop = {id(e) for k, e in work_seen.items() if e is not None and k in ev_links}
+    recs = [e for e in recs if id(e) not in drop]
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in sports", "YEAR in music" and like articles, as '
                      'tools/topic_years.py reads them', 'events': recs}

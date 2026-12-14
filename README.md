@@ -1458,7 +1458,13 @@ neither say
   ("relocated from Seattle") is not taken. A calendar line of 2020 or 2021 ("2020 Boston
   Marathon in Boston") goes in only when it says what happened, as many events of those years were called off,
   and a line that names a cancellation or a postponement never does. A line whose article or text is already
-  among the events of that year is left out.
+  among the events of that year is left out. Their lists of works go in as well, each with the year alone
+  unless the line gives a day: the films released, albums, compositions, operas, musicals, musical films and
+  published songs (a line goes in only where it links the work's own article; "Film: All About Eve, directed
+  by …"), and the rows of the music articles' "Premieres" tables (composer, work, date and town). A work is
+  placed only by the country its line names ("– (Italy)"), a Broadway or London production, or a premiere's
+  town; the others are in the lists but not on the map. A record added before takes the place its file gives
+  when the script places it better (`tools/event_patch.py` moves it).
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

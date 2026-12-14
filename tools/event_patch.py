@@ -551,6 +551,35 @@ def main(check=False):
         meta_pairs.append((None, copy.deepcopy(e)))
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
+    # one added earlier takes the place its file now gives (tools/topic_years.py places it better as it improves)
+    added_ids = {e['i'] for e in added}
+    for e0 in added_records():
+        cur = by_id.get(e0['i'])
+        if cur is None or e0['i'] in added_ids:
+            continue
+        new = copy.deepcopy(cur)
+        for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi'):
+            if e0.get(k) is None:
+                new.pop(k, None)
+            else:
+                new[k] = e0[k]
+        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi')):
+            continue
+        for k in ('p', 'pw', 'c', 'ci'):
+            new.pop(k, None)
+        if new.get('lo') is not None:
+            t = territory(new['lo'], new['la'], new['y'])
+            if t:
+                new['p'], new['pw'] = t['n'], t['p']
+            st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
+            if st:
+                new['c'], new['ci'] = st
+        before = copy.deepcopy(cur)
+        replace(cur, new)
+        changed.append((first.pop(cur['i'], before), cur))
+        meta_pairs.append((before, copy.deepcopy(cur)))
+        log.append(f'{cur["i"]} {cur["l"]}: placed again, {before.get("loc") or before.get("mc")} -> '
+                   f'{cur.get("loc") or cur.get("mc")}')
     for e in removed:
         del by_id[e['i']]
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
