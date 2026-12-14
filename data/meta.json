@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 131357,
+  "events": 131461,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 83578,
-  "coordinatesFromLocation": 43798,
+  "withCoordinates": 83610,
+  "coordinatesFromLocation": 43824,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 109312,
+  "placedInModernCountry": 109344,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -138,10 +138,10 @@
   "discovery": 2301,
   "religion": 3088,
   "founding": 6074,
-  "culture": 3032,
+  "culture": 3096,
   "birth": 5902,
   "death": 5789,
-  "other": 8952
+  "other": 8992
  },
  "eventsByEra": {
   "before 3000 BC": 205,
@@ -149,8 +149,8 @@
   "500 BC to AD 500": 9136,
   "500 to 1500": 23630,
   "1500 to 1800": 21241,
-  "1800 to 1900": 19087,
-  "1900 to today": 56803
+  "1800 to 1900": 19099,
+  "1900 to today": 56895
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -176,7 +176,7 @@
    "1500-1700": 791,
    "1700s": 111,
    "1800s": 630,
-   "1900-today": 3168
+   "1900-today": 3172
   },
   "Europe": {
    "before 500 BC": 195,
@@ -185,8 +185,8 @@
    "1000-1500": 7568,
    "1500-1700": 5119,
    "1700s": 2999,
-   "1800s": 4785,
-   "1900-today": 15605
+   "1800s": 4790,
+   "1900-today": 15616
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -196,7 +196,7 @@
    "1500-1700": 872,
    "1700s": 342,
    "1800s": 2379,
-   "1900-today": 3685
+   "1900-today": 3686
   },
   "Middle East": {
    "before 500 BC": 379,
@@ -226,7 +226,7 @@
    "1500-1700": 429,
    "1700s": 1113,
    "1800s": 3223,
-   "1900-today": 6867
+   "1900-today": 6877
   },
   "Oceania": {
    "before 500 BC": 2,
@@ -252,7 +252,7 @@
    "1500-1700": 563,
    "1700s": 482,
    "1800s": 357,
-   "1900-today": 2937
+   "1900-today": 2938
   },
   "Southeast Asia": {
    "before 500 BC": 6,
@@ -281,8 +281,8 @@
    "1000-1500": 2928,
    "1500-1700": 2372,
    "1700s": 1366,
-   "1800s": 2633,
-   "1900-today": 8748
+   "1800s": 2640,
+   "1900-today": 8813
   }
  },
  "yearRange": {

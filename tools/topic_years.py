@@ -20,6 +20,11 @@ What goes in:
     and a row of a music article's "Premieres" table (composer, work, date, town). A work in two lists goes in
     once with both topics; one that a dated line of the article already names is left out. A work on a line under
     its maker's name ("Ludwig van Beethoven" / "Symphony No. 1") is read as "maker – work";
+  - in a literature article, the new books under Fiction, Children, Drama, Poetry and Non-fiction ("Chinua Achebe –
+    No Longer at Ease"), as works; a play is books and theatre;
+  - a line of an Awards section ("Nobel Prize in Literature: Saint-John Perse"), for the year;
+  - in a science article, a line of a subject section (Biology, Medicine, …) with no date that says what was done
+    ("A tungsten halogen lamp bulb is patented by …"), for the year;
   - a row of a table with a date and a name (award ceremonies, festivals, races: "January 5 | 77th Golden Globe
     Awards | … | Beverly Hills, California, U.S."), placed at its town, with its winner where the table gives one;
   - a row of a film article's table of the year's highest-grossing films (rank, title, distributor, gross); a film
@@ -68,7 +73,19 @@ WORK_SECS = [
     (re.compile(r'^operas?$', re.I), 'Opera', ['music', 'stage'], True),
     (re.compile(r'^musical theat(?:re|er)$|^musicals$', re.I), 'Musical', ['music', 'stage'], False),
     (re.compile(r'^(?:published )?popular (?:music|songs)$|^published songs$', re.I), 'Song', ['music'], False),
+    (re.compile(r'^(?:methods and theory writings|writings on music)$', re.I), 'Writing on music', ['music', 'books'],
+     True),
+    # "YEAR in literature": New books
+    (re.compile(r'^(?:fiction|novels?|new novels?|short stories)$', re.I), 'Book', ['books'], True),
+    (re.compile(r'^children(?:\'s)?(?: and young people| literature|\'s books)?$', re.I), "Children's book", ['books'],
+     True),
+    (re.compile(r'^(?:drama|plays|new plays|new drama)$', re.I), 'Play', ['books', 'stage'], True),
+    (re.compile(r'^poetry$', re.I), 'Poetry', ['books'], True),
+    (re.compile(r'^(?:non-?fiction|biography and autobiography|history|biography|memoirs?)$', re.I), 'Book',
+     ['books'], True),
 ]
+# sections of awards: "Nobel Prize in Literature: Saint-John Perse", one to a line, of the year
+AWARD_SEC = re.compile(r'^(?:awards?|awards and honou?rs|prizes|nobel prizes?|honou?rs)$', re.I)
 
 
 class Page(html.parser.HTMLParser):
@@ -157,6 +174,7 @@ _SEP = r'(?:\s*\([^)]*\))?\s*(?:[–:-]|—)\s*(?!\d{1,2}\b)'
 DATE_MD = re.compile(r'^(?P<mon>' + MON[1:-1] + r')\s+(?P<day>\d{1,2})' + _END + _SEP + r'(?P<rest>.+)$')
 DATE_DM = re.compile(r'^(?P<day>\d{1,2})(?:\s*[–-]\s*\d{1,2})?\s+(?P<mon>' + MON[1:-1] + r')' + _END + _SEP + r'(?P<rest>.+)$')
 DAY_ONLY = re.compile(r'^(?P<day>\d{1,2})' + _END + _SEP + r'(?P<rest>.+)$')
+DATE_MD_NS = re.compile(r'^(?P<mon>' + MON[1:-1] + r')\s+(?P<day>\d{1,2})\s+(?=[A-Z])(?P<rest>.+)$')  # "February 13 Max Perutz …"
 MONTH_ONLY = re.compile(r'^(?P<mon>' + MON[1:-1] + r')(?:\s*[–-]\s*' + MON + r')?' + _END + _SEP + r'(?P<rest>.+)$')
 
 
@@ -173,7 +191,7 @@ FRAGMENT = re.compile(r'^(Division|Group|Round|Stage|Leg|Heat|Pool|Day|Week|Race
 
 def date_of(text, month_head):
     """(month, day, rest) of an item's text; day 0 when the item gives the month alone."""
-    for rx in (DATE_MD, DATE_DM, MONTH_ONLY):
+    for rx in (DATE_MD, DATE_DM, MONTH_ONLY, DATE_MD_NS):
         m = rx.match(text)
         if m:
             g = m.groupdict()
@@ -196,6 +214,7 @@ def month_head(heads):
 def clean(t):
     t = re.sub(r'\[\s*(\d+|[a-z]|citation needed|note \d+|nb \d+)\s*\]', '', t)
     t = re.sub(r'\(\s+', '(', re.sub(r'\s+\)', ')', t))
+    t = re.sub(r'\s*\[(?:[a-z]{2,3}(?:-[a-z]+)?(?:;\s*)?)+\]', '', t)     # "[pt; de; ru]": the article in other Wikipedias
     t = re.sub(r'\s+([,.;:])', r'\1', t)
     return ' '.join(t.split()).strip(' –-:')
 
@@ -341,11 +360,15 @@ def place(e, links, G, cands=None):
     return None
 
 
-def work_sec(heads):
-    """The WORK_SECS entry of the innermost heading that names a list of works, if any."""
+LIT_ONLY = {'Book', "Children's book", 'Play', 'Poetry'}
+
+
+def work_sec(heads, page_kind=None):
+    """The WORK_SECS entry of the innermost heading that names a list of works, if any (the sections of new books
+    only in a literature article: "History" or "Drama" means something else elsewhere)."""
     for lvl in sorted(heads, reverse=True):
         for rx, kind, topics, maker_first in WORK_SECS:
-            if rx.match(heads[lvl].strip()):
+            if rx.match(heads[lvl].strip()) and (kind not in LIT_ONLY or page_kind in ('literature', 'theatre')):
                 return kind, topics, maker_first
     return None
 
@@ -558,9 +581,9 @@ def main():
             text = clean(it['text'])
             mh = month_head(heads)
             dt = date_of(text, mh)
-            if it['parent'] and not (dt is None and (work_sec(heads) or (0, 0, False))[2]):
+            if it['parent'] and not (dt is None and (work_sec(heads, kind) or (0, 0, False))[2]):
                 continue        # a line under a dated item (its winners, its results): the item goes in
-            ws = work_sec(heads) if dt is None else None
+            ws = work_sec(heads, kind) if dt is None else None
             if ws and it['parent']:
                 # a work on a line under its maker ("Ludwig van Beethoven" / "Symphony No. 1")
                 par = clean(it['parent'])
@@ -586,6 +609,18 @@ def main():
                 body = kname + ': ' + text
                 work_seen[(year, link)] = add(body, wdt[0] if wdt else None, wdt[1] if wdt else 0, gs,
                                               label_of(label), it['links'], places, sec)
+                continue
+            if dt is None and not it['parent'] and any(AWARD_SEC.match(heads[k].strip()) for k in heads):
+                # an award of the year: "Nobel Prize in Literature: Saint-John Perse"
+                if it['links'] and re.search(r'\S\s*[:–—-]\s+\S', text) and 3 <= len(text.split()) <= 40:
+                    named = re.search(r'award|prize|medal|trophy|honou?r|athlete of the year|of the year',
+                                      re.split(r'\s*[:–—]\s', text, maxsplit=1)[0], re.I)
+                    add(text if named else 'Award: ' + text, None, 0, [g], label_of(text), it['links'], [], sec)
+                continue
+            if dt is None and kind == 'science' and not it['parent'] and it['links'] and len(text.split()) >= 8 \
+                    and HAPPENED.search(text) and not (G and (year, norm(text)) in G[4]):
+                # a line of a subject section of a science article that tells what was done that year, with no day
+                add(text[0].upper() + text[1:], None, 0, [g], label_of(text), it['links'], None, sec)
                 continue
             if dt is None:
                 if not (mh and any(EVENT_SEC.match(heads[k]) for k in heads)):

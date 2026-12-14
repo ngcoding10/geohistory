@@ -527,6 +527,14 @@ def main(check=False):
         removed.append(e)
         meta_pairs.append((copy.deepcopy(e), None))
         log.append(f'{e["i"]} {e["l"]} ({e["y"]}): left out, dated after today')
+    # a record tools/topic_years.py added before ('tp…') that its file no longer has (the script now reads that
+    # line otherwise, or leaves it out) goes
+    in_files = {e0['i'] for e0 in added_records()}
+    for e in list(by_id.values()):
+        if e['i'].startswith('tp') and e['i'] not in in_files and e not in removed:
+            removed.append(e)
+            meta_pairs.append((copy.deepcopy(e), None))
+            log.append(f'{e["i"]} {e["l"]} ({e["y"]}): left out, no longer in tools/curated/added/')
     gone = {e['i'] for e in removed}
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
     # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in

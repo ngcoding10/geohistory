@@ -1465,7 +1465,9 @@ neither say
   placed only by the country its line names ("– (Italy)"), a Broadway or London production, or a premiere's
   town; the others are in the lists but not on the map. Dated tables go in too (award ceremonies, film
   festivals, races: the date, the name, the town and the winner where given), and the year's highest-grossing
-  films with their rank, distributor and gross. A record added before takes the place its file gives
+  films with their rank, distributor and gross. From the literature articles come the year's new books, plays
+  and poetry (each with its author), from every article its Awards section (the prize and who won it), and from
+  the science articles the lines of each subject section, dated or not. A record added before takes the place its file gives
   when the script places it better (`tools/event_patch.py` moves it).
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
