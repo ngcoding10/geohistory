@@ -198,6 +198,8 @@ def gazetteer(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(ev_dir, f), encoding='utf-8'))['events']:
+            if e['i'].startswith('tp'):
+                continue        # a record this script made: not a duplicate of itself, not a place source
             if e.get('w'):
                 have.add((e['y'], e['w']))
             if e.get('d'):
