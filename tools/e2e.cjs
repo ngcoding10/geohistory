@@ -846,6 +846,17 @@ async function r32Run(page, from, to) {
     await page.waitForSelector('#panelBody .note', { timeout: 60000 });
     ok(/corrected by hand/i.test(await page.locator('#panelBody').innerText()), 'a hand-corrected event says so in its panel');
 
+    // ---------------- show only: topics ----------------
+    await page.goto(BASE + '?y=1966&v=flat&topic=sport');
+    await page.waitForSelector('#panelBody .topic-bar button[aria-pressed="true"]', { timeout: 30000 });
+    ok(await page.locator('#panelBody h2', { hasText: /^Sports in 1966$/i }).count() > 0, 'with topic=sport the 1966 panel has a "Sports in 1966" heading');
+    await page.locator('#panelBody .topic-bar button', { hasText: /Music/ }).first().click();
+    await page.waitForFunction(() => /Music in 1966/.test(document.querySelector('#panelBody')?.textContent || ''), null, { timeout: 30000 });
+    ok(new URL(page.url()).searchParams.get('topic') === 'music', 'clicking Music puts topic=music in the address');
+    await page.locator('#panelBody .topic-bar button', { hasText: /Everything/ }).first().click();
+    await page.waitForFunction(() => !new URL(location.href).searchParams.get('topic'), null, { timeout: 30000 });
+    ok(true, 'Everything clears the topic');
+
     // ---------------- before and after ----------------
     await page.goto(BASE + '?y=1900&v=flat&c=Ottoman+Empire');
     await waitH1(page, 'Ottoman Empire');
