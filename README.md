@@ -1455,7 +1455,10 @@ neither say
   the panel names the article it came from. A line is placed at the first town our own events already have
   coordinates for (a US town only with its state, a town name only where our events give it one place), else at
   the centre of the country it names, else not on the map; a place it names as where something came from
-  ("relocated from Seattle") is not taken. A calendar line of 2020 or 2021 ("2020 Boston
+  ("relocated from Seattle") is not taken. The sports articles before 1880 are short lists in which every
+  line counts: a sentence without a date ("Tom Johnson retained his English championship") and a result under
+  its sport and a bold country label ("Horse racing (England): The Derby – Rhadamanthus", placed in that
+  country) go in as well. A calendar line of 2020 or 2021 ("2020 Boston
   Marathon in Boston") goes in only when it says what happened, as many events of those years were called off,
   and a line that names a cancellation or a postponement never does. A line whose article or text is already
   among the events of that year is left out. Their lists of works go in as well, each with the year alone

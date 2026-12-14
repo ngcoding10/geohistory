@@ -2,6 +2,163 @@
  "source": "Wikipedia (CC BY-SA 4.0): the \"YEAR in sports\", \"YEAR in music\" and like articles, as tools/topic_years.py reads them",
  "events": [
   {
+   "i": "tp1790-05698811",
+   "l": "Cricket (England): Most wickets – Robert Clifford 33",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cricket (England): Most wickets – Robert Clifford 33.",
+   "g": [
+    "sport"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1790-3aa5eb81",
+   "l": "Spectators were charged for entry to the bout between Daniel Mendoza and Richard Humphries, the first time…",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Spectators were charged for entry to the bout between Daniel Mendoza and Richard Humphries, the first time this is known to have happened in boxing. Admission charges are known to have been used in cricket since the 1730s.",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1790-4ed6ad4e",
+   "l": "George Meggs defeated Joe Ward, location unknown",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "George Meggs defeated Joe Ward, location unknown.",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1790-6165c26d",
+   "l": "Cricket (England): Most runs – Billy Beldham 317",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cricket (England): Most runs – Billy Beldham 317.",
+   "g": [
+    "sport"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1790-930bfeca",
+   "l": "Horse racing (England): The Derby – Rhadamanthus",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Horse racing (England): The Derby – Rhadamanthus.",
+   "g": [
+    "sport"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1790-c19065aa",
+   "l": "Tom Johnson retained his English championship but no fights involving him are recorded in 1790",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Tom Johnson retained his English championship but no fights involving him are recorded in 1790. At one point, he announced his retirement but later retracted it.",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1790-de9bff42",
+   "l": "Horse racing (England): The Oaks – Hippolyta",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Horse racing (England): The Oaks – Hippolyta.",
+   "g": [
+    "sport"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1790-e258b790",
+   "l": "Horse racing (England): St Leger Stakes – Ambidexter",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "Horse racing (England): St Leger Stakes – Ambidexter.",
+   "g": [
+    "sport"
+   ],
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1790-2df1c8c3",
+   "l": "\"Big\" Ben Brain and William Hooper fought to a 3 hour & 30 minute 180th round fight at Chapel Row Level, it…",
+   "y": 1790,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1790_in_sports",
+   "srcn": "1790 in sports",
+   "uv": 1,
+   "wx": 1,
+   "d": "\"Big\" Ben Brain and William Hooper fought to a 3 hour & 30 minute 180th round fight at Chapel Row Level, it was a draw.",
+   "g": [
+    "sport"
+   ],
+   "m": 8,
+   "dd": 30
+  },
+  {
    "i": "tp1800-1814e790",
    "l": "Les deux journées (Luigi Cherubini)",
    "y": 1800,
@@ -7026,6 +7183,21 @@
    ]
   },
   {
+   "i": "tp1960-9e5a9319",
+   "l": "Archibald Prize: Judy Cassab – Stanislaus Rapotec",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_art",
+   "srcn": "1960 in art",
+   "uv": 1,
+   "wx": 1,
+   "d": "Archibald Prize: Judy Cassab – Stanislaus Rapotec.",
+   "g": [
+    "art"
+   ]
+  },
+  {
    "i": "tp1960-a24159fb",
    "l": "Set This House on Fire (William Styron)",
    "y": 1960,
@@ -7150,6 +7322,21 @@
    "d": "Book: Nancy Mitford – Don't Tell Alfred.",
    "g": [
     "books"
+   ]
+  },
+  {
+   "i": "tp1960-b3672051",
+   "l": "Prix de Rome (for painting) – Pierre Carron",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_art",
+   "srcn": "1960 in art",
+   "uv": 1,
+   "wx": 1,
+   "d": "Award: Prix de Rome (for painting) – Pierre Carron.",
+   "g": [
+    "art"
    ]
   },
   {
@@ -7788,6 +7975,39 @@
    ]
   },
   {
+   "i": "tp1960-76b36afb",
+   "l": "Baseball competition Home Run Derby from Wrigley Field (Los Angeles) begins a six-month run in syndication",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Baseball competition Home Run Derby from Wrigley Field (Los Angeles) begins a six-month run in syndication.",
+   "g": [
+    "screen"
+   ],
+   "m": 1,
+   "dd": 9
+  },
+  {
+   "i": "tp1960-186d30ba",
+   "l": "In a first for US audiences, CBS broadcasts the 1960 Winter Olympics and Summer Olympics, on an exclusive…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "In a first for US audiences, CBS broadcasts the 1960 Winter Olympics and Summer Olympics, on an exclusive basis, for $60,000. From Squaw Valley, American viewers are treated to 31 hours of coverage, which includes a mix of alpine skiing, figure skating, ice hockey, speed skating, and ski jumping. The Winter Olympic broadcast is hosted by Walter Cronkite while a young Jim McKay, who will go on to host ABC's Olympic coverage, does the Rome Games.",
+   "g": [
+    "screen"
+   ],
+   "m": 2
+  },
+  {
    "i": "tp1960-ea22bb2b",
    "l": "Astounding magazine is renamed Analog",
    "y": 1960,
@@ -7802,6 +8022,78 @@
     "books"
    ],
    "m": 2
+  },
+  {
+   "i": "tp1960-26f1833e",
+   "l": "Series Overland Trail begins a four-month run on NBC",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Overland Trail begins a four-month run on NBC.",
+   "g": [
+    "screen"
+   ],
+   "m": 2,
+   "dd": 7
+  },
+  {
+   "i": "tp1960-90ac6e50",
+   "l": "Jack Paar temporarily quits his television program in the United States because his monologue had been edited…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Jack Paar temporarily quits his television program in the United States because his monologue had been edited the night before, in favor of a three-minute news update. Parr walks out to the audience at the beginning of the show, announces that he is quitting, says \"There's got to be a better way to make a living,\" and then walks off the stage. After network executives apologize personally, Parr resumes hosting the program a month later. His first show back starts with the words \"As I was saying before I was interrupted...\".",
+   "g": [
+    "screen"
+   ],
+   "m": 2,
+   "dd": 10,
+   "lo": -98.579,
+   "la": 39.828,
+   "mc": "US",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-15262c34",
+   "l": "Philippines's third television station DZTV-TV (now owned by the Intercontinental Broadcasting Corporation)…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Philippines's third television station DZTV-TV (now owned by the Intercontinental Broadcasting Corporation) starts broadcasts at 6:30 pm under the Inter-Island Broadcasting Corporation through the tri-media company of RMN-IBC-Philippine Herald owned by Andrés Soriano, owner at this time of San Miguel Corporation.",
+   "g": [
+    "screen"
+   ],
+   "m": 3,
+   "dd": 1
+  },
+  {
+   "i": "tp1960-b4c702e4",
+   "l": "Lucille Ball files for divorce from Desi Arnaz, ending their 20-year marriage and the I Love Lucy franchise…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Lucille Ball files for divorce from Desi Arnaz, ending their 20-year marriage and the I Love Lucy franchise on CBS.",
+   "g": [
+    "screen"
+   ],
+   "m": 3,
+   "dd": 2
   },
   {
    "i": "tp1960-1dea797c",
@@ -7939,6 +8231,23 @@
    "dd": 27
   },
   {
+   "i": "tp1960-926167c7",
+   "l": "RTSH started test transmissions at 6:00 pm, just only one day before an official launch",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "RTSH started test transmissions at 6:00 pm, just only one day before an official launch.",
+   "g": [
+    "screen"
+   ],
+   "m": 4,
+   "dd": 29
+  },
+  {
    "i": "tp1960-fddfcc73",
    "l": "The first coronary artery bypass surgery is performed by a team led by Dr. Robert Goetz and thoracic surgeon…",
    "y": 1960,
@@ -7977,6 +8286,48 @@
    "dd": 16
   },
   {
+   "i": "tp1960-4ec2ee3f",
+   "l": "Auckland TV2, as predecessor for TVNZ 1 (Television New Zealand), a first television station in New Zealand…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Auckland TV2, as predecessor for TVNZ 1 (Television New Zealand), a first television station in New Zealand, officially starts regular broadcasting service in Auckland.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 1,
+   "lo": 174.0,
+   "la": -41.2,
+   "mc": "NZ",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-d5d0f2dc",
+   "l": "TV One is initiated in Auckland",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "TV One is initiated in Auckland. This is the first television transmission in New Zealand.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 1,
+   "lo": 174.0,
+   "la": -41.2,
+   "mc": "NZ",
+   "mi": 1
+  },
+  {
    "i": "tp1960-87014a16",
    "l": "The American Heart Association announces a strong statistical association between heavy cigarette smoking and…",
    "y": 1960,
@@ -7994,6 +8345,82 @@
    "dd": 6
   },
   {
+   "i": "tp1960-bafb115b",
+   "l": "Series Happy (1960–1961) and Tate (1960) both premiere on NBC",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Happy (1960–1961) and Tate (1960) both premiere on NBC.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 8
+  },
+  {
+   "i": "tp1960-19f54233",
+   "l": "CBS broadcasts the Monaco Grand Prix Formula 1 race (which took place on May 29), possibly the first…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "CBS broadcasts the Monaco Grand Prix Formula 1 race (which took place on May 29), possibly the first broadcast of any F1 race in the United States.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 11,
+   "lo": -98.579,
+   "la": 39.828,
+   "mc": "US",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-24b753ec",
+   "l": "Series Deadline Midnight premieres on ITV (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Deadline Midnight premieres on ITV (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 13
+  },
+  {
+   "i": "tp1960-a4375681",
+   "l": "Nan Winton becomes the first national female newsreader on BBC television in the United Kingdom",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nan Winton becomes the first national female newsreader on BBC television in the United Kingdom.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 20,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
    "i": "tp1960-20c98b91",
    "l": "The U.S. Navy SOLRAD 1 Galactic Radiation and Background program satellite is successfully launched by the…",
    "y": 1960,
@@ -8009,6 +8436,49 @@
    ],
    "m": 6,
    "dd": 22
+  },
+  {
+   "i": "tp1960-035c209c",
+   "l": "Series Mess Mates premieres on ITV in UK (1960–1962)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Mess Mates premieres on ITV in UK (1960–1962).",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 28,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-ffa940ef",
+   "l": "The BBC Television Centre is opened in London",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "The BBC Television Centre is opened in London.",
+   "g": [
+    "screen"
+   ],
+   "m": 6,
+   "dd": 29,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "London"
   },
   {
    "i": "tp1960-56cda718",
@@ -8065,6 +8535,44 @@
    "dd": 14
   },
   {
+   "i": "tp1960-1d49a428",
+   "l": "ERTU Al Oula, a member of the Egyptian Radio and Television Union, a first television broadcasting service…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "ERTU Al Oula, a member of the Egyptian Radio and Television Union, a first television broadcasting service, is launched in Egypt.",
+   "g": [
+    "screen"
+   ],
+   "m": 7,
+   "dd": 21,
+   "lo": 29.0,
+   "la": 27.0,
+   "mc": "EG",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-405891db",
+   "l": "Telecuraçao is launched as the Netherlands Antilles' first television station, and also of the Antilliaanse…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Telecuraçao is launched as the Netherlands Antilles' first television station, and also of the Antilliaanse Television Company (ATM).",
+   "g": [
+    "screen"
+   ],
+   "m": 7,
+   "dd": 31
+  },
+  {
    "i": "tp1960-649cccbe",
    "l": "Edsger W. Dijkstra and Jaap A. Zonneveld produce the first (X1) implementation of the ALGOL 60 programming…",
    "y": 1960,
@@ -8079,6 +8587,23 @@
     "science"
    ],
    "m": 8
+  },
+  {
+   "i": "tp1960-1921f8d8",
+   "l": "The Scottish National Gallery of Modern Art opens at Inverleith House in the Royal Botanic Garden Edinburgh",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_art",
+   "srcn": "1960 in art",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Scottish National Gallery of Modern Art opens at Inverleith House in the Royal Botanic Garden Edinburgh.",
+   "g": [
+    "art"
+   ],
+   "m": 8,
+   "dd": 10
   },
   {
    "i": "tp1960-9bf94d9e",
@@ -8116,6 +8641,27 @@
    "lo": -98.579,
    "la": 39.828,
    "mc": "US",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-410de038",
+   "l": "NRK1, a first television station in Norway, an officially regular broadcasting service starts in Oslo",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "NRK1, a first television station in Norway, an officially regular broadcasting service starts in Oslo.",
+   "g": [
+    "screen"
+   ],
+   "m": 8,
+   "dd": 20,
+   "lo": 10.683,
+   "la": 59.933,
+   "mc": "NO",
    "mi": 1
   },
   {
@@ -8169,6 +8715,219 @@
    "dd": 5
   },
   {
+   "i": "tp1960-30758069",
+   "l": "Series Coronado 9 begins a six-month run on NBC (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Coronado 9 begins a six-month run on NBC (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 6
+  },
+  {
+   "i": "tp1960-6bec6b8a",
+   "l": "Series Danger Man premieres on ITV in UK; broadcast also by CBS in USA (1960–1961, 1964–1966)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Danger Man premieres on ITV in UK; broadcast also by CBS in USA (1960–1961, 1964–1966).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 11,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-b972dc09",
+   "l": "Series Checkmate premieres on CBS (1960–1962)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Checkmate premieres on CBS (1960–1962).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 17
+  },
+  {
+   "i": "tp1960-6ba12ab2",
+   "l": "Series The Tab Hunter Show premieres on NBC (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series The Tab Hunter Show premieres on NBC (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 18
+  },
+  {
+   "i": "tp1960-191cb053",
+   "l": "Nikita Khrushchev, leader of the Soviet Union, arrives in New York City for the opening session of the United…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nikita Khrushchev, leader of the Soviet Union, arrives in New York City for the opening session of the United Nations General Assembly. The United States government asks television networks to minimize coverage of his visit.",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 19,
+   "lo": -74.006,
+   "la": 40.713,
+   "mc": "US",
+   "ap": 1,
+   "loc": "New York City"
+  },
+  {
+   "i": "tp1960-56f4c76d",
+   "l": "Series Dan Raven premieres on NBC (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Dan Raven premieres on NBC (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 23
+  },
+  {
+   "i": "tp1960-4b5e6dad",
+   "l": "After thirteen seasons of entertaining American children, NBC children's show Howdy Doody ends with Clarabell…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "After thirteen seasons of entertaining American children, NBC children's show Howdy Doody ends with Clarabell the Clown saying the final two words of the show (\"Goodbye Kids\") after being assumed to be mute.",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 24
+  },
+  {
+   "i": "tp1960-acc5c907",
+   "l": "First Japanese colour television broadcast",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "First Japanese colour television broadcast.",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 25
+  },
+  {
+   "i": "tp1960-ead811af",
+   "l": "Series The Tom Ewell Show premieres on CBS (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series The Tom Ewell Show premieres on CBS (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 27
+  },
+  {
+   "i": "tp1960-0436cf71",
+   "l": "Series Outlaws premieres on NBC (1960–1962)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Outlaws premieres on NBC (1960–1962).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 29
+  },
+  {
+   "i": "tp1960-9fabe613",
+   "l": "Series My Three Sons premieres on ABC (1960–1972)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series My Three Sons premieres on ABC (1960–1972).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 29
+  },
+  {
+   "i": "tp1960-1337c574",
+   "l": "Hanna-Barbera's series The Flintstones debuts on ABC (1960–1966)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Hanna-Barbera's series The Flintstones debuts on ABC (1960–1966).",
+   "g": [
+    "screen"
+   ],
+   "m": 9,
+   "dd": 30
+  },
+  {
    "i": "tp1960-11db59d0",
    "l": "Christopher Wagner and colleagues demonstrate a causal connection between exposure to crocidolite (fibrous…",
    "y": 1960,
@@ -8199,6 +8958,45 @@
     "science"
    ],
    "m": 10
+  },
+  {
+   "i": "tp1960-9b0ef2e4",
+   "l": "Argentine television station, El Trece, a first officially regular broadcasting service, starts in Buenos…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Argentine television station, El Trece, a first officially regular broadcasting service, starts in Buenos Aires.",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 1,
+   "lo": -58.382,
+   "la": -34.6,
+   "mc": "AR",
+   "ap": 1,
+   "loc": "Buenos Aires"
+  },
+  {
+   "i": "tp1960-b41b4b28",
+   "l": "NBC commences airings of The Shari Lewis Show and Popeye the Sailor (Both 1960–1963)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "NBC commences airings of The Shari Lewis Show and Popeye the Sailor (Both 1960–1963).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 1
   },
   {
    "i": "tp1960-1e2dc661",
@@ -8235,6 +9033,23 @@
    "dd": 3
   },
   {
+   "i": "tp1960-fe0e02b5",
+   "l": "Series The Andy Griffith Show premieres on CBS (1960–1968)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series The Andy Griffith Show premieres on CBS (1960–1968).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 3
+  },
+  {
    "i": "tp1960-3fee95b8",
    "l": "The U.S. Army Courier 1B, the world's first active communications repeater satellite, is launched into low…",
    "y": 1960,
@@ -8250,6 +9065,130 @@
    ],
    "m": 10,
    "dd": 4
+  },
+  {
+   "i": "tp1960-d1dba4e2",
+   "l": "Series Stagecoach West premieres on ABC (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Stagecoach West premieres on ABC (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 4
+  },
+  {
+   "i": "tp1960-4e6bd2e7",
+   "l": "Series My Sister Eileen premieres on CBS (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series My Sister Eileen premieres on CBS (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 5
+  },
+  {
+   "i": "tp1960-8d73373f",
+   "l": "KEYC-TV signs on today, just in time to broadcast the first game of the World Series tonight from NBC",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "KEYC-TV signs on today, just in time to broadcast the first game of the World Series tonight from NBC.",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 5
+  },
+  {
+   "i": "tp1960-c90cca72",
+   "l": "Series Route 66 premieres on CBS (1960–1964)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Route 66 premieres on CBS (1960–1964).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 7
+  },
+  {
+   "i": "tp1960-312f5639",
+   "l": "The Bugs Bunny Show, Looney Tunes' first television series (1960–2000)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Bugs Bunny Show, Looney Tunes' first television series (1960–2000).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 11
+  },
+  {
+   "i": "tp1960-5a0acdaa",
+   "l": "Series Peter Loves Mary premieres on NBC (1960–1961)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Series Peter Loves Mary premieres on NBC (1960–1961).",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 12
+  },
+  {
+   "i": "tp1960-fc70606a",
+   "l": "Inejiro Asanuma, chairman of the Japan Socialist Party, is assassinated by Otoya Yamaguchi using a wakizashi…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Inejiro Asanuma, chairman of the Japan Socialist Party, is assassinated by Otoya Yamaguchi using a wakizashi (samurai sword) during a political debate in Tokyo being taped by Japanese television broadcaster NHK.",
+   "g": [
+    "screen"
+   ],
+   "m": 10,
+   "dd": 12,
+   "lo": 139.692,
+   "la": 35.689,
+   "mc": "JP",
+   "ap": 1,
+   "loc": "Tokyo"
   },
   {
    "i": "tp1960-747c2d99",
@@ -8442,6 +9381,70 @@
    "mi": 1
   },
   {
+   "i": "tp1960-4b901b39",
+   "l": "The Huysman Gallery is founded in Los Angeles",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_art",
+   "srcn": "1960 in art",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Huysman Gallery is founded in Los Angeles.",
+   "g": [
+    "art"
+   ],
+   "m": 12,
+   "lo": -118.244,
+   "la": 34.052,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Los Angeles"
+  },
+  {
+   "i": "tp1960-5ca1af62",
+   "l": "Soap opera Coronation Street premieres on Granada Television in UK (1960-present)",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Soap opera Coronation Street premieres on Granada Television in UK (1960-present).",
+   "g": [
+    "screen"
+   ],
+   "m": 12,
+   "dd": 9,
+   "lo": -0.128,
+   "la": 51.507,
+   "mc": "GB",
+   "mi": 1
+  },
+  {
+   "i": "tp1960-fa8832c7",
+   "l": "The first episode of soap opera Coronation Street, made by Granada Television in Manchester, England, is…",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "The first episode of soap opera Coronation Street, made by Granada Television in Manchester, England, is aired on ITV. Intended as a 13-week pilot and disfavoured by critics, it continues past its 10,000th episode in 2020 (its 60th anniversary year) as Britain's longest running soap.",
+   "g": [
+    "screen"
+   ],
+   "m": 12,
+   "dd": 9,
+   "lo": -2.245,
+   "la": 53.479,
+   "mc": "GB",
+   "ap": 1,
+   "loc": "Manchester"
+  },
+  {
    "i": "tp1960-d121ef27",
    "l": "The first underwater park within the United States, the John Pennekamp Coral Reef State Park, is formally…",
    "y": 1960,
@@ -8457,6 +9460,23 @@
    ],
    "m": 12,
    "dd": 10
+  },
+  {
+   "i": "tp1960-e5b4a1ab",
+   "l": "Norma Zimmer officially becomes Lawrence Welk's \"Champagne Lady\" on The Lawrence Welk Show",
+   "y": 1960,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/1960_in_television",
+   "srcn": "1960 in television",
+   "uv": 1,
+   "wx": 1,
+   "d": "Norma Zimmer officially becomes Lawrence Welk's \"Champagne Lady\" on The Lawrence Welk Show. She would remain with the show until it ended in 1982.",
+   "g": [
+    "screen"
+   ],
+   "m": 12,
+   "dd": 31
   },
   {
    "i": "tp1970-279ac940",
