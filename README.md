@@ -1339,7 +1339,11 @@ neither say
   Changshan, Liaodong, Cundinamarca and Thessaly to the right item; Hadhramaut and Kathmandu to none); the
   state's panel now takes its form of government and official religion from the Egyptian state's item, the
   Delhi dynasty's panel no longer lists the sultans of Egypt as its rulers, and the dynasty's founding and
-  end are named after its Wikipedia article, "Mamluk dynasty (Delhi)". Two Ilkhans' accessions that had no
+  end are named after its Wikipedia article, "Mamluk dynasty (Delhi)". Six more links point at the item for the state
+  as the map shows it, so that its dates and capital fit: the Emirate of Diriyah at the First Saudi State
+  (1744–1818, Diriyah), the Republic of Venezuela at the first republic (1810–1812), Galatia at the region
+  (Ancyra), the Macedonian Empire at the ancient kingdom (Aigai, Pella), the Kingdom of Poland at the
+  kingdom of 966–1795 (Kraków, Warsaw, Gniezno) and the conquests of Alexander at their own item. Two Ilkhans' accessions that had no
   point, Abaqa's (1265) and Ghazan's (1295), go to Tabriz. The panel says of such a point that it is the
   centre or capital of a country or region the event names (it said "of the state it is filed under", which
   these were not).
@@ -1432,6 +1436,14 @@ neither say
   checked only in headless Chromium with software rendering, not yet on real phones. No relief or paper
   texture is drawn (no hillshade source was evaluated); the map has a faint vignette only.
 - Births and deaths (the 12 most notable per year) are off by default; turn them on under "Event types".
+- "Show only" keeps one topic on the map and in the lists: sports, music, theatre and dance, film/TV/radio,
+  books and the press, art and architecture, science and technology. `tools/topics.py` reads the topic from the
+  event's own name, description and Wikipedia title (for a birth or death, the person's occupation as Wikidata
+  describes it: "German pianist and composer" is music), by the word lists in that file, and writes it to the
+  events ("g") and `data/topics.json` (the years that have each topic, for "nearest years with some"). Wars,
+  battles, rulers, states, treaties and revolts are never tagged; an attack only as sport when it struck a
+  stadium or the Olympics. An actor born before 1880 is filed under theatre, not film. With a topic on, births
+  and deaths of that topic are shown and the war layer is off. Run it after `tools/event_patch.py`.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

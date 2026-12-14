@@ -22,3 +22,16 @@ export const TYPES = {
 };
 export const TYPE_KEYS = Object.keys(TYPES);
 export const typeColor = (t) => (TYPES[t] || TYPES.other).color;
+
+// Topics: what an event is about, read from its own words by tools/topics.py ("g" on the event). The "Show only"
+// switch keeps one topic on the map and in the lists, births and deaths included.
+export const TOPICS = {
+  sport: { label: 'Sports', icon: '\u26BD' },
+  music: { label: 'Music', icon: '\u266B' },
+  stage: { label: 'Theatre and dance', icon: '\u{1F3AD}' },
+  screen: { label: 'Film, TV and radio', icon: '\u{1F3AC}' },
+  books: { label: 'Books and the press', icon: '\u{1F4D6}' },
+  art: { label: 'Art and architecture', icon: '\u{1F3A8}' },
+  science: { label: 'Science and technology', icon: '\u{1F52C}' },
+};
+export const TOPIC_KEYS = Object.keys(TOPICS);

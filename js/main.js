@@ -7,12 +7,12 @@ import { membershipOf, empireName, listedParts, tones, vividColor, hexDist, lchT
 import {
   loadBordersIndex, snapshotFor, nextSnapshotAfter, datedRange, clioRange, loadSnapshot, loadEventsIndex, eventsBetween, nearestYearsWithEvents,
   loadPowers, loadRanks, loadColorPlan, loadEntities, getJSON, loadUS, loadModern, loadSea, loadMeta, countFor, findEvent, loadEmpires, loadSuccession, loadOccupations, loadShape, decodeGeom,
-  storedYears, dataUrl,
+  storedYears, dataUrl, loadTopics,
 } from './data.js';
 import { DATA_VERSION } from './data-version.js';
 import { parseYear, formatYear, formatDate, addYears, yearToFrac, fracToYear, ERAS, MIN_YEAR, MAX_YEAR } from './year.js';
 import { renderKey } from './key.js';
-import { TYPES, TYPE_KEYS } from './types.js';
+import { TYPES, TYPE_KEYS, TOPICS } from './types.js';
 import { getPref, setPref } from './store.js';
 import { makeAreaTest, bboxOf } from './geo.js';
 import { Search } from './search.js';
@@ -34,6 +34,7 @@ const state = {
   eventId: null,
   view: 'year',         // 'year' | 'sel' | 'event'
   disabled: new Set(getPref('hiddenTypes2', ['birth', 'death'])),   // births and deaths are off until turned on
+  topic: null,          // 'Show only' one topic (js/types.js TOPICS): every kind of event about it, births and deaths included
   projection: getPref('projection', 'mercator'),
   modern: false,
   warOn: getPref('wars', true),
@@ -117,6 +118,7 @@ async function init() {
   if (p.get('v') === 'flat') state.projection = 'mercator';
   if (p.get('v') === 'globe') state.projection = 'globe';
   state.modern = p.get('mb') === '1';
+  if (TOPICS[p.get('topic')]) state.topic = p.get('topic');
   const want = { c: p.get('c'), s: p.get('s'), mc: p.get('mc'), e: p.get('e'), col: p.get('col'), em: p.get('em') };
 
   watchBuild();
@@ -480,7 +482,33 @@ function setBody(...nodes) {
 }
 
 function filtered(events) {
+  if (state.topic) return events.filter((e) => e.g?.includes(state.topic));
   return events.filter((e) => !state.disabled.has(e.t));
+}
+
+function setTopic(k) {
+  state.topic = state.topic === k ? null : k;
+  writeUrl();
+  render();
+}
+
+/** "Show only": one button per topic, and "Everything". */
+function topicBar() {
+  const b = (k, label, icon) => h('button', { type: 'button', 'aria-pressed': (state.topic || null) === k ? 'true' : 'false',
+    onclick: () => setTopic(k ?? state.topic) }, icon ? h('span.ti', { 'aria-hidden': 'true' }, icon) : null, label);
+  return h('div.topic-bar', { role: 'group', 'aria-label': 'Show only one topic' },
+    h('span.topic-h', null, 'Show only'), b(null, 'Everything'),
+    Object.entries(TOPICS).map(([k, t]) => b(k, t.label, t.icon)));
+}
+
+/** With a topic on and nothing about it this year: the nearest years that have some. */
+async function topicNearby(y) {
+  const idx = await loadTopics();
+  const ys = (idx[state.topic]?.years || []).filter(([x]) => x !== y)
+    .sort((a, b) => Math.abs(a[0] - y) - Math.abs(b[0] - y)).slice(0, 6).sort((a, b) => a[0] - b[0]);
+  if (!ys.length) return null;
+  return [h('p.note', null, 'Nearest years with some: '),
+    h('ul.pill-list', null, ys.map(([x, n]) => h('li', null, h('button', { type: 'button', onclick: () => goToYear(x) }, `${formatYear(x)} (${n})`))))];
 }
 
 function isToday(e) {
@@ -577,6 +605,7 @@ async function renderYear() {
   nodes.push(h('p.note', null, `${all.length} ${all.length === 1 ? 'event' : 'events'} recorded · `,
     state.snap ? (state.snap.src === 'clio' ? `map borders in ${formatYear(state.year)}, approximate` : state.snap.cs ? `map borders on 1 July ${state.snap.y}` : `map borders as of ${formatYear(state.snap.y)}`) : 'no border map this early'));
 
+  nodes.push(topicBar());
   // first what happened in this very year; the decade or century overview only after it, under its own heading
   nodes.push(yearHead(y, shown.length ? shown : rank(all)));
   const cen = await getJSON('centuries.json').then((d) => d.centuries.find((c) => c.from <= y && c.to >= y)).catch(() => null);
@@ -616,8 +645,17 @@ async function renderYear() {
   const strip = await changeStrip(y);
   if (token !== state.token || state.view !== 'year' || state.sel) return;
   if (strip) nodes.push(strip);
-  nodes.push(h('h2', null, 'Events'));
-  if (all.length) {
+  nodes.push(h('h2', null, state.topic ? `${TOPICS[state.topic].label} in ${formatYear(y)}` : 'Events'));
+  if (state.topic) {
+    if (shown.length) nodes.push(eventList(shown, listOpts(), 20));
+    else {
+      nodes.push(h('p.empty', null, `Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded for ${formatYear(y)}.`));
+      const near = await topicNearby(y);
+      if (token !== state.token || state.view !== 'year' || state.sel) return;
+      if (near) nodes.push(...near);
+    }
+    nodes.push(h('p.note', null, 'Topics are read from each event\'s own name and description; births and deaths are included here.'));
+  } else if (all.length) {
     const hidden = TYPE_KEYS.filter((k) => state.disabled.has(k) && counts(all)[k]).length;
     const box = h('details.filter-box', { open: state.filtersOpen ? '' : null, ontoggle: (ev) => { state.filtersOpen = ev.target.open; } },
       h('summary', null, hidden ? `Event types (${hidden} hidden)` : 'Event types'),
@@ -673,7 +711,7 @@ let warTok = 0;
 async function updateWar(y, data = null) {
   if (!mapOk) return;
   const tok = ++warTok;
-  if (!state.warOn) { state.wars = []; state.warIds = new Set(); map.setWar({}); drawKey(); return; }
+  if (!state.warOn || state.topic) { state.wars = []; state.warIds = new Set(); map.setWar({}); drawKey(); return; }
   try { data = data || await eventsBetween(y, y); } catch { return; }
   if (tok !== warTok || y !== state.year) return;
   const wars = [...data.events, ...data.ongoing].filter((e) => e.t === 'war' && e.y <= y && (e.y2 || e.y) >= y)
@@ -1037,7 +1075,8 @@ async function renderSelection() {
       tl.rulers.some((r) => (r[5] || '').includes('i')) ? h('p.note', null, 'An end year marked "c." is not recorded on Wikidata: it is the year the next holder of the same office began.') : null);
     nodes.push(all);
   }
-  nodes.push(h('h2', null, `In ${formatYear(y)}`));
+  nodes.push(topicBar());
+  nodes.push(h('h2', null, state.topic ? `${TOPICS[state.topic].label} in ${formatYear(y)}` : `In ${formatYear(y)}`));
   if (thisYear.length) nodes.push(eventList(thisYear, listOpts(), 15));
   else {
     nodes.push(h('p.empty', null, `No events recorded here for ${formatYear(y)}.`));
@@ -2342,6 +2381,7 @@ function writeUrl() {
   if (state.view === 'event' && state.eventId) p.set('e', state.eventId);
   if (state.projection === 'mercator') p.set('v', 'flat');
   if (state.modern) p.set('mb', '1');
+  if (state.topic) p.set('topic', state.topic);
   const url = '?' + p.toString();
   if (url !== location.search) history.replaceState(null, '', url);
   document.title = `${formatYear(state.year)}${s ? ' · ' + s.name : ''} · GeoHistory`;

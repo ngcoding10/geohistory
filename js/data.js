@@ -266,6 +266,7 @@ export const loadEmpires = () => getJSON('empires.json').catch(() => ({ empires:
 export const loadSuccession = () => getJSON('succession.json').catch(() => ({}));
 export const loadOccupations = () => getJSON('occupations.json').catch(() => ({ rows: [] }));
 export const loadSearch = () => getJSON('search.json');
+export const loadTopics = () => getJSON('topics.json').catch(() => ({}));
 export const loadMeta = () => getJSON('meta.json');
 
 /** Every year in which the drawn border map changes (a stored map starts), ascending. */

@@ -49,6 +49,43 @@
    "why": "The name search chose Kathmandu District, a district of modern Nepal; the item Cliopatria gives is the city, described as the capital of Nepal (Q3037). Neither is the state the maps show from 1202 to 1761. Left unlinked.",
    "clio": "Q3037",
    "source": "https://www.wikidata.org/wiki/Q3037"
+  },
+  "Emirate of Diriyah": {
+   "q": "Q146871",
+   "why": "Wikidata labels the sheikhdom of Diriyah of 1446–1744 (Q56885910) “Emirate of Diriyah”, and the name search chose it; the Emirate of Diriyah of the maps (1744–1819) is the First Saudi State (Q146871, 1744–1818, capital Diriyah), which Wikidata gives as that sheikhdom’s successor and Cliopatria gives for the polity.",
+   "clio": "Q146871",
+   "source": "https://www.wikidata.org/wiki/Q146871"
+  },
+  "Republic of Venezuela": {
+   "q": "Q8935",
+   "why": "The name search chose Republic of Venezuela (Q21296156), which Wikidata describes as a historical period of Venezuela (1830–1999); the Republic of Venezuela of the maps (1811 and 1814) is the First Republic of Venezuela (Q8935, 1810–1812), the item Cliopatria gives for the polity.",
+   "clio": "Q8935",
+   "source": "https://www.wikidata.org/wiki/Q8935"
+  },
+  "Galatia": {
+   "q": "Q26847",
+   "why": "The name search chose the Roman province of Galatia (Q1249412, from 25 BC); the Galatia of the maps (279–127 BC and 77–26 BC) is earlier than the province, and Cliopatria gives the item for the area itself (Q26847, the highlands of central Asia Minor, capital Ancyra).",
+   "clio": "Q26847",
+   "source": "https://www.wikidata.org/wiki/Q26847"
+  },
+  "Macedonian Empire": {
+   "q": "Q83958",
+   "why": "The name search chose the Macedonian Empire of Alexander the Great (Q13405524, 336–301 BC); the Macedonian Empire of the maps (675–292 BC) is the ancient kingdom of Macedonia (Q83958, 808–167 BC, capitals Aigai and Pella), the item Cliopatria gives for the polity.",
+   "clio": "Q83958",
+   "source": "https://www.wikidata.org/wiki/Q83958",
+   "source2": "https://www.wikidata.org/wiki/Q13405524"
+  },
+  "Kingdom of Poland": {
+   "q": "Q8890160",
+   "why": "The name search chose the Jagiellonian kingdom of Poland (Q1649871, 1386–1569); the Kingdom of Poland of the maps (962–1138 and 1305–1449) is mostly earlier, and Cliopatria gives the item for the kingdom as a whole (Q8890160, 966–1795).",
+   "clio": "Q8890160",
+   "source": "https://www.wikidata.org/wiki/Q8890160"
+  },
+  "Conquests of Alexander the Great": {
+   "q": "Q13405524",
+   "why": "The name search and Cliopatria give the Ptolemaic Kingdom (Q2320005), which Wikidata dates from 305 BC, after the years of the maps (331–324 BC); the conquests are the imperial state Alexander established (Q13405524, 336–301 BC).",
+   "clio": "Q2320005",
+   "source": "https://www.wikidata.org/wiki/Q13405524"
   }
  }
 }
