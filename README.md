@@ -1445,6 +1445,19 @@ neither say
   battles, rulers, states, treaties and revolts are never tagged; an attack only as sport when it struck a
   stadium or the Olympics. An actor born before 1880 is filed under theatre, not film. With a topic on, births
   and deaths of that topic are shown and the war layer is off. Run it after `tools/event_patch.py`.
+- More events per topic come from Wikipedia's "YEAR in sports", "YEAR in music", "YEAR in film", "YEAR in
+  theatre", "YEAR in literature", "YEAR in art", "YEAR in science" and "YEAR in television" articles (fetched as
+  REST HTML with `tools/context/fetch_pages.py`; Wikipedia limits the rate, so they come in a few at a time).
+  `tools/topic_years.py` (run with `python3 -I`) keeps the dated lines of their lists, not those under births,
+  deaths or references, nor lines under another dated line, nor lines that link no article, and writes them to
+  `tools/curated/added/topic_pages.json`; `tools/event_patch.py` puts each one in the data with the state on the
+  map at its place. The text is the line itself (CC BY-SA), its date is the article's (marked unverified), and
+  the panel names the article it came from. A line is placed at the first town our own events already have
+  coordinates for (a US town only with its state, a town name only where our events give it one place), else at
+  the centre of the country it names, else not on the map. A calendar line of 2020 or 2021 ("2020 Boston
+  Marathon in Boston") goes in only when it says what happened, as many events of those years were called off,
+  and a line that names a cancellation or a postponement never does. A line whose article or text is already
+  among the events of that year is left out.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

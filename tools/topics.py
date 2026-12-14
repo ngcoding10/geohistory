@@ -151,6 +151,13 @@ def main():
     for o in read_json(ovp)['overrides']:
         if 'g' in o.get('set', {}):
             curated[o['q']] = o['set']['g']
+    # an event added from one of Wikipedia's "YEAR in music" (sports, film, ...) articles (tools/curated/added/) has
+    # that article's topic, and any its own words give
+    added = {}
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'added', '*.json'))):
+        for e in read_json(f)['events']:
+            if e.get('g'):
+                added[e['i']] = e['g']
     for f in sorted(glob.glob(os.path.join(DATA, 'events', '*_*.json'))):
         doc = read_json(f)
         dirty = False
@@ -159,6 +166,8 @@ def main():
                 g = curated.get(e['i'])
                 if g is None:
                     g = topics_of(e)
+                    if e['i'] in added:
+                        g = [k for k in TOPICS if k in set(g) | set(added[e['i']])]
                 if g:
                     if e.get('g') != g:
                         e['g'] = g

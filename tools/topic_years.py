@@ -182,6 +182,10 @@ def label_of(t):
     return s
 
 
+def norm(t):
+    return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()[:80]
+
+
 def gazetteer(data):
     """Places our own events already have: {name: [(lon, lat, iso, n), ...]} (most used first), the country of
     each name of today's countries {name: iso}, the centre point the build gives each country {iso: (lon, lat)}
@@ -196,6 +200,8 @@ def gazetteer(data):
         for e in json.load(open(os.path.join(ev_dir, f), encoding='utf-8'))['events']:
             if e.get('w'):
                 have.add((e['y'], e['w']))
+            if e.get('d'):
+                have.add((e['y'], norm(e['d'])))
             if e.get('lo') is None or not e.get('mc'):
                 continue
             if e.get('mi'):
@@ -311,7 +317,7 @@ def main():
         year = int(year)
         g = TOPIC_OF[kind]
         title = TITLE_OF[kind].format(year)
-        src = 'https://en.wikipedia.org/wiki/' + title.replace(' ', '_')
+        src = meta.get('final') or meta['url']        # the address the article was read from
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         for it in extract(raw):
             heads = it['heads']
@@ -345,7 +351,7 @@ def main():
             if not it['links']:
                 continue        # a line that links no article is mostly a fragment or a note
             # the same thing among our events already (its article, in the same year)
-            if G and it['links'] and (year, it['links'][0][0]) in G[4]:
+            if G and ((it['links'] and (year, it['links'][0][0]) in G[4]) or (year, norm(body)) in G[4]):
                 continue
             if not body.endswith(('.', '!', '?', '…', '”', '"')):
                 body += '.'
@@ -366,7 +372,11 @@ def main():
             if report:
                 e['_sec'] = sec
             recs.append(e)
-    json.dump(recs, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
+    doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in sports", "YEAR in music" and like articles, as '
+                     'tools/topic_years.py reads them', 'events': recs}
+    with open(out, 'w', encoding='utf-8') as fh:
+        fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
     if report:
         from collections import Counter
         c = Counter((r['src'].rsplit('/', 1)[1]) for r in recs)

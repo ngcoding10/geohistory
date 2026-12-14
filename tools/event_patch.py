@@ -540,9 +540,12 @@ def main(check=False):
             continue
         e = dict(e0)
         if e.get('lo') is not None and not e.get('p'):
-            st = territory(e['lo'], e['la'], e['y'])
+            t = territory(e['lo'], e['la'], e['y'])
+            if t:
+                e['p'], e['pw'] = t['n'], t['p']
+            st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
             if st:
-                e['p'], e['pw'] = st
+                e['c'], e['ci'] = st
         by_id[e['i']] = e
         added.append(e)
         meta_pairs.append((None, copy.deepcopy(e)))
@@ -884,6 +887,8 @@ def main(check=False):
     meta0 = copy.deepcopy(meta)
     by_id_before = dict(by_id)
     for b, _ in reversed(meta_pairs):
+        if b is None:
+            continue          # an added record: none before
         by_id_before[b['i']] = b      # the earliest state of each changed record
     no_region = meta_delta(meta, meta_pairs, by_id_before, by_id)
     for e in added:
