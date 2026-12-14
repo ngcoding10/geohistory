@@ -73,6 +73,16 @@ WU = os.path.join(DATA, 'writeups')
 TL = os.path.join(DATA, 'timelines')
 
 
+def added_records():
+    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order."""
+    d = os.path.join(TOOLS, 'curated', 'added')
+    out = []
+    for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.endswith('.json'):
+            out += read_json(os.path.join(d, f))['events']
+    return out
+
+
 def sort_key(e):
     return (e['y'], e.get('m') or 0, e.get('dd') or 0, -e['s'])
 
@@ -519,6 +529,25 @@ def main(check=False):
         log.append(f'{e["i"]} {e["l"]} ({e["y"]}): left out, dated after today')
     gone = {e['i'] for e in removed}
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
+    # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in
+    # music" and like articles, tools/topic_years.py): one not in the data yet goes in, with the state on the map at
+    # its point in its year; one already in keeps what it has (correct it with an override)
+    added = []
+    for e0 in added_records():
+        if e0['i'] in by_id or e0['i'] in dropped:
+            continue
+        if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
+            continue
+        e = dict(e0)
+        if e.get('lo') is not None and not e.get('p'):
+            st = territory(e['lo'], e['la'], e['y'])
+            if st:
+                e['p'], e['pw'] = st
+        by_id[e['i']] = e
+        added.append(e)
+        meta_pairs.append((None, copy.deepcopy(e)))
+    if added:
+        log.append(f'{len(added)} record(s) added from tools/curated/added/')
     for e in removed:
         del by_id[e['i']]
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
@@ -534,6 +563,8 @@ def main(check=False):
         per_year[e['y']] += 1
     for e in removed:
         per_year[e['y']] -= 1
+    for e in added:
+        per_year[e['y']] += 1
     # (a count beyond the last block, of a year to come, goes too: the build would leave that record out now)
     per_year = Counter({y: n for y, n in per_year.items() if n > 0 and y <= today.year})
     cut = cut_blocks(per_year)
@@ -580,6 +611,16 @@ def main(check=False):
                 return fname[(a, b)]
         sys.exit(f'event_patch: no block for the year {y}')
 
+    for e in added:
+        dst = block_of(e['y'])
+        if dst not in blocks:
+            a, b = (int(x) for x in re.match(r'(-?\d+)_(-?\d+)\.json', dst).groups())
+            blocks[dst] = {'a': a, 'b': b, 'events': [], 'ongoing': []}
+        lst, k = blocks[dst]['events'], 0
+        while k < len(lst) and sort_key(lst[k]) <= sort_key(e):
+            k += 1
+        lst.insert(k, e)
+        where[e['i']] = dst
     # a corrected record goes to its place in the block of its year (other blocks keep their order: later build steps,
     # tools/context/merge_discoveries.py, add events without sorting them in)
     for before, e in changed:
@@ -600,7 +641,7 @@ def main(check=False):
     evs = [e for ab in order for e in blocks[fname[ab]]['events']]
     evs.sort(key=sort_key)
     long_events = [e for e in evs if e.get('y2') and e['y2'] > e['y'] and e['s'] >= 8]
-    touched = {b['i'] for b, _ in changed} | gone
+    touched = {b['i'] for b, _ in changed} | gone | {e['i'] for e in added}
     surprise = []
     for ab in order:
         d = blocks[fname[ab]]
@@ -688,7 +729,7 @@ def main(check=False):
         return tdocs[key]
 
     # where the corrected events have rows now (a correction made by hand earlier may have left one behind)
-    ids = {e['i'] for _, e in changed + synced} | gone | renamed
+    ids = {e['i'] for _, e in changed + synced} | gone | renamed | {e['i'] for e in added}
     file_key = {f: k for k, f in ti.items()}
     pat = re.compile(r'\["(' + '|'.join(re.escape(i) for i in sorted(ids)) + r')",')
     found = defaultdict(set)
@@ -707,7 +748,7 @@ def main(check=False):
                 t[1]['events'] = rows
                 t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
                 t[2] = True
-    for before, e in changed + synced:
+    for before, e in changed + synced + [(copy.deepcopy(e), e) for e in added]:
         if e['t'] in ('birth', 'death'):
             new_keys = set()
         else:
@@ -820,6 +861,10 @@ def main(check=False):
         if len(kept) != len(search['events']):
             search['events'] = kept
             s_changed = True
+    for e in added:
+        if e['s'] >= 8:     # as build_events.py lists them
+            search['events'].append([e['l'], e['i'], e['y'], '', e['s']])
+            s_changed = True
     for before, e in changed + synced:
         for r in search['events']:
             if r[1] == e['i'] and (r[0] != e['l'] or r[2] != e['y']):
@@ -841,6 +886,12 @@ def main(check=False):
     for b, _ in reversed(meta_pairs):
         by_id_before[b['i']] = b      # the earliest state of each changed record
     no_region = meta_delta(meta, meta_pairs, by_id_before, by_id)
+    for e in added:
+        meta['counts']['events'] += 1
+        if e['t'] in meta['eventsByType']:
+            meta['eventsByType'][e['t']] += 1
+        if e['t'] in ('birth', 'death'):
+            meta['counts']['birthsDeaths'] += 1
     for e in removed:
         meta['counts']['events'] -= 1
         if e['t'] in meta['eventsByType']:     # not 'invention' (see meta_delta)
@@ -858,7 +909,7 @@ def main(check=False):
                  f'{k}.{kk}: {meta0[k].get(kk)!r} -> {meta[k].get(kk)!r}'
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
-    if not changed and not removed and not resynced and not ruled_changed and not terms_fixed and not rulers_fixed and \
+    if not changed and not removed and not added and not resynced and not ruled_changed and not terms_fixed and not rulers_fixed and \
             not meta_diff and not tidied and not renamed and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
@@ -932,6 +983,7 @@ def main(check=False):
             wrote.append('meta.json')
     print(f'event_patch: {len(changed)} event(s) corrected, {len(moved)} moved to another year'
           + (f', {len(removed)} left out' if removed else '')
+          + (f', {len(added)} added' if added else '')
           + (f', {len(tidied)} description(s) tidied' if tidied else '')
           + (f', {len(renamed)} name(s) tidied' if renamed else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '

@@ -86,6 +86,12 @@
    "why": "The name search and Cliopatria give the Ptolemaic Kingdom (Q2320005), which Wikidata dates from 305 BC, after the years of the maps (331–324 BC); the conquests are the imperial state Alexander established (Q13405524, 336–301 BC).",
    "clio": "Q2320005",
    "source": "https://www.wikidata.org/wiki/Q13405524"
+  },
+  "Papua": {
+   "q": "Q530560",
+   "why": "The name search chose the Indonesian province of Papua (Q5095, from 1956); the Papua of the maps (1907–1948) is the Australian Territory of Papua (Q530560, 1902–1949, capital Port Moresby).",
+   "clio": null,
+   "source": "https://www.wikidata.org/wiki/Q530560"
   }
  }
 }

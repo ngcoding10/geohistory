@@ -1339,11 +1339,12 @@ neither say
   Changshan, Liaodong, Cundinamarca and Thessaly to the right item; Hadhramaut and Kathmandu to none); the
   state's panel now takes its form of government and official religion from the Egyptian state's item, the
   Delhi dynasty's panel no longer lists the sultans of Egypt as its rulers, and the dynasty's founding and
-  end are named after its Wikipedia article, "Mamluk dynasty (Delhi)". Six more links point at the item for the state
+  end are named after its Wikipedia article, "Mamluk dynasty (Delhi)". Seven more links point at the item for the state
   as the map shows it, so that its dates and capital fit: the Emirate of Diriyah at the First Saudi State
   (1744–1818, Diriyah), the Republic of Venezuela at the first republic (1810–1812), Galatia at the region
   (Ancyra), the Macedonian Empire at the ancient kingdom (Aigai, Pella), the Kingdom of Poland at the
-  kingdom of 966–1795 (Kraków, Warsaw, Gniezno) and the conquests of Alexander at their own item. Two Ilkhans' accessions that had no
+  kingdom of 966–1795 (Kraków, Warsaw, Gniezno) the conquests of Alexander at their own item, and the Papua
+  of 1907–1948 at the Australian Territory of Papua (1902–1949, Port Moresby) instead of the Indonesian province. Two Ilkhans' accessions that had no
   point, Abaqa's (1265) and Ghazan's (1295), go to Tabriz. The panel says of such a point that it is the
   centre or capital of a country or region the event names (it said "of the state it is filed under", which
   these were not).
