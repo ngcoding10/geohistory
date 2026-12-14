@@ -551,7 +551,8 @@ def main(check=False):
         meta_pairs.append((None, copy.deepcopy(e)))
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
-    # one added earlier takes the place its file now gives (tools/topic_years.py places it better as it improves)
+    # one added earlier takes the place and the text its file now gives (tools/topic_years.py reads its article
+    # better as it improves)
     added_ids = {e['i'] for e in added}
     for e0 in added_records():
         cur = by_id.get(e0['i'])
@@ -563,7 +564,10 @@ def main(check=False):
                 new.pop(k, None)
             else:
                 new[k] = e0[k]
-        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi')):
+        # and its text, as the script now reads it (tidied as every description is)
+        if e0.get('d') and tidy_desc(e0['d']) != cur.get('d'):
+            new['d'] = tidy_desc(e0['d'])
+        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd')):
             continue
         for k in ('p', 'pw', 'c', 'ci'):
             new.pop(k, None)
@@ -578,8 +582,11 @@ def main(check=False):
         replace(cur, new)
         changed.append((first.pop(cur['i'], before), cur))
         meta_pairs.append((before, copy.deepcopy(cur)))
-        log.append(f'{cur["i"]} {cur["l"]}: placed again, {before.get("loc") or before.get("mc")} -> '
-                   f'{cur.get("loc") or cur.get("mc")}')
+        if before.get('d') != cur.get('d'):
+            log.append(f'{cur["i"]} {cur["l"]}: text now {cur["d"]!r}')
+        if before.get('lo') != cur.get('lo') or before.get('loc') != cur.get('loc'):
+            log.append(f'{cur["i"]} {cur["l"]}: placed again, {before.get("loc") or before.get("mc")} -> '
+                       f'{cur.get("loc") or cur.get("mc")}')
     for e in removed:
         del by_id[e['i']]
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]

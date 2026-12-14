@@ -1463,7 +1463,9 @@ neither say
   published songs (a line goes in only where it links the work's own article; "Film: All About Eve, directed
   by …"), and the rows of the music articles' "Premieres" tables (composer, work, date and town). A work is
   placed only by the country its line names ("– (Italy)"), a Broadway or London production, or a premiere's
-  town; the others are in the lists but not on the map. A record added before takes the place its file gives
+  town; the others are in the lists but not on the map. Dated tables go in too (award ceremonies, film
+  festivals, races: the date, the name, the town and the winner where given), and the year's highest-grossing
+  films with their rank, distributor and gross. A record added before takes the place its file gives
   when the script places it better (`tools/event_patch.py` moves it).
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;

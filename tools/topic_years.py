@@ -18,7 +18,12 @@ What goes in:
     songs) that links the work's own article: a record of the year (with a day only where the line gives one:
     "opened … on January 17"), its text the line after the kind of work ("Film: All About Eve, directed by …");
     and a row of a music article's "Premieres" table (composer, work, date, town). A work in two lists goes in
-    once with both topics; one that a dated line of the article already names is left out.
+    once with both topics; one that a dated line of the article already names is left out. A work on a line under
+    its maker's name ("Ludwig van Beethoven" / "Symphony No. 1") is read as "maker – work";
+  - a row of a table with a date and a name (award ceremonies, festivals, races: "January 5 | 77th Golden Globe
+    Awards | … | Beverly Hills, California, U.S."), placed at its town, with its winner where the table gives one;
+  - a row of a film article's table of the year's highest-grossing films (rank, title, distributor, gross); a film
+    already listed gets its rank added to its line.
 Each becomes a record like those of the year articles (build_events.py): 'd' is the item's own text (Wikipedia,
 CC BY-SA), 'wx' 1, 'uv' 1 (the date is the article's, not checked in Wikidata), 'src' the article, 'srcn' its
 title, 'g' the topic. The label is the text cut at the first clause.
@@ -190,6 +195,7 @@ def month_head(heads):
 
 def clean(t):
     t = re.sub(r'\[\s*(\d+|[a-z]|citation needed|note \d+|nb \d+)\s*\]', '', t)
+    t = re.sub(r'\(\s+', '(', re.sub(r'\s+\)', ')', t))
     t = re.sub(r'\s+([,.;:])', r'\1', t)
     return ' '.join(t.split()).strip(' –-:')
 
@@ -412,6 +418,64 @@ def premieres(raw):
     return out
 
 
+HEAD_RX = re.compile(r'<h([234])[^>]*>(.*?)</h\1>', re.S)
+
+
+def _cell(c):
+    c = re.sub(r'<sup.*?</sup>', '', c, flags=re.S)
+    c = re.sub(r'<br\s*/?>', ' ', c)
+    links = [(html.unescape(h).replace('_', ' '), clean(html.unescape(re.sub(r'<[^>]+>', '', t))))
+             for h, t in re.findall(r'<a[^>]*href="\./([^"#?]+)"[^>]*>(.*?)</a>', c, re.S) if ':' not in h]
+    return clean(html.unescape(re.sub(r'<[^>]+>', ' ', c))), links
+
+
+def tables(raw):
+    """The tables of an article that are not in a navbox: (headings, header cells, rows of (text, links) cells)."""
+    out = []
+    heads = {}
+    pos = 0
+    marks = [(m.start(), 'h', m) for m in HEAD_RX.finditer(raw)] + \
+            [(m.start(), 't', m) for m in re.finditer(r'<table(?P<attrs>[^>]*)>(?P<body>.*?)</table>', raw, re.S)]
+    for _, kind, m in sorted(marks, key=lambda x: x[0]):
+        if kind == 'h':
+            lvl = int(m.group(1))
+            heads = {k: v for k, v in heads.items() if k < lvl}
+            heads[lvl] = clean(html.unescape(re.sub(r'<[^>]+>', '', m.group(2))))
+            continue
+        if re.search(r'navbox|infobox|sidebar|metadata|reflist', m.group('attrs')):
+            continue
+        rows = re.findall(r'<tr[^>]*>(.*?)</tr>', m.group('body'), re.S)
+        if len(rows) < 2:
+            continue
+        head = [norm(_cell(c)[0]) for c in re.findall(r'<th[^>]*>(.*?)</th>', rows[0], re.S)]
+        body = []
+        for r in rows[1:]:
+            cells = [_cell(c) for c in re.findall(r'<t[hd][^>]*>(.*?)</t[hd]>', r, re.S)]
+            if len(cells) == len(head):
+                body.append(cells)
+        out.append((dict(heads), head, body))
+    return out
+
+
+def col(head, *names):
+    for n in names:
+        for k, h in enumerate(head):
+            if h == n or h.startswith(n + ' '):
+                return k
+    return None
+
+
+def table_date(t):
+    """(month, day) of a table's date cell ("January 5", "5 January", "January 23–February 2"), or None."""
+    m = re.match(MON + r'\s+(\d{1,2})\b', t) or re.match(r'(\d{1,2})\s+' + MON + r'\b', t)
+    if not m:
+        m2 = re.match(r'(\d{4})-(\d{2})-(\d{2})', t)
+        return (int(m2.group(2)), int(m2.group(3)), int(m2.group(1))) if m2 else None
+    if m.group(1).isdigit():
+        return MONTHS.index(m.group(2).lower()) + 1, int(m.group(1)), None
+    return MONTHS.index(m.group(1).lower()) + 1, int(m.group(2)), None
+
+
 def extract(raw):
     p = Page()
     p.feed(raw)
@@ -494,9 +558,15 @@ def main():
             text = clean(it['text'])
             mh = month_head(heads)
             dt = date_of(text, mh)
-            if it['parent']:
+            if it['parent'] and not (dt is None and (work_sec(heads) or (0, 0, False))[2]):
                 continue        # a line under a dated item (its winners, its results): the item goes in
             ws = work_sec(heads) if dt is None else None
+            if ws and it['parent']:
+                # a work on a line under its maker ("Ludwig van Beethoven" / "Symphony No. 1")
+                par = clean(it['parent'])
+                if not (ws[2] and 1 <= len(par.split()) <= 6 and not re.search(r'\d|[–—:]', par)):
+                    continue
+                text = par + ' – ' + text
             if ws:
                 w = work_line(it, text, ws)
                 if not w:
@@ -544,6 +614,58 @@ def main():
             ev_links.update((year, lt) for lt, _ in it['links'])
             add(body, m, d, [g], label_of(body if body.endswith(('.', '!', '?', '…', '”', '"')) else body + '.'),
                 it['links'], None, sec)
+        # tables: dated rows (award ceremonies, festivals, tournaments: date, name, place) and the year's
+        # highest-grossing films
+        for theads, head, rows in tables(raw):
+            if any(SKIP_SEC.search(v) for v in theads.values()) or any(v == 'Premieres' for v in theads.values()):
+                continue
+            tsec = ' / '.join(theads[k] for k in sorted(theads))
+            dc, ec = col(head, 'date', 'dates'), col(head, 'event', 'tournament', 'competition', 'ceremony',
+                                                    'festival', 'race', 'championship', 'championships')
+            lc, wc = col(head, 'location', 'venue', 'host city', 'city', 'place', 'site'), \
+                col(head, 'winner', 'winners', 'champion', 'champions')
+            rc, tc = col(head, 'rank'), col(head, 'title', 'film')
+            gc, dist = col(head, 'worldwide gross', 'gross', 'domestic rentals', 'rentals', 'box office'), \
+                col(head, 'distributor', 'studio')
+            if dc is not None and ec is not None:
+                for row in rows:
+                    dtext = row[dc][0]
+                    if re.search(r'cancel|postpone|called off|suspended|abandoned', ' '.join(c[0] for c in row), re.I):
+                        continue
+                    td = table_date(dtext)
+                    if not td or (td[2] and td[2] != year):
+                        continue
+                    ev, links = row[ec]
+                    link = next((lt for lt, tx in links if tx == ev), links[0][0] if links else None)
+                    if not ev or link is None or (G and (year, link) in G[4]) or (year, link) in ev_links \
+                            or (year, link) in work_seen:
+                        continue
+                    where = row[lc][0] if lc is not None else ''
+                    body = ev + (', ' + where if where else '')
+                    if wc is not None and row[wc][0]:
+                        body += ' – ' + row[wc][0]
+                    parts = [x.strip() for x in where.split(',') if x.strip()]
+                    cands = ([', '.join(parts[:2])] if len(parts) > 1 else []) + parts
+                    work_seen[(year, link)] = add(body, td[0], td[1], [g], label_of(ev), links, cands, tsec)
+            elif kind == 'film' and rc is not None and tc is not None and gc is not None:
+                for row in rows:
+                    ttl, links = row[tc]
+                    link = next((lt for lt, tx in links if tx == ttl), None)
+                    if not ttl or link is None or (G and (year, link) in G[4]):
+                        continue
+                    what = theads[max(theads)] if theads else 'Highest-grossing films'
+                    what = what[0].lower() + what[1:]
+                    extra = ', '.join(x for x in ((row[dist][0] if dist is not None else ''), row[gc][0]) if x)
+                    rank = 'No. ' + row[rc][0] + ' of the ' + what + ' of ' + str(year) + \
+                        (' (' + extra + ')' if extra else '')
+                    if (year, link) in work_seen:
+                        prev = work_seen[(year, link)]
+                        if prev is not None and rank not in prev['d']:
+                            prev['d'] = prev['d'].rstrip('.') + '. ' + rank + '.'
+                        continue
+                    body = 'Film: ' + ttl + ', ' + rank
+                    work_seen[(year, link)] = add(body, None, 0, ['screen'], label_of(ttl + ' (film)'), links, [],
+                                                  tsec)
     drop = {id(e) for k, e in work_seen.items() if e is not None and k in ev_links}
     recs = [e for e in recs if id(e) not in drop]
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
