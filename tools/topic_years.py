@@ -175,7 +175,7 @@ def clean(t):
 
 
 def label_of(t):
-    s = re.split(r'(?<=[a-z]{3}|[0-9)”"\'])\. (?=[A-Z])', t, maxsplit=1)[0].rstrip('.')
+    s = re.split(r'(?:(?<=[a-z]{3})|(?<=[0-9)”"\']))\. (?=[A-Z])', t, maxsplit=1)[0].rstrip('.')
     if len(s) > 110:
         cut = s[:110].rsplit(' ', 1)[0]
         s = cut.rstrip(',;:–- ') + '…'
