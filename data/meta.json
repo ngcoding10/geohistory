@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 136873,
+  "events": 137316,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 88826,
-  "coordinatesFromLocation": 49021,
+  "withCoordinates": 89269,
+  "coordinatesFromLocation": 49464,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 114560,
+  "placedInModernCountry": 115003,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2838,
+  "war": 2842,
   "battle": 26118,
   "revolt": 4656,
   "violence": 5557,
   "treaty": 2996,
   "state": 7524,
   "ruler": 17692,
-  "politics": 20048,
-  "economy": 1441,
+  "politics": 20088,
+  "economy": 1466,
   "epidemic": 973,
-  "disaster": 7351,
+  "disaster": 7358,
   "discovery": 2301,
-  "religion": 3310,
-  "founding": 7428,
-  "culture": 4006,
+  "religion": 3325,
+  "founding": 7585,
+  "culture": 4090,
   "birth": 5902,
   "death": 5789,
-  "other": 10845
+  "other": 10952
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
   "500 BC to AD 500": 9136,
-  "500 to 1500": 24011,
-  "1500 to 1800": 22322,
-  "1800 to 1900": 20182,
-  "1900 to today": 59762
+  "500 to 1500": 24050,
+  "1500 to 1800": 22394,
+  "1800 to 1900": 20266,
+  "1900 to today": 60010
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -181,12 +181,12 @@
   "Europe": {
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
-   "500-1000": 3092,
-   "1000-1500": 7913,
-   "1500-1700": 5679,
-   "1700s": 3403,
-   "1800s": 5131,
-   "1900-today": 16213
+   "500-1000": 3096,
+   "1000-1500": 7948,
+   "1500-1700": 5714,
+   "1700s": 3440,
+   "1800s": 5215,
+   "1900-today": 16461
   },
   "Latin America": {
    "before 500 BC": 25,
