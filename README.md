@@ -1472,6 +1472,12 @@ neither say
   and poetry (each with its author), from every article its Awards section (the prize and who won it), and from
   the science articles the lines of each subject section, dated or not. A record added before takes the place its file gives
   when the script places it better (`tools/event_patch.py` moves it).
+- City timelines: `tools/city_timelines.py` (run with `python3 -I`) reads Wikipedia's "Timeline of <city>"
+  articles (New York City, Chicago, London, …) and keeps each line whose year it tells ("1955 – The Village Voice
+  newspaper begins publication", or a line under a year), with its day where given, at the city's own point (the
+  point our events already give the city; a US town only with its state). Population counts, decades, "c." years
+  and lines already among our events or the year-page records are left out; each record is typed from its words
+  and takes the topics tools/topics.py reads in it. Output: `tools/curated/added/city_timelines.json` (ids 'tpc…').
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
