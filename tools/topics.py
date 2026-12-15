@@ -69,7 +69,8 @@ E = {
                r'(?:world|european|national) championships?|copa américa|africa cup of nations|cup final|gymnastics|'
                r'skiing|figure skating|swimming championships|wrestling|sumo|ancient olympic|'
                r'(?:motorcycle|athletic|jockey|yacht|rowing|cricket|golf|baseball|cycling|tennis|hockey|curling|ski) clubs?|'
-               r'prize ?fight|bare-?knuckle|horse racing|racehorse'),
+               r'prize ?fight|bare-?knuckle|horse racing|racehorse|pentathlon|triathlon|decathlon|fencing championships?|'
+               r'aquatics championships|canoe (?:slalom|sprint)|judo|weightlifting|water polo|volleyball|handball|speed skating|bobsleigh'),
     'music': W(r'music(?:al)?|composer|symphony|symphonic|opera|operetta|orchestra|philharmonic|concert|album|'
                r'cantata|oratorio|sonata|concerto|requiem|jazz|rock and roll|rock band|pop band|hip hop|blues|'
                r'eurovision|song (?:festival|contest)|record label|gramophone|phonograph|choir|hymn|national anthem|music festival|'
@@ -84,7 +85,7 @@ E = {
     'screen': W(r'films?|movies?|cinemas?|motion pictures?|silent film|feature film|academy awards?|oscars?|'
                 r'film festival|cannes|hollywood|television|tv (?:series|show|channel|station)|televised|broadcasts?|'
                 r'broadcasting|radio (?:station|broadcast|programme|program|network)|bbc|cbs|nbc|abc television|'
-                r'animated|cartoon|video game|streaming (?:service|platform)'),
+                r'animated|animation (?:festival|studio)|cartoon|video game|streaming (?:service|platform)'),
     'books': W(r'novel|novella|poems?|poetry|poet|literature|literary|books?|is published|first published|'
                r'publishes|(?:are|was|were) (?:first )?published|works? published|encyclop(?:a?e|æ)dia|dictionary|newspapers?|magazine|gazette|printing press|printed|'
                r'library|libraries|nobel prize in literature|pulitzer|booker prize|manuscript|chronicle|epic poem|'
