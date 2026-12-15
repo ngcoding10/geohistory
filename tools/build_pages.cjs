@@ -358,11 +358,12 @@ function head({ title, desc, canonical, image, css, ld = null }) {
   <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
   <link rel="stylesheet" href="../css/page.css?v=${css}">${ld ? `
   <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>` : ''}
+  <script defer src="../analytics.js"></script>
 </head>`;
 }
 const topBar = (cur) => `<header class="top"><div class="in"><a class="logo" href="../"><img src="../assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="Site"><a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>Eras and regions</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a class="cta" href="../">Open the map</a></nav></div></header>`;
 const footer = '<footer><a href="../">The map</a><a href="index.html">Eras and regions</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a></footer>';
-// room for an ad, shown only when ads are switched on (body class "ads"); no ad code here
+// room for an ad, shown only when ads are switched on (analytics.js fills it and adds body class "ads")
 const adSlot = (id) => `<div class="ad-slot" data-slot="${id}" aria-hidden="true"></div>`;
 
 function sourceNote(info) {
