@@ -42,7 +42,7 @@ KINDS = [
     ('violence', r'riots?|murder(?:s|ed)?|massacre|bomb(?:s|ing|ed)?|shooting|shots|shot (?:dead|and killed)|'
                  r'assassinat\w*|'
                  r'lynch(?:ed|ing|ings)|lynch mob|terrorist'),
-    ('disaster', r'fires?(?! (?:department|station|company|companies|engine|insurance|brigade|wardens?|house|'
+    ('disaster', r'burn(?:ed|s|t)? down|fires?(?! (?:department|station|company|companies|engine|insurance|brigade|wardens?|house|'
                  r'commissioner|chief|fighters?|shots))|blaze|flood(?:s|ing)?|earthquake|hurricane|tornado|storm|blizzard|crash(?:es)?|'
                  r'derail\w*|collapse[sd]?|explosion|shipwreck|sinks|famine'),
     ('war', r'siege|besieged|invade[sd]|occupied by|captured by|battle of'),
