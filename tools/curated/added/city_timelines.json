@@ -29019,6 +29019,23 @@
    "dd": 24
   },
   {
+   "i": "tpc1841-39de9e08",
+   "l": "John Neely Bryan settled on the east bank of the Trinity River, future location of Downtown Dallas",
+   "y": 1841,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "John Neely Bryan settled on the east bank of the Trinity River, future location of Downtown Dallas.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1841-4ce25670",
    "l": "United Hebrew Congregation founded (St. Louis)",
    "y": 1841,
@@ -32227,6 +32244,23 @@
    "loc": "St. Louis"
   },
   {
+   "i": "tpc1856-91691c0a",
+   "l": "Texas Legislature granted Dallas a town charter",
+   "y": 1856,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Texas Legislature granted Dallas a town charter.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1856-945ac777",
    "l": "Mirror of the Times and Daily Morning Call newspapers begin publication (San Francisco)",
    "y": 1856,
@@ -33038,6 +33072,23 @@
    "mc": "FR",
    "ap": 1,
    "loc": "Paris"
+  },
+  {
+   "i": "tpc1860-ca297e20",
+   "l": "Fire destroyed most businesses on the courthouse square; three enslaved men hanged on suspicion of arson (Dallas)",
+   "y": 1860,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Fire destroyed most businesses on the courthouse square; three enslaved men hanged on suspicion of arson.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1860-cf4b6f91",
@@ -35659,6 +35710,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "San Francisco"
+  },
+  {
+   "i": "tpc1872-47ff7f4e",
+   "l": "1873 – The Houston and Texas Central (1872) and Texas and Pacific (1873) railroads arrive (Dallas)",
+   "y": 1872,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "1873 – The Houston and Texas Central (1872) and Texas and Pacific (1873) railroads arrive.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1872-66f47028",
@@ -39240,6 +39308,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1888-f9b99e47",
+   "l": "The Dallas Zoo was opened, making it the second zoological garden in the country",
+   "y": 1888,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Dallas Zoo was opened, making it the second zoological garden in the country.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1888-fa6a5dd2",
@@ -43514,6 +43599,26 @@
    "loc": "San Francisco"
   },
   {
+   "i": "tpc1901-baf5e5f4",
+   "l": "Dallas Public Library was opened",
+   "y": 1901,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas Public Library was opened.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "books"
+   ]
+  },
+  {
    "i": "tpc1901-c96d3679",
    "l": "National Negro Business League headquartered in city (New York City)",
    "y": 1901,
@@ -44215,6 +44320,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1903-ef242cbd",
+   "l": "Dallas annexed town of Oak Cliff on the south side of the Trinity River, expanding its size by a third",
+   "y": 1903,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas annexed town of Oak Cliff on the south side of the Trinity River, expanding its size by a third.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1903-ea9ac765",
@@ -45827,6 +45949,23 @@
    "loc": "Seattle"
   },
   {
+   "i": "tpc1908-34612acd",
+   "l": "The Great Trinity River flood (Dallas)",
+   "y": 1908,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Great Trinity River flood.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1908-548c1a25",
    "l": "Aeronautic Supply Company in business (St. Louis)",
    "y": 1908,
@@ -45947,6 +46086,23 @@
    "g": [
     "books"
    ]
+  },
+  {
+   "i": "tpc1908-dc6d79be",
+   "l": "Texas Electric launched Dallas interurban service",
+   "y": 1908,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Texas Electric launched Dallas interurban service.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1908-ddca347d",
@@ -49254,6 +49410,25 @@
    "dd": 15
   },
   {
+   "i": "tpc1917-0947d5bd",
+   "l": "U.S. military Love Field (airfield) was created (Dallas)",
+   "y": 1917,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "U.S. military Love Field (airfield) was created.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "m": 10,
+   "dd": 19
+  },
+  {
    "i": "tpc1917-e21b80ba",
    "l": "Seats are reserved on Paris public transportation for the blind and those wounded in the war",
    "y": 1917,
@@ -50203,6 +50378,26 @@
    "loc": "Atlanta"
   },
   {
+   "i": "tpc1920-64e0740c",
+   "l": "WRR radio began its broadcasting (Dallas)",
+   "y": 1920,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "WRR radio began its broadcasting.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "screen"
+   ]
+  },
+  {
    "i": "tpc1920-68c4ff84",
    "l": "The Volstead Act and the Eighteenth Amendment become law (Cleveland)",
    "y": 1920,
@@ -50410,6 +50605,23 @@
    ],
    "m": 10,
    "dd": 2
+  },
+  {
+   "i": "tpc1921-00fd737c",
+   "l": "Kirbys Pig Stand eatery in business (Dallas)",
+   "y": 1921,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Kirbys Pig Stand eatery in business.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1921-1678c4b6",
@@ -50861,6 +51073,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "New York City"
+  },
+  {
+   "i": "tpc1922-438428d0",
+   "l": "The Magnolia Building was opened (Dallas)",
+   "y": 1922,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Magnolia Building was opened. Its trademark neon Pegasus that would be erected in 1934 would come to be one of the city's most recognizable landmarks and representative of the city itself.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1922-512fa3ae",
@@ -52716,6 +52945,23 @@
    ]
   },
   {
+   "i": "tpc1927-43def18a",
+   "l": "Love Field (airport) was opened for civilian use (Dallas)",
+   "y": 1927,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Love Field (airport) was opened for civilian use.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1927-4b56b512",
    "l": "New York Yankees won their 2nd World Series championship, sweeping the Pittsburgh Pirates in 4 games (New York City)",
    "y": 1927,
@@ -52933,6 +53179,23 @@
    "g": [
     "stage"
    ]
+  },
+  {
+   "i": "tpc1927-e7674d3b",
+   "l": "The world's first convenience store was opened in Dallas by the Southland Ice Company, which would eventually…",
+   "y": 1927,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The world's first convenience store was opened in Dallas by the Southland Ice Company, which would eventually become 7-Eleven.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1927-eca0fd45",
@@ -53761,6 +54024,23 @@
    "loc": "Detroit"
   },
   {
+   "i": "tpc1930-3dbc11b5",
+   "l": "Bonnie and Clyde met in the West Dallas neighborhood of Dallas and began their crime spree across Texas…",
+   "y": 1930,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Bonnie and Clyde met in the West Dallas neighborhood of Dallas and began their crime spree across Texas, Oklahoma, and Louisiana.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1930-6779130e",
    "l": "Pacific Stock Exchange Lunch Club formed (San Francisco)",
    "y": 1930,
@@ -53810,6 +54090,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Cleveland"
+  },
+  {
+   "i": "tpc1930-812aae56",
+   "l": "Columbus Marion Joiner struck oil 100 miles (160 km) northeast of Dallas",
+   "y": 1930,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Columbus Marion Joiner struck oil 100 miles (160 km) northeast of Dallas. Dallas became a center of commerce for the Texas oil trade.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1930-96b26522",
@@ -55043,6 +55340,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1934-baead6fb",
+   "l": "The criminal duo Bonnie and Clyde were buried in Dallas after being killed by police in Louisiana on May 23",
+   "y": 1934,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The criminal duo Bonnie and Clyde were buried in Dallas after being killed by police in Louisiana on May 23.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1934-d96db039",
@@ -60266,6 +60580,26 @@
    ]
   },
   {
+   "i": "tpc1949-935e643a",
+   "l": "WFAA-TV and KRLD-TV (television) began broadcasting (Dallas)",
+   "y": 1949,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "WFAA-TV and KRLD-TV (television) began broadcasting.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "screen"
+   ]
+  },
+  {
    "i": "tpc1949-94f6aceb",
    "l": "Atlanta Negro Voters League founded",
    "y": 1949,
@@ -64394,6 +64728,29 @@
    "dd": 5
   },
   {
+   "i": "tpc1963-53e08892",
+   "l": "United States President John F. Kennedy was assassinated in a motorcade while traveling west on Elm Street in… (Dallas)",
+   "y": 1963,
+   "t": "violence",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "United States President John F. Kennedy was assassinated in a motorcade while traveling west on Elm Street in Dealey Plaza. This event is memorialized by the nearby Kennedy Memorial and by the Sixth Floor Museum in the former Texas School Book Depository at the corner of Elm and Houston, Kennedy died at Parkland Memorial Hospital, 30 minutes after the shooting.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "books",
+    "art"
+   ],
+   "m": 11,
+   "dd": 22
+  },
+  {
    "i": "tpc1963-6a70f699",
    "l": "Inauguration of Maison de la Radio (Paris)",
    "y": 1963,
@@ -64956,6 +65313,23 @@
    "g": [
     "books"
    ]
+  },
+  {
+   "i": "tpc1965-6cdb8af3",
+   "l": "NorthPark Center was opened - on 97 acres leased from the Caruth Family Foundation by developer Raymond… (Dallas)",
+   "y": 1965,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "NorthPark Center was opened - on 97 acres leased from the Caruth Family Foundation by developer Raymond Nasher, anchored by Neiman Marcus, Titches-Goettinger, Pennys and other stores.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1965-70d62490",
@@ -66291,6 +66665,23 @@
    "g": [
     "art"
    ]
+  },
+  {
+   "i": "tpc1968-deefe23b",
+   "l": "Cooper Aerobics Center in business (Dallas)",
+   "y": 1968,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cooper Aerobics Center in business.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1968-e02c2f26",
@@ -67992,6 +68383,23 @@
    "loc": "Atlanta"
   },
   {
+   "i": "tpc1972-861d1f95",
+   "l": "City logo design was adopted (Dallas)",
+   "y": 1972,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "City logo design was adopted.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1972-a087b7ee",
    "l": "Golden Gate National Recreation Area established (San Francisco)",
    "y": 1972,
@@ -68691,6 +69099,23 @@
    "loc": "Paris",
    "m": 9,
    "dd": 13
+  },
+  {
+   "i": "tpc1974-20f038a2",
+   "l": "Dallas/Fort Worth International Airport was opened",
+   "y": 1974,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas/Fort Worth International Airport was opened.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1974-257e9fba",
@@ -69424,6 +69849,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Seattle"
+  },
+  {
+   "i": "tpc1976-6c36cdea",
+   "l": "Thanks-Giving Square was completed in downtown Dallas",
+   "y": 1976,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Thanks-Giving Square was completed in downtown Dallas.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1976-78c8c55b",
@@ -70174,6 +70616,27 @@
    ]
   },
   {
+   "i": "tpc1978-8c96ca15",
+   "l": "The soap opera Dallas was debuted with a CBS miniseries that was filmed entirely in Dallas",
+   "y": 1978,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The soap opera Dallas was debuted with a CBS miniseries that was filmed entirely in Dallas. The actual series was later almost all filmed in a Los Angeles studio. The internationally popular show ran for 13 years.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "music",
+    "screen"
+   ]
+  },
+  {
    "i": "tpc1978-aa9f1feb",
    "l": "Central Co-op is established (Seattle)",
    "y": 1978,
@@ -70610,6 +71073,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Atlanta"
+  },
+  {
+   "i": "tpc1979-933b2a9f",
+   "l": "US Congress passed the Wright Amendment, restricting passenger air service out of Love Field Airport (Dallas)",
+   "y": 1979,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "US Congress passed the Wright Amendment, restricting passenger air service out of Love Field Airport.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1979-a465d1b9",
@@ -71601,6 +72081,23 @@
    "g": [
     "stage"
    ]
+  },
+  {
+   "i": "tpc1981-1d33dfe2",
+   "l": "USS Dallas (SSN-700), a nuclear submarine named after the city, was commissioned",
+   "y": 1981,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "USS Dallas (SSN-700), a nuclear submarine named after the city, was commissioned.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1981-4a9100de",
@@ -72872,6 +73369,23 @@
    "loc": "Cleveland"
   },
   {
+   "i": "tpc1984-2a210168",
+   "l": "Dallas hosted the 1984 Republican National Convention",
+   "y": 1984,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas hosted the 1984 Republican National Convention.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1984-2a665208",
    "l": "French Quarter Festival begins (New Orleans)",
    "y": 1984,
@@ -73259,6 +73773,23 @@
    "loc": "New York City"
   },
   {
+   "i": "tpc1985-43f2dcbf",
+   "l": "Dallas Municipal Archives was established",
+   "y": 1985,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas Municipal Archives was established.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1985-5af057d6",
    "l": "Pittsburgh Marathon and Pittsburgh Great Race begin",
    "y": 1985,
@@ -73294,6 +73825,26 @@
    "mc": "AT",
    "ap": 1,
    "loc": "Vienna"
+  },
+  {
+   "i": "tpc1985-9461efa6",
+   "l": "Teatro Dallas (bilingual theatre) was founded",
+   "y": 1985,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Teatro Dallas (bilingual theatre) was founded.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "stage"
+   ]
   },
   {
    "i": "tpc1985-9debc620",
@@ -73368,6 +73919,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Seattle"
+  },
+  {
+   "i": "tpc1985-ec1c7763",
+   "l": "The 72-story Bank of America Plaza (then InterFirst Plaza) was opened as the tallest building in Dallas",
+   "y": 1985,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 72-story Bank of America Plaza (then InterFirst Plaza) was opened as the tallest building in Dallas.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1985-614ce0fa",
@@ -74414,6 +74982,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Detroit"
+  },
+  {
+   "i": "tpc1987-dc60c0dd",
+   "l": "Annette Strauss was inaugurated as the first female mayor of Dallas",
+   "y": 1987,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Annette Strauss was inaugurated as the first female mayor of Dallas.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1987-e06b88f7",
@@ -76726,6 +77311,26 @@
    "loc": "Pittsburgh"
   },
   {
+   "i": "tpc1993-a9ba1a58",
+   "l": "Old 97's musical group was formed (Dallas)",
+   "y": 1993,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Old 97's musical group was formed.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "music"
+   ]
+  },
+  {
    "i": "tpc1993-aa31a681",
    "l": "101 California Street shooting occurs (San Francisco)",
    "y": 1993,
@@ -77186,6 +77791,26 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1994-ce1e6280",
+   "l": "Dallas hosted the 1994 World Cup through the quarter-finals",
+   "y": 1994,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas hosted the 1994 World Cup through the quarter-finals.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "g": [
+    "sport"
+   ]
   },
   {
    "i": "tpc1994-e0372e1c",
@@ -78235,6 +78860,23 @@
    ]
   },
   {
+   "i": "tpc1996-9dfef2b2",
+   "l": "Dallas Area Rapid Transit began operating the first light rail system in Texas (and the Southwest) and first…",
+   "y": 1996,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas Area Rapid Transit began operating the first light rail system in Texas (and the Southwest) and first commuter rail in Texas.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
+  },
+  {
    "i": "tpc1996-b88e04af",
    "l": "Sister city relationship is established with Haiphong, Vietnam (Seattle)",
    "y": 1996,
@@ -78578,6 +79220,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "New York City"
+  },
+  {
+   "i": "tpc1997-98f1b651",
+   "l": "Congress passed the Shelby Amendment, which simplified some of the Wright Amendment restrictions on Love… (Dallas)",
+   "y": 1997,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Congress passed the Shelby Amendment, which simplified some of the Wright Amendment restrictions on Love Field Airport.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas"
   },
   {
    "i": "tpc1997-b9282c94",
@@ -79742,6 +80401,25 @@
    ],
    "m": 10,
    "dd": 25
+  },
+  {
+   "i": "tpc2000-85f8820e",
+   "l": "Dallas Area Rapid Transit opened the first full-service subway station in Texas (and the American South)…",
+   "y": 2000,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas Area Rapid Transit opened the first full-service subway station in Texas (and the American South), Cityplace Station.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "m": 12,
+   "dd": 18
   },
   {
    "i": "tpc2001-04460c5c",
@@ -85338,6 +86016,25 @@
    "m": 9
   },
   {
+   "i": "tpc2014-6ec8da0c",
+   "l": "Dallas became home of the first case of the Ebola Virus in the United States",
+   "y": 2014,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dallas became home of the first case of the Ebola Virus in the United States.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "m": 9,
+   "dd": 7
+  },
+  {
    "i": "tpc2014-6f09f0d2",
    "l": "City officials announce plan to gradually remove more than seven hundred thousand locks attached by tourists… (Paris)",
    "y": 2014,
@@ -86959,6 +87656,25 @@
    "loc": "New York City",
    "m": 5,
    "dd": 19
+  },
+  {
+   "i": "tpc2019-3666e27f",
+   "l": "A brief shooting occurred outside of the Earle Cabell Federal Building, leading to the death of the… (Dallas)",
+   "y": 2019,
+   "t": "violence",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Dallas",
+   "srcn": "Timeline of Dallas",
+   "uv": 1,
+   "wx": 1,
+   "d": "A brief shooting occurred outside of the Earle Cabell Federal Building, leading to the death of the perpetrator and the injury of one other person.",
+   "lo": -96.809,
+   "la": 32.779,
+   "mc": "US",
+   "ap": 1,
+   "loc": "Dallas",
+   "m": 6,
+   "dd": 17
   },
   {
    "i": "tpc2019-f5e8afdd",

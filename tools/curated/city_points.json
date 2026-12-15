@@ -1,4 +1,13 @@
 {
- "_note": "Points for cities the gazetteer resolves to the wrong place: [longitude, latitude, modern country]. Washington, D.C. is the point our data already uses for 51 events there (the gazetteer's 'Washington' is the state).",
- "Washington, D.C.": [-77.037, 38.895, "US"]
+ "_note": "Points for cities the gazetteer resolves to the wrong place: [longitude, latitude, modern country]. Washington, D.C. is the point our data already uses for 51 events there (the gazetteer's 'Washington' is the state). Dallas: https://en.wikipedia.org/api/rest_v1/page/summary/Dallas (coordinates 32.779, -96.809).",
+ "Washington, D.C.": [
+  -77.037,
+  38.895,
+  "US"
+ ],
+ "Dallas": [
+  -96.809,
+  32.779,
+  "US"
+ ]
 }
