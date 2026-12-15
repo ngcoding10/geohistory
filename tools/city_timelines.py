@@ -38,6 +38,7 @@ SKIP_LINE = re.compile(r'^(?:population|census|pop\.)\b|^the city(?:\'s)? popula
 KINDS = [
     ('economy', r'(?:stock market|wall street) crash|panic of \d{4}|financial panic'),
     ('epidemic', r'epidemic|pandemic|cholera|yellow fever|smallpox|plague|influenza|outbreak'),
+    ('revolt', r'insurrection|uprising|revolt|rebellion|barricades|insurgents?|revolution (?:begins|breaks out)'),
     ('violence', r'riots?|murder(?:s|ed)?|massacre|bomb(?:s|ing|ed)?|shooting|shots|shot (?:dead|and killed)|'
                  r'assassinat\w*|'
                  r'lynch(?:ed|ing|ings)|lynch mob|terrorist'),
@@ -51,7 +52,7 @@ KINDS = [
                  r'organized|chartered|constructed|completed|inaugurated|dedicated|launched|created|erected'),
     ('politics', r'elected|mayor|governor|appointed|council|election|annexed|charter|law|ordinance|act|'
                  r'parliament|municipal|vote[sd]?|referendum|capital'),
-    ('economy', r'strikes?|bank|exchange|stock|railway|railroad|subway|metro|tram\w*|streetcar|bridge|tunnel|'
+    ('economy', r'strikes?|bank|(?<!in )exchange|stock|railway|railroad|subway|metro|tram\w*|streetcar|bridge|tunnel|'
                 r'harbou?r|port|canal|airport|company|factory|market|trade|industry|department store'),
 ]
 KIND_RX = [(k, re.compile(r'\b(?:' + rx + r')\b', re.I)) for k, rx in KINDS]
@@ -67,7 +68,7 @@ def topics_of(text):
 
 
 def kind_of(text, gs):
-    for k, rx in KIND_RX[:5]:      # a crash of the market, an epidemic, a killing, a disaster, a siege
+    for k, rx in KIND_RX[:6]:      # a crash of the market, an epidemic, a revolt, a killing, a disaster, a siege
         if rx.search(text):
             return k
     if 'sport' in gs:
@@ -76,7 +77,7 @@ def kind_of(text, gs):
         return 'culture'
     if 'science' in gs:
         return 'invention'
-    for k, rx in KIND_RX[5:]:
+    for k, rx in KIND_RX[6:]:
         if rx.search(text):
             return k
     return 'other'
@@ -162,6 +163,10 @@ def main():
                 continue
             if T.same_as_ours(year, body, G):
                 continue
+            lab = (city, T.norm(T.label_of(body))[:60])
+            if (lab, year - 1) in seen or (lab, year + 1) in seen:
+                continue                # some timelines repeat an entry under the next year
+            seen.add((lab, year))
             seen.add(key)
             gs = topics_of(body)
             label = T.label_of(body)
