@@ -502,12 +502,12 @@ function topicBar() {
 }
 
 /** With a topic on and nothing about it this year: the nearest years that have some. */
-async function topicNearby(y) {
+async function topicNearby(y, label = 'Nearest years with some: ') {
   const idx = await loadTopics();
   const ys = (idx[state.topic]?.years || []).filter(([x]) => x !== y)
     .sort((a, b) => Math.abs(a[0] - y) - Math.abs(b[0] - y)).slice(0, 6).sort((a, b) => a[0] - b[0]);
   if (!ys.length) return null;
-  return [h('p.note', null, 'Nearest years with some: '),
+  return [h('p.note', null, label),
     h('ul.pill-list', null, ys.map(([x, n]) => h('li', null, h('button', { type: 'button', onclick: () => goToYear(x) }, `${formatYear(x)} (${n})`))))];
 }
 
@@ -1078,7 +1078,13 @@ async function renderSelection() {
   nodes.push(topicBar());
   nodes.push(h('h2', null, state.topic ? `${TOPICS[state.topic].label} in ${formatYear(y)}` : `In ${formatYear(y)}`));
   if (thisYear.length) nodes.push(eventList(thisYear, listOpts(), 15));
-  else {
+  else if (state.topic) {
+    // the state's own year list counts every kind of event, so with a topic on use the topic's years instead
+    nodes.push(h('p.empty', null, `Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded here for ${formatYear(y)}.`));
+    const nearT = await topicNearby(y, 'Nearest years with some anywhere in the world: ');
+    if (token !== state.token || state.sel !== s) return;
+    if (nearT) nodes.push(...nearT);
+  } else {
     nodes.push(h('p.empty', null, `No events recorded here for ${formatYear(y)}.`));
     const ys = [...new Set((tl?.events || []).map((r) => r[1]))].filter((x) => x !== y)
       .sort((a, b) => Math.abs(a - y) - Math.abs(b - y)).slice(0, 4).sort((a, b) => a - b);

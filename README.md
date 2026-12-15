@@ -1455,7 +1455,10 @@ neither say
   the panel names the article it came from. A line is placed at the first town our own events already have
   coordinates for (a US town only with its state, a town name only where our events give it one place), else at
   the centre of the country it names, else not on the map; a place it names as where something came from
-  ("relocated from Seattle") is not taken. A calendar line of 2020 or 2021 ("2020 Boston
+  ("relocated from Seattle") is not taken. The sports articles before 1880 are short lists in which every
+  line counts: a sentence without a date ("Tom Johnson retained his English championship") and a result under
+  its sport and a bold country label ("Horse racing (England): The Derby – Rhadamanthus", placed in that
+  country) go in as well. A calendar line of 2020 or 2021 ("2020 Boston
   Marathon in Boston") goes in only when it says what happened, as many events of those years were called off,
   and a line that names a cancellation or a postponement never does. A line whose article or text is already
   among the events of that year is left out. Their lists of works go in as well, each with the year alone
@@ -1469,6 +1472,12 @@ neither say
   and poetry (each with its author), from every article its Awards section (the prize and who won it), and from
   the science articles the lines of each subject section, dated or not. A record added before takes the place its file gives
   when the script places it better (`tools/event_patch.py` moves it).
+- City timelines: `tools/city_timelines.py` (run with `python3 -I`) reads Wikipedia's "Timeline of <city>"
+  articles (New York City, Chicago, London, …) and keeps each line whose year it tells ("1955 – The Village Voice
+  newspaper begins publication", or a line under a year), with its day where given, at the city's own point (the
+  point our events already give the city; a US town only with its state). Population counts, decades, "c." years
+  and lines already among our events or the year-page records are left out; each record is typed from its words
+  and takes the topics tools/topics.py reads in it. Output: `tools/curated/added/city_timelines.json` (ids 'tpc…').
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

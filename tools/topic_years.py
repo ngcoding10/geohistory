@@ -102,6 +102,8 @@ class Page(html.parser.HTMLParser):
         self.items = []
         self.link = None
         self.depth = 0
+        self.ptxt = None
+        self.pbold, self.inb = [], 0
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -121,7 +123,11 @@ class Page(html.parser.HTMLParser):
                 self.skip += 1
         if self.skip:
             return
-        if tag == 'li':
+        if tag == 'p' and not self.li:
+            self.ptxt, self.pbold, self.inb = [], [], 0   # a short all-bold paragraph ("England") labels a list
+        elif tag == 'b' and self.ptxt is not None and not self.li:
+            self.inb += 1
+        elif tag == 'li':
             self.li.append([[], [], len(self.li)])
         elif tag == 'a' and self.li:
             href = a.get('href') or ''
@@ -144,6 +150,16 @@ class Page(html.parser.HTMLParser):
             return
         if self.skip:
             return
+        if tag == 'b' and self.inb:
+            self.inb -= 1
+        if tag == 'p' and self.ptxt is not None:
+            t = ' '.join(''.join(self.ptxt).split())
+            bold = ' '.join(''.join(self.pbold).split())
+            self.ptxt = None
+            if t and t == bold and len(t) <= 40 and not re.search(r'[.:;!?]$', t):
+                self.heads = {k: v for k, v in self.heads.items() if k < 5}
+                self.heads[5] = t
+            return
         if tag == 'a' and self.link and self.li:
             self.li[-1][1].append((self.link[0], ''.join(self.link[1]).strip()))
             self.link = None
@@ -161,7 +177,13 @@ class Page(html.parser.HTMLParser):
         if self.in_head:
             self.head_txt.append(data)
             return
-        if self.skip or not self.li:
+        if self.skip:
+            return
+        if not self.li:
+            if self.ptxt is not None:
+                self.ptxt.append(data)
+                if self.inb:
+                    self.pbold.append(data)
             return
         self.li[-1][0].append(data)
         if self.link is not None:
@@ -374,6 +396,8 @@ def place(e, links, G, cands=None):
         return 'country'
     return None
 
+
+EARLY_SPORTS = 1880      # "YEAR in sports" articles before this are short lists where every line counts
 
 LIT_ONLY = {'Book', "Children's book", 'Play', 'Poetry'}
 
@@ -639,6 +663,31 @@ def main():
                     and HAPPENED.search(text) and not (G and (year, norm(text)) in G[4]):
                 # a line of a subject section of a science article that tells what was done that year, with no day
                 add(text[0].upper() + text[1:], None, 0, [g], label_of(text), it['links'], None, sec)
+                continue
+            if kind == 'sports' and year < EARLY_SPORTS and not it['parent']:
+                # an early sports article is short, and every line of it counts: a dated line or a plain sentence
+                # ("Tom Johnson retained his English championship"), and a result under the sport and a bold
+                # country label ("England" / "The Derby – Rhadamanthus"). The country label places it when the
+                # line names no place.
+                sport = next((heads[k] for k in sorted(heads) if k < 5), '')
+                where = heads.get(5, '')
+                if re.match(r'(other )?(events|results|champions|winners|notes?)$', where, re.I):
+                    where = ''
+                body = clean(dt[2]) if dt else text
+                words = len(body.split())
+                if re.search(r'cancel|postpone|called off|abandoned', body, re.I) or not re.search(r'[a-z]{3}', body):
+                    continue
+                if not dt and re.search(r'\s[–—-]\s', body) and it['links'] and words <= 15:
+                    body = (sport + (' (' + where + ')' if where else '') + ': ' if sport else '') + body
+                elif words < 5 or (not dt and not HAPPENED.search(body)):
+                    continue
+                body = body[0].upper() + body[1:]
+                if G and ((it['links'] and not dt and (year, it['links'][0][0]) in G[4]) or (year, norm(body)) in G[4]):
+                    continue
+                cands = [mm.group(1).strip() for mm in PLACE.finditer(body)] + [t for t, _ in it['links']] + \
+                    ([where] if where else [])
+                ev_links.update((year, lt) for lt, _ in it['links'])
+                add(body, dt[0] if dt else None, dt[1] if dt else 0, [g], label_of(body), it['links'], cands, sec)
                 continue
             if dt is None:
                 if not (mh and any(EVENT_SEC.match(heads[k]) for k in heads)):
