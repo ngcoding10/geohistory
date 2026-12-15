@@ -151,6 +151,12 @@ def main():
             if dt:
                 body = dt[2]
             body = T.clean(body).strip(' –—-:;')
+            m2 = re.match(r'^(1\d{3}|20\d{2}|[5-9]\d{2})\s*[–—-]\s+(.+)$', body)
+            if m2:                      # a nested line that carries its own year ("1362 – Boccaccio …")
+                year = int(m2.group(1))
+                body = m2.group(2)
+            if len(body) > 2 and body[0] in '"“' and body[-1] in '"”':
+                body = body[1:-1].strip()
             if not body or SKIP_LINE.search(body) or len(body.split()) < 4 or not re.search(r'[a-z]{3}', body):
                 continue
             body = body[0].upper() + body[1:]
