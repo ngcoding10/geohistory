@@ -67,15 +67,20 @@ E = {
                r'regatta|boat race|commonwealth games|asian games|pan american games|cycling|ice hockey|stanley cup|'
                r'first ascent|summit of (?:mount )?everest|f\.c\.|football club|grand slam|motor race|'
                r'(?:world|european|national) championships?|copa américa|africa cup of nations|cup final|gymnastics|'
-               r'skiing|figure skating|swimming championships|wrestling|sumo|ancient olympic'),
+               r'skiing|figure skating|swimming championships|wrestling|sumo|ancient olympic|'
+               r'(?:motorcycle|athletic|jockey|yacht|rowing|cricket|golf|baseball|cycling|tennis|hockey|curling|ski) clubs?|'
+               r'prize ?fight|bare-?knuckle|horse racing|racehorse'),
     'music': W(r'music(?:al)?|composer|symphony|symphonic|opera|operetta|orchestra|philharmonic|concert|album|'
                r'cantata|oratorio|sonata|concerto|requiem|jazz|rock and roll|rock band|pop band|hip hop|blues|'
                r'eurovision|song (?:festival|contest)|record label|gramophone|phonograph|choir|hymn|national anthem|music festival|'
                r'woodstock|beatles|singer|band\'s|string quartet|ballad opera|premiere of [\w ]*(?:symphony|opera|concerto)|'
-               r'(?-i:songs?)'),
+               r'marching band|brass band|(?-i:pianos?)(?! Orizzontale)|piano factory|records? the (?:charity )?single|(?-i:songs?)'),
     'stage': W(r'theatres?|theaters?|playhouse|opera house|ballet|playwright|stage play|'
                r'(?:first|premiere) (?:performance|staging) of|is first performed|premieres?|broadway|west end|'
-               r'circus|vaudeville|kabuki|noh|commedia dell\'arte|pantomime|musical theatre|drama festival'),
+               r'circus|vaudeville|kabuki|noh|commedia dell\'arte|pantomime|musical theatre|drama festival|'
+               r'(?:play|comedy|tragedy|masque|opera)\b[^.]{0,80}(?:(?:is|was) (?:performed|staged|premiered)|'
+               r'(?:first|earliest) (?:recorded |public )?performance)|(?:first|earliest) (?:recorded )?performance of '
+               r'[^.]{0,40}(?:play|comedy|tragedy|masque)'),
     'screen': W(r'films?|movies?|cinemas?|motion pictures?|silent film|feature film|academy awards?|oscars?|'
                 r'film festival|cannes|hollywood|television|tv (?:series|show|channel|station)|televised|broadcasts?|'
                 r'broadcasting|radio (?:station|broadcast|programme|program|network)|bbc|cbs|nbc|abc television|'
@@ -83,7 +88,7 @@ E = {
     'books': W(r'novel|novella|poems?|poetry|poet|literature|literary|books?|is published|first published|'
                r'publishes|(?:are|was|were) (?:first )?published|works? published|encyclop(?:a?e|æ)dia|dictionary|newspapers?|magazine|gazette|printing press|printed|'
                r'library|libraries|nobel prize in literature|pulitzer|booker prize|manuscript|chronicle|epic poem|'
-               r'press freedom|journal(?! of)'),
+               r'press freedom|pamphlets?|treatise|journal(?! of)'),
     'art': W(r'paintings?|painter|frescos?|frescoes|mosaics?|sculptures?|sculptor|statue|art|arts|artist|'
              r'art movement|museum|gallery|architect|architecture|architectural|baroque|renaissance art|'
              r'impressionism|cubism|surrealism|expressionism|gothic art|romanesque|photograph(?:y|s)?|exhibition|'
@@ -105,7 +110,7 @@ NOT = {
     'books': W(r'book of (?:the dead|kells|genesis|exodus|common prayer)|powder magazine|magazine explosion|'
                r'ordinances|genome sequences?'),
     'science': W(r'hitchhiker\'s guide'),
-    'sport': W(r'olympic (?:airways|airlines|air|pipeline)|league of nations|holy league|hanseatic league|arab league|delian league|league of'),
+    'sport': W(r'bomb(?:ing|s)?|explodes|explosion|olympic (?:airways|airlines|air|pipeline)|league of nations|holy league|hanseatic league|arab league|delian league|league of'),
 }
 
 
