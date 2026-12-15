@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 134406,
+  "events": 135262,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 86359,
-  "coordinatesFromLocation": 46554,
+  "withCoordinates": 87215,
+  "coordinatesFromLocation": 47410,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 112093,
+  "placedInModernCountry": 112949,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2825,
+  "war": 2830,
   "battle": 26118,
-  "revolt": 4650,
-  "violence": 5522,
+  "revolt": 4652,
+  "violence": 5542,
   "treaty": 2996,
   "state": 7524,
   "ruler": 17692,
-  "politics": 19869,
-  "economy": 1335,
-  "epidemic": 968,
-  "disaster": 7320,
+  "politics": 19943,
+  "economy": 1362,
+  "epidemic": 970,
+  "disaster": 7329,
   "discovery": 2301,
-  "religion": 3237,
-  "founding": 6621,
-  "culture": 3672,
+  "religion": 3269,
+  "founding": 6908,
+  "culture": 3814,
   "birth": 5902,
   "death": 5789,
-  "other": 9992
+  "other": 10236
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
   "500 BC to AD 500": 9136,
-  "500 to 1500": 23923,
-  "1500 to 1800": 22188,
-  "1800 to 1900": 19506,
-  "1900 to today": 58193
+  "500 to 1500": 23933,
+  "1500 to 1800": 22233,
+  "1800 to 1900": 19774,
+  "1900 to today": 58726
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -181,12 +181,12 @@
   "Europe": {
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
-   "500-1000": 3087,
-   "1000-1500": 7830,
-   "1500-1700": 5629,
-   "1700s": 3377,
-   "1800s": 5058,
-   "1900-today": 15990
+   "500-1000": 3089,
+   "1000-1500": 7838,
+   "1500-1700": 5632,
+   "1700s": 3386,
+   "1800s": 5092,
+   "1900-today": 16070
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -223,10 +223,10 @@
    "500 BC-AD 500": 13,
    "500-1000": 16,
    "1000-1500": 25,
-   "1500-1700": 455,
-   "1700s": 1142,
-   "1800s": 3362,
-   "1900-today": 7602
+   "1500-1700": 456,
+   "1700s": 1174,
+   "1800s": 3596,
+   "1900-today": 8055
   },
   "Oceania": {
    "before 500 BC": 2,

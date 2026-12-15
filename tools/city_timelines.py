@@ -125,7 +125,7 @@ def main():
         if pt is None:
             unplaced.append(city)
             continue
-        short = city.split(',')[0]
+        short = city if city.endswith('D.C.') else city.split(',')[0]
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         n = 0
         for it in T.extract(raw):
