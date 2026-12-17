@@ -228,6 +228,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `tools/open_data.py`.
 - **Nobel Prize API** (https://api.nobelprize.org/2.1/laureates, CC0): prizes and the laureates' affiliations;
   `tools/open_data.py`.
+- **Research Organization Registry (ROR)** data dump v2.17
+  (https://zenodo.org/records/25205091, CC0; "Location data in ROR comes from GeoNames and is licensed under a
+  Creative Commons Attribution 4.0 license"): the years universities, institutes, hospitals, libraries, museums
+  and other organisations were established, at their towns; `tools/open_ror.py`.
 - **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
   festivals and concerts; `tools/open_music.py`.
 - **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and

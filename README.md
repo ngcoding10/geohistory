@@ -1500,6 +1500,11 @@ neither say
   `open_moma.json` ('tpe…', MoMA exhibitions 1929-1989) and `open_fairs.json` ('tpi…', world's fairs).
   `tools/open_football.py --women` writes `football_women.json` ('tpw…') from the same author's women's
   results. Each record says only what its row gives and carries `ds`, the licence. See CREDITS.md.
+- Foundings from ROR: `tools/open_ror.py` (run with `python3 -I`) reads the Research Organization Registry's data
+  dump (a zip from zenodo.org, CC0, fetched with `tools/context/fetch_pages.py`; read in place, not unpacked) and
+  writes `tools/curated/added/open_ror.json` ('tpr…'): the founding of each organisation with a year and a town
+  that was established before 1900, or is a school, university, library or museum from before 1950, or links an
+  English Wikipedia article (which the panel then links). Companies' branches are left out.
 - Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
   (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
   `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert

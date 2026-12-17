@@ -54,6 +54,7 @@ W_MAJOR = {'FIFA World Cup', 'Olympic Games', 'UEFA Euro', 'Copa América', 'AFC
            'African Championship', 'Africa Cup of Nations', 'CONCACAF Championship', 'OFC Championship'}
 W_ALL_TO = 1999
 W_RANK = {'FIFA World Cup': 6, 'Olympic Games': 5, 'UEFA Euro': 5}
+US_ALIAS = {'washington d c': ('washington', 'DC'), 'new york': ('new york city', 'NY')}
 RENAME_OK = {('Northern Ireland', 'Ireland')}
 # the dataset's short forms, written out
 SHOWN = {'German DR': 'East Germany', 'Vietnam Republic': 'South Vietnam', 'Yemen DPR': 'South Yemen',
@@ -106,7 +107,31 @@ def main():
             return SHOWN.get(n, n)
         return SHOWN.get(team, team)
 
+    # a US town the rules below leave out: the city of the census table (tools/curated/places_us.json), where the
+    # name is one city's, or one city is four times the next (or the two are neighbours: Kansas City)
+    us = collections.defaultdict(list)
+    for name, st, lo, la, pop in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated',
+                                                             'places_us.json'), encoding='utf-8'))['places']:
+        us[re.sub(r'^saint ', 'st ', key(name))].append((pop, lo, la, st))
+    for v in us.values():
+        v.sort(reverse=True)
+
+    def us_point(city):
+        k = re.sub(r'^saint ', 'st ', key(city))
+        k, st = US_ALIAS.get(k, (k, None))
+        v = [p for p in us.get(k, []) if st is None or p[3] == st]
+        if v and (len(v) == 1 or v[0][0] >= 4 * v[1][0]
+                  or (abs(v[0][1] - v[1][1]) < 0.3 and abs(v[0][2] - v[1][2]) < 0.3)):
+            return v[0][1], v[0][2], 'US'
+        return None
+
     def point(city, country, year):
+        pt = point0(city, country, year)
+        if pt is None and (countries.get(country) or OLD.get(country)) == 'US':
+            pt = us_point(city)
+        return pt
+
+    def point0(city, country, year):
         iso = countries.get(country) or OLD.get(country)
         ok = {iso} if iso else None
         if country == 'Ireland' and year < 1922:
