@@ -1472,6 +1472,16 @@ neither say
   and poetry (each with its author), from every article its Awards section (the prize and who won it), and from
   the science articles the lines of each subject section, dated or not. A record added before takes the place its file gives
   when the script places it better (`tools/event_patch.py` moves it).
+- International football: `tools/open_football.py` (run with `python3 -I`) reads the CC0 dataset
+  international_results (https://github.com/martj42/international_results: `results.csv`, `shootouts.csv`, fetched
+  with `tools/context/fetch_pages.py`) and writes `tools/curated/added/football_intl.json` (ids 'tpf…'): every
+  men's international to 1949, and from 1950 the matches of the final tournaments (World Cup, European
+  Championship, Copa América, Africa Cup of Nations, Asian Cup, Gold Cup and CONCACAF Championship, Oceania Nations
+  Cup, Confederations Cup, British Home Championship). A team has the name of its time where the dataset's country
+  column gives it ("Soviet Union", "Zaïre"). A match is at its town: Natural Earth's point
+  (`tools/curated/places_ne.json`, public domain, written by `tools/places_ne.py`), else our own events' point;
+  a US town only where both agree (the dataset gives no state); a town neither has is left out. Records from an
+  open dataset carry `ds` (its licence): the panel then says "From the open dataset …" instead of naming Wikipedia.
 - City timelines: `tools/city_timelines.py` (run with `python3 -I`) reads Wikipedia's "Timeline of <city>"
   articles (New York City, Chicago, London, …) and keeps each line whose year it tells ("1955 – The Village Voice
   newspaper begins publication", or a line under a year), with its day where given, at the city's own point (the

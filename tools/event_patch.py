@@ -575,7 +575,9 @@ def main(check=False):
         # and its text, as the script now reads it (tidied as every description is)
         if e0.get('d') and tidy_desc(e0['d']) != cur.get('d'):
             new['d'] = tidy_desc(e0['d'])
-        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd')):
+        if e0.get('s') is not None:
+            new['s'] = e0['s']      # and its rank
+        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd', 's')):
             continue
         for k in ('p', 'pw', 'c', 'ci'):
             new.pop(k, None)
