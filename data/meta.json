@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 447619,
+  "events": 449541,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -76,17 +76,17 @@
   "curatedRulerTerms": 323,
   "rulerTermsAttached": 3483,
   "headlines": 26,
-  "birthsDeaths": 127319,
+  "birthsDeaths": 127828,
   "foundings": 3785,
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 399572,
-  "coordinatesFromLocation": 184903,
+  "withCoordinates": 401494,
+  "coordinatesFromLocation": 186570,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 423588,
+  "placedInModernCountry": 425510,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2850,
-  "battle": 32995,
-  "revolt": 4665,
-  "violence": 7456,
+  "war": 2856,
+  "battle": 33067,
+  "revolt": 4797,
+  "violence": 7500,
   "treaty": 2996,
   "state": 7524,
   "ruler": 17692,
-  "politics": 20255,
-  "economy": 4901,
-  "epidemic": 977,
-  "disaster": 10574,
+  "politics": 20357,
+  "economy": 4951,
+  "epidemic": 984,
+  "disaster": 10622,
   "discovery": 2301,
-  "religion": 3408,
-  "founding": 69510,
-  "culture": 72849,
-  "birth": 82386,
-  "death": 44463,
-  "other": 59695
+  "religion": 3446,
+  "founding": 69793,
+  "culture": 73043,
+  "birth": 82375,
+  "death": 44983,
+  "other": 60110
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1926,
   "500 BC to AD 500": 9668,
-  "500 to 1500": 25752,
-  "1500 to 1800": 47283,
-  "1800 to 1900": 72043,
-  "1900 to today": 290742
+  "500 to 1500": 25768,
+  "1500 to 1800": 47413,
+  "1800 to 1900": 72606,
+  "1900 to today": 291955
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -170,7 +170,7 @@
    "1000-1500": 113,
    "1500-1700": 39,
    "1700s": 33,
-   "1800s": 111,
+   "1800s": 112,
    "1900-today": 2677
   },
   "East Asia": {
@@ -180,28 +180,28 @@
    "1000-1500": 762,
    "1500-1700": 820,
    "1700s": 124,
-   "1800s": 1149,
-   "1900-today": 14916
+   "1800s": 1150,
+   "1900-today": 14927
   },
   "Europe": {
    "before 500 BC": 301,
    "500 BC-AD 500": 3684,
    "500-1000": 3141,
-   "1000-1500": 8237,
-   "1500-1700": 6988,
-   "1700s": 5331,
-   "1800s": 11233,
-   "1900-today": 75973
+   "1000-1500": 8253,
+   "1500-1700": 7023,
+   "1700s": 5362,
+   "1800s": 11275,
+   "1900-today": 76132
   },
   "Latin America": {
    "before 500 BC": 117,
    "500 BC-AD 500": 107,
    "500-1000": 150,
    "1000-1500": 163,
-   "1500-1700": 920,
-   "1700s": 369,
-   "1800s": 2613,
-   "1900-today": 9796
+   "1500-1700": 921,
+   "1700s": 370,
+   "1800s": 2623,
+   "1900-today": 9825
   },
   "Middle East": {
    "before 500 BC": 397,
@@ -209,19 +209,19 @@
    "500-1000": 974,
    "1000-1500": 1368,
    "1500-1700": 418,
-   "1700s": 236,
+   "1700s": 237,
    "1800s": 467,
-   "1900-today": 8639
+   "1900-today": 8642
   },
   "North Africa": {
    "before 500 BC": 173,
    "500 BC-AD 500": 358,
    "500-1000": 228,
    "1000-1500": 425,
-   "1500-1700": 243,
+   "1500-1700": 244,
    "1700s": 116,
    "1800s": 279,
-   "1900-today": 2552
+   "1900-today": 2556
   },
   "North America": {
    "before 500 BC": 109,
@@ -230,8 +230,8 @@
    "1000-1500": 56,
    "1500-1700": 537,
    "1700s": 1665,
-   "1800s": 16300,
-   "1900-today": 71132
+   "1800s": 16412,
+   "1900-today": 71370
   },
   "Oceania": {
    "before 500 BC": 40,
@@ -239,9 +239,9 @@
    "500-1000": 14,
    "1000-1500": 21,
    "1500-1700": 34,
-   "1700s": 48,
-   "1800s": 1328,
-   "1900-today": 5461
+   "1700s": 88,
+   "1800s": 1525,
+   "1900-today": 5930
   },
   "Seven seas (open ocean)": {
    "1500-1700": 1,
@@ -256,8 +256,8 @@
    "1000-1500": 561,
    "1500-1700": 573,
    "1700s": 497,
-   "1800s": 625,
-   "1900-today": 9689
+   "1800s": 626,
+   "1900-today": 9694
   },
   "Southeast Asia": {
    "before 500 BC": 26,
@@ -266,8 +266,8 @@
    "1000-1500": 359,
    "1500-1700": 455,
    "1700s": 173,
-   "1800s": 439,
-   "1900-today": 4764
+   "1800s": 440,
+   "1900-today": 4765
   },
   "Sub-Saharan Africa": {
    "before 500 BC": 108,
@@ -277,7 +277,7 @@
    "1500-1700": 263,
    "1700s": 140,
    "1800s": 782,
-   "1900-today": 10428
+   "1900-today": 10431
   },
   "unplaced": {
    "before 500 BC": 313,

@@ -18,7 +18,7 @@ first author with an institution in the registry); and, for each country, the CO
 an author there that are not already taken, placed at the first institution of that country among the authors,
 each with at least MIN_CITED citations. At most TOWN_CAP works a year in one town (the ten most-cited of the
 year are always taken). A work with no institution in the registry, or a title that is not one (an index, a
-list of contents, an erratum), is left out. Ids are 'tpoa' + the OpenAlex work number.
+list of contents, an erratum), or a book of conference papers is left out. Ids are 'tpoa' + the OpenAlex work number.
 """
 import collections
 import html
@@ -26,23 +26,26 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from open_data import Modern          # noqa: E402
 
-GLOBAL_CAP, COUNTRY_CAP, TOWN_CAP, MIN_CITED = 40, 4, 3, 25
+GLOBAL_CAP, COUNTRY_CAP, TOWN_CAP, MIN_CITED = 40, 3, 3, 25
 SRCN = 'OpenAlex'
 DS = 'CC0; places from the Research Organization Registry (CC0) and GeoNames (CC BY 4.0)'
 NOT_TITLE = re.compile(r'^(index|contents|table of contents|erratum|errata|corrigendum|editorial|preface|foreword|'
                        r'introduction|book reviews?|reviews?|notes|abstracts?|front matter|back matter|'
                        r'list of .*|in this issue|announcements?|news|correspondence|letters?)\.?$', re.I)
+PROCEEDINGS = re.compile(r'\b(proceedings|conference|symposium|workshop|congress)\b', re.I)   # a book of papers
 MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
           'November', 'December')
 
 
 def clean(t):
     t = html.unescape(re.sub(r'<[^>]+>', '', t or ''))
+    t = ''.join(c for c in t if unicodedata.category(c) != 'So')           # emoji and other pictures
     return ' '.join(t.split()).strip(' .')
 
 
@@ -119,7 +122,8 @@ def main():
                 continue
             title = clean(w.get('title'))
             n = w.get('cited_by_count') or 0
-            if not title or len(title) < 8 or NOT_TITLE.match(title):
+            if not title or len(title) < 8 or NOT_TITLE.match(title) or \
+                    (w.get('type') == 'book' and PROCEEDINGS.search(title)):
                 stats['not a title'] += 1
                 continue
             if n < MIN_CITED:

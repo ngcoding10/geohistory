@@ -538,6 +538,7 @@ def main():
         if set(sf) - set('andc') or not (sf['a'] and sf['d'] and sf['c']):
             continue
         name = re.sub(r'\s*\((Exhibition|Festival|Event|Competition|Fair)\)$', '', sf['a'][0].strip(' .,:('))
+        name = name.replace('--', '–')          # the Library writes a dash as two hyphens
         my = re.search(r'(?<!\d)(1[0-9]{3}|20[0-2][0-9])(?!\d)', sf['d'][0])
         if not name or not my:
             continue
@@ -725,7 +726,7 @@ def main():
         if not pt:
             stats['body with no town'] += 1
             continue
-        name = re.sub(r'\s*\([^()]*\)$', '', head).strip()
+        name = re.sub(r'\s*\([^()]*\)$', '', head).strip().replace('--', '–')
         word = max(re.findall(r'[a-zà-ÿ0-9]+', name.lower()) or [''], key=len)
         if not word or have_near(y, pt[0], pt[1], word) or (pkey(name), y) in oseen:
             stats['body already ours'] += 1

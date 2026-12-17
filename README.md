@@ -1509,7 +1509,7 @@ neither say
   works API (CC0; the 100 most-cited articles, books and chapters of each year since 1900, and the 6 most-cited
   of each year since 1950 with an author in each of 59 countries) and the ROR dump, and writes
   `open_openalex.json` ('tpoa…', topic science): 40 works a year overall at the first author's institution, and
-  4 a year for each country at the first institution there, with 25 citations or more and at most 3 a year in
+  3 a year for each country at the first institution there, with 25 citations or more and at most 3 a year in
   one town.
 - Conflict events, concerts and venues: `tools/open_ucdp.py` reads the UCDP Georeferenced Event Dataset zip
   (CC BY 4.0) and writes `open_ucdp.json` ('tpv…'): events of 1989–2025 with a best estimate of 25 deaths or
