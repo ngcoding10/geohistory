@@ -10,8 +10,8 @@ Taken, each at the coordinates MusicBrainz gives the place (one without coordina
     pressing plant that has a start date from 1500 on ('tpmp…', a founding);
   - festivals, award ceremonies, competitions and stage performances with a date ('tpme…'), at most FEST_CAP a
     year (those with the most performers named first);
-  - concerts with a date, at most CONCERT_CAP a year: taken performer by performer in turn (each one's first
-    concert of the year, then each one's second, …), so a year is not one tour.
+  - concerts with a date, at most CONCERT_CAP a year and TOWN_CAP in one town: taken performer by performer in
+    turn (each one's first concert of the year, then each one's second, …), so a year is not one tour.
 A cancelled event is left out, and so is a part of another event (one day or one stage of a festival). Only names, types, dates, places and performers are read (the core data, CC0); tags,
 ratings and annotations are not. Text says what the entry gives: who performed, where, when.
 """
@@ -27,7 +27,7 @@ import tarfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from open_data import Modern, date_text          # noqa: E402
 
-CONCERT_CAP, FEST_CAP = 300, 200
+CONCERT_CAP, FEST_CAP, TOWN_CAP = 900, 300, 12      # a year; TOWN_CAP: concerts of one town in a year
 KIND = {'Venue': ('a venue', ['music']), 'Concert hall / Theatre': ('a concert hall or theatre', ['music', 'stage']),
         'Club': ('a club', ['music']), 'Indoor arena': ('an indoor arena', ['music', 'sport']),
         'Stadium': ('a stadium', ['sport', 'music']), 'Amphitheatre': ('an amphitheatre', ['music', 'stage']),
@@ -188,12 +188,16 @@ def main():
         order = sorted(by, key=lambda n: hashlib.sha1(f'{y}|{n}'.encode()).hexdigest())
         for rows in by.values():
             rows.sort(key=lambda r: r[:3])
-        took, k = 0, 0
+        took, k, town = 0, 0, collections.Counter()
         while took < CONCERT_CAP and any(len(by[n]) > k for n in order):
             for n in order:
                 if len(by[n]) > k and took < CONCERT_CAP:
-                    recs.append(by[n][k][3])
-                    took += 1
+                    e = by[n][k][3]
+                    t = e.get('loc') or (round(e['lo'], 1), round(e['la'], 1))
+                    if town[t] < TOWN_CAP:
+                        town[t] += 1
+                        recs.append(e)
+                        took += 1
             k += 1
         stats['concerts'] += took
         stats['concerts over the cap'] += sum(len(r) for r in by.values()) - took

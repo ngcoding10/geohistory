@@ -30,9 +30,10 @@ Records are 'tp3b…' (birth) and 'tp3d…' (death) with the record's number.
 Two more kinds come from the same file. Named events ('tp3m…'): a meeting heading that carries its year and place,
 "Olympic Games (23rd : 1984 : Los Angeles, Calif.)", where the name is a festival, an exhibition, a fair or a
 sporting event (not a conference) and the place is a town we can find; at most MEET_CAP a year. Foundings
-('tp3o…'): a body whose record gives the date it was established, a kind this map has a topic for (a theatre
-company, a film studio, a publisher, a museum, a musical group, a sports team …) and a town as its place; a body
-under another (a department, a committee) is left out.
+('tp3o…'): a body whose record gives the date it was established and a town as its place, and that is either
+of a kind this map has a topic for (a theatre company, a film studio, a publisher, a museum, a musical group, a
+sports team …) or cites Wikipedia or has ORG_SOURCES sources; a body under another (a department, a committee) is
+left out.
 """
 import collections
 import gzip
@@ -67,6 +68,7 @@ MEET_KIND = re.compile(r'festival|exhibition|exposition|world.s fair|\bexpo\b|ol
 NOT_MEET = re.compile(r'conference|congress|symposi|workshop|seminar|colloqu|meeting|assembly|convention|synod|'
                       r'council|committee|kongress|tagung|congreso|convegno|forum|summit|session|institute|'
                       r'lecture|trade fair|job fair|science fair|career', re.I)
+ORG_SOURCES = 5      # a body that matches no topic is taken when it cites Wikipedia or has this many sources
 ORG = (('music', r'musical group|rock group|choir|chamber music|gospel group|vocal group|early-music|orchestra|'
                  r'conservator|record label|music publisher|string quartet|\bbands?\b|opera compan|jazz|'
                  r'sound recording', None),
@@ -520,8 +522,8 @@ def main():
         qual = re.search(r'\(([^()]*)\)$', head)
         text = ' ; '.join(kinds + ([qual.group(1)] if qual else []))
         g = [t for t, pat, no in ORG if re.search(pat, text, re.I) and not (no and re.search(no, text, re.I))]
-        if not g:
-            stats['body of no topic'] += 1
+        if not g and not (r.get('wiki') or (r.get('ns') or 0) >= ORG_SOURCES):
+            stats['body of no topic, with few sources'] += 1
             continue
         pt = where = None
         for loc in r['loc']:
@@ -543,7 +545,9 @@ def main():
              'src': f'https://id.loc.gov/authorities/names/{r["id"]}.html', 'srcn': SRCN, 'ds': 'public domain',
              'd': f'{name} was established {when}, in {pt[2]}, as the Library of Congress name authority file '
                   f'records' + (f' (it files the body under: {"; ".join(kinds[:4])})' if kinds else '') + '.',
-             'lo': round(pt[0], 3), 'la': round(pt[1], 3), 'loc': pt[2], 'g': g}
+             'lo': round(pt[0], 3), 'la': round(pt[1], 3), 'loc': pt[2]}
+        if g:
+            e['g'] = g
         if mo:
             e['m'] = mo
         if mo and dd:

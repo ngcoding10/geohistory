@@ -46,11 +46,8 @@ ROLE = {'Artist': 'artist', 'Maker': 'maker', 'Designer': 'designer', 'Engraver'
 ABBR = {v.lower(): k for k, v in STATES.items()}
 
 
-def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    src, out = args[0], args[1]
-    data = sys.argv[sys.argv.index('--data') + 1]
-    modern, towns = Modern(data), Towns(data)
+def resolver(towns):
+    """point(text, nationality) -> (lon, lat) for 'Town', 'Town, State' or 'Town, Country', or None."""
     us = collections.defaultdict(list)
     here = os.path.dirname(os.path.abspath(__file__))
     for city, st, lo, la, pop in json.load(open(os.path.join(here, 'curated', 'places_us.json'),
@@ -62,7 +59,6 @@ def main():
             'bohemia': 'CZ', 'usa': 'US'}
 
     def point(text, nat):
-        """(lon, lat) for 'Town', 'Town, State' or 'Town, Country'."""
         text = text.strip().rstrip('.')
         if not text or BAD.search(text) or len(text) > 60:
             return None
@@ -94,6 +90,16 @@ def main():
         if cand and cand[0][0] >= 200000 and (len(cand) == 1 or cand[0][0] >= 5 * cand[1][0]):
             return cand[0][1], cand[0][2]
         return None
+
+    return point
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    src, out = args[0], args[1]
+    data = sys.argv[sys.argv.index('--data') + 1]
+    modern, towns = Modern(data), Towns(data)
+    point = resolver(towns)
 
     ours, have = set(), collections.defaultdict(list)
     d = os.path.join(data, 'events')

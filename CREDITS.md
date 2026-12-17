@@ -271,6 +271,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   deaths of mathematicians, with the archive's one-sentence summaries quoted; `tools/open_maths.py`.
 - **The Metropolitan Museum of Art Open Access** (https://github.com/metmuseum/openaccess, CC0): births and
   deaths of artists, from the one-line biographies of the makers of the Museum's objects; `tools/open_met.py`.
+  Works dated to one year, at the city the Museum's record gives; `tools/open_met_works.py`.
 - **Getty Union List of Artist Names** (https://data.getty.edu/vocabularies/docs/, CC0): births and deaths of
   artists and architects, with the entry's own line quoted; `tools/open_ulan.py`. Contains information from the
   Union List of Artist Names (ULAN), which is made available under CC0, consulted December 2026.

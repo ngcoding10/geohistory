@@ -1553,6 +1553,9 @@ neither say
   arrive: a page adds the exact date, the death and the archive's summary.
 - Artists from the Met: `tools/open_met.py` reads The Metropolitan Museum of Art's Open Access object list (CC0)
   and writes `open_met.json`: births ('tp5b…') and deaths ('tp5d…') from the makers' one-line biographies.
+- Works from the Met: `tools/open_met_works.py` reads the same list and writes `open_met_works.json` ('tp5o…'):
+  objects dated to one plain year with a city the town lookup can place (instruments under music, books under
+  books, the rest under art); at most 40 a year, 8 of one city and 3 of one maker, highlights first.
 - Artists from the Getty: `tools/open_ulan.py` reads seven result files of the Getty Vocabularies' public query
   service (Union List of Artist Names, CC0; the queries are in the tool's heading) and writes `open_ulan.json`:
   births ('tp4b…') and deaths ('tp4d…'), only where the entry's own biography line states the year.
