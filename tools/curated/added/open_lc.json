@@ -1,5 +1,5 @@
 {
- "source": "Library of Congress Name Authority File (public domain), https://id.loc.gov/download/, as tools/open_lc.py reads it",
+ "source": "Library of Congress Name Authority File and Subject Headings (public domain), https://id.loc.gov/download/, as tools/open_lc.py reads them",
  "events": [
   {
    "i": "tp3bn82027879",
@@ -218,6 +218,21 @@
    "mc": "BE"
   },
   {
+   "i": "tp3esh94003450",
+   "l": "Paris Disputation",
+   "y": 1240,
+   "t": "religion",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94003450.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Paris Disputation: an event at Paris, France in 1240, as the Library of Congress subject heading “Paris Disputation, Paris, France, 1240” names it.",
+   "lo": 2.353,
+   "la": 48.858,
+   "loc": "Paris",
+   "mc": "FR"
+  },
+  {
    "i": "tp3mn2015061099",
    "l": "Council of Lyon (1st)",
    "y": 1245,
@@ -268,6 +283,21 @@
    "la": 51.023,
    "loc": "Heusden",
    "mc": "BE"
+  },
+  {
+   "i": "tp3esh2002001660",
+   "l": "Paris Disputation",
+   "y": 1269,
+   "t": "religion",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002001660.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Paris Disputation: an event at Paris, France in 1269, as the Library of Congress subject heading “Paris Disputation, Paris, France, 1269” names it.",
+   "lo": 2.353,
+   "la": 48.858,
+   "loc": "Paris",
+   "mc": "FR"
   },
   {
    "i": "tp3bno2005116415",
@@ -407,6 +437,21 @@
     "books"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh85100178",
+   "l": "Battle of Perth",
+   "y": 1396,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85100178.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Perth: an event at Perth, Scotland in 1396, as the Library of Congress subject heading “Perth, Battle of, Perth, Scotland, 1396” names it. The heading also records it as “Clans, Battle of the”; “Perth, Battle of”.",
+   "lo": -3.436,
+   "la": 56.393,
+   "loc": "Perth",
+   "mc": "GB"
   },
   {
    "i": "tp3bno2008034561",
@@ -755,6 +800,21 @@
    "g": [
     "art"
    ],
+   "mc": "IT"
+  },
+  {
+   "i": "tp3esh2015001398",
+   "l": "Porcari Conspiracy (Rome)",
+   "y": 1453,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2015001398.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Porcari Conspiracy: an event at Rome, Italy in 1453, as the Library of Congress subject heading “Porcari Conspiracy, Rome, Italy, 1453” names it. The heading also records it as “Porcari's Conspiracy”.",
+   "lo": 12.481,
+   "la": 41.898,
+   "loc": "Rome",
    "mc": "IT"
   },
   {
@@ -2577,6 +2637,21 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh2003004382",
+   "l": "Battle of Vicenza",
+   "y": 1513,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2003004382.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Vicenza: an event at Vicenza, Italy in 1513, as the Library of Congress subject heading “Vicenza, Battle of, Vicenza, Italy, 1513” names it.",
+   "lo": 11.55,
+   "la": 45.55,
+   "loc": "Vicenza",
+   "mc": "IT"
+  },
+  {
    "i": "tp3bn81103225",
    "l": "Birth of Jacques Amyot",
    "y": 1513,
@@ -2833,6 +2908,21 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh85022470",
+   "l": "Battle of Champotón",
+   "y": 1517,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85022470.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Champotón: an event at Champotón, Mexico in 1517, as the Library of Congress subject heading “Champotón, Battle of, Champotón, Mexico, 1517” names it. The heading also records it as “Champotón, Battle of”.",
+   "lo": -90.72,
+   "la": 19.35,
+   "loc": "Champotón",
+   "mc": "MX"
+  },
+  {
    "i": "tp3onr94032852",
    "l": "Officina Froschouiana founded (Zurich)",
    "y": 1517,
@@ -2940,6 +3030,21 @@
     "books"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh85075917",
+   "l": "Leipzig Disputation",
+   "y": 1519,
+   "t": "religion",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85075917.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Leipzig Disputation: an event at Leipzig, Germany in 1519, as the Library of Congress subject heading “Leipzig Disputation, Leipzig, Germany, 1519” names it. The heading also records it as “Leipzig disputation”.",
+   "lo": 12.41,
+   "la": 51.335,
+   "loc": "Leipzig",
+   "mc": "DE"
   },
   {
    "i": "tp3bn88234987",
@@ -3337,6 +3442,21 @@
     "art"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh2003002301",
+   "l": "Baden Disputation",
+   "y": 1526,
+   "t": "religion",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2003002301.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Baden Disputation: an event at Baden, Switzerland in 1526, as the Library of Congress subject heading “Baden Disputation, Baden, Switzerland, 1526” names it.",
+   "lo": 8.308,
+   "la": 47.473,
+   "loc": "Baden",
+   "mc": "CH"
   },
   {
    "i": "tp3bn82017539",
@@ -4020,6 +4140,21 @@
     "books"
    ],
    "mc": "BE"
+  },
+  {
+   "i": "tp3esh85075092",
+   "l": "Lausanne Disputation",
+   "y": 1536,
+   "t": "religion",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85075092.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Lausanne Disputation: an event at Lausanne, Switzerland in 1536, as the Library of Congress subject heading “Lausanne Disputation, Lausanne, Switzerland, 1536” names it. The heading also records it as “Lausanne disputation”.",
+   "lo": 6.65,
+   "la": 46.53,
+   "loc": "Lausanne",
+   "mc": "CH"
   },
   {
    "i": "tp3bno2017109664",
@@ -6024,6 +6159,21 @@
    "mc": "ES"
   },
   {
+   "i": "tp3esh85071723",
+   "l": "Battle of Alcazarquivir (Qaṣr al-Kabīr, Larache)",
+   "y": 1578,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85071723.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Alcazarquivir: an event at Qaṣr al-Kabīr, Larache, Morocco in 1578, as the Library of Congress subject heading “Alcazarquivir, Battle of, Qaṣr al-Kabīr, Larache, Morocco, 1578” names it. The heading also records it as “Kassr-el-Kebir, Battle of”; “Ksar el-Kebir, Battle of”; “Qaṣr al-Kabīr, Battle of”.",
+   "lo": -6.16,
+   "la": 35.2,
+   "loc": "Qaṣr al-Kabīr, Larache",
+   "mc": "MA"
+  },
+  {
    "i": "tp3ono2007102790",
    "l": "Haeredes Joannis Cratonis founded (Wittenberg)",
    "y": 1578,
@@ -6246,6 +6396,21 @@
     "books"
    ],
    "mc": "NL"
+  },
+  {
+   "i": "tp3esh97008271",
+   "l": "Great Fire (Nantwich)",
+   "y": 1583,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97008271.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Great Fire: an event at Nantwich, England in 1583, as the Library of Congress subject heading “Great Fire, Nantwich, England, 1583” names it. The heading also records it as “Great Nantwich Fire”.",
+   "lo": -2.544,
+   "la": 53.081,
+   "loc": "Nantwich",
+   "mc": "GB"
   },
   {
    "i": "tp3bn83230181",
@@ -7250,6 +7415,21 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh85072508",
+   "l": "Battle of Kirchholm (Salaspils)",
+   "y": 1605,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85072508.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Kirchholm: an event at Salaspils, Latvia in 1605, as the Library of Congress subject heading “Kirchholm, Battle of, Salaspils, Latvia, 1605” names it. The heading also records it as “Kirchholm, Battle of”; “Kirkholm, Battle of”.",
+   "lo": 24.348,
+   "la": 56.849,
+   "loc": "Salaspils",
+   "mc": "LV"
+  },
+  {
    "i": "tp3bn83220039",
    "l": "Birth of Charles Coypeau d' Assoucy",
    "y": 1605,
@@ -8076,6 +8256,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh85062506",
+   "l": "Battle of Chocim (Khotyn)",
+   "y": 1621,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85062506.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Chocim: an event at Khotyn, Ukraine in 1621, as the Library of Congress subject heading “Chocim, Battle of, Khotyn, Ukraine, 1621” names it. The heading also records it as “Chotyn, Battle of”; “Hotin, Battle of”; “Khotin, Battle of”.",
+   "lo": 26.486,
+   "la": 48.508,
+   "loc": "Khotyn",
+   "mc": "UA"
+  },
+  {
    "i": "tp3bn2021002425",
    "l": "Birth of Antoine Boirel",
    "y": 1621,
@@ -8586,6 +8781,21 @@
    "mc": "DE"
   },
   {
+   "i": "tp3esh2016000055",
+   "l": "Battle of Sachsenhausen (Frankfurt am Main)",
+   "y": 1635,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2016000055.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Sachsenhausen: an event at Frankfurt am Main, Germany in 1635, as the Library of Congress subject heading “Sachsenhausen, Battle of, Frankfurt am Main, Germany, 1635” names it.",
+   "lo": 8.675,
+   "la": 50.1,
+   "loc": "Frankfurt am Main",
+   "mc": "DE"
+  },
+  {
    "i": "tp3bn50009864",
    "l": "Birth of Roger de Piles",
    "y": 1635,
@@ -9008,6 +9218,36 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh85014354",
+   "l": "Battle of Birmingham",
+   "y": 1643,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85014354.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Birmingham: an event at Birmingham, England in 1643, as the Library of Congress subject heading “Birmingham, Battle of, Birmingham, England, 1643” names it. The heading also records it as “Birmingham, Battle of”.",
+   "lo": -1.922,
+   "la": 52.477,
+   "loc": "Birmingham",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85120023",
+   "l": "Battle of Senigallia",
+   "y": 1643,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85120023.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Senigallia: an event at Senigallia, Italy in 1643, as the Library of Congress subject heading “Senigallia, Battle of, Senigallia, Italy, 1643” names it. The heading also records it as “Senigallia (Italy), Battle of”.",
+   "lo": 13.253,
+   "la": 43.713,
+   "loc": "Senigallia",
+   "mc": "IT"
+  },
+  {
    "i": "tp3bno2025037318",
    "l": "Birth of Jeremias Lossius",
    "y": 1643,
@@ -9402,6 +9642,36 @@
     "science"
    ],
    "mc": "NL"
+  },
+  {
+   "i": "tp3esh2007010976",
+   "l": "Battle of Třebel",
+   "y": 1647,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007010976.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Třebel: an event at Třebel, Czech Republic in 1647, as the Library of Congress subject heading “Třebel, Battle of, Třebel, Czech Republic, 1647” names it.",
+   "lo": 12.842,
+   "la": 49.821,
+   "loc": "Třebel",
+   "mc": "CZ"
+  },
+  {
+   "i": "tp3esh96008555",
+   "l": "Ware Mutiny",
+   "y": 1647,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96008555.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ware Mutiny: an event at Ware, Hertfordshire, England in 1647, as the Library of Congress subject heading “Ware Mutiny, Ware, Hertfordshire, England, 1647” names it.",
+   "lo": -0.029,
+   "la": 51.811,
+   "loc": "Ware",
+   "mc": "GB"
   },
   {
    "i": "tp3bn84803177",
@@ -10045,6 +10315,21 @@
    "mc": "PT"
   },
   {
+   "i": "tp3esh85042649",
+   "l": "Battle of Linhas de Elvas",
+   "y": 1659,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85042649.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Linhas de Elvas: an event at Elvas, Portugal in 1659, as the Library of Congress subject heading “Linhas de Elvas, Battle of, Elvas, Portugal, 1659” names it. The heading also records it as “Elvas, Linhas de, Battle of”.",
+   "lo": -7.177,
+   "la": 38.891,
+   "loc": "Elvas",
+   "mc": "PT"
+  },
+  {
    "i": "tp3bno2013031718",
    "l": "Birth of Tomaso Maria Napoli",
    "y": 1659,
@@ -10199,6 +10484,21 @@
     "books"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh85087447",
+   "l": "Moscow Uprising",
+   "y": 1662,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85087447.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Moscow Uprising: an event at Moscow, Russia in 1662, as the Library of Congress subject heading “Moscow Uprising, Moscow, Russia, 1662” names it.",
+   "lo": 37.614,
+   "la": 55.754,
+   "loc": "Moscow",
+   "mc": "RU"
   },
   {
    "i": "tp3bn84216339",
@@ -10630,6 +10930,21 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh85062507",
+   "l": "Battle of Chocim (Khotyn)",
+   "y": 1673,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85062507.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Chocim: an event at Khotyn, Ukraine in 1673, as the Library of Congress subject heading “Chocim, Battle of, Khotyn, Ukraine, 1673” names it. The heading also records it as “Chotyn, Battle of”; “Hotin, Battle of”; “Khotin, Battle of”.",
+   "lo": 26.486,
+   "la": 48.508,
+   "loc": "Khotyn",
+   "mc": "UA"
+  },
+  {
    "i": "tp3bn83036337",
    "l": "Birth of Jean Bouhier",
    "y": 1673,
@@ -10686,6 +11001,21 @@
    "g": [
     "art"
    ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh85044222",
+   "l": "Battle of Enzheim (Entzheim)",
+   "y": 1674,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85044222.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Enzheim: an event at Entzheim, France in 1674, as the Library of Congress subject heading “Enzheim, Battle of, Entzheim, France, 1674” names it. The heading also records it as “Enzheim, Battle of”.",
+   "lo": 7.638,
+   "la": 48.535,
+   "loc": "Entzheim",
    "mc": "FR"
   },
   {
@@ -11650,6 +11980,21 @@
    "m": 12,
    "dd": 1,
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh85090614",
+   "l": "Battle of Neerwinden",
+   "y": 1693,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85090614.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Neerwinden: an event at Neerwinden, Belgium in 1693, as the Library of Congress subject heading “Neerwinden, Battle of, Neerwinden, Belgium, 1693” names it. The heading also records it as “Neerwinden, Belgium, Battle of”.",
+   "lo": 5.05,
+   "la": 50.767,
+   "loc": "Neerwinden",
+   "mc": "BE"
   },
   {
    "i": "tp3bn79081916",
@@ -12657,6 +13002,21 @@
    "m": 3,
    "dd": 1,
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh85096117",
+   "l": "Battle of Oudenaarde",
+   "y": 1708,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85096117.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Oudenaarde: an event at Oudenaarde, Belgium in 1708, as the Library of Congress subject heading “Oudenaarde, Battle of, Oudenaarde, Belgium, 1708” names it. The heading also records it as “Oudenaarde (Belgium), Battle of”.",
+   "lo": 3.6,
+   "la": 50.83,
+   "loc": "Oudenaarde",
+   "mc": "BE"
   },
   {
    "i": "tp3bn50030937",
@@ -20143,6 +20503,21 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh2005002440",
+   "l": "Hexham Militia Riot",
+   "y": 1761,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2005002440.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Hexham Militia Riot: an event at Hexham, England in 1761, as the Library of Congress subject heading “Hexham Militia Riot, Hexham, England, 1761” names it. The heading also records it as “Hexham Massacre”; “Hexham Riot”.",
+   "lo": -2.1,
+   "la": 55.02,
+   "loc": "Hexham",
+   "mc": "GB"
+  },
+  {
    "i": "tp3bn88612154",
    "l": "Birth of Georg Nikolaus von Nissen",
    "y": 1761,
@@ -22104,6 +22479,21 @@
     "stage"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh85022208",
+   "l": "Battle of Çeşme",
+   "y": 1770,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85022208.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Çeşme: an event at Çeşme, Turkey in 1770, as the Library of Congress subject heading “Çeşme, Battle of, Çeşme, Turkey, 1770” names it. The heading also records it as “Cheshme, Battle of”; “Chesme, Battle of”; “Tchesme, Battle of”.",
+   "lo": 26.374,
+   "la": 38.302,
+   "loc": "Çeşme",
+   "mc": "TR"
   },
   {
    "i": "tp3ono2026093590",
@@ -27413,6 +27803,51 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh2009006962",
+   "l": "Battle of Entrammes",
+   "y": 1793,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009006962.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Entrammes: an event at Entrammes, France in 1793, as the Library of Congress subject heading “Entrammes, Battle of, Entrammes, France, 1793” names it.",
+   "lo": -0.714,
+   "la": 47.996,
+   "loc": "Entrammes",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh88006737",
+   "l": "Tailors' Strike (Wrocław)",
+   "y": 1793,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh88006737.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Tailors' Strike: an event at Wrocław, Poland in 1793, as the Library of Congress subject heading “Tailors' Strike, Wrocław, Poland, 1793” names it.",
+   "lo": 17.03,
+   "la": 51.11,
+   "loc": "Wrocław",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh98002696",
+   "l": "Bristol Bridge Massacre",
+   "y": 1793,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98002696.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Bristol Bridge Massacre: an event at Bristol, England in 1793, as the Library of Congress subject heading “Bristol Bridge Massacre, Bristol, England, 1793” names it. The heading also records it as “Bristol Bridge Riot”.",
+   "lo": -2.583,
+   "la": 51.45,
+   "loc": "Bristol",
+   "mc": "GB"
+  },
+  {
    "i": "tp3on81066332",
    "l": "Cadell & Davies founded (London)",
    "y": 1793,
@@ -27802,6 +28237,21 @@
     "art"
    ],
    "mc": "UA"
+  },
+  {
+   "i": "tp3esh85020434",
+   "l": "Carpenters' Strike (Copenhagen)",
+   "y": 1794,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85020434.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Carpenters' Strike: an event at Copenhagen, Denmark in 1794, as the Library of Congress subject heading “Carpenters' Strike, Copenhagen, Denmark, 1794” names it.",
+   "lo": 12.569,
+   "la": 55.676,
+   "loc": "Copenhagen",
+   "mc": "DK"
   },
   {
    "i": "tp3ono2025002499",
@@ -29570,6 +30020,21 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh2024002413",
+   "l": "Tailors' Conspiracy (Salvador)",
+   "y": 1798,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2024002413.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Tailors' Conspiracy: an event at Salvador, Brazil in 1798, as the Library of Congress subject heading “Tailors' Conspiracy, Salvador, Brazil, 1798” names it. The heading also records it as “Bahian Conjuration”; “Bahian Democratic Movement”; “Bahian Inconfidence”.",
+   "lo": -38.482,
+   "la": -12.968,
+   "loc": "Salvador",
+   "mc": "BR"
+  },
+  {
    "i": "tp3bn86050028",
    "l": "Birth of Olympe-Philippe Gerbet",
    "y": 1798,
@@ -31077,6 +31542,21 @@
     "books"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh92006196",
+   "l": "Battle of Arronches",
+   "y": 1801,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh92006196.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Arronches: an event at Arronches, Portugal in 1801, as the Library of Congress subject heading “Arronches, Battle of, Arronches, Portugal, 1801” names it. The heading also records it as “Arronches (Portugal), Battle of”.",
+   "lo": -7.075,
+   "la": 38.956,
+   "loc": "Arronches",
+   "mc": "ES"
   },
   {
    "i": "tp3bno2024008470",
@@ -32992,6 +33472,36 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh85040053",
+   "l": "Battle of Dürnstein",
+   "y": 1805,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85040053.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Dürnstein: an event at Dürnstein, Austria in 1805, as the Library of Congress subject heading “Dürnstein, Battle of, Dürnstein, Austria, 1805” names it. The heading also records it as “Dürnstein, Battle of”; “Dürrenstein, Battle of”.",
+   "lo": 15.52,
+   "la": 48.387,
+   "loc": "Dürnstein",
+   "mc": "AT"
+  },
+  {
+   "i": "tp3esh85061486",
+   "l": "Battle of Hollabrunn",
+   "y": 1805,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85061486.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Hollabrunn: an event at Hollabrunn, Hollabrunn, Austria in 1805, as the Library of Congress subject heading “Hollabrunn, Battle of, Hollabrunn, Hollabrunn, Austria, 1805” names it. The heading also records it as “Hollabrunn (Hollabrunn, Austria), Battle of”; “Hollabrunn, Austria (City), Battle of”.",
+   "lo": 16.1,
+   "la": 48.567,
+   "loc": "Hollabrunn",
+   "mc": "AT"
+  },
+  {
    "i": "tp3on83231943",
    "l": "Massachusetts State Prison founded (Charlestown)",
    "y": 1805,
@@ -33425,6 +33935,21 @@
     "science"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh90003373",
+   "l": "Vellore Mutiny",
+   "y": 1806,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh90003373.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Vellore Mutiny: an event at Vellore, India in 1806, as the Library of Congress subject heading “Vellore Mutiny, Vellore, India, 1806” names it.",
+   "lo": 79.15,
+   "la": 12.92,
+   "loc": "Vellore",
+   "mc": "IN"
   },
   {
    "i": "tp3ono2024024172",
@@ -36823,6 +37348,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh85074760",
+   "l": "Battle of Las Piedras",
+   "y": 1811,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85074760.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Las Piedras: an event at Las Piedras, Canelones, Uruguay in 1811, as the Library of Congress subject heading “Las Piedras, Battle of, Las Piedras, Canelones, Uruguay, 1811” names it. The heading also records it as “Las Piedras (Canelones, Uruguay), Battle of”.",
+   "lo": -56.233,
+   "la": -34.7,
+   "loc": "Las Piedras",
+   "mc": "UY"
+  },
+  {
    "i": "tp3ono2024014143",
    "l": "Biblioteka Glavnogo i Generalʹnogo shtaba founded (Dvortsovaia ploshchadʹ, Saint Petersburg)",
    "y": 1811,
@@ -38509,6 +39049,36 @@
     "stage"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh85117130",
+   "l": "Battle of San Lorenzo",
+   "y": 1813,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85117130.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of San Lorenzo: an event at San Lorenzo, Santa Fe, Argentina in 1813, as the Library of Congress subject heading “San Lorenzo, Battle of, San Lorenzo, Santa Fe, Argentina, 1813” names it. The heading also records it as “San Lorenzo, Battle of”.",
+   "lo": -58.77,
+   "la": -28.12,
+   "loc": "San Lorenzo",
+   "mc": "AR"
+  },
+  {
+   "i": "tp3esh95010666",
+   "l": "Battle of Zamość",
+   "y": 1813,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh95010666.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Zamość: an event at Zamość, Poland in 1813, as the Library of Congress subject heading “Zamość, Battle of, Zamość, Poland, 1813” names it. The heading also records it as “Zamość (Poland), Battle of”.",
+   "lo": 23.259,
+   "la": 50.721,
+   "loc": "Zamość",
+   "mc": "PL"
   },
   {
    "i": "tp3ono2023112497",
@@ -43197,6 +43767,21 @@
     "books"
    ],
    "mc": "SE"
+  },
+  {
+   "i": "tp3esh2024001935",
+   "l": "Battle of Ciénaga",
+   "y": 1820,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2024001935.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Ciénaga: an event at Ciénaga, Colombia in 1820, as the Library of Congress subject heading “Ciénaga, Battle of, Ciénaga, Colombia, 1820” names it.",
+   "lo": -74.25,
+   "la": 11.01,
+   "loc": "Ciénaga",
+   "mc": "CO"
   },
   {
    "i": "tp3ono2024036746",
@@ -51968,6 +52553,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh85057401",
+   "l": "Battle of Grochów (Warsaw)",
+   "y": 1831,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85057401.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Grochów: an event at Warsaw, Poland in 1831, as the Library of Congress subject heading “Grochów, Battle of, Warsaw, Poland, 1831” names it. The heading also records it as “Grochów (Warsaw, Poland), Battle of”; “Grochów, Poland (Warsaw), Battle of”.",
+   "lo": 21.005,
+   "la": 52.231,
+   "loc": "Warsaw",
+   "mc": "PL"
+  },
+  {
    "i": "tp3ono2026024043",
    "l": "Boston and Hingham Steamboat Company founded (Boston)",
    "y": 1831,
@@ -52797,6 +53397,21 @@
     "science"
    ],
    "mc": "ES"
+  },
+  {
+   "i": "tp3esh2020000931",
+   "l": "Battle of Kuala Batee",
+   "y": 1832,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2020000931.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Kuala Batee: an event at Kuala Batee, Indonesia in 1832, as the Library of Congress subject heading “Kuala Batee, Battle of, Kuala Batee, Indonesia, 1832” names it. The heading also records it as “Kuala Batu, Battle of”; “Quallah Battoo, Battle of”.",
+   "lo": 96.764,
+   "la": 3.757,
+   "loc": "Kuala Batee",
+   "mc": "ID"
   },
   {
    "i": "tp3ono2021148865",
@@ -53651,6 +54266,36 @@
     "books"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh2002009862",
+   "l": "Derby Lockout",
+   "y": 1833,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002009862.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Derby Lockout: an event at Derby, England in 1833–1834, as the Library of Congress subject heading “Derby Lockout, Derby, England, 1833-1834” names it. The heading also records it as “Derby Silk Strike”.",
+   "lo": -1.477,
+   "la": 52.922,
+   "loc": "Derby",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85078219",
+   "l": "Clerkenwell Riot (London)",
+   "y": 1833,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85078219.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Clerkenwell Riot: an event at London, England in 1833, as the Library of Congress subject heading “Clerkenwell Riot, London, England, 1833” names it. The heading also records it as “Cold Bath Fields Riot”.",
+   "lo": -0.119,
+   "la": 51.502,
+   "loc": "London",
+   "mc": "GB"
   },
   {
    "i": "tp3bn96117101",
@@ -55507,23 +56152,6 @@
    "mc": "GB"
   },
   {
-   "i": "tp3onr2002013977",
-   "l": "North American Academy of the Homœopathic Healing Art founded (Allentown)",
-   "y": 1835,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/nr2002013977.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "North American Academy of the Homœopathic Healing Art was established on 10 April 1835, in Allentown, as the Library of Congress name authority file records.",
-   "lo": -75.478,
-   "la": 40.594,
-   "loc": "Allentown",
-   "m": 4,
-   "dd": 10,
-   "mc": "US"
-  },
-  {
    "i": "tp3bno2016164771",
    "l": "Birth of Leo Di Castelnuovo",
    "y": 1835,
@@ -56801,6 +57429,21 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh2024001405",
+   "l": "Alton Riot",
+   "y": 1837,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2024001405.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Alton Riot: an event at Alton, Ill. in 1837, as the Library of Congress subject heading “Alton Riot, Alton, Ill., 1837” names it.",
+   "lo": -90.154,
+   "la": 38.902,
+   "loc": "Alton",
+   "mc": "US"
+  },
+  {
    "i": "tp3bno2026022926",
    "l": "Birth of Thompson Cooper",
    "y": 1837,
@@ -57698,6 +58341,21 @@
     "books"
    ],
    "mc": "DE"
+  },
+  {
+   "i": "tp3esh85017441",
+   "l": "Buckshot War (Harrisburg)",
+   "y": 1838,
+   "t": "war",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85017441.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Buckshot War: an event at Harrisburg, Pa. in 1838, as the Library of Congress subject heading “Buckshot War, Harrisburg, Pa., 1838” names it. The heading also records it as “Harrisburg Insurrection”.",
+   "lo": -76.885,
+   "la": 40.276,
+   "loc": "Harrisburg",
+   "mc": "US"
   },
   {
    "i": "tp3on79020326",
@@ -68426,6 +69084,21 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh85142582",
+   "l": "Battle of Velletri",
+   "y": 1849,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85142582.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Velletri: an event at Velletri, Italy in 1849, as the Library of Congress subject heading “Velletri, Battle of, Velletri, Italy, 1849” names it. The heading also records it as “Velletri, Battle of”.",
+   "lo": 12.783,
+   "la": 41.667,
+   "loc": "Velletri",
+   "mc": "IT"
+  },
+  {
    "i": "tp3mnb2019013159",
    "l": "Exhibition of Manufactures and Art",
    "y": 1849,
@@ -72023,6 +72696,21 @@
    "mc": "GR"
   },
   {
+   "i": "tp3esh85029188",
+   "l": "Cologne Communist Trial",
+   "y": 1852,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85029188.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cologne Communist Trial: an event at Cologne, Germany in 1852, as the Library of Congress subject heading “Cologne Communist Trial, Cologne, Germany, 1852” names it. The heading also records it as “Communist Trial”.",
+   "lo": 6.948,
+   "la": 50.932,
+   "loc": "Cologne",
+   "mc": "DE"
+  },
+  {
    "i": "tp3on79079399",
    "l": "Université Laval founded (Québec)",
    "y": 1852,
@@ -73374,6 +74062,21 @@
    "g": [
     "music"
    ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85033349",
+   "l": "Cotton Textile Workers' Strike (Preston)",
+   "y": 1853,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85033349.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cotton Textile Workers' Strike: an event at Preston, Lancashire, England in 1853–1854, as the Library of Congress subject heading “Cotton Textile Workers' Strike, Preston, Lancashire, England, 1853-1854” names it. The heading also records it as “Preston Strike”.",
+   "lo": -2.701,
+   "la": 53.754,
+   "loc": "Preston",
    "mc": "GB"
   },
   {
@@ -82462,6 +83165,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh85117376",
+   "l": "Battle of Santa Inés (Santa Inés, Barinas)",
+   "y": 1859,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85117376.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Santa Inés: an event at Santa Inés, Barinas, Venezuela in 1859, as the Library of Congress subject heading “Santa Inés, Battle of, Santa Inés, Barinas, Venezuela, 1859” names it. The heading also records it as “Santa Ines, Battle of”.",
+   "lo": -70.25,
+   "la": 8.6,
+   "loc": "Santa Inés, Barinas",
+   "mc": "VE"
+  },
+  {
    "i": "tp3mnb2018003765",
    "l": "Madras Exhibition of the Raw Products of Southern India",
    "y": 1859,
@@ -86189,6 +86907,21 @@
     "sport"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh85096430",
+   "l": "Battle of Pachuca",
+   "y": 1861,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85096430.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Pachuca: an event at Pachuca, Mexico in 1861, as the Library of Congress subject heading “Pachuca, Battle of, Pachuca, Mexico, 1861” names it. The heading also records it as “Pachuca, Battle of”.",
+   "lo": -98.736,
+   "la": 20.106,
+   "loc": "Pachuca",
+   "mc": "MX"
   },
   {
    "i": "tp3mn80124801",
@@ -89936,6 +90669,21 @@
    ]
   },
   {
+   "i": "tp3esh98005541",
+   "l": "Salem Raid",
+   "y": 1863,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98005541.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Salem Raid: an event at Salem, Va. in 1863, as the Library of Congress subject heading “Salem Raid, Salem, Va., 1863” names it. The heading also records it as “Averell's Raid”; “Salem Expedition”; “William Averell's Salem Raid”.",
+   "lo": -80.055,
+   "la": 37.285,
+   "loc": "Salem",
+   "mc": "US"
+  },
+  {
    "i": "tp3mno2013045884",
    "l": "Olympic Festival (2nd)",
    "y": 1863,
@@ -91768,6 +92516,21 @@
     "science"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp3esh85060620",
+   "l": "Hicksford Raid (Emporia)",
+   "y": 1864,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85060620.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Hicksford Raid: an event at Emporia, Va. in 1864, as the Library of Congress subject heading “Hicksford Raid, Emporia, Va., 1864” names it.",
+   "lo": -77.536,
+   "la": 36.696,
+   "loc": "Emporia",
+   "mc": "US"
   },
   {
    "i": "tp3mn2014191071",
@@ -94014,6 +94777,21 @@
    "mc": "PL"
   },
   {
+   "i": "tp3esh2012001244",
+   "l": "Battle of Fort Gregg (Petersburg)",
+   "y": 1865,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2012001244.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Fort Gregg: an event at Petersburg, Va. in 1865, as the Library of Congress subject heading “Fort Gregg, Battle of, Petersburg, Va., 1865” names it.",
+   "lo": -77.392,
+   "la": 37.205,
+   "loc": "Petersburg",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn94000066",
    "l": "Exposição Internacional do Porto",
    "y": 1865,
@@ -96012,6 +96790,21 @@
     "music"
    ],
    "mc": "HR"
+  },
+  {
+   "i": "tp3esh00001407",
+   "l": "Battle of Santa Gertrudis (Ciudad Camargo)",
+   "y": 1866,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00001407.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Santa Gertrudis: an event at Ciudad Camargo, Tamaulipas, Mexico in 1866, as the Library of Congress subject heading “Santa Gertrudis, Battle of, Ciudad Camargo, Tamaulipas, Mexico, 1866” names it.",
+   "lo": -105.17,
+   "la": 27.69,
+   "loc": "Ciudad Camargo",
+   "mc": "MX"
   },
   {
    "i": "tp3mno2023005135",
@@ -101991,6 +102784,21 @@
    "mc": "PL"
   },
   {
+   "i": "tp3esh88000486",
+   "l": "Silk Workers' Strike (Lyon)",
+   "y": 1869,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh88000486.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Silk Workers' Strike: an event at Lyon, France in 1869, as the Library of Congress subject heading “Silk Workers' Strike, Lyon, France, 1869” names it.",
+   "lo": 4.828,
+   "la": 45.772,
+   "loc": "Lyon",
+   "mc": "FR"
+  },
+  {
    "i": "tp3mnb2012008085",
    "l": "South Staffordshire Industrial & Fine Arts Exhibition",
    "y": 1869,
@@ -104304,6 +105112,36 @@
     "science"
    ],
    "mc": "MX"
+  },
+  {
+   "i": "tp3esh85044414",
+   "l": "Battle of Epinal",
+   "y": 1870,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85044414.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Epinal: an event at Epinal, France in 1870, as the Library of Congress subject heading “Epinal, Battle of, Epinal, France, 1870” names it. The heading also records it as “Epinal (France), Battle of”; “Épinal, Battle of”.",
+   "lo": 6.453,
+   "la": 48.183,
+   "loc": "Epinal",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh85135299",
+   "l": "Tianjin Massacre",
+   "y": 1870,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85135299.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Tianjin Massacre: an event at Tianjin, China in 1870, as the Library of Congress subject heading “Tianjin Massacre, Tianjin, China, 1870” names it. The heading also records it as “Tientsin Massacre”.",
+   "lo": 117.197,
+   "la": 39.083,
+   "loc": "Tianjin",
+   "mc": "CN"
   },
   {
    "i": "tp3mnb2017015658",
@@ -125309,6 +126147,21 @@
    "mc": "TR"
   },
   {
+   "i": "tp3esh93004422",
+   "l": "Washburn \"A\" Mill Explosion (Minneapolis)",
+   "y": 1878,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh93004422.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Washburn \"A\" Mill Explosion: an event at Minneapolis, Minn. in 1878, as the Library of Congress subject heading “Washburn \"A\" Mill Explosion, Minneapolis, Minn., 1878” names it. The heading also records it as “\"A\" Mill Explosion”.",
+   "lo": -93.268,
+   "la": 44.963,
+   "loc": "Minneapolis",
+   "mc": "US"
+  },
+  {
    "i": "tp3mnb2008024753",
    "l": "Congrès international des sciences anthropologiques",
    "y": 1878,
@@ -128274,6 +129127,21 @@
     "books"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh85018738",
+   "l": "Battle of Calama",
+   "y": 1879,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85018738.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Calama: an event at Calama, Chile in 1879, as the Library of Congress subject heading “Calama, Battle of, Calama, Chile, 1879” names it. The heading also records it as “Calama, Battle of”.",
+   "lo": -68.92,
+   "la": -22.45,
+   "loc": "Calama",
+   "mc": "CL"
   },
   {
    "i": "tp3mno2023093333",
@@ -131406,6 +132274,21 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh99002067",
+   "l": "Battle of Ulqin (Ulcinj)",
+   "y": 1880,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh99002067.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Ulqin: an event at Ulcinj, Montenegro in 1880, as the Library of Congress subject heading “Ulqin, Battle of, Ulcinj, Montenegro, 1880” names it. The heading also records it as “Ulcinj (Montenegro), Battle of”.",
+   "lo": 19.206,
+   "la": 41.924,
+   "loc": "Ulcinj",
+   "mc": "ME"
+  },
+  {
    "i": "tp3mno92028668",
    "l": "Exposition internationale d'outillage",
    "y": 1880,
@@ -134386,6 +135269,21 @@
     "art"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh89003518",
+   "l": "Battle of Matagalpa",
+   "y": 1881,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89003518.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Matagalpa: an event at Matagalpa, Nicaragua in 1881, as the Library of Congress subject heading “Matagalpa, Battle of, Matagalpa, Nicaragua, 1881” names it. The heading also records it as “Matagalpa (Nicaragua), Battle of”; “Matagalpa Rebellion”.",
+   "lo": -85.917,
+   "la": 12.917,
+   "loc": "Matagalpa",
+   "mc": "NI"
   },
   {
    "i": "tp3mn2014180851",
@@ -140617,6 +141515,21 @@
     "books"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh85062729",
+   "l": "Battle of Huamachuco",
+   "y": 1883,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85062729.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Huamachuco: an event at Huamachuco, La Libertad, Peru in 1883, as the Library of Congress subject heading “Huamachuco, Battle of, Huamachuco, La Libertad, Peru, 1883” names it. The heading also records it as “Huamachuco, Battle of”.",
+   "lo": -78.05,
+   "la": -7.81,
+   "loc": "Huamachuco",
+   "mc": "PE"
   },
   {
    "i": "tp3mn2001061712",
@@ -163101,6 +164014,36 @@
    "mc": "TR"
   },
   {
+   "i": "tp3esh94009632",
+   "l": "Cleveland Street Scandal (London)",
+   "y": 1889,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94009632.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cleveland Street Scandal: an event at London, England in 1889–1890, as the Library of Congress subject heading “Cleveland Street Scandal, London, England, 1889-1890” names it. The heading also records it as “Cleveland Street Affair”.",
+   "lo": -0.119,
+   "la": 51.502,
+   "loc": "London",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh97007472",
+   "l": "Great Fire (Lynn)",
+   "y": 1889,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97007472.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Great Fire: an event at Lynn, Mass. in 1889, as the Library of Congress subject heading “Great Fire, Lynn, Mass., 1889” names it. The heading also records it as “Great Lynn Fire”.",
+   "lo": -70.962,
+   "la": 42.475,
+   "loc": "Lynn",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2013185611",
    "l": "International American Conference (1st)",
    "y": 1889,
@@ -174588,6 +175531,21 @@
    "mc": "GR"
   },
   {
+   "i": "tp3esh2007002157",
+   "l": "Tashkent Cholera Riot",
+   "y": 1892,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007002157.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Tashkent Cholera Riot: an event at Tashkent, Uzbekistan in 1892, as the Library of Congress subject heading “Tashkent Cholera Riot, Tashkent, Uzbekistan, 1892” names it.",
+   "lo": 69.269,
+   "la": 41.304,
+   "loc": "Tashkent",
+   "mc": "UZ"
+  },
+  {
    "i": "tp3mn2014185930",
    "l": "International Congress of Gynecology and Obstetrics (1st)",
    "y": 1892,
@@ -178661,6 +179619,21 @@
     "books"
    ],
    "mc": "PL"
+  },
+  {
+   "i": "tp3esh85034115",
+   "l": "Cripple Creek Strike",
+   "y": 1893,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85034115.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cripple Creek Strike: an event at Cripple Creek, Colo. in 1893, as the Library of Congress subject heading “Cripple Creek Strike, Cripple Creek, Colo., 1893” names it.",
+   "lo": -105.179,
+   "la": 38.747,
+   "loc": "Cripple Creek",
+   "mc": "US"
   },
   {
    "i": "tp3mn2012189409",
@@ -190595,6 +191568,21 @@
    "mc": "TR"
   },
   {
+   "i": "tp3esh94003593",
+   "l": "Battle of La Palma",
+   "y": 1896,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94003593.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of La Palma: an event at La Palma, Pinar del Río, Cuba in 1896, as the Library of Congress subject heading “La Palma, Battle of, La Palma, Pinar del Río, Cuba, 1896” names it. The heading also records it as “La Palma (Pinar del Río, Cuba), Battle of”.",
+   "lo": -83.55,
+   "la": 22.75,
+   "loc": "La Palma",
+   "mc": "CU"
+  },
+  {
    "i": "tp3mn2001060976",
    "l": "Exposition internationale du livre moderne à L'art nouveau",
    "y": 1896,
@@ -198734,6 +199722,36 @@
    "mc": "UA"
   },
   {
+   "i": "tp3esh88007572",
+   "l": "Textile Workers' Strike (New Bedford)",
+   "y": 1898,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh88007572.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at New Bedford, Mass. in 1898, as the Library of Congress subject heading “Textile Workers' Strike, New Bedford, Mass., 1898” names it.",
+   "lo": -70.938,
+   "la": 41.661,
+   "loc": "New Bedford",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh99001052",
+   "l": "Woodworkers' Strike (Oshkosh)",
+   "y": 1898,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh99001052.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Woodworkers' Strike: an event at Oshkosh, Wis. in 1898, as the Library of Congress subject heading “Woodworkers' Strike, Oshkosh, Wis., 1898” names it. The heading also records it as “Oshkosh Woodworkers' Strike of 1898”.",
+   "lo": -88.562,
+   "la": 44.023,
+   "loc": "Oshkosh",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2021007092",
    "l": "Triennial Conclave of the Knights Templar of the United States of America (27th)",
    "y": 1898,
@@ -206485,6 +207503,21 @@
    "mc": "BY"
   },
   {
+   "i": "tp3esh85053782",
+   "l": "General Strike (Genoa)",
+   "y": 1900,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053782.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Genoa, Italy in 1900, as the Library of Congress subject heading “General Strike, Genoa, Italy, 1900” names it.",
+   "lo": 8.93,
+   "la": 44.41,
+   "loc": "Genoa",
+   "mc": "IT"
+  },
+  {
    "i": "tp3mn2014186011",
    "l": "Memorial Meeting in Honor of the Late Surgeon-General William A. Hammond",
    "y": 1900,
@@ -210724,6 +211757,36 @@
    "mc": "BE"
   },
   {
+   "i": "tp3esh2009007102",
+   "l": "Berger-Levrault (Firm) Strike (Nancy)",
+   "y": 1901,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009007102.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Berger-Levrault (Firm) Strike: an event at Nancy, France in 1901–1902, as the Library of Congress subject heading “Berger-Levrault (Firm) Strike, Nancy, France, 1901-1902” names it.",
+   "lo": 6.2,
+   "la": 48.684,
+   "loc": "Nancy",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh85015704",
+   "l": "Bookbinders' Strike (London)",
+   "y": 1901,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85015704.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Bookbinders' Strike: an event at London, England in 1901, as the Library of Congress subject heading “Bookbinders' Strike, London, England, 1901” names it.",
+   "lo": -0.119,
+   "la": 51.502,
+   "loc": "London",
+   "mc": "GB"
+  },
+  {
    "i": "tp3mn2015191320",
    "l": "Congresso medico regionale ligure (7th)",
    "y": 1901,
@@ -214821,6 +215884,21 @@
     "music"
    ],
    "mc": "GR"
+  },
+  {
+   "i": "tp3esh2023002394",
+   "l": "Battle of La Victoria (Aragua)",
+   "y": 1902,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2023002394.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of La Victoria: an event at Aragua, Venezuela in 1902, as the Library of Congress subject heading “La Victoria, Battle of, Aragua, Venezuela, 1902” names it.",
+   "lo": -67.05,
+   "la": 9.95,
+   "loc": "Aragua",
+   "mc": "VE"
   },
   {
    "i": "tp3mno2014169074",
@@ -219224,6 +220302,36 @@
     "music"
    ],
    "mc": "TR"
+  },
+  {
+   "i": "tp3esh2022007755",
+   "l": "General Strike (Kyïv)",
+   "y": 1903,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2022007755.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Kyïv, Ukraine in 1903, as the Library of Congress subject heading “General Strike, Kyïv, Ukraine, 1903” names it.",
+   "lo": 30.515,
+   "la": 50.435,
+   "loc": "Kyïv",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh85034116",
+   "l": "Cripple Creek Strike",
+   "y": 1903,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85034116.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cripple Creek Strike: an event at Cripple Creek, Colo. in 1903–1904, as the Library of Congress subject heading “Cripple Creek Strike, Cripple Creek, Colo., 1903-1904” names it.",
+   "lo": -105.179,
+   "la": 38.747,
+   "loc": "Cripple Creek",
+   "mc": "US"
   },
   {
    "i": "tp3mn2013068241",
@@ -227680,6 +228788,36 @@
    "mc": "RO"
   },
   {
+   "i": "tp3esh86004372",
+   "l": "Porcelain Workers' Strike (Limoges)",
+   "y": 1905,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86004372.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Porcelain Workers' Strike: an event at Limoges, France in 1905, as the Library of Congress subject heading “Porcelain Workers' Strike, Limoges, France, 1905” names it.",
+   "lo": 1.25,
+   "la": 45.83,
+   "loc": "Limoges",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh89006097",
+   "l": "Panther Incident (Itajaí)",
+   "y": 1905,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89006097.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Panther Incident: an event at Itajaí, Santa Catarina, Brazil in 1905–1906, as the Library of Congress subject heading “Panther Incident, Itajaí, Santa Catarina, Brazil, 1905-1906” names it. The heading also records it as “Caso Panther”; “Panther Case”.",
+   "lo": -48.68,
+   "la": -26.9,
+   "loc": "Itajaí",
+   "mc": "BR"
+  },
+  {
    "i": "tp3mn2017189811",
    "l": "Pan-American Medical Congress (4th)",
    "y": 1905,
@@ -231837,6 +232975,21 @@
    "mc": "BE"
   },
   {
+   "i": "tp3esh98000341",
+   "l": "Coal Strike (Windber)",
+   "y": 1906,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98000341.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Coal Strike: an event at Windber, Pa. in 1906, as the Library of Congress subject heading “Coal Strike, Windber, Pa., 1906” names it.",
+   "lo": -78.825,
+   "la": 40.236,
+   "loc": "Windber",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2023183805",
    "l": "International Medical Congress (15th)",
    "y": 1906,
@@ -235884,6 +237037,36 @@
     "art"
    ],
    "mc": "UA"
+  },
+  {
+   "i": "tp3esh85078303",
+   "l": "Longshoremen's Strike (Antwerp)",
+   "y": 1907,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85078303.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Longshoremen's Strike: an event at Antwerp, Belgium in 1907, as the Library of Congress subject heading “Longshoremen's Strike, Antwerp, Belgium, 1907” names it.",
+   "lo": 4.413,
+   "la": 51.222,
+   "loc": "Antwerp",
+   "mc": "BE"
+  },
+  {
+   "i": "tp3esh86001522",
+   "l": "Stevedores' Strike (Belfast)",
+   "y": 1907,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86001522.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Stevedores' Strike: an event at Belfast, Northern Ireland in 1907, as the Library of Congress subject heading “Stevedores' Strike, Belfast, Northern Ireland, 1907” names it.",
+   "lo": -5.928,
+   "la": 54.594,
+   "loc": "Belfast",
+   "mc": "GB"
   },
   {
    "i": "tp3mn2008009681",
@@ -240013,6 +241196,36 @@
     "music"
    ],
    "mc": "RU"
+  },
+  {
+   "i": "tp3esh2024002339",
+   "l": "Springfield Race Riot",
+   "y": 1908,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2024002339.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Springfield Race Riot: an event at Springfield, Ill. in 1908, as the Library of Congress subject heading “Springfield Race Riot, Springfield, Ill., 1908” names it. The heading also records it as “Springfield Massacre”; “Springfield Race Massacre”.",
+   "lo": -89.671,
+   "la": 39.764,
+   "loc": "Springfield",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh89003304",
+   "l": "Agricultural Laborers' Strike (Parma)",
+   "y": 1908,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89003304.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Agricultural Laborers' Strike: an event at Parma, Italy in 1908, as the Library of Congress subject heading “Agricultural Laborers' Strike, Parma, Italy, 1908” names it.",
+   "lo": 10.32,
+   "la": 44.81,
+   "loc": "Parma",
+   "mc": "IT"
   },
   {
    "i": "tp3mn2010035923",
@@ -244237,6 +245450,21 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh85146221",
+   "l": "West Stanley Colliery Explosion",
+   "y": 1909,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85146221.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "West Stanley Colliery Explosion: an event at Stanley, Derwentside, England in 1909, as the Library of Congress subject heading “West Stanley Colliery Explosion, Stanley, Derwentside, England, 1909” names it.",
+   "lo": -3.45,
+   "la": 56.467,
+   "loc": "Stanley",
+   "mc": "GB"
+  },
+  {
    "i": "tp3mno2009018553",
    "l": "Exposition internationale de l'est de la France",
    "y": 1909,
@@ -248342,6 +249570,21 @@
     "sport"
    ],
    "mc": "TN"
+  },
+  {
+   "i": "tp3esh95006432",
+   "l": "Wellington Pit Disaster (Whitehaven)",
+   "y": 1910,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh95006432.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Wellington Pit Disaster: an event at Whitehaven, England in 1910, as the Library of Congress subject heading “Wellington Pit Disaster, Whitehaven, England, 1910” names it.",
+   "lo": -3.584,
+   "la": 54.549,
+   "loc": "Whitehaven",
+   "mc": "GB"
   },
   {
    "i": "tp3mn2024184887",
@@ -252665,6 +253908,51 @@
     "art"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2007005720",
+   "l": "Furniture Workers' Strike (Grand Rapids)",
+   "y": 1911,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007005720.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Furniture Workers' Strike: an event at Grand Rapids, Mich. in 1911, as the Library of Congress subject heading “Furniture Workers' Strike, Grand Rapids, Mich., 1911” names it.",
+   "lo": -85.656,
+   "la": 42.961,
+   "loc": "Grand Rapids",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85128594",
+   "l": "Street-railroad Strike (Mexico City)",
+   "y": 1911,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85128594.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Street-railroad Strike: an event at Mexico City, Mexico in 1911, as the Library of Congress subject heading “Street-railroad Strike, Mexico City, Mexico, 1911” names it.",
+   "lo": -99.133,
+   "la": 19.444,
+   "loc": "Mexico City",
+   "mc": "MX"
+  },
+  {
+   "i": "tp3esh96002637",
+   "l": "General Transport Strike (Liverpool)",
+   "y": 1911,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96002637.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Transport Strike: an event at Liverpool, England in 1911, as the Library of Congress subject heading “General Transport Strike, Liverpool, England, 1911” names it. The heading also records it as “Liverpool General Transport Strike”; “Transport Workers' Strike”.",
+   "lo": -2.962,
+   "la": 53.405,
+   "loc": "Liverpool",
+   "mc": "GB"
   },
   {
    "i": "tp3mn2018184386",
@@ -257012,6 +258300,21 @@
     "screen",
     "stage"
    ],
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85053180",
+   "l": "Garment Workers' Strike (New York)",
+   "y": 1912,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053180.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Garment Workers' Strike: an event at New York, N.Y. in 1912–1913, as the Library of Congress subject heading “Garment Workers' Strike, New York, N.Y., 1912-1913” names it.",
+   "lo": -73.939,
+   "la": 40.664,
+   "loc": "New York",
    "mc": "US"
   },
   {
@@ -261494,6 +262797,36 @@
    "mc": "PR"
   },
   {
+   "i": "tp3esh2006004106",
+   "l": "Dublin Lockout",
+   "y": 1913,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2006004106.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Dublin Lockout: an event at Dublin, Ireland in 1913, as the Library of Congress subject heading “Dublin Lockout, Dublin, Ireland, 1913” names it.",
+   "lo": -6.257,
+   "la": 53.347,
+   "loc": "Dublin",
+   "mc": "IE"
+  },
+  {
+   "i": "tp3esh85122560",
+   "l": "Silk Workers' Strike (Paterson)",
+   "y": 1913,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85122560.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Silk Workers' Strike: an event at Paterson, N.J. in 1913, as the Library of Congress subject heading “Silk Workers' Strike, Paterson, N.J., 1913” names it.",
+   "lo": -74.163,
+   "la": 40.915,
+   "loc": "Paterson",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2020181799",
    "l": "Pan-American Medical Congress (6th)",
    "y": 1913,
@@ -265821,6 +267154,81 @@
     "art"
    ],
    "mc": "UY"
+  },
+  {
+   "i": "tp3esh2007001377",
+   "l": "Battle of Marcinkowice (Marcinkowice, Nowy Sącz)",
+   "y": 1914,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007001377.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Marcinkowice: an event at Marcinkowice, Nowy Sącz, Poland in 1914, as the Library of Congress subject heading “Marcinkowice, Battle of, Marcinkowice, Nowy Sącz, Poland, 1914” names it.",
+   "lo": 20.697,
+   "la": 49.622,
+   "loc": "Marcinkowice, Nowy Sącz",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh2019102368",
+   "l": "Battle of Włocławek",
+   "y": 1914,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2019102368.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Włocławek: an event at Włocławek, Poland in 1914, as the Library of Congress subject heading “Włocławek, Battle of, Włocławek, Poland, 1914” names it.",
+   "lo": 19.068,
+   "la": 52.648,
+   "loc": "Włocławek",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh85017389",
+   "l": "Battle of Brzeziny",
+   "y": 1914,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85017389.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Brzeziny: an event at Brzeziny, Łódź, Poland in 1914, as the Library of Congress subject heading “Brzeziny, Battle of, Brzeziny, Łódź, Poland, 1914” names it. The heading also records it as “Brzeziny, Battle of”.",
+   "lo": 19.751,
+   "la": 51.8,
+   "loc": "Brzeziny",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh85076994",
+   "l": "Battle of Limanowa",
+   "y": 1914,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85076994.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Limanowa: an event at Limanowa, Poland in 1914, as the Library of Congress subject heading “Limanowa, Battle of, Limanowa, Poland, 1914” names it. The heading also records it as “Limanova, Battle of”.",
+   "lo": 20.422,
+   "la": 49.706,
+   "loc": "Limanowa",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh85142811",
+   "l": "Battle of Verdun",
+   "y": 1914,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85142811.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Verdun: an event at Verdun, France in 1914, as the Library of Congress subject heading “Verdun, Battle of, Verdun, France, 1914” names it. The heading also records it as “Verdun, Battle of”.",
+   "lo": 5.383,
+   "la": 49.16,
+   "loc": "Verdun",
+   "mc": "FR"
   },
   {
    "i": "tp3mn2022064777",
@@ -270274,6 +271682,21 @@
    "mc": "RU"
   },
   {
+   "i": "tp3esh85041454",
+   "l": "Battle of El Ebano",
+   "y": 1915,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85041454.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of El Ebano: an event at Ebano, Mexico in 1915, as the Library of Congress subject heading “El Ebano, Battle of, Ebano, Mexico, 1915” names it. The heading also records it as “El Ebano, Battle of”.",
+   "lo": -98.477,
+   "la": 22.213,
+   "loc": "Ebano",
+   "mc": "MX"
+  },
+  {
    "i": "tp3mn2023030113",
    "l": "Pan American Scientific Congress (2nd)",
    "y": 1915,
@@ -274313,6 +275736,36 @@
     "science"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh85013308",
+   "l": "Battle of Berezhany",
+   "y": 1916,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85013308.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Berezhany: an event at Berezhany, Ukraine in 1916–1917, as the Library of Congress subject heading “Berezhany, Battle of, Berezhany, Ukraine, 1916-1917” names it. The heading also records it as “Berezhany (Ukraine), Battle of”; “Berezhany, Battle of”; “Brzezany, Battle of”.",
+   "lo": 24.944,
+   "la": 49.446,
+   "loc": "Berezhany",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh85053781",
+   "l": "General Strike (Galați)",
+   "y": 1916,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053781.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Galați, Romania in 1916, as the Library of Congress subject heading “General Strike, Galați, Romania, 1916” names it.",
+   "lo": 28.046,
+   "la": 45.456,
+   "loc": "Galați",
+   "mc": "RO"
   },
   {
    "i": "tp3mn2020181539",
@@ -278584,6 +280037,81 @@
    "mc": "RU"
   },
   {
+   "i": "tp3esh2014002466",
+   "l": "Battle of Udine",
+   "y": 1917,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2014002466.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Udine: an event at Udine, Italy in 1917, as the Library of Congress subject heading “Udine, Battle of, Udine, Italy, 1917” names it.",
+   "lo": 13.24,
+   "la": 46.07,
+   "loc": "Udine",
+   "mc": "IT"
+  },
+  {
+   "i": "tp3esh2016001612",
+   "l": "Battle of Lens",
+   "y": 1917,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2016001612.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Lens: an event at Lens, France in 1917, as the Library of Congress subject heading “Lens, Battle of, Lens, France, 1917” names it.",
+   "lo": 2.819,
+   "la": 50.456,
+   "loc": "Lens",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh85045043",
+   "l": "Etaples Mutiny",
+   "y": 1917,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85045043.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Etaples Mutiny: an event at Etaples, France in 1917, as the Library of Congress subject heading “Etaples Mutiny, Etaples, France, 1917” names it. The heading also records it as “Étaples (France), Mutiny”.",
+   "lo": 1.641,
+   "la": 50.517,
+   "loc": "Etaples",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh92004775",
+   "l": "Lyon & Healy Piano Co. Strike (Chicago)",
+   "y": 1917,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh92004775.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Lyon & Healy Piano Co. Strike: an event at Chicago, Ill. in 1917, as the Library of Congress subject heading “Lyon & Healy Piano Co. Strike, Chicago, Ill., 1917” names it.",
+   "lo": -87.682,
+   "la": 41.838,
+   "loc": "Chicago",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh97000978",
+   "l": "Copper Miners' Strike (Bisbee)",
+   "y": 1917,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97000978.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Copper Miners' Strike: an event at Bisbee, Ariz. in 1917, as the Library of Congress subject heading “Copper Miners' Strike, Bisbee, Ariz., 1917” names it.",
+   "lo": -109.932,
+   "la": 31.398,
+   "loc": "Bisbee",
+   "mc": "US"
+  },
+  {
    "i": "tp3mno2018059505",
    "l": "Eisteddfod Genedlaethol Cymru",
    "y": 1917,
@@ -282849,6 +284377,66 @@
     "stage"
    ],
    "mc": "AU"
+  },
+  {
+   "i": "tp3esh2006007444",
+   "l": "General Strike (Mollendo)",
+   "y": 1918,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2006007444.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Mollendo, Peru in 1918, as the Library of Congress subject heading “General Strike, Mollendo, Peru, 1918” names it.",
+   "lo": -72.02,
+   "la": -17.02,
+   "loc": "Mollendo",
+   "mc": "PE"
+  },
+  {
+   "i": "tp3esh2009010786",
+   "l": "2nd Battle of Mons",
+   "y": 1918,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009010786.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "2nd Battle of Mons: an event at Mons, Belgium in 1918, as the Library of Congress subject heading “Mons, 2nd Battle of, Mons, Belgium, 1918” names it.",
+   "lo": 3.939,
+   "la": 50.446,
+   "loc": "Mons",
+   "mc": "BE"
+  },
+  {
+   "i": "tp3esh85073201",
+   "l": "Kotor Mutiny",
+   "y": 1918,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85073201.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kotor Mutiny: an event at Kotor, Montenegro in 1918, as the Library of Congress subject heading “Kotor Mutiny, Kotor, Montenegro, 1918” names it. The heading also records it as “Gulf of Kotor Mutiny”.",
+   "lo": 18.77,
+   "la": 42.43,
+   "loc": "Kotor",
+   "mc": "ME"
+  },
+  {
+   "i": "tp3esh85087029",
+   "l": "Battle of Montdidier",
+   "y": 1918,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85087029.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Montdidier: an event at Montdidier, Hauts-de-France, France in 1918, as the Library of Congress subject heading “Montdidier, Battle of, Montdidier, Hauts-de-France, France, 1918” names it. The heading also records it as “Montdidier (Somme, France), Battle of”; “Montdidier, Battle of, Montdidier, Picardy”.",
+   "lo": 2.57,
+   "la": 49.648,
+   "loc": "Montdidier",
+   "mc": "FR"
   },
   {
    "i": "tp3mn2014190519",
@@ -287350,6 +288938,51 @@
    "mc": "TR"
   },
   {
+   "i": "tp3esh2009000385",
+   "l": "General Strike (Limerick)",
+   "y": 1919,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009000385.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Limerick, Ireland in 1919, as the Library of Congress subject heading “General Strike, Limerick, Ireland, 1919” names it.",
+   "lo": -8.623,
+   "la": 52.665,
+   "loc": "Limerick",
+   "mc": "IE"
+  },
+  {
+   "i": "tp3esh85104254",
+   "l": "Police Strike (Boston)",
+   "y": 1919,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85104254.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Police Strike: an event at Boston, Mass. in 1919, as the Library of Congress subject heading “Police Strike, Boston, Mass., 1919” names it.",
+   "lo": -71.02,
+   "la": 42.332,
+   "loc": "Boston",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85122635",
+   "l": "Silver Miners' Strike (Cobalt)",
+   "y": 1919,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85122635.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Silver Miners' Strike: an event at Cobalt, Ont. in 1919, as the Library of Congress subject heading “Silver Miners' Strike, Cobalt, Ont., 1919” names it.",
+   "lo": -79.683,
+   "la": 47.384,
+   "loc": "Cobalt",
+   "mc": "CA"
+  },
+  {
    "i": "tp3mn2019008945",
    "l": "Calgary Stampede (2nd)",
    "y": 1919,
@@ -291728,6 +293361,96 @@
     "books"
    ],
    "mc": "RU"
+  },
+  {
+   "i": "tp3esh2004001664",
+   "l": "Battle of Lwow (Lʹviv)",
+   "y": 1920,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004001664.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Lwow: an event at Lʹviv, Ukraine in 1920, as the Library of Congress subject heading “Lwow, Battle of, Lʹviv, Ukraine, 1920” names it.",
+   "lo": 24.03,
+   "la": 49.835,
+   "loc": "Lʹviv",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh2007007387",
+   "l": "Longshoremen's Strike (Galveston)",
+   "y": 1920,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007007387.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Longshoremen's Strike: an event at Galveston, Tex. in 1920–1921, as the Library of Congress subject heading “Longshoremen's Strike, Galveston, Tex., 1920-1921” names it.",
+   "lo": -94.97,
+   "la": 29.183,
+   "loc": "Galveston",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2010001955",
+   "l": "Battle of Zamość",
+   "y": 1920,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2010001955.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Zamość: an event at Zamość, Poland in 1920, as the Library of Congress subject heading “Zamość, Battle of, Zamość, Poland, 1920” names it.",
+   "lo": 23.259,
+   "la": 50.721,
+   "loc": "Zamość",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh85149689",
+   "l": "Battle of Zbarazh",
+   "y": 1920,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85149689.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Zbarazh: an event at Zbarazh, Ternopilʹsʹka oblastʹ, Ukraine in 1920, as the Library of Congress subject heading “Zbarazh, Battle of, Zbarazh, Ternopilʹsʹka oblastʹ, Ukraine, 1920” names it. The heading also records it as “Zbarazh (Ukraine), Battle of”; “Zbarazh, Battle of”.",
+   "lo": 25.778,
+   "la": 49.667,
+   "loc": "Zbarazh",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh94008247",
+   "l": "Vlorë Uprising",
+   "y": 1920,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94008247.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Vlorë Uprising: an event at Vlorë, Albania in 1920, as the Library of Congress subject heading “Vlorë Uprising, Vlorë, Albania, 1920” names it.",
+   "lo": 19.498,
+   "la": 40.477,
+   "loc": "Vlorë",
+   "mc": "AL"
+  },
+  {
+   "i": "tp3esh97007682",
+   "l": "Battle of Chornobylʹ",
+   "y": 1920,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97007682.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Chornobylʹ: an event at Chornobylʹ, Ukraine in 1920, as the Library of Congress subject heading “Chornobylʹ, Battle of, Chornobylʹ, Ukraine, 1920” names it. The heading also records it as “Chornobylʹ (Ukraine), Battle of”.",
+   "lo": 30.099,
+   "la": 51.389,
+   "loc": "Chornobylʹ",
+   "mc": "UA"
   },
   {
    "i": "tp3mno2011039441",
@@ -296225,6 +297948,36 @@
     "music"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh2004006517",
+   "l": "Kronshtadt Rebellion",
+   "y": 1921,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004006517.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kronshtadt Rebellion: an event at Kronshtadt, Russia in 1921, as the Library of Congress subject heading “Kronshtadt Rebellion, Kronshtadt, Russia, 1921” names it. The heading also records it as “Kronshtadt Revolt”.",
+   "lo": 29.75,
+   "la": 59.983,
+   "loc": "Kronshtadt",
+   "mc": "RU"
+  },
+  {
+   "i": "tp3esh85116231",
+   "l": "Sacco-Vanzetti Trial (Dedham)",
+   "y": 1921,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85116231.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Sacco-Vanzetti Trial: an event at Dedham, Mass. in 1921, as the Library of Congress subject heading “Sacco-Vanzetti Trial, Dedham, Mass., 1921” names it. The heading also records it as “Sacco and Vanzetti Trial”; “Sacco-Vanzetti case”.",
+   "lo": -71.166,
+   "la": 42.245,
+   "loc": "Dedham",
+   "mc": "US"
   },
   {
    "i": "tp3mn2019181494",
@@ -301113,22 +302866,19 @@
    "mc": "EG"
   },
   {
-   "i": "tp3mn2023071008",
-   "l": "Erste Russische Kunstausstellung",
+   "i": "tp3esh2004000565",
+   "l": "Argonaut Gold Mine Disaster (Jackson)",
    "y": 1922,
-   "t": "culture",
-   "s": 2,
-   "src": "https://id.loc.gov/authorities/names/n2023071008.html",
-   "srcn": "Library of Congress Name Authority File",
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004000565.html",
+   "srcn": "Library of Congress Subject Headings",
    "ds": "public domain",
-   "d": "Held in Berlin, Germany in 1922. The Library of Congress name authority file has the heading “Erste Russische Kunstausstellung (1922 : Berlin, Germany)”.",
-   "lo": 13.4,
-   "la": 52.524,
-   "loc": "Berlin",
-   "g": [
-    "art"
-   ],
-   "mc": "DE"
+   "d": "Argonaut Gold Mine Disaster: an event at Jackson, Calif. in 1922, as the Library of Congress subject heading “Argonaut Gold Mine Disaster, Jackson, Calif., 1922” names it.",
+   "lo": -120.772,
+   "la": 38.348,
+   "loc": "Jackson",
+   "mc": "US"
   },
   {
    "i": "tp3mno2006075610",
@@ -314203,23 +315953,6 @@
    "mc": "US"
   },
   {
-   "i": "tp3on91015681",
-   "l": "Bureau de recherches surréalistes founded (Paris)",
-   "y": 1924,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n91015681.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Bureau de recherches surréalistes was established on 11 October 1924, in Paris, as the Library of Congress name authority file records (it files the body under: Surrealism--Research).",
-   "lo": 2.353,
-   "la": 48.858,
-   "loc": "Paris",
-   "m": 10,
-   "dd": 11,
-   "mc": "FR"
-  },
-  {
    "i": "tp3on94001683",
    "l": "St. Paul's Church founded (Cambridge)",
    "y": 1924,
@@ -315479,6 +317212,51 @@
     "books"
    ],
    "mc": "ID"
+  },
+  {
+   "i": "tp3esh2011004624",
+   "l": "Church Hill Tunnel Collapse (Richmond)",
+   "y": 1925,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011004624.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Church Hill Tunnel Collapse: an event at Richmond, Va. in 1925, as the Library of Congress subject heading “Church Hill Tunnel Collapse, Richmond, Va., 1925” names it.",
+   "lo": -77.476,
+   "la": 37.531,
+   "loc": "Richmond",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85019815",
+   "l": "General Strike (Guangzhou)",
+   "y": 1925,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85019815.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Guangzhou, China in 1925, as the Library of Congress subject heading “General Strike, Guangzhou, China, 1925” names it. The heading also records it as “General Strike, Canton”.",
+   "lo": 113.262,
+   "la": 23.125,
+   "loc": "Guangzhou",
+   "mc": "CN"
+  },
+  {
+   "i": "tp3esh85134410",
+   "l": "Textile Workers' Strike (Shanghai)",
+   "y": 1925,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85134410.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at Shanghai, China in 1925, as the Library of Congress subject heading “Textile Workers' Strike, Shanghai, China, 1925” names it.",
+   "lo": 121.435,
+   "la": 31.218,
+   "loc": "Shanghai",
+   "mc": "CN"
   },
   {
    "i": "tp3mn2014186327",
@@ -320407,6 +322185,21 @@
     "books"
    ],
    "mc": "DE"
+  },
+  {
+   "i": "tp3esh2006005841",
+   "l": "Matteotti Trial (Chieti)",
+   "y": 1926,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2006005841.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Matteotti Trial: an event at Chieti, Italy in 1926, as the Library of Congress subject heading “Matteotti Trial, Chieti, Italy, 1926” names it.",
+   "lo": 14.165,
+   "la": 42.348,
+   "loc": "Chieti",
+   "mc": "IT"
   },
   {
    "i": "tp3mn50080183",
@@ -330551,6 +332344,36 @@
    "mc": "HU"
   },
   {
+   "i": "tp3esh85139738",
+   "l": "United Fruit Company Strike (Ciénaga)",
+   "y": 1928,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85139738.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "United Fruit Company Strike: an event at Ciénaga, Magdalena, Colombia in 1928, as the Library of Congress subject heading “United Fruit Company Strike, Ciénaga, Magdalena, Colombia, 1928” names it.",
+   "lo": -74.25,
+   "la": 11.01,
+   "loc": "Ciénaga",
+   "mc": "CO"
+  },
+  {
+   "i": "tp3esh94007719",
+   "l": "Textile Workers' Strike (New Bedford)",
+   "y": 1928,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94007719.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at New Bedford, Mass. in 1928, as the Library of Congress subject heading “Textile Workers' Strike, New Bedford, Mass., 1928” names it.",
+   "lo": -70.938,
+   "la": 41.661,
+   "loc": "New Bedford",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2017189053",
    "l": "International Congress of Tropical Medicine and Hygiene",
    "y": 1928,
@@ -335419,6 +337242,36 @@
     "science"
    ],
    "mc": "AZ"
+  },
+  {
+   "i": "tp3esh2007001725",
+   "l": "General Strike (San Francisco)",
+   "y": 1929,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007001725.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at San Francisco, Argentina in 1929, as the Library of Congress subject heading “General Strike, San Francisco, Argentina, 1929” names it.",
+   "lo": -62.09,
+   "la": -31.43,
+   "loc": "San Francisco",
+   "mc": "AR"
+  },
+  {
+   "i": "tp3esh2010000782",
+   "l": "Textile Workers' Strike (Marion)",
+   "y": 1929,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2010000782.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at Marion, N.C. in 1929, as the Library of Congress subject heading “Textile Workers' Strike, Marion, N.C., 1929” names it. The heading also records it as “Marion Textile Strike”.",
+   "lo": -82.0,
+   "la": 35.678,
+   "loc": "Marion",
+   "mc": "US"
   },
   {
    "i": "tp3mn2019184351",
@@ -340684,6 +342537,21 @@
    "mc": "JP"
   },
   {
+   "i": "tp3esh85072541",
+   "l": "Kishiwada Bōseki Kabushiki Kaisha Strike",
+   "y": 1930,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85072541.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kishiwada Bōseki Kabushiki Kaisha Strike: an event at Kishiwada, Japan in 1930, as the Library of Congress subject heading “Kishiwada Bōseki Kabushiki Kaisha Strike, Kishiwada, Japan, 1930” names it. The heading also records it as “Kishiwada Bōseki Sōgi”.",
+   "lo": 135.367,
+   "la": 34.467,
+   "loc": "Kishiwada",
+   "mc": "JP"
+  },
+  {
    "i": "tp3mn2013049112",
    "l": "Triennale di Monza (4th)",
    "y": 1930,
@@ -345667,6 +347535,66 @@
     "screen"
    ],
    "mc": "ES"
+  },
+  {
+   "i": "tp3esh00002430",
+   "l": "Menshevik Trial (Moscow)",
+   "y": 1931,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00002430.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Menshevik Trial: an event at Moscow, Russia in 1931, as the Library of Congress subject heading “Menshevik Trial, Moscow, Russia, 1931” names it.",
+   "lo": 37.614,
+   "la": 55.754,
+   "loc": "Moscow",
+   "mc": "RU"
+  },
+  {
+   "i": "tp3esh85100471",
+   "l": "Petroleum Workers' Strike (Comodoro Rivadavia)",
+   "y": 1931,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85100471.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Petroleum Workers' Strike: an event at Comodoro Rivadavia, Argentina in 1931–1932, as the Library of Congress subject heading “Petroleum Workers' Strike, Comodoro Rivadavia, Argentina, 1931-1932” names it.",
+   "lo": -67.5,
+   "la": -45.87,
+   "loc": "Comodoro Rivadavia",
+   "mc": "AR"
+  },
+  {
+   "i": "tp3esh86002595",
+   "l": "General Strike (Castilblanco)",
+   "y": 1931,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86002595.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Castilblanco, Spain in 1931, as the Library of Congress subject heading “General Strike, Castilblanco, Spain, 1931” names it.",
+   "lo": -5.09,
+   "la": 39.285,
+   "loc": "Castilblanco",
+   "mc": "ES"
+  },
+  {
+   "i": "tp3esh93005009",
+   "l": "Scottsboro Trial",
+   "y": 1931,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh93005009.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Scottsboro Trial: an event at Scottsboro, Ala. in 1931, as the Library of Congress subject heading “Scottsboro Trial, Scottsboro, Ala., 1931” names it.",
+   "lo": -86.048,
+   "la": 34.645,
+   "loc": "Scottsboro",
+   "mc": "US"
   },
   {
    "i": "tp3mn2023016434",
@@ -350729,6 +352657,51 @@
    "mc": "MX"
   },
   {
+   "i": "tp3esh2004003186",
+   "l": "General Strike (Arnedo)",
+   "y": 1932,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004003186.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Arnedo, Logroño, Spain in 1932, as the Library of Congress subject heading “General Strike, Arnedo, Logroño, Spain, 1932” names it.",
+   "lo": -2.1,
+   "la": 42.228,
+   "loc": "Arnedo",
+   "mc": "ES"
+  },
+  {
+   "i": "tp3esh2007010168",
+   "l": "Coal Miners' Strike (Most)",
+   "y": 1932,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007010168.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Coal Miners' Strike: an event at Most, Czech Republic in 1932, as the Library of Congress subject heading “Coal Miners' Strike, Most, Czech Republic, 1932” names it.",
+   "lo": 13.636,
+   "la": 50.503,
+   "loc": "Most",
+   "mc": "CZ"
+  },
+  {
+   "i": "tp3esh85113553",
+   "l": "Gutto Riot (Reykjavík)",
+   "y": 1932,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85113553.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Gutto Riot: an event at Reykjavík, Iceland in 1932, as the Library of Congress subject heading “Gutto Riot, Reykjavík, Iceland, 1932” names it.",
+   "lo": -21.937,
+   "la": 64.143,
+   "loc": "Reykjavík",
+   "mc": "IS"
+  },
+  {
    "i": "tp3mn91096993",
    "l": "Mostra della rivoluzione fascista",
    "y": 1932,
@@ -355483,6 +357456,51 @@
    "mc": "CN"
   },
   {
+   "i": "tp3esh85108876",
+   "l": "Battle of Puca Urco",
+   "y": 1933,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85108876.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Puca Urco: an event at Puca Urco, Putumayo, Peru in 1933, as the Library of Congress subject heading “Puca Urco, Battle of, Puca Urco, Putumayo, Peru, 1933” names it. The heading also records it as “Puca-Urco, Peru, Battle of”.",
+   "lo": -71.917,
+   "la": -2.333,
+   "loc": "Puca Urco",
+   "mc": "PE"
+  },
+  {
+   "i": "tp3esh85110903",
+   "l": "Railroad Workers' Strike (Bucharest)",
+   "y": 1933,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85110903.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Railroad Workers' Strike: an event at Bucharest, Romania in 1933, as the Library of Congress subject heading “Railroad Workers' Strike, Bucharest, Romania, 1933” names it.",
+   "lo": 26.098,
+   "la": 44.435,
+   "loc": "Bucharest",
+   "mc": "RO"
+  },
+  {
+   "i": "tp3esh91004506",
+   "l": "Funsten Nut Company Strike (Saint Louis)",
+   "y": 1933,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh91004506.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Funsten Nut Company Strike: an event at Saint Louis, Mo. in 1933, as the Library of Congress subject heading “Funsten Nut Company Strike, Saint Louis, Mo., 1933” names it.",
+   "lo": -90.245,
+   "la": 38.636,
+   "loc": "Saint Louis",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2003071681",
    "l": "Pädagogisch-psychologisches Institut München Tagung",
    "y": 1933,
@@ -360124,6 +362142,96 @@
     "books"
    ],
    "mc": "GR"
+  },
+  {
+   "i": "tp3esh2009011036",
+   "l": "Kylindromyloi Euangelistria Strike (Kalamata)",
+   "y": 1934,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009011036.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kylindromyloi Euangelistria Strike: an event at Kalamata, Greece in 1934, as the Library of Congress subject heading “Kylindromyloi Euangelistria Strike, Kalamata, Greece, 1934” names it. The heading also records it as “Kylindromyloi Euangelistria Strike, Kalamai”.",
+   "lo": 22.114,
+   "la": 37.039,
+   "loc": "Kalamata",
+   "mc": "GR"
+  },
+  {
+   "i": "tp3esh85053790",
+   "l": "General Strike (Medellín)",
+   "y": 1934,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053790.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Medellín, Colombia in 1934, as the Library of Congress subject heading “General Strike, Medellín, Colombia, 1934” names it.",
+   "lo": -75.577,
+   "la": 6.277,
+   "loc": "Medellín",
+   "mc": "CO"
+  },
+  {
+   "i": "tp3esh85138129",
+   "l": "Truck Drivers' Strike (Minneapolis)",
+   "y": 1934,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85138129.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Truck Drivers' Strike: an event at Minneapolis, Minn. in 1934, as the Library of Congress subject heading “Truck Drivers' Strike, Minneapolis, Minn., 1934” names it.",
+   "lo": -93.268,
+   "la": 44.963,
+   "loc": "Minneapolis",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh88001371",
+   "l": "Fief de Lambrechies Mine Disaster (Borinage)",
+   "y": 1934,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh88001371.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Fief de Lambrechies Mine Disaster: an event at Borinage, Belgium in 1934, as the Library of Congress subject heading “Fief de Lambrechies Mine Disaster, Borinage, Belgium, 1934” names it.",
+   "lo": 3.833,
+   "la": 50.433,
+   "loc": "Borinage",
+   "mc": "BE"
+  },
+  {
+   "i": "tp3esh89002851",
+   "l": "Ōsaka Kikai Kōsakujo Strike (Osaka)",
+   "y": 1934,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89002851.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ōsaka Kikai Kōsakujo Strike: an event at Osaka, Japan in 1934, as the Library of Congress subject heading “Ōsaka Kikai Kōsakujo Strike, Osaka, Japan, 1934” names it. The heading also records it as “Ōsaka Kikai Kōsakujo sōgi”.",
+   "lo": 135.504,
+   "la": 34.691,
+   "loc": "Osaka",
+   "mc": "JP"
+  },
+  {
+   "i": "tp3esh96002507",
+   "l": "Longshoremen's Strike (San Francisco)",
+   "y": 1934,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96002507.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Longshoremen's Strike: an event at San Francisco, Calif. in 1934, as the Library of Congress subject heading “Longshoremen's Strike, San Francisco, Calif., 1934” names it.",
+   "lo": -122.419,
+   "la": 37.78,
+   "loc": "San Francisco",
+   "mc": "US"
   },
   {
    "i": "tp3mn2008048420",
@@ -370165,6 +372273,51 @@
    "mc": "AR"
   },
   {
+   "i": "tp3esh2001007415",
+   "l": "General Strike (Buenos Aires)",
+   "y": 1936,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2001007415.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Buenos Aires, Argentina in 1936, as the Library of Congress subject heading “General Strike, Buenos Aires, Argentina, 1936” names it.",
+   "lo": -58.433,
+   "la": -34.611,
+   "loc": "Buenos Aires",
+   "mc": "AR"
+  },
+  {
+   "i": "tp3esh85023055",
+   "l": "Chengtu Incident (Chengdu)",
+   "y": 1936,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85023055.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Chengtu Incident: an event at Chengdu, China in 1936, as the Library of Congress subject heading “Chengtu Incident, Chengdu, China, 1936” names it.",
+   "lo": 104.068,
+   "la": 30.672,
+   "loc": "Chengdu",
+   "mc": "CN"
+  },
+  {
+   "i": "tp3esh85134408",
+   "l": "Textile Workers' Strike (Łódź)",
+   "y": 1936,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85134408.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at Łódź, Poland in 1936, as the Library of Congress subject heading “Textile Workers' Strike, Łódź, Poland, 1936” names it.",
+   "lo": 19.458,
+   "la": 51.768,
+   "loc": "Łódź",
+   "mc": "PL"
+  },
+  {
    "i": "tp3mn2018042719",
    "l": "Pennsylvania Folk Festival",
    "y": 1936,
@@ -375089,6 +377242,51 @@
     "science"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2003005408",
+   "l": "Guide Lamp Division Strike (Anderson)",
+   "y": 1937,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2003005408.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Guide Lamp Division Strike: an event at Anderson, Ind. in 1937, as the Library of Congress subject heading “Guide Lamp Division Strike, Anderson, Ind., 1937” names it.",
+   "lo": -85.689,
+   "la": 40.09,
+   "loc": "Anderson",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2008003958",
+   "l": "Clydeside Apprentices' Strike (Glasgow)",
+   "y": 1937,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2008003958.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Clydeside Apprentices' Strike: an event at Glasgow, Scotland in 1937, as the Library of Congress subject heading “Clydeside Apprentices' Strike, Glasgow, Scotland, 1937” names it. The heading also records it as “Apprentices' Strike”.",
+   "lo": -4.239,
+   "la": 55.862,
+   "loc": "Glasgow",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh89003671",
+   "l": "Nihon Senjū Kaisha Strike (Tokyo)",
+   "y": 1937,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89003671.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Nihon Senjū Kaisha Strike: an event at Tokyo, Japan in 1937, as the Library of Congress subject heading “Nihon Senjū Kaisha Strike, Tokyo, Japan, 1937” names it. The heading also records it as “Nissen Entotsu Sōgi”; “Nissen Senjū Sōgi”; “Nissen Sōgi”.",
+   "lo": 139.749,
+   "la": 35.687,
+   "loc": "Tokyo",
+   "mc": "JP"
   },
   {
    "i": "tp3mn2011084534",
@@ -390664,6 +392862,21 @@
    "mc": "MX"
   },
   {
+   "i": "tp3esh85073929",
+   "l": "Battle of Lagarde (Lagarde, Grand Est)",
+   "y": 1940,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85073929.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Lagarde: an event at Lagarde, Grand Est, France in 1940, as the Library of Congress subject heading “Lagarde, Battle of, Lagarde, Grand Est, France, 1940” names it. The heading also records it as “Lagarde, Battle of”; “Lagarde, Battle of, Lagarde, Lorraine”.",
+   "lo": 5.142,
+   "la": 49.273,
+   "loc": "Lagarde, Grand Est",
+   "mc": "FR"
+  },
+  {
    "i": "tp3mn2011018653",
    "l": "Mostra triennale delle terre italiane d'oltremare (1st)",
    "y": 1940,
@@ -395560,6 +397773,96 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh00004007",
+   "l": "Korička jama Massacre (Korita, Bileća)",
+   "y": 1941,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00004007.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Korička jama Massacre: an event at Korita, Bileća, Bosnia and Herzegovina in 1941, as the Library of Congress subject heading “Korička jama Massacre, Korita, Bileća, Bosnia and Herzegovina, 1941” names it. The heading also records it as “Korička jama Massacre, Korita, Bileća, Bosnia and Hercegovina”.",
+   "lo": 18.433,
+   "la": 42.867,
+   "loc": "Korita, Bileća",
+   "mc": "BA"
+  },
+  {
+   "i": "tp3esh2006005845",
+   "l": "Aluminum Company of Canada Strike (Saguenay)",
+   "y": 1941,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2006005845.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Aluminum Company of Canada Strike: an event at Saguenay, Québec in 1941, as the Library of Congress subject heading “Aluminum Company of Canada Strike, Saguenay, Québec, 1941” names it.",
+   "lo": -71.066,
+   "la": 48.417,
+   "loc": "Saguenay",
+   "mc": "CA"
+  },
+  {
+   "i": "tp3esh2014001516",
+   "l": "Lietūkis Garage Massacre (Kaunas)",
+   "y": 1941,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2014001516.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Lietūkis Garage Massacre: an event at Kaunas, Lithuania in 1941, as the Library of Congress subject heading “Lietūkis Garage Massacre, Kaunas, Lithuania, 1941” names it.",
+   "lo": 23.88,
+   "la": 54.95,
+   "loc": "Kaunas",
+   "mc": "LT"
+  },
+  {
+   "i": "tp3esh2020008908",
+   "l": "Sosenki Massacre (Rivne)",
+   "y": 1941,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2020008908.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Sosenki Massacre: an event at Rivne, Rivnensʹka oblastʹ, Ukraine in 1941, as the Library of Congress subject heading “Sosenki Massacre, Rivne, Rivnensʹka oblastʹ, Ukraine, 1941” names it. The heading also records it as “Rovno Massacre”; “Sosenky Massacre”; “Sosonky Massacre”.",
+   "lo": 26.253,
+   "la": 50.617,
+   "loc": "Rivne",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh85055732",
+   "l": "Gold Miners' Strike (Kirkland Lake)",
+   "y": 1941,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85055732.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Gold Miners' Strike: an event at Kirkland Lake, Ont. in 1941–1942, as the Library of Congress subject heading “Gold Miners' Strike, Kirkland Lake, Ont., 1941-1942” names it.",
+   "lo": -80.038,
+   "la": 48.145,
+   "loc": "Kirkland Lake",
+   "mc": "CA"
+  },
+  {
+   "i": "tp3esh85071349",
+   "l": "Battle of Kalinin (Tverʹ)",
+   "y": 1941,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85071349.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Kalinin: an event at Tverʹ, Russia in 1941, as the Library of Congress subject heading “Kalinin, Battle of, Tverʹ, Russia, 1941” names it. The heading also records it as “Kalinin, Battle of”.",
+   "lo": 35.89,
+   "la": 56.86,
+   "loc": "Tverʹ",
+   "mc": "RU"
+  },
+  {
    "i": "tp3on2024042910",
    "l": "Creative Age Press founded (New York)",
    "y": 1941,
@@ -400105,6 +402408,51 @@
     "stage"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh2002004238",
+   "l": "Nazi Saboteurs Trial (Washington)",
+   "y": 1942,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002004238.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Nazi Saboteurs Trial: an event at Washington, D.C. in 1942, as the Library of Congress subject heading “Nazi Saboteurs Trial, Washington, D.C., 1942” names it.",
+   "lo": -77.017,
+   "la": 38.904,
+   "loc": "Washington",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85114167",
+   "l": "Riom Trial",
+   "y": 1942,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85114167.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Riom Trial: an event at Riom, France in 1942, as the Library of Congress subject heading “Riom Trial, Riom, France, 1942” names it.",
+   "lo": 3.112,
+   "la": 45.894,
+   "loc": "Riom",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh85123417",
+   "l": "Sleepy Lagoon Trial (Los Angeles)",
+   "y": 1942,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85123417.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Sleepy Lagoon Trial: an event at Los Angeles, Calif. in 1942–1943, as the Library of Congress subject heading “Sleepy Lagoon Trial, Los Angeles, Calif., 1942-1943” names it.",
+   "lo": -118.411,
+   "la": 34.019,
+   "loc": "Los Angeles",
+   "mc": "US"
   },
   {
    "i": "tp3mn2016190535",
@@ -405001,6 +407349,111 @@
     "art"
    ],
    "mc": "CN"
+  },
+  {
+   "i": "tp3esh85050471",
+   "l": "Ford Motor Company Strike (Windsor)",
+   "y": 1943,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85050471.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ford Motor Company Strike: an event at Windsor, Ont. in 1943, as the Library of Congress subject heading “Ford Motor Company Strike, Windsor, Ont., 1943” names it.",
+   "lo": -83.037,
+   "la": 42.315,
+   "loc": "Windsor",
+   "mc": "CA"
+  },
+  {
+   "i": "tp3esh85073251",
+   "l": "Krasnodar Trial",
+   "y": 1943,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85073251.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Krasnodar Trial: an event at Krasnodar, Russia in 1943, as the Library of Congress subject heading “Krasnodar Trial, Krasnodar, Russia, 1943” names it. The heading also records it as “Krasnodar Trial, Krasnodar, R.S.F.S.R.”.",
+   "lo": 39.0,
+   "la": 45.02,
+   "loc": "Krasnodar",
+   "mc": "RU"
+  },
+  {
+   "i": "tp3esh85083422",
+   "l": "Battle of Melitopol (Melitopolʹ)",
+   "y": 1943,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85083422.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Melitopol: an event at Melitopolʹ, Ukraine in 1943, as the Library of Congress subject heading “Melitopol, Battle of, Melitopolʹ, Ukraine, 1943” names it. The heading also records it as “Melitopol, Battle of”; “Melitopolʹ (Ukraine), Battle of”.",
+   "lo": 35.377,
+   "la": 46.838,
+   "loc": "Melitopolʹ",
+   "mc": "UA"
+  },
+  {
+   "i": "tp3esh85095443",
+   "l": "Battle of Orel",
+   "y": 1943,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85095443.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Orel: an event at Orel, Orlovskaia oblastʹ, Russia in 1943, as the Library of Congress subject heading “Orel, Battle of, Orel, Orlovskaia oblastʹ, Russia, 1943” names it. The heading also records it as “Orel, Battle of”.",
+   "lo": 36.07,
+   "la": 52.97,
+   "loc": "Orel",
+   "mc": "RU"
+  },
+  {
+   "i": "tp3esh85116716",
+   "l": "Battle of Salerno",
+   "y": 1943,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85116716.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Salerno: an event at Salerno, Italy in 1943, as the Library of Congress subject heading “Salerno, Battle of, Salerno, Italy, 1943” names it. The heading also records it as “Salerno (Italy), Battle of”; “Salerno, Battle of”.",
+   "lo": 14.77,
+   "la": 40.68,
+   "loc": "Salerno",
+   "mc": "IT"
+  },
+  {
+   "i": "tp3esh89004650",
+   "l": "Battle of Piombino",
+   "y": 1943,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89004650.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Piombino: an event at Piombino, Italy in 1943, as the Library of Congress subject heading “Piombino, Battle of, Piombino, Italy, 1943” names it. The heading also records it as “Piombino (Italy), Battle of”.",
+   "lo": 10.533,
+   "la": 42.917,
+   "loc": "Piombino",
+   "mc": "IT"
+  },
+  {
+   "i": "tp3esh95009638",
+   "l": "Battle of Scafati",
+   "y": 1943,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh95009638.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Scafati: an event at Scafati, Italy in 1943, as the Library of Congress subject heading “Scafati, Battle of, Scafati, Italy, 1943” names it. The heading also records it as “Scafati (Italy), Battle of”.",
+   "lo": 14.517,
+   "la": 40.75,
+   "loc": "Scafati",
+   "mc": "IT"
   },
   {
    "i": "tp3mn2016187356",
@@ -410125,6 +412578,81 @@
    "mc": "FR"
   },
   {
+   "i": "tp3esh2002001306",
+   "l": "Battle of Mortain",
+   "y": 1944,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002001306.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Mortain: an event at Mortain, France in 1944, as the Library of Congress subject heading “Mortain, Battle of, Mortain, France, 1944” names it.",
+   "lo": -0.94,
+   "la": 48.649,
+   "loc": "Mortain",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh2017004176",
+   "l": "Kalogreza Massacre (Nea Iōnia)",
+   "y": 1944,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2017004176.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kalogreza Massacre: an event at Nea Iōnia, Greece in 1944, as the Library of Congress subject heading “Kalogreza Massacre, Nea Iōnia, Greece, 1944” names it.",
+   "lo": 23.757,
+   "la": 38.036,
+   "loc": "Nea Iōnia",
+   "mc": "GR"
+  },
+  {
+   "i": "tp3esh2017004195",
+   "l": "Battle of Histiaia",
+   "y": 1944,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2017004195.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Histiaia: an event at Histiaia, Greece in 1944, as the Library of Congress subject heading “Histiaia, Battle of, Histiaia, Greece, 1944” names it.",
+   "lo": 23.09,
+   "la": 38.947,
+   "loc": "Histiaia",
+   "mc": "GR"
+  },
+  {
+   "i": "tp3esh85053788",
+   "l": "General Strike (Lisbon)",
+   "y": 1944,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053788.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Lisbon, Portugal in 1944, as the Library of Congress subject heading “General Strike, Lisbon, Portugal, 1944” names it.",
+   "lo": -9.147,
+   "la": 38.725,
+   "loc": "Lisbon",
+   "mc": "PT"
+  },
+  {
+   "i": "tp3esh85094078",
+   "l": "Battle of Odessa (Odesa)",
+   "y": 1944,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85094078.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Odessa: an event at Odesa, Ukraine in 1944, as the Library of Congress subject heading “Odessa, Battle of, Odesa, Ukraine, 1944” names it. The heading also records it as “Odesa (Ukraine), Battle of”; “Odessa, Battle of”.",
+   "lo": 30.708,
+   "la": 46.492,
+   "loc": "Odesa",
+   "mc": "UA"
+  },
+  {
    "i": "tp3mn2018182257",
    "l": "Conference on Medical Care and Health Service in Rural Areas",
    "y": 1944,
@@ -415104,6 +417632,51 @@
    "mc": "RU"
   },
   {
+   "i": "tp3esh85072834",
+   "l": "Battle of Kołobrzeg",
+   "y": 1945,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85072834.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Kołobrzeg: an event at Kołobrzeg, Poland in 1945, as the Library of Congress subject heading “Kołobrzeg, Battle of, Kołobrzeg, Poland, 1945” names it. The heading also records it as “Kołobrzeg, Battle of”.",
+   "lo": 15.583,
+   "la": 54.183,
+   "loc": "Kołobrzeg",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh95010679",
+   "l": "Hadamar Trial (Wiesbaden)",
+   "y": 1945,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh95010679.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Hadamar Trial: an event at Wiesbaden, Germany in 1945, as the Library of Congress subject heading “Hadamar Trial, Wiesbaden, Germany, 1945” names it.",
+   "lo": 8.25,
+   "la": 50.08,
+   "loc": "Wiesbaden",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh97002774",
+   "l": "Ford Motor Company Strike (Windsor)",
+   "y": 1945,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97002774.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ford Motor Company Strike: an event at Windsor, Ont. in 1945, as the Library of Congress subject heading “Ford Motor Company Strike, Windsor, Ont., 1945” names it.",
+   "lo": -83.037,
+   "la": 42.315,
+   "loc": "Windsor",
+   "mc": "CA"
+  },
+  {
    "i": "tp3mn2017181401",
    "l": "Joint Army-Navy-OSRD Conference on Psychological Problems in Military Training",
    "y": 1945,
@@ -419783,6 +422356,81 @@
     "art"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2003009007",
+   "l": "Velpke Children's Home Trial (Braunschweig)",
+   "y": 1946,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2003009007.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Velpke Children's Home Trial: an event at Braunschweig, Germany in 1946, as the Library of Congress subject heading “Velpke Children's Home Trial, Braunschweig, Germany, 1946” names it. The heading also records it as “Velpke Baby Home Trial”; “Velpke Trial”.",
+   "lo": 10.5,
+   "la": 52.25,
+   "loc": "Braunschweig",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh2005001021",
+   "l": "Malmedy Trial (Dachau)",
+   "y": 1946,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2005001021.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Malmedy Trial: an event at Dachau, Germany in 1946, as the Library of Congress subject heading “Malmedy Trial, Dachau, Germany, 1946” names it. The heading also records it as “Malmedy Massacre Trial”.",
+   "lo": 11.434,
+   "la": 48.26,
+   "loc": "Dachau",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh2008007676",
+   "l": "Natzweiler Trial (Wuppertal)",
+   "y": 1946,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2008007676.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Natzweiler Trial: an event at Wuppertal, Germany in 1946, as the Library of Congress subject heading “Natzweiler Trial, Wuppertal, Germany, 1946” names it.",
+   "lo": 7.17,
+   "la": 51.25,
+   "loc": "Wuppertal",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh2021002501",
+   "l": "Ravensbrück Trials (Hamburg)",
+   "y": 1946,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2021002501.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ravensbrück Trials: an event at Hamburg, Germany in 1946–1948, as the Library of Congress subject heading “Ravensbrück Trials, Hamburg, Germany, 1946-1948” names it.",
+   "lo": 9.998,
+   "la": 53.552,
+   "loc": "Hamburg",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh98001113",
+   "l": "Steel Company of Canada Strike (Hamilton)",
+   "y": 1946,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98001113.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Steel Company of Canada Strike: an event at Hamilton, Ont. in 1946, as the Library of Congress subject heading “Steel Company of Canada Strike, Hamilton, Ont., 1946” names it. The heading also records it as “Steel Strike”.",
+   "lo": -79.83,
+   "la": 43.25,
+   "loc": "Hamilton",
+   "mc": "CA"
   },
   {
    "i": "tp3mn2016191528",
@@ -425119,6 +427767,111 @@
     "science"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2006003880",
+   "l": "Nordhausen Trial (Dachau)",
+   "y": 1947,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2006003880.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Nordhausen Trial: an event at Dachau, Germany in 1947, as the Library of Congress subject heading “Nordhausen Trial, Dachau, Germany, 1947” names it. The heading also records it as “Andrae Trial”; “Dora Trial”; “Dora-Mittelbau-Nordhausen Trial”.",
+   "lo": 11.434,
+   "la": 48.26,
+   "loc": "Dachau",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh2008000455",
+   "l": "William Pit Disaster (Whitehaven)",
+   "y": 1947,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2008000455.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "William Pit Disaster: an event at Whitehaven, England in 1947, as the Library of Congress subject heading “William Pit Disaster, Whitehaven, England, 1947” names it.",
+   "lo": -3.584,
+   "la": 54.549,
+   "loc": "Whitehaven",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh2023002704",
+   "l": "Battle of Palembang",
+   "y": 1947,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2023002704.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Palembang: an event at Palembang, Indonesia in 1947, as the Library of Congress subject heading “Palembang, Battle of, Palembang, Indonesia, 1947” names it. The heading also records it as “Five Days Five Nights War”.",
+   "lo": 104.748,
+   "la": -2.978,
+   "loc": "Palembang",
+   "mc": "ID"
+  },
+  {
+   "i": "tp3esh85062424",
+   "l": "Hostage Trial (Nuremberg)",
+   "y": 1947,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85062424.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Hostage Trial: an event at Nuremberg, Germany in 1947–1949, as the Library of Congress subject heading “Hostage Trial, Nuremberg, Germany, 1947-1949” names it. The heading also records it as “Subsequent proceedings, Nuremberg War Crime Trials, case no. 7”.",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh85063868",
+   "l": "I.G. Farben Trial (Nuremberg)",
+   "y": 1947,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85063868.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "I.G. Farben Trial: an event at Nuremberg, Germany in 1947–1948, as the Library of Congress subject heading “I.G. Farben Trial, Nuremberg, Germany, 1947-1948” names it. The heading also records it as “Interessengemeinschaft Farbenindustrie Aktiengesellschaft Trial”; “Subsequent proceedings, Nuremberg War Crime Trials, case no. 6”.",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh85071141",
+   "l": "Justice Trial (Nuremberg)",
+   "y": 1947,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85071141.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Justice Trial: an event at Nuremberg, Germany in 1947, as the Library of Congress subject heading “Justice Trial, Nuremberg, Germany, 1947” names it. The heading also records it as “Subsequent proceedings, Nuremberg War Crime Trials, case no. 3”.",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh96009036",
+   "l": "RuSHA Trial (Nuremberg)",
+   "y": 1947,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96009036.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "RuSHA Trial: an event at Nuremberg, Germany in 1947–1948, as the Library of Congress subject heading “RuSHA Trial, Nuremberg, Germany, 1947-1948” names it. The heading also records it as “Rasse- und Siedlungshauptamt Trial”; “Subsequent proceedings, Nuremberg War Crime Trials, case no. 8”.",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "mc": "DE"
   },
   {
    "i": "tp3mn2017180767",
@@ -430620,6 +433373,21 @@
    "mc": "PR"
   },
   {
+   "i": "tp3esh85085743",
+   "l": "Ministries Trial (Nuremberg)",
+   "y": 1948,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85085743.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ministries Trial: an event at Nuremberg, Germany in 1948–1949, as the Library of Congress subject heading “Ministries Trial, Nuremberg, Germany, 1948-1949” names it. The heading also records it as “Subsequent proceedings, Nuremberg War Crime Trials, case no. 11”; “Wilhelmstrasse Trial”.",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "mc": "DE"
+  },
+  {
    "i": "tp3mn2017181244",
    "l": "Conference of Commanders of General Hospitals and Medical Centers",
    "y": 1948,
@@ -435846,6 +438614,51 @@
     "art"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh2012001816",
+   "l": "Groveland Four Trial",
+   "y": 1949,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2012001816.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Groveland Four Trial: an event at Groveland, Fla. in 1949–1952, as the Library of Congress subject heading “Groveland Four Trial, Groveland, Fla., 1949-1952” names it. The heading also records it as “Groveland Boys Trial”.",
+   "lo": -81.835,
+   "la": 28.597,
+   "loc": "Groveland",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2019103073",
+   "l": "Argostóli Hunger Strike",
+   "y": 1949,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2019103073.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Argostóli Hunger Strike: an event at Argostóli, Greece in 1949, as the Library of Congress subject heading “Argostóli Hunger Strike, Argostóli, Greece, 1949” names it.",
+   "lo": 20.489,
+   "la": 38.181,
+   "loc": "Argostóli",
+   "mc": "GR"
+  },
+  {
+   "i": "tp3esh94008349",
+   "l": "Martinsville Seven Trial",
+   "y": 1949,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94008349.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Martinsville Seven Trial: an event at Martinsville, Va. in 1949, as the Library of Congress subject heading “Martinsville Seven Trial, Martinsville, Va., 1949” names it.",
+   "lo": -79.864,
+   "la": 36.684,
+   "loc": "Martinsville",
+   "mc": "US"
   },
   {
    "i": "tp3mn2016191231",
@@ -441132,6 +443945,21 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh00007415",
+   "l": "Inchon Landing (Inchʻŏn)",
+   "y": 1950,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00007415.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Inchon Landing: an event at Inchʻŏn, Korea in 1950, as the Library of Congress subject heading “Inchon Landing, Inchʻŏn, Korea, 1950” names it. The heading also records it as “Operation Chromite”.",
+   "lo": 126.64,
+   "la": 37.478,
+   "loc": "Inchʻŏn",
+   "mc": "KR"
+  },
+  {
    "i": "tp3mnb2012022773",
    "l": "International Congress of Prehistoric and Protohistoric Sciences (3rd)",
    "y": 1950,
@@ -445704,6 +448532,66 @@
     "books"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh85080390",
+   "l": "Dock Strike (Manchester)",
+   "y": 1951,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85080390.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Dock Strike: an event at Manchester, England in 1951, as the Library of Congress subject heading “Dock Strike, Manchester, England, 1951” names it.",
+   "lo": -2.249,
+   "la": 53.475,
+   "loc": "Manchester",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85081288",
+   "l": "Marinette Knitting Mills Strike",
+   "y": 1951,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85081288.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Marinette Knitting Mills Strike: an event at Marinette, Wis. in 1951, as the Library of Congress subject heading “Marinette Knitting Mills Strike, Marinette, Wis., 1951” names it.",
+   "lo": -87.627,
+   "la": 45.088,
+   "loc": "Marinette",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85084104",
+   "l": "Metal-workers' Strike (Hesse)",
+   "y": 1951,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85084104.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-workers' Strike: an event at Hesse, Germany in 1951, as the Library of Congress subject heading “Metal-workers' Strike, Hesse, Germany, 1951” names it.",
+   "lo": 9.028,
+   "la": 50.608,
+   "loc": "Hesse",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh85128593",
+   "l": "Street-railroad Strike (Barcelona)",
+   "y": 1951,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85128593.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Street-railroad Strike: an event at Barcelona, Spain in 1951, as the Library of Congress subject heading “Street-railroad Strike, Barcelona, Spain, 1951” names it.",
+   "lo": 2.181,
+   "la": 41.385,
+   "loc": "Barcelona",
+   "mc": "ES"
   },
   {
    "i": "tp3mn2012030379",
@@ -456674,6 +459562,36 @@
    "mc": "IT"
   },
   {
+   "i": "tp3esh2007001373",
+   "l": "Baton Rouge Bus Boycott",
+   "y": 1953,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007001373.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Baton Rouge Bus Boycott: an event at Baton Rouge, La. in 1953, as the Library of Congress subject heading “Baton Rouge Bus Boycott, Baton Rouge, La., 1953” names it.",
+   "lo": -91.126,
+   "la": 30.448,
+   "loc": "Baton Rouge",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh85053796",
+   "l": "General Strike (São Paulo)",
+   "y": 1953,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053796.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at São Paulo, Brazil in 1953, as the Library of Congress subject heading “General Strike, São Paulo, Brazil, 1953” names it.",
+   "lo": -46.627,
+   "la": -23.557,
+   "loc": "São Paulo",
+   "mc": "BR"
+  },
+  {
    "i": "tp3mn2018182610",
    "l": "International Congress of Electroencephalography and Clinical Neurophysiology (3rd)",
    "y": 1953,
@@ -466207,6 +469125,51 @@
     "art"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2002011350",
+   "l": "Operation Stopwatch/Gold (Berlin)",
+   "y": 1955,
+   "t": "war",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002011350.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Operation Stopwatch/Gold: an event at Berlin, Germany in 1955–1956, as the Library of Congress subject heading “Operation Stopwatch/Gold, Berlin, Germany, 1955-1956” names it. The heading also records it as “Operation Gold”; “Operation Stopwatch”.",
+   "lo": 13.4,
+   "la": 52.524,
+   "loc": "Berlin",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh85121570",
+   "l": "Shipbuilding Workers' Strike (Hamburg)",
+   "y": 1955,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85121570.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Shipbuilding Workers' Strike: an event at Hamburg, Germany in 1955, as the Library of Congress subject heading “Shipbuilding Workers' Strike, Hamburg, Germany, 1955” names it.",
+   "lo": 9.998,
+   "la": 53.552,
+   "loc": "Hamburg",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh99003842",
+   "l": "Anti-Greek Riots (Istanbul)",
+   "y": 1955,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh99003842.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Anti-Greek Riots: an event at Istanbul, Turkey in 1955, as the Library of Congress subject heading “Anti-Greek Riots, Istanbul, Turkey, 1955” names it.",
+   "lo": 28.974,
+   "la": 41.018,
+   "loc": "Istanbul",
+   "mc": "TR"
   },
   {
    "i": "tp3mn00035561",
@@ -482438,6 +485401,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh2012003493",
+   "l": "Harriet & Henderson Cotton Mills Strike",
+   "y": 1958,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2012003493.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Harriet & Henderson Cotton Mills Strike: an event at Henderson, N.C. in 1958–1961, as the Library of Congress subject heading “Harriet & Henderson Cotton Mills Strike, Henderson, N.C., 1958-1961” names it.",
+   "lo": -78.416,
+   "la": 36.325,
+   "loc": "Henderson",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2011086141",
    "l": "Swarthmore College Folk Festival",
    "y": 1958,
@@ -488191,6 +491169,36 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh2010010439",
+   "l": "Monte Amiata (Firm) Strike (Abbadia San Salvatore)",
+   "y": 1959,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2010010439.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Monte Amiata (Firm) Strike: an event at Abbadia San Salvatore, Italy in 1959, as the Library of Congress subject heading “Monte Amiata (Firm) Strike, Abbadia San Salvatore, Italy, 1959” names it.",
+   "lo": 11.683,
+   "la": 42.883,
+   "loc": "Abbadia San Salvatore",
+   "mc": "IT"
+  },
+  {
+   "i": "tp3esh85078304",
+   "l": "Longshoremen's Strike (Montevideo)",
+   "y": 1959,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85078304.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Longshoremen's Strike: an event at Montevideo, Uruguay in 1959, as the Library of Congress subject heading “Longshoremen's Strike, Montevideo, Uruguay, 1959” names it.",
+   "lo": -56.187,
+   "la": -34.905,
+   "loc": "Montevideo",
+   "mc": "UY"
+  },
+  {
    "i": "tp3mn2011086144",
    "l": "Swarthmore College Folk Festival",
    "y": 1959,
@@ -493390,6 +496398,36 @@
     "science"
    ],
    "mc": "ES"
+  },
+  {
+   "i": "tp3esh2011003756",
+   "l": "Cheapside Street Fire (Glasgow)",
+   "y": 1960,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011003756.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cheapside Street Fire: an event at Glasgow, Scotland in 1960, as the Library of Congress subject heading “Cheapside Street Fire, Glasgow, Scotland, 1960” names it. The heading also records it as “Cheapside Street Disaster”; “Cheapside Street Whisky Bond Fire”.",
+   "lo": -4.239,
+   "la": 55.862,
+   "loc": "Glasgow",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85096531",
+   "l": "Packing-house Workers' Strike (Brandon)",
+   "y": 1960,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85096531.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Packing-house Workers' Strike: an event at Brandon, Man. in 1960, as the Library of Congress subject heading “Packing-house Workers' Strike, Brandon, Man., 1960” names it. The heading also records it as “Brandon Packers Strike”.",
+   "lo": -99.95,
+   "la": 49.833,
+   "loc": "Brandon",
+   "mc": "CA"
   },
   {
    "i": "tp3mn2013014675",
@@ -505150,6 +508188,21 @@
    "mc": "AT"
   },
   {
+   "i": "tp3esh93006403",
+   "l": "Novocherkasskiĭ ėlektrovozostroitelʹnyĭ zavod Strike",
+   "y": 1962,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh93006403.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Novocherkasskiĭ ėlektrovozostroitelʹnyĭ zavod Strike: an event at Novocherkassk, Russia in 1962, as the Library of Congress subject heading “Novocherkasskiĭ ėlektrovozostroitelʹnyĭ zavod Strike, Novocherkassk, Russia, 1962” names it.",
+   "lo": 40.08,
+   "la": 47.42,
+   "loc": "Novocherkassk",
+   "mc": "RU"
+  },
+  {
    "i": "tp3mn2005037680",
    "l": "International Exhibition of Hobbies and Collections",
    "y": 1962,
@@ -510693,6 +513746,36 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh2012002926",
+   "l": "Carnival Fire (Roseau)",
+   "y": 1963,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2012002926.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Carnival Fire: an event at Roseau, Dominica in 1963, as the Library of Congress subject heading “Carnival Fire, Roseau, Dominica, 1963” names it. The heading also records it as “Carnival Monday Fire”.",
+   "lo": -61.387,
+   "la": 15.301,
+   "loc": "Roseau",
+   "mc": "DM"
+  },
+  {
+   "i": "tp3esh85009559",
+   "l": "Auschwitz Trial (Frankfurt am Main)",
+   "y": 1963,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85009559.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Auschwitz Trial: an event at Frankfurt am Main, Germany in 1963–1965, as the Library of Congress subject heading “Auschwitz Trial, Frankfurt am Main, Germany, 1963-1965” names it.",
+   "lo": 8.675,
+   "la": 50.1,
+   "loc": "Frankfurt am Main",
+   "mc": "DE"
+  },
+  {
    "i": "tp3mn2012069116",
    "l": "Art Exhibition for the President and Mrs. John F. Kennedy",
    "y": 1963,
@@ -516146,6 +519229,21 @@
    "g": [
     "art"
    ],
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2011003025",
+   "l": "Rochester Race Riot",
+   "y": 1964,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011003025.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Rochester Race Riot: an event at Rochester, N.Y. in 1964, as the Library of Congress subject heading “Rochester Race Riot, Rochester, N.Y., 1964” names it. The heading also records it as “Race Riot”; “Rochester Riot”.",
+   "lo": -77.617,
+   "la": 43.17,
+   "loc": "Rochester",
    "mc": "US"
   },
   {
@@ -522058,6 +525156,36 @@
    "mc": "NL"
   },
   {
+   "i": "tp3esh2013000481",
+   "l": "Battle of Hotel Matum (Santiago de los Caballeros)",
+   "y": 1965,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2013000481.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Hotel Matum: an event at Santiago de los Caballeros, Dominican Republic in 1965, as the Library of Congress subject heading “Hotel Matum, Battle of, Santiago de los Caballeros, Dominican Republic, 1965” names it.",
+   "lo": -70.67,
+   "la": 19.5,
+   "loc": "Santiago de los Caballeros",
+   "mc": "DO"
+  },
+  {
+   "i": "tp3esh2025000354",
+   "l": "Operation Limpieza (Santo Domingo)",
+   "y": 1965,
+   "t": "war",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2025000354.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Operation Limpieza: an event at Santo Domingo, Dominican Republic in 1965, as the Library of Congress subject heading “Operation Limpieza, Santo Domingo, Dominican Republic, 1965” names it. The heading also records it as “Limpieza, Operation”.",
+   "lo": -69.93,
+   "la": 18.471,
+   "loc": "Santo Domingo",
+   "mc": "DO"
+  },
+  {
    "i": "tp3mn2011183526",
    "l": "United States-Japan Seminar in Polymer Physics",
    "y": 1965,
@@ -527478,6 +530606,36 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh85128072",
+   "l": "Stevedores' Strike (London)",
+   "y": 1966,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85128072.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Stevedores' Strike: an event at London, England in 1966, as the Library of Congress subject heading “Stevedores' Strike, London, England, 1966” names it.",
+   "lo": -0.119,
+   "la": 51.502,
+   "loc": "London",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85134372",
+   "l": "Textile General Strike (Mumbai)",
+   "y": 1966,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85134372.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile General Strike: an event at Mumbai, India in 1966, as the Library of Congress subject heading “Textile General Strike, Mumbai, India, 1966” names it. The heading also records it as “Textile General Strike, Bombay”.",
+   "lo": 72.876,
+   "la": 19.068,
+   "loc": "Mumbai",
+   "mc": "IN"
+  },
+  {
    "i": "tp3mn2014185319",
    "l": "International Congress of Pharmaceutical Sciences (26th)",
    "y": 1966,
@@ -532705,6 +535863,21 @@
     "books"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh2007003665",
+   "l": "Dora Trial (Essen)",
+   "y": 1967,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007003665.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Dora Trial: an event at Essen, Germany in 1967–1970, as the Library of Congress subject heading “Dora Trial, Essen, Germany, 1967-1970” names it.",
+   "lo": 7.017,
+   "la": 51.45,
+   "loc": "Essen",
+   "mc": "DE"
   },
   {
    "i": "tp3mn2018013241",
@@ -538027,6 +541200,51 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh2005000454",
+   "l": "Metal-workers' Strike (Osasco)",
+   "y": 1968,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2005000454.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-workers' Strike: an event at Osasco, Brazil in 1968, as the Library of Congress subject heading “Metal-workers' Strike, Osasco, Brazil, 1968” names it. The heading also records it as “Cobrasma Strike”.",
+   "lo": -46.792,
+   "la": -23.532,
+   "loc": "Osasco",
+   "mc": "BR"
+  },
+  {
+   "i": "tp3esh85029190",
+   "l": "Communist Trial (Seoul)",
+   "y": 1968,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85029190.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Communist Trial: an event at Seoul, Korea in 1968, as the Library of Congress subject heading “Communist Trial, Seoul, Korea, 1968” names it. The heading also records it as “Trial of Communists”.",
+   "lo": 126.998,
+   "la": 37.568,
+   "loc": "Seoul",
+   "mc": "KR"
+  },
+  {
+   "i": "tp3esh86001827",
+   "l": "Sanitation Workers Strike (Memphis)",
+   "y": 1968,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86001827.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Sanitation Workers Strike: an event at Memphis, Tenn. in 1968, as the Library of Congress subject heading “Sanitation Workers Strike, Memphis, Tenn., 1968” names it.",
+   "lo": -89.978,
+   "la": 35.104,
+   "loc": "Memphis",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2011085220",
    "l": "American Folk Song Festival",
    "y": 1968,
@@ -538916,24 +542134,6 @@
    "la": 63.417,
    "loc": "Trondheim",
    "mc": "NO"
-  },
-  {
-   "i": "tp3on79045278",
-   "l": "Child's World founded (Elgin)",
-   "y": 1968,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n79045278.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Child's World was established in 1968, in Elgin, as the Library of Congress name authority file records (it files the body under: Firm; Publishers; Business enterprises; Publishers and publishing).",
-   "lo": -88.322,
-   "la": 42.04,
-   "loc": "Elgin",
-   "g": [
-    "books"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp3on79135511",
@@ -543747,6 +546947,81 @@
     "art"
    ],
    "mc": "NL"
+  },
+  {
+   "i": "tp3esh2015001717",
+   "l": "Pauling & Co (Overseas) Strike (Belmopan)",
+   "y": 1969,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2015001717.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Pauling & Co (Overseas) Strike: an event at Belmopan, Belize in 1969, as the Library of Congress subject heading “Pauling & Co (Overseas) Strike, Belmopan, Belize, 1969” names it. The heading also records it as “New Capital Site Strike”; “New Site Strike”.",
+   "lo": -88.767,
+   "la": 17.252,
+   "loc": "Belmopan",
+   "mc": "BZ"
+  },
+  {
+   "i": "tp3esh85062278",
+   "l": "Hospital Workers' Strike (Charleston)",
+   "y": 1969,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85062278.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Hospital Workers' Strike: an event at Charleston, S.C. in 1969, as the Library of Congress subject heading “Hospital Workers' Strike, Charleston, S.C., 1969” names it.",
+   "lo": -79.959,
+   "la": 32.818,
+   "loc": "Charleston",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh86007390",
+   "l": "General Strike (Rosario)",
+   "y": 1969,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86007390.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Rosario, Argentina in 1969, as the Library of Congress subject heading “General Strike, Rosario, Argentina, 1969” names it.",
+   "lo": -60.668,
+   "la": -32.949,
+   "loc": "Rosario",
+   "mc": "AR"
+  },
+  {
+   "i": "tp3esh87005999",
+   "l": "Israeli Missile Boats Incident (Cherbourg)",
+   "y": 1969,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh87005999.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Israeli Missile Boats Incident: an event at Cherbourg, France in 1969, as the Library of Congress subject heading “Israeli Missile Boats Incident, Cherbourg, France, 1969” names it. The heading also records it as “Cherbourg Missile Boats Incident”; “Missile Boats Incident”.",
+   "lo": -1.65,
+   "la": 49.65,
+   "loc": "Cherbourg",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh91001420",
+   "l": "Fiat (Firm) Strike (Turin)",
+   "y": 1969,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh91001420.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Fiat (Firm) Strike: an event at Turin, Italy in 1969, as the Library of Congress subject heading “Fiat (Firm) Strike, Turin, Italy, 1969” names it.",
+   "lo": 7.668,
+   "la": 45.072,
+   "loc": "Turin",
+   "mc": "IT"
   },
   {
    "i": "tp3mn2013020473",
@@ -549867,6 +553142,21 @@
    "mc": "AT"
   },
   {
+   "i": "tp3esh2010015078",
+   "l": "Sterling Hall Bombing (Madison)",
+   "y": 1970,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2010015078.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Sterling Hall Bombing: an event at Madison, Wis. in 1970, as the Library of Congress subject heading “Sterling Hall Bombing, Madison, Wis., 1970” names it.",
+   "lo": -89.43,
+   "la": 43.088,
+   "loc": "Madison",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2019184442",
    "l": "International Congress for Microbiology (10th)",
    "y": 1970,
@@ -555425,6 +558715,21 @@
     "science"
    ],
    "mc": "BR"
+  },
+  {
+   "i": "tp3esh85084102",
+   "l": "Metal-Workers' Strike (Baden-Württemberg)",
+   "y": 1971,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85084102.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-Workers' Strike: an event at Baden-Württemberg, Germany in 1971, as the Library of Congress subject heading “Metal-Workers' Strike, Baden-Württemberg, Germany, 1971” names it.",
+   "lo": 9.0,
+   "la": 48.5,
+   "loc": "Baden-Württemberg",
+   "mc": "DE"
   },
   {
    "i": "tp3mn2013020474",
@@ -561253,6 +564558,21 @@
    "mc": "BG"
   },
   {
+   "i": "tp3esh2003001871",
+   "l": "General Strike (Vigo)",
+   "y": 1972,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2003001871.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Vigo, Spain in 1972, as the Library of Congress subject heading “General Strike, Vigo, Spain, 1972” names it.",
+   "lo": -8.73,
+   "la": 42.22,
+   "loc": "Vigo",
+   "mc": "ES"
+  },
+  {
    "i": "tp3mn2014050892",
    "l": "Mariposa Folk Festival (12th)",
    "y": 1972,
@@ -566420,6 +569740,36 @@
    "g": [
     "art"
    ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp3esh2019102919",
+   "l": "Norton-Villiers-Triumph (Firm) Strike (Meriden, Solihull)",
+   "y": 1973,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2019102919.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Norton-Villiers-Triumph (Firm) Strike: an event at Meriden, Solihull, England in 1973–1975, as the Library of Congress subject heading “Norton-Villiers-Triumph (Firm) Strike, Meriden, Solihull, England, 1973-1975” names it.",
+   "lo": -1.781,
+   "la": 52.414,
+   "loc": "Meriden, Solihull",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh85053792",
+   "l": "General Strike (Pamplona)",
+   "y": 1973,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053792.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Pamplona, Spain in 1973, as the Library of Congress subject heading “General Strike, Pamplona, Spain, 1973” names it.",
+   "lo": -1.65,
+   "la": 42.82,
+   "loc": "Pamplona",
    "mc": "ES"
   },
   {
@@ -577464,6 +580814,21 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh85092114",
+   "l": "NL Industries Strike (Sayreville)",
+   "y": 1975,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85092114.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "NL Industries Strike: an event at Sayreville, N.J. in 1975, as the Library of Congress subject heading “NL Industries Strike, Sayreville, N.J., 1975” names it.",
+   "lo": -74.319,
+   "la": 40.467,
+   "loc": "Sayreville",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2019020810",
    "l": "Jazzfestival Balver Höhle (3rd)",
    "y": 1975,
@@ -582771,6 +586136,21 @@
    "mc": "MY"
   },
   {
+   "i": "tp3esh85053789",
+   "l": "General Strike (Madrid)",
+   "y": 1976,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053789.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Madrid, Spain in 1976, as the Library of Congress subject heading “General Strike, Madrid, Spain, 1976” names it.",
+   "lo": -3.685,
+   "la": 40.402,
+   "loc": "Madrid",
+   "mc": "ES"
+  },
+  {
    "i": "tp3mn2006026873",
    "l": "Olympic Winter Games (12th)",
    "y": 1976,
@@ -583562,24 +586942,6 @@
     "books"
    ],
    "mc": "GB"
-  },
-  {
-   "i": "tp3mno2011120522",
-   "l": "World Surrealist Exhibition",
-   "y": 1976,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2011120522.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Chicago, Ill. in 1976. The Library of Congress name authority file has the heading “World Surrealist Exhibition (1976 : Chicago, Ill.)”.",
-   "lo": -87.682,
-   "la": 41.838,
-   "loc": "Chicago",
-   "g": [
-    "art"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp3mno2013134164",
@@ -587948,6 +591310,21 @@
     "books"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh85091585",
+   "l": "Newspaper Strike (Bremen)",
+   "y": 1977,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85091585.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Newspaper Strike: an event at Bremen, Germany in 1977, as the Library of Congress subject heading “Newspaper Strike, Bremen, Germany, 1977” names it.",
+   "lo": 8.8,
+   "la": 53.08,
+   "loc": "Bremen",
+   "mc": "DE"
   },
   {
    "i": "tp3mn2019020049",
@@ -593723,6 +597100,51 @@
    "mc": "PT"
   },
   {
+   "i": "tp3esh2004005522",
+   "l": "Metal-workers' Strike (São Bernardo do Campo)",
+   "y": 1978,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004005522.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-workers' Strike: an event at São Bernardo do Campo, Brazil in 1978, as the Library of Congress subject heading “Metal-workers' Strike, São Bernardo do Campo, Brazil, 1978” names it.",
+   "lo": -46.565,
+   "la": -23.694,
+   "loc": "São Bernardo do Campo",
+   "mc": "BR"
+  },
+  {
+   "i": "tp3esh85064757",
+   "l": "Inco Metals Company Strike (Sudbury)",
+   "y": 1978,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85064757.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Inco Metals Company Strike: an event at Sudbury, Ont. in 1978–1979, as the Library of Congress subject heading “Inco Metals Company Strike, Sudbury, Ont., 1978-1979” names it.",
+   "lo": -80.967,
+   "la": 46.5,
+   "loc": "Sudbury",
+   "mc": "CA"
+  },
+  {
+   "i": "tp3esh85112035",
+   "l": "Red Brigades Trial (Turin)",
+   "y": 1978,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85112035.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Red Brigades Trial: an event at Turin, Italy in 1978, as the Library of Congress subject heading “Red Brigades Trial, Turin, Italy, 1978” names it. The heading also records it as “Brigate rosse Trial”; “Processo Brigate rosse”.",
+   "lo": 7.668,
+   "la": 45.072,
+   "loc": "Turin",
+   "mc": "IT"
+  },
+  {
    "i": "tp3mn2014060908",
    "l": "Kilkenny Arts Festival",
    "y": 1978,
@@ -599198,6 +602620,51 @@
    "mc": "KR"
   },
   {
+   "i": "tp3esh2013002586",
+   "l": "United States Embassy Attack (Islāmābād)",
+   "y": 1979,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2013002586.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "United States Embassy Attack: an event at Islāmābād, Pakistan in 1979, as the Library of Congress subject heading “United States Embassy Attack, Islāmābād, Pakistan, 1979” names it. The heading also records it as “Attack on the United States Embassy”; “Siege on the United States Embassy”; “United States Embassy Siege”.",
+   "lo": 73.081,
+   "la": 33.689,
+   "loc": "Islāmābād",
+   "mc": "PK"
+  },
+  {
+   "i": "tp3esh86004579",
+   "l": "Metal-workers' Strike (Rio de Janeiro)",
+   "y": 1979,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86004579.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-workers' Strike: an event at Rio de Janeiro, Brazil in 1979, as the Library of Congress subject heading “Metal-workers' Strike, Rio de Janeiro, Brazil, 1979” names it.",
+   "lo": -43.212,
+   "la": -22.907,
+   "loc": "Rio de Janeiro",
+   "mc": "BR"
+  },
+  {
+   "i": "tp3esh86005544",
+   "l": "Industrial Cromotex Strike (Lima)",
+   "y": 1979,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86005544.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Industrial Cromotex Strike: an event at Lima, Peru in 1979, as the Library of Congress subject heading “Industrial Cromotex Strike, Lima, Peru, 1979” names it. The heading also records it as “Cromotex Strike”.",
+   "lo": -77.052,
+   "la": -12.046,
+   "loc": "Lima",
+   "mc": "PE"
+  },
+  {
    "i": "tp3mn2015046873",
    "l": "NCAA Basketball Tournament",
    "y": 1979,
@@ -604442,6 +607909,51 @@
     "music"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh85053013",
+   "l": "Gang of Four Trial (Beijing)",
+   "y": 1980,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85053013.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Gang of Four Trial: an event at Beijing, China in 1980–1981, as the Library of Congress subject heading “Gang of Four Trial, Beijing, China, 1980-1981” names it. The heading also records it as “Gang of Four Trial, Peking”.",
+   "lo": 116.394,
+   "la": 39.902,
+   "loc": "Beijing",
+   "mc": "CN"
+  },
+  {
+   "i": "tp3esh85128239",
+   "l": "Stocznia Gdańska im. Lenina Strike",
+   "y": 1980,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh85128239.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Stocznia Gdańska im. Lenina Strike: an event at Gdańsk, Poland in 1980, as the Library of Congress subject heading “Stocznia Gdańska im. Lenina Strike, Gdańsk, Poland, 1980” names it. The heading also records it as “Lenin Shipyard Strike”.",
+   "lo": 18.64,
+   "la": 54.36,
+   "loc": "Gdańsk",
+   "mc": "PL"
+  },
+  {
+   "i": "tp3esh86004580",
+   "l": "Metal-workers' Strike (São Paulo)",
+   "y": 1980,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86004580.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Metal-workers' Strike: an event at São Paulo, Brazil in 1980, as the Library of Congress subject heading “Metal-workers' Strike, São Paulo, Brazil, 1980” names it. The heading also records it as “ABC Strike”.",
+   "lo": -46.627,
+   "la": -23.557,
+   "loc": "São Paulo",
+   "mc": "BR"
   },
   {
    "i": "tp3mn2016054631",
@@ -609927,6 +613439,21 @@
    "mc": "UA"
   },
   {
+   "i": "tp3esh86007418",
+   "l": "Ansells Brewery Strike (Birmingham)",
+   "y": 1981,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86007418.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Ansells Brewery Strike: an event at Birmingham, England in 1981, as the Library of Congress subject heading “Ansells Brewery Strike, Birmingham, England, 1981” names it.",
+   "lo": -1.922,
+   "la": 52.477,
+   "loc": "Birmingham",
+   "mc": "GB"
+  },
+  {
    "i": "tp3mn2013049354",
    "l": "Triennale di Milano (16th)",
    "y": 1981,
@@ -615121,6 +618648,36 @@
     "books"
    ],
    "mc": "ES"
+  },
+  {
+   "i": "tp3esh89000258",
+   "l": "Textile Workers' Strike (Mumbai)",
+   "y": 1982,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89000258.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Textile Workers' Strike: an event at Mumbai, India in 1982–1983, as the Library of Congress subject heading “Textile Workers' Strike, Mumbai, India, 1982-1983” names it. The heading also records it as “Bombay Textile Strike”; “Great Bombay Textile Strike”; “Textile Workers' Strike, Bombay, India, 1982-”.",
+   "lo": 72.876,
+   "la": 19.068,
+   "loc": "Mumbai",
+   "mc": "IN"
+  },
+  {
+   "i": "tp3esh98003540",
+   "l": "Maseru Massacre",
+   "y": 1982,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98003540.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Maseru Massacre: an event at Maseru, Lesotho in 1982, as the Library of Congress subject heading “Maseru Massacre, Maseru, Lesotho, 1982” names it.",
+   "lo": 27.483,
+   "la": -29.317,
+   "loc": "Maseru",
+   "mc": "LS"
   },
   {
    "i": "tp3mn82035720",
@@ -620846,6 +624403,66 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh2002001782",
+   "l": "United States Marine Compound Bombing (Beirut)",
+   "y": 1983,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002001782.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "United States Marine Compound Bombing: an event at Beirut, Lebanon in 1983, as the Library of Congress subject heading “United States Marine Compound Bombing, Beirut, Lebanon, 1983” names it. The heading also records it as “Beirut Bombing of the U.S. Marine Compound”; “Beirut International Airport Terrorist Act”; “Bombing of the U.S. Marine Compound”.",
+   "lo": 35.508,
+   "la": 33.874,
+   "loc": "Beirut",
+   "mc": "LB"
+  },
+  {
+   "i": "tp3esh86004379",
+   "l": "Gebrüder Hofmann Strike (Eibelstadt)",
+   "y": 1983,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh86004379.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Gebrüder Hofmann Strike: an event at Eibelstadt, Germany in 1983–1984, as the Library of Congress subject heading “Gebrüder Hofmann Strike, Eibelstadt, Germany, 1983-1984” names it.",
+   "lo": 10.0,
+   "la": 49.733,
+   "loc": "Eibelstadt",
+   "mc": "DE"
+  },
+  {
+   "i": "tp3esh87000463",
+   "l": "Cardiff Explosives Trial",
+   "y": 1983,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh87000463.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cardiff Explosives Trial: an event at Cardiff, Wales in 1983, as the Library of Congress subject heading “Cardiff Explosives Trial, Cardiff, Wales, 1983” names it. The heading also records it as “Cardiff Explosives Trial, Cardiff, South Glamorgan”; “Explosives Trial”.",
+   "lo": -3.168,
+   "la": 51.483,
+   "loc": "Cardiff",
+   "mc": "GB"
+  },
+  {
+   "i": "tp3esh87007461",
+   "l": "Shipbuilding Workers' Strike (Bremen)",
+   "y": 1983,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh87007461.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Shipbuilding Workers' Strike: an event at Bremen, Germany in 1983, as the Library of Congress subject heading “Shipbuilding Workers' Strike, Bremen, Germany, 1983” names it.",
+   "lo": 8.8,
+   "la": 53.08,
+   "loc": "Bremen",
+   "mc": "DE"
+  },
+  {
    "i": "tp3mn2015035326",
    "l": "International Festival of Contemporary Music (26th)",
    "y": 1983,
@@ -626029,6 +629646,21 @@
    "mc": "JP"
   },
   {
+   "i": "tp3esh91002993",
+   "l": "Winooski 44 Trial (Burlington)",
+   "y": 1984,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh91002993.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Winooski 44 Trial: an event at Burlington, Vt. in 1984, as the Library of Congress subject heading “Winooski 44 Trial, Burlington, Vt., 1984” names it.",
+   "lo": -73.239,
+   "la": 44.492,
+   "loc": "Burlington",
+   "mc": "US"
+  },
+  {
    "i": "tp3mn2015035224",
    "l": "International Festival of Contemporary Music (27th)",
    "y": 1984,
@@ -630698,6 +634330,81 @@
     "books"
    ],
    "mc": "RU"
+  },
+  {
+   "i": "tp3esh89000691",
+   "l": "Geo. A. Hormel & Company Strike (Austin)",
+   "y": 1985,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89000691.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Geo. A. Hormel & Company Strike: an event at Austin, Minn. in 1985–1986, as the Library of Congress subject heading “Geo. A. Hormel & Company Strike, Austin, Minn., 1985-1986” names it.",
+   "lo": -92.974,
+   "la": 43.672,
+   "loc": "Austin",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh91002178",
+   "l": "Falasha Trial (Khartoum)",
+   "y": 1985,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh91002178.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Falasha Trial: an event at Khartoum, Sudan in 1985, as the Library of Congress subject heading “Falasha Trial, Khartoum, Sudan, 1985” names it.",
+   "lo": 32.532,
+   "la": 15.59,
+   "loc": "Khartoum",
+   "mc": "SD"
+  },
+  {
+   "i": "tp3esh94008229",
+   "l": "General Motors do Brasil Strike (São Jose dos Campos)",
+   "y": 1985,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh94008229.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Motors do Brasil Strike: an event at São Jose dos Campos, São Paulo, Brazil in 1985, as the Library of Congress subject heading “General Motors do Brasil Strike, São Jose dos Campos, São Paulo, Brazil, 1985” names it.",
+   "lo": -45.88,
+   "la": -23.2,
+   "loc": "São Jose dos Campos",
+   "mc": "BR"
+  },
+  {
+   "i": "tp3esh96007660",
+   "l": "Colt Firearms Strike (Hartford)",
+   "y": 1985,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96007660.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Colt Firearms Strike: an event at Hartford, Conn. in 1985, as the Library of Congress subject heading “Colt Firearms Strike, Hartford, Conn., 1985” names it.",
+   "lo": -72.683,
+   "la": 41.766,
+   "loc": "Hartford",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh98005440",
+   "l": "Zona Rosa Massacre (San Salvador)",
+   "y": 1985,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh98005440.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Zona Rosa Massacre: an event at San Salvador, El Salvador in 1985, as the Library of Congress subject heading “Zona Rosa Massacre, San Salvador, El Salvador, 1985” names it.",
+   "lo": -89.216,
+   "la": 13.703,
+   "loc": "San Salvador",
+   "mc": "SV"
   },
   {
    "i": "tp3mn2015035222",
@@ -636080,6 +639787,36 @@
    "mc": "AU"
   },
   {
+   "i": "tp3esh89002376",
+   "l": "Industry Affair Trial (Cairo)",
+   "y": 1986,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh89002376.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Industry Affair Trial: an event at Cairo, Egypt in 1986–1987, as the Library of Congress subject heading “Industry Affair Trial, Cairo, Egypt, 1986-1987” names it. The heading also records it as “Qaḍīyat al-Ṣināʻah Trial”; “Rashwah al-Kubrá Trial”.",
+   "lo": 31.248,
+   "la": 30.052,
+   "loc": "Cairo",
+   "mc": "EG"
+  },
+  {
+   "i": "tp3esh96006651",
+   "l": "Shrimp Boat Management (Firm) Strike (Georgetown)",
+   "y": 1986,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96006651.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Shrimp Boat Management (Firm) Strike: an event at Georgetown, Guyana in 1986, as the Library of Congress subject heading “Shrimp Boat Management (Firm) Strike, Georgetown, Guyana, 1986” names it.",
+   "lo": -58.167,
+   "la": 6.802,
+   "loc": "Georgetown",
+   "mc": "GY"
+  },
+  {
    "i": "tp3mn2015035340",
    "l": "International Festival of Contemporary Music (29th)",
    "y": 1986,
@@ -641128,6 +644865,51 @@
    "mc": "AT"
   },
   {
+   "i": "tp3esh2009007410",
+   "l": "Brașov Rebellion",
+   "y": 1987,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009007410.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Brașov Rebellion: an event at Brașov, Romania in 1987, as the Library of Congress subject heading “Brașov Rebellion, Brașov, Romania, 1987” names it. The heading also records it as “Brașov Anticommunist Rebellion”.",
+   "lo": 25.607,
+   "la": 45.648,
+   "loc": "Brașov",
+   "mc": "RO"
+  },
+  {
+   "i": "tp3esh90004696",
+   "l": "Kyŏngdong Sanŏp (Firm : Korea) Strike (Inchʻŏn)",
+   "y": 1987,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh90004696.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Kyŏngdong Sanŏp (Firm : Korea) Strike: an event at Inchʻŏn, Korea in 1987, as the Library of Congress subject heading “Kyŏngdong Sanŏp (Firm : Korea) Strike, Inchʻŏn, Korea, 1987” names it.",
+   "lo": 126.64,
+   "la": 37.478,
+   "loc": "Inchʻŏn",
+   "mc": "KR"
+  },
+  {
+   "i": "tp3esh91000766",
+   "l": "Krupp Stahl AG Strike (Duisburg)",
+   "y": 1987,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh91000766.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Krupp Stahl AG Strike: an event at Duisburg, Germany in 1987–1988, as the Library of Congress subject heading “Krupp Stahl AG Strike, Duisburg, Germany, 1987-1988” names it. The heading also records it as “Steel Strike”.",
+   "lo": 6.75,
+   "la": 51.43,
+   "loc": "Duisburg",
+   "mc": "DE"
+  },
+  {
    "i": "tp3mn2003010008",
    "l": "Joint Concordia-Sherbrooke Seminar Series on Functional Integration Methods in Stochastic Quantum…",
    "y": 1987,
@@ -646057,6 +649839,21 @@
     "books"
    ],
    "mc": "DE"
+  },
+  {
+   "i": "tp3esh90000252",
+   "l": "Operation Black Thunder II (Amritsar)",
+   "y": 1988,
+   "t": "war",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh90000252.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Operation Black Thunder II: an event at Amritsar, India in 1988, as the Library of Congress subject heading “Operation Black Thunder II, Amritsar, India, 1988” names it. The heading also records it as “Golden Temple Siege”.",
+   "lo": 74.868,
+   "la": 31.642,
+   "loc": "Amritsar",
+   "mc": "IN"
   },
   {
    "i": "tp3mn2011184497",
@@ -655271,6 +659068,21 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh99002102",
+   "l": "Cervecería Modelo Strike (Mexico City)",
+   "y": 1990,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh99002102.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cervecería Modelo Strike: an event at Mexico City, Mexico in 1990, as the Library of Congress subject heading “Cervecería Modelo Strike, Mexico City, Mexico, 1990” names it.",
+   "lo": -99.133,
+   "la": 19.444,
+   "loc": "Mexico City",
+   "mc": "MX"
+  },
+  {
    "i": "tp3mn2002108893",
    "l": "International Symposium-- Jesuits in the Religious, Scientific and Cultural Life among the Croats",
    "y": 1990,
@@ -663453,6 +667265,36 @@
    "mc": "UA"
   },
   {
+   "i": "tp3esh2001002002",
+   "l": "El-Hadjar Strike (Annaba)",
+   "y": 1992,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2001002002.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "El-Hadjar Strike: an event at Annaba, Algeria in 1992, as the Library of Congress subject heading “El-Hadjar Strike, Annaba, Algeria, 1992” names it.",
+   "lo": 7.76,
+   "la": 36.92,
+   "loc": "Annaba",
+   "mc": "DZ"
+  },
+  {
+   "i": "tp3esh96011475",
+   "l": "Giant Mine Strike (Yellowknife)",
+   "y": 1992,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh96011475.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Giant Mine Strike: an event at Yellowknife, N.W.T. in 1992–1993, as the Library of Congress subject heading “Giant Mine Strike, Yellowknife, N.W.T., 1992-1993” names it.",
+   "lo": -114.397,
+   "la": 62.442,
+   "loc": "Yellowknife",
+   "mc": "CA"
+  },
+  {
    "i": "tp3mn00003535",
    "l": "International Conference \"Utilization of Country's Underground Space to increase Nuclear Power…",
    "y": 1992,
@@ -663555,24 +667397,6 @@
    "lo": -106.647,
    "la": 35.106,
    "loc": "Albuquerque",
-   "mc": "US"
-  },
-  {
-   "i": "tp3mn87938808",
-   "l": "World's Fair",
-   "y": 1992,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n87938808.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Chicago, Ill. in 1992. The Library of Congress name authority file has the heading “World's Fair (1992 : Chicago, Ill.)”.",
-   "lo": -87.682,
-   "la": 41.838,
-   "loc": "Chicago",
-   "g": [
-    "art"
-   ],
    "mc": "US"
   },
   {
@@ -667665,6 +671489,21 @@
     "art"
    ],
    "mc": "US"
+  },
+  {
+   "i": "tp3esh93009331",
+   "l": "May Day Demonstration (Moscow)",
+   "y": 1993,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh93009331.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "May Day Demonstration: an event at Moscow, Russia in 1993, as the Library of Congress subject heading “May Day Demonstration, Moscow, Russia, 1993” names it. The heading also records it as “May 1 Demonstration”.",
+   "lo": 37.614,
+   "la": 55.754,
+   "loc": "Moscow",
+   "mc": "RU"
   },
   {
    "i": "tp3mn00044907",
@@ -678966,6 +682805,36 @@
    "mc": "GB"
   },
   {
+   "i": "tp3esh2007007281",
+   "l": "Gretley Mine Disaster (Newcastle)",
+   "y": 1996,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2007007281.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Gretley Mine Disaster: an event at Newcastle, N.S.W. in 1996, as the Library of Congress subject heading “Gretley Mine Disaster, Newcastle, N.S.W., 1996” names it.",
+   "lo": 151.77,
+   "la": -32.93,
+   "loc": "Newcastle",
+   "mc": "AU"
+  },
+  {
+   "i": "tp3esh97004348",
+   "l": "Oumu Shinrikyō Trial (Tokyo)",
+   "y": 1996,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh97004348.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Oumu Shinrikyō Trial: an event at Tokyo, Japan in 1996, as the Library of Congress subject heading “Oumu Shinrikyō Trial, Tokyo, Japan, 1996” names it. The heading also records it as “Oumu Shinrikyō saiban”.",
+   "lo": 139.749,
+   "la": 35.687,
+   "loc": "Tokyo",
+   "mc": "JP"
+  },
+  {
    "i": "tp3mn2001004128",
    "l": "Indo-US Workshop on \"Eco-Friendly Technologies for Biomass Conversion to Energy and Industrial…",
    "y": 1996,
@@ -685827,6 +689696,36 @@
    "mc": "IL"
   },
   {
+   "i": "tp3esh00006857",
+   "l": "United States Embassy Bombing (Dar es Salaam)",
+   "y": 1998,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00006857.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "United States Embassy Bombing: an event at Dar es Salaam, Tanzania in 1998, as the Library of Congress subject heading “United States Embassy Bombing, Dar es Salaam, Tanzania, 1998” names it. The heading also records it as “Bombing of the U.S. Embassy”; “Bombing of the United States Embassy”; “Embassy Bombing”.",
+   "lo": 39.266,
+   "la": -6.798,
+   "loc": "Dar es Salaam",
+   "mc": "TZ"
+  },
+  {
+   "i": "tp3esh2001004402",
+   "l": "Bibliothèque nationale de France Strike (Paris)",
+   "y": 1998,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2001004402.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Bibliothèque nationale de France Strike: an event at Paris, France in 1998, as the Library of Congress subject heading “Bibliothèque nationale de France Strike, Paris, France, 1998” names it.",
+   "lo": 2.353,
+   "la": 48.858,
+   "loc": "Paris",
+   "mc": "FR"
+  },
+  {
    "i": "tp3mn00005501",
    "l": "NATO Advanced Research Workshop on Perspectives, Science, and Technologies for Novel Silicon on…",
    "y": 1998,
@@ -688731,6 +692630,36 @@
     "screen"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp3esh00005318",
+   "l": "Texas A&M Bonfire Collapse (College Station)",
+   "y": 1999,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh00005318.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Texas A&M Bonfire Collapse: an event at College Station, Tex. in 1999, as the Library of Congress subject heading “Texas A&M Bonfire Collapse, College Station, Tex., 1999” names it. The heading also records it as “Aggie Bonfire Collapse”; “Aggie Bonfire Tragedy”; “Bonfire Collapse”.",
+   "lo": -96.296,
+   "la": 30.589,
+   "loc": "College Station",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2005004843",
+   "l": "Nemiga Subway Station Disaster (Minsk)",
+   "y": 1999,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2005004843.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Nemiga Subway Station Disaster: an event at Minsk, Belarus in 1999, as the Library of Congress subject heading “Nemiga Subway Station Disaster, Minsk, Belarus, 1999” names it.",
+   "lo": 27.565,
+   "la": 53.902,
+   "loc": "Minsk",
+   "mc": "BY"
   },
   {
    "i": "tp3mn00002681",
@@ -691638,6 +695567,51 @@
    "mc": "JP"
   },
   {
+   "i": "tp3esh2001007303",
+   "l": "Cellatex (Firm) Strike (Givet)",
+   "y": 2000,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2001007303.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Cellatex (Firm) Strike: an event at Givet, France in 2000, as the Library of Congress subject heading “Cellatex (Firm) Strike, Givet, France, 2000” names it.",
+   "lo": 4.804,
+   "la": 50.136,
+   "loc": "Givet",
+   "mc": "FR"
+  },
+  {
+   "i": "tp3esh2002005170",
+   "l": "Pushkin Square Bombing Incident (Moscow)",
+   "y": 2000,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002005170.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Pushkin Square Bombing Incident: an event at Moscow, Russia in 2000, as the Library of Congress subject heading “Pushkin Square Bombing Incident, Moscow, Russia, 2000” names it.",
+   "lo": 37.614,
+   "la": 55.754,
+   "loc": "Moscow",
+   "mc": "RU"
+  },
+  {
+   "i": "tp3esh2005002667",
+   "l": "Buhler Versatile Inc. Strike (Winnipeg)",
+   "y": 2000,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2005002667.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Buhler Versatile Inc. Strike: an event at Winnipeg, Man. in 2000–2001, as the Library of Congress subject heading “Buhler Versatile Inc. Strike, Winnipeg, Man., 2000-2001” names it. The heading also records it as “Versatile Manufacturing Ltd. Strike”.",
+   "lo": -97.166,
+   "la": 49.883,
+   "loc": "Winnipeg",
+   "mc": "CA"
+  },
+  {
    "i": "tp3mn00010888",
    "l": "ASCE National Conference on Environmental and Pipeline Engineering",
    "y": 2000,
@@ -694195,6 +698169,24 @@
    "mc": "US"
   },
   {
+   "i": "tp3esh2002009392",
+   "l": "Accra Sports Stadium Disaster",
+   "y": 2001,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2002009392.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Accra Sports Stadium Disaster: an event at Accra, Ghana in 2001, as the Library of Congress subject heading “Accra Sports Stadium Disaster, Accra, Ghana, 2001” names it. The heading also records it as “Accra Stadium Disaster”.",
+   "lo": -0.219,
+   "la": 5.552,
+   "loc": "Accra",
+   "g": [
+    "sport"
+   ],
+   "mc": "GH"
+  },
+  {
    "i": "tp3mn2002021755",
    "l": "NATO Advanced Research Workshop on \"Current Problems of Hydrogeology in Urban Areas, Urban…",
    "y": 2001,
@@ -694532,24 +698524,6 @@
     "science"
    ],
    "mc": "DE"
-  },
-  {
-   "i": "tp3mnb2012025150",
-   "l": "International Workshop on DNA-Based Computers (7th)",
-   "y": 2001,
-   "t": "other",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/nb2012025150.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Tampa, Fla. in 2001. The Library of Congress name authority file has the heading “International Workshop on DNA-Based Computers (7th : 2001 : Tampa, Fla.)”.",
-   "lo": -82.48,
-   "la": 27.97,
-   "loc": "Tampa",
-   "g": [
-    "science"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp3mnb2013001496",
@@ -695033,6 +699007,24 @@
     "science"
    ],
    "mc": "PT"
+  },
+  {
+   "i": "tp3mno2005042737",
+   "l": "National Seminar on \"Four Decades of Marine Geosciences in India: a Retrospect\"",
+   "y": 2001,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/names/no2005042737.html",
+   "srcn": "Library of Congress Name Authority File",
+   "ds": "public domain",
+   "d": "Held in Mangalore, India in 2001. The Library of Congress name authority file has the heading “National Seminar on \"Four Decades of Marine Geosciences in India: a Retrospect\" (2001 : Mangalore, India)”.",
+   "lo": 74.921,
+   "la": 12.996,
+   "loc": "Mangalore",
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
   },
   {
    "i": "tp3mno2014053870",
@@ -696755,6 +700747,36 @@
    "mc": "AT"
   },
   {
+   "i": "tp3esh2004000877",
+   "l": "General Strike (Caracas)",
+   "y": 2002,
+   "t": "revolt",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004000877.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "General Strike: an event at Caracas, Venezuela in 2002, as the Library of Congress subject heading “General Strike, Caracas, Venezuela, 2002” names it.",
+   "lo": -66.919,
+   "la": 10.503,
+   "loc": "Caracas",
+   "mc": "VE"
+  },
+  {
+   "i": "tp3esh2004006635",
+   "l": "Riobamba Explosion",
+   "y": 2002,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2004006635.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Riobamba Explosion: an event at Riobamba, Ecuador in 2002, as the Library of Congress subject heading “Riobamba Explosion, Riobamba, Ecuador, 2002” names it.",
+   "lo": -78.65,
+   "la": -1.67,
+   "loc": "Riobamba",
+   "mc": "EC"
+  },
+  {
    "i": "tp3mn2002153862",
    "l": "IFIP TC6/WG6.2 & WG6.7 Conference on Network Control and Engineering for QoS, Security, and Mobility",
    "y": 2002,
@@ -697887,24 +701909,6 @@
     "books"
    ],
    "mc": "JP"
-  },
-  {
-   "i": "tp3ono2022133974",
-   "l": "K Art founded (Buffalo)",
-   "y": 2002,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2022133974.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "K Art was established in 2002, in Buffalo, as the Library of Congress name authority file records (it files the body under: Art galleries, Commercial).",
-   "lo": -78.86,
-   "la": 42.892,
-   "loc": "Buffalo",
-   "g": [
-    "art"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp3ono2022135100",
@@ -700661,24 +704665,6 @@
    "mc": "IT"
   },
   {
-   "i": "tp3ono2025001734",
-   "l": "Kansas City Jazz Orchestra founded (Kansas City)",
-   "y": 2003,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2025001734.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Kansas City Jazz Orchestra was established in 2003, in Kansas City, as the Library of Congress name authority file records (it files the body under: Big bands; Music--Performance; Jazz--Instruction and study).",
-   "lo": -94.551,
-   "la": 39.125,
-   "loc": "Kansas City",
-   "g": [
-    "music"
-   ],
-   "mc": "US"
-  },
-  {
    "i": "tp3ono2025042127",
    "l": "Artichoke Press founded (Saint Paul)",
    "y": 2003,
@@ -701812,6 +705798,21 @@
     "screen"
    ],
    "mc": "DE"
+  },
+  {
+   "i": "tp3esh2009001475",
+   "l": "Islas Malvinas Middle School No. 2 Shooting (Carmen de Patagones)",
+   "y": 2004,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2009001475.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Islas Malvinas Middle School No. 2 Shooting: an event at Carmen de Patagones, Argentina in 2004, as the Library of Congress subject heading “Islas Malvinas Middle School No. 2 Shooting, Carmen de Patagones, Argentina, 2004” names it. The heading also records it as “Islas Malvinas Middle School No. 2 Massacre”; “Islas Malvinas Middle School Number 2 Massacre”; “Islas Malvinas Middle School Number 2 Shooting”.",
+   "lo": -62.969,
+   "la": -40.811,
+   "loc": "Carmen de Patagones",
+   "mc": "AR"
   },
   {
    "i": "tp3mn2004009351",
@@ -703749,6 +707750,21 @@
    "mc": "JP"
   },
   {
+   "i": "tp3esh2008004402",
+   "l": "Carmel Tunnel Collapse (Barcelona)",
+   "y": 2005,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2008004402.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Carmel Tunnel Collapse: an event at Barcelona, Spain in 2005, as the Library of Congress subject heading “Carmel Tunnel Collapse, Barcelona, Spain, 2005” names it.",
+   "lo": 2.181,
+   "la": 41.385,
+   "loc": "Barcelona",
+   "mc": "ES"
+  },
+  {
    "i": "tp3mn2005184950",
    "l": "Special Focus Symposium on Systems Research in Medicine",
    "y": 2005,
@@ -705060,24 +709076,6 @@
    "lo": -118.61,
    "la": 34.444,
    "loc": "Valencia",
-   "mc": "US"
-  },
-  {
-   "i": "tp3ono2025078411",
-   "l": "Gift Theatre founded (Jefferson Park, Chicago)",
-   "y": 2005,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2025078411.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Gift Theatre was established in 2005, in Jefferson Park, Chicago, as the Library of Congress name authority file records (it files the body under: Theatrical companies).",
-   "lo": -87.682,
-   "la": 41.838,
-   "loc": "Jefferson Park, Chicago",
-   "g": [
-    "stage"
-   ],
    "mc": "US"
   },
   {
@@ -708974,24 +712972,6 @@
    "mc": "US"
   },
   {
-   "i": "tp3on2022035943",
-   "l": "Eyes of the Sun founded (Brooklyn)",
-   "y": 2007,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n2022035943.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Eyes of the Sun was established in 2007, in Brooklyn, as the Library of Congress name authority file records (it files the body under: Musical groups; Heavy metal (Music)).",
-   "lo": -73.951,
-   "la": 40.66,
-   "loc": "Brooklyn",
-   "g": [
-    "music"
-   ],
-   "mc": "US"
-  },
-  {
    "i": "tp3on2023015159",
    "l": "Chunk! No, Captain Chunk! founded (Paris)",
    "y": 2007,
@@ -709905,6 +713885,21 @@
     "screen"
    ],
    "mc": "SY"
+  },
+  {
+   "i": "tp3esh2011003633",
+   "l": "Battle of Sadr City (Baghdad)",
+   "y": 2008,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011003633.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Sadr City: an event at Baghdad, Iraq in 2008, as the Library of Congress subject heading “Sadr City, Battle of, Baghdad, Iraq, 2008” names it.",
+   "lo": 44.392,
+   "la": 33.341,
+   "loc": "Baghdad",
+   "mc": "IQ"
   },
   {
    "i": "tp3mn2008056413",
@@ -711366,24 +715361,6 @@
     "music"
    ],
    "mc": "US"
-  },
-  {
-   "i": "tp3ono2022081917",
-   "l": "First Base founded (Toronto)",
-   "y": 2008,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2022081917.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "First Base was established in 2008, in Toronto, as the Library of Congress name authority file records (it files the body under: Rock groups; Lo-fi (Music); Garage rock music; Rock music).",
-   "lo": -79.389,
-   "la": 43.665,
-   "loc": "Toronto",
-   "g": [
-    "music"
-   ],
-   "mc": "CA"
   },
   {
    "i": "tp3ono2022110679",
@@ -714411,6 +718388,36 @@
     "screen"
    ],
    "mc": "GB"
+  },
+  {
+   "i": "tp3esh2011003618",
+   "l": "Enbridge Oil Spill (Marshall)",
+   "y": 2010,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011003618.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Enbridge Oil Spill: an event at Marshall, Mich. in 2010, as the Library of Congress subject heading “Enbridge Oil Spill, Marshall, Mich., 2010” names it. The heading also records it as “Enbridge Pipeline Oil Spill”.",
+   "lo": -84.958,
+   "la": 42.262,
+   "loc": "Marshall",
+   "mc": "US"
+  },
+  {
+   "i": "tp3esh2011004051",
+   "l": "University of Alabama Shootings (Huntsville)",
+   "y": 2010,
+   "t": "violence",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2011004051.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "University of Alabama Shootings: an event at Huntsville, Ala. in 2010, as the Library of Congress subject heading “University of Alabama Shootings, Huntsville, Ala., 2010” names it.",
+   "lo": -86.539,
+   "la": 34.784,
+   "loc": "Huntsville",
+   "mc": "US"
   },
   {
    "i": "tp3mn2006033189",
@@ -720861,6 +724868,24 @@
    "mc": "NO"
   },
   {
+   "i": "tp3mno2014078488",
+   "l": "Konferenz \"Demokratisches Grün\" -- 40 Jahre Olympiapark München",
+   "y": 2012,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/names/no2014078488.html",
+   "srcn": "Library of Congress Name Authority File",
+   "ds": "public domain",
+   "d": "Held in Munich, Germany in 2012. The Library of Congress name authority file has the heading “Konferenz \"Demokratisches Grün\" -- 40 Jahre Olympiapark München (2012 : Munich, Germany)”.",
+   "lo": 11.573,
+   "la": 48.132,
+   "loc": "Munich",
+   "g": [
+    "sport"
+   ],
+   "mc": "DE"
+  },
+  {
    "i": "tp3mno2014090914",
    "l": "Africana Film Festival",
    "y": 2012,
@@ -721022,24 +725047,6 @@
     "art"
    ],
    "mc": "KM"
-  },
-  {
-   "i": "tp3mno2018147249",
-   "l": "Virginia Arts Festival (16th)",
-   "y": 2012,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2018147249.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Norfolk, Va. in 2012. The Library of Congress name authority file has the heading “Virginia Arts Festival (16th : 2012 : Norfolk, Va.)”.",
-   "lo": -76.245,
-   "la": 36.923,
-   "loc": "Norfolk",
-   "g": [
-    "art"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp3mno2019049490",
@@ -724472,24 +728479,6 @@
    "mc": "FR"
   },
   {
-   "i": "tp3mn2015064029",
-   "l": "IEEE International Symposium on Independent Computing",
-   "y": 2014,
-   "t": "other",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n2015064029.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Orlando, Fla. in 2014. The Library of Congress name authority file has the heading “IEEE International Symposium on Independent Computing (2014 : Orlando, Fla.)”.",
-   "lo": -81.299,
-   "la": 28.416,
-   "loc": "Orlando",
-   "g": [
-    "science"
-   ],
-   "mc": "US"
-  },
-  {
    "i": "tp3mn2015184724",
    "l": "International Medical Congress of Students and Young Scientists (18th)",
    "y": 2014,
@@ -725308,6 +729297,24 @@
     "science"
    ],
    "mc": "RS"
+  },
+  {
+   "i": "tp3mnb2014025417",
+   "l": "International Symposium on Geographic Information Science (8th)",
+   "y": 2014,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/names/nb2014025417.html",
+   "srcn": "Library of Congress Name Authority File",
+   "ds": "public domain",
+   "d": "Held in Vienna, Austria in 2014. The Library of Congress name authority file has the heading “International Symposium on Geographic Information Science (8th : 2014 : Vienna, Austria)”.",
+   "lo": 16.365,
+   "la": 48.202,
+   "loc": "Vienna",
+   "g": [
+    "science"
+   ],
+   "mc": "AT"
   },
   {
    "i": "tp3mnb2014027222",
@@ -728432,24 +732439,6 @@
     "science"
    ],
    "mc": "TW"
-  },
-  {
-   "i": "tp3mno2016046046",
-   "l": "Rio H2K (Dance festival) (5th)",
-   "y": 2015,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2016046046.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Rio de Janeiro, Brazil in 2015. The Library of Congress name authority file has the heading “Rio H2K (Dance festival) (5th : 2015 : Rio de Janeiro, Brazil)”.",
-   "lo": -43.212,
-   "la": -22.907,
-   "loc": "Rio de Janeiro",
-   "g": [
-    "stage"
-   ],
-   "mc": "BR"
   },
   {
    "i": "tp3mno2016046350",
@@ -732160,6 +736149,21 @@
    "mc": "PL"
   },
   {
+   "i": "tp3esh2020008020",
+   "l": "Procés Trial (Madrid)",
+   "y": 2017,
+   "t": "politics",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2020008020.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Procés Trial: an event at Madrid, Spain in 2017–2019, as the Library of Congress subject heading “Procés Trial, Madrid, Spain, 2017-2019” names it. The heading also records it as “Causa del Procés”; “Causa especial 20907/2017”; “Special proceedings 20907/2017”.",
+   "lo": -3.685,
+   "la": 40.402,
+   "loc": "Madrid",
+   "mc": "ES"
+  },
+  {
    "i": "tp3mn2017039907",
    "l": "International Conference Ecological & Environmental Chemistry (6th)",
    "y": 2017,
@@ -732952,24 +736956,6 @@
    "mc": "MK"
   },
   {
-   "i": "tp3mn2024047055",
-   "l": "International Mechanical Engineering Congress and Exposition",
-   "y": 2017,
-   "t": "other",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n2024047055.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Tampa, Fla. in 2017. The Library of Congress name authority file has the heading “International Mechanical Engineering Congress and Exposition (2017 : Tampa, Fla.)”.",
-   "lo": -82.48,
-   "la": 27.97,
-   "loc": "Tampa",
-   "g": [
-    "science"
-   ],
-   "mc": "US"
-  },
-  {
    "i": "tp3mn2024251484",
    "l": "Frestas: Art Triennial (2nd)",
    "y": 2017,
@@ -733450,6 +737436,24 @@
    "mc": "GB"
   },
   {
+   "i": "tp3mno2016164425",
+   "l": "Llandudno Jazz Festival",
+   "y": 2017,
+   "t": "culture",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/names/no2016164425.html",
+   "srcn": "Library of Congress Name Authority File",
+   "ds": "public domain",
+   "d": "Held in Llandudno, Wales in 2017. The Library of Congress name authority file has the heading “Llandudno Jazz Festival (2017 : Llandudno, Wales)”.",
+   "lo": -3.833,
+   "la": 53.333,
+   "loc": "Llandudno",
+   "g": [
+    "music"
+   ],
+   "mc": "GB"
+  },
+  {
    "i": "tp3mno2017045135",
    "l": "National Honor Guard and Pipe Band Exhibition",
    "y": 2017,
@@ -733576,6 +737580,24 @@
    "mc": "US"
   },
   {
+   "i": "tp3mno2017129918",
+   "l": "Symposium on Applied Computing (32nd)",
+   "y": 2017,
+   "t": "other",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/names/no2017129918.html",
+   "srcn": "Library of Congress Name Authority File",
+   "ds": "public domain",
+   "d": "Held in Marrakech, Morocco in 2017. The Library of Congress name authority file has the heading “Symposium on Applied Computing (32nd : 2017 : Marrakech, Morocco)”.",
+   "lo": -8.002,
+   "la": 31.632,
+   "loc": "Marrakech",
+   "g": [
+    "science"
+   ],
+   "mc": "MA"
+  },
+  {
    "i": "tp3mno2017136589",
    "l": "Seoul Biennale of Architecture and Urbanism",
    "y": 2017,
@@ -733592,24 +737614,6 @@
     "art"
    ],
    "mc": "KR"
-  },
-  {
-   "i": "tp3mno2017166654",
-   "l": "Cardiff Dance Festival",
-   "y": 2017,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2017166654.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Cardiff, Wales in 2017. The Library of Congress name authority file has the heading “Cardiff Dance Festival (2017 : Cardiff, Wales)”.",
-   "lo": -3.168,
-   "la": 51.483,
-   "loc": "Cardiff",
-   "g": [
-    "stage"
-   ],
-   "mc": "GB"
   },
   {
    "i": "tp3mno2018005841",
@@ -736638,24 +740642,6 @@
    "mc": "PL"
   },
   {
-   "i": "tp3ono2023128896",
-   "l": "Ensemble Piccante founded (Basel)",
-   "y": 2018,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2023128896.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Ensemble Piccante was established in 2018, in Basel, as the Library of Congress name authority file records (it files the body under: Early-music groups).",
-   "lo": 7.59,
-   "la": 47.58,
-   "loc": "Basel",
-   "g": [
-    "music"
-   ],
-   "mc": "FR"
-  },
-  {
    "i": "tp3ono2024003600",
    "l": "Maternal Fantasies founded (Berlin)",
    "y": 2018,
@@ -737923,24 +741909,6 @@
     "science"
    ],
    "mc": "BG"
-  },
-  {
-   "i": "tp3mnb2023004702",
-   "l": "Dundee Design Festival",
-   "y": 2019,
-   "t": "culture",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/nb2023004702.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Held in Dundee, Scotland in 2019. The Library of Congress name authority file has the heading “Dundee Design Festival (2019 : Dundee, Scotland)”.",
-   "lo": -3.0,
-   "la": 56.47,
-   "loc": "Dundee",
-   "g": [
-    "art"
-   ],
-   "mc": "GB"
   },
   {
    "i": "tp3mno2018145835",
@@ -742416,26 +746384,6 @@
    "mc": "KR"
   },
   {
-   "i": "tp3on2024008074",
-   "l": "Centrum Szyfrów Enigma founded (Poznań)",
-   "y": 2021,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/n2024008074.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Centrum Szyfrów Enigma was established on 25 September 2021, in Poznań, as the Library of Congress name authority file records (it files the body under: Museums; Cryptography; Enigma cipher system; Computer science).",
-   "lo": 16.9,
-   "la": 52.406,
-   "loc": "Poznań",
-   "g": [
-    "art"
-   ],
-   "m": 9,
-   "dd": 25,
-   "mc": "PL"
-  },
-  {
    "i": "tp3ono2024114467",
    "l": "Phoxxi--Haus der Photograhpie temporär founded (Hamburg)",
    "y": 2021,
@@ -742514,6 +746462,21 @@
    "m": 12,
    "dd": 3,
    "mc": "HU"
+  },
+  {
+   "i": "tp3esh2024002729",
+   "l": "Battle of Kyïv",
+   "y": 2022,
+   "t": "battle",
+   "s": 1,
+   "src": "https://id.loc.gov/authorities/subjects/sh2024002729.html",
+   "srcn": "Library of Congress Subject Headings",
+   "ds": "public domain",
+   "d": "Battle of Kyïv: an event at Kyïv, Ukraine in 2022, as the Library of Congress subject heading “Kyïv, Battle of, Kyïv, Ukraine, 2022” names it. The heading also records it as “Battle for Kyïv”.",
+   "lo": 30.515,
+   "la": 50.435,
+   "loc": "Kyïv",
+   "mc": "UA"
   },
   {
    "i": "tp3mn2023002988",
@@ -743713,24 +747676,6 @@
    "lo": -73.939,
    "la": 40.664,
    "loc": "New York",
-   "g": [
-    "art"
-   ],
-   "mc": "US"
-  },
-  {
-   "i": "tp3ono2023074936",
-   "l": "Lincoln Glenn founded (Larchmont)",
-   "y": 2022,
-   "t": "founding",
-   "s": 1,
-   "src": "https://id.loc.gov/authorities/names/no2023074936.html",
-   "srcn": "Library of Congress Name Authority File",
-   "ds": "public domain",
-   "d": "Lincoln Glenn was established in 2022, in Larchmont, as the Library of Congress name authority file records (it files the body under: Art galleries, Commercial).",
-   "lo": -73.752,
-   "la": 40.926,
-   "loc": "Larchmont",
    "g": [
     "art"
    ],
