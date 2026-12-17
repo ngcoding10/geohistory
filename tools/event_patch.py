@@ -51,6 +51,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -80,7 +81,39 @@ def added_records():
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.endswith('.json'):
             out += read_json(os.path.join(d, f))['events']
-    return out
+    return drop_twins(out)
+
+
+def person_key(label):
+    """A person's name as a key that two sources share: no accents, no bracketed part, the words in any order."""
+    t = re.sub(r'^(Birth|Death) of ', '', label)
+    t = re.sub(r'\([^)]*\)', ' ', t)
+    t = ''.join(c for c in unicodedata.normalize('NFKD', t) if not unicodedata.combining(c)).lower()
+    return ' '.join(sorted(re.findall(r'[a-z0-9]+', t)))
+
+
+def drop_twins(recs):
+    """Added records without the births and deaths that two open datasets both give (a painter in the Tate's list
+    and in the Met's, a composer in MusicBrainz and in MacTutor): the same name within a year of each other. The
+    one with the fuller date stays; of two alike, the one of the earlier file."""
+    groups = defaultdict(list)
+    for n, e in enumerate(recs):
+        if e.get('t') in ('birth', 'death'):
+            k = person_key(e['l'])
+            if len(k.split()) > 1:
+                groups[(e['t'], k)].append(n)
+    gone = set()
+    for ns in groups.values():
+        if len(ns) < 2:
+            continue
+        ns.sort(key=lambda n: (not recs[n].get('dd'), not recs[n].get('m'), n))
+        kept = []
+        for n in ns:
+            if any(abs(recs[n]['y'] - recs[k]['y']) <= 1 for k in kept):
+                gone.add(n)
+            else:
+                kept.append(n)
+    return [e for n, e in enumerate(recs) if n not in gone]
 
 
 def sort_key(e):

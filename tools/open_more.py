@@ -157,6 +157,13 @@ class Towns:
             self.ror[(key(name), cc)].append((n, lo, la))
         for v in self.ror.values():
             v.sort(reverse=True)
+        # the towns of tools/curated/places_tgn.json (the Getty's place names, CC0): small towns, after the rest
+        self.tgn = collections.defaultdict(list)
+        p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'places_tgn.json')
+        if os.path.exists(p):
+            for names, cc, lo, la in json.load(open(p, encoding='utf-8'))['places']:
+                for n in {key(x) for x in names}:
+                    self.tgn[(n, cc)].append((lo, la))
 
     def point(self, city, iso):
         cand = [p for p in self.ne.get(key(city), []) if p[3] == iso]
@@ -172,6 +179,9 @@ class Towns:
         v = self.ror.get((key(city), iso))
         if v and (len(v) == 1 or v[0][0] >= 2 * v[1][0]):
             return v[0][1], v[0][2]
+        v = self.tgn.get((key(city), iso))
+        if v and all(abs(a[0] - v[0][0]) < 0.3 and abs(a[1] - v[0][1]) < 0.3 for a in v):    # one town of the name
+            return v[0][0], v[0][1]
         return None
 
 

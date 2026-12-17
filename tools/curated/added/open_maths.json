@@ -113,6 +113,81 @@
    "mc": "GR"
   },
   {
+   "i": "tp6becb700bb19",
+   "l": "Birth of Leucippus",
+   "y": -480,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Leucippus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Leucippus was born in (possibly) Miletus, Asia Minor (near Söke, Turkey) about 480 BC, according to the MacTutor archive. The archive's summary: \"Leucippus was a Greek philosopher who originated the atomic theory of indivisibles developed later by Democritus.\"",
+   "lo": 27.28,
+   "la": 37.52,
+   "loc": "Miletus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 480 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b454694eeff",
+   "l": "Birth of Theodorus",
+   "y": -465,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Theodorus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Theodorus was born in Cyrene (now Shahhat, Libya) in 465 BC, according to the MacTutor archive. The archive's summary: \"Theodorus was a Greek philosopher in the Cyrenaic school of moral philosophy. He was a pupil of Protagoras and the tutor of Plato and of Theaetetus.\"",
+   "lo": 21.87,
+   "la": 32.83,
+   "loc": "Shahhat",
+   "g": [
+    "science"
+   ],
+   "mc": "LY"
+  },
+  {
+   "i": "tp6b11bc4172f3",
+   "l": "Birth of Hippias",
+   "y": -460,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hippias/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hippias was born in Elis, Peloponnese, Greece about 460 BC, according to the MacTutor archive. The archive's summary: \"Hippias was a Greek contemporary of Socrates whose only contribution to mathematics seems to be the quadratrix - a curve he may have used for squaring the circle and trisecting angles.\"",
+   "lo": 21.5,
+   "la": 37.67,
+   "loc": "Elis",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 460 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6b253373e9b1",
+   "l": "Birth of Bryson",
+   "y": -450,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bryson/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Bryson was born in Tarentum, Heraclea (now Taranto, Italy) about 450 BC, according to the MacTutor archive. The archive's summary: \"Bryson was a Greek mathematician who was probably a pupil of Socrates and contributed to the problem of squaring the circle.\"",
+   "lo": 17.23,
+   "la": 40.47,
+   "loc": "Tarentum",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 450 BC",
+   "mc": "IT"
+  },
+  {
    "i": "tp6df4a3c3bcf8",
    "l": "Death of Empedocles",
    "y": -432,
@@ -130,6 +205,62 @@
     "science"
    ],
    "dn": "c. 432 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6bac4792abe9",
+   "l": "Birth of Archytas",
+   "y": -428,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Archytas/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Archytas was born in Tarentum, Magna Graecia (now Taranto, Italy) about 428 BC, according to the MacTutor archive. The archive's summary: \"Archytas was a Greek mathematician, statesman and philosopher who worked on the harmonic mean and the problem of duplicating the cube.\"",
+   "lo": 17.23,
+   "la": 40.47,
+   "loc": "Tarentum",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 428 BC",
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b469fa26693",
+   "l": "Birth of Plato",
+   "y": -427,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Plato/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Plato was born in Athens, Greece in 427 BC, according to the MacTutor archive. The archive's summary: \"Plato is one of the most important Greek philosophers. He founded the Academy in Athens. His works on philosophy, politics and mathematics were very influential and laid the foundations for Euclid's systematic approach to mathematics.\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "g": [
+    "science"
+   ],
+   "mc": "GR"
+  },
+  {
+   "i": "tp6b4e97ea8b6a",
+   "l": "Birth of Theaetetus",
+   "y": -417,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Theaetetus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Theaetetus was born in Athens, Greece about 417 BC, according to the MacTutor archive. The archive's summary: \"Theaetetus was a Greek mathematician who made very important contributions to the theory of irrationals. His work is described in the Euclid's Elements .\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 417 BC",
    "mc": "GR"
   },
   {
@@ -152,15 +283,2959 @@
    "mc": "GR"
   },
   {
+   "i": "tp6b04589069a5",
+   "l": "Birth of Eudoxus",
+   "y": -408,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Eudoxus was born in Cnidus (on Resadiye peninsula), Asia Minor (now Knidos, Turkey) in 408 BC, according to the MacTutor archive. The archive's summary: \"Eudoxus was a Greek mathematician and astronomer who contributed to Euclid's Elements . He mapped the stars and compiled a map of the known world. His philosophy influenced Aristotle.\"",
+   "lo": 27.38,
+   "la": 36.68,
+   "loc": "Cnidus",
+   "g": [
+    "science"
+   ]
+  },
+  {
+   "i": "tp6be70586101d",
+   "l": "Birth of Thymaridas",
+   "y": -400,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Thymaridas/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Thymaridas was born in Paros, Greece about 400 BC, according to the MacTutor archive. The archive's summary: \"Thymaridas was a Greek follower of Pythagoras who wrote on prime numbers and gave methods for solving simultaneous linear equations .\"",
+   "lo": 25.12,
+   "la": 37.06,
+   "loc": "Paros",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 400 BC"
+  },
+  {
+   "i": "tp6bcc28f7be3d",
+   "l": "Birth of Heraclides",
+   "y": -387,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Heraclides/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Heraclides was born in Heraclea Pontica (now Eregli, Turkey) in 387 BC, according to the MacTutor archive. The archive's summary: \"Heraclides is a Greek astronomer who proposed that the earth rotates on its axis once a day and who may have believed that the sun was the centre of the solar system.\"",
+   "lo": 31.43,
+   "la": 41.27,
+   "loc": "Eregli",
+   "g": [
+    "science"
+   ],
+   "mc": "TR"
+  },
+  {
+   "i": "tp6bd9dab11727",
+   "l": "Birth of Menaechmus",
+   "y": -380,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Menaechmus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Menaechmus was born in Alopeconnesus, Asia Minor (now Turkey) about 380 BC, according to the MacTutor archive. The archive's summary: \"Menaechmus was a Greek mathematician who tutored Alexander the Great in the subject. He was the first to investigate the ellipse, parabola and hyperbola as sections of a cone.\"",
+   "lo": 27.94,
+   "la": 40.39,
+   "loc": "Cyzicus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 380 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6bff3c787b50",
+   "l": "Birth of Callippus",
+   "y": -370,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Callippus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Callippus was born in Cyzicus, Asia Minor (now Turkey) about 370 BC, according to the MacTutor archive. The archive's summary: \"Callippus was a Greek astronomer who made accurate determinations of the lengths of the seasons and constructed a calendarused by all later astronomers.\"",
+   "lo": 27.94,
+   "la": 40.39,
+   "loc": "Cyzicus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 370 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6d4e97ea8b6a",
+   "l": "Death of Theaetetus",
+   "y": -369,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Theaetetus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Theaetetus died in Athens, Greece about 369 BC, according to the MacTutor archive. The archive's summary: \"Theaetetus was a Greek mathematician who made very important contributions to the theory of irrationals. His work is described in the Euclid's Elements .\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 369 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6b748b0bff0e",
+   "l": "Birth of Autolycus",
+   "y": -360,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Autolycus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Autolycus was born in Pitane, Aeolis, Asia Minor (now Turkey) about 360 BC, according to the MacTutor archive. The archive's summary: \"Autolycus was a Greek astronomer and mathematician who wrote about the geometry of the sphere.\"",
+   "lo": 26.93,
+   "la": 38.93,
+   "loc": "Pitane",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 360 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b5fb4fb1c50",
+   "l": "Birth of Eudemus",
+   "y": -350,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Eudemus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Eudemus was born in Rhodes, Greece about 350 BC, according to the MacTutor archive. The archive's summary: \"Eudemus was a Greek who was the first major historian of mathematics.\"",
+   "lo": 28.16,
+   "la": 36.41,
+   "loc": "Rhodes",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 350 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6b691e30a064",
+   "l": "Birth of Euclid",
+   "y": -325,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Euclid was born in (probably) Alexandria, Egypt about 325 BC, according to the MacTutor archive. The archive's summary: \"Euclid was a Greek mathematician best known for his treatise on geometry: The Elements . This influenced the development of Western mathematics for more than 2000 years.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 325 BC",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b613fee61bc",
+   "l": "Birth of Conon",
+   "y": -280,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Conon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Conon was born in Samos, Greece about 280 BC, according to the MacTutor archive. The archive's summary: \"Conon of Samos was a Greek astronomer and mathematician who discovered the curve now known as the spiral of Archimedes.\"",
+   "lo": 26.83,
+   "la": 37.73,
+   "loc": "Samos",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 280 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6baaf40a0f09",
+   "l": "Birth of Philon",
+   "y": -280,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Philon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Philon was born in Byzantium (Turkey) about 280 BC, according to the MacTutor archive. The archive's summary: \"Philon was a Greek who wrote about various aspects of Mechanics and worked on the problem of the duplication of the cube.\"",
+   "lo": 28.97,
+   "la": 41.01,
+   "loc": "Istanbul",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 280 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6d691e30a064",
+   "l": "Death of Euclid",
+   "y": -265,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Euclid died in Alexandria, Egypt about 265 BC, according to the MacTutor archive. The archive's summary: \"Euclid was a Greek mathematician best known for his treatise on geometry: The Elements . This influenced the development of Western mathematics for more than 2000 years.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 265 BC",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6baeb831610b",
+   "l": "Birth of Apollonius",
+   "y": -262,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Apollonius was born in Perga, Pamphylia, Greek Ionia (now Murtina, Antalya, Turkey) about 262 BC, according to the MacTutor archive. The archive's summary: \"Apollonius was a Greek mathematician known as 'The Great Geometer'. His works had a very great influence on the development of mathematics and his famous book Conics introduced the terms parabola, ellipse and hyperbola.\"",
+   "lo": 30.85,
+   "la": 36.97,
+   "loc": "Perga",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 262 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b4e6f1ffeb0",
+   "l": "Birth of Dionysodorus",
+   "y": -250,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Dionysodorus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Dionysodorus was born in Caunus, Caria, Asia Minor (now in Turkey) about 250 BC, according to the MacTutor archive. The archive's summary: \"Dionysodorus was a Greek mathematician who solved a cubic equation using the intersection of a parabola and a hyperbola.\"",
+   "lo": 28.62,
+   "la": 36.82,
+   "loc": "Caunus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 250 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6d613fee61bc",
+   "l": "Death of Conon",
+   "y": -220,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Conon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Conon died in (possibly) Alexandria, Egypt about 220 BC, according to the MacTutor archive. The archive's summary: \"Conon of Samos was a Greek astronomer and mathematician who discovered the curve now known as the spiral of Archimedes.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 220 BC",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6d1172a02a08",
+   "l": "Death of Chrysippus",
+   "y": -206,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Chrysippus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Chrysippus died in Athens, Greece in 206 BC, according to the MacTutor archive. The archive's summary: \"Chrysippus was a Greek philosopher who is considered the cofounder of Stoicism.\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "GR"
+  },
+  {
+   "i": "tp6bf0c5beb710",
+   "l": "Birth of Zenodorus",
+   "y": -200,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zenodorus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zenodorus was born in Athens, Greece about 200 BC, according to the MacTutor archive. The archive's summary: \"Zenodorus was a Greek mathematician who studied the area of a figure with a fixed perimeter and the volume of a solid figure with fixed surface.\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 200 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6bbc14ec9103",
+   "l": "Birth of Hypsicles",
+   "y": -190,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypsicles/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hypsicles was born in Alexandria, Egypt about 190 BC, according to the MacTutor archive. The archive's summary: \"Hypsicles was a Greek mathematician who wrote a treatise on regular polyhedra. He is the author of what has been called Book XIV of Euclid's Elements , a work which deals with inscribing regular solids in a sphere.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 190 BC",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6daeb831610b",
+   "l": "Death of Apollonius",
+   "y": -190,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Apollonius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Apollonius died in Alexandria, Egypt about 190 BC, according to the MacTutor archive. The archive's summary: \"Apollonius was a Greek mathematician known as 'The Great Geometer'. His works had a very great influence on the development of mathematics and his famous book Conics introduced the terms parabola, ellipse and hyperbola.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 190 BC",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6bdf62c7c325",
+   "l": "Birth of Theodosius",
+   "y": -160,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Theodosius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Theodosius was born in Bithynia, Anatolia (now Turkey) about 160 BC, according to the MacTutor archive. The archive's summary: \"Theodosius was a Greek mathematician and astronomer who worked on the geometry of the sphere.\"",
+   "lo": 29.07,
+   "la": 40.18,
+   "loc": "Bursa",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 160 BC",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b7471a9fada",
+   "l": "Birth of Zeno of Sidon",
+   "y": -150,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zeno_of_Sidon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zeno of Sidon was born in Sidon (now Saida in Lebanon) about 150 BC, according to the MacTutor archive. The archive's summary: \"Zeno of Sidon was a Greek philosopher who became head of the Epicurean school. He criticised some of the axioms that Euclid set out in The Elements .\"",
+   "lo": 35.4,
+   "la": 33.57,
+   "loc": "Sidon",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 150 BC",
+   "mc": "LB"
+  },
+  {
+   "i": "tp6b39129b4564",
+   "l": "Birth of Vitruvius",
+   "y": -85,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Vitruvius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Vitruvius was born in possibly Fundi, Campania (now Italy) about 85 BC, according to the MacTutor archive. The archive's summary: \"Marcus Vitruvius Pollio was a Roman who wrote an influential early work on Architecture.\"",
+   "lo": 13.42,
+   "la": 41.35,
+   "loc": "Fondi",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 85 BC",
+   "mc": "IT"
+  },
+  {
+   "i": "tp6d7471a9fada",
+   "l": "Death of Zeno of Sidon",
+   "y": -70,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zeno_of_Sidon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zeno of Sidon died in Athens, Greece about 70 BC, according to the MacTutor archive. The archive's summary: \"Zeno of Sidon was a Greek philosopher who became head of the Epicurean school. He criticised some of the axioms that Euclid set out in The Elements .\"",
+   "lo": 23.72,
+   "la": 38.0,
+   "loc": "Athens",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 70 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6bb4b4b65230",
+   "l": "Birth of Geminus",
+   "y": -10,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Geminus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Geminus was born in (possibly) Rhodes, Greece about 10 BC, according to the MacTutor archive. The archive's summary: \"Geminus was a Stoic philosopher who wrote a number of astronomy texts including the influential Isagoge or Introduction to Astronomy . He attempted to prove Euclid's parallel postulate from the other axioms.\"",
+   "lo": 28.16,
+   "la": 36.41,
+   "loc": "Rhodes",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 10 BC",
+   "mc": "GR"
+  },
+  {
+   "i": "tp6b2723425d2e",
+   "l": "Birth of Menelaus",
+   "y": 70,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Menelaus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Menelaus was born in (possibly) Alexandria, Egypt about 70, according to the MacTutor archive. The archive's summary: \"Menelaus was one of the later Greek geometers who applied spherical geometry to astronomy. He is best known for the so-called Menelaus's theorem.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 70",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b1ca5a8cf83",
+   "l": "Birth of Liu Hong",
+   "y": 129,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Liu_Hong/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Liu Hong was born in Lo-yang,(now Luoyang), China in 129, according to the MacTutor archive. The archive's summary: \"Liu Hong was a Chinese astronomer who was involved in calendar reform.\"",
+   "lo": 112.0,
+   "la": 30.67,
+   "loc": "Luoyang",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b1c6fbf4755",
+   "l": "Birth of Xu Yue",
+   "y": 160,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Xu_Yue/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Xu Yue was born in Donglai, Shandong province, China about 160, according to the MacTutor archive. The archive's summary: \"Xu Yue was a Chinese mathematician who wrote a commentary of the Nine Chapters on the Mathematical Art .\"",
+   "lo": 118.4,
+   "la": 36.4,
+   "loc": "Shandong",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 160",
+   "mc": "CN"
+  },
+  {
+   "i": "tp6bb7beb62634",
+   "l": "Birth of Diophantus",
+   "y": 200,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Diophantus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Diophantus was born in (probably) Alexandria, Egypt about 200, according to the MacTutor archive. The archive's summary: \"Diophantus was a Greek mathematician sometimes known as 'the father of algebra' who is best known for his Arithmetica . This had an enormous influence on the development of number theory.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 200",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6beca125e802",
+   "l": "Birth of Sporus",
+   "y": 240,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Sporus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Sporus was born in (possibly) Nicaea (now Iznik), Bithynia (now Turkey) about 240, according to the MacTutor archive. The archive's summary: \"Sporus was a Greek mathematician who worked on the classical problems of squaring the circle and duplicating the cube.\"",
+   "lo": 29.72,
+   "la": 40.42,
+   "loc": "Iznik",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 240",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6bb5b8737350",
+   "l": "Birth of Pappus",
+   "y": 290,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Pappus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Pappus was born in Alexandria, Egypt about 290, according to the MacTutor archive. The archive's summary: \"Pappus is the last of the great Greek geometers and one of his theorems is cited as the basis of modern projective geometry. He wrote commentaries on Euclid's Elements and Ptolemy's Almagest .\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 290",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b3f1622034a",
+   "l": "Birth of Pandrosion",
+   "y": 300,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Pandrosion/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Pandrosion was born in possibly Alexandria, Egypt about 300, according to the MacTutor archive. The archive's summary: \"Pandrosion of Alexandria was a Greek mathematician of the 4 th century A.D. She developed an approximate method for doubling the cube. She lived earlier than Hypatia.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 300",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b441803256e",
+   "l": "Birth of Serenus",
+   "y": 300,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Serenus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Serenus was born in Antinopolis, Egypt about 300, according to the MacTutor archive. The archive's summary: \"Serenus was a Greek geometer who wrote commentaries on other mathematicians' work as well as proving some geometric theorems of his own.\"",
+   "lo": 30.88,
+   "la": 27.82,
+   "loc": "Antinopolis",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 300",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6bb978293dae",
+   "l": "Birth of Theon of Alexandria",
+   "y": 335,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Theon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Theon of Alexandria was born in (possibly) Alexandria, Egypt about 335, according to the MacTutor archive. The archive's summary: \"Theon was a Greek mathematician who worked in Alexandria as a teacher of mathematics and astronomy. He was the father of the first woman mathematician Hypatia.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 335",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b18edf965e4",
+   "l": "Birth of Hypatia",
+   "y": 370,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hypatia was born in Alexandria, Egypt about 370, according to the MacTutor archive. The archive's summary: \"Hypatia was the first woman to make a substantial contribution to the development of mathematics. She was killed by a fanatical Christian sect.\"",
+   "lo": 29.92,
+   "la": 31.2,
+   "loc": "Alexandria",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 370",
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b1e73282561",
+   "l": "Birth of Domninus",
+   "y": 420,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Domninus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Domninus was born in Larissa (now Shaizar), Syria about 420, according to the MacTutor archive. The archive's summary: \"Domninus was a Greek philosopher whose mathematical work was not appreciated until it was published in the 19 th Century.\"",
+   "lo": 36.57,
+   "la": 35.27,
+   "loc": "Shaizar",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 420",
+   "mc": "SY"
+  },
+  {
+   "i": "tp6ba067a1a007",
+   "l": "Birth of Zu Geng",
+   "y": 450,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zu_Geng/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zu Geng was born in Jiankang, (now Nanjing, Kiangsu province), China about 450, according to the MacTutor archive. The archive's summary: \"Zu Geng was a Chinese mathematician whose greatest achievement was to compute the diameter of a sphere of a given volume.\"",
+   "lo": 118.77,
+   "la": 32.05,
+   "loc": "Nanjing",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 450",
+   "mc": "CN"
+  },
+  {
+   "i": "tp6bdb5a811fa9",
+   "l": "Birth of Marinus",
+   "y": 450,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Marinus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Marinus was born in Neapolis, Palestine (called Shechem in Bible, now Nablus, Israel) about 450, according to the MacTutor archive. The archive's summary: \"Marinus succeeded Proclus as head of the Academy at Athens. He published some work on astronomy.\"",
+   "lo": 35.28,
+   "la": 32.22,
+   "loc": "Nablus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 450",
+   "mc": "PS"
+  },
+  {
+   "i": "tp6bf90089a2c8",
+   "l": "Birth of Anthemius",
+   "y": 474,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Anthemius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Anthemius was born in (possibly) Tralles (near Aydin in southwest Turkey) about 474, according to the MacTutor archive. The archive's summary: \"Anthemius was the Byzantine architect who replaced the old church of Hagia Sophia at Constantinople. He described the construction of an ellipse with a string fixed at the two foci and he described the focal properties of the parabola.\"",
+   "lo": 27.85,
+   "la": 37.84,
+   "loc": "Tralles",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 474",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b11331163fe",
+   "l": "Birth of Eutocius",
+   "y": 480,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Eutocius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Eutocius was born in Ascalon, Palestine (now Ashqelon, Israel) about 480, according to the MacTutor archive. The archive's summary: \"Eutocius was a Greek mathematician who wrote commentaries on works of Archimedes and Apollonius.\"",
+   "lo": 35.22,
+   "la": 31.78,
+   "loc": "Jerusalem",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 480",
+   "mc": "PS"
+  },
+  {
+   "i": "tp6b4d7f1101eb",
+   "l": "Birth of Simplicius",
+   "y": 490,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Simplicius/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Simplicius was born in Cilicia, Anatolia (now Turkey) about 490, according to the MacTutor archive. The archive's summary: \"Simplicius was a Greek mathematician who wrote commentaries on the works of other philosophers and mathematicians including Euclid and Aristotle.\"",
+   "lo": 35.32,
+   "la": 37.0,
+   "loc": "Cilicia Region",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 490",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b8915f289e7",
+   "l": "Birth of Varahamihira",
+   "y": 505,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Varahamihira/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Varahamihira was born in Kapitthaka, India in 505, according to the MacTutor archive. The archive's summary: \"Varahamihira was an Indian astrologer whose main work was a treatise on mathematical astronomy which summarised earlier astronomical treatises. He discovered a version of Pascal's triangle and worked on magic squares.\"",
+   "lo": 75.78,
+   "la": 23.18,
+   "loc": "Ujjain",
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b641280946e",
+   "l": "Birth of Ananias of Shirak",
+   "y": 595,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Anania/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ananias of Shirak was born in Anēank', Širak province, Armenia about 595, according to the MacTutor archive. The archive's summary: \"Ananias of Shirak was a medieval Armenian polymath, known as the father of mathematical sciences within the Armenian tradition. The corpus of his works includes writings on mathematics, astronomy, theology, philosophy, geography, arithmetic and cosmography, including the earliest known book of arithmetic on the four basic operations.\"",
+   "lo": 43.92,
+   "la": 40.83,
+   "loc": "Širak province",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 595",
+   "mc": "AM"
+  },
+  {
+   "i": "tp6b4f77dfcaef",
+   "l": "Birth of Bhaskara I",
+   "y": 600,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bhaskara_I/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Bhaskara I was born in (possibly) Saurastra (modern Gujarat state), India about 600, according to the MacTutor archive. The archive's summary: \"Bhaskara I was an Indian mathematicians who wrote commentaries on the work of Aryabhata I.\"",
+   "lo": 70.78,
+   "la": 22.3,
+   "loc": "Saurastra",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 600",
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b00c544a2df",
+   "l": "Birth of Li Chunfeng",
+   "y": 602,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Li_Chunfeng/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Li Chunfeng was born in Shaanxi province, China in 602, according to the MacTutor archive. The archive's summary: \"Li Chunfeng was a Chinese mathematician who worked in astronomy and calendar reform.\"",
+   "lo": 108.4,
+   "la": 35.6,
+   "loc": "Shaanxi province",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6d00c544a2df",
+   "l": "Death of Li Chunfeng",
+   "y": 670,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Li_Chunfeng/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Li Chunfeng died in Chang'an, China in 670, according to the MacTutor archive. The archive's summary: \"Li Chunfeng was a Chinese mathematician who worked in astronomy and calendar reform.\"",
+   "lo": 108.858,
+   "la": 34.308,
+   "loc": "Chang'an",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b5750ad0e04",
+   "l": "Birth of Alcuin",
+   "y": 735,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Alcuin/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Alcuin was born in York, Yorkshire, England in 735, according to the MacTutor archive. The archive's summary: \"Alcuin was an English mathematician who wrote elementary texts on arithmetic, geometry and astronomy.\"",
+   "lo": -1.09,
+   "la": 53.95,
+   "loc": "York",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6b00901089c3",
+   "l": "Birth of Mahāvīra",
+   "y": 800,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Mahavira/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Mahāvīra was born in possibly Mysore, India about 800, according to the MacTutor archive. The archive's summary: \"Mahāvīra was an Indian mathematician who extended the mathematics of Brahmagupta.\"",
+   "lo": 76.65,
+   "la": 12.3,
+   "loc": "Mysore",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 800",
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b64247aa2ef",
+   "l": "Birth of al-Jawhari",
+   "y": 800,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Jawhari/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Jawhari was born in possibly Baghdad, Iraq about 800, according to the MacTutor archive. The archive's summary: \"Al-Jawhari was an Islamic mathematician whose main work was a commentary on Euclid's Elements .\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 800",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6b83720d5ed8",
+   "l": "Birth of Banu Musa brothers",
+   "y": 800,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Banu_Musa/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Banu Musa brothers was born in Baghdad, (now in Iraq) about 800, according to the MacTutor archive. The archive's summary: \"The Bana Musa brothers were Islamic mathematicians whose work is almost indistinguishable.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 800",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bcd1168469e",
+   "l": "Birth of Jafar Muhammad Banu Musa",
+   "y": 800,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Banu_Musa_Muhammad/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jafar Muhammad Banu Musa was born in Baghdad, Iraq about 800, according to the MacTutor archive. The archive's summary: \"Jafar Muhammad Banu Musa was one of the three Bana Musa brothers. He wrote about conics.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 800",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bf86587f737",
+   "l": "Birth of Al-Kindi",
+   "y": 801,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kindi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Kindi was born in Kufa, Iraq about 801, according to the MacTutor archive. The archive's summary: \"Al-Kindi was an Islamic mathematician who wrote on the Indian mumber system as well as geometry and optics.\"",
+   "lo": 44.4,
+   "la": 30.03,
+   "loc": "Kufa",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 801",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bcb4397474e",
+   "l": "Birth of Ahmad Banu Musa",
+   "y": 805,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Banu_Musa_Ahmad/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ahmad Banu Musa was born in Baghdad, Iraq about 805, according to the MacTutor archive. The archive's summary: \"Ahmad Banu Musa was one of the three Bana Musa brothers. He wrote about mechanics.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 805",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6b5cdc85c6f2",
+   "l": "Birth of Hunayn ibn Ishaq",
+   "y": 808,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hunayn/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hunayn ibn Ishaq was born in Al-Hirah (now in Iraq) in 808, according to the MacTutor archive. The archive's summary: \"Hunayn ibn Ishaq was a Nestorian Christian mathematician who is most important as a translator, making Greek works available to the Islamic mathematicians.\"",
+   "lo": 44.45,
+   "la": 31.88,
+   "loc": "Al-Hirah",
+   "g": [
+    "science"
+   ],
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bdfb7654e66",
+   "l": "Birth of al-Hasan Banu Musa",
+   "y": 810,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Banu_Musa_al-Hasan/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Hasan Banu Musa was born in Baghdad, Iraq about 810, according to the MacTutor archive. The archive's summary: \"Al-Hasan Banu Musa was one of the three Bana Musa brothers. He wrote about the ellipse.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 810",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6b0289778ffe",
+   "l": "Birth of al-Mahani",
+   "y": 820,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Mahani/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Mahani was born in Mahan, Kerman, Persia (now Iran) about 820, according to the MacTutor archive. The archive's summary: \"Al-Mahani was an Islamic mathematician who tried to solve some of Archimedes' problems on cutting up spheres.\"",
+   "lo": 57.28,
+   "la": 30.07,
+   "loc": "Mahan",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 820",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6bbf85cd6726",
+   "l": "Birth of Ahmed ibn Yusuf",
+   "y": 835,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ahmed/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ahmed ibn Yusuf was born in Baghdad (now in Iraq) in 835, according to the MacTutor archive. The archive's summary: \"Ahmed ibn Yusuf was an Islamic mathematician who wrote a commentary on Euclid's Elements which influenced later European mathematicians.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bd7953d074f",
+   "l": "Birth of Thabit",
+   "y": 836,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Thabit/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Thabit was born in Harran, Mesopotamia (now Turkey) in 836, according to the MacTutor archive. The archive's summary: \"Thabit ibn Qurra was an important Islamic mathematician who worked on number theory, astronomy and statics.\"",
+   "lo": 39.0,
+   "la": 36.88,
+   "loc": "Harran",
+   "g": [
+    "science"
+   ],
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b106c507458",
+   "l": "Birth of Al-Battani",
+   "y": 850,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Battani/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Battani was born in Harran (near Urfa), Mesopotamia (now Turkey) about 850, according to the MacTutor archive. The archive's summary: \"Al-Battani or Albategnius was an Islamic astronomer and mathematician. He made important accurate measurements of the stars, moon and planets. His measurements and methods were used by later astronomers.\"",
+   "lo": 39.0,
+   "la": 36.88,
+   "loc": "Harran",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 850",
+   "mc": "TR"
+  },
+  {
+   "i": "tp6bd4dbddf93c",
+   "l": "Birth of Al-Nayrizi",
+   "y": 865,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Nayrizi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Nayrizi was born in possibly Nayriz, Iran about 865, according to the MacTutor archive. The archive's summary: \"Al-Nayrizi was an Islamic mathematician who wrote commentaries on work by Ptolemy and Euclid.\"",
+   "lo": 54.33,
+   "la": 29.2,
+   "loc": "Nayriz",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 865",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6d0289778ffe",
+   "l": "Death of al-Mahani",
+   "y": 880,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Mahani/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Mahani died in Baghdad, Iraq in 880, according to the MacTutor archive. The archive's summary: \"Al-Mahani was an Islamic mathematician who tried to solve some of Archimedes' problems on cutting up spheres.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6b251a29bbf2",
+   "l": "Birth of al-Khazin",
+   "y": 900,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khazin/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Khazin was born in Khurasan (eastern Iran) about 900, according to the MacTutor archive. The archive's summary: \"Al-Khazin was an Islamic mathematician who worked on number theory and astronomy.\"",
+   "lo": 59.22,
+   "la": 32.87,
+   "loc": "Khurasan Province",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 900",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b493d205c6f",
+   "l": "Birth of Ibrahim ibn Sinan",
+   "y": 908,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ibrahim/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ibrahim ibn Sinan was born in Baghdad, (now in Iraq) in 908, according to the MacTutor archive. The archive's summary: \"Ibrahim ibn Sinan was an Islamic mathematician and astronomer who studied geometry and in particular tangents to circles. He also made advances in the theory of integration.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6dbf85cd6726",
+   "l": "Death of Ahmed ibn Yusuf",
+   "y": 912,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ahmed/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ahmed ibn Yusuf died in Cairo, Egypt in 912, according to the MacTutor archive. The archive's summary: \"Ahmed ibn Yusuf was an Islamic mathematician who wrote a commentary on Euclid's Elements which influenced later European mathematicians.\"",
+   "lo": 31.23,
+   "la": 30.05,
+   "loc": "Cairo",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "EG"
+  },
+  {
+   "i": "tp6b5b0786ce5e",
+   "l": "Birth of Al-Uqlidisi",
+   "y": 920,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Uqlidisi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Uqlidisi was born in possibly Damascus, Syria about 920, according to the MacTutor archive. The archive's summary: \"Al-Uqlidisi was an Islamic mathematician who wrote two works on arithmetic. He may have anticipated the invention of decimals.\"",
+   "lo": 36.29,
+   "la": 33.51,
+   "loc": "Damascus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 920",
+   "mc": "SY"
+  },
+  {
+   "i": "tp6b088cb65974",
+   "l": "Birth of Al-Quhi",
+   "y": 940,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Quhi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Quhi was born in Tabaristan (now Mazanderan), Persia (now Iran) about 940, according to the MacTutor archive. The archive's summary: \"Al-Quhi was an Islamic mathematician who was a leading figure in the revival and continuation of Greek geometry.\"",
+   "lo": 53.06,
+   "la": 36.57,
+   "loc": "Mazanderan Province",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 940",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b65a633482d",
+   "l": "Birth of al-Khujandi",
+   "y": 940,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khujandi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Khujandi was born in Khujand, Tajikistan about 940, according to the MacTutor archive. The archive's summary: \"Al-Khujandi was an Islamic astronomer and mathematician. He made accurate astronomical observations and may have made some advances in trigonometry.\"",
+   "lo": 69.63,
+   "la": 40.28,
+   "loc": "Khujand",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 940",
+   "mc": "TJ"
+  },
+  {
+   "i": "tp6bf0f3488ad3",
+   "l": "Birth of Vijayanandi",
+   "y": 940,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Vijayanandi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Vijayanandi was born in Benares (now Varanasi), India about 940, according to the MacTutor archive. The archive's summary: \"Vijayanandi was an Indian mathematician and astronomer who made some contributions to trigonometry.\"",
+   "lo": 82.97,
+   "la": 25.28,
+   "loc": "Varanasi",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 940",
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b0bbda5b7ee",
+   "l": "Birth of Abu'l-Wafa",
+   "y": 940,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Abul-Wafa/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Abu'l-Wafa was born in Buzjan (near Jam), Khorasan region (now in Iran) on 10 June 940, according to the MacTutor archive. The archive's summary: \"Abu'l-Wafa was an Islamic astronomer and mathematician who wrote commentaries on the works of earlier mathematicians. He made astronomical observations and constructed accurate trigonometric tables.\"",
+   "lo": 60.67,
+   "la": 35.33,
+   "loc": "Buzjan",
+   "g": [
+    "science"
+   ],
+   "m": 6,
+   "dd": 10,
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b79891bff7d",
+   "l": "Birth of Al-Sijzi",
+   "y": 945,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Sijzi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Sijzi was born in Sijistan, Persia (now Iran) about 945, according to the MacTutor archive. The archive's summary: \"Al-Sijzi was an Islamic astronomer and mathematician who wrote on the geometry of spheres.\"",
+   "lo": 60.5,
+   "la": 31.02,
+   "loc": "Sijistan Province",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 945",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b0ce6615f11",
+   "l": "Birth of Gerbert of Aurillac",
+   "y": 946,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Gerbert/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Gerbert of Aurillac was born in Belliac, (now St-Simon) Auvergne, France in 946, according to the MacTutor archive. The archive's summary: \"Gerbert of Aurillac or Pope Sylvester II was a talented French mathematics teacher who popularised the Indo-Arabic numerals.\"",
+   "lo": 2.48,
+   "la": 44.97,
+   "loc": "Belliac",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6b380b5fa8c8",
+   "l": "Birth of al-Karaji",
+   "y": 953,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Karaji/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Karaji was born in Baghdad (now in Iraq) on 13 April 953, according to the MacTutor archive. The archive's summary: \"Al-Karaji was an Islamic mathematician who wrote about the work of earlier mathematicians and who can be regarded as the first person to free algebra from geometrical operations and replace them with the type of operations which are at the core of algebra today.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "m": 4,
+   "dd": 13,
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bd3ade34980",
+   "l": "Birth of Mansur",
+   "y": 970,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Mansur/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Mansur was born in (possibly) Khwarazm (now Kara-Kalpakskaya, Uzbekistan) in 970, according to the MacTutor archive. The archive's summary: \"Abu Nasr Mansur was an Islamic prince and mathematician who collaborated with al-Biruni on astronomy and mathematics. He discovered the sine rule for triangles.\"",
+   "lo": 59.15,
+   "la": 42.33,
+   "loc": "Khwarazm Region",
+   "g": [
+    "science"
+   ],
+   "mc": "TM"
+  },
+  {
+   "i": "tp6bfbc0174d83",
+   "l": "Birth of Kushyar ibn Labban",
+   "y": 971,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Kushyar/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Kushyar ibn Labban was born in Gilan (now in Iran) in 971, according to the MacTutor archive. The archive's summary: \"Kushyar ibn Labban was a Persian astronomer who wrote an early work on Hindu numerals.\"",
+   "lo": 49.59,
+   "la": 37.28,
+   "loc": "Gilan Province",
+   "g": [
+    "science"
+   ],
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b971d557638",
+   "l": "Birth of Al-Baghdadi",
+   "y": 980,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Baghdadi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Baghdadi was born in Baghdad, Iraq about 980, according to the MacTutor archive. The archive's summary: \"Al-Baghdadi was an Islamic mathematician who wrote about different systems of arithmetic in a work of great importance in the history of mathematics.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. AD 980",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6be3c6f33aa6",
+   "l": "Birth of al-Jayyani",
+   "y": 989,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Jayyani/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Jayyani was born in Cordoba, Andalusia (now Spain) in 989, according to the MacTutor archive. The archive's summary: \"Al-Jayyani was an Islamic mathematician working in Spain. He wrote important commentaries on Euclid's Elements and he wrote the first treatise on spherical trigonometry.\"",
+   "lo": -4.77,
+   "la": 37.88,
+   "loc": "Córdoba",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6be590d9282a",
+   "l": "Birth of al-Nasawi",
+   "y": 1010,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Nasawi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Nasawi was born in possibly Nasa, Khurasan,Iran about 1010, according to the MacTutor archive. The archive's summary: \"Al-Nasawi was an Islamic mathematician who wrote summaries of some of Euclid's Elements .\"",
+   "lo": 59.22,
+   "la": 32.87,
+   "loc": "Khurasan Province",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1010",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6b120d8b9b3c",
+   "l": "Birth of Sripati",
+   "y": 1019,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Sripati/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Sripati was born in (probably) Rohinikhanda, Maharashtra, India in 1019, according to the MacTutor archive. The archive's summary: \"Sripati was an Indian who wrote works on astronomy and arithmetic.\"",
+   "lo": 75.92,
+   "la": 20.0,
+   "loc": "Rohinikhanda",
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b2ab67f6891",
+   "l": "Birth of al-Zarqali",
+   "y": 1029,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Zarqali/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Zarqali was born in Córdoba, Spain in 1029, according to the MacTutor archive. The archive's summary: \"Al-Zarkali was a Spanish Muslim instrument maker, astrologer and important astronomer. He invented a form of the astrolabe.\"",
+   "lo": -4.77,
+   "la": 37.88,
+   "loc": "Córdoba",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6bdb1cf93cd3",
+   "l": "Birth of Shen Kua",
+   "y": 1031,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Shen_Kua/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Shen Kua was born in Hangzhou, Zhejiang province, China in 1031, according to the MacTutor archive. The archive's summary: \"Shen Kua was a Chinese scholar who wrote on a wide variety of topics including mathematics, music, astronomy, calendars, cartography, geology, optics and medicine.\"",
+   "lo": 120.17,
+   "la": 30.25,
+   "loc": "Hangzhou",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b1cb8555b4f",
+   "l": "Birth of Brahmadeva",
+   "y": 1060,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmadeva/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Brahmadeva was born in (possibly) Mathura, India about 1060, according to the MacTutor archive. The archive's summary: \"Brahmadeva was an Indian mathematician who wrote a commentary on the work of Aryabhata I.\"",
+   "lo": 77.72,
+   "la": 27.45,
+   "loc": "Mathura",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1060",
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b1a52173707",
+   "l": "Birth of Abraham bar Hiyya",
+   "y": 1070,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Abraham/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Abraham bar Hiyya was born in Barcelona (now Spain) in 1070, according to the MacTutor archive. The archive's summary: \"Abraham bar Hiyya was a Spanish Jewish mathematician and astronomer. He wrote the first book to introduce Islamic algebra to Europe.\"",
+   "lo": 2.18,
+   "la": 41.37,
+   "loc": "Barcelona",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6bd4914cb1d3",
+   "l": "Birth of Adelard",
+   "y": 1075,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Adelard/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Adelard was born in Bath, England in 1075, according to the MacTutor archive. The archive's summary: \"Adelard was an English philosopher who translated Arabic mathematical works into Latin.\"",
+   "lo": -2.35,
+   "la": 51.38,
+   "loc": "Bath",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6b3e1dc9787e",
+   "l": "Birth of Hemchandra",
+   "y": 1089,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hemchandra/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hemchandra was born in Dhandhuka, Gujarat, India in 1089, according to the MacTutor archive. The archive's summary: \"Hemchandra was a Sanskrit scholar who published works on science, languages and philosophy.\"",
+   "lo": 71.98,
+   "la": 22.37,
+   "loc": "Dhandhuka",
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b6af422b240",
+   "l": "Birth of Rabbi Ben Ezra",
+   "y": 1092,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ezra/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Rabbi Ben Ezra was born in Tudela, Emirate of Saragossa (now Spain) in 1092, according to the MacTutor archive. The archive's summary: \"Rabbi Ben Ezra worked in Islamic Spain and wrote works which introduced Islamic mathematics and Indian number systems to Europe.\"",
+   "lo": -1.6,
+   "la": 42.07,
+   "loc": "Tudela",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6b7fce3008c0",
+   "l": "Birth of Jabir ibn Aflah",
+   "y": 1100,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Jabir_ibn_Aflah/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jabir ibn Aflah was born in possibly Seville (now Spain) about 1100, according to the MacTutor archive. The archive's summary: \"Jabir ibn Aflah or Geber was an Spanish Islamic mathematician whose works were translated into Latin and so became available to European mathematicians.\"",
+   "lo": -5.98,
+   "la": 37.38,
+   "loc": "Seville",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1100",
+   "mc": "ES"
+  },
+  {
+   "i": "tp6d2ab67f6891",
+   "l": "Death of al-Zarqali",
+   "y": 1100,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Zarqali/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Zarqali died in Córdoba, Spain on 15 October 1100, according to the MacTutor archive. The archive's summary: \"Al-Zarkali was a Spanish Muslim instrument maker, astrologer and important astronomer. He invented a form of the astrolabe.\"",
+   "lo": -4.77,
+   "la": 37.88,
+   "loc": "Córdoba",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 10,
+   "dd": 15,
+   "mc": "ES"
+  },
+  {
+   "i": "tp6bc506d9e147",
+   "l": "Birth of Gherard",
+   "y": 1114,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Gherard/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Gherard was born in Cremona (now Italy) in 1114, according to the MacTutor archive. The archive's summary: \"Gherard of Cremona was an Italian mathematician who worked in Spain and translated mathematical works from Arabic into Latin.\"",
+   "lo": 10.03,
+   "la": 45.14,
+   "loc": "Cremona",
+   "g": [
+    "science"
+   ],
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b80faf460fa",
+   "l": "Birth of Al-Samawal",
+   "y": 1130,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Samawal/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Samawal was born in Baghdad, Iraq about 1130, according to the MacTutor archive. The archive's summary: \"Al-Samawal was an Islamic mathematician who was able to extend the arithmetic operations to handle polynomials. He used an early form of induction.\"",
+   "lo": 44.42,
+   "la": 33.33,
+   "loc": "Baghdad",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1130",
+   "mc": "IQ"
+  },
+  {
+   "i": "tp6bf35b7b6f6e",
+   "l": "Birth of Sharaf al-Din al-Tusi",
+   "y": 1135,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Sharaf/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Sharaf al-Din al-Tusi was born in Tus, Khorasan (now Iran) about 1135, according to the MacTutor archive. The archive's summary: \"Sharaf al-Tusi was an Islamic mathematician who wrote a treatise on cubic equations.\"",
+   "lo": 59.57,
+   "la": 36.45,
+   "loc": "Tus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1135",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6d1a52173707",
+   "l": "Death of Abraham bar Hiyya",
+   "y": 1136,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Abraham/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Abraham bar Hiyya died in Provence, France in 1136, according to the MacTutor archive. The archive's summary: \"Abraham bar Hiyya was a Spanish Jewish mathematician and astronomer. He wrote the first book to introduce Islamic algebra to Europe.\"",
+   "lo": 6.0,
+   "la": 44.0,
+   "loc": "Provence",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6be3521fcfeb",
+   "l": "Birth of Reinher of Paderborn",
+   "y": 1140,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Reinher/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Reinher of Paderborn was born in Paderborn, Roman Empire, now Germany about 1140, according to the MacTutor archive. The archive's summary: \"Reinher of Paderborn was a German mathematician who worked on the mathematics of the calendar and in particular on the calculation of Easter.\"",
+   "lo": 8.77,
+   "la": 51.72,
+   "loc": "Paderborn",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1140",
+   "mc": "DE"
+  },
+  {
+   "i": "tp6d6af422b240",
+   "l": "Death of Rabbi Ben Ezra",
+   "y": 1167,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ezra/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Rabbi Ben Ezra died in Calahorra, Spain in 1167, according to the MacTutor archive. The archive's summary: \"Rabbi Ben Ezra worked in Islamic Spain and wrote works which introduced Islamic mathematics and Indian number systems to Europe.\"",
+   "lo": -1.965,
+   "la": 42.305,
+   "loc": "Calahorra",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6b681ef242f2",
+   "l": "Birth of Robert Grosseteste",
+   "y": 1168,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Grosseteste/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Robert Grosseteste was born in Stradbroke, Suffolk, England in 1168, according to the MacTutor archive. The archive's summary: \"Robert Grosseteste was an English bishop who worked on geometry, optics and astronomy and made Latin translations of many Greek and Arabic scientific writings.\"",
+   "lo": 1.27,
+   "la": 52.32,
+   "loc": "Stradbroke",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6d3e1dc9787e",
+   "l": "Death of Hemchandra",
+   "y": 1173,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Hemchandra/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Hemchandra died in Gujarat, India in 1173, according to the MacTutor archive. The archive's summary: \"Hemchandra was a Sanskrit scholar who published works on science, languages and philosophy.\"",
+   "lo": 71.838,
+   "la": 23.156,
+   "loc": "Gujarat",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
+  },
+  {
+   "i": "tp6bde476c1607",
+   "l": "Birth of Li Zhi",
+   "y": 1192,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Li_Zhi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Li Zhi was born in Ta-hsing (now Beijing), China in 1192, according to the MacTutor archive. The archive's summary: \"Li Zhi was a Chinese mathematician who described methods for solving equations.\"",
+   "lo": 116.38,
+   "la": 39.92,
+   "loc": "Beijing",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b6c1a94ae1e",
+   "l": "Birth of John Sacrobosco",
+   "y": 1195,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Sacrobosco/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "John Sacrobosco was born in (possibly) Halifax, Yorkshire, England about 1195, according to the MacTutor archive. The archive's summary: \"John of Holywood or Johannes de Sacrobosco was an English scholar who wrote an important text on astronomy and promoted Arabic methods of arithmetic and algebra.\"",
+   "lo": -1.87,
+   "la": 53.72,
+   "loc": "Halifax",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1195",
+   "mc": "GB"
+  },
+  {
+   "i": "tp6bab380a36b6",
+   "l": "Birth of Albertus",
+   "y": 1200,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Albertus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Albertus was born in Lauingen an der Donau, Swabia (now Germany) about 1200, according to the MacTutor archive. The archive's summary: \"Albert ( or Albertus Magnus ) was a German Dominican who wrote a commentary on Euclid's Elements . He was made a Saint in 1931 and, in 1941 , was made patron of natural scientists.\"",
+   "lo": 10.43,
+   "la": 48.57,
+   "loc": "Lauingen an der Donau",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1200",
+   "mc": "DE"
+  },
+  {
+   "i": "tp6b1fbb1a2968",
+   "l": "Birth of Qin Jiushao",
+   "y": 1202,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Qin Jiushao was born in Puzhou (Anyue), Szechwan province, China in 1202, according to the MacTutor archive. The archive's summary: \"Qin Jiushao was a Chinese mathematician who wrote an important study Shushu Jiuzang on equations, including the Chinese Remainder Theorem.\"",
+   "lo": 105.33,
+   "la": 30.1,
+   "loc": "Anyue County",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6ba1a854cf98",
+   "l": "Birth of Roger Bacon",
+   "y": 1214,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bacon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Roger Bacon was born in Ilchester, Somerset, England in 1214, according to the MacTutor archive. The archive's summary: \"Roger Bacon was an English mathematician. His most important mathematical contribution is the application of geometry to optics.\"",
+   "lo": -2.68,
+   "la": 51.0,
+   "loc": "Ilchester",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6b47cf292b27",
+   "l": "Birth of Johannes Campanus",
+   "y": 1220,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Campanus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Johannes Campanus was born in Novara (now Italy) in 1220, according to the MacTutor archive. The archive's summary: \"Johannes Campanus was an Italian mathematician who published a Latin edition of Euclid's Elements . He also wrote on astronomy.\"",
+   "lo": 8.64,
+   "la": 45.44,
+   "loc": "Novara",
+   "g": [
+    "science"
+   ],
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b87b568ba8e",
+   "l": "Birth of Jordanus Nemorarius",
+   "y": 1225,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Jordanus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jordanus Nemorarius was born in Borgentreich (near Warburg), Germany in 1225, according to the MacTutor archive. The archive's summary: \"Jordanus Nemorarius was a German scholar who wrote several books on arithmetic, algebra, geometry and astronomy. He was among the first to use letters to replace numbers in algebraic calculations.\"",
+   "lo": 9.21,
+   "la": 51.57,
+   "loc": "Borgentreich",
+   "g": [
+    "science"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tp6b97b9f4cd6a",
+   "l": "Birth of Guo Shoujing",
+   "y": 1231,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Guo_Shoujing/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Guo Shoujing was born in Xingtai, Hebei province, China in 1231, according to the MacTutor archive. The archive's summary: \"Guo Shoujing was a Chinese astronomer who worked on spherical trigonometry and the calendar.\"",
+   "lo": 114.48,
+   "la": 37.07,
+   "loc": "Xingtai",
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b4c9729e6f1",
+   "l": "Birth of Ramon Llull",
+   "y": 1235,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Llull/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ramon Llull was born in Majorca (now Spain) in 1235, according to the MacTutor archive. The archive's summary: \"Ramon Llull was a Majorcan philosopher whose logical methods influenced Leibniz.\"",
+   "lo": 2.98,
+   "la": 39.62,
+   "loc": "Majorca",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6b164778a54e",
+   "l": "Birth of Jacob ben Tibbon",
+   "y": 1236,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Tibbon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jacob ben Tibbon was born in Marseilles, Spain (now France) in 1236, according to the MacTutor archive. The archive's summary: \"Jacob ben Tibbon was a French Jewish medical doctor who translated Arabic versions of Greek mathematics into Hebrew.\"",
+   "lo": 5.38,
+   "la": 43.3,
+   "loc": "Marseilles",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6b85004ce914",
+   "l": "Birth of Yang Hui",
+   "y": 1238,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Yang_Hui/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Yang Hui was born in Qiantang (now Hangzhou), Chekiang province, China about 1238, according to the MacTutor archive. The archive's summary: \"Yang Hui was a Chinese mathematician who wrote several outstanding mathematical texts. These contained solutions of quadratic equations as well as Pascal's triangle and magic squares.\"",
+   "lo": 120.17,
+   "la": 30.25,
+   "loc": "Hangzhou",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1238",
+   "mc": "CN"
+  },
+  {
+   "i": "tp6bdf5c1d21f1",
+   "l": "Birth of Shams al-Din al-Samarqandi",
+   "y": 1250,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Samarqandi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Shams al-Din al-Samarqandi was born in Samarkand, Uzbekistan about 1250, according to the MacTutor archive. The archive's summary: \"Shams al-Samarqandi was an Islamic mathematician who wrote works on theology, logic, philosophy, mathematics and astronomy.\"",
+   "lo": 66.98,
+   "la": 39.7,
+   "loc": "Samarkand",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1250",
+   "mc": "UZ"
+  },
+  {
+   "i": "tp6d6c1a94ae1e",
+   "l": "Death of John Sacrobosco",
+   "y": 1256,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Sacrobosco/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "John Sacrobosco died in Paris, France in 1256, according to the MacTutor archive. The archive's summary: \"John of Holywood or Johannes de Sacrobosco was an English scholar who wrote an important text on astronomy and promoted Arabic methods of arithmetic and algebra.\"",
+   "lo": 2.35,
+   "la": 48.85,
+   "loc": "Paris",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6bd943c3f7a6",
+   "l": "Birth of Ibn al-Banna",
+   "y": 1256,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Banna/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ibn al-Banna was born in Marrakesh, Morocco on 29 December 1256, according to the MacTutor archive. The archive's summary: \"Ibn al-Banna was an Islamic mathematician who wrote a large number of works including an introduction to Euclid's Elements , an algebra text and various works on astronomy.\"",
+   "lo": -8.02,
+   "la": 31.63,
+   "loc": "Marrakesh",
+   "g": [
+    "science"
+   ],
+   "m": 12,
+   "dd": 29,
+   "mc": "MA"
+  },
+  {
+   "i": "tp6b66aa940fc2",
+   "l": "Birth of Zhu Shijie",
+   "y": 1260,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhu_Shijie/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zhu Shijie was born in Yan-shan, near Peking (now Beijing) China about 1260, according to the MacTutor archive. The archive's summary: \"Zhu Shijie or Chu Shih-Chieh was a Chinese mathematician who developed methods for handling simultaneous equations.\"",
+   "lo": 116.38,
+   "la": 39.92,
+   "loc": "Beijing",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1260",
+   "mc": "CN"
+  },
+  {
+   "i": "tp6d1fbb1a2968",
+   "l": "Death of Qin Jiushao",
+   "y": 1261,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qin_Jiushao/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Qin Jiushao died in Meizhou (now Meixian), Guangtong province, China in 1261, according to the MacTutor archive. The archive's summary: \"Qin Jiushao was a Chinese mathematician who wrote an important study Shushu Jiuzang on equations, including the Chinese Remainder Theorem.\"",
+   "lo": 116.12,
+   "la": 24.3,
+   "loc": "Meizhou",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "CN"
+  },
+  {
+   "i": "tp6be0e99f211f",
+   "l": "Birth of Zhao Youqin",
+   "y": 1271,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Zhao_Youqin/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Zhao Youqin was born in Poyang, now Jiangxi province, China on 26 July 1271, according to the MacTutor archive. The archive's summary: \"Zhao Youqin was a Chinese mathematician and astronomer who published work on the structure of the universe. He described how to calculate π.\"",
+   "lo": 116.7,
+   "la": 29.0,
+   "loc": "Poyang",
+   "g": [
+    "science"
+   ],
+   "m": 7,
+   "dd": 26,
+   "mc": "CN"
+  },
+  {
+   "i": "tp6b60756d606c",
+   "l": "Birth of Levi ben Gerson",
+   "y": 1288,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Levi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Levi ben Gerson was born in Bagnols now Bagnols sur Cèze, Provence, France in 1288, according to the MacTutor archive. The archive's summary: \"Levi ben Gerson was a French scholar who wrote on trigonometry as well as astronomy and philosophy.\"",
+   "lo": 4.62,
+   "la": 44.17,
+   "loc": "Bagnols-sur-Cèze",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6bdb3b25489e",
+   "l": "Birth of William of Ockham",
+   "y": 1288,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ockham/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "William of Ockham was born in Ockham (near Ripley, Surrey), England about 1288, according to the MacTutor archive. The archive's summary: \"William of Ockham was an English mathematician and philosopher best known for Ockham's razor , one version of which is: It is vain to do with more what can be done with less .\"",
+   "lo": -0.46,
+   "la": 51.29,
+   "loc": "Ockham",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1288",
+   "mc": "GB"
+  },
+  {
+   "i": "tp6b49107b5ee4",
+   "l": "Birth of Thomas Bradwardine",
+   "y": 1295,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bradwardine/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Thomas Bradwardine was born in Chichester, England about 1295, according to the MacTutor archive. The archive's summary: \"Thomas Bradwardine was an English mathematician and theologian who examined Aristotle's theories of dynamics.\"",
+   "lo": -0.79,
+   "la": 50.82,
+   "loc": "Chichester",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1295",
+   "mc": "GB"
+  },
+  {
+   "i": "tp6d164778a54e",
+   "l": "Death of Jacob ben Tibbon",
+   "y": 1305,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Tibbon/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jacob ben Tibbon died in Montpellier, France in 1305, according to the MacTutor archive. The archive's summary: \"Jacob ben Tibbon was a French Jewish medical doctor who translated Arabic versions of Greek mathematics into Hebrew.\"",
+   "lo": 3.88,
+   "la": 43.63,
+   "loc": "Montpellier",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6b9e822661f2",
+   "l": "Birth of Albert of Saxony",
+   "y": 1316,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Albert/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Albert of Saxony was born in Rickensdorf, Helmstedt, Lower Saxony (now Germany) in 1316, according to the MacTutor archive. The archive's summary: \"Albert of Saxony was a German mathematician who acted mainly as a transmitter of the mathematics of others.\"",
+   "lo": 11.02,
+   "la": 52.23,
+   "loc": "Helmstedt",
+   "g": [
+    "science"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tp6ba9e36fae34",
+   "l": "Birth of Al-Khalili",
+   "y": 1320,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khalili/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Khalili was born in possibly Damascus, Syria about 1320, according to the MacTutor archive. The archive's summary: \"Al-Khalili was an Islamic astronomer who compiled extensive tables for astronomical use.\"",
+   "lo": 36.29,
+   "la": 33.51,
+   "loc": "Damascus",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1320",
+   "mc": "SY"
+  },
+  {
+   "i": "tp6d2580d50478",
+   "l": "Death of Al-Farisi",
+   "y": 1320,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Farisi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Farisi died in Tabriz, Iran about 1320, according to the MacTutor archive. The archive's summary: \"Al-Farisi was an Islamic mathematician who made two major contributions to mathematics, one on light, the other on number theory.\"",
+   "lo": 46.299,
+   "la": 38.088,
+   "loc": "Tabriz",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1320",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6dd943c3f7a6",
+   "l": "Death of Ibn al-Banna",
+   "y": 1321,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Banna/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ibn al-Banna died in Marrakesh, Morocco on 13 July 1321, according to the MacTutor archive. The archive's summary: \"Ibn al-Banna was an Islamic mathematician who wrote a large number of works including an introduction to Euclid's Elements , an algebra text and various works on astronomy.\"",
+   "lo": -8.02,
+   "la": 31.63,
+   "loc": "Marrakesh",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 7,
+   "dd": 13,
+   "mc": "MA"
+  },
+  {
+   "i": "tp6bed2a8271db",
+   "l": "Birth of Nicholas Oresme",
+   "y": 1323,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Nicholas Oresme was born in Allemagne (west of Riez), France in 1323, according to the MacTutor archive. The archive's summary: \"Nicole Oresme was a French mathematician who invented coordinate geometry long before Descartes. He was the first to use a fractional exponent and also worked on infinite series.\"",
+   "lo": -0.37,
+   "la": 49.18,
+   "loc": "Caen",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6d60756d606c",
+   "l": "Death of Levi ben Gerson",
+   "y": 1344,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Levi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Levi ben Gerson died in Avignon, France on 20 April 1344, according to the MacTutor archive. The archive's summary: \"Levi ben Gerson was a French scholar who wrote on trigonometry as well as astronomy and philosophy.\"",
+   "lo": 4.808,
+   "la": 43.949,
+   "loc": "Avignon",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 4,
+   "dd": 20,
+   "mc": "FR"
+  },
+  {
+   "i": "tp6b7c417af4bd",
+   "l": "Birth of Madhava",
+   "y": 1350,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Madhava/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Madhava was born in Sangamagrama (near Cochin), Kerala, India in 1350, according to the MacTutor archive. The archive's summary: \"Madhava was a mathematician from South India. He made some important advances in infinite series including finding the expansions for trigonometric functions.\"",
+   "lo": 76.42,
+   "la": 10.08,
+   "loc": "Cochin",
+   "g": [
+    "science"
+   ],
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b8f5e9b184f",
+   "l": "Birth of Qadi Zada",
+   "y": 1364,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qadi_Zada/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Qadi Zada was born in Bursa, Turkey in 1364, according to the MacTutor archive. The archive's summary: \"Qadi Zada was an Islamic mathematician who wrote a number of commentaries of works on mathematics and astronomy.\"",
+   "lo": 29.07,
+   "la": 40.18,
+   "loc": "Bursa",
+   "g": [
+    "science"
+   ],
+   "mc": "TR"
+  },
+  {
+   "i": "tp6bf3463a0bc0",
+   "l": "Birth of Paramesvara",
+   "y": 1370,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Paramesvara/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Paramesvara was born in Alattur, Kerala, India about 1370, according to the MacTutor archive. The archive's summary: \"Paramesvara was an Indian astronomer and mathematician who wrote many commentaries on earlier works as well as making observations.\"",
+   "lo": 76.53,
+   "la": 10.65,
+   "loc": "Alathur",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1370",
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b168e12deec",
+   "l": "Birth of al-Kashi",
+   "y": 1380,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "al-Kashi was born in Kashan, Iran about 1380, according to the MacTutor archive. The archive's summary: \"Jamshid al-Kashi was an Islamic mathematician who published some important teaching works and anticipated Stevin's work on decimals.\"",
+   "lo": 51.48,
+   "la": 33.98,
+   "loc": "Kashan",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1380",
+   "mc": "IR"
+  },
+  {
+   "i": "tp6ded2a8271db",
+   "l": "Death of Nicholas Oresme",
+   "y": 1382,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Oresme/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Nicholas Oresme died in Lisieux, France on 11 July 1382, according to the MacTutor archive. The archive's summary: \"Nicole Oresme was a French mathematician who invented coordinate geometry long before Descartes. He was the first to use a fractional exponent and also worked on infinite series.\"",
+   "lo": 0.23,
+   "la": 49.13,
+   "loc": "Lisieux",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 7,
+   "dd": 11,
+   "mc": "FR"
+  },
+  {
+   "i": "tp6bd271c8a288",
+   "l": "Birth of Ali Qushji",
+   "y": 1403,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qushji/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ali Qushji was born in Samarkand, Timurid Empire, now Uzbekistan in 1403, according to the MacTutor archive. The archive's summary: \"Ali Qushji was an Islamic astronomer and mathematician, born in what is now Uzbekistan, who worked at observatories in Samarkand and Constantinople and whose results influenced Copernicus to produce his heliocentric system.\"",
+   "lo": 66.98,
+   "la": 39.7,
+   "loc": "Samarkand",
+   "g": [
+    "science"
+   ],
+   "mc": "UZ"
+  },
+  {
+   "i": "tp6b42f8289a36",
+   "l": "Birth of Leone Battista Alberti",
+   "y": 1404,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Alberti/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Leone Battista Alberti was born in Genoa, French Empire (now Italy) on 18 February 1404, according to the MacTutor archive. The archive's summary: \"Leone Alberti was an Italian mathematician who wrote the first general treatise on the laws of perspective and also wrote a book on cryptography containing the first example of a frequency table.\"",
+   "lo": 8.95,
+   "la": 44.4,
+   "loc": "Genoa",
+   "g": [
+    "science"
+   ],
+   "m": 2,
+   "dd": 18,
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b57a588e3ac",
+   "l": "Birth of Al-Qalasadi",
+   "y": 1412,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Qalasadi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Qalasadi was born in Bastah (now Baza, Spain) in 1412, according to the MacTutor archive. The archive's summary: \"Al-Qalasadi was a Spanish Islamic mathematician who took the first steps toward the introduction of algebraic symbolism by using letters in place of numbers.\"",
+   "lo": -2.77,
+   "la": 37.5,
+   "loc": "Baza",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6b18f8db35bd",
+   "l": "Birth of Piero della Francesca",
+   "y": 1420,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Francesca/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Piero della Francesca was born in Borgo San Sepolcro (now Sansepolcro, Italy) in June 1420, according to the MacTutor archive. The archive's summary: \"Piero della Francesca was an Italian artist who pioneered the use of perspective in Renaissance art and went on to write several mathematical treatises.\"",
+   "lo": 12.16,
+   "la": 43.58,
+   "loc": "Sansepolcro",
+   "g": [
+    "science"
+   ],
+   "m": 6,
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b5d92487b61",
+   "l": "Birth of Georg Peurbach",
+   "y": 1423,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Peurbach/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Georg Peurbach was born in Peuerbach, Austria on 30 May 1423, according to the MacTutor archive. The archive's summary: \"Georg Peurbach was an Austrian astronomer who published observations as well as a textbook on trigonometric calculation.\"",
+   "lo": 13.77,
+   "la": 48.35,
+   "loc": "Peuerbach",
+   "g": [
+    "science"
+   ],
+   "m": 5,
+   "dd": 30,
+   "mc": "AT"
+  },
+  {
+   "i": "tp6b539ba10d24",
+   "l": "Birth of Piero Borgi",
+   "y": 1424,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Borgi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Piero Borgi was born in Venice, Venetian States (now Italy) about 1424, according to the MacTutor archive. The archive's summary: \"Piero Borgi was the author of the best known 15 th Century Italian arithmetic books.\"",
+   "lo": 12.32,
+   "la": 45.42,
+   "loc": "Venice",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1424",
+   "mc": "IT"
+  },
+  {
+   "i": "tp6d8f5e9b184f",
+   "l": "Death of Qadi Zada",
+   "y": 1436,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qadi_Zada/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Qadi Zada died in Samarkand, Uzbekistan in 1436, according to the MacTutor archive. The archive's summary: \"Qadi Zada was an Islamic mathematician who wrote a number of commentaries of works on mathematics and astronomy.\"",
+   "lo": 66.98,
+   "la": 39.7,
+   "loc": "Samarkand",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "UZ"
+  },
+  {
+   "i": "tp6b3d0a79e770",
+   "l": "Birth of Nilakantha",
+   "y": 1444,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Nilakantha/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Nilakantha was born in Trikkantiyur (near Tirur), Kerala, India on 14 June 1444, according to the MacTutor archive. The archive's summary: \"Nilakantha was a mathematician and astronomer from South India who wrote texts on both astronomy and infinite series.\"",
+   "lo": 75.92,
+   "la": 10.92,
+   "loc": "Tirur",
+   "g": [
+    "science"
+   ],
+   "m": 6,
+   "dd": 14,
+   "mc": "IN"
+  },
+  {
+   "i": "tp6b5651238959",
+   "l": "Birth of Nicolas Chuquet",
+   "y": 1445,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Chuquet/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Nicolas Chuquet was born in Paris, France in 1445, according to the MacTutor archive. The archive's summary: \"Nicolas Chuquet was a French mathematician who wrote the earliest French algebra book.\"",
+   "lo": 2.35,
+   "la": 48.85,
+   "loc": "Paris",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6bc38799e5e5",
+   "l": "Birth of Luca Pacioli",
+   "y": 1445,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Pacioli/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Luca Pacioli was born in Sansepolcro (now Italy) in 1445, according to the MacTutor archive. The archive's summary: \"Luca Pacioli was an Italian mathematician who published the influential book Summa in 1494 giving a summary of all the mathematics known at that time.\"",
+   "lo": 12.16,
+   "la": 43.58,
+   "loc": "Sansepolcro",
+   "g": [
+    "science"
+   ],
+   "mc": "IT"
+  },
+  {
+   "i": "tp6d5d92487b61",
+   "l": "Death of Georg Peurbach",
+   "y": 1461,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Peurbach/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Georg Peurbach died in Vienna, Austria on 8 April 1461, according to the MacTutor archive. The archive's summary: \"Georg Peurbach was an Austrian astronomer who published observations as well as a textbook on trigonometric calculation.\"",
+   "lo": 16.35,
+   "la": 48.2,
+   "loc": "Vienna",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 4,
+   "dd": 8,
+   "mc": "AT"
+  },
+  {
+   "i": "tp6bc42ee1e60d",
+   "l": "Birth of Johannes Widman",
+   "y": 1462,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Widman/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Johannes Widman was born in Eger, Bohemia (now Cheb, Czechia) in 1462, according to the MacTutor archive. The archive's summary: \"Johannes Widman was a German mathematician who is best remembered for an early arithmetic book which contains the first appearance of + and – signs.\"",
+   "lo": 12.37,
+   "la": 50.08,
+   "loc": "Cheb",
+   "g": [
+    "science"
+   ],
+   "mc": "CZ"
+  },
+  {
+   "i": "tp6b29374800cd",
+   "l": "Birth of Scipione del Ferro",
+   "y": 1465,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ferro/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Scipione del Ferro was born in Bologna (now Italy) on 6 February 1465, according to the MacTutor archive. The archive's summary: \"Scipione del Ferro was an Italian mathematician who is famous for being the first to find a formula to solve a cubic equation.\"",
+   "lo": 11.34,
+   "la": 44.49,
+   "loc": "Bologna",
+   "g": [
+    "science"
+   ],
+   "m": 2,
+   "dd": 6,
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b1662e6151c",
+   "l": "Birth of Johann Werner",
+   "y": 1468,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Werner/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Johann Werner was born in Nuremberg, Germany on 14 February 1468, according to the MacTutor archive. The archive's summary: \"Johann Werner was a German mathematician whose main work was on astronomy, mathematics and geography.\"",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "g": [
+    "science"
+   ],
+   "m": 2,
+   "dd": 14,
+   "mc": "DE"
+  },
+  {
+   "i": "tp6b796268bc00",
+   "l": "Birth of John Maior",
+   "y": 1469,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Maior/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "John Maior was born in Gleghornie (near Haddington), Scotland in 1469, according to the MacTutor archive. The archive's summary: \"John Maior was a Scottish mathematician who worked in Paris and St Andrews where he taught logic and theology.\"",
+   "lo": -2.78,
+   "la": 55.97,
+   "loc": "Haddington",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6b40aa145b55",
+   "l": "Birth of Estienne de la Roche",
+   "y": 1470,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/La_Roche/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Estienne de la Roche was born in Lyon, France about 1470, according to the MacTutor archive. The archive's summary: \"Estienne de la Roche as a French mathematician who published an arithmetic book with good notation for powers and roots.\"",
+   "lo": 4.83,
+   "la": 45.77,
+   "loc": "Lyon",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1470",
+   "mc": "FR"
+  },
+  {
+   "i": "tp6bf2aa354b2c",
+   "l": "Birth of Charles de Bouvelles",
+   "y": 1471,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bouvelles/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Charles de Bouvelles was born in Soyecourt, near Amiens, Picardy, France in 1471, according to the MacTutor archive. The archive's summary: \"Charles de Bouvelles was a French priest who wrote works on geometry and philosophy.\"",
+   "lo": 2.32,
+   "la": 49.89,
+   "loc": "Amiens",
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6ba88fb8b7c9",
+   "l": "Birth of Cuthbert Tunstall",
+   "y": 1474,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Tunstall/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Cuthbert Tunstall was born in Hackforth, Yorkshire, England in 1474, according to the MacTutor archive. The archive's summary: \"Cuthbert Tunstall wrote the first printed work published in England devoted exclusively to mathematics.\"",
+   "lo": -1.63,
+   "la": 54.34,
+   "loc": "Hackforth",
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tp6dd271c8a288",
+   "l": "Death of Ali Qushji",
+   "y": 1474,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Qushji/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Ali Qushji died in Constantinople, now Istanbul, Turkey on 16 December 1474, according to the MacTutor archive. The archive's summary: \"Ali Qushji was an Islamic astronomer and mathematician, born in what is now Uzbekistan, who worked at observatories in Samarkand and Constantinople and whose results influenced Copernicus to produce his heliocentric system.\"",
+   "lo": 28.976,
+   "la": 41.012,
+   "loc": "Constantinople",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 12,
+   "dd": 16,
+   "mc": "TR"
+  },
+  {
+   "i": "tp6b42f84f42ea",
+   "l": "Birth of Roger Collingwood",
+   "y": 1480,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Collingwood_Roger/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Roger Collingwood was born in Diocese of Durham, England about 1480, according to the MacTutor archive. The archive's summary: \"Roger Collingwood was one of the first professional mathematics lecturers, and, alongside service in the Church, was responsible for the mathematical text, Arithmetica experimentalis .\"",
+   "lo": -1.57,
+   "la": 54.77,
+   "loc": "Durham",
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1480",
+   "mc": "GB"
+  },
+  {
+   "i": "tp6bdf9ed4b6df",
+   "l": "Birth of Juan de Ortega",
+   "y": 1480,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ortega/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Juan de Ortega was born in Palencia (now Spain) in 1480, according to the MacTutor archive. The archive's summary: \"Juan de Ortega was a Spanish mathematician who devised an original method of extracting square roots.\"",
+   "lo": -4.51,
+   "la": 41.03,
+   "loc": "Palencia",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6d57a588e3ac",
+   "l": "Death of Al-Qalasadi",
+   "y": 1486,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Qalasadi/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Al-Qalasadi died in Béja, Tunisia in 1486, according to the MacTutor archive. The archive's summary: \"Al-Qalasadi was a Spanish Islamic mathematician who took the first steps toward the introduction of algebraic symbolism by using letters in place of numbers.\"",
+   "lo": 9.18,
+   "la": 36.73,
+   "loc": "Béja",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "TN"
+  },
+  {
+   "i": "tp6b45ce90f4c0",
+   "l": "Birth of Gaspar Lax",
+   "y": 1487,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Lax/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Gaspar Lax was born in Sarinena, Aragon (now Spain) in 1487, according to the MacTutor archive. The archive's summary: \"Gaspar Lax was a Spanish scholar who published several mathematics books based on the work of earlier mathematicians.\"",
+   "lo": -0.17,
+   "la": 41.8,
+   "loc": "Sariñena",
+   "g": [
+    "science"
+   ],
+   "mc": "ES"
+  },
+  {
+   "i": "tp6bc15e72a236",
+   "l": "Birth of Michael Stifel",
+   "y": 1487,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Michael Stifel was born in Esslingen, Germany in 1487, according to the MacTutor archive. The archive's summary: \"Michael Stifel was a German mathematician who invented logarithms independently of Napier using a totally different approach.\"",
+   "lo": 9.18,
+   "la": 48.78,
+   "loc": "Stuttgart",
+   "g": [
+    "science"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tp6d5651238959",
+   "l": "Death of Nicolas Chuquet",
+   "y": 1488,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Chuquet/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Nicolas Chuquet died in Lyon, France in 1488, according to the MacTutor archive. The archive's summary: \"Nicolas Chuquet was a French mathematician who wrote the earliest French algebra book.\"",
+   "lo": 4.83,
+   "la": 45.77,
+   "loc": "Lyon",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6b74b2f874b6",
+   "l": "Birth of Adam Ries",
+   "y": 1492,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ries/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Adam Ries was born in Staffelstein (near Bamberg), Upper Franconia (now Germany) on 23 December 1492, according to the MacTutor archive. The archive's summary: \"Adam Ries was a German mathematician who published one of the first widely available arithmetic texts.\"",
+   "lo": 10.97,
+   "la": 50.1,
+   "loc": "Staffelstein",
+   "g": [
+    "science"
+   ],
+   "m": 12,
+   "dd": 23,
+   "mc": "DE"
+  },
+  {
+   "i": "tp6b43c1a934c1",
+   "l": "Birth of Francesco Maurolico",
+   "y": 1494,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Maurolico/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Francesco Maurolico was born in Messina, Kingdom of Sicily (now Italy) on 16 September 1494, according to the MacTutor archive. The archive's summary: \"Francisco Maurolico was an Italian Benedictine who wrote important books on Greek mathematics. He also worked on geometry, the theory of numbers, optics, conics and mechanics.\"",
+   "lo": 15.55,
+   "la": 38.18,
+   "loc": "Messina",
+   "g": [
+    "science"
+   ],
+   "m": 9,
+   "dd": 16,
+   "mc": "IT"
+  },
+  {
+   "i": "tp6b226d7ec9af",
+   "l": "Birth of Oronce Fine",
+   "y": 1494,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Fine/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Oronce Fine was born in Briançon, France on 20 December 1494, according to the MacTutor archive. The archive's summary: \"Oronce Fine was a French mathematician who published a major work on mathematics and astronomy.\"",
+   "lo": 6.63,
+   "la": 44.9,
+   "loc": "Briançon",
+   "g": [
+    "science"
+   ],
+   "m": 12,
+   "dd": 20,
+   "mc": "FR"
+  },
+  {
+   "i": "tp6dc42ee1e60d",
+   "l": "Death of Johannes Widman",
+   "y": 1498,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Widman/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Johannes Widman died in Leipzig, Germany in 1498, according to the MacTutor archive. The archive's summary: \"Johannes Widman was a German mathematician who is best remembered for an early arithmetic book which contains the first appearance of + and – signs.\"",
+   "lo": 12.38,
+   "la": 51.33,
+   "loc": "Leipzig",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tp6b721b65851e",
+   "l": "Birth of Christoff Rudolff",
+   "y": 1499,
+   "t": "birth",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Rudolff/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Christoff Rudolff was born in Jauer, Silesia (now Jawor, Poland) in 1499, according to the MacTutor archive. The archive's summary: \"Christoff Rudolff was a German mathematician whose book Coss is the first German algebra book.\"",
+   "lo": 16.2,
+   "la": 51.05,
+   "loc": "Jawor",
+   "g": [
+    "science"
+   ],
+   "mc": "PL"
+  },
+  {
    "i": "tp6b9604710ff3",
    "l": "Birth of Tartaglia",
    "y": 1500,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Tartaglia/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Tartaglia was born in Brescia, Italy in 1500, according to the MacTutor archive.",
+   "d": "Tartaglia was born in Brescia, Republic of Venice (now Italy) in 1500, according to the MacTutor archive. The archive's summary: \"Tartaglia was an Italian mathematician who was famed for his algebraic solution of cubic equations which was eventually published in Cardan's Ars Magna .\"",
    "lo": 10.23,
    "la": 45.56,
    "loc": "Brescia",
@@ -175,16 +3250,17 @@
    "y": 1500,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Jyesthadeva/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Jyesthadeva was born in Kerala, India in 1500, according to the MacTutor archive.",
+   "d": "Jyesthadeva was born in Kerala, India about 1500, according to the MacTutor archive. The archive's summary: \"Jyesthadeva was a mathematician from South India who wrote an important work on mathematics and astronomy which summarises the work of the Kerala school.\"",
    "lo": 76.95,
    "la": 8.47,
    "loc": "Kerala",
    "g": [
     "science"
    ],
+   "dn": "c. 1500",
    "mc": "IN"
   },
   {
@@ -193,16 +3269,18 @@
    "y": 1501,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Cardan/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Girolamo Cardano was born in Pavia, Italy in 1501, according to the MacTutor archive.",
+   "d": "Girolamo Cardano was born in Pavia, Duchy of Milan (now Italy) on 24 September 1501, according to the MacTutor archive. The archive's summary: \"Girolamo Cardan or Cardano was an Italian doctor and mathematician who is famed for his work Ars Magna which was the first Latin treatise devoted solely to algebra. In it he gave the methods of solution of the cubic and quartic equations which he had learnt from Tartaglia.\"",
    "lo": 9.15,
    "la": 45.18,
    "loc": "Pavia",
    "g": [
     "science"
    ],
+   "m": 9,
+   "dd": 24,
    "mc": "IT"
   },
   {
@@ -211,10 +3289,10 @@
    "y": 1502,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Nunes/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Pedro Nunes was born in Alcácer do Sal, Portugal in 1502, according to the MacTutor archive.",
+   "d": "Pedro Nunes was born in Alcácer do Sal, Portugal in 1502, according to the MacTutor archive. The archive's summary: \"Pedro Nunes or Nunez was a Portuguese scholar who worked in geometry, spherical trigonometry, algebra as well as geography, physics, and cosmology.\"",
    "lo": -8.5,
    "la": 38.37,
    "loc": "Alcácer do Sal",
@@ -229,10 +3307,10 @@
    "y": 1506,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Commandino/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Frederico Commandino was born in Urbino, Italy in 1506, according to the MacTutor archive.",
+   "d": "Frederico Commandino was born in Urbino (now Italy) in 1506, according to the MacTutor archive. The archive's summary: \"Frederico Commandino was an Italian mathematician who published important translations of works of the Ancient Greek mathematicians.\"",
    "lo": 12.63,
    "la": 43.72,
    "loc": "Urbino",
@@ -247,16 +3325,18 @@
    "y": 1508,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Gemma_Frisius/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Gemma Frisius was born in Dokkum, Netherlands in 1508, according to the MacTutor archive.",
+   "d": "Gemma Frisius was born in Dokkum, Friesland, The Netherlands on 8 December 1508, according to the MacTutor archive. The archive's summary: \"Regnier Gemma Frisius was a Dutch mathematician who applied his mathematical expertise to geography, astronomy and map making. He became the leading theoretical mathematician in the Low Countries.\"",
    "lo": 6.0,
    "la": 53.33,
    "loc": "Dokkum",
    "g": [
     "science"
    ],
+   "m": 12,
+   "dd": 8,
    "mc": "NL"
   },
   {
@@ -265,16 +3345,18 @@
    "y": 1511,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Reinhold/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Erasmus Reinhold was born in Saalfeld, Germany in 1511, according to the MacTutor archive.",
+   "d": "Erasmus Reinhold was born in Saalfeld, Thuringia (now Germany) on 22 October 1511, according to the MacTutor archive. The archive's summary: \"Erasmus Reinhold was a German astronomer and mathematician who catalogued a large number of stars and published important astronomical tables.\"",
    "lo": 11.37,
    "la": 50.65,
    "loc": "Saalfeld",
    "g": [
     "science"
    ],
+   "m": 10,
+   "dd": 22,
    "mc": "DE"
   },
   {
@@ -283,16 +3365,18 @@
    "y": 1512,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Mercator_Gerardus/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Gerard Mercator was born in Rupelmonde, Netherlands in 1512, according to the MacTutor archive.",
+   "d": "Gerard Mercator was born in Rupelmonde, Burgundian Netherlands (now Belgium) on 5 March 1512, according to the MacTutor archive. The archive's summary: \"Gerardus Mercator was a Flemish map-maker and geographer who is best known for the map projection which bears his name.\"",
    "lo": 4.28,
    "la": 51.13,
    "loc": "Rupelmonde",
    "g": [
     "science"
    ],
+   "m": 3,
+   "dd": 5,
    "mc": "BE"
   },
   {
@@ -301,10 +3385,10 @@
    "y": 1515,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramus/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Peter Ramus was born in Cuts, near Noyon, France in 1515, according to the MacTutor archive.",
+   "d": "Peter Ramus was born in Cuts (near Noyon), Vermandois, France in 1515, according to the MacTutor archive. The archive's summary: \"Peter Ramus was a French mathematician who wrote a whole series of textbooks on logic and rhetoric, grammar, mathematics, astronomy and optics.\"",
    "lo": 2.99,
    "la": 49.57,
    "loc": "Noyon",
@@ -314,21 +3398,42 @@
    "mc": "FR"
   },
   {
+   "i": "tp6d1662e6151c",
+   "l": "Death of Johann Werner",
+   "y": 1522,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Werner/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Johann Werner died in Nuremberg, Germany in May 1522, according to the MacTutor archive. The archive's summary: \"Johann Werner was a German mathematician whose main work was on astronomy, mathematics and geography.\"",
+   "lo": 11.08,
+   "la": 49.45,
+   "loc": "Nuremberg",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 5,
+   "mc": "DE"
+  },
+  {
    "i": "tp6b9057e6f65a",
    "l": "Birth of Rafael Bombelli",
    "y": 1526,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bombelli/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Rafael Bombelli was born in Bologna, Italy in 1526, according to the MacTutor archive.",
+   "d": "Rafael Bombelli was born in Bologna, Papal States (now Italy) in January 1526, according to the MacTutor archive. The archive's summary: \"Rafael Bombelli was an Italian mathematician who wrote an influential algebra text and made free use of both negative numbers and complex numbers.\"",
    "lo": 11.34,
    "la": 44.49,
    "loc": "Bologna",
    "g": [
     "science"
    ],
+   "m": 1,
    "mc": "IT"
   },
   {
@@ -337,16 +3442,18 @@
    "y": 1530,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Benedetti/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Giovanni Benedetti was born in Venice, Italy in 1530, according to the MacTutor archive.",
+   "d": "Giovanni Benedetti was born in Venice, Venetian States (now Italy) on 14 August 1530, according to the MacTutor archive. The archive's summary: \"Giovanni Benedetti was an Italian mathematician who anticipated some of Galileo's work on free fall.\"",
    "lo": 12.32,
    "la": 45.42,
    "loc": "Venice",
    "g": [
     "science"
    ],
+   "m": 8,
+   "dd": 14,
    "mc": "IT"
   },
   {
@@ -355,16 +3462,18 @@
    "y": 1535,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Porta/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Giambattista della Porta was born in Vico Equense, Italy in 1535, according to the MacTutor archive.",
+   "d": "Giambattista della Porta was born in Vico Equense near Naples, Kingdom of Naples (now Italy) on 1 November 1535, according to the MacTutor archive. The archive's summary: \"Giambattista della Porta was an Italian scholar who worked on cryptography and also on optics. He claimed to be the inventor of the telescope although he does not appear to have constructed one before Galileo.\"",
    "lo": 14.43,
    "la": 40.67,
    "loc": "Vico Equense",
    "g": [
     "science"
    ],
+   "m": 11,
+   "dd": 1,
    "mc": "IT"
   },
   {
@@ -373,16 +3482,17 @@
    "y": 1536,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Danti/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Egnatio Danti was born in Perugia, Italy in 1536, according to the MacTutor archive.",
+   "d": "Egnatio Danti was born in Perugia (now Italy) in April 1536, according to the MacTutor archive. The archive's summary: \"Egnatio Danti was an Italian Dominican who made contributions to architecture, geography and astronomy.\"",
    "lo": 12.39,
    "la": 43.11,
    "loc": "Perugia",
    "g": [
     "science"
    ],
+   "m": 4,
    "mc": "IT"
   },
   {
@@ -391,16 +3501,18 @@
    "y": 1537,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Barocius/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Francesco Barozzi was born in Iraklion, Greece in 1537, according to the MacTutor archive.",
+   "d": "Francesco Barozzi was born in Candia (now Iráklion), Crete on 9 August 1537, according to the MacTutor archive. The archive's summary: \"Francesco Barozzi or Barocius was a Cretan who is important for translating Greek mathematical texts.\"",
    "lo": 25.13,
    "la": 35.33,
    "loc": "Iraklion",
    "g": [
     "science"
    ],
+   "m": 8,
+   "dd": 9,
    "mc": "GR"
   },
   {
@@ -409,17 +3521,38 @@
    "y": 1540,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Allen/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Thomas Allen was born in Uttoxeter, England in 1540, according to the MacTutor archive.",
+   "d": "Thomas Allen was born in Uttoxeter, Staffordshire, England on 21 December 1540, according to the MacTutor archive. The archive's summary: \"Thomas Allen was an English mathematician and antiquary important for his large collection of mathematical ( and other ) manuscripts.\"",
    "lo": -1.86,
    "la": 52.9,
    "loc": "Uttoxeter",
    "g": [
     "science"
    ],
+   "m": 12,
+   "dd": 21,
    "mc": "GB"
+  },
+  {
+   "i": "tp6d721b65851e",
+   "l": "Death of Christoff Rudolff",
+   "y": 1543,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Rudolff/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Christoff Rudolff died in Vienna, Austria in 1543, according to the MacTutor archive. The archive's summary: \"Christoff Rudolff was a German mathematician whose book Coss is the first German algebra book.\"",
+   "lo": 16.35,
+   "la": 48.2,
+   "loc": "Vienna",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "AT"
   },
   {
    "i": "tp6bc7b82af21a",
@@ -427,16 +3560,18 @@
    "y": 1545,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Monte/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Guidobaldo del Monte was born in Pesaro, Italy in 1545, according to the MacTutor archive.",
+   "d": "Guidobaldo del Monte was born in Pesaro (now Italy) on 11 January 1545, according to the MacTutor archive. The archive's summary: \"Guidobaldo del Monte was an Italian mathematician who wrote on statics and also on perspective and astronomy.\"",
    "lo": 12.9,
    "la": 43.92,
    "loc": "Pesaro",
    "g": [
     "science"
    ],
+   "m": 1,
+   "dd": 11,
    "mc": "IT"
   },
   {
@@ -445,10 +3580,10 @@
    "y": 1546,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Wittich/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Paul Wittich was born in Wrocław, Poland in 1546, according to the MacTutor archive.",
+   "d": "Paul Wittich was born in Breslau, Hapsburg Empire (now Wrocław, Poland) in 1546, according to the MacTutor archive. The archive's summary: \"Paul Wittich was a Polish mathematician and astronomer who anticipated Tycho Brahe's planetary theory. He may have influenced Napier.\"",
    "lo": 17.03,
    "la": 51.12,
    "loc": "Wrocław",
@@ -463,10 +3598,10 @@
    "y": 1546,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Digges/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Thomas Digges was born in Wootton in 1546, according to the MacTutor archive.",
+   "d": "Thomas Digges was born in Wootton, Kent, England in 1546, according to the MacTutor archive. The archive's summary: \"Thomas Digges was an English mathematician who wrote on platonic and archimedian solids. He became the leader of the English supporters of Copernicus.\"",
    "lo": 1.18,
    "la": 51.18,
    "loc": "Wootton",
@@ -481,16 +3616,18 @@
    "y": 1547,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Amili/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Baha' al-Din al-Amili was born in Baalbek, Lebanon in 1547, according to the MacTutor archive.",
+   "d": "Baha' al-Din al-Amili was born in Baalbek, now in Lebanon on 27 February 1547, according to the MacTutor archive. The archive's summary: \"Al Amili was a Lebanese-born mathematician who wrote influential works on arithmetic, astronomy and grammar.\"",
    "lo": 36.2,
    "la": 34.0,
    "loc": "Baalbek",
    "g": [
     "science"
    ],
+   "m": 2,
+   "dd": 27,
    "mc": "LB"
   },
   {
@@ -499,16 +3636,18 @@
    "y": 1549,
    "t": "birth",
    "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Savile/",
    "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
    "ds": "CC BY-SA 4.0",
-   "d": "Henry Savile was born in Bradley, near Halifax, England in 1549, according to the MacTutor archive.",
+   "d": "Henry Savile was born in Bradley (near Halifax), Yorkshire, England on 30 November 1549, according to the MacTutor archive. The archive's summary: \"Henry Savile was an English mathematician who founded professorships of geometry and astronomy at Oxford.\"",
    "lo": -1.87,
    "la": 53.72,
    "loc": "Halifax",
    "g": [
     "science"
    ],
+   "m": 11,
+   "dd": 30,
    "mc": "GB"
   },
   {
@@ -528,6 +3667,25 @@
     "science"
    ],
    "mc": "DE"
+  },
+  {
+   "i": "tp6d796268bc00",
+   "l": "Death of John Maior",
+   "y": 1550,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Maior/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "John Maior died in St Andrews, Fife, Scotland in 1550, according to the MacTutor archive. The archive's summary: \"John Maior was a Scottish mathematician who worked in Paris and St Andrews where he taught logic and theology.\"",
+   "lo": -2.8,
+   "la": 56.34,
+   "loc": "St Andrews",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "GB"
   },
   {
    "i": "tp6b0338228dea",
@@ -584,6 +3742,46 @@
    "mc": "PT"
   },
   {
+   "i": "tp6df2aa354b2c",
+   "l": "Death of Charles de Bouvelles",
+   "y": 1553,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Bouvelles/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Charles de Bouvelles died in Noyon, Picardy, France in 1553, according to the MacTutor archive. The archive's summary: \"Charles de Bouvelles was a French priest who wrote works on geometry and philosophy.\"",
+   "lo": 2.99,
+   "la": 49.57,
+   "loc": "Noyon",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "mc": "FR"
+  },
+  {
+   "i": "tp6d4a879c637f",
+   "l": "Death of Erasmus Reinhold",
+   "y": 1553,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Reinhold/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Erasmus Reinhold died in Saalfeld, Thuringia, Germany on 19 February 1553, according to the MacTutor archive. The archive's summary: \"Erasmus Reinhold was a German astronomer and mathematician who catalogued a large number of stars and published important astronomical tables.\"",
+   "lo": 11.37,
+   "la": 50.65,
+   "loc": "Saalfeld",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 2,
+   "dd": 19,
+   "mc": "DE"
+  },
+  {
    "i": "tp6b26a1693a69",
    "l": "Birth of João Baptista Lavanha",
    "y": 1555,
@@ -618,6 +3816,48 @@
     "science"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp6d226d7ec9af",
+   "l": "Death of Oronce Fine",
+   "y": 1555,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Fine/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Oronce Fine died in Paris, France on 8 August 1555, according to the MacTutor archive. The archive's summary: \"Oronce Fine was a French mathematician who published a major work on mathematics and astronomy.\"",
+   "lo": 2.35,
+   "la": 48.85,
+   "loc": "Paris",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 8,
+   "dd": 8,
+   "mc": "FR"
+  },
+  {
+   "i": "tp6d45ce90f4c0",
+   "l": "Death of Gaspar Lax",
+   "y": 1560,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Lax/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Gaspar Lax died in Zaragoza, Spain on 23 February 1560, according to the MacTutor archive. The archive's summary: \"Gaspar Lax was a Spanish scholar who published several mathematics books based on the work of earlier mathematicians.\"",
+   "lo": -0.88,
+   "la": 41.65,
+   "loc": "Zaragoza",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 2,
+   "dd": 23,
+   "mc": "ES"
   },
   {
    "i": "tp6b31a3da79c7",
@@ -746,6 +3986,27 @@
    "mc": "IT"
   },
   {
+   "i": "tp6dc15e72a236",
+   "l": "Death of Michael Stifel",
+   "y": 1567,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Stifel/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Michael Stifel died in Jena, Germany on 19 April 1567, according to the MacTutor archive. The archive's summary: \"Michael Stifel was a German mathematician who invented logarithms independently of Napier using a totally different approach.\"",
+   "lo": 11.59,
+   "la": 50.94,
+   "loc": "Jena",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 4,
+   "dd": 19,
+   "mc": "DE"
+  },
+  {
    "i": "tp6bc66a50db92",
    "l": "Birth of Marino Ghetaldi",
    "y": 1568,
@@ -762,6 +4023,27 @@
     "science"
    ],
    "mc": "HR"
+  },
+  {
+   "i": "tp6dcc1fbc0eaa",
+   "l": "Death of Peter Ramus",
+   "y": 1572,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Ramus/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Peter Ramus died in Paris, France on 26 August 1572, according to the MacTutor archive. The archive's summary: \"Peter Ramus was a French mathematician who wrote a whole series of textbooks on logic and rhetoric, grammar, mathematics, astronomy and optics.\"",
+   "lo": 2.35,
+   "la": 48.85,
+   "loc": "Paris",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 8,
+   "dd": 26,
+   "mc": "FR"
   },
   {
    "i": "tp6b84504852f1",
@@ -800,6 +4082,26 @@
    "mc": "DE"
   },
   {
+   "i": "tp6df3017d1c1a",
+   "l": "Death of Jyesthadeva",
+   "y": 1575,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Jyesthadeva/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Jyesthadeva died in Kerala, India about 1575, according to the MacTutor archive. The archive's summary: \"Jyesthadeva was a mathematician from South India who wrote an important work on mathematics and astronomy which summarises the work of the Kerala school.\"",
+   "lo": 76.95,
+   "la": 8.47,
+   "loc": "Kerala",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "dn": "c. 1575",
+   "mc": "IN"
+  },
+  {
    "i": "tp6b2394df5340",
    "l": "Birth of Paul Guldin",
    "y": 1577,
@@ -834,6 +4136,27 @@
     "science"
    ],
    "mc": "IT"
+  },
+  {
+   "i": "tp6d9ee1bb2a94",
+   "l": "Death of Pedro Nunes",
+   "y": 1578,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Nunes/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Pedro Nunes died in Coimbra, Portugal on 11 August 1578, according to the MacTutor archive. The archive's summary: \"Pedro Nunes or Nunez was a Portuguese scholar who worked in geometry, spherical trigonometry, algebra as well as geography, physics, and cosmology.\"",
+   "lo": -8.417,
+   "la": 40.2,
+   "loc": "Coimbra",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 8,
+   "dd": 11,
+   "mc": "PT"
   },
   {
    "i": "tp6bf40b24d96e",
@@ -980,6 +4303,27 @@
    "mc": "GB"
   },
   {
+   "i": "tp6d7b5222b875",
+   "l": "Death of Paul Wittich",
+   "y": 1586,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Wittich/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Paul Wittich died in Vienna, Austria on 9 January 1586, according to the MacTutor archive. The archive's summary: \"Paul Wittich was a Polish mathematician and astronomer who anticipated Tycho Brahe's planetary theory. He may have influenced Napier.\"",
+   "lo": 16.35,
+   "la": 48.2,
+   "loc": "Vienna",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 1,
+   "dd": 9,
+   "mc": "AT"
+  },
+  {
    "i": "tp6b3afcec293f",
    "l": "Birth of Joachim Jungius",
    "y": 1587,
@@ -1122,6 +4466,27 @@
     "science"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tp6dc7b54ecb72",
+   "l": "Death of Thomas Digges",
+   "y": 1595,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Digges/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Thomas Digges died in London, England on 24 August 1595, according to the MacTutor archive. The archive's summary: \"Thomas Digges was an English mathematician who wrote on platonic and archimedian solids. He became the leader of the English supporters of Copernicus.\"",
+   "lo": -0.13,
+   "la": 51.5,
+   "loc": "London",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 8,
+   "dd": 24,
+   "mc": "GB"
   },
   {
    "i": "tp6b765ed01ce5",
@@ -1754,6 +5119,27 @@
    "mc": "FR"
   },
   {
+   "i": "tp6dc53b2309a6",
+   "l": "Death of Baha' al-Din al-Amili",
+   "y": 1621,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Amili/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Baha' al-Din al-Amili died in Isfahan, Iran on 30 August 1621, according to the MacTutor archive. The archive's summary: \"Al Amili was a Lebanese-born mathematician who wrote influential works on arithmetic, astronomy and grammar.\"",
+   "lo": 51.698,
+   "la": 32.702,
+   "loc": "Isfahan",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 8,
+   "dd": 30,
+   "mc": "IR"
+  },
+  {
    "i": "tp6b49339dc18e",
    "l": "Birth of Vincenzo Viviani",
    "y": 1622,
@@ -2004,6 +5390,27 @@
     "science"
    ],
    "mc": "NL"
+  },
+  {
+   "i": "tp6dcef92e8d1c",
+   "l": "Death of Thomas Allen",
+   "y": 1632,
+   "t": "death",
+   "s": 1,
+   "src": "https://mathshistory.st-andrews.ac.uk/Biographies/Allen/",
+   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
+   "ds": "CC BY-SA 4.0",
+   "d": "Thomas Allen died in Cambridge, England on 30 September 1632, according to the MacTutor archive. The archive's summary: \"Thomas Allen was an English mathematician and antiquary important for his large collection of mathematical ( and other ) manuscripts.\"",
+   "lo": 0.13,
+   "la": 52.18,
+   "loc": "Cambridge",
+   "ap": 1,
+   "g": [
+    "science"
+   ],
+   "m": 9,
+   "dd": 30,
+   "mc": "GB"
   },
   {
    "i": "tp6b00bc2d2373",
@@ -2328,24 +5735,6 @@
     "science"
    ],
    "mc": "IT"
-  },
-  {
-   "i": "tp6b385ca76f98",
-   "l": "Birth of Henry Aldrich",
-   "y": 1648,
-   "t": "birth",
-   "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
-   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
-   "ds": "CC BY-SA 4.0",
-   "d": "Henry Aldrich was born in Westminster, near London, England in 1648, according to the MacTutor archive.",
-   "lo": -0.13,
-   "la": 51.5,
-   "loc": "London",
-   "g": [
-    "science"
-   ],
-   "mc": "GB"
   },
   {
    "i": "tp6bbe3ee50736",
@@ -12265,24 +15654,6 @@
    "mc": "CZ"
   },
   {
-   "i": "tp6b069b13311f",
-   "l": "Birth of Elling Holst",
-   "y": 1849,
-   "t": "birth",
-   "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
-   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
-   "ds": "CC BY-SA 4.0",
-   "d": "Elling Holst was born in Drammen, Norway in 1849, according to the MacTutor archive.",
-   "lo": 10.2,
-   "la": 59.73,
-   "loc": "Drammen",
-   "g": [
-    "science"
-   ],
-   "mc": "NO"
-  },
-  {
    "i": "tp6b172fbec0dd",
    "l": "Birth of Andrew Jeffrey Gunion Barclay",
    "y": 1849,
@@ -14959,24 +18330,6 @@
    "lo": -2.7,
    "la": 51.48,
    "loc": "Easton-in-Gordano",
-   "g": [
-    "science"
-   ],
-   "mc": "GB"
-  },
-  {
-   "i": "tp6b00b29ad1c0",
-   "l": "Birth of John Clark",
-   "y": 1861,
-   "t": "birth",
-   "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
-   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
-   "ds": "CC BY-SA 4.0",
-   "d": "John Clark was born in West Linton, Scotland in 1861, according to the MacTutor archive.",
-   "lo": -3.21,
-   "la": 55.45,
-   "loc": "West Linton",
    "g": [
     "science"
    ],
@@ -21802,24 +25155,6 @@
     "science"
    ],
    "mc": "PL"
-  },
-  {
-   "i": "tp6bf1eaca6e91",
-   "l": "Birth of Éamon de Valera",
-   "y": 1882,
-   "t": "birth",
-   "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
-   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
-   "ds": "CC BY-SA 4.0",
-   "d": "Éamon de Valera was born in New York City, New York, USA in 1882, according to the MacTutor archive.",
-   "lo": -74.0,
-   "la": 40.72,
-   "loc": "New York City, New York",
-   "g": [
-    "science"
-   ],
-   "mc": "US"
   },
   {
    "i": "tp6bf65388b6e0",
@@ -48729,24 +52064,6 @@
     "science"
    ],
    "mc": "FR"
-  },
-  {
-   "i": "tp6b10df50dd8c",
-   "l": "Birth of Peter Neumann",
-   "y": 1940,
-   "t": "birth",
-   "s": 1,
-   "src": "https://mathshistory.st-andrews.ac.uk/Map/data.json",
-   "srcn": "MacTutor History of Mathematics Archive (O'Connor and Robertson, University of St Andrews)",
-   "ds": "CC BY-SA 4.0",
-   "d": "Peter Neumann was born in Oxford, England in 1940, according to the MacTutor archive.",
-   "lo": -1.24,
-   "la": 51.76,
-   "loc": "Oxford",
-   "g": [
-    "science"
-   ],
-   "mc": "GB"
   },
   {
    "i": "tp6b3917c23529",

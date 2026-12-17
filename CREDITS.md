@@ -269,6 +269,14 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
   (https://mathshistory.st-andrews.ac.uk/, text under Creative Commons Attribution-ShareAlike 4.0): births and
   deaths of mathematicians, with the archive's one-sentence summaries quoted; `tools/open_maths.py`.
+- **The Metropolitan Museum of Art Open Access** (https://github.com/metmuseum/openaccess, CC0): births and
+  deaths of artists, from the one-line biographies of the makers of the Museum's objects; `tools/open_met.py`.
+- **Getty Union List of Artist Names** (https://data.getty.edu/vocabularies/docs/, CC0): births and deaths of
+  artists and architects, with the entry's own line quoted; `tools/open_ulan.py`. Contains information from the
+  Union List of Artist Names (ULAN), which is made available under CC0, consulted December 2026.
+- **Library of Congress Name Authority File** (https://id.loc.gov/download/, public domain): births and deaths
+  of actors, film and theatre people, writers, musicians, artists, scientists and athletes;
+  `tools/open_lc.py`.
 - **Global Power Plant Database** (World Resources Institute and partners,
   https://github.com/wri/global-power-plant-database, CC BY 4.0): the commissioning years of large power
   stations; `tools/open_power.py`.
