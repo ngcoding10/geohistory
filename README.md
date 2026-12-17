@@ -1489,6 +1489,12 @@ neither say
   each prize at the town of the laureate's affiliation; 'tpn…') and the SIPRI list of nuclear explosions 1945–1998
   from the CC0 repository rfordatascience/tidytuesday ('tpx…'). A record says only what its row gives and is left
   out where our events already have the same thing on that day near that point.
+- Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
+  (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
+  `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert
+  halls, clubs, arenas, stadiums and studios ('tpmp…'), and festivals, award ceremonies, competitions and concerts
+  ('tpme…') at the place's coordinates. At most 200 festivals and 300 concerts a year (concerts taken performer by
+  performer in turn), so a year's file stays small; parts of a festival and cancelled events are left out.
 - City timelines: `tools/city_timelines.py` (run with `python3 -I`) reads Wikipedia's "Timeline of <city>"
   articles (New York City, Chicago, London, …) and keeps each line whose year it tells ("1955 – The Village Voice
   newspaper begins publication", or a line under a year), with its day where given, at the city's own point (the
