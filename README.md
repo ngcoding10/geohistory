@@ -1489,6 +1489,17 @@ neither say
   each prize at the town of the laureate's affiliation; 'tpn…') and the SIPRI list of nuclear explosions 1945–1998
   from the CC0 repository rfordatascience/tidytuesday ('tpx…'). A record says only what its row gives and is left
   out where our events already have the same thing on that day near that point.
+- More open datasets: `tools/open_more.py` (run with `python3 -I`) reads eight files fetched from
+  raw.githubusercontent.com with `tools/context/fetch_pages.py` and writes, into `tools/curated/added/`:
+  `open_places_us.json` ('tpg…', town foundings and incorporations quoted from the history notes of the
+  U.S. Geographic Names Information System), `open_census_us.json` ('tpk…', the hundred largest places of each
+  US census 1790-2010 and each place's first figure, from Stanford's United States Historical City Populations),
+  `open_museums_uk.json` ('tpu…', museum openings from the Mapping Museums database), `open_meteorites.json`
+  ('tpt…', witnessed meteorite falls), `open_tornadoes.json` ('tpo…', US tornadoes rated 4 or 5 or with five
+  deaths or more, 1950-2022), `open_artists.json` ('tpa…', births and deaths of artists in the Tate collection),
+  `open_moma.json` ('tpe…', MoMA exhibitions 1929-1989) and `open_fairs.json` ('tpi…', world's fairs).
+  `tools/open_football.py --women` writes `football_women.json` ('tpw…') from the same author's women's
+  results. Each record says only what its row gives and carries `ds`, the licence. See CREDITS.md.
 - Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
   (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
   `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert

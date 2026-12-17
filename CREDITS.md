@@ -216,6 +216,39 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   them, each with the article that documents the years; `tools/curated/underlay_auto.json` is generated from
   Wikidata dates (`tools/build_underlay_spans.py`).
 
+### Open datasets (records in `tools/curated/added/`, each event's panel names its dataset and licence)
+- **International football results** by Mart Jürisoo: men's from 1872
+  (https://raw.githubusercontent.com/martj42/international_results/master/results.csv, CC0 1.0) and women's
+  (https://raw.githubusercontent.com/martj42/womens-international-results/master/results.csv, the Unlicense, public domain);
+  `tools/open_football.py`.
+- **USGS Earthquake Catalog** (https://earthquake.usgs.gov/fdsnws/event/1/, U.S. Geological Survey, public
+  domain): earthquakes of magnitude 6.5 and over from 1900; `tools/open_data.py`.
+- **GCAT**, Jonathan McDowell's General Catalog of Artificial Space Objects
+  (https://planet4589.org/space/gcat/index.html, CC BY 4.0): orbital launch attempts and their sites;
+  `tools/open_data.py`.
+- **Nobel Prize API** (https://api.nobelprize.org/2.1/laureates, CC0): prizes and the laureates' affiliations;
+  `tools/open_data.py`.
+- **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
+  festivals and concerts; `tools/open_music.py`.
+- **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and
+  their history notes, as https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2023/2023-06-27/ has them: town foundings
+  and incorporations; `tools/open_more.py`.
+- **United States Historical City Populations, 1790-2010**: U.S. Census Bureau and Erik Steiner, Spatial History
+  Project, Center for Spatial and Textual Analysis, Stanford University
+  (https://github.com/cestastanford/historical-us-city-populations, "public domain"); `tools/open_more.py`.
+- **Mapping Museums** database of UK museums (Birkbeck, University of London; Creative Commons BY): data
+  downloaded from the Mapping Museums website at www.mappingmuseums.org, accessed on 2022-11-22, as
+  https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2022/2022-11-22/museums.csv has it; `tools/open_more.py`.
+- **Tate collection metadata** (https://github.com/tategallery/collection, CC0): artists' births and deaths.
+  **The Museum of Modern Art exhibition index 1929-1989**
+  (https://github.com/MuseumofModernArt/exhibitions, CC0); `tools/open_more.py`.
+- From the **TidyTuesday** repository (https://github.com/rfordatascience/tidytuesday, CC0): SIPRI's list of
+  nuclear explosions 1945-1998 (`tools/open_data.py`), the Meteoritical Society's meteorite landings as NASA
+  publishes them, the tornado records of NOAA's Storm Prediction Center 1950-2022, and a table of world's
+  fairs taken from Wikipedia's list of world expositions (CC BY-SA 4.0) (`tools/open_more.py`).
+- **Natural Earth** populated places (public domain) give the points of towns the datasets only name
+  (`tools/places_ne.py`).
+
 ### Population grids: HYDE 3.2.1
 - **What:** gridded population counts (5 arc-minutes) for 4000 BC to 2017 (`popc` grids of the baseline
   scenario, 54 time steps). GeoHistory sums them over the map's own outlines for every state and year

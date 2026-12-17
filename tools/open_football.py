@@ -15,6 +15,9 @@ today, or "Ireland" for the team now called Northern Ireland.
 A match is placed at its town: the point our own events give the town in that country, else the town of that name
 and country in tools/curated/places_ne.json (Natural Earth, public domain); a town neither has is left out. Id:
 'tpf' + the date + a hash of the two teams; tools/event_patch.py removes one the file no longer has.
+
+With --women (and '-' for the shoot-outs file) it reads the women's results of the same author's
+womens-international-results (the Unlicense) into ids 'tpw…': every match to 1999, then the final tournaments.
 """
 import collections
 import csv
@@ -43,6 +46,14 @@ OLD = {'Republic of Ireland': 'IE', 'Éire': 'IE', 'Irish Free State': 'IE', 'Ge
        'British Guiana': 'GY', 'Western Samoa': 'WS', 'Tanganyika': 'TZ', 'Zanzibar': 'TZ', 'Upper Volta': 'BF',
        'Southern Rhodesia': 'ZW', 'Dahomey': 'BJ', 'Northern Rhodesia': 'ZM', 'Ceylon': 'LK', 'Gold Coast': 'GH',
        'Yemen AR': 'YE', 'Yemen DPR': 'YE'}
+# the women's matches (https://github.com/martj42/womens-international-results, results.csv; the Unlicense):
+# every match to 1999, and from 2000 the final tournaments in W_MAJOR
+W_SRC = 'https://raw.githubusercontent.com/martj42/womens-international-results/master/results.csv'
+W_SRCN = "Women's international football results (github.com/martj42/womens-international-results)"
+W_MAJOR = {'FIFA World Cup', 'Olympic Games', 'UEFA Euro', 'Copa América', 'AFC Championship', 'AFC Asian Cup',
+           'African Championship', 'Africa Cup of Nations', 'CONCACAF Championship', 'OFC Championship'}
+W_ALL_TO = 1999
+W_RANK = {'FIFA World Cup': 6, 'Olympic Games': 5, 'UEFA Euro': 5}
 RENAME_OK = {('Northern Ireland', 'Ireland')}
 # the dataset's short forms, written out
 SHOWN = {'German DR': 'East Germany', 'Vietnam Republic': 'South Vietnam', 'Yemen DPR': 'South Yemen',
@@ -58,6 +69,10 @@ def key(name):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     res, shoot, out = args[0], args[1], args[2]
+    women = '--women' in sys.argv
+    major, all_to, rank = (W_MAJOR, W_ALL_TO, W_RANK) if women else (MAJOR, ALL_TO, RANK)
+    src, srcn, pre = (W_SRC, W_SRCN, 'tpw') if women else (SRC, SRCN, 'tpf')
+    game = "Women's football" if women else 'Football'
     data = sys.argv[sys.argv.index('--data') + 1]
     G = T.gazetteer(data)
     gaz, countries = G[0], G[1]
@@ -71,8 +86,8 @@ def main():
     for v in ne.values():
         v.sort(reverse=True)
     rows = [r for r in csv.DictReader(open(res, encoding='utf-8', newline='')) if r['home_score'] not in ('', 'NA')]
-    pens = {(r['date'], r['home_team'], r['away_team']): r['winner']
-            for r in csv.DictReader(open(shoot, encoding='utf-8', newline=''))}
+    pens = {} if shoot == '-' else {(r['date'], r['home_team'], r['away_team']): r['winner']
+                                    for r in csv.DictReader(open(shoot, encoding='utf-8', newline=''))}
     # the name of the time: the country of the team's home matches
     home = collections.defaultdict(list)
     for r in rows:
@@ -123,7 +138,7 @@ def main():
     recs, miss, seen = [], collections.Counter(), set()
     for r in rows:
         y, mo, dd = (int(x) for x in r['date'].split('-'))
-        if r['date'] > today or not (y <= ALL_TO or r['tournament'] in MAJOR):
+        if r['date'] > today or not (y <= all_to or r['tournament'] in major):
             continue
         pt = point(r['city'], r['country'], y)
         if pt is None:
@@ -133,24 +148,26 @@ def main():
         hs, as_ = int(float(r['home_score'])), int(float(r['away_score']))
         comp = r['tournament']
         friendly = comp == 'Friendly'
-        label = f'Football: {h} {hs}–{as_} {a}' + ('' if friendly else f' ({comp})')
-        d = (f'International football{" friendly" if friendly else ""}: {h} {hs}–{as_} {a}'
+        label = f'{game}: {h} {hs}–{as_} {a}' + ('' if friendly else f' ({comp})')
+        d = (f'{"Women" + chr(39) + "s i" if women else "I"}nternational football{" friendly" if friendly else ""}: {h} {hs}–{as_} {a}'
              + ('' if friendly else f', {comp}') + f', played in {r["city"]}, {SHOWN.get(r["country"], r["country"])}'
              + (' (neutral ground)' if r['neutral'] == 'TRUE' else '') + '.')
         w = pens.get((r['date'], r['home_team'], r['away_team']))
         if w:
             d += f' {name_then(w, y)} won the penalty shoot-out.'
-        rid = 'tpf' + r['date'].replace('-', '') + '-' + hashlib.sha1(
+        rid = pre + r['date'].replace('-', '') + '-' + hashlib.sha1(
             (r['home_team'] + '|' + r['away_team']).encode()).hexdigest()[:6]
         if rid in seen:
             continue
         seen.add(rid)
-        recs.append({'i': rid, 'l': label, 'y': y, 'm': mo, 'dd': dd, 't': 'other', 's': RANK.get(comp, 3 if comp in MAJOR else 2),
-                     'src': SRC, 'srcn': SRCN, 'ds': 'public domain, CC0', 'd': d, 'lo': pt[0], 'la': pt[1],
+        recs.append({'i': rid, 'l': label, 'y': y, 'm': mo, 'dd': dd, 't': 'other', 's': rank.get(comp, 3 if comp in major else 2),
+                     'src': src, 'srcn': srcn, 'ds': 'public domain' if women else 'public domain, CC0', 'd': d, 'lo': pt[0], 'la': pt[1],
                      'mc': pt[2], 'ap': 1, 'loc': r['city'], 'g': ['sport']})
     recs.sort(key=lambda e: (e['y'], e['m'], e['dd'], e['i']))
-    doc = {'source': 'international_results (https://github.com/martj42/international_results), CC0 1.0: '
-                     'results.csv and shootouts.csv, as tools/open_football.py reads them', 'events': recs}
+    doc = {'source': ("womens-international-results (https://github.com/martj42/womens-international-results), the "
+                      'Unlicense (public domain): results.csv, as tools/open_football.py --women reads it') if women
+           else ('international_results (https://github.com/martj42/international_results), CC0 1.0: '
+                 'results.csv and shootouts.csv, as tools/open_football.py reads them'), 'events': recs}
     with open(out, 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
     print(len(recs), 'records;', sum(miss.values()), 'matches left out for want of a point, in', len(miss), 'towns')
