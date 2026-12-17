@@ -1505,6 +1505,12 @@ neither say
   writes `tools/curated/added/open_ror.json` ('tpr…'): the founding of each organisation with a year and a town
   that was established before 1900, or is a school, university, library or museum from before 1950, or links an
   English Wikipedia article (which the panel then links). Companies' branches are left out.
+- Much-cited papers from OpenAlex: `tools/open_openalex.py` (run with `python3 -I`) reads answers of the OpenAlex
+  works API (CC0; the 100 most-cited articles, books and chapters of each year since 1900, and the 6 most-cited
+  of each year since 1950 with an author in each of 59 countries) and the ROR dump, and writes
+  `open_openalex.json` ('tpoa…', topic science): 40 works a year overall at the first author's institution, and
+  4 a year for each country at the first institution there, with 25 citations or more and at most 3 a year in
+  one town.
 - Conflict events, concerts and venues: `tools/open_ucdp.py` reads the UCDP Georeferenced Event Dataset zip
   (CC BY 4.0) and writes `open_ucdp.json` ('tpv…'): events of 1989–2025 with a best estimate of 25 deaths or
   more, a known town and days inside one month, worded as the programme's record and estimate.
@@ -1565,7 +1571,9 @@ neither say
   Internet Movie Database, at most 100 of each kind a year. From the same file: named events ('tp3m…'), festivals,
   fairs and games of a topic, every meeting whose record cites Wikipedia (a peace conference, a church council, a
   march) and up to 40 science congresses a year; and foundings ('tp3o…') of bodies of a topic, or of any kind when
-  the record cites Wikipedia or has five sources.
+  the record cites Wikipedia or has five sources. From the Library's subject headings (`--extract-events`):
+  events ('tp3e…') whose heading names the year and the town ("Centralia Massacre, Centralia, Wash., 1919"),
+  filed by the word that says what happened (a battle, a strike, a fire, a trial …), when we do not have them yet.
 - One person, one birth: `tools/event_patch.py` drops a birth or death that two of these files both give (the
   same name within a year), keeping the one with the fuller date.
 - Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the

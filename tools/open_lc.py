@@ -36,6 +36,14 @@ name says so; and science congresses, at most SCI_CAP a year and SCI_TOWN in one
 of a kind this map has a topic for (a theatre company, a film studio, a publisher, a museum, a musical group, a
 sports team …) or cites Wikipedia or has ORG_SOURCES sources; a body under another (a department, a committee) is
 left out.
+
+Events ('tp3e…') come from the Library's subject headings (subjects.skosrdf.jsonld.gz, extracted with
+--extract-events lc_subjects.raw OUT into OUT/events.jsonl): a heading that names a dated event, its town and its
+state or country, "Centralia Massacre, Centralia, Wash., 1919" or "Lens, Battle of, Lens, France, 1917", of one
+year or a span of at most SH_SPAN years, filed by the word of its name that says what happened (a battle, a strike,
+a massacre, a fire, a trial …; SH_KIND). Left out: a heading with no town (a state or a country only), one whose
+town we cannot find, and one we already have (a record of ours near the town within a year whose name has the
+longest word of the heading's name or of one of its other names).
 """
 import collections
 import gzip
@@ -93,6 +101,32 @@ ORG = (('music', r'musical group|rock group|choir|chamber music|gospel group|voc
        ('sport', r'\bteams?\b|sports club|athletic club|football club|soccer|baseball|basketball|hockey|'
                  r'cricket club|rugby|olympic committee|racetrack|stadium', None))
 SRCN = 'Library of Congress Name Authority File'
+SH_SRCN = 'Library of Congress Subject Headings'
+# events in the subject headings: "Centralia Massacre, Centralia, Wash., 1919", "Cambrai, Battle of, Cambrai, France,
+# 1918"; the year (or a span of at most SH_SPAN years) ends the heading, the town and its state or country before it
+SH_YEAR = re.compile(r'(\d{3,4})(?:-(\d{2,4}))?$')
+SH_SPAN = 3
+SH_INVERTED = re.compile(r'(?:\d+(?:st|nd|rd|th) )?(?:Battle|Siege|Sack|Raid|Capture|Bombardment|Burning|Storming|'
+                         r'Relief|Fall|Massacre|Destruction|Occupation|Defense|Defence|Evacuation)(?: of| on| at)$')
+# (type, words of the name), the first that matches; a heading that matches none is left out
+SH_KIND = (('battle', r'Battle|Siege|Sack|Raid|Capture|Bombardment|Storming|Relief|Landing|Assault|Ambush|Skirmish|'
+                      r'Engagement|Defen[cs]e|Fall'),
+           ('war', r'Campaign|Expedition|Invasion|Operation|Occupation|War'),
+           ('epidemic', r'Epidemic|Plague|Outbreak'),
+           ('disaster', r'Earthquakes?|Floods?|Fire|Disaster|Explosion|Collapse|Crash|Accident|Shipwreck|Wreck|'
+                        r'Hurricane|Typhoon|Cyclone|Tornado|Eruption|Tsunami|Avalanche|Landslide|Blizzard|Storm|'
+                        r'Famine|Sinking|Derailment|Spill|Leak|Burning|Destruction'),
+           ('violence', r'Massacre|Shooting|Shootings|Bombings?|Lynching|Murders?|Assassination|Attacks?|Pogrom|'
+                        r'Killings|Hijacking|Kidnapping|Hostage'),
+           ('revolt', r'Rebellion|Revolt|Uprising|Mutiny|Insurrection|Revolution|Coup|Putsch|Rising|Riots?|'
+                      r'Strikes?|Lockout|Demonstrations?|Protests?|March|Sit-in|Boycott|Occupation'),
+           ('politics', r'Trials?|Affair|Conspiracy|Scandal|Crisis|Referendum|Election|Purge'),
+           ('religion', r'Disputation|Colloquy|Synod|Council'))
+SH_WEAK = (('other', r'Incident'),)          # taken only when no other word of the name says what happened
+SH_NOT = re.compile(r'\b(period|era|dynasty|reign|age)\b', re.I)
+SH_TOPIC = (('stage', r'theat|opera house|circus|music hall|vaudeville'), ('screen', r'cinema|movie|film\b'),
+            ('sport', r'stadium|olympic|football|soccer|baseball|racetrack|speedway|grand prix'),
+            ('music', r'concert|music festival|nightclub'))
 MONTHS = ('January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
           'November', 'December')
 # topic, the occupations it takes, the occupations it does not
@@ -269,6 +303,31 @@ def extract(names, subjects, demog, out):
     print('done', n, kept, flush=True)
 
 
+def extract_events(subjects, out):
+    """the subject headings that name a dated event (no subdivision) -> OUT/events.jsonl"""
+    n = 0
+    with gzip.open(subjects, 'rt', encoding='utf-8') as f, \
+            open(os.path.join(out, 'events.jsonl'), 'w', encoding='utf-8') as fh:
+        for line in f:
+            try:
+                g = json.loads(line)['@graph']
+            except Exception:
+                continue
+            for x in g:
+                i = str(x.get('@id', ''))
+                if not i.startswith('http://id.loc.gov/authorities/subjects/') or 'skos:prefLabel' not in x:
+                    continue
+                p = lst(x['skos:prefLabel'])[0]
+                label = p.get('@value') if isinstance(p, dict) else p
+                if not isinstance(label, str) or '--' in label or not SH_YEAR.search(label) or ', ' not in label:
+                    continue
+                alt = [a.get('@value') if isinstance(a, dict) else a for a in lst(x.get('skos:altLabel'))]
+                fh.write(json.dumps({'id': i.rsplit('/', 1)[-1], 'l': label,
+                                     'alt': [a for a in alt if isinstance(a, str)]}, ensure_ascii=False) + '\n')
+                n += 1
+    print('events', n, flush=True)
+
+
 def plain(t):
     """a heading without the combining half marks of the Library's romanisation (t︠s︡ -> ts), which few fonts
     draw"""
@@ -306,6 +365,9 @@ def person_name(mk):
 
 
 def main():
+    if '--extract-events' in sys.argv:
+        a = sys.argv[sys.argv.index('--extract-events') + 1:]
+        return extract_events(a[0], a[1])
     if '--extract' in sys.argv:
         a = sys.argv[sys.argv.index('--extract') + 1:]
         return extract(a[0], a[1], a[2], a[3])
@@ -547,6 +609,90 @@ def main():
             recs.append(e)
             stats['event'] += 1
 
+    # ---- events of the subject headings: 'Centralia Massacre, Centralia, Wash., 1919'
+    ev_path = os.path.join(src, 'events.jsonl')
+    sh_seen = set()
+    for line in (open(ev_path, encoding='utf-8') if os.path.exists(ev_path) else ()):
+        r = json.loads(line)
+        head = ' '.join(plain(r['l']).split())
+        parts = head.split(', ')
+        my = SH_YEAR.match(parts[-1])
+        if not my or len(parts) < 3:
+            continue
+        y0 = int(my.group(1))
+        if my.group(2):
+            y1 = my.group(2)
+            y1 = int(str(y0)[:len(str(y0)) - len(y1)] + y1)
+            if not 0 <= y1 - y0 <= SH_SPAN:
+                stats['heading over a span of years'] += 1
+                continue
+        if y0 > 2026:
+            continue
+        if SH_INVERTED.match(parts[1]):
+            name, places = f'{parts[1]} {parts[0]}', parts[2:-1]
+        else:
+            name, places = parts[0], parts[1:-1]
+        if SH_NOT.search(name):
+            continue
+        best = None
+        for kinds in (SH_KIND, SH_WEAK):
+            for t, pat in kinds:
+                for m in re.finditer(r'\b(?:' + pat + r')\b', name):
+                    if best is None or m.end() > best[0]:
+                        best = (m.end(), t)
+            if best:
+                break
+        if best is None:
+            stats['heading of no kind'] += 1
+            continue
+        t = best[1]
+        if len(places) < 2:
+            stats['heading with no town'] += 1
+            continue
+        where = ', '.join(places)
+        pt = point(where)
+        if not pt:
+            stats['heading with a town we cannot find'] += 1
+            continue
+        alt = []
+        for a in r.get('alt') or []:
+            a = ' '.join(plain(a).split())
+            if '--' in a:
+                continue
+            a = re.sub(r', [^,]*\d{3,4}(?:-\d{2,4})?$', '', a)          # the year
+            for p in reversed(places):                                    # the place, as the heading has it
+                a = re.sub(r', ' + re.escape(p) + r'$', '', a)
+            if a and a != name and a not in alt and a != parts[0]:
+                alt.append(a)
+        # already ours: a record of ours that year or the next or last, near the town, has the longest word of the
+        # name or of one of its other names
+        common = ('battle', 'siege', 'massacre', 'strike', 'disaster', 'trial', 'riot', 'riots', 'raid', 'bombing',
+                  'incident', 'operation', 'uprising', 'rebellion')
+        words = {max([w for w in re.findall(r'[a-zà-ÿ]+', n.lower()) if w not in common and len(w) > 3] or [''],
+                     key=len) for n in [name] + alt} - {''}
+        if not words or any(have_near(yy, pt[0], pt[1], w) for yy in (y0 - 1, y0, y0 + 1) for w in words) \
+                or (pkey(name), y0) in sh_seen:
+            stats['heading already ours'] += 1
+            continue
+        sh_seen.add((pkey(name), y0))
+        g = [k for k, pat in SH_TOPIC if re.search(pat, name, re.I)]
+        when = parts[-1]
+        label = f'{name} ({pt[2]})' if pt[2].lower() not in name.lower() else name
+        d = (f'{name}: an event at {where} in {when.replace("-", "–")}, as the Library of Congress subject heading '
+             f'“{head}” names it.')
+        if alt:
+            d += ' The heading also records it as ' + '; '.join(f'“{a}”' for a in alt[:3]) + '.'
+        e = {'i': 'tp3e' + r['id'], 'l': label, 'y': y0, 't': t, 's': 1,
+             'src': f'https://id.loc.gov/authorities/subjects/{r["id"]}.html', 'srcn': SH_SRCN,
+             'ds': 'public domain', 'd': d, 'lo': round(pt[0], 3), 'la': round(pt[1], 3), 'loc': pt[2]}
+        if g:
+            e['g'] = g
+        mc = modern.near(pt[0], pt[1])
+        if mc:
+            e['mc'] = mc
+        recs.append(e)
+        stats['subject heading event'] += 1
+
     # ---- foundings: a body with the date it was established and a town
     oseen = set()
     for line in open(os.path.join(src, 'orgs.jsonl'), encoding='utf-8'):
@@ -605,8 +751,8 @@ def main():
 
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     with open(out, 'w', encoding='utf-8') as fh:
-        fh.write(json.dumps({'source': 'Library of Congress Name Authority File (public domain), '
-                             'https://id.loc.gov/download/, as tools/open_lc.py reads it', 'events': recs},
+        fh.write(json.dumps({'source': 'Library of Congress Name Authority File and Subject Headings (public '
+                             'domain), https://id.loc.gov/download/, as tools/open_lc.py reads them', 'events': recs},
                             ensure_ascii=False, indent=1) + '\n')
     print(len(recs), 'records;', dict(stats))
     print(collections.Counter(e['i'][:4] for e in recs).most_common())

@@ -231,7 +231,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Research Organization Registry (ROR)** data dump v2.17
   (https://zenodo.org/records/25205091, CC0; "Location data in ROR comes from GeoNames and is licensed under a
   Creative Commons Attribution 4.0 license"): the years universities, institutes, hospitals, libraries, museums
-  and other organisations were established, at their towns; `tools/open_ror.py`.
+  and other organisations were established, at their towns; `tools/open_ror.py`. Also the towns of the
+  institutions of OpenAlex's papers.
+- **OpenAlex** works API (https://api.openalex.org/works; "Our complete dataset is free under the CC0 license",
+  https://github.com/ourresearch/openalex-docs): the most-cited papers and books of each year, overall and for
+  each of 59 countries, with their authors' institutions; `tools/open_openalex.py`.
 - **UCDP Georeferenced Event Dataset (GED) Global, version 26.1**, Uppsala Conflict Data Program, Uppsala
   University (https://ucdp.uu.se/downloads/ged/ged261-csv.zip, CC BY 4.0). Cited as the programme asks: Davies,
   Shawn, Therése Pettersson and Magnus Öberg (2026), "Organized violence 1989–2025, and violent political
@@ -276,8 +280,9 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   artists and architects, with the entry's own line quoted; `tools/open_ulan.py`. Contains information from the
   Union List of Artist Names (ULAN), which is made available under CC0, consulted December 2026.
 - **Library of Congress Name Authority File** (https://id.loc.gov/download/, public domain): births and deaths
-  of actors, film and theatre people, writers, musicians, artists, scientists and athletes;
-  `tools/open_lc.py`.
+  of actors, film and theatre people, writers, musicians, artists, scientists and athletes; named meetings and
+  foundings; and, from the **Library of Congress Subject Headings** (same page, public domain), dated events with
+  their town; `tools/open_lc.py`.
 - **Global Dam Tracker** (Alice Tianbo Zhang and Vincent Xinyi Gu, Scientific Data 10, 111 (2023),
   https://zenodo.org/records/7616852, CC BY 4.0): the completion years of large dams; `tools/open_dams.py`.
 - **Global Power Plant Database** (World Resources Institute and partners,
