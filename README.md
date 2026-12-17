@@ -1535,6 +1535,15 @@ neither say
   ('tpmb…') and deaths ('tpmd…') of people and the starts of groups ('tpmg…') that have a Wikidata link, a date
   and a town we can place; everyone born before 1900, later ones by the number of relationships MusicBrainz
   records, at most 120 of each kind a year. Births and deaths we already have (by the Wikidata item) are left out.
+- Premieres: `tools/open_premieres.py` (run with `python3 -I`) reads `work.tar.xz` of the same export with its
+  place, event and area files and writes `open_premieres.json`: a work's first performance ('tpmw…') at the
+  place, event or town MusicBrainz links it to, and where a work was composed or written ('tpmc…'; from 1950 on
+  only works of a named kind other than songs). A part of a work (one aria or movement) stands for the whole work.
+  At most 80 premieres and 40 other records a year, 12 and 2 of one composer.
+- Albums: `tools/open_albums.py` reads `release-group.tar.xz` and the musicians tool's artist cache and writes
+  `open_albums.json` ('tpma…'): first releases of albums of one artist with a Wikidata link. MusicBrainz does not
+  say where an album came out, so each record is placed at the artist's town (its area, or where a group was
+  formed) and says so. At most 160 a year, 8 of one town and one of an artist.
 - Baseball people: `tools/open_baseball_people.py` reads the Lahman tables People, HallOfFame, AllstarFull and
   AwardsPlayers (CC BY-SA 3.0) and writes `open_baseball_people.json`: births ('tpbb…') and deaths ('tpbd…') of
   Hall of Fame members, award winners and five-season All-Stars, and each year's Hall of Fame class ('tpbh…').

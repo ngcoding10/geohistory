@@ -284,7 +284,8 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   stations; `tools/open_power.py`.
 - **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
   festivals and concerts (`tools/open_music.py`); births and deaths of musicians and the starts of groups
-  (`tools/open_musicians.py`). Only the core data is read.
+  (`tools/open_musicians.py`); first performances of works and where they were composed (`tools/open_premieres.py`);
+  first releases of albums, placed at the artist's town (`tools/open_albums.py`). Only the core data is read.
 - **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and
   their history notes, as https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2023/2023-06-27/ has them: town foundings
   and incorporations; `tools/open_more.py`.
