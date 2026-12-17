@@ -1482,6 +1482,13 @@ neither say
   (`tools/curated/places_ne.json`, public domain, written by `tools/places_ne.py`), else our own events' point;
   a US town only where both agree (the dataset gives no state); a town neither has is left out. Records from an
   open dataset carry `ds` (its licence): the panel then says "From the open dataset …" instead of naming Wikipedia.
+- Open datasets: `tools/open_data.py` (run with `python3 -I`) reads four datasets fetched with
+  `tools/context/fetch_pages.py` and writes `tools/curated/added/open_*.json`: the USGS earthquake catalog
+  (public domain; magnitude 7 and over, and 6.5 and over on land, from 1900; ids 'tpq…'), GCAT's orbital launch
+  log (J. McDowell, CC BY 4.0; every orbital launch attempt at its launch site; 'tpl…'), the Nobel Prize API (CC0;
+  each prize at the town of the laureate's affiliation; 'tpn…') and the SIPRI list of nuclear explosions 1945–1998
+  from the CC0 repository rfordatascience/tidytuesday ('tpx…'). A record says only what its row gives and is left
+  out where our events already have the same thing on that day near that point.
 - City timelines: `tools/city_timelines.py` (run with `python3 -I`) reads Wikipedia's "Timeline of <city>"
   articles (New York City, Chicago, London, …) and keeps each line whose year it tells ("1955 – The Village Voice
   newspaper begins publication", or a line under a year), with its day where given, at the city's own point (the
