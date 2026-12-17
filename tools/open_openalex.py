@@ -121,6 +121,8 @@ def main():
             if w['id'] in taken:
                 continue
             title = clean(w.get('title'))
+            if len(title) > 12 and title.upper() == title:           # a title in capitals: sentence case
+                title = title[0] + title[1:].lower()
             n = w.get('cited_by_count') or 0
             if not title or len(title) < 8 or NOT_TITLE.match(title) or \
                     (w.get('type') == 'book' and PROCEEDINGS.search(title)):

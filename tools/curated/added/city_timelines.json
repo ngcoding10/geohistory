@@ -551,6 +551,23 @@
    "loc": "Barcelona"
   },
   {
+   "i": "tpc900-7763c8e9",
+   "l": "1200 CE: Chennai forms a part of the Chola Empire",
+   "y": 900,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "1200 CE: Chennai forms a part of the Chola Empire. Neighbourhoods to the south of Egmore form part of the Chola province of Puliyur Kottam while those to the north form part of province of Puzhal Kottam.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc902-79397bb2",
    "l": "After numerous assaults, the Neapolitans defeat the Saracens on the Garigliano River (Naples)",
    "y": 902,
@@ -619,6 +636,23 @@
    "loc": "London",
    "m": 9,
    "dd": 4
+  },
+  {
+   "i": "tpc957-d0b5768b",
+   "l": "970 CE: Dhenupureeswarar Temple is built (Chennai)",
+   "y": 957,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "970 CE: Dhenupureeswarar Temple is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc978-ac6e4519",
@@ -2865,6 +2899,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1241-2b4a7adf",
+   "l": "Kundrathur Kandhalheeswarar Temple is built (Chennai)",
+   "y": 1241,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Kundrathur Kandhalheeswarar Temple is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1241-dbee2199",
@@ -9564,6 +9615,23 @@
    "dd": 15
   },
   {
+   "i": "tpc1516-3fbae8fd",
+   "l": "Church of Our Lady of Light is built (Chennai)",
+   "y": 1516,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Church of Our Lady of Light is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1517-626118cf",
    "l": "Machiavelli publishes Discourses on Livy (Florence)",
    "y": 1517,
@@ -9655,6 +9723,23 @@
    "dd": 15
   },
   {
+   "i": "tpc1522-b6073c4a",
+   "l": "The Portuguese occupy Mylapore and set up a colony which they name São Tomé de Meliapore (Chennai)",
+   "y": 1522,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Portuguese occupy Mylapore and set up a colony which they name São Tomé de Meliapore.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1523-0bfc7294",
    "l": "The rebuilding of the church of St Margaret's, Westminster is completed (London)",
    "y": 1523,
@@ -9687,6 +9772,23 @@
    "mc": "FR",
    "ap": 1,
    "loc": "Paris"
+  },
+  {
+   "i": "tpc1523-74f2238a",
+   "l": "Portuguese establish San Thome Church in honour of St. Thomas (Chennai)",
+   "y": 1523,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Portuguese establish San Thome Church in honour of St. Thomas.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1523-de556c0d",
@@ -14570,6 +14672,23 @@
    "loc": "Moscow"
   },
   {
+   "i": "tpc1612-cf8a3d77",
+   "l": "Dutch arrive and capture the region and establish near Pulicat, just north of the city (Chennai)",
+   "y": 1612,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Dutch arrive and capture the region and establish near Pulicat, just north of the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1612-2620563c",
    "l": "Celebration of the wedding contract between Louis XIII and Anne of Austria and inauguration of the Place… (Paris)",
    "y": 1612,
@@ -15683,6 +15802,23 @@
    "loc": "New York City"
   },
   {
+   "i": "tpc1626-ee457601",
+   "l": "The British East India Company decide to build a factory on the east coast and select Armagon… (Chennai)",
+   "y": 1626,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The British East India Company decide to build a factory on the east coast and select Armagon (Dugarazpatnam), a village some 35 miles north of Pulicat, as its site.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1626-23c3a53e",
    "l": "Royal decree establishes the Jardin royal des plantes médicinales, future Jardin des Plantes, though the site… (Paris)",
    "y": 1626,
@@ -16631,6 +16767,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1637-f63f7993",
+   "l": "Francis Day, one of the officers of the East India Company, a member of the Masulipatam Council and the chief… (Chennai)",
+   "y": 1637,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Francis Day, one of the officers of the East India Company, a member of the Masulipatam Council and the chief of the Armagon Factory, makes a voyage of exploration in 1637 down the coast as far as Pondicherry in order to choose a site for a new settlement.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1637-e676035c",
    "l": "Great success of Corneille's play Le Cid, given by the Troupe du Roi au Marais (Paris)",
    "y": 1637,
@@ -16721,6 +16874,23 @@
    "dd": 15
   },
   {
+   "i": "tpc1639-cb20af04",
+   "l": "The English secures a grant from the Damarla Venkatadri Nayaka, Nayaks of Kalahasti, for getting a… (Chennai)",
+   "y": 1639,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The English secures a grant from the Damarla Venkatadri Nayaka, Nayaks of Kalahasti, for getting a three-mile-long strip of land and the city of Madras is founded (22 August). Foundation is laid for Fort St. George.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1639-f17f5200",
    "l": "Jonas Bronck, a Swedish settler bought 500 acres of land from the Lenape tribe, creating a settlement called… (New York City)",
    "y": 1639,
@@ -16756,6 +16926,23 @@
    "g": [
     "art"
    ]
+  },
+  {
+   "i": "tpc1640-a92c8657",
+   "l": "Francis Day and Andrew Cogan land with 25 Europeans (20 February) (Chennai)",
+   "y": 1640,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Francis Day and Andrew Cogan land with 25 Europeans (20 February). Fort St. George is completed (23 April).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1640-afb57e37",
@@ -19031,6 +19218,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1664-c347a95d",
+   "l": "First British hospital in the country is started in Fort St. George (16 November); later becomes the… (Chennai)",
+   "y": 1664,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First British hospital in the country is started in Fort St. George (16 November); later becomes the Government General Hospital.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1664-e8692dbf",
    "l": "The construction of Burlington House begins (London)",
    "y": 1664,
@@ -19451,6 +19655,23 @@
    "ap": 1,
    "loc": "Paris",
    "m": 12
+  },
+  {
+   "i": "tpc1668-5b49dd7b",
+   "l": "Triplicane is annexed to the city (Chennai)",
+   "y": 1668,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Triplicane is annexed to the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1668-83086476",
@@ -20590,6 +20811,23 @@
    "dd": 10
   },
   {
+   "i": "tpc1678-bb81eed6",
+   "l": "Foundation is laid for St. Mary's Church in Fort St. George on Lady Day (Chennai)",
+   "y": 1678,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Foundation is laid for St. Mary's Church in Fort St. George on Lady Day.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1678-d7a036c1",
    "l": "Thomas Delavall was reappointed as mayor for the third and last time, and 11th overall (New York City)",
    "y": 1678,
@@ -20769,6 +21007,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1680-4d3f64cb",
+   "l": "St. Mary's Church is completed and consecrated on 28th October (Chennai)",
+   "y": 1680,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "St. Mary's Church is completed and consecrated on 28th October.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1680-ae56654d",
@@ -21088,6 +21343,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1683-c89c7b78",
+   "l": "First Commercial Bank, The Madras Bank, is founded (Chennai)",
+   "y": 1683,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First Commercial Bank, The Madras Bank, is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1683-ca80e523",
@@ -21665,6 +21937,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1688-fbfc8c06",
+   "l": "Madras City Municipal Corporation is inaugurated (29 September) (Chennai)",
+   "y": 1688,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras City Municipal Corporation is inaugurated (29 September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1689-511d549e",
    "l": "William Penn Charter School founded (Philadelphia)",
    "y": 1689,
@@ -21877,6 +22166,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1693-4b47fc49",
+   "l": "Egmore, Purasawalkam and Tondiarpet are annexed to the city (Chennai)",
+   "y": 1693,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Egmore, Purasawalkam and Tondiarpet are annexed to the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1693-3d41168c",
@@ -22402,6 +22708,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1701-548083fc",
+   "l": "Emperor Aurangazeb's general Daud Khan attacks Fort St. George (Chennai)",
+   "y": 1701,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Emperor Aurangazeb's general Daud Khan attacks Fort St. George. However, the British manage to hold the Fort.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1701-66695384",
    "l": "Antoine de La Mothe Cadillac, accompanied by approximately one hundred fellow Frenchmen and an additional one…",
    "y": 1701,
@@ -22912,6 +23235,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1708-622b3745",
+   "l": "Five neighbouring villages of Thiruvottiyur, Nungambakkam, Vyasarpadi, kathivakkam and Sathangadu are annexed… (Chennai)",
+   "y": 1708,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Five neighbouring villages of Thiruvottiyur, Nungambakkam, Vyasarpadi, kathivakkam and Sathangadu are annexed to the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1708-ff84b13b",
    "l": "The Registry of Deeds is established by an Irish Act of Parliament entitled \"An Act for the Publick…",
    "y": 1708,
@@ -23245,6 +23585,26 @@
    "loc": "London",
    "m": 6,
    "dd": 12
+  },
+  {
+   "i": "tpc1711-314d0631",
+   "l": "First printing press is erected (Chennai)",
+   "y": 1711,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First printing press is erected.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "books"
+   ]
   },
   {
    "i": "tpc1711-39632952",
@@ -24116,6 +24476,23 @@
    "dd": 10
   },
   {
+   "i": "tpc1721-837a55a4",
+   "l": "Cyclone strikes (13 and 14 November) (Chennai)",
+   "y": 1721,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Cyclone strikes (13 and 14 November).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1721-b9095a87",
    "l": "Moscow Synodal Choir founded",
    "y": 1721,
@@ -24561,6 +24938,23 @@
    "loc": "London",
    "m": 5,
    "dd": 24
+  },
+  {
+   "i": "tpc1726-3dce5d0d",
+   "l": "Coja Petrus Uscan constructs the 134 stone steps at St. Thomas Mount, which are still used to reach the… (Chennai)",
+   "y": 1726,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Coja Petrus Uscan constructs the 134 stone steps at St. Thomas Mount, which are still used to reach the summit of the 300-feet hillock.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1726-725a15b1",
@@ -25932,6 +26326,23 @@
    ]
   },
   {
+   "i": "tpc1742-c17037f8",
+   "l": "Vepery, Periamet, Perambur and Pudupakkam are annexed to the city (Chennai)",
+   "y": 1742,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Vepery, Periamet, Perambur and Pudupakkam are annexed to the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1742-d10d6e3e",
    "l": "Habsburgs in power until 1744 (Munich)",
    "y": 1742,
@@ -26135,6 +26546,23 @@
    "dd": 21
   },
   {
+   "i": "tpc1744-41e0f9af",
+   "l": "Robert Clive, who later goes on to become the hero of the Carnatic, works as a writer at Fort St. George (Chennai)",
+   "y": 1744,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Robert Clive, who later goes on to become the hero of the Carnatic, works as a writer at Fort St. George.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1744-4a3399f6",
    "l": "The auctioneer Baker, later known as Sotheby's, is in business (London)",
    "y": 1744,
@@ -26319,6 +26747,23 @@
    ]
   },
   {
+   "i": "tpc1746-ddc9be8d",
+   "l": "The French Admiral La Bourdonnais capture Fort St George (Chennai)",
+   "y": 1746,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The French Admiral La Bourdonnais capture Fort St George.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1746-5fd3c0ef",
    "l": "Francis Towneley is convicted of treason before being hanged, drawn and quartered at Kennington Common with… (London)",
    "y": 1746,
@@ -26480,6 +26925,23 @@
    "ap": 1,
    "loc": "London",
    "m": 8
+  },
+  {
+   "i": "tpc1749-6ee621cb",
+   "l": "The French return Madras to the English through the Treaty of Aix-la-Chapelle (1748) (Chennai)",
+   "y": 1749,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The French return Madras to the English through the Treaty of Aix-la-Chapelle (1748).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1749-e1c95d8e",
@@ -26719,6 +27181,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1751-9e1c29bd",
+   "l": "East India Company acquires Tondiarpet (Chennai)",
+   "y": 1751,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "East India Company acquires Tondiarpet.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1751-c149096f",
@@ -27304,6 +27783,23 @@
    "dd": 4
   },
   {
+   "i": "tpc1758-6644ee3c",
+   "l": "French Commander Lawly sieges Madras (Chennai)",
+   "y": 1758,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "French Commander Lawly sieges Madras.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1758-7f8932ef",
    "l": "A temporary wooden bridge over the Thames, erected while the centre stone span of London Bridge is under…",
    "y": 1758,
@@ -27489,6 +27985,23 @@
    "mc": "DK",
    "ap": 1,
    "loc": "Copenhagen"
+  },
+  {
+   "i": "tpc1760-471a2a5b",
+   "l": "New Black Town is developed over the debris of the old Black Town (Chennai)",
+   "y": 1760,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "New Black Town is developed over the debris of the old Black Town.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1760-66f43f33",
@@ -28531,6 +29044,23 @@
    "m": 5
   },
   {
+   "i": "tpc1767-123953f3",
+   "l": "Hyder Ali invades the city for the first time (Chennai)",
+   "y": 1767,
+   "t": "war",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Hyder Ali invades the city for the first time.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1767-197f318a",
    "l": "It was \"a log-cabin village of perhaps 500 inhabitants\" (St. Louis)",
    "y": 1767,
@@ -28715,6 +29245,23 @@
    "mc": "PT",
    "ap": 1,
    "loc": "Lisbon"
+  },
+  {
+   "i": "tpc1768-0da273b2",
+   "l": "Chepauk Palace is built by Nawab of Arcot (Chennai)",
+   "y": 1768,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Chepauk Palace is built by Nawab of Arcot.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1768-0f664554",
@@ -28967,6 +29514,23 @@
    "mc": "GB",
    "ap": 1,
    "loc": "London"
+  },
+  {
+   "i": "tpc1769-9df48fe9",
+   "l": "Hyder Ali invades the city for the second time (Chennai)",
+   "y": 1769,
+   "t": "war",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Hyder Ali invades the city for the second time.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1769-a95083f4",
@@ -29442,6 +30006,23 @@
    "mc": "AT",
    "ap": 1,
    "loc": "Vienna"
+  },
+  {
+   "i": "tpc1772-7c91e120",
+   "l": "General Hospital at Fort St. George moves to its present location (Chennai)",
+   "y": 1772,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "General Hospital at Fort St. George moves to its present location.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1772-e1d80bc9",
@@ -30390,6 +30971,23 @@
    ]
   },
   {
+   "i": "tpc1777-ab803714",
+   "l": "Veerappillai is appointed as first Kotthawal, giving rise to the name 'Kotthawal Chavadi' (Chennai)",
+   "y": 1777,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Veerappillai is appointed as first Kotthawal, giving rise to the name 'Kotthawal Chavadi'.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1777-b1dbdd78",
    "l": "Mont de Piété and Marché d'Aligre (market) established (Paris)",
    "y": 1777,
@@ -31328,6 +31926,23 @@
    "loc": "Paris"
   },
   {
+   "i": "tpc1783-c6b093cc",
+   "l": "Fort St. George is repaired and attains the present shape (Chennai)",
+   "y": 1783,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Fort St. George is repaired and attains the present shape.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1783-dff1cd7e",
    "l": "Royal decrees requiring a relation between the height of buildings and the width of the street, and declaring… (Paris)",
    "y": 1783,
@@ -31491,6 +32106,26 @@
    "loc": "Dublin",
    "g": [
     "science"
+   ]
+  },
+  {
+   "i": "tpc1784-5c67addb",
+   "l": "The first newspaper, Madras Courier, is founded (Chennai)",
+   "y": 1784,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The first newspaper, Madras Courier, is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "books"
    ]
   },
   {
@@ -31675,6 +32310,23 @@
    "loc": "Amsterdam"
   },
   {
+   "i": "tpc1785-bb91224b",
+   "l": "First post office starts functioning (Chennai)",
+   "y": 1785,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First post office starts functioning.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1785-c4e23758",
    "l": "The New Spring Gardens is renamed Vauxhall Gardens (London)",
    "y": 1785,
@@ -31846,6 +32498,26 @@
    "mc": "AT",
    "ap": 1,
    "loc": "Vienna"
+  },
+  {
+   "i": "tpc1786-b8c63d99",
+   "l": "William Petrie, a member of the Madras Government, builds a private astronomical observatory, the first… (Chennai)",
+   "y": 1786,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "William Petrie, a member of the Madras Government, builds a private astronomical observatory, the first observatory in the East.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
+   ]
   },
   {
    "i": "tpc1786-dcb05f6e",
@@ -32159,6 +32831,23 @@
    "mc": "AU",
    "ap": 1,
    "loc": "Sydney"
+  },
+  {
+   "i": "tpc1788-5a5b2cbc",
+   "l": "Thomas Parry (Chennai merchant) lands in Madras and begins the oldest surviving mercantile name in the…",
+   "y": 1788,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Thomas Parry (Chennai merchant) lands in Madras and begins the oldest surviving mercantile name in the city—Parry's.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1788-5adbfd81",
@@ -33469,6 +34158,26 @@
    "loc": "Dublin"
   },
   {
+   "i": "tpc1792-e0ef0dec",
+   "l": "Systematic meteorological observations start, giving birth to the Madras Observatory and later the Regional… (Chennai)",
+   "y": 1792,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Systematic meteorological observations start, giving birth to the Madras Observatory and later the Regional Meteorological Centre.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
+   ]
+  },
+  {
    "i": "tpc1792-e2a94fc3",
    "l": "Schweighofer piano manufactury established",
    "y": 1792,
@@ -34223,6 +34932,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1794-fa81b9ab",
+   "l": "The Government Survey School, the oldest engineering school outside Europe and now part of the Anna… (Chennai)",
+   "y": 1794,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Government Survey School, the oldest engineering school outside Europe and now part of the Anna University, commences at Fort St. George.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1794-12c234d7",
    "l": "The rebuilt Theatre Royal, Drury Lane opens (London)",
    "y": 1794,
@@ -34537,6 +35263,23 @@
    "loc": "London"
   },
   {
+   "i": "tpc1795-aec8b921",
+   "l": "Triplicane Wallajah Mosque is built (Chennai)",
+   "y": 1795,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Triplicane Wallajah Mosque is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1795-ccc88841",
    "l": "Descendants of cattle that had escaped in 1788 found at Cowpastures (Camden) (Sydney)",
    "y": 1795,
@@ -34737,6 +35480,26 @@
    "mc": "IE",
    "ap": 1,
    "loc": "Dublin"
+  },
+  {
+   "i": "tpc1796-3f513661",
+   "l": "First lighthouse, functioning from the roof of the Officer's Mess (now housing the Fort Museum), is built (Chennai)",
+   "y": 1796,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First lighthouse, functioning from the roof of the Officer's Mess (now housing the Fort Museum), is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "art"
+   ]
   },
   {
    "i": "tpc1796-4ec07cb5",
@@ -35216,6 +35979,23 @@
    "g": [
     "books"
    ]
+  },
+  {
+   "i": "tpc1798-c0abe014",
+   "l": "The area of the city was demarcated as the 69 km area surrounding the Fort and contained 16 hamlets within it (Chennai)",
+   "y": 1798,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The area of the city was demarcated as the 69 km area surrounding the Fort and contained 16 hamlets within it.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1798-c3e51a8c",
@@ -36669,6 +37449,23 @@
    "mc": "IT",
    "ap": 1,
    "loc": "Naples"
+  },
+  {
+   "i": "tpc1806-eca9cce9",
+   "l": "The first segment of the Buckingham canal, a saltwater navigation canal, is constructed (Chennai)",
+   "y": 1806,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The first segment of the Buckingham canal, a saltwater navigation canal, is constructed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1806-10f7c104",
@@ -38981,6 +39778,26 @@
    "loc": "Detroit"
   },
   {
+   "i": "tpc1817-59536fdc",
+   "l": "Madras Literary Society is founded (Chennai)",
+   "y": 1817,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras Literary Society is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "books"
+   ]
+  },
+  {
    "i": "tpc1817-5c19778c",
    "l": "Surveyor John Oxley departs to explore the Lachlan River (Sydney)",
    "y": 1817,
@@ -39400,6 +40217,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "New York City"
+  },
+  {
+   "i": "tpc1819-ce16b19e",
+   "l": "Madras Eye Infirmary, later the Egmore Eye Hospital, is established (Chennai)",
+   "y": 1819,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras Eye Infirmary, later the Egmore Eye Hospital, is established.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1819-dc3a69c2",
@@ -40836,6 +41670,23 @@
    ]
   },
   {
+   "i": "tpc1826-36475840",
+   "l": "Board of Public Instructions is founded (Chennai)",
+   "y": 1826,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Board of Public Instructions is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1826-4e2bb41f",
    "l": "Eliza Darling establishes the first friendly society, the Female Friendly Society of the Town of Sydney",
    "y": 1826,
@@ -42134,6 +42985,23 @@
    ]
   },
   {
+   "i": "tpc1831-94f05f59",
+   "l": "First census in the city is taken (population: 39,785) (Chennai)",
+   "y": 1831,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First census in the city is taken (population: 39,785).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1831-a45ade60",
    "l": "Bonaplata Factory, El Vapor founded (Barcelona)",
    "y": 1831,
@@ -42324,6 +43192,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1832-6d1a2006",
+   "l": "Madras Club is founded (Chennai)",
+   "y": 1832,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras Club is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1832-77c781e4",
@@ -42906,6 +43791,23 @@
    ]
   },
   {
+   "i": "tpc1834-e54f38a0",
+   "l": "First survey school is inaugurated; later develops as an engineering college (Chennai)",
+   "y": 1834,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First survey school is inaugurated; later develops as an engineering college.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1834-ed4f0262",
    "l": "Park Avenue Tunnel (roadway) opens (New York City)",
    "y": 1834,
@@ -43059,6 +43961,23 @@
    "mc": "DK",
    "ap": 1,
    "loc": "Copenhagen"
+  },
+  {
+   "i": "tpc1835-48bb5213",
+   "l": "First medical college is founded (2 February); later becomes Madras Medical College (Chennai)",
+   "y": 1835,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First medical college is founded (2 February); later becomes Madras Medical College.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1835-4e4d5353",
@@ -43487,6 +44406,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1836-5f45427e",
+   "l": "First goods train in the country was operated from Redhills to Chindadripet Bridge (Chennai)",
+   "y": 1836,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First goods train in the country was operated from Redhills to Chindadripet Bridge.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1836-6b2173db",
@@ -44976,6 +45912,23 @@
    "loc": "Baltimore"
   },
   {
+   "i": "tpc1840-7b924635",
+   "l": "Captain S. O. E. Ludlow begins hourly recording of meteorological observations (Chennai)",
+   "y": 1840,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Captain S. O. E. Ludlow begins hourly recording of meteorological observations.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1840-a08ac34f",
    "l": "Beginning of the city's public school system (New Orleans)",
    "y": 1840,
@@ -45733,6 +46686,23 @@
    "loc": "Sydney"
   },
   {
+   "i": "tpc1842-e642f2ee",
+   "l": "Ice House is built, where ice brought from America through ships is stored; later gets renamed as Vivekananda… (Chennai)",
+   "y": 1842,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Ice House is built, where ice brought from America through ships is stored; later gets renamed as Vivekananda House.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1842-fd20d2b5",
    "l": "St. Augustine Church dedicated (New Orleans)",
    "y": 1842,
@@ -46029,6 +46999,23 @@
    ],
    "m": 10,
    "dd": 20
+  },
+  {
+   "i": "tpc1844-10995cfc",
+   "l": "First standalone lighthouse (second in the city) is built (1 January) (Chennai)",
+   "y": 1844,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First standalone lighthouse (second in the city) is built (1 January).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1844-165ddbe4",
@@ -46598,6 +47585,23 @@
    "mc": "HU",
    "ap": 1,
    "loc": "Budapest"
+  },
+  {
+   "i": "tpc1846-0950d180",
+   "l": "Pachaiappan School is founded; later becomes Pachaiyappa's College (Chennai)",
+   "y": 1846,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Pachaiappan School is founded; later becomes Pachaiyappa's College.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1846-0e8bee63",
@@ -50533,6 +51537,23 @@
    ]
   },
   {
+   "i": "tpc1855-ab9051a8",
+   "l": "University Board is formed (Chennai)",
+   "y": 1855,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "University Board is formed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1855-ace96c94",
    "l": "Smithsonian Institution Building (The Castle) completed (Washington, D.C.)",
    "y": 1855,
@@ -51087,6 +52108,23 @@
    "loc": "Sydney"
   },
   {
+   "i": "tpc1856-e98ca26e",
+   "l": "First Railway line from Royapuram to Arcot is built (Chennai)",
+   "y": 1856,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First Railway line from Royapuram to Arcot is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1856-96a318a2",
    "l": "An informal National Republican convention is held in the city (Pittsburgh)",
    "y": 1856,
@@ -51431,6 +52469,23 @@
    "g": [
     "art"
    ]
+  },
+  {
+   "i": "tpc1857-927ab627",
+   "l": "University of Madras is founded (Chennai)",
+   "y": 1857,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "University of Madras is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1857-98a5f6d0",
@@ -53214,6 +54269,23 @@
    "dd": 19
   },
   {
+   "i": "tpc1862-0282c2c4",
+   "l": "First pier is constructed at the harbour (Chennai)",
+   "y": 1862,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First pier is constructed at the harbour.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1862-10c8acbb",
    "l": "Berthold Kempinski wine shop in business (Berlin)",
    "y": 1862,
@@ -53870,6 +54942,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Atlanta"
+  },
+  {
+   "i": "tpc1864-2a2bf060",
+   "l": "65: Presidency College is built (Chennai)",
+   "y": 1864,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "65: Presidency College is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1864-33d63af2",
@@ -55812,6 +56901,23 @@
    "loc": "Budapest"
   },
   {
+   "i": "tpc1868-68941a40",
+   "l": "Attempt begins to protected water supply (Chennai)",
+   "y": 1868,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Attempt begins to protected water supply.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1868-7b29a55a",
    "l": "St Andrew's Cathedral consecrated (Sydney)",
    "y": 1868,
@@ -56404,6 +57510,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "St. Louis"
+  },
+  {
+   "i": "tpc1869-9598739c",
+   "l": "Napier Bridge was constructed by Francis Napier over the Cooum River (Chennai)",
+   "y": 1869,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Napier Bridge was constructed by Francis Napier over the Cooum River.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1869-9a8ef2a7",
@@ -58619,6 +59742,23 @@
    ]
   },
   {
+   "i": "tpc1874-8da23b87",
+   "l": "University Senate House is built (Chennai)",
+   "y": 1874,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "University Senate House is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1874-a60422a3",
    "l": "Fachschule für Dekomponieren, Komponieren und Musterzeichnen established (Berlin)",
    "y": 1874,
@@ -58912,6 +60052,26 @@
    "loc": "Budapest",
    "g": [
     "music"
+   ]
+  },
+  {
+   "i": "tpc1875-48f849b2",
+   "l": "Madras observatory starts issuing daily weather reports (Chennai)",
+   "y": 1875,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras observatory starts issuing daily weather reports.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
    ]
   },
   {
@@ -59355,6 +60515,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "New Orleans"
+  },
+  {
+   "i": "tpc1876-23bae511",
+   "l": "78: Great Famine wipes the city (Chennai)",
+   "y": 1876,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "78: Great Famine wipes the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1876-375ebaaa",
@@ -62120,6 +63297,26 @@
    "loc": "New York City"
   },
   {
+   "i": "tpc1882-0bfa20bf",
+   "l": "First telephone is installed (Chennai)",
+   "y": 1882,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First telephone is installed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
+   ]
+  },
+  {
    "i": "tpc1882-0ed68cf1",
    "l": "Ny Carlsberg Glyptotek established (Copenhagen)",
    "y": 1882,
@@ -64047,6 +65244,23 @@
    "loc": "Pittsburgh"
   },
   {
+   "i": "tpc1885-ce7384aa",
+   "l": "Marina Beach promenade is built (Chennai)",
+   "y": 1885,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Marina Beach promenade is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1885-ce870004",
    "l": "St. George's Anglican Church built (Berlin)",
    "y": 1885,
@@ -64368,6 +65582,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1886-a4db715a",
+   "l": "Indian National Congress meets at Madras (Chennai)",
+   "y": 1886,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Indian National Congress meets at Madras.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1886-b21565e9",
@@ -65804,6 +67035,23 @@
    "mc": "IE",
    "ap": 1,
    "loc": "Dublin"
+  },
+  {
+   "i": "tpc1889-9b939433",
+   "l": "High Court Building foundation is laid (Chennai)",
+   "y": 1889,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "High Court Building foundation is laid.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1889-9bc09e28",
@@ -67421,6 +68669,23 @@
    "loc": "Pittsburgh"
   },
   {
+   "i": "tpc1892-278973ab",
+   "l": "High Court Building is inaugurated (July 12) (Chennai)",
+   "y": 1892,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "High Court Building is inaugurated (July 12).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1892-2acf89ec",
    "l": "1892 New Orleans general strike",
    "y": 1892,
@@ -68575,6 +69840,23 @@
    "loc": "Pittsburgh"
   },
   {
+   "i": "tpc1893-994f124c",
+   "l": "San Thome Church is rebuilt in neo-Gothic style (Chennai)",
+   "y": 1893,
+   "t": "religion",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "San Thome Church is rebuilt in neo-Gothic style.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1893-a297aefc",
    "l": "Wilstach Gallery opens in West Fairmount Park (Philadelphia)",
    "y": 1893,
@@ -69247,6 +70529,23 @@
    "loc": "New Orleans"
   },
   {
+   "i": "tpc1894-a75435ff",
+   "l": "First car is sold; A. J. Boag, director of Parry & Co, drives the car on city roads (Chennai)",
+   "y": 1894,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First car is sold; A. J. Boag, director of Parry & Co, drives the car on city roads.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1894-a9f3ec6f",
    "l": "Asile George Sand (women's shelter) opens (Paris)",
    "y": 1894,
@@ -69713,6 +71012,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1895-434a1e97",
+   "l": "First tram car service is inaugurated (Chennai)",
+   "y": 1895,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First tram car service is inaugurated.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1895-5cbd6777",
@@ -70424,6 +71740,26 @@
    "loc": "Pittsburgh",
    "g": [
     "sport",
+    "books"
+   ]
+  },
+  {
+   "i": "tpc1896-4c55e708",
+   "l": "Connemara Public Library is founded (Chennai)",
+   "y": 1896,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Connemara Public Library is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
     "books"
    ]
   },
@@ -72343,6 +73679,26 @@
    ]
   },
   {
+   "i": "tpc1899-f5a77ece",
+   "l": "First Tamil newspaper, Swadesamitran, is founded (Chennai)",
+   "y": 1899,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First Tamil newspaper, Swadesamitran, is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "books"
+   ]
+  },
+  {
    "i": "tpc1899-f8c0e3ee",
    "l": "Garvanza and University district become part of the City of Los Angeles",
    "y": 1899,
@@ -73634,6 +74990,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1901-becdf8f6",
+   "l": "The city, covering an area of about 70 km, has a population of 540,000 (Chennai)",
+   "y": 1901,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The city, covering an area of about 70 km, has a population of 540,000.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1901-c96d3679",
@@ -75846,6 +77219,23 @@
    "loc": "Copenhagen"
   },
   {
+   "i": "tpc1905-6b652175",
+   "l": "Chennai Port Trust is formed",
+   "y": 1905,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Chennai Port Trust is formed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1905-6d921ec9",
    "l": "Atlanta School of Medicine and Associated Charities of Atlanta founded",
    "y": 1905,
@@ -76359,6 +77749,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Washington, D.C."
+  },
+  {
+   "i": "tpc1906-253a0443",
+   "l": "Indian Bank is founded (Chennai)",
+   "y": 1906,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Indian Bank is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1906-31c08df9",
@@ -79239,6 +80646,23 @@
    "loc": "Paris"
   },
   {
+   "i": "tpc1910-80c9cccc",
+   "l": "Parsi fire temple is built at Royapuram (Chennai)",
+   "y": 1910,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Parsi fire temple is built at Royapuram.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1910-8f86feb9",
    "l": "Georgetown becomes part of the city (Seattle)",
    "y": 1910,
@@ -80339,6 +81763,23 @@
    "g": [
     "stage"
    ]
+  },
+  {
+   "i": "tpc1911-e90ceae0",
+   "l": "Government Royapettah Hospital is established (Chennai)",
+   "y": 1911,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Government Royapettah Hospital is established.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1911-eda99ff9",
@@ -82125,6 +83566,23 @@
    "loc": "Atlanta"
   },
   {
+   "i": "tpc1914-65ed5cff",
+   "l": "Water mains and drainage are formed (Chennai)",
+   "y": 1914,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Water mains and drainage are formed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1914-6953cac2",
    "l": "Cathedral Basilica of Saint Louis completed (St. Louis)",
    "y": 1914,
@@ -82810,6 +84268,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1915-3a6e8140",
+   "l": "First commercial regular airmail service between Karachi and Madras by Tata Air Mail commences (Chennai)",
+   "y": 1915,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First commercial regular airmail service between Karachi and Madras by Tata Air Mail commences.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1915-52a97b9a",
@@ -88548,6 +90023,23 @@
    ]
   },
   {
+   "i": "tpc1923-a787ddb5",
+   "l": "The city is expanded to occupy an area of about 80 km (Chennai)",
+   "y": 1923,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The city is expanded to occupy an area of about 80 km.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1923-bbd7c0a3",
    "l": "Illustrated Daily News begins publication (Los Angeles)",
    "y": 1923,
@@ -89419,6 +90911,23 @@
    "mc": "DE",
    "ap": 1,
    "loc": "Berlin"
+  },
+  {
+   "i": "tpc1924-a230f268",
+   "l": "School of Indian Medicine is founded (Chennai)",
+   "y": 1924,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "School of Indian Medicine is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1924-b28f60c7",
@@ -90330,6 +91839,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Pittsburgh"
+  },
+  {
+   "i": "tpc1925-cb53b878",
+   "l": "Loyola College is founded (Chennai)",
+   "y": 1925,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Loyola College is founded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1925-cfe05376",
@@ -92227,6 +93753,23 @@
    ]
   },
   {
+   "i": "tpc1928-2cdefe95",
+   "l": "Tambaram TB Sanatorium is established (9 April) (Chennai)",
+   "y": 1928,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Tambaram TB Sanatorium is established (9 April).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1928-2d445d89",
    "l": "Skyscrapers Fisher Building and Penobscot Building built (Detroit)",
    "y": 1928,
@@ -93559,6 +95102,26 @@
    "loc": "Dallas"
   },
   {
+   "i": "tpc1930-4f09bc34",
+   "l": "First broadcasting station is founded at Ripon Buildings complex (Chennai)",
+   "y": 1930,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First broadcasting station is founded at Ripon Buildings complex.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "screen"
+   ]
+  },
+  {
    "i": "tpc1930-6288d63e",
    "l": "Baltimore Colored Symphony Orchestra organized",
    "y": 1930,
@@ -94583,6 +96146,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1931-d62ce7a5",
+   "l": "Suburban electric train services start (from Chennai Beach to Tambaram)",
+   "y": 1931,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Suburban electric train services start (from Chennai Beach to Tambaram).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1931-ee102ebe",
@@ -96254,6 +97834,23 @@
    "g": [
     "art"
    ]
+  },
+  {
+   "i": "tpc1934-522c2f21",
+   "l": "M. A. Muthiah Chettiar is appointed first mayor of the city (Chennai)",
+   "y": 1934,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "M. A. Muthiah Chettiar is appointed first mayor of the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1934-5d926359",
@@ -99116,6 +100713,26 @@
    "loc": "Philadelphia"
   },
   {
+   "i": "tpc1938-9bd3f1e7",
+   "l": "All India Radio is formed and broadcasting from Ripon Buildings ceases (Chennai)",
+   "y": 1938,
+   "t": "culture",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "All India Radio is formed and broadcasting from Ripon Buildings ceases.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "screen"
+   ]
+  },
+  {
    "i": "tpc1938-aeef1b21",
    "l": "Dublin Historical Record begins publication",
    "y": 1938,
@@ -101491,6 +103108,23 @@
    "loc": "Sydney"
   },
   {
+   "i": "tpc1942-dd6afb35",
+   "l": "Second World War results in evacuation of Madras (Chennai)",
+   "y": 1942,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Second World War results in evacuation of Madras.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1942-f7acbadc",
    "l": "Lisbon Portela Airport opens",
    "y": 1942,
@@ -101677,6 +103311,23 @@
    "loc": "Munich",
    "m": 12,
    "dd": 17
+  },
+  {
+   "i": "tpc1943-23fed366",
+   "l": "Japanese fighter plane drops bombs on city and disappears (Chennai)",
+   "y": 1943,
+   "t": "violence",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Japanese fighter plane drops bombs on city and disappears.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1943-2a1bf40b",
@@ -103398,6 +105049,26 @@
    "loc": "Vienna"
   },
   {
+   "i": "tpc1945-b40e1395",
+   "l": "Regional Meteorological Centre is established from the old Madras observatory (Chennai)",
+   "y": 1945,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Regional Meteorological Centre is established from the old Madras observatory.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
+   ]
+  },
+  {
    "i": "tpc1945-ccae5991",
    "l": "Spring–summer: Mass rape of 200,000 German women by the Red Army (Berlin)",
    "y": 1945,
@@ -103989,6 +105660,23 @@
    "loc": "New York City",
    "m": 12,
    "dd": 17
+  },
+  {
+   "i": "tpc1946-04090e67",
+   "l": "Mambalam, Saidapet, Government Farm, Puliyur, Kodambakkam, Saligramam, Adayar and Alandur villages, which… (Chennai)",
+   "y": 1946,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Mambalam, Saidapet, Government Farm, Puliyur, Kodambakkam, Saligramam, Adayar and Alandur villages, which formed part of Saidapet Municipality, are annexed to the city. Sembiyam, Siruvallur, Peravallur, Small Sembarambakkam and Ayanavaram, which formed part of Sembium Panchayat Board, are annexed to the city. Aminjikarai, Periyakudal, Maduvankarai villages, which formed part of Aminjikarai Panchayat Board, are annexed to the city. Part of Velacheri village, belonging to Velacheri Panchayat Board, is annexed to the city.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1946-09bebac1",
@@ -104974,6 +106662,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc1947-c4712060",
+   "l": "Indian national flag is hoisted over Fort (Chennai)",
+   "y": 1947,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Indian national flag is hoisted over Fort. St. George.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1947-c4c24131",
@@ -106639,6 +108344,23 @@
    "dd": 8
   },
   {
+   "i": "tpc1950-1aad1050",
+   "l": "Boundary of the city is extended to cover 129 km by the inclusion of Saidapet and Sembium (Chennai)",
+   "y": 1950,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Boundary of the city is extended to cover 129 km by the inclusion of Saidapet and Sembium.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1950-246fbbd1",
    "l": "Detroit's population reaches its height at 1.85 million",
    "y": 1950,
@@ -107905,6 +109627,26 @@
    "loc": "San Francisco"
   },
   {
+   "i": "tpc1952-a2da6fa5",
+   "l": "Nehru Stadium is built (Chennai)",
+   "y": 1952,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nehru Stadium is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "sport"
+   ]
+  },
+  {
    "i": "tpc1952-acc06d74",
    "l": "Philadelphia City Archives established",
    "y": 1952,
@@ -108033,6 +109775,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "San Francisco"
+  },
+  {
+   "i": "tpc1953-66113982",
+   "l": "Government Dental College is founded (10 August) (Chennai)",
+   "y": 1953,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Government Dental College is founded (10 August).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1953-855b1c52",
@@ -109390,6 +111149,23 @@
    "loc": "Lisbon"
   },
   {
+   "i": "tpc1956-34cbc77c",
+   "l": "Gandhi Mandapam is built (Chennai)",
+   "y": 1956,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Gandhi Mandapam is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1956-35243e58",
    "l": "Duquesne Gardens is demolished (Pittsburgh)",
    "y": 1956,
@@ -109711,6 +111487,23 @@
    "loc": "New Orleans"
   },
   {
+   "i": "tpc1956-efeabc02",
+   "l": "Madras city is made the capital of Tamil Nadu state (Chennai)",
+   "y": 1956,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras city is made the capital of Tamil Nadu state.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1956-fb347e4f",
    "l": "Lake Pontchartrain Causeway opens (New Orleans)",
    "y": 1956,
@@ -110015,6 +111808,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1957-758b12cf",
+   "l": "Sri Lanka opens its consulate (Chennai)",
+   "y": 1957,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Sri Lanka opens its consulate.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1957-8dfa8587",
@@ -111008,6 +112818,23 @@
    ]
   },
   {
+   "i": "tpc1959-6064754e",
+   "l": "Guindy Children's Park is inaugurated (Chennai)",
+   "y": 1959,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Guindy Children's Park is inaugurated.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1959-74a8c447",
    "l": "Broughton Knox becomes principal of Moore Theological College (Sydney)",
    "y": 1959,
@@ -111528,6 +113355,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1960-04fe3cd3",
+   "l": "Kilpauk Medical College starts functioning (Chennai)",
+   "y": 1960,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Kilpauk Medical College starts functioning.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1960-0b26eba2",
@@ -112651,6 +114495,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Detroit"
+  },
+  {
+   "i": "tpc1961-d7991ae9",
+   "l": "Malaysia opens its consulate (Chennai)",
+   "y": 1961,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Malaysia opens its consulate.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1961-e9ecc946",
@@ -115522,6 +117383,23 @@
    ]
   },
   {
+   "i": "tpc1965-9b8f0243",
+   "l": "Heavy Vehicles Factory is established at Avadi (Chennai)",
+   "y": 1965,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Heavy Vehicles Factory is established at Avadi.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1965-a5f31a50",
    "l": "Marina del Rey harbor opens in Los Angeles County",
    "y": 1965,
@@ -116067,6 +117945,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "New Orleans"
+  },
+  {
+   "i": "tpc1966-7131451c",
+   "l": "Japan opens its consulate (Chennai)",
+   "y": 1966,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Japan opens its consulate.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1966-843a6056",
@@ -118934,6 +120829,23 @@
    "loc": "San Francisco"
   },
   {
+   "i": "tpc1969-ab15ee0a",
+   "l": "First World Tamil Congress is held (Chennai)",
+   "y": 1969,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First World Tamil Congress is held.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1969-b61a80df",
    "l": "Javits Federal Building and Gulf and Western building constructed (New York City)",
    "y": 1969,
@@ -120999,6 +122911,23 @@
    ]
   },
   {
+   "i": "tpc1972-4bd9870d",
+   "l": "Snake Park is inaugurated (Chennai)",
+   "y": 1972,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Snake Park is inaugurated.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1972-4ddc34e6",
    "l": "Abuses at Willowbrook State School on Staten Island exposed by Geraldo Rivera leads to its ultimate closure (New York City)",
    "y": 1972,
@@ -122144,6 +124073,23 @@
    "loc": "New York City"
   },
   {
+   "i": "tpc1973-77225492",
+   "l": "Madras Corporation is superseded (Chennai)",
+   "y": 1973,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Madras Corporation is superseded.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1973-89023e56",
    "l": "Großgaststätte Ahornblatt (restaurant) built in East Berlin",
    "y": 1973,
@@ -122543,6 +124489,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1974-1cf0861f",
+   "l": "Rajaji Mandapam is built (Chennai)",
+   "y": 1974,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Rajaji Mandapam is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1974-20f038a2",
@@ -123693,6 +125656,23 @@
    "loc": "Dublin"
   },
   {
+   "i": "tpc1975-e7d58363",
+   "l": "Kamaraj Mandapam is built (Chennai)",
+   "y": 1975,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Kamaraj Mandapam is built.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1975-eef096a5",
    "l": "Old Sydney Town theme park opened at Somersby",
    "y": 1975,
@@ -123824,6 +125804,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1976-115527b5",
+   "l": "Valluvar Kottam is built (April) (Chennai)",
+   "y": 1976,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Valluvar Kottam is built (April).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1976-30c13152",
@@ -124619,6 +126616,23 @@
    "mc": "IT",
    "ap": 1,
    "loc": "Florence"
+  },
+  {
+   "i": "tpc1977-351d2299",
+   "l": "New (present) lighthouse is built (10 January) (Chennai)",
+   "y": 1977,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "New (present) lighthouse is built (10 January).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1977-363fa7b7",
@@ -125466,6 +127480,23 @@
    "mc": "ES",
    "ap": 1,
    "loc": "Madrid"
+  },
+  {
+   "i": "tpc1978-791f044f",
+   "l": "Sankara Nethralaya hospital is founded (6 September) (Chennai)",
+   "y": 1978,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Sankara Nethralaya hospital is founded (6 September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1978-84dbd2c4",
@@ -128971,6 +131002,23 @@
    "loc": "Washington, D.C."
   },
   {
+   "i": "tpc1982-594dc115",
+   "l": "Hindu Mission Hospital, Chennai is founded (5 December)",
+   "y": 1982,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Hindu Mission Hospital, Chennai is founded (5 December).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1982-5a74d7a6",
    "l": "Market Park is landscaped (Seattle)",
    "y": 1982,
@@ -129736,6 +131784,23 @@
     "music",
     "stage"
    ]
+  },
+  {
+   "i": "tpc1983-4935733a",
+   "l": "Zoo is shifted to Vandalur (Chennai)",
+   "y": 1983,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Zoo is shifted to Vandalur.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1983-4b5bfd05",
@@ -131532,6 +133597,23 @@
    "mc": "DE",
    "ap": 1,
    "loc": "Berlin"
+  },
+  {
+   "i": "tpc1985-58c5fa02",
+   "l": "Sri Ramachandra Medical Centre is established (11 September) (Chennai)",
+   "y": 1985,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Sri Ramachandra Medical Centre is established (11 September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1985-5af057d6",
@@ -133618,6 +135700,23 @@
    ]
   },
   {
+   "i": "tpc1987-b08cdae5",
+   "l": "Singapore opens its consulate (17 September) (Chennai)",
+   "y": 1987,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Singapore opens its consulate (17 September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1987-b9a4aa09",
    "l": "The New York Observer begins publication (New York City)",
    "y": 1987,
@@ -134341,6 +136440,26 @@
    "mc": "US",
    "ap": 1,
    "loc": "New York City"
+  },
+  {
+   "i": "tpc1988-94f0ee18",
+   "l": "Periyar Science Park is formed (Chennai)",
+   "y": 1988,
+   "t": "invention",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Periyar Science Park is formed.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai",
+   "g": [
+    "science"
+   ]
   },
   {
    "i": "tpc1988-9caf081e",
@@ -136094,6 +138213,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Seattle"
+  },
+  {
+   "i": "tpc1990-ba7e1c23",
+   "l": "Sundaram Medical Foundation is established (Chennai)",
+   "y": 1990,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Sundaram Medical Foundation is established.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1990-bcfee446",
@@ -140636,6 +142772,23 @@
    ]
   },
   {
+   "i": "tpc1995-b397b95c",
+   "l": "Australia opens its consulate (Chennai)",
+   "y": 1995,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Australia opens its consulate.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1995-bd7bdcf8",
    "l": "City website online (approximate date) (Houston)",
    "y": 1995,
@@ -141284,6 +143437,23 @@
    "g": [
     "sport"
    ]
+  },
+  {
+   "i": "tpc1996-36611980",
+   "l": "City of Madras is renamed as Chennai",
+   "y": 1996,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "City of Madras is renamed as Chennai.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1996-3993c37b",
@@ -143059,6 +145229,23 @@
    ]
   },
   {
+   "i": "tpc1998-75d3f5bd",
+   "l": "Maximum permissible height of tall buildings is raised from 40 m to 60 m (Chennai)",
+   "y": 1998,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Maximum permissible height of tall buildings is raised from 40 m to 60 m.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc1998-7aac4102",
    "l": "Dom Fernando II e Glória restored (Lisbon)",
    "y": 1998,
@@ -143460,6 +145647,23 @@
    "loc": "Denver",
    "m": 12,
    "dd": 20
+  },
+  {
+   "i": "tpc1999-0ba79607",
+   "l": "MIOT Hospital is established (Chennai)",
+   "y": 1999,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "MIOT Hospital is established.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc1999-0c579525",
@@ -146240,6 +148444,23 @@
    "loc": "Budapest"
   },
   {
+   "i": "tpc2002-ee69b134",
+   "l": "Intercity bus terminus at George Town gets shifted to Chennai Mofussil Bus Terminus (CMBT) at Koyambedu (18…",
+   "y": 2002,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Intercity bus terminus at George Town gets shifted to Chennai Mofussil Bus Terminus (CMBT) at Koyambedu (18 November).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc2002-f501d59a",
    "l": "New Orleans VooDoo football team formed",
    "y": 2002,
@@ -148120,6 +150341,23 @@
    "loc": "Sydney"
   },
   {
+   "i": "tpc2004-fa88a6fd",
+   "l": "Indian Ocean Tsunami wreaks havoc in the city, killing about 206 persons (26 December) (Chennai)",
+   "y": 2004,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Indian Ocean Tsunami wreaks havoc in the city, killing about 206 persons (26 December).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc2004-ffa751bc",
    "l": "Copenhagen Opera House and Danish Jewish Museum open",
    "y": 2004,
@@ -148712,6 +150950,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "Los Angeles"
+  },
+  {
+   "i": "tpc2005-ac1ed9ff",
+   "l": "Thailand opens its consulate (Chennai)",
+   "y": 2005,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Thailand opens its consulate.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc2005-ae7d6363",
@@ -153462,6 +155717,23 @@
    "loc": "San Francisco"
   },
   {
+   "i": "tpc2010-c90ea6cb",
+   "l": "First seawater desalination plant starts functioning at Minjur (25 July) (Chennai)",
+   "y": 2010,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "First seawater desalination plant starts functioning at Minjur (25 July).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc2010-e6703607",
    "l": "The 2010 United States census is released, listing Houston's population as 2,100,263; the population of the…",
    "y": 2010,
@@ -153778,6 +156050,23 @@
    "mc": "HU",
    "ap": 1,
    "loc": "Budapest"
+  },
+  {
+   "i": "tpc2011-3fb43de8",
+   "l": "Nine municipalities, 8 town panchayats, and 25 village panchayats are annexed to the city (Chennai)",
+   "y": 2011,
+   "t": "politics",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Nine municipalities, 8 town panchayats, and 25 village panchayats are annexed to the city. The city reaches the present stage of 426 km from 174 km.",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc2011-55332a57",
@@ -154640,6 +156929,23 @@
    "loc": "Philadelphia"
   },
   {
+   "i": "tpc2012-776e090b",
+   "l": "ITC Grand Chola, the largest hotel in South India, is inaugurated (15 September) (Chennai)",
+   "y": 2012,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "ITC Grand Chola, the largest hotel in South India, is inaugurated (15 September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc2012-9f9a6e30",
    "l": "Protest related to new Constitution of Hungary (Budapest)",
    "y": 2012,
@@ -155277,6 +157583,23 @@
    "loc": "San Francisco"
   },
   {
+   "i": "tpc2013-fe6e0600",
+   "l": "Second seawater desalination plant starts functioning at Nemmeli (22 February) (Chennai)",
+   "y": 2013,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "Second seawater desalination plant starts functioning at Nemmeli (22 February).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
+  },
+  {
    "i": "tpc2013-49f185dd",
    "l": "Seven activists from the radical feminist group Femen bare their breasts inside the Cathedral of Notre Dame…",
    "y": 2013,
@@ -155660,6 +157983,23 @@
    "mc": "DE",
    "ap": 1,
    "loc": "Berlin"
+  },
+  {
+   "i": "tpc2014-2957464a",
+   "l": "South Korea opens its consulate (7 February) (Chennai)",
+   "y": 2014,
+   "t": "founding",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "South Korea opens its consulate (7 February).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc2014-2af4b6ca",
@@ -156910,6 +159250,23 @@
    "mc": "US",
    "ap": 1,
    "loc": "San Francisco"
+  },
+  {
+   "i": "tpc2015-ba9660a9",
+   "l": "The Chennai Metro starts functioning (29 June)",
+   "y": 2015,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "The Chennai Metro starts functioning (29 June).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc2015-bae1ea98",
@@ -160493,6 +162850,23 @@
    "mc": "AU",
    "ap": 1,
    "loc": "Sydney"
+  },
+  {
+   "i": "tpc2021-33a6bbb0",
+   "l": "World Trade Center starts functioning (September) (Chennai)",
+   "y": 2021,
+   "t": "economy",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/Timeline_of_Chennai",
+   "srcn": "Timeline of Chennai",
+   "uv": 1,
+   "wx": 1,
+   "d": "World Trade Center starts functioning (September).",
+   "lo": 80.275,
+   "la": 13.082,
+   "mc": "IN",
+   "ap": 1,
+   "loc": "Chennai"
   },
   {
    "i": "tpc2021-388b3bd5",
