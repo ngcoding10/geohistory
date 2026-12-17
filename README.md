@@ -1562,7 +1562,10 @@ neither say
 - People from the Library of Congress: `tools/open_lc.py --extract` reduces the Name Authority File's bulk
   download (public domain, 4.6 GB) to small files; the second step writes `open_lc.json`: births ('tp3b…') and
   deaths ('tp3d…') of people with an occupation the map has a topic for, whose record cites Wikipedia or the
-  Internet Movie Database, at most 100 of each kind a year.
+  Internet Movie Database, at most 100 of each kind a year. From the same file: named events ('tp3m…'), festivals,
+  fairs and games of a topic, every meeting whose record cites Wikipedia (a peace conference, a church council, a
+  march) and up to 40 science congresses a year; and foundings ('tp3o…') of bodies of a topic, or of any kind when
+  the record cites Wikipedia or has five sources.
 - One person, one birth: `tools/event_patch.py` drops a birth or death that two of these files both give (the
   same name within a year), keeping the one with the fuller date.
 - Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the

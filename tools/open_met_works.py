@@ -9,7 +9,8 @@ Taken ('tp5o…'): an object whose begin and end years are the same and whose da
 (the first city named; none with "probably" or "possibly"). Musical instruments are filed under music, books
 under books, the rest under art. Copies of one work (same title, maker, year and city) count once. At most
 YEAR_CAP a year, CITY_CAP of one city and MAKER_CAP of one maker in a year; the Museum's highlights and
-timeline works first. The text gives what the record gives: title, kind, makers, city, date, department.
+timeline works first. The text gives what the record gives: title, kind, makers (not a sitter, subject or dedicatee), city, date,
+department.
 """
 import collections
 import csv
@@ -26,7 +27,14 @@ from open_met import resolver, URL, SRCN              # noqa: E402
 
 YEAR_CAP, CITY_CAP, MAKER_CAP = 40, 8, 3
 DATE = re.compile(r'(?:dated |published )?(\d{3,4})', re.I)
+NOT_MAKER = {'sitter', 'subject', 'subject of book', 'dedicatee', 'patron', 'collector', 'former attribution',
+             'retailer', 'purveyor', 'source', 'photo source', 'patentee'}
 NOT_CITY = re.compile(r'\b(probably|possibly|likely|perhaps|or|near|region|area|district|province)\b|\?', re.I)
+
+
+def plain(s):
+    """One-spaced text without the combining half marks some romanizations carry (t︠s︡)."""
+    return ' '.join(re.sub('[\ufe20-\ufe2f]', '', s or '').split())
 
 
 def main():
@@ -39,7 +47,7 @@ def main():
     stats, pool, seen = collections.Counter(), collections.defaultdict(list), set()
     for row in csv.DictReader(open(os.path.join(src, 'met_objects.raw'), encoding='utf-8-sig', newline='')):
         b, e = row['Object Begin Date'].strip(), row['Object End Date'].strip()
-        city = row['City'].split('|')[0].split(':')[0].strip().rstrip('.,;')
+        city = plain(row['City'].split('|')[0].split(':')[0]).rstrip('.,;')
         if b != e or not city:
             continue
         m = DATE.fullmatch(' '.join(row['Object Date'].split()))
@@ -61,10 +69,13 @@ def main():
         if not pt:
             stats['city not found'] += 1
             continue
-        title = ' '.join(row['Title'].split())
-        kind = ' '.join(row['Object Name'].split('|')[0].split())
-        makers = [' '.join(n.split()) for n in row['Artist Display Name'].split('|') if n.strip()]
-        makers = list(dict.fromkeys(makers))
+        title = plain(row['Title'])
+        kind = plain(row['Object Name'].split('|')[0])
+        names, roles = row['Artist Display Name'].split('|'), row['Artist Role'].split('|')
+        if len(roles) != len(names):
+            roles = [''] * len(names)
+        makers = list(dict.fromkeys(plain(n) for n, r in zip(names, roles)
+                                    if n.strip() and r.strip().lower() not in NOT_MAKER))
         if not title and not kind:
             continue
         sig = (key(title), key(makers[0]) if makers else '', y, key(city))

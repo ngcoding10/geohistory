@@ -29,7 +29,9 @@ Records are 'tp3b…' (birth) and 'tp3d…' (death) with the record's number.
 
 Two more kinds come from the same file. Named events ('tp3m…'): a meeting heading that carries its year and place,
 "Olympic Games (23rd : 1984 : Los Angeles, Calif.)", where the name is a festival, an exhibition, a fair or a
-sporting event (not a conference) and the place is a town we can find; at most MEET_CAP a year. Foundings
+sporting event (not a conference) and the place is a town we can find, at most MEET_CAP a year; any meeting whose
+record cites Wikipedia (a peace conference, a church council, a march), filed under politics or religion where its
+name says so; and science congresses, at most SCI_CAP a year and SCI_TOWN in one town. Foundings
 ('tp3o…'): a body whose record gives the date it was established and a town as its place, and that is either
 of a kind this map has a topic for (a theatre company, a film studio, a publisher, a museum, a musical group, a
 sports team …) or cites Wikipedia or has ORG_SOURCES sources; a body under another (a department, a committee) is
@@ -68,6 +70,17 @@ MEET_KIND = re.compile(r'festival|exhibition|exposition|world.s fair|\bexpo\b|ol
 NOT_MEET = re.compile(r'conference|congress|symposi|workshop|seminar|colloqu|meeting|assembly|convention|synod|'
                       r'council|committee|kongress|tagung|congreso|convegno|forum|summit|session|institute|'
                       r'lecture|trade fair|job fair|science fair|career', re.I)
+SCI_CAP, SCI_TOWN = 40, 3     # science congresses a year, and in one town in a year
+SCI = re.compile(r'mathemat|physic|chemi|astronom|biolog|genetic|medic|surg|patholog|geolog|oceanograph|'
+                 r'meteorolog|engineer|comput|informatic|electron|nuclear|quantum|crystallograph|zoolog|botan|'
+                 r'ecolog|neuro|pharmac|statistic|aeronaut|astronaut|optic|laser|semiconductor|polymer|'
+                 r'thermodynam|seismolog|virolog|immunolog|cardiol|oncolog|radiolog|psycholog|scien', re.I)
+NOT_SCI = re.compile(r'business|marketing|management|trade|bank|account|\btax|\blaw\b|legal|education|teach|'
+                     r'library|librar|social science|political science|veterinar|nursing', re.I)
+CONF = re.compile(r'conference|congress|symposi|colloqu|workshop|seminar|meeting|kongress|tagung|congreso|'
+                  r'convegno|congr[eè]s', re.I)
+CHURCH = re.compile(r'synod|sobor|ecumenical|church council|concilium|\bcouncil of\b', re.I)
+PUBLIC = re.compile(r'conference|congress|convention|assembly|summit|march\b|rally|negotiation|treaty|peace', re.I)
 ORG_SOURCES = 5      # a body that matches no topic is taken when it cites Wikipedia or has this many sources
 ORG = (('music', r'musical group|rock group|choir|chamber music|gospel group|vocal group|early-music|orchestra|'
                  r'conservator|record label|music publisher|string quartet|\bbands?\b|opera compan|jazz|'
@@ -464,12 +477,22 @@ def main():
             continue
         name = re.sub(r'\s*\((Exhibition|Festival|Event|Competition|Fair)\)$', '', sf['a'][0].strip(' .,:('))
         my = re.search(r'(?<!\d)(1[0-9]{3}|20[0-2][0-9])(?!\d)', sf['d'][0])
-        if not name or not my or not MEET_KIND.search(name) or NOT_MEET.search(name):
+        if not name or not my:
             continue
         g = [t for t, pat, no in MEET if re.search(pat, name, re.I) and not (no and re.search(no, name, re.I))]
-        if not g:
-            stats['event of no topic'] += 1
+        if MEET_KIND.search(name) and not NOT_MEET.search(name):
+            cls = 'k'                       # a festival, an exhibition, a fair, a games …
+            if not g:
+                stats['event of no topic'] += 1
+                continue
+        elif r.get('wiki'):
+            cls = 'w'                       # any meeting the record ties to a Wikipedia article
+        elif CONF.search(name) and SCI.search(name) and not NOT_SCI.search(name):
+            cls, g = 's', ['science']       # a science congress
+        else:
             continue
+        if cls != 'k' and SCI.search(name) and not NOT_SCI.search(name) and 'science' not in g:
+            g = g + ['science']
         y = int(my.group(1))
         where = re.sub(r'\)\.?$', '', sf['c'][0]).split(';')[0].strip()
         pt = point(where)
@@ -481,21 +504,43 @@ def main():
             stats['event already ours'] += 1
             continue
         num = re.sub(r'[^0-9A-Za-z ]', '', sf['n'][0]).strip() if sf['n'] else ''
-        mcand[y].append((r['ns'] + r['nv'] + 3 * r['wiki'], r['id'], name, num, head, g, pt, where))
-    for y, v in mcand.items():
+        mcand[(y, cls)].append((r['ns'] + r['nv'] + 3 * r['wiki'], r['id'], name, num, head, g, pt, where))
+    for (y, cls), v in mcand.items():
         v.sort(key=lambda a: (-a[0], a[1]))
-        stats['event over the year cap'] += max(0, len(v) - MEET_CAP)
-        seen = set()
-        for n, ident, name, num, head, g, pt, where in v[:MEET_CAP]:
+        cap = {'k': MEET_CAP, 's': SCI_CAP}.get(cls, len(v))
+        seen, town, took = set(), collections.Counter(), 0
+        for n, ident, name, num, head, g, pt, where in v:
+            if took >= cap:
+                stats[f'event over the year cap ({cls})'] += 1
+                continue
             if (pkey(name), round(pt[0]), round(pt[1])) in seen:
                 continue
+            if cls == 's' and town[pt[2]] >= SCI_TOWN:
+                continue
             seen.add((pkey(name), round(pt[0]), round(pt[1])))
-            e = {'i': 'tp3m' + ident, 'l': name + (f' ({num})' if num and not num.isdigit() else ''), 'y': y,
-                 't': 'other' if g == ['sport'] else 'culture', 's': 1,
+            town[pt[2]] += 1
+            took += 1
+            stats[f'event ({cls})'] += 1
+            if cls == 'w' and CHURCH.search(name):
+                t = 'religion'
+            elif cls == 'w' and PUBLIC.search(name) and 'science' not in g:
+                t = 'politics'
+            elif cls == 'k' and g != ['sport']:
+                t = 'culture'
+            elif cls == 'w' and g and g != ['sport'] and 'science' not in g:
+                t = 'culture'
+            else:
+                t = 'other'
+            label = name + (f' ({num})' if num and not num.isdigit() else '')
+            if len(label) > 100:
+                label = label[:98].rsplit(' ', 1)[0] + '…'
+            e = {'i': 'tp3m' + ident, 'l': label, 'y': y, 't': t, 's': 2 if cls == 'w' else 1,
                  'src': f'https://id.loc.gov/authorities/names/{ident}.html', 'srcn': SRCN, 'ds': 'public domain',
                  'd': f'Held in {where} in {y}. The Library of Congress name authority file has the heading '
                       f'“{head}”.',
-                 'lo': round(pt[0], 3), 'la': round(pt[1], 3), 'loc': pt[2], 'g': g}
+                 'lo': round(pt[0], 3), 'la': round(pt[1], 3), 'loc': pt[2]}
+            if g:
+                e['g'] = g
             mc = modern.near(pt[0], pt[1])
             if mc:
                 e['mc'] = mc
