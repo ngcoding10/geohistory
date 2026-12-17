@@ -1553,6 +1553,9 @@ neither say
   Internet Movie Database, at most 100 of each kind a year.
 - One person, one birth: `tools/event_patch.py` drops a birth or death that two of these files both give (the
   same name within a year), keeping the one with the fuller date.
+- Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the
+  completion of dams 60 m high or more (or 200 MW, or 1,000 million cubic metres); before 1900 of every dam of
+  15 m; at most 25 a year.
 - Power stations: `tools/open_power.py` reads the Global Power Plant Database (CC BY 4.0) and writes
   `open_power.json` ('tp7…'): the commissioning year of each large station that has a whole year in the database
   (300 MW and over to 1989, 500 MW in the 1990s, 1,000 MW since 2000, every nuclear station of 100 MW and over).

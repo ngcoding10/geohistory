@@ -277,6 +277,8 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Library of Congress Name Authority File** (https://id.loc.gov/download/, public domain): births and deaths
   of actors, film and theatre people, writers, musicians, artists, scientists and athletes;
   `tools/open_lc.py`.
+- **Global Dam Tracker** (Alice Tianbo Zhang and Vincent Xinyi Gu, Scientific Data 10, 111 (2023),
+  https://zenodo.org/records/7616852, CC BY 4.0): the completion years of large dams; `tools/open_dams.py`.
 - **Global Power Plant Database** (World Resources Institute and partners,
   https://github.com/wri/global-power-plant-database, CC BY 4.0): the commissioning years of large power
   stations; `tools/open_power.py`.
