@@ -1527,6 +1527,24 @@ neither say
 - Storm landfalls: `tools/open_hurricanes.py` reads HURDAT2 (public domain) and writes `open_hurricanes.json`
   ('tp9…'): each row marked as a landfall of a hurricane or tropical storm, with its wind and pressure; storms
   our events already name are left out.
+- Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
+  writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
+  Twenty20 internationals told by series and town.
+- Musicians: `tools/open_musicians.py` (run with `python3 -I`) reads `artist.tar.xz`, `area.tar.xz` and
+  `place.tar.xz` of the MusicBrainz export (core data only, CC0) and writes `open_musicians.json`: births
+  ('tpmb…') and deaths ('tpmd…') of people and the starts of groups ('tpmg…') that have a Wikidata link, a date
+  and a town we can place; everyone born before 1900, later ones by the number of relationships MusicBrainz
+  records, at most 120 of each kind a year. Births and deaths we already have (by the Wikidata item) are left out.
+- Baseball people: `tools/open_baseball_people.py` reads the Lahman tables People, HallOfFame, AllstarFull and
+  AwardsPlayers (CC BY-SA 3.0) and writes `open_baseball_people.json`: births ('tpbb…') and deaths ('tpbd…') of
+  Hall of Fame members, award winners and five-season All-Stars, and each year's Hall of Fame class ('tpbh…').
+- Mathematicians: `tools/open_maths.py` reads the MacTutor archive's chronological index, its birthplace map
+  data and as many biography pages as have been fetched (CC BY-SA 4.0) and writes `open_maths.json`: births
+  ('tp6b…') at the map's points and deaths ('tp6d…') where the place can be found. Run again as more pages
+  arrive: a page adds the exact date, the death and the archive's summary.
+- Power stations: `tools/open_power.py` reads the Global Power Plant Database (CC BY 4.0) and writes
+  `open_power.json` ('tp7…'): the commissioning year of each large station that has a whole year in the database
+  (300 MW and over to 1989, 500 MW in the 1990s, 1,000 MW since 2000, every nuclear station of 100 MW and over).
 - Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
   (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
   `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert

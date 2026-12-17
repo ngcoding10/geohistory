@@ -249,8 +249,9 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Lahman Baseball Database**, copyright 1996-2025 SABR, via donation from Sean Lahman
   (https://sabr.org/lahman-database/; Creative Commons Attribution-ShareAlike 3.0 Unported), read from the
   tables of the R package Lahman 14.0 (https://raw.githubusercontent.com/cdalzell/Lahman/master/data/): club
-  seasons 1871-2025 and World Series and League Championship Series; the Negro leagues' tables are not used;
-  `tools/open_baseball.py`.
+  seasons 1871-2025 and World Series and League Championship Series (`tools/open_baseball.py`); births and deaths
+  of Hall of Fame members, award winners and All-Stars, and the Hall of Fame's yearly classes
+  (`tools/open_baseball_people.py`). The Negro leagues' tables are not used.
 - **Film Locations in San Francisco**, San Francisco Film Commission, DataSF
   (https://data.sfgov.org/resource/yitu-d5am.csv, Open Data Commons Public Domain Dedication and License):
   films and series shot in the city; `tools/open_film.py`.
@@ -263,8 +264,17 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **HURDAT2** best-track database of the U.S. National Hurricane Center
   (https://www.nhc.noaa.gov/data/hurdat/, public domain): landfalls of hurricanes and tropical storms from
   1851; `tools/open_hurricanes.py`.
+- **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
+  Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
+- **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
+  (https://mathshistory.st-andrews.ac.uk/, text under Creative Commons Attribution-ShareAlike 4.0): births and
+  deaths of mathematicians, with the archive's one-sentence summaries quoted; `tools/open_maths.py`.
+- **Global Power Plant Database** (World Resources Institute and partners,
+  https://github.com/wri/global-power-plant-database, CC BY 4.0): the commissioning years of large power
+  stations; `tools/open_power.py`.
 - **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
-  festivals and concerts; `tools/open_music.py`.
+  festivals and concerts (`tools/open_music.py`); births and deaths of musicians and the starts of groups
+  (`tools/open_musicians.py`). Only the core data is read.
 - **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and
   their history notes, as https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2023/2023-06-27/ has them: town foundings
   and incorporations; `tools/open_more.py`.
