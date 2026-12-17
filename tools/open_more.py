@@ -29,8 +29,8 @@ All are files of raw.githubusercontent.com. T = rfordatascience/tidytuesday (a C
 
 A record says only what its row gives. One is left out where our events already have the same thing (a founding of
 the town in the year, a birth of the name in the year, a meteorite, tornado or exposition near the point). Towns
-outside the United States are placed with tools/curated/places_ne.json and our own gazetteer, inside the country
-the row names; a name two towns share is left out unless one is three times the other's size. Records carry 'ds',
+outside the United States are placed with tools/curated/places_ne.json, our own gazetteer and (last)
+tools/curated/places_ror.json, inside the country the row names; a name two towns share is left out unless one is three times the other's size. Records carry 'ds',
 the dataset's licence, for the panel's source line.
 """
 import calendar
@@ -114,7 +114,7 @@ def num(x):
 class Ours:
     """Our events with a point, by year: (lon, lat, name in small letters, type); and the names of the births and
     deaths of a year."""
-    OWN = ('tpg', 'tpk', 'tpu', 'tpt', 'tpo', 'tpa', 'tpe', 'tpi')
+    KEEP = ('tpc', 'tp1', 'tp2')      # city timelines and topic pages: Wikipedia's sentences
 
     def __init__(self, data):
         self.by, self.life = collections.defaultdict(list), collections.defaultdict(set)
@@ -123,8 +123,8 @@ class Ours:
             if not re.match(r'-?\d+_-?\d+\.json$', f):
                 continue
             for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-                if e['i'][:3] in self.OWN:
-                    continue
+                if e['i'][:2] == 'tp' and e['i'][:3] not in self.KEEP:
+                    continue        # a record of an open dataset (this tool's or another's) is not a duplicate's proof
                 if e['t'] in ('birth', 'death'):
                     self.life[(e['t'], e['y'])].add(key(re.sub(r'^(Birth|Death) of ', '', e['l'])))
                 if e.get('lo') is not None:
@@ -149,6 +149,14 @@ class Towns:
                 self.ne[n].append((pop, lo, la, iso))
         for v in self.ne.values():
             v.sort(reverse=True)
+        # the towns of the ROR dump (tools/curated/places_ror.json: GeoNames points), the last resort
+        self.ror = collections.defaultdict(list)
+        doc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'places_ror.json'),
+                             encoding='utf-8'))
+        for name, cc, lo, la, n in doc['places']:
+            self.ror[(key(name), cc)].append((n, lo, la))
+        for v in self.ror.values():
+            v.sort(reverse=True)
 
     def point(self, city, iso):
         cand = [p for p in self.ne.get(key(city), []) if p[3] == iso]
@@ -161,6 +169,9 @@ class Towns:
         for r in self.gaz.get(city, []):
             if r[2] == iso:
                 return r[0], r[1]
+        v = self.ror.get((key(city), iso))
+        if v and (len(v) == 1 or v[0][0] >= 2 * v[1][0]):
+            return v[0][1], v[0][2]
         return None
 
 
@@ -313,7 +324,7 @@ def meteorites(src, modern, ours):
         if r['fall'] != 'Fell' or y is None or la is None or lo is None or (la == 0 and lo == 0) or y > 2013:
             continue
         y = int(y)
-        if ours.near(y, lo, la, 3.0, lambda a: 'meteor' in a[2]):
+        if ours.near(y, lo, la, 3.0, lambda a: re.search(r'\bmeteor(ite)?s?\b', a[2])):
             dup += 1
             continue
         g = num(r['mass'])

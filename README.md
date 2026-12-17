@@ -1513,6 +1513,20 @@ neither say
   `tools/open_amph.py` writes `open_amph.json` ('tph…') from the public-domain roman-amphitheaters dataset, and
   `tools/open_venues.py --westend` writes `open_westend.json` ('tps…') from the London West End Theatres list
   (CC BY 4.0). All run with `python3 -I` on files fetched with `tools/context/fetch_pages.py`.
+- Club seasons and film locations: `tools/open_baseball.py` reads the Lahman Baseball Database's tables
+  (CC BY-SA 3.0; R data files, read with the `rdata` package given by `--lib`) and writes `open_baseball.json`
+  ('tpb…'): each club's season with wins, losses, park and attendance at the park's town, and the World Series
+  and League Championship Series. `tools/open_clubs.py` reads the public-domain football.csv season files and
+  the openfootball club list and writes `open_clubs.json` ('tpj…'): each club's league season (wins, draws,
+  losses, goals) at the club's town, dated by its last match. `tools/open_film.py --sf` writes
+  `open_film_sf.json` ('tpz…') from San Francisco's public-domain list of filming locations.
+- Solar eclipses: `tools/open_eclipse.py` reads the century pages of NASA's Five Millennium Catalog of Solar
+  Eclipses and writes `open_eclipses.json` ('tpd…'): each total, annular or hybrid eclipse up to today whose
+  point of greatest eclipse lies on land, with its duration and path width. The catalogue asks for the
+  acknowledgment "Eclipse Predictions by Fred Espenak (NASA's GSFC)", which each record carries.
+- Storm landfalls: `tools/open_hurricanes.py` reads HURDAT2 (public domain) and writes `open_hurricanes.json`
+  ('tp9…'): each row marked as a landfall of a hurricane or tropical storm, with its wind and pressure; storms
+  our events already name are left out.
 - Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
   (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
   `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert

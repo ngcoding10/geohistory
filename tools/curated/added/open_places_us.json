@@ -587,21 +587,6 @@
    "mc": "US"
   },
   {
-   "i": "tpg597040-1729",
-   "l": "Baltimore, Maryland: laid out",
-   "y": 1729,
-   "t": "founding",
-   "s": 2,
-   "src": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2023/2023-06-27/us_place_history.csv",
-   "srcn": "U.S. Geographic Names Information System (U.S. Geological Survey)",
-   "ds": "public domain",
-   "d": "Baltimore, Maryland. The Geographic Names Information System notes of the place: “Laid out in 1729 on the lands of Thomas Carroll and was named to honor Cecil Calvert, the second Lord Baltimore, and proprietor of Maryland. Cecil's father, George Calvert, had become Lord Baltimore, of the Barony of Baltimore in Ireland in 1625. Records indicate that the Irish Lord took the name Baltimore from a seaport in County Cork, as was tradition for titles and baronies to be named after local ports. The …”",
-   "lo": -76.6122,
-   "la": 39.2904,
-   "loc": "Baltimore",
-   "mc": "US"
-  },
-  {
    "i": "tpg609878-1730",
    "l": "Barre, Massachusetts: established",
    "y": 1730,
@@ -67874,6 +67859,21 @@
    "lo": -92.033,
    "la": 45.4169,
    "loc": "Almena",
+   "mc": "US"
+  },
+  {
+   "i": "tpg1615042-1891",
+   "l": "Traverse City, Michigan: incorporated",
+   "y": 1891,
+   "t": "founding",
+   "s": 1,
+   "src": "https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2023/2023-06-27/us_place_history.csv",
+   "srcn": "U.S. Geographic Names Information System (U.S. Geological Survey)",
+   "ds": "public domain",
+   "d": "Traverse City, Michigan (Grand Traverse County). The Geographic Names Information System notes of the place: “Founded in 1847. Incorporated as a village in 1891 and as a city in 1895.”",
+   "lo": -85.6206,
+   "la": 44.7631,
+   "loc": "Traverse City",
    "mc": "US"
   },
   {

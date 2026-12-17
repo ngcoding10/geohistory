@@ -154,6 +154,7 @@ const STATE_F = ['Atlas Sans Bold'];        // ordinary states and the parts of 
 const ITALIC = ['Atlas Sans Italic'];       // peoples, sketch regions, US states and colonies
 const SEA_F = ['Atlas Sans Light Italic'];  // oceans and seas
 const SANS = ['Noto Sans Regular'];
+const BADGE_EM = 16;      // the text size of the flag badges' layers: their offsets are in these ems
 const NONE = ['==', ['get', 'id'], '__none'];
 const EMPTY = { type: 'FeatureCollection', features: [] };
 export const SLOTS = 7;
@@ -520,14 +521,20 @@ export class HistoryMap extends EventTarget {
       layout: { 'text-field': NAME, 'text-max-width': 7.5, 'symbol-sort-key': ['-', 0, ['get', 'a']], ...layout },
       paint: { 'text-halo-width': 0, ...paint } });   // (a paint given by the caller sets its own halo)
     // flag badges (js/flags.js): the state's flag at the time, large, under its name; placed after the names
-    // (lower in the stack), so a badge never covers a name, and after the war markers' blocks, so it never sits
-    // under a marker. A badge shows once its state covers about 50 by 50 pixels; at world zoom only the
-    // largest powers have one.
+    // (lower in the stack), so a badge never covers a name, and after the event markers and the war markers'
+    // blocks, so it never sits under a marker. A badge shows once its state covers about 50 by 50 pixels; at
+    // world zoom only the largest powers have one.
+    // The flag is an image in a text, not an icon: a text may try several places. Where the place under the
+    // name is taken (a marker of events filed at the state's own point sits there in most recent years), the
+    // flag goes beside that place or above the name instead of being left out.
     m.addSource('badges', { type: 'geojson', data: EMPTY });
+    const flagAt = (k) => ['format', ['image', ['get', 'id']], { 'font-scale': k }];
+    const spots = (dn, up) => ['literal', ['top', [0, dn], 'top-left', [0.8, dn], 'top-right', [-0.8, dn], 'bottom', [0, -up], 'bottom-left', [0.8, -up], 'bottom-right', [-0.8, -up], 'left', [2.8, 0], 'right', [-2.8, 0]]];
     const badge = (id, kinds, extra) => m.addLayer({ id, type: 'symbol', source: 'badges', filter: ['in', ['get', 'k'], ['literal', kinds]], ...extra,
-      layout: { 'icon-image': ['get', 'id'], 'icon-size': ['interpolate', ['linear'], ['zoom'], 1, 0.85, 4, 1.05, 7, 1.25],
-        'icon-anchor': 'top', 'icon-offset': ['match', ['get', 'o'], 2, ['literal', [0, 24]], ['literal', [0, 15]]], 'icon-padding': 2, 'symbol-sort-key': ['-', 0, ['get', 'a']], visibility: 'visible' },
-      paint: { 'icon-opacity': 1 } });
+      layout: { 'text-field': ['step', ['zoom'], flagAt(0.85), 2.5, flagAt(0.95), 4, flagAt(1.05), 5.5, flagAt(1.15), 7, flagAt(1.25)],
+        'text-font': SANS, 'text-size': BADGE_EM, 'text-variable-anchor-offset': ['match', ['get', 'o'], 2, spots(1.5, 1.7), spots(0.95, 1.15)],
+        'text-padding': 2, 'symbol-sort-key': ['-', 0, ['get', 'a']], visibility: 'visible' },
+      paint: { 'text-opacity': 1 } });
     badge('badge-lo', ['s', 'e'], { maxzoom: Z_SPLIT });
     badge('badge-hi', ['s', 'p'], { minzoom: Z_SPLIT });
     // which badges may show depends on the zoom (the state's size on screen, and at world zoom a cap on the
@@ -2385,8 +2392,8 @@ export class HistoryMap extends EventTarget {
     this._badgesOn = on;
     const fade = reduceMotion() ? 0 : on ? 420 : 160;
     for (const l of ['badge-lo', 'badge-hi']) {
-      this.map.setPaintProperty(l, 'icon-opacity-transition', { duration: fade, delay: 0 });
-      this.map.setPaintProperty(l, 'icon-opacity', on ? 1 : 0);
+      this.map.setPaintProperty(l, 'text-opacity-transition', { duration: fade, delay: 0 });
+      this.map.setPaintProperty(l, 'text-opacity', on ? 1 : 0);
     }
   }
 

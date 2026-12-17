@@ -2148,11 +2148,11 @@ async function r32Run(page, from, to) {
           const fo = (1 * im.width + (im.width >> 1)) * 4;   // the middle of the second row: the white frame
           return { id, s: s2, frame: Math.min(im.data[fo], im.data[fo + 1], im.data[fo + 2]) > 200, w: im.width, h: im.height };
         }).filter(Boolean);
-        return { tested, missing, maxS, n, es: !!es, bsat, size: JSON.stringify(m.getLayoutProperty('badge-lo', 'icon-size')) };
+        return { tested, missing, maxS, n, es: !!es, bsat, size: JSON.stringify(m.getLayoutProperty('badge-lo', 'text-field')).replace(/^(.{0,90}).*$/, '$1') };
       });
       ok(fl.tested > 40 && fl.missing.length === 0, `flag mode: every piece of a state with a flag shows the flag, none the plain colour (${fl.tested} pieces tested in South America and the world${fl.missing.length ? '; plain: ' + fl.missing.slice(0, 5).join(', ') : ''})`);
       ok(fl.n > 1000 && fl.maxS < 0.66 && fl.es, `the flags on the land are faded: highest saturation on the canvas ${fl.maxS.toFixed(2)} (full-colour flags reach 1.0)`);
-      ok(fl.bsat.length >= 3 && fl.bsat.some((b) => b.s > 0.85) && fl.bsat.every((b) => b.frame && b.h >= 56) && /"zoom"\],1,0\.85,/.test(fl.size),
+      ok(fl.bsat.length >= 3 && fl.bsat.some((b) => b.s > 0.85) && fl.bsat.every((b) => b.frame && b.h >= 56) && /"font-scale":0\.85/.test(fl.size),
         `badges stay at full colour in a white frame and are large (${fl.bsat.length} badges; highest saturation ${Math.max(...fl.bsat.map((b) => b.s)).toFixed(2)}; size ${fl.size})`);
       const tones = await pg.evaluate(async () => {
         const m = window.__geo.map.map;

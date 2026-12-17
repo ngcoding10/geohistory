@@ -125,10 +125,24 @@ def main():
             return v[0][1], v[0][2], 'US'
         return None
 
+    # the last resort outside the United States: the towns of the ROR dump (tools/curated/places_ror.json), where
+    # the name is one town's in the country or one town has twice the next one's organisations
+    ror = collections.defaultdict(list)
+    for name, cc, lo, la, n in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated',
+                                                           'places_ror.json'), encoding='utf-8'))['places']:
+        ror[(key(name), cc)].append((n, lo, la))
+    for v in ror.values():
+        v.sort(reverse=True)
+
     def point(city, country, year):
         pt = point0(city, country, year)
-        if pt is None and (countries.get(country) or OLD.get(country)) == 'US':
+        iso = countries.get(country) or OLD.get(country)
+        if pt is None and iso == 'US':
             pt = us_point(city)
+        elif pt is None and iso and not (country == 'Germany' and 1938 <= year <= 1945):
+            v = ror.get((key(city), iso))
+            if v and (len(v) == 1 or v[0][0] >= 2 * v[1][0]):
+                pt = (v[0][1], v[0][2], iso)
         return pt
 
     def point0(city, country, year):

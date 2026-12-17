@@ -26567,6 +26567,48 @@
    "mc": "IT"
   },
   {
+   "i": "tpy13420680912",
+   "y": 1968,
+   "m": 9,
+   "dd": 12,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Montreux",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Montreux, Switzerland, on 12 September 1968, on tour, at Salle du Pavillon. Conductor: Leonard Bernstein. Music by Franz Joseph Haydn and Gustav Mahler.",
+   "lo": 6.911,
+   "la": 46.433,
+   "ap": 1,
+   "loc": "Montreux",
+   "g": [
+    "music"
+   ],
+   "mc": "CH"
+  },
+  {
+   "i": "tpy13414680913",
+   "y": 1968,
+   "m": 9,
+   "dd": 13,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Montreux",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Montreux, Switzerland, on 13 September 1968, on tour, at Salle du Pavillon. Conductor: Leonard Bernstein. Music by Gioachino Rossini, William Schuman and Hector Berlioz.",
+   "lo": 6.911,
+   "la": 46.433,
+   "ap": 1,
+   "loc": "Montreux",
+   "g": [
+    "music"
+   ],
+   "mc": "CH"
+  },
+  {
    "i": "tpy567680914",
    "y": 1968,
    "m": 9,
@@ -39272,6 +39314,48 @@
    "mc": "DE"
   },
   {
+   "i": "tpy9050020610",
+   "y": 2002,
+   "m": 6,
+   "dd": 10,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Baden-Baden",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Baden-Baden, Germany, on 10 June 2002, on tour, at Festspielhaus und Festspiele Baden-Baden GmbH. Conductor: Kurt Masur. Music by Leonard Bernstein, Gustav Mahler and Richard Wagner.",
+   "lo": 8.24,
+   "la": 48.761,
+   "ap": 1,
+   "loc": "Baden-Baden",
+   "g": [
+    "music"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tpy13302020612",
+   "y": 2002,
+   "m": 6,
+   "dd": 12,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Baden-Baden",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Baden-Baden, Germany, on 12 June 2002, on tour, at Festspielhaus und Festspiele Baden-Baden GmbH. Conductor: Kurt Masur. Music by Béla Bartók, Joseph Turrin and Ludwig van Beethoven.",
+   "lo": 8.24,
+   "la": 48.761,
+   "ap": 1,
+   "loc": "Baden-Baden",
+   "g": [
+    "music"
+   ],
+   "mc": "DE"
+  },
+  {
    "i": "tpy9054020616",
    "y": 2002,
    "m": 6,
@@ -40673,6 +40757,27 @@
    "la": 50.1,
    "ap": 1,
    "loc": "Frankfurt",
+   "g": [
+    "music"
+   ],
+   "mc": "DE"
+  },
+  {
+   "i": "tpy9434050902",
+   "y": 2005,
+   "m": 9,
+   "dd": 2,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Baden-Baden",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Baden-Baden, Germany, on 2 September 2005, on tour, at Festspielhaus und Festspiele Baden-Baden GmbH. Conductor: Lorin Maazel. Music by Antonín Dvorak, Richard Strauss and Richard Wagner.",
+   "lo": 8.24,
+   "la": 48.761,
+   "ap": 1,
+   "loc": "Baden-Baden",
    "g": [
     "music"
    ],
@@ -42863,6 +42968,27 @@
    "mc": "DE"
   },
   {
+   "i": "tpy13316080911",
+   "y": 2008,
+   "m": 9,
+   "dd": 11,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Baden-Baden",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Baden-Baden, Germany, on 11 September 2008, on tour, at Festspielhaus und Festspiele Baden-Baden GmbH. Conductor: Lorin Maazel. Music by Anton Bruckner.",
+   "lo": 8.24,
+   "la": 48.761,
+   "ap": 1,
+   "loc": "Baden-Baden",
+   "g": [
+    "music"
+   ],
+   "mc": "DE"
+  },
+  {
    "i": "tpy13317080912",
    "y": 2008,
    "m": 9,
@@ -43508,6 +43634,27 @@
    "la": 24.467,
    "ap": 1,
    "loc": "Abu Dhabi",
+   "g": [
+    "music"
+   ],
+   "mc": "AE"
+  },
+  {
+   "i": "tpy10442091024",
+   "y": 2009,
+   "m": 10,
+   "dd": 24,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Al Ain",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Al Ain, the United Arab Emirates, on 24 October 2009, on tour, at Al Jahili Fort. Conductor: Alan Gilbert. Music by Johannes Brahms and Ludwig van Beethoven.",
+   "lo": 55.761,
+   "la": 24.192,
+   "ap": 1,
+   "loc": "Al Ain",
    "g": [
     "music"
    ],
@@ -44205,6 +44352,27 @@
     "music"
    ],
    "mc": "FR"
+  },
+  {
+   "i": "tpy11783110513",
+   "y": 2011,
+   "m": 5,
+   "dd": 13,
+   "t": "culture",
+   "l": "New York Philharmonic plays in Baden-Baden",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json",
+   "srcn": "New York Philharmonic Performance History",
+   "ds": "CC0",
+   "d": "The New York Philharmonic played in Baden-Baden, Germany, on 13 May 2011, on tour, at Festspielhaus und Festspiele Baden-Baden GmbH. Conductor: Alan Gilbert. Music by Gustav Mahler and Giacomo Puccini.",
+   "lo": 8.24,
+   "la": 48.761,
+   "ap": 1,
+   "loc": "Baden-Baden",
+   "g": [
+    "music"
+   ],
+   "mc": "DE"
   },
   {
    "i": "tpy10642110514",

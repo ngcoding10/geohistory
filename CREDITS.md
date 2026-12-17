@@ -246,6 +246,23 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   public domain under the Unlicense): the amphitheatres it gives a year of building; `tools/open_amph.py`.
 - **London West End Theatres**, Aled Williams, 2026 (https://doi.org/10.5281/zenodo.19913511, CC BY 4.0): the
   years the theatres opened; `tools/open_venues.py`.
+- **Lahman Baseball Database**, copyright 1996-2025 SABR, via donation from Sean Lahman
+  (https://sabr.org/lahman-database/; Creative Commons Attribution-ShareAlike 3.0 Unported), read from the
+  tables of the R package Lahman 14.0 (https://raw.githubusercontent.com/cdalzell/Lahman/master/data/): club
+  seasons 1871-2025 and World Series and League Championship Series; the Negro leagues' tables are not used;
+  `tools/open_baseball.py`.
+- **Film Locations in San Francisco**, San Francisco Film Commission, DataSF
+  (https://data.sfgov.org/resource/yitu-d5am.csv, Open Data Commons Public Domain Dedication and License):
+  films and series shot in the city; `tools/open_film.py`.
+- **football.csv** league files (https://footballcsv.github.io/, public domain) and the **openfootball** club
+  list (https://raw.githubusercontent.com/openfootball/clubs/master/, public domain): club seasons in the
+  English, German and Spanish leagues; `tools/open_clubs.py`.
+- **Five Millennium Catalog of Solar Eclipses** (https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html): total,
+  annular and hybrid solar eclipses whose point of greatest eclipse is on land; `tools/open_eclipse.py`.
+  Eclipse Predictions by Fred Espenak (NASA's GSFC).
+- **HURDAT2** best-track database of the U.S. National Hurricane Center
+  (https://www.nhc.noaa.gov/data/hurdat/, public domain): landfalls of hurricanes and tropical storms from
+  1851; `tools/open_hurricanes.py`.
 - **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
   festivals and concerts; `tools/open_music.py`.
 - **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and
