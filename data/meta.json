@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 137722,
+  "events": 138123,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 89675,
-  "coordinatesFromLocation": 49870,
+  "withCoordinates": 90076,
+  "coordinatesFromLocation": 50271,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 115409,
+  "placedInModernCountry": 115810,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -124,33 +124,33 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 2846,
+  "war": 2849,
   "battle": 26118,
-  "revolt": 4656,
-  "violence": 5561,
+  "revolt": 4659,
+  "violence": 5568,
   "treaty": 2996,
   "state": 7524,
   "ruler": 17692,
-  "politics": 20104,
-  "economy": 1483,
-  "epidemic": 973,
+  "politics": 20118,
+  "economy": 1494,
+  "epidemic": 974,
   "disaster": 7364,
   "discovery": 2301,
-  "religion": 3333,
-  "founding": 7709,
-  "culture": 4167,
+  "religion": 3351,
+  "founding": 7827,
+  "culture": 4273,
   "birth": 5902,
   "death": 5789,
-  "other": 11101
+  "other": 11217
  },
  "eventsByEra": {
   "before 3000 BC": 205,
   "3000 BC to 500 BC": 1255,
   "500 BC to AD 500": 9136,
-  "500 to 1500": 24070,
-  "1500 to 1800": 22433,
-  "1800 to 1900": 20377,
-  "1900 to today": 60246
+  "500 to 1500": 24104,
+  "1500 to 1800": 22495,
+  "1800 to 1900": 20462,
+  "1900 to today": 60466
  },
  "eventsByRegionEra": {
   "Antarctica": {
@@ -182,11 +182,11 @@
    "before 500 BC": 195,
    "500 BC-AD 500": 3573,
    "500-1000": 3097,
-   "1000-1500": 7967,
-   "1500-1700": 5742,
-   "1700s": 3451,
-   "1800s": 5326,
-   "1900-today": 16697
+   "1000-1500": 8001,
+   "1500-1700": 5776,
+   "1700s": 3479,
+   "1800s": 5411,
+   "1900-today": 16918
   },
   "Latin America": {
    "before 500 BC": 25,
@@ -226,7 +226,7 @@
    "1500-1700": 456,
    "1700s": 1199,
    "1800s": 3965,
-   "1900-today": 8948
+   "1900-today": 8947
   },
   "Oceania": {
    "before 500 BC": 2,
