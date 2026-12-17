@@ -1,0 +1,455 @@
+{
+ "source": "London West End Theatres (A. Williams, 2026), https://zenodo.org/records/19913511/files/west_end_theatres.csv (CC BY 4.0), as tools/open_venues.py reads it",
+ "events": [
+  {
+   "i": "tpsWE34",
+   "y": 1663,
+   "t": "founding",
+   "l": "Theatre Royal Drury Lane opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Theatre Royal Drury Lane, in London's West End: the London West End Theatres dataset gives 1663 as the year it opened and places it at postcode WC2B 5JF. The list names each theatre as it is called today.",
+   "lo": -0.1205,
+   "la": 51.5128,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE01",
+   "y": 1806,
+   "t": "founding",
+   "l": "Adelphi Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Adelphi Theatre, in London's West End: the London West End Theatres dataset gives 1806 as the year it opened and places it at postcode WC2R 0NS. The list names each theatre as it is called today.",
+   "lo": -0.1228,
+   "la": 51.5101,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE35",
+   "y": 1821,
+   "t": "founding",
+   "l": "Theatre Royal Haymarket opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Theatre Royal Haymarket, in London's West End: the London West End Theatres dataset gives 1821 as the year it opened and places it at postcode SW1Y 4HT. The list names each theatre as it is called today.",
+   "lo": -0.1316,
+   "la": 51.5085,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE19",
+   "y": 1834,
+   "t": "founding",
+   "l": "Lyceum Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Lyceum Theatre, in London's West End: the London West End Theatres dataset gives 1834 as the year it opened and places it at postcode WC2E 7RQ. The list names each theatre as it is called today.",
+   "lo": -0.1196,
+   "la": 51.5116,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE37",
+   "y": 1870,
+   "t": "founding",
+   "l": "Vaudeville Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Vaudeville Theatre, in London's West End: the London West End Theatres dataset gives 1870 as the year it opened and places it at postcode WC2R 0NH. The list names each theatre as it is called today.",
+   "lo": -0.1223,
+   "la": 51.5103,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE08",
+   "y": 1874,
+   "t": "founding",
+   "l": "Criterion Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Criterion Theatre, in London's West End: the London West End Theatres dataset gives 1874 as the year it opened and places it at postcode W1V 9LB. The list names each theatre as it is called today.",
+   "lo": -0.1343,
+   "la": 51.5098,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE16",
+   "y": 1881,
+   "t": "founding",
+   "l": "Harold Pinter Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Harold Pinter Theatre, in London's West End: the London West End Theatres dataset gives 1881 as the year it opened and places it at postcode SW1Y 4DN. The list names each theatre as it is called today.",
+   "lo": -0.1317,
+   "la": 51.5095,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE26",
+   "y": 1882,
+   "t": "founding",
+   "l": "Playhouse Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Playhouse Theatre, in London's West End: the London West End Theatres dataset gives 1882 as the year it opened and places it at postcode WC2N 5DE. The list names each theatre as it is called today.",
+   "lo": -0.1235,
+   "la": 51.5069,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE13",
+   "y": 1889,
+   "t": "founding",
+   "l": "Garrick Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Garrick Theatre, in London's West End: the London West End Theatres dataset gives 1889 as the year it opened and places it at postcode WC2H 0HH. The list names each theatre as it is called today.",
+   "lo": -0.128,
+   "la": 51.5101,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE11",
+   "y": 1892,
+   "t": "founding",
+   "l": "Duke of York's Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Duke of York's Theatre, in London's West End: the London West End Theatres dataset gives 1892 as the year it opened and places it at postcode WC2N 4BG. The list names each theatre as it is called today.",
+   "lo": -0.127,
+   "la": 51.5102,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE17",
+   "y": 1897,
+   "t": "founding",
+   "l": "His Majesty's Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "His Majesty's Theatre, in London's West End: the London West End Theatres dataset gives 1897 as the year it opened and places it at postcode SW1Y 4QL. The list names each theatre as it is called today.",
+   "lo": -0.1317,
+   "la": 51.5083,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE39",
+   "y": 1899,
+   "t": "founding",
+   "l": "Wyndham's Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Wyndham's Theatre, in London's West End: the London West End Theatres dataset gives 1899 as the year it opened and places it at postcode WC2H 0DA. The list names each theatre as it is called today.",
+   "lo": -0.1283,
+   "la": 51.5111,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE02",
+   "y": 1905,
+   "t": "founding",
+   "l": "Aldwych Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Aldwych Theatre, in London's West End: the London West End Theatres dataset gives 1905 as the year it opened and places it at postcode WC2B 4DF. The list names each theatre as it is called today.",
+   "lo": -0.1184,
+   "la": 51.513,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE22",
+   "y": 1905,
+   "t": "founding",
+   "l": "Novello Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Novello Theatre, in London's West End: the London West End Theatres dataset gives 1905 as the year it opened and places it at postcode WC2B 4LD. The list names each theatre as it is called today.",
+   "lo": -0.1191,
+   "la": 51.5123,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE32",
+   "y": 1907,
+   "t": "founding",
+   "l": "Sondheim Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Sondheim Theatre, in London's West End: the London West End Theatres dataset gives 1907 as the year it opened and places it at postcode W1D 6BA. The list names each theatre as it is called today.",
+   "lo": -0.1326,
+   "la": 51.5119,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE30",
+   "y": 1911,
+   "t": "founding",
+   "l": "Shaftesbury Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Shaftesbury Theatre, in London's West End: the London West End Theatres dataset gives 1911 as the year it opened and places it at postcode WC2H 8DP. The list names each theatre as it is called today.",
+   "lo": -0.126,
+   "la": 51.516,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE38",
+   "y": 1911,
+   "t": "founding",
+   "l": "Victoria Palace Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Victoria Palace Theatre, in London's West End: the London West End Theatres dataset gives 1911 as the year it opened and places it at postcode SW1E 5EA. The list names each theatre as it is called today.",
+   "lo": -0.1425,
+   "la": 51.4966,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE03",
+   "y": 1913,
+   "t": "founding",
+   "l": "Ambassadors Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Ambassadors Theatre, in London's West End: the London West End Theatres dataset gives 1913 as the year it opened and places it at postcode WC2H 9ND. The list names each theatre as it is called today.",
+   "lo": -0.1279,
+   "la": 51.5129,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE33",
+   "y": 1916,
+   "t": "founding",
+   "l": "St Martin's Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "St Martin's Theatre, in London's West End: the London West End Theatres dataset gives 1916 as the year it opened and places it at postcode WC2H 0DP. The list names each theatre as it is called today.",
+   "lo": -0.1277,
+   "la": 51.5128,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE12",
+   "y": 1924,
+   "t": "founding",
+   "l": "Fortune Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Fortune Theatre, in London's West End: the London West End Theatres dataset gives 1924 as the year it opened and places it at postcode WC2B 5HH. The list names each theatre as it is called today.",
+   "lo": -0.1206,
+   "la": 51.5133,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE06",
+   "y": 1927,
+   "t": "founding",
+   "l": "Arts Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Arts Theatre, in London's West End: the London West End Theatres dataset gives 1927 as the year it opened and places it at postcode WC2H 7JB. The list names each theatre as it is called today.",
+   "lo": -0.1276,
+   "la": 51.5119,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE10",
+   "y": 1929,
+   "t": "founding",
+   "l": "Duchess Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Duchess Theatre, in London's West End: the London West End Theatres dataset gives 1929 as the year it opened and places it at postcode WC2B 5LA. The list names each theatre as it is called today.",
+   "lo": -0.1196,
+   "la": 51.5122,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE24",
+   "y": 1930,
+   "t": "founding",
+   "l": "Phoenix Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Phoenix Theatre, in London's West End: the London West End Theatres dataset gives 1930 as the year it opened and places it at postcode WC2H 0JG. The list names each theatre as it is called today.",
+   "lo": -0.1293,
+   "la": 51.5144,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE36",
+   "y": 1930,
+   "t": "founding",
+   "l": "Trafalgar Theatre opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "Trafalgar Theatre, in London's West End: the London West End Theatres dataset gives 1930 as the year it opened and places it at postcode SW1A 2DY. The list names each theatre as it is called today.",
+   "lo": -0.1275,
+   "la": 51.5066,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  },
+  {
+   "i": "tpsWE31",
+   "y": 2022,
+   "t": "founding",
+   "l": "@sohoplace opens (London)",
+   "s": 2,
+   "src": "https://zenodo.org/records/19913511/files/west_end_theatres.csv",
+   "srcn": "London West End Theatres dataset (A. Williams, Zenodo)",
+   "ds": "CC BY 4.0",
+   "d": "@sohoplace, in London's West End: the London West End Theatres dataset gives 2022 as the year it opened and places it at postcode W1D 3BG. The list names each theatre as it is called today.",
+   "lo": -0.1305,
+   "la": 51.5156,
+   "loc": "London",
+   "g": [
+    "stage"
+   ],
+   "mc": "GB"
+  }
+ ]
+}

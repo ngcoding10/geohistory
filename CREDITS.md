@@ -232,6 +232,20 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   (https://zenodo.org/records/25205091, CC0; "Location data in ROR comes from GeoNames and is licensed under a
   Creative Commons Attribution 4.0 license"): the years universities, institutes, hospitals, libraries, museums
   and other organisations were established, at their towns; `tools/open_ror.py`.
+- **UCDP Georeferenced Event Dataset (GED) Global, version 26.1**, Uppsala Conflict Data Program, Uppsala
+  University (https://ucdp.uu.se/downloads/ged/ged261-csv.zip, CC BY 4.0). Cited as the programme asks: Davies,
+  Shawn, Therése Pettersson and Magnus Öberg (2026), "Organized violence 1989–2025, and violent political
+  protests", Journal of Peace Research, https://doi.org/10.1093/jopres/xjag046; Sundberg, Ralph and Erik Melander
+  (2013), "Introducing the UCDP Georeferenced Event Dataset", Journal of Peace Research 50(4). Events with a best
+  estimate of 25 deaths or more at a known town; `tools/open_ucdp.py`.
+- **New York Philharmonic Performance History**, New York Philharmonic Shelby White & Leon Levy Digital Archives
+  (https://raw.githubusercontent.com/nyphilarchive/PerformanceHistory/master/Programs/json/complete.json, CC0):
+  the orchestra's concerts outside New York City; `tools/open_nyphil.py`.
+- **roman-amphitheaters**, Sebastian Heath
+  (https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson,
+  public domain under the Unlicense): the amphitheatres it gives a year of building; `tools/open_amph.py`.
+- **London West End Theatres**, Aled Williams, 2026 (https://doi.org/10.5281/zenodo.19913511, CC BY 4.0): the
+  years the theatres opened; `tools/open_venues.py`.
 - **MusicBrainz** JSON data export (https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, CC0): venues,
   festivals and concerts; `tools/open_music.py`.
 - **U.S. Geographic Names Information System** (U.S. Geological Survey, public domain), populated places and

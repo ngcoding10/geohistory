@@ -634,12 +634,15 @@ async function r32Run(page, from, to) {
     const isoAt = (x, y) => modern.find((f) => (f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates).some((pl) => inRing(pl[0], x, y) && !pl.slice(1).some((h) => inRing(h, x, y))))?.properties.iso;
     ok(isoAt(34.45, 31.5) === 'PS' && isoAt(113.95, 22.26) === 'HK', `today's map: Gaza City is in Palestine and Lantau in Hong Kong (${isoAt(34.45, 31.5)}, ${isoAt(113.95, 22.26)})`);
     // today's map keeps the recognised border where the yearly maps do and hatch the occupation (tools/modern_patch.py)
-    const yalta = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', '1945_1946.json'), 'utf8')).events.find((e) => e.i === 'Q161227');
+    // an event by its year and id: the block file is looked up in the index (the blocks are cut again as events are added)
+    const evBlocks = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', 'index.json'), 'utf8')).blocks;
+    const evOf = (year, id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', evBlocks.find((b) => year >= b.a && year < b.b).f), 'utf8')).events.find((e) => e.i === id);
+    const yalta = evOf(1945, 'Q161227');
     ok(isoAt(34.1, 44.95) === 'UA' && isoAt(35.69, 32.99) === 'SY' && isoAt(35.53, 32.79) === 'IL' && yalta?.mc === 'UA',
       `today's map: Simferopol is in Ukraine, Katzrin on the Golan Heights in Syria, Tiberias in Israel, and the Yalta Conference is today in Ukraine (${isoAt(34.1, 44.95)}, ${isoAt(35.69, 32.99)}, ${isoAt(35.53, 32.79)}, ${yalta?.mc})`);
     // territories the 1:50m map leaves out ('area' rules): an event there has the territory's country, not the neighbour's
-    const evIn = (block, id) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'events', `${block}.json`), 'utf8')).events.find((e) => e.i === id)?.mc;
-    const enclaves = [evIn('1775_1780', 'Q815145'), evIn('1410_1420', 'Q2888296'), evIn('1490_1500', 'Q556776'), evIn('1908_1910', 'Q3027801')];
+    const evIn = (year, id) => evOf(year, id)?.mc;
+    const enclaves = [evIn(1779, 'Q815145'), evIn(1415, 'Q2888296'), evIn(1497, 'Q556776'), evIn(1909, 'Q3027801')];
     ok(enclaves.join() === 'GB,ES,ES,MA',
       `today's map: the Great Siege of Gibraltar is today in the United Kingdom, the conquests of Ceuta and Melilla in Spain, the Battle of Wolf Ravine near Melilla in Morocco (${enclaves.join(', ')})`);
     // an empire renamed in a year that keeps the year before's border map (Cliopatria's map of 1564 serves 1569, when

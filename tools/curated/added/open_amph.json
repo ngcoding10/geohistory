@@ -1,0 +1,1023 @@
+{
+ "source": "roman-amphitheaters dataset (S. Heath), https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson (public domain, the Unlicense), as tools/open_amph.py reads it",
+ "events": [
+  {
+   "i": "tphcumaeAmphitheater",
+   "y": -100,
+   "t": "founding",
+   "l": "Amphitheatre at Cumae built",
+   "dn": "c. 100 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Cumae, in today's Italy: the roman-amphitheaters dataset gives about 100 BC for its building, in its Republican group.",
+   "lo": 14.056,
+   "la": 40.842,
+   "g": [
+    "sport"
+   ],
+   "loc": "Cumae",
+   "mc": "IT"
+  },
+  {
+   "i": "tphpompeiiAmphitheater",
+   "y": -80,
+   "t": "founding",
+   "l": "Amphitheatre at Pompeii built",
+   "dn": "c. 80 BC",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Pompeii, in today's Italy: the roman-amphitheaters dataset gives about 80 BC for its building, in its Republican group. It reckons the seats at about 20,000.",
+   "lo": 14.495,
+   "la": 40.751,
+   "g": [
+    "sport"
+   ],
+   "loc": "Pompeii",
+   "mc": "IT",
+   "w": "Amphitheatre of Pompeii"
+  },
+  {
+   "i": "tphpaestumAmphitheater",
+   "y": -75,
+   "t": "founding",
+   "l": "Amphitheatre at Paestum built",
+   "dn": "c. 75 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Paestum, in today's Italy: the roman-amphitheaters dataset gives about 75 BC for its building, in its Republican group. It reckons the seats at about 4,500.",
+   "lo": 15.006,
+   "la": 40.422,
+   "g": [
+    "sport"
+   ],
+   "loc": "Paestum",
+   "mc": "IT"
+  },
+  {
+   "i": "tphtelesiaAmphitheater",
+   "y": -75,
+   "t": "founding",
+   "l": "Amphitheatre at Telesia built",
+   "dn": "c. 75 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Telesia, in today's Italy: the roman-amphitheaters dataset gives about 75 BC for its building, in its Republican group. It reckons the seats at about 9,000.",
+   "lo": 14.5,
+   "la": 41.224,
+   "g": [
+    "sport"
+   ],
+   "loc": "Telesia",
+   "mc": "IT"
+  },
+  {
+   "i": "tphpozzuoliEarlyAmphitheater",
+   "y": -70,
+   "t": "founding",
+   "l": "Early Amphitheatre at Pozzuoli built",
+   "dn": "c. 70 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Early Amphitheatre at Pozzuoli (Latin Puteoli), in today's Italy: the roman-amphitheaters dataset gives about 70 BC for its building, in its Republican group.",
+   "lo": 14.128,
+   "la": 40.826,
+   "g": [
+    "sport"
+   ],
+   "loc": "Pozzuoli (Early)",
+   "mc": "IT"
+  },
+  {
+   "i": "tphsutriumAmphitheater",
+   "y": -50,
+   "t": "founding",
+   "l": "Amphitheatre at Sutrium built",
+   "dn": "c. 50 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Sutrium, in today's Italy: the roman-amphitheaters dataset gives about 50 BC for its building, in its Republican group. It reckons the seats at about 8,500.",
+   "lo": 12.229,
+   "la": 42.239,
+   "g": [
+    "sport"
+   ],
+   "loc": "Sutrium",
+   "mc": "IT"
+  },
+  {
+   "i": "tphcorinthAmphitheater",
+   "y": -44,
+   "t": "founding",
+   "l": "Amphitheatre at Corinth built",
+   "dn": "c. 44 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Corinth (Latin Corinthus), in today's Greece: the roman-amphitheaters dataset gives about 44 BC for its building, in its Caesarean group. It reckons the seats at about 14,000.",
+   "lo": 22.892,
+   "la": 37.91,
+   "g": [
+    "sport"
+   ],
+   "loc": "Corinth",
+   "mc": "GR"
+  },
+  {
+   "i": "tphstatiliusTaurusAmphitheater",
+   "y": -24,
+   "t": "founding",
+   "l": "Amphitheatre of Statilius Taurus built",
+   "dn": "c. 24 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre of Statilius Taurus (Latin Roma), in today's Italy: the roman-amphitheaters dataset gives about 24 BC for its building, in its Augustan group.",
+   "lo": 12.47,
+   "la": 41.9,
+   "g": [
+    "sport"
+   ],
+   "loc": "Statilius Taurus",
+   "mc": "IT"
+  },
+  {
+   "i": "tphsusaAmphitheater",
+   "y": -20,
+   "t": "founding",
+   "l": "Amphitheatre at Susa built",
+   "dn": "c. 20 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Susa (Latin Segusio), in today's Italy: the roman-amphitheaters dataset gives about 20 BC for its building, in its Augustan group. It reckons the seats at about 3,000.",
+   "lo": 7.045,
+   "la": 45.133,
+   "g": [
+    "sport"
+   ],
+   "loc": "Susa",
+   "mc": "IT"
+  },
+  {
+   "i": "tphmeridaAmphitheater",
+   "y": -8,
+   "t": "founding",
+   "l": "Amphitheatre at Mérida built",
+   "dn": "c. 8 BC",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Mérida (Latin Emerita Augusta), in today's Spain: the roman-amphitheaters dataset gives about 8 BC for its building, in its Julio-Claudian group, under Augustus. It reckons the seats at about 15,000.",
+   "lo": -6.338,
+   "la": 38.916,
+   "g": [
+    "sport"
+   ],
+   "loc": "Mérida",
+   "mc": "ES",
+   "w": "Mérida amphitheatre"
+  },
+  {
+   "i": "tphpulaAmphitheater",
+   "y": 1,
+   "t": "founding",
+   "l": "Amphitheatre at Pula built",
+   "dn": "c. AD 1",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Pula (Latin Colonia Pietas Iulia Pola Pollentia Herculanea), in today's Croatia: the roman-amphitheaters dataset gives about AD 1 for its building, in its Julio-Claudian group. It reckons the seats at about 26,000.",
+   "lo": 13.85,
+   "la": 44.873,
+   "g": [
+    "sport"
+   ],
+   "loc": "Pula",
+   "mc": "HR",
+   "w": "Pula Arena"
+  },
+  {
+   "i": "tphlyonAmphitheater",
+   "y": 19,
+   "t": "founding",
+   "l": "Amphitheatre at Lyon built",
+   "dn": "c. AD 19",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Lyon (Latin Lugdunum), in today's France: the roman-amphitheaters dataset gives about AD 19 for its building, under Tiberius. It reckons the seats at about 27,500.",
+   "lo": 4.831,
+   "la": 45.771,
+   "g": [
+    "sport"
+   ],
+   "loc": "Lyon",
+   "mc": "FR",
+   "w": "Amphitheatre of the Three Gauls"
+  },
+  {
+   "i": "tphconimbrigaAmphitheater",
+   "y": 50,
+   "t": "founding",
+   "l": "Amphitheatre at Conimbriga built",
+   "dn": "c. AD 50",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Conimbriga, in today's Portugal: the roman-amphitheaters dataset gives about AD 50 for its building, in its Julio-Claudian group. It reckons the seats at about 4,000.",
+   "lo": -8.493,
+   "la": 40.099,
+   "g": [
+    "sport"
+   ],
+   "loc": "Conimbriga",
+   "mc": "PT"
+  },
+  {
+   "i": "tphempuriesAmphitheater",
+   "y": 50,
+   "t": "founding",
+   "l": "Amphitheatre at Empuries built",
+   "dn": "c. AD 50",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Empuries (Latin Emporiae), in today's Spain: the roman-amphitheaters dataset gives about AD 50 for its building. It reckons the seats at about 3,300.",
+   "lo": 3.117,
+   "la": 42.13,
+   "g": [
+    "sport"
+   ],
+   "loc": "Empuries",
+   "mc": "ES"
+  },
+  {
+   "i": "tphtoulouseAmphitheater",
+   "y": 50,
+   "t": "founding",
+   "l": "Amphitheatre at Toulouse built",
+   "dn": "c. AD 50",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Toulouse (Latin Tolosa), in today's France: the roman-amphitheaters dataset gives about AD 50 for its building. It reckons the seats at about 16,300.",
+   "lo": 1.398,
+   "la": 43.615,
+   "g": [
+    "sport"
+   ],
+   "loc": "Toulouse",
+   "mc": "FR"
+  },
+  {
+   "i": "tphleptisMagnaAmphitheater",
+   "y": 56,
+   "t": "founding",
+   "l": "Amphitheatre at Leptis Magna built",
+   "dn": "c. AD 56",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Leptis Magna, in today's Libya: the roman-amphitheaters dataset gives about AD 56 for its building, in its Neronian group, under Nero. It reckons the seats at about 16,000.",
+   "lo": 14.309,
+   "la": 32.632,
+   "g": [
+    "sport"
+   ],
+   "loc": "Leptis Magna",
+   "mc": "LY"
+  },
+  {
+   "i": "tphlondonAmphitheater",
+   "y": 70,
+   "t": "founding",
+   "l": "Amphitheatre at London built",
+   "dn": "c. AD 70",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at London (Latin Londinium), in today's United Kingdom: the roman-amphitheaters dataset gives about AD 70 for its building, in its Flavian group. It reckons the seats at about 6,500.",
+   "lo": -0.092,
+   "la": 51.516,
+   "g": [
+    "sport"
+   ],
+   "loc": "London",
+   "mc": "GB"
+  },
+  {
+   "i": "tphpozzuoliFlavianAmphitheater",
+   "y": 70,
+   "t": "founding",
+   "l": "Flavian Amphitheatre at Pozzuoli built",
+   "dn": "c. AD 70",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Flavian Amphitheatre at Pozzuoli (Latin Puteoli), in today's Italy: the roman-amphitheaters dataset gives about AD 70 for its building, in its Flavian group, under Vespasian. It reckons the seats at about 35,700.",
+   "lo": 14.125,
+   "la": 40.826,
+   "g": [
+    "sport"
+   ],
+   "loc": "Pozzuoli (Flavian)",
+   "mc": "IT",
+   "w": "Flavian Amphitheater (Pozzuoli)"
+  },
+  {
+   "i": "tphtebessaAmphitheater",
+   "y": 76,
+   "t": "founding",
+   "l": "Amphitheatre at Theveste built",
+   "dn": "c. AD 76",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Theveste, in today's Algeria: the roman-amphitheaters dataset gives about AD 76 for its building, in its Flavian group. It reckons the seats at about 9,400.",
+   "lo": 8.124,
+   "la": 35.401,
+   "g": [
+    "sport"
+   ],
+   "loc": "Tebessa",
+   "mc": "DZ"
+  },
+  {
+   "i": "tpharezzoAmphitheater",
+   "y": 80,
+   "t": "founding",
+   "l": "Amphitheatre at Arezzo built",
+   "dn": "c. AD 80",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Arezzo (Latin Arretium), in today's Italy: the roman-amphitheaters dataset gives about AD 80 for its building, in its Flavian group. It reckons the seats at about 8,000.",
+   "lo": 11.88,
+   "la": 43.46,
+   "g": [
+    "sport"
+   ],
+   "loc": "Arezzo",
+   "mc": "IT"
+  },
+  {
+   "i": "tphcarnuntumMilitaryAmphitheater",
+   "y": 80,
+   "t": "founding",
+   "l": "Military Amphitheatre at Carnuntum built",
+   "dn": "c. AD 80",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Military Amphitheatre at Carnuntum, in today's Austria: the roman-amphitheaters dataset gives about AD 80 for its building. It reckons the seats at about 8,000. It marks it as a military amphitheatre.",
+   "lo": 16.893,
+   "la": 48.127,
+   "g": [
+    "sport"
+   ],
+   "loc": "Carnuntum (Mil.)",
+   "mc": "AT"
+  },
+  {
+   "i": "tphnewsteadAmphitheater",
+   "y": 80,
+   "t": "founding",
+   "l": "Amphitheatre at Newstead built",
+   "dn": "c. AD 80",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Newstead (Latin Trimontium), in today's United Kingdom: the roman-amphitheaters dataset gives about AD 80 for its building, in its Flavian group. It reckons the seats at about 1,500. It marks it as a military amphitheatre.",
+   "lo": -2.692,
+   "la": 55.603,
+   "g": [
+    "sport"
+   ],
+   "loc": "Newstead",
+   "mc": "GB"
+  },
+  {
+   "i": "tphurbisagliaAmphitheater",
+   "y": 81,
+   "t": "founding",
+   "l": "Amphitheatre at Urbs Salvia built",
+   "dn": "c. AD 81",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Urbs Salvia, in today's Italy: the roman-amphitheaters dataset gives about AD 81 for its building, in its Flavian group. It reckons the seats at about 5,200.",
+   "lo": 13.387,
+   "la": 43.201,
+   "g": [
+    "sport"
+   ],
+   "loc": "Urbs Salvia",
+   "mc": "IT"
+  },
+  {
+   "i": "tpharlesAmphitheater",
+   "y": 90,
+   "t": "founding",
+   "l": "Amphitheatre at Arles built",
+   "dn": "c. AD 90",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Arles (Latin Arelate), in today's France: the roman-amphitheaters dataset gives about AD 90 for its building, in its Flavian group. It reckons the seats at about 23,400.",
+   "lo": 4.631,
+   "la": 43.678,
+   "g": [
+    "sport"
+   ],
+   "loc": "Arles",
+   "mc": "FR",
+   "w": "Arles Amphitheatre"
+  },
+  {
+   "i": "tphnimesAmphitheater",
+   "y": 90,
+   "t": "founding",
+   "l": "Amphitheatre at Nimes built",
+   "dn": "c. AD 90",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Nimes (Latin Nemausus), in today's France: the roman-amphitheaters dataset gives about AD 90 for its building, in its Flavian group. It reckons the seats at about 24,000.",
+   "lo": 4.36,
+   "la": 43.835,
+   "g": [
+    "sport"
+   ],
+   "loc": "Nimes",
+   "mc": "FR"
+  },
+  {
+   "i": "tphsegobrigaAmphitheater",
+   "y": 90,
+   "t": "founding",
+   "l": "Amphitheatre at Segobriga built",
+   "dn": "c. AD 90",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Segobriga, in today's Spain: the roman-amphitheaters dataset gives about AD 90 for its building, in its Flavian group. It reckons the seats at about 7,500.",
+   "lo": -2.814,
+   "la": 39.886,
+   "g": [
+    "sport"
+   ],
+   "loc": "Segobriga",
+   "mc": "ES"
+  },
+  {
+   "i": "tphroccellettaAmphitheater",
+   "y": 98,
+   "t": "founding",
+   "l": "Amphitheatre at Roccelletta di Borgia built",
+   "dn": "c. AD 98",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Roccelletta di Borgia (Latin Scylletium), in today's Italy: the roman-amphitheaters dataset gives about AD 98 for its building, under Nerva.",
+   "lo": 16.592,
+   "la": 38.807,
+   "g": [
+    "sport"
+   ],
+   "loc": "Roccelletta di Borgia",
+   "mc": "IT"
+  },
+  {
+   "i": "tphbergamaAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Amphitheatre at Pergamum built",
+   "dn": "c. AD 100",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Pergamum, in today's Turkey: the roman-amphitheaters dataset gives about AD 100 for its building. It reckons the seats at about 23,000.",
+   "lo": 27.174,
+   "la": 39.126,
+   "g": [
+    "sport"
+   ],
+   "loc": "Bergama",
+   "mc": "TR"
+  },
+  {
+   "i": "tphcagliariAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Amphitheatre at Cagliari built",
+   "dn": "c. AD 100",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Cagliari (Latin Carales), in today's Italy: the roman-amphitheaters dataset gives about AD 100 for its building. It reckons the seats at about 12,300.",
+   "lo": 9.113,
+   "la": 39.224,
+   "g": [
+    "sport"
+   ],
+   "loc": "Cagliari",
+   "mc": "IT",
+   "w": "Roman Amphitheatre of Cagliari"
+  },
+  {
+   "i": "tphcarnuntumCivilianAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Civilian Amphitheatre at Carnuntum built",
+   "dn": "c. AD 100",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Civilian Amphitheatre at Carnuntum, in today's Austria: the roman-amphitheaters dataset gives about AD 100 for its building. It reckons the seats at about 13,000.",
+   "lo": 16.851,
+   "la": 48.11,
+   "g": [
+    "sport"
+   ],
+   "loc": "Carnuntum (Civ.)",
+   "mc": "AT"
+  },
+  {
+   "i": "tphdurresAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Amphitheatre at Durrës built",
+   "dn": "c. AD 100",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Durrës (Latin Dyrrachium), in today's Albania: the roman-amphitheaters dataset gives about AD 100 for its building. It reckons the seats at about 20,000.",
+   "lo": 19.445,
+   "la": 41.312,
+   "g": [
+    "sport"
+   ],
+   "loc": "Durrës",
+   "mc": "AL",
+   "w": "Durrës Amphitheatre"
+  },
+  {
+   "i": "tphfrejusAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Amphitheatre Fréjus built",
+   "dn": "c. AD 100",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre Fréjus (Latin Forum Julii), in today's France: the roman-amphitheaters dataset gives about AD 100 for its building, in its Flavian group. It reckons the seats at about 13,900.",
+   "lo": 6.729,
+   "la": 43.434,
+   "g": [
+    "sport"
+   ],
+   "loc": "Fréjus",
+   "mc": "FR"
+  },
+  {
+   "i": "tphtarragonaAmphitheater",
+   "y": 100,
+   "t": "founding",
+   "l": "Amphitheatre at Tarragona built",
+   "dn": "c. AD 100",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Tarragona (Latin Tarraco), in today's Spain: the roman-amphitheaters dataset gives about AD 100 for its building. It reckons the seats at about 15,000.",
+   "lo": 1.259,
+   "la": 41.115,
+   "g": [
+    "sport"
+   ],
+   "loc": "Tarragona",
+   "mc": "ES"
+  },
+  {
+   "i": "tphhadrianVillaAmphitheater",
+   "y": 120,
+   "t": "founding",
+   "l": "Amphitheatre at Hadrian's Villa at Tivoli built",
+   "dn": "c. AD 120",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Hadrian's Villa at Tivoli, in today's Italy: the roman-amphitheaters dataset gives about AD 120 for its building, in its Hadrianic group, under Hadrian.",
+   "lo": 12.779,
+   "la": 41.942,
+   "g": [
+    "sport"
+   ],
+   "loc": "Tivoli Villa",
+   "mc": "IT"
+  },
+  {
+   "i": "tphoudnaAmphitheater",
+   "y": 120,
+   "t": "founding",
+   "l": "Amphitheatre at Oudna built",
+   "dn": "c. AD 120",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Oudna (Latin Uthina), in today's Tunisia: the roman-amphitheaters dataset gives about AD 120 for its building. It reckons the seats at about 11,800.",
+   "lo": 10.169,
+   "la": 36.609,
+   "g": [
+    "sport"
+   ],
+   "loc": "Uthina",
+   "mc": "TN"
+  },
+  {
+   "i": "tphcarmarthenAmphitheater",
+   "y": 125,
+   "t": "founding",
+   "l": "Amphitheatre at Carmarthen built",
+   "dn": "c. AD 125",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Carmarthen (Latin Moridunum), in today's United Kingdom: the roman-amphitheaters dataset gives about AD 125 for its building.",
+   "lo": -4.297,
+   "la": 51.862,
+   "g": [
+    "sport"
+   ],
+   "loc": "Carmarthen",
+   "mc": "GB"
+  },
+  {
+   "i": "tphsabrathaAmphitheater",
+   "y": 125,
+   "t": "founding",
+   "l": "Amphitheatre at Sabratha built",
+   "dn": "c. AD 125",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Sabratha, in today's Libya: the roman-amphitheaters dataset gives about AD 125 for its building. It reckons the seats at about 20,700.",
+   "lo": 12.494,
+   "la": 32.804,
+   "g": [
+    "sport"
+   ],
+   "loc": "Sabratha",
+   "mc": "LY"
+  },
+  {
+   "i": "tphthaenaeAmphitheater",
+   "y": 125,
+   "t": "founding",
+   "l": "Amphitheatre at Thaenae built",
+   "dn": "c. AD 125",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Thaenae, in today's Tunisia: the roman-amphitheaters dataset gives about AD 125 for its building. It reckons the seats at about 8,700.",
+   "lo": 10.673,
+   "la": 34.655,
+   "g": [
+    "sport"
+   ],
+   "loc": "Thaenae",
+   "mc": "TN"
+  },
+  {
+   "i": "tphthysdrusSmallAmphitheater",
+   "y": 125,
+   "t": "founding",
+   "l": "Small Amphitheatre at Thysdrus built",
+   "dn": "c. AD 125",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Small Amphitheatre at Thysdrus, in today's Tunisia: the roman-amphitheaters dataset gives about AD 125 for its building. It reckons the seats at about 9,000.",
+   "lo": 10.708,
+   "la": 35.29,
+   "g": [
+    "sport"
+   ],
+   "loc": "Thysdrus (Sm.)",
+   "mc": "TN"
+  },
+  {
+   "i": "tphgemellaeAmphitheater",
+   "y": 132,
+   "t": "founding",
+   "l": "Amphitheatre at Gemellae built",
+   "dn": "c. AD 132",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Gemellae, in today's Algeria: the roman-amphitheaters dataset gives about AD 132 for its building, in its Hadrianic group. It reckons the seats at about 3,200.",
+   "lo": 5.523,
+   "la": 34.635,
+   "g": [
+    "sport"
+   ],
+   "loc": "Gemellae",
+   "mc": "DZ"
+  },
+  {
+   "i": "tphitalicaAmphitheater",
+   "y": 140,
+   "t": "founding",
+   "l": "Amphitheatre at Italica built",
+   "dn": "c. AD 140",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Italica, in today's Spain: the roman-amphitheaters dataset gives about AD 140 for its building. It reckons the seats at about 25,000.",
+   "lo": -6.047,
+   "la": 37.444,
+   "g": [
+    "sport"
+   ],
+   "loc": "Italica",
+   "mc": "ES"
+  },
+  {
+   "i": "tphaquincumMilitaryAmphitheater",
+   "y": 150,
+   "t": "founding",
+   "l": "Military Amphitheatre at Budapest built",
+   "dn": "c. AD 150",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Military Amphitheatre at Budapest (Latin Aquincum), in today's Hungary: the roman-amphitheaters dataset gives about AD 150 for its building. It reckons the seats at about 16,000. It marks it as a military amphitheatre.",
+   "lo": 19.039,
+   "la": 47.533,
+   "g": [
+    "sport"
+   ],
+   "loc": "Aquincum (Military)",
+   "mc": "HU",
+   "w": "Aquincum Military Amphitheatre"
+  },
+  {
+   "i": "tphporolissumAmphitheater",
+   "y": 157,
+   "t": "founding",
+   "l": "Amphitheatre at Porolissum built",
+   "dn": "c. AD 157",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Porolissum, in today's Romania: the roman-amphitheaters dataset gives about AD 157 for its building.",
+   "lo": 23.154,
+   "la": 47.178,
+   "g": [
+    "sport"
+   ],
+   "loc": "Porolissum",
+   "mc": "RO"
+  },
+  {
+   "i": "tphsbeitlaAmphitheater",
+   "y": 160,
+   "t": "founding",
+   "l": "Amphitheatre at Sbeitla built",
+   "dn": "c. AD 160",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Sbeitla (Latin Sufetula), in today's Tunisia: the roman-amphitheaters dataset gives about AD 160 for its building. It reckons the seats at about 6,500.",
+   "lo": 9.115,
+   "la": 35.244,
+   "g": [
+    "sport"
+   ],
+   "loc": "Sbeitla",
+   "mc": "TN"
+  },
+  {
+   "i": "tphaugstAmphitheater",
+   "y": 170,
+   "t": "founding",
+   "l": "Amphitheatre at Augst built",
+   "dn": "c. AD 170",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Augst (Latin Augusta Raurica), in today's Switzerland: the roman-amphitheaters dataset gives about AD 170 for its building. It reckons the seats at about 14,300.",
+   "lo": 7.721,
+   "la": 47.529,
+   "g": [
+    "sport"
+   ],
+   "loc": "Augst",
+   "mc": "CH"
+  },
+  {
+   "i": "tphsalonaAmphitheater",
+   "y": 170,
+   "t": "founding",
+   "l": "Amphitheatre at Salona built",
+   "dn": "c. AD 170",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Salona, in today's Croatia: the roman-amphitheaters dataset gives about AD 170 for its building. It reckons the seats at about 13,400.",
+   "lo": 16.474,
+   "la": 43.538,
+   "g": [
+    "sport"
+   ],
+   "loc": "Salona",
+   "mc": "HR"
+  },
+  {
+   "i": "tphmarcianopolisAmphitheater",
+   "y": 200,
+   "t": "founding",
+   "l": "Amphitheatre at Marcianopolis (Devnya) built",
+   "dn": "c. AD 200",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Marcianopolis (Devnya), in today's Bulgaria: the roman-amphitheaters dataset gives about AD 200 for its building, in its Severan group. It reckons the seats at about 4,000.",
+   "lo": 27.557,
+   "la": 43.219,
+   "g": [
+    "sport"
+   ],
+   "loc": "Marcianopolis",
+   "mc": "BG"
+  },
+  {
+   "i": "tphtrierAmphitheater",
+   "y": 200,
+   "t": "founding",
+   "l": "Amphitheatre at Trier built",
+   "dn": "c. AD 200",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Trier (Latin Augusta Treverorum), in today's Germany: the roman-amphitheaters dataset gives about AD 200 for its building. It reckons the seats at about 8,700.",
+   "lo": 6.649,
+   "la": 49.748,
+   "g": [
+    "sport"
+   ],
+   "loc": "Trier",
+   "mc": "DE"
+  },
+  {
+   "i": "tphcastraAlbanaAmphitheater",
+   "y": 212,
+   "t": "founding",
+   "l": "Amphitheatre at Castra Albana built",
+   "dn": "c. AD 212",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Castra Albana, in today's Italy: the roman-amphitheaters dataset gives about AD 212 for its building, in its Severan group, under Septimius Severus. It reckons the seats at about 15,500. It marks it as a military amphitheatre.",
+   "lo": 12.665,
+   "la": 41.733,
+   "g": [
+    "sport"
+   ],
+   "loc": "Albana Laziale",
+   "mc": "IT"
+  },
+  {
+   "i": "tphduraEuroposAmphitheater",
+   "y": 216,
+   "t": "founding",
+   "l": "Amphitheatre at Dura Europos built",
+   "dn": "c. AD 216",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Dura Europos, in today's Syria: the roman-amphitheaters dataset gives about AD 216 for its building, in its Severan group, under Septimius Severus. It reckons the seats at about 1,000. It marks it as a military amphitheatre.",
+   "lo": 40.729,
+   "la": 34.75,
+   "g": [
+    "sport"
+   ],
+   "loc": "Dura Europos",
+   "mc": "SY"
+  },
+  {
+   "i": "tphromeAmphitheatrumCastrense",
+   "y": 218,
+   "t": "founding",
+   "l": "Amphitheatrum Castrense (Rome) built",
+   "dn": "c. AD 218",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatrum Castrense (Rome) (Latin Roma), in today's Italy: the roman-amphitheaters dataset gives about AD 218 for its building, in its Severan group, under Caracalla. It reckons the seats at about 7,000.",
+   "lo": 12.515,
+   "la": 41.888,
+   "g": [
+    "sport"
+   ],
+   "loc": "Amph. Castrense",
+   "mc": "IT",
+   "w": "Amphitheatrum Castrense"
+  },
+  {
+   "i": "tphaquincumCivilAmphitheater",
+   "y": 275,
+   "t": "founding",
+   "l": "Civil Amphitheatre at Budapest built",
+   "dn": "c. AD 275",
+   "s": 2,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Civil Amphitheatre at Budapest (Latin Aquincum), in today's Hungary: the roman-amphitheaters dataset gives about AD 275 for its building. It reckons the seats at about 8,600.",
+   "lo": 19.048,
+   "la": 47.568,
+   "g": [
+    "sport"
+   ],
+   "loc": "Aquincum (Civilian)",
+   "mc": "HU",
+   "w": "Aquincum Civil Amphitheatre"
+  },
+  {
+   "i": "tphsophiaAmphitheater",
+   "y": 284,
+   "t": "founding",
+   "l": "Amphitheatre at Sophia built",
+   "dn": "c. AD 284",
+   "s": 3,
+   "src": "https://raw.githubusercontent.com/roman-amphitheaters/roman-amphitheaters/main/roman-amphitheaters.geojson",
+   "srcn": "roman-amphitheaters dataset (S. Heath)",
+   "ds": "public domain",
+   "d": "Amphitheatre at Sophia (Latin Ulpia Serdica), in today's Bulgaria: the roman-amphitheaters dataset gives about AD 284 for its building, in its post-Severan group, under Diocletian. It reckons the seats at about 20,000.",
+   "lo": 23.329,
+   "la": 42.697,
+   "g": [
+    "sport"
+   ],
+   "loc": "Sophia",
+   "mc": "BG"
+  }
+ ]
+}

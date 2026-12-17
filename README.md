@@ -1505,6 +1505,14 @@ neither say
   writes `tools/curated/added/open_ror.json` ('tpr…'): the founding of each organisation with a year and a town
   that was established before 1900, or is a school, university, library or museum from before 1950, or links an
   English Wikipedia article (which the panel then links). Companies' branches are left out.
+- Conflict events, concerts and venues: `tools/open_ucdp.py` reads the UCDP Georeferenced Event Dataset zip
+  (CC BY 4.0) and writes `open_ucdp.json` ('tpv…'): events of 1989–2025 with a best estimate of 25 deaths or
+  more, a known town and days inside one month, worded as the programme's record and estimate.
+  `tools/open_nyphil.py` reads the New York Philharmonic's Performance History (CC0) and writes
+  `open_nyphil.json` ('tpy…'): one record for each day the orchestra played outside New York City.
+  `tools/open_amph.py` writes `open_amph.json` ('tph…') from the public-domain roman-amphitheaters dataset, and
+  `tools/open_venues.py --westend` writes `open_westend.json` ('tps…') from the London West End Theatres list
+  (CC BY 4.0). All run with `python3 -I` on files fetched with `tools/context/fetch_pages.py`.
 - Music from MusicBrainz: `tools/open_music.py` (run with `python3 -I`) reads the CC0 JSON data export
   (`place.tar.xz`, `event.tar.xz` of https://data.metabrainz.org/pub/musicbrainz/data/json-dumps/, fetched with
   `tools/context/fetch_pages.py`) and writes `tools/curated/added/open_music.json`: the start of venues, concert
