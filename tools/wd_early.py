@@ -21,6 +21,13 @@ below that line, and none of the first written mention of a town. This pass asks
 without it the cached answers are read. Writes tools/curated/added/wd_early_built.json ('tp1b…': foundings and
 buildings), wd_early_mentions.json ('tp1m…': first written mentions) and wd_early_ends.json ('tp1x…': abbeys
 dissolved, castles destroyed, towns abandoned). See the README for the rules.
+
+    python3 tools/wd_early.py --modern [--fetch] [--data data]
+
+does the same for 1600 to 1800, the thinnest years of our events after the passes before 1600 (about 600 foundings
+in each half-century of the 1600s, against 3,400 to 4,000 in the 1500s), with the same caps a year, and writes
+wd_modern_built.json ('tp2b…'), wd_modern_mentions.json ('tp2m…') and wd_modern_ends.json ('tp2x…'). An item whose
+earliest date falls before 1600 is the first pass's.
 """
 import collections
 import json
@@ -33,6 +40,16 @@ from common import CACHE, TOOLS, log, qid, sparql   # noqa: E402
 from fetch_events import xsd                        # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_early_raw.json')
+FROM, UNTIL = -10000, 1600
+FILES = {'P571': ('wd_early_built.json', 'tp1b'), 'P1249': ('wd_early_mentions.json', 'tp1m'),
+         'P576': ('wd_early_ends.json', 'tp1x')}
+# --modern: the same for 1600 to 1800
+MODERN = '--modern' in sys.argv
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_modern_raw.json')
+    FROM, UNTIL = 1600, 1800
+    FILES = {'P571': ('wd_modern_built.json', 'tp2b'), 'P1249': ('wd_modern_mentions.json', 'tp2m'),
+             'P576': ('wd_modern_ends.json', 'tp2x')}
 
 
 def slices():
@@ -48,7 +65,8 @@ def slices():
     span(500, 1000, 50)
     span(1000, 1200, 20)
     span(1200, 1600, 10)
-    return out
+    span(1600, 1800, 2)
+    return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
 def cands(prop, a, b, minsl=2):
@@ -181,6 +199,10 @@ END_ORDER = ['house', 'worship', 'fort', 'site', 'town', 'admin', 'org', 'built'
 # stands, and Neuenburg am Rhein an end in 1311
 GONE = re.compile(r'\b(former|formerly|ruins?|ruined|destroyed|demolished|lost|no longer|disappeared|ancient|antique|'
                   r'archaeological|old)\b', re.I)
+# a building's name that many towns have (a church named for its saint, "Stadtkirche", "Kloster"): the record
+# adds the place it lies in
+GENERIC = re.compile(r'^(?:\w+(?:kirche|kerk|kyrka|kirke|kirkko|kapelle|kloster|kaple|kostel|kapel)|Kirche|Kloster|'
+                     r'Burg|Schloss|Castello|Chiesa|Pieve|Rathaus|Kaple|Kapelle|Fara|Tvrz|Zámek|Hrad)$')
 MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
          'November', 'December']
 
@@ -229,7 +251,7 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith('tp1'):
+            if e['i'].startswith(('tp1',) if not MODERN else tuple(v[1] for v in FILES.values())):
                 continue
             qids.update(re.findall(r'Q\d+', e['i']))
             if e.get('w'):
@@ -265,8 +287,8 @@ def select(raw, have):
             if q in qids:
                 continue
             k = kind_of(v['cls'], raw['anc'], END_ORDER if prop == 'P576' else None)
-            if k is None:
-                continue
+            if k is None or (MODERN and k == 'site' and prop != 'P576'):
+                continue        # (a site "first used" after 1600 is a wreck or a battlefield: not a beginning)
             ds = []
             for val, prec, cal in v['dates']:
                 dt = (to_date_coarse if k == 'site' else to_date)(val, prec, cal)
@@ -275,7 +297,7 @@ def select(raw, have):
             if not ds:
                 continue
             dt = min(ds)
-            if dt[0] >= 1600:
+            if not FROM <= dt[0] < UNTIL:
                 continue
             m = re.match(r'Point\(([-\d.eE]+) ([-\d.eE]+)\)', v.get('pt') or '')
             if not m:
@@ -343,8 +365,7 @@ def main():
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     qids, titles, names = have
-    files = {'P571': ('wd_early_built.json', 'tp1b'), 'P1249': ('wd_early_mentions.json', 'tp1m'),
-             'P576': ('wd_early_ends.json', 'tp1x')}
+    files = FILES
     stats = collections.Counter()
     seen = set()
     for prop, rows in sel.items():
@@ -358,6 +379,9 @@ def main():
             if det.get('enwiki') and any(abs(y0 - y) <= 10 for y0 in titles.get(det['enwiki'], ())):
                 stats['same article'] += 1
                 continue
+            if GENERIC.match(name) and det.get('in') and det['in'] not in name:
+                name = f"{name} ({det['in']})"      # "Marienkirche (Lübeck)": a name many towns have
+                stats['a name many places have, with its town'] += 1
             if any(abs(y0 - y) <= 5 for y0 in names.get(core(name), ())):
                 stats['same name'] += 1
                 continue

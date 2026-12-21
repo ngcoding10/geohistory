@@ -27,69 +27,6 @@
    ]
   },
   {
-   "i": "tp1e11851955",
-   "l": "776 BC Ancient Olympic Games",
-   "y": -776,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q11851955",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "loc": "Olympia",
-   "ap": 1,
-   "lo": 21.63,
-   "la": 37.638,
-   "mc": "GR"
-  },
-  {
-   "i": "tp1e11851954",
-   "l": "14th Olympiad",
-   "y": -724,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q11851954",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Ancient Olympic festival and epoch 724-720 BCE",
-   "loc": "Olympia",
-   "ap": 1,
-   "lo": 21.63,
-   "la": 37.638,
-   "mc": "GR"
-  },
-  {
-   "i": "tp1e57337677",
-   "l": "15th Olympiad",
-   "y": -720,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q57337677",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Ancient Olympic festival and epoch 720-716 BCE",
-   "loc": "Olympia",
-   "ap": 1,
-   "lo": 21.63,
-   "la": 37.638,
-   "mc": "GR"
-  },
-  {
-   "i": "tp1e57337681",
-   "l": "18th Olympiad",
-   "y": -708,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q57337681",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Ancient Olympic festival and epoch 708-704 BCE",
-   "loc": "Olympia",
-   "ap": 1,
-   "lo": 21.63,
-   "la": 37.638,
-   "mc": "GR"
-  },
-  {
    "i": "tp1e133456286",
    "l": "Scythian conquest of the Cimmerians",
    "y": -701,
@@ -268,22 +205,6 @@
     "Classical Athens",
     "Peloponnesian League"
    ]
-  },
-  {
-   "i": "tp1e65548687",
-   "l": "Suicide of Lucretia",
-   "y": -509,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q65548687",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "semi-legendary event and artistic theme",
-   "loc": "Rome",
-   "ap": 1,
-   "lo": 12.483,
-   "la": 41.893,
-   "mc": "IT"
   },
   {
    "i": "tp1e18747429",
@@ -857,22 +778,6 @@
    "lo": 17.243,
    "la": 40.471,
    "mc": "IT"
-  },
-  {
-   "i": "tp1e108552545",
-   "l": "As de Segovia",
-   "y": 1,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q108552545",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "1st-century BCE Roman coin with the inscription SEGOVIA",
-   "loc": "Segovia",
-   "ap": 1,
-   "lo": -4.118,
-   "la": 40.948,
-   "mc": "ES"
   },
   {
    "i": "tp1e5129460",
@@ -3292,22 +3197,6 @@
    ]
   },
   {
-   "i": "tp1e7662531",
-   "l": "Synod of Erfurt",
-   "y": 932,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7662531",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "w": "Synod of Erfurt",
-   "loc": "Erfurt",
-   "ap": 1,
-   "lo": 11.029,
-   "la": 50.978,
-   "mc": "DE"
-  },
-  {
    "i": "tp1e61062923",
    "l": "Ziyarid conquest of Isfahan",
    "y": 933,
@@ -3840,26 +3729,6 @@
    "lo": 4.808,
    "la": 43.949,
    "mc": "FR"
-  },
-  {
-   "i": "tp1e109377519",
-   "l": "Sack of Palermo",
-   "y": 1063,
-   "t": "violence",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q109377519",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "1063 military action",
-   "loc": "Port of Palermo",
-   "ap": 1,
-   "lo": 13.369,
-   "la": 38.128,
-   "mc": "IT",
-   "pa": [
-    "Republic of Pisa",
-    "Muslim Sicily"
-   ]
   },
   {
    "i": "tp1e139071514",
@@ -5081,19 +4950,6 @@
    "lo": 8.362,
    "la": 49.63,
    "mc": "DE"
-  },
-  {
-   "i": "tp1e15734573",
-   "l": "Nyckelstenen i Sigtuna",
-   "y": 1187,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q15734573",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.785,
-   "la": 59.581,
-   "mc": "SE"
   },
   {
    "i": "tp1e142571919",
@@ -6736,7 +6592,7 @@
    "i": "tp1e31789545",
    "l": "Murder of Albert I",
    "y": 1308,
-   "t": "disaster",
+   "t": "violence",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q31789545",
    "srcn": "Wikidata",
@@ -9864,23 +9720,6 @@
    "po": "Estates General"
   },
   {
-   "i": "tp1e16039031",
-   "l": "Treaty of Ancenis",
-   "y": 1468,
-   "t": "treaty",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q16039031",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 9,
-   "dd": 10,
-   "loc": "Ancenis",
-   "ap": 1,
-   "lo": -1.178,
-   "la": 47.373,
-   "mc": "FR"
-  },
-  {
    "i": "tp1e141504004",
    "l": "Cortes of Monzón (1469-1470)",
    "y": 1469,
@@ -9912,30 +9751,6 @@
    "la": 50.087,
    "mc": "CZ",
    "po": "Bohemian–Hungarian War (1468–1478)"
-  },
-  {
-   "i": "tp1e3010373",
-   "l": "Ceremony of Val de Lozoya",
-   "y": 1470,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3010373",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 10,
-   "dd": 25,
-   "loc": "Valle del Lozoya",
-   "ap": 1,
-   "lo": -3.777,
-   "la": 40.937,
-   "mc": "ES",
-   "pa": [
-    "Joan of Portugal",
-    "Jean Jouffroy",
-    "Joanna la Beltraneja",
-    "Henry IV of Castile"
-   ],
-   "po": "Conflict over the succession of Henry IV of Castile"
   },
   {
    "i": "tp1e96474871",
@@ -10170,23 +9985,6 @@
    "lo": -1.724,
    "la": 41.904,
    "mc": "ES"
-  },
-  {
-   "i": "tp1e3591912",
-   "l": "Estates General of 1484",
-   "y": 1484,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3591912",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 1,
-   "loc": "Tours",
-   "ap": 1,
-   "lo": 0.688,
-   "la": 47.393,
-   "mc": "FR",
-   "po": "Estates General"
   },
   {
    "i": "tp1e11905206",
@@ -11612,7 +11410,7 @@
   },
   {
    "i": "tp1e15427654",
-   "l": "Memminger Vertrag",
+   "l": "Treaty of Memmingen",
    "y": 1526,
    "t": "treaty",
    "s": 2,
@@ -11820,7 +11618,7 @@
   },
   {
    "i": "tp1e110428627",
-   "l": "Sejm of 1530 at Piotrków Trybunalski",
+   "l": "Sejm of 1530/1531 at Piotrków Trybunalski",
    "y": 1530,
    "t": "politics",
    "s": 1,
@@ -11859,20 +11657,6 @@
     "Hispanic Monarchy"
    ],
    "po": "Spanish conquest of Yucatán"
-  },
-  {
-   "i": "tp1e66764934",
-   "l": "Original image of Our Lady of Guadalupe",
-   "y": 1531,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q66764934",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "loc": "Basilica of Our Lady of Guadalupe",
-   "lo": -99.117,
-   "la": 19.484,
-   "mc": "MX"
   },
   {
    "i": "tp1e124258443",
@@ -12218,7 +12002,7 @@
   },
   {
    "i": "tp1e131735937",
-   "l": "Terzo viaggio di Jacques Cartier",
+   "l": "Third Voyage of Jacques Cartier",
    "y": 1541,
    "t": "discovery",
    "s": 1,
@@ -13080,7 +12864,7 @@
   },
   {
    "i": "tp1e66736067",
-   "l": "Požár Litomyšle",
+   "l": "Fire of Litomyšl",
    "y": 1560,
    "t": "disaster",
    "s": 1,
@@ -13227,7 +13011,7 @@
   },
   {
    "i": "tp1e9334975",
-   "l": "Sejm of 1562 at Piotrków Trybunalski",
+   "l": "Execution Sejm of 1562-1563 at Piotrków Trybunalski",
    "y": 1562,
    "t": "politics",
    "s": 1,
@@ -13962,7 +13746,7 @@
   },
   {
    "i": "tp1e56328843",
-   "l": "Sejm of 1573 at Warsaw",
+   "l": "Convocation Sejm of 1573 at Warsaw",
    "y": 1573,
    "t": "politics",
    "s": 2,
@@ -14042,22 +13826,6 @@
    "lo": 130.557,
    "la": 31.597,
    "mc": "JP"
-  },
-  {
-   "i": "tp1e15884094",
-   "l": "Wonder van Woerden",
-   "y": 1576,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q15884094",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Dutch miracle story, legend from Woerden 1576",
-   "loc": "Woerden",
-   "ap": 1,
-   "lo": 4.883,
-   "la": 52.086,
-   "mc": "NL"
   },
   {
    "i": "tp1e66712643",
@@ -14368,7 +14136,7 @@
   },
   {
    "i": "tp1e798931",
-   "l": "Badener Vertrag 1585",
+   "l": "Treaty of Baden (1585)",
    "y": 1585,
    "t": "treaty",
    "s": 2,
@@ -14516,7 +14284,7 @@
   },
   {
    "i": "tp1e64953658",
-   "l": "Coronation Sejm of 1587",
+   "l": "Coronation Sejm of 1587/1588",
    "y": 1587,
    "t": "politics",
    "s": 1,
@@ -14570,7 +14338,7 @@
   },
   {
    "i": "tp1e16600362",
-   "l": "Sejm of 1589 at Warsaw",
+   "l": "Pacification Sejm of 1589 at Warsaw",
    "y": 1589,
    "t": "politics",
    "s": 2,
@@ -14714,7 +14482,7 @@
   },
   {
    "i": "tp1e9334978",
-   "l": "Sejm of 1592 at Warsaw",
+   "l": "Inquisition Sejm of 1592 at Warsaw",
    "y": 1592,
    "t": "politics",
    "s": 1,
@@ -14984,7 +14752,7 @@
   },
   {
    "i": "tp1e133793201",
-   "l": "Bybranden i Trondhjem 1598",
+   "l": "Fire of Trondhjem (1598)",
    "y": 1598,
    "t": "disaster",
    "s": 2,
@@ -15073,23 +14841,6 @@
    "lo": 2.177,
    "la": 41.383,
    "mc": "ES"
-  },
-  {
-   "i": "tp1e124219140",
-   "l": "Edict of Fontainebleau",
-   "y": 1599,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q124219140",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 4,
-   "dd": 15,
-   "loc": "Fontainebleau",
-   "ap": 1,
-   "lo": 2.702,
-   "la": 48.409,
-   "mc": "FR"
   },
   {
    "i": "tp1e120848063",

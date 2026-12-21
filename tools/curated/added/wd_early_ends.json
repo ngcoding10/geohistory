@@ -8159,22 +8159,6 @@
    "w": "Cwmhir Abbey"
   },
   {
-   "i": "tp1x1475061",
-   "l": "Furness Abbey dissolved",
-   "y": 1537,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1475061",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Abbey in Cumbria, England, UK. Wikidata gives 1537 as the date it ended (dissolved, abolished or demolished).",
-   "lo": -3.198,
-   "la": 54.136,
-   "mc": "GB",
-   "loc": "Barrow",
-   "w": "Furness Abbey"
-  },
-  {
    "i": "tp1x1553102",
    "l": "Abbey of Ábrahám dissolved",
    "y": 1537,
@@ -9696,7 +9680,7 @@
   },
   {
    "i": "tp1x1670365",
-   "l": "Kirche dissolved",
+   "l": "Kirche (Iphofen) dissolved",
    "y": 1546,
    "t": "religion",
    "s": 2,
@@ -10241,7 +10225,7 @@
   },
   {
    "i": "tp1x2344391",
-   "l": "Stephanskloster dissolved",
+   "l": "Stephanskloster (Heidelberg) dissolved",
    "y": 1556,
    "t": "religion",
    "s": 1,
@@ -10861,7 +10845,7 @@
   },
   {
    "i": "tp1x883052",
-   "l": "Pfarrkirche dissolved",
+   "l": "Pfarrkirche (Aura an der Saale) dissolved",
    "y": 1564,
    "t": "religion",
    "s": 2,
@@ -11715,7 +11699,7 @@
   },
   {
    "i": "tp1x136644403",
-   "l": "Nikolauskapelle ends",
+   "l": "Nikolauskapelle (Munich) ends",
    "y": 1580,
    "t": "religion",
    "s": 1,
@@ -11824,7 +11808,7 @@
   },
   {
    "i": "tp1x1596077",
-   "l": "Prämonstratenserinnenkloster dissolved",
+   "l": "Prämonstratenserinnenkloster (Bad Kissingen) dissolved",
    "y": 1581,
    "t": "religion",
    "s": 1,

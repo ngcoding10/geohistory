@@ -323,7 +323,8 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "w": "Ibn Nāqiyā",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pd110880909",
@@ -466,7 +467,8 @@
    "d": "Georgian prince of the Bagrationi dynasty",
    "mc": "GE",
    "w": "Demetrius of Klarjeti",
-   "loc": "Georgia"
+   "loc": "Georgia",
+   "ap": 1
   },
   {
    "i": "tp1pb2821755",
@@ -1443,7 +1445,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb62630871",
@@ -1523,7 +1526,8 @@
    "d": "Egyptian vizier (1137–1139)",
    "mc": "EG",
    "w": "Ridwan ibn Walakhshi",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd12188398",
@@ -1663,7 +1667,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pd21995457",
@@ -2064,7 +2069,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb3178580",
@@ -2125,7 +2131,8 @@
    "d": "Soto Zen patriarch",
    "mc": "CN",
    "w": "Zhenxie Qingliao",
-   "loc": "People's Republic of China"
+   "loc": "People's Republic of China",
+   "ap": 1
   },
   {
    "i": "tp1pd112660881",
@@ -2394,7 +2401,8 @@
    "la": 33.0,
    "d": "Arab poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb6533428",
@@ -2472,7 +2480,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pd3607433",
@@ -2541,7 +2550,8 @@
    "d": "11th century Georgian monk, philosopher and philologist",
    "mc": "GE",
    "w": "Ephrem Mtsire",
-   "loc": "Georgia"
+   "loc": "Georgia",
+   "ap": 1
   },
   {
    "i": "tp1pb6533502",
@@ -3221,7 +3231,8 @@
    "d": "Count of Orange",
    "mc": "PS",
    "w": "Raimbaut II of Orange",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb1296955",
@@ -3959,7 +3970,8 @@
    "d": "Patriarch of Jerusalem",
    "mc": "PS",
    "w": "William of Malines",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb16118364",
@@ -4055,7 +4067,8 @@
    "d": "French chronicler",
    "mc": "PS",
    "w": "Herman of Tournai",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pd27481354",
@@ -4135,7 +4148,8 @@
    "d": "Italian crusader",
    "mc": "PS",
    "w": "Cacciaguida",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pd53705458",
@@ -4363,7 +4377,8 @@
    "d": "12th-century Egyptian judge and poet",
    "mc": "EG",
    "w": "Ibn Sanāʾ al-Mulk",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb3483202",
@@ -4620,7 +4635,8 @@
    "d": "Egyptian saint and martyr",
    "mc": "EG",
    "w": "Bashnouna",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb10335078",
@@ -5036,7 +5052,8 @@
    "d": "Egyptian mathematician (1178-1251)",
    "mc": "EG",
    "w": "Alam al-Din al-Hanafi",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd5952745",
@@ -5458,7 +5475,8 @@
    "d": "English Earl",
    "mc": "PS",
    "w": "William de Beaumont, 3rd Earl of Warwick",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb61763021",
@@ -6289,7 +6307,8 @@
    "d": "Tuscan monk writer and poet",
    "mc": "PS",
    "w": "Aymar the Monk",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pd12849442",
@@ -6373,7 +6392,8 @@
    "d": "juju of Nepal",
    "mc": "NP",
    "w": "Jayadeva Malla",
-   "loc": "Nepal"
+   "loc": "Nepal",
+   "ap": 1
   },
   {
    "i": "tp1pd14419061",
@@ -6405,7 +6425,8 @@
    "d": "French feudatory",
    "mc": "SY",
    "w": "Geoffrey V of Joinville",
-   "loc": "Syria"
+   "loc": "Syria",
+   "ap": 1
   },
   {
    "i": "tp1pd7499023",
@@ -6649,7 +6670,8 @@
    "d": "Coptic Orthodox Pope of Alexandria, Egypt",
    "mc": "EG",
    "w": "Pope Gabriel III of Alexandria",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb6402436",
@@ -6728,7 +6750,8 @@
    "d": "12th-century Egyptian judge and poet",
    "mc": "EG",
    "w": "Ibn Sanāʾ al-Mulk",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd10942611",
@@ -6845,7 +6868,8 @@
    "d": "Spanish noble",
    "mc": "MA",
    "w": "Pedro Fernández de Castro (died 1214)",
-   "loc": "Morocco"
+   "loc": "Morocco",
+   "ap": 1
   },
   {
    "i": "tp1pd4725322",
@@ -7217,7 +7241,8 @@
    "d": "Franciscan martyr and saint",
    "mc": "MA",
    "w": "Berard of Carbio",
-   "loc": "Morocco"
+   "loc": "Morocco",
+   "ap": 1
   },
   {
    "i": "tp1pd3385516",
@@ -7919,7 +7944,8 @@
    "d": "author of the earliest medieval Arabic treatise intended solely for surgeons",
    "mc": "JO",
    "w": "Ibn al-Quff",
-   "loc": "Jordan"
+   "loc": "Jordan",
+   "ap": 1
   },
   {
    "i": "tp1pb90696278",
@@ -8306,7 +8332,8 @@
    "d": "third Rasulid sultan (1242–1296)",
    "mc": "YE",
    "w": "Al-Ashraf Umar II",
-   "loc": "Yemen"
+   "loc": "Yemen",
+   "ap": 1
   },
   {
    "i": "tp1pd10335078",
@@ -8840,7 +8867,8 @@
    "d": "French nobleman",
    "mc": "EG",
    "w": "Geoffrey VI of Châteaudun",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd1421845",
@@ -9149,7 +9177,8 @@
    "d": "Mamluk emir",
    "mc": "EG",
    "w": "Sanjar al-Jawli",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb5960615",
@@ -9404,7 +9433,8 @@
    "d": "Japanese noble",
    "mc": "JP",
    "w": "Takatsukasa Kanetada",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pd3825668",
@@ -9942,7 +9972,8 @@
    "d": "Coptic Orthodox Pope of Alexandria, Egypt",
    "mc": "EG",
    "w": "Pope Gabriel III of Alexandria",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd11451894",
@@ -11061,7 +11092,8 @@
    "d": "third Rasulid sultan (1242–1296)",
    "mc": "YE",
    "w": "Al-Ashraf Umar II",
-   "loc": "Yemen"
+   "loc": "Yemen",
+   "ap": 1
   },
   {
    "i": "tp1pb44711059",
@@ -11540,7 +11572,8 @@
    "d": "kugyo or highest-ranking Japanese court noble of the Kamakura period",
    "mc": "JP",
    "w": "Takatsukasa Fuyunori",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb29919643",
@@ -11637,7 +11670,8 @@
    "d": "Islamic scholar",
    "mc": "PS",
    "w": "Ibn Muflih",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb6677812",
@@ -14185,7 +14219,8 @@
    "d": "Ethiopian saint",
    "mc": "AM",
    "w": "Ewostatewos",
-   "loc": "Armenia"
+   "loc": "Armenia",
+   "ap": 1
   },
   {
    "i": "tp1pb483908",
@@ -14612,7 +14647,8 @@
    "d": "Raja of Singapura",
    "mc": "SG",
    "w": "Sri Wikrama Wira",
-   "loc": "Singapore"
+   "loc": "Singapore",
+   "ap": 1
   },
   {
    "i": "tp1pd5984233",
@@ -14861,7 +14897,8 @@
    "d": "kugyo or highest-ranking Japanese court noble of the Muromachi period",
    "mc": "JP",
    "w": "Takatsukasa Fuyuie",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb3492957",
@@ -17660,7 +17697,8 @@
    "d": "Medieval Hindu religious leader",
    "mc": "IN",
    "w": "Madhavendra Puri",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pd8250863",
@@ -18400,7 +18438,8 @@
    "m": 4,
    "d": "1375 - Apr 1433 Palestine (-1433)",
    "mc": "PS",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb16076190",
@@ -18431,7 +18470,8 @@
    "d": "Chingsang of the Mongol dynasty",
    "mc": "MN",
    "w": "Arughtai",
-   "loc": "Mongolia"
+   "loc": "Mongolia",
+   "ap": 1
   },
   {
    "i": "tp1pd4054430",
@@ -18877,7 +18917,8 @@
    "d": "kugyō and kampaku (1444-1505)",
    "mc": "JP",
    "w": "Konoe Masaie",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb6951120",
@@ -19676,7 +19717,8 @@
    "d": "Chinese princess",
    "mc": "CN",
    "w": "Hang Li Po",
-   "loc": "People's Republic of China"
+   "loc": "People's Republic of China",
+   "ap": 1
   },
   {
    "i": "tp1pb16075667",
@@ -21094,7 +21136,8 @@
    "d": "nobleman",
    "mc": "PS",
    "w": "John Butler, 6th Earl of Ormond",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb12813052",
@@ -21977,7 +22020,8 @@
    "d": "Medieval Hindu religious leader",
    "mc": "IN",
    "w": "Madhavendra Puri",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pd123250018",
@@ -22507,7 +22551,8 @@
    "d": "East Syrian Bishop",
    "mc": "IQ",
    "w": "Joseph Sulaqa",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb16652948",
@@ -22968,7 +23013,8 @@
    "d": "Spanish black conquistador and slave",
    "mc": "SN",
    "w": "Juan Valiente",
-   "loc": "Senegal"
+   "loc": "Senegal",
+   "ap": 1
   },
   {
    "i": "tp1pb6398519",
@@ -23439,7 +23485,8 @@
    "d": "Puerto Rican cacique",
    "mc": "PR",
    "w": "Agüeybaná I",
-   "loc": "Puerto Rico"
+   "loc": "Puerto Rico",
+   "ap": 1
   },
   {
    "i": "tp1pb11467611",
@@ -23516,7 +23563,8 @@
    "d": "Taíno tribal leader and military chief",
    "mc": "PR",
    "w": "Agüeybaná II",
-   "loc": "Puerto Rico"
+   "loc": "Puerto Rico",
+   "ap": 1
   },
   {
    "i": "tp1pb6642702",
@@ -24397,7 +24445,8 @@
    "d": "raja of Kantipur",
    "mc": "NP",
    "w": "Ratna Malla",
-   "loc": "Nepal"
+   "loc": "Nepal",
+   "ap": 1
   },
   {
    "i": "tp1pd26239685",
@@ -25285,7 +25334,8 @@
    "d": "Samurai who served the Sagara clan",
    "mc": "JP",
    "w": "Akaike Nagatō",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb3503402",
@@ -25349,7 +25399,8 @@
    "d": "Japanese noble",
    "mc": "JP",
    "w": "Takeda Nobuzane",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb2407102",
@@ -25366,7 +25417,8 @@
    "d": "Yemeni poet",
    "mc": "YE",
    "w": "Zechariah Dhahiri",
-   "loc": "Yemen"
+   "loc": "Yemen",
+   "ap": 1
   },
   {
    "i": "tp1pb3898721",
@@ -25462,7 +25514,8 @@
    "d": "raja of Kantipur",
    "mc": "NP",
    "w": "Surya Malla",
-   "loc": "Nepal"
+   "loc": "Nepal",
+   "ap": 1
   },
   {
    "i": "tp1pd531056",
@@ -26027,7 +26080,8 @@
    "d": "Iranian illustrator",
    "mc": "GE",
    "w": "Siyâvush Beg Gorji",
-   "loc": "Georgia"
+   "loc": "Georgia",
+   "ap": 1
   },
   {
    "i": "tp1pd15374728",
@@ -26445,7 +26499,8 @@
    "lo": 47.0,
    "la": -20.0,
    "mc": "MG",
-   "loc": "Madagascar"
+   "loc": "Madagascar",
+   "ap": 1
   },
   {
    "i": "tp1pd3514244",
@@ -27181,7 +27236,8 @@
    "d": "Roman Catholic bishop",
    "mc": "MX",
    "w": "Juan de Zapata y Sandoval",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pb25999363",
@@ -27260,7 +27316,8 @@
    "d": "Portuguese castaway",
    "mc": "SH",
    "w": "Fernão Lopes (soldier)",
-   "loc": "Saint Helena"
+   "loc": "Saint Helena",
+   "ap": 1
   },
   {
    "i": "tp1pd54388187",
@@ -27341,7 +27398,8 @@
    "d": "Roman Catholic prelate",
    "mc": "MX",
    "w": "Alfonso de la Mota y Escobar",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pd115742960",
@@ -27923,7 +27981,8 @@
    "d": "Peruvian creole Jesuit missionary",
    "mc": "PE",
    "w": "Pedro de Añazco",
-   "loc": "Peru"
+   "loc": "Peru",
+   "ap": 1
   },
   {
    "i": "tp1pd12219176",
@@ -28052,7 +28111,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Ishikawa Akimitsu",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pd10993377",
@@ -28480,7 +28540,8 @@
    "d": "Mexican bishop (1553–1614)",
    "mc": "MX",
    "w": "Juan de Cervantes (bishop)",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pd23583926",
@@ -30189,7 +30250,8 @@
    "d": "Spanish explorer",
    "mc": "GT",
    "w": "Francisco de Montejo the Younger",
-   "loc": "Guatemala"
+   "loc": "Guatemala",
+   "ap": 1
   },
   {
    "i": "tp1pb4844450",
@@ -30225,7 +30287,8 @@
    "d": "court noble of the early Edo period (1565-1658)",
    "mc": "JP",
    "w": "Takatsukasa Nobufusa",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb4777086",
@@ -30512,7 +30575,8 @@
    "d": "Samurai who served the Sagara clan",
    "mc": "JP",
    "w": "Akaike Nagatō",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pd15545218",
@@ -31130,7 +31194,8 @@
    "d": "Portuguese missionary",
    "mc": "IN",
    "w": "Melchior Nunes Barreto",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pd113623975",
@@ -32445,7 +32510,8 @@
    "d": "follower of Chaitanya Mahaprabhu (1505–1579)",
    "mc": "IN",
    "w": "Raghunatha Bhatta Goswami",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pb850601",
@@ -32638,7 +32704,8 @@
    "d": "Lebanese translator",
    "mc": "LB",
    "w": "Victor Scialac",
-   "loc": "Lebanon"
+   "loc": "Lebanon",
+   "ap": 1
   },
   {
    "i": "tp1pb8254555",
@@ -32917,7 +32984,8 @@
    "d": "Japanese Roman Catholic",
    "mc": "JP",
    "w": "Jacobo Kyushei Tomonaga",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb5858032",
@@ -33031,7 +33099,8 @@
    "d": "Christian preacher and reformer",
    "mc": "MA",
    "w": "Thomas of Jesus",
-   "loc": "Morocco"
+   "loc": "Morocco",
+   "ap": 1
   },
   {
    "i": "tp1pd4757680",
@@ -33482,7 +33551,8 @@
    "la": 35.0,
    "d": "one of 26 Martyrs of Japan",
    "mc": "JP",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb24589873",
@@ -33562,7 +33632,8 @@
    "d": "Egyptian rabbi and kabbalist",
    "mc": "EG",
    "w": "Hayyim ben Abraham ha-Kohen",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb6934061",
@@ -35297,7 +35368,8 @@
    "d": "Maronite Patriarch of Antioch",
    "mc": "LB",
    "w": "George Beseb'ely",
-   "loc": "Lebanon"
+   "loc": "Lebanon",
+   "ap": 1
   },
   {
    "i": "tp1pb12442024",

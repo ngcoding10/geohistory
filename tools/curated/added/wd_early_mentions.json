@@ -6348,7 +6348,7 @@
   },
   {
    "i": "tp1m525632",
-   "l": "Burg first mentioned in writing",
+   "l": "Burg (Jerichower Land) first mentioned in writing",
    "y": 948,
    "t": "founding",
    "s": 12,
@@ -6359,7 +6359,7 @@
    "lo": 11.855,
    "la": 52.273,
    "mc": "DE",
-   "loc": "Burg",
+   "loc": "Burg (Jerichower Land)",
    "w": "Burg bei Magdeburg"
   },
   {
@@ -20610,7 +20610,7 @@
   },
   {
    "i": "tp1m1878995",
-   "l": "Jacobikerk first mentioned in writing",
+   "l": "Jacobikerk (Utrecht) first mentioned in writing",
    "y": 1173,
    "t": "founding",
    "s": 2,
@@ -21725,7 +21725,7 @@
   },
   {
    "i": "tp1m894433",
-   "l": "Bosjökloster first mentioned in writing",
+   "l": "Bosjökloster (Höör Municipality) first mentioned in writing",
    "y": 1182,
    "t": "founding",
    "s": 4,
@@ -47668,22 +47668,6 @@
    "loc": "Laquidáin"
   },
   {
-   "i": "tp1m458410",
-   "l": "St. Nicholas' Church first mentioned in writing",
-   "y": 1276,
-   "t": "founding",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q458410",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Church building in Stralsund, Mecklenburg-Vorpommern, Germany. Wikidata gives 1276 as the date of the earliest written record of it.",
-   "lo": 13.091,
-   "la": 54.315,
-   "mc": "DE",
-   "loc": "Stralsund",
-   "w": "St. Nicholas Church, Stralsund"
-  },
-  {
    "i": "tp1m51507743",
    "l": "Rot first mentioned in writing",
    "y": 1276,
@@ -54845,7 +54829,7 @@
   },
   {
    "i": "tp1m1338505",
-   "l": "Emmauskirche first mentioned in writing",
+   "l": "Emmauskirche (Borna) first mentioned in writing",
    "y": 1297,
    "t": "founding",
    "s": 1,
@@ -83423,7 +83407,7 @@
   },
   {
    "i": "tp1m18631025",
-   "l": "Marienkirche first mentioned in writing",
+   "l": "Marienkirche (Lödla) first mentioned in writing",
    "y": 1389,
    "t": "founding",
    "s": 1,

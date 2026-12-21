@@ -46,6 +46,15 @@ best known first), in tools/curated/added/wd_people_unplaced.json, unless anothe
 next or last tells of the birth or death ("King Phriapatius of Parthia dies"). Births before AD 1 are left out (the
 birth years of the rulers of antiquity are mostly reckoned back from a reign), and deaths before 500 BC are shown as
 "c.".
+
+    python3 tools/wd_people_early.py --modern [--fetch] [--data data]
+
+takes the people of 1600 to 1800 on 4 or more editions whose place is outside Europe, where our events of those
+years are thinnest (of 47,175, 35,648 are in Europe; China has 350, Japan 422, India 710): at most 24 births and 24
+deaths a year, 8 in one of today's countries, the best known first, in tools/curated/added/wd_people_modern.json
+('tp2pb…', 'tp2pd…'). (The people pass of tools/fetch_extra.py keeps the 12 best known of each year on 40 editions
+or more, most of them European, and the artists, musicians and mathematicians of the open datasets are mostly
+European too.)
 """
 import collections
 import json
@@ -100,6 +109,17 @@ UNPLACED = '--unplaced' in sys.argv
 if UNPLACED:
     OUT = 'wd_people_unplaced.json'
     CAP_YEAR = CAP_COUNTRY = 12
+# --modern: the people of 1600 to 1800 on 4 or more editions whose place is outside Europe
+MODERN = '--modern' in sys.argv
+# the boxes the query leaves out to keep its answers small (Europe north of 43 degrees, and Iberia, Italy and the
+# Balkans west of 26 degrees east, which leaves Istanbul and Anatolia in); the countries above decide
+NOT_WORLD = '(?lat > 43 && ?lon > -25 && ?lon < 45) || (?lat > 37.5 && ?lat <= 43 && ?lon > -10 && ?lon < 26)'
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_people_modern_raw.json')
+    OUT = 'wd_people_modern.json'
+    MINSL, MAXSL, FROM, UNTIL = 2, None, 1600, 1800
+    CAP_YEAR, CAP_COUNTRY = 24, 8
+PREFIX = 'tp2p' if MODERN else 'tp1p'
 
 
 def slices():
@@ -115,6 +135,7 @@ def slices():
     span(500, 1000, 25)
     span(1000, 1300, 10)
     span(1300, 1600, 5)
+    span(1600, 1800, 2)
     return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
@@ -125,7 +146,8 @@ def rows(prop, place, a, b):
   ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
   ?p wikibase:sitelinks ?sl . FILTER(?sl >= {MINSL}{f' && ?sl <= {MAXSL}' if MAXSL else ''}) ?p wdt:P31 wd:Q5 .
   {f'?p wdt:{place} ?pl . ?pl wdt:P625 ?pc . BIND(geof:longitude(?pc) AS ?lon) BIND(geof:latitude(?pc) AS ?lat) '
-   f'FILTER(!({NOT_FAR}))' if FAR else f'OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}'}
+   f'FILTER(!({NOT_FAR if FAR else NOT_WORLD}))' if FAR or MODERN else
+   f'OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}'}
 }} GROUP BY ?p ?sl ?d ?prec ?cal ?rank'''
     try:
         return sparql(q)
@@ -228,7 +250,7 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith(('tp1p', 'tp1u')):
+            if e['i'].startswith(('tp1p', 'tp1u', 'tp2p')):
                 continue
             qids.update(re.findall(r'Q\d+', e['i']))
             if UNPLACED and e['y'] < UNTIL + 1:
@@ -248,6 +270,8 @@ def main():
     from build_events import to_date
     from open_data import Modern
     modern = Modern(data)
+    countries = {n.lower() for name, iso, alts in json.load(open(os.path.join(data, 'modern_names.json'),
+                                                                  encoding='utf-8')) for n in [name] + list(alts)}
     qids, names, person_key = ours(data)
     taken = set()       # people the other two passes write (Wikidata's editions change between fetches)
     if WORLD or FAR or UNPLACED:
@@ -294,6 +318,8 @@ def main():
                 continue        # (an island or a coast of Europe that the country shapes miss)
             if FAR and (mc in EUROPE or mc in MIDDLE_EAST or mc in EAST_ASIA or mc is None or q in taken):
                 continue
+            if MODERN and (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
+                continue
             if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
             per_y[dt[0]] += 1
@@ -327,7 +353,7 @@ def main():
             if UNPLACED and told(kind, name, y):
                 stats['told by another event'] += 1
                 continue
-            e = {'i': f'tp1{"u" if UNPLACED else "p"}{kind[0]}{q[1:]}', 'l': label, 'y': y, 't': kind,
+            e = {'i': f'{"tp1u" if UNPLACED else PREFIX}{kind[0]}{q[1:]}', 'l': label, 'y': y, 't': kind,
                  's': max(1, sl // 3), 'src': f'https://www.wikidata.org/wiki/{q}', 'srcn': 'Wikidata', 'ds': 'CC0'}
             if pt:
                 e['lo'], e['la'] = pt
@@ -346,6 +372,8 @@ def main():
             pl = (raw['det'].get(raw['people'][kind][q].get('place') or '') or {}).get('label')
             if pl:
                 e['loc'] = pl
+                if pl.lower() in countries and pt:
+                    e['ap'] = 1         # born "in Japan": the point is the country's, not the place's
             recs.append(e)
             stats[kind] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))

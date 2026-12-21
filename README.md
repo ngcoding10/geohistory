@@ -1574,7 +1574,8 @@ neither say
   centuries typed as years), items our events already have (by Wikidata item, by English Wikipedia title within ten
   years, or by name within five), and a second item of one name and year. At most 50 inceptions a year (12 in one of
   today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first:
-  18,548 and 8,810 records. The text is the item's English description and the date Wikidata gives. A building
+  18,478 and 8,809 records. A building whose name many towns share (a church named for its saint, "Stadtkirche",
+  "Kloster") gets its town in brackets: "Marienkirche (Lödla) first mentioned in writing". The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
   bots wrote stubs of most villages of Central and Eastern Europe in a score of wikis (a Slovak village on 25
   editions scores 2, Funchal on 110 scores 36). The same pass reads the end (P576, "dissolved, abolished or
@@ -1586,7 +1587,7 @@ neither say
   description says it is gone ("former", "ruined", "destroyed", "ancient"), and is then said to "end" unless the
   description says how: Wikidata gives the dissolution of a cathedral's priory as the end of the cathedral, so
   Norwich Cathedral, Bath Abbey and St Albans would be "destroyed" in the 1530s while they stand (128 left out).
-  Muslim Granada, Saragossa and Madrid, items for a city under one rule, "end" rather than being abandoned: 813
+  Muslim Granada, Saragossa and Madrid, items for a city under one rule, "end" rather than being abandoned: 812
   records.
 - People before 1600: `tools/wd_people_early.py` asks Wikidata (CC0), slice by slice of time, for people on 8 or
   more Wikipedia editions born or dead before 1600 whose place of birth or death has a point, and writes
@@ -1615,10 +1616,12 @@ neither say
   lists the people of the first pass whose place of birth or death has no point, or who have none, without a place
   ('tp1ub…', 'tp1ud…'), when the date is known to the year: at most 12 births and 12 deaths a year, the best known
   first, unless another event of ours of that year or the next or last tells of the birth or death ("King
-  Phriapatius of Parthia dies", 67). Births before AD 1 are left out, as the birth years of the rulers of antiquity
-  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,812 births and 5,547 deaths
+  Phriapatius of Parthia dies", 69). Births before AD 1 are left out, as the birth years of the rulers of antiquity
+  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,812 births and 5,545 deaths
   in `wd_people_unplaced.json`. People whose description calls them longevity claimants ("Old Tom Parr") are left
   out with the legendary ones, and so is the stock description "person represented in or related to a manuscript".
+  A place of birth or death that is a whole country ("Japan", "Egypt": 811 records of these files) is marked as an
+  approximate place, as its point is the country's.
 - Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
   China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
   `wd_eras.json` ('tp1j…'): "Meiō era begins in Japan" (July 1492), "Jingtai era begins in Ming China", under
@@ -1635,14 +1638,18 @@ neither say
   pass, `tools/fetch_events.py`, starts at 3), classes them with the event pass's own roots and keeps battles, wars,
   revolts, massacres, treaties, councils and synods, diets and other political events, epidemics and disasters, with
   the details the event pass gives (participants, the war it is part of, the place). Of 4,678 candidates, 2,849
-  were already in our events; 815 are written to `wd_early_events.json` ('tp1e…'): 260 battles and sieges, 224
-  political events (the Cortes of Aragon and Catalonia, the Polish Sejm, Swedish Riksdag and imperial diets), 92
-  councils and synods, 58 treaties, 58 wars, 51 massacres. A name in another language has its head word put in
+  were already in our events; 800 are written to `wd_early_events.json` ('tp1e…'): 260 battles and sieges, 212
+  political events (the Cortes of Aragon and Catalonia, the Polish Sejm, Swedish Riksdag and imperial diets), 91
+  councils and synods, 56 treaties, 58 wars, 51 massacres. A name in another language has its head word put in
   English where the rest is a plain proper name ("Bataille de Montlhéry" -> "Battle of Montlhéry", "Premier concile
-  de Mâcon" -> "First Council of Mâcon", "Riksdagen 1544" -> "Riksdag of 1544"); about 20 stay as they are. Left
-  out: a date that its own description or name contradicts (an 1895 colliery disaster dated 189), earthquakes,
-  eruptions and storm floods (NOAA's catalogues have them), and events whose name our events of that year already
-  give.
+  de Mâcon" -> "First Council of Mâcon", "Riksdagen 1544" -> "Riksdag of 1544", "Sejm piotrkowski 1548" -> "Sejm of
+  1548 at Piotrków Trybunalski", "Sejm d'exécution 1562-1563" -> "Execution Sejm of 1562-1563", "Memminger
+  Vertrag" -> "Treaty of Memmingen"); about 20 stay as they are. Left out: a date that its own description or name
+  contradicts (an 1895 colliery disaster dated 189), earthquakes, eruptions and storm floods (NOAA's catalogues
+  have them), the ancient Olympiads (`ancient_olympics.json` has them), works and objects that Wikidata files under a
+  political class (a legend, a cult image), an event of every year with no year in its name ("Holy Week in
+  Ateca"), events whose name our events of that year already give, and the second of two items of one event in a
+  year.
 - Bishops, abbots and city offices before 1600: `tools/wd_offices.py` asks Wikidata (CC0) for the positions held
   (P39) with a start before 1600 that are an office of the church (bishop, archbishop, patriarch, abbot or abbess,
   at any depth of "instance of" or "subclass of") or of a city or province (mayor, governor, the Sheriffs of
@@ -1662,8 +1669,9 @@ neither say
   placed at an empire's capital (a Governor of the Río de la Plata at Toledo) or at a capital not yet founded
   (Quebec) are left out, as are khans that
   Wikidata files as governors, a person's second term in one office and terms our events already have (the same
-  person or name becoming something within a year). At most 30 a year, the best known first, and 10 in one of
-  today's countries: 10,643 records (9,935 church offices, 708 civic), mostly of the 13th to 16th centuries, from
+  person or name becoming something within a year); one term that Wikidata gives under two titles ("Patriarch of
+  Aquileia" and "Patriarch of Patriarchate of Aquileia") is told once, under the office's own. At most 30 a year, the best known first, and 10 in one of
+  today's countries: 10,601 records (9,891 church offices, 710 civic), mostly of the 13th to 16th centuries, from
   Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
   the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
   a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
@@ -1674,35 +1682,57 @@ neither say
   1589), under other events, at the place of the marriage (or the place it lies in), the better known spouse
   first, with both descriptions. A marriage stated from both sides gives one record, the fuller date first; one
   dated only to the decade, one of a person without a name ("first wife of Ibn Battuta") or an English name, and
-  one our events already have (both first names in a marriage of the same year or the next) are left out: 540
+  one our events already have (both first names in a marriage of the same year or the next) are left out: 534
   records, mostly of the 15th and 16th centuries and half of them German nobility, as Wikidata has them. The score
-  is a quarter of the better known spouse's Wikipedia editions. Wikidata puts Henry II and Eleanor of Aquitaine's
-  wedding of 1152 at Bordeaux Cathedral, where she had married Louis VII; an entry in
-  `tools/curated/event_overrides.json` moves it to Poitiers.
+  is a quarter of the better known spouse's Wikipedia editions.
 - Significant events of places before 1600: `tools/wd_place_events.py` asks Wikidata (CC0) for the significant
   events (P793) with a point in time before 1600 of a few kinds, which sit on an item (a castle, an abbey, a church,
   a town, a king) rather than being items of their own, so the event passes never saw them, and writes
   `wd_place_events.json` ('tp1s…'): "Coronation of Henry III of England" (at Gloucester, the location the statement
-  gives; 59), "Fire at Clonmacnoise" and the burnings, plunderings and lightning strikes of the Irish church sites
+  gives; 35), "Fire at Clonmacnoise" and the burnings, plunderings and lightning strikes of the Irish church sites
   from the annals (99 in Ireland), castles "slighted" (68) or licensed to be crenellated, sieges (22), churches consecrated
   (51) or rebuilt (44), towns given their town rights (11), at the item's point, with its description and the date
   Wikidata gives. A date known only to the century, an item without an English name or a point, and the 138 houses
   of Pompeii and Herculaneum "destroyed" in AD 79 (the eruption is NOAA's) are left out, as are events of an item
-  our events already have within a year and coronations of a king our events already crown: 483 records. The score
-  is 0.4 a Wikipedia edition of the item, as for the foundings.
+  our events already have within a year, coronations of a king our events already crown, and a "coronation" on
+  the day of an accession our events have, or with no day in its year (the kings of Joseon, whose enthronement
+  Wikidata gives as both; one on another day, as Richard I's at Westminster, stays): 459 records. The score is 0.4
+  a Wikipedia edition of the item, as for the foundings.
 - Plague, 1347 to 1900: `tools/biraben_plague.py` reads Biraben's inventory of plague outbreaks (1975 to 1976) as
   Büntgen and colleagues digitised it (2012) and Tristan Hotham repaired it (Zenodo, 2026, ODbL 1.0): 6,848
   town-years in 1,172 towns. It writes `biraben_plague.json` ('tpbp…'), one record per episode (a run of
   consecutive years with plague in a town, as Hotham counts them): "Plague at Lyon" under epidemics, from the
   episode's first year to its last, at the town, and "Black Death at Genoa" for a town's first episode when it
-  starts in 1347 to 1353 (191). The geocoding was done by name, so each town is checked against Wikidata: 37 towns
+  starts in 1347 to 1353 (186). The geocoding was done by name, so each town is checked against Wikidata: 37 towns
   (64 episodes) whose name has a better known namesake far from the point ("Newcastle" put at Newcastle on Clun,
   "Reggio" put in Piedmont) or that are regions or parishes read as villages ("Thüringen" in Vorarlberg) are left
   out, Sarlat is moved to Sarlat-la-Canéda, and names get their accents back from the place at the point
-  ("Poznań"). Episodes our events have already (the Great Plague of London, the Black Death in Paris) are left
-  out (23): 4,288 records in 1,133 towns. The inventory records surviving documents: France holds 40% of it,
+  ("Poznań"). Episodes our events have already (the Great Plague of London, the Black Death in Paris, and those the
+  city timelines tell) are left out (47): 4,264 records in 1,133 towns. The inventory records surviving documents: France holds 40% of it,
   eastern Europe is thin and Moscow and Constantinople are absent, so the map shows where plague was written down,
   not all of where it was. The score is 1, 2 for the Black Death.
+- 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
+  half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
+  3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
+  422). The Wikidata passes above take them with `--modern`, under the same rules and caps unless said here, and the
+  records count the city timelines and "YEAR in COUNTRY" articles as ours (an event they already name is left out):
+  `wd_early.py --modern` writes `wd_modern_built.json` ('tp2b…': 9,746 buildings, towns, districts and
+  organisations, "Amalienborg built", "Piscataway founded", "Arkhangelsk Governorate established", and the villages
+  of Ukraine, Russia and Romania "first recorded" as the steppe and Siberia were settled), `wd_modern_mentions.json`
+  ('tp2m…': 2,591 first written mentions, most of them villages of Russia and Bohemia) and `wd_modern_ends.json`
+  ('tp2x…': 584: the abbeys of the Josephine and French revolutionary dissolutions, the voivodeships abolished in
+  the partitions of Poland, Japanese domains, abandoned forts); an archaeological site "first used" after 1600 (a
+  wreck) is left out. `wd_early_events.py --modern` writes `wd_modern_events.json` ('tp2e…': 518 events on one or
+  two editions: 166 battles, the Swedish Riksdag and Polish Sejm sessions named by kind, "Extraordinary Sejm of 1654
+  at Warsaw", treaties, town fires, revolts, witch trials). `wd_place_events.py --modern` writes
+  `wd_modern_place_events.json` ('tp2s…': 568: churches rebuilt and consecrated, fires, castles slighted, wrecks).
+  `wd_marriages.py --modern` writes `wd_modern_marriages.json` ('tp2w…'), keeping only the marriages of which one
+  spouse is on 8 or more editions (542 of 1,583 with a place: the rest are burghers and minor nobles of Germany,
+  Sweden and the Netherlands from parish registers). `wd_people_early.py --modern` takes the people of 1600 to 1800 on
+  2 or more editions whose place is outside Europe, at most 24 births and 24 deaths a year and 8 in one country, the
+  best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,804 births and 4,348 deaths: daimyo
+  and scholars of Edo Japan, Qing officials and princes, Mughal commanders and poets, Ottoman and Safavid figures,
+  the people of the Spanish and Portuguese Americas, New France and the English colonies).
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

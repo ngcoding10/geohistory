@@ -3060,22 +3060,6 @@
    "loc": "Saintes"
   },
   {
-   "i": "tp1r67841x288",
-   "l": "Gregory of Tours becomes Bishop of Tours",
-   "y": 573,
-   "t": "religion",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q67841",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.688,
-   "la": 47.393,
-   "d": "Gallo-Roman historian and Bishop of Tours; in office until 594",
-   "mc": "FR",
-   "w": "Gregory of Tours",
-   "loc": "Tours"
-  },
-  {
    "i": "tp1r3836980x1231328",
    "l": "Lorenzo II di Milano becomes Archbishop of Milan",
    "y": 573,
@@ -3368,21 +3352,6 @@
    "mc": "FR",
    "w": "Virgilius of Arles",
    "loc": "Arles"
-  },
-  {
-   "i": "tp1r2840364x374139",
-   "l": "Licinian of Cartagena becomes Archbishop of Cartagena",
-   "y": 588,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2840364",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.984,
-   "la": 37.602,
-   "d": "Archbishop of Cartagena; in office until 602",
-   "mc": "ES",
-   "loc": "Cartagena"
   },
   {
    "i": "tp1r2840364x374139",
@@ -3700,24 +3669,6 @@
    "mc": "NL",
    "w": "Gondulph of Maastricht",
    "loc": "Maastricht"
-  },
-  {
-   "i": "tp1r166876x1365579",
-   "l": "Isidore of Seville becomes Archbishop of Seville",
-   "y": 600,
-   "t": "religion",
-   "s": 16,
-   "src": "https://www.wikidata.org/wiki/Q166876",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -5.995,
-   "la": 37.389,
-   "m": 3,
-   "dd": 13,
-   "d": "Hispano-Roman scholar, theologian and bishop (c. 560–636); in office until 636",
-   "mc": "ES",
-   "w": "Isidore of Seville",
-   "loc": "Seville"
   },
   {
    "i": "tp1r11686991x49597023",
@@ -5277,22 +5228,6 @@
    "loc": "Lindisfarne"
   },
   {
-   "i": "tp1r207016x48195",
-   "l": "Ziyad ibn Abihi becomes Governor of Basra",
-   "y": 664,
-   "t": "politics",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q207016",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 47.81,
-   "la": 30.515,
-   "d": "arab Administrator, Governor and Statesman; in office until 673",
-   "mc": "IQ",
-   "w": "Ziyad ibn Abihi",
-   "loc": "Basra"
-  },
-  {
    "i": "tp1r2826852x63930446",
    "l": "Agilbert becomes Bishop of Paris",
    "y": 664,
@@ -5664,7 +5599,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester",
+   "d": "Bishop of Winchester; in office until 705",
    "mc": "GB",
    "w": "Hædde",
    "loc": "Winchester"
@@ -7575,6 +7510,22 @@
    "loc": "Qurṭubah"
   },
   {
+   "i": "tp1r516172x250224",
+   "l": "Burchard I becomes Bishop of Würzburg",
+   "y": 742,
+   "t": "religion",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q516172",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 9.929,
+   "la": 49.794,
+   "d": "Bishop of Würzburg; in office until 753",
+   "mc": "DE",
+   "w": "Burchard of Würzburg",
+   "loc": "Würzburg"
+  },
+  {
    "i": "tp1r861511x787336",
    "l": "Chrodegang becomes Bishop of Metz",
    "y": 742,
@@ -7589,24 +7540,6 @@
    "mc": "FR",
    "w": "Chrodegang",
    "loc": "Metz"
-  },
-  {
-   "i": "tp1r516172x250224",
-   "l": "Burchard I becomes Bishop of Würzburg",
-   "y": 742,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q516172",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.929,
-   "la": 49.794,
-   "m": 4,
-   "dd": 1,
-   "d": "Bishop of Würzburg; in office until 753",
-   "mc": "DE",
-   "w": "Burchard of Würzburg",
-   "loc": "Würzburg"
   },
   {
    "i": "tp1r115966660x27777832",
@@ -8440,22 +8373,6 @@
    "mc": "GB",
    "w": "Æthelberht of Whithorn",
    "loc": "Whithorn"
-  },
-  {
-   "i": "tp1r314027x837110",
-   "l": "Simpert becomes Bishop of Augsburg",
-   "y": 778,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q314027",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.898,
-   "la": 48.369,
-   "d": "German bishop and saint; in office until 807",
-   "mc": "DE",
-   "w": "Simpert",
-   "loc": "Augsburg"
   },
   {
    "i": "tp1r811374x661240",
@@ -10887,7 +10804,9 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "English Roman Catholic bishop of Winchester and saint",
+   "m": 10,
+   "dd": 30,
+   "d": "English Roman Catholic bishop of Winchester and saint; in office until 861",
    "mc": "GB",
    "w": "Swithun",
    "loc": "Winchester"
@@ -13106,7 +13025,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Anglo-Saxon Bishop of Winchester; in office until 931",
+   "d": "Anglo-Saxon Bishop of Winchester; in office until 932",
    "mc": "GB",
    "w": "Frithestan",
    "loc": "Winchester"
@@ -13890,22 +13809,6 @@
    "loc": "York"
   },
   {
-   "i": "tp1r4087060x23774082",
-   "l": "Beornstan of Winchester becomes Bishop of Winchester",
-   "y": 931,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4087060",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "d": "Bishop of Winchester",
-   "mc": "GB",
-   "w": "Beornstan of Winchester",
-   "loc": "Winchester"
-  },
-  {
    "i": "tp1r705613x1365421",
    "l": "Artald of Reims becomes Archbishop of Reims",
    "y": 931,
@@ -13916,10 +13819,28 @@
    "ds": "CC0",
    "lo": 4.029,
    "la": 49.265,
-   "d": "French archbishop",
+   "d": "French archbishop; in office until 940",
    "mc": "FR",
    "w": "Artald of Reims",
    "loc": "Reims"
+  },
+  {
+   "i": "tp1r4087060x23774082",
+   "l": "Beornstan of Winchester becomes Bishop of Winchester",
+   "y": 931,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q4087060",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "m": 6,
+   "dd": 3,
+   "d": "Bishop of Winchester; in office until 934",
+   "mc": "GB",
+   "w": "Beornstan of Winchester",
+   "loc": "Winchester"
   },
   {
    "i": "tp1r1010332x250224",
@@ -14087,7 +14008,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester, Saint",
+   "d": "Bishop of Winchester, Saint; in office until 951",
    "mc": "GB",
    "w": "Ælfheah the Bald",
    "loc": "Winchester"
@@ -14171,7 +14092,7 @@
    "loc": "Maguelone"
   },
   {
-   "i": "tp1r459519x7005544",
+   "i": "tp1r459519x284667",
    "l": "Frederick, Archbishop of Mainz becomes Archbishop of Mainz",
    "y": 937,
    "t": "religion",
@@ -14181,7 +14102,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "d": "Roman Catholic archbishop",
+   "d": "Roman Catholic archbishop; in office until 954",
    "mc": "DE",
    "w": "Frederick (archbishop of Mainz)",
    "loc": "Mainz"
@@ -14938,7 +14859,7 @@
    "loc": "Girona"
   },
   {
-   "i": "tp1r535186x7005544",
+   "i": "tp1r535186x284667",
    "l": "William, Archbishop of Mainz becomes Archbishop of Mainz",
    "y": 954,
    "t": "religion",
@@ -14948,9 +14869,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "m": 12,
-   "dd": 17,
-   "d": "Archbishop of Mainz",
+   "d": "Archbishop of Mainz; in office until 968",
    "mc": "DE",
    "w": "William (archbishop of Mainz)",
    "loc": "Mainz"
@@ -15325,7 +15244,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester",
+   "d": "Bishop of Winchester; in office until 963",
    "mc": "GB",
    "w": "Beorhthelm of Winchester",
    "loc": "Winchester"
@@ -15344,22 +15263,6 @@
    "d": "German bishop; in office until 983",
    "mc": "DE",
    "loc": "Würzburg"
-  },
-  {
-   "i": "tp1r317911x6231",
-   "l": "Liutprand of Cremona becomes Bishop of Cremona",
-   "y": 961,
-   "t": "religion",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q317911",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.025,
-   "la": 45.133,
-   "d": "Italian historian, diplomat, and Bishop of Cremona (920-972); in office until 972",
-   "mc": "IT",
-   "w": "Liutprand of Cremona",
-   "loc": "Cremona"
   },
   {
    "i": "tp1r24073846x1423027",
@@ -15450,7 +15353,9 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester; Abbot of Abingdon",
+   "m": 11,
+   "dd": 29,
+   "d": "Bishop of Winchester; Abbot of Abingdon; in office until 984",
    "mc": "GB",
    "w": "Æthelwold of Winchester",
    "loc": "Winchester"
@@ -16673,7 +16578,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "German bishop (10th century); in office until 988",
+   "d": "German bishop (10th century)",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -18756,7 +18661,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester",
+   "d": "Bishop of Winchester; in office until 1012",
    "mc": "GB",
    "w": "Æthelwold II (bishop of Winchester)",
    "loc": "Winchester"
@@ -19724,22 +19629,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r1391772x836894",
-   "l": "Poppo of Aquileia becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1019,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1391772",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Roman Catholic archbishop; in office until 1042",
-   "mc": "IT",
-   "w": "Poppo of Treffen",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r16027320x1365397",
    "l": "Garin becomes Bishop of Rennes",
    "y": 1019,
@@ -19912,7 +19801,7 @@
    "loc": "Cologne"
   },
   {
-   "i": "tp1r73282x7005544",
+   "i": "tp1r73282x284667",
    "l": "Aribo becomes Archbishop of Mainz",
    "y": 1021,
    "t": "religion",
@@ -19922,9 +19811,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "m": 10,
-   "dd": 1,
-   "d": "Roman Catholic archbishop",
+   "d": "Roman Catholic archbishop; in office until 1031",
    "mc": "DE",
    "w": "Aribo (archbishop of Mainz)",
    "loc": "Mainz"
@@ -20444,7 +20331,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "bishop of the Roman Catholic Church; in office until 1047",
+   "d": "bishop of the Roman Catholic Church",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -20690,7 +20577,7 @@
    "loc": "Le Puy-en-Velay"
   },
   {
-   "i": "tp1r808024x7005544",
+   "i": "tp1r808024x284667",
    "l": "Bardo becomes Archbishop of Mainz",
    "y": 1031,
    "t": "religion",
@@ -20700,9 +20587,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "m": 6,
-   "dd": 29,
-   "d": "German Roman Catholic archbishop of Mainz and saint",
+   "d": "German Roman Catholic archbishop of Mainz and saint; in office until 1051",
    "mc": "DE",
    "w": "Bardo (bishop)",
    "loc": "Mainz"
@@ -20780,7 +20665,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester",
+   "d": "Bishop of Winchester; in office until 1037",
    "mc": "GB",
    "w": "Ælfwine of Winchester",
    "loc": "Winchester"
@@ -21607,21 +21492,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r113726x836894",
-   "l": "Eberhard von Aquileia becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1043,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q113726",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "German canon (0901-1048); in office until 1048",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r68482x211004",
    "l": "Michael I Cerularius becomes Ecumenical Patriarch of Constantinople",
    "y": 1043,
@@ -22409,6 +22279,22 @@
    "loc": "Abingdon Abbey"
   },
   {
+   "i": "tp1r1798955x284667",
+   "l": "Luitpold I. becomes Archbishop of Mainz",
+   "y": 1051,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1798955",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.274,
+   "la": 49.999,
+   "d": "Archbishops of Mainz; in office until 1059",
+   "mc": "DE",
+   "w": "Luitpold I, Archbishop of Mainz",
+   "loc": "Mainz"
+  },
+  {
    "i": "tp1r3008728x3618591",
    "l": "Cynesige becomes Archbishop of York",
    "y": 1051,
@@ -22454,24 +22340,6 @@
    "d": "Roman Catholic bishop",
    "mc": "DE",
    "loc": "Speyer"
-  },
-  {
-   "i": "tp1r1798955x7005544",
-   "l": "Luitpold I. becomes Archbishop of Mainz",
-   "y": 1051,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1798955",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.274,
-   "la": 49.999,
-   "m": 8,
-   "dd": 7,
-   "d": "Archbishops of Mainz",
-   "mc": "DE",
-   "w": "Luitpold I, Archbishop of Mainz",
-   "loc": "Mainz"
   },
   {
    "i": "tp1r616117x3618590",
@@ -23798,6 +23666,22 @@
    "loc": "Sées"
   },
   {
+   "i": "tp1r3539966x23774082",
+   "l": "Walkelin becomes Bishop of Winchester",
+   "y": 1070,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3539966",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "d": "first Norman bishop of Winchester; in office until 1098",
+   "mc": "GB",
+   "w": "Walkelin",
+   "loc": "Winchester"
+  },
+  {
    "i": "tp1r45314977x314994",
    "l": "Adalbert von Sachsen becomes Bishop of Worms",
    "y": 1070,
@@ -23845,24 +23729,6 @@
    "mc": "GB",
    "w": "Thomas of Bayeux",
    "loc": "York"
-  },
-  {
-   "i": "tp1r3539966x23774082",
-   "l": "Walkelin becomes Bishop of Winchester",
-   "y": 1070,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3539966",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "m": 5,
-   "dd": 23,
-   "d": "first Norman bishop of Winchester",
-   "mc": "GB",
-   "w": "Walkelin",
-   "loc": "Winchester"
   },
   {
    "i": "tp1r317098x3618590",
@@ -24459,21 +24325,6 @@
    "d": "patriarch of Aquileia; in office until 1084",
    "mc": "IT",
    "loc": "Aquileia"
-  },
-  {
-   "i": "tp1r1599463x836894",
-   "l": "Enrico di Biburgo becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1077,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1599463",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "patriarch of Aquileia; in office until 1094",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
   },
   {
    "i": "tp1r29556116x867133",
@@ -25079,21 +24930,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r3506847x836894",
-   "l": "Svatobor becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1084,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3506847",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Czech prince; in office until 1086",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r7284540x2820496",
    "l": "Rainald of Abingdon becomes Abbot of Abingdon",
    "y": 1084,
@@ -25110,7 +24946,7 @@
    "loc": "Abingdon Abbey"
   },
   {
-   "i": "tp1r826291x7005544",
+   "i": "tp1r826291x284667",
    "l": "Wezilo becomes Archbishop of Mainz",
    "y": 1084,
    "t": "religion",
@@ -25120,7 +24956,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "d": "Archbishop of Mainz",
+   "d": "Archbishop of Mainz; in office until 1088",
    "mc": "DE",
    "w": "Wezilo",
    "loc": "Mainz"
@@ -25283,22 +25119,6 @@
    "loc": "Jerusalem"
   },
   {
-   "i": "tp1r1488083x836894",
-   "l": "Ulrich von Eppenstein becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1086,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1488083",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Roman Catholic patriarch; in office until 1121",
-   "mc": "IT",
-   "w": "Ulrich of Eppenstein",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r1960547x2480691",
    "l": "Herbert de Losinga becomes Abbot of Ramsey",
    "y": 1087,
@@ -25363,7 +25183,7 @@
   },
   {
    "i": "tp1r17354379x2820426",
-   "l": "Étienne de Joinville becomes Abbot of  Saint-Pierre of Bèze",
+   "l": "Étienne de Joinville becomes Abbot of Saint-Pierre of Bèze",
    "y": 1088,
    "t": "religion",
    "s": 1,
@@ -25390,6 +25210,22 @@
    "d": "Bishop of Ourense until 1096",
    "mc": "ES",
    "loc": "Ourense"
+  },
+  {
+   "i": "tp1r325543x284667",
+   "l": "Ruthard of Mainz becomes Archbishop of Mainz",
+   "y": 1088,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q325543",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.274,
+   "la": 49.999,
+   "d": "Archbishop of Mainz from 1089 to 1109; in office until 1109",
+   "mc": "DE",
+   "w": "Ruthard of Mainz",
+   "loc": "Mainz"
   },
   {
    "i": "tp1r598142x123855654",
@@ -25454,24 +25290,6 @@
    "d": "Roman Catholic bishop",
    "mc": "DE",
    "loc": "Würzburg"
-  },
-  {
-   "i": "tp1r325543x7005544",
-   "l": "Ruthard of Mainz becomes Archbishop of Mainz",
-   "y": 1088,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q325543",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.274,
-   "la": 49.999,
-   "m": 9,
-   "dd": 27,
-   "d": "Archbishop of Mainz from 1089 to 1109",
-   "mc": "DE",
-   "w": "Ruthard of Mainz",
-   "loc": "Mainz"
   },
   {
    "i": "tp1r3322728x1423027",
@@ -26125,7 +25943,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "bishop of Augsburg; in office until 1133",
+   "d": "bishop of Augsburg",
    "mc": "DE",
    "w": "Hermann II of Augsburg",
    "loc": "Augsburg"
@@ -26220,6 +26038,22 @@
    "loc": "Verden"
   },
   {
+   "i": "tp1r19958680x1365121",
+   "l": "Bertrand de Montredon becomes Archbishop of Narbonne",
+   "y": 1097,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q19958680",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.004,
+   "la": 43.185,
+   "d": "French Catholic archbishop; in office until 1106",
+   "mc": "FR",
+   "w": "Bertrand de Montredon",
+   "loc": "Narbonne"
+  },
+  {
    "i": "tp1r21162286x1364047",
    "l": "Raymond II becomes Archbishop of Auch",
    "y": 1097,
@@ -26310,23 +26144,6 @@
    "d": "Roman catholic Bishop; in office until 1115",
    "mc": "FR",
    "loc": "Die"
-  },
-  {
-   "i": "tp1r19958680x1365121",
-   "l": "Bertrand de Montredon becomes Archbishop of Narbonne",
-   "y": 1097,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q19958680",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.004,
-   "la": 43.185,
-   "m": 1,
-   "d": "French Catholic archbishop",
-   "mc": "FR",
-   "w": "Bertrand de Montredon",
-   "loc": "Narbonne"
   },
   {
    "i": "tp1r55262765x566770",
@@ -26488,24 +26305,6 @@
    "loc": "Bourges"
   },
   {
-   "i": "tp1r598142x530906",
-   "l": "Dagobert of Pisa becomes Patriarch of Latin Patriarchate of Jerusalem",
-   "y": 1099,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q598142",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.234,
-   "la": 31.777,
-   "m": 12,
-   "dd": 31,
-   "d": "Roman Catholic archbishop; in office until 1102",
-   "mc": "PS",
-   "w": "Dagobert of Pisa",
-   "loc": "Jerusalem"
-  },
-  {
    "i": "tp1r12387080x476911",
    "l": "Diego III becomes Bishop of Ourense",
    "y": 1100,
@@ -26654,7 +26453,9 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Lord Chancellor of England of William II and Henry I",
+   "m": 8,
+   "dd": 10,
+   "d": "Lord Chancellor of England of William II and Henry I; in office until 1129",
    "mc": "GB",
    "w": "William Giffard",
    "loc": "Winchester"
@@ -27628,6 +27429,22 @@
    "loc": "Clermont-Ferrand"
   },
   {
+   "i": "tp1r347454x284667",
+   "l": "Adalbert of Mainz becomes Archbishop of Mainz",
+   "y": 1111,
+   "t": "religion",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q347454",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.274,
+   "la": 49.999,
+   "d": "Roman Catholic archbishop; in office until 1137",
+   "mc": "DE",
+   "w": "Adalbert I of Mainz",
+   "loc": "Mainz"
+  },
+  {
    "i": "tp1r365848x1784994",
    "l": "Gregory VIII becomes Archbishop of Braga",
    "y": 1111,
@@ -27642,23 +27459,6 @@
    "mc": "PT",
    "w": "Antipope Gregory VIII",
    "loc": "Braga"
-  },
-  {
-   "i": "tp1r347454x7005544",
-   "l": "Adalbert of Mainz becomes Archbishop of Mainz",
-   "y": 1111,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q347454",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.274,
-   "la": 49.999,
-   "m": 8,
-   "d": "Roman Catholic archbishop",
-   "mc": "DE",
-   "w": "Adalbert I of Mainz",
-   "loc": "Mainz"
   },
   {
    "i": "tp1r108555088x49576506",
@@ -28788,21 +28588,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r3760960x836894",
-   "l": "Gerardo Primiero becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1122,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3760960",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Patriarch of Patriarchate of Aquileia until 1129",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r5671419x866933",
    "l": "Alón becomes Bishop of Astorga",
    "y": 1122,
@@ -28930,21 +28715,6 @@
    "loc": "Noyon"
   },
   {
-   "i": "tp1r347168x496180",
-   "l": "Adalbero of Bremen becomes Archbishop of Bremen",
-   "y": 1123,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q347168",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.807,
-   "la": 53.076,
-   "d": "Roman Catholic archbishop",
-   "mc": "DE",
-   "loc": "Bremen"
-  },
-  {
    "i": "tp1r3592439x63930446",
    "l": "Étienne de Senlis becomes Bishop of Paris",
    "y": 1123,
@@ -28974,6 +28744,22 @@
    "d": "Bishop of Urgell until 1141",
    "mc": "ES",
    "loc": "La Seu d'Urgell"
+  },
+  {
+   "i": "tp1r347168x496180",
+   "l": "Adalbero of Bremen becomes Archbishop of Bremen",
+   "y": 1123,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q347168",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.807,
+   "la": 53.076,
+   "m": 1,
+   "d": "Roman Catholic archbishop",
+   "mc": "DE",
+   "loc": "Bremen"
   },
   {
    "i": "tp1r18616695x650165",
@@ -30339,7 +30125,7 @@
    "ds": "CC0",
    "lo": -1.357,
    "la": 48.684,
-   "d": "Bishop of Avranches",
+   "d": "Bishop of Avranches; in office until 1142",
    "mc": "FR",
    "w": "Richard de Beaufou",
    "loc": "Avranches"
@@ -30913,7 +30699,7 @@
    "loc": "Cologne"
   },
   {
-   "i": "tp1r48811768x651477",
+   "i": "tp1r48811768x651477x115128641",
    "l": "Rolando becomes Bishop of Grosseto",
    "y": 1138,
    "t": "religion",
@@ -32544,7 +32330,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "German deacon; in office until 1167",
+   "d": "German deacon",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -32665,7 +32451,7 @@
    "loc": "Laon"
   },
   {
-   "i": "tp1r84570x7005544",
+   "i": "tp1r84570x284667",
    "l": "Arnold of Selenhofen becomes Archbishop of Mainz",
    "y": 1153,
    "t": "religion",
@@ -32675,7 +32461,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "d": "Roman Catholic archbishop",
+   "d": "Roman Catholic archbishop; in office until 1160",
    "mc": "DE",
    "w": "Arnold of Selenhofen",
    "loc": "Mainz"
@@ -35093,6 +34879,22 @@
    "loc": "Osnabrück"
   },
   {
+   "i": "tp1r7330237x23774082",
+   "l": "Richard of Ilchester becomes Bishop of Winchester",
+   "y": 1173,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q7330237",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "d": "Bishop of Winchester; in office until 1188",
+   "mc": "GB",
+   "w": "Richard of Ilchester",
+   "loc": "Winchester"
+  },
+  {
    "i": "tp1r8009087x174193",
    "l": "William FitzAldelm becomes Lord Lieutenant of Ireland",
    "y": 1173,
@@ -35124,24 +34926,6 @@
    "mc": "GB",
    "w": "Geoffrey (archbishop of York)",
    "loc": "Lincoln"
-  },
-  {
-   "i": "tp1r7330237x23774082",
-   "l": "Richard of Ilchester becomes Bishop of Winchester",
-   "y": 1173,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7330237",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "m": 5,
-   "dd": 1,
-   "d": "Bishop of Winchester",
-   "mc": "GB",
-   "w": "Richard of Ilchester",
-   "loc": "Winchester"
   },
   {
    "i": "tp1r6770782x3618590",
@@ -35345,7 +35129,7 @@
    "ds": "CC0",
    "lo": 2.087,
    "la": 49.434,
-   "d": "French bishop",
+   "d": "French bishop; in office until 1217",
    "mc": "FR",
    "w": "Philip of Dreux",
    "loc": "Beauvais"
@@ -37300,6 +37084,22 @@
    "loc": "Le Puy-en-Velay"
   },
   {
+   "i": "tp1r3772751x23774082",
+   "l": "Godfrey de Luci becomes Bishop of Winchester",
+   "y": 1189,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3772751",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "d": "Bishop of Winchester; in office until 1204",
+   "mc": "GB",
+   "w": "Godfrey de Lucy",
+   "loc": "Winchester"
+  },
+  {
    "i": "tp1r4120276x198998",
    "l": "Pope John VI of Alexandria becomes Pope of the Coptic Orthodox Church",
    "y": 1189,
@@ -37394,24 +37194,6 @@
    "mc": "GB",
    "w": "Geoffrey (archbishop of York)",
    "loc": "York"
-  },
-  {
-   "i": "tp1r3772751x23774082",
-   "l": "Godfrey de Luci becomes Bishop of Winchester",
-   "y": 1189,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3772751",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "m": 9,
-   "dd": 15,
-   "d": "Bishop of Winchester",
-   "mc": "GB",
-   "w": "Godfrey de Lucy",
-   "loc": "Winchester"
   },
   {
    "i": "tp1r620877x18857597",
@@ -40066,7 +39848,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester; Chief Justiciar of England",
+   "d": "Bishop of Winchester; Chief Justiciar of England; in office until 1238",
    "mc": "GB",
    "w": "Peter des Roches",
    "loc": "Winchester"
@@ -40719,24 +40501,6 @@
    "loc": "Würzburg"
   },
   {
-   "i": "tp1r3741937x1231403",
-   "l": "Federico Wanga becomes Bishop of Trento",
-   "y": 1207,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3741937",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.121,
-   "la": 46.07,
-   "m": 8,
-   "dd": 9,
-   "d": "Prince-Bishop of Trento",
-   "mc": "IT",
-   "w": "Federico Wanga",
-   "loc": "Trento"
-  },
-  {
    "i": "tp1r31053952x182492",
    "l": "Baldwin becomes Bishop of Brandenburg",
    "y": 1207,
@@ -40901,7 +40665,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "Roman Catholic bishop; in office until 1227",
+   "d": "Roman Catholic bishop",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -41194,24 +40958,6 @@
    "loc": "Meissen"
   },
   {
-   "i": "tp1r562428x1423027",
-   "l": "Rodrigo Jiménez de Rada becomes Archbishop of Toledo",
-   "y": 1209,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q562428",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.033,
-   "la": 39.867,
-   "m": 2,
-   "dd": 27,
-   "d": "Castilian historian and bishop (1170-1247); in office until 1247",
-   "mc": "ES",
-   "w": "Rodrigo Jiménez de Rada",
-   "loc": "Toledo"
-  },
-  {
    "i": "tp1r1782110x566315",
    "l": "Conrad II of Tegerfelden becomes Bishop of Constance",
    "y": 1209,
@@ -41463,7 +41209,7 @@
    "loc": "Uzès"
   },
   {
-   "i": "tp1r55099186x23311",
+   "i": "tp1r55099186x23311x73341",
    "l": "Roger FitzAlan becomes Lord Mayor of London",
    "y": 1212,
    "t": "politics",
@@ -41683,7 +41429,7 @@
    "ds": "CC0",
    "lo": 7.321,
    "la": 45.737,
-   "d": "bishop of the roman-catholic church",
+   "d": "bishop of the roman-catholic church; in office until 1219",
    "mc": "IT",
    "loc": "Aosta"
   },
@@ -42117,7 +41863,7 @@
    "loc": "Cluny"
   },
   {
-   "i": "tp1r8010853x23311",
+   "i": "tp1r8010853x23311x73341",
    "l": "William Hardell becomes Lord Mayor of London",
    "y": 1215,
    "t": "politics",
@@ -42258,7 +42004,7 @@
    "loc": "Osnabrück"
   },
   {
-   "i": "tp1r24039401x23311",
+   "i": "tp1r24039401x23311x73341",
    "l": "Jacob Alderman becomes Lord Mayor of London",
    "y": 1216,
    "t": "politics",
@@ -42623,7 +42369,7 @@
    "ds": "CC0",
    "lo": -2.026,
    "la": 48.649,
-   "d": "Bishop of Saint Malo, France, from 1218 to 1230",
+   "d": "Bishop of Saint Malo, France, from 1218 to 1230; in office until 1230",
    "mc": "FR",
    "loc": "Saint-Malo"
   },
@@ -42673,6 +42419,23 @@
    "loc": "Pisa"
   },
   {
+   "i": "tp1r3142524x937969",
+   "l": "Hugues Béroard becomes Archbishop of Arles",
+   "y": 1218,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3142524",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.629,
+   "la": 43.677,
+   "m": 3,
+   "dd": 27,
+   "d": "archbishop of the Roman Catholic Church; in office until 1232",
+   "mc": "FR",
+   "loc": "Arles"
+  },
+  {
    "i": "tp1r73417x836894",
    "l": "Berthold becomes Patriarch of Aquileia",
    "y": 1218,
@@ -42705,23 +42468,6 @@
    "d": "Roman Catholic archbishop; in office until 1266",
    "mc": "FR",
    "loc": "Vienne"
-  },
-  {
-   "i": "tp1r3142524x937969",
-   "l": "Hugues Béroard becomes Archbishop of Arles",
-   "y": 1218,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3142524",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
-   "m": 6,
-   "dd": 25,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "loc": "Arles"
   },
   {
    "i": "tp1r1223846x769380",
@@ -43138,7 +42884,7 @@
   },
   {
    "i": "tp1r3421236x874705",
-   "l": "Raymond de Pons becomes Bishop of  Périgueux",
+   "l": "Raymond de Pons becomes Bishop of Périgueux",
    "y": 1220,
    "t": "religion",
    "s": 1,
@@ -43551,22 +43297,6 @@
    "loc": "Sant Quirze de Colera monastery"
   },
   {
-   "i": "tp1r1224169x250224",
-   "l": "Dietrich von Homburg becomes Bishop of Würzburg",
-   "y": 1223,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1224169",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.929,
-   "la": 49.794,
-   "d": "Roman Catholic bishop; in office until 1225",
-   "mc": "DE",
-   "w": "Dietrich of Hohenburg",
-   "loc": "Würzburg"
-  },
-  {
    "i": "tp1r1342368x681120",
    "l": "Rudolf von Güttingen becomes Bishop of Chur",
    "y": 1223,
@@ -43741,6 +43471,24 @@
    "d": "bishop of Paris; in office until 1227",
    "mc": "FR",
    "loc": "Paris"
+  },
+  {
+   "i": "tp1r1224169x250224",
+   "l": "Dietrich von Homburg becomes Bishop of Würzburg",
+   "y": 1223,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1224169",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 9.929,
+   "la": 49.794,
+   "m": 12,
+   "dd": 14,
+   "d": "Roman Catholic bishop",
+   "mc": "DE",
+   "w": "Dietrich of Hohenburg",
+   "loc": "Würzburg"
   },
   {
    "i": "tp1r108477362x868362",
@@ -44389,22 +44137,6 @@
   },
   {
    "i": "tp1r68905679x1640132",
-   "l": "Hughes de La Tour-du-Pin becomes Archbishop of Clermont",
-   "y": 1227,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q68905679",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.087,
-   "la": 45.78,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "w": "Hugh of La Tour-du-Pin",
-   "loc": "Clermont-Ferrand"
-  },
-  {
-   "i": "tp1r68905679x1640132",
    "l": "Hughes de La Tour-du-Pin becomes Bishop of Clermont",
    "y": 1227,
    "t": "religion",
@@ -44914,7 +44646,7 @@
    "loc": "Turku"
   },
   {
-   "i": "tp1r70940x7005544",
+   "i": "tp1r70940x284667",
    "l": "Siegfried III becomes Archbishop of Mainz",
    "y": 1230,
    "t": "religion",
@@ -44924,7 +44656,7 @@
    "ds": "CC0",
    "lo": 8.274,
    "la": 49.999,
-   "d": "German archbishop",
+   "d": "German archbishop; in office until 1249",
    "mc": "DE",
    "w": "Siegfried III (archbishop of Mainz)",
    "loc": "Mainz"
@@ -45978,22 +45710,6 @@
    "loc": "Le Puy-en-Velay"
   },
   {
-   "i": "tp1r5978812x2089661",
-   "l": "Lope de Fitero becomes Bishop of Cordoba",
-   "y": 1237,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5978812",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.78,
-   "la": 37.89,
-   "d": "Roman Catholic bishop of Cordova",
-   "mc": "ES",
-   "w": "Lope de Fitero",
-   "loc": "Córdoba"
-  },
-  {
    "i": "tp1r894477x869930",
    "l": "Boso de Granges becomes Bishop of Sion",
    "y": 1237,
@@ -46040,6 +45756,24 @@
    "d": "German bishop",
    "mc": "DE",
    "loc": "Speyer"
+  },
+  {
+   "i": "tp1r5978812x2089661",
+   "l": "Lope de Fitero becomes Bishop of Cordoba",
+   "y": 1237,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5978812",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -4.78,
+   "la": 37.89,
+   "m": 5,
+   "dd": 9,
+   "d": "Roman Catholic bishop of Cordova",
+   "mc": "ES",
+   "w": "Lope de Fitero",
+   "loc": "Córdoba"
   },
   {
    "i": "tp1r2159265x286207",
@@ -46200,7 +45934,7 @@
    "loc": "Vác"
   },
   {
-   "i": "tp1r8013794x23311",
+   "i": "tp1r8013794x23311x73341",
    "l": "William Joynier becomes Lord Mayor of London",
    "y": 1238,
    "t": "politics",
@@ -47373,6 +47107,21 @@
    "loc": "Girona"
   },
   {
+   "i": "tp1r24934713x1365121",
+   "l": "Guillaume de la Broue becomes Archbishop of Narbonne",
+   "y": 1245,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24934713",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.004,
+   "la": 43.185,
+   "d": "archbishop of the Roman Catholic Church; in office until 1257",
+   "mc": "FR",
+   "loc": "Narbonne"
+  },
+  {
    "i": "tp1r2844733x868362",
    "l": "Amadeus of Geneva becomes Bishop of Die",
    "y": 1245,
@@ -47501,23 +47250,6 @@
    "dd": 30,
    "mc": "FR",
    "loc": "Rouen"
-  },
-  {
-   "i": "tp1r24934713x1365121",
-   "l": "Guillaume de la Broue becomes Archbishop of Narbonne",
-   "y": 1245,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q24934713",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.004,
-   "la": 43.185,
-   "m": 5,
-   "dd": 28,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "loc": "Narbonne"
   },
   {
    "i": "tp1r3143170x1364453",
@@ -47827,21 +47559,6 @@
    "d": "German provost",
    "mc": "DE",
    "loc": "Paderborn"
-  },
-  {
-   "i": "tp1r247432x158835",
-   "l": "Henry III of Gelre becomes Abbot of Prince-Bishopric of Liège",
-   "y": 1247,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q247432",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.571,
-   "la": 50.64,
-   "d": "bishop of the Roman Catholic Church; in office until 1274",
-   "mc": "BE",
-   "loc": "Liège"
   },
   {
    "i": "tp1r47495461x581448",
@@ -48251,23 +47968,6 @@
    "loc": "Constance"
   },
   {
-   "i": "tp1r3778852x111419916",
-   "l": "Guglielmino Ubertini becomes Bishop of Arezzo",
-   "y": 1248,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3778852",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.878,
-   "la": 43.463,
-   "m": 10,
-   "d": "Italian condottiero",
-   "mc": "IT",
-   "w": "Guglielmino degli Ubertini",
-   "loc": "Arezzo"
-  },
-  {
    "i": "tp1r11789466x565463",
    "l": "Nanker becomes Bishop of Lebus",
    "y": 1248,
@@ -48615,22 +48315,6 @@
    "mc": "IT",
    "w": "Filippo da Pistoia",
    "loc": "Florence"
-  },
-  {
-   "i": "tp1r64777889x1640132",
-   "l": "Guy de La Tour-du-Pin becomes Archbishop of Clermont",
-   "y": 1250,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q64777889",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.087,
-   "la": 45.78,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "w": "Guy of la Tour du Pin",
-   "loc": "Clermont-Ferrand"
   },
   {
    "i": "tp1r64777889x1640132",
@@ -51068,7 +50752,7 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "d": "Bishop of Winchester",
+   "d": "Bishop of Winchester; in office until 1268",
    "mc": "GB",
    "w": "John Gervais",
    "loc": "Winchester"
@@ -51100,7 +50784,7 @@
    "ds": "CC0",
    "lo": 6.345,
    "la": 45.277,
-   "d": "catholic bishop",
+   "d": "catholic bishop; in office until 1269",
    "mc": "FR",
    "loc": "Saint-Jean-de-Maurienne"
   },
@@ -51606,22 +51290,6 @@
    "loc": "Turin"
   },
   {
-   "i": "tp1r16027470x2159988",
-   "l": "Simon de Clisson becomes Bishop of Saint-Malo",
-   "y": 1264,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16027470",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -2.026,
-   "la": 48.649,
-   "m": 3,
-   "dd": 4,
-   "mc": "FR",
-   "loc": "Saint-Malo"
-  },
-  {
    "i": "tp1r2634851x104704411",
    "l": "Bertrand de Saint-Martin becomes Bishop of Avignon",
    "y": 1264,
@@ -51673,6 +51341,23 @@
    "mc": "GB",
    "w": "Walter Giffard",
    "loc": "Bath"
+  },
+  {
+   "i": "tp1r16027470x2159988",
+   "l": "Simon de Clisson becomes Bishop of Saint-Malo",
+   "y": 1264,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16027470",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -2.026,
+   "la": 48.649,
+   "m": 6,
+   "dd": 29,
+   "d": "Bishop of Saint-Malo until 1285",
+   "mc": "FR",
+   "loc": "Saint-Malo"
   },
   {
    "i": "tp1r1642655x659423",
@@ -51819,22 +51504,6 @@
    "d": "Abbot of Cîteaux until 1284",
    "mc": "FR",
    "loc": "Cîteaux Abbey"
-  },
-  {
-   "i": "tp1r17311530x1088222",
-   "l": "István Báncsa becomes Archbishop of Kalocsa-Kecskemét",
-   "y": 1266,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q17311530",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 18.986,
-   "la": 46.533,
-   "d": "archbishop of Kalocsa; in office until 1278",
-   "mc": "HU",
-   "w": "Stephen II Báncsa",
-   "loc": "Kalocsa"
   },
   {
    "i": "tp1r2586499x650412",
@@ -52444,8 +52113,6 @@
    "ds": "CC0",
    "lo": -1.309,
    "la": 51.063,
-   "m": 2,
-   "dd": 24,
    "d": "Bishop of Worcester; Bishop of Winchester; Lord Chancellor of England; Lord High Treasurer of England; Archdeacon of Ely",
    "mc": "GB",
    "w": "Nicholas of Ely",
@@ -55190,7 +54857,7 @@
    "ds": "CC0",
    "lo": 7.321,
    "la": 45.737,
-   "d": "bishop of the Roman Catholic Church",
+   "d": "bishop of the Roman Catholic Church; in office until 1301",
    "mc": "IT",
    "loc": "Aosta"
   },
@@ -55427,6 +55094,21 @@
    "loc": "Abbaye de Montier-la-Celle"
   },
   {
+   "i": "tp1r3087219x871118",
+   "l": "Fredol de Saint-Bonnet becomes Bishop of Le Puy-en-Velay",
+   "y": 1284,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3087219",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "bishop of Oviedo and Puy; in office until 1289",
+   "mc": "FR",
+   "loc": "Le Puy-en-Velay"
+  },
+  {
    "i": "tp1r3992700x874289",
    "l": "Tommaso Andrei becomes Bishop of Pistoia",
    "y": 1284,
@@ -55505,23 +55187,6 @@
    "loc": "Verdun"
   },
   {
-   "i": "tp1r3087219x871118",
-   "l": "Fredol de Saint-Bonnet becomes Bishop of Le Puy-en-Velay",
-   "y": 1284,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3087219",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 6,
-   "dd": 10,
-   "d": "bishop of Oviedo and Puy",
-   "mc": "FR",
-   "loc": "Le Puy-en-Velay"
-  },
-  {
    "i": "tp1r3419329x1364921",
    "l": "Raoul de la Tourette becomes Archbishop of Lyon",
    "y": 1284,
@@ -55534,7 +55199,7 @@
    "la": 45.767,
    "m": 6,
    "dd": 10,
-   "d": "archbishop of the Roman Catholic Church",
+   "d": "archbishop of the Roman Catholic Church; in office until 1287",
    "mc": "FR",
    "loc": "Lyon"
   },
@@ -58015,6 +57680,21 @@
    "loc": "Tréguier"
   },
   {
+   "i": "tp1r3175362x871118",
+   "l": "Jean de Comines becomes Bishop of Le Puy-en-Velay",
+   "y": 1296,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3175362",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "Roman Catholic bishop; in office until 1308",
+   "mc": "FR",
+   "loc": "Le Puy-en-Velay"
+  },
+  {
    "i": "tp1r1268900x261716",
    "l": "Willem II Berthout becomes Archbishop of Utrecht",
    "y": 1296,
@@ -58152,23 +57832,6 @@
    "mc": "IE",
    "w": "William Houghton (bishop)",
    "loc": "Dublin"
-  },
-  {
-   "i": "tp1r3175362x871118",
-   "l": "Jean de Comines becomes Bishop of Le Puy-en-Velay",
-   "y": 1296,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3175362",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 5,
-   "dd": 15,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r1545221x116881038",
@@ -58869,20 +58532,20 @@
    "loc": "Pisa"
   },
   {
-   "i": "tp1r3903918x836894",
-   "l": "Pietro Gerra becomes Patriarch of Patriarchate of Aquileia",
+   "i": "tp1r3887326x873741",
+   "l": "Ottobuono di Razzi becomes Bishop of Padua",
    "y": 1299,
    "t": "religion",
    "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3903918",
+   "src": "https://www.wikidata.org/wiki/Q3887326",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Roman Catholic patriarch; in office until 1301",
+   "lo": 11.873,
+   "la": 45.408,
+   "d": "Italian priest",
    "mc": "IT",
-   "w": "Pietro Gerra",
-   "loc": "Patriarchate of Aquileia"
+   "w": "Ottobuono di Razzi",
+   "loc": "Padua"
   },
   {
    "i": "tp1r55137283x111310004",
@@ -58951,24 +58614,6 @@
    "dd": 3,
    "mc": "FR",
    "loc": "Lisieux"
-  },
-  {
-   "i": "tp1r3887326x873741",
-   "l": "Ottobuono di Razzi becomes Bishop of Padua",
-   "y": 1299,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3887326",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.873,
-   "la": 45.408,
-   "m": 2,
-   "dd": 11,
-   "d": "Italian priest",
-   "mc": "IT",
-   "w": "Ottobuono di Razzi",
-   "loc": "Padua"
   },
   {
    "i": "tp1r6070669x871381",
@@ -59902,22 +59547,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r3887326x836894",
-   "l": "Ottobuono di Razzi becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1302,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3887326",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Italian priest; in office until 1315",
-   "mc": "IT",
-   "w": "Ottobuono di Razzi",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r64761248x869702",
    "l": "Matteo Orsini becomes Bishop of Imola",
    "y": 1302,
@@ -60103,6 +59732,23 @@
    "mc": "IT",
    "w": "Pagano della Torre",
    "loc": "Padua"
+  },
+  {
+   "i": "tp1r108528421x874204",
+   "l": "Ugo Pelosi becomes Bishop of Piacenza-Bobbio",
+   "y": 1302,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q108528421",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 9.7,
+   "la": 45.05,
+   "m": 5,
+   "dd": 5,
+   "d": "catholic bishop",
+   "mc": "IT",
+   "loc": "Piacenza"
   },
   {
    "i": "tp1r108452189x874966",
@@ -60648,6 +60294,21 @@
    "loc": "Bobovac"
   },
   {
+   "i": "tp1r3374408x937969",
+   "l": "Peire de Ferrières becomes Archbishop of Arles",
+   "y": 1304,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3374408",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.629,
+   "la": 43.677,
+   "d": "Roman Catholic archbishop; in office until 1307",
+   "mc": "FR",
+   "loc": "Arles"
+  },
+  {
    "i": "tp1r3635408x1231403",
    "l": "Bartolomeo Querini becomes Bishop of Trento",
    "y": 1304,
@@ -60680,23 +60341,6 @@
    "mc": "IT",
    "w": "Giacomo Benefatti",
    "loc": "Mantua"
-  },
-  {
-   "i": "tp1r3374408x937969",
-   "l": "Peire de Ferrières becomes Archbishop of Arles",
-   "y": 1304,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3374408",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
-   "m": 1,
-   "dd": 30,
-   "d": "Roman Catholic archbishop",
-   "mc": "FR",
-   "loc": "Arles"
   },
   {
    "i": "tp1r2594886x114889742",
@@ -60896,6 +60540,22 @@
    "loc": "Verdun"
   },
   {
+   "i": "tp1r5730471x23774082",
+   "l": "Henry Woodlock becomes Bishop of Winchester",
+   "y": 1305,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5730471",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "d": "bishop of Winchester; in office until 1316",
+   "mc": "GB",
+   "w": "Henry Woodlock",
+   "loc": "Winchester"
+  },
+  {
    "i": "tp1r68801193x12994",
    "l": "Heinricke van Thourout becomes Mayor of Bruges",
    "y": 1305,
@@ -60924,24 +60584,6 @@
    "d": "bishop of the Roman Catholic Church; in office until 1319",
    "mc": "FR",
    "loc": "Paris"
-  },
-  {
-   "i": "tp1r5730471x23774082",
-   "l": "Henry Woodlock becomes Bishop of Winchester",
-   "y": 1305,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5730471",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "m": 1,
-   "dd": 29,
-   "d": "bishop of Winchester",
-   "mc": "GB",
-   "w": "Henry Woodlock",
-   "loc": "Winchester"
   },
   {
    "i": "tp1r108448023x866764",
@@ -61730,6 +61372,22 @@
    "loc": "Schleswig"
   },
   {
+   "i": "tp1r361855x871118",
+   "l": "Bernard de Castanet becomes Bishop of Le Puy-en-Velay",
+   "y": 1308,
+   "t": "religion",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q361855",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "Bishop of the Roman Catholic Archdiocese of Albi; in office until 1317",
+   "mc": "FR",
+   "w": "Bernard de Castanet",
+   "loc": "Le Puy-en-Velay"
+  },
+  {
    "i": "tp1r63481885x360645",
    "l": "Aimon de Miolans becomes Bishop of Saint-Jean-de-Maurienne",
    "y": 1308,
@@ -61847,24 +61505,6 @@
    "loc": "Albi"
   },
   {
-   "i": "tp1r361855x871118",
-   "l": "Bernard de Castanet becomes Bishop of Le Puy-en-Velay",
-   "y": 1308,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q361855",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 7,
-   "dd": 30,
-   "d": "Bishop of the Roman Catholic Archdiocese of Albi",
-   "mc": "FR",
-   "w": "Bernard de Castanet",
-   "loc": "Le Puy-en-Velay"
-  },
-  {
    "i": "tp1r3387699x1364921",
    "l": "Pierre de Savoie becomes Archbishop of Lyon",
    "y": 1308,
@@ -61957,7 +61597,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "Roman Catholic bishop; in office until 1331",
+   "d": "Roman Catholic bishop",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -62653,21 +62293,6 @@
    "loc": "St. Emmeram's Abbey"
   },
   {
-   "i": "tp1r82044745x535236",
-   "l": "Johannes Felix becomes Bishop of Havelberg",
-   "y": 1312,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q82044745",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.074,
-   "la": 52.825,
-   "d": "bishop of the Roman Catholic Church",
-   "mc": "DE",
-   "loc": "Havelberg"
-  },
-  {
    "i": "tp1r85852747x1479",
    "l": "Assieu de Galard becomes Mayor of Bordeaux",
    "y": 1312,
@@ -62818,6 +62443,23 @@
    "loc": "Oristano"
   },
   {
+   "i": "tp1r82044745x535236",
+   "l": "Johannes Felix becomes Bishop of Havelberg",
+   "y": 1312,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q82044745",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.074,
+   "la": 52.825,
+   "m": 5,
+   "dd": 10,
+   "d": "bishop of the Roman Catholic Church",
+   "mc": "DE",
+   "loc": "Havelberg"
+  },
+  {
    "i": "tp1r323386x111658830",
    "l": "Giacomo Alberti becomes Bishop of Castello",
    "y": 1312,
@@ -62833,24 +62475,6 @@
    "d": "Italian cardinal; in office until 1327",
    "mc": "IT",
    "loc": "Castello"
-  },
-  {
-   "i": "tp1r378128x111419916",
-   "l": "Guido Tarlati becomes Bishop of Arezzo",
-   "y": 1312,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q378128",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.878,
-   "la": 43.463,
-   "m": 7,
-   "dd": 7,
-   "d": "Italian Roman Catholic bishop; in office until 1325",
-   "mc": "IT",
-   "w": "Guido Tarlati",
-   "loc": "Arezzo"
   },
   {
    "i": "tp1r68862171x262205",
@@ -62965,22 +62589,6 @@
    "d": "French bishop; in office until 1324",
    "mc": "FR",
    "loc": "Bayeux"
-  },
-  {
-   "i": "tp1r362664x158835",
-   "l": "Adolf van der Mark becomes Abbot of Prince-Bishopric of Liège",
-   "y": 1313,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q362664",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.571,
-   "la": 50.64,
-   "d": "bishop of the Roman Catholic Church; in office until 1344",
-   "mc": "BE",
-   "w": "Adolf II (bishop of Liège)",
-   "loc": "Liège"
   },
   {
    "i": "tp1r56227054x104600024",
@@ -63494,6 +63102,22 @@
    "loc": "Abbaye Saint-Serge d'Angers"
   },
   {
+   "i": "tp1r6256605x23774082",
+   "l": "John Sandale becomes Bishop of Winchester",
+   "y": 1316,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q6256605",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.309,
+   "la": 51.063,
+   "d": "14th-century English bishop & court official; in office until 1319",
+   "mc": "GB",
+   "w": "John Sandale",
+   "loc": "Winchester"
+  },
+  {
    "i": "tp1r8015555x3618591",
    "l": "William Melton becomes Archbishop of York",
    "y": 1316,
@@ -63510,24 +63134,6 @@
    "mc": "GB",
    "w": "William Melton",
    "loc": "York"
-  },
-  {
-   "i": "tp1r6256605x23774082",
-   "l": "John Sandale becomes Bishop of Winchester",
-   "y": 1316,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q6256605",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "m": 7,
-   "dd": 26,
-   "d": "14th-century English bishop & court official",
-   "mc": "GB",
-   "w": "John Sandale",
-   "loc": "Winchester"
   },
   {
    "i": "tp1r23063093x182492",
@@ -63662,22 +63268,6 @@
    "loc": "Castle of Montearagón"
   },
   {
-   "i": "tp1r3662024x836894",
-   "l": "Cassono della Torre becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1317,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3662024",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Bishop of Aquileia; in office until 1318",
-   "mc": "IT",
-   "w": "Cassone della Torre",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r617479x261716",
    "l": "Frederik II van Sierck becomes Archbishop of Utrecht",
    "y": 1317,
@@ -63743,6 +63333,22 @@
    "d": "German bishop",
    "mc": "DE",
    "loc": "Lübeck"
+  },
+  {
+   "i": "tp1r2421253x2159988",
+   "l": "Alain Gontier becomes Bishop of Saint-Malo",
+   "y": 1317,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2421253",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -2.026,
+   "la": 48.649,
+   "m": 3,
+   "dd": 2,
+   "mc": "FR",
+   "loc": "Saint-Malo"
   },
   {
    "i": "tp1r24937965x877516",
@@ -64520,7 +64126,7 @@
    "loc": "Worms"
   },
   {
-   "i": "tp1r18671364x23311",
+   "i": "tp1r18671364x23311x73341",
    "l": "Hamo Chigwell becomes Lord Mayor of London",
    "y": 1319,
    "t": "politics",
@@ -66245,6 +65851,21 @@
    "loc": "Angers"
   },
   {
+   "i": "tp1r3120469x1365421",
+   "l": "Guillaume de Trie becomes Archbishop of Reims",
+   "y": 1324,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3120469",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.029,
+   "la": 49.265,
+   "d": "French bishop; in office until 1331",
+   "mc": "FR",
+   "loc": "Reims"
+  },
+  {
    "i": "tp1r448557x105501335",
    "l": "Alvarus Pelagius becomes Bishop of Silves",
    "y": 1324,
@@ -66273,23 +65894,6 @@
    "la": 40.948,
    "mc": "ES",
    "loc": "Segovia"
-  },
-  {
-   "i": "tp1r3120469x1365421",
-   "l": "Guillaume de Trie becomes Archbishop of Reims",
-   "y": 1324,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3120469",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.029,
-   "la": 49.265,
-   "m": 3,
-   "dd": 28,
-   "d": "French bishop",
-   "mc": "FR",
-   "loc": "Reims"
   },
   {
    "i": "tp1r3142504x677019",
@@ -67239,6 +66843,21 @@
    "loc": "Castres"
   },
   {
+   "i": "tp1r16027513x866881",
+   "l": "Nicolas II de Bersatoribus becomes Bishop of Aosta",
+   "y": 1327,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16027513",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 7.321,
+   "la": 45.737,
+   "d": "Roman Catholic bishop; in office until 1361",
+   "mc": "IT",
+   "loc": "Aosta"
+  },
+  {
    "i": "tp1r2824344x787336",
    "l": "Aimar Adhemar de Monteil de La Garde becomes Bishop of Metz",
    "y": 1327,
@@ -67252,6 +66871,21 @@
    "d": "bishop of Metz in the 14th century; in office until 1361",
    "mc": "FR",
    "loc": "Metz"
+  },
+  {
+   "i": "tp1r2897597x871118",
+   "l": "Bernard Brion becomes Bishop of Le Puy-en-Velay",
+   "y": 1327,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2897597",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "Roman Catholic bishop; in office until 1342",
+   "mc": "FR",
+   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r3156309x386894",
@@ -67282,23 +66916,6 @@
    "mc": "GB",
    "w": "Simon de Wedale",
    "loc": "Galloway"
-  },
-  {
-   "i": "tp1r2897597x871118",
-   "l": "Bernard Brion becomes Bishop of Le Puy-en-Velay",
-   "y": 1327,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2897597",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 2,
-   "dd": 10,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r104100x636389",
@@ -67473,23 +67090,6 @@
    "d": "Roman Catholic archbishop",
    "mc": "ES",
    "loc": "Lleida"
-  },
-  {
-   "i": "tp1r16027513x866881",
-   "l": "Nicolas II de Bersatoribus becomes Bishop of Aosta",
-   "y": 1327,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16027513",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.321,
-   "la": 45.737,
-   "m": 9,
-   "dd": 22,
-   "d": "Roman Catholic bishop",
-   "mc": "IT",
-   "loc": "Aosta"
   },
   {
    "i": "tp1r1010306x496180",
@@ -67677,6 +67277,22 @@
    "d": "Fraunceys, Adam (c.1310–1375), merchant and mayor of London; in office until 1329",
    "mc": "GB",
    "loc": "City of London"
+  },
+  {
+   "i": "tp1r314874x284667",
+   "l": "Henry III of Virneburg becomes Archbishop of Mainz",
+   "y": 1328,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q314874",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.274,
+   "la": 49.999,
+   "d": "archbishop of Mainz; in office until 1346",
+   "mc": "DE",
+   "w": "Heinrich von Virneburg",
+   "loc": "Mainz"
   },
   {
    "i": "tp1r558411x168404",
@@ -67937,24 +67553,6 @@
    "d": "roman catholic bishop; in office until 1348",
    "mc": "FR",
    "loc": "Saint-Paul-Trois-Châteaux"
-  },
-  {
-   "i": "tp1r314874x7005544",
-   "l": "Henry III of Virneburg becomes Archbishop of Mainz",
-   "y": 1328,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q314874",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.274,
-   "la": 49.999,
-   "m": 10,
-   "dd": 11,
-   "d": "archbishop of Mainz; in office until 1346",
-   "mc": "DE",
-   "w": "Heinrich von Virneburg",
-   "loc": "Mainz"
   },
   {
    "i": "tp1r108436571x651477",
@@ -68697,7 +68295,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "Roman Catholic bishop; in office until 1337",
+   "d": "Roman Catholic bishop",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -68822,6 +68420,21 @@
    "mc": "DE",
    "w": "Henry III of Brunswick-Lüneburg",
    "loc": "Hildesheim"
+  },
+  {
+   "i": "tp1r3120459x1364921",
+   "l": "Guillaume de Sure becomes Archbishop of Lyon",
+   "y": 1332,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3120459",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.835,
+   "la": 45.767,
+   "d": "archbishop of the Roman Catholic Church; in office until 1340",
+   "mc": "FR",
+   "loc": "Lyon"
   },
   {
    "i": "tp1r2874968x866941",
@@ -68979,23 +68592,6 @@
    "d": "bishop of the Roman Catholic Church",
    "mc": "IT",
    "loc": "Cesena"
-  },
-  {
-   "i": "tp1r3120459x1364921",
-   "l": "Guillaume de Sure becomes Archbishop of Lyon",
-   "y": 1332,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3120459",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.835,
-   "la": 45.767,
-   "m": 11,
-   "dd": 16,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "loc": "Lyon"
   },
   {
    "i": "tp1r16585417x11361526",
@@ -70002,7 +69598,7 @@
    "ds": "CC0",
    "lo": 10.898,
    "la": 48.369,
-   "d": "Roman Catholic bishop; in office until 1348",
+   "d": "Roman Catholic bishop; in office until 1347",
    "mc": "DE",
    "loc": "Augsburg"
   },
@@ -70401,7 +69997,7 @@
    "loc": "Skálholt"
   },
   {
-   "i": "tp1r18159644x23311",
+   "i": "tp1r18159644x23311x73341",
    "l": "Andrew Aubrey becomes Lord Mayor of London",
    "y": 1339,
    "t": "politics",
@@ -70848,6 +70444,21 @@
    "loc": "Merseburg"
   },
   {
+   "i": "tp1r3175333x937969",
+   "l": "Jean de Cardonne becomes Archbishop of Arles",
+   "y": 1341,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3175333",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.629,
+   "la": 43.677,
+   "d": "archbishop of the Roman Catholic Church; in office until 1348",
+   "mc": "FR",
+   "loc": "Arles"
+  },
+  {
    "i": "tp1r68863156x535236",
    "l": "Burkhard von Bardeleben becomes Bishop of Havelberg",
    "y": 1341,
@@ -70998,23 +70609,6 @@
    "loc": "Apt"
   },
   {
-   "i": "tp1r3175333x937969",
-   "l": "Jean de Cardonne becomes Archbishop of Arles",
-   "y": 1341,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3175333",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
-   "m": 10,
-   "dd": 3,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "loc": "Arles"
-  },
-  {
    "i": "tp1r55604220x571802",
    "l": "Arnau de Llordà becomes Bishop of Tortosa",
    "y": 1341,
@@ -71110,6 +70704,21 @@
    "d": "Bishop of Vabres until 1349",
    "mc": "FR",
    "loc": "Vabres-l'Abbaye"
+  },
+  {
+   "i": "tp1r3171212x871118",
+   "l": "Jean Champdorat becomes Bishop of Le Puy-en-Velay",
+   "y": 1342,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3171212",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "Roman Catholic bishop; in office until 1356",
+   "mc": "FR",
+   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r925554x1364553",
@@ -71348,23 +70957,6 @@
    "d": "catholic bishop",
    "mc": "FR",
    "loc": "Autun"
-  },
-  {
-   "i": "tp1r3171212x871118",
-   "l": "Jean Champdorat becomes Bishop of Le Puy-en-Velay",
-   "y": 1342,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3171212",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 9,
-   "dd": 25,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r3175165x871038",
@@ -72281,6 +71873,21 @@
    "loc": "Otranto"
   },
   {
+   "i": "tp1r16567144x2089661",
+   "l": "Fernando Núñez de Cabrera becomes Bishop of Cordoba",
+   "y": 1346,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16567144",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -4.78,
+   "la": 37.89,
+   "d": "Roman Catholic bishop of Cordova; in office until 1350",
+   "mc": "ES",
+   "loc": "Córdoba"
+  },
+  {
    "i": "tp1r9587071x869310",
    "l": "Afonso Dinis becomes Bishop of Guarda",
    "y": 1346,
@@ -72592,23 +72199,6 @@
    "d": "bishop of Tarazona",
    "mc": "ES",
    "loc": "Tarragona City"
-  },
-  {
-   "i": "tp1r16567144x2089661",
-   "l": "Fernando Núñez de Cabrera becomes Bishop of Cordoba",
-   "y": 1346,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16567144",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.78,
-   "la": 37.89,
-   "m": 12,
-   "dd": 11,
-   "d": "Roman Catholic bishop of Cordova",
-   "mc": "ES",
-   "loc": "Córdoba"
   },
   {
    "i": "tp1r32117292x182492",
@@ -74016,6 +73606,21 @@
    "loc": "Noyon"
   },
   {
+   "i": "tp1r16601159x2089661",
+   "l": "Martín Jiménez de Argote becomes Bishop of Cordoba",
+   "y": 1350,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16601159",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -4.78,
+   "la": 37.89,
+   "d": "Roman Catholic bishop of Córdoba; in office until 1362",
+   "mc": "ES",
+   "loc": "Córdoba"
+  },
+  {
    "i": "tp1r3357868x877817",
    "l": "Otton of Poitiers becomes Bishop of Verdun",
    "y": 1350,
@@ -74098,23 +73703,6 @@
    "d": "Catholic bishop; in office until 1355",
    "mc": "PL",
    "loc": "Warmia"
-  },
-  {
-   "i": "tp1r16601159x2089661",
-   "l": "Martín Jiménez de Argote becomes Bishop of Cordoba",
-   "y": 1350,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16601159",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.78,
-   "la": 37.89,
-   "m": 5,
-   "dd": 21,
-   "d": "Roman Catholic bishop of Córdoba",
-   "mc": "ES",
-   "loc": "Córdoba"
   },
   {
    "i": "tp1r108519923x111310004",
@@ -74306,6 +73894,21 @@
    "d": "Archbishop of Toulouse until 1360",
    "mc": "FR",
    "loc": "Toulouse"
+  },
+  {
+   "i": "tp1r3142684x1365421",
+   "l": "Hugues d'Arcy becomes Archbishop of Reims",
+   "y": 1351,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3142684",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.029,
+   "la": 49.265,
+   "d": "archbishop of the Roman Catholic Church; in office until 1352",
+   "mc": "FR",
+   "loc": "Reims"
   },
   {
    "i": "tp1r3435695x1503220",
@@ -74612,23 +74215,6 @@
    "loc": "Gurk"
   },
   {
-   "i": "tp1r3142684x1365421",
-   "l": "Hugues d'Arcy becomes Archbishop of Reims",
-   "y": 1351,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3142684",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.029,
-   "la": 49.265,
-   "m": 10,
-   "dd": 24,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "loc": "Reims"
-  },
-  {
    "i": "tp1r3756627x870903",
    "l": "Gabriele Malaspina of Fosdinovo becomes Bishop of La Spezia-Sarzana-Brugnato",
    "y": 1351,
@@ -74681,7 +74267,7 @@
    "loc": "Olomouc"
   },
   {
-   "i": "tp1r18572163x23311",
+   "i": "tp1r18572163x23311x73341",
    "l": "Adam Fraunceys becomes Lord Mayor of London",
    "y": 1352,
    "t": "politics",
@@ -75916,7 +75502,7 @@
    "loc": "Mtskheta"
   },
   {
-   "i": "tp1r3784989x23311",
+   "i": "tp1r3784989x23311x73341",
    "l": "Henry Picard becomes Lord Mayor of London",
    "y": 1356,
    "t": "politics",
@@ -76789,21 +76375,6 @@
    "loc": "Couserans"
   },
   {
-   "i": "tp1r1512873x315609",
-   "l": "Gerhard of Schwarzburg becomes Bishop of Naumburg",
-   "y": 1359,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1512873",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.81,
-   "la": 51.152,
-   "d": "German bishop; in office until 1372",
-   "mc": "DE",
-   "loc": "Naumburg"
-  },
-  {
    "i": "tp1r16483303x869971",
    "l": "Andrés becomes Bishop of Jaen",
    "y": 1359,
@@ -76982,6 +76553,23 @@
    "mc": "IT",
    "w": "Lodovico della Torre",
    "loc": "Aquileia"
+  },
+  {
+   "i": "tp1r1512873x315609",
+   "l": "Gerhard of Schwarzburg becomes Bishop of Naumburg",
+   "y": 1359,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1512873",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 11.81,
+   "la": 51.152,
+   "m": 5,
+   "dd": 13,
+   "d": "German bishop",
+   "mc": "DE",
+   "loc": "Naumburg"
   },
   {
    "i": "tp1r1223669x314994",
@@ -77304,6 +76892,38 @@
    "loc": "Ourense"
   },
   {
+   "i": "tp1r2899739x871118",
+   "l": "Bertrand de la Tour becomes Bishop of Le Puy-en-Velay",
+   "y": 1361,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2899739",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.885,
+   "la": 45.043,
+   "d": "bishop of Toul and Le Puy-en-Velay; in office until 1382",
+   "mc": "FR",
+   "w": "Bertrand de La Tour (died 1382)",
+   "loc": "Le Puy-en-Velay"
+  },
+  {
+   "i": "tp1r5950727x876311",
+   "l": "Juan Lucero becomes Bishop of Segovia",
+   "y": 1361,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5950727",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -4.118,
+   "la": 40.948,
+   "d": "Spanish bishop",
+   "mc": "ES",
+   "w": "Juan Lucero (bishop)",
+   "loc": "Segovia"
+  },
+  {
    "i": "tp1r2876678x871381",
    "l": "Romeu Sescomes becomes Bishop of Lleida",
    "y": 1361,
@@ -77457,24 +77077,6 @@
    "mc": "ES",
    "w": "Alfonso Barasaque",
    "loc": "Salamanca"
-  },
-  {
-   "i": "tp1r5950727x876311",
-   "l": "Juan Lucero becomes Bishop of Segovia",
-   "y": 1361,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5950727",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.118,
-   "la": 40.948,
-   "m": 6,
-   "dd": 18,
-   "d": "Spanish bishop",
-   "mc": "ES",
-   "w": "Juan Lucero (bishop)",
-   "loc": "Segovia"
   },
   {
    "i": "tp1r91607x636389",
@@ -77649,24 +77251,6 @@
    "mc": "FR",
    "w": "Antipope Clement VII",
    "loc": "Thérouanne"
-  },
-  {
-   "i": "tp1r2899739x871118",
-   "l": "Bertrand de la Tour becomes Bishop of Le Puy-en-Velay",
-   "y": 1361,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2899739",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.885,
-   "la": 45.043,
-   "m": 11,
-   "dd": 5,
-   "d": "bishop of Toul and Le Puy-en-Velay",
-   "mc": "FR",
-   "w": "Bertrand de La Tour (died 1382)",
-   "loc": "Le Puy-en-Velay"
   },
   {
    "i": "tp1r3383486x328001",
@@ -77888,23 +77472,6 @@
    "mc": "ES",
    "w": "Gómez Manrique (bishop)",
    "loc": "Toledo"
-  },
-  {
-   "i": "tp1r6135214x1365537",
-   "l": "Suero Gómez de Toledo becomes Archbishop of Santiago de Compostela",
-   "y": 1362,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q6135214",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -8.533,
-   "la": 42.883,
-   "m": 5,
-   "dd": 2,
-   "d": "catholic archbishop",
-   "mc": "ES",
-   "loc": "Santiago de Compostela"
   },
   {
    "i": "tp1r2311137x658891",
@@ -80537,22 +80104,6 @@
    "loc": "Brescia"
   },
   {
-   "i": "tp1r2897423x1632375",
-   "l": "Bernard Alamand becomes Bishop of Bishop of Condom",
-   "y": 1369,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2897423",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.372,
-   "la": 43.958,
-   "m": 12,
-   "dd": 3,
-   "mc": "FR",
-   "loc": "Condom"
-  },
-  {
    "i": "tp1r108573426x379102",
    "l": "Raymond Gache becomes Abbot of San Nicolò al Lido",
    "y": 1370,
@@ -80942,6 +80493,21 @@
    "loc": "York"
   },
   {
+   "i": "tp1r2897419x472227",
+   "l": "Bernard de Saint-Étienne becomes Bishop of Uzès",
+   "y": 1371,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2897419",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.42,
+   "la": 44.013,
+   "d": "Roman Catholic bishop (Uzès); in office until 1374",
+   "mc": "FR",
+   "loc": "Uzès"
+  },
+  {
    "i": "tp1r5949719x476911",
    "l": "Juan García Manrique becomes Bishop of Ourense",
    "y": 1371,
@@ -81187,23 +80753,6 @@
    "loc": "Augsburg"
   },
   {
-   "i": "tp1r2897419x472227",
-   "l": "Bernard de Saint-Étienne becomes Bishop of Uzès",
-   "y": 1371,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2897419",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.42,
-   "la": 44.013,
-   "m": 6,
-   "dd": 16,
-   "d": "Roman Catholic bishop (Uzès)",
-   "mc": "FR",
-   "loc": "Uzès"
-  },
-  {
    "i": "tp1r2909793x1608290",
    "l": "Bompar Virgile becomes Bishop of Mende",
    "y": 1371,
@@ -81406,6 +80955,21 @@
    "loc": "Nîmes"
   },
   {
+   "i": "tp1r20100268x878669",
+   "l": "Alfonso II d'Àvila becomes Bishop of Ávila",
+   "y": 1372,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q20100268",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -4.696,
+   "la": 40.654,
+   "d": "bishop of Ávila; in office until 1378",
+   "mc": "ES",
+   "loc": "Ávila"
+  },
+  {
    "i": "tp1r767964x259933",
    "l": "Augustin Münzmeister von Breisach becomes Bishop of Graz-Seckau",
    "y": 1372,
@@ -81521,23 +81085,6 @@
    "d": "Italian Roman Catholic archbishop",
    "mc": "IT",
    "loc": "Sassari"
-  },
-  {
-   "i": "tp1r20100268x878669",
-   "l": "Alfonso II d'Àvila becomes Bishop of Ávila",
-   "y": 1372,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q20100268",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.696,
-   "la": 40.654,
-   "m": 11,
-   "dd": 3,
-   "d": "bishop of Ávila",
-   "mc": "ES",
-   "loc": "Ávila"
   },
   {
    "i": "tp1r3340888x866941",
@@ -84067,22 +83614,6 @@
    "mc": "IT",
    "w": "Philip of Alençon",
    "loc": "Aquileia"
-  },
-  {
-   "i": "tp1r2037393x836894",
-   "l": "Philippe of Alençon becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1381,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q2037393",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "French cardinal; in office until 1387",
-   "mc": "IT",
-   "w": "Philip of Alençon",
-   "loc": "Patriarchate of Aquileia"
   },
   {
    "i": "tp1r2417147x258606",
@@ -86689,7 +86220,7 @@
    "loc": "Groningen"
   },
   {
-   "i": "tp1r18530507x23311",
+   "i": "tp1r18530507x23311x73341",
    "l": "Nicholas Twyford becomes Lord Mayor of London",
    "y": 1388,
    "t": "politics",
@@ -87972,7 +87503,7 @@
    "loc": "Chełmno"
   },
   {
-   "i": "tp1r106778556x23311",
+   "i": "tp1r106778556x23311x73341",
    "l": "John Hende becomes Lord Mayor of London",
    "y": 1391,
    "t": "politics",
@@ -89058,22 +88589,6 @@
    "loc": "Lisbon"
   },
   {
-   "i": "tp1r1402756x836894",
-   "l": "Antonio Caetani becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1395,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1402756",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Italian cardinal; in office until 1402",
-   "mc": "IT",
-   "w": "Antonio Caetani (seniore)",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r1763040x783353",
    "l": "Ludovico Bonito becomes Archbishop of Bar",
    "y": 1395,
@@ -89729,7 +89244,7 @@
    "loc": "Winterthur"
   },
   {
-   "i": "tp1r337493x23311",
+   "i": "tp1r337493x23311x73341",
    "l": "Richard Whittington becomes Lord Mayor of London",
    "y": 1397,
    "t": "politics",
@@ -91080,22 +90595,6 @@
    "loc": "Diocese of Sodor and Man"
   },
   {
-   "i": "tp1r604014x836894",
-   "l": "Antonio Panciera becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1402,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q604014",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Catholic cardinal; in office until 1412",
-   "mc": "IT",
-   "w": "Antonio Panciera",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r7781701x280768",
    "l": "Theodore Bloc becomes Bishop of Sodor and Man",
    "y": 1402,
@@ -91385,7 +90884,7 @@
    "loc": "Palencia"
   },
   {
-   "i": "tp1r8004629x23311",
+   "i": "tp1r8004629x23311x73341",
    "l": "William Askham becomes Lord Mayor of London",
    "y": 1403,
    "t": "politics",
@@ -94343,7 +93842,7 @@
    "loc": "Zurich"
   },
   {
-   "i": "tp1r17508586x23311",
+   "i": "tp1r17508586x23311x73341",
    "l": "Robert Chichele becomes Lord Mayor of London",
    "y": 1411,
    "t": "politics",
@@ -94689,22 +94188,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r3839155x836894",
-   "l": "Louis of Teck becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1412,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3839155",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "German prelate, Patriarch of Aquileia; in office until 1439",
-   "mc": "IT",
-   "w": "Louis of Teck",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r59131701x1818861",
    "l": "Bernardo Zambernelli becomes Bishop of Parma",
    "y": 1412,
@@ -94987,7 +94470,7 @@
    "loc": "Riez"
   },
   {
-   "i": "tp1r42534115x23311",
+   "i": "tp1r42534115x23311x73341",
    "l": "William Cromer becomes Lord Mayor of London",
    "y": 1413,
    "t": "politics",
@@ -95549,7 +95032,7 @@
    "loc": "Mazara del Vallo"
   },
   {
-   "i": "tp1r28150512x23311",
+   "i": "tp1r28150512x23311x73341",
    "l": "Nicholas Wotton becomes Lord Mayor of London",
    "y": 1415,
    "t": "politics",
@@ -95563,6 +95046,22 @@
    "mc": "GB",
    "w": "Nicholas Wotton (mayor)",
    "loc": "City of London"
+  },
+  {
+   "i": "tp1r2844742x1364921",
+   "l": "Amédée de Talaru becomes Archbishop of Lyon",
+   "y": 1415,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2844742",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.835,
+   "la": 45.767,
+   "d": "archbishop of the Roman Catholic Church; in office until 1444",
+   "mc": "FR",
+   "w": "Amédée de Talaru",
+   "loc": "Lyon"
   },
   {
    "i": "tp1r479826x450258",
@@ -95911,24 +95410,6 @@
    "loc": "Girona"
   },
   {
-   "i": "tp1r2844742x1364921",
-   "l": "Amédée de Talaru becomes Archbishop of Lyon",
-   "y": 1415,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2844742",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.835,
-   "la": 45.767,
-   "m": 12,
-   "dd": 9,
-   "d": "archbishop of the Roman Catholic Church",
-   "mc": "FR",
-   "w": "Amédée de Talaru",
-   "loc": "Lyon"
-  },
-  {
    "i": "tp1r3357883x571802",
    "l": "Ot de Montcada i de Luna becomes Bishop of Tortosa",
    "y": 1415,
@@ -96008,6 +95489,21 @@
    "d": "Abbot of the Monastery of Sant Cugat until 1419",
    "mc": "ES",
    "loc": "Monastery of Sant Cugat"
+  },
+  {
+   "i": "tp1r27508098x874705",
+   "l": "Bertrand de La Cropte becomes Bishop of Sarlat",
+   "y": 1416,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q27508098",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 1.217,
+   "la": 44.89,
+   "d": "Roman Catholic bishop; in office until 1446",
+   "mc": "FR",
+   "loc": "Sarlat"
   },
   {
    "i": "tp1r506575x211004",
@@ -96117,7 +95613,7 @@
    "la": 43.258,
    "m": 9,
    "dd": 11,
-   "d": "Roman Catholic bishop",
+   "d": "Roman Catholic bishop; in office until 1426",
    "mc": "FR",
    "loc": "Rieux-Volvestre"
   },
@@ -96154,23 +95650,6 @@
    "d": "Czech cardinal and warrior",
    "mc": "CZ",
    "loc": "Olomouc"
-  },
-  {
-   "i": "tp1r27508098x876230",
-   "l": "Bertrand de La Cropte becomes Bishop of Sarlat",
-   "y": 1416,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q27508098",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.217,
-   "la": 44.89,
-   "m": 10,
-   "dd": 15,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Sarlat"
   },
   {
    "i": "tp1r110292782x42462",
@@ -96369,24 +95848,6 @@
    "loc": "Grosseto"
   },
   {
-   "i": "tp1r5444974x1784994",
-   "l": "Fernando da Guerra becomes Archbishop of Braga",
-   "y": 1417,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5444974",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -8.417,
-   "la": 41.533,
-   "m": 12,
-   "dd": 15,
-   "d": "Roman Catholic archbishop",
-   "mc": "PT",
-   "w": "Fernando da Guerra",
-   "loc": "Braga"
-  },
-  {
    "i": "tp1r108450711x877462",
    "l": "Joannes Masdrach becomes Bishop of Trebinje-Mrkan",
    "y": 1417,
@@ -96470,6 +95931,21 @@
    "loc": "Melk Abbey"
   },
   {
+   "i": "tp1r3142744x1926235",
+   "l": "Hugues de Rouffignac becomes Bishop of Limoges",
+   "y": 1418,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3142744",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 1.262,
+   "la": 45.834,
+   "d": "French prelate and bishop of Limoges and Rieux in the 15th century; in office until 1426",
+   "mc": "FR",
+   "loc": "Limoges"
+  },
+  {
    "i": "tp1r3175213x632885",
    "l": "Jean d'Harcourt becomes Bishop of Amiens",
    "y": 1418,
@@ -96502,19 +95978,21 @@
    "loc": "St. Gallen Cathedral"
   },
   {
-   "i": "tp1r78053x158835",
-   "l": "Johann von Wallenrode becomes Abbot of Prince-Bishopric of Liège",
+   "i": "tp1r18783803x1364035",
+   "l": "John Swayne becomes Archbishop of Armagh",
    "y": 1418,
    "t": "religion",
    "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q78053",
+   "src": "https://www.wikidata.org/wiki/Q18783803",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 5.571,
-   "la": 50.64,
-   "d": "archbishop of Riga, Livonia (1370-1419); in office until 1419",
-   "mc": "BE",
-   "loc": "Liège"
+   "lo": -6.654,
+   "la": 54.349,
+   "m": 1,
+   "dd": 10,
+   "d": "Swayne, John (d. 1439x42), archbishop of Armagh",
+   "mc": "GB",
+   "loc": "Armagh"
   },
   {
    "i": "tp1r21547041x877509",
@@ -96673,23 +96151,6 @@
    "mc": "GB",
    "w": "John Bullock (bishop)",
    "loc": "Diocese of Ross (historical)"
-  },
-  {
-   "i": "tp1r3142744x1926235",
-   "l": "Hugues de Rouffignac becomes Bishop of Limoges",
-   "y": 1418,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3142744",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.262,
-   "la": 45.834,
-   "m": 3,
-   "dd": 16,
-   "d": "French prelate and bishop of Limoges and Rieux in the 15th century",
-   "mc": "FR",
-   "loc": "Limoges"
   },
   {
    "i": "tp1r5806705x1365579",
@@ -98049,6 +97510,21 @@
    "loc": "Schleswig"
   },
   {
+   "i": "tp1r23770747x360645",
+   "l": "Aimon III de Gerbais becomes Bishop of Saint-Jean-de-Maurienne",
+   "y": 1422,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q23770747",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 6.345,
+   "la": 45.277,
+   "d": "bishop of Maurienne; in office until 1432",
+   "mc": "FR",
+   "loc": "Saint-Jean-de-Maurienne"
+  },
+  {
    "i": "tp1r24946046x694965",
    "l": "Antonio Ponticorona becomes Bishop of Cefalù",
    "y": 1422,
@@ -98315,23 +97791,6 @@
    "d": "bishop of the Roman Catholic Church; in office until 1456",
    "mc": "ES",
    "loc": "Jaén"
-  },
-  {
-   "i": "tp1r23770747x360645",
-   "l": "Aimon III de Gerbais becomes Bishop of Saint-Jean-de-Maurienne",
-   "y": 1422,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q23770747",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.345,
-   "la": 45.277,
-   "m": 10,
-   "dd": 30,
-   "d": "bishop of Maurienne",
-   "mc": "FR",
-   "loc": "Saint-Jean-de-Maurienne"
   },
   {
    "i": "tp1r4720291x5278882",
@@ -99394,6 +98853,21 @@
    "loc": "Castello"
   },
   {
+   "i": "tp1r3142744x631661",
+   "l": "Hugues de Rouffignac becomes Bishop of Rieux",
+   "y": 1426,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3142744",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 1.197,
+   "la": 43.258,
+   "d": "French prelate and bishop of Limoges and Rieux in the 15th century; in office until 1460",
+   "mc": "FR",
+   "loc": "Rieux-Volvestre"
+  },
+  {
    "i": "tp1r50362716x155699",
    "l": "Eglolf Blarer becomes Abbot of St. Gallen Abbey",
    "y": 1426,
@@ -99646,23 +99120,6 @@
    "loc": "Troyes"
   },
   {
-   "i": "tp1r3142744x631661",
-   "l": "Hugues de Rouffignac becomes Bishop of Rieux",
-   "y": 1426,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3142744",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.197,
-   "la": 43.258,
-   "m": 12,
-   "dd": 11,
-   "d": "French prelate and bishop of Limoges and Rieux in the 15th century; in office until 1460",
-   "mc": "FR",
-   "loc": "Rieux-Volvestre"
-  },
-  {
    "i": "tp1r3175365x866941",
    "l": "Jean de Corbie becomes Bishop of Auxerre",
    "y": 1426,
@@ -99708,7 +99165,7 @@
    "la": 45.834,
    "m": 12,
    "dd": 11,
-   "d": "Roman Catholic bishop, Bishop of Limoges",
+   "d": "Roman Catholic bishop, Bishop of Limoges; in office until 1457",
    "mc": "FR",
    "loc": "Limoges"
   },
@@ -101594,6 +101051,22 @@
    "loc": "Avignon"
   },
   {
+   "i": "tp1r114689x284667",
+   "l": "Dietrich Schenk von Erbach becomes Archbishop of Mainz",
+   "y": 1434,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q114689",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 8.274,
+   "la": 49.999,
+   "d": "Roman Catholic archbishop; in office until 1459",
+   "mc": "DE",
+   "w": "Dietrich Schenk von Erbach",
+   "loc": "Mainz"
+  },
+  {
    "i": "tp1r68905814x115672231",
    "l": "Lanzelot of Lusignan becomes Bishop of Nemosia",
    "y": 1434,
@@ -101692,24 +101165,6 @@
    "d": "Bishop of Séez",
    "mc": "FR",
    "loc": "Sées"
-  },
-  {
-   "i": "tp1r114689x7005544",
-   "l": "Dietrich Schenk von Erbach becomes Archbishop of Mainz",
-   "y": 1434,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q114689",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.274,
-   "la": 49.999,
-   "m": 7,
-   "dd": 6,
-   "d": "Roman Catholic archbishop",
-   "mc": "DE",
-   "w": "Dietrich Schenk von Erbach",
-   "loc": "Mainz"
   },
   {
    "i": "tp1r68908730x275743",
@@ -103055,20 +102510,6 @@
    "la": 49.804,
    "mc": "UA",
    "loc": "Seret"
-  },
-  {
-   "i": "tp1r3175656x538928",
-   "l": "Jean de Pérusse d'Escars becomes Bishop of Séez",
-   "y": 1438,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3175656",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.171,
-   "la": 48.605,
-   "mc": "FR",
-   "loc": "Sées"
   },
   {
    "i": "tp1r3175656x538928",
@@ -107826,7 +107267,7 @@
    "loc": "Bordeaux"
   },
   {
-   "i": "tp1r18672760x23311",
+   "i": "tp1r18672760x23311x73341",
    "l": "William Gregory becomes Lord Mayor of London",
    "y": 1451,
    "t": "politics",
@@ -108646,7 +108087,7 @@
    "loc": "City of London"
   },
   {
-   "i": "tp1r6250621x23311",
+   "i": "tp1r6250621x23311x73341",
    "l": "John Norman becomes Lord Mayor of London",
    "y": 1453,
    "t": "politics",
@@ -109688,7 +109129,7 @@
    "loc": "Tulle"
   },
   {
-   "i": "tp1r16968754x23311",
+   "i": "tp1r16968754x23311x73341",
    "l": "Sir Thomas Canynges becomes Lord Mayor of London",
    "y": 1456,
    "t": "politics",
@@ -109781,7 +109222,7 @@
    "la": 43.216,
    "m": 2,
    "dd": 3,
-   "d": "Roman Catholic bishop",
+   "d": "Roman Catholic bishop; in office until 1459",
    "mc": "FR",
    "loc": "Carcassonne"
   },
@@ -110053,7 +109494,7 @@
    "loc": "Segovia"
   },
   {
-   "i": "tp1r60648662x867059",
+   "i": "tp1r60648662x1364185",
    "l": "Raymond de Treuil becomes Bishop of Bazas",
    "y": 1457,
    "t": "religion",
@@ -110757,21 +110198,6 @@
    "mc": "IT",
    "w": "Oliviero Carafa",
    "loc": "Naples"
-  },
-  {
-   "i": "tp1r23063140x182492",
-   "l": "Dietrick Stechow becomes Abbot of Prince-Bishopric of Brandenburg",
-   "y": 1459,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q23063140",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.562,
-   "la": 52.408,
-   "d": "Roman Catholic bishop; in office until 1472",
-   "mc": "DE",
-   "loc": "Prince-Bishopric of Brandenburg"
   },
   {
    "i": "tp1r7145293x251268",
@@ -111950,7 +111376,7 @@
    "loc": "Foligno"
   },
   {
-   "i": "tp1r15637721x23311",
+   "i": "tp1r15637721x23311x73341",
    "l": "Thomas Cooke becomes Lord Mayor of London",
    "y": 1462,
    "t": "politics",
@@ -111995,6 +111421,21 @@
    "mc": "FR",
    "w": "Philippe de Lévis",
    "loc": "Montmajour Abbey"
+  },
+  {
+   "i": "tp1r3101162x631661",
+   "l": "Geoffroy de Bazillac becomes Bishop of Rieux",
+   "y": 1462,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3101162",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 1.197,
+   "la": 43.258,
+   "d": "Roman Catholic bishop; in office until 1480",
+   "mc": "FR",
+   "loc": "Rieux-Volvestre"
   },
   {
    "i": "tp1r3170994x288",
@@ -112199,23 +111640,6 @@
    "dd": 27,
    "mc": "FR",
    "loc": "Lodève"
-  },
-  {
-   "i": "tp1r3101162x631661",
-   "l": "Geoffroy de Bazillac becomes Bishop of Rieux",
-   "y": 1462,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3101162",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.197,
-   "la": 43.258,
-   "m": 4,
-   "dd": 30,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Rieux-Volvestre"
   },
   {
    "i": "tp1r122457x259632",
@@ -112899,7 +112323,7 @@
    "loc": "Venice"
   },
   {
-   "i": "tp1r74868424x23311",
+   "i": "tp1r74868424x23311x73341",
    "l": "Ralph Josselyn becomes Lord Mayor of London",
    "y": 1464,
    "t": "politics",
@@ -112996,6 +112420,7 @@
    "la": 45.737,
    "m": 7,
    "dd": 22,
+   "d": "Bishop of Aosta until 1511",
    "mc": "IT",
    "loc": "Aosta"
   },
@@ -114474,7 +113899,7 @@
    "loc": "Venice"
   },
   {
-   "i": "tp1r8019155x23311",
+   "i": "tp1r8019155x23311x73341",
    "l": "William Taillour becomes Lord Mayor of London",
    "y": 1468,
    "t": "politics",
@@ -114580,7 +114005,7 @@
   },
   {
    "i": "tp1r17637532x874705",
-   "l": "Raoul du Fou becomes Bishop of  Périgueux",
+   "l": "Raoul du Fou becomes Bishop of Périgueux",
    "y": 1468,
    "t": "religion",
    "s": 1,
@@ -114852,22 +114277,6 @@
    "loc": "Asti"
   },
   {
-   "i": "tp1r1643096x836894",
-   "l": "Marco Barbo becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1470,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1643096",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Catholic cardinal; in office until 1491",
-   "mc": "IT",
-   "w": "Marco Barbo",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r254790x329590",
    "l": "Berthold II of Landsberg becomes Bishop of Verden",
    "y": 1470,
@@ -115113,6 +114522,23 @@
    "loc": "Forlì"
   },
   {
+   "i": "tp1r3778874x262205",
+   "l": "Guglielmo Becchi becomes Bishop of Fiesole",
+   "y": 1470,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3778874",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 11.3,
+   "la": 43.8,
+   "m": 5,
+   "dd": 17,
+   "d": "Catholic priest; in office until 1481",
+   "mc": "IT",
+   "loc": "Fiesole"
+  },
+  {
    "i": "tp1r17637532x866855",
    "l": "Raoul du Fou becomes Bishop of Angoulême",
    "y": 1470,
@@ -115131,7 +114557,7 @@
   },
   {
    "i": "tp1r3101109x874705",
-   "l": "Geoffroi III de Pompadour becomes Bishop of  Périgueux",
+   "l": "Geoffroi III de Pompadour becomes Bishop of Périgueux",
    "y": 1470,
    "t": "religion",
    "s": 1,
@@ -115971,36 +115397,6 @@
    "loc": "Monastery of Sant Cugat"
   },
   {
-   "i": "tp1r12365293x389360",
-   "l": "Johannes Bertkow becomes Bishop of Dorpat",
-   "y": 1473,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12365293",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "d": "fl. 15. century; in office until 1485",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
-  },
-  {
-   "i": "tp1r16407613x870877",
-   "l": "Martin Lewitz becomes Bishop of Courland",
-   "y": 1473,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16407613",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.0,
-   "la": 57.0,
-   "d": "Roman Catholic bishop (died 1500); in office until 1500",
-   "mc": "LV",
-   "loc": "Courland"
-  },
-  {
    "i": "tp1r24129292x874719",
    "l": "Sigismund Ernuszt becomes Bishop of Pécs",
    "y": 1473,
@@ -116147,6 +115543,23 @@
    "d": "bishop; in office until 1479",
    "mc": "FR",
    "loc": "Roman Catholic Diocese of Vaison"
+  },
+  {
+   "i": "tp1r12365293x389360",
+   "l": "Johannes Bertkow becomes Bishop of Dorpat",
+   "y": 1473,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12365293",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 26.715,
+   "la": 58.38,
+   "m": 6,
+   "dd": 6,
+   "d": "fl. 15. century",
+   "mc": "EE",
+   "loc": "Bishopric of Dorpat"
   },
   {
    "i": "tp1r3539661x872217",
@@ -117702,21 +117115,6 @@
    "loc": "Santorini"
   },
   {
-   "i": "tp1r96355x874960",
-   "l": "Simon von der Borch becomes Bishop of Reval",
-   "y": 1477,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q96355",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop (died 1492); in office until 1492",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
-  },
-  {
    "i": "tp1r3171950x876593",
    "l": "Jean Esquenart becomes Bishop of Sisteron",
    "y": 1477,
@@ -117941,6 +117339,23 @@
    "loc": "Reggio Emilia"
   },
   {
+   "i": "tp1r96355x874960",
+   "l": "Simon von der Borch becomes Bishop of Reval",
+   "y": 1477,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q96355",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 6,
+   "dd": 16,
+   "d": "Roman Catholic bishop (died 1492)",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
+  },
+  {
    "i": "tp1r3094896x654701",
    "l": "Galeazzo della Rovere becomes Bishop of Coutances",
    "y": 1477,
@@ -118069,7 +117484,7 @@
    "loc": "Verona"
   },
   {
-   "i": "tp1r7325861x23311",
+   "i": "tp1r7325861x23311x73341",
    "l": "Richard Gardiner becomes Lord Mayor of London",
    "y": 1478,
    "t": "politics",
@@ -119587,6 +119002,22 @@
    "loc": "Braga"
   },
   {
+   "i": "tp1r11707742x18857597",
+   "l": "Lionel Woodville becomes Bishop of Salisbury",
+   "y": 1482,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11707742",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -1.794,
+   "la": 51.074,
+   "d": "Bishop of Salisbury; younger brother of Elizabeth Woodville; in office until 1484",
+   "mc": "GB",
+   "w": "Lionel Woodville",
+   "loc": "Salisbury"
+  },
+  {
    "i": "tp1r24699242x366189",
    "l": "Angelo Catone becomes Archbishop of Vienne",
    "y": 1482,
@@ -119633,7 +119064,7 @@
    "loc": "Baume-les-Messieurs"
   },
   {
-   "i": "tp1r5339819x23311",
+   "i": "tp1r5339819x23311x73341",
    "l": "Sir Edmund Shaa becomes Lord Mayor of London",
    "y": 1482,
    "t": "politics",
@@ -119647,24 +119078,6 @@
    "mc": "GB",
    "w": "Edmund Shaa",
    "loc": "City of London"
-  },
-  {
-   "i": "tp1r11707742x18857597",
-   "l": "Lionel Woodville becomes Bishop of Salisbury",
-   "y": 1482,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q11707742",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.794,
-   "la": 51.074,
-   "m": 1,
-   "dd": 7,
-   "d": "Bishop of Salisbury; younger brother of Elizabeth Woodville",
-   "mc": "GB",
-   "w": "Lionel Woodville",
-   "loc": "Salisbury"
   },
   {
    "i": "tp1r3309835x1365397",
@@ -121132,21 +120545,6 @@
    "loc": "Abbey of La Trinità della Cava"
   },
   {
-   "i": "tp1r12360841x389360",
-   "l": "Dietrich Hake becomes Bishop of Dorpat",
-   "y": 1485,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12360841",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "d": "Roman Catholic bishop (died 1498); in office until 1498",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
-  },
-  {
    "i": "tp1r1965624x142",
    "l": "Antoine de Chabannes becomes Military governor of Paris",
    "y": 1485,
@@ -121395,6 +120793,23 @@
    "loc": "Thérouanne"
   },
   {
+   "i": "tp1r12360841x389360",
+   "l": "Dietrich Hake becomes Bishop of Dorpat",
+   "y": 1485,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12360841",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 26.715,
+   "la": 58.38,
+   "m": 7,
+   "dd": 18,
+   "d": "Roman Catholic bishop (died 1498)",
+   "mc": "EE",
+   "loc": "Bishopric of Dorpat"
+  },
+  {
    "i": "tp1r23619643x1364810",
    "l": "Antonio de' Tolomei becomes Archbishop of Lecce",
    "y": 1485,
@@ -121640,23 +121055,7 @@
    "loc": "Territorial Abbey of Montevergine"
   },
   {
-   "i": "tp1r1459939x837110",
-   "l": "Friedrich von Zollern becomes Bishop of Augsburg",
-   "y": 1486,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1459939",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.898,
-   "la": 48.369,
-   "d": "Roman Catholic bishop; in office until 1505",
-   "mc": "DE",
-   "w": "Friedrich von Hohenzollern",
-   "loc": "Augsburg"
-  },
-  {
-   "i": "tp1r16866385x23311",
+   "i": "tp1r16866385x23311x73341",
    "l": "Henry Colet becomes Lord Mayor of London",
    "y": 1486,
    "t": "politics",
@@ -121686,6 +121085,21 @@
    "mc": "ES",
    "w": "Alonso de Fonseca y Acevedo",
    "loc": "Santiago de Compostela"
+  },
+  {
+   "i": "tp1r3175289x1364185",
+   "l": "Jean de Bonald becomes Bishop of Bazas",
+   "y": 1486,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3175289",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -0.212,
+   "la": 44.431,
+   "d": "Roman Catholic bishop (died 1504); in office until 1504",
+   "mc": "FR",
+   "loc": "Bazas"
   },
   {
    "i": "tp1r3787436x23311",
@@ -121791,23 +121205,6 @@
    "loc": "Patti"
   },
   {
-   "i": "tp1r3175289x867059",
-   "l": "Jean de Bonald becomes Bishop of Bazas",
-   "y": 1486,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3175289",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.212,
-   "la": 44.431,
-   "m": 2,
-   "dd": 25,
-   "d": "Roman Catholic bishop (died 1504)",
-   "mc": "FR",
-   "loc": "Bazas"
-  },
-  {
    "i": "tp1r60648838x874705",
    "l": "Pons de Salignac becomes Bishop of Sarlat",
    "y": 1486,
@@ -121874,6 +121271,24 @@
    "mc": "FR",
    "w": "Jean d'Espinay (bishop)",
    "loc": "Mirepoix"
+  },
+  {
+   "i": "tp1r1459939x837110",
+   "l": "Friedrich von Zollern becomes Bishop of Augsburg",
+   "y": 1486,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1459939",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 10.898,
+   "la": 48.369,
+   "m": 3,
+   "dd": 21,
+   "d": "Roman Catholic bishop",
+   "mc": "DE",
+   "w": "Friedrich von Hohenzollern",
+   "loc": "Augsburg"
   },
   {
    "i": "tp1r1975026x1267695",
@@ -122068,7 +121483,7 @@
    "loc": "Foligno"
   },
   {
-   "i": "tp1r16206798x23311",
+   "i": "tp1r16206798x23311x73341",
    "l": "Sir William Whorne becomes Lord Mayor of London",
    "y": 1487,
    "t": "politics",
@@ -123516,22 +122931,6 @@
    "loc": "Aquileia"
   },
   {
-   "i": "tp1r1236821x836894",
-   "l": "Ermolao Barbaro becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1491,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1236821",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Italian diplomat (1453-1493); in office until 1493",
-   "mc": "IT",
-   "w": "Ermolao Barbaro",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r15646990x283254",
    "l": "Renée de Bourbon becomes Abbess of Fontevraud",
    "y": 1491,
@@ -123608,7 +123007,7 @@
    "loc": "Sibiu"
   },
   {
-   "i": "tp1r3787436x23311",
+   "i": "tp1r3787436x23311x73341",
    "l": "Hugh Clopton becomes Lord Mayor of London",
    "y": 1491,
    "t": "politics",
@@ -123950,7 +123349,7 @@
    "loc": "Nardò"
   },
   {
-   "i": "tp1r101513262x23311",
+   "i": "tp1r101513262x23311x73341",
    "l": "William Martyn becomes Lord Mayor of London",
    "y": 1492,
    "t": "politics",
@@ -124411,21 +123810,6 @@
    "loc": "Tours"
   },
   {
-   "i": "tp1r12371089x874960",
-   "l": "Nikolaus Roddendorp becomes Bishop of Reval",
-   "y": 1493,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12371089",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop, residing in Tallinn, Estonia (died 1509); in office until 1509",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
-  },
-  {
    "i": "tp1r2325125x866778",
    "l": "Paolo Fregoso becomes Bishop of Ajaccio",
    "y": 1493,
@@ -124440,21 +123824,6 @@
    "mc": "FR",
    "w": "Paolo di Campofregoso",
    "loc": "Ajaccio"
-  },
-  {
-   "i": "tp1r3876555x836894",
-   "l": "Nicolò Donà becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1493,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3876555",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Roman Catholic patriarch; in office until 1497",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
   },
   {
    "i": "tp1r25460134x168404",
@@ -124526,6 +123895,23 @@
    "mc": "ES",
    "w": "Hernando de Talavera",
    "loc": "Granada"
+  },
+  {
+   "i": "tp1r12371089x874960",
+   "l": "Nikolaus Roddendorp becomes Bishop of Reval",
+   "y": 1493,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12371089",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 3,
+   "dd": 6,
+   "d": "Roman Catholic bishop, residing in Tallinn, Estonia (died 1509)",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
   },
   {
    "i": "tp1r2425715x23774082",
@@ -126095,22 +125481,6 @@
    "loc": "City of London"
   },
   {
-   "i": "tp1r582339x836894",
-   "l": "Domenico Grimani becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1497,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q582339",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Catholic cardinal; in office until 1517",
-   "mc": "IT",
-   "w": "Domenico Grimani",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r58692884x869310",
    "l": "Pedro Vaz Gavião becomes Bishop of Guarda",
    "y": 1497,
@@ -126223,6 +125593,23 @@
    "d": "Sammarinese politician",
    "mc": "SM",
    "loc": "San Marino"
+  },
+  {
+   "i": "tp1r3695140x111419916",
+   "l": "Cosimo de' Pazzi becomes Bishop of Arezzo",
+   "y": 1497,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3695140",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 11.878,
+   "la": 43.463,
+   "m": 4,
+   "dd": 17,
+   "d": "philosopher, bishop and publisher (fl. 1508)",
+   "mc": "IT",
+   "loc": "Arezzo"
   },
   {
    "i": "tp1r1782127x769380",
@@ -126975,21 +126362,6 @@
    "loc": "Freising Cathedral"
   },
   {
-   "i": "tp1r12365412x389360",
-   "l": "Johannes von der Rope becomes Bishop of Dorpat",
-   "y": 1499,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12365412",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "d": "Roman Catholic bishop (died 1505); in office until 1505",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
-  },
-  {
    "i": "tp1r1904208x247175",
    "l": "Martin Karith becomes Bishop of Kammin",
    "y": 1499,
@@ -127101,6 +126473,23 @@
    "d": "Roman Catholic bishop; in office until 1526",
    "mc": "FR",
    "loc": "Maguelone"
+  },
+  {
+   "i": "tp1r12365412x389360",
+   "l": "Johannes von der Rope becomes Bishop of Dorpat",
+   "y": 1499,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12365412",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 26.715,
+   "la": 58.38,
+   "m": 3,
+   "dd": 20,
+   "d": "Roman Catholic bishop (died 1505)",
+   "mc": "EE",
+   "loc": "Bishopric of Dorpat"
   },
   {
    "i": "tp1r60834812x868295",
@@ -127939,7 +127328,7 @@
    "loc": "León"
   },
   {
-   "i": "tp1r16204972x23311",
+   "i": "tp1r16204972x23311x73341",
    "l": "John Shaa becomes Lord Mayor of London",
    "y": 1501,
    "t": "politics",
@@ -127953,21 +127342,6 @@
    "mc": "GB",
    "w": "John Shaa",
    "loc": "City of London"
-  },
-  {
-   "i": "tp1r16404634x870877",
-   "l": "Heinrich II. Basedow becomes Bishop of Courland",
-   "y": 1501,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16404634",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.0,
-   "la": 57.0,
-   "d": "bishop of Courland (died 1523); in office until 1523",
-   "mc": "LV",
-   "loc": "Courland"
   },
   {
    "i": "tp1r2027592x871289",
@@ -128483,7 +127857,7 @@
    "loc": "Gouda"
   },
   {
-   "i": "tp1r51658484x23311",
+   "i": "tp1r51658484x23311x73341",
    "l": "Bartholomew Reade becomes Lord Mayor of London",
    "y": 1502,
    "t": "politics",
@@ -129460,6 +128834,21 @@
    "loc": "Jerusalem"
   },
   {
+   "i": "tp1r17630692x649855",
+   "l": "Jacques de Beaune de Semblançay becomes Bishop of Vannes",
+   "y": 1504,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q17630692",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -2.762,
+   "la": 47.655,
+   "d": "Roman Catholic bishop; in office until 1511",
+   "mc": "FR",
+   "loc": "Vannes"
+  },
+  {
    "i": "tp1r3620248x740783",
    "l": "Antonio Surian becomes Patriarch of Venice",
    "y": 1504,
@@ -129831,23 +129220,6 @@
    "loc": "San Marino"
   },
   {
-   "i": "tp1r17630692x649855",
-   "l": "Jacques de Beaune de Semblançay becomes Bishop of Vannes",
-   "y": 1504,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q17630692",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -2.762,
-   "la": 47.655,
-   "m": 10,
-   "dd": 14,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Vannes"
-  },
-  {
    "i": "tp1r1220594x1365579",
    "l": "Diego Deza becomes Archbishop of Seville",
    "y": 1504,
@@ -129965,21 +129337,6 @@
    "dd": 22,
    "mc": "FR",
    "loc": "Aix-en-Provence"
-  },
-  {
-   "i": "tp1r12362988x389360",
-   "l": "Gerhard Schrowe becomes Bishop of Dorpat",
-   "y": 1505,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12362988",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "d": "bishop of Dorpat (died 1513); in office until 1513",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
   },
   {
    "i": "tp1r1563911x787336",
@@ -130485,6 +129842,23 @@
    "loc": "Vic"
   },
   {
+   "i": "tp1r12362988x389360",
+   "l": "Gerhard Schrowe becomes Bishop of Dorpat",
+   "y": 1505,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12362988",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 26.715,
+   "la": 58.38,
+   "m": 12,
+   "dd": 22,
+   "d": "bishop of Dorpat (died 1513)",
+   "mc": "EE",
+   "loc": "Bishopric of Dorpat"
+  },
+  {
    "i": "tp1r116045493x892526",
    "l": "Peter Sickinghe becomes Mayor of Groningen",
    "y": 1506,
@@ -130676,24 +130050,6 @@
    "loc": "Città di Castello"
   },
   {
-   "i": "tp1r697758x158835",
-   "l": "Érard de La Marck becomes Bishop of Liege",
-   "y": 1506,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q697758",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.571,
-   "la": 50.64,
-   "m": 2,
-   "dd": 25,
-   "d": "prince-bishop of Liège, Belgium; in office until 1538",
-   "mc": "BE",
-   "w": "Érard de la Marck",
-   "loc": "Liège"
-  },
-  {
    "i": "tp1r3086183x876593",
    "l": "François de Dinteville becomes Bishop of Sisteron",
    "y": 1506,
@@ -130761,6 +130117,22 @@
    "mc": "IT",
    "w": "Antonio Castriani",
    "loc": "Cagli"
+  },
+  {
+   "i": "tp1r98104735x238",
+   "l": "Camillo di Menetto Bonelli becomes Captain Regent of San Marino",
+   "y": 1506,
+   "t": "politics",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q98104735",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.448,
+   "la": 43.932,
+   "m": 4,
+   "dd": 11,
+   "mc": "SM",
+   "loc": "San Marino"
   },
   {
    "i": "tp1r3852435x996691",
@@ -131120,6 +130492,23 @@
    "loc": "Nantes"
   },
   {
+   "i": "tp1r22248804x603125",
+   "l": "François de Luxembourg becomes Bishop of Le Mans",
+   "y": 1507,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q22248804",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 0.197,
+   "la": 48.004,
+   "m": 1,
+   "dd": 27,
+   "d": "Bishop of Le Mans until 1509",
+   "mc": "FR",
+   "loc": "Le Mans"
+  },
+  {
    "i": "tp1r3573815x1365397",
    "l": "Yves Mahyeuc becomes Bishop of Rennes",
    "y": 1507,
@@ -131458,24 +130847,6 @@
    "loc": "Avellino"
   },
   {
-   "i": "tp1r697758x867829",
-   "l": "Érard de La Marck becomes Bishop of Chartres",
-   "y": 1507,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q697758",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.488,
-   "la": 48.447,
-   "m": 11,
-   "dd": 5,
-   "d": "prince-bishop of Liège, Belgium; in office until 1525",
-   "mc": "FR",
-   "w": "Érard de la Marck",
-   "loc": "Chartres"
-  },
-  {
    "i": "tp1r363162x5422103",
    "l": "Giovanni Battista Pallavicino becomes Bishop of Cavaillon",
    "y": 1507,
@@ -131607,7 +130978,7 @@
    "loc": "Mainz"
   },
   {
-   "i": "tp1r7609598x23311",
+   "i": "tp1r7609598x23311x73341",
    "l": "Stephen Jenyns becomes Lord Mayor of London",
    "y": 1508,
    "t": "politics",
@@ -132031,37 +131402,6 @@
    "loc": "Cartagena"
   },
   {
-   "i": "tp1r106342x1930774",
-   "l": "Jasper Linde becomes Archbishop of Riga",
-   "y": 1509,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q106342",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.107,
-   "la": 56.947,
-   "d": "Roman Catholic archbishop of Riga (died 1524); in office until 1524",
-   "mc": "LV",
-   "w": "Jasper Linde",
-   "loc": "Riga"
-  },
-  {
-   "i": "tp1r12363064x874960",
-   "l": "Gottschalk Hagen becomes Bishop of Reval",
-   "y": 1509,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12363064",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop (died 1513); in office until 1513",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
-  },
-  {
    "i": "tp1r2259012x871357",
    "l": "Bandinello Sauli becomes Bishop of Locri-Gerace",
    "y": 1509,
@@ -132311,22 +131651,21 @@
    "loc": "San Marino"
   },
   {
-   "i": "tp1r106342x15471939",
-   "l": "Jasper Linde becomes Prince-Archbishop of Riga",
+   "i": "tp1r12363064x874960",
+   "l": "Gottschalk Hagen becomes Bishop of Reval",
    "y": 1509,
    "t": "religion",
    "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q106342",
+   "src": "https://www.wikidata.org/wiki/Q12363064",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 24.107,
-   "la": 56.947,
+   "lo": 24.75,
+   "la": 59.433,
    "m": 5,
-   "dd": 23,
-   "d": "Roman Catholic archbishop of Riga (died 1524)",
-   "mc": "LV",
-   "w": "Jasper Linde",
-   "loc": "Riga"
+   "dd": 4,
+   "d": "Roman Catholic bishop (died 1513)",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
   },
   {
    "i": "tp1r27758848x540365",
@@ -132553,7 +131892,7 @@
    "loc": "Seret"
   },
   {
-   "i": "tp1r16200337x23311",
+   "i": "tp1r16200337x23311x73341",
    "l": "Henry Keble becomes Lord Mayor of London",
    "y": 1510,
    "t": "politics",
@@ -134526,21 +133865,6 @@
    "loc": "Aquino"
   },
   {
-   "i": "tp1r12360594x389360",
-   "l": "Christian Bomhower becomes Abbot of Dorpat",
-   "y": 1514,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12360594",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "d": "Roman Catholic bishop (1449-1518); in office until 1518",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
-  },
-  {
    "i": "tp1r24254940x23311",
    "l": "John Brydges becomes Sheriff of the City of London",
    "y": 1514,
@@ -134604,7 +133928,7 @@
    "loc": "Monemvasia"
   },
   {
-   "i": "tp1r5542568x23311",
+   "i": "tp1r5542568x23311x73341",
    "l": "George Monoux becomes Lord Mayor of London",
    "y": 1514,
    "t": "politics",
@@ -134652,6 +133976,23 @@
    "dd": 4,
    "mc": "FR",
    "loc": "Tours"
+  },
+  {
+   "i": "tp1r12360595x874960",
+   "l": "Christian Czernekow becomes Bishop of Reval",
+   "y": 1514,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12360595",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 2,
+   "dd": 6,
+   "d": "Roman Catholic clergyman (fl. 16. century)",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
   },
   {
    "i": "tp1r206512x3618594",
@@ -134724,23 +134065,6 @@
    "mc": "CY",
    "w": "Marco Cornaro (cardinal)",
    "loc": "Limassol"
-  },
-  {
-   "i": "tp1r826269x1231403",
-   "l": "Bernardo Clesio becomes Bishop of Trento",
-   "y": 1514,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q826269",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.121,
-   "la": 46.07,
-   "m": 6,
-   "d": "Catholic cardinal",
-   "mc": "IT",
-   "w": "Bernardo Clesio",
-   "loc": "Trento"
   },
   {
    "i": "tp1r2420669x877847",
@@ -134968,6 +134292,24 @@
    "loc": "York"
   },
   {
+   "i": "tp1r8004670x3618594",
+   "l": "William Atwater becomes Bishop of Lincoln",
+   "y": 1514,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q8004670",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -0.55,
+   "la": 53.25,
+   "m": 9,
+   "dd": 15,
+   "d": "English bishop",
+   "mc": "GB",
+   "w": "William Atwater (bishop)",
+   "loc": "Lincoln"
+  },
+  {
    "i": "tp1r3606765x9302097",
    "l": "Agostino Giustiniani becomes Bishop of Nebbio",
    "y": 1514,
@@ -135036,6 +134378,21 @@
    "mc": "FR",
    "w": "Antoine Bohier Du Prat",
    "loc": "Bourges"
+  },
+  {
+   "i": "tp1r16027511x866881",
+   "l": "Amedeo Berruti becomes Bishop of Aosta",
+   "y": 1515,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16027511",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 7.321,
+   "la": 45.737,
+   "d": "Bishop of Aosta until 1525",
+   "mc": "IT",
+   "loc": "Aosta"
   },
   {
    "i": "tp1r2712060x2116598",
@@ -135341,22 +134698,6 @@
    "mc": "IT",
    "w": "Biagio Caropipe",
    "loc": "Cerreto Sannita"
-  },
-  {
-   "i": "tp1r16027511x866881",
-   "l": "Amedeo Berruti becomes Bishop of Aosta",
-   "y": 1515,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16027511",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.321,
-   "la": 45.737,
-   "m": 6,
-   "dd": 13,
-   "mc": "IT",
-   "loc": "Aosta"
   },
   {
    "i": "tp1r30731130x1426608",
@@ -136031,22 +135372,6 @@
    "loc": "León"
   },
   {
-   "i": "tp1r1898567x836894",
-   "l": "Marino Grimani becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1517,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1898567",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Catholic cardinal; in office until 1527",
-   "mc": "IT",
-   "w": "Marino Grimani (cardinal)",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r4116132x491507",
    "l": "Hayır Bey becomes Beylerbey of Egypt",
    "y": 1517,
@@ -136110,7 +135435,7 @@
    "loc": "Milan"
   },
   {
-   "i": "tp1r7789414x23311",
+   "i": "tp1r7789414x23311x73341",
    "l": "Thomas Exmewe becomes Lord Mayor of London",
    "y": 1517,
    "t": "politics",
@@ -136232,6 +135557,24 @@
    "mc": "IT",
    "w": "Ferdinando Ponzetti",
    "loc": "Molfetta"
+  },
+  {
+   "i": "tp1r31214656x689085",
+   "l": "Andrea Cibo becomes Bishop of Latina-Terracina-Sezze-Priverno",
+   "y": 1517,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q31214656",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.904,
+   "la": 41.467,
+   "m": 4,
+   "dd": 20,
+   "d": "Roman Catholic bishop",
+   "mc": "IT",
+   "w": "Andrea Cibo",
+   "loc": "Latina"
   },
   {
    "i": "tp1r682478x4121630",
@@ -136455,7 +135798,7 @@
    "loc": "Vadstena Abbey"
   },
   {
-   "i": "tp1r7792618x23311",
+   "i": "tp1r7792618x23311x73341",
    "l": "Thomas Murfyn becomes Lord Mayor of London",
    "y": 1518,
    "t": "politics",
@@ -136967,23 +136310,6 @@
    "loc": "Paris"
   },
   {
-   "i": "tp1r3160216x873021",
-   "l": "Jacques d'Albret becomes Bishop of Nevers",
-   "y": 1519,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3160216",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.157,
-   "la": 46.992,
-   "m": 3,
-   "dd": 14,
-   "d": "French prelate, bishop of Nevers",
-   "mc": "FR",
-   "loc": "Nevers"
-  },
-  {
    "i": "tp1r3455484x877701",
    "l": "Réginald de Martigny becomes Bishop of Vabres",
    "y": 1519,
@@ -137067,6 +136393,23 @@
    "mc": "IT",
    "w": "Thomas Cajetan",
    "loc": "Gaeta"
+  },
+  {
+   "i": "tp1r3160216x873021",
+   "l": "Jacques d'Albret becomes Bishop of Nevers",
+   "y": 1519,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3160216",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.157,
+   "la": 46.992,
+   "m": 4,
+   "dd": 15,
+   "d": "French prelate, bishop of Nevers; in office until 1539",
+   "mc": "FR",
+   "loc": "Nevers"
   },
   {
    "i": "tp1r1524552x3618593",
@@ -137291,7 +136634,7 @@
    "loc": "Nice"
   },
   {
-   "i": "tp1r24254940x23311",
+   "i": "tp1r24254940x23311x73341",
    "l": "John Brydges becomes Lord Mayor of London",
    "y": 1520,
    "t": "politics",
@@ -137698,6 +137041,22 @@
    "loc": "Antwerp"
   },
   {
+   "i": "tp1r3172000x937969",
+   "l": "Jean Ferrier II becomes Archbishop of Arles",
+   "y": 1521,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3172000",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.629,
+   "la": 43.677,
+   "d": "Roman Catholic archbishop; in office until 1550",
+   "mc": "FR",
+   "w": "Jean Ferrier II",
+   "loc": "Arles"
+  },
+  {
    "i": "tp1r32979118x182492",
    "l": "Dietrich von Hardenberg becomes Bishop of Brandenburg",
    "y": 1521,
@@ -137779,24 +137138,6 @@
    "d": "French diplomat",
    "mc": "FR",
    "loc": "Bazas"
-  },
-  {
-   "i": "tp1r3172000x937969",
-   "l": "Jean Ferrier II becomes Archbishop of Arles",
-   "y": 1521,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3172000",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
-   "m": 1,
-   "dd": 17,
-   "d": "Roman Catholic archbishop",
-   "mc": "FR",
-   "w": "Jean Ferrier II",
-   "loc": "Arles"
   },
   {
    "i": "tp1r27493863x876199",
@@ -138129,8 +137470,8 @@
    "loc": "Karlino"
   },
   {
-   "i": "tp1r60648550x874705",
-   "l": "Georges de Castelnau becomes Bishop of  Périgueux",
+   "i": "tp1r60648550x874705x60543889",
+   "l": "Georges de Castelnau becomes Bishop of Périgueux",
    "y": 1521,
    "t": "religion",
    "s": 1,
@@ -138256,7 +137597,7 @@
    "loc": "Cairo"
   },
   {
-   "i": "tp1r6249802x23311",
+   "i": "tp1r6249802x23311x73341",
    "l": "John Mundy becomes Lord Mayor of London",
    "y": 1522,
    "t": "politics",
@@ -138450,23 +137791,7 @@
   },
   {
    "i": "tp1r60648473x874705",
-   "l": "Jacques de Castelnau becomes Bishop of Périgueux et Sarlat",
-   "y": 1522,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q60648473",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.718,
-   "la": 45.184,
-   "m": 12,
-   "dd": 22,
-   "mc": "FR",
-   "loc": "Périgueux"
-  },
-  {
-   "i": "tp1r60648473x874705",
-   "l": "Jacques de Castelnau becomes Bishop of  Périgueux",
+   "l": "Jacques de Castelnau becomes Bishop of Périgueux",
    "y": 1522,
    "t": "religion",
    "s": 1,
@@ -139048,21 +138373,6 @@
    "loc": "Skara"
   },
   {
-   "i": "tp1r16405762x870877",
-   "l": "Hermann Ronneberg becomes Bishop of Courland",
-   "y": 1524,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16405762",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.0,
-   "la": 57.0,
-   "d": "bishop of the Roman Catholic Church resided in Livonia (died 1539); in office until 1540",
-   "mc": "LV",
-   "loc": "Courland"
-  },
-  {
    "i": "tp1r3761214x740783",
    "l": "Gerolamo Querini becomes Patriarch of Venice",
    "y": 1524,
@@ -139110,6 +138420,23 @@
    "mc": "IT",
    "w": "Niccolò Ridolfi",
    "loc": "Florence"
+  },
+  {
+   "i": "tp1r2856835x866855",
+   "l": "Antoine de Bar becomes Bishop of Angoulême",
+   "y": 1524,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2856835",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 0.159,
+   "la": 45.649,
+   "m": 1,
+   "dd": 14,
+   "d": "Roman Catholic archbishop",
+   "mc": "FR",
+   "loc": "Angoulême"
   },
   {
    "i": "tp1r3945940x1365541",
@@ -139537,21 +138864,6 @@
    "loc": "Ravenna"
   },
   {
-   "i": "tp1r12362961x874960",
-   "l": "Georg von Tiesenhausen becomes Bishop of Reval",
-   "y": 1525,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12362961",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop (died 1530); in office until 1530",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
-  },
-  {
    "i": "tp1r1582010x44171",
    "l": "Hans Rev becomes Bishop of Oslo",
    "y": 1525,
@@ -139631,7 +138943,7 @@
    "loc": "Milan"
   },
   {
-   "i": "tp1r61911559x23311",
+   "i": "tp1r61911559x23311x73341",
    "l": "John Alleyn becomes Lord Mayor of London",
    "y": 1525,
    "t": "politics",
@@ -139715,24 +139027,6 @@
    "loc": "Chartres"
   },
   {
-   "i": "tp1r2170060x178858",
-   "l": "Charles de Croÿ becomes Bishop of Tournai",
-   "y": 1525,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2170060",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.388,
-   "la": 50.606,
-   "m": 3,
-   "dd": 29,
-   "d": "Roman Catholic bishop (1505-1564)",
-   "mc": "BE",
-   "w": "Charles de Croÿ",
-   "loc": "Tournai"
-  },
-  {
    "i": "tp1r55420227x25112814",
    "l": "Felice de Massimi becomes Bishop of Città Ducale",
    "y": 1525,
@@ -139770,23 +139064,7 @@
   },
   {
    "i": "tp1r3175643x874705",
-   "l": "Jean de Plas becomes Bishop of Périgueux et Sarlat",
-   "y": 1525,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3175643",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.718,
-   "la": 45.184,
-   "m": 4,
-   "dd": 23,
-   "mc": "FR",
-   "loc": "Périgueux"
-  },
-  {
-   "i": "tp1r3175643x874705",
-   "l": "Jean de Plas becomes Bishop of  Périgueux",
+   "l": "Jean de Plas becomes Bishop of Périgueux",
    "y": 1525,
    "t": "religion",
    "s": 1,
@@ -139817,6 +139095,24 @@
    "d": "Roman Catholic bishop",
    "mc": "IT",
    "loc": "Asti"
+  },
+  {
+   "i": "tp1r2170060x178858",
+   "l": "Charles de Croÿ becomes Bishop of Tournai",
+   "y": 1525,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2170060",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.388,
+   "la": 50.606,
+   "m": 5,
+   "dd": 29,
+   "d": "Roman Catholic bishop (1505-1564); in office until 1564",
+   "mc": "BE",
+   "w": "Charles de Croÿ",
+   "loc": "Tournai"
   },
   {
    "i": "tp1r55418298x23725735",
@@ -139889,6 +139185,40 @@
    "mc": "ES",
    "w": "Pedro Sarmiento (cardinal)",
    "loc": "Palencia"
+  },
+  {
+   "i": "tp1r12362961x874960",
+   "l": "Georg von Tiesenhausen becomes Bishop of Reval",
+   "y": 1525,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12362961",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 7,
+   "dd": 21,
+   "d": "Roman Catholic bishop (died 1530); in office until 1530",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
+  },
+  {
+   "i": "tp1r64779781x25112779",
+   "l": "Antonio Sassolino becomes Bishop of Minervino Murge",
+   "y": 1525,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q64779781",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 16.083,
+   "la": 41.1,
+   "m": 7,
+   "dd": 21,
+   "d": "Roman Catholic bishop",
+   "mc": "IT",
+   "loc": "Minervino Murge"
   },
   {
    "i": "tp1r3427024x654701",
@@ -141295,21 +140625,6 @@
    "loc": "Monastery of Saint Vincent, Breslau"
   },
   {
-   "i": "tp1r1461146x836894",
-   "l": "Marco Grimani becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1529,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1461146",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Roman Catholic patriarch of Aquileia (1494-1544); in office until 1535",
-   "mc": "IT",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r22694659x315482",
    "l": "Johann III. Wolf becomes Abbot of Ebrach Abbey",
    "y": 1529,
@@ -142283,21 +141598,6 @@
    "loc": "Ciudad Rodrigo"
   },
   {
-   "i": "tp1r12365377x874960",
-   "l": "Johann Roterd becomes Bishop of Reval",
-   "y": 1531,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12365377",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop (died 1536); in office until 1536",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
-  },
-  {
    "i": "tp1r157077x622783",
    "l": "Mary of Hungary becomes Governor of the Spanish Netherlands",
    "y": 1531,
@@ -142583,7 +141883,7 @@
    "loc": "Périgueux"
   },
   {
-   "i": "tp1r3175643x867059",
+   "i": "tp1r3175643x1364185",
    "l": "Jean de Plas becomes Bishop of Bazas",
    "y": 1531,
    "t": "religion",
@@ -142616,6 +141916,23 @@
    "mc": "PL",
    "w": "Jan Chojeński",
    "loc": "Przemyśl"
+  },
+  {
+   "i": "tp1r12365377x874960",
+   "l": "Johann Roterd becomes Bishop of Reval",
+   "y": 1531,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12365377",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 8,
+   "dd": 30,
+   "d": "Roman Catholic bishop (died 1536); in office until 1535",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
   },
   {
    "i": "tp1r561050x34",
@@ -142806,6 +142123,21 @@
    "d": "Roman Catholic bishop; in office until 1559",
    "mc": "FR",
    "loc": "Abbey of Saint-Gilles"
+  },
+  {
+   "i": "tp1r3615552x770085",
+   "l": "Andrea Buondelmonti becomes Archbishop of Florence",
+   "y": 1532,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3615552",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 11.254,
+   "la": 43.771,
+   "d": "Roman Catholic archbishop; in office until 1542",
+   "mc": "IT",
+   "loc": "Florence"
   },
   {
    "i": "tp1r45889543x5836",
@@ -143223,23 +142555,6 @@
    "loc": "Paris"
   },
   {
-   "i": "tp1r3615552x770085",
-   "l": "Andrea Buondelmonti becomes Archbishop of Florence",
-   "y": 1532,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3615552",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.254,
-   "la": 43.771,
-   "m": 10,
-   "dd": 11,
-   "d": "Roman Catholic archbishop",
-   "mc": "IT",
-   "loc": "Florence"
-  },
-  {
    "i": "tp1r64780694x735439",
    "l": "Miguel Torcella becomes Bishop of Alife–Caiazzo",
    "y": 1532,
@@ -143352,22 +142667,6 @@
    "mc": "GB",
    "w": "John Hogeson",
    "loc": "York"
-  },
-  {
-   "i": "tp1r70801x2843",
-   "l": "Jürgen Wullenwever becomes Mayor of Lübeck",
-   "y": 1533,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q70801",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.686,
-   "la": 53.87,
-   "d": "Mayor of Lubeck (1488-1537); in office until 1535",
-   "mc": "DE",
-   "w": "Jürgen Wullenwever",
-   "loc": "Lübeck"
   },
   {
    "i": "tp1r3378919x866855",
@@ -144158,6 +143457,22 @@
    "loc": "Veruela Abbey"
   },
   {
+   "i": "tp1r4498846x874721",
+   "l": "Jan Chojeński becomes Bishop of Płock",
+   "y": 1535,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q4498846",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 19.7,
+   "la": 52.55,
+   "d": "Polish bishop",
+   "mc": "PL",
+   "w": "Jan Chojeński",
+   "loc": "Płock"
+  },
+  {
    "i": "tp1r6239316x5622023",
    "l": "John Hilsey becomes Anglican Bishop of Rochester",
    "y": 1535,
@@ -144519,24 +143834,6 @@
    "loc": "Castro, Lazio"
   },
   {
-   "i": "tp1r4498846x874721",
-   "l": "Jan Chojeński becomes Bishop of Płock",
-   "y": 1535,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4498846",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 19.7,
-   "la": 52.55,
-   "m": 10,
-   "dd": 27,
-   "d": "Polish bishop",
-   "mc": "PL",
-   "w": "Jan Chojeński",
-   "loc": "Płock"
-  },
-  {
    "i": "tp1r515151x1364553",
    "l": "Andrzej Krzycki becomes Archbishop of Gniezno",
    "y": 1535,
@@ -144622,21 +143919,6 @@
    "dd": 15,
    "mc": "FR",
    "loc": "Saint-Malo"
-  },
-  {
-   "i": "tp1r12359603x874960",
-   "l": "Arnold Annebat becomes Bishop of Reval",
-   "y": 1536,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12359603",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.75,
-   "la": 59.433,
-   "d": "Roman Catholic bishop (died 1551); in office until 1551",
-   "mc": "EE",
-   "loc": "Roman Catholic Diocese of Reval"
   },
   {
    "i": "tp1r1506702x259933",
@@ -144746,7 +144028,7 @@
    "loc": "La Rochelle"
   },
   {
-   "i": "tp1r7288239x23311",
+   "i": "tp1r7288239x23311x73341",
    "l": "Ralph Warren becomes Lord Mayor of London",
    "y": 1536,
    "t": "politics",
@@ -145042,6 +144324,23 @@
    "loc": "Lodi"
   },
   {
+   "i": "tp1r12359603x874960",
+   "l": "Arnold Annebat becomes Bishop of Reval",
+   "y": 1536,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12359603",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 24.75,
+   "la": 59.433,
+   "m": 9,
+   "dd": 1,
+   "d": "Roman Catholic bishop (died 1551); in office until 1550",
+   "mc": "EE",
+   "loc": "Roman Catholic Diocese of Reval"
+  },
+  {
    "i": "tp1r30303352x876058",
    "l": "Juan Fernando Angulo becomes Bishop of Santa Marta",
    "y": 1536,
@@ -145239,7 +144538,7 @@
    "loc": "Pesaro"
   },
   {
-   "i": "tp1r7326075x23311",
+   "i": "tp1r7326075x23311x73341",
    "l": "Richard Gresham becomes Lord Mayor of London",
    "y": 1537,
    "t": "politics",
@@ -146382,23 +145681,6 @@
    "loc": "Vác"
   },
   {
-   "i": "tp1r3340229x538928",
-   "l": "Nicolas Dangu becomes Bishop of Séez",
-   "y": 1539,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3340229",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.171,
-   "la": 48.605,
-   "m": 6,
-   "dd": 9,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Sées"
-  },
-  {
    "i": "tp1r3384831x174451",
    "l": "Pierre Duchâtel becomes Bishop of Tulle",
    "y": 1539,
@@ -146613,6 +145895,23 @@
    "loc": "Chełm"
   },
   {
+   "i": "tp1r27493873x876199",
+   "l": "Dionisio de Avila becomes Bishop of Santorini",
+   "y": 1539,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q27493873",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 25.433,
+   "la": 36.415,
+   "m": 10,
+   "dd": 29,
+   "d": "Roman Catholic bishop; in office until 1552",
+   "w": "Dionisio de Avila",
+   "loc": "Santorini"
+  },
+  {
    "i": "tp1r3195647x11361526",
    "l": "Sebastián Ramírez de Fuenleal becomes Bishop of León",
    "y": 1539,
@@ -146685,7 +145984,7 @@
    "loc": "Teramo"
   },
   {
-   "i": "tp1r118501299x23311",
+   "i": "tp1r118501299x23311x73341",
    "l": "William Roche becomes Lord Mayor of London",
    "y": 1540,
    "t": "politics",
@@ -148189,22 +147488,6 @@
    "loc": "Bishopric of Dorpat"
   },
   {
-   "i": "tp1r69176x837110",
-   "l": "Otto Truchsess von Waldburg becomes Bishop of Augsburg",
-   "y": 1543,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q69176",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.898,
-   "la": 48.369,
-   "d": "Catholic cardinal; in office until 1573",
-   "mc": "DE",
-   "w": "Otto Truchsess von Waldburg",
-   "loc": "Augsburg"
-  },
-  {
    "i": "tp1r50421091x2216411",
    "l": "Gonzalo Martel de la Puente y Guzmán becomes Mayor of Panama",
    "y": 1543,
@@ -148323,6 +147606,24 @@
    "dd": 4,
    "mc": "IT",
    "loc": "Aquino"
+  },
+  {
+   "i": "tp1r69176x837110",
+   "l": "Otto Truchsess von Waldburg becomes Bishop of Augsburg",
+   "y": 1543,
+   "t": "religion",
+   "s": 3,
+   "src": "https://www.wikidata.org/wiki/Q69176",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 10.898,
+   "la": 48.369,
+   "m": 5,
+   "dd": 10,
+   "d": "Catholic cardinal",
+   "mc": "DE",
+   "w": "Otto Truchsess von Waldburg",
+   "loc": "Augsburg"
   },
   {
    "i": "tp1r2881580x875304",
@@ -148747,7 +148048,7 @@
    "loc": "Rochester"
   },
   {
-   "i": "tp1r8014374x23311",
+   "i": "tp1r8014374x23311x73341",
    "l": "William Laxton becomes Lord Mayor of London",
    "y": 1544,
    "t": "politics",
@@ -148922,23 +148223,6 @@
    "loc": "Pamiers"
   },
   {
-   "i": "tp1r473699x389360",
-   "l": "Jobst von der Recke becomes Bishop of Dorpat",
-   "y": 1544,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q473699",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 26.715,
-   "la": 58.38,
-   "m": 4,
-   "dd": 21,
-   "d": "Roman Catholic bishop (died 1567); in office until 1554",
-   "mc": "EE",
-   "loc": "Bishopric of Dorpat"
-  },
-  {
    "i": "tp1r24935344x873120",
    "l": "Giovanni Battista Provana becomes Bishop of Nice",
    "y": 1544,
@@ -149081,7 +148365,24 @@
    "loc": "San Marino"
   },
   {
-   "i": "tp1r2851485x867059",
+   "i": "tp1r98105739x238",
+   "l": "Vincenzo Gombertini becomes Captain Regent of San Marino",
+   "y": 1544,
+   "t": "politics",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q98105739",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.448,
+   "la": 43.932,
+   "m": 10,
+   "dd": 11,
+   "d": "Captain Regent of San Marino until 1545",
+   "mc": "SM",
+   "loc": "San Marino"
+  },
+  {
+   "i": "tp1r2851485x1364185",
    "l": "Annet de Plas becomes Bishop of Bazas",
    "y": 1544,
    "t": "religion",
@@ -149092,7 +148393,8 @@
    "lo": -0.212,
    "la": 44.431,
    "m": 10,
-   "dd": 22,
+   "dd": 20,
+   "d": "Bishop of Bazas until 1554",
    "mc": "FR",
    "loc": "Bazas"
   },
@@ -150275,7 +149577,7 @@
    "loc": "Lincoln"
   },
   {
-   "i": "tp1r6236290x23311",
+   "i": "tp1r6236290x23311x73341",
    "l": "John Gresham becomes Lord Mayor of London",
    "y": 1547,
    "t": "politics",
@@ -151368,7 +150670,7 @@
    "loc": "Rochester"
   },
   {
-   "i": "tp1r7372144x23311",
+   "i": "tp1r7372144x23311x73341",
    "l": "Rowland Hill becomes Lord Mayor of London",
    "y": 1549,
    "t": "politics",
@@ -151766,7 +151068,7 @@
    "loc": "Lebus"
   },
   {
-   "i": "tp1r18160401x23311",
+   "i": "tp1r18160401x23311x73341",
    "l": "Andrew Judde becomes Lord Mayor of London",
    "y": 1550,
    "t": "politics",
@@ -153307,7 +152609,7 @@
    "loc": "Mexico City"
   },
   {
-   "i": "tp1r2428137x23311",
+   "i": "tp1r2428137x23311x73341",
    "l": "Thomas White becomes Lord Mayor of London",
    "y": 1553,
    "t": "politics",
@@ -154074,7 +153376,7 @@
    "loc": "Orvieto"
   },
   {
-   "i": "tp1r96352x389360",
+   "i": "tp1r96352x389360x113323156",
    "l": "Hermann Wesel becomes Bishop of Dorpat",
    "y": 1554,
    "t": "religion",
@@ -154299,6 +153601,21 @@
    "loc": "City of London"
   },
   {
+   "i": "tp1r16640523x288",
+   "l": "Guillaume Habert becomes Mayor of Tours",
+   "y": 1555,
+   "t": "politics",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16640523",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 0.688,
+   "la": 47.393,
+   "d": "French politician; in office until 1556",
+   "mc": "FR",
+   "loc": "Tours"
+  },
+  {
    "i": "tp1r2978347x1364453",
    "l": "Claude de Laval de Bois-Dauphin becomes Archbishop of Embrun",
    "y": 1555,
@@ -154424,7 +153741,7 @@
    "loc": "Brussels"
   },
   {
-   "i": "tp1r8009697x23311",
+   "i": "tp1r8009697x23311x73341",
    "l": "William Garrard becomes Lord Mayor of London",
    "y": 1555,
    "t": "politics",
@@ -154538,23 +153855,6 @@
    "mc": "DE",
    "w": "John IX of Haugwitz",
    "loc": "Meissen"
-  },
-  {
-   "i": "tp1r9258674x1364829",
-   "l": "Feliks Ligęza becomes Archbishop of Lwów",
-   "y": 1555,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q9258674",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 24.031,
-   "la": 49.841,
-   "m": 6,
-   "dd": 11,
-   "d": "Roman Catholic archbishop",
-   "mc": "UA",
-   "loc": "Roman Catholic Archdiocese of Lwów"
   },
   {
    "i": "tp1r5930472x1364451",
@@ -155346,6 +154646,22 @@
    "loc": "Zurich"
   },
   {
+   "i": "tp1r3288559x866881",
+   "l": "Marcantonio Bobba becomes Bishop of Aosta",
+   "y": 1557,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3288559",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 7.321,
+   "la": 45.737,
+   "d": "Italian Roman Catholic bishop and cardinal; in office until 1568",
+   "mc": "IT",
+   "w": "Marcantonio Bobba",
+   "loc": "Aosta"
+  },
+  {
    "i": "tp1r3295682x871118",
    "l": "Martin de Beaune becomes Bishop of Le Puy-en-Velay",
    "y": 1557,
@@ -155376,7 +154692,7 @@
    "loc": "Bukhara"
   },
   {
-   "i": "tp1r47476980x23311",
+   "i": "tp1r47476980x23311x73341",
    "l": "Thomas Curtis becomes Lord Mayor of London",
    "y": 1557,
    "t": "politics",
@@ -155628,24 +154944,6 @@
    "loc": "Cahors"
   },
   {
-   "i": "tp1r3288559x866881",
-   "l": "Marcantonio Bobba becomes Bishop of Aosta",
-   "y": 1557,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3288559",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.321,
-   "la": 45.737,
-   "m": 6,
-   "dd": 14,
-   "d": "Italian Roman Catholic bishop and cardinal; in office until 1568",
-   "mc": "IT",
-   "w": "Marcantonio Bobba",
-   "loc": "Aosta"
-  },
-  {
    "i": "tp1r2379398x649855",
    "l": "Sébastien L'Aubespine becomes Bishop of Vannes",
    "y": 1557,
@@ -155882,7 +155180,7 @@
    "loc": "York"
   },
   {
-   "i": "tp1r7791799x23311",
+   "i": "tp1r7791799x23311x73341",
    "l": "Thomas Leigh becomes Lord Mayor of London",
    "y": 1558,
    "t": "politics",
@@ -159266,6 +158564,21 @@
    "loc": "Athens"
   },
   {
+   "i": "tp1r20532800x476911",
+   "l": "Fernando de Tricio Arenzana becomes Bishop of Ourense",
+   "y": 1565,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q20532800",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -7.864,
+   "la": 42.336,
+   "d": "Bishop of Ourense until 1578",
+   "mc": "ES",
+   "loc": "Ourense"
+  },
+  {
    "i": "tp1r3086298x1479",
    "l": "François de Pérusse des Cars becomes Governor of Bordeaux",
    "y": 1565,
@@ -159397,22 +158710,6 @@
    "mc": "IT",
    "w": "Matteo Priuli (bishop)",
    "loc": "Vicenza"
-  },
-  {
-   "i": "tp1r20532800x476911",
-   "l": "Fernando de Tricio Arenzana becomes Bishop of Ourense",
-   "y": 1565,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q20532800",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.864,
-   "la": 42.336,
-   "m": 4,
-   "dd": 13,
-   "mc": "ES",
-   "loc": "Ourense"
   },
   {
    "i": "tp1r2574563x1365187",
@@ -159553,7 +158850,7 @@
    "la": 50.606,
    "m": 7,
    "dd": 6,
-   "d": "Catholic prelate, bishop of Tournai",
+   "d": "Catholic prelate, bishop of Tournai; in office until 1574",
    "mc": "BE",
    "w": "Gilbert d'Oignies",
    "loc": "Tournai"
@@ -160073,7 +159370,7 @@
    "la": 47.655,
    "m": 5,
    "dd": 15,
-   "d": "Roman Catholic bishop",
+   "d": "Roman Catholic bishop; in office until 1570",
    "mc": "FR",
    "loc": "Vannes"
   },
@@ -160749,6 +160046,21 @@
    "loc": "Skien"
   },
   {
+   "i": "tp1r16027530x866881",
+   "l": "Jérôme Ferragata becomes Bishop of Aosta",
+   "y": 1568,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16027530",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 7.321,
+   "la": 45.737,
+   "d": "Bishop of Aosta until 1572",
+   "mc": "IT",
+   "loc": "Aosta"
+  },
+  {
    "i": "tp1r20005769x23311",
    "l": "Thomas Ramsey becomes Sheriff of the City of London",
    "y": 1568,
@@ -160953,22 +160265,6 @@
    "mc": "DE",
    "w": "Jakob von Eltz-Rübenach",
    "loc": "Trier"
-  },
-  {
-   "i": "tp1r16027530x866881",
-   "l": "Jérôme Ferragata becomes Bishop of Aosta",
-   "y": 1568,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16027530",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.321,
-   "la": 45.737,
-   "m": 4,
-   "dd": 30,
-   "mc": "IT",
-   "loc": "Aosta"
   },
   {
    "i": "tp1r964348x63930446",
@@ -161219,24 +160515,6 @@
    "loc": "Alife"
   },
   {
-   "i": "tp1r1650331x1365819",
-   "l": "Juan de Ribera becomes Archbishop of Valencia",
-   "y": 1568,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1650331",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.376,
-   "la": 39.47,
-   "m": 12,
-   "dd": 3,
-   "d": "Roman Catholic archbishop and saint (1532-1611); in office until 1610",
-   "mc": "ES",
-   "w": "Juan de Ribera",
-   "loc": "Valencia"
-  },
-  {
    "i": "tp1r27841646x868043",
    "l": "Andrés Pérez becomes Bishop of Ciudad Rodrigo",
    "y": 1568,
@@ -161284,6 +160562,22 @@
    "mc": "FR",
    "w": "Charles III de Bourbon (archbishop of Rouen)",
    "loc": "Lectoure"
+  },
+  {
+   "i": "tp1r54870184x868344",
+   "l": "Redmond O'Gallagher becomes Bishop of Derry",
+   "y": 1569,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q54870184",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -7.342,
+   "la": 54.992,
+   "d": "Irish bishop; in office until 1601",
+   "mc": "GB",
+   "w": "Réamonn Ó Gallchobhair",
+   "loc": "Derry"
   },
   {
    "i": "tp1r5757422x871289",
@@ -161528,24 +160822,6 @@
    "mc": "ES",
    "w": "Gaspar de Zúñiga y Avellaneda",
    "loc": "Seville"
-  },
-  {
-   "i": "tp1r54870184x868344",
-   "l": "Redmond O'Gallagher becomes Bishop of Derry",
-   "y": 1569,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q54870184",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.342,
-   "la": 54.992,
-   "m": 6,
-   "dd": 22,
-   "d": "Irish bishop",
-   "mc": "GB",
-   "w": "Réamonn Ó Gallchobhair",
-   "loc": "Derry"
   },
   {
    "i": "tp1r55611970x867938",
@@ -162809,7 +162085,7 @@
    "loc": "Rochester"
   },
   {
-   "i": "tp1r6555620x23311",
+   "i": "tp1r6555620x23311x73341",
    "l": "Lionel Duckett becomes Lord Mayor of London",
    "y": 1572,
    "t": "politics",
@@ -163173,7 +162449,7 @@
    "loc": "Olomouc"
   },
   {
-   "i": "tp1r2863250x867059",
+   "i": "tp1r2863250x1364185",
    "l": "Arnaud de Pontac becomes Bishop of Bazas",
    "y": 1572,
    "t": "religion",
@@ -163185,7 +162461,7 @@
    "la": 44.431,
    "m": 11,
    "dd": 19,
-   "d": "Roman Catholic bishop",
+   "d": "Roman Catholic bishop; in office until 1605",
    "mc": "FR",
    "loc": "Bazas"
   },
@@ -163734,6 +163010,21 @@
    "loc": "Lyon"
   },
   {
+   "i": "tp1r3484069x937969",
+   "l": "Silvio de Sainte-Croix becomes Archbishop of Arles",
+   "y": 1574,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3484069",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 4.629,
+   "la": 43.677,
+   "d": "Archbishop of Arles until 1598",
+   "mc": "FR",
+   "loc": "Arles"
+  },
+  {
    "i": "tp1r3556309x491507",
    "l": "Hadim Mesih Pasha becomes Beylerbey of Egypt",
    "y": 1574,
@@ -163897,23 +163188,6 @@
    "d": "16th century bishop",
    "mc": "FR",
    "loc": "Uzès"
-  },
-  {
-   "i": "tp1r3484069x937969",
-   "l": "Silvio de Sainte-Croix becomes Archbishop of Arles",
-   "y": 1574,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3484069",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
-   "m": 3,
-   "dd": 15,
-   "d": "Archbishop of Arles until 1598",
-   "mc": "FR",
-   "loc": "Arles"
   },
   {
    "i": "tp1r96830x649192",
@@ -164392,7 +163666,7 @@
    "la": 50.606,
    "m": 5,
    "dd": 4,
-   "d": "European humanist (1502-1580)",
+   "d": "European humanist (1502-1580); in office until 1580",
    "mc": "BE",
    "w": "Pierre Pintaflour",
    "loc": "Tournai"
@@ -165203,7 +164477,7 @@
   },
   {
    "i": "tp1r60543948x874705",
-   "l": "François de Bourdeilles becomes Bishop of Périgueux et Sarlat",
+   "l": "François de Bourdeilles becomes Bishop of Périgueux",
    "y": 1576,
    "t": "religion",
    "s": 1,
@@ -165398,6 +164672,22 @@
    "loc": "Philadelphia"
   },
   {
+   "i": "tp1r975187x874721",
+   "l": "Piotr Dunin-Wolski becomes Bishop of Płock",
+   "y": 1577,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q975187",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 19.7,
+   "la": 52.55,
+   "d": "bishop of Płock",
+   "mc": "PL",
+   "w": "Piotr Dunin Wolski",
+   "loc": "Płock"
+  },
+  {
    "i": "tp1r21515165x104710300",
    "l": "Francisco de Vitoria becomes Bishop of the Tucumán",
    "y": 1577,
@@ -165538,24 +164828,6 @@
    "mc": "PL",
    "w": "Piotr Myszkowski (bishop)",
    "loc": "Kraków"
-  },
-  {
-   "i": "tp1r975187x874721",
-   "l": "Piotr Dunin-Wolski becomes Bishop of Płock",
-   "y": 1577,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q975187",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 19.7,
-   "la": 52.55,
-   "m": 7,
-   "dd": 5,
-   "d": "bishop of Płock",
-   "mc": "PL",
-   "w": "Piotr Dunin Wolski",
-   "loc": "Płock"
   },
   {
    "i": "tp1r11816872x19399694",
@@ -167819,7 +167091,7 @@
    "loc": "York"
   },
   {
-   "i": "tp1r19666937x23311",
+   "i": "tp1r19666937x23311x73341",
    "l": "Thomas Blanke becomes Lord Mayor of London",
    "y": 1582,
    "t": "politics",
@@ -168384,6 +167656,24 @@
    "loc": "Cairo"
   },
   {
+   "i": "tp1r21091571x178858",
+   "l": "Maximilien Morillon becomes Bishop of Tournai",
+   "y": 1583,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21091571",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 3.388,
+   "la": 50.606,
+   "m": 1,
+   "dd": 14,
+   "d": "catholic Prelate; in office until 1586",
+   "mc": "BE",
+   "w": "Maximilien Morillon",
+   "loc": "Tournai"
+  },
+  {
    "i": "tp1r5929550x374139",
    "l": "Jerónimo Manrique de Lara becomes Bishop of Cartagena",
    "y": 1583,
@@ -168400,24 +167690,6 @@
    "mc": "ES",
    "w": "Jerónimo Manrique de Lara (bishop of Ávila)",
    "loc": "Cartagena"
-  },
-  {
-   "i": "tp1r21091571x178858",
-   "l": "Maximilien Morillon becomes Bishop of Tournai",
-   "y": 1583,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q21091571",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.388,
-   "la": 50.606,
-   "m": 1,
-   "dd": 24,
-   "d": "catholic Prelate",
-   "mc": "BE",
-   "w": "Maximilien Morillon",
-   "loc": "Tournai"
   },
   {
    "i": "tp1r10312313x105459182",
@@ -168960,7 +168232,7 @@
    "loc": "Wells"
   },
   {
-   "i": "tp1r7793314x23311",
+   "i": "tp1r7793314x23311x73341",
    "l": "Thomas Pullyson becomes Lord Mayor of London",
    "y": 1584,
    "t": "politics",
@@ -169358,6 +168630,22 @@
    "loc": "City of London"
   },
   {
+   "i": "tp1r16228462x23311",
+   "l": "Stephen Slaney becomes Sheriff of the City of London",
+   "y": 1585,
+   "t": "politics",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16228462",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": -0.093,
+   "la": 51.516,
+   "d": "English politician and Lord Mayor of London in 1595",
+   "mc": "GB",
+   "w": "Stephen Slaney",
+   "loc": "City of London"
+  },
+  {
    "i": "tp1r16535152x10921634",
    "l": "Baibagas becomes Governor of Khoshut Khanate",
    "y": 1585,
@@ -169436,7 +168724,7 @@
    "loc": "Peterborough"
   },
   {
-   "i": "tp1r8030431x23311",
+   "i": "tp1r8030431x23311x73341",
    "l": "Wolstan Dixie becomes Lord Mayor of London",
    "y": 1585,
    "t": "politics",
@@ -169450,22 +168738,6 @@
    "mc": "GB",
    "w": "Wolstan Dixie",
    "loc": "City of London"
-  },
-  {
-   "i": "tp1r87630x649192",
-   "l": "Dietrich of Fürstenberg becomes Abbot of Prince-Bishopric of Paderborn",
-   "y": 1585,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q87630",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.767,
-   "la": 51.717,
-   "d": "Prince-bishop of Paderborn (1546-1618)",
-   "mc": "DE",
-   "w": "Dietrich IV, Bishop of Paderborn",
-   "loc": "Paderborn"
   },
   {
    "i": "tp1r517843x877817",
@@ -169871,6 +169143,21 @@
    "loc": "João Pessoa"
   },
   {
+   "i": "tp1r16027534x866881",
+   "l": "Jean Godefroid Ginod becomes Bishop of Aosta",
+   "y": 1586,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q16027534",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 7.321,
+   "la": 45.737,
+   "d": "bishop of Aoste; in office until 1592",
+   "mc": "IT",
+   "loc": "Aosta"
+  },
+  {
    "i": "tp1r3174996x178858",
    "l": "Jean Vendeville becomes Bishop of Tournai",
    "y": 1586,
@@ -170141,23 +169428,6 @@
    "d": "Portuguese Catholic bishop",
    "mc": "PT",
    "loc": "Viseu"
-  },
-  {
-   "i": "tp1r16027534x866881",
-   "l": "Jean Godefroid Ginod becomes Bishop of Aosta",
-   "y": 1586,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16027534",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.321,
-   "la": 45.737,
-   "m": 7,
-   "dd": 16,
-   "d": "bishop of Aoste",
-   "mc": "IT",
-   "loc": "Aosta"
   },
   {
    "i": "tp1r15810059x1332711",
@@ -171467,7 +170737,7 @@
    "loc": "Oxford"
   },
   {
-   "i": "tp1r7327658x23311",
+   "i": "tp1r7327658x23311x73341",
    "l": "Richard Martin becomes Lord Mayor of London",
    "y": 1589,
    "t": "politics",
@@ -171819,7 +171089,7 @@
    "loc": "Tours"
   },
   {
-   "i": "tp1r18748688x23311",
+   "i": "tp1r18748688x23311x73341",
    "l": "John Allot becomes Lord Mayor of London",
    "y": 1590,
    "t": "politics",
@@ -172172,22 +171442,6 @@
    "loc": "Grenoble"
   },
   {
-   "i": "tp1r1695738x837110",
-   "l": "Johann Otto von Gemmingen becomes Bishop of Augsburg",
-   "y": 1591,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1695738",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.898,
-   "la": 48.369,
-   "d": "Bishop of Augsburg; in office until 1598",
-   "mc": "DE",
-   "w": "Johann Otto von Gemmingen",
-   "loc": "Augsburg"
-  },
-  {
    "i": "tp1r1755483x848372",
    "l": "Telli Hasan Pasha becomes Beylerbey of Bosnia",
    "y": 1591,
@@ -172388,6 +171642,24 @@
    "mc": "IT",
    "w": "Andrew, Margrave of Burgau",
    "loc": "Brixen"
+  },
+  {
+   "i": "tp1r1695738x837110",
+   "l": "Johann Otto von Gemmingen becomes Bishop of Augsburg",
+   "y": 1591,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1695738",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 10.898,
+   "la": 48.369,
+   "m": 3,
+   "dd": 21,
+   "d": "Bishop of Augsburg",
+   "mc": "DE",
+   "w": "Johann Otto von Gemmingen",
+   "loc": "Augsburg"
   },
   {
    "i": "tp1r5929550x878669",
@@ -172752,7 +172024,7 @@
    "loc": "Strasbourg"
   },
   {
-   "i": "tp1r8017806x23311",
+   "i": "tp1r8017806x23311x73341",
    "l": "William Rowe becomes Lord Mayor of London",
    "y": 1592,
    "t": "politics",
@@ -173252,22 +172524,6 @@
    "loc": "Uppsala"
   },
   {
-   "i": "tp1r3749599x836894",
-   "l": "Francesco Barbaro becomes Patriarch of Patriarchate of Aquileia",
-   "y": 1593,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3749599",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.367,
-   "la": 45.767,
-   "d": "Italian diplomat; in office until 1616",
-   "mc": "IT",
-   "w": "Francesco Barbaro (patriarch of Aquileia)",
-   "loc": "Patriarchate of Aquileia"
-  },
-  {
    "i": "tp1r4958308x513949",
    "l": "Katarina Olofsdotter becomes Abbess of Vadstena kloster",
    "y": 1593,
@@ -173397,6 +172653,24 @@
    "mc": "IT",
    "w": "Giuseppe Ferrerio",
    "loc": "Urbino"
+  },
+  {
+   "i": "tp1r26763912x25112814",
+   "l": "Giovanni Francesco Zagordo becomes Bishop of Città Ducale",
+   "y": 1593,
+   "t": "religion",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q26763912",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.95,
+   "la": 42.383,
+   "m": 4,
+   "dd": 7,
+   "d": "Roman Catholic bishop",
+   "mc": "IT",
+   "w": "Giovanni Francesco Zagordo",
+   "loc": "Cittaducale"
   },
   {
    "i": "tp1r23418874x580295",
@@ -174733,7 +174007,7 @@
    "loc": "Kalocsa"
   },
   {
-   "i": "tp1r12729940x23311",
+   "i": "tp1r12729940x23311x73341",
    "l": "Henry Billingsley becomes Lord Mayor of London",
    "y": 1596,
    "t": "politics",
@@ -175263,7 +174537,7 @@
    "loc": "London"
   },
   {
-   "i": "tp1r7328867x23311",
+   "i": "tp1r7328867x23311x73341",
    "l": "Richard Saltonstall becomes Lord Mayor of London",
    "y": 1597,
    "t": "politics",
@@ -175599,7 +174873,7 @@
    "la": 50.606,
    "m": 9,
    "dd": 15,
-   "d": "Catholic prelate in Habsburg Netherlands",
+   "d": "Catholic prelate in Habsburg Netherlands; in office until 1614",
    "mc": "BE",
    "w": "Michel d'Esne",
    "loc": "Tournai"
@@ -176283,7 +175557,7 @@
    "loc": "Bukhara"
   },
   {
-   "i": "tp1r7025934x23311",
+   "i": "tp1r7025934x23311x73341",
    "l": "Nicholas Mosley becomes Lord Mayor of London",
    "y": 1599,
    "t": "politics",

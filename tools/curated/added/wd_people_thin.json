@@ -1487,7 +1487,8 @@
    "lo": 10.0,
    "la": 34.0,
    "mc": "TN",
-   "loc": "Tunisia"
+   "loc": "Tunisia",
+   "ap": 1
   },
   {
    "i": "tp1pb1894191",
@@ -1929,7 +1930,8 @@
    "lo": -3.5,
    "la": 40.2,
    "mc": "ES",
-   "loc": "Spain"
+   "loc": "Spain",
+   "ap": 1
   },
   {
    "i": "tp1pd1894209",
@@ -1992,7 +1994,8 @@
    "d": "Chinese prince",
    "mc": "CN",
    "w": "Liu Xingju",
-   "loc": "China"
+   "loc": "China",
+   "ap": 1
   },
   {
    "i": "tp1pd80707",
@@ -3448,7 +3451,8 @@
    "d": "Ghanaian performance artist (b. 1997)",
    "mc": "GH",
    "w": "Isaac Chukwu Udeh",
-   "loc": "Ghana"
+   "loc": "Ghana",
+   "ap": 1
   },
   {
    "i": "tp1pb117354720",
@@ -5668,7 +5672,8 @@
    "d": "Arabic poet",
    "mc": "SA",
    "w": "Afira bint 'Abbad",
-   "loc": "Saudi Arabia"
+   "loc": "Saudi Arabia",
+   "ap": 1
   },
   {
    "i": "tp1pd2112087",
@@ -5798,7 +5803,8 @@
    "d": "Official of the state of Eastern Wu (c. 205–246)",
    "mc": "CN",
    "w": "Gu Tan",
-   "loc": "China"
+   "loc": "China",
+   "ap": 1
   },
   {
    "i": "tp1pd6746023",
@@ -6227,7 +6233,8 @@
    "d": "Babylonian rabbi",
    "mc": "PS",
    "w": "Rav Nachman",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb7883921",
@@ -7244,7 +7251,8 @@
    "d": "Gothic leader of the Tervings (died 271)",
    "mc": "MD",
    "w": "Cannabaudes",
-   "loc": "Moldova"
+   "loc": "Moldova",
+   "ap": 1
   },
   {
    "i": "tp1pd7267614",
@@ -9690,7 +9698,8 @@
    "d": "Japanese empress regent (440-484)",
    "mc": "JP",
    "w": "Princess Iitoyo",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb40749451",
@@ -10660,7 +10669,8 @@
    "d": "Syrian monk",
    "mc": "SY",
    "w": "Thalassius of Syria",
-   "loc": "Syria"
+   "loc": "Syria",
+   "ap": 1
   },
   {
    "i": "tp1pd3606308",
@@ -10743,7 +10753,8 @@
    "d": "monk and missionary",
    "mc": "IE",
    "w": "Efflamm",
-   "loc": "Ireland"
+   "loc": "Ireland",
+   "ap": 1
   },
   {
    "i": "tp1pd3613633",
@@ -11151,7 +11162,8 @@
    "la": 42.5,
    "mc": "IT",
    "w": "Severinus of Sanseverino",
-   "loc": "Italy"
+   "loc": "Italy",
+   "ap": 1
   },
   {
    "i": "tp1pd3638206",
@@ -12285,7 +12297,8 @@
    "d": "Progenitor of the Banu Nawfal",
    "mc": "IQ",
    "w": "Nawfal ibn Abd Manaf",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pd3836982",
@@ -12893,7 +12906,8 @@
    "d": "Irish missionary in Scotland",
    "mc": "IE",
    "w": "Moluag",
-   "loc": "Ireland"
+   "loc": "Ireland",
+   "ap": 1
   },
   {
    "i": "tp1pd2086826",
@@ -15124,7 +15138,8 @@
    "la": 9.0,
    "ya": 1,
    "mc": "ET",
-   "loc": "Ethiopia"
+   "loc": "Ethiopia",
+   "ap": 1
   },
   {
    "i": "tp1pd15222235",
@@ -15779,7 +15794,8 @@
    "d": "Christian ascetic, bishop and saint",
    "mc": "SY",
    "w": "Pausicacus of Synada",
-   "loc": "Syria"
+   "loc": "Syria",
+   "ap": 1
   },
   {
    "i": "tp1pd5682298",
@@ -18902,7 +18918,8 @@
    "d": "Saint and missionary",
    "mc": "IM",
    "w": "Saint Conan",
-   "loc": "Isle of Man"
+   "loc": "Isle of Man",
+   "ap": 1
   },
   {
    "i": "tp1pb55484054",
@@ -19154,7 +19171,8 @@
    "la": 47.0,
    "mc": "FR",
    "w": "Bertha of Val d'Or",
-   "loc": "France"
+   "loc": "France",
+   "ap": 1
   },
   {
    "i": "tp1pd4702234",
@@ -19342,7 +19360,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd3570161",
@@ -19391,7 +19410,8 @@
    "la": 35.0,
    "d": "Japanese politician (699-734)",
    "mc": "JP",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pb11926339",
@@ -19677,7 +19697,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pd6470580",
@@ -21378,7 +21399,8 @@
    "d": "Irish monk",
    "mc": "IE",
    "w": "Blathmac",
-   "loc": "Ireland"
+   "loc": "Ireland",
+   "ap": 1
   },
   {
    "i": "tp1pb8038963",
@@ -21492,7 +21514,8 @@
    "d": "scholar",
    "mc": "PS",
    "w": "Ahai of Shabha",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pb6857194",
@@ -21775,7 +21798,8 @@
    "la": 33.0,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb12251700",
@@ -22659,7 +22683,8 @@
    "d": "Byzantine monk and composer (775-845)",
    "mc": "PS",
    "w": "Theophanes the Branded",
-   "loc": "Palestine"
+   "loc": "Palestine",
+   "ap": 1
   },
   {
    "i": "tp1pd2966686",
@@ -22783,7 +22808,8 @@
    "d": "French Benedictine monk (-855)",
    "mc": "FR",
    "w": "Angelomus of Luxeuil",
-   "loc": "France"
+   "loc": "France",
+   "ap": 1
   },
   {
    "i": "tp1pb701220",
@@ -22944,7 +22970,8 @@
    "la": 47.0,
    "d": "Milan Catholic archbishop",
    "mc": "FR",
-   "loc": "France"
+   "loc": "France",
+   "ap": 1
   },
   {
    "i": "tp1pd12219615",
@@ -23033,7 +23060,8 @@
    "d": "minister",
    "mc": "IQ",
    "w": "Al-Rabi ibn Yunus",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb24942499",
@@ -23247,7 +23275,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb27975589",
@@ -23294,7 +23323,8 @@
    "d": "German Catholic bishop (0800-0791)",
    "mc": "HU",
    "w": "Angilram (bishop of Metz)",
-   "loc": "Hungary"
+   "loc": "Hungary",
+   "ap": 1
   },
   {
    "i": "tp1pd187711",
@@ -23725,7 +23755,8 @@
    "lo": 53.0,
    "la": 32.0,
    "mc": "IR",
-   "loc": "Iran"
+   "loc": "Iran",
+   "ap": 1
   },
   {
    "i": "tp1pb5423032",
@@ -24474,7 +24505,8 @@
    "la": 27.0,
    "d": "Muslim writer",
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd12201426",
@@ -24631,7 +24663,8 @@
    "lo": 36.0,
    "la": 39.0,
    "mc": "TR",
-   "loc": "Turkey"
+   "loc": "Turkey",
+   "ap": 1
   },
   {
    "i": "tp1pd83277438",
@@ -24724,7 +24757,8 @@
    "ya": 1,
    "mc": "NO",
    "w": "Auðunn illskælda",
-   "loc": "Norway"
+   "loc": "Norway",
+   "ap": 1
   },
   {
    "i": "tp1pb9048833",
@@ -25683,7 +25717,8 @@
    "d": "Helped settle Iceland",
    "mc": "NO",
    "w": "Hjörleifr Hróðmarsson",
-   "loc": "Norway"
+   "loc": "Norway",
+   "ap": 1
   },
   {
    "i": "tp1pd20418287",
@@ -27035,7 +27070,8 @@
    "ya": 1,
    "d": "Persian poet",
    "mc": "IR",
-   "loc": "Iran"
+   "loc": "Iran",
+   "ap": 1
   },
   {
    "i": "tp1pb7606207",
@@ -27811,7 +27847,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd26701870",
@@ -29319,7 +29356,8 @@
    "d": "Adviser to the Emperor on the spiritually correct way to deal with issues",
    "mc": "JP",
    "w": "Kamo no Yasunori",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pd2399435",
@@ -29493,7 +29531,8 @@
    "d": "politician",
    "mc": "CN",
    "w": "Zhao Yan (Later Liang)",
-   "loc": "China"
+   "loc": "China",
+   "ap": 1
   },
   {
    "i": "tp1pd716988",
@@ -29667,7 +29706,8 @@
    "d": "10th-century Yemeni Muslim saint",
    "mc": "YE",
    "w": "Abu al-Hasan al-Tamimi",
-   "loc": "Yemen"
+   "loc": "Yemen",
+   "ap": 1
   },
   {
    "i": "tp1pb8257965",
@@ -30211,7 +30251,8 @@
    "d": "medieval Jewish author writing in Arabic (fl. 970–995)",
    "mc": "IQ",
    "w": "David ben Boaz",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb5538932",
@@ -30738,7 +30779,8 @@
    "d": "11th-century Spanish rabbi",
    "mc": "IT",
    "w": "Hanoch ben Moses",
-   "loc": "Italy"
+   "loc": "Italy",
+   "ap": 1
   },
   {
    "i": "tp1pb6116875",
@@ -30753,7 +30795,8 @@
    "la": 33.0,
    "d": "Andalusian Muslim poet",
    "mc": "IQ",
-   "loc": "Iraq"
+   "loc": "Iraq",
+   "ap": 1
   },
   {
    "i": "tp1pb1238073",
@@ -30818,7 +30861,8 @@
    "d": "Baghdadi Islamic Junaidia order saint (952–1020)",
    "mc": "YE",
    "w": "Abu al-Fadl al-Tamimi",
-   "loc": "Yemen"
+   "loc": "Yemen",
+   "ap": 1
   },
   {
    "i": "tp1pb109614948",
@@ -31109,7 +31153,8 @@
    "d": "Egyptian Sufi saint",
    "mc": "EG",
    "w": "Al-Hasan al-Katib",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd1343257",
@@ -31201,7 +31246,8 @@
    "la": 65.0,
    "mc": "IS",
    "w": "Bjorn Asbrandsson",
-   "loc": "Iceland"
+   "loc": "Iceland",
+   "ap": 1
   },
   {
    "i": "tp1pb22684048",
@@ -31599,7 +31645,8 @@
    "d": "Coptic Orthodox saint",
    "mc": "EG",
    "w": "George El Mozahem",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb16930965",
@@ -32134,7 +32181,8 @@
    "d": "Adviser to the Emperor on the spiritually correct way to deal with issues",
    "mc": "JP",
    "w": "Kamo no Yasunori",
-   "loc": "Japan"
+   "loc": "Japan",
+   "ap": 1
   },
   {
    "i": "tp1pd323597",
@@ -32932,7 +32980,8 @@
    "dd": 18,
    "d": "bishop of Verdun",
    "mc": "IT",
-   "loc": "Italy"
+   "loc": "Italy",
+   "ap": 1
   },
   {
    "i": "tp1pb3049450",
@@ -33092,7 +33141,8 @@
    "d": "10th-century Arab physician",
    "mc": "EG",
    "w": "Al-Tamimi (physician)",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd4116613",

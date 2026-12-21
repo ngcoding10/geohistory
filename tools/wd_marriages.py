@@ -18,6 +18,12 @@ the place of the marriage, the better known spouse first. A statement made from 
 marriage our events already have (both names in a marriage of the same year or the next) is left out, and so is
 one of two people without an English name. The score is a quarter of the better known spouse's Wikipedia
 editions.
+
+    python3 tools/wd_marriages.py --modern [--fetch] [--data data]
+
+does the same for 1600 to 1800 and writes tools/curated/added/wd_modern_marriages.json ('tp2w…'), keeping only
+the marriages of which one spouse is on 8 or more editions: of the 1,583 with a place, most are the marriages of
+burghers and minor nobles of Germany, Sweden and the Netherlands that a parish register gives.
 """
 import collections
 import json
@@ -29,14 +35,21 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_marriages_raw.json')
-OUT = 'wd_marriages.json'
+OUT, PREFIX, FROM, UNTIL = 'wd_marriages.json', 'tp1w', None, 1600
+# --modern: the same for 1600 to 1800
+MODERN = '--modern' in sys.argv
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_modern_marriages_raw.json')
+    OUT, PREFIX, FROM, UNTIL = 'wd_modern_marriages.json', 'tp2w', 1600, 1800
 
 
 def stage_a():
+    when = f'?s < "{UNTIL}-01-01T00:00:00Z"^^xsd:dateTime' + (
+        f' && ?s >= "{FROM}-01-01T00:00:00Z"^^xsd:dateTime' if FROM else '')
     rows = sparql('''SELECT ?a ?b ?s ?sp ?sc ?pl (SAMPLE(?p1) AS ?pt) (SAMPLE(?p2) AS ?upt) ?sla ?slb WHERE {
   ?a p:P26 ?st . ?st ps:P26 ?b ; pq:P2842 ?pl .
   ?st pqv:P580 [ wikibase:timeValue ?s; wikibase:timePrecision ?sp; wikibase:timeCalendarModel ?sc ] .
-  FILTER(?s < "1600-01-01T00:00:00Z"^^xsd:dateTime)
+  FILTER(''' + when + ''')
   ?st wikibase:rank ?rk . FILTER(?rk != wikibase:DeprecatedRank)
   OPTIONAL { ?pl wdt:P625 ?p1 } OPTIONAL { ?pl wdt:P131 ?up . ?up wdt:P625 ?p2 }
   ?a wikibase:sitelinks ?sla . ?b wikibase:sitelinks ?slb .
@@ -72,7 +85,7 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith('tp1w'):
+            if e['i'].startswith(PREFIX):
                 continue
             if re.search(r'\bmarr(y|ies|ied|iage)\b|\bwed(s|ding)?\b', e['l'], re.I):
                 out[e['y']].append(e['l'])
@@ -110,6 +123,8 @@ def main():
             continue
         dt = to_date(s, sp, sc)
         m = re.match(r'Point\(([-\d.eE]+) ([-\d.eE]+)\)', pt or '')
+        if dt and (dt[0] >= UNTIL or (FROM and dt[0] < FROM)):
+            continue
         if not dt or not m:
             stats['no date or no place'] += 1
             continue
@@ -130,6 +145,9 @@ def main():
         if LEGEND.search((na.get('desc') or '') + ' ' + (nb.get('desc') or '')):
             stats['legendary'] += 1
             continue
+        if MODERN and max(sls.values()) < 8:
+            stats['both spouses on fewer than 8 editions'] += 1
+            continue
         if sls[b] > sls[a] or (sls[b] == sls[a] and int(b[1:]) < int(a[1:])):
             a, b, na, nb = b, a, nb, na
         wa, wb = first_word(na['label']), first_word(nb['label'])
@@ -141,7 +159,7 @@ def main():
         da, db = description(na.get('desc')), description(nb.get('desc'))
         text = f'{na["label"]}{f" ({da})" if da else ""} marries {nb["label"]}{f" ({db})" if db else ""}'
         text += f' at {place}.' if place and not re.fullmatch(r'Q\d+', place) else '.'
-        e = {'i': f'tp1w{a[1:]}x{b[1:]}', 'l': label, 'y': y, 't': 'other', 's': max(1, max(sls.values()) // 4),
+        e = {'i': f'{PREFIX}{a[1:]}x{b[1:]}', 'l': label, 'y': y, 't': 'other', 's': max(1, max(sls.values()) // 4),
              'src': f'https://www.wikidata.org/wiki/{a}', 'srcn': 'Wikidata', 'ds': 'CC0', 'd': short_desc(text),
              'lo': lo, 'la': la}
         if mo:

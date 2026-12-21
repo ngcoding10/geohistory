@@ -501,36 +501,6 @@
    "mc": "IT"
   },
   {
-   "i": "tpbp1348x347dc0",
-   "l": "Black Death at Modena",
-   "y": 1348,
-   "t": "epidemic",
-   "s": 2,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "The Black Death is recorded at Modena in 1348 (815 km from Messina, where it landed in 1347). Plague is recorded there in 14 years to 1631.",
-   "lo": 10.925,
-   "la": 44.647,
-   "loc": "Modena",
-   "mc": "IT"
-  },
-  {
-   "i": "tpbp1348x358e65",
-   "l": "Black Death at Avignon",
-   "y": 1348,
-   "t": "epidemic",
-   "s": 2,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "The Black Death is recorded at Avignon in 1348 (1,104 km from Messina, where it landed in 1347). Plague is recorded there in 43 years to 1722.",
-   "lo": 4.806,
-   "la": 43.949,
-   "loc": "Avignon",
-   "mc": "FR"
-  },
-  {
    "i": "tpbp1348x35b178",
    "l": "Black Death at Montblanc",
    "y": 1348,
@@ -620,21 +590,6 @@
    "la": 43.184,
    "loc": "Narbonne",
    "mc": "FR"
-  },
-  {
-   "i": "tpbp1348x41dc81",
-   "l": "Black Death at Oxford",
-   "y": 1348,
-   "t": "epidemic",
-   "s": 2,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "The Black Death is recorded at Oxford in 1348 (1,996 km from Messina, where it landed in 1347). Plague is recorded there in 34 years to 1665.",
-   "lo": -1.256,
-   "la": 51.752,
-   "loc": "Oxford",
-   "mc": "GB"
   },
   {
    "i": "tpbp1348x46547e",
@@ -1072,22 +1027,6 @@
    "loc": "Norwich",
    "y2": 1349,
    "mc": "GB"
-  },
-  {
-   "i": "tpbp1348x8fe35d",
-   "l": "Black Death at Drogheda",
-   "y": 1348,
-   "t": "epidemic",
-   "s": 2,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "The Black Death is recorded at Drogheda in 1348 and 1349 (2,399 km from Messina, where it landed in 1347). Plague is recorded there in 3 years to 1575.",
-   "lo": -6.354,
-   "la": 53.717,
-   "loc": "Drogheda",
-   "y2": 1349,
-   "mc": "IE"
   },
   {
    "i": "tpbp1348x94597f",
@@ -1871,21 +1810,6 @@
    "la": 50.11,
    "loc": "Abbeville",
    "mc": "FR"
-  },
-  {
-   "i": "tpbp1349x297c62",
-   "l": "Black Death at York",
-   "y": 1349,
-   "t": "epidemic",
-   "s": 2,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "The Black Death is recorded at York in 1349 (2,161 km from Messina, where it landed in 1347). Plague is recorded there in 19 years to 1645.",
-   "lo": -1.082,
-   "la": 53.958,
-   "loc": "York",
-   "mc": "GB"
   },
   {
    "i": "tpbp1349x35eb32",
@@ -25646,21 +25570,6 @@
    "mc": "GB"
   },
   {
-   "i": "tpbp1537x1624aa",
-   "l": "Plague at Kingston upon Hull",
-   "y": 1537,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Kingston upon Hull in 1537; the inventory has plague there in 14 years from 1472 to 1639.",
-   "lo": -0.332,
-   "la": 53.744,
-   "loc": "Kingston upon Hull",
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1537x1950b4",
    "l": "Plague at Cambridge",
    "y": 1537,
@@ -32833,22 +32742,6 @@
    "mc": "IT"
   },
   {
-   "i": "tpbp1575x1624aa",
-   "l": "Plague at Kingston upon Hull",
-   "y": 1575,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Kingston upon Hull in 1575 and 1576; the inventory has plague there in 14 years from 1472 to 1639.",
-   "lo": -0.332,
-   "la": 53.744,
-   "loc": "Kingston upon Hull",
-   "y2": 1576,
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1575x25fc03",
    "l": "Plague at Münster",
    "y": 1575,
@@ -33105,22 +32998,6 @@
    "la": 45.464,
    "loc": "Milan",
    "y2": 1578,
-   "mc": "IT"
-  },
-  {
-   "i": "tpbp1575xb2d6cd",
-   "l": "Plague at Palermo",
-   "y": 1575,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Palermo in each year from 1575 to 1577; the inventory has plague there in 8 years from 1456 to 1625.",
-   "lo": 13.361,
-   "la": 38.116,
-   "loc": "Palermo",
-   "y2": 1577,
    "mc": "IT"
   },
   {
@@ -33911,22 +33788,6 @@
    "la": 50.927,
    "loc": "Jena",
    "mc": "DE"
-  },
-  {
-   "i": "tpbp1578x8ad053",
-   "l": "Plague at Norwich",
-   "y": 1578,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Norwich in each year from 1578 to 1580; the inventory has plague there in 26 years from 1348 to 1667.",
-   "lo": 1.299,
-   "la": 52.628,
-   "loc": "Norwich",
-   "y2": 1580,
-   "mc": "GB"
   },
   {
    "i": "tpbp1578x90272c",
@@ -35867,22 +35728,6 @@
    "mc": "FR"
   },
   {
-   "i": "tpbp1584x5e7173",
-   "l": "Plague at Edinburgh",
-   "y": 1584,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Edinburgh in 1584 and 1585; the inventory has plague there in 32 years from 1500 to 1646.",
-   "lo": -3.187,
-   "la": 55.95,
-   "loc": "Edinburgh",
-   "y2": 1585,
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1584x67002f",
    "l": "Plague at Malgrat de Mar",
    "y": 1584,
@@ -37437,22 +37282,6 @@
    "loc": "Briey",
    "y2": 1589,
    "mc": "FR"
-  },
-  {
-   "i": "tpbp1588xfde655",
-   "l": "Plague at Newcastle upon Tyne",
-   "y": 1588,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Newcastle upon Tyne in 1588 and 1589; the inventory has plague there in 4 years from 1478 to 1665.",
-   "lo": -1.613,
-   "la": 54.978,
-   "loc": "Newcastle upon Tyne",
-   "y2": 1589,
-   "mc": "GB"
   },
   {
    "i": "tpbp1589x1af5eb",
@@ -41566,22 +41395,6 @@
    "lo": -2.895,
    "la": 53.191,
    "loc": "Chester",
-   "mc": "GB"
-  },
-  {
-   "i": "tpbp1602x8ad053",
-   "l": "Plague at Norwich",
-   "y": 1602,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Norwich in each year from 1602 to 1604; the inventory has plague there in 26 years from 1348 to 1667.",
-   "lo": 1.299,
-   "la": 52.628,
-   "loc": "Norwich",
-   "y2": 1604,
    "mc": "GB"
   },
   {
@@ -47113,21 +46926,6 @@
    "mc": "FR"
   },
   {
-   "i": "tpbp1625x41dc81",
-   "l": "Plague at Oxford",
-   "y": 1625,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Oxford in 1625; the inventory has plague there in 34 years from 1348 to 1665.",
-   "lo": -1.256,
-   "la": 51.752,
-   "loc": "Oxford",
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1625x423f20",
    "l": "Plague at Bann",
    "y": 1625,
@@ -47429,22 +47227,6 @@
    "lo": -0.259,
    "la": 51.493,
    "loc": "Chiswick",
-   "mc": "GB"
-  },
-  {
-   "i": "tpbp1625x8ad053",
-   "l": "Plague at Norwich",
-   "y": 1625,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Norwich in each year from 1625 to 1627; the inventory has plague there in 26 years from 1348 to 1667.",
-   "lo": 1.299,
-   "la": 52.628,
-   "loc": "Norwich",
-   "y2": 1627,
    "mc": "GB"
   },
   {
@@ -50591,22 +50373,6 @@
    "mc": "FR"
   },
   {
-   "i": "tpbp1630x6978af",
-   "l": "Plague at Nice",
-   "y": 1630,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Nice in 1630 and 1631; the inventory has plague there in 9 years from 1405 to 1631.",
-   "lo": 7.266,
-   "la": 43.703,
-   "loc": "Nice",
-   "y2": 1631,
-   "mc": "FR"
-  },
-  {
    "i": "tpbp1630x6a7c7d",
    "l": "Plague at Algiers",
    "y": 1630,
@@ -52584,22 +52350,6 @@
    "mc": "GB"
   },
   {
-   "i": "tpbp1635x1624aa",
-   "l": "Plague at Kingston upon Hull",
-   "y": 1635,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Kingston upon Hull in each year from 1635 to 1639; the inventory has plague there in 14 years from 1472 to 1639.",
-   "lo": -0.332,
-   "la": 53.744,
-   "loc": "Kingston upon Hull",
-   "y2": 1639,
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1635x195514",
    "l": "Plague at Douai",
    "y": 1635,
@@ -52877,22 +52627,6 @@
    "la": 48.523,
    "loc": "Tübingen",
    "mc": "DE"
-  },
-  {
-   "i": "tpbp1635x8ad053",
-   "l": "Plague at Norwich",
-   "y": 1635,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Norwich in each year from 1635 to 1638; the inventory has plague there in 26 years from 1348 to 1667.",
-   "lo": 1.299,
-   "la": 52.628,
-   "loc": "Norwich",
-   "y2": 1638,
-   "mc": "GB"
   },
   {
    "i": "tpbp1635xb04359",
@@ -53704,21 +53438,6 @@
    "la": 48.111,
    "loc": "Chaumont",
    "mc": "FR"
-  },
-  {
-   "i": "tpbp1636xfa5d08",
-   "l": "Plague at Gateshead",
-   "y": 1636,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Gateshead in 1636; the inventory has plague there in 5 years from 1625 to 1665.",
-   "lo": -1.602,
-   "la": 54.959,
-   "loc": "Gateshead",
-   "mc": "GB"
   },
   {
    "i": "tpbp1636xfedbb4",
@@ -59997,21 +59716,6 @@
    "mc": "GB"
   },
   {
-   "i": "tpbp1665x41dc81",
-   "l": "Plague at Oxford",
-   "y": 1665,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Oxford in 1665; the inventory has plague there in 34 years from 1348 to 1665.",
-   "lo": -1.256,
-   "la": 51.752,
-   "loc": "Oxford",
-   "mc": "GB"
-  },
-  {
    "i": "tpbp1665x44b168",
    "l": "Plague at Bletchley",
    "y": 1665,
@@ -60298,22 +60002,6 @@
    "lo": -2.895,
    "la": 53.191,
    "loc": "Chester",
-   "mc": "GB"
-  },
-  {
-   "i": "tpbp1665x8ad053",
-   "l": "Plague at Norwich",
-   "y": 1665,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Norwich in each year from 1665 to 1667; the inventory has plague there in 26 years from 1348 to 1667.",
-   "lo": 1.299,
-   "la": 52.628,
-   "loc": "Norwich",
-   "y2": 1667,
    "mc": "GB"
   },
   {
@@ -60605,22 +60293,6 @@
    "loc": "Frankfurt am Main",
    "y2": 1666,
    "mc": "DE"
-  },
-  {
-   "i": "tpbp1665xe0c9eb",
-   "l": "Plague at Salisbury",
-   "y": 1665,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Salisbury in 1665 and 1666; the inventory has plague there in 8 years from 1348 to 1666.",
-   "lo": -1.798,
-   "la": 51.067,
-   "loc": "Salisbury",
-   "y2": 1666,
-   "mc": "GB"
   },
   {
    "i": "tpbp1665xeadc0e",
@@ -65113,22 +64785,6 @@
    "mc": "EG"
   },
   {
-   "i": "tpbp1812x4e6eff",
-   "l": "Plague at Izmir",
-   "y": 1812,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Izmir in each year from 1812 to 1821; the inventory has plague there in 86 years from 1661 to 1837.",
-   "lo": 27.147,
-   "la": 38.432,
-   "loc": "Izmir",
-   "y2": 1821,
-   "mc": "TR"
-  },
-  {
    "i": "tpbp1812x67d72e",
    "l": "Plague at Alexandria",
    "y": 1812,
@@ -65206,22 +64862,6 @@
    "loc": "Algiers",
    "y2": 1820,
    "mc": "DZ"
-  },
-  {
-   "i": "tpbp1816x96482f",
-   "l": "Plague at Tunis",
-   "y": 1816,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Tunis in each year from 1816 to 1818; the inventory has plague there in 51 years from 1348 to 1837.",
-   "lo": 10.18,
-   "la": 36.801,
-   "loc": "Tunis",
-   "y2": 1818,
-   "mc": "TN"
   },
   {
    "i": "tpbp1817x1a5f50",
@@ -65545,21 +65185,6 @@
    "la": 36.36,
    "loc": "Constantine",
    "mc": "DZ"
-  },
-  {
-   "i": "tpbp1837x4e6eff",
-   "l": "Plague at Izmir",
-   "y": 1837,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Izmir in 1837; the inventory has plague there in 86 years from 1661 to 1837.",
-   "lo": 27.147,
-   "la": 38.432,
-   "loc": "Izmir",
-   "mc": "TR"
   },
   {
    "i": "tpbp1837x96482f",

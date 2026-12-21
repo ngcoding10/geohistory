@@ -17,6 +17,10 @@ Abbey, 3 September 1189), "Clonard Abbey plundered" (1048), "Ludgershall Castle 
 Herculaneum that Wikidata has "destroyed" in AD 79 are left out (the eruption is NOAA's), and so is an event our
 events already have (the same item within a year, or a coronation of the same person). The score is 0.4 a
 Wikipedia edition of the item, as for the foundings.
+
+    python3 tools/wd_place_events.py --modern [--fetch] [--data data]
+
+does the same for 1600 to 1800 and writes tools/curated/added/wd_modern_place_events.json ('tp2s…').
 """
 import collections
 import json
@@ -28,7 +32,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, sparql   # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_place_events_raw.json')
-OUT = 'wd_place_events.json'
+OUT, PREFIX, FROM, UNTIL = 'wd_place_events.json', 'tp1s', None, 1600
+# --modern: the same for 1600 to 1800
+MODERN = '--modern' in sys.argv
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_modern_place_events_raw.json')
+    OUT, PREFIX, FROM, UNTIL = 'wd_modern_place_events.json', 'tp2s', 1600, 1800
 # kind: (label, type)
 KINDS = {'Q209715': ('Coronation of {}', 'politics'), 'Q168983': ('Fire at {}', 'disaster'),
          'Q327541': ('{} burned', 'violence'), 'Q15120872': ('{} struck by lightning', 'disaster'),
@@ -55,7 +64,7 @@ def stage_a():
   VALUES ?ev {{ {v} }}
   ?item p:P793 ?st . ?st ps:P793 ?ev ; pqv:P585 [ wikibase:timeValue ?d ; wikibase:timePrecision ?prec ;
                                                  wikibase:timeCalendarModel ?cal ] .
-  FILTER(?d < "1600-01-01T00:00:00Z"^^xsd:dateTime)
+  FILTER(?d < "{UNTIL}-01-01T00:00:00Z"^^xsd:dateTime{f' && ?d >= "{FROM}-01-01T00:00:00Z"^^xsd:dateTime' if FROM else ''})
   ?st wikibase:rank ?rk . FILTER(?rk != wikibase:DeprecatedRank)
   OPTIONAL {{ ?item wdt:P625 ?p1 }}
   OPTIONAL {{ ?st pq:P276 ?loc . OPTIONAL {{ ?loc wdt:P625 ?p2 }}
@@ -64,29 +73,32 @@ def stage_a():
   OPTIONAL {{ ?item schema:description ?ds FILTER(LANG(?ds) = "en") }}
   OPTIONAL {{ ?a schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?w }}
   ?item wikibase:sitelinks ?sl }} GROUP BY ?item ?ev ?d ?prec ?cal ?loc ?sl''')
-    log(f'{len(rows)} significant events before 1600')
+    log(f'{len(rows)} significant events ' + (f'of {FROM} to {UNTIL}' if FROM else f'before {UNTIL}'))
     return rows
 
 
 def ours(data):
-    """(item, year) of our events, the items of the passes that add 'tp1b…'/'tp1x…' records included, and the
-    names in our coronations."""
-    items, crowned = set(), collections.defaultdict(list)
+    """(item, year) of our events, the items of the passes that add 'tp1b…'/'tp1x…' records included, the names
+    in our coronations, and the dates of our accessions of rulers ('rQ…-year': (month, day))."""
+    items, crowned, acc = set(), collections.defaultdict(list), {}
     d = os.path.join(data, 'events')
     for f in os.listdir(d):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith('tp1s'):
+            if e['i'].startswith(PREFIX):
                 continue
             for q in re.findall(r'Q\d+', e['i']):
                 items.add((q, e['y']))
-            m = re.match(r'tp1[bmxe](\d+)$', e['i'])
+            m = re.match(r'tp[12][bmxe](\d+)$', e['i'])
             if m:
                 items.add(('Q' + m[1], e['y']))
             if re.search(r'coronat|crowned', e['l'], re.I):
                 crowned[e['y']].append(e['l'].lower())
-    return items, crowned
+            m = re.match(r'r(Q\d+)-', e['i'])
+            if m:
+                acc[(m[1], e['y'])] = (e.get('m'), e.get('dd'))
+    return items, crowned, acc
 
 
 def main():
@@ -99,7 +111,7 @@ def main():
     from build_events import to_date
     from open_data import Modern
     modern = Modern(data)
-    items, crowned = ours(data)
+    items, crowned, acc = ours(data)
     stats, recs, seen = collections.Counter(), [], set()
     rows = sorted(raw['rows'], key=lambda r: (-int(r['sl']), r['item'], r['d']))
     for r in rows:
@@ -111,6 +123,8 @@ def main():
         if not dt:
             continue
         y, m, d, approx = dt
+        if y >= UNTIL or (FROM and y < FROM):
+            continue
         name = r.get('lab') or r.get('mul') or (re.sub(r' \([^)]*\)$', '', r['enwiki']) if r.get('enwiki') else None)
         if not name or re.fullmatch(r'Q\d+', name):
             stats['no English name'] += 1
@@ -134,6 +148,14 @@ def main():
         if coronation and any(first in t for y0 in (y - 1, y, y + 1) for t in crowned.get(y0, ())):
             stats['ours already'] += 1
             continue
+        # a "coronation" on the day of the accession that our events have (a king of Joseon enthroned, Narai of
+        # Ayutthaya), or with no day in its year, is the accession; one on another day (Richard I crowned at
+        # Westminster two months after his father's death) is an event of its own
+        if coronation and (q, y) in acc:
+            am, ad = acc[(q, y)]
+            if not m or not am or (am == m and (not d or not ad or ad == d)):
+                stats['the accession, which our events have'] += 1
+                continue
         lo, la = round(float(mm[1]), 3), round(float(mm[2]), 3)
         form, typ = KINDS[ev]
         label = form.format(name[0].upper() + name[1:] if not coronation else name)
@@ -144,7 +166,7 @@ def main():
         text = (desc[0].upper() + desc[1:]).rstrip('.') + '. ' if desc else ''
         place = r.get('loclab')
         text += f'Wikidata gives {when} as the date of {SAYS[ev]}' + (f', at {place}.' if coronation and place else '.')
-        e = {'i': f'tp1s{q[1:]}x{ev[1:]}x{y}'.replace('-', 'm'), 'l': label, 'y': y, 't': typ,
+        e = {'i': f'{PREFIX}{q[1:]}x{ev[1:]}x{y}'.replace('-', 'm'), 'l': label, 'y': y, 't': typ,
              's': max(1, int(int(r['sl']) * 0.4)), 'src': f'https://www.wikidata.org/wiki/{q}', 'srcn': 'Wikidata',
              'ds': 'CC0', 'd': text, 'lo': lo, 'la': la}
         if m:

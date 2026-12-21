@@ -3526,26 +3526,7 @@
    "srcn": "List of ancient Olympic victors",
    "uv": 1,
    "wx": 1,
-   "d": "The 186th Olympiad at Olympia, 36 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Skamandros of Alexandria Troas; horse race, Lykomedes of Elis. Ancient sources it names: Eusebius.",
-   "lo": 21.63,
-   "la": 37.638,
-   "mc": "GR",
-   "loc": "Olympia",
-   "g": [
-    "sport"
-   ]
-  },
-  {
-   "i": "tp1o186",
-   "l": "Olympic Games: the 186th Olympiad",
-   "y": -32,
-   "t": "other",
-   "s": 2,
-   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
-   "srcn": "List of ancient Olympic victors",
-   "uv": 1,
-   "wx": 1,
-   "d": "The 186th Olympiad at Olympia, 32 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Thaliarchos of Elis.",
+   "d": "The 186th Olympiad at Olympia, 36 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Skamandros of Alexandria Troas; boxing, Thaliarchos of Elis; horse race, Lykomedes of Elis. Ancient sources it names: Eusebius.",
    "lo": 21.63,
    "la": 37.638,
    "mc": "GR",

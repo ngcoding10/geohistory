@@ -63,9 +63,18 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     src, out = args[0], args[1]
     text = open(os.path.join(src, 'wp_ancient_olympic_victors.txt'), encoding='utf-8').read()
-    by = {}
+    # an Olympiad by its number; a row whose year is not its Olympiad's (the list has a "186th Olympiad" in 32 BC,
+    # the year of the 187th) goes with the number it gives, in that Olympiad's year
+    def canon(n):
+        y = 4 * (n - 1) - 776
+        return y if y < 0 else y + 1
+    groups = {}
     for r in rows(text):
-        by.setdefault((r['n'], r['y']), []).append(r)
+        groups.setdefault(r['n'], []).append(r)
+    by = {}
+    for n, rs in groups.items():
+        ys = [r['y'] for r in rs]
+        by[(n, canon(n) if canon(n) in ys else ys[0])] = rs
     recs = []
     for (n, y), rs in sorted(by.items(), key=lambda kv: kv[0][1]):
         stad = [r for r in rs if r['event'].lower() == 'stadion' and r['victor'] and r['victor'].lower() != 'unknown']

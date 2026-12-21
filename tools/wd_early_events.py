@@ -24,6 +24,14 @@ when there is an end; a date known only to the century is left out). Left out: i
 Wikidata item or English Wikipedia title), an event whose name ("Battle of Sekigahara", "Siege of Rhodes") our
 events of that year or the next already name, items without a name in a Latin script, and a date in the future of
 the war it is part of by more than twenty years.
+
+    python3 tools/wd_early_events.py --modern [--fetch] [--data data]
+
+does the same for 1600 to 1800, the thinnest years of our events after the passes before 1600 (about 9,500 events
+in each half-century, against 15,000 to 17,000 in the 1500s; the event pass takes events of those years only on 3
+or more editions), and writes tools/curated/added/wd_modern_events.json ('tp2e…'). The events of the "YEAR in
+COUNTRY" articles and city timelines (tools/country_years.py, tools/city_timelines.py) count as ours: an event they
+already name is left out.
 """
 import collections
 import json
@@ -36,6 +44,12 @@ from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 from fetch_events import xsd                                    # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_early_events_raw.json')
+OUT, PREFIX, FROM, UNTIL = 'wd_early_events.json', 'tp1e', -10000, 1600
+# --modern: the events of 1600 to 1800 on 1 or 2 editions
+MODERN = '--modern' in sys.argv
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_modern_events_raw.json')
+    OUT, PREFIX, FROM, UNTIL = 'wd_modern_events.json', 'tp2e', 1600, 1800
 KEEP = {'battle', 'war', 'revolt', 'violence', 'treaty', 'state', 'epidemic', 'disaster', 'discovery', 'religion',
         'politics'}
 
@@ -52,7 +66,8 @@ def slices():
     span(-500, 500, 100)
     span(500, 1000, 50)
     span(1000, 1600, 20)
-    return out
+    span(1600, 1800, 5)
+    return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
 def cands(a, b):
@@ -82,12 +97,12 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith('tp1e'):
+            if e['i'].startswith(PREFIX):
                 continue
             qids.update(re.findall(r'Q\d+', e['i']))
             if e.get('w'):
                 titles.add(e['w'])
-            if e['y'] < 1610:
+            if FROM - 10 <= e['y'] < UNTIL + 10:
                 words[e['y']].append(fold(e['l'] + ' ' + (e.get('d') or '') + ' ' + (e.get('w') or '')))
     return qids, titles, words
 
@@ -119,7 +134,8 @@ def named_before(label, y, words):
 HEADS = [(r'(?:Bataille|Batalla|Batalha|Battaglia|Bătălia|Slaget|Slag|Schlacht|Gefecht)', 'Battle'),
          (r'(?:Siège|Sitio|Asedio|Cerco|Assedio|Assédio|Belagerung|Beleg|Belägringen)', 'Siege'),
          (r'(?:Sac|Saco|Sacco)', 'Sack'),
-         (r'(?:Traité|Tratado|Trattato|Vertrag|Verdrag)', 'Treaty'),
+         (r'(?:Traité|Tratado|Trattato|Vertrag|Verdrag|Traktaat)', 'Treaty'),
+         (r'(?:Tratado Provisional)', 'Provisional Treaty'),
          (r'(?:Prise|Toma|Presa|Einnahme|Inname)', 'Capture'),
          (r'(?:Oproer|Émeute|Émeutes|Disturbios|Revueltas|Sédition|Sedición)', 'Revolt'),
          (r'(?:Paix|Paz|Pace|Frieden|Friede|Vrede|Freden)', 'Peace'),
@@ -131,30 +147,87 @@ HEADS = [(r'(?:Bataille|Batalla|Batalha|Battaglia|Bătălia|Slaget|Slag|Schlacht
          (r'(?:Kongress|Congrès|Congreso|Congresso)', 'Congress'),
          (r'(?:Concili)', 'Council'),
          (r'(?:Reichstag|Reichsversammlung|Hoftag|Landtag)', 'Diet'),
-         (r'(?:Stadsbrand|Stadtbrand|Großbrand|Incendie|Incendio|Brand)', 'Fire')]
-LINK = r"(?:\s+(?:de la|de|di|da|do|von|bei|am|an der|zu|in|bij|vid|ved|van|à|of)\s+|\s+d['’])"
+         (r'(?:Stadsbranden|Stadsbrand|Bybranden|Stadtbrand|Großbrand|Incendie|Incendio|Brand)', 'Fire'),
+         (r'(?:Combat|Combate|Combattimento)', 'Combat'),
+         (r'(?:Ontzet)', 'Relief'),
+         (r'(?:Kruittorenramp)', 'Powder tower explosion'),
+         (r'(?:Frana)', 'Landslide'),
+         (r'(?:Viaggio|Viaje|Voyage|Reise)', 'Voyage'),
+         (r'(?:Convenio|Convention)', 'Convention')]
+LINK = (r"(?:\s+(?:de la|del|della|de|di|da|do|von|bei|am|an der|zu|in|i|bij|vid|ved|van|à|of)\s+|"
+        r"\s+d['’])")
 ORDINAL = {'premier': 'First', 'première': 'First', 'primo': 'First', 'primer': 'First', 'erster': 'First',
            'erste': 'First', 'second': 'Second', 'seconde': 'Second', 'deuxième': 'Second', 'secondo': 'Second',
            'segundo': 'Second', 'zweiter': 'Second', 'zweite': 'Second', 'troisième': 'Third', 'terzo': 'Third',
            'tercer': 'Third', 'dritter': 'Third', 'dritte': 'Third', 'quatrième': 'Fourth', 'quarto': 'Fourth'}
+# the kinds of Sejm, in the French and Polish names of the items ("Sejm extraordinaire de 1654", "Sejm
+# konwokacyjny 1632"), and the towns of the Polish names ("Sejm piotrkowski 1548")
+SEJM_KIND = [(r'couronnement|koronacyjn|coronation', 'Coronation'), (r'extraordinaire|nadzwyczajn', 'Extraordinary'),
+             (r'ordinaire|zwyczajn', 'Ordinary'), (r'électora|elekcyjn', 'Election'),
+             (r'convocation|konwokacyjn', 'Convocation'), (r'pacification|pacyfikacyjn', 'Pacification'),
+             (r'abdication|abdykacyjn', 'Abdication'), (r'exécution|egzekucyjn', 'Execution'),
+             (r'inquisition|inkwizycyjn', 'Inquisition')]
+SEJM_TOWN = {'piotrkowski': 'Piotrków', 'krakowski': 'Kraków', 'radomski': 'Radom', 'bydgoski': 'Bydgoszcz',
+             'parczewski': 'Parczew', 'lubelski': 'Lublin', 'warszawski': 'Warsaw', 'grodzieński': 'Grodno',
+             'Cracovie': 'Kraków', 'Varsovie': 'Warsaw', 'Lublin': 'Lublin', 'Piotrkow': 'Piotrków',
+             'Grodno': 'Grodno'}
+# German names made of a town's adjective ("Rostocker Stadtbrand von 1677", "Altonaer Vertrag"), and the German
+# names of towns that English calls otherwise
+GERMAN_HEAD = {'Stadtbrand': 'Fire', 'Vertrag': 'Treaty', 'Frieden': 'Peace', 'Friede': 'Peace',
+               'Konvent': 'Convent', 'Reichstag': 'Diet', 'Landtag': 'Diet', 'Blutbad': 'Massacre',
+               'Aufstand': 'Revolt'}
+GERMAN_TOWN = {'Warschau': 'Warsaw', 'Wien': 'Vienna', 'Prag': 'Prague', 'Köln': 'Cologne', 'München': 'Munich',
+               'Nürnberg': 'Nuremberg', 'Braunschweig': 'Brunswick', 'Hannover': 'Hanover', 'Lüttich': 'Liège',
+               'Mailand': 'Milan', 'Venedig': 'Venice', 'Rom': 'Rome', 'Kopenhagen': 'Copenhagen', 'Brem': 'Bremen',
+               'Dresdn': 'Dresden', 'Emd': 'Emden', 'Bautzn': 'Bautzen', 'Cell': 'Celle'}
+# Hungarian names made of a town's adjective ("Belényesi csata", "1723-as budai tűzvész")
+HUNGARIAN_HEAD = {'csata': 'Battle of {}', 'ostrom': 'Siege of {}', 'tűzvész': 'Fire of {}', 'pestis': 'Plague in {}',
+                  'árvíz': 'Flood at {}', 'felkelés': 'Revolt in {}', 'béke': 'Peace of {}'}
+SEASON = {'hösten': 'autumn', 'vintern': 'winter', 'våren': 'spring', 'sommaren': 'summer'}
 
 
 def english(label, y=None, loc=None):
     """An event name of another language with its head word in English ("Schlacht bei Hemmingstedt" -> "Battle of
     Hemmingstedt", "Premier concile de Mâcon" -> "First Council of Mâcon", "Riksdagen 1544" -> "Riksdag of 1544");
     None when it is not one of the plain forms here."""
-    m = re.match(r'^Riksdagen (\d{4})$', label)
+    m = re.match(r'^Riksdagen (?:(hösten|vintern|våren|sommaren) )?(?:i (\S+) )?(\d{4}(?:[–-]\d{4})?)$', label)
     if m:
-        return f'Riksdag of {m[1]}'
+        return f'Riksdag of {SEASON[m[1]] + " " if m[1] else ""}{m[3]}' + (f' at {loc or m[2]}' if m[2] else '')
     m = re.match(r'^Mötet i (.+?),? (\d{4})$', label)
     if m:
         return f'Assembly at {m[1]}, {m[2]}'
+    m = re.match(r'^Häxprocessen i (.+?)(?: (\d{4}))?$', label)
+    if m:
+        return f'Witch trial in {GERMAN_TOWN.get(m[1], m[1])}' + (f' ({m[2]})' if m[2] else '')
+    m = re.match(r'^Moord op (.+)$', label)
+    if m:
+        return f'Murder of {m[1]}'
+    m = re.match(r'^(.+) (Muharebesi|Kuşatması)$', label)
+    if m:
+        return f'{"Battle" if m[2] == "Muharebesi" else "Siege"} of {m[1]}'
+    m = re.match(r'^([A-ZÄÖÜ]\w+?)er (' + '|'.join(GERMAN_HEAD) + r')(?: von)?(?: (\d{4}))?$', label)
+    if m:
+        town = m[1] + 'en' if m[1].endswith('ing') else m[1]      # Memminger -> Memmingen
+        return f'{GERMAN_HEAD[m[2]]} of {GERMAN_TOWN.get(town, town)}' + (f' ({m[3]})' if m[3] else '')
+    m = re.match(r'^(?:\d{4}-(?:as|es|ös) )?(\w+?)i (' + '|'.join(HUNGARIAN_HEAD) + r')$', label)
+    if m:
+        town = m[1][0].upper() + m[1][1:]
+        town = re.sub(r'halm$', 'halom', town)
+        return HUNGARIAN_HEAD[m[2]].format(town)
+    m = re.match(r'^Požár (.+?)(?: \(?(\d{4})\)?)?$', label)
+    if m:
+        town = {'Prahy': 'Prague'}.get(m[1]) or (loc if loc and fold(loc)[:4] == fold(m[1])[:4] else None)
+        return f'Fire of {town}' + (f' ({m[2]})' if m[2] else '') if town else None
     if re.match(r'^Sejm\b', label) and not re.search(r'\b(of|at)\b', label):
-        year = re.search(r'\b(\d{4})\b', label)
+        year = re.search(r'\b(\d{4}(?:[/–-]\d{4})?)\b', label)
         year = year[1] if year else (str(y) if y else '')
-        if re.search(r'couronnement|koronacyjn|coronation', label, re.I):
+        kind = next((k for pat, k in SEJM_KIND if re.search(pat, label, re.I)), '')
+        if kind == 'Coronation':
             return f'Coronation Sejm of {year}'.strip()
-        return (f'Sejm of {year}' + (f' at {loc}' if loc else '')).strip()
+        town = next((t for w, t in SEJM_TOWN.items() if re.search(r'\b' + w + r'\b', label)), None)
+        if loc and (not town or fold(loc)[:5] == fold(town)[:5]):
+            town = loc          # "Piotrków Trybunalski", the place the item gives
+        return (f'{kind} Sejm of {year}'.strip() + (f' at {town}' if town else '')).strip()
     first = ''
     m = re.match(r'^(\w+)\s+(.*)$', label)
     if m and m[1].lower() in ORDINAL:
@@ -176,6 +249,9 @@ def year_clash(y, desc, label=''):
     return False
 
 
+# an item that is a place (a former parish, a hamlet) dated by a start time
+PLACE = re.compile(r'^(former )?(parish|commune|hamlet|village|municipality|human settlement|currency)\b|'
+                   r'\b(hamlet|commune|parish|village|municipality) (in|of)\b', re.I)
 # earthquakes, tsunamis, eruptions and storm floods: NOAA's catalogues (tools/open_ncei.py) have them
 HAZARD = re.compile(r'erdbeben|terremot|sismo|seism|séisme|earthquake|quake|tsunami|raz-de-marée|vulkan|volcan|'
                     r'eruption|éruption|erupción|stormvloed|sturmflut', re.I)
@@ -204,13 +280,21 @@ def main():
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     anc = {c: set(v) for c, v in raw['anc'].items()}
-    typed = {}
+    typed, recurring = {}, set()
     stats = collections.Counter()
     for k, v in raw['cands'].items():
         if k in qids:
             stats['ours already'] += 1
             continue
         t = classify(v['cls'], anc)
+        roots = set(v['cls']).union(*(anc.get(c, set()) for c in v['cls']))
+        if t == 'politics' and 'Q17537576' in roots:
+            stats['a work, not an event'] += 1         # a song, a currency, a statue ("Stryper Wyfke")
+            continue
+        if t in ('politics', 'religion') and 'Q15275719' in roots and 'Q43229' not in roots:
+            recurring.add(k)        # "Holy Week in Ateca", left out below unless its name has a year
+        if 'Q132821' in roots and t in ('disaster', 'battle', 'war'):
+            t = 'violence'                              # a murder
         if t not in KEEP:
             stats[f'class {t}'] += 1
             continue
@@ -263,7 +347,7 @@ def main():
             stats['no year'] += 1
             continue
         y, m, d, approx = main
-        if y >= 1600:
+        if y >= UNTIL or y < FROM:
             continue
         if year_clash(y, r.get('desc'), label):
             stats['date against its own description or name'] += 1
@@ -273,13 +357,27 @@ def main():
             continue
         locs0, _ = narrow_locs(split_pairs(r.get('locs'), 2))
         label = english(label, y, locs0[0][1] if locs0 else None) or label
+        # a date in another language after the name: "Treaty of Westminster (julio de 1654)" -> "(1654)"
+        m2 = re.search(r' \(((?:[^\W\d_]+ )+)(\d{4})\)$', label)
+        if m2 and not re.search(r'\b(January|February|March|April|May|June|July|August|September|October|November|'
+                                r'December|of|and|the)\b', m2[1]):
+            label = label[:m2.start()] + f' ({m2[2]})'
+        if y < 400 and re.search(r'\bOlympi(ad|c Games)\b', label):
+            stats['ancient Olympic Games (tools/ancient_olympics.py has them)'] += 1
+            continue
+        if k in recurring and not re.search(r'\d', label):
+            stats['a recurring event'] += 1
+            continue
+        if PLACE.search(r.get('desc') or ''):
+            stats['a place, not an event'] += 1         # "Bothoa, former parish in Côtes-d'Armor"
+            continue
         if r.get('enwiki') in titles:
             stats['same article'] += 1
             continue
         if named_before(label, y, words):
             stats['named already'] += 1
             continue
-        e = {'i': f'tp1e{k[1:]}', 'l': label, 'y': y, 't': t, 's': raw['cands'][k]['sl'],
+        e = {'i': f'{PREFIX}{k[1:]}', 'l': label, 'y': y, 't': t, 's': raw['cands'][k]['sl'],
              'src': f'https://www.wikidata.org/wiki/{k}', 'srcn': 'Wikidata', 'ds': 'CC0'}
         if m:
             e['m'] = m
@@ -327,11 +425,25 @@ def main():
             e['t'] = 'violence'
         recs.append(e)
         stats[e['t']] += 1
+    # two items of one event in a year ("Tratado Provisional de Lisboa" and "... del 7 de mayo de 1681"): the
+    # shorter name stays, and of two with the same name, the better known
+    recs.sort(key=lambda e: (e['y'], len(e['l']), -e['s'], e['i']))
+    kept = []
+    for e in recs:
+        k = fold(e['l'])
+        if any(fold(x['l']) == k or (k.startswith(fold(x['l']) + ' ') and x['t'] == e['t'] and
+                                      not k[len(fold(x['l'])) + 1].isdigit())
+               for x in kept[-60:] if x['y'] == e['y']):
+            stats['two items, one event'] += 1
+            stats[e['t']] -= 1
+            continue
+        kept.append(e)
+    recs = kept
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_early_events.py reads it', 'events': recs}
-    with open(os.path.join(TOOLS, 'curated', 'added', 'wd_early_events.json'), 'w', encoding='utf-8') as fh:
+    with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
-    log(f'wd_early_events.json: {len(recs)} records; ' + ', '.join(f'{k}: {v}' for k, v in sorted(stats.items())))
+    log(f'{OUT}: {len(recs)} records; ' + ', '.join(f'{k}: {v}' for k, v in sorted(stats.items())))
 
 
 if __name__ == '__main__':

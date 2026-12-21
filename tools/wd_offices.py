@@ -413,14 +413,15 @@ def main():
         if title in DROP_TITLES or NOT_GOVERNOR.match(title):
             stats['no see, or not the office'] += 1
             continue
-        pending.append((person, pos, root, title, dt, e, ep, sc, opts, jur, sl))
+        title = re.sub(r'\s+', ' ', title).strip()
+        pending.append((person, pos, root, title, dt, e, ep, sc, opts, jur, sl, bool(own_opts)))
     need = {seat_of(p[3]) for p in pending} - set(raw.get('seats', {}))
     if need:
         raw.setdefault('seats', {}).update(seats(need))
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     cand = []
-    for person, pos, root, title, dt, e, ep, sc, opts, jur, sl in pending:
+    for person, pos, root, title, dt, e, ep, sc, opts, jur, sl, own in pending:
         if title in SEAT_YEARS:
             pt, loc = next(((p_, l_) for until, l_, p_ in SEAT_YEARS[title] if dt[0] < until), (None, None))
             if not pt:
@@ -432,10 +433,13 @@ def main():
             stats['no place'] += 1
             continue
         end = to_date(e, ep, sc) if e and ep and ep >= 9 else None
-        cand.append((person, pos, root, title, dt, end, pt, loc, jur, sl))
-    cand.sort(key=lambda c: (-c[9], c[4][0], int(c[0][1:])))
+        cand.append((person, pos, root, title, dt, end, pt, loc, jur, sl, own))
+    # the office's own title ("Patriarch of Aquileia") before one made from the statement's diocese ("Patriarch of
+    # Patriarchate of Aquileia"), then the shorter
+    cand.sort(key=lambda c: (-c[9], c[4][0], int(c[0][1:]), not c[10], len(c[3])))
     seen, per_y, per_yc, recs = set(), collections.Counter(), collections.Counter(), []
-    for person, pos, root, title, (y, m, d, approx), end, (lo, la), loc, jur, sl in cand:
+    first = {}      # (person, see): the year of the first term kept there
+    for person, pos, root, title, (y, m, d, approx), end, (lo, la), loc, jur, sl, own in cand:
         r = names.get(person) or {}
         name = (r.get('label') or (re.sub(r' \([^)]*\)$', '', r['enwiki']) if r.get('enwiki') else '') or '').strip()
         if not name or re.fullmatch(r'Q\d+', name):
@@ -445,6 +449,13 @@ def main():
             stats['second term'] += 1
             continue
         seen.add((person, title.lower()))
+        # one term under two titles at one see within a year ("Patriarch of Aquileia" and "Patriarch of Patriarchate
+        # of Aquileia", "Bishop of Courland" and "Bishop of Curland") is one record; two offices there years apart
+        # (Sheriff of the City of London, then Lord Mayor) are two
+        again = (person, jur) in first
+        if again and abs(first[(person, jur)] - y) <= 1:
+            stats['one term under a second title'] += 1
+            continue
         if any((person, y0) in by_q for y0 in (y - 1, y, y + 1)) or \
                 any((person_key(name), y0) in by_name for y0 in (y - 1, y, y + 1)):
             stats['ours already'] += 1
@@ -458,7 +469,8 @@ def main():
             continue
         per_y[y] += 1
         per_yc[(y, mc)] += 1
-        ev = {'i': f'tp1r{person[1:]}x{jur[1:]}', 'l': f'{name} becomes {title}', 'y': y,
+        first.setdefault((person, jur), y)
+        ev = {'i': f'tp1r{person[1:]}x{jur[1:]}' + (f'x{pos[1:]}' if again else ''), 'l': f'{name} becomes {title}', 'y': y,
               't': 'religion' if root in CHURCH else 'politics', 's': max(1, sl // 5),
               'src': f'https://www.wikidata.org/wiki/{person}', 'srcn': 'Wikidata', 'ds': 'CC0', 'lo': lo, 'la': la}
         if m:

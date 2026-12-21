@@ -120,7 +120,8 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   Korea by `tools/wd_eras.py`, events before 1600 on one or two Wikipedia editions by `tools/wd_early_events.py`,
   bishops, abbots and city offices before 1600 by `tools/wd_offices.py`, marriages before 1600 by
   `tools/wd_marriages.py`, coronations, fires, sieges and other significant events of places before 1600 by
-  `tools/wd_place_events.py`)
+  `tools/wd_place_events.py`; the same for 1600 to 1800 with `--modern`, and with it births and deaths of 1600 to
+  1800 outside Europe by `tools/wd_people_early.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons

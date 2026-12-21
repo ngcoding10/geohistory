@@ -563,7 +563,8 @@
    "d": "Egyptian saint",
    "mc": "EG",
    "w": "Misael the Anchorite",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd9009472",
@@ -747,7 +748,8 @@
    "la": 22.8,
    "d": "Wife of Emperor Harshvardhana",
    "mc": "IN",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pd42332171",
@@ -914,7 +916,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd6322426",
@@ -1066,7 +1069,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb106713894",
@@ -1094,7 +1098,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd6360066",
@@ -1197,7 +1202,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb12190891",
@@ -1241,7 +1247,8 @@
    "m": 6,
    "dd": 25,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb97143901",
@@ -1607,7 +1614,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd12821443",
@@ -2129,7 +2137,8 @@
    "d": "Egyptian Jewish leader (d. 1204)",
    "mc": "EG",
    "w": "Sar Shalom ben Moses",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd4779450",
@@ -2297,7 +2306,8 @@
    "lo": -6.0,
    "la": 32.0,
    "mc": "MA",
-   "loc": "Morocco"
+   "loc": "Morocco",
+   "ap": 1
   },
   {
    "i": "tp1pd11955478",
@@ -2814,7 +2824,8 @@
    "la": 27.0,
    "m": 11,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd96358793",
@@ -3037,7 +3048,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd765435",
@@ -3185,7 +3197,8 @@
    "d": "Roman Catholic bishop",
    "mc": "EG",
    "w": "Ulrich II (bishop of Passau)",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd111678312",
@@ -3615,7 +3628,8 @@
    "dd": 5,
    "d": "Roman Catholic bishop",
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pb123985702",
@@ -3971,7 +3985,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd3172709",
@@ -4481,7 +4496,8 @@
    "la": 27.0,
    "d": "faqih",
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd8050574",
@@ -4557,7 +4573,8 @@
    "lo": 10.0,
    "la": 34.0,
    "mc": "TN",
-   "loc": "Tunisia"
+   "loc": "Tunisia",
+   "ap": 1
   },
   {
    "i": "tp1pb22936353",
@@ -5134,7 +5151,8 @@
    "lo": 10.0,
    "la": 34.0,
    "mc": "TN",
-   "loc": "Tunisia"
+   "loc": "Tunisia",
+   "ap": 1
   },
   {
    "i": "tp1pd57749726",
@@ -5447,7 +5465,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd134599484",
@@ -5479,7 +5498,8 @@
    "d": "Malla ruler",
    "mc": "NP",
    "w": "Jayadharma Malla",
-   "loc": "Nepal"
+   "loc": "Nepal",
+   "ap": 1
   },
   {
    "i": "tp1pd5622710",
@@ -5935,7 +5955,8 @@
    "lo": 42.433,
    "la": 11.8,
    "mc": "DJ",
-   "loc": "Djibouti"
+   "loc": "Djibouti",
+   "ap": 1
   },
   {
    "i": "tp1pb115780363",
@@ -6354,7 +6375,8 @@
    "la": 27.0,
    "d": "Muslim scholar",
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd28716838",
@@ -7124,7 +7146,8 @@
    "lo": -78.0,
    "la": -1.0,
    "mc": "EC",
-   "loc": "Ecuador"
+   "loc": "Ecuador",
+   "ap": 1
   },
   {
    "i": "tp1pd7493255",
@@ -7736,7 +7759,8 @@
    "lo": -6.0,
    "la": 32.0,
    "mc": "MA",
-   "loc": "Morocco"
+   "loc": "Morocco",
+   "ap": 1
   },
   {
    "i": "tp1pb10261715",
@@ -7932,7 +7956,8 @@
    "lo": -76.0,
    "la": -9.4,
    "mc": "PE",
-   "loc": "Peru"
+   "loc": "Peru",
+   "ap": 1
   },
   {
    "i": "tp1pb13067017",
@@ -8709,7 +8734,8 @@
    "d": "Spanish conquistador",
    "mc": "CO",
    "w": "Alonso de Herrera",
-   "loc": "Colombia"
+   "loc": "Colombia",
+   "ap": 1
   },
   {
    "i": "tp1pd25344534",
@@ -9346,7 +9372,8 @@
    "d": "French missionary",
    "mc": "MX",
    "w": "Jacobo de Testera",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pb12223186",
@@ -9484,7 +9511,8 @@
    "lo": -76.0,
    "la": -9.4,
    "mc": "PE",
-   "loc": "Peru"
+   "loc": "Peru",
+   "ap": 1
   },
   {
    "i": "tp1pd25809303",
@@ -10119,7 +10147,8 @@
    "d": "English naval officer and navigator",
    "mc": "BJ",
    "w": "Thomas Wyndham (Royal Navy officer)",
-   "loc": "Benin"
+   "loc": "Benin",
+   "ap": 1
   },
   {
    "i": "tp1pb18345115",
@@ -10326,7 +10355,8 @@
    "d": "Mexican missionary",
    "mc": "MX",
    "w": "Diego Carranza",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pb5484086",
@@ -10422,7 +10452,8 @@
    "lo": -172.218,
    "la": -13.745,
    "mc": "WS",
-   "loc": "Samoa"
+   "loc": "Samoa",
+   "ap": 1
   },
   {
    "i": "tp1pb3572931",
@@ -10454,7 +10485,8 @@
    "d": "Mexican Catholic prelate (1560–1631)",
    "mc": "MX",
    "w": "Gonzalo Hernandez y Hermosillo y Gonzalez",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pd7936019",
@@ -10486,7 +10518,8 @@
    "d": "Swiss merchant and conquistador in Venezuela",
    "mc": "VE",
    "w": "Melchior Grübel",
-   "loc": "Venezuela"
+   "loc": "Venezuela",
+   "ap": 1
   },
   {
    "i": "tp1pd57677328",
@@ -11523,7 +11556,8 @@
    "d": "French pirate",
    "mc": "CW",
    "w": "Jean Bontemps",
-   "loc": "Curaçao"
+   "loc": "Curaçao",
+   "ap": 1
   },
   {
    "i": "tp1pb21069497",
@@ -12108,7 +12142,8 @@
    "la": 23.0,
    "mc": "MX",
    "w": "Bartolomé González Soltero",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pb66428184",
@@ -12515,7 +12550,8 @@
    "dd": 30,
    "d": "Hejazi Muslim scholar and poet",
    "mc": "IN",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pd13067017",
@@ -12626,7 +12662,8 @@
    "d": "African Maroon leader",
    "mc": "EC",
    "w": "Alonso de Illescas",
-   "loc": "Ecuador"
+   "loc": "Ecuador",
+   "ap": 1
   },
   {
    "i": "tp1pd9023675",
@@ -12838,7 +12875,8 @@
    "la": 23.0,
    "mc": "MX",
    "w": "Nicolás de la Torre Muñoz",
-   "loc": "Mexico"
+   "loc": "Mexico",
+   "ap": 1
   },
   {
    "i": "tp1pd15260043",
@@ -13044,7 +13082,8 @@
    "lo": 29.0,
    "la": 27.0,
    "mc": "EG",
-   "loc": "Egypt"
+   "loc": "Egypt",
+   "ap": 1
   },
   {
    "i": "tp1pd4694665",
@@ -13420,7 +13459,8 @@
    "d": "Indian painter (1595–1655)",
    "mc": "IN",
    "w": "Payag",
-   "loc": "India"
+   "loc": "India",
+   "ap": 1
   },
   {
    "i": "tp1pb127272240",
