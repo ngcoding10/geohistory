@@ -12384,23 +12384,6 @@
    "mc": "PH"
   },
   {
-   "i": "tp2q8245",
-   "l": "Earthquake at Cotrone, Italy",
-   "y": 1638,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/8245",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 9 June 1638 at Cotrone, Italy: intensity 9 on the Modified Mercalli scale. The database records 52 deaths and some houses destroyed (about 51 to 100). It rates the damage as moderate.",
-   "lo": 16.75,
-   "la": 39.25,
-   "m": 6,
-   "dd": 9,
-   "loc": "Cotrone",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q937",
    "l": "Earthquake at Qazvin, Iran",
    "y": 1639,

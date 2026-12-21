@@ -49336,22 +49336,6 @@
    "mc": "FR"
   },
   {
-   "i": "tpbp1629x489496",
-   "l": "Plague at Mantua",
-   "y": 1629,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Mantua in 1629 and 1630; the inventory has plague there in 12 years from 1410 to 1630.",
-   "lo": 10.798,
-   "la": 45.16,
-   "loc": "Mantua",
-   "y2": 1630,
-   "mc": "IT"
-  },
-  {
    "i": "tpbp1629x56356a",
    "l": "Plague at Châtellerault",
    "y": 1629,
@@ -58672,22 +58656,6 @@
    "lo": 8.371,
    "la": 44.661,
    "loc": "Bistagno",
-   "mc": "IT"
-  },
-  {
-   "i": "tpbp1656x6c9712",
-   "l": "Plague at Genoa",
-   "y": 1656,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://doi.org/10.5281/zenodo.24136717",
-   "srcn": "Biraben's inventory of plague outbreaks, digitised by Büntgen et al. (2012) and repaired by Hotham (2026)",
-   "ds": "ODbL 1.0",
-   "d": "Plague is recorded at Genoa in 1656 and 1657; the inventory has plague there in 31 years from 1347 to 1657.",
-   "lo": 8.934,
-   "la": 44.407,
-   "loc": "Genoa",
-   "y2": 1657,
    "mc": "IT"
   },
   {

@@ -251,7 +251,8 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith(('tp1',) if not MODERN else tuple(v[1] for v in FILES.values())):
+            # our own early files ('tp1' and a letter: not the topic articles' 'tp1450-…')
+            if (re.match(r'tp1[a-z]', e['i']) if not MODERN else e['i'].startswith(tuple(v[1] for v in FILES.values()))):
                 continue
             qids.update(re.findall(r'Q\d+', e['i']))
             if e.get('w'):

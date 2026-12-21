@@ -16,8 +16,9 @@ Writes tools/curated/added/wd_marriages.json ('tp1w…'): "Marriage of Henry II 
 under other events, in the year the marriage starts (a date known only to the decade or century is left out), at
 the place of the marriage, the better known spouse first. A statement made from both sides gives one record. A
 marriage our events already have (both names in a marriage of the same year or the next) is left out, and so is
-one of two people without an English name. The score is a quarter of the better known spouse's Wikipedia
-editions.
+one of two people without an English name. A marriage before one spouse was 2 or after one died, by every date of
+birth and death Wikidata has for them, is a wrong year and left out (tools/people_sanity.py). The score is a quarter
+of the better known spouse's Wikipedia editions.
 
     python3 tools/wd_marriages.py --modern [--fetch] [--data data]
 
@@ -33,6 +34,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
+from people_sanity import all_dates, event_doubt                # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_marriages_raw.json')
 OUT, PREFIX, FROM, UNTIL = 'wd_marriages.json', 'tp1w', None, 1600
@@ -133,6 +135,9 @@ def main():
         # the two sides of one marriage can differ in precision: the fuller date wins
         if key not in best or (dt[1], dt[2]) > (best[key][0][1], best[key][0][2]):
             best[key] = rec
+    # every date of birth and death Wikidata has for the spouses: a marriage before one was 2, or after one died
+    # ("Marriage of Samuel Koechlin and Élisabeth Hofer" in 175, for 1750), is a wrong year (tools/people_sanity.py)
+    dates = all_dates(q for k in best for q in k)
     recs = []
     for (a, b), ((y, mo, d, approx), (lo, la), pl, sls) in best.items():
         na, nb = (names.get(a) or {}), (names.get(b) or {})
@@ -144,6 +149,10 @@ def main():
             continue
         if LEGEND.search((na.get('desc') or '') + ' ' + (nb.get('desc') or '')):
             stats['legendary'] += 1
+            continue
+        why = event_doubt(y, [(a, na.get('desc')), (b, nb.get('desc'))], dates, from_age=2)
+        if why:
+            stats[f'outside a life ({why})'] += 1
             continue
         if MODERN and max(sls.values()) < 8:
             stats['both spouses on fewer than 8 editions'] += 1

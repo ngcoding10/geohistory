@@ -25,7 +25,9 @@ only to the century is left out), at the see, abbey or city. A term our events a
 the same name, becoming something within a year) is left out, and so is a person's second term in the same office;
 at most 30 a year, the best known first, and 10 in one of today's countries. The score is a fifth of the person's
 Wikipedia editions (a birth or a death scores a third): an office is less news than the person, and a pope's
-earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
+earlier sees ("Julius II becomes Bishop of Mende") should not lead a year. A term that starts before the holder's
+birth or after their death, by every date Wikidata has for them, is a wrong year and left out
+(tools/people_sanity.py).
 
 --modern does the same for the terms that start from 1600 to 1800 at a place outside Europe (the colonial governors
 of the Americas, Africa and Asia, the Ottoman governors of Egypt and the Levant, the bishops of New Spain, Peru and
@@ -41,6 +43,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
+from people_sanity import all_dates, event_doubt                # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_offices_raw.json')
 OUT = 'wd_offices.json'
@@ -624,7 +627,19 @@ def main():
         if loc and not re.fullmatch(r'Q\d+', loc):
             ev['loc'] = LOC_NAMES.get(loc, loc)
         recs.append(ev)
-        stats['religion' if root in CHURCH else 'politics'] += 1
+    # a term before the holder's birth or after their death by every date Wikidata has for them is a wrong year
+    # ("Miklós Csáky becomes Bishop of Nitra" in 1501, for a man born in 1698; tools/people_sanity.py)
+    holder = {e['i']: 'Q' + re.match(r'\d+', e['i'][4:])[0] for e in recs}
+    dates = all_dates(holder.values())
+    kept = []
+    for e in recs:
+        why = event_doubt(e['y'], [(holder[e['i']], None)], dates)
+        if why:
+            stats[f'outside the life ({why})'] += 1
+            continue
+        kept.append(e)
+        stats[e['t']] += 1
+    recs = kept
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_offices.py reads it', 'events': recs}
     with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:

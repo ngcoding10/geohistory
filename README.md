@@ -1447,10 +1447,17 @@ neither say
   and deaths of that topic are shown and the war layer is off. Run it after `tools/event_patch.py`.
 - More events per topic come from Wikipedia's "YEAR in sports", "YEAR in music", "YEAR in film", "YEAR in
   theatre", "YEAR in literature", "YEAR in art", "YEAR in science" and "YEAR in television" articles (fetched as
-  REST HTML with `tools/context/fetch_pages.py`; Wikipedia limits the rate, so they come in a few at a time).
+  REST HTML with `tools/context/fetch_pages.py`; Wikipedia limits the rate, so they come in a few at a time),
+  and since December 2026 from the Wikipedia dump (`tools/wiki_dump.py`, see below): 5,944 articles of "YEAR
+  in" music, film, sports, literature, art, science and television and of their kin (jazz, rock, classical and
+  country music, poetry, comics, animation, radio, architecture, baseball, football, golf, chess, aviation,
+  rail transport, archaeology, paleontology: `DUMP_KIND` in the tool names each and the kind it is read as).
+  A year takes at most 1,000 of these records (the articles in turn, those on the map first), and a crash or a
+  hijacking in an aviation or rail article is a disaster or an attack, not science.
   `tools/topic_years.py` (run with `python3 -I`) keeps the dated lines of their lists, not those under births,
-  deaths or references, nor lines under another dated line, nor lines that link no article, and writes them to
-  `tools/curated/added/topic_pages.json`; `tools/event_patch.py` puts each one in the data with the state on the
+  deaths, anniversaries or references, nor lines under another dated line, nor lines that link no article, and writes them to
+  `tools/curated/added/topic_pages.json` (past 30 MB on to `topic_pages_2.json`; 99,590 records);
+  `tools/event_patch.py` puts each one in the data with the state on the
   map at its place. The text is the line itself (CC BY-SA), its date is the article's (marked unverified), and
   the panel names the article it came from. A line is placed at the first town our own events already have
   coordinates for (a US town only with its state, a town name only where our events give it one place), else at
@@ -1642,7 +1649,7 @@ neither say
   ('tp1ub…', 'tp1ud…'), when the date is known to the year: at most 12 births and 12 deaths a year, the best known
   first, unless another event of ours of that year or the next or last tells of the birth or death ("King
   Phriapatius of Parthia dies", 98). Births before AD 1 are left out, as the birth years of the rulers of antiquity
-  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,793 births and 5,494 deaths
+  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,793 births and 5,492 deaths
   in `wd_people_unplaced.json`. People whose description calls them longevity claimants ("Old Tom Parr") are left
   out with the legendary ones, and so is the stock description "person represented in or related to a manuscript".
   As the passes ask for dates slice by slice, a wrong year makes a person of that year (an Australian Army Reserve
@@ -1711,10 +1718,12 @@ neither say
   Aquileia" and "Patriarch of Patriarchate of Aquileia") is told once, under the office's own. A name's
   disambiguation ("Rudolph, Count of Montfort-Feldkirch (d.1334)", "Vicente (obispo de Huesca)") is left off, and
   French ordinals are put in English ("Jean Ier" -> "Jean I"). At most 30 a year, the best known first, and 10 in one of
-  today's countries: 10,598 records (9,888 church offices, 710 civic), mostly of the 13th to 16th centuries, from
+  today's countries: 10,578 records (9,869 church offices, 709 civic), mostly of the 13th to 16th centuries, from
   Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
   the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
-  a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
+  a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year. A term that starts before the
+  holder's birth or after their death, by every date Wikidata has for them, is a wrong year and left out (20, and
+  one of 1600 to 1800; "Miklós Csáky becomes Bishop of Nitra" was dated 1501, for a man born in 1698).
 - Marriages before 1600: `tools/wd_marriages.py` asks Wikidata (CC0) for the spouse statements (P26) with a start
   before 1600 and a place of marriage (P2842), about one in fourteen of the 15,000 such statements, and writes
   `wd_marriages.json` ('tp1w…'): "Marriage of Augustus and Livia" (Rome, 38 BC), "Marriage of Albrecht Dürer and
@@ -1722,7 +1731,9 @@ neither say
   1589), under other events, at the place of the marriage (or the place it lies in), the better known spouse
   first, with both descriptions. A marriage stated from both sides gives one record, the fuller date first; one
   dated only to the decade, one of a person without a name ("first wife of Ibn Battuta") or an English name, and
-  one our events already have (both first names in a marriage of the same year or the next) are left out: 533
+  one our events already have (both first names in a marriage of the same year or the next) are left out, and so
+  is one made before a spouse was 2 or after one died, by every date Wikidata has for them (6: "Marriage of Samuel
+  Koechlin and Élisabeth Hofer" was dated 175, for a couple of the 1750s): 527
   records, mostly of the 15th and 16th centuries and half of them German nobility, as Wikidata has them. The score
   is a quarter of the better known spouse's Wikipedia editions.
 - Significant events of places before 1600: `tools/wd_place_events.py` asks Wikidata (CC0) for the significant
@@ -1748,7 +1759,7 @@ neither say
   "Reggio" put in Piedmont) or that are regions or parishes read as villages ("Thüringen" in Vorarlberg) are left
   out, Sarlat is moved to Sarlat-la-Canéda, and names get their accents back from the place at the point
   ("Poznań"). Episodes our events have already (the Great Plague of London, the Black Death in Paris, and those the
-  city timelines tell) are left out (47): 4,263 records in 1,132 towns. The inventory records surviving documents: France holds 40% of it,
+  city timelines tell) are left out (49): 4,261 records in 1,132 towns. The inventory records surviving documents: France holds 40% of it,
   eastern Europe is thin and Moscow and Constantinople are absent, so the map shows where plague was written down,
   not all of where it was. The score is 1, 2 for the Black Death.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
@@ -1767,7 +1778,7 @@ neither say
   at Warsaw", treaties, town fires, revolts, witch trials). `wd_place_events.py --modern` writes
   `wd_modern_place_events.json` ('tp2s…': 567: churches rebuilt and consecrated, fires, castles slighted, wrecks).
   `wd_marriages.py --modern` writes `wd_modern_marriages.json` ('tp2w…'), keeping only the marriages of which one
-  spouse is on 8 or more editions (542 of 1,583 with a place: the rest are burghers and minor nobles of Germany,
+  spouse is on 8 or more editions (541 of 1,583 with a place: the rest are burghers and minor nobles of Germany,
   Sweden and the Netherlands from parish registers). `wd_people_early.py --modern` takes the people of 1600 to 1800 on
   2 or more editions whose place is outside Europe, at most 24 births and 24 deaths a year and 8 in one country, the
   best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,784 births and 4,336 deaths: daimyo
@@ -1783,7 +1794,7 @@ neither say
   Temple died at Moor Park, not at a Surrey in British Columbia). `wd_offices.py --modern`
   takes the terms of office that start in 1600 to 1799 at a see or seat outside Europe (Europe had 7,824 of the
   9,173 with a place; Istanbul is counted with Turkey, and Russia east of the Urals as Asia) and writes
-  `wd_modern_offices.json` ('tp2r…': 1,192 records, 674 civic and 518 of the church): the Ottoman governors of Egypt
+  `wd_modern_offices.json` ('tp2r…': 1,191 records, 673 civic and 518 of the church): the Ottoman governors of Egypt
   at Cairo (99), the Mayors of New York City, the Governors of Bombay, Jamaica, New France and the Philippines, the
   colonial and state governors of the English colonies, the archbishops and bishops of the Spanish and Portuguese
   Indies, Goa and Manila, the Coptic popes and the patriarchs of the Eastern churches. Seats that moved are placed
@@ -1878,7 +1889,7 @@ the references left out) with the revision read, which is what
   "Debuts, BBC1: Grange Hill (1978–2008)."), at most 600 a year besides the cap of the others:
   a year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
-  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 137,720 records from 11,672
+  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 135,375 records from 11,618
   articles), and city_timelines.json
   now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones

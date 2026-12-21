@@ -118,6 +118,35 @@ def hijri(h):
     return round(621.6 + h * 0.970224)
 
 
+def outside_life(y, dates, from_age=0):
+    """Why the year y of a marriage or a term of office is not in the person's life by every date Wikidata has for
+    them (before the age of from_age by every date of birth, or after every date of death), or None."""
+    born, dead = (dates or {}).get('b', set()), (dates or {}).get('d', set())
+    if born and all(y < x + from_age for x in born):
+        return 'before the birth' if all(y < x for x in born) else f'before the age of {from_age}'
+    if dead and all(y > x + 1 for x in dead):
+        return 'after the death'
+    return None
+
+
+def event_doubt(y, people, dates, from_age=0):
+    """Why a marriage or a term of office of the year y is doubtful: people is a list of (Wikidata item, description)
+    of the people in it; None when it is not."""
+    for q, desc in people:
+        why = outside_life(y, dates.get(q), from_age)
+        if why:
+            return why
+        desc = desc or ''
+        if y > 0 and not BC.search(desc):
+            ys = desc_years(desc)
+            if ys and not any(abs(y0 - y) <= 300 or abs(hijri(y0) - y) <= 110 or sorted(str(y0)) == sorted(str(y))
+                              for y0 in ys):
+                return 'the years of a description'
+        if y < 1800 and MODERN.search(desc):
+            return 'words of a later world'
+    return None
+
+
 def check(records, dates=None):
     """The records without the doubtful ones, and a Counter of the reasons."""
     if dates is None:

@@ -220,22 +220,6 @@
    "loc": "Jerusalem"
   },
   {
-   "i": "tp1r1388154x787336",
-   "l": "Patiens becomes Bishop of Metz",
-   "y": 157,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q1388154",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.177,
-   "la": 49.12,
-   "d": "4th bishop of Metz",
-   "mc": "FR",
-   "w": "Patiens",
-   "loc": "Metz"
-  },
-  {
    "i": "tp1r190240x1045755",
    "l": "Cyprian becomes Bishop of Carthage",
    "y": 248,
@@ -3028,22 +3012,6 @@
    "loc": "Tarazona"
   },
   {
-   "i": "tp1r4821868x866941",
-   "l": "Aunarius becomes Bishop of Auxerre",
-   "y": 572,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4821868",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.567,
-   "la": 47.797,
-   "d": "Bishop of Auxerre; in office until 603",
-   "mc": "FR",
-   "w": "Aunarius",
-   "loc": "Auxerre"
-  },
-  {
    "i": "tp1r3361486x375014",
    "l": "Palladius of Saintes becomes Bishop of Saintes",
    "y": 573,
@@ -5242,22 +5210,6 @@
    "mc": "FR",
    "w": "Agilbert",
    "loc": "Paris"
-  },
-  {
-   "i": "tp1r3119804x3618590",
-   "l": "Wighard becomes Archbishop of Canterbury",
-   "y": 666,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3119804",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.077,
-   "la": 51.278,
-   "d": "Archbishop of Canterbury-elect; in office until 668",
-   "mc": "GB",
-   "w": "Wighard",
-   "loc": "Canterbury"
   },
   {
    "i": "tp1r2749488x1423027",
@@ -7715,22 +7667,6 @@
    "loc": "Reims"
   },
   {
-   "i": "tp1r2255023x1231328",
-   "l": "Natalis becomes Archbishop of Milan",
-   "y": 750,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2255023",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.19,
-   "la": 45.467,
-   "d": "Saint Archbishop Of Milan; in office until 751",
-   "mc": "IT",
-   "w": "Natalis (bishop of Milan)",
-   "loc": "Milan"
-  },
-  {
    "i": "tp1r877124x250224",
    "l": "Megingoz of Würzburg becomes Bishop of Würzburg",
    "y": 753,
@@ -9700,22 +9636,6 @@
    "d": "Bishop of Langres until 838",
    "mc": "FR",
    "loc": "Langres"
-  },
-  {
-   "i": "tp1r15053553x632602",
-   "l": "Basil of Jerusalem becomes Greek Orthodox Patriarch of Jerusalem",
-   "y": 820,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q15053553",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.234,
-   "la": 31.777,
-   "d": "Patriarch lf Jerusalem; in office until 839",
-   "mc": "PS",
-   "w": "Basil of Jerusalem",
-   "loc": "Jerusalem"
   },
   {
    "i": "tp1r348198x333888",
@@ -12448,38 +12368,6 @@
    "mc": "DE",
    "w": "Rudolf I (bishop of Würzburg)",
    "loc": "Würzburg"
-  },
-  {
-   "i": "tp1r775270x1150766",
-   "l": "Ceccardus of Luni becomes Bishop of Diocesi di Luni",
-   "y": 892,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q775270",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.017,
-   "la": 44.064,
-   "d": "9th-century Italian bishop and martyr, Catholic saint, patron of Carrara and bishop of Luni; in office until 895",
-   "mc": "IT",
-   "w": "Ceccardus of Luni",
-   "loc": "Diocesi di Luni"
-  },
-  {
-   "i": "tp1r588815x877736",
-   "l": "Nantigís becomes Bishop of Urgell",
-   "y": 893,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q588815",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.459,
-   "la": 42.358,
-   "d": "Bishop of Urgell; in office until 914",
-   "mc": "ES",
-   "w": "Nantigis",
-   "loc": "La Seu d'Urgell"
   },
   {
    "i": "tp1r111367930x2820434",
@@ -21260,21 +21148,6 @@
    "loc": "Liège"
   },
   {
-   "i": "tp1r3430893x877817",
-   "l": "Richard I becomes Bishop of Verdun",
-   "y": 1039,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3430893",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.383,
-   "la": 49.16,
-   "d": "bishop of Verdun; in office until 1046",
-   "mc": "FR",
-   "loc": "Verdun"
-  },
-  {
    "i": "tp1r60063x13496558",
    "l": "Damasus II becomes Bishop of Brixen",
    "y": 1039,
@@ -25574,22 +25447,6 @@
    "mc": "EG",
    "w": "Pope Michael IV of Alexandria",
    "loc": "Cairo"
-  },
-  {
-   "i": "tp1r3747038x877736",
-   "l": "Folch II de Cardona becomes Bishop of Urgell",
-   "y": 1092,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3747038",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.459,
-   "la": 42.358,
-   "d": "Bishop of Urgell until 1095",
-   "mc": "ES",
-   "w": "Folc II of Cardona",
-   "loc": "La Seu d'Urgell"
   },
   {
    "i": "tp1r932107x158835",
@@ -38471,21 +38328,6 @@
    "loc": "Paris"
   },
   {
-   "i": "tp1r3340966x1364285",
-   "l": "Nicolas de Roeulx becomes Archbishop of Cambrai",
-   "y": 1197,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3340966",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.235,
-   "la": 50.176,
-   "d": "Archbishop of Cambrai until 1198",
-   "mc": "FR",
-   "loc": "Cambrai"
-  },
-  {
    "i": "tp1r3349275x871118",
    "l": "Odilon de Mercœur becomes Bishop of Le Puy-en-Velay",
    "y": 1197,
@@ -47658,24 +47500,6 @@
    "loc": "Worms"
   },
   {
-   "i": "tp1r17388475x2117564",
-   "l": "Jacques de Dinant becomes Bishop of Arras",
-   "y": 1247,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q17388475",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 2.78,
-   "la": 50.289,
-   "m": 10,
-   "dd": 4,
-   "d": "medieval French bishop and writer; in office until 1259",
-   "mc": "FR",
-   "w": "Jacques de Dinant",
-   "loc": "Arras"
-  },
-  {
    "i": "tp1r247432x158835",
    "l": "Henry III of Gelre becomes Bishop of Liege",
    "y": 1247,
@@ -54128,23 +53952,6 @@
    "mc": "GB",
    "w": "John Peckham",
    "loc": "Canterbury"
-  },
-  {
-   "i": "tp1r3106568x873021",
-   "l": "Gilles de Châteaurenaud becomes Bishop of Nevers",
-   "y": 1279,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3106568",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.157,
-   "la": 46.992,
-   "m": 2,
-   "dd": 26,
-   "d": "Roman Catholic bishop",
-   "mc": "FR",
-   "loc": "Nevers"
   },
   {
    "i": "tp1r3131088x506218",
@@ -78916,24 +78723,6 @@
    "loc": "Embrun"
   },
   {
-   "i": "tp1r352746x1143224",
-   "l": "Angelo Acciaioli I becomes Archbishop of Old Patras",
-   "y": 1365,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q352746",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 21.733,
-   "la": 38.25,
-   "m": 9,
-   "dd": 12,
-   "d": "Italian bishop; in office until 1367",
-   "mc": "GR",
-   "w": "Angelo Acciaioli (bishop)",
-   "loc": "Latin Archdiocese of Old Patras"
-  },
-  {
    "i": "tp1r2544862x837110",
    "l": "Walter II. von Hochschlitz becomes Bishop of Augsburg",
    "y": 1365,
@@ -79375,23 +79164,6 @@
    "mc": "HU",
    "w": "Thomas Telegdi",
    "loc": "Esztergom"
-  },
-  {
-   "i": "tp1r986860x168404",
-   "l": "László Déméndi becomes Bishop of Nitra",
-   "y": 1367,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q986860",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 18.087,
-   "la": 48.315,
-   "m": 2,
-   "dd": 26,
-   "d": "Hungarian Catholic priest",
-   "mc": "SK",
-   "loc": "Nitra"
   },
   {
    "i": "tp1r3099317x111903984",
@@ -97441,23 +97213,6 @@
    "d": "Roman Catholic archbishop; in office until 1446",
    "mc": "FR",
    "loc": "Bourges"
-  },
-  {
-   "i": "tp1r28731150x876261",
-   "l": "Heinrich von See becomes Bishop of Schleswig",
-   "y": 1421,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q28731150",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.57,
-   "la": 54.515,
-   "m": 12,
-   "dd": 17,
-   "d": "Bishop of Schleswig until 1428",
-   "mc": "DE",
-   "loc": "Schleswig"
   },
   {
    "i": "tp1r23770747x360645",
@@ -123346,22 +123101,6 @@
    "loc": "Venice"
   },
   {
-   "i": "tp1r7372144x23311",
-   "l": "Rowland Hill becomes Sheriff of the City of London",
-   "y": 1492,
-   "t": "politics",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7372144",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.093,
-   "la": 51.516,
-   "d": "English merchant and Lord Mayor of London;,(1495-1561); in office until 1493",
-   "mc": "GB",
-   "w": "Rowland Hill (MP)",
-   "loc": "City of London"
-  },
-  {
    "i": "tp1r3086221x869321",
    "l": "Francesco Grosso della Rovere becomes Bishop of Gubbio",
    "y": 1492,
@@ -127480,23 +127219,6 @@
    "m": 6,
    "dd": 5,
    "d": "Roman Catholic bishop (1465-1514)",
-   "mc": "SK",
-   "loc": "Nitra"
-  },
-  {
-   "i": "tp1r875194x168404",
-   "l": "Miklós Csáky becomes Bishop of Nitra",
-   "y": 1501,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q875194",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 18.087,
-   "la": 48.315,
-   "m": 6,
-   "dd": 5,
-   "d": "Hungarian archbishop (1698-1757)",
    "mc": "SK",
    "loc": "Nitra"
   },
@@ -157227,24 +156949,6 @@
    "loc": "Santo Domingo"
   },
   {
-   "i": "tp1r64761631x872536",
-   "l": "Spinello Benci becomes Bishop of Montepulciano-Chiusi-Pienza",
-   "y": 1562,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q64761631",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.783,
-   "la": 43.1,
-   "m": 1,
-   "dd": 9,
-   "d": "Roman Catholic bishop",
-   "mc": "IT",
-   "w": "Spinello Benci",
-   "loc": "Montepulciano"
-  },
-  {
    "i": "tp1r68909060x868659",
    "l": "Andrew O’Crean becomes Bishop of Elphin",
    "y": 1562,
@@ -162715,24 +162419,6 @@
    "mc": "DE",
    "w": "Johann Eglof von Knöringen",
    "loc": "Augsburg"
-  },
-  {
-   "i": "tp1r835030x873480",
-   "l": "Gergely Bornemissza becomes Latin Catholic Bishop of Oradea Mare",
-   "y": 1573,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q835030",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 21.921,
-   "la": 47.072,
-   "m": 6,
-   "dd": 3,
-   "d": "Hungarian soldier and national hero",
-   "mc": "RO",
-   "w": "Gergely Bornemissza",
-   "loc": "Oradea"
   },
   {
    "i": "tp1r23620565x22936018",
@@ -172425,21 +172111,6 @@
    "mc": "GB",
    "w": "Cuthbert Buckle",
    "loc": "City of London"
-  },
-  {
-   "i": "tp1r21817088x2201893",
-   "l": "Morten Madsen becomes Bishop of Århus",
-   "y": 1593,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q21817088",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.2,
-   "la": 56.15,
-   "d": "17th Century Danish Bishop; in office until 1626",
-   "mc": "DK",
-   "loc": "Diocese of Århus"
   },
   {
    "i": "tp1r3430766x1796712",

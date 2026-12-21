@@ -239,6 +239,10 @@ def _template(body, unknown):
         return ''
     if low in ('sort', 'sortkey'):                  # {{sort|key|shown}}
         return pos[1] if len(pos) > 1 else (pos[0] if pos else '')
+    if low in ('fb', 'fbu', 'fbw', 'fbwu', 'fb-rt', 'fbu-rt', 'fbw-rt'):   # a football team: {{fb|ENG}} England
+        return COUNTRY_CODES.get(pos[0].lower(), pos[0]) if pos else ''
+    if low == 'by':                                 # {{by|1990}}: the year
+        return pos[0] if pos else ''
     if low in COUNTRY_CODES and name.isupper():     # {{USA}}: the flag and the name
         return COUNTRY_CODES[low]
     if low in ('start date', 'birth date', 'death date', 'dts', 'date', 'date table sorting', 'dtsort'):
