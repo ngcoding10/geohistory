@@ -113,37 +113,6 @@
    "loc": "Canopus"
   },
   {
-   "i": "tp1pb47581191",
-   "l": "Birth of Claudia Giannetti",
-   "y": 1,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q47581191",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -43.942,
-   "la": -19.928,
-   "d": "Brazilian art and technology theorist, curator and researcher",
-   "mc": "BR",
-   "loc": "Belo Horizonte"
-  },
-  {
-   "i": "tp1pb7613974",
-   "l": "Birth of Steve Smith",
-   "y": 3,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7613974",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 147.317,
-   "la": -42.883,
-   "d": "senior officer in the Australian Army Reserve",
-   "mc": "AU",
-   "w": "Steve Smith (general)",
-   "loc": "Hobart"
-  },
-  {
    "i": "tp1pb107119334",
    "l": "Birth of Samah Abu Bakr Ezzat",
    "y": 3,
@@ -192,22 +161,6 @@
    "loc": "Warangal district"
   },
   {
-   "i": "tp1pb12053938",
-   "l": "Birth of Kirker Butler",
-   "y": 14,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q12053938",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -86.902,
-   "la": 37.45,
-   "d": "American television writer and producer",
-   "mc": "US",
-   "w": "Kirker Butler",
-   "loc": "Hartford"
-  },
-  {
    "i": "tp1pb10787584",
    "l": "Birth of Lê Chân",
    "y": 20,
@@ -224,38 +177,6 @@
    "loc": "Đông Triều"
   },
   {
-   "i": "tp1pb108086583",
-   "l": "Birth of Ernest Clinton",
-   "y": 28,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q108086583",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -10.805,
-   "la": 6.311,
-   "d": "Liberian singer, songwriter and music producer",
-   "mc": "LR",
-   "loc": "Monrovia"
-  },
-  {
-   "i": "tp1pb124419059",
-   "l": "Birth of Meredith Thomas",
-   "y": 28,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q124419059",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -72.278,
-   "la": 42.934,
-   "m": 8,
-   "d": "American actress",
-   "mc": "US",
-   "w": "Meredith Thomas (actress)",
-   "loc": "Keene"
-  },
-  {
    "i": "tp1pd8343329",
    "l": "Death of Cedrón de Alejandría",
    "y": 106,
@@ -270,39 +191,6 @@
    "dd": 15,
    "mc": "EG",
    "loc": "Alexandria"
-  },
-  {
-   "i": "tp1pb139978915",
-   "l": "Birth of Gaius Gemellus Horigenes",
-   "y": 171,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q139978915",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 30.903,
-   "la": 29.518,
-   "mc": "EG",
-   "w": "Gaius Gemellus Horigenes",
-   "loc": "Karanis"
-  },
-  {
-   "i": "tp1pb138774598",
-   "l": "Birth of Tyson Gross",
-   "y": 200,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q138774598",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -114.062,
-   "la": 51.047,
-   "m": 9,
-   "dd": 23,
-   "d": "Canadian ice hockey player",
-   "mc": "CA",
-   "w": "Tyson Gross",
-   "loc": "Calgary"
   },
   {
    "i": "tp1pd5618615",
@@ -1521,23 +1409,6 @@
    "d": "Fatimid emir and poet",
    "mc": "EG",
    "loc": "Cairo"
-  },
-  {
-   "i": "tp1pb61110681",
-   "l": "Birth of Josiah Hogan",
-   "y": 986,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q61110681",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -100.0,
-   "la": 31.0,
-   "m": 10,
-   "dd": 10,
-   "d": "Malaysian male actress, singer, musician and host (born 1986)",
-   "mc": "US",
-   "loc": "Texas"
   },
   {
    "i": "tp1pd97143901",
@@ -2886,21 +2757,6 @@
    "la": 37.106,
    "mc": "TJ",
    "loc": "Amu Darya"
-  },
-  {
-   "i": "tp1pd63406358",
-   "l": "Death of Ibn Durbas",
-   "y": 1208,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q63406358",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.236,
-   "la": 30.044,
-   "d": "1171-1194 Kurdish Grand Judge of Egypt",
-   "mc": "EG",
-   "loc": "Cairo"
   },
   {
    "i": "tp1pb107356660",
@@ -8908,22 +8764,6 @@
    "loc": "Mexico City"
   },
   {
-   "i": "tp1pb4682548",
-   "l": "Birth of Adho Duraso",
-   "y": 1538,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4682548",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 73.317,
-   "la": 25.767,
-   "d": "Indian poet",
-   "mc": "IN",
-   "w": "Dursa Arha",
-   "loc": "Pali district"
-  },
-  {
    "i": "tp1pd16197458",
    "l": "Death of Binnya Kyan",
    "y": 1538,
@@ -10616,21 +10456,6 @@
    "mc": "MX",
    "w": "Agustín Dávila Padilla",
    "loc": "Mexico City"
-  },
-  {
-   "i": "tp1pd10311212",
-   "l": "Death of João Brandão",
-   "y": 1562,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q10311212",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.567,
-   "la": -12.517,
-   "d": "Portuguese partisan and politician",
-   "mc": "AO",
-   "loc": "Bié Province"
   },
   {
    "i": "tp1pd5173926",
@@ -13238,12 +13063,12 @@
    "src": "https://www.wikidata.org/wiki/Q23621330",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -122.042,
-   "la": 37.318,
+   "lo": 18.05,
+   "la": 40.27,
    "d": "Italian priest, bishop of Alessano",
-   "mc": "US",
+   "mc": "IT",
    "w": "Francesco Antonio Roberti",
-   "loc": "Cupertino"
+   "loc": "Copertino"
   },
   {
    "i": "tp1pb27062928",

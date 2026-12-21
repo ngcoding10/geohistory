@@ -122,7 +122,8 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   `tools/wd_marriages.py`, coronations, fires, sieges and other significant events of places before 1600 by
   `tools/wd_place_events.py`; the same for 1600 to 1800 with `--modern`, and with it births and deaths of 1600 to
   1800 and church and city offices of 1600 to 1800 outside Europe by `tools/wd_people_early.py` and
-  `tools/wd_offices.py`)
+  `tools/wd_offices.py`, and births and deaths of 1600 to 1800 in Europe by `tools/wd_people_early.py --europe`;
+  the dates of the people checked by `tools/people_sanity.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons
@@ -301,6 +302,12 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   Attribution 4.0); described in Rovida A., Antonucci A., Locati M. (2022), Earth System Science Data 14,
   5213-5231, https://doi.org/10.5194/essd-14-5213-2022: damaging European earthquakes of 1000 to 1899;
   `tools/epica_quakes.py`.
+- **CFTI5Med**, Catalogue of Strong Earthquakes in Italy (461 BC-1997) and Mediterranean Area (760 BC-1500):
+  Guidoboni E., Ferrari G., Mariotti D., Comastri A., Tarabusi G., Sgattoni G., Valensise G. (2018), Istituto
+  Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.6092/ingv.it-cfti5; its table of epicentres as
+  deposited at PANGAEA, https://doi.org/10.1594/PANGAEA.896750 (Creative Commons Attribution 4.0); described in
+  Guidoboni E. and others (2019), Scientific Data 6, 80, https://doi.org/10.1038/s41597-019-0091-9: earthquakes
+  before 1000 and those of 1000 to 1500 in North Africa and the Near East; `tools/cfti_quakes.py`.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

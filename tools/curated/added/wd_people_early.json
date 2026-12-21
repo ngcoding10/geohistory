@@ -18,22 +18,6 @@
    "loc": "Luttra"
   },
   {
-   "i": "tp1pb3535929",
-   "l": "Birth of Thirumangai Alvar",
-   "y": -2702,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3535929",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.733,
-   "la": 11.233,
-   "d": "last of the 12 Alvar saints of south India",
-   "mc": "IN",
-   "w": "Thirumangai Alvar",
-   "loc": "Sirkazhi"
-  },
-  {
    "i": "tp1pb1050613",
    "l": "Birth of Merit-Ptah",
    "y": -2700,
@@ -670,22 +654,6 @@
    "ap": 1
   },
   {
-   "i": "tp1pb701488",
-   "l": "Birth of Jiang Ziya",
-   "y": -1128,
-   "t": "birth",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q701488",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 118.834,
-   "la": 35.577,
-   "d": "military strategist of King Wen of Zhou and King Wu of Zhou",
-   "mc": "CN",
-   "w": "Jiang Ziya",
-   "loc": "Ju County"
-  },
-  {
    "i": "tp1pb470072",
    "l": "Birth of King Zhou of Shang",
    "y": -1105,
@@ -892,22 +860,6 @@
    "mc": "CN",
    "w": "Duchess Mu of Xu",
    "loc": "Zhaoge"
-  },
-  {
-   "i": "tp1pb777058",
-   "l": "Birth of Arganthonios",
-   "y": -670,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q777058",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -6.2,
-   "la": 37.0,
-   "d": "ancient king of the Tartessians",
-   "mc": "ES",
-   "w": "Arganthonios",
-   "loc": "Tartessos"
   },
   {
    "i": "tp1pd455594",
@@ -1182,22 +1134,6 @@
    "loc": "Marmara Island"
   },
   {
-   "i": "tp1pb613944",
-   "l": "Birth of Mahapajapati Gotami",
-   "y": -600,
-   "t": "birth",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q613944",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 83.533,
-   "la": 27.65,
-   "d": "Disciple of Gautama Buddha",
-   "mc": "NP",
-   "w": "Mahāprajāpatī Gautamī",
-   "loc": "Devadaha"
-  },
-  {
    "i": "tp1pb990053",
    "l": "Birth of Epigenes of Sicyon",
    "y": -600,
@@ -1424,22 +1360,6 @@
    "mc": "IT",
    "w": "Aristodemus of Cumae",
    "loc": "Cumae"
-  },
-  {
-   "i": "tp1pd777058",
-   "l": "Death of Arganthonios",
-   "y": -550,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q777058",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -6.2,
-   "la": 37.0,
-   "d": "ancient king of the Tartessians",
-   "mc": "ES",
-   "w": "Arganthonios",
-   "loc": "Tartessos"
   },
   {
    "i": "tp1pd346539",
@@ -3359,22 +3279,6 @@
    "mc": "RU",
    "w": "Spartocus I",
    "loc": "Bosporan Kingdom"
-  },
-  {
-   "i": "tp1pb3524867",
-   "l": "Birth of Bhadrabahu",
-   "y": -432,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q3524867",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 81.5,
-   "la": 25.5,
-   "d": "Indian Jain monk",
-   "mc": "IN",
-   "w": "Bhadrabāhu",
-   "loc": "Pundravardhana"
   },
   {
    "i": "tp1pb353580",
@@ -5945,22 +5849,6 @@
    "mc": "GR",
    "w": "Leonnatus",
    "loc": "Lamia"
-  },
-  {
-   "i": "tp1pd3524867",
-   "l": "Death of Bhadrabahu",
-   "y": -356,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q3524867",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.487,
-   "la": 12.857,
-   "d": "Indian Jain monk",
-   "mc": "IN",
-   "w": "Bhadrabāhu",
-   "loc": "Shravanabelagola"
   },
   {
    "i": "tp1pb350620",
@@ -13658,22 +13546,6 @@
    "loc": "Arpino"
   },
   {
-   "i": "tp1pb1268507",
-   "l": "Birth of Vikramaditya",
-   "y": -101,
-   "t": "birth",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q1268507",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 75.777,
-   "la": 23.183,
-   "d": "8th king belonging to the Panwar Dynasty of Agni Vamsa",
-   "mc": "IN",
-   "w": "Vikramaditya",
-   "loc": "Ujjain"
-  },
-  {
    "i": "tp1pb469127",
    "l": "Birth of Oenomaus",
    "y": -101,
@@ -16596,22 +16468,6 @@
    "loc": "Shuocheng District"
   },
   {
-   "i": "tp1pd2014289",
-   "l": "Death of Gaia Afrania",
-   "y": -48,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2014289",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.483,
-   "la": 41.893,
-   "d": "1st century BC Roman jurist",
-   "mc": "IT",
-   "w": "Gaia Afrania",
-   "loc": "Rome"
-  },
-  {
    "i": "tp1pd355778",
    "l": "Death of Titus Annius Milo",
    "y": -48,
@@ -18479,22 +18335,6 @@
    "loc": "Vasio"
   },
   {
-   "i": "tp1pb553338",
-   "l": "Birth of Omar Metwally",
-   "y": 1,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q553338",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -73.828,
-   "la": 40.714,
-   "d": "American actor",
-   "mc": "US",
-   "w": "Omar Metwally",
-   "loc": "Queens"
-  },
-  {
    "i": "tp1pd313735",
    "l": "Death of Lucius Caesar",
    "y": 2,
@@ -18801,24 +18641,6 @@
    "mc": "IT",
    "w": "Didymus Chalcenterus",
    "loc": "Rome"
-  },
-  {
-   "i": "tp1pb111677965",
-   "l": "Birth of Ironmouse",
-   "y": 11,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q111677965",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -98.579,
-   "la": 39.828,
-   "m": 1,
-   "d": "VTuber, singer, and Twitch streamer",
-   "mc": "US",
-   "w": "Ironmouse",
-   "loc": "United States",
-   "ap": 1
   },
   {
    "i": "tp1pb2062146",
@@ -19179,22 +19001,6 @@
    "loc": "Leptis Magna"
   },
   {
-   "i": "tp1pb5107425",
-   "l": "Birth of Chris McKenna",
-   "y": 20,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q5107425",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -118.481,
-   "la": 34.022,
-   "d": "American television producer and writer",
-   "mc": "US",
-   "w": "Chris McKenna (writer)",
-   "loc": "Santa Monica"
-  },
-  {
    "i": "tp1pb560157",
    "l": "Birth of Kujula Kadphises",
    "y": 20,
@@ -19387,22 +19193,6 @@
    "mc": "IT",
    "w": "Drusus Julius Caesar",
    "loc": "Rome"
-  },
-  {
-   "i": "tp1pb109601031",
-   "l": "Birth of Minami Hinata",
-   "y": 24,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q109601031",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 140.468,
-   "la": 37.75,
-   "d": "Japanese voice actress",
-   "mc": "JP",
-   "w": "Minami Hinata",
-   "loc": "Fukushima Prefecture"
   },
   {
    "i": "tp1pb957638",
@@ -20306,22 +20096,6 @@
    "mc": "IT",
    "w": "Ptolemy of Mauretania",
    "loc": "Ancient Rome"
-  },
-  {
-   "i": "tp1pd779850",
-   "l": "Death of Pancras of Taormina",
-   "y": 40,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q779850",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 15.286,
-   "la": 37.852,
-   "d": "hieromartyr, bishop of Taormina",
-   "mc": "IT",
-   "w": "Pancras of Taormina",
-   "loc": "Taormina"
   },
   {
    "i": "tp1pb672564",
@@ -22923,22 +22697,6 @@
    "loc": "Dacia"
   },
   {
-   "i": "tp1pb276148",
-   "l": "Birth of Charalambos",
-   "y": 87,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q276148",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 27.527,
-   "la": 37.853,
-   "d": "Christian bishop and martyr (died 202)",
-   "mc": "TR",
-   "w": "Charalambos",
-   "loc": "Magnesia on the Maeander"
-  },
-  {
    "i": "tp1pb984169",
    "l": "Birth of Saint Pothinus",
    "y": 87,
@@ -23346,22 +23104,6 @@
    "mc": "FR",
    "w": "Marcus Antonius Primus",
    "loc": "Toulouse"
-  },
-  {
-   "i": "tp1pb947675",
-   "l": "Birth of Narcissus of Jerusalem",
-   "y": 99,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q947675",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.231,
-   "la": 31.776,
-   "d": "Patriarch of Jerusalem, saint",
-   "mc": "PS",
-   "w": "Narcissus of Jerusalem",
-   "loc": "Aelia Capitolina"
   },
   {
    "i": "tp1pb1226993",
@@ -27022,24 +26764,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb6162394",
-   "l": "Birth of Jason Douglas",
-   "y": 173,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q6162394",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -92.2,
-   "la": 34.8,
-   "m": 2,
-   "dd": 14,
-   "d": "American film, television and voice actor",
-   "mc": "US",
-   "w": "Jason Douglas",
-   "loc": "Arkansas"
-  },
-  {
    "i": "tp1pb198193",
    "l": "Birth of Zhuge Jin",
    "y": 174,
@@ -27977,22 +27701,6 @@
    "mc": "TR",
    "w": "Pertinax of Byzantium",
    "loc": "Byzantium"
-  },
-  {
-   "i": "tp1pd576127",
-   "l": "Death of Alatheus",
-   "y": 187,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q576127",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.155,
-   "la": 48.095,
-   "d": "Greuthung chieftain and general",
-   "mc": "DE",
-   "w": "Alatheus",
-   "loc": "Danube"
   },
   {
    "i": "tp1pd1292824",
@@ -29164,22 +28872,6 @@
    "loc": "Luoyang"
   },
   {
-   "i": "tp1pd380427",
-   "l": "Death of Judah ha-Nasi",
-   "y": 200,
-   "t": "death",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q380427",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.279,
-   "la": 32.753,
-   "d": "2nd century rabbi and editor of the Mishnah",
-   "mc": "IL",
-   "w": "Judah ha-Nasi",
-   "loc": "Sepphoris"
-  },
-  {
    "i": "tp1pd524586",
    "l": "Death of Yan Liang",
    "y": 200,
@@ -29293,22 +28985,6 @@
    "mc": "CN",
    "w": "Pang Ji",
    "loc": "Xun County"
-  },
-  {
-   "i": "tp1pd276148",
-   "l": "Death of Charalambos",
-   "y": 202,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q276148",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.19,
-   "la": 38.304,
-   "d": "Christian bishop and martyr (died 202)",
-   "mc": "TR",
-   "w": "Charalambos",
-   "loc": "Antioch of Pisidia"
   },
   {
    "i": "tp1pd6526588",
@@ -30116,22 +29792,6 @@
    "loc": "Alexandria"
   },
   {
-   "i": "tp1pd947675",
-   "l": "Death of Narcissus of Jerusalem",
-   "y": 216,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q947675",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.231,
-   "la": 31.776,
-   "d": "Patriarch of Jerusalem, saint",
-   "mc": "PS",
-   "w": "Narcissus of Jerusalem",
-   "loc": "Aelia Capitolina"
-  },
-  {
    "i": "tp1pb1270083",
    "l": "Birth of Fu Xuan",
    "y": 217,
@@ -30800,23 +30460,6 @@
    "loc": "Changge"
   },
   {
-   "i": "tp1pb3773019",
-   "l": "Birth of Paul the Simple",
-   "y": 225,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q3773019",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.0,
-   "la": 27.0,
-   "d": "Egyptian saint",
-   "mc": "EG",
-   "w": "Paul the Simple",
-   "loc": "Egypt",
-   "ap": 1
-  },
-  {
    "i": "tp1pd231258",
    "l": "Death of Julia Maesa",
    "y": 225,
@@ -31225,22 +30868,6 @@
    "mc": "TR",
    "w": "Tryphon of Campsada",
    "loc": "Lampsacus"
-  },
-  {
-   "i": "tp1pb655451",
-   "l": "Birth of Fotudeng",
-   "y": 232,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q655451",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 82.9,
-   "la": 41.65,
-   "d": "Buddhist monk",
-   "mc": "CN",
-   "w": "Fotu Cheng",
-   "loc": "Kucha"
   },
   {
    "i": "tp1pb712345",
@@ -32069,22 +31696,6 @@
    "loc": "Luoyang"
   },
   {
-   "i": "tp1pd724454",
-   "l": "Death of Julian of Antioch",
-   "y": 249,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q724454",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 34.9,
-   "la": 36.917,
-   "d": "4th-century Christian martyr and saint",
-   "mc": "TR",
-   "w": "Julian of Antioch",
-   "loc": "Tarsus"
-  },
-  {
    "i": "tp1pd1343984",
    "l": "Death of Felician of Foligno",
    "y": 249,
@@ -32746,22 +32357,6 @@
    "mc": "CN",
    "w": "Zuo Fen",
    "loc": "Linzi District"
-  },
-  {
-   "i": "tp1pd1407613",
-   "l": "Death of Restituta",
-   "y": 255,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1407613",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.331,
-   "la": 36.855,
-   "d": "Saint and martyr",
-   "mc": "TN",
-   "w": "Restituta",
-   "loc": "Carthage"
   },
   {
    "i": "tp1pd197320",
@@ -35272,22 +34867,6 @@
    "loc": "Nicaea"
   },
   {
-   "i": "tp1pb473349",
-   "l": "Birth of Amun",
-   "y": 294,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q473349",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.3,
-   "la": 29.8,
-   "d": "Egyptian saint",
-   "mc": "EG",
-   "w": "Saint Amun",
-   "loc": "Ancient Egypt"
-  },
-  {
    "i": "tp1pb474586",
    "l": "Birth of Eusebius of Emesa",
    "y": 295,
@@ -36977,22 +36556,6 @@
    "loc": "Bozcaada"
   },
   {
-   "i": "tp1pd312982",
-   "l": "Death of Saint Alban",
-   "y": 305,
-   "t": "death",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q312982",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.355,
-   "la": 51.75,
-   "d": "British protomartyr",
-   "mc": "GB",
-   "w": "Saint Alban",
-   "loc": "Verulamium"
-  },
-  {
    "i": "tp1pd701720",
    "l": "Death of Wang Rong",
    "y": 305,
@@ -38188,22 +37751,6 @@
    "loc": "Ancient Egypt"
   },
   {
-   "i": "tp1pb3394405",
-   "l": "Birth of Syncletica of Alexandria",
-   "y": 320,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q3394405",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.9,
-   "la": 40.75,
-   "d": "Roman saint",
-   "mc": "GR",
-   "w": "Syncletica of Alexandria",
-   "loc": "Macedonia"
-  },
-  {
    "i": "tp1pb354415",
    "l": "Birth of Dalmatius",
    "y": 320,
@@ -38667,22 +38214,6 @@
    "mc": "DE",
    "w": "Maternus of Cologne",
    "loc": "Cologne"
-  },
-  {
-   "i": "tp1pb540436",
-   "l": "Birth of Saint Benjamin the Deacon and Martyr",
-   "y": 329,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q540436",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 52.0,
-   "la": 30.0,
-   "d": "Persian saint",
-   "mc": "IR",
-   "w": "Benjamin the Deacon and Martyr",
-   "loc": "Persis"
   },
   {
    "i": "tp1pb2249376",
@@ -39285,23 +38816,6 @@
    "loc": "Ctesiphon"
   },
   {
-   "i": "tp1pd3773019",
-   "l": "Death of Paul the Simple",
-   "y": 339,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q3773019",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.0,
-   "la": 27.0,
-   "d": "Egyptian saint",
-   "mc": "EG",
-   "w": "Paul the Simple",
-   "loc": "Egypt",
-   "ap": 1
-  },
-  {
    "i": "tp1pb1255493",
    "l": "Birth of Poemen",
    "y": 340,
@@ -39678,22 +39192,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb1382081",
-   "l": "Birth of Shenute",
-   "y": 348,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q1382081",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 32.1,
-   "la": 28.0,
-   "d": "Egyptian saint",
-   "mc": "EG",
-   "w": "Shenoute",
-   "loc": "Roman Egypt"
-  },
-  {
    "i": "tp1pb443392",
    "l": "Birth of Saint Bibiana",
    "y": 348,
@@ -39774,25 +39272,6 @@
    "mc": "IT",
    "w": "Ulpius Limenius",
    "loc": "Rome"
-  },
-  {
-   "i": "tp1pd655451",
-   "l": "Death of Fotudeng",
-   "y": 349,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q655451",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 105.0,
-   "la": 35.0,
-   "m": 1,
-   "dd": 13,
-   "d": "Buddhist monk",
-   "mc": "CN",
-   "w": "Fotu Cheng",
-   "loc": "China",
-   "ap": 1
   },
   {
    "i": "tp1pb3306296",
@@ -41385,22 +40864,6 @@
    "loc": "Yancheng"
   },
   {
-   "i": "tp1pb73653",
-   "l": "Birth of Gola Gong",
-   "y": 372,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q73653",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 107.444,
-   "la": -6.539,
-   "d": "Indonesian novelist",
-   "mc": "ID",
-   "w": "Gola Gong",
-   "loc": "Purwakarta"
-  },
-  {
    "i": "tp1pd129434",
    "l": "Death of Nicetas the Goth",
    "y": 372,
@@ -41530,22 +40993,6 @@
    "mc": "TR",
    "w": "Gregory of Nazianzus the Elder",
    "loc": "Nazianzus"
-  },
-  {
-   "i": "tp1pb2280421",
-   "l": "Birth of Ciarán of Saigir",
-   "y": 375,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q2280421",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -9.5,
-   "la": 51.433,
-   "d": "Irish saint",
-   "mc": "IE",
-   "w": "Ciarán of Saigir",
-   "loc": "Cléire"
   },
   {
    "i": "tp1pb236999",
@@ -42233,24 +41680,6 @@
    "mc": "TR",
    "w": "Isaac of Dalmatia",
    "loc": "Constantinople"
-  },
-  {
-   "i": "tp1pd445189",
-   "l": "Death of Cordula",
-   "y": 383,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q445189",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.958,
-   "la": 50.942,
-   "m": 10,
-   "dd": 22,
-   "d": "Catholic saint",
-   "mc": "DE",
-   "w": "Cordula of Cologne",
-   "loc": "Cologne"
   },
   {
    "i": "tp1pd298769",
@@ -43479,22 +42908,6 @@
    "mc": "TR",
    "w": "Tribigild",
    "loc": "Byzantine Empire"
-  },
-  {
-   "i": "tp1pd3394405",
-   "l": "Death of Syncletica of Alexandria",
-   "y": 400,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q3394405",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 32.1,
-   "la": 28.0,
-   "d": "Roman saint",
-   "mc": "EG",
-   "w": "Syncletica of Alexandria",
-   "loc": "Roman Egypt"
   },
   {
    "i": "tp1pd354384",
@@ -47751,22 +47164,6 @@
    "loc": "Chalcedon"
   },
   {
-   "i": "tp1pd1382081",
-   "l": "Death of Shenute",
-   "y": 466,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q1382081",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.692,
-   "la": 26.561,
-   "d": "Egyptian saint",
-   "mc": "EG",
-   "w": "Shenoute",
-   "loc": "Sohag"
-  },
-  {
    "i": "tp1pd2056095",
    "l": "Death of Prosper of Reggio",
    "y": 466,
@@ -49580,23 +48977,6 @@
    "loc": "Pula"
   },
   {
-   "i": "tp1pb737198",
-   "l": "Birth of Kevin of Glendalough",
-   "y": 498,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q737198",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.921,
-   "la": 53.351,
-   "d": "Irish saint",
-   "mc": "IE",
-   "w": "Kevin of Glendalough",
-   "loc": "Ireland",
-   "ap": 1
-  },
-  {
    "i": "tp1pd2709203",
    "l": "Death of Volusianus of Tours",
    "y": 498,
@@ -49644,23 +49024,6 @@
    "w": "Paramartha (Chinese monk)",
    "loc": "India",
    "ap": 1
-  },
-  {
-   "i": "tp1pb1358575",
-   "l": "Birth of Gerasimus of the Jordan",
-   "y": 500,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q1358575",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.9,
-   "la": 36.733,
-   "ya": 1,
-   "d": "Christian monk and abbot",
-   "mc": "TR",
-   "w": "Gerasimus of the Jordan",
-   "loc": "Lycia"
   },
   {
    "i": "tp1pb2920519",
@@ -51405,22 +50768,6 @@
    "loc": "Brittany"
   },
   {
-   "i": "tp1pd2280421",
-   "l": "Death of Ciarán of Saigir",
-   "y": 530,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q2280421",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.796,
-   "la": 53.073,
-   "d": "Irish saint",
-   "mc": "IE",
-   "w": "Ciarán of Saigir",
-   "loc": "Saighir"
-  },
-  {
    "i": "tp1pd3086457",
    "l": "Death of Melaine",
    "y": 530,
@@ -52879,22 +52226,6 @@
    "loc": "Bandon"
   },
   {
-   "i": "tp1pb307686",
-   "l": "Birth of Abdullah ibn Salam",
-   "y": 550,
-   "t": "birth",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q307686",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.61,
-   "la": 24.47,
-   "d": "companion of the Islamic prophet Muhammad",
-   "mc": "SA",
-   "w": "Abd Allah ibn Salam",
-   "loc": "Medina"
-  },
-  {
    "i": "tp1pb336070",
    "l": "Birth of Menander Protector",
    "y": 550,
@@ -53334,22 +52665,6 @@
    "d": "Bishop of Uzès",
    "mc": "FR",
    "loc": "Uzès"
-  },
-  {
-   "i": "tp1pb2315457",
-   "l": "Birth of Hassan ibn Thabit",
-   "y": 554,
-   "t": "birth",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q2315457",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.61,
-   "la": 24.47,
-   "d": "Arabian poet and companion of Muhammad",
-   "mc": "SA",
-   "w": "Hassan ibn Thabit",
-   "loc": "Medina"
   },
   {
    "i": "tp1pb389586",
@@ -54801,22 +54116,6 @@
    "mc": "ET",
    "w": "Yared",
    "loc": "Semien Mountains"
-  },
-  {
-   "i": "tp1pb2630337",
-   "l": "Birth of Adi ibn Hatim",
-   "y": 572,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2630337",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 41.683,
-   "la": 27.517,
-   "d": "Sahabah",
-   "mc": "SA",
-   "w": "Adi ibn Hatim",
-   "loc": "Ha'il"
   },
   {
    "i": "tp1pd2586994",
@@ -59423,25 +58722,6 @@
    "loc": "Suyab"
   },
   {
-   "i": "tp1pd737198",
-   "l": "Death of Kevin of Glendalough",
-   "y": 618,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q737198",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.921,
-   "la": 53.351,
-   "m": 6,
-   "dd": 3,
-   "d": "Irish saint",
-   "mc": "IE",
-   "w": "Kevin of Glendalough",
-   "loc": "Ireland",
-   "ap": 1
-  },
-  {
    "i": "tp1pb571163",
    "l": "Birth of Disibod",
    "y": 619,
@@ -60431,22 +59711,6 @@
    "loc": "Mecca"
   },
   {
-   "i": "tp1pb1257700",
-   "l": "Birth of Lantbert von Lyon",
-   "y": 625,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1257700",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 2.366,
-   "la": 50.605,
-   "d": "abbot of Abbey of Fontenelle and Bishop of Lyon",
-   "mc": "FR",
-   "w": "Lambert of Lyon",
-   "loc": "Quernes"
-  },
-  {
    "i": "tp1pb1384857",
    "l": "Birth of Landelin",
    "y": 625,
@@ -60478,22 +59742,6 @@
    "mc": "SA",
    "w": "Abd Allah ibn Hanzala",
    "loc": "Medina"
-  },
-  {
-   "i": "tp1pb3402876",
-   "l": "Birth of Praejectus",
-   "y": 625,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3402876",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.087,
-   "la": 45.78,
-   "d": "5th-century bishop of Clermont",
-   "mc": "FR",
-   "w": "Praejectus",
-   "loc": "Auvergne"
   },
   {
    "i": "tp1pb540679",
@@ -62424,22 +61672,6 @@
    "loc": "Marj al-Saffar"
   },
   {
-   "i": "tp1pd2056226",
-   "l": "Death of Al-Harith ibn Kalada",
-   "y": 635,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2056226",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.61,
-   "la": 24.47,
-   "d": "Islamic scholar",
-   "mc": "SA",
-   "w": "Al-Harith ibn Kalada",
-   "loc": "Medina"
-  },
-  {
    "i": "tp1pd3944136",
    "l": "Death of Sa'd ibn al-Rabi'",
    "y": 635,
@@ -63080,22 +62312,6 @@
    "loc": "Damascus"
   },
   {
-   "i": "tp1pd1801999",
-   "l": "Death of Landelin von Ettenheimmünster",
-   "y": 640,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1801999",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.812,
-   "la": 48.256,
-   "d": "7th-century Christian hermit venerated in the Ortenau",
-   "mc": "DE",
-   "w": "Landelin of Ettenheimmünster",
-   "loc": "Ettenheim"
-  },
-  {
    "i": "tp1pd2740828",
    "l": "Death of Safiyyah bint ‘Abd al-Muttalib",
    "y": 640,
@@ -63323,22 +62539,6 @@
    "mc": "SA",
    "w": "Hammanah bint Jahsh",
    "loc": "Medina"
-  },
-  {
-   "i": "tp1pd4662603",
-   "l": "Death of Aaron of Alexandria",
-   "y": 641,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q4662603",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.892,
-   "la": 31.198,
-   "d": "Egyptian physician",
-   "mc": "EG",
-   "w": "Aaron of Alexandria",
-   "loc": "Alexandria"
   },
   {
    "i": "tp1pd6036774",
@@ -66645,22 +65845,6 @@
    "loc": "Nimis"
   },
   {
-   "i": "tp1pd307686",
-   "l": "Death of Abdullah ibn Salam",
-   "y": 663,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q307686",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.61,
-   "la": 24.47,
-   "d": "companion of the Islamic prophet Muhammad",
-   "mc": "SA",
-   "w": "Abd Allah ibn Salam",
-   "loc": "Medina"
-  },
-  {
    "i": "tp1pd78718",
    "l": "Death of Cunibert",
    "y": 663,
@@ -68000,22 +67184,6 @@
    "loc": "Damascus"
   },
   {
-   "i": "tp1pd2315457",
-   "l": "Death of Hassan ibn Thabit",
-   "y": 674,
-   "t": "death",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q2315457",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.61,
-   "la": 24.47,
-   "d": "Arabian poet and companion of Muhammad",
-   "mc": "SA",
-   "w": "Hassan ibn Thabit",
-   "loc": "Medina"
-  },
-  {
    "i": "tp1pd334813",
    "l": "Death of Abu Ayyub al-Ansari",
    "y": 674,
@@ -68046,22 +67214,6 @@
    "mc": "SA",
    "w": "Hakim ibn Hizam",
    "loc": "Medina"
-  },
-  {
-   "i": "tp1pb2496948",
-   "l": "Birth of Cosmas of Maiuma",
-   "y": 675,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2496948",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.234,
-   "la": 31.777,
-   "d": "Bishop and hymnographer",
-   "mc": "PS",
-   "w": "Cosmas of Maiuma",
-   "loc": "Jerusalem"
   },
   {
    "i": "tp1pb698174",
@@ -68191,24 +67343,6 @@
    "mc": "FR",
    "w": "Amandus",
    "loc": "Saint-Amand Abbey"
-  },
-  {
-   "i": "tp1pd3402876",
-   "l": "Death of Praejectus",
-   "y": 676,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3402876",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.037,
-   "la": 45.87,
-   "m": 1,
-   "dd": 25,
-   "d": "5th-century bishop of Clermont",
-   "mc": "FR",
-   "w": "Praejectus",
-   "loc": "Volvic"
   },
   {
    "i": "tp1pd1110134",
@@ -69957,22 +69091,6 @@
    "mc": "IQ",
    "w": "Zayd ibn Arqam",
    "loc": "Kufa"
-  },
-  {
-   "i": "tp1pd2630337",
-   "l": "Death of Adi ibn Hatim",
-   "y": 687,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2630337",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 46.0,
-   "la": 23.0,
-   "d": "Sahabah",
-   "mc": "SA",
-   "w": "Adi ibn Hatim",
-   "loc": "Arabian Peninsula"
   },
   {
    "i": "tp1pd323409",
@@ -72036,22 +71154,6 @@
    "loc": "Winchester"
   },
   {
-   "i": "tp1pb561952",
-   "l": "Birth of Han Gan",
-   "y": 706,
-   "t": "birth",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q561952",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 108.942,
-   "la": 34.261,
-   "d": "Chinese artist (706-783)",
-   "mc": "CN",
-   "w": "Han Gan",
-   "loc": "Xi'an"
-  },
-  {
    "i": "tp1pd175430",
    "l": "Death of Callinicus I of Constantinople",
    "y": 706,
@@ -73294,24 +72396,6 @@
    "loc": "Ferghana Valley"
   },
   {
-   "i": "tp1pb543320",
-   "l": "Birth of Marina the Monk",
-   "y": 715,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q543320",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.0,
-   "la": 40.5,
-   "m": 1,
-   "dd": 1,
-   "d": "5th century Byzantine saint",
-   "mc": "TR",
-   "w": "Saint Mary the Monk",
-   "loc": "Bithynia"
-  },
-  {
    "i": "tp1pd7177914",
    "l": "Death of Peter of Capitolias",
    "y": 715,
@@ -74363,22 +73447,6 @@
    "loc": "Nara"
   },
   {
-   "i": "tp1pb1060637",
-   "l": "Birth of Ibn al-Muqaffa'",
-   "y": 724,
-   "t": "birth",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q1060637",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 52.533,
-   "la": 28.853,
-   "d": "8th-century Persian author and translator",
-   "mc": "IR",
-   "w": "Ibn al-Muqaffa'",
-   "loc": "Gor"
-  },
-  {
    "i": "tp1pd5442387",
    "l": "Death of Felix of Ravenna",
    "y": 724,
@@ -74847,22 +73915,6 @@
    "mc": "IT",
    "w": "Faroald II of Spoleto",
    "loc": "Ferentillo"
-  },
-  {
-   "i": "tp1pb6537222",
-   "l": "Birth of Ibn ʻUlayyah",
-   "y": 729,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q6537222",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 47.81,
-   "la": 30.515,
-   "d": "muhaddith",
-   "mc": "IQ",
-   "w": "Ibn 'Ulayya",
-   "loc": "Basra"
   },
   {
    "i": "tp1pd2523105",
@@ -75923,22 +74975,6 @@
    "mc": "IT",
    "w": "George of Naples",
    "loc": "Naples"
-  },
-  {
-   "i": "tp1pd609679",
-   "l": "Death of Maurontus",
-   "y": 739,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q609679",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.376,
-   "la": 43.297,
-   "d": "early 8th century Duke of Provence",
-   "mc": "FR",
-   "w": "Maurontus",
-   "loc": "Marseille"
   },
   {
    "i": "tp1pd160714",
@@ -77613,23 +76649,6 @@
    "loc": "Al-Hirah"
   },
   {
-   "i": "tp1pd543320",
-   "l": "Death of Marina the Monk",
-   "y": 750,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q543320",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 38.583,
-   "la": 35.217,
-   "d": "5th century Byzantine saint",
-   "mc": "SY",
-   "w": "Saint Mary the Monk",
-   "loc": "Syria",
-   "ap": 1
-  },
-  {
    "i": "tp1pb1175924",
    "l": "Birth of Meng Jiao",
    "y": 751,
@@ -78879,22 +77898,6 @@
    "loc": "Baghdad"
   },
   {
-   "i": "tp1pd636959",
-   "l": "Death of Kamalaśīla",
-   "y": 763,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q636959",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 91.1,
-   "la": 29.65,
-   "d": "Indian Buddhist missionary (c.740-795)",
-   "mc": "CN",
-   "w": "Kamalaśīla",
-   "loc": "Tibet"
-  },
-  {
    "i": "tp1pd714061",
    "l": "Death of Jianzhen",
    "y": 763,
@@ -79079,22 +78082,6 @@
    "mc": "IQ",
    "w": "Sulayman al-Aʽmash",
    "loc": "Kufa"
-  },
-  {
-   "i": "tp1pd325062",
-   "l": "Death of Jabril ibn Bukhtishu",
-   "y": 765,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q325062",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.581,
-   "la": 33.094,
-   "d": "Persian physician",
-   "mc": "IQ",
-   "w": "Jabril ibn Bukhtishu",
-   "loc": "Ctesiphon"
   },
   {
    "i": "tp1pd706784",
@@ -80199,23 +79186,6 @@
    "d": "Bishop of Vienne",
    "mc": "FR",
    "w": "Bernard of Vienne"
-  },
-  {
-   "i": "tp1pb167168",
-   "l": "Birth of Zhaozhou Congshen",
-   "y": 778,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q167168",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 105.0,
-   "la": 35.0,
-   "d": "Esteemed chán master of the Tang Dynasty",
-   "mc": "CN",
-   "w": "Zhaozhou Congshen",
-   "loc": "China",
-   "ap": 1
   },
   {
    "i": "tp1pb2470048",
@@ -82622,22 +81592,6 @@
    "loc": "Bastam"
   },
   {
-   "i": "tp1pd2481412",
-   "l": "Death of Ishaq al-Mawsili",
-   "y": 804,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2481412",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "Arab musician of Persian origin (767/772 – 850)",
-   "mc": "IQ",
-   "w": "Ishaq al-Mawsili",
-   "loc": "Baghdad"
-  },
-  {
    "i": "tp1pd2481426",
    "l": "Death of Ibrahim al-Mawsili",
    "y": 804,
@@ -83273,20 +82227,6 @@
    "loc": "Sura"
   },
   {
-   "i": "tp1pb6532800",
-   "l": "Birth of Ibn Abi Hatim",
-   "y": 810,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q6532800",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 51.434,
-   "la": 35.597,
-   "mc": "IR",
-   "loc": "Ray"
-  },
-  {
    "i": "tp1pd1010767",
    "l": "Death of Gisela, Abbess of Chelles",
    "y": 810,
@@ -83663,22 +82603,6 @@
    "mc": "DE",
    "w": "Pepin the Hunchback",
    "loc": "Prüm Abbey"
-  },
-  {
-   "i": "tp1pd3147461",
-   "l": "Death of Ibn Wahb",
-   "y": 813,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q3147461",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.236,
-   "la": 30.044,
-   "d": "Egyptian Jurist of Maliki school",
-   "mc": "EG",
-   "w": "Ibn Wahb",
-   "loc": "Cairo"
   },
   {
    "i": "tp1pd714931",
@@ -86791,22 +85715,6 @@
    "loc": "Guimarães"
   },
   {
-   "i": "tp1pd1060637",
-   "l": "Death of Ibn al-Muqaffa'",
-   "y": 840,
-   "t": "death",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q1060637",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 47.81,
-   "la": 30.515,
-   "d": "8th-century Persian author and translator",
-   "mc": "IQ",
-   "w": "Ibn al-Muqaffa'",
-   "loc": "Basra"
-  },
-  {
    "i": "tp1pd2280791",
    "l": "Death of Euphrosyne",
    "y": 840,
@@ -87860,22 +86768,6 @@
    "loc": "Île-de-France"
   },
   {
-   "i": "tp1pb287479",
-   "l": "Birth of Istakhri",
-   "y": 850,
-   "t": "birth",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q287479",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 52.909,
-   "la": 29.982,
-   "d": "Iranian geographer",
-   "mc": "IR",
-   "w": "Istakhri",
-   "loc": "Istakhr"
-  },
-  {
    "i": "tp1pb324251",
    "l": "Birth of Vladimir of Bulgaria",
    "y": 850,
@@ -88658,22 +87550,6 @@
    "loc": "Baghdad"
   },
   {
-   "i": "tp1pb2822181",
-   "l": "Birth of Abu Uthman al-Maghribi",
-   "y": 857,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2822181",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.1,
-   "la": 35.683,
-   "d": "Sicilian sufi",
-   "mc": "TN",
-   "w": "Abu Uthman al-Maghribi",
-   "loc": "Kairouan"
-  },
-  {
    "i": "tp1pb487042",
    "l": "Birth of Choe Chiwon",
    "y": 857,
@@ -89027,22 +87903,6 @@
    "mc": "IT",
    "w": "Theophylact I of Tusculum",
    "loc": "Rome"
-  },
-  {
-   "i": "tp1pd1399609",
-   "l": "Death of Ibn al-Rawandi",
-   "y": 860,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q1399609",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "scholar, theologian and philosopher",
-   "mc": "IQ",
-   "w": "Ibn al-Rawandi",
-   "loc": "Baghdad"
   },
   {
    "i": "tp1pd16119234",
@@ -90472,24 +89332,6 @@
    "mc": "GB",
    "w": "Heahmund",
    "loc": "Kingdom of Wessex"
-  },
-  {
-   "i": "tp1pb716876",
-   "l": "Birth of Chen Tuan",
-   "y": 871,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q716876",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 115.481,
-   "la": 33.86,
-   "m": 10,
-   "dd": 10,
-   "d": "Chinese Taoist sage",
-   "mc": "CN",
-   "w": "Chen Tuan",
-   "loc": "Luyi County"
   },
   {
    "i": "tp1pb272077",
@@ -97264,22 +96106,6 @@
    "loc": "Constantinople"
   },
   {
-   "i": "tp1pb974972",
-   "l": "Birth of Alferius",
-   "y": 931,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q974972",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 14.759,
-   "la": 40.681,
-   "d": "Abbot and saint",
-   "mc": "IT",
-   "w": "Alferius",
-   "loc": "Salerno"
-  },
-  {
    "i": "tp1pd3147455",
    "l": "Death of Ibn Masarra",
    "y": 931,
@@ -101308,22 +100134,6 @@
    "loc": "Toulouse"
   },
   {
-   "i": "tp1pd2474018",
-   "l": "Death of Kushyar Gilani",
-   "y": 961,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2474018",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "Persian mathematician, geographer, and astronomer (971–1029)",
-   "mc": "IQ",
-   "w": "Kushyar ibn Labban",
-   "loc": "Baghdad"
-  },
-  {
    "i": "tp1pd2670959",
    "l": "Death of Abd al-Malik I",
    "y": 961,
@@ -103907,22 +102717,6 @@
    "loc": "Deinze"
   },
   {
-   "i": "tp1pd12240197",
-   "l": "Death of Ibn Abd al-Hadi",
-   "y": 978,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q12240197",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 36.292,
-   "la": 33.513,
-   "d": "Hanbali Islamic Muhaddith scholar from the 14 CE Levant, student of Ibn Taymiyyah, Al-Mizzi, Al-Dhahabi and Ibn al-Qayyim",
-   "mc": "SY",
-   "w": "Ibn Abd al-Hadi",
-   "loc": "Damascus"
-  },
-  {
    "i": "tp1pd2498541",
    "l": "Death of Rogvolod",
    "y": 978,
@@ -104841,22 +103635,6 @@
    "mc": "NO",
    "w": "Gunnlaugr ormstunga",
    "loc": "Old Norse"
-  },
-  {
-   "i": "tp1pd2822181",
-   "l": "Death of Abu Uthman al-Maghribi",
-   "y": 983,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2822181",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 58.796,
-   "la": 36.213,
-   "d": "Sicilian sufi",
-   "mc": "IR",
-   "w": "Abu Uthman al-Maghribi",
-   "loc": "Nishapur"
   },
   {
    "i": "tp1pd938348",
@@ -107928,38 +106706,6 @@
    "loc": "Ballenstedt"
   },
   {
-   "i": "tp1pb5260",
-   "l": "Birth of Jaufré Rudel",
-   "y": 1000,
-   "t": "birth",
-   "s": 10,
-   "src": "https://www.wikidata.org/wiki/Q5260",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.664,
-   "la": 45.127,
-   "d": "prince of Blaye and troubadour",
-   "mc": "FR",
-   "w": "Jaufre Rudel",
-   "loc": "Blaye"
-  },
-  {
-   "i": "tp1pb535823",
-   "l": "Birth of Gottschalk",
-   "y": 1000,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q535823",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 18.153,
-   "la": 54.294,
-   "d": "prince of the Obotrite confederacy",
-   "mc": "PL",
-   "w": "Gottschalk (Obotrite prince)",
-   "loc": "Pomerania"
-  },
-  {
    "i": "tp1pb631084",
    "l": "Birth of Niketas Stethatos",
    "y": 1000,
@@ -110938,22 +109684,6 @@
    "w": "Irene of Larissa",
    "loc": "Bulgaria",
    "ap": 1
-  },
-  {
-   "i": "tp1pd96490",
-   "l": "Death of Aquilinus of Milan",
-   "y": 1015,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q96490",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.19,
-   "la": 45.467,
-   "d": "died 650",
-   "mc": "IT",
-   "w": "Aquilinus of Milan",
-   "loc": "Milan"
   },
   {
    "i": "tp1pd64196",
@@ -118158,24 +116888,6 @@
    "loc": "Kyiv"
   },
   {
-   "i": "tp1pd974972",
-   "l": "Death of Alferius",
-   "y": 1050,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q974972",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 14.691,
-   "la": 40.682,
-   "m": 4,
-   "dd": 12,
-   "d": "Abbot and saint",
-   "mc": "IT",
-   "w": "Alferius",
-   "loc": "Territorial Abbey of La Trinità della Cava"
-  },
-  {
    "i": "tp1pb2614469",
    "l": "Birth of Cadwgan ap Bleddyn",
    "y": 1051,
@@ -124841,22 +123553,6 @@
    "loc": "Scheyern"
   },
   {
-   "i": "tp1pb828129",
-   "l": "Birth of Saint Bertold",
-   "y": 1083,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q828129",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.262,
-   "la": 45.834,
-   "d": "French crusader",
-   "mc": "FR",
-   "w": "Berthold of Calabria",
-   "loc": "Limoges"
-  },
-  {
    "i": "tp1pb963716",
    "l": "Birth of Raymond du Puy de Provence",
    "y": 1083,
@@ -129349,24 +128045,6 @@
    "loc": "Ostia Antica"
   },
   {
-   "i": "tp1pd497915",
-   "l": "Death of Vseslav of Polotsk",
-   "y": 1101,
-   "t": "death",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q497915",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.8,
-   "la": 55.483,
-   "m": 4,
-   "dd": 14,
-   "d": "prince of Principality of Polotsk",
-   "mc": "BY",
-   "w": "Vseslav of Polotsk",
-   "loc": "Polatsak"
-  },
-  {
    "i": "tp1pd1380238",
    "l": "Death of Hugh d'Avranches, 1st Earl of Chester",
    "y": 1101,
@@ -131835,22 +130513,6 @@
    "mc": "CN",
    "w": "Su Zhe",
    "loc": "Xuchang"
-  },
-  {
-   "i": "tp1pd12219197",
-   "l": "Death of Fakhr-un-Nisa",
-   "y": 1112,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q12219197",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "scholar and calligrapher",
-   "mc": "IQ",
-   "w": "Fakhr-un-Nisa",
-   "loc": "Baghdad"
   },
   {
    "i": "tp1pd9026788",
@@ -137511,22 +136173,6 @@
    "loc": "Chuzhou"
   },
   {
-   "i": "tp1pd3544243",
-   "l": "Death of Maria Torribia",
-   "y": 1135,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3544243",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -3.703,
-   "la": 40.417,
-   "d": "Spanish farmer and saint",
-   "mc": "ES",
-   "w": "Maria Torribia",
-   "loc": "Madrid"
-  },
-  {
    "i": "tp1pd272111",
    "l": "Death of Elvira of Leon",
    "y": 1135,
@@ -138879,22 +137525,6 @@
    "mc": "FR",
    "w": "Petrus Riga",
    "loc": "Vendôme"
-  },
-  {
-   "i": "tp1pb561237",
-   "l": "Birth of Gaucelm Faidit",
-   "y": 1140,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q561237",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 1.563,
-   "la": 45.425,
-   "d": "Limousin troubadour",
-   "mc": "FR",
-   "w": "Gaucelm Faidit",
-   "loc": "Uzerche"
   },
   {
    "i": "tp1pb612064",
@@ -146904,24 +145534,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pd324234",
-   "l": "Death of Konrad II. von Babenberg",
-   "y": 1168,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q324234",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 13.045,
-   "la": 47.8,
-   "m": 9,
-   "dd": 28,
-   "d": "Roman Catholic archbishop",
-   "mc": "AT",
-   "w": "Conrad of Babenberg",
-   "loc": "Salzburg"
-  },
-  {
    "i": "tp1pd1587753",
    "l": "Death of Hartwig I. von Stade",
    "y": 1168,
@@ -150151,22 +148763,6 @@
    "mc": "EG",
    "w": "Abu Tahir al-Silafi",
    "loc": "Alexandria"
-  },
-  {
-   "i": "tp1pd1382696",
-   "l": "Death of John of Seville",
-   "y": 1180,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q1382696",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.033,
-   "la": 39.867,
-   "d": "12th-century Castilian scholar",
-   "mc": "ES",
-   "w": "John of Seville",
-   "loc": "Toledo"
   },
   {
    "i": "tp1pd1400207",
@@ -153941,23 +152537,6 @@
    "loc": "Antioch"
   },
   {
-   "i": "tp1pd2625800",
-   "l": "Death of Nasu no Yoichi",
-   "y": 1190,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2625800",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 135.195,
-   "la": 34.69,
-   "m": 10,
-   "d": "samurai",
-   "mc": "JP",
-   "w": "Nasu no Yoichi",
-   "loc": "Kobe"
-  },
-  {
    "i": "tp1pd301217",
    "l": "Death of Stephen I of Sancerre",
    "y": 1190,
@@ -156573,22 +155152,6 @@
    "mc": "DZ",
    "w": "Abu Madyan",
    "loc": "Tlemcen"
-  },
-  {
-   "i": "tp1pd828129",
-   "l": "Death of Saint Bertold",
-   "y": 1198,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q828129",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.023,
-   "la": 32.672,
-   "d": "French crusader",
-   "mc": "IL",
-   "w": "Berthold of Calabria",
-   "loc": "Mount Carmel"
   },
   {
    "i": "tp1pd2788473",
@@ -160594,22 +159157,6 @@
    "loc": "Oslo"
   },
   {
-   "i": "tp1pd2375130",
-   "l": "Death of Garsende",
-   "y": 1209,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2375130",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.041,
-   "la": 43.394,
-   "d": "Occitan poet and countess of Forcalquier",
-   "mc": "FR",
-   "w": "Garsenda, Countess of Forcalquier",
-   "loc": "La Celle"
-  },
-  {
    "i": "tp1pd3122283",
    "l": "Death of Guy de Montpellier",
    "y": 1209,
@@ -164442,24 +162989,6 @@
    "mc": "EG",
    "w": "Hugh IX of Lusignan",
    "loc": "Damietta"
-  },
-  {
-   "i": "tp1pd20563108",
-   "l": "Death of Arif Riwgari",
-   "y": 1219,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q20563108",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 64.511,
-   "la": 40.134,
-   "m": 12,
-   "dd": 11,
-   "d": "Central Asian Sufi teacher",
-   "mc": "UZ",
-   "w": "Arif Riwgari",
-   "loc": "Shafirkan"
   },
   {
    "i": "tp1pb1583939",
@@ -172004,22 +170533,6 @@
    "loc": "Leinster"
   },
   {
-   "i": "tp1pd26215542",
-   "l": "Death of Kamal al-Din bin Younis",
-   "y": 1242,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q26215542",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 43.129,
-   "la": 36.342,
-   "d": "11th c. mathematician and chemist",
-   "mc": "IQ",
-   "w": "Kamal al-Din ibn Yunus",
-   "loc": "Mosul"
-  },
-  {
    "i": "tp1pd2636092",
    "l": "Death of Aimeric de Belenoi",
    "y": 1242,
@@ -176327,23 +174840,6 @@
    "loc": "Florence"
   },
   {
-   "i": "tp1pb7918119",
-   "l": "Birth of Veer Teja",
-   "y": 1255,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q7918119",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 73.645,
-   "la": 27.086,
-   "ya": 1,
-   "d": "Indian folk deity",
-   "mc": "IN",
-   "w": "Veer Teja",
-   "loc": "Kharnal"
-  },
-  {
    "i": "tp1pb957274",
    "l": "Birth of Pierre du bois",
    "y": 1255,
@@ -177130,22 +175626,6 @@
    "w": "Lady Nijō",
    "loc": "Japan",
    "ap": 1
-  },
-  {
-   "i": "tp1pb2038305",
-   "l": "Birth of Salvino D'Armate",
-   "y": 1258,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2038305",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -74.006,
-   "la": 40.713,
-   "d": "person who was said to have invented eyeglasses",
-   "mc": "US",
-   "w": "Salvino D'Armati",
-   "loc": "New York City"
   },
   {
    "i": "tp1pb348611",
@@ -192066,24 +190546,6 @@
    "loc": "Bayonne"
   },
   {
-   "i": "tp1pd77245",
-   "l": "Death of Floris V, Count of Holland",
-   "y": 1296,
-   "t": "death",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q77245",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.943,
-   "la": 16.848,
-   "m": 6,
-   "dd": 27,
-   "d": "Count of Holland from 1256 to 1296",
-   "mc": "YE",
-   "w": "Floris V of Holland",
-   "loc": "Nasr"
-  },
-  {
    "i": "tp1pd3748000",
    "l": "Death of Forese Donati",
    "y": 1296,
@@ -195449,22 +193911,6 @@
    "loc": "Munich"
   },
   {
-   "i": "tp1pb12240197",
-   "l": "Birth of Ibn Abd al-Hadi",
-   "y": 1305,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q12240197",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 36.292,
-   "la": 33.513,
-   "d": "Hanbali Islamic Muhaddith scholar from the 14 CE Levant, student of Ibn Taymiyyah, Al-Mizzi, Al-Dhahabi and Ibn al-Qayyim",
-   "mc": "SY",
-   "w": "Ibn Abd al-Hadi",
-   "loc": "Damascus"
-  },
-  {
    "i": "tp1pb1383414",
    "l": "Birth of Thomas of Frignano",
    "y": 1305,
@@ -196370,22 +194816,6 @@
    "mc": "FR",
    "w": "Hugh II of Blois",
    "loc": "Blois"
-  },
-  {
-   "i": "tp1pd3414799",
-   "l": "Death of Kutlushah",
-   "y": 1307,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3414799",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 49.589,
-   "la": 37.277,
-   "d": "Mongol general",
-   "mc": "IR",
-   "w": "Kutlushah",
-   "loc": "Gilan Province"
   },
   {
    "i": "tp1pd3637286",
@@ -203828,22 +202258,6 @@
    "loc": "Västmanland"
   },
   {
-   "i": "tp1pd4982054",
-   "l": "Death of Bu Ali Shah Qalandar",
-   "y": 1324,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q4982054",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.926,
-   "la": 29.333,
-   "d": "Indian Sufi saint",
-   "mc": "IN",
-   "w": "Bu Ali Shah Qalandar",
-   "loc": "Panipat district"
-  },
-  {
    "i": "tp1pd19411693",
    "l": "Death of Rabia Bala Mal Hatun",
    "y": 1324,
@@ -208197,22 +206611,6 @@
    "mc": "ES",
    "w": "Alfonso de la Cerda",
    "loc": "Piedrahíta"
-  },
-  {
-   "i": "tp1pd2342973",
-   "l": "Death of Novella d'Andrea",
-   "y": 1333,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2342973",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.343,
-   "la": 44.494,
-   "d": "Italian legal scholar (1312–?)",
-   "mc": "IT",
-   "w": "Novella d'Andrea",
-   "loc": "Bologna"
   },
   {
    "i": "tp1pd5410881",
@@ -217978,12 +216376,12 @@
    "src": "https://www.wikidata.org/wiki/Q432771",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -80.747,
-   "la": 43.131,
+   "lo": -1.354,
+   "la": 51.848,
    "m": 1,
    "dd": 7,
    "d": "thirteenth and youngest child of King Edward III of England and Philippa of Hainault",
-   "mc": "CA",
+   "mc": "GB",
    "w": "Thomas of Woodstock, Duke of Gloucester",
    "loc": "Woodstock"
   },
@@ -223390,24 +221788,6 @@
    "loc": "Świdnica"
   },
   {
-   "i": "tp1pd69947",
-   "l": "Death of Engelbert III of the Marck, Archbishop of Cologne",
-   "y": 1368,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q69947",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.958,
-   "la": 50.942,
-   "m": 8,
-   "dd": 25,
-   "d": "Roman Catholic Bishop",
-   "mc": "DE",
-   "w": "Engelbert III (archbishop of Cologne)",
-   "loc": "Cologne"
-  },
-  {
    "i": "tp1pd238334",
    "l": "Death of Blanche of Lancaster",
    "y": 1368,
@@ -224108,22 +222488,6 @@
    "loc": "Kingdom of France"
   },
   {
-   "i": "tp1pb576201",
-   "l": "Birth of Laurens Jansz Coster",
-   "y": 1370,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q576201",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.636,
-   "la": 52.381,
-   "d": "Dutch purported inventor of printing press (1405-1484)",
-   "mc": "NL",
-   "w": "Laurens Janszoon Coster",
-   "loc": "Haarlem"
-  },
-  {
    "i": "tp1pb602484",
    "l": "Birth of Antonio I Acciaioli",
    "y": 1370,
@@ -224281,22 +222645,6 @@
    "mc": "DE",
    "w": "Conrad of Vechta",
    "loc": "Bremen"
-  },
-  {
-   "i": "tp1pd10394588",
-   "l": "Death of Yaʿīsh ibn Ibrāhīm al-Umawī",
-   "y": 1370,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q10394588",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 36.292,
-   "la": 33.513,
-   "d": "Arab mathematician",
-   "mc": "SY",
-   "w": "Ya'ish ibn Ibrahim al-Umawi",
-   "loc": "Damascus"
   },
   {
    "i": "tp1pd1391765",
@@ -226249,23 +224597,6 @@
    "mc": "ES",
    "w": "Andreu Febrer",
    "loc": "Vic"
-  },
-  {
-   "i": "tp1pb459540",
-   "l": "Birth of Juan Alfonso de Baena",
-   "y": 1375,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q459540",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -3.5,
-   "la": 40.2,
-   "d": "Spanish poet",
-   "mc": "ES",
-   "w": "Juan Alfonso de Baena",
-   "loc": "Spain",
-   "ap": 1
   },
   {
    "i": "tp1pb63156",
@@ -229444,22 +227775,6 @@
    "loc": "Sorrento"
   },
   {
-   "i": "tp1pd2371160",
-   "l": "Death of Birutė",
-   "y": 1382,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q2371160",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 23.657,
-   "la": 52.085,
-   "d": "consort of Prince Kestutis",
-   "mc": "BY",
-   "w": "Birutė",
-   "loc": "Brest"
-  },
-  {
    "i": "tp1pd572303",
    "l": "Death of Philip van Artevelde",
    "y": 1382,
@@ -231696,24 +230011,6 @@
    "mc": "GB",
    "w": "Thomas of Lancaster, Duke of Clarence",
    "loc": "Kenilworth Castle"
-  },
-  {
-   "i": "tp1pb1106783",
-   "l": "Birth of Karni Mata",
-   "y": 1387,
-   "t": "birth",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q1106783",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 72.364,
-   "la": 27.131,
-   "m": 10,
-   "dd": 2,
-   "d": "Hindu folk deitie",
-   "mc": "IN",
-   "w": "Karni Mata",
-   "loc": "Phalodi"
   },
   {
    "i": "tp1pd2738923",
@@ -259584,22 +257881,6 @@
    "loc": "Herat"
   },
   {
-   "i": "tp1pb316552",
-   "l": "Birth of Derick Baegert",
-   "y": 1440,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q316552",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.618,
-   "la": 51.659,
-   "d": "painter (1440-1515)",
-   "mc": "DE",
-   "w": "Derick Baegert",
-   "loc": "Wesel"
-  },
-  {
    "i": "tp1pb328688",
    "l": "Birth of Bernhard von Breydenbach",
    "y": 1440,
@@ -260048,22 +258329,6 @@
    "mc": "ES",
    "w": "Andreu Febrer",
    "loc": "Vic"
-  },
-  {
-   "i": "tp1pd576201",
-   "l": "Death of Laurens Jansz Coster",
-   "y": 1440,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q576201",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 4.636,
-   "la": 52.381,
-   "d": "Dutch purported inventor of printing press (1405-1484)",
-   "mc": "NL",
-   "w": "Laurens Janszoon Coster",
-   "loc": "Haarlem"
   },
   {
    "i": "tp1pd7225491",
@@ -264152,22 +262417,6 @@
    "mc": "GB",
    "w": "Richard Foxe",
    "loc": "Grantham"
-  },
-  {
-   "i": "tp1pb4202382",
-   "l": "Birth of Patriarch Joachim of Alexandria",
-   "y": 1448,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q4202382",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 23.728,
-   "la": 37.984,
-   "d": "Greek Patriarch of Alexandria, 1486–1567",
-   "mc": "GR",
-   "w": "Joachim of Alexandria",
-   "loc": "Athens"
   },
   {
    "i": "tp1pb6028987",
@@ -285367,22 +283616,6 @@
    "ap": 1
   },
   {
-   "i": "tp1pb1325652",
-   "l": "Birth of Surdas",
-   "y": 1479,
-   "t": "birth",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q1325652",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.967,
-   "la": 28.417,
-   "d": "Indian writer",
-   "mc": "IN",
-   "w": "Surdas",
-   "loc": "Sihi"
-  },
-  {
    "i": "tp1pb16703137",
    "l": "Birth of Sultan Ali Mirza",
    "y": 1479,
@@ -291950,22 +290183,6 @@
    "loc": "Guadix"
   },
   {
-   "i": "tp1pb466543",
-   "l": "Birth of Catherine of Racconigi",
-   "y": 1487,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q466543",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 7.683,
-   "la": 44.767,
-   "d": "Italian member of the Third Order of Saint Dominic",
-   "mc": "IT",
-   "w": "Catherine of Racconigi",
-   "loc": "Racconigi"
-  },
-  {
    "i": "tp1pb59892",
    "l": "Birth of Nicholas Kratzer",
    "y": 1487,
@@ -295287,22 +293504,6 @@
    "loc": "Vijayanagara"
   },
   {
-   "i": "tp1pd2632421",
-   "l": "Death of Bartolomé Ramos de Pareja",
-   "y": 1491,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2632421",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.483,
-   "la": 41.893,
-   "d": "Spanish Renaissance composer",
-   "mc": "IT",
-   "w": "Bartolomé Ramos de Pareja",
-   "loc": "Rome"
-  },
-  {
    "i": "tp1pd3672877",
    "l": "Death of Mela Huseynê Bateyî",
    "y": 1491,
@@ -296094,24 +294295,6 @@
    "mc": "IT",
    "w": "Diomede Carafa (cardinal)",
    "loc": "Ariano Irpino"
-  },
-  {
-   "i": "tp1pb76823543",
-   "l": "Birth of Hwang In-yeop",
-   "y": 1492,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q76823543",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 127.039,
-   "la": 37.749,
-   "m": 1,
-   "dd": 19,
-   "d": "South Korean actor born in 1991",
-   "mc": "KR",
-   "w": "Hwang In-youp",
-   "loc": "Uijeongbu"
   },
   {
    "i": "tp1pd2337208",
@@ -298138,24 +296321,6 @@
    "mc": "IT",
    "w": "Giovanni Santi",
    "loc": "Urbino"
-  },
-  {
-   "i": "tp1pb7585809",
-   "l": "Birth of Sri Chand",
-   "y": 1494,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q7585809",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 75.203,
-   "la": 31.212,
-   "m": 9,
-   "dd": 8,
-   "d": "Guru Nanak's son",
-   "mc": "IN",
-   "w": "Sri Chand",
-   "loc": "Sultanpur Lodhi"
   },
   {
    "i": "tp1pd320878",
@@ -309570,24 +307735,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb3694952",
-   "l": "Birth of Baba Budha Ji",
-   "y": 1506,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3694952",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 74.983,
-   "la": 31.583,
-   "m": 10,
-   "dd": 6,
-   "d": "Sikh saint",
-   "mc": "IN",
-   "w": "Baba Buddha",
-   "loc": "Amritsar district"
-  },
-  {
    "i": "tp1pd750559",
    "l": "Death of Charlotte of Naples",
    "y": 1506,
@@ -313075,14 +311222,14 @@
    "src": "https://www.wikidata.org/wiki/Q948156",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -90.3,
-   "la": 38.716,
+   "lo": -0.831,
+   "la": 48.601,
    "m": 3,
    "dd": 25,
    "d": "French linguist, astronomer, diplomat and professor (1510–1581)",
-   "mc": "US",
+   "mc": "FR",
    "w": "Guillaume Postel",
-   "loc": "Normandy"
+   "loc": "Barenton"
   },
   {
    "i": "tp1pd452660",
@@ -342022,23 +340169,6 @@
    "loc": "Piotrków Trybunalski"
   },
   {
-   "i": "tp1pd1106783",
-   "l": "Death of Karni Mata",
-   "y": 1538,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q1106783",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 73.341,
-   "la": 27.791,
-   "m": 3,
-   "dd": 23,
-   "d": "Hindu folk deitie",
-   "mc": "IN",
-   "w": "Karni Mata"
-  },
-  {
    "i": "tp1pb601248",
    "l": "Birth of Antonio Carafa",
    "y": 1538,
@@ -359358,22 +357488,6 @@
    "loc": "Deruta"
   },
   {
-   "i": "tp1pb1446212",
-   "l": "Birth of Opechancanough",
-   "y": 1554,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1446212",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -76.649,
-   "la": 37.412,
-   "d": "Powhatan Confederacy chief",
-   "mc": "US",
-   "w": "Opechancanough",
-   "loc": "Werowocomoco"
-  },
-  {
    "i": "tp1pb1448931",
    "l": "Birth of Franz Schmidt",
    "y": 1554,
@@ -374264,23 +372378,6 @@
    "loc": "Seville"
   },
   {
-   "i": "tp1pd4202382",
-   "l": "Death of Patriarch Joachim of Alexandria",
-   "y": 1567,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q4202382",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.0,
-   "la": 27.0,
-   "d": "Greek Patriarch of Alexandria, 1486–1567",
-   "mc": "EG",
-   "w": "Joachim of Alexandria",
-   "loc": "Egypt",
-   "ap": 1
-  },
-  {
    "i": "tp1pd465056",
    "l": "Death of Alonzo de Santa Cruz",
    "y": 1567,
@@ -376433,22 +374530,6 @@
    "mc": "IT",
    "w": "Niccolò Massa",
    "loc": "Venice"
-  },
-  {
-   "i": "tp1pd4201195",
-   "l": "Death of Sunan Gunungjati",
-   "y": 1569,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q4201195",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 108.571,
-   "la": -6.726,
-   "d": "Sufi saint and famous preacher in Java",
-   "mc": "ID",
-   "w": "Sunan Gunungjati",
-   "loc": "Palace Kasepuhan"
   },
   {
    "i": "tp1pd717917",
@@ -379068,24 +377149,6 @@
    "mc": "IT",
    "w": "Bartolomeo Maranta",
    "loc": "Molfetta"
-  },
-  {
-   "i": "tp1pb691894",
-   "l": "Birth of Pietro Aldobrandini",
-   "y": 1571,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q691894",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.483,
-   "la": 41.893,
-   "m": 3,
-   "dd": 31,
-   "d": "Catholic cardinal (1571-1621)",
-   "mc": "IT",
-   "w": "Pietro Aldobrandini",
-   "loc": "Rome"
   },
   {
    "i": "tp1pb984173",

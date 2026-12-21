@@ -2420,22 +2420,6 @@
    "loc": "Oran"
   },
   {
-   "i": "tp1pb7489568",
-   "l": "Birth of Shareef Zandani",
-   "y": 1099,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7489568",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 64.429,
-   "la": 39.775,
-   "d": "Indian Sufi Saint",
-   "mc": "UZ",
-   "w": "Shareef Zandani",
-   "loc": "Bukhara"
-  },
-  {
    "i": "tp1pd25451998",
    "l": "Death of Abu al-Yusr al-Bazdawi",
    "y": 1099,
@@ -5479,22 +5463,6 @@
    "ap": 1
   },
   {
-   "i": "tp1pb61763021",
-   "l": "Birth of Ibn al-Rif'a",
-   "y": 1185,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q61763021",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.236,
-   "la": 30.044,
-   "d": "Shafi'i scholar",
-   "mc": "EG",
-   "w": "Ibn al-Rif'ah",
-   "loc": "Cairo"
-  },
-  {
    "i": "tp1pd12178215",
    "l": "Death of Abū Mūsá al-Madīnī",
    "y": 1185,
@@ -5954,22 +5922,6 @@
    "mc": "IR",
    "w": "Afdal al-Din Khunaji",
    "loc": "Azerbaijan (Iran)"
-  },
-  {
-   "i": "tp1pb20563065",
-   "l": "Birth of Ali Ar-Ramitani",
-   "y": 1194,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q20563065",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 64.379,
-   "la": 39.929,
-   "d": "Teacher Sufism",
-   "mc": "UZ",
-   "w": "Ali Ramitani",
-   "loc": "Romitan"
   },
   {
    "i": "tp1pb60832196",
@@ -6886,24 +6838,6 @@
    "mc": "SY",
    "w": "Ali ibn Abi Bakr al-Harawi",
    "loc": "Aleppo"
-  },
-  {
-   "i": "tp1pd7489568",
-   "l": "Death of Shareef Zandani",
-   "y": 1215,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7489568",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.922,
-   "la": 27.031,
-   "m": 11,
-   "dd": 4,
-   "d": "Indian Sufi Saint",
-   "mc": "IN",
-   "w": "Shareef Zandani",
-   "loc": "Kannauj"
   },
   {
    "i": "tp1pb12190298",
@@ -9467,23 +9401,6 @@
    "loc": "Cairo"
   },
   {
-   "i": "tp1pb26223000",
-   "l": "Birth of Sharfuddin Ahmed Yahya Maneri",
-   "y": 1263,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q26223000",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 84.88,
-   "la": 25.65,
-   "m": 7,
-   "d": "Sufi mystic in Medieval India",
-   "mc": "IN",
-   "w": "Sharfuddin Yahya Maneri",
-   "loc": "Maner Sharif"
-  },
-  {
    "i": "tp1pd712473",
    "l": "Death of Tran Thu Do",
    "y": 1264,
@@ -12016,22 +11933,6 @@
    "loc": "Mosul"
   },
   {
-   "i": "tp1pb56779461",
-   "l": "Birth of Badi' al-Din",
-   "y": 1315,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q56779461",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 37.16,
-   "la": 36.2,
-   "d": "sufi saint who founded the Madari sect",
-   "mc": "SY",
-   "w": "Badi' al-Din",
-   "loc": "Aleppo"
-  },
-  {
    "i": "tp1pd113725850",
    "l": "Death of 'Ala' al-Din al-Baji",
    "y": 1315,
@@ -13330,22 +13231,6 @@
    "loc": "Kanegasaki Castle"
   },
   {
-   "i": "tp1pb5950570",
-   "l": "Birth of Davud Ghaffarzadegan",
-   "y": 1338,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q5950570",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 48.3,
-   "la": 38.25,
-   "d": "Iranian writer, teacher and novelist",
-   "mc": "IR",
-   "w": "Davud Ghaffarzadegan",
-   "loc": "Ardabil"
-  },
-  {
    "i": "tp1pd10831268",
    "l": "Death of Shūhō Myōchō",
    "y": 1338,
@@ -13539,22 +13424,6 @@
    "mc": "CN",
    "w": "Caterina Vilioni",
    "loc": "Yangzhou"
-  },
-  {
-   "i": "tp1pd56314930",
-   "l": "Death of Abderrahmane El Waghlissi",
-   "y": 1342,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q56314930",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.064,
-   "la": 36.751,
-   "d": "famous Islamic jurist, mufti and author",
-   "mc": "DZ",
-   "w": "Abd al-Rahman al-Waghlisi",
-   "loc": "Béjaïa"
   },
   {
    "i": "tp1pd7902728",
@@ -14988,22 +14857,6 @@
    "loc": "Cairo"
   },
   {
-   "i": "tp1pb42331279",
-   "l": "Birth of Aisha Al-Sayyar",
-   "y": 1368,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q42331279",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 55.412,
-   "la": 25.337,
-   "d": "Emirian researcher",
-   "mc": "AE",
-   "w": "Aysha Al Sayyar",
-   "loc": "Sharjah"
-  },
-  {
    "i": "tp1pb6050510",
    "l": "Birth of Emir Sultan",
    "y": 1368,
@@ -16302,22 +16155,6 @@
    "mc": "MM",
    "w": "Binnya Dhammaraza",
    "loc": "Bago"
-  },
-  {
-   "i": "tp1pb7660476",
-   "l": "Birth of Idris Imad al-Din",
-   "y": 1392,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q7660476",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 43.904,
-   "la": 15.51,
-   "d": "15th-century Yemeni religious and political leader",
-   "mc": "YE",
-   "w": "Idris Imad al-Din",
-   "loc": "Shibam-Kawkaban"
   },
   {
    "i": "tp1pd28972614",
@@ -18407,22 +18244,6 @@
    "d": "geographer",
    "mc": "MA",
    "loc": "Ceuta"
-  },
-  {
-   "i": "tp1pd56779461",
-   "l": "Death of Badi' al-Din",
-   "y": 1433,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q56779461",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.978,
-   "la": 26.902,
-   "d": "sufi saint who founded the Madari sect",
-   "mc": "IN",
-   "w": "Badi' al-Din",
-   "loc": "Makanpur"
   },
   {
    "i": "tp1pd1644065",
@@ -23683,22 +23504,6 @@
    "loc": "Aki Province"
   },
   {
-   "i": "tp1pb183045",
-   "l": "Birth of Nagata Tokuhon",
-   "y": 1513,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q183045",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 137.402,
-   "la": 35.026,
-   "d": "Japanese physician",
-   "mc": "JP",
-   "w": "Nagata Tokuhon",
-   "loc": "Mikawa Province"
-  },
-  {
    "i": "tp1pb8189863",
    "l": "Birth of Imagawa Ujiteru",
    "y": 1513,
@@ -23891,22 +23696,6 @@
    "mc": "TR",
    "w": "Abdollah Khan Ustajlu",
    "loc": "Diyarbakır"
-  },
-  {
-   "i": "tp1pb302139",
-   "l": "Birth of Aharon Ibn Hayyim",
-   "y": 1515,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q302139",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -5.003,
-   "la": 34.043,
-   "d": "Moroccan biblical scholar",
-   "mc": "MA",
-   "w": "Aharon Ibn Hayyim",
-   "loc": "Fez"
   },
   {
    "i": "tp1pb3780806",
@@ -26721,12 +26510,12 @@
    "src": "https://www.wikidata.org/wiki/Q5607070",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -68.752,
-   "la": 45.283,
+   "lo": 0.652,
+   "la": 50.888,
    "d": "English scholar and translator",
-   "mc": "US",
+   "mc": "GB",
    "w": "Gregory Martin (scholar)",
-   "loc": "Maxfield"
+   "loc": "Guestling"
   },
   {
    "i": "tp1pb6426257",
@@ -27254,22 +27043,6 @@
    "mc": "PE",
    "w": "Salvador Ribera Avalos",
    "loc": "Lima"
-  },
-  {
-   "i": "tp1pb4664590",
-   "l": "Birth of Abd al-Rahman al-Tamanarti",
-   "y": 1545,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4664590",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -8.878,
-   "la": 30.471,
-   "d": "Moroccan Qadi",
-   "mc": "MA",
-   "w": "Abd al-Rahman al-Tamanarti",
-   "loc": "Taroudant"
   },
   {
    "i": "tp1pb5670308",
@@ -28348,10 +28121,10 @@
    "src": "https://www.wikidata.org/wiki/Q3404550",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -67.243,
-   "la": 45.166,
+   "lo": 1.858,
+   "la": 50.948,
    "d": "Welsh chronicler (1490–1552)",
-   "mc": "US",
+   "mc": "FR",
    "w": "Elis Gruffydd",
    "loc": "Calais"
   },

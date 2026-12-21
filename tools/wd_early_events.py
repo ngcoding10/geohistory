@@ -199,6 +199,12 @@ def english(label, y=None, loc=None):
     m = re.match(r'^Häxprocessen i (.+?)(?: (\d{4}))?$', label)
     if m:
         return f'Witch trial in {GERMAN_TOWN.get(m[1], m[1])}' + (f' ({m[2]})' if m[2] else '')
+    m = re.match(r'^[Ss]tormvloed van (\d{4})$', label)
+    if m:
+        return f'Storm flood of {m[1]}'
+    m = re.match(r'^Raz-de-marée aux Pays-Bas en (\d{4})$', label)
+    if m:
+        return f'Storm flood of {m[1]} in the Low Countries'
     m = re.match(r'^Moord op (.+)$', label)
     if m:
         return f'Murder of {m[1]}'
@@ -252,9 +258,11 @@ def year_clash(y, desc, label=''):
 # an item that is a place (a former parish, a hamlet) dated by a start time
 PLACE = re.compile(r'^(former )?(parish|commune|hamlet|village|municipality|human settlement|currency)\b|'
                    r'\b(hamlet|commune|parish|village|municipality) (in|of)\b', re.I)
-# earthquakes, tsunamis, eruptions and storm floods: NOAA's catalogues (tools/open_ncei.py) have them
+# earthquakes, tsunamis and eruptions: NOAA's catalogues (tools/open_ncei.py) have them. Storm floods, which they do
+# not have, are kept, even when a description calls one a "storm surge or tsunami" (the North Sea flood of 1014)
 HAZARD = re.compile(r'erdbeben|terremot|sismo|seism|séisme|earthquake|quake|tsunami|raz-de-marée|vulkan|volcan|'
-                    r'eruption|éruption|erupción|stormvloed|sturmflut', re.I)
+                    r'eruption|éruption|erupción', re.I)
+FLOOD = re.compile(r'\bflood|stormvloed|sturmflut|raz-de-marée|storm surge', re.I)
 
 
 def main():
@@ -352,8 +360,8 @@ def main():
         if year_clash(y, r.get('desc'), label):
             stats['date against its own description or name'] += 1
             continue
-        if HAZARD.search(label + ' ' + (r.get('desc') or '')):
-            stats['earthquake, eruption or flood (NOAA has them)'] += 1
+        if HAZARD.search(label + ' ' + (r.get('desc') or '')) and not FLOOD.search(label):
+            stats['earthquake, tsunami or eruption (NOAA has them)'] += 1
             continue
         locs0, _ = narrow_locs(split_pairs(r.get('locs'), 2))
         label = english(label, y, locs0[0][1] if locs0 else None) or label

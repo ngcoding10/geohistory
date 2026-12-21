@@ -15,45 +15,6 @@
    "w": "Sanakht"
   },
   {
-   "i": "tp1ud310878",
-   "l": "Death of Seth-Peribsen",
-   "y": -2650,
-   "t": "death",
-   "s": 15,
-   "src": "https://www.wikidata.org/wiki/Q310878",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "d": "ancient Egyptian ruler",
-   "w": "Seth-Peribsen"
-  },
-  {
-   "i": "tp1ud2482448",
-   "l": "Death of Ur-Nungal",
-   "y": -2620,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q2482448",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "d": "sumerian ruler",
-   "w": "Ur-Nungal"
-  },
-  {
-   "i": "tp1ud2521369",
-   "l": "Death of Udul-kalama",
-   "y": -2605,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q2521369",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "d": "Sumerian ruler",
-   "w": "Udul-kalama"
-  },
-  {
    "i": "tp1ud2587003",
    "l": "Death of La-ba'shum",
    "y": -2596,
@@ -3941,19 +3902,6 @@
    "ya": 1,
    "d": "ancient Egyptian princess and priestess, God's Wife of Amun, High Priest of Amun",
    "w": "Ankhnesneferibre"
-  },
-  {
-   "i": "tp1ud1272001",
-   "l": "Death of Labraid Loingsech",
-   "y": -523,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1272001",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "d": "first millennium BCE High King of Ireland and mythic ancestor of the Laigin",
-   "w": "Labhraidh Loingseach"
   },
   {
    "i": "tp1ud11827000",
@@ -9297,18 +9245,6 @@
    "w": "Rhescuporis II (Odrysian)"
   },
   {
-   "i": "tp1ud200922",
-   "l": "Death of Mithridates III of Commagene",
-   "y": -12,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q200922",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "king of Commagene",
-   "w": "Mithridates III of Commagene"
-  },
-  {
    "i": "tp1ud2437152",
    "l": "Death of Titus Labienus",
    "y": -12,
@@ -10893,18 +10829,6 @@
    "w": "Huduershidaogao"
   },
   {
-   "i": "tp1ub498481",
-   "l": "Birth of Taejo",
-   "y": 47,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q498481",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "1st/2nd century Korean Goguryeo dynasty king",
-   "w": "Taejo of Goguryeo"
-  },
-  {
    "i": "tp1ud353680",
    "l": "Death of Vardanes I of Parthia",
    "y": 47,
@@ -11409,30 +11333,6 @@
    "ds": "CC0",
    "d": "Roman consul 59 AD",
    "w": "Marcus Ostorius Scapula (consul 59)"
-  },
-  {
-   "i": "tp1ub710902",
-   "l": "Birth of Myeongnim Dap-bu",
-   "y": 67,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q710902",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Prime minister of Goguryeo (died 179)",
-   "w": "Myeongnim Dap-bu"
-  },
-  {
-   "i": "tp1ud527384",
-   "l": "Death of Acharya Pingala",
-   "y": 67,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q527384",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Ancient inventor of binary numbers, combinatorics, and matrix rules",
-   "w": "Pingala"
   },
   {
    "i": "tp1ud764528",
@@ -13122,18 +13022,6 @@
    "w": "Deng Mengnü"
   },
   {
-   "i": "tp1ud498481",
-   "l": "Death of Taejo",
-   "y": 165,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q498481",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "1st/2nd century Korean Goguryeo dynasty king",
-   "w": "Taejo of Goguryeo"
-  },
-  {
    "i": "tp1ud498506",
    "l": "Death of Chadae",
    "y": 165,
@@ -13398,18 +13286,6 @@
    "ds": "CC0",
    "d": "Chanyu of the Southern Xiongnu from 178 to 179",
    "w": "Huzheng"
-  },
-  {
-   "i": "tp1ud710902",
-   "l": "Death of Myeongnim Dap-bu",
-   "y": 179,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q710902",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Prime minister of Goguryeo (died 179)",
-   "w": "Myeongnim Dap-bu"
   },
   {
    "i": "tp1ud3295117",
@@ -13833,18 +13709,6 @@
    "ds": "CC0",
    "d": "puppet chanyu of the Southern Xiongnu from 188 to 195",
    "w": "Chizhi Shizhu Hou"
-  },
-  {
-   "i": "tp1ud746220",
-   "l": "Death of Saphrax",
-   "y": 195,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q746220",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Greuthungian noble",
-   "w": "Saphrax"
   },
   {
    "i": "tp1ud496592",
@@ -21951,18 +21815,6 @@
    "w": "Empress Dowager Hu (Northern Wei)"
   },
   {
-   "i": "tp1ub3482722",
-   "l": "Birth of Śīlabhadra",
-   "y": 529,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3482722",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Indian Buddhist monk and philosopher",
-   "w": "Śīlabhadra"
-  },
-  {
    "i": "tp1ud660277",
    "l": "Death of Bertachar",
    "y": 529,
@@ -26373,18 +26225,6 @@
    "w": "Varaztirots II Bagratuni"
   },
   {
-   "i": "tp1ud3482722",
-   "l": "Death of Śīlabhadra",
-   "y": 645,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3482722",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Indian Buddhist monk and philosopher",
-   "w": "Śīlabhadra"
-  },
-  {
    "i": "tp1ud699664",
    "l": "Death of Li Chengqian",
    "y": 645,
@@ -26649,18 +26489,6 @@
    "ds": "CC0",
    "d": "companion (Sahabiyyah) of Muhammad",
    "w": "Umm al-Darda"
-  },
-  {
-   "i": "tp1ud7379149",
-   "l": "Death of Rumaysa bint Milhan",
-   "y": 650,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q7379149",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "one of the earliest women converts to Islam in Yathrib (now Medina)",
-   "w": "Umm Sulaym bint Milhan"
   },
   {
    "i": "tp1ud7405430",
@@ -26996,18 +26824,6 @@
    "ds": "CC0",
    "d": "Sahabah",
    "w": "Hashim ibn Utba"
-  },
-  {
-   "i": "tp1ud175300",
-   "l": "Death of Chrodobertus",
-   "y": 657,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q175300",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "7th century Catholic priest",
-   "w": "Chrodbert I"
   },
   {
    "i": "tp1ud2075720",
@@ -28512,18 +28328,6 @@
    "w": "Hyoso of Silla"
   },
   {
-   "i": "tp1ud1275350",
-   "l": "Death of Yao Chong",
-   "y": 687,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1275350",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Chinese chancellor",
-   "w": "Yao Chong"
-  },
-  {
    "i": "tp1ud1290940",
    "l": "Death of Theodore I of Constantinople",
    "y": 687,
@@ -29272,20 +29076,6 @@
    "w": "Rawh ibn Zinba al-Judhami"
   },
   {
-   "i": "tp1ud743830",
-   "l": "Death of Wulfram of Sens",
-   "y": 703,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q743830",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 3,
-   "dd": 20,
-   "d": "bishop of Sens",
-   "w": "Wulfram of Sens"
-  },
-  {
    "i": "tp1ub3090678",
    "l": "Birth of Fujiwara no Toyonari",
    "y": 704,
@@ -29392,18 +29182,6 @@
    "ds": "CC0",
    "d": "Mayor of the Palace of Austrasia (708-741)",
    "w": "Theudoald"
-  },
-  {
-   "i": "tp1ub458144",
-   "l": "Birth of Yuthog Yontan Gonpo",
-   "y": 708,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q458144",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Tibetan lama",
-   "w": "Yuthog Yontan Gonpo"
   },
   {
    "i": "tp1ub5869864",
@@ -36113,17 +35891,6 @@
    "w": "Cui Tu"
   },
   {
-   "i": "tp1ub371681",
-   "l": "Birth of Theobald the Elder of Blois",
-   "y": 854,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q371681",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "w": "Theobald the Elder"
-  },
-  {
    "i": "tp1ub886387",
    "l": "Birth of Cadell ap Rhodri",
    "y": 854,
@@ -38895,18 +38662,6 @@
    "w": "William Taillefer I"
   },
   {
-   "i": "tp1ud3624235",
-   "l": "Death of Hedwig of Babenberg",
-   "y": 903,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3624235",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Duchess consort of Saxony",
-   "w": "Hedwig of Babenberg"
-  },
-  {
    "i": "tp1ub10895343",
    "l": "Birth of Feng Yanji",
    "y": 903,
@@ -39589,20 +39344,6 @@
    "dd": 25,
    "d": "King of Burgundy (859-912)",
    "w": "Rudolph I of Burgundy"
-  },
-  {
-   "i": "tp1ud324116",
-   "l": "Death of Otto I",
-   "y": 912,
-   "t": "death",
-   "s": 10,
-   "src": "https://www.wikidata.org/wiki/Q324116",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 11,
-   "dd": 30,
-   "d": "Duke of Saxony",
-   "w": "Otto the Illustrious"
   },
   {
    "i": "tp1ud2501306",
@@ -41456,18 +41197,6 @@
    "w": "John the Deacon (Venetian chronicler)"
   },
   {
-   "i": "tp1ub4665079",
-   "l": "Birth of 'Ubayd Allah ibn Bakhtishu",
-   "y": 940,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q4665079",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Syriac Nestorian physician",
-   "w": "'Ubayd Allah ibn Bakhtishu"
-  },
-  {
    "i": "tp1ub612285",
    "l": "Birth of Þorgeir Ljósvetningagoði",
    "y": 940,
@@ -42717,20 +42446,6 @@
    "w": "Sumbat I of Iberia"
   },
   {
-   "i": "tp1ud1136623",
-   "l": "Death of Fujiwara no Hidesato",
-   "y": 958,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1136623",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 3,
-   "dd": 10,
-   "d": "samurai of mid-Heian period",
-   "w": "Fujiwara no Hidesato"
-  },
-  {
    "i": "tp1ud3071875",
    "l": "Death of Ōnakatomi no Yorimoto",
    "y": 958,
@@ -43090,18 +42805,6 @@
    "ds": "CC0",
    "d": "Balinese monarch (10th century)",
    "w": "Udayana Warmadewa"
-  },
-  {
-   "i": "tp1ub5644672",
-   "l": "Birth of Hamid al-Din al-Kirmani",
-   "y": 963,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q5644672",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "11th century Persian Isma'ili scholar",
-   "w": "Hamid al-Din al-Kirmani"
   },
   {
    "i": "tp1ub717904",
@@ -43779,18 +43482,6 @@
    "ds": "CC0",
    "d": "Founder of the Zirid dynasty (died 971)",
    "w": "Ziri ibn Manad"
-  },
-  {
-   "i": "tp1ud5984792",
-   "l": "Death of Ibn Baks",
-   "y": 971,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q5984792",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "physician",
-   "w": "Ibrahim ibn Baks"
   },
   {
    "i": "tp1ud7288767",
@@ -44865,18 +44556,6 @@
    "ds": "CC0",
    "d": "Japanese poet",
    "w": "Nōin"
-  },
-  {
-   "i": "tp1ub448793",
-   "l": "Birth of Tilopa",
-   "y": 988,
-   "t": "birth",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q448793",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Indian philosopher",
-   "w": "Tilopa"
   },
   {
    "i": "tp1ud15707351",
@@ -49341,18 +49020,6 @@
    "w": "Otto I of Olomouc"
   },
   {
-   "i": "tp1ub201540",
-   "l": "Birth of Adolf I (III) of Berg",
-   "y": 1045,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q201540",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "count of Berg from 1093 until 1132",
-   "w": "Adolf III of Berg"
-  },
-  {
    "i": "tp1ub3083118",
    "l": "Birth of Minamoto no Yoshimitsu",
    "y": 1045,
@@ -50778,18 +50445,6 @@
    "w": "William VII of Aquitaine"
   },
   {
-   "i": "tp1ud4665079",
-   "l": "Death of 'Ubayd Allah ibn Bakhtishu",
-   "y": 1058,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q4665079",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Syriac Nestorian physician",
-   "w": "'Ubayd Allah ibn Bakhtishu"
-  },
-  {
    "i": "tp1ud552693",
    "l": "Death of Abd Allah ibn Yasin",
    "y": 1058,
@@ -51825,18 +51480,6 @@
    "ds": "CC0"
   },
   {
-   "i": "tp1ud448793",
-   "l": "Death of Tilopa",
-   "y": 1069,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q448793",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Indian philosopher",
-   "w": "Tilopa"
-  },
-  {
    "i": "tp1ud552041",
    "l": "Death of Dedi II, Margrave of Lusatia",
    "y": 1069,
@@ -51860,18 +51503,6 @@
    "srcn": "Wikidata",
    "ds": "CC0",
    "w": "Aepa"
-  },
-  {
-   "i": "tp1ub1918086",
-   "l": "Birth of Meinhard I, Count of Gorizia",
-   "y": 1070,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1918086",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Count of Gorizia, Count Palatine in Carinthia",
-   "w": "Meinhard I of Gorizia"
   },
   {
    "i": "tp1ub2394789",
@@ -55240,20 +54871,6 @@
    "w": "Yan Vyshatich"
   },
   {
-   "i": "tp1ud201540",
-   "l": "Death of Adolf I (III) of Berg",
-   "y": 1106,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q201540",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 7,
-   "dd": 31,
-   "d": "count of Berg from 1093 until 1132",
-   "w": "Adolf III of Berg"
-  },
-  {
    "i": "tp1ud51722",
    "l": "Death of Hugh of Saint Omer",
    "y": 1106,
@@ -57545,18 +57162,6 @@
    "w": "Uroš I, Grand Prince of Serbia"
   },
   {
-   "i": "tp1ud3082375",
-   "l": "Death of Zhu Shuzhen",
-   "y": 1131,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q3082375",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Chinese poet",
-   "w": "Zhu Shuzhen"
-  },
-  {
    "i": "tp1ud314540",
    "l": "Death of Gerard II, Count of Guelders",
    "y": 1131,
@@ -58371,18 +57976,6 @@
    "ds": "CC0",
    "d": "Roman Catholic archbishop and blessed",
    "w": "Bruno III von Berg"
-  },
-  {
-   "i": "tp1ub3155243",
-   "l": "Birth of Iseut de Capio",
-   "y": 1140,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3155243",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "French trobairitz",
-   "w": "Iseut de Capio"
   },
   {
    "i": "tp1ub431324",
@@ -61398,18 +60991,6 @@
    "w": "Gaston VI of Béarn"
   },
   {
-   "i": "tp1ub24445",
-   "l": "Birth of Stefan the First-Crowned",
-   "y": 1165,
-   "t": "birth",
-   "s": 10,
-   "src": "https://www.wikidata.org/wiki/Q24445",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "King of Serbia",
-   "w": "Stefan the First-Crowned"
-  },
-  {
    "i": "tp1ub4177255",
    "l": "Birth of Yesugen",
    "y": 1165,
@@ -63878,18 +63459,6 @@
    "ds": "CC0",
    "d": "Viscount",
    "w": "Marie of Béarn"
-  },
-  {
-   "i": "tp1ud4751904",
-   "l": "Death of Anastasia of Greater Poland",
-   "y": 1187,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q4751904",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Polish princess member of the House of Piast",
-   "w": "Anastasia of Greater Poland"
   },
   {
    "i": "tp1ud503875",
@@ -79959,18 +79528,6 @@
    "w": "George Metochites"
   },
   {
-   "i": "tp1ud4116610",
-   "l": "Death of Nizam al-Din al-Nisaburi",
-   "y": 1328,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q4116610",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Persian mathematician and astronomer",
-   "w": "Nizam al-Din al-Nisaburi"
-  },
-  {
    "i": "tp1ud573421",
    "l": "Death of Bolesław of Toszek",
    "y": 1328,
@@ -90729,18 +90286,6 @@
    "w": "Sōami"
   },
   {
-   "i": "tp1ub4165279",
-   "l": "Birth of Abd As-Salam Al-Asmar",
-   "y": 1455,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q4165279",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Libyan Muslim saint",
-   "w": "Abd As-Salam Al-Asmar"
-  },
-  {
    "i": "tp1ub4308876",
    "l": "Birth of Muhammad Salih",
    "y": 1455,
@@ -91468,18 +91013,6 @@
    "dd": 15,
    "d": "Swedish archbishop",
    "w": "Jöns Bengtsson Oxenstierna"
-  },
-  {
-   "i": "tp1ub16540893",
-   "l": "Birth of Mahmud Kati",
-   "y": 1468,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q16540893",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Malian historian",
-   "w": "Mahmud Kati"
   },
   {
    "i": "tp1ub2157659",
@@ -92370,18 +91903,6 @@
    "ds": "CC0",
    "d": "French composer",
    "w": "Pierre Moulu"
-  },
-  {
-   "i": "tp1ub7377731",
-   "l": "Birth of Vadiraja Teertharu",
-   "y": 1480,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q7377731",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Hindu guru",
-   "w": "Vadiraja Tirtha"
   },
   {
    "i": "tp1ud2072658",
@@ -99584,18 +99105,6 @@
    "w": "Huang E"
   },
   {
-   "i": "tp1ud3116915",
-   "l": "Death of Sankardev",
-   "y": 1569,
-   "t": "death",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q3116915",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Founder of Baishnav dharma, literary poet",
-   "w": "Sankardev"
-  },
-  {
    "i": "tp1ud4969190",
    "l": "Death of Brita Olofsdotter",
    "y": 1569,
@@ -102057,19 +101566,6 @@
    "m": 6,
    "d": "English noblewoman",
    "w": "Jane Howard, Countess of Westmorland"
-  },
-  {
-   "i": "tp1ud16540893",
-   "l": "Death of Mahmud Kati",
-   "y": 1593,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q16540893",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 9,
-   "d": "Malian historian",
-   "w": "Mahmud Kati"
   },
   {
    "i": "tp1ud3363248",

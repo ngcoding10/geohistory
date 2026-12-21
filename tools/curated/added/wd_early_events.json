@@ -3452,6 +3452,21 @@
    "po": "Vikings in Iberia"
   },
   {
+   "i": "tp1e2205387",
+   "l": "1014 North Sea flood",
+   "y": 1014,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q2205387",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "m": 9,
+   "dd": 28,
+   "d": "1014 storm surge or tsunami in England, Flanders and Zeeland",
+   "lo": 2.238,
+   "la": 51.638
+  },
+  {
    "i": "tp1e134961254",
    "l": "Ghaznavid conquest of Khwarazm",
    "y": 1017,
@@ -5506,6 +5521,23 @@
    "po": "Siege of Damietta"
   },
   {
+   "i": "tp1e2429150",
+   "l": "Storm flood of 1220",
+   "y": 1220,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q2429150",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "m": 1,
+   "dd": 4,
+   "loc": "Groningen",
+   "ap": 1,
+   "lo": 6.738,
+   "la": 53.258,
+   "mc": "NL"
+  },
+  {
    "i": "tp1e130397102",
    "l": "War of the Messin Succession",
    "y": 1221,
@@ -6187,6 +6219,21 @@
     "Ilkhanate"
    ],
    "po": "Kaidu–Kublai War"
+  },
+  {
+   "i": "tp1e2796488",
+   "l": "Storm flood of 1280 in the Low Countries",
+   "y": 1280,
+   "t": "disaster",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q2796488",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "loc": "Netherlands",
+   "ap": 1,
+   "lo": 5.55,
+   "la": 52.317,
+   "mc": "NL"
   },
   {
    "i": "tp1e96761588",

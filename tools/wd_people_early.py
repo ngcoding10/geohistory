@@ -20,7 +20,10 @@ one known to the decade is shown as "c."), at the place of birth or death. Peopl
 Wikidata item, or the same name within a year) are left out; at most 40 births and 40 deaths a year, the best known
 first, and 12 of one of today's countries. People whose description calls them legendary, mythical or fictional are
 left out (their dates are tradition, not record), and a description that is only a database number ("CBDB ID=…",
-"Peerage person ID=…") or dates is cut to what is left of it.
+"Peerage person ID=…") or dates is cut to what is left of it. A person whose year Wikidata's other dates, or the
+years and words of the description, contradict ("Iranian footballer (born 1998)" filed under AD 200) is left out
+(tools/people_sanity.py), and a place that is a later namesake across the ocean (Thomas of Woodstock "born in
+Woodstock, Ontario") is put right where the place meant is known (NAMESAKE), or the record left out.
 
     python3 tools/wd_people_early.py --thin [--fetch] [--data data]
 
@@ -49,12 +52,19 @@ birth years of the rulers of antiquity are mostly reckoned back from a reign), a
 
     python3 tools/wd_people_early.py --modern [--fetch] [--data data]
 
-takes the people of 1600 to 1800 on 4 or more editions whose place is outside Europe, where our events of those
+takes the people of 1600 to 1800 on 2 or more editions whose place is outside Europe, where our events of those
 years are thinnest (of 47,175, 35,648 are in Europe; China has 350, Japan 422, India 710): at most 24 births and 24
 deaths a year, 8 in one of today's countries, the best known first, in tools/curated/added/wd_people_modern.json
 ('tp2pb…', 'tp2pd…'). (The people pass of tools/fetch_extra.py keeps the 12 best known of each year on 40 editions
 or more, most of them European, and the artists, musicians and mathematicians of the open datasets are mostly
 European too.)
+
+    python3 tools/wd_people_early.py --europe [--fetch] [--data data]
+
+takes the people of 1600 to 1800 on 8 or more editions whose place is in Europe, as the first pass does before 1600,
+and fills each year up to 60 births and 60 deaths in Europe, 15 in one of today's countries, counting the births
+and deaths in Europe our events already have (the 17th century had 37 to 40 births a year in Europe, against 53
+in the late 16th), the best known first, in tools/curated/added/wd_people_europe.json ('tp2pb…', 'tp2pd…').
 """
 import collections
 import json
@@ -65,6 +75,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 from fetch_events import xsd                                    # noqa: E402
+from people_sanity import all_dates, doubt                      # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_people_early_raw.json')
 OUT = 'wd_people_early.json'
@@ -119,7 +130,19 @@ if MODERN:
     OUT = 'wd_people_modern.json'
     MINSL, MAXSL, FROM, UNTIL = 2, None, 1600, 1800
     CAP_YEAR, CAP_COUNTRY = 24, 8
-PREFIX = 'tp2p' if MODERN else 'tp1p'
+# --europe: the people of 1600 to 1800 on 8 or more editions whose place is in Europe, where the first pass stopped:
+# each year is filled up to 60 births and 60 deaths in Europe and 15 in one of today's countries, counting those our
+# events already have (about what the late 16th century has; the 17th had 37 to 40 births a year)
+EUROPE_PASS = '--europe' in sys.argv
+IN_EUROPE = '?lat > 34 && ?lon > -25 && ?lon < 45'
+if EUROPE_PASS:
+    RAW = os.path.join(CACHE, 'wd_people_europe_raw.json')
+    OUT = 'wd_people_europe.json'
+    MINSL, MAXSL, FROM, UNTIL = 8, None, 1600, 1800
+    CAP_YEAR, CAP_COUNTRY = 60, 15
+# --europe: our births and deaths in Europe by (kind, year) and (kind, year, country)
+EXISTING = collections.Counter()
+PREFIX = 'tp2p' if MODERN or EUROPE_PASS else 'tp1p'
 
 
 def slices():
@@ -140,14 +163,18 @@ def slices():
 
 
 def rows(prop, place, a, b):
+    if FAR or MODERN or EUROPE_PASS:
+        box = IN_EUROPE if EUROPE_PASS else f'!({NOT_FAR if FAR else NOT_WORLD})'
+        where = (f'?p wdt:{place} ?pl . ?pl wdt:P625 ?pc . BIND(geof:longitude(?pc) AS ?lon) '
+                 f'BIND(geof:latitude(?pc) AS ?lat) FILTER({box})')
+    else:
+        where = f'OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}'
     q = f'''SELECT ?p ?sl ?d ?prec ?cal ?rank (SAMPLE(?pl) AS ?place) (SAMPLE(?pc) AS ?pt) WHERE {{
   ?p p:{prop} ?st . ?st psv:{prop} ?v . ?v wikibase:timeValue ?d ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal .
   FILTER(?d >= "{xsd(a)}"^^xsd:dateTime && ?d < "{xsd(b)}"^^xsd:dateTime)
   ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
   ?p wikibase:sitelinks ?sl . FILTER(?sl >= {MINSL}{f' && ?sl <= {MAXSL}' if MAXSL else ''}) ?p wdt:P31 wd:Q5 .
-  {f'?p wdt:{place} ?pl . ?pl wdt:P625 ?pc . BIND(geof:longitude(?pc) AS ?lon) BIND(geof:latitude(?pc) AS ?lat) '
-   f'FILTER(!({NOT_FAR if FAR else NOT_WORLD}))' if FAR or MODERN else
-   f'OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}'}
+  {where}
 }} GROUP BY ?p ?sl ?d ?prec ?cal ?rank'''
     try:
         return sparql(q)
@@ -210,6 +237,28 @@ def stage_c(qids):
 LEGEND = re.compile(r'\b(legendary|semi-legendary|mythical|mythological|fictional|fictitious)\b|'
                     r'\bclaimed (extreme )?longevity\b|\blongevity claimant\b', re.I)
 DBNUM = re.compile(r'[\s;,.(]*\b(CBDB|Peerage person)\b(\s*ID)?\s*=?\s*\d+\)?', re.I)
+# places of birth or death that Wikidata gives as a later namesake across the ocean (found by checking the places
+# of the people in the Americas and Oceania against the places' own start, P571): the place meant, and the people
+# whose place is not known beyond the namesake, or whose year is not theirs, left out
+NAMESAKE = {
+    ('b', 'Q432771'): (-1.354, 51.848, 'Woodstock', 'GB'),          # Thomas of Woodstock: not Woodstock, Ontario
+    ('b', 'Q948156'): (-0.831, 48.601, 'Barenton', 'FR'),           # Guillaume Postel: not Normandy, Missouri
+    ('b', 'Q5607070'): (0.652, 50.888, 'Guestling', 'GB'),          # Gregory Martin, of Maxfield in Guestling
+    ('d', 'Q3404550'): (1.858, 50.948, 'Calais', 'FR'),             # Elis Gruffydd: not Calais, Maine
+    ('b', 'Q23621330'): (18.050, 40.270, 'Copertino', 'IT'),        # Francesco Antonio Roberti: not Cupertino
+    ('b', 'Q5222265'): (-0.026, 52.976, 'Boston', 'GB'),            # Darby Field, born 1610 at Boston, Lincolnshire
+    ('d', 'Q4119124'): (39.826, 21.423, 'Mecca', 'SA'),             # Ibn Hamza al-Maghribi: not Mecca, California
+    ('b', 'Q2158047'): (-1.676, 54.664, 'Bishop Auckland', 'GB'),   # Robert Lilburne: not Auckland, New Zealand
+    ('b', 'Q3719996'): (-0.197, 52.329, 'Hinchingbrooke House', 'GB'),  # the 2nd Earl of Sandwich: not Quebec
+    ('d', 'Q4262007'): (-2.990, 56.290, 'Struthers', 'GB'),         # the 17th Earl of Crawford: Struthers, Fife
+    ('d', 'Q524860'): (-3.103, 54.188, 'Swarthmoor Hall', 'GB'),    # Margaret Fell: not Swarthmore, Pennsylvania
+    ('d', 'Q6273019'): (-1.257, 51.752, 'Oxford', 'GB'),            # Jonathan Edwards of Jesus College: not Illinois
+}
+NAMESAKE_OUT = {('b', 'Q2038305'),     # Salvino D'Armate, "born in New York City" in 1258 (and a forgery's inventor)
+                ('b', 'Q16840164'),    # Stephen Greenleaf, "born in Washington, D.C." in 1628
+                ('b', 'Q25636457'),    # Francesco Verde, "born in San Antonio" (Texas) in 1630
+                ('b', 'Q7347782'),     # Robert Morden, "born in England" (Arkansas)
+                ('d', 'Q1559438')}     # Eliza Haywood, dead "in London, Ontario" in 1757 (London, 1756)
 
 
 def description(t):
@@ -257,6 +306,9 @@ def ours(data):
                 TEXTS[e['y']].append(e['l'])
             if e['t'] in ('birth', 'death'):
                 names[(e['t'], person_key(e['l']))].append(e['y'])
+                if EUROPE_PASS and FROM <= e['y'] < UNTIL and e.get('mc') in EUROPE:
+                    EXISTING[(e['t'], e['y'])] += 1
+                    EXISTING[(e['t'], e['y'], e['mc'])] += 1
     return qids, names, person_key
 
 
@@ -281,6 +333,17 @@ def main():
                 continue
             for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', f), encoding='utf-8'))['events']:
                 taken.add('Q' + e['i'][5:])
+    # the births and deaths the other passes write, for the passes of 1600 to 1800: a slice of the query sees only
+    # the dates inside it, so a person with two dates of death (1576 and 1600, or 1592 and 1600) is in two passes.
+    # The earlier passes keep theirs (most such second dates are the doubtful ones), and the European pass keeps
+    # its own against the world's (Sir William Temple died at Moor Park, not at a Surrey in British Columbia)
+    taken_kind = set()
+    if MODERN or EUROPE_PASS:
+        for f in ('wd_people_early.json', 'wd_people_thin.json', 'wd_people_world.json', 'wd_people_far.json',
+                  'wd_people_unplaced.json') + (('wd_people_europe.json',) if MODERN else ()):
+            if os.path.exists(os.path.join(TOOLS, 'curated', 'added', f)):
+                for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', f), encoding='utf-8'))['events']:
+                    taken_kind.add((e['i'][4], 'Q' + e['i'][5:]))
     picked = {}
     for kind, people in raw['people'].items():
         cand = []
@@ -304,6 +367,13 @@ def main():
             cand.append((q, v['sl'], dt, (round(float(m[1]), 3), round(float(m[2]), 3)) if m else None))
         cand.sort(key=lambda r: (-r[1], int(r[0][1:])))
         per_y, per_yc, keep = collections.Counter(), collections.Counter(), []
+        if EUROPE_PASS:  # the room our events leave in each year
+            for k, n in EXISTING.items():
+                if k[0] == kind:
+                    if len(k) == 2:
+                        per_y[k[1]] = n
+                    else:
+                        per_yc[(k[1], k[2])] = n
         if THIN:        # the room the first pass left in each year
             for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', 'wd_people_early.json'),
                                     encoding='utf-8'))['events']:
@@ -318,7 +388,11 @@ def main():
                 continue        # (an island or a coast of Europe that the country shapes miss)
             if FAR and (mc in EUROPE or mc in MIDDLE_EAST or mc in EAST_ASIA or mc is None or q in taken):
                 continue
+            if (kind[0], q) in taken_kind:
+                continue
             if MODERN and (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
+                continue
+            if EUROPE_PASS and not (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
                 continue
             if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
@@ -335,6 +409,9 @@ def main():
         raw['det'] = det
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
+    # every date of birth and death Wikidata has for the people kept: a wrong one ("3" for a modern officer) is
+    # taken as a person of that year (tools/people_sanity.py)
+    dates = all_dates(r[0] for ks in picked.values() for r in ks)
     recs, stats = [], collections.Counter()
     for kind, keep in picked.items():
         for q, sl, (y, m, d, approx), pt, mc in keep:
@@ -345,6 +422,13 @@ def main():
                 continue
             if LEGEND.search(r.get('desc') or ''):
                 stats['legendary'] += 1
+                continue
+            if (kind[0], q) in NAMESAKE_OUT:
+                stats['a namesake place'] += 1
+                continue
+            why = doubt(kind[0], y, r.get('desc'), dates.get(q))
+            if why:
+                stats[f'doubtful date ({why})'] += 1
                 continue
             label = f'{"Birth" if kind == "birth" else "Death"} of {name}'
             if any(abs(y0 - y) <= 1 for y0 in names.get((kind, person_key(label)), ())):
@@ -374,6 +458,10 @@ def main():
                 e['loc'] = pl
                 if pl.lower() in countries and pt:
                     e['ap'] = 1         # born "in Japan": the point is the country's, not the place's
+            if (kind[0], q) in NAMESAKE:
+                e['lo'], e['la'], e['loc'], e['mc'] = NAMESAKE[(kind[0], q)]
+                e.pop('ap', None)
+                stats['a namesake place put right'] += 1
             recs.append(e)
             stats[kind] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))

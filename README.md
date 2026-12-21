@@ -1556,6 +1556,19 @@ neither say
   code, are named by their country. The country is the one the place lies in where the point falls in another's
   outline (Corfu off Albania, Kos off Turkey). Left out: 333 our events already have (an earthquake of that year,
   and day where both give one, within 300 km; nearly all are NOAA's) and two second shocks of one day within 50 km.
+- Earthquakes of antiquity and of the medieval Mediterranean: `tools/cfti_quakes.py` (run with `python3 -I`) reads
+  the table of epicentres of CFTI5Med, the Catalogue of Strong Earthquakes in Italy (461 BC to 1997) and in the
+  Mediterranean area (760 BC to 1500) (Guidoboni and others, INGV, 2018; CC BY 4.0), as its authors deposited it at
+  PANGAEA. It takes the earthquakes before 1000, and those of 1000 to 1500 outside the area EPICA covers from 1000
+  (North Africa, Cyprus, the Levant, eastern Anatolia and the Caucasus), that were heavily damaging or worse at the
+  epicentre (intensity 8 or more) or reached magnitude 6.0, and writes `cfti_quakes.json` ('tp1k…'): 119 records
+  with the date, the magnitude and intensity the catalogue estimates from the effects and the number of places they
+  rest on, linking the earthquake's page in the catalogue. The area names are put into English, with the ancient
+  name where the place had one ("Geyre": Aphrodisias, "Izmit": Nicomedia, "Tudmur": Palmyra; Istanbul is
+  Constantinople), and an epicentre put at the middle of a region is marked as an approximate place (77).
+  Left out: those the catalogue marks false or doubtful (3), and 97 that our events already have (an earthquake or
+  tsunami within 300 km of the same date; before 1000, whose sources often differ on the year and the day, of a
+  year either side), and the Sparta earthquake, which it dates to 469 BC and our events to 464 BC.
 - Ancient Olympic Games: `tools/ancient_olympics.py` (run with `python3 -I`) reads Wikipedia's "List of ancient
   Olympic victors" (REST HTML, fetched with `tools/context/fetch_pages.py`) and writes `ancient_olympics.json`
   ('tp1o…'): one record for each Olympiad the list names a victor of, 776 BC to AD 385 (271 Games, 1,004 victors),
@@ -1608,31 +1621,44 @@ neither say
   "c."). The people pass of `tools/fetch_extra.py` takes people on 40 editions or more, which left one or two
   births a year before 1400 (185 in the whole 13th century). People our events already have (by Wikidata item, or
   the same name within a year) are left out, and so are those without an English name; at most 40 births and 40
-  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,607 births and
-  12,917 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
+  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,549 births and
+  12,857 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
   People whose description calls them legendary, mythical or fictional are left out (37: the mythical kings of
   Sparta and Alba Longa, a "legendary first king" of the Shang), as their dates are tradition, not record. The text
   is Wikidata's description, without the database numbers some carry ("Cao Wei Empress Dowager; CBDB ID=135004");
   the score is a third of the editions, as for the other people. `--thin` does the same for the thinnest
   centuries, before 1000, with the people on 4 to 7 editions, filling each year's caps only as far as the first pass
-  left room, and writes `wd_people_thin.json`: 748 births and 1,371 deaths more (Maya kings of Copán, Tang monks,
+  left room, and writes `wd_people_thin.json`: 736 births and 1,361 deaths more (Maya kings of Copán, Tang monks,
   Merovingian saints, Abbasid scholars). `--world` takes the people of 1000 to 1600 on 4 to 7 editions whose place
   is outside Europe, as 79% of the first pass's records of those centuries are European (China had 364 for six
   centuries): at most 24 births and 24 deaths a year and 8 in one country, written to `wd_people_world.json`
-  (1,069 births and 1,178 deaths: samurai and daimyo, Ottoman poets, Song and Ming officials, Mamluk scholars,
+  (1,058 births and 1,175 deaths: samurai and daimyo, Ottoman poets, Song and Ming officials, Mamluk scholars,
   kings of Pinya and Ava, an Inca queen at Quito). `--far` goes down to the people on 2 or 3 editions before 1600
   whose place is in the regions our early events have least of (Africa, South, Southeast and Central Asia, the
   Americas and Oceania; not Europe, the Middle East or East Asia): at most 12 births and 12 deaths a year and 4 in
-  one country, written to `wd_people_far.json` (359 births and 535 deaths: princes and queens of Ava and Pegu,
+  one country, written to `wd_people_far.json` (350 births and 533 deaths: princes and queens of Ava and Pegu,
   scholars of Cairo, a Zapotec king of Zaachila, bishops and conquistadors of the Spanish Indies). `--unplaced`
   lists the people of the first pass whose place of birth or death has no point, or who have none, without a place
   ('tp1ub…', 'tp1ud…'), when the date is known to the year: at most 12 births and 12 deaths a year, the best known
   first, unless another event of ours of that year or the next or last tells of the birth or death ("King
   Phriapatius of Parthia dies", 98). Births before AD 1 are left out, as the birth years of the rulers of antiquity
-  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,808 births and 5,520 deaths
+  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,793 births and 5,494 deaths
   in `wd_people_unplaced.json`. People whose description calls them longevity claimants ("Old Tom Parr") are left
   out with the legendary ones, and so is the stock description "person represented in or related to a manuscript".
-  A place of birth or death that is a whole country ("Japan", "Egypt": 811 records of these files) is marked as an
+  As the passes ask for dates slice by slice, a wrong year makes a person of that year (an Australian Army Reserve
+  officer born in AD 3, "Iranian footballer (born 1998)" under 200, a South Korean actor born in 1991 under 1492):
+  `tools/people_sanity.py` checks each person against every date of birth and death Wikidata has for them and the
+  years, centuries and words of the description, read as AD or as of the Hijra, and leaves out a person with
+  another date of the same kind more than 30 years away, a life longer than 110 years or shorter than nothing, a
+  year three centuries from every year the description names, or the words of a later world (226 records of these
+  files and the two of 1600 to 1800: saints given 120 years, centenarian claims, Wikidata's conflations, and the
+  television writers and ice hockey players). The places of the people in the Americas and Oceania were checked
+  against the places' own start: a later namesake across the ocean is put right where the place meant is known
+  (Thomas of Woodstock "born in Woodstock, Ontario", Margaret Fell "dead in Swarthmore, Pennsylvania", Ibn Hamza
+  al-Maghribi in Mecca, California: 12), or the record left out (5). Each slice sees only its own dates, so a person
+  with two dates of death, 1576 and 1600, was in two passes: the passes of 1600 to 1800 leave a birth or death of
+  the earlier passes to them.
+  A place of birth or death that is a whole country ("Japan", "Egypt": 799 records of these files) is marked as an
   approximate place, as its point is the country's.
 - Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
   China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
@@ -1650,15 +1676,15 @@ neither say
   pass, `tools/fetch_events.py`, starts at 3), classes them with the event pass's own roots and keeps battles, wars,
   revolts, massacres, treaties, councils and synods, diets and other political events, epidemics and disasters, with
   the details the event pass gives (participants, the war it is part of, the place). Of 4,678 candidates, 2,849
-  were already in our events; 796 are written to `wd_early_events.json` ('tp1e…'): 259 battles and sieges, 211
+  were already in our events; 799 are written to `wd_early_events.json` ('tp1e…'): 259 battles and sieges, 211
   political events (the Cortes of Aragon and Catalonia, the Polish Sejm, Swedish Riksdag and imperial diets), 90
   councils and synods, 56 treaties, 58 wars, 50 massacres. A name in another language has its head word put in
   English where the rest is a plain proper name ("Bataille de Montlhéry" -> "Battle of Montlhéry", "Premier concile
   de Mâcon" -> "First Council of Mâcon", "Riksdagen 1544" -> "Riksdag of 1544", "Sejm piotrkowski 1548" -> "Sejm of
   1548 at Piotrków Trybunalski", "Sejm d'exécution 1562-1563" -> "Execution Sejm of 1562-1563", "Memminger
   Vertrag" -> "Treaty of Memmingen"); about 20 stay as they are. Left out: a date that its own description or name
-  contradicts (an 1895 colliery disaster dated 189), earthquakes, eruptions and storm floods (NOAA's catalogues
-  have them), the ancient Olympiads (`ancient_olympics.json` has them), works and objects that Wikidata files under a
+  contradicts (an 1895 colliery disaster dated 189), earthquakes, tsunamis and eruptions (NOAA's catalogues
+  have them; the storm floods of the North Sea, which they do not have, are kept: "Storm flood of 1220"), the ancient Olympiads (`ancient_olympics.json` has them), works and objects that Wikidata files under a
   political class (a legend, a cult image), an event of every year with no year in its name ("Holy Week in
   Ateca"), events whose name our events of that year already give, and the second of two items of one event in a
   year.
@@ -1744,9 +1770,17 @@ neither say
   spouse is on 8 or more editions (542 of 1,583 with a place: the rest are burghers and minor nobles of Germany,
   Sweden and the Netherlands from parish registers). `wd_people_early.py --modern` takes the people of 1600 to 1800 on
   2 or more editions whose place is outside Europe, at most 24 births and 24 deaths a year and 8 in one country, the
-  best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,804 births and 4,348 deaths: daimyo
+  best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,784 births and 4,336 deaths: daimyo
   and scholars of Edo Japan, Qing officials and princes, Mughal commanders and poets, Ottoman and Safavid figures,
-  the people of the Spanish and Portuguese Americas, New France and the English colonies). `wd_offices.py --modern`
+  the people of the Spanish and Portuguese Americas, New France and the English colonies). `--europe` takes those
+  on 8 or more editions whose place is in Europe, as the first pass does before 1600, where our births of Europe had
+  fallen from 53 a year in the late 16th century to 37 to 40 in the 17th: each year is filled up to 60 births and 60
+  deaths in Europe and 15 in one of today's countries, counting those our events already have, the best known first,
+  and written to `wd_people_europe.json` (1,919 births and 3,554 deaths: Turenne and Montecuccoli, Theodore Beza and
+  Jacobus Arminius, Pierre Mignard and Luca Giordano, Anne Hathaway and Saskia van Uylenburgh, the man in the Iron
+  Mask; most of them of the 17th century, as the 18th is fuller already). 1,201 whose name our events give within a
+  year are left out; a person whom the pass outside Europe also has is kept here and left out there (Sir William
+  Temple died at Moor Park, not at a Surrey in British Columbia). `wd_offices.py --modern`
   takes the terms of office that start in 1600 to 1799 at a see or seat outside Europe (Europe had 7,824 of the
   9,173 with a place; Istanbul is counted with Turkey, and Russia east of the Urals as Asia) and writes
   `wd_modern_offices.json` ('tp2r…': 1,192 records, 674 civic and 518 of the church): the Ottoman governors of Egypt
