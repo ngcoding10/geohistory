@@ -18,7 +18,14 @@ Writes tools/curated/added/wd_people_early.json: births ('tp1pb…') and deaths 
 people (a preferred statement first; a date known only to the century is no year of birth or death and is left out;
 one known to the decade is shown as "c."), at the place of birth or death. People our events already have (by the
 Wikidata item, or the same name within a year) are left out; at most 40 births and 40 deaths a year, the best known
-first, and 12 of one of today's countries.
+first, and 12 of one of today's countries. People whose description calls them legendary, mythical or fictional are
+left out (their dates are tradition, not record), and a description that is only a database number ("CBDB ID=…")
+is cut to what is left of it.
+
+    python3 tools/wd_people_early.py --thin [--fetch] [--data data]
+
+does the same for the thinnest centuries, before 1000, with the people on 4 to 7 editions, filling each year's caps
+only as far as wd_people_early.json leaves room, and writes tools/curated/added/wd_people_thin.json.
 """
 import collections
 import json
@@ -31,9 +38,17 @@ from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 from fetch_events import xsd                                    # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_people_early_raw.json')
-MINSL = 8
+OUT = 'wd_people_early.json'
+MINSL, MAXSL, UNTIL = 8, None, 1600
 CAP_YEAR = 40
 CAP_COUNTRY = 12
+# --thin: the people of the thinnest centuries (before 1000) on 4 to 7 editions, filling the same caps a year as far
+# as wd_people_early.json leaves room (written to wd_people_thin.json)
+THIN = '--thin' in sys.argv
+if THIN:
+    RAW = os.path.join(CACHE, 'wd_people_thin_raw.json')
+    OUT = 'wd_people_thin.json'
+    MINSL, MAXSL, UNTIL = 4, 7, 1000
 
 
 def slices():
@@ -49,7 +64,7 @@ def slices():
     span(500, 1000, 25)
     span(1000, 1300, 10)
     span(1300, 1600, 5)
-    return out
+    return [(a, b) for a, b in out if a < UNTIL]
 
 
 def rows(prop, place, a, b):
@@ -57,7 +72,7 @@ def rows(prop, place, a, b):
   ?p p:{prop} ?st . ?st psv:{prop} ?v . ?v wikibase:timeValue ?d ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal .
   FILTER(?d >= "{xsd(a)}"^^xsd:dateTime && ?d < "{xsd(b)}"^^xsd:dateTime)
   ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
-  ?p wikibase:sitelinks ?sl . FILTER(?sl >= {MINSL}) ?p wdt:P31 wd:Q5 .
+  ?p wikibase:sitelinks ?sl . FILTER(?sl >= {MINSL}{f' && ?sl <= {MAXSL}' if MAXSL else ''}) ?p wdt:P31 wd:Q5 .
   OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}
 }} GROUP BY ?p ?sl ?d ?prec ?cal ?rank'''
     try:
@@ -118,6 +133,18 @@ def stage_c(qids):
     return out
 
 
+LEGEND = re.compile(r'\b(legendary|semi-legendary|mythical|mythological|fictional|fictitious)\b', re.I)
+DBNUM = re.compile(r'[\s;,.(]*\bCBDB\b(\s*ID)?\s*=?\s*\d+\)?', re.I)
+
+
+def description(t):
+    """Wikidata's description without a database number; None when nothing but "person" is left."""
+    t = DBNUM.sub('', t or '').strip(' ;,.')
+    if not t or re.fullmatch(r'(chin(a|ese) )?person', t, re.I):
+        return None
+    return short_desc(t)
+
+
 def ours(data):
     """Wikidata items of our births and deaths, and the names of our births and deaths with their years."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -163,11 +190,17 @@ def main():
                 dt = to_date(val, prec, cal)
                 if dt:
                     break
-            if not dt or dt[0] >= 1600:
+            if not dt or dt[0] >= UNTIL:
                 continue
             cand.append((q, v['sl'], dt, (round(float(m[1]), 3), round(float(m[2]), 3))))
         cand.sort(key=lambda r: (-r[1], int(r[0][1:])))
         per_y, per_yc, keep = collections.Counter(), collections.Counter(), []
+        if THIN:        # the room the first pass left in each year
+            for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', 'wd_people_early.json'),
+                                    encoding='utf-8'))['events']:
+                if e['t'] == kind:
+                    per_y[e['y']] += 1
+                    per_yc[(e['y'], e.get('mc'))] += 1
         for q, sl, dt, pt in cand:
             mc = modern.near(*pt)
             if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
@@ -193,6 +226,9 @@ def main():
             if not name or re.fullmatch(r'Q\d+', name):
                 stats['no English name'] += 1
                 continue
+            if LEGEND.search(r.get('desc') or ''):
+                stats['legendary'] += 1
+                continue
             label = f'{"Birth" if kind == "birth" else "Death"} of {name}'
             if any(abs(y0 - y) <= 1 for y0 in names.get((kind, person_key(label)), ())):
                 stats['same name'] += 1
@@ -205,8 +241,8 @@ def main():
                     e['dd'] = d
             if approx:
                 e['ya'] = 1
-            if r.get('desc'):
-                e['d'] = short_desc(r['desc'])
+            if description(r.get('desc')):
+                e['d'] = description(r['desc'])
             if mc:
                 e['mc'] = mc
             if r.get('enwiki'):
@@ -218,9 +254,9 @@ def main():
             stats[kind] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_people_early.py reads it', 'events': recs}
-    with open(os.path.join(TOOLS, 'curated', 'added', 'wd_people_early.json'), 'w', encoding='utf-8') as fh:
+    with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:
         fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
-    log(f'wd_people_early.json: {len(recs)} records; ' + ', '.join(f'{k}: {v}' for k, v in sorted(stats.items())))
+    log(f'{OUT}: {len(recs)} records; ' + ', '.join(f'{k}: {v}' for k, v in sorted(stats.items())))
 
 
 if __name__ == '__main__':

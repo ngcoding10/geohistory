@@ -1577,7 +1577,17 @@ neither say
   18,548 and 8,810 records. The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
   bots wrote stubs of most villages of Central and Eastern Europe in a score of wikis (a Slovak village on 25
-  editions scores 2, Funchal on 110 scores 36).
+  editions scores 2, Funchal on 110 scores 36). The same pass reads the end (P576, "dissolved, abolished or
+  demolished") of such items before 1600 and writes `wd_early_ends.json` ('tp1x…', at most 30 a year and 8 in one
+  country): a religious house "dissolved" (338, most of them in the Reformation: Sorø Abbey 1538, Basingwerk Abbey
+  1536), a district, county or Roman province "abolished" (178, under politics), a castle, a fort or an
+  archaeological site "abandoned" (233), an organisation "dissolved" (the House of Wisdom 1258, King's Hall,
+  Cambridge 1546) and a noble family that "dies out". A church, a building or a town gets an end only when its
+  description says it is gone ("former", "ruined", "destroyed", "ancient"), and is then said to "end" unless the
+  description says how: Wikidata gives the dissolution of a cathedral's priory as the end of the cathedral, so
+  Norwich Cathedral, Bath Abbey and St Albans would be "destroyed" in the 1530s while they stand (128 left out).
+  Muslim Granada, Saragossa and Madrid, items for a city under one rule, "end" rather than being abandoned: 813
+  records.
 - People before 1600: `tools/wd_people_early.py` asks Wikidata (CC0), slice by slice of time, for people on 8 or
   more Wikipedia editions born or dead before 1600 whose place of birth or death has a point, and writes
   `wd_people_early.json`: births ('tp1pb…') and deaths ('tp1pd…') at that place, dated as the build dates people
@@ -1585,9 +1595,15 @@ neither say
   "c."). The people pass of `tools/fetch_extra.py` takes people on 40 editions or more, which left one or two
   births a year before 1400 (185 in the whole 13th century). People our events already have (by Wikidata item, or
   the same name within a year) are left out, and so are those without an English name; at most 40 births and 40
-  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,626 births and
-  12,936 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
-  The text is Wikidata's description; the score is a third of the editions, as for the other people.
+  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,608 births and
+  12,917 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
+  People whose description calls them legendary, mythical or fictional are left out (37: the mythical kings of
+  Sparta and Alba Longa, a "legendary first king" of the Shang), as their dates are tradition, not record. The text
+  is Wikidata's description, without the database numbers some carry ("Cao Wei Empress Dowager; CBDB ID=135004");
+  the score is a third of the editions, as for the other people. `--thin` does the same for the thinnest
+  centuries, before 1000, with the people on 4 to 7 editions, filling each year's caps only as far as the first pass
+  left room, and writes `wd_people_thin.json`: 748 births and 1,371 deaths more (Maya kings of Copán, Tang monks,
+  Merovingian saints, Abbasid scholars).
 - Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
   China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
   `wd_eras.json` ('tp1j…'): "Meiō era begins in Japan" (July 1492), "Jingtai era begins in Ming China", under
@@ -1612,6 +1628,30 @@ neither say
   out: a date that its own description or name contradicts (an 1895 colliery disaster dated 189), earthquakes,
   eruptions and storm floods (NOAA's catalogues have them), and events whose name our events of that year already
   give.
+- Bishops, abbots and city offices before 1600: `tools/wd_offices.py` asks Wikidata (CC0) for the positions held
+  (P39) with a start before 1600 that are an office of the church (bishop, archbishop, patriarch, abbot or abbess,
+  at any depth of "instance of" or "subclass of") or of a city or province (mayor, governor, the Sheriffs of
+  London, the Captains Regent of San Marino), and every such term of a person on one or more Wikipedia editions.
+  The rulers pass takes heads of state and government only, so our events had 22 church offices and 3 Lord
+  Mayors of London before 1600. Titular, auxiliary and coadjutor bishops, bishops-elect and administrators are left
+  out. A term becomes "Anselm of Canterbury becomes Archbishop of Canterbury" (religion) or "William Walworth
+  becomes Lord Mayor of London" (politics) in the year it starts, with the person's description and the year the term ended. The title is the
+  office's own ("Roman Catholic Bishop of Verdun" -> "Bishop of Verdun") or, for a general office ("diocesan
+  bishop"), made from the diocese the statement names ("Roman Catholic Archdiocese of Toledo" -> "Archbishop of
+  Toledo"). The place is the one whose name the title gives: Wikidata's headquarters of a diocese is often its
+  seat of today (the bishops of Basel at Solothurn, of Gurk at Klagenfurt, of Langres at Chaumont, and some at
+  Vatican City), so a headquarters that is not the place in the title gives way to the best known item of that
+  name (on 10 editions or more) within 250 km of it; a city office is never placed at its town hall. Sees that
+  moved are placed by year (the Coptic popes at Alexandria until 1047, then Cairo; the Greek patriarchs of Antioch
+  at Antioch until 1342), the Latin patriarchs only while the crusader states stood, and offices without a see or
+  placed at an empire's capital (a Governor of the Río de la Plata at Toledo) or at a capital not yet founded
+  (Quebec) are left out, as are khans that
+  Wikidata files as governors, a person's second term in one office and terms our events already have (the same
+  person or name becoming something within a year). At most 30 a year, the best known first, and 10 in one of
+  today's countries: 10,643 records (9,935 church offices, 708 civic), mostly of the 13th to 16th centuries, from
+  Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
+  the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
+  a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

@@ -130,22 +130,6 @@
    "loc": "China"
   },
   {
-   "i": "tp1pb471820",
-   "l": "Birth of Tang",
-   "y": -1675,
-   "t": "birth",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q471820",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 105.0,
-   "la": 35.0,
-   "d": "Legendary first king of the Shang dynasty in ancient China",
-   "mc": "CN",
-   "w": "Tang of Shang",
-   "loc": "China"
-  },
-  {
    "i": "tp1pb1073335",
    "l": "Birth of Ahmes",
    "y": -1660,
@@ -349,7 +333,7 @@
    "ds": "CC0",
    "lo": 83.0,
    "la": 22.8,
-   "d": "Pre-classical Vedic seer renowned as the father of Indian astrology and agriculture.",
+   "d": "Pre-classical Vedic seer renowned as the father of Indian astrology and agriculture",
    "mc": "IN",
    "w": "Parashara",
    "loc": "India"
@@ -792,22 +776,6 @@
    "loc": "Han River"
   },
   {
-   "i": "tp1pb1433820",
-   "l": "Birth of Labotas",
-   "y": -899,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q1433820",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.431,
-   "la": 37.074,
-   "d": "mythical king of Sparta",
-   "mc": "GR",
-   "w": "Labotas",
-   "loc": "Sparta"
-  },
-  {
    "i": "tp1pb11345809",
    "l": "Birth of Proculus Julius",
    "y": -776,
@@ -918,22 +886,6 @@
    "mc": "CN",
    "w": "Duchess Mu of Xu",
    "loc": "Zhaoge"
-  },
-  {
-   "i": "tp1pd763823",
-   "l": "Death of Mettius Fufetius",
-   "y": -673,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q763823",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.512,
-   "la": 41.979,
-   "d": "mythical dictator of Alba Longa",
-   "mc": "IT",
-   "w": "Mettius Fufetius",
-   "loc": "Fidenae"
   },
   {
    "i": "tp1pb777058",
@@ -1238,22 +1190,6 @@
    "mc": "NP",
    "w": "Mahāprajāpatī Gautamī",
    "loc": "Devadaha"
-  },
-  {
-   "i": "tp1pb816041",
-   "l": "Birth of Bellovesus",
-   "y": -600,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q816041",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 2.9,
-   "la": 46.5,
-   "d": "Legendary Gallic king",
-   "mc": "FR",
-   "w": "Bellovesus",
-   "loc": "Gaul"
   },
   {
    "i": "tp1pb990053",
@@ -1853,22 +1789,6 @@
    "mc": "IT",
    "w": "Sextus Tarquinius",
    "loc": "Gabii"
-  },
-  {
-   "i": "tp1pd705766",
-   "l": "Death of Spurius Lucretius Tricipitinus",
-   "y": -509,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q705766",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.483,
-   "la": 41.893,
-   "d": "semi-legendary figure in Roman history",
-   "mc": "IT",
-   "w": "Spurius Lucretius Tricipitinus",
-   "loc": "Rome"
   },
   {
    "i": "tp1pd943883",
@@ -14047,7 +13967,7 @@
    "ds": "CC0",
    "lo": 10.061,
    "la": 37.055,
-   "d": "ancient Greek agricultural writer of the 2nd century BC.",
+   "d": "ancient Greek agricultural writer of the 2nd century BC",
    "mc": "TN",
    "w": "Cassius Dionysius",
    "loc": "Utica"
@@ -19837,22 +19757,6 @@
    "loc": "Jerusalem"
   },
   {
-   "i": "tp1pb197172",
-   "l": "Birth of Zhang Daoling",
-   "y": 34,
-   "t": "birth",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q197172",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 120.0,
-   "la": 33.0,
-   "d": "legendary Han dynasty Chinese Taoist leader, grandfather of Zhang Lu",
-   "mc": "CN",
-   "w": "Zhang Daoling",
-   "loc": "Jiangsu"
-  },
-  {
    "i": "tp1pd3655924",
    "l": "Death of Lucius Antonius",
    "y": 34,
@@ -24695,7 +24599,7 @@
    "ds": "CC0",
    "lo": 120.873,
    "la": 30.019,
-   "d": "Eastern Han Dynasty person CBDB=134914",
+   "d": "Eastern Han Dynasty person",
    "mc": "CN",
    "w": "Cao E",
    "loc": "Shangyu District"
@@ -25912,22 +25816,6 @@
    "loc": "Muping District"
   },
   {
-   "i": "tp1pd197172",
-   "l": "Death of Zhang Daoling",
-   "y": 156,
-   "t": "death",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q197172",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 103.605,
-   "la": 31.002,
-   "d": "legendary Han dynasty Chinese Taoist leader, grandfather of Zhang Lu",
-   "mc": "CN",
-   "w": "Zhang Daoling",
-   "loc": "Mount Qingcheng"
-  },
-  {
    "i": "tp1pd6758555",
    "l": "Death of Marcus of Jerusalem",
    "y": 156,
@@ -26038,7 +25926,7 @@
    "la": 36.4,
    "m": 12,
    "dd": 30,
-   "d": "Cao Wei Empress Dowager (159-230); CBDB ID=135004",
+   "d": "Cao Wei Empress Dowager (159-230)",
    "mc": "CN",
    "w": "Empress Dowager Bian",
    "loc": "Shandong"
@@ -27912,7 +27800,7 @@
    "la": 37.072,
    "m": 4,
    "dd": 8,
-   "d": "Empress Dowager of Cao Wei (184-235); CBDB ID=135146",
+   "d": "Empress Dowager of Cao Wei (184-235)",
    "mc": "CN",
    "w": "Guo Nüwang",
    "loc": "Guangzong County"
@@ -28335,7 +28223,7 @@
    "ds": "CC0",
    "lo": 107.583,
    "la": 16.467,
-   "d": "3rd century Chinese noble lady. CBDB = 135352",
+   "d": "3rd century Chinese noble lady",
    "mc": "VN",
    "w": "Lady Sun",
    "loc": "Phú Xuân"
@@ -31176,7 +31064,7 @@
    "la": 34.659,
    "m": 7,
    "dd": 9,
-   "d": "Cao Wei Empress Dowager (159-230); CBDB ID=135004",
+   "d": "Cao Wei Empress Dowager (159-230)",
    "mc": "CN",
    "w": "Empress Dowager Bian",
    "loc": "Luoyang"
@@ -33107,22 +32995,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb532019",
-   "l": "Birth of Mammes of Caesarea",
-   "y": 259,
-   "t": "birth",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q532019",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.487,
-   "la": 38.722,
-   "d": "semi-legendary child-martyr",
-   "mc": "TR",
-   "w": "Mammes of Caesarea",
-   "loc": "Kayseri"
-  },
-  {
    "i": "tp1pd324018",
    "l": "Death of Patroclus of Troyes",
    "y": 259,
@@ -33899,7 +33771,7 @@
    "ds": "CC0",
    "lo": 35.279,
    "la": 32.753,
-   "d": "Rabbi and Prince of the Sanhedrin.",
+   "d": "Rabbi and Prince of the Sanhedrin",
    "mc": "IL",
    "w": "Judah II",
    "loc": "Sepphoris"
@@ -33982,22 +33854,6 @@
    "d": "Roman emperor in Gaul from 268/269 to 270/271",
    "mc": "DE",
    "w": "Victorinus",
-   "loc": "Colonia Claudia Ara Agrippinensium"
-  },
-  {
-   "i": "tp1pd885870",
-   "l": "Death of Victorinus Junior",
-   "y": 271,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q885870",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 6.957,
-   "la": 50.938,
-   "d": "3rd century Roman imperial usurper (likely fictional)",
-   "mc": "DE",
-   "w": "Victorinus Junior",
    "loc": "Colonia Claudia Ara Agrippinensium"
   },
   {
@@ -34177,22 +34033,6 @@
    "mc": "FR",
    "w": "Sabinian of Troyes",
    "loc": "Rilly-Sainte-Syre"
-  },
-  {
-   "i": "tp1pd532019",
-   "l": "Death of Mammes of Caesarea",
-   "y": 275,
-   "t": "death",
-   "s": 6,
-   "src": "https://www.wikidata.org/wiki/Q532019",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 35.487,
-   "la": 38.722,
-   "d": "semi-legendary child-martyr",
-   "mc": "TR",
-   "w": "Mammes of Caesarea",
-   "loc": "Kayseri"
   },
   {
    "i": "tp1pb385213",
@@ -36240,22 +36080,6 @@
    "mc": "IT",
    "w": "Crescentinus",
    "loc": "Città di Castello"
-  },
-  {
-   "i": "tp1pd739082",
-   "l": "Death of Expeditus",
-   "y": 303,
-   "t": "death",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q739082",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 38.366,
-   "la": 38.423,
-   "d": "Legendary catholic saint",
-   "mc": "TR",
-   "w": "Expeditus",
-   "loc": "Melitene"
   },
   {
    "i": "tp1pd943937",
@@ -38770,7 +38594,7 @@
    "ds": "CC0",
    "lo": 6.958,
    "la": 50.942,
-   "d": "Roman-Catholic saint and Bishop and founder of the diocese of Tongeren.",
+   "d": "Roman-Catholic saint and Bishop and founder of the diocese of Tongeren",
    "mc": "DE",
    "w": "Maternus of Cologne",
    "loc": "Cologne"
@@ -39098,22 +38922,6 @@
    "mc": "FR",
    "w": "Reticius",
    "loc": "Autun"
-  },
-  {
-   "i": "tp1pb1417254",
-   "l": "Birth of Offa of Angel",
-   "y": 335,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1417254",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 9.667,
-   "la": 54.667,
-   "d": "legendary king of the Angels",
-   "mc": "DE",
-   "w": "Offa of Angel",
-   "loc": "Angeln"
   },
   {
    "i": "tp1pb363482",
@@ -41316,7 +41124,7 @@
    "ds": "CC0",
    "lo": 34.9,
    "la": 32.5,
-   "d": "Rabbi and Prince of the Ancient Sanhedrin.",
+   "d": "Rabbi and Prince of the Ancient Sanhedrin",
    "mc": "IL",
    "w": "Gamaliel VI",
    "loc": "Syria Palaestina"
@@ -43722,22 +43530,6 @@
    "loc": "Astorga"
   },
   {
-   "i": "tp1pb1380878",
-   "l": "Birth of Vortimer",
-   "y": 402,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q1380878",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.57,
-   "la": 52.22,
-   "d": "legendary king of the Britons",
-   "mc": "GB",
-   "w": "Vortimer",
-   "loc": "Roman Britain"
-  },
-  {
    "i": "tp1pd717405",
    "l": "Death of Fravitta",
    "y": 402,
@@ -45023,22 +44815,6 @@
    "loc": "Turin"
   },
   {
-   "i": "tp1pd1327859",
-   "l": "Death of Elen",
-   "y": 420,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q1327859",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -4.27,
-   "la": 53.14,
-   "d": "legendary wife of Macsen Wledig (Magnus Maximus) who brought the ideas of Martin of Tours to Wales",
-   "mc": "GB",
-   "w": "Saint Elen",
-   "loc": "Caernarfon"
-  },
-  {
    "i": "tp1pd336704",
    "l": "Death of Sulpicius Severus",
    "y": 420,
@@ -45976,22 +45752,6 @@
    "mc": "TR",
    "w": "Rufius Antonius Agrypnius Volusianus",
    "loc": "Constantinople"
-  },
-  {
-   "i": "tp1pd339094",
-   "l": "Death of Gunther",
-   "y": 437,
-   "t": "death",
-   "s": 9,
-   "src": "https://www.wikidata.org/wiki/Q339094",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.362,
-   "la": 49.63,
-   "d": "semi-legendary king of Burgundy of the early 5th century",
-   "mc": "DE",
-   "w": "Gunther",
-   "loc": "Worms"
   },
   {
    "i": "tp1pd4164172",
@@ -49166,7 +48926,7 @@
    "ds": "CC0",
    "lo": -4.699,
    "la": 51.671,
-   "d": "Medieval Breton bishop, considered to be one of the seven founder saints of Brittany.",
+   "d": "Medieval Breton bishop, considered to be one of the seven founder saints of Brittany",
    "mc": "GB",
    "w": "Tudwal",
    "loc": "Tenby"
@@ -50579,22 +50339,6 @@
    "loc": "Constantinople"
   },
   {
-   "i": "tp1pd940593",
-   "l": "Death of Ongentheow",
-   "y": 515,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q940593",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.639,
-   "la": 59.894,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Ongentheow",
-   "loc": "Gamla Uppsala"
-  },
-  {
    "i": "tp1pb1133742",
    "l": "Birth of Cainnech of Aghaboe",
    "y": 516,
@@ -50605,7 +50349,7 @@
    "ds": "CC0",
    "lo": -6.833,
    "la": 55.053,
-   "d": "saint, priest and abbot who preached across Ireland and Scotland.",
+   "d": "saint, priest and abbot who preached across Ireland and Scotland",
    "mc": "GB",
    "w": "Cainnech of Aghaboe",
    "loc": "Drumramer"
@@ -51317,7 +51061,7 @@
    "ds": "CC0",
    "lo": -4.547,
    "la": 55.949,
-   "d": "Brythonic (Welsh) poet; author of the Gododdin.",
+   "d": "Brythonic (Welsh) poet; author of the Gododdin",
    "mc": "GB",
    "w": "Aneirin",
    "loc": "Dumbarton"
@@ -53249,22 +52993,6 @@
    "loc": "Angers"
   },
   {
-   "i": "tp1pb1402591",
-   "l": "Birth of Ohthere",
-   "y": 551,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q1402591",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 18.0,
-   "la": 60.0,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Ohthere",
-   "loc": "Uppland"
-  },
-  {
    "i": "tp1pb3046005",
    "l": "Birth of Austregisilus",
    "y": 551,
@@ -54217,7 +53945,7 @@
    "ds": "CC0",
    "lo": -3.232,
    "la": 48.785,
-   "d": "Medieval Breton bishop, considered to be one of the seven founder saints of Brittany.",
+   "d": "Medieval Breton bishop, considered to be one of the seven founder saints of Brittany",
    "mc": "FR",
    "w": "Tudwal",
    "loc": "Tréguier"
@@ -57666,7 +57394,7 @@
    "ds": "CC0",
    "lo": -7.514,
    "la": 52.922,
-   "d": "saint, priest and abbot who preached across Ireland and Scotland.",
+   "d": "saint, priest and abbot who preached across Ireland and Scotland",
    "mc": "IE",
    "w": "Cainnech of Aghaboe",
    "loc": "Aghaboe"
@@ -57719,22 +57447,6 @@
    "mc": "TR",
    "w": "Sophia (empress)",
    "loc": "Constantinople"
-  },
-  {
-   "i": "tp1pd5423038",
-   "l": "Death of Eysteinn",
-   "y": 600,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q5423038",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.2,
-   "la": 59.5,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Eysteinn of Sweden",
-   "loc": "Mälaren"
   },
   {
    "i": "tp1pd696929",
@@ -59578,7 +59290,7 @@
    "ds": "CC0",
    "lo": 91.1,
    "la": 29.65,
-   "d": "Purported inventor of the Tibetan script and grammar.",
+   "d": "Purported inventor of the Tibetan script and grammar",
    "mc": "CN",
    "w": "Thonmi Sambhota",
    "loc": "Tibet"
@@ -61116,7 +60828,7 @@
    "ds": "CC0",
    "lo": 120.088,
    "la": 30.892,
-   "d": "Poet and consort to Emperor Taizong of Tang. Chinese woman poet in Tang Dynasty. CBDB ID = 31067",
+   "d": "Poet and consort to Emperor Taizong of Tang. Chinese woman poet in Tang Dynasty",
    "mc": "CN",
    "w": "Xu Hui",
    "loc": "Huzhou"
@@ -62960,22 +62672,6 @@
    "loc": "Büyükada"
   },
   {
-   "i": "tp1pb345012",
-   "l": "Birth of Huineng",
-   "y": 638,
-   "t": "birth",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q345012",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 112.225,
-   "la": 22.7,
-   "d": "semi-legendary Chinese Chan (Zen) patriarch",
-   "mc": "CN",
-   "w": "Huineng",
-   "loc": "Xinxing County"
-  },
-  {
    "i": "tp1pd1145321",
    "l": "Death of Utba ibn Ghazwan",
    "y": 638,
@@ -63674,22 +63370,6 @@
    "mc": "ES",
    "w": "Julian of Toledo",
    "loc": "Toledo"
-  },
-  {
-   "i": "tp1pd12228535",
-   "l": "Death of Amr ibn Ma'adi Yakrib",
-   "y": 642,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q12228535",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 48.377,
-   "la": 34.188,
-   "d": "legendary early 7th-century Arabian calvary commander",
-   "mc": "IR",
-   "w": "Amr ibn Ma'adi Yakrib",
-   "loc": "Nahavand"
   },
   {
    "i": "tp1pd16202136",
@@ -65020,7 +64700,7 @@
    "ds": "CC0",
    "lo": 79.922,
    "la": 27.031,
-   "d": "Asthana Kavi in the court of King Harsha and pioneer of complex ornate Sanskrit prose style.",
+   "d": "Asthana Kavi in the court of King Harsha and pioneer of complex ornate Sanskrit prose style",
    "mc": "IN",
    "w": "Bāṇabhaṭṭa",
    "loc": "Kannauj"
@@ -65052,7 +64732,7 @@
    "ds": "CC0",
    "lo": 108.858,
    "la": 34.308,
-   "d": "Poet and consort to Emperor Taizong of Tang. Chinese woman poet in Tang Dynasty. CBDB ID = 31067",
+   "d": "Poet and consort to Emperor Taizong of Tang. Chinese woman poet in Tang Dynasty",
    "mc": "CN",
    "w": "Xu Hui",
    "loc": "Chang'an"
@@ -65617,22 +65297,6 @@
    "mc": "SA",
    "w": "Jamil ibn Ma'mar",
    "loc": "Wadi al-Qura"
-  },
-  {
-   "i": "tp1pb4165518",
-   "l": "Birth of Khalid ibn Yazid",
-   "y": 655,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q4165518",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "Umayyad prince and legendary alchemist",
-   "mc": "IQ",
-   "w": "Khalid ibn Yazid",
-   "loc": "Umayyad Caliphate"
   },
   {
    "i": "tp1pb439374",
@@ -66312,7 +65976,7 @@
    "ds": "CC0",
    "lo": 6.597,
    "la": 49.492,
-   "d": "Frankish Count of Treves who became Archbishop of Treves and Bishop or Laon and Reims.",
+   "d": "Frankish Count of Treves who became Archbishop of Treves and Bishop or Laon and Reims",
    "mc": "DE",
    "w": "Leudwinus",
    "loc": "Mettlach"
@@ -69351,7 +69015,7 @@
    "ds": "CC0",
    "lo": 108.938,
    "la": 34.158,
-   "d": "Tang dynasty person CBDB = 31906",
+   "d": "Tang dynasty person",
    "mc": "CN",
    "w": "Pei Xingjian",
    "loc": "Chang'an County"
@@ -70525,22 +70189,6 @@
    "mc": "SA",
    "w": "Abd Allah al-Mahd",
    "loc": "Medina"
-  },
-  {
-   "i": "tp1pb352212",
-   "l": "Birth of Battal Gazi",
-   "y": 690,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q352212",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 38.309,
-   "la": 38.351,
-   "d": "Mythical Turkish warrior",
-   "mc": "TR",
-   "w": "Battal Gazi",
-   "loc": "Malatya"
   },
   {
    "i": "tp1pb533216",
@@ -71741,22 +71389,6 @@
    "loc": "Kufa"
   },
   {
-   "i": "tp1pd198946",
-   "l": "Death of En no Gyōja",
-   "y": 701,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q198946",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 135.469,
-   "la": 34.85,
-   "d": "legendary founder of Shugendō",
-   "mc": "JP",
-   "w": "En no Gyōja",
-   "loc": "mountain in Minō, Osaka prefecture, Japan"
-  },
-  {
    "i": "tp1pd3300230",
    "l": "Death of Maurontius of Douai",
    "y": 701,
@@ -72092,22 +71724,6 @@
    "loc": "Chang'an"
   },
   {
-   "i": "tp1pd4165518",
-   "l": "Death of Khalid ibn Yazid",
-   "y": 704,
-   "t": "death",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q4165518",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 36.292,
-   "la": 33.513,
-   "d": "Umayyad prince and legendary alchemist",
-   "mc": "SY",
-   "w": "Khalid ibn Yazid",
-   "loc": "Damascus"
-  },
-  {
    "i": "tp1pd445747",
    "l": "Death of Di Renjie",
    "y": 704,
@@ -72396,7 +72012,7 @@
    "ds": "CC0",
    "lo": 39.61,
    "la": 24.47,
-   "d": "Arabian Qiyan-courtesan musician, singer and poet.",
+   "d": "Arabian Qiyan-courtesan musician, singer and poet",
    "mc": "SA",
    "w": "Azza al-Mayla",
    "loc": "Medina"
@@ -73131,7 +72747,7 @@
    "ds": "CC0",
    "lo": 113.167,
    "la": 30.667,
-   "d": "Tang dynasty poet CBDB = 338712",
+   "d": "Tang dynasty poet",
    "mc": "CN",
    "w": "Li Ye (poet)",
    "loc": "Tianmen"
@@ -73245,22 +72861,6 @@
    "mc": "GB",
    "w": "Ælfflæd of Whitby",
    "loc": "Whitby Abbey"
-  },
-  {
-   "i": "tp1pd345012",
-   "l": "Death of Huineng",
-   "y": 713,
-   "t": "death",
-   "s": 12,
-   "src": "https://www.wikidata.org/wiki/Q345012",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 113.593,
-   "la": 24.801,
-   "d": "semi-legendary Chinese Chan (Zen) patriarch",
-   "mc": "CN",
-   "w": "Huineng",
-   "loc": "Shaoguan"
   },
   {
    "i": "tp1pd4115160",
@@ -73799,22 +73399,6 @@
    "loc": "Syracuse"
   },
   {
-   "i": "tp1pd336023",
-   "l": "Death of Paolo Lucio Anafesto",
-   "y": 717,
-   "t": "death",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q336023",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.332,
-   "la": 45.44,
-   "d": "venetian doge (partly legendary)",
-   "mc": "IT",
-   "w": "Paolo Lucio Anafesto",
-   "loc": "Venice"
-  },
-  {
    "i": "tp1pd423774",
    "l": "Death of Urwah ibn Zubayr",
    "y": 717,
@@ -73877,7 +73461,7 @@
    "la": 49.756,
    "m": 9,
    "dd": 29,
-   "d": "Frankish Count of Treves who became Archbishop of Treves and Bishop or Laon and Reims.",
+   "d": "Frankish Count of Treves who became Archbishop of Treves and Bishop or Laon and Reims",
    "mc": "DE",
    "w": "Leudwinus",
    "loc": "Trier"
@@ -76465,22 +76049,6 @@
    "loc": "People's Republic of China"
   },
   {
-   "i": "tp1pd352212",
-   "l": "Death of Battal Gazi",
-   "y": 740,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q352212",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 30.54,
-   "la": 38.757,
-   "d": "Mythical Turkish warrior",
-   "mc": "TR",
-   "w": "Battal Gazi",
-   "loc": "Afyonkarahisar Province"
-  },
-  {
    "i": "tp1pd4532956",
    "l": "Death of Æthelburg of Wessex",
    "y": 740,
@@ -77839,22 +77407,6 @@
    "loc": "Wasit"
   },
   {
-   "i": "tp1pd2581232",
-   "l": "Death of Eystein Halfdansson",
-   "y": 750,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2581232",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.672,
-   "la": 59.393,
-   "d": "semi-legendary Norwegian petty king",
-   "mc": "NO",
-   "w": "Eystein Halfdansson",
-   "loc": "Værne Kloster"
-  },
-  {
    "i": "tp1pd2781633",
    "l": "Death of Tha'laba ibn Salama al-Amili",
    "y": 750,
@@ -77882,7 +77434,7 @@
    "lo": 13.814,
    "la": 41.49,
    "ya": 1,
-   "d": "Duke of Friuli (739–744) and then King of the Lombards (744–749).",
+   "d": "Duke of Friuli (739–744) and then King of the Lombards (744–749)",
    "mc": "IT",
    "w": "Ratchis",
    "loc": "Abbey of Monte Cassino"
@@ -79641,7 +79193,7 @@
    "ds": "CC0",
    "lo": 108.858,
    "la": 34.308,
-   "d": "Tang Dynasty poet Chinese woman poet in Qing Dynasty. CBDB ID = 0095068",
+   "d": "Tang Dynasty poet Chinese woman poet in Qing Dynasty",
    "mc": "CN",
    "w": "Xue Tao",
    "loc": "Chang'an"
@@ -81765,22 +81317,6 @@
    "loc": "Xingtai"
   },
   {
-   "i": "tp1pb2170784",
-   "l": "Birth of Anund Uppsale",
-   "y": 792,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q2170784",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.639,
-   "la": 59.894,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Anund Uppsale",
-   "loc": "Gamla Uppsala"
-  },
-  {
    "i": "tp1pb654858",
    "l": "Birth of Paschasius Radbertus",
    "y": 792,
@@ -82089,7 +81625,7 @@
    "ds": "CC0",
    "lo": 44.4,
    "la": 32.03,
-   "d": "Shiite scholar, 8th C.",
+   "d": "Shiite scholar, 8th C",
    "mc": "IQ",
    "w": "Hisham ibn al-Hakam",
    "loc": "Kufa"
@@ -86493,7 +86029,7 @@
    "ds": "CC0",
    "lo": 110.442,
    "la": 34.867,
-   "d": "Tang dynasty person CBDB = 92445",
+   "d": "Tang dynasty person",
    "mc": "CN",
    "loc": "Yongji"
   },
@@ -88010,22 +87546,6 @@
    "loc": "Bastam"
   },
   {
-   "i": "tp1pb529984",
-   "l": "Birth of Eric Anundsson",
-   "y": 849,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q529984",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.639,
-   "la": 59.894,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Eric Anundsson",
-   "loc": "Gamla Uppsala"
-  },
-  {
    "i": "tp1pd2028861",
    "l": "Death of Itakh",
    "y": 849,
@@ -88685,7 +88205,7 @@
    "la": 34.445,
    "m": 6,
    "dd": 10,
-   "d": "Islamic scholar, founder of the Chisti order of Sufism.",
+   "d": "Islamic scholar, founder of the Chisti order of Sufism",
    "mc": "AF",
    "w": "Abu Ishaq Shami",
    "loc": "Chishti Sharif District"
@@ -90583,22 +90103,6 @@
    "loc": "Malatya"
   },
   {
-   "i": "tp1pd3930556",
-   "l": "Death of Æbbe the Younger",
-   "y": 870,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3930556",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -2.155,
-   "la": 55.886,
-   "d": "legendary Abbess of Coldingham Priory in south-east Scotland",
-   "mc": "GB",
-   "w": "Æbbe the Younger",
-   "loc": "Coldingham Priory"
-  },
-  {
    "i": "tp1pd4687781",
    "l": "Death of Aeneas of Paris",
    "y": 870,
@@ -90975,7 +90479,7 @@
    "ds": "CC0",
    "lo": 44.366,
    "la": 33.315,
-   "d": "Arab physician, translator, and scholar of the Abbasid era.",
+   "d": "Arab physician, translator, and scholar of the Abbasid era",
    "mc": "IQ",
    "w": "Hunayn ibn Ishaq",
    "loc": "Baghdad"
@@ -91179,22 +90683,6 @@
    "mc": "IN",
    "w": "Somananda",
    "loc": "Kashmir"
-  },
-  {
-   "i": "tp1pb633681",
-   "l": "Birth of Björn Eriksson",
-   "y": 875,
-   "t": "birth",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q633681",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.639,
-   "la": 59.85,
-   "d": "semi-legendary Swedish king",
-   "mc": "SE",
-   "w": "Björn Eriksson",
-   "loc": "Uppsala"
   },
   {
    "i": "tp1pd2269861",
@@ -94207,7 +93695,7 @@
    "ds": "CC0",
    "lo": 51.434,
    "la": 35.597,
-   "d": "Abu Ishaq Ibrahim bin Ahmed bin Ismail Alkhawas or Ebrahim Khawas was a Persian scholar of the Sunnis in the 3rd century AH.",
+   "d": "Abu Ishaq Ibrahim bin Ahmed bin Ismail Alkhawas or Ebrahim Khawas was a Persian scholar of the Sunnis in the 3rd century AH",
    "mc": "IR",
    "w": "Ibrahim Khawas",
    "loc": "Ray"
@@ -95408,7 +94896,7 @@
    "ds": "CC0",
    "lo": -5.57,
    "la": 42.598,
-   "d": "Count of Castile in the 9th and 10th-century. Repopulated Castrogeriz and Roa de Duero.",
+   "d": "Count of Castile in the 9th and 10th-century. Repopulated Castrogeriz and Roa de Duero",
    "mc": "ES",
    "w": "Munio Núñez",
    "loc": "Kingdom of Leon"
@@ -96553,7 +96041,6 @@
    "ds": "CC0",
    "lo": 112.971,
    "la": 28.199,
-   "d": "person (CBDB = 195822)",
    "mc": "CN",
    "w": "Ma Xiguang",
    "loc": "Changsha"
@@ -97797,7 +97284,6 @@
    "la": 28.199,
    "m": 8,
    "dd": 15,
-   "d": "person (CBDB = 195821)",
    "mc": "CN",
    "w": "Ma Xisheng",
    "loc": "Changsha"
@@ -98369,7 +97855,7 @@
    "la": 34.659,
    "m": 1,
    "dd": 11,
-   "d": "King of Dongdan from 926 to 937; CBDB ID = 29262",
+   "d": "King of Dongdan from 926 to 937",
    "mc": "CN",
    "w": "Yelü Bei",
    "loc": "Luoyang"
@@ -98949,7 +98435,7 @@
    "la": 33.513,
    "m": 1,
    "dd": 16,
-   "d": "Islamic scholar, founder of the Chisti order of Sufism.",
+   "d": "Islamic scholar, founder of the Chisti order of Sufism",
    "mc": "SY",
    "w": "Abu Ishaq Shami",
    "loc": "Damascus"
@@ -99766,7 +99252,6 @@
    "la": 28.199,
    "m": 5,
    "dd": 30,
-   "d": "person (CBDB = 170040)",
    "mc": "CN",
    "w": "Ma Xifan",
    "loc": "Changsha"
@@ -100288,7 +99773,6 @@
    "ds": "CC0",
    "lo": 112.971,
    "la": 28.199,
-   "d": "person (CBDB = 195822)",
    "mc": "CN",
    "w": "Ma Xiguang",
    "loc": "Changsha"
@@ -100321,7 +99805,6 @@
    "lo": 118.779,
    "la": 32.061,
    "ya": 1,
-   "d": "person (CBDB = 169239)",
    "mc": "CN",
    "w": "Ma Xi'e",
    "loc": "Nanjing"
@@ -105082,7 +104565,7 @@
    "ds": "CC0",
    "lo": 62.0,
    "la": 34.0,
-   "d": "Sunni Islamic scholar from 11st century in Nishapur, Khorasan.",
+   "d": "Sunni Islamic scholar from 11st century in Nishapur, Khorasan",
    "mc": "AF",
    "w": "Abu Uthman al-Sabuni",
    "loc": "Herat Province"
@@ -108141,7 +107624,7 @@
    "ds": "CC0",
    "lo": 18.411,
    "la": 47.191,
-   "d": "son of King St. Stephen I of Hungary and Giselle of Bavaria.",
+   "d": "son of King St. Stephen I of Hungary and Giselle of Bavaria",
    "mc": "HU",
    "w": "Saint Emeric of Hungary",
    "loc": "Székesfehérvár"
@@ -110048,7 +109531,7 @@
    "la": 30.057,
    "m": 5,
    "dd": 22,
-   "d": "Song dynasty person (CBDB = 3762)",
+   "d": "Song dynasty person",
    "mc": "CN",
    "w": "Su Xun",
    "loc": "Meishan"
@@ -111085,7 +110568,7 @@
    "ds": "CC0",
    "lo": -1.317,
    "la": 52.067,
-   "d": "Son of King Edmund Ironside of England.",
+   "d": "Son of King Edmund Ironside of England",
    "mc": "GB",
    "w": "Edmund Ætheling",
    "loc": "Kingdom of England"
@@ -111413,7 +110896,7 @@
    "ds": "CC0",
    "lo": 114.37,
    "la": 38.309,
-   "d": "Chinese empress of Song dynasty (1016-1079); CBDB ID=4220",
+   "d": "Chinese empress of Song dynasty (1016-1079)",
    "mc": "CN",
    "w": "Empress Cao (Song dynasty)",
    "loc": "Lingshou County"
@@ -114456,7 +113939,7 @@
    "la": 47.224,
    "m": 9,
    "dd": 2,
-   "d": "son of King St. Stephen I of Hungary and Giselle of Bavaria.",
+   "d": "son of King St. Stephen I of Hungary and Giselle of Bavaria",
    "mc": "RO",
    "w": "Saint Emeric of Hungary",
    "loc": "Sălard"
@@ -114800,7 +114283,7 @@
    "ds": "CC0",
    "lo": 63.9,
    "la": 42.43,
-   "d": "Turkic ruler of Karakhanid khanat.",
+   "d": "Turkic ruler of Karakhanid khanat",
    "mc": "UZ",
    "w": "Ali-Tegin",
    "loc": "Transoxiana"
@@ -119573,7 +119056,7 @@
    "ds": "CC0",
    "lo": 58.796,
    "la": 36.213,
-   "d": "Sunni Islamic scholar from 11st century in Nishapur, Khorasan.",
+   "d": "Sunni Islamic scholar from 11st century in Nishapur, Khorasan",
    "mc": "IR",
    "w": "Abu Uthman al-Sabuni",
    "loc": "Nishapur"
@@ -119791,7 +119274,7 @@
    "ds": "CC0",
    "lo": 74.344,
    "la": 31.55,
-   "d": "was a slave from Georgia who rose to the rank of officer in the army of sultan.",
+   "d": "was a slave from Georgia who rose to the rank of officer in the army of sultan",
    "mc": "PK",
    "w": "Malik Ayaz",
    "loc": "Lahore"
@@ -122922,7 +122405,7 @@
    "la": 37.89,
    "m": 12,
    "dd": 4,
-   "d": "Fakih, writer, historian, poet and minister of Andalusia, nicknamed the two ministries.",
+   "d": "Fakih, writer, historian, poet and minister of Andalusia, nicknamed the two ministries",
    "mc": "ES",
    "w": "Ibn Abi al-Khisal",
    "loc": "Córdoba"
@@ -126368,7 +125851,7 @@
    "ds": "CC0",
    "lo": 112.424,
    "la": 34.659,
-   "d": "Song dynasty person (CBDB = 8004)",
+   "d": "Song dynasty person",
    "mc": "CN",
    "w": "Chen Yuyi",
    "loc": "Luoyang"
@@ -126400,7 +125883,7 @@
    "ds": "CC0",
    "lo": -0.364,
    "la": 49.181,
-   "d": "English noble and an an illegitimate son of King Henry I.",
+   "d": "English noble and an an illegitimate son of King Henry I",
    "mc": "FR",
    "w": "Robert, 1st Earl of Gloucester",
    "loc": "Caen"
@@ -129449,7 +128932,7 @@
    "ds": "CC0",
    "lo": 114.345,
    "la": 34.795,
-   "d": "Song dynasty artist (CBDB = 45060)",
+   "d": "Song dynasty artist",
    "mc": "CN",
    "w": "Su Hanchen",
    "loc": "Kaifeng"
@@ -129734,7 +129217,7 @@
    "ds": "CC0",
    "lo": 114.345,
    "la": 34.795,
-   "d": "Song Dynasty emperess (1102-1127). Chinese woman poet in Song Dynasty. CBDB ID=0004219",
+   "d": "Song Dynasty emperess (1102-1127). Chinese woman poet in Song Dynasty",
    "mc": "CN",
    "w": "Empress Zhu (Song dynasty)",
    "loc": "Kaifeng"
@@ -134106,7 +133589,7 @@
    "ds": "CC0",
    "lo": 6.988,
    "la": 50.935,
-   "d": "12th count of Angoulême.",
+   "d": "12th count of Angoulême",
    "mc": "DE",
    "w": "William V of Angoulême",
    "loc": "Deutz"
@@ -138524,7 +138007,7 @@
    "ds": "CC0",
    "lo": 120.168,
    "la": 30.25,
-   "d": "Song dynasty person (CBDB = 8004)",
+   "d": "Song dynasty person",
    "mc": "CN",
    "w": "Chen Yuyi",
    "loc": "Hangzhou"
@@ -140751,7 +140234,7 @@
    "la": 37.89,
    "m": 5,
    "dd": 28,
-   "d": "Fakih, writer, historian, poet and minister of Andalusia, nicknamed the two ministries.",
+   "d": "Fakih, writer, historian, poet and minister of Andalusia, nicknamed the two ministries",
    "mc": "ES",
    "w": "Ibn Abi al-Khisal",
    "loc": "Córdoba"
@@ -141007,7 +140490,7 @@
    "la": 51.454,
    "m": 10,
    "dd": 31,
-   "d": "English noble and an an illegitimate son of King Henry I.",
+   "d": "English noble and an an illegitimate son of King Henry I",
    "mc": "GB",
    "w": "Robert, 1st Earl of Gloucester",
    "loc": "Bristol"
@@ -143243,7 +142726,7 @@
    "ds": "CC0",
    "lo": 114.816,
    "la": 34.83,
-   "d": "Jin dynasty person CBDB = 10132",
+   "d": "Jin dynasty person",
    "mc": "CN",
    "w": "Zhang Congzheng",
    "loc": "Lankao County"
@@ -144091,7 +143574,7 @@
    "la": 47.182,
    "m": 3,
    "dd": 8,
-   "d": "Daughter of Duke William IX of Aquitaine and his wife Philippa, Countess of Toulouse.",
+   "d": "Daughter of Duke William IX of Aquitaine and his wife Philippa, Countess of Toulouse",
    "mc": "FR",
    "w": "Agnes of Aquitaine, wife of Ramiro II of Aragon",
    "loc": "Fontevraud-l'Abbaye"
@@ -145137,7 +144620,7 @@
    "ds": "CC0",
    "lo": 120.168,
    "la": 30.25,
-   "d": "Song dynasty artist (CBDB = 45060)",
+   "d": "Song dynasty artist",
    "mc": "CN",
    "w": "Su Hanchen",
    "loc": "Hangzhou"
@@ -145391,7 +144874,7 @@
    "ds": "CC0",
    "lo": 73.733,
    "la": 27.2,
-   "d": "Kuldevi of Dugar, Surana & Sankhla Gotras.",
+   "d": "Kuldevi of Dugar, Surana & Sankhla Gotras",
    "mc": "IN",
    "w": "Suswani Mataji",
    "loc": "Nagaur district"
@@ -145473,7 +144956,7 @@
    "la": 30.0,
    "m": 6,
    "dd": 30,
-   "d": "Chinese empress and Chinese woman poet in Song Dynasty. CBDB ID=0004221 (1162–1233)",
+   "d": "Chinese empress and Chinese woman poet in Song Dynasty (1162–1233)",
    "mc": "CN",
    "w": "Empress Yang (Song dynasty)",
    "loc": "Shaoxing"
@@ -176948,7 +176431,7 @@
    "ds": "CC0",
    "lo": 109.167,
    "la": 47.1,
-   "d": "Yuan dynasty person CBDB=115679",
+   "d": "Yuan dynasty person",
    "mc": "MN",
    "w": "Nayan (Mongol prince)",
    "loc": "Mongol Empire"
@@ -186234,7 +185717,7 @@
    "ds": "CC0",
    "lo": 120.07,
    "la": 29.308,
-   "d": "Yuan dynasty physician CBDB = 10122",
+   "d": "Yuan dynasty physician",
    "mc": "CN",
    "w": "Zhu Zhenheng",
    "loc": "Yiwu"
@@ -188533,7 +188016,7 @@
    "ds": "CC0",
    "lo": 116.39,
    "la": 39.915,
-   "d": "Yuan dynasty person CBDB=115679",
+   "d": "Yuan dynasty person",
    "mc": "CN",
    "w": "Nayan (Mongol prince)",
    "loc": "Yuan dynasty"
@@ -199271,7 +198754,7 @@
    "la": 49.079,
    "m": 6,
    "dd": 21,
-   "d": "oldest daughter of emperor Louis IV.",
+   "d": "oldest daughter of emperor Louis IV",
    "mc": "DE",
    "w": "Matilda of Bavaria, Margravine of Meissen",
    "loc": "Bavaria"
@@ -199860,7 +199343,7 @@
    "ds": "CC0",
    "lo": 126.55,
    "la": 37.967,
-   "d": "Yuan dynasty person CBDB = 114259",
+   "d": "Yuan dynasty person",
    "mc": "KP",
    "w": "Princess Gyeguk",
    "loc": "Goryeo"
@@ -201655,7 +201138,7 @@
    "ds": "CC0",
    "lo": 76.0,
    "la": 34.5,
-   "d": "Kashmiri writer, mystic and saint.",
+   "d": "Kashmiri writer, mystic and saint",
    "mc": "IN",
    "w": "Lalleshwari",
    "loc": "Kashmir"
@@ -208154,7 +207637,7 @@
    "ds": "CC0",
    "lo": 28.333,
    "la": 57.817,
-   "d": "Grand Prince of Tver; Grand Prince of Vladimir.",
+   "d": "Grand Prince of Tver; Grand Prince of Vladimir",
    "mc": "RU",
    "w": "Mikhail II of Tver",
    "loc": "Pskov"
@@ -209015,7 +208498,7 @@
    "ds": "CC0",
    "lo": 120.619,
    "la": 31.3,
-   "d": "Ming dynasty person CBDB = 35140 (1335–1418)",
+   "d": "Ming dynasty person (1335–1418)",
    "mc": "CN",
    "w": "Yao Guangxiao",
    "loc": "Suzhou"
@@ -209051,22 +208534,6 @@
    "mc": "FR",
    "w": "Jean de Beaumetz",
    "loc": "Beaumetz-lès-Loges"
-  },
-  {
-   "i": "tp1pb316462",
-   "l": "Birth of Marko Mrnjavčević",
-   "y": 1335,
-   "t": "birth",
-   "s": 11,
-   "src": "https://www.wikidata.org/wiki/Q316462",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 17.008,
-   "la": 43.827,
-   "d": "Serbian medieval ruler and fictional character",
-   "mc": "BA",
-   "w": "Prince Marko",
-   "loc": "Livno"
   },
   {
    "i": "tp1pb319403",
@@ -211556,7 +211023,7 @@
    "la": 48.54,
    "m": 12,
    "dd": 21,
-   "d": "Duke of Lower Bavaria.",
+   "d": "Duke of Lower Bavaria",
    "mc": "DE",
    "w": "John I of Bavaria",
    "loc": "Landshut"
@@ -214047,7 +213514,7 @@
    "la": 51.164,
    "m": 7,
    "dd": 2,
-   "d": "oldest daughter of emperor Louis IV.",
+   "d": "oldest daughter of emperor Louis IV",
    "mc": "DE",
    "w": "Matilda of Bavaria, Margravine of Meissen",
    "loc": "Meissen"
@@ -216003,22 +215470,6 @@
    "mc": "FR",
    "w": "Bernal de Foix, 1st Count of Medinaceli",
    "loc": "Béarn"
-  },
-  {
-   "i": "tp1pb2921700",
-   "l": "Birth of Boulangère d'Aljubarrota",
-   "y": 1350,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2921700",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -7.935,
-   "la": 37.016,
-   "d": "legendary Portuguese independence fighter",
-   "mc": "PT",
-   "w": "Brites de Almeida",
-   "loc": "Faro"
   },
   {
    "i": "tp1pb3042828",
@@ -218095,7 +217546,7 @@
    "ds": "CC0",
    "lo": 120.168,
    "la": 30.25,
-   "d": "Yuan dynasty person CBDB = 28439 (1308–1355)",
+   "d": "Yuan dynasty person (1308–1355)",
    "mc": "CN",
    "loc": "Hangzhou"
   },
@@ -220853,7 +220304,7 @@
    "la": 32.061,
    "m": 8,
    "dd": 9,
-   "d": "Ming dynasty person CBDB = 30174",
+   "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Zhu Su",
    "loc": "Nanjing"
@@ -221839,7 +221290,7 @@
    "ds": "CC0",
    "lo": 114.917,
    "la": 26.783,
-   "d": "Ming dynasty person CBDB = 66729",
+   "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Yang Shiqi",
    "loc": "Taihe County"
@@ -223434,7 +222885,7 @@
    "la": 17.143,
    "m": 1,
    "dd": 28,
-   "d": "ninth king of the Hanthawaddy Pegu Kingdom in Burma from 1384 to 1421.",
+   "d": "ninth king of the Hanthawaddy Pegu Kingdom in Burma from 1384 to 1421",
    "mc": "MM",
    "w": "Razadarit",
    "loc": "Donwun"
@@ -226009,7 +225460,7 @@
    "ds": "CC0",
    "lo": 118.779,
    "la": 32.061,
-   "d": "Ming dynasty person CBDB = 100555",
+   "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Fang Guozhen",
    "loc": "Nanjing"
@@ -228558,7 +228009,7 @@
    "ds": "CC0",
    "lo": 76.546,
    "la": 10.645,
-   "d": "Kerala school scholar who conducted 55 years of continuous eclipse observations.",
+   "d": "Kerala school scholar who conducted 55 years of continuous eclipse observations",
    "mc": "IN",
    "w": "Parameshvara Nambudiri",
    "loc": "Alathur"
@@ -228950,7 +228401,7 @@
    "la": 53.608,
    "m": 9,
    "dd": 8,
-   "d": "Russian Orthodox monk warrior, later canonizated.",
+   "d": "Russian Orthodox monk warrior, later canonizated",
    "mc": "RU",
    "w": "Aleksandr Peresvet",
    "loc": "Kulikovo Field"
@@ -231511,24 +230962,6 @@
    "d": "Co-ruler of Austria, Styria, Carinthia and Tyrol, then sole ruler of Styria, Carinthia and Tyrol",
    "mc": "CH",
    "w": "Leopold III, Duke of Austria",
-   "loc": "Sempach"
-  },
-  {
-   "i": "tp1pd42717",
-   "l": "Death of Arnold von Winkelried",
-   "y": 1386,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q42717",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 8.194,
-   "la": 47.133,
-   "m": 7,
-   "dd": 9,
-   "d": "legendary Swiss hero",
-   "mc": "CH",
-   "w": "Arnold von Winkelried",
    "loc": "Sempach"
   },
   {
@@ -234379,7 +233812,7 @@
    "ds": "CC0",
    "lo": 76.0,
    "la": 34.5,
-   "d": "Kashmiri writer, mystic and saint.",
+   "d": "Kashmiri writer, mystic and saint",
    "mc": "IN",
    "w": "Lalleshwari",
    "loc": "Kashmir"
@@ -238063,7 +237496,7 @@
    "la": 56.858,
    "m": 8,
    "dd": 26,
-   "d": "Grand Prince of Tver; Grand Prince of Vladimir.",
+   "d": "Grand Prince of Tver; Grand Prince of Vladimir",
    "mc": "RU",
    "w": "Mikhail II of Tver",
    "loc": "Tver"
@@ -240468,7 +239901,7 @@
    "la": 47.471,
    "m": 9,
    "dd": 25,
-   "d": "titular king of Naples, count of Provence and duke of Anjou and Calabria,",
+   "d": "titular king of Naples, count of Provence and duke of Anjou and Calabria",
    "mc": "FR",
    "w": "Louis III of Anjou",
    "loc": "Angers"
@@ -243172,7 +242605,7 @@
    "ds": "CC0",
    "lo": 48.639,
    "la": 40.634,
-   "d": "15th-century Sufi mystic from Shamakhi, who founded the Khalwati order.",
+   "d": "15th-century Sufi mystic from Shamakhi, who founded the Khalwati order",
    "mc": "AZ",
    "w": "Yahya al-Shirvani al-Bakubi",
    "loc": "Shamakhi"
@@ -245065,7 +244498,7 @@
    "ds": "CC0",
    "lo": 126.978,
    "la": 37.58,
-   "d": "second consort of the crown prince of Joseon.",
+   "d": "second consort of the crown prince of Joseon",
    "mc": "KR",
    "w": "Deposed Crown Princess Bong",
    "loc": "Joseon"
@@ -248356,7 +247789,7 @@
    "lo": 35.833,
    "la": 40.65,
    "ya": 1,
-   "d": "15th-century ethnic Armenian physician and writer.",
+   "d": "15th-century ethnic Armenian physician and writer",
    "mc": "TR",
    "w": "Amirdovlat of Amasia",
    "loc": "Amasya"
@@ -249203,7 +248636,7 @@
    "lo": 96.498,
    "la": 17.343,
    "m": 2,
-   "d": "ninth king of the Hanthawaddy Pegu Kingdom in Burma from 1384 to 1421.",
+   "d": "ninth king of the Hanthawaddy Pegu Kingdom in Burma from 1384 to 1421",
    "mc": "MM",
    "w": "Razadarit",
    "loc": "Bago"
@@ -256482,7 +255915,7 @@
    "la": 39.3,
    "m": 11,
    "dd": 12,
-   "d": "titular king of Naples, count of Provence and duke of Anjou and Calabria,",
+   "d": "titular king of Naples, count of Provence and duke of Anjou and Calabria",
    "mc": "IT",
    "w": "Louis III of Anjou",
    "loc": "Cosenza"
@@ -266467,7 +265900,7 @@
    "ds": "CC0",
    "lo": 108.3,
    "la": 23.6,
-   "d": "Ming dynasty person CBDB = 129292",
+   "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Empress Ji",
    "loc": "Guangxi"
@@ -272426,7 +271859,7 @@
    "ds": "CC0",
    "lo": 76.97,
    "la": 22.208,
-   "d": "Kerala school scholar who conducted 55 years of continuous eclipse observations.",
+   "d": "Kerala school scholar who conducted 55 years of continuous eclipse observations",
    "mc": "IN",
    "w": "Parameshvara Nambudiri",
    "loc": "Indian subcontinent"
@@ -273490,7 +272923,7 @@
    "ds": "CC0",
    "lo": 49.835,
    "la": 40.367,
-   "d": "15th-century Sufi mystic from Shamakhi, who founded the Khalwati order.",
+   "d": "15th-century Sufi mystic from Shamakhi, who founded the Khalwati order",
    "mc": "AZ",
    "w": "Yahya al-Shirvani al-Bakubi",
    "loc": "Baku"
@@ -278024,7 +277457,7 @@
    "ds": "CC0",
    "lo": -5.995,
    "la": 37.389,
-   "d": "Spanish explorer born in the Andalusian province of Huelva, in the Town of Lepe.",
+   "d": "Spanish explorer born in the Andalusian province of Huelva, in the Town of Lepe",
    "mc": "ES",
    "w": "Rodrigo de Triana",
    "loc": "Seville"
@@ -281819,7 +281252,7 @@
    "la": 19.672,
    "m": 5,
    "dd": 5,
-   "d": "Layperson. Visionary of Our Lady of Guadalupe. First indigenous saint of the Americas. Roman Catholic Saint from Mexico.",
+   "d": "Layperson. Visionary of Our Lady of Guadalupe. First indigenous saint of the Americas. Roman Catholic Saint from Mexico",
    "mc": "MX",
    "w": "Juan Diego",
    "loc": "Cuautitlán"
@@ -282052,7 +281485,7 @@
    "la": 34.83,
    "m": 12,
    "dd": 4,
-   "d": "Ming dynasty person CBDB = 68246",
+   "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Wang Tingxiang",
    "loc": "Lankao County"
@@ -283375,7 +282808,7 @@
    "ds": "CC0",
    "lo": 35.833,
    "la": 40.65,
-   "d": "governor of Saruhan and Kastamonu.",
+   "d": "governor of Saruhan and Kastamonu",
    "mc": "TR",
    "w": "Şehzade Mahmud (son of Bayezid II)",
    "loc": "Amasya Province"
@@ -287874,7 +287307,7 @@
    "ds": "CC0",
    "lo": 116.408,
    "la": 39.904,
-   "d": "Ming dynasty person CBDB = 68194 (1482–1548)",
+   "d": "Ming dynasty person (1482–1548)",
    "mc": "CN",
    "w": "Xia Yan (Ming dynasty)",
    "loc": "Beijing"
@@ -300062,7 +299495,7 @@
    "la": 40.191,
    "m": 12,
    "dd": 8,
-   "d": "15th-century ethnic Armenian physician and writer.",
+   "d": "15th-century ethnic Armenian physician and writer",
    "mc": "TR",
    "w": "Amirdovlat of Amasia",
    "loc": "Bursa"
@@ -301250,7 +300683,7 @@
    "ds": "CC0",
    "lo": 75.867,
    "la": 26.983,
-   "d": "Maharaja of Jaipur And Father of Mariam-uz-Zamani, Empress Consort of the Mughal Emperor Akbar the Great.",
+   "d": "Maharaja of Jaipur And Father of Mariam-uz-Zamani, Empress Consort of the Mughal Emperor Akbar the Great",
    "mc": "IN",
    "w": "Bharmal",
    "loc": "Amber"
@@ -303181,7 +302614,7 @@
    "ds": "CC0",
    "lo": 27.426,
    "la": 38.612,
-   "d": "daughter of Sultan Selim I and Ayşe Hafşa Sultan.",
+   "d": "daughter of Sultan Selim I and Ayşe Hafşa Sultan",
    "mc": "TR",
    "w": "Şah Sultan (daughter of Selim I)",
    "loc": "Manisa"
@@ -306499,7 +305932,7 @@
    "la": 28.896,
    "m": 10,
    "dd": 9,
-   "d": "Ming dynasty person CBDB = 68547 (1503–1583)",
+   "d": "Ming dynasty person (1503–1583)",
    "mc": "CN",
    "w": "Xu Jie",
    "loc": "Wuyi County"
@@ -309932,7 +309365,7 @@
    "ds": "CC0",
    "lo": 28.123,
    "la": 38.749,
-   "d": "governor of Saruhan and Kastamonu.",
+   "d": "governor of Saruhan and Kastamonu",
    "mc": "TR",
    "w": "Şehzade Mahmud (son of Bayezid II)",
    "loc": "Manisa Province"
@@ -314559,7 +313992,7 @@
    "ds": "CC0",
    "lo": 27.426,
    "la": 38.612,
-   "d": "the first son of Ottoman Sultan Suleiman I, was probably born to his first favorite, Fülane Hatun.",
+   "d": "the first son of Ottoman Sultan Suleiman I, was probably born to his first favorite, Fülane Hatun",
    "mc": "TR",
    "loc": "Manisa"
   },
@@ -319102,7 +318535,7 @@
    "la": 34.666,
    "m": 9,
    "dd": 21,
-   "d": "Kokujin ryoshu (local samurai lord).",
+   "d": "Kokujin ryoshu (local samurai lord)",
    "mc": "JP",
    "w": "Mōri Okimoto",
    "loc": "Akitakata"
@@ -324340,7 +323773,7 @@
    "la": 39.0,
    "m": 10,
    "dd": 29,
-   "d": "the first son of Ottoman Sultan Suleiman I, was probably born to his first favorite, Fülane Hatun.",
+   "d": "the first son of Ottoman Sultan Suleiman I, was probably born to his first favorite, Fülane Hatun",
    "mc": "TR",
    "loc": "Turkey"
   },
@@ -324623,7 +324056,7 @@
    "ds": "CC0",
    "lo": -69.936,
    "la": 18.462,
-   "d": "first son of Diego Colón and María Álvarez de Toledo y Rojas, and grandson of Christopher Columbus.",
+   "d": "first son of Diego Colón and María Álvarez de Toledo y Rojas, and grandson of Christopher Columbus",
    "mc": "DO",
    "w": "Luis Colón, 1st Duke of Veragua",
    "loc": "Santo Domingo"
@@ -338486,7 +337919,7 @@
    "ds": "CC0",
    "lo": 128.0,
    "la": -2.0,
-   "d": "Spanish explorer born in the Andalusian province of Huelva, in the Town of Lepe.",
+   "d": "Spanish explorer born in the Andalusian province of Huelva, in the Town of Lepe",
    "mc": "ID",
    "w": "Rodrigo de Triana",
    "loc": "Maluku Islands"
@@ -345324,22 +344757,6 @@
    "loc": "Wągrowiec"
   },
   {
-   "i": "tp1pb983578",
-   "l": "Birth of Saul Wahl",
-   "y": 1541,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q983578",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 11.873,
-   "la": 45.408,
-   "d": "Legendary Polish king",
-   "mc": "IT",
-   "w": "Saul Wahl",
-   "loc": "Padua"
-  },
-  {
    "i": "tp1pd1291233",
    "l": "Death of Stanisław Samostrzelnik",
    "y": 1541,
@@ -346563,7 +345980,7 @@
    "lo": -57.634,
    "la": -25.28,
    "ya": 1,
-   "d": "16th-century Guaraní rebel from early-colonial Paraguay.",
+   "d": "16th-century Guaraní rebel from early-colonial Paraguay",
    "mc": "PY",
    "w": "India Juliana",
    "loc": "Asunción"
@@ -353506,7 +352923,7 @@
    "la": 19.487,
    "m": 5,
    "dd": 30,
-   "d": "Layperson. Visionary of Our Lady of Guadalupe. First indigenous saint of the Americas. Roman Catholic Saint from Mexico.",
+   "d": "Layperson. Visionary of Our Lady of Guadalupe. First indigenous saint of the Americas. Roman Catholic Saint from Mexico",
    "mc": "MX",
    "w": "Juan Diego",
    "loc": "Tepeyac Hill"
@@ -358243,7 +357660,7 @@
    "ds": "CC0",
    "lo": 139.152,
    "la": 35.265,
-   "d": "samurai of the Sengoku period; son of Hōjō Ujiyasu, adopted by Uesugi Kenshin.",
+   "d": "samurai of the Sengoku period; son of Hōjō Ujiyasu, adopted by Uesugi Kenshin",
    "mc": "JP",
    "w": "Uesugi Kagetora",
    "loc": "Odawara"
@@ -368947,7 +368364,7 @@
    "la": 27.18,
    "m": 6,
    "dd": 24,
-   "d": "Mughal king Akbar's wet nurse.",
+   "d": "Mughal king Akbar's wet nurse",
    "mc": "IN",
    "w": "Maham Anga",
    "loc": "Agra"
@@ -371568,7 +370985,7 @@
    "la": 51.8,
    "m": 9,
    "dd": 28,
-   "d": "Duchess consort of Württemberg.",
+   "d": "Duchess consort of Württemberg",
    "mc": "DE",
    "w": "Sibylla of Anhalt",
    "loc": "Bernburg"
@@ -374162,22 +373579,6 @@
    "mc": "PE",
    "w": "Isabel Barreto",
    "loc": "Lima"
-  },
-  {
-   "i": "tp1pb3948081",
-   "l": "Birth of Sanada Yukimura",
-   "y": 1567,
-   "t": "birth",
-   "s": 8,
-   "src": "https://www.wikidata.org/wiki/Q3948081",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 136.0,
-   "la": 35.0,
-   "d": "16th Century Commander and Legendary Warrior of the Sengoku Period",
-   "mc": "JP",
-   "w": "Sanada Yukimura",
-   "loc": "Japan"
   },
   {
    "i": "tp1pb4019920",
@@ -380149,7 +379550,7 @@
    "ds": "CC0",
    "lo": 28.96,
    "la": 41.01,
-   "d": "daughter of Sultan Selim I and Ayşe Hafşa Sultan.",
+   "d": "daughter of Sultan Selim I and Ayşe Hafşa Sultan",
    "mc": "TR",
    "w": "Şah Sultan (daughter of Selim I)",
    "loc": "Istanbul"
@@ -382593,7 +381994,7 @@
    "la": 31.55,
    "m": 1,
    "dd": 27,
-   "d": "Maharaja of Jaipur And Father of Mariam-uz-Zamani, Empress Consort of the Mughal Emperor Akbar the Great.",
+   "d": "Maharaja of Jaipur And Father of Mariam-uz-Zamani, Empress Consort of the Mughal Emperor Akbar the Great",
    "mc": "PK",
    "w": "Bharmal",
    "loc": "Lahore"
@@ -388653,7 +388054,7 @@
    "la": 37.051,
    "m": 4,
    "dd": 19,
-   "d": "samurai of the Sengoku period; son of Hōjō Ujiyasu, adopted by Uesugi Kenshin.",
+   "d": "samurai of the Sengoku period; son of Hōjō Ujiyasu, adopted by Uesugi Kenshin",
    "mc": "JP",
    "w": "Uesugi Kagetora",
    "loc": "Samegao Castle"
@@ -391970,7 +391371,7 @@
    "ds": "CC0",
    "lo": 120.64,
    "la": 31.16,
-   "d": "Chinese garden designer; Ming dynasty person CBDB = 72617",
+   "d": "Chinese garden designer; Ming dynasty person",
    "mc": "CN",
    "w": "Ji Cheng (Ming dynasty)",
    "loc": "Wujiang District"
@@ -396768,7 +396169,7 @@
    "ds": "CC0",
    "lo": -2.134,
    "la": 40.072,
-   "d": "He was the architect of King Philip II, III, IV.",
+   "d": "He was the architect of King Philip II, III, IV",
    "mc": "ES",
    "w": "Juan Gómez de Mora",
    "loc": "Cuenca"

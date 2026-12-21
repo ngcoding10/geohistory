@@ -8,7 +8,8 @@ North Africa, South and East Asia before 1600 had none of the founding of a town
 below that line, and none of the first written mention of a town. This pass asks Wikidata for them:
 
   A. candidates, slice by slice of time: items with a point (P625) on 2 or more Wikipedia editions whose inception
-     (P571) or earliest written record (P1249) falls before 1600, with the date's precision and calendar;
+     (P571), earliest written record (P1249) or end (P576, "dissolved, abolished or demolished") falls before 1600,
+     with the date's precision and calendar;
   B. their classes, walked up "subclass of" to a few roots (settlement, archaeological site, monastery, place of
      worship, fortification, structure, organisation) that say what the record says ("founded", "built", "first
      mentioned");
@@ -18,7 +19,8 @@ below that line, and none of the first written mention of a town. This pass asks
 
 --fetch runs the queries (one at a time, through tools/common.py: cached under tools/cache/, so a rerun is quick);
 without it the cached answers are read. Writes tools/curated/added/wd_early_built.json ('tp1b…': foundings and
-buildings) and wd_early_mentions.json ('tp1m…': first written mentions). See the README for the rules.
+buildings), wd_early_mentions.json ('tp1m…': first written mentions) and wd_early_ends.json ('tp1x…': abbeys
+dissolved, castles destroyed, towns abandoned). See the README for the rules.
 """
 import collections
 import json
@@ -70,8 +72,8 @@ WHERE {{
         return cands(prop, a, m, minsl) + cands(prop, m, b, minsl)
 
 
-def stage_a():
-    out = {'P571': {}, 'P1249': {}}
+def stage_a(props=('P571', 'P1249', 'P576')):
+    out = {p: {} for p in props}
     for prop in out:
         for a, b in slices():
             rows = cands(prop, a, b)
@@ -165,13 +167,25 @@ RECORDED = {'RO', 'MD', 'UA', 'BY', 'RU', 'SK'}
 # typed as years. Before 800 a place in these countries is kept only with a date marked approximate or when it is
 # well known (10 Wikipedia editions or more).
 NORTH = {'DK', 'SE', 'NO', 'FI', 'IS', 'RU', 'BY', 'UA', 'PL', 'LT', 'LV', 'EE'}
-CAP_YEAR = {'P571': 50, 'P1249': 30}        # records a year, the best known first
-CAP_COUNTRY = {'P571': 12, 'P1249': 8}      # of them in one of today's countries (of the inceptions, 6 towns at most)
+CAP_YEAR = {'P571': 50, 'P1249': 30, 'P576': 30}     # records a year, the best known first
+CAP_COUNTRY = {'P571': 12, 'P1249': 8, 'P576': 8}    # of them in one of today's countries (of the inceptions, 6 towns
+                                                     # at most)
+# the end of a thing (P576, "dissolved, abolished or demolished"), by kind, and its type. The kinds are tried in
+# another order for an end: a Greek city that is also an archaeological site was abandoned, not dissolved
+ENDED = {'site': ('{} abandoned', 'other'), 'house': ('{} dissolved', 'religion'), 'worship': ('{} ends', 'religion'),
+         'fort': ('{} abandoned', 'other'), 'town': ('{} ends', 'other'), 'org': ('{} dissolved', 'other'),
+         'built': ('{} ends', 'other'), 'admin': ('{} abolished', 'politics')}
+END_ORDER = ['house', 'worship', 'fort', 'site', 'town', 'admin', 'org', 'built']
+# a church's, a building's or a town's end is kept only when its description says it is gone: Wikidata gives the
+# dissolution of a cathedral's priory as the end of the cathedral (Norwich Cathedral 1538, Bath Abbey 1539), which
+# stands, and Neuenburg am Rhein an end in 1311
+GONE = re.compile(r'\b(former|formerly|ruins?|ruined|destroyed|demolished|lost|no longer|disappeared|ancient|antique|'
+                  r'archaeological|old)\b', re.I)
 MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
          'November', 'December']
 
 
-def kind_of(cls, anc):
+def kind_of(cls, anc, order=None):
     reach = set()
     allroots = {r for _, rs in ROOTS for r in rs} | set(NEVER)
     for c in cls:
@@ -180,8 +194,9 @@ def kind_of(cls, anc):
             reach.add(c)
     if reach & set(NEVER):
         return None
-    for k, rs in ROOTS:
-        if reach & set(rs):
+    roots = dict(ROOTS)
+    for k in order or [k for k, _ in ROOTS]:
+        if reach & set(roots[k]):
             return k
     return None             # a work, an object, a cave, a mine: nothing a founding date fits
 
@@ -224,7 +239,8 @@ def ours(data):
 
 
 def core(label):
-    t = re.sub(r'\b(is |are |was )?(founded|built|established|first mentioned( in writing)?|consecrated|completed)\b.*$',
+    t = re.sub(r'\b(is |are |was )?(founded|built|established|first mentioned( in writing)?|first recorded|consecrated|'
+               r'completed|dissolved|destroyed|demolished|abandoned|abolished)\b.*$',
                '', label, flags=re.I)
     t = re.sub(r'^(foundation|founding|construction|building) of (the )?', '', t, flags=re.I)
     return ' '.join(re.findall(r'\w+', t.lower()))
@@ -243,12 +259,12 @@ def select(raw, have):
         return int(t.lstrip('+-').split('-')[0]) * (-1 if t.startswith('-') else 1)
     close = {q for q in both
              if abs(year(min(raw['cands']['P571'][q]['dates'])[0]) - year(min(raw['cands']['P1249'][q]['dates'])[0])) <= 10}
-    for prop in ('P571', 'P1249'):
+    for prop in ('P571', 'P1249', 'P576'):
         rows = []
         for q, v in raw['cands'][prop].items():
             if q in qids:
                 continue
-            k = kind_of(v['cls'], raw['anc'])
+            k = kind_of(v['cls'], raw['anc'], END_ORDER if prop == 'P576' else None)
             if k is None:
                 continue
             ds = []
@@ -270,7 +286,8 @@ def select(raw, have):
             rows.append([q, k, dt, v['sl'], (lo, la)])
         # an item whose inception and first mention fall within ten years of each other gets one record: a town
         # (or a district) its first mention, anything else (a castle, a church) the date it was built or founded
-        rows = [r for r in rows if not (r[0] in close and (r[1] in ('town', 'admin')) == (prop == 'P571'))]
+        if prop != 'P576':
+            rows = [r for r in rows if not (r[0] in close and (r[1] in ('town', 'admin')) == (prop == 'P571'))]
         rows.sort(key=lambda r: (-r[3], int(r[0][1:])))
         per_y, per_yc, kept = collections.Counter(), collections.Counter(), []
         for r in rows:
@@ -301,7 +318,16 @@ def main():
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     c = raw['cands']
-    log(f"candidates: {len(c['P571'])} with an inception, {len(c['P1249'])} with an earliest written record")
+    if 'P576' not in c:         # added after the first run: the ends only, and the classes they bring
+        seen = {k for prop in c for v in c[prop].values() for k in v['cls']}
+        c['P576'] = stage_a(('P576',))['P576']
+        new = {k for v in c['P576'].values() for k in v['cls']} - seen
+        if 'anc' in raw and new:
+            raw['anc'].update(stage_b(new))
+        with open(RAW, 'w', encoding='utf-8') as f:
+            json.dump(raw, f)
+    log(f"candidates: {len(c['P571'])} with an inception, {len(c['P1249'])} with an earliest written record, "
+        f"{len(c['P576'])} with an end")
     if '--fetch' in sys.argv or 'anc' not in raw:
         classes = {k for prop in c for v in c[prop].values() for k in v['cls']}
         raw['anc'] = stage_b(classes)
@@ -317,7 +343,8 @@ def main():
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     qids, titles, names = have
-    files = {'P571': ('wd_early_built.json', 'tp1b'), 'P1249': ('wd_early_mentions.json', 'tp1m')}
+    files = {'P571': ('wd_early_built.json', 'tp1b'), 'P1249': ('wd_early_mentions.json', 'tp1m'),
+             'P576': ('wd_early_ends.json', 'tp1x')}
     stats = collections.Counter()
     seen = set()
     for prop, rows in sel.items():
@@ -343,21 +370,38 @@ def main():
                 continue
             seen.add((core(name), y))
             recorded = prop == 'P571' and k == 'town' and mc in RECORDED and y >= 1000
-            label = ('{} first recorded' if recorded else LABEL[k] if prop == 'P571'
-                     else '{} first mentioned in writing').format(name)
             desc = (det.get('desc') or '').strip()
+            typ = 'founding'
+            if prop == 'P576':
+                if k in ('worship', 'built') and not GONE.search(desc):
+                    stats['end of a building that may stand'] += 1
+                    continue
+                if k == 'town' and not (GONE.search(desc) or re.search(r'abandon|desert|\bsite\b|\d{3,4} ?[-–] ?\d{3,4}', desc, re.I)):
+                    stats['end of a town that may stand'] += 1
+                    continue
+                form, typ = ENDED[k]
+                if k in ('worship', 'built'):
+                    form = ('{} destroyed' if re.search(r'destroy', desc, re.I) else
+                            '{} demolished' if re.search(r'demolish', desc, re.I) else form)
+                elif k == 'org' and re.search(r'\bfamily\b', desc, re.I):
+                    form = '{} dies out'            # a noble family is not dissolved
+                elif re.search(r'^appellation|\bname of the (current|present)|predecessor of the', desc, re.I):
+                    form = '{} ends'                # Muslim Granada was taken, not abandoned
+            label = ('{} first recorded' if recorded else LABEL[k] if prop == 'P571' else form if prop == 'P576'
+                     else '{} first mentioned in writing').format(name)
             text = (desc[0].upper() + desc[1:]).rstrip('.') + '.' if desc else ''
             place = det.get('in')
             if not desc and place:
                 text = f'{name}, in {place}.'
-            says = SAYS[k] if prop == 'P571' else 'as the date of the earliest written record of it'
+            says = (SAYS[k] if prop == 'P571' else 'as the date of the earliest written record of it' if prop == 'P1249'
+                    else 'as the date it ended (dissolved, abolished or demolished)')
             text = (text + ' ' if text else '') + f'Wikidata gives {when(y, m, d, approx, note)} {says}.'
             if recorded:
                 text += ' For a place in this region that is usually the year of the earliest document that names it.'
             # a village is on 20 to 30 editions in many countries, most of them stubs that bots wrote in a few
             # wikis: a settlement's score counts the editions beyond 20 (Funchal 110 -> 36, a Slovak village 25 -> 2)
             score = max(1, int((sl - 20) * 0.4)) if k in ('town', 'admin') else max(1, int(sl * 0.4))
-            e = {'i': files[prop][1] + q[1:], 'l': label, 'y': y, 't': 'founding', 's': score,
+            e = {'i': files[prop][1] + q[1:], 'l': label, 'y': y, 't': typ, 's': score,
                  'src': f'https://www.wikidata.org/wiki/{q}', 'srcn': 'Wikidata', 'ds': 'CC0', 'd': text,
                  'lo': lo, 'la': la}
             if m:
