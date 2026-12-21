@@ -1649,12 +1649,15 @@ the references left out) with the revision read, which is what
   the revision read; topics from the kind of place (a stadium sport, a theatre stage, a cinema or a television
   station screen, a museum art or science, a library books; an award by its name, a Grammy music, a Tony stage, an Academy Award or an Emmy screen, a
   Booker or a Hugo books) and the words that say what it is. An article our
-  events or the other added records already tell in that year is left out, and a year takes at most 2,000 (one
+  events or the other added records already tell in that year is left out, and a year takes at most 3,000 (one
   from each place of one degree in turn, the places with the fewest of our events in that decade first), so the
   thin places fill first. Output: `tools/curated/added/dump_places.json` (ids 'tpw…'; past 30 MB
-  `dump_places_2.json`, …): 310,383 records from 308,220 articles. With them the repository is over the
+  `dump_places_2.json`, …): 353,854 records from 351,347 articles. With them the repository is over the
   1 GB that GitHub Pages publishes, so `_config.yml` leaves `tools/` out of the published site (the site reads
   nothing there; the tools and their sources stay in the repository).
+- The timelines the tools keep (`data/timelines/`, a row of each event of each state and modern country, about
+  180 MB) are left out of the published site too: the site reads `data/tl/`, which `tools/slim_timelines.py` writes
+  from them after `tools/event_patch.py` (a timeline's rulers in office and the years it has events in, 17 MB).
 - To keep the published site under that 1 GB, `tools/event_patch.py` keeps a record's source that is a revision
   of the Wikipedia article the record names (`srcn`) as "@" and the revision's id, and `js/main.js` (`srcUrl`)
   puts the link together again (`https://en.wikipedia.org/w/index.php?title=…&oldid=…`, the title quoted as
@@ -1669,10 +1672,10 @@ the references left out) with the revision read, which is what
   article's short description ("Brazilian racing driver, born in São Paulo."). Topics from the infobox's kind
   (a football biography sport, a musical artist music, …) and the short description's words (actor screen,
   painter art, physicist science, …). A person our events or the other added records already have a birth
-  (death) for is left out, and a year takes at most 1,000 (one from each town in turn, the towns with the fewest
+  (death) for is left out, and a year takes at most 1,500 (one from each town in turn, the towns with the fewest
   of our events in that decade first, the longest articles first in a town). Births and deaths stay off on the
   map until turned on, and are in the topic views. Output: `tools/curated/added/people.json` (ids 'tpp…'; past
-  30 MB `people_2.json`, …): 219,659 records from 202,340 articles.
+  30 MB `people_2.json`, …): 299,496 records from 271,890 articles.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

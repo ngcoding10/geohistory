@@ -1086,7 +1086,7 @@ async function renderSelection() {
     if (nearT) nodes.push(...nearT);
   } else {
     nodes.push(h('p.empty', null, `No events recorded here for ${formatYear(y)}.`));
-    const ys = [...new Set((tl?.events || []).map((r) => r[1]))].filter((x) => x !== y)
+    const ys = (tl?.years || []).filter((x) => x !== y)
       .sort((a, b) => Math.abs(a - y) - Math.abs(b - y)).slice(0, 4).sort((a, b) => a - b);
     if (ys.length) nodes.push(h('p.note', null, 'Nearest years with entries here: '),
       h('ul.pill-list', null, ys.map((ny) => h('li', null, h('button', { type: 'button', onclick: () => goToYear(ny) }, formatYear(ny))))));
@@ -1653,7 +1653,7 @@ async function changeStrip(y) {
 
 async function loadTimeline(s) {
   try {
-    const idx = await getJSON('timelines/index.json');
+    const idx = await getJSON('tl/index.json');   // data/tl/: rulers and years only (tools/slim_timelines.py)
     let key = s.kind === 'modern' ? 'iso:' + s.iso : s.name;
     if (s.kind === 'empire') {
       // an empire's rulers are those of its ruling state
@@ -1662,7 +1662,7 @@ async function loadTimeline(s) {
       key = core?.n;
     }
     const f = idx[key];
-    return f ? await getJSON('timelines/' + f) : null;
+    return f ? await getJSON('tl/' + f) : null;
   } catch { return null; }
 }
 

@@ -47,7 +47,7 @@ from geo import PolyIndex        # noqa: E402
 WIKI = 'https://en.wikipedia.org/w/index.php?title={}&oldid={}'
 PART_MB = 30
 NEAR = 0.12        # degrees: a point this near a town of our events is told as in it (about 13 km)
-YEAR_CAP = 2000     # records a year at most (a recent year's file of events must stay quick to load)
+YEAR_CAP = 3000     # records a year at most (a recent year's file of events must stay quick to load)
 # which go first when a year has more: the places in the topics' filters, then the rest
 PRIORITY = ['event', 'theatre', 'cinema', 'venue', 'museum', 'library', 'band', 'album', 'club', 'station_air', 'label', 'press',
             'festival', 'lab', 'garden', 'university', 'building', 'transport', 'park', 'town', 'org']

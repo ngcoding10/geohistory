@@ -1,5 +1,7 @@
 # GitHub Pages: the site is the HTML, CSS, scripts and data/ at the root. The build tools and their sources
 # (tools/, among them the added records in tools/curated/added/) are not part of the site, and are left out of
-# what Pages publishes so that it stays under its 1 GB limit.
+# what Pages publishes so that it stays under its 1 GB limit. So is data/timelines/, the tools' rows of each
+# state's events: the site reads data/tl/, its rulers and years (tools/slim_timelines.py).
 exclude:
   - tools
+  - data/timelines
