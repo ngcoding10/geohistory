@@ -1910,6 +1910,31 @@ neither say
   from 1232 to 1270), as the description says (182 records). Everything is marked approximate, the months are the
   lunar months of the annals, and the names are the tool's Revised Romanization of the Sino-Korean readings (as for
   the Samguk sagi), with the modern name of a place after it where it differs.
+- The National Histories of Japan, 697 to 887: our events had about 270 for Japan in these two centuries besides
+  foundings, births and deaths, and 31 disasters and epidemics. `tools/rikkokushi.py` reads the five later of the Six
+  National Histories (六國史), the annals the court kept in classical Chinese: the Shoku Nihongi (續日本紀, 697-791), the
+  Nihon Kōki (日本後紀, 792-833; ten of its forty volumes survive, and Wikisource gives the others as put together again
+  from the Ruijū Kokushi and the Nihon Kiryaku), the Shoku Nihon Kōki (續日本後紀, 833-850), the Montoku Jitsuroku
+  (日本文德天皇實錄, 850-858) and the Sandai Jitsuroku (日本三代實錄, 858-887), from Wikisource like the Samguk sagi; the years are
+  those of the era names of the annals, so exact. 864 records ('tp1j…'): 849 disasters and epidemics read from the
+  formulas of the entries, a record for each province an entry names (592 records in 68 provinces, 352 of them from
+  lists, as in 843, when eighteen provinces were in famine and the court sent relief), for the Home Provinces, the
+  Dazaifu, a circuit or "many provinces of Japan", and one record a year for each kind of disaster the annals give
+  without a place, put at the capital of the time (247, at Heijō-kyō, Kuni-kyō, Nagaoka-kyō or Heian-kyō); the court
+  kept count of the famines it relieved, so famine is in 421 of them, then epidemics (118, and 4 of smallpox),
+  earthquakes (109), storms (102), droughts (55), locusts, long rains, crop failures, floods, hail, frost, downpours
+  that did damage, storm surges and landslides. And 15 events translated by hand: the accessions of Genmei, Genshō
+  and Kōken, the move to Heijō-kyō in 710, Shōmu's temple for a great Buddha at Shigaraki (743), the first gold of
+  Mutsu (749), the oracle of Usa against Dōkyō (769), Iji no Azamaro's rising (780), the killing of Fujiwara no
+  Tanetsugu (785), the goryō-e of 863, the pirates of Silla at Hakata (869), the eruptions of Chōkai (871) and Kaimon
+  (874, 885) and the burning of the Daigokuden (876). The same disaster told again of a place in a year is one record
+  ("The annals tell of it 8 times more that year"). What our events of the year or the next or last already tell is
+  left out (19: the Nihon Shoki, the start of the Thirty-Eight Years' War, the smallpox of 735 and 853, the
+  earthquakes of 701, 744, 745, 818, 863, 869 and 878, the epidemic of Iki in 763). Left out on purpose: omens and
+  auspicious signs, eclipses and stars, appointments and rites, fires but the Daigokuden's, and disasters told only
+  in edicts and prayers or as something past. A province is put at its provincial capital (kokufu), roughly, and a
+  circuit at its middle; everything is marked approximate, the months are the lunar months of the annals, and the
+  names are in Hepburn.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

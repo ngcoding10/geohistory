@@ -356,6 +356,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   text on Chinese Wikisource, https://zh.wikisource.org/wiki/高麗史 (public domain; read on 21 December 2026): events
   of 918-1392 in Korea, with English labels made by `tools/goryeosa.py` from the formulas of the sentences or
   translated by hand.
+- **The National Histories of Japan (六國史): Shoku Nihongi, Nihon Kōki, Shoku Nihon Kōki, Nihon Montoku Tennō Jitsuroku
+  and Nihon Sandai Jitsuroku**, the texts on Chinese Wikisource, https://zh.wikisource.org/wiki/六國史 (public domain;
+  read on 21 December 2026): disasters, epidemics and some events of 697-887 in Japan, with English labels made by
+  `tools/rikkokushi.py` from the formulas of the entries or translated by hand.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi and the Goryeo-sa.
