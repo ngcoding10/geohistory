@@ -1603,7 +1603,11 @@ neither say
   the score is a third of the editions, as for the other people. `--thin` does the same for the thinnest
   centuries, before 1000, with the people on 4 to 7 editions, filling each year's caps only as far as the first pass
   left room, and writes `wd_people_thin.json`: 748 births and 1,371 deaths more (Maya kings of Copán, Tang monks,
-  Merovingian saints, Abbasid scholars).
+  Merovingian saints, Abbasid scholars). `--world` takes the people of 1000 to 1600 on 4 to 7 editions whose place
+  is outside Europe, as 79% of the first pass's records of those centuries are European (China had 364 for six
+  centuries): at most 24 births and 24 deaths a year and 8 in one country, written to `wd_people_world.json`
+  (1,069 births and 1,178 deaths: samurai and daimyo, Ottoman poets, Song and Ming officials, Mamluk scholars,
+  kings of Pinya and Ava, an Inca queen at Quito).
 - Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
   China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
   `wd_eras.json` ('tp1j…'): "Meiō era begins in Japan" (July 1492), "Jingtai era begins in Ming China", under

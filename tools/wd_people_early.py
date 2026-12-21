@@ -26,6 +26,11 @@ left out (their dates are tradition, not record), and a description that is only
 
 does the same for the thinnest centuries, before 1000, with the people on 4 to 7 editions, filling each year's caps
 only as far as wd_people_early.json leaves room, and writes tools/curated/added/wd_people_thin.json.
+
+    python3 tools/wd_people_early.py --world [--fetch] [--data data]
+
+takes the people of 1000 to 1600 on 4 to 7 editions whose place is outside Europe (at most 24 births and 24 deaths
+a year, 8 in one country) and writes tools/curated/added/wd_people_world.json.
 """
 import collections
 import json
@@ -45,10 +50,21 @@ CAP_COUNTRY = 12
 # --thin: the people of the thinnest centuries (before 1000) on 4 to 7 editions, filling the same caps a year as far
 # as wd_people_early.json leaves room (written to wd_people_thin.json)
 THIN = '--thin' in sys.argv
+FROM = -10000
 if THIN:
     RAW = os.path.join(CACHE, 'wd_people_thin_raw.json')
     OUT = 'wd_people_thin.json'
     MINSL, MAXSL, UNTIL = 4, 7, 1000
+# --world: the people of 1000 to 1600 on 4 to 7 editions born or dead outside Europe, where the first pass left
+# Asia, Africa and the Americas thin (of its 17,948 records of those years, 79% are European; China has 364)
+WORLD = '--world' in sys.argv
+EUROPE = set('AL AD AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO '
+             'RU SM RS SK SI ES SE CH UA GB VA XK FO GI IM JE GG AX SJ'.split())
+if WORLD:
+    RAW = os.path.join(CACHE, 'wd_people_world_raw.json')
+    OUT = 'wd_people_world.json'
+    MINSL, MAXSL, FROM, UNTIL = 4, 7, 1000, 1600
+    CAP_YEAR, CAP_COUNTRY = 24, 8
 
 
 def slices():
@@ -64,7 +80,7 @@ def slices():
     span(500, 1000, 25)
     span(1000, 1300, 10)
     span(1300, 1600, 5)
-    return [(a, b) for a, b in out if a < UNTIL]
+    return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
 def rows(prop, place, a, b):
@@ -180,6 +196,11 @@ def main():
     from open_data import Modern
     modern = Modern(data)
     qids, names, person_key = ours(data)
+    taken = set()       # people the other two passes write (Wikidata's editions change between fetches)
+    if WORLD:
+        for f in ('wd_people_early.json', 'wd_people_thin.json'):
+            for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', f), encoding='utf-8'))['events']:
+                taken.add('Q' + e['i'][5:])
     picked = {}
     for kind, people in raw['people'].items():
         cand = []
@@ -196,7 +217,7 @@ def main():
                 dt = to_date(val, prec, cal)
                 if dt:
                     break
-            if not dt or dt[0] >= UNTIL:
+            if not dt or dt[0] >= UNTIL or dt[0] < FROM:
                 continue
             cand.append((q, v['sl'], dt, (round(float(m[1]), 3), round(float(m[2]), 3))))
         cand.sort(key=lambda r: (-r[1], int(r[0][1:])))
@@ -209,6 +230,8 @@ def main():
                     per_yc[(e['y'], e.get('mc'))] += 1
         for q, sl, dt, pt in cand:
             mc = modern.near(*pt)
+            if WORLD and (mc in EUROPE or q in taken or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
+                continue        # (an island or a coast of Europe that the country shapes miss)
             if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
             per_y[dt[0]] += 1
