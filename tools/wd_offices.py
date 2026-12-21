@@ -50,6 +50,9 @@ OUT = 'wd_offices.json'
 PREFIX = 'tp1r'
 CAP_YEAR = 30
 CAP_COUNTRY = 10
+# the cap of a year is the world's, and Europe's bishops fill it: outside these regions an office past the cap of the
+# year is kept (the cap of a country still holds), as in tools/wd_early.py
+DENSE = {'Europe', 'North America'}
 AFTER, BEFORE = None, '1600-01-01T00:00:00Z'
 MODERN = '--modern' in sys.argv
 if MODERN:
@@ -78,7 +81,8 @@ DISAMBIG = re.compile(r'\s*\((?:[^()]*\b(?:d\.|died|born|b\.|fl\.|bishop|archbis
 NAME_FIX = {'Muhàmmad': 'Muhammad', 'Abdulmoʻminxon (Ashtarxoniy)': 'Abdul Mumin Khan', 'Fozilbiy': 'Fazil Bi',
             ' de Constantinople': ' of Constantinople', " d'Antioche": ' of Antioch', ' de Jérusalem': ' of Jerusalem',
             ' de Sourmari': ' of Surmari', ' von Tokat': ' of Tokat', 'Cavero von Toledo': 'Cavero de Toledo',
-            'Cyrille ': 'Cyril ', 'Abrame ': 'Abraham '}
+            'Cyrille ': 'Cyril ', 'Abrame ': 'Abraham ', 'Arab ahmed pacha': 'Arab Ahmed Pasha', ' fan Fulda': ' of Fulda',
+            ' aus Bayern': ' of Bavaria', 'Arnolfo vescovo': 'Arnolfo'}
 FRENCH_NUMBER = re.compile(r'\b([IVX]+)(?:er|e)\b')     # "Daniel Ier" -> "Daniel I"
 # a place of its own: a diocese, a religious house or a settlement (the point of a province is its middle)
 OWN_POINT = ['Q665487', 'Q2288631', 'Q44613', 'Q160742', 'Q16970', 'Q486972', 'Q1549591', 'Q515', 'Q3957']
@@ -112,6 +116,10 @@ DROP_TITLES = {'Primate of Poland', 'Syriac Patriarch of Antioch', 'Archbishop o
                'Governor of Rio de la Plata', 'Governor-General of the Philippines', 'Beylerbey of Yemen',
                'Governor General of the Kingdom of Mallorca', 'Lieutenant General of the Kingdom of Majorca'}
 LOC_NAMES = {'Coop of Brussels': 'Brussels', 'Toledo city': 'Toledo', 'Zamora city': 'Zamora'}
+# a place that is the see itself is named as the title names it: "Roman Catholic Diocese of Reval" -> "Reval"
+LOC_SEE = re.compile(r'^(?:(?:Roman |Latin |Ancient |Catholic )+)?(?:Arch)?(?:[Dd]iocese|Bishopric|Prince-Bishopric|'
+                     r'Territorial Abbey) of (.+?)(?: \(historical\))?$')
+SEAT_YEARS['Bishop of Malacca'] = [(1600, 'Malacca', (102.249, 2.196))]     # filed under Singapore (TITLE_LATER)
 # khans that Wikidata files as governors
 NOT_GOVERNOR = re.compile(r'^Governor of (the )?(Golden Horde|Chagatai Khanate|Ilkhanate|Karakhanid Khanate)$')
 if MODERN:
@@ -386,6 +394,12 @@ TITLE_FIX = {'Archbishop of Albi, Castres and Lavaur': 'Bishop of Albi',
              'Bishop of Pamiers, Couserans and Mirepoix': 'Bishop of Pamiers',
              'Bishop of Digne-les-Bains, Riez and Sisteron': 'Bishop of Digne',
              'Bishop of Volodymyr (Włodzimierz) and Brėst': 'Bishop of Volodymyr'}
+# titles Wikidata gives by a see's or a state's name of later times, in any years (the --modern pass has more,
+# MODERN_TITLE), given after the drop rules: the bishops of Malacca are filed under the archdiocese of Singapore
+# (1972), the khans of Bukhara as its governors
+TITLE_LATER = {'Archbishop of Singapore': 'Bishop of Malacca', 'Governor of Bukhara': 'Khan of Bukhara',
+               'Bishop of New Caceres': 'Bishop of Nueva Cáceres',
+               'Bishop of Paraguay and Río de la Plata': 'Bishop of Asunción'}
 
 
 def title_from(root, jur_label):
@@ -456,6 +470,7 @@ def main():
     from open_data import Modern
     from wd_people_early import LEGEND, description
     modern = Modern(data)
+    region = json.load(open(os.path.join(data, 'meta.json'), encoding='utf-8'))['regionOf']
     by_q, by_name, person_key = ours(data)
     names, pl = raw['names'], raw['places']
 
@@ -532,6 +547,11 @@ def main():
         if title in DROP_TITLES or NOT_GOVERNOR.match(title):
             stats['no see, or not the office'] += 1
             continue
+        title = TITLE_LATER.get(title, title)
+        if title == 'Metropolitan Archbishop of Manila':      # a bishopric until 1595
+            title = 'Archbishop of Manila' if MODERN or (dt and dt[0] >= 1595) else 'Bishop of Manila'
+        if title == 'Archbishop of Sucre':                    # La Plata o Charcas, a bishopric until 1609
+            title = ('Archbishop' if dt and dt[0] >= 1609 else 'Bishop') + ' of La Plata o Charcas'
         title = re.sub(r'\s+', ' ', title).strip()
         if MODERN:
             title = MODERN_TITLE.get(title, title)
@@ -600,10 +620,13 @@ def main():
             stats['legendary'] += 1
             continue
         mc = modern.near(lo, la)
-        if per_y[y] >= CAP_YEAR or per_yc[(y, mc)] >= CAP_COUNTRY:
+        if per_yc[(y, mc)] >= CAP_COUNTRY or (per_y[y] >= CAP_YEAR and (not mc or region.get(mc, 'Europe') in DENSE)):
             stats['over the caps'] += 1
             continue
-        per_y[y] += 1
+        if per_y[y] >= CAP_YEAR:
+            stats['kept past the cap of the year, outside Europe and North America'] += 1
+        else:
+            per_y[y] += 1
         per_yc[(y, mc)] += 1
         first.setdefault((person, jur), y)
         ev = {'i': f'{PREFIX}{person[1:]}x{jur[1:]}' + (f'x{pos[1:]}' if again else ''), 'l': f'{name} becomes {title}', 'y': y,
@@ -626,6 +649,9 @@ def main():
             ev['w'] = r['enwiki']
         if loc and not re.fullmatch(r'Q\d+', loc):
             ev['loc'] = LOC_NAMES.get(loc, loc)
+            m = LOC_SEE.match(ev['loc'])
+            if m:
+                ev['loc'] = m[1]
         recs.append(ev)
     # a term before the holder's birth or after their death by every date Wikidata has for them is a wrong year
     # ("Miklós Csáky becomes Bishop of Nitra" in 1501, for a man born in 1698; tools/people_sanity.py)

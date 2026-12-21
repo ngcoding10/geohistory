@@ -599,22 +599,6 @@
    "loc": "Ena"
   },
   {
-   "i": "tp2x1156906",
-   "l": "Iwakuni Castle abandoned",
-   "y": 1615,
-   "t": "other",
-   "s": 5,
-   "src": "https://www.wikidata.org/wiki/Q1156906",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Fortification. Wikidata gives 1615 as the date it ended (dissolved, abolished or demolished).",
-   "lo": 132.174,
-   "la": 34.175,
-   "mc": "JP",
-   "loc": "Iwakuni",
-   "w": "Iwakuni Castle"
-  },
-  {
    "i": "tp2x11589569",
    "l": "Kamioka Castle abandoned",
    "y": 1615,
@@ -2337,21 +2321,6 @@
    "mc": "DE",
    "loc": "Lörrach",
    "w": "Rötteln Castle"
-  },
-  {
-   "i": "tp2x5776843",
-   "l": "Mudejar collegiate church of Santa María del Pilar ends",
-   "y": 1681,
-   "t": "religion",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5776843",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Former building in Zaragoza. Wikidata gives 1681 as the date it ended (dissolved, abolished or demolished).",
-   "lo": -0.878,
-   "la": 41.657,
-   "mc": "ES",
-   "loc": "Zaragoza"
   },
   {
    "i": "tp2x767948",

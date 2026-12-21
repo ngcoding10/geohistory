@@ -1453,7 +1453,8 @@ neither say
   country music, poetry, comics, animation, radio, architecture, baseball, football, golf, chess, aviation,
   rail transport, archaeology, paleontology: `DUMP_KIND` in the tool names each and the kind it is read as).
   A year takes at most 1,000 of these records (the articles in turn, those on the map first), and a crash or a
-  hijacking in an aviation or rail article is a disaster or an attack, not science.
+  hijacking in an aviation or rail article is a disaster or an attack, not science. A line of a baseball
+  article that names no place goes at the town of the first club it names ("the Louisville Colonels").
   `tools/topic_years.py` (run with `python3 -I`) keeps the dated lines of their lists, not those under births,
   deaths, anniversaries or references, nor lines under another dated line, nor lines that link no article, and writes them to
   `tools/curated/added/topic_pages.json` (past 30 MB on to `topic_pages_2.json`; 99,590 records);
@@ -1576,6 +1577,26 @@ neither say
   Left out: those the catalogue marks false or doubtful (3), and 97 that our events already have (an earthquake or
   tsunami within 300 km of the same date; before 1000, whose sources often differ on the year and the day, of a
   year either side), and the Sparta earthquake, which it dates to 469 BC and our events to 464 BC.
+- Roman inscriptions dated to a year: `tools/edh_inscriptions.py` (run with `python3 -I`) reads the inscriptions
+  table of the Epigraphic Database Heidelberg (EDH; open data, CC BY-SA 4.0, edh_data_text.csv) and writes
+  `edh_inscriptions.json` ('tp1h…'): of its 82,450 inscriptions, the 3,529 it dates to one year (by the consuls of
+  the year or an emperor's titles; 529 to the day) and the 1,127 it dates to one of two years (an emperor's year of
+  tribunician power began on 10 December; those are shown at the first year, as approximate), at the place where
+  each was found. 3,905 records, mostly of AD 100 to 300 (2,764), in the provinces from Britain to Syria and Africa:
+  741 milestones, 162 building works ("Baths restored at Micia under Septimius Severus", "Road cut through the
+  mountains at Golubac under Claudius"; the building and the verb found in the Latin text, "built" or "restored"
+  as the first verb has it: the Colosseum's text of 79 or 80, recut when it was restored in the 5th century, says
+  "built"), 358 other building inscriptions, 623 dedications to named gods ("Altar to Jupiter Optimus Maximus and
+  Juno Regina at Aquincum") and 370 votive inscriptions whose god the rules do not find, 325 honours to emperors
+  and 411 to others, 144 military diplomas (with the province's army where the text names it), 82 laws, decrees,
+  letters and pacts of hospitality or patronage ("Letter of Titus found at Munigua"), 57 boundary stones, 304 dated
+  epitaphs, 78 lists and 250 others. An emperor is named only when the text names him and he reigned that year (a
+  table of the emperors to 476 with the Gallic ones: a milestone of 262 in Spain is of Postumus); two named in one
+  text only when they ruled together all that year (1,426 labels name one). The description quotes the start of
+  the text as EDH edits it and links its page. Several of one kind, place and year are one record (276 merged).
+  Left out: owners' and makers' marks, labels and acclamations (197), those without a point (264) or a place name
+  (11), and three others. They are minor records (s 1); our events had no inscriptions before. A few repeat a
+  Wikidata building ("Building inscription of Vespasian at Brixia" and "Capitolium built", 73).
 - Ancient Olympic Games: `tools/ancient_olympics.py` (run with `python3 -I`) reads Wikipedia's "List of ancient
   Olympic victors" (REST HTML, fetched with `tools/context/fetch_pages.py`) and writes `ancient_olympics.json`
   ('tp1o…'): one record for each Olympiad the list names a victor of, 776 BC to AD 385 (271 Games, 1,004 victors),
@@ -1605,8 +1626,11 @@ neither say
   north and east for a place on fewer than 10 editions (Wikidata has Russian villages "founded" in AD 2 to 70,
   centuries typed as years), items our events already have (by Wikidata item, by English Wikipedia title within ten
   years, or by name within five), and a second item of one name and year. At most 50 inceptions a year (12 in one of
-  today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first:
-  18,474 and 8,809 records. A building whose name many towns share (a church named for its saint, "Stadtkirche",
+  today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first; but
+  the cap of a year is the world's, and Europe's best-known items filled it (a temple in Japan on 2 or 3 editions
+  lost its place to a church in Germany on 5), so outside Europe an item past the cap of the year is kept too, the
+  cap of its country still holding: 18,745 and 8,809 records (271 of them past the cap, 222 in East Asia, most of
+  them temples and castles of Japan in the 1500s). A building whose name many towns share (a church named for its saint, "Stadtkirche",
   "Kloster") gets its town in brackets: "Marienkirche (Lödla) first mentioned in writing". The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
   bots wrote stubs of most villages of Central and Eastern Europe in a score of wikis (a Slovak village on 25
@@ -1718,7 +1742,14 @@ neither say
   Aquileia" and "Patriarch of Patriarchate of Aquileia") is told once, under the office's own. A name's
   disambiguation ("Rudolph, Count of Montfort-Feldkirch (d.1334)", "Vicente (obispo de Huesca)") is left off, and
   French ordinals are put in English ("Jean Ier" -> "Jean I"). At most 30 a year, the best known first, and 10 in one of
-  today's countries: 10,578 records (9,869 church offices, 709 civic), mostly of the 13th to 16th centuries, from
+  today's countries; but the cap of a year is the world's and Europe's bishops filled it, so outside Europe and North
+  America an office past the cap of the year is kept, the cap of its country still holding (31, all of the 1500s:
+  the bishops of Cartagena de Indias, Coro, Goa, Cochin, Macau and São Tomé, the governors of Venezuela and
+  Guatemala). A title that Wikidata gives in a later form is put in the form of the time ("Archbishop of Singapore"
+  -> "Bishop of Malacca", "Governor of Bukhara" -> "Khan of Bukhara", "Archbishop of Sucre" -> "Bishop of La Plata o
+  Charcas", Manila a bishopric until 1595), and a place that is the see itself is named as the title names it
+  ("Roman Catholic Diocese of Reval" -> "Reval"): 10,609 records (9,895 church offices, 714 civic), mostly of the
+  13th to 16th centuries, from
   Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
   the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
   a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year. A term that starts before the
@@ -1762,16 +1793,38 @@ neither say
   city timelines tell) are left out (49): 4,261 records in 1,132 towns. The inventory records surviving documents: France holds 40% of it,
   eastern Europe is thin and Moscow and Constantinople are absent, so the map shows where plague was written down,
   not all of where it was. The score is 1, 2 for the Black Death.
+- Famines, epidemics, locusts, great floods and droughts in China, 1368 to 1911: `tools/reaches_china.py` (run with
+  `python3 -I`) reads the REACHES Chinese Historical Climate Database (Wang and others, Scientific Data, 2018),
+  which codes the 148,132 records of weather and its effects that Zhang De'er's Compendium of Chinese Meteorological
+  Records of the Last 3,000 Years quotes from local gazetteers, official histories and private notes, each at a
+  county of 1987 or, for a report about a whole province, at its capital. NOAA's World Data Service for
+  Paleoclimatology keeps it, free to download and use, citing the study. The tool writes `reaches_china.json`
+  ('tp2c…'): one disaster record per province and year with famine, locusts in 2 counties or more, great floods or a
+  great drought (the heavy degree of the codes: 大水, 大旱 …) in 3 or more, or a flood from the sea, and one epidemic
+  record per province and year with an epidemic. 8,832 records: 6,669 disasters ("Great famine and locusts in
+  Henan", 1640) and 2,163 epidemics (58 of them smallpox, 27 plague, 23 cholera, 22 malaria and 19 dysentery by the
+  words of the texts, where one disease is the most reported); 1,582 are of the 1700s, when our events had about 400
+  for East Asia. 2,086 are of one county (with the title of the source in Chinese and, for 774, the day) and 6,746
+  of several (at the county nearest their middle, as approximate places). The description gives each kind with its
+  counties by today's names (from Wikidata's county items, matched by name in traditional or simplified characters
+  at the county's point: 96% of the counties) and what the same records add: people eating one another (in 453
+  records; Henan in 1640 has famine in 73 counties and cannibalism in 63), deaths, flight, the sale of people,
+  relief and remitted taxes. A record that a hazard did not happen is not counted. The great famines stand out
+  (1528, 1615, 1640 to 1641, 1786, 1877), but the database follows the surviving texts, thin before 1500 and in the
+  west: the number of counties measures the records as much as the disaster. Our events had 27 records of such
+  disasters in China in these years.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
   422). The Wikidata passes above take them with `--modern`, under the same rules and caps unless said here, and the
   records count the city timelines and "YEAR in COUNTRY" articles as ours (an event they already name is left out):
-  `wd_early.py --modern` writes `wd_modern_built.json` ('tp2b…': 9,741 buildings, towns, districts and
+  `wd_early.py --modern` writes `wd_modern_built.json` ('tp2b…': 10,975 buildings, towns, districts and
   organisations, "Amalienborg built", "Piscataway founded", "Arkhangelsk Governorate established", and the villages
-  of Ukraine, Russia and Romania "first recorded" as the steppe and Siberia were settled), `wd_modern_mentions.json`
-  ('tp2m…': 2,591 first written mentions, most of them villages of Russia and Bohemia) and `wd_modern_ends.json`
-  ('tp2x…': 584: the abbeys of the Josephine and French revolutionary dissolutions, the voivodeships abolished in
+  of Ukraine, Russia and Romania "first recorded" as the steppe and Siberia were settled; outside Europe and North
+  America an item past the cap of the year is kept, as before 1600, which added 1,244: 621 in East Asia, most of
+  them temples and shrines of Japan and monasteries of Tibet, 274 in Latin America, 118 in South Asia, 102 in
+  Southeast Asia and 76 in the Middle East), `wd_modern_mentions.json` ('tp2m…': 2,592 first written mentions, most
+  of them villages of Russia and Bohemia) and `wd_modern_ends.json` ('tp2x…': 582: the abbeys of the Josephine and French revolutionary dissolutions, the voivodeships abolished in
   the partitions of Poland, Japanese domains, abandoned forts); an archaeological site "first used" after 1600 (a
   wreck) is left out. `wd_early_events.py --modern` writes `wd_modern_events.json` ('tp2e…': 517 events on one or
   two editions: 166 battles, the Swedish Riksdag and Polish Sejm sessions named by kind, "Extraordinary Sejm of 1654
@@ -1804,6 +1857,18 @@ neither say
   "Bishop of Ayacucho" -> "Bishop of Huamanga"), and offices that were then only a title or that Wikidata files
   wrongly (the Latin patriarchs of Constantinople and Antioch, a viceroyalty of the Caucasus) are left out. Wikidata
   files the khans of Bukhara and the kings of Champasak as governors; they are told as khans and kings.
+- Witchcraft accusations in Scotland, 1563 to 1736: `tools/wd_witch_trials.py` reads from Wikidata (CC0) the 3,215
+  people accused of witchcraft whom the Survey of Scottish Witchcraft (Goodare, Martin, Miller and Yeoman, University
+  of Edinburgh, 2003) lists, as the University put them on Wikidata in 2019: the Survey's reference (P4478), the place
+  each lived (P551) and the steps of the case (P793: the witchcraft investigation and its date; capital punishment as
+  the manner of death where the Survey records an execution). It groups them by the place they lived and the year
+  their case began and writes `wd_witch_trials.json` ('tp2j…', under violence, like the witch trials our events
+  already had): 1,392 records, 919 of one person ("Witchcraft investigation of Malye Fynnie at Blair", 1 May 1597)
+  and 473 of more ("52 people accused of witchcraft at Haddington", 1591, the trials that began at North Berwick),
+  with the names (up to eight), how many were women, and the 231 the Survey records as executed (it has the outcome
+  of only some cases, so the text says "recorded as executed"). Left out: 79 people with no place with a point,
+  17 with no date, and one already in the people files. Our events named only a handful of Scottish witch trials
+  before (the Witchcraft Act of 1563, North Berwick, the hunt of 1597, Forfar).
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

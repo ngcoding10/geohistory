@@ -31332,6 +31332,21 @@
    "w": "Clough Castle"
   },
   {
+   "i": "tp1b11487413",
+   "l": "Miroku-ji Temple built",
+   "y": 1000,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11487413",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Tendai sect dedicated to Maitreya in Himeji, Japan. Wikidata gives 1000 as the date it was built.",
+   "lo": 134.663,
+   "la": 34.936,
+   "mc": "JP",
+   "loc": "Himeji"
+  },
+  {
    "i": "tp1b115816204",
    "l": "Panagia tou Kastrou built",
    "y": 1000,
@@ -31615,6 +31630,22 @@
    "w": "Chōhō-ji (Kainan)"
   },
   {
+   "i": "tp1b3346706",
+   "l": "Nyoirin-ji Temple built",
+   "y": 1000,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3346706",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Chiba Prefecture, Japan. Wikidata gives 1000 as the date it was built.",
+   "lo": 140.25,
+   "la": 35.445,
+   "mc": "JP",
+   "loc": "Mobara",
+   "w": "Nyoirin-ji"
+  },
+  {
    "i": "tp1b3563129",
    "l": "Vorotnavank founded",
    "y": 1000,
@@ -31816,6 +31847,21 @@
    "mc": "DE",
    "loc": "Neusäß",
    "w": "Neusäß"
+  },
+  {
+   "i": "tp1b55537221",
+   "l": "Minami Shingū-sha built",
+   "y": 1000,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q55537221",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Jingū, Japan. Wikidata gives 1000 as the date it was built.",
+   "lo": 136.91,
+   "la": 35.123,
+   "mc": "JP",
+   "loc": "Jingū"
   },
   {
    "i": "tp1b676407",
@@ -58352,6 +58398,21 @@
    "w": "Fjære Church"
   },
   {
+   "i": "tp1b1069017",
+   "l": "Chekha founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1069017",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Monastery in Zhaxigang, Maizhokunggar County, Lhasa, Tibet, China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 91.897,
+   "la": 29.798,
+   "mc": "CN",
+   "loc": "Maizhokunggar County"
+  },
+  {
    "i": "tp1b1127580",
    "l": "Spynie Palace built",
    "y": 1150,
@@ -58448,6 +58509,21 @@
    "w": "Drigung Monastery"
   },
   {
+   "i": "tp1b1261131",
+   "l": "Druk Jangchub Choling founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1261131",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 90.826,
+   "la": 29.518,
+   "mc": "CN",
+   "loc": "Qüxü County"
+  },
+  {
    "i": "tp1b133650",
    "l": "Beihai Park built",
    "y": 1150,
@@ -58462,6 +58538,21 @@
    "mc": "CN",
    "loc": "Shichahai Subdistrict",
    "w": "Beihai Park"
+  },
+  {
+   "i": "tp1b1455449",
+   "l": "Lo Monastery founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1455449",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Monastery in Tanggar, Dagzê district, Lhasa, Tibet, China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 91.603,
+   "la": 29.911,
+   "mc": "CN",
+   "loc": "Dagzê District"
   },
   {
    "i": "tp1b147292",
@@ -58510,6 +58601,21 @@
    "mc": "NO",
    "loc": "Lillesand",
    "w": "Vestre Moland Church"
+  },
+  {
+   "i": "tp1b1565880",
+   "l": "Shusaiji Temple founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1565880",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist nunnery in Caina, Qüxü County, Lhasa, Tibet, China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 91.026,
+   "la": 29.449,
+   "mc": "CN",
+   "loc": "Caina town"
   },
   {
    "i": "tp1b1659486",
@@ -58672,6 +58778,21 @@
    "w": "Bouchout Castle"
   },
   {
+   "i": "tp1b20510344",
+   "l": "Kaptavank founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q20510344",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Cultural heritage monument of Armenia. Wikidata gives 1150 as the date it was founded.",
+   "lo": 45.311,
+   "la": 40.883,
+   "mc": "AM",
+   "loc": "Chinchin"
+  },
+  {
    "i": "tp1b209842",
    "l": "University of Paris founded",
    "y": 1150,
@@ -58688,6 +58809,21 @@
    "w": "University of Paris"
   },
   {
+   "i": "tp1b2135689",
+   "l": "Rechung Puk founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q2135689",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 91.676,
+   "la": 29.032,
+   "mc": "CN",
+   "loc": "Nedong District"
+  },
+  {
    "i": "tp1b2322596",
    "l": "Church of St. Peter at Poříčí built",
    "y": 1150,
@@ -58702,6 +58838,22 @@
    "mc": "CZ",
    "loc": "New Town",
    "w": "Church of St. Peter at Poříčí (Prague)"
+  },
+  {
+   "i": "tp1b2388149",
+   "l": "Taklung Monastery founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q2388149",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Taklung, China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 91.222,
+   "la": 30.156,
+   "mc": "CN",
+   "loc": "Lhünzhub County",
+   "w": "Taklung Monastery"
   },
   {
    "i": "tp1b2564303",
@@ -59002,6 +59154,22 @@
    "mc": "PS",
    "loc": "Jerusalem",
    "w": "Chapel of the Ascension"
+  },
+  {
+   "i": "tp1b7797126",
+   "l": "Thrangu Monastery founded",
+   "y": 1150,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q7797126",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Thrangu Monastery, China. Wikidata gives 1150 as the date it was founded.",
+   "lo": 97.017,
+   "la": 32.958,
+   "mc": "CN",
+   "loc": "Yushu City",
+   "w": "Thrangu Monastery"
   },
   {
    "i": "tp1b819531",
@@ -67395,6 +67563,36 @@
    "w": "Co-Cathedral of Santa Maria Assunta (Giovinazzo)"
   },
   {
+   "i": "tp1b112107604",
+   "l": "Shuko-in built",
+   "y": 1180,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q112107604",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Minami-ku, Saitama, Japan. Wikidata gives 1180 as the date it was built.",
+   "lo": 139.677,
+   "la": 35.856,
+   "mc": "JP",
+   "loc": "Minami-ku"
+  },
+  {
+   "i": "tp1b11404274",
+   "l": "Kitano Tenman Shrine built",
+   "y": 1180,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11404274",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Kitano-chō, Japan. Wikidata gives 1180 as the date it was built.",
+   "lo": 135.19,
+   "la": 34.702,
+   "mc": "JP",
+   "loc": "Kitano-chō"
+  },
+  {
    "i": "tp1b11411370",
    "l": "Koga Castle built",
    "y": 1180,
@@ -67409,6 +67607,52 @@
    "mc": "JP",
    "loc": "Koga",
    "w": "Koga Castle"
+  },
+  {
+   "i": "tp1b11430753",
+   "l": "Tamagawa Sengen Shrine built",
+   "y": 1180,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11430753",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives about 1180 as the date it was built.",
+   "lo": 139.669,
+   "la": 35.587,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Den'en Chōfu"
+  },
+  {
+   "i": "tp1b11447897",
+   "l": "Koyasu Shrine built",
+   "y": 1180,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11447897",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Narashino, Chiba, Japan. Wikidata gives 1180 as the date it was built.",
+   "lo": 140.033,
+   "la": 35.689,
+   "mc": "JP",
+   "loc": "Narashino"
+  },
+  {
+   "i": "tp1b11566667",
+   "l": "Seto Shrine built",
+   "y": 1180,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11566667",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Kanagawa Prefecture, Japan. Wikidata gives 1180 as the date it was built.",
+   "lo": 139.622,
+   "la": 35.333,
+   "mc": "JP",
+   "loc": "Seto"
   },
   {
    "i": "tp1b11991157",
@@ -71400,6 +71644,22 @@
    "w": "St Julien's Church, Southampton"
   },
   {
+   "i": "tp1b54152972",
+   "l": "Manpuku-ji Temple built",
+   "y": 1190,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q54152972",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Three Sages of the West in Minami-Magome, Japan. Wikidata gives about 1190 as the date it was built.",
+   "lo": 139.714,
+   "la": 35.59,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Minami-Magome"
+  },
+  {
    "i": "tp1b579331",
    "l": "Hassan Tower built",
    "y": 1190,
@@ -71558,6 +71818,21 @@
    "mc": "DE",
    "loc": "Ebern",
    "w": "Rotenhan Castle"
+  },
+  {
+   "i": "tp1b97191959",
+   "l": "Myōon-ji Temple built",
+   "y": 1190,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97191959",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1190 as the date it was built.",
+   "lo": 139.88,
+   "la": 35.693,
+   "mc": "JP",
+   "loc": "Ichinoe"
   },
   {
    "i": "tp1b11456882",
@@ -74141,6 +74416,53 @@
    "w": "Dypvåg Church"
   },
   {
+   "i": "tp1b11388492",
+   "l": "Kōsen-ji Temple built",
+   "y": 1200,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11388492",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kusatsu, Gunma. Wikidata gives 1200 as the date it was built.",
+   "lo": 138.595,
+   "la": 36.622,
+   "mc": "JP",
+   "loc": "Kusatsu"
+  },
+  {
+   "i": "tp1b11441893",
+   "l": "Daigan-ji Temple built",
+   "y": 1200,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11441893",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Kōyasan Shingon-shū sect dedicated to Benzaiten in Hatsukaichi, Japan. Wikidata gives about 1200 as the date it was built.",
+   "lo": 132.318,
+   "la": 34.295,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Hatsukaichi"
+  },
+  {
+   "i": "tp1b11616557",
+   "l": "Wakasa Oniga Castle built",
+   "y": 1200,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11616557",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Castle ruins in Tottori, Japan. Wikidata gives 1200 as the date it was built.",
+   "lo": 134.398,
+   "la": 35.337,
+   "mc": "JP",
+   "loc": "Wakasa",
+   "w": "Wakasa Oniga Castle"
+  },
+  {
    "i": "tp1b12011739",
    "l": "Ænes Church built",
    "y": 1200,
@@ -74865,6 +75187,36 @@
    "la": 55.023,
    "loc": "Bornholm regional municipality",
    "w": "St. Paul's Church, Bornholm"
+  },
+  {
+   "i": "tp1b863420",
+   "l": "Bimdo Gönchen founded",
+   "y": 1200,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q863420",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bimdo Gönchen, in Xunhua Salar Autonomous County. Wikidata gives 1200 as the date it was founded.",
+   "lo": 102.341,
+   "la": 35.728,
+   "mc": "CN",
+   "loc": "Xunhua Salar Autonomous County"
+  },
+  {
+   "i": "tp1b97203447",
+   "l": "Hikawa Shrine built",
+   "y": 1200,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97203447",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Toneri, Adachi-ku. Wikidata gives 1200 as the date it was built.",
+   "lo": 139.769,
+   "la": 35.813,
+   "mc": "JP",
+   "loc": "Toneri"
   },
   {
    "i": "tp1b1006408",
@@ -84499,6 +84851,21 @@
    "la": 49.976,
    "mc": "UA",
    "loc": "Vyshneve"
+  },
+  {
+   "i": "tp1b43594281",
+   "l": "Saikō-ji Temple built",
+   "y": 1225,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q43594281",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Yotsugi, Katsushika city, Tokyo, Japan. Wikidata gives 1225 as the date it was built.",
+   "lo": 139.834,
+   "la": 35.734,
+   "mc": "JP",
+   "loc": "Yotsugi"
   },
   {
    "i": "tp1b4417496",
@@ -95566,6 +95933,21 @@
    "w": "Ogna Church"
   },
   {
+   "i": "tp1b17239362",
+   "l": "Ennō-ji Temple built",
+   "y": 1250,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q17239362",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Rinzai school sect dedicated to Enma in Yamanouchi, Japan. Wikidata gives 1250 as the date it was built.",
+   "lo": 139.553,
+   "la": 35.33,
+   "mc": "JP",
+   "loc": "Yamanouchi"
+  },
+  {
    "i": "tp1b1936010",
    "l": "Milštejn Castle built",
    "y": 1250,
@@ -95612,6 +95994,22 @@
    "mc": "NO",
    "loc": "Odda Municipality",
    "w": "Røldal Stave Church"
+  },
+  {
+   "i": "tp1b22119024",
+   "l": "Shōman-ji Temple built",
+   "y": 1250,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q22119024",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Okazaki, Aichi, Japan. Wikidata gives about 1250 as the date it was built.",
+   "lo": 137.155,
+   "la": 34.919,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Harisaki-chō"
   },
   {
    "i": "tp1b2241506",
@@ -100142,6 +100540,22 @@
    "w": "Myōhon-ji"
   },
   {
+   "i": "tp1b11653206",
+   "l": "Naganuma castle(rikuo) built",
+   "y": 1260,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11653206",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Castle in Naganuma, Sukugawa, Fukushima Prefecture, Japan. Wikidata gives 1260 as the date it was built.",
+   "lo": 140.211,
+   "la": 37.293,
+   "mc": "JP",
+   "loc": "Naganuma",
+   "w": "Naganuma Castle"
+  },
+  {
    "i": "tp1b12029899",
    "l": "Commandry of the Knights of Malta in Český Dub founded",
    "y": 1260,
@@ -100420,6 +100834,21 @@
    "loc": "Castelgerundo"
   },
   {
+   "i": "tp1b29408146",
+   "l": "Hongokuji Temple built",
+   "y": 1260,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q29408146",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect in Minobu, Japan. Wikidata gives 1260 as the date it was built.",
+   "lo": 138.441,
+   "la": 35.414,
+   "mc": "JP",
+   "loc": "Minobu"
+  },
+  {
    "i": "tp1b2942549",
    "l": "Atri Cathedral built",
    "y": 1260,
@@ -100466,6 +100895,21 @@
    "mc": "FR",
    "loc": "Ottrott",
    "w": "Château du Birkenfels"
+  },
+  {
+   "i": "tp1b30932460",
+   "l": "Jōryū-ji Temple built",
+   "y": 1260,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30932460",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Yokohama, Japan. Wikidata gives 1260 as the date it was built.",
+   "lo": 139.631,
+   "la": 35.474,
+   "mc": "JP",
+   "loc": "Kanagawa-ku"
   },
   {
    "i": "tp1b3451662",
@@ -100795,6 +101239,21 @@
    "la": 47.588,
    "mc": "CH",
    "loc": "Rickenbach"
+  },
+  {
+   "i": "tp1b97202023",
+   "l": "Shōsen-ji Temple built",
+   "y": 1260,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97202023",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Adachi, Tokyo. Wikidata gives 1260 as the date it was built.",
+   "lo": 139.801,
+   "la": 35.75,
+   "mc": "JP",
+   "loc": "Senju"
   },
   {
    "i": "tp1b491922",
@@ -104128,6 +104587,21 @@
    "la": 49.992,
    "ya": 1,
    "mc": "CZ"
+  },
+  {
+   "i": "tp1b10566716",
+   "l": "Gaotang Zhou established",
+   "y": 1270,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q10566716",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Historical administrative division of China. Wikidata gives 1270 as the date it was established.",
+   "lo": 116.268,
+   "la": 36.854,
+   "mc": "CN",
+   "loc": "Gaotang Zhou"
   },
   {
    "i": "tp1b12060577",
@@ -117330,6 +117804,36 @@
    "w": "Bønsnes Church"
   },
   {
+   "i": "tp1b11495049",
+   "l": "Jiun-ji Temple built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11495049",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Rinzai school sect dedicated to Eleven-Faced Avalokiteśvara in Shimosuwa, Japan. Wikidata gives 1300 as the date it was built.",
+   "lo": 138.084,
+   "la": 36.083,
+   "mc": "JP",
+   "loc": "Shimosuwa"
+  },
+  {
+   "i": "tp1b11635471",
+   "l": "Akagi Shrine built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11635471",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1300 as the date it was built.",
+   "lo": 139.736,
+   "la": 35.705,
+   "mc": "JP",
+   "loc": "Akagi-Motomachi"
+  },
+  {
    "i": "tp1b1256194",
    "l": "Santa Maria Assunta dei Pignatelli built",
    "y": 1300,
@@ -117570,6 +118074,36 @@
    "w": "Aarwangen Castle"
   },
   {
+   "i": "tp1b29408047",
+   "l": "Renshō-ji Temple built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q29408047",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kosuge, Katsushika-ku. Wikidata gives 1300 as the date it was built.",
+   "lo": 139.825,
+   "la": 35.757,
+   "mc": "JP",
+   "loc": "Kosuge"
+  },
+  {
+   "i": "tp1b30527307",
+   "l": "Ashkelon mosque built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30527307",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Ashkelon mosque, in Ashkelon. Wikidata gives 1300 as the date it was built.",
+   "lo": 34.586,
+   "la": 31.669,
+   "mc": "IL",
+   "loc": "Ashkelon"
+  },
+  {
    "i": "tp1b335454",
    "l": "Babchyntsi first recorded",
    "y": 1300,
@@ -117663,6 +118197,21 @@
    "mc": "GB",
    "loc": "City of Edinburgh",
    "w": "Craigmillar Castle"
+  },
+  {
+   "i": "tp1b43593724",
+   "l": "Shutara-ji Temple built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q43593724",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect in Shirosato, Japan. Wikidata gives 1300 as the date it was built.",
+   "lo": 140.285,
+   "la": 36.475,
+   "mc": "JP",
+   "loc": "Shirosato"
   },
   {
    "i": "tp1b4505176",
@@ -117981,6 +118530,21 @@
    "mc": "SK",
    "loc": "Lietava",
    "w": "Lietava, Slovakia"
+  },
+  {
+   "i": "tp1b98539344",
+   "l": "Miedu bridge built",
+   "y": 1300,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q98539344",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Suzhou, People's Republic of China. Wikidata gives 1300 as the date it was built.",
+   "lo": 120.642,
+   "la": 31.291,
+   "mc": "CN",
+   "loc": "Gusu District"
   },
   {
    "i": "tp1b991606",
@@ -125340,6 +125904,21 @@
    "loc": "Nakano"
   },
   {
+   "i": "tp1b100533870",
+   "l": "Kaion-ji Temple built",
+   "y": 1320,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q100533870",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Tokoname, Aichi, Japan. Wikidata gives 1320 as the date it was built.",
+   "lo": 136.825,
+   "la": 34.937,
+   "mc": "JP",
+   "loc": "Ōno-chō, Tokoname"
+  },
+  {
    "i": "tp1b1046517",
    "l": "Slavec established",
    "y": 1320,
@@ -130043,6 +130622,21 @@
    "loc": "Stráž"
   },
   {
+   "i": "tp1b105658455",
+   "l": "Kakuo-ji Temple built",
+   "y": 1330,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q105658455",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Kakuo-ji Temple, in Fusō-chō. Wikidata gives 1330 as the date it was built.",
+   "lo": 136.922,
+   "la": 35.353,
+   "mc": "JP",
+   "loc": "Fusō-chō"
+  },
+  {
    "i": "tp1b1059560",
    "l": "San Gottardo in Corte Church built",
    "y": 1330,
@@ -130134,6 +130728,22 @@
    "la": 59.817,
    "mc": "SE",
    "loc": "Vätö socken"
+  },
+  {
+   "i": "tp1b11513696",
+   "l": "Kasukabe Hachiman Shrine built",
+   "y": 1330,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11513696",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Kasukabe, Japan. Wikidata gives about 1330 as the date it was built.",
+   "lo": 139.742,
+   "la": 35.981,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Kasukabe"
   },
   {
    "i": "tp1b11737356",
@@ -130680,6 +131290,22 @@
    "mc": "FR",
    "loc": "Andlau",
    "w": "Château d'Andlau"
+  },
+  {
+   "i": "tp1b85882834",
+   "l": "Zenkyo-an built",
+   "y": 1330,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q85882834",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Zenkyo-an, in Higashiyama-ku. Wikidata gives about 1330 as the date it was built.",
+   "lo": 135.773,
+   "la": 34.999,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Higashiyama-ku"
   },
   {
    "i": "tp1b866621",
@@ -140007,6 +140633,21 @@
    "w": "Bely, Tver Oblast"
   },
   {
+   "i": "tp1b11654085",
+   "l": "Chōen-ji Temple built",
+   "y": 1350,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11654085",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Amagasaki, Japan. Wikidata gives 1350 as the date it was built.",
+   "lo": 135.412,
+   "la": 34.718,
+   "mc": "JP",
+   "loc": "Amagasaki"
+  },
+  {
    "i": "tp1b12029530",
    "l": "Klášter augustiniánů kanovníků founded",
    "y": 1350,
@@ -140051,6 +140692,22 @@
    "mc": "GB",
    "loc": "Cambridge",
    "w": "Trinity Hall, Cambridge"
+  },
+  {
+   "i": "tp1b126083155",
+   "l": "Sensho-ji Temple built",
+   "y": 1350,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q126083155",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Kariya, Aichi, Japan. Wikidata gives about 1350 as the date it was built.",
+   "lo": 137.036,
+   "la": 35.04,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Higashizakai-chō"
   },
   {
    "i": "tp1b15196115",
@@ -140459,6 +141116,21 @@
    "w": "Al-Attar Mosque"
   },
   {
+   "i": "tp1b48760008",
+   "l": "Jiun-ji Temple built",
+   "y": 1350,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q48760008",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Myōshin-ji sect sect dedicated to Thousand-Armed Thousand-Eyed Avalokiteśvara in Chita, Japan. Wikidata gives 1350 as the date it was built.",
+   "lo": 136.867,
+   "la": 34.967,
+   "mc": "JP",
+   "loc": "Chita"
+  },
+  {
    "i": "tp1b5050365",
    "l": "Castle of Amieira do Tejo built",
    "y": 1350,
@@ -140634,6 +141306,22 @@
    "w": "Nenang Monastery"
   },
   {
+   "i": "tp1b7235327",
+   "l": "Pottery Mound founded",
+   "y": 1350,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q7235327",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "1350-1500 pueblo on the bank of the Rio Puerco, west of Los Lunas, New Mexico. Wikidata gives 1350 as the date it was founded.",
+   "lo": -106.979,
+   "la": 34.776,
+   "mc": "US",
+   "loc": "Pottery Mound",
+   "w": "Pottery Mound"
+  },
+  {
    "i": "tp1b752037",
    "l": "Căpruța first recorded",
    "y": 1350,
@@ -140724,6 +141412,21 @@
    "la": 53.584,
    "mc": "PL",
    "loc": "Olsztynek"
+  },
+  {
+   "i": "tp1b97310744",
+   "l": "Kongō-ji Temple built",
+   "y": 1350,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97310744",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Nakano-ku, Tokyo. Wikidata gives 1350 as the date it was built.",
+   "lo": 139.68,
+   "la": 35.713,
+   "mc": "JP",
+   "loc": "Nakano"
   },
   {
    "i": "tp1b3508950",
@@ -144403,6 +145106,36 @@
    "mc": "PL",
    "loc": "Kochłowice",
    "w": "Kochłowice, Ruda Śląska"
+  },
+  {
+   "i": "tp1b115684614",
+   "l": "Seigan-ji built",
+   "y": 1360,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q115684614",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Nishi-ku, Saitama, Japan. Wikidata gives 1360 as the date it was built.",
+   "lo": 139.583,
+   "la": 35.936,
+   "mc": "JP",
+   "loc": "Nishi-ku"
+  },
+  {
+   "i": "tp1b11621758",
+   "l": "Rengyō-ji Temple built",
+   "y": 1360,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11621758",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shimotsuke, Tochigi. Wikidata gives 1360 as the date it was built.",
+   "lo": 139.847,
+   "la": 36.385,
+   "mc": "JP",
+   "loc": "Shimotsuke"
   },
   {
    "i": "tp1b11746540",
@@ -153282,6 +154015,36 @@
    "la": 46.38,
    "mc": "RO",
    "loc": "Macea"
+  },
+  {
+   "i": "tp1b11653344",
+   "l": "Chōgen-ji Temple built",
+   "y": 1380,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11653344",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Obama, Fukui. Wikidata gives 1380 as the date it was built.",
+   "lo": 135.744,
+   "la": 35.494,
+   "mc": "JP",
+   "loc": "Obama"
+  },
+  {
+   "i": "tp1b11657424",
+   "l": "Amida-ji Temple built",
+   "y": 1380,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11657424",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1380 as the date it was built.",
+   "lo": 139.651,
+   "la": 35.74,
+   "mc": "JP",
+   "loc": "Nerima"
   },
   {
    "i": "tp1b11677239",
@@ -162803,6 +163566,21 @@
    "loc": "Sånga socken"
   },
   {
+   "i": "tp1b11415863",
+   "l": "Kōjō-ji Temple built",
+   "y": 1400,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11415863",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Avalokiteśvara in Onomichi, Japan. Wikidata gives 1400 as the date it was built.",
+   "lo": 133.087,
+   "la": 34.307,
+   "mc": "JP",
+   "loc": "Onomichi"
+  },
+  {
    "i": "tp1b11425150",
    "l": "Sakado Castle built",
    "y": 1400,
@@ -162991,6 +163769,22 @@
    "mc": "GB",
    "loc": "Bradford",
    "w": "Bradford Cathedral"
+  },
+  {
+   "i": "tp1b24951391",
+   "l": "Nhavigad built",
+   "y": 1400,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24951391",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Fort in Maharashtra, India. Wikidata gives 1400 as the date it was built.",
+   "lo": 74.045,
+   "la": 20.833,
+   "mc": "IN",
+   "loc": "Nashik district",
+   "w": "Nhavigad"
   },
   {
    "i": "tp1b2606147",
@@ -176307,6 +177101,21 @@
    "loc": "Spini"
   },
   {
+   "i": "tp1b13065404",
+   "l": "Yadana Zedi Sinmya Shin Pagoda built",
+   "y": 1430,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q13065404",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Historical structure in Myanmar. Wikidata gives 1430 as the date it was built.",
+   "lo": 95.979,
+   "la": 21.886,
+   "mc": "MM",
+   "w": "Yadana Zedi Sinmya Shin Pagoda"
+  },
+  {
    "i": "tp1b1361347",
    "l": "Jiashan County established",
    "y": 1430,
@@ -176606,6 +177415,21 @@
    "mc": "NL",
    "loc": "'s-Hertogenbosch",
    "w": "Big Arsenal (Groot Tuighuis)"
+  },
+  {
+   "i": "tp1b24869361",
+   "l": "Ryūon-ji Temple built",
+   "y": 1430,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24869361",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Shakyamuni Tathāgata in Ogose, Japan. Wikidata gives 1430 as the date it was built.",
+   "lo": 139.245,
+   "la": 35.954,
+   "mc": "JP",
+   "loc": "Ogose"
   },
   {
    "i": "tp1b250633",
@@ -176917,6 +177741,21 @@
    "la": 48.524,
    "mc": "UA",
    "loc": "Stroine"
+  },
+  {
+   "i": "tp1b85884229",
+   "l": "Chōfuku-ji Temple built",
+   "y": 1430,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q85884229",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Rinzai school sect dedicated to Shakyamuni Tathāgata in Kiso, Japan. Wikidata gives 1430 as the date it was built.",
+   "lo": 137.701,
+   "la": 35.853,
+   "mc": "JP",
+   "loc": "Kiso"
   },
   {
    "i": "tp1b877285",
@@ -185782,6 +186621,36 @@
    "w": "Sueyoshi-gū"
   },
   {
+   "i": "tp1b1157376",
+   "l": "Dagpo Dratshang monastery founded",
+   "y": 1450,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q1157376",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Monastery in Gyazhugling, Gonggar, Shannan, Tibet, China. Wikidata gives 1450 as the date it was founded.",
+   "lo": 90.929,
+   "la": 29.231,
+   "mc": "CN",
+   "loc": "Gyazhugling"
+  },
+  {
+   "i": "tp1b11607651",
+   "l": "Sōji-ji Temple built",
+   "y": 1450,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11607651",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect in Wakayama, Japan. Wikidata gives 1450 as the date it was built.",
+   "lo": 135.161,
+   "la": 34.253,
+   "mc": "JP",
+   "loc": "Wakayama"
+  },
+  {
    "i": "tp1b12013586",
    "l": "Vlah Church built",
    "y": 1450,
@@ -185843,6 +186712,21 @@
    "mc": "DE",
    "loc": "Cologne",
    "w": "Dreikönigsgymnasium"
+  },
+  {
+   "i": "tp1b131412293",
+   "l": "Yahira Shrine (Shinshiro) built",
+   "y": 1450,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q131412293",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Shinshiro, Aichi, Japan. Wikidata gives 1450 as the date it was built.",
+   "lo": 137.536,
+   "la": 34.943,
+   "mc": "JP",
+   "loc": "Shinshiro"
   },
   {
    "i": "tp1b13425313",
@@ -186017,6 +186901,21 @@
    "la": 54.917,
    "mc": "RU",
    "loc": "Salskoje"
+  },
+  {
+   "i": "tp1b18681409",
+   "l": "Abdal Tomb built",
+   "y": 1450,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18681409",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Abdal Tomb, in Bursa. Wikidata gives 1450 as the date it was built.",
+   "lo": 29.068,
+   "la": 40.187,
+   "mc": "TR",
+   "loc": "Bursa"
   },
   {
    "i": "tp1b1878904",
@@ -191160,6 +192059,22 @@
    "mc": "PK",
    "loc": "Lahore",
    "w": "Neevin Mosque"
+  },
+  {
+   "i": "tp1b28686589",
+   "l": "Shōon-ji Temple built",
+   "y": 1460,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q28686589",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect in Wakabayashi-ku, Japan. Wikidata gives about 1460 as the date it was built.",
+   "lo": 140.892,
+   "la": 38.254,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Wakabayashi-ku"
   },
   {
    "i": "tp1b3660721",
@@ -196461,6 +197376,22 @@
    "w": "Church of St. Lawrence, Lohja"
   },
   {
+   "i": "tp1b11616298",
+   "l": "Wakayama Castle built",
+   "y": 1470,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11616298",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Castle in Yamaguchi, Japan. Wikidata gives 1470 as the date it was built.",
+   "lo": 131.728,
+   "la": 34.084,
+   "mc": "JP",
+   "loc": "Shūnan-shi",
+   "w": "Wakayama Castle (Suō)"
+  },
+  {
    "i": "tp1b11721709",
    "l": "Agnietenkapel (Amsterdam) built",
    "y": 1470,
@@ -197157,6 +198088,21 @@
    "mc": "RO",
    "loc": "Checea",
    "w": "Checea"
+  },
+  {
+   "i": "tp1b95745202",
+   "l": "Saion-ji Temple built",
+   "y": 1470,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q95745202",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Saion-ji Temple, in Kita. Wikidata gives 1470 as the date it was built.",
+   "lo": 139.725,
+   "la": 35.766,
+   "mc": "JP",
+   "loc": "Kita"
   },
   {
    "i": "tp1b13542186",
@@ -199321,6 +200267,21 @@
    "w": "New Castle of Manzanares el Real"
   },
   {
+   "i": "tp1b107390997",
+   "l": "Kōzen-ji Temple built",
+   "y": 1475,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107390997",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Japanese Buddhist temple in Osaka prefecture. Wikidata gives 1475 as the date it was built.",
+   "lo": 135.625,
+   "la": 34.802,
+   "mc": "JP",
+   "loc": "Hirakata"
+  },
+  {
    "i": "tp1b1112517",
    "l": "Kisvárda Castle built",
    "y": 1475,
@@ -199991,6 +200952,21 @@
    "la": 49.115,
    "mc": "CZ",
    "loc": "Ponědraž"
+  },
+  {
+   "i": "tp1b85881623",
+   "l": "Kyōrin-ji Temple built",
+   "y": 1475,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q85881623",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Maebashi, Japan. Wikidata gives 1475 as the date it was built.",
+   "lo": 139.068,
+   "la": 36.397,
+   "mc": "JP",
+   "loc": "Maebashi"
   },
   {
    "i": "tp1b914562",
@@ -208245,6 +209221,21 @@
    "mc": "ES"
   },
   {
+   "i": "tp1b106836791",
+   "l": "Saikō-ji Temple built",
+   "y": 1490,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836791",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1490 as the date it was built.",
+   "lo": 139.721,
+   "la": 35.691,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
    "i": "tp1b10725712",
    "l": "Älvkarleby Church built",
    "y": 1490,
@@ -214597,6 +215588,37 @@
    "loc": "Manětín"
   },
   {
+   "i": "tp1b11435798",
+   "l": "Daichi-ji Temple built",
+   "y": 1500,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11435798",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Gifu Prefecture, Japan. Wikidata gives 1500 as the date it was built.",
+   "lo": 136.841,
+   "la": 35.51,
+   "mc": "JP",
+   "loc": "Gifu"
+  },
+  {
+   "i": "tp1b11483113",
+   "l": "Hirabayashi Castle built",
+   "y": 1500,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11483113",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Hirabayashi Castle, in Murakami. Wikidata gives 1500 as the date it was built.",
+   "lo": 139.47,
+   "la": 38.139,
+   "mc": "JP",
+   "loc": "Murakami",
+   "w": "Hirabayashi Castle"
+  },
+  {
    "i": "tp1b11522758",
    "l": "Murakami Castle built",
    "y": 1500,
@@ -214611,6 +215633,22 @@
    "mc": "JP",
    "loc": "Murakami",
    "w": "Murakami Castle"
+  },
+  {
+   "i": "tp1b11534275",
+   "l": "Yanagawa Castle built",
+   "y": 1500,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11534275",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Japanese castle in Yanagawa, Fukuoka prefecture. Wikidata gives about 1500 as the date it was built.",
+   "lo": 130.401,
+   "la": 33.161,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Yanagawa"
   },
   {
    "i": "tp1b11747186",
@@ -214642,6 +215680,22 @@
    "la": 61.171,
    "mc": "FI",
    "loc": "Hämeenlinna"
+  },
+  {
+   "i": "tp1b123054855",
+   "l": "Cathedral of St. Peter built",
+   "y": 1500,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q123054855",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Cathedral in Peru. Wikidata gives about 1500 as the date it was built.",
+   "lo": -76.869,
+   "la": -12.274,
+   "ya": 1,
+   "mc": "PE",
+   "loc": "Lurín District"
   },
   {
    "i": "tp1b1256190",
@@ -215983,6 +217037,21 @@
    "loc": "Klipphausen"
   },
   {
+   "i": "tp1b54153002",
+   "l": "Seigan-ji Temple built",
+   "y": 1501,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q54153002",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Ōtani-ha sect in Toyonaka, Japan. Wikidata gives 1501 as the date it was built.",
+   "lo": 135.462,
+   "la": 34.772,
+   "mc": "JP",
+   "loc": "Toyonaka"
+  },
+  {
    "i": "tp1b572542",
    "l": "Icod de los Vinos established",
    "y": 1501,
@@ -216042,6 +217111,21 @@
    "la": 46.453,
    "mc": "RO",
    "loc": "Gruișor"
+  },
+  {
+   "i": "tp1b98479291",
+   "l": "Pu'an Bridge built",
+   "y": 1501,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q98479291",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Suzhou, People's Republic of China. Wikidata gives 1501 as the date it was built.",
+   "lo": 120.597,
+   "la": 31.316,
+   "mc": "CN",
+   "loc": "Gusu District"
   },
   {
    "i": "tp1b943911",
@@ -227991,6 +229075,37 @@
    "loc": "Jáchymov"
   },
   {
+   "i": "tp1b11466743",
+   "l": "Yamaguchi Daijingū built",
+   "y": 1520,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11466743",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Yamaguchi Prefecture, Japan. Wikidata gives 1520 as the date it was built.",
+   "lo": 131.468,
+   "la": 34.185,
+   "mc": "JP",
+   "loc": "Yamaguchi"
+  },
+  {
+   "i": "tp1b11613461",
+   "l": "Kōrin-in built",
+   "y": 1520,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11613461",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kita-ku, Kyōto. Wikidata gives about 1520 as the date it was built.",
+   "lo": 135.746,
+   "la": 35.043,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Kita-ku"
+  },
+  {
    "i": "tp1b11630039",
    "l": "Yogaisan Castle built",
    "y": 1520,
@@ -228651,6 +229766,22 @@
    "la": 47.05,
    "mc": "RO",
    "loc": "Răchiteni"
+  },
+  {
+   "i": "tp1b97311405",
+   "l": "Tōkō-in built",
+   "y": 1520,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97311405",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Japan. Wikidata gives about 1520 as the date it was built.",
+   "lo": 137.45,
+   "la": 35.379,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Ena"
   },
   {
    "i": "tp1b2548640",
@@ -229358,6 +230489,21 @@
    "loc": "Pechea"
   },
   {
+   "i": "tp1b106836963",
+   "l": "Enpuku-ji Temple built",
+   "y": 1522,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836963",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1522 as the date it was built.",
+   "lo": 139.879,
+   "la": 35.695,
+   "mc": "JP",
+   "loc": "Nishi-Ichinoe"
+  },
+  {
    "i": "tp1b1113602",
    "l": "Bodrum Castle built",
    "y": 1522,
@@ -229726,6 +230872,36 @@
    "w": "Fast Castle"
   },
   {
+   "i": "tp1b29408092",
+   "l": "Kaitoku-ji Temple built",
+   "y": 1522,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q29408092",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Minamishinagawa, Shinagawa-ku. Wikidata gives 1522 as the date it was built.",
+   "lo": 139.743,
+   "la": 35.616,
+   "mc": "JP",
+   "loc": "Shinagawa"
+  },
+  {
+   "i": "tp1b30926058",
+   "l": "Zenshō-ji Temple built",
+   "y": 1522,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30926058",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect in Higashiyama, Japan. Wikidata gives 1522 as the date it was built.",
+   "lo": 136.669,
+   "la": 36.576,
+   "mc": "JP",
+   "loc": "Higashiyama"
+  },
+  {
    "i": "tp1b3344677",
    "l": "Hermitage Longeborgne built",
    "y": 1522,
@@ -230062,6 +231238,21 @@
    "la": 45.992,
    "mc": "RO",
    "loc": "Poiana"
+  },
+  {
+   "i": "tp1b97200087",
+   "l": "Eifuku-ji Temple built",
+   "y": 1522,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97200087",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Eleven-Faced Avalokiteśvara in Eifuku, Japan. Wikidata gives 1522 as the date it was built.",
+   "lo": 139.644,
+   "la": 35.672,
+   "mc": "JP",
+   "loc": "Eifuku"
   },
   {
    "i": "tp1b2715857",
@@ -234749,6 +235940,51 @@
    "loc": "Rätans socken"
   },
   {
+   "i": "tp1b106836902",
+   "l": "Jōkō-ji Temple built",
+   "y": 1530,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836902",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kojiya-Honchō, Adachi-ku. Wikidata gives 1530 as the date it was built.",
+   "lo": 139.775,
+   "la": 35.804,
+   "mc": "JP",
+   "loc": "Kojiya-Honchō"
+  },
+  {
+   "i": "tp1b11514791",
+   "l": "Chishaku-ji Temple built",
+   "y": 1530,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11514791",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Tendai sect in Kotoura, Japan. Wikidata gives 1530 as the date it was built.",
+   "lo": 133.633,
+   "la": 35.479,
+   "mc": "JP",
+   "loc": "Kotoura"
+  },
+  {
+   "i": "tp1b11550316",
+   "l": "Eifuku Inari-jina built",
+   "y": 1530,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11550316",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1530 as the date it was built.",
+   "lo": 139.643,
+   "la": 35.672,
+   "mc": "JP",
+   "loc": "Suginami"
+  },
+  {
    "i": "tp1b11812561",
    "l": "Dlouhá stoka built",
    "y": 1530,
@@ -235121,6 +236357,21 @@
    "loc": "Lviv Oblast"
   },
   {
+   "i": "tp1b28686607",
+   "l": "Ryukai-in Temple (Okazaki) built",
+   "y": 1530,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q28686607",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Shakyamuni Tathāgata in Okazaki, Japan. Wikidata gives 1530 as the date it was built.",
+   "lo": 137.165,
+   "la": 34.951,
+   "mc": "JP",
+   "loc": "Okazaki"
+  },
+  {
    "i": "tp1b2937364",
    "l": "Rio Grande Captaincy established",
    "y": 1530,
@@ -235381,6 +236632,21 @@
    "ya": 1,
    "mc": "SK",
    "loc": "Levoča"
+  },
+  {
+   "i": "tp1b6027114",
+   "l": "Emir Buhari Mosque built",
+   "y": 1530,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q6027114",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in İstanbul, Turkey. Wikidata gives 1530 as the date it was built.",
+   "lo": 28.946,
+   "la": 41.02,
+   "mc": "TR",
+   "loc": "Akşemsettin"
   },
   {
    "i": "tp1b6057668",
@@ -236924,6 +238190,66 @@
    "w": "College of Richard Collyer"
   },
   {
+   "i": "tp1b80428331",
+   "l": "Obiki Inari Shrine built",
+   "y": 1532,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q80428331",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Obikichō, Tatebayashi. Wikidata gives 1532 as the date it was built.",
+   "lo": 139.548,
+   "la": 36.245,
+   "mc": "JP",
+   "loc": "Tatebayashi"
+  },
+  {
+   "i": "tp1b80452413",
+   "l": "Yoi Inari Shrine built",
+   "y": 1532,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q80452413",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Tatebayashi, Ginma. Wikidata gives 1532 as the date it was built.",
+   "lo": 139.534,
+   "la": 36.245,
+   "mc": "JP",
+   "loc": "Tatebayashi"
+  },
+  {
+   "i": "tp1b80500551",
+   "l": "Yoake Inari Shrine built",
+   "y": 1532,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q80500551",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Tatebayashi, Gunma. Wikidata gives 1532 as the date it was built.",
+   "lo": 139.54,
+   "la": 36.25,
+   "mc": "JP",
+   "loc": "Tatebayashi"
+  },
+  {
+   "i": "tp1b97191368",
+   "l": "Kōfuku-ji Temple built",
+   "y": 1532,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97191368",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Kōfuku-ji Temple, in Edogawa. Wikidata gives 1532 as the date it was built.",
+   "lo": 139.863,
+   "la": 35.705,
+   "mc": "JP",
+   "loc": "Edogawa"
+  },
+  {
    "i": "tp1b983491",
    "l": "Itanhaém established",
    "y": 1532,
@@ -238349,6 +239675,21 @@
    "loc": "Șinteu"
   },
   {
+   "i": "tp1b111918226",
+   "l": "Myōkyō-ji Temple built",
+   "y": 1535,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q111918226",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Moto-Asakusa, Taito-ku. Wikidata gives 1535 as the date it was built.",
+   "lo": 139.783,
+   "la": 35.71,
+   "mc": "JP",
+   "loc": "Moto-Asakusa"
+  },
+  {
    "i": "tp1b115001",
    "l": "Remuh Cemetery built",
    "y": 1535,
@@ -238572,6 +239913,21 @@
    "w": "Church of São Cosme e São Damião"
   },
   {
+   "i": "tp1b25379125",
+   "l": "Zurmang Gaden monastery founded",
+   "y": 1535,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q25379125",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Zurmang Gaden monastery, in Nangqên County. Wikidata gives 1535 as the date it was founded.",
+   "lo": 96.866,
+   "la": 32.229,
+   "mc": "CN",
+   "loc": "Nangqên County"
+  },
+  {
    "i": "tp1b3145370",
    "l": "Geneva University Hospitals founded",
    "y": 1535,
@@ -238682,6 +240038,22 @@
    "mc": "RU",
    "loc": "Levenka",
    "w": "Levenka"
+  },
+  {
+   "i": "tp1b42599356",
+   "l": "Karaka fort founded",
+   "y": 1535,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q42599356",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Prison in Tunisia. Wikidata gives 1535 as the date it was founded.",
+   "lo": 10.304,
+   "la": 36.814,
+   "mc": "TN",
+   "loc": "La Goulette",
+   "w": "Fort de la Goulette"
   },
   {
    "i": "tp1b4367818",
@@ -239794,6 +241166,21 @@
    "w": "Chía, Cundinamarca"
   },
   {
+   "i": "tp1b11464336",
+   "l": "Kogane Castle built",
+   "y": 1537,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11464336",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Kogane Castle, in Ōyaguchi. Wikidata gives 1537 as the date it was built.",
+   "lo": 139.92,
+   "la": 35.832,
+   "mc": "JP",
+   "loc": "Ōyaguchi"
+  },
+  {
    "i": "tp1b11646975",
    "l": "Kaneyama Castle built",
    "y": 1537,
@@ -240592,6 +241979,21 @@
    "mc": "RO",
    "loc": "Frecăței",
    "w": "Frecăței, Tulcea"
+  },
+  {
+   "i": "tp1b12812755",
+   "l": "Çavuşbaşı Mosque built",
+   "y": 1538,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q12812755",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Congregational mosque in İstanbul, Turkey. Wikidata gives 1538 as the date it was built.",
+   "lo": 28.942,
+   "la": 41.049,
+   "mc": "TR",
+   "loc": "Istanbul"
   },
   {
    "i": "tp1b1377108",
@@ -242621,6 +244023,22 @@
    "w": "Ixtapangajoya"
   },
   {
+   "i": "tp1b5222667",
+   "l": "Dargye Monastery founded",
+   "y": 1540,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5222667",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Monastery in Wuzhong, Garzê County, Kardze, Sichuan, China. Wikidata gives 1540 as the date it was founded.",
+   "lo": 99.738,
+   "la": 31.663,
+   "mc": "CN",
+   "loc": "Garzê County",
+   "w": "Dargye Monastery"
+  },
+  {
    "i": "tp1b596652",
    "l": "Santa Maria della Speranza built",
    "y": 1540,
@@ -242666,6 +244084,22 @@
    "mc": "CO",
    "loc": "Charalá",
    "w": "Charalá"
+  },
+  {
+   "i": "tp1b7068662",
+   "l": "Nuevo Cartago y Costa Rica Province established",
+   "y": 1540,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q7068662",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Nuevo Cartago y Costa Rica Province, in Captaincy General of Guatemala. Wikidata gives 1540 as the date it was established.",
+   "lo": -83.921,
+   "la": 9.864,
+   "mc": "CR",
+   "loc": "Nuevo Cartago y Costa Rica Province",
+   "w": "Nuevo Cartago y Costa Rica Province"
   },
   {
    "i": "tp1b7273980",
@@ -242758,6 +244192,21 @@
    "mc": "IT",
    "loc": "Naples",
    "w": "San Giacomo degli Spagnoli, Naples"
+  },
+  {
+   "i": "tp1b97182253",
+   "l": "Myogen-ji Temple built",
+   "y": 1540,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97182253",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Myogen-ji Temple, in Sumida. Wikidata gives 1540 as the date it was built.",
+   "lo": 139.828,
+   "la": 35.707,
+   "mc": "JP",
+   "loc": "Sumida"
   },
   {
    "i": "tp1b50014023",
@@ -243553,6 +245002,21 @@
    "w": "Cornštejn Castle"
   },
   {
+   "i": "tp1b106836927",
+   "l": "Hōzō-ji Temple built",
+   "y": 1542,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836927",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Tōwa, Adachi-ku. Wikidata gives 1542 as the date it was built.",
+   "lo": 139.84,
+   "la": 35.767,
+   "mc": "JP",
+   "loc": "Tōwa"
+  },
+  {
    "i": "tp1b11785032",
    "l": "Râșca monastery founded",
    "y": 1542,
@@ -244080,6 +245544,22 @@
    "mc": "CO",
    "loc": "Guavatá",
    "w": "Guavatá"
+  },
+  {
+   "i": "tp1b7396574",
+   "l": "Sacatepéquez founded",
+   "y": 1542,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q7396574",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Former city in Chimaltenango, Guatemala. Wikidata gives 1542 as the date it was founded.",
+   "lo": -90.755,
+   "la": 14.553,
+   "mc": "GT",
+   "loc": "Sacatepéquez",
+   "w": "Sacatepéquez"
   },
   {
    "i": "tp1b777001",
@@ -248463,6 +249943,21 @@
    "w": "Şehzade Mosque"
   },
   {
+   "i": "tp1b66475469",
+   "l": "Mosque in Seyhan, Adana built",
+   "y": 1548,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q66475469",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in Adana, Turkey. Wikidata gives 1548 as the date it was built.",
+   "lo": 35.326,
+   "la": 36.986,
+   "mc": "TR",
+   "loc": "Seyhan"
+  },
+  {
    "i": "tp1b713814",
    "l": "Drojdii first recorded",
    "y": 1548,
@@ -248569,6 +250064,21 @@
    "mc": "RO",
    "loc": "Făget",
    "w": "Făget"
+  },
+  {
+   "i": "tp1b97924808",
+   "l": "Doğanhisar Mosque built",
+   "y": 1548,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97924808",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in Konya, central Turkey. Wikidata gives 1548 as the date it was built.",
+   "lo": 31.675,
+   "la": 38.144,
+   "mc": "TR",
+   "loc": "Doğanhisar"
   },
   {
    "i": "tp1b3031627",
@@ -249296,6 +250806,22 @@
    "w": "Pamplona, Norte de Santander"
   },
   {
+   "i": "tp1b10283654",
+   "l": "Fort Reis Magos built",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q10283654",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Fort in Goa. Wikidata gives about 1550 as the date it was built.",
+   "lo": 73.809,
+   "la": 15.496,
+   "ya": 1,
+   "mc": "IN",
+   "loc": "Bardez taluk"
+  },
+  {
    "i": "tp1b1071495",
    "l": "Villa Barbaro built",
    "y": 1550,
@@ -249311,6 +250837,37 @@
    "mc": "IT",
    "loc": "Maser",
    "w": "Villa Barbaro"
+  },
+  {
+   "i": "tp1b10751193",
+   "l": "Cuítiva founded",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q10751193",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Village in Cuitiva, Colombia. Wikidata gives 1550 as the date it was founded.",
+   "lo": -72.967,
+   "la": 5.58,
+   "mc": "CO",
+   "loc": "Cuítiva"
+  },
+  {
+   "i": "tp1b109594974",
+   "l": "Anō Castle built",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q109594974",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Japanese town. Wikidata gives about 1550 as the date it was built.",
+   "lo": 136.457,
+   "la": 34.776,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Tsu"
   },
   {
    "i": "tp1b12057900",
@@ -249469,6 +251026,21 @@
    "w": "Burmalı Mosque"
   },
   {
+   "i": "tp1b15906405",
+   "l": "Riwo Dechen monastery founded",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q15906405",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Monastery in Qonggyai, Chongye, Shannan, Tibet, China. Wikidata gives 1550 as the date it was founded.",
+   "lo": 91.676,
+   "la": 29.033,
+   "mc": "CN",
+   "loc": "Qonggyai"
+  },
+  {
    "i": "tp1b15983456",
    "l": "Akbari Sarai founded",
    "y": 1550,
@@ -249615,6 +251187,21 @@
    "w": "Paranga, Russia"
   },
   {
+   "i": "tp1b21019045",
+   "l": "Jissō-ji Temple built",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21019045",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Ikegami, Ōta-ku. Wikidata gives 1550 as the date it was built.",
+   "lo": 139.703,
+   "la": 35.58,
+   "mc": "JP",
+   "loc": "Ota"
+  },
+  {
    "i": "tp1b2179249",
    "l": "Różaniec, Lublin Voivodeship founded",
    "y": 1550,
@@ -249660,6 +251247,21 @@
    "mc": "IT",
    "loc": "Genoa",
    "w": "Via Giuseppe Garibaldi (Genoa)"
+  },
+  {
+   "i": "tp1b23688206",
+   "l": "Junín founded",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q23688206",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Junín, in Junín. Wikidata gives 1550 as the date it was founded.",
+   "lo": -73.66,
+   "la": 4.79,
+   "mc": "CO",
+   "loc": "Junín"
   },
   {
    "i": "tp1b26260884",
@@ -249910,6 +251512,22 @@
    "la": 40.849,
    "mc": "IT",
    "loc": "Naples"
+  },
+  {
+   "i": "tp1b5864169",
+   "l": "Santa Bárbara fortress built",
+   "y": 1550,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5864169",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Santa Bárbara fortress, in Trujillo. Wikidata gives 1550 as the date it was built.",
+   "lo": -85.953,
+   "la": 15.921,
+   "mc": "HN",
+   "loc": "Trujillo",
+   "w": "Santa Bárbara fortress"
   },
   {
    "i": "tp1b615182",
@@ -250174,6 +251792,21 @@
    "la": 45.359,
    "mc": "HR",
    "loc": "Petrinja"
+  },
+  {
+   "i": "tp1b131931510",
+   "l": "Hin Karashen Church built",
+   "y": 1551,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q131931510",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Hin Karashen Church, in Qarashen. Wikidata gives 1551 as the date it was built.",
+   "lo": 46.407,
+   "la": 39.546,
+   "mc": "AM",
+   "loc": "Qarashen"
   },
   {
    "i": "tp1b1349993",
@@ -250804,6 +252437,52 @@
    "w": "Villeta, Cundinamarca"
   },
   {
+   "i": "tp1b106837003",
+   "l": "Jōgan-ji Temple built",
+   "y": 1552,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106837003",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Hyūga, Miyazaki. Wikidata gives 1552 as the date it was built.",
+   "lo": 131.522,
+   "la": 32.39,
+   "mc": "JP",
+   "loc": "Hyūga-shi"
+  },
+  {
+   "i": "tp1b11504315",
+   "l": "Niitakayama Castle built",
+   "y": 1552,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11504315",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Castle ruins in Mihara, Japan. Wikidata gives 1552 as the date it was built.",
+   "lo": 132.976,
+   "la": 34.42,
+   "mc": "JP",
+   "loc": "Mihara",
+   "w": "Niitakayama Castle"
+  },
+  {
+   "i": "tp1b11533081",
+   "l": "Rinshō-in Temple built",
+   "y": 1552,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11533081",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kasugai, Aichi. Wikidata gives 1552 as the date it was built.",
+   "lo": 136.951,
+   "la": 35.277,
+   "mc": "JP",
+   "loc": "Kasugai"
+  },
+  {
    "i": "tp1b11668746",
    "l": "Kōden-ji Temple built",
    "y": 1552,
@@ -251068,6 +252747,21 @@
    "mc": "BE",
    "loc": "Antwerp",
    "w": "Maagdenhuis Museum"
+  },
+  {
+   "i": "tp1b25312464",
+   "l": "Saint Sebastian Analco Church built",
+   "y": 1552,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q25312464",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Cultural heritage site in El Salvador. Wikidata gives 1552 as the date it was built.",
+   "lo": -88.873,
+   "la": 13.509,
+   "mc": "SV",
+   "loc": "Zacatecoluca"
   },
   {
    "i": "tp1b2705507",
@@ -252360,6 +254054,21 @@
    "loc": "Stora Kopparberg parish"
   },
   {
+   "i": "tp1b110207143",
+   "l": "Uzun Aqueduct built",
+   "y": 1554,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q110207143",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Aqueduct in Eyüpsultan, İstanbul. Wikidata gives 1554 as the date it was built.",
+   "lo": 28.903,
+   "la": 41.171,
+   "mc": "TR",
+   "loc": "Eyüpsultan"
+  },
+  {
    "i": "tp1b11234550",
    "l": "Tenjin'yama Castle built",
    "y": 1554,
@@ -252403,6 +254112,21 @@
    "la": 48.96,
    "mc": "CZ",
    "loc": "Chlum u Třeboně"
+  },
+  {
+   "i": "tp1b121029259",
+   "l": "South Lake built",
+   "y": 1554,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q121029259",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Lake in Mengzi, Yunnan. Wikidata gives 1554 as the date it was built.",
+   "lo": 103.4,
+   "la": 23.365,
+   "mc": "CN",
+   "loc": "Wenlan Subdistrict"
   },
   {
    "i": "tp1b1256390",
@@ -253126,6 +254850,36 @@
    "w": "Aminevo, Chishminsky District, Republic of Bashkortostan"
   },
   {
+   "i": "tp1b11435456",
+   "l": "Dainen-ji Temple built",
+   "y": 1555,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11435456",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect dedicated to Amitābha Buddha in Oyamazaki, Japan. Wikidata gives 1555 as the date it was built.",
+   "lo": 135.681,
+   "la": 34.894,
+   "mc": "JP",
+   "loc": "Ōyamazaki-chō"
+  },
+  {
+   "i": "tp1b11555880",
+   "l": "Tōun-ji built",
+   "y": 1555,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11555880",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Tōun-ji, in Idota-chō, Tokoname. Wikidata gives 1555 as the date it was built.",
+   "lo": 136.852,
+   "la": 34.873,
+   "mc": "JP",
+   "loc": "Idota-chō, Tokoname"
+  },
+  {
    "i": "tp1b1165691",
    "l": "Aalborghus built",
    "y": 1555,
@@ -253140,6 +254894,21 @@
    "mc": "DK",
    "loc": "Aalborg Municipality",
    "w": "Aalborghus"
+  },
+  {
+   "i": "tp1b11668853",
+   "l": "Kōen-ji Temple built",
+   "y": 1555,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11668853",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Tokyo, Japan. Wikidata gives 1555 as the date it was built.",
+   "lo": 139.653,
+   "la": 35.704,
+   "mc": "JP",
+   "loc": "Kōenji-minami"
   },
   {
    "i": "tp1b1170119",
@@ -253757,6 +255526,21 @@
    "la": 47.548,
    "mc": "RO",
    "loc": "Posta"
+  },
+  {
+   "i": "tp1b70281402",
+   "l": "Mantas street built",
+   "y": 1555,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q70281402",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Street in Cusco, Peru. Wikidata gives 1555 as the date it was built.",
+   "lo": -71.979,
+   "la": -13.518,
+   "mc": "PE",
+   "loc": "Cusco Department"
   },
   {
    "i": "tp1b724654",
@@ -255414,6 +257198,21 @@
    "loc": "Vlăduleni"
   },
   {
+   "i": "tp1b128698670",
+   "l": "Fumon-ji Temple built",
+   "y": 1558,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q128698670",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Fumon-ji Temple, in Kiso. Wikidata gives 1558 as the date it was built.",
+   "lo": 137.635,
+   "la": 35.827,
+   "mc": "JP",
+   "loc": "Kiso"
+  },
+  {
    "i": "tp1b1289431",
    "l": "Slatina monastery founded",
    "y": 1558,
@@ -255912,6 +257711,21 @@
    "loc": "Yakutiye district"
   },
   {
+   "i": "tp1b64075967",
+   "l": "Injū-ji Temple built",
+   "y": 1558,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q64075967",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Chiba. Wikidata gives 1558 as the date it was built.",
+   "lo": 140.126,
+   "la": 35.604,
+   "mc": "JP",
+   "loc": "Chūō-ku"
+  },
+  {
    "i": "tp1b6446634",
    "l": "Kai Zenkō-ji Temple built",
    "y": 1558,
@@ -256005,6 +257819,21 @@
    "w": "Londres, Catamarca"
   },
   {
+   "i": "tp1b97200799",
+   "l": "Hōrin-ji built",
+   "y": 1558,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97200799",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Hōrin-ji, in Kōenji-minami. Wikidata gives 1558 as the date it was built.",
+   "lo": 139.653,
+   "la": 35.701,
+   "mc": "JP",
+   "loc": "Kōenji-minami"
+  },
+  {
    "i": "tp1b2725054",
    "l": "Avrămeni first recorded",
    "y": 1558,
@@ -256055,6 +257884,21 @@
    "dd": 14,
    "mc": "RO",
    "loc": "Mățău"
+  },
+  {
+   "i": "tp1b106836633",
+   "l": "Hōmon-ji Temple built",
+   "y": 1559,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836633",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect dedicated to Amitābha Buddha in Aoto, Japan. Wikidata gives 1559 as the date it was built.",
+   "lo": 139.857,
+   "la": 35.753,
+   "mc": "JP",
+   "loc": "Aoto"
   },
   {
    "i": "tp1b1139609",
@@ -256226,6 +258070,21 @@
    "mc": "SE",
    "loc": "Landskrona Municipality",
    "w": "Landskrona Citadel"
+  },
+  {
+   "i": "tp1b21019097",
+   "l": "Seta-Tamagawa Shrine built",
+   "y": 1559,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21019097",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1559 as the date it was built.",
+   "lo": 139.626,
+   "la": 35.62,
+   "mc": "JP",
+   "loc": "Setagaya"
   },
   {
    "i": "tp1b21552379",
@@ -256768,6 +258627,21 @@
    "loc": "Șerbănești"
   },
   {
+   "i": "tp1b106836733",
+   "l": "Chōsen-ji Temple built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836733",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Hongō, Bunkyō-ku. Wikidata gives 1560 as the date it was built.",
+   "lo": 139.757,
+   "la": 35.71,
+   "mc": "JP",
+   "loc": "Hongō"
+  },
+  {
    "i": "tp1b1077871",
    "l": "Coaș first recorded",
    "y": 1560,
@@ -256781,6 +258655,21 @@
    "la": 47.54,
    "mc": "RO",
    "loc": "Coaș"
+  },
+  {
+   "i": "tp1b110908054",
+   "l": "Saikō-ji Temple built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q110908054",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Higashiizu, Shizuoka, Japan. Wikidata gives 1560 as the date it was built.",
+   "lo": 139.038,
+   "la": 34.773,
+   "mc": "JP",
+   "loc": "Higashiizu"
   },
   {
    "i": "tp1b11104236",
@@ -256797,6 +258686,36 @@
    "mc": "JP",
    "loc": "Nagano",
    "w": "Matsushiro Castle"
+  },
+  {
+   "i": "tp1b111994524",
+   "l": "Tōkō-ji Temple built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q111994524",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Nishi-Asakusa, Taitō-ku. Wikidata gives 1560 as the date it was built.",
+   "lo": 139.791,
+   "la": 35.711,
+   "mc": "JP",
+   "loc": "Nishi-Asakusa"
+  },
+  {
+   "i": "tp1b11487152",
+   "l": "Injō-ji Temple built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11487152",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Shimonoseki, Japan. Wikidata gives 1560 as the date it was built.",
+   "lo": 130.946,
+   "la": 33.959,
+   "mc": "JP",
+   "loc": "Nakanochō"
   },
   {
    "i": "tp1b12204327",
@@ -256956,6 +258875,22 @@
    "mc": "IN",
    "loc": "Ahmedabad district",
    "w": "Baba Lului's Mosque"
+  },
+  {
+   "i": "tp1b20473361",
+   "l": "Haramidere Bridge built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q20473361",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Beylikdüzü District. Wikidata gives about 1560 as the date it was built.",
+   "lo": 28.679,
+   "la": 41.005,
+   "ya": 1,
+   "mc": "TR",
+   "loc": "Beylikdüzü"
   },
   {
    "i": "tp1b2066117",
@@ -257523,6 +259458,23 @@
    "w": "Coveñas"
   },
   {
+   "i": "tp1b141597756",
+   "l": "Jissō-ji Temple built",
+   "y": 1560,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q141597756",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Yosano, Kyōto Prefecture, Japan. Wikidata gives 2 February 1560 as the date it was built.",
+   "lo": 135.091,
+   "la": 35.504,
+   "m": 2,
+   "dd": 2,
+   "mc": "JP",
+   "loc": "Yosano"
+  },
+  {
    "i": "tp1b4458458",
    "l": "Tikhvin Assumption Monastery founded",
    "y": 1560,
@@ -257554,6 +259506,21 @@
    "la": 36.374,
    "mc": "JP",
    "loc": "Hirosawa-chō"
+  },
+  {
+   "i": "tp1b11618896",
+   "l": "Shōgon-ji Temple built",
+   "y": 1561,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11618896",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shibuya-ku, Tokyo, Japan. Wikidata gives 1561 as the date it was built.",
+   "lo": 139.684,
+   "la": 35.685,
+   "mc": "JP",
+   "loc": "Shibuya"
   },
   {
    "i": "tp1b119999097",
@@ -259004,6 +260971,21 @@
    "dd": 20,
    "mc": "MX",
    "loc": "Huejúcar"
+  },
+  {
+   "i": "tp1b111550835",
+   "l": "Akasuka Shinmei-sha built",
+   "y": 1563,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q111550835",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Kuwana, Mie, Japan. Wikidata gives 1563 as the date it was built.",
+   "lo": 136.701,
+   "la": 35.062,
+   "mc": "JP",
+   "loc": "Kuwana"
   },
   {
    "i": "tp1b11419600",
@@ -260460,6 +262442,21 @@
    "loc": "Denków"
   },
   {
+   "i": "tp1b97190927",
+   "l": "Kamiimai Katori Shrine built",
+   "y": 1564,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97190927",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1564 as the date it was built.",
+   "lo": 139.892,
+   "la": 35.683,
+   "mc": "JP",
+   "loc": "Edogawa"
+  },
+  {
    "i": "tp1b590443",
    "l": "Balș first recorded",
    "y": 1564,
@@ -260548,6 +262545,21 @@
    "loc": "Valea Nandrii"
   },
   {
+   "i": "tp1b109370196",
+   "l": "Tateishi Kai Shrine built",
+   "y": 1565,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q109370196",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Shimoichi, Yoshino district, Nara prefecture, Japan. Wikidata gives 1565 as the date it was built.",
+   "lo": 135.831,
+   "la": 34.354,
+   "mc": "JP",
+   "loc": "Shimoichi"
+  },
+  {
    "i": "tp1b11974147",
    "l": "Hansborg Castle built",
    "y": 1565,
@@ -260623,6 +262635,21 @@
    "la": 33.921,
    "mc": "TN",
    "loc": "Tozeur"
+  },
+  {
+   "i": "tp1b14551687",
+   "l": "Church of the Archangels, Gremi built",
+   "y": 1565,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q14551687",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church in Gremi, Georgia. Wikidata gives 1565 as the date it was built.",
+   "lo": 45.66,
+   "la": 42.002,
+   "mc": "GE",
+   "loc": "Kakheti"
   },
   {
    "i": "tp1b1472845",
@@ -261250,6 +263277,21 @@
    "mc": "IT",
    "loc": "Venice",
    "w": "San Giovanni di Malta, Venice"
+  },
+  {
+   "i": "tp1b96278624",
+   "l": "Cenabi Ahmet Paşa Mosque built",
+   "y": 1565,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q96278624",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Historical mosque in Ankara. Wikidata gives 1565 as the date it was built.",
+   "lo": 32.871,
+   "la": 39.937,
+   "mc": "TR",
+   "loc": "Altındağ"
   },
   {
    "i": "tp1b12085717",
@@ -261944,6 +263986,21 @@
    "loc": "Coruia"
   },
   {
+   "i": "tp1b6048574",
+   "l": "Erzurum Boyahane Mosque built",
+   "y": 1566,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q6048574",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Erzurum Boyahane Mosque, in Yakutiye district. Wikidata gives 1566 as the date it was built.",
+   "lo": 41.272,
+   "la": 39.908,
+   "mc": "TR",
+   "loc": "Yakutiye district"
+  },
+  {
    "i": "tp1b6049801",
    "l": "Sokollu Mehmed Pasha III Mosque built",
    "y": 1566,
@@ -262002,6 +264059,21 @@
    "la": 46.396,
    "mc": "RO",
    "loc": "Bordoșiu"
+  },
+  {
+   "i": "tp1b76280323",
+   "l": "Kyoten-ji Temple built",
+   "y": 1566,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q76280323",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect in Kyotango, Japan. Wikidata gives 1566 as the date it was built.",
+   "lo": 135.073,
+   "la": 35.55,
+   "mc": "JP",
+   "loc": "Kyōtango-shi"
   },
   {
    "i": "tp1b790052",
@@ -262818,6 +264890,21 @@
    "w": "Upnor Castle"
   },
   {
+   "i": "tp1b97192045",
+   "l": "An'yō-ji Temple built",
+   "y": 1567,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97192045",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1567 as the date it was built.",
+   "lo": 139.895,
+   "la": 35.687,
+   "mc": "JP",
+   "loc": "Higashi-Mizue"
+  },
+  {
    "i": "tp1b1149613",
    "l": "Wapienica founded",
    "y": 1568,
@@ -263033,6 +265120,21 @@
    "mc": "IT",
    "loc": "Turin",
    "w": "Liceo classico Cavour"
+  },
+  {
+   "i": "tp1b21019675",
+   "l": "Myōen-ji Temple built",
+   "y": 1568,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21019675",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Myōen-ji Temple, in Nerima. Wikidata gives 1568 as the date it was built.",
+   "lo": 139.589,
+   "la": 35.752,
+   "mc": "JP",
+   "loc": "Nerima"
   },
   {
    "i": "tp1b23018862",
@@ -263597,6 +265699,23 @@
    "mc": "RO",
    "loc": "Măceșu de Sus",
    "w": "Măceșu de Sus"
+  },
+  {
+   "i": "tp1b65248906",
+   "l": "Kenmei-ji Temple built",
+   "y": 1568,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q65248906",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Japan. Wikidata gives 28 October 1568 as the date it was built.",
+   "lo": 138.45,
+   "la": 36.924,
+   "m": 10,
+   "dd": 28,
+   "mc": "JP",
+   "loc": "Nozawaonsen"
   },
   {
    "i": "tp1b1034457",
@@ -264380,6 +266499,81 @@
    "loc": "Hölö socken"
   },
   {
+   "i": "tp1b106327965",
+   "l": "Fudō-in Temple built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106327965",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1570 as the date it was built.",
+   "lo": 139.908,
+   "la": 35.687,
+   "mc": "JP",
+   "loc": "Edogawa"
+  },
+  {
+   "i": "tp1b106644522",
+   "l": "Hongyō-ji Temple built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106644522",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Higashi-Ikō, Adachi-ku. Wikidata gives 1570 as the date it was built.",
+   "lo": 139.787,
+   "la": 35.803,
+   "mc": "JP",
+   "loc": "Higashi-Ikō"
+  },
+  {
+   "i": "tp1b106852577",
+   "l": "Mitake Shrine built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106852577",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Shibuya, Japan. Wikidata gives 1570 as the date it was built.",
+   "lo": 139.704,
+   "la": 35.66,
+   "mc": "JP",
+   "loc": "Shibuya"
+  },
+  {
+   "i": "tp1b11442600",
+   "l": "Tenshō-ji Temple built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11442600",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Kishiwada, Osaka prefecture, Japan. Wikidata gives 1570 as the date it was built.",
+   "lo": 135.365,
+   "la": 34.459,
+   "mc": "JP",
+   "loc": "Kishiwada"
+  },
+  {
+   "i": "tp1b115859273",
+   "l": "Sundaridiya Satra built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q115859273",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Satra located in Barpeta districti. Wikidata gives 1570 as the date it was built.",
+   "lo": 91.027,
+   "la": 26.337,
+   "mc": "IN",
+   "loc": "Barpeta district"
+  },
+  {
    "i": "tp1b12087250",
    "l": "Vaidei first recorded",
    "y": 1570,
@@ -264692,6 +266886,22 @@
    "w": "Guacarí"
   },
   {
+   "i": "tp1b24859574",
+   "l": "Setagaya Daikanyashiki built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24859574",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Setagaya Daikanyashiki, in Setagaya. Wikidata gives about 1570 as the date it was built.",
+   "lo": 139.648,
+   "la": 35.641,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Setagaya"
+  },
+  {
    "i": "tp1b259960",
    "l": "Brebeni first recorded",
    "y": 1570,
@@ -264736,6 +266946,21 @@
    "la": 49.123,
    "mc": "FR",
    "loc": "Épiais-Rhus"
+  },
+  {
+   "i": "tp1b28083468",
+   "l": "Dar Khedaoudj el Amia built",
+   "y": 1570,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q28083468",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Palace in the Casbah of Algiers. Wikidata gives 1570 as the date it was built.",
+   "lo": 3.061,
+   "la": 36.787,
+   "mc": "DZ",
+   "loc": "Algiers"
   },
   {
    "i": "tp1b3671363",
@@ -265167,6 +267392,21 @@
    "loc": "Malmö Municipality"
   },
   {
+   "i": "tp1b106852641",
+   "l": "Atsuta Shrine built",
+   "y": 1571,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106852641",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1571 as the date it was built.",
+   "lo": 139.802,
+   "la": 35.721,
+   "mc": "JP",
+   "loc": "Imado"
+  },
+  {
    "i": "tp1b10928494",
    "l": "Sakamoto Castle built",
    "y": 1571,
@@ -265211,6 +267451,21 @@
    "la": 50.469,
    "mc": "CZ",
    "loc": "Chrámce"
+  },
+  {
+   "i": "tp1b118584007",
+   "l": "Bankyu-in Temple, Hokuto built",
+   "y": 1571,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q118584007",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple dedicated to Avalokiteśvara in Hokuto, Japan. Wikidata gives 1571 as the date it was built.",
+   "lo": 138.368,
+   "la": 35.79,
+   "mc": "JP",
+   "loc": "Hokuto"
   },
   {
    "i": "tp1b12049606",
@@ -265381,6 +267636,22 @@
    "la": 38.172,
    "mc": "IT",
    "loc": "Condrò"
+  },
+  {
+   "i": "tp1b18392634",
+   "l": "St. Augustine Parish Church built",
+   "y": 1571,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18392634",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church in Laguna, Philippines. Wikidata gives 1571 as the date it was built.",
+   "lo": 121.284,
+   "la": 14.18,
+   "mc": "PH",
+   "loc": "Bay",
+   "w": "San Agustin Parish Church (Bay, Laguna)"
   },
   {
    "i": "tp1b1865646",
@@ -266371,6 +268642,21 @@
    "w": "Behram Pasha Mosque"
   },
   {
+   "i": "tp1b38278674",
+   "l": "Kajō-ji Temple built",
+   "y": 1572,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q38278674",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Myōshin-ji sect sect dedicated to Shakyamuni Tathāgata in Kani, Japan. Wikidata gives 1572 as the date it was built.",
+   "lo": 137.091,
+   "la": 35.455,
+   "mc": "JP",
+   "loc": "Kani"
+  },
+  {
    "i": "tp1b4123992",
    "l": "Volosyanka first recorded",
    "y": 1572,
@@ -266589,6 +268875,37 @@
    "loc": "Naples"
   },
   {
+   "i": "tp1b97182414",
+   "l": "Shōsen-ji Temple built",
+   "y": 1572,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97182414",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect dedicated to Amitābha Buddha in Himonya, Japan. Wikidata gives 1572 as the date it was built.",
+   "lo": 139.691,
+   "la": 35.619,
+   "mc": "JP",
+   "loc": "Himonya"
+  },
+  {
+   "i": "tp1b138791340",
+   "l": "Yasaka Shrine (Totsuka, Yokohama) built",
+   "y": 1572,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q138791340",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Totsuka-ku, Yokohama, Kanagawa, Japan. Wikidata gives June 1572 as the date it was built.",
+   "lo": 139.529,
+   "la": 35.401,
+   "m": 6,
+   "mc": "JP",
+   "loc": "Totsuka-ku"
+  },
+  {
    "i": "tp1b12092772",
    "l": "Vulcana-Pandele first recorded",
    "y": 1572,
@@ -266639,6 +268956,51 @@
    "w": "Gyokusen-ji"
   },
   {
+   "i": "tp1b106836851",
+   "l": "Shōgaku-ji Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836851",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Higashi-tateishi, Katsushika-ku. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.85,
+   "la": 35.732,
+   "mc": "JP",
+   "loc": "Higashi-Tateishi"
+  },
+  {
+   "i": "tp1b106852440",
+   "l": "Kawabata Suwa Shrine built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106852440",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.847,
+   "la": 35.733,
+   "mc": "JP",
+   "loc": "Higashi-Tateishi"
+  },
+  {
+   "i": "tp1b110270904",
+   "l": "Fukuju-in Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q110270904",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku, Tokyo. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.807,
+   "la": 35.724,
+   "mc": "JP",
+   "loc": "Hashiba"
+  },
+  {
    "i": "tp1b11076652",
    "l": "Baoguo Temple built",
    "y": 1573,
@@ -266683,6 +269045,21 @@
    "la": 34.818,
    "mc": "JP",
    "w": "Suwahara Castle"
+  },
+  {
+   "i": "tp1b11668442",
+   "l": "Komagome Fuji Shrine built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11668442",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.751,
+   "la": 35.731,
+   "mc": "JP",
+   "loc": "Hon-Komagome"
   },
   {
    "i": "tp1b12043608",
@@ -266906,6 +269283,21 @@
    "w": "El Tambo, Nariño"
   },
   {
+   "i": "tp1b24864340",
+   "l": "Myōchū-in Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24864340",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect in Ōdaka-chō, Japan. Wikidata gives 1573 as the date it was built.",
+   "lo": 136.942,
+   "la": 35.071,
+   "mc": "JP",
+   "loc": "Ōdaka-chō, Nagoya"
+  },
+  {
    "i": "tp1b2599360",
    "l": "Fort Lillo built",
    "y": 1573,
@@ -267063,6 +269455,21 @@
    "la": 50.406,
    "mc": "UA",
    "loc": "Ilpiboki"
+  },
+  {
+   "i": "tp1b42579045",
+   "l": "Ryūmon-ji Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q42579045",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Sōtō sect dedicated to Amitābha Buddha in Iwa, Japan. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.138,
+   "la": 35.164,
+   "mc": "JP",
+   "loc": "Iwa"
   },
   {
    "i": "tp1b4325267",
@@ -267238,6 +269645,21 @@
    "w": "Somova"
   },
   {
+   "i": "tp1b6029740",
+   "l": "Haci Ahmet Pasha Mosque built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q6029740",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in Kayseri, Turkey. Wikidata gives 1573 as the date it was built.",
+   "lo": 35.485,
+   "la": 38.722,
+   "mc": "TR",
+   "loc": "Kocasinan"
+  },
+  {
    "i": "tp1b604066",
    "l": "University of Graz Library founded",
    "y": 1573,
@@ -267270,6 +269692,21 @@
    "w": "Fortezza of Rethymno"
   },
   {
+   "i": "tp1b63138531",
+   "l": "Fukuzen-ji Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q63138531",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Honganji-ha sect dedicated to Amitābha Buddha in Onomichi, Japan. Wikidata gives 1573 as the date it was built.",
+   "lo": 133.199,
+   "la": 34.409,
+   "mc": "JP",
+   "loc": "Onomichi"
+  },
+  {
    "i": "tp1b9386635",
    "l": "Gorzanów Castle built",
    "y": 1573,
@@ -267284,6 +269721,36 @@
    "mc": "PL",
    "loc": "Gorzanów",
    "w": "Gorzanów Castle"
+  },
+  {
+   "i": "tp1b97199920",
+   "l": "Tōen-ji Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97199920",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Suginami-ku, Tokyo. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.66,
+   "la": 35.689,
+   "mc": "JP",
+   "loc": "Suginami"
+  },
+  {
+   "i": "tp1b97199937",
+   "l": "Tōun-ji Temple built",
+   "y": 1573,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97199937",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Suginami, Tokyo. Wikidata gives 1573 as the date it was built.",
+   "lo": 139.658,
+   "la": 35.681,
+   "mc": "JP",
+   "loc": "Suginami"
   },
   {
    "i": "tp1b980405",
@@ -267371,6 +269838,21 @@
    "mc": "AT",
    "loc": "Graz",
    "w": "Akademisches Gymnasium (Graz)"
+  },
+  {
+   "i": "tp1b106836719",
+   "l": "Saifuku-ji Temple built",
+   "y": 1574,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836719",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Taitō-ku, Tokyo. Wikidata gives 1574 as the date it was built.",
+   "lo": 139.789,
+   "la": 35.703,
+   "mc": "JP",
+   "loc": "Kuramae"
   },
   {
    "i": "tp1b10937909",
@@ -268009,6 +270491,21 @@
    "w": "Amritsar"
   },
   {
+   "i": "tp1b48758360",
+   "l": "Murokoyama Castle built",
+   "y": 1574,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q48758360",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Castle in Japan. Wikidata gives 1574 as the date it was built.",
+   "lo": 136.508,
+   "la": 36.076,
+   "mc": "JP",
+   "loc": "Katsuyama"
+  },
+  {
    "i": "tp1b5226084",
    "l": "Darwish Pasha Mosque built",
    "y": 1574,
@@ -268041,6 +270538,21 @@
    "w": "Hlincea Monastery"
   },
   {
+   "i": "tp1b66385445",
+   "l": "Taishō-en founded",
+   "y": 1574,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q66385445",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Garden in Japan. Wikidata gives 1574 as the date it was founded.",
+   "lo": 138.798,
+   "la": 35.125,
+   "mc": "JP",
+   "loc": "Numazu"
+  },
+  {
    "i": "tp1b911",
    "l": "Ufa first recorded",
    "y": 1574,
@@ -268070,6 +270582,21 @@
    "la": 50.089,
    "mc": "PL",
    "loc": "Racibórz"
+  },
+  {
+   "i": "tp1b97200542",
+   "l": "Saishō-ji Temple built",
+   "y": 1574,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97200542",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Saishō-ji Temple, in Kōenji-minami. Wikidata gives 1574 as the date it was built.",
+   "lo": 139.651,
+   "la": 35.7,
+   "mc": "JP",
+   "loc": "Kōenji-minami"
   },
   {
    "i": "tp1b19521962",
@@ -268220,6 +270747,21 @@
    "w": "Sankt Petri Schule"
   },
   {
+   "i": "tp1b127788070",
+   "l": "Semiz Ali Pasha Mosque built",
+   "y": 1575,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q127788070",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in Babaeski, Kırklareli, northwestern Turkey. Wikidata gives 1575 as the date it was built.",
+   "lo": 27.097,
+   "la": 41.428,
+   "mc": "TR",
+   "loc": "Babaeski district"
+  },
+  {
    "i": "tp1b13924486",
    "l": "Our Lady College, Antwerp founded",
    "y": 1575,
@@ -268348,6 +270890,21 @@
    "w": "Castle of San Cristóbal (Santa Cruz de Tenerife)"
   },
   {
+   "i": "tp1b21019163",
+   "l": "Chōzen-ji Temple built",
+   "y": 1575,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21019163",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Yotsuya, Shinjuku-ku. Wikidata gives 1575 as the date it was built.",
+   "lo": 139.718,
+   "la": 35.687,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
    "i": "tp1b2110836",
    "l": "São Sebastião Museum built",
    "y": 1575,
@@ -268362,6 +270919,21 @@
    "mc": "ST",
    "loc": "Água Grande",
    "w": "São Sebastião Museum"
+  },
+  {
+   "i": "tp1b22015739",
+   "l": "Porto Calvo founded",
+   "y": 1575,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q22015739",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Former frequesia and town of the Pernambuco Captaincy, actual old town of Porto Calvo, Alagoas. Wikidata gives 1575 as the date it was founded.",
+   "lo": -35.399,
+   "la": -9.056,
+   "mc": "BR",
+   "loc": "Porto Calvo"
   },
   {
    "i": "tp1b2244072",
@@ -268657,6 +271229,21 @@
    "w": "Leiden Law School"
   },
   {
+   "i": "tp1b5777151",
+   "l": "Saint Francis Borgia School founded",
+   "y": 1575,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q5777151",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "School in Cusco, Peru. Wikidata gives 1575 as the date it was founded.",
+   "lo": -71.978,
+   "la": -13.515,
+   "mc": "PE",
+   "loc": "Peru"
+  },
+  {
    "i": "tp1b601309",
    "l": "Baryliv first recorded",
    "y": 1575,
@@ -268929,6 +271516,21 @@
    "mc": "MT",
    "loc": "Valletta",
    "w": "Church of St Catherine of Italy, Valletta"
+  },
+  {
+   "i": "tp1b106852438",
+   "l": "Aoto Shrine built",
+   "y": 1576,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106852438",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1576 as the date it was built.",
+   "lo": 139.856,
+   "la": 35.756,
+   "mc": "JP",
+   "loc": "Aoto"
   },
   {
    "i": "tp1b1143892",
@@ -269230,6 +271832,22 @@
    "w": "Santi Materno e Lucia, Lecco"
   },
   {
+   "i": "tp1b30595894",
+   "l": "Heihachi Jaya founded",
+   "y": 1576,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30595894",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Ryokan with Japanese restaurant in Sakyo Ward, Kyoto City. Wikidata gives 1576 as the date it was founded.",
+   "lo": 135.791,
+   "la": 35.054,
+   "mc": "JP",
+   "loc": "Sakyō-ku",
+   "w": "Heihachi Jaya"
+  },
+  {
    "i": "tp1b314466",
    "l": "University of Helmstedt founded",
    "y": 1576,
@@ -269259,6 +271877,21 @@
    "la": 45.78,
    "mc": "FR",
    "loc": "Clermont-Ferrand"
+  },
+  {
+   "i": "tp1b3408318",
+   "l": "Province d'Antioquia established",
+   "y": 1576,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3408318",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Province d'Antioquia, in New Kingdom of Granada. Wikidata gives 1576 as the date it was established.",
+   "lo": -75.817,
+   "la": 6.55,
+   "mc": "CO",
+   "loc": "Province d'Antioquia"
   },
   {
    "i": "tp1b3604789",
@@ -269570,6 +272203,21 @@
    "w": "Palazzo Grimani di San Luca"
   },
   {
+   "i": "tp1b97192867",
+   "l": "Genpō-ji Temple built",
+   "y": 1576,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97192867",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1576 as the date it was built.",
+   "lo": 139.866,
+   "la": 35.697,
+   "mc": "JP",
+   "loc": "Higashi-Komatsugawa"
+  },
+  {
    "i": "tp1b871627",
    "l": "Roman Catholic Diocese of Macau founded",
    "y": 1576,
@@ -269671,6 +272319,21 @@
    "mc": "RO",
    "loc": "Văleni-Dâmbovița",
    "w": "Văleni-Dâmbovița"
+  },
+  {
+   "i": "tp1b11535771",
+   "l": "Seikō-in Temple built",
+   "y": 1577,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11535771",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Chita, Aichi. Wikidata gives 1577 as the date it was built.",
+   "lo": 136.869,
+   "la": 34.996,
+   "mc": "JP",
+   "loc": "Chita"
   },
   {
    "i": "tp1b12108048",
@@ -269842,6 +272505,20 @@
    "mc": "FR",
    "loc": "Kaysersberg Vignoble",
    "w": "Château des Ifs (Haut-Rhin)"
+  },
+  {
+   "i": "tp1b18338666",
+   "l": "Kobaien founded",
+   "y": 1577,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18338666",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Japanese stationery shop. Wikidata gives 1577 as the date it was founded.",
+   "lo": 135.828,
+   "la": 34.681,
+   "mc": "JP"
   },
   {
    "i": "tp1b1981415",
@@ -270233,6 +272910,21 @@
    "w": "Abbey of Saints Ulrich and Afra"
   },
   {
+   "i": "tp1b56347861",
+   "l": "Dairyū-ji Temple built",
+   "y": 1577,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q56347861",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Oga, Akita. Wikidata gives 1577 as the date it was built.",
+   "lo": 139.844,
+   "la": 39.884,
+   "mc": "JP",
+   "loc": "Oga"
+  },
+  {
    "i": "tp1b5839888",
    "l": "Espíritu Santo established",
    "y": 1577,
@@ -270537,6 +273229,51 @@
    "w": "Casimirianum, Neustadt"
   },
   {
+   "i": "tp1b106807832",
+   "l": "Kannon-ji Temple built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106807832",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Shingon-shu Buzan-ha sect dedicated to Eleven-Faced Avalokiteśvara in Aoto, Japan. Wikidata gives 1578 as the date it was built.",
+   "lo": 139.857,
+   "la": 35.756,
+   "mc": "JP",
+   "loc": "Aoto"
+  },
+  {
+   "i": "tp1b107922242",
+   "l": "Zenshō-ji Temple built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107922242",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1578 as the date it was built.",
+   "lo": 139.721,
+   "la": 35.691,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
+   "i": "tp1b11618653",
+   "l": "Arato Castle built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11618653",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Arato Castle, in Yuzawa. Wikidata gives 1578 as the date it was built.",
+   "lo": 138.792,
+   "la": 36.907,
+   "mc": "JP",
+   "loc": "Yuzawa"
+  },
+  {
    "i": "tp1b11952331",
    "l": "Torre del Serral dels Falcons built",
    "y": 1578,
@@ -270695,6 +273432,37 @@
    "w": "Leicester's Church, Denbigh"
   },
   {
+   "i": "tp1b18164322",
+   "l": "Pila Church built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18164322",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Roman Catholic parish church in Pila, Laguna. Wikidata gives 1578 as the date it was built.",
+   "lo": 121.365,
+   "la": 14.234,
+   "mc": "PH",
+   "loc": "Pila",
+   "w": "Pila Church"
+  },
+  {
+   "i": "tp1b18633510",
+   "l": "Edificio Carolino built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18633510",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Puebla, Mexico. Wikidata gives 1578 as the date it was built.",
+   "lo": -98.197,
+   "la": 19.043,
+   "mc": "MX",
+   "loc": "Puebla"
+  },
+  {
    "i": "tp1b196651",
    "l": "Täteş first recorded",
    "y": 1578,
@@ -270740,6 +273508,22 @@
    "la": 41.905,
    "mc": "IT",
    "w": "Gregorian Tower"
+  },
+  {
+   "i": "tp1b25247504",
+   "l": "Bulakan Church built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q25247504",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Roman Catholic parish church in Bulakan, Bulacan, Philippines. Wikidata gives 1578 as the date it was built.",
+   "lo": 120.88,
+   "la": 14.795,
+   "mc": "PH",
+   "loc": "Bulakan",
+   "w": "Bulakan Church"
   },
   {
    "i": "tp1b2613215",
@@ -271129,6 +273913,21 @@
    "loc": "Poroina Mare"
   },
   {
+   "i": "tp1b97310753",
+   "l": "Ryūshō-ji Temple built",
+   "y": 1578,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97310753",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Nakano-ku, Tokyo. Wikidata gives 1578 as the date it was built.",
+   "lo": 139.678,
+   "la": 35.708,
+   "mc": "JP",
+   "loc": "Nakano"
+  },
+  {
    "i": "tp1b12113737",
    "l": "Cotenești first recorded",
    "y": 1578,
@@ -271358,6 +274157,21 @@
    "mc": "BA",
    "loc": "Banja Luka",
    "w": "Ferhat Pasha Mosque (Banja Luka)"
+  },
+  {
+   "i": "tp1b135295826",
+   "l": "Hōshū-ji Temple built",
+   "y": 1579,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q135295826",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Tatebayashi, Gunma. Wikidata gives 1579 as the date it was built.",
+   "lo": 139.572,
+   "la": 36.23,
+   "mc": "JP",
+   "loc": "Tatebayashi"
   },
   {
    "i": "tp1b135415298",
@@ -271686,6 +274500,21 @@
    "w": "House of Plague"
   },
   {
+   "i": "tp1b34012485",
+   "l": "Church of Our Lady of Remedy (Cabaceira Grande) built",
+   "y": 1579,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q34012485",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church in Mossuril, Mozambique. Wikidata gives 1579 as the date it was built.",
+   "lo": 40.734,
+   "la": -14.98,
+   "mc": "MZ",
+   "loc": "Mossuril District"
+  },
+  {
    "i": "tp1b3668512",
    "l": "Carmine built",
    "y": 1579,
@@ -271999,6 +274828,21 @@
    "w": "Doicești"
   },
   {
+   "i": "tp1b10300797",
+   "l": "Church of Saint Michael Paulista built",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q10300797",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church building in São Paulo. Wikidata gives 1580 as the date it was built.",
+   "lo": -46.446,
+   "la": -23.491,
+   "mc": "BR",
+   "loc": "São Paulo"
+  },
+  {
    "i": "tp1b1046548",
    "l": "Casa de la Vall built",
    "y": 1580,
@@ -272045,6 +274889,68 @@
    "mc": "JP",
    "loc": "Fukui Prefecture",
    "w": "Ōno Castle (Echizen Province)"
+  },
+  {
+   "i": "tp1b107363848",
+   "l": "San Francisco de Asís Parish founded",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107363848",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church parish in Coacalco, State of Mexico. Wikidata gives 1580 as the date it was founded.",
+   "lo": -99.104,
+   "la": 19.63,
+   "mc": "MX",
+   "loc": "Coacalco de Berriozábal Municipality",
+   "w": "San Francisco de Asís Parish (Coacalco de Berriozábal)"
+  },
+  {
+   "i": "tp1b11621723",
+   "l": "Renpuku-ji Temple built",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11621723",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Kempon Hokke sect dedicated to Gohonzon of Nichiren in Mobara, Japan. Wikidata gives 1580 as the date it was built.",
+   "lo": 140.3,
+   "la": 35.483,
+   "mc": "JP",
+   "loc": "Mobara"
+  },
+  {
+   "i": "tp1b11666751",
+   "l": "Hankō-ji Temple built",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11666751",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Sōsa, Chiba. Wikidata gives 1580 as the date it was built.",
+   "lo": 140.529,
+   "la": 35.744,
+   "mc": "JP",
+   "loc": "Sōsa-shi"
+  },
+  {
+   "i": "tp1b11675141",
+   "l": "Torigoe Castle built",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11675141",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Torigoe Castle, in Hakusan. Wikidata gives 1580 as the date it was built.",
+   "lo": 136.601,
+   "la": 36.366,
+   "mc": "JP",
+   "loc": "Hakusan",
+   "w": "Torigoe Castle"
   },
   {
    "i": "tp1b1187793",
@@ -272736,6 +275642,21 @@
    "mc": "IT",
    "loc": "Naples",
    "w": "Santa Maria della Colonna"
+  },
+  {
+   "i": "tp1b97311555",
+   "l": "Shūzan Castle built",
+   "y": 1580,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97311555",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shūzan Castle, in Ukyō Ward. Wikidata gives 1580 as the date it was built.",
+   "lo": 135.623,
+   "la": 35.157,
+   "mc": "JP",
+   "loc": "Ukyō Ward"
   },
   {
    "i": "tp1b16426756",
@@ -273466,6 +276387,51 @@
    "loc": "Alcântara"
   },
   {
+   "i": "tp1b106695994",
+   "l": "Honshō-ji Temple built",
+   "y": 1582,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106695994",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Honshō-ji Temple, in Nerima. Wikidata gives 1582 as the date it was built.",
+   "lo": 139.582,
+   "la": 35.754,
+   "mc": "JP",
+   "loc": "Nerima"
+  },
+  {
+   "i": "tp1b106836804",
+   "l": "Shōkō-ji Temple built",
+   "y": 1582,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836804",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1582 as the date it was built.",
+   "lo": 139.723,
+   "la": 35.685,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
+   "i": "tp1b11458783",
+   "l": "Komaruyama Castle built",
+   "y": 1582,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11458783",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Komaruyama Castle, in Nanao. Wikidata gives 1582 as the date it was built.",
+   "lo": 136.96,
+   "la": 37.046,
+   "mc": "JP",
+   "loc": "Nanao"
+  },
+  {
    "i": "tp1b12073345",
    "l": "Erivan Fortress built",
    "y": 1582,
@@ -273696,6 +276662,21 @@
    "la": 44.155,
    "mc": "IT",
    "w": "Accademia degli Incamminati"
+  },
+  {
+   "i": "tp1b29408055",
+   "l": "Gekkei-in Temple built",
+   "y": 1582,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q29408055",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple dedicated to Kṣitigarbha in Ibigawa, Japan. Wikidata gives 1582 as the date it was built.",
+   "lo": 136.594,
+   "la": 35.476,
+   "mc": "JP",
+   "loc": "Ibigawa"
   },
   {
    "i": "tp1b2942294",
@@ -274238,6 +277219,51 @@
    "w": "Sōken-in"
   },
   {
+   "i": "tp1b11452342",
+   "l": "Hōen-ji Temple built",
+   "y": 1583,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11452342",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Kanazawa, Ishikawa, Japan. Wikidata gives 1583 as the date it was built.",
+   "lo": 136.67,
+   "la": 36.56,
+   "mc": "JP",
+   "loc": "Kanazawa"
+  },
+  {
+   "i": "tp1b11574175",
+   "l": "Hyōtan-yama Inari Shrine built",
+   "y": 1583,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11574175",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Higashi-osaka, Osaka pref, Japan. Wikidata gives 1583 as the date it was built.",
+   "lo": 135.642,
+   "la": 34.661,
+   "mc": "JP",
+   "loc": "Higashiōsaka-shi"
+  },
+  {
+   "i": "tp1b119927212",
+   "l": "Kōzen-ji Temple built",
+   "y": 1583,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q119927212",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Motoazabu, Minato-ku. Wikidata gives 1583 as the date it was built.",
+   "lo": 139.734,
+   "la": 35.653,
+   "mc": "JP",
+   "loc": "Minato"
+  },
+  {
    "i": "tp1b12204208",
    "l": "Bahramiyah Mosque built",
    "y": 1583,
@@ -274762,6 +277788,21 @@
    "mc": "JP",
    "loc": "Kaga Province",
    "w": "Kanazawa Castle"
+  },
+  {
+   "i": "tp1b55526537",
+   "l": "Chōshō-ji Temple built",
+   "y": 1583,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q55526537",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Edogawa-ku, Tokyo. Wikidata gives 1583 as the date it was built.",
+   "lo": 139.878,
+   "la": 35.69,
+   "mc": "JP",
+   "loc": "Ichinoe"
   },
   {
    "i": "tp1b568288",
@@ -275684,6 +278725,21 @@
    "w": "Kungshuset"
   },
   {
+   "i": "tp1b97171622",
+   "l": "Rokusho Shrine built",
+   "y": 1584,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97171622",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shrine in Akatsutsumi, Setagaya-ku. Wikidata gives 1584 as the date it was built.",
+   "lo": 139.643,
+   "la": 35.658,
+   "mc": "JP",
+   "loc": "Setagaya"
+  },
+  {
    "i": "tp1b982618",
    "l": "San Giovanni Calibita built",
    "y": 1584,
@@ -275766,6 +278822,51 @@
    "w": "County Coleraine"
   },
   {
+   "i": "tp1b106513409",
+   "l": "Myoen-ji Temple (Miyazu) built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106513409",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect dedicated to Lotus Mandala in Miyazu, Japan. Wikidata gives 1585 as the date it was built.",
+   "lo": 135.219,
+   "la": 35.602,
+   "mc": "JP",
+   "loc": "Miyazu"
+  },
+  {
+   "i": "tp1b106852385",
+   "l": "Matsushima Shrine built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106852385",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Tokyo, Japan. Wikidata gives 1585 as the date it was built.",
+   "lo": 139.785,
+   "la": 35.685,
+   "mc": "JP",
+   "loc": "Nihonbashi-Ningyōchō"
+  },
+  {
+   "i": "tp1b107862571",
+   "l": "Xingji Bridge built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107862571",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Guichi District, People's Republic of China. Wikidata gives 1585 as the date it was built.",
+   "lo": 117.492,
+   "la": 30.66,
+   "mc": "CN",
+   "loc": "Guichi District"
+  },
+  {
    "i": "tp1b10892157",
    "l": "Hachimanyama Castle built",
    "y": 1585,
@@ -275780,6 +278881,21 @@
    "mc": "JP",
    "loc": "Ōmihachiman-shi",
    "w": "Hachimanyama Castle"
+  },
+  {
+   "i": "tp1b109391500",
+   "l": "Haci Evhad Mosque built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q109391500",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Mosque in İstanbul, Turkey. Wikidata gives 1585 as the date it was built.",
+   "lo": 28.924,
+   "la": 40.997,
+   "mc": "TR",
+   "loc": "Fatih"
   },
   {
    "i": "tp1b1109151",
@@ -275811,6 +278927,51 @@
    "mc": "JP",
    "loc": "Wakayama",
    "w": "Wakayama Castle"
+  },
+  {
+   "i": "tp1b11563977",
+   "l": "Genkurō Inari Shrine built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11563977",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Yamatokōriyama, Nara prefecture, Japan. Wikidata gives 1585 as the date it was built.",
+   "lo": 135.786,
+   "la": 34.646,
+   "mc": "JP",
+   "loc": "Yamatokōriyama"
+  },
+  {
+   "i": "tp1b11566623",
+   "l": "Setogawa Canal built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11566623",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Canal in Japan. Wikidata gives 1585 as the date it was built.",
+   "lo": 137.187,
+   "la": 36.238,
+   "mc": "JP",
+   "loc": "Hida"
+  },
+  {
+   "i": "tp1b117219514",
+   "l": "Chōan-ji Temple built",
+   "y": 1585,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q117219514",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect in Tsuru, Japan. Wikidata gives 1585 as the date it was built.",
+   "lo": 138.908,
+   "la": 35.55,
+   "mc": "JP",
+   "loc": "Tsuru"
   },
   {
    "i": "tp1b12668785",
@@ -276528,6 +279689,21 @@
    "la": 35.714,
    "mc": "JP",
    "loc": "Arai"
+  },
+  {
+   "i": "tp1b11613969",
+   "l": "Funage Castle built",
+   "y": 1586,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11613969",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Funage Castle, in Akashi. Wikidata gives 1586 as the date it was built.",
+   "lo": 134.975,
+   "la": 34.648,
+   "mc": "JP",
+   "loc": "Akashi"
   },
   {
    "i": "tp1b12123872",
@@ -278329,6 +281505,21 @@
    "w": "Piura Cathedral"
   },
   {
+   "i": "tp1b30932597",
+   "l": "Daigyō-ji Temple built",
+   "y": 1588,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30932597",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku Tokyo. Wikidata gives 1588 as the date it was built.",
+   "lo": 139.77,
+   "la": 35.721,
+   "mc": "JP",
+   "loc": "Taitō-ku"
+  },
+  {
    "i": "tp1b3280286",
    "l": "Maison zum Kragen built",
    "y": 1588,
@@ -278705,6 +281896,21 @@
    "w": "Fântânele, Teleorman"
   },
   {
+   "i": "tp1b102045400",
+   "l": "Kōgen-ji Temple built",
+   "y": 1589,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q102045400",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Mukōgaoka, Bunkyō. Wikidata gives 1589 as the date it was built.",
+   "lo": 139.756,
+   "la": 35.725,
+   "mc": "JP",
+   "loc": "Mukōgaoka"
+  },
+  {
    "i": "tp1b10649162",
    "l": "Ramsbergs socken established",
    "y": 1589,
@@ -278718,6 +281924,21 @@
    "la": 59.767,
    "mc": "SE",
    "loc": "Ramsbergs socken"
+  },
+  {
+   "i": "tp1b106683514",
+   "l": "Zuitai-ji Temple built",
+   "y": 1589,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106683514",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Mukōgaoka, Bunkyō. Wikidata gives 1589 as the date it was built.",
+   "lo": 139.755,
+   "la": 35.724,
+   "mc": "JP",
+   "loc": "Mukōgaoka"
   },
   {
    "i": "tp1b10682419",
@@ -278750,6 +281971,21 @@
    "loc": "Stuguns socken"
   },
   {
+   "i": "tp1b106836745",
+   "l": "Eishō-in Temple built",
+   "y": 1589,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836745",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Bunkyō-ku, Tokyo. Wikidata gives 1589 as the date it was built.",
+   "lo": 139.755,
+   "la": 35.724,
+   "mc": "JP",
+   "loc": "Mukōgaoka"
+  },
+  {
    "i": "tp1b1088101",
    "l": "Santi Gioacchino e Anna ai Monti built",
    "y": 1589,
@@ -278764,6 +282000,21 @@
    "mc": "IT",
    "loc": "Rome",
    "w": "Santi Gioacchino e Anna ai Monti"
+  },
+  {
+   "i": "tp1b109413991",
+   "l": "Wenxing Ge built",
+   "y": 1589,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q109413991",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Wenxing Ge, in Gusu District. Wikidata gives 1589 as the date it was built.",
+   "lo": 120.636,
+   "la": 31.309,
+   "mc": "CN",
+   "loc": "Gusu District"
   },
   {
    "i": "tp1b116701696",
@@ -279503,6 +282754,22 @@
    "w": "Fort of São Lourenço do Bugio"
   },
   {
+   "i": "tp1b11387826",
+   "l": "Motoyasu Bridge built",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11387826",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Japan. Wikidata gives about 1590 as the date it was built.",
+   "lo": 132.454,
+   "la": 34.394,
+   "ya": 1,
+   "mc": "JP",
+   "loc": "Naka-ku"
+  },
+  {
    "i": "tp1b11666959",
    "l": "Tatebayashi Castle built",
    "y": 1590,
@@ -279517,6 +282784,21 @@
    "mc": "JP",
    "loc": "Tatebayashi",
    "w": "Tatebayashi Castle"
+  },
+  {
+   "i": "tp1b121278322",
+   "l": "Kumano Shrine built",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q121278322",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Kawagoe, Japan. Wikidata gives 1590 as the date it was built.",
+   "lo": 139.483,
+   "la": 35.919,
+   "mc": "JP",
+   "loc": "Kawagoe"
   },
   {
    "i": "tp1b122463569",
@@ -279645,6 +282927,21 @@
    "w": "Hortus Botanicus Leiden"
   },
   {
+   "i": "tp1b24869172",
+   "l": "Saigan-ji Temple built",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q24869172",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Jōdo-shū sect dedicated to Amitābha Buddha in Fushimi-ku, Japan. Wikidata gives 1590 as the date it was built.",
+   "lo": 135.759,
+   "la": 34.932,
+   "mc": "JP",
+   "loc": "Fushimi-ku"
+  },
+  {
    "i": "tp1b2489745",
    "l": "Valea Ungurașului first recorded",
    "y": 1590,
@@ -279769,6 +283066,21 @@
    "mc": "JP",
    "loc": "Kōzuke Province",
    "w": "Obata Domain"
+  },
+  {
+   "i": "tp1b30932455",
+   "l": "Ichijō-ji Temple built",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q30932455",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku, Tokyo. Wikidata gives 1590 as the date it was built.",
+   "lo": 139.769,
+   "la": 35.721,
+   "mc": "JP",
+   "loc": "Taitō-ku"
   },
   {
    "i": "tp1b3300602",
@@ -280209,6 +283521,21 @@
    "w": "Tomaszów Lubelski"
   },
   {
+   "i": "tp1b97182049",
+   "l": "Jōen-ji built",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97182049",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Meguro, Tokyo. Wikidata gives 1590 as the date it was built.",
+   "lo": 139.674,
+   "la": 35.62,
+   "mc": "JP",
+   "loc": "Yakumo"
+  },
+  {
    "i": "tp1b839003",
    "l": "São Cristóvão established",
    "y": 1590,
@@ -280225,6 +283552,24 @@
    "mc": "BR",
    "loc": "São Cristóvão",
    "w": "São Cristóvão"
+  },
+  {
+   "i": "tp1b31564579",
+   "l": "San Francisco del Monte established",
+   "y": 1590,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q31564579",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "District of Quezon City. Wikidata gives 17 February 1590 as the date it was established.",
+   "lo": 121.018,
+   "la": 14.642,
+   "m": 2,
+   "dd": 17,
+   "mc": "PH",
+   "loc": "San Francisco del Monte",
+   "w": "San Francisco del Monte"
   },
   {
    "i": "tp1b731519",
@@ -280260,6 +283605,36 @@
    "w": "Shiroishi Castle"
   },
   {
+   "i": "tp1b106751437",
+   "l": "Gyokurin-ji Temple built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106751437",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku, Tokyo. Wikidata gives 1591 as the date it was built.",
+   "lo": 139.767,
+   "la": 35.72,
+   "mc": "JP",
+   "loc": "Taitō-ku"
+  },
+  {
+   "i": "tp1b106836811",
+   "l": "Hōzō-ji Temple built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836811",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1591 as the date it was built.",
+   "lo": 139.723,
+   "la": 35.687,
+   "mc": "JP",
+   "loc": "Wakaba"
+  },
+  {
    "i": "tp1b1146038",
    "l": "Nishi Hongan-ji Temple built",
    "y": 1591,
@@ -280289,6 +283664,21 @@
    "la": 35.723,
    "mc": "JP",
    "loc": "Taitō-ku"
+  },
+  {
+   "i": "tp1b11622502",
+   "l": "Yagenbori Fudō-in Temple built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11622502",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1591 as the date it was built.",
+   "lo": 139.786,
+   "la": 35.693,
+   "mc": "JP",
+   "loc": "Higashi-Nihonbashi"
   },
   {
    "i": "tp1b1191342",
@@ -280400,6 +283790,21 @@
    "w": "Old Synagogue of Livorno"
   },
   {
+   "i": "tp1b17219126",
+   "l": "Tenryu-ji Temple (Shinjuku) built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q17219126",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1591 as the date it was built.",
+   "lo": 139.704,
+   "la": 35.689,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
    "i": "tp1b176738",
    "l": "Osa first recorded",
    "y": 1591,
@@ -280445,6 +283850,21 @@
    "mc": "BR",
    "loc": "João Pessoa",
    "w": "Church and Convent of the Third Order of Our Lady of Carmo"
+  },
+  {
+   "i": "tp1b20043316",
+   "l": "Eiun-in built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q20043316",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Eiun-in, in Sakyō-ku. Wikidata gives 1591 as the date it was built.",
+   "lo": 135.787,
+   "la": 35.02,
+   "mc": "JP",
+   "loc": "Sakyō-ku"
   },
   {
    "i": "tp1b2009463",
@@ -280953,6 +284373,21 @@
    "w": "Zamość Town Hall"
   },
   {
+   "i": "tp1b97200345",
+   "l": "Fukuju-in Temple built",
+   "y": 1591,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97200345",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Fukuju-in Temple, in Suginami. Wikidata gives 1591 as the date it was built.",
+   "lo": 139.652,
+   "la": 35.701,
+   "mc": "JP",
+   "loc": "Suginami"
+  },
+  {
    "i": "tp1b97703816",
    "l": "Kızlarağa Camii, Mrkonjiç built",
    "y": 1591,
@@ -281051,6 +284486,36 @@
    "w": "Takashima Castle"
   },
   {
+   "i": "tp1b11653234",
+   "l": "Chōsen-ji Temple built",
+   "y": 1592,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11653234",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Shibuya-ku, Tokyo. Wikidata gives 1592 as the date it was built.",
+   "lo": 139.703,
+   "la": 35.666,
+   "mc": "JP",
+   "loc": "Jingūmae"
+  },
+  {
+   "i": "tp1b118119758",
+   "l": "Shōrin-ji Temple (Kitanagoya) built",
+   "y": 1592,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q118119758",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Kitanagoya, Aichi, Japan. Wikidata gives 1592 as the date it was built.",
+   "lo": 136.859,
+   "la": 35.24,
+   "mc": "JP",
+   "loc": "Okimura"
+  },
+  {
    "i": "tp1b1195719",
    "l": "Apostolache first recorded",
    "y": 1592,
@@ -281126,6 +284591,21 @@
    "mc": "IN",
    "loc": "Rajsamand district",
    "w": "Kumbhalgarh"
+  },
+  {
+   "i": "tp1b125471606",
+   "l": "Takkeci Ibrahim Aga Complex built",
+   "y": 1592,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q125471606",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Takkeci Ibrahim Aga Complex, in Zeytinburnu. Wikidata gives 1592 as the date it was built.",
+   "lo": 28.92,
+   "la": 41.021,
+   "mc": "TR",
+   "loc": "Zeytinburnu"
   },
   {
    "i": "tp1b16426753",
@@ -281754,6 +285234,23 @@
    "w": "Fusagasugá"
   },
   {
+   "i": "tp1b11405077",
+   "l": "Tōka-ebisu Shrine built",
+   "y": 1592,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11405077",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Fukuoka Prefecture, Japan. Wikidata gives 22 February 1592 as the date it was built.",
+   "lo": 130.419,
+   "la": 33.604,
+   "m": 2,
+   "dd": 22,
+   "mc": "JP",
+   "loc": "Higashi-kōen"
+  },
+  {
    "i": "tp1b4198580",
    "l": "Izmail Fortress built",
    "y": 1592,
@@ -281819,6 +285316,36 @@
    "loc": "Poiana Stampei"
   },
   {
+   "i": "tp1b11250244",
+   "l": "Seosaengpo Castle built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11250244",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Japanese castle located in Ulsan. Wikidata gives 1593 as the date it was built.",
+   "lo": 129.334,
+   "la": 35.383,
+   "mc": "KR",
+   "loc": "Seosaeng-myeon"
+  },
+  {
+   "i": "tp1b11495032",
+   "l": "JIgen-ji Temple built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11495032",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Minato-ku, Tokyo, Japan. Wikidata gives 1593 as the date it was built.",
+   "lo": 139.739,
+   "la": 35.645,
+   "mc": "JP",
+   "loc": "Minato"
+  },
+  {
    "i": "tp1b11838975",
    "l": "Marischal College founded",
    "y": 1593,
@@ -281882,6 +285409,21 @@
    "w": "Santi Filippo e Giacomo, Naples"
   },
   {
+   "i": "tp1b13020822",
+   "l": "Wat Worachet founded",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q13020822",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple ruins in Ayutthaya province, Thailand. Wikidata gives 1593 as the date it was founded.",
+   "lo": 100.532,
+   "la": 14.353,
+   "mc": "TH",
+   "loc": "Pratu Chai"
+  },
+  {
    "i": "tp1b1328597",
    "l": "Primate's Palace built",
    "y": 1593,
@@ -281896,6 +285438,21 @@
    "mc": "PL",
    "loc": "Warsaw",
    "w": "Primate's Palace, Warsaw"
+  },
+  {
+   "i": "tp1b136773609",
+   "l": "Wencheng Pagoda built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q136773609",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Wencheng Pagoda, in Wencheng Subdistrict. Wikidata gives 1593 as the date it was built.",
+   "lo": 118.205,
+   "la": 28.661,
+   "mc": "CN",
+   "loc": "Wencheng Subdistrict"
   },
   {
    "i": "tp1b1385946",
@@ -282042,6 +285599,22 @@
    "w": "Bagaya Monastery"
   },
   {
+   "i": "tp1b18205304",
+   "l": "Bacarra Church built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q18205304",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Church in Ilocos Norte, Philippines. Wikidata gives 1593 as the date it was built.",
+   "lo": 120.612,
+   "la": 18.25,
+   "mc": "PH",
+   "loc": "Bacarra",
+   "w": "Bacarra Church"
+  },
+  {
    "i": "tp1b2186614",
    "l": "Hôtel-Dieu de Marseille founded",
    "y": 1593,
@@ -282087,6 +285660,21 @@
    "mc": "GB",
    "loc": "Aighton, Bailey and Chaigley",
    "w": "Stonyhurst College"
+  },
+  {
+   "i": "tp1b23690090",
+   "l": "Guatavita founded",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q23690090",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Guatavita, in Guatavita. Wikidata gives 1593 as the date it was founded.",
+   "lo": -73.833,
+   "la": 4.937,
+   "mc": "CO",
+   "loc": "Guatavita"
   },
   {
    "i": "tp1b2492101",
@@ -282514,6 +286102,36 @@
    "w": "Buenos Aires Metropolitan Cathedral"
   },
   {
+   "i": "tp1b97217846",
+   "l": "Enmei-ji Temple built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97217846",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Abiko, Chiba. Wikidata gives 1593 as the date it was built.",
+   "lo": 140.135,
+   "la": 35.856,
+   "mc": "JP",
+   "loc": "Abiko"
+  },
+  {
+   "i": "tp1b97310648",
+   "l": "Hozen-ji Temple built",
+   "y": 1593,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97310648",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Nakano-ku, Tokyo. Wikidata gives 1593 as the date it was built.",
+   "lo": 139.677,
+   "la": 35.709,
+   "mc": "JP",
+   "loc": "Nakano"
+  },
+  {
    "i": "tp1b379080",
    "l": "Fort Jesus Museum built",
    "y": 1593,
@@ -282549,6 +286167,36 @@
    "loc": "Rătez"
   },
   {
+   "i": "tp1b107922267",
+   "l": "Tōchō-ji Temple built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107922267",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1594 as the date it was built.",
+   "lo": 139.716,
+   "la": 35.691,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
+   "i": "tp1b11405344",
+   "l": "Senju-ōhashi built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11405344",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Road bridge in Arakawa city and Adachi city, Tokyo, Japan. Wikidata gives 1594 as the date it was built.",
+   "lo": 139.797,
+   "la": 35.739,
+   "mc": "JP",
+   "loc": "Minami-Senju"
+  },
+  {
    "i": "tp1b11443265",
    "l": "Tenjin Bridge built",
    "y": 1594,
@@ -282562,6 +286210,66 @@
    "la": 34.691,
    "mc": "JP",
    "loc": "Kitahama-Higashi"
+  },
+  {
+   "i": "tp1b11495784",
+   "l": "Jōkaku-ji Temple built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11495784",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1594 as the date it was built.",
+   "lo": 139.709,
+   "la": 35.691,
+   "mc": "JP",
+   "loc": "Shinjuku Ni-chōme"
+  },
+  {
+   "i": "tp1b11545381",
+   "l": "Shōju-in Temple built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11545381",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1594 as the date it was built.",
+   "lo": 139.71,
+   "la": 35.691,
+   "mc": "JP",
+   "loc": "Shinjuku Ni-chōme"
+  },
+  {
+   "i": "tp1b11557355",
+   "l": "Asanogawa Ōhashi Bridge built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11557355",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Japan. Wikidata gives 1594 as the date it was built.",
+   "lo": 136.664,
+   "la": 36.572,
+   "mc": "JP",
+   "loc": "Kanazawa"
+  },
+  {
+   "i": "tp1b11571108",
+   "l": "Saigawa Bridge built",
+   "y": 1594,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11571108",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Bridge in Japan. Wikidata gives 1594 as the date it was built.",
+   "lo": 136.65,
+   "la": 36.558,
+   "mc": "JP",
+   "loc": "Kanazawa"
   },
   {
    "i": "tp1b11666843",
@@ -283367,6 +287075,66 @@
    "loc": "Nyeds socken"
   },
   {
+   "i": "tp1b106836609",
+   "l": "Kaigyō-ji Temple built",
+   "y": 1595,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836609",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1595 as the date it was built.",
+   "lo": 139.724,
+   "la": 35.684,
+   "mc": "JP",
+   "loc": "Shinjuku"
+  },
+  {
+   "i": "tp1b106836611",
+   "l": "Shōzan-ji Temple built",
+   "y": 1595,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836611",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1595 as the date it was built.",
+   "lo": 139.723,
+   "la": 35.687,
+   "mc": "JP",
+   "loc": "Wakaba"
+  },
+  {
+   "i": "tp1b106836716",
+   "l": "Senju-in Temple built",
+   "y": 1595,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836716",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku, Tokyo. Wikidata gives 1595 as the date it was built.",
+   "lo": 139.782,
+   "la": 35.723,
+   "mc": "JP",
+   "loc": "Negishi"
+  },
+  {
+   "i": "tp1b106836928",
+   "l": "Jōsen-ji Temple built",
+   "y": 1595,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836928",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Fukushima, Fukushima. Wikidata gives 1595 as the date it was built.",
+   "lo": 140.452,
+   "la": 37.834,
+   "mc": "JP",
+   "loc": "Fukushima"
+  },
+  {
    "i": "tp1b109405871",
    "l": "Grande Galerie built",
    "y": 1595,
@@ -283843,6 +287611,21 @@
    "loc": "Kruhel"
   },
   {
+   "i": "tp1b43594271",
+   "l": "Honpō-ji Temple built",
+   "y": 1595,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q43594271",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Sumida-ku, Tokyo. Wikidata gives 1595 as the date it was built.",
+   "lo": 139.81,
+   "la": 35.704,
+   "mc": "JP",
+   "loc": "Yokokawa"
+  },
+  {
    "i": "tp1b4420165",
    "l": "Syniv first recorded",
    "y": 1595,
@@ -284124,6 +287907,51 @@
    "loc": "Malmö Municipality"
   },
   {
+   "i": "tp1b106836911",
+   "l": "Daikō-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836911",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Mutsugi, Adachi-ku. Wikidata gives 1596 as the date it was built.",
+   "lo": 139.845,
+   "la": 35.796,
+   "mc": "JP",
+   "loc": "Mutsugi"
+  },
+  {
+   "i": "tp1b107922276",
+   "l": "Empuku-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107922276",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Shinjuku-ku, Tokyo. Wikidata gives 1596 as the date it was built.",
+   "lo": 139.735,
+   "la": 35.702,
+   "mc": "JP",
+   "loc": "Yokoteramachi"
+  },
+  {
+   "i": "tp1b108765792",
+   "l": "Centro de Educación Contínua Ingeniero Eugenio Méndez Docurro built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q108765792",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Historic building of the National Polytechnic Institute. Wikidata gives 1596 as the date it was built.",
+   "lo": -99.138,
+   "la": 19.439,
+   "mc": "MX",
+   "loc": "Cuauhtémoc"
+  },
+  {
    "i": "tp1b11060322",
    "l": "Jōjakkō-ji Temple built",
    "y": 1596,
@@ -284137,6 +287965,36 @@
    "la": 35.02,
    "mc": "JP",
    "loc": "Ukyō Ward"
+  },
+  {
+   "i": "tp1b11398689",
+   "l": "Kaji Shrine built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11398689",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Saitama Prefecture, Japan. Wikidata gives 1596 as the date it was built.",
+   "lo": 139.324,
+   "la": 35.864,
+   "mc": "JP",
+   "loc": "Hannō"
+  },
+  {
+   "i": "tp1b11573976",
+   "l": "Zuiryū-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11573976",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple of the Nichiren Shū sect dedicated to Sanbōson in Omihachiman, Japan. Wikidata gives 1596 as the date it was built.",
+   "lo": 136.082,
+   "la": 35.144,
+   "mc": "JP",
+   "loc": "Ōmihachiman-shi"
   },
   {
    "i": "tp1b1165665",
@@ -284686,6 +288544,22 @@
    "loc": "Khoroshyovo-Mnyovniki District"
   },
   {
+   "i": "tp1b55753162",
+   "l": "Samal Church built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q55753162",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Roman Catholic parish church in Samal, Bataan, Philippines. Wikidata gives 1596 as the date it was built.",
+   "lo": 120.542,
+   "la": 14.77,
+   "mc": "PH",
+   "loc": "Samal",
+   "w": "Samal Church"
+  },
+  {
    "i": "tp1b6102052",
    "l": "Real Monasterio de San Joaquín y Santa Ana founded",
    "y": 1596,
@@ -284747,6 +288621,21 @@
    "w": "Wycoller Hall"
   },
   {
+   "i": "tp1b85880187",
+   "l": "Enmei-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q85880187",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Buddhist temple in Tamba, Hyogo. Wikidata gives 1596 as the date it was built.",
+   "lo": 134.957,
+   "la": 35.102,
+   "mc": "JP",
+   "loc": "Tamba"
+  },
+  {
    "i": "tp1b9054663",
    "l": "Ca la Vila built",
    "y": 1596,
@@ -284791,6 +288680,36 @@
    "mc": "IT",
    "loc": "Venice",
    "w": "San Pietro di Castello (church)"
+  },
+  {
+   "i": "tp1b97310566",
+   "l": "Kōrin-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97310566",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Mukōgaoka, Bunkyō-ku. Wikidata gives 1596 as the date it was built.",
+   "lo": 139.755,
+   "la": 35.725,
+   "mc": "JP",
+   "loc": "Mukōgaoka"
+  },
+  {
+   "i": "tp1b97311682",
+   "l": "Hongen-ji Temple built",
+   "y": 1596,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97311682",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Matsudo, Chiba. Wikidata gives 1596 as the date it was built.",
+   "lo": 139.919,
+   "la": 35.766,
+   "mc": "JP",
+   "loc": "Matsudo"
   },
   {
    "i": "tp1b679928",
@@ -284913,6 +288832,20 @@
    "w": "Nizhnetavlykayevo"
   },
   {
+   "i": "tp1b11521059",
+   "l": "Hongan-ji Tsumura Betsu-in Temple built",
+   "y": 1597,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11521059",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Chuo-ku, Osaka Prefecture, Japan. Wikidata gives 1597 as the date it was built.",
+   "lo": 135.5,
+   "la": 34.686,
+   "mc": "JP"
+  },
+  {
    "i": "tp1b11609422",
    "l": "Lake Misuzu built",
    "y": 1597,
@@ -284926,6 +288859,21 @@
    "la": 36.264,
    "mc": "JP",
    "loc": "Matsumoto"
+  },
+  {
+   "i": "tp1b11630556",
+   "l": "Kansen-ji Temple built",
+   "y": 1597,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11630556",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Building in Tokyo, Japan. Wikidata gives 1597 as the date it was built.",
+   "lo": 139.607,
+   "la": 35.717,
+   "mc": "JP",
+   "loc": "Suginami"
   },
   {
    "i": "tp1b11669745",
@@ -284942,6 +288890,21 @@
    "mc": "JP",
    "loc": "Takasaki",
    "w": "Takasaki Castle"
+  },
+  {
+   "i": "tp1b117377889",
+   "l": "Sakakiyama-Inari Shrine built",
+   "y": 1597,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q117377889",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Shinto shrine in Iwate Prefecture, Japan. Wikidata gives 1597 as the date it was built.",
+   "lo": 141.152,
+   "la": 39.719,
+   "mc": "JP",
+   "loc": "Morioka"
   },
   {
    "i": "tp1b11833847",
@@ -285583,6 +289546,21 @@
    "w": "Paraty"
   },
   {
+   "i": "tp1b97280387",
+   "l": "Jissō-ji Temple built",
+   "y": 1597,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97280387",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Sumida-ku, Tokyo. Wikidata gives 1597 as the date it was built.",
+   "lo": 139.8,
+   "la": 35.706,
+   "mc": "JP",
+   "loc": "Higashi-Komagata"
+  },
+  {
    "i": "tp1b978978",
    "l": "Ternavka first recorded",
    "y": 1597,
@@ -285597,6 +289575,23 @@
    "mc": "UA",
    "loc": "Ternavka",
    "w": "Ternavka, Slavske settlement hromada, Stryi Raion, Lviv Oblast"
+  },
+  {
+   "i": "tp1b130397525",
+   "l": "Convent of San Diego founded",
+   "y": 1597,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q130397525",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Religious complex in Quito, Ecuador. Wikidata gives 30 January 1597 as the date it was founded.",
+   "lo": -78.522,
+   "la": -0.224,
+   "m": 1,
+   "dd": 30,
+   "mc": "EC",
+   "loc": "Quito"
   },
   {
    "i": "tp1b3662907",
@@ -285631,6 +289626,51 @@
    "mc": "UA",
    "loc": "Trostianets",
    "w": "Trostianets, Vinnytsia Oblast"
+  },
+  {
+   "i": "tp1b106617740",
+   "l": "Myōkō-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106617740",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Hirai, Edogawa-ku, Tokyo. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.839,
+   "la": 35.707,
+   "mc": "JP",
+   "loc": "Hirai"
+  },
+  {
+   "i": "tp1b106836988",
+   "l": "Shōnen-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q106836988",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Taitō-ku, Tokyo. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.786,
+   "la": 35.709,
+   "mc": "JP",
+   "loc": "Moto-Asakusa"
+  },
+  {
+   "i": "tp1b111990302",
+   "l": "Ganshin-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q111990302",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Moto-Asakusa, Taito-ku. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.786,
+   "la": 35.708,
+   "mc": "JP",
+   "loc": "Moto-Asakusa"
   },
   {
    "i": "tp1b11492474",
@@ -285924,6 +289964,21 @@
    "la": 44.25,
    "mc": "RO",
    "loc": "Braniștea"
+  },
+  {
+   "i": "tp1b22119002",
+   "l": "Jōin-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q22119002",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Jōin-ji Temple, in Setagaya. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.594,
+   "la": 35.678,
+   "mc": "JP",
+   "loc": "Setagaya"
   },
   {
    "i": "tp1b2241845",
@@ -286299,6 +290354,36 @@
    "w": "Santa Fe de Nuevo México"
   },
   {
+   "i": "tp1b97215469",
+   "l": "Jigen-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97215469",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Machiya, Arakawa-ku. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.777,
+   "la": 35.745,
+   "mc": "JP",
+   "loc": "Machiya"
+  },
+  {
+   "i": "tp1b97280676",
+   "l": "Genkō-ji Temple built",
+   "y": 1598,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q97280676",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Sumida-ku, Tokyo. Wikidata gives 1598 as the date it was built.",
+   "lo": 139.801,
+   "la": 35.704,
+   "mc": "JP",
+   "loc": "Honjo"
+  },
+  {
    "i": "tp1b12123871",
    "l": "Mlecănești first recorded",
    "y": 1598,
@@ -286386,6 +290471,21 @@
    "w": "Kushima Castle"
   },
   {
+   "i": "tp1b107391083",
+   "l": "Jōrin-ji Temple built",
+   "y": 1599,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q107391083",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Minato-ku, Tokyo. Wikidata gives 1599 as the date it was built.",
+   "lo": 139.739,
+   "la": 35.644,
+   "mc": "JP",
+   "loc": "Minato"
+  },
+  {
    "i": "tp1b1097292",
    "l": "San Nicola da Tolentino agli Orti Sallustiani built",
    "y": 1599,
@@ -286461,6 +290561,21 @@
    "la": 47.013,
    "mc": "RO",
    "loc": "Săbăoani"
+  },
+  {
+   "i": "tp1b119928884",
+   "l": "Sōin-ji Temple built",
+   "y": 1599,
+   "t": "founding",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q119928884",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "d": "Temple in Hino, Tokyo. Wikidata gives 1599 as the date it was built.",
+   "lo": 139.382,
+   "la": 35.645,
+   "mc": "JP",
+   "loc": "Hino"
   },
   {
    "i": "tp1b12083754",

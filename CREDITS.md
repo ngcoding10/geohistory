@@ -311,6 +311,25 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   deposited at PANGAEA, https://doi.org/10.1594/PANGAEA.896750 (Creative Commons Attribution 4.0); described in
   Guidoboni E. and others (2019), Scientific Data 6, 80, https://doi.org/10.1038/s41597-019-0091-9: earthquakes
   before 1000 and those of 1000 to 1500 in North Africa and the Near East; `tools/cfti_quakes.py`.
+- **Epigraphic Database Heidelberg (EDH)**, https://edh.ub.uni-heidelberg.de: the inscriptions table of its open
+  data (https://edh.ub.uni-heidelberg.de/data/download, edh_data_text.csv, read on 21 December 2026), under
+  Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): Latin and Greek
+  inscriptions of the Roman Empire dated to a year; `tools/edh_inscriptions.py`. The records made from it
+  (`edh_inscriptions.json`) stay under CC BY-SA 4.0: each quotes the start of EDH's edited text and links the
+  inscription's page there.
+- **Survey of Scottish Witchcraft**: Julian Goodare, Lauren Martin, Joyce Miller and Louise Yeoman, The Survey of
+  Scottish Witchcraft, http://www.shca.ed.ac.uk/witches/ (archived January 2003; now https://witches.hca.ed.ac.uk/),
+  University of Edinburgh; its accused as the University of Edinburgh put them on Wikidata (CC0) in 2019 for its map
+  of Scotland's accused witches (https://witches.is.ed.ac.uk/): witchcraft accusations in Scotland, 1563-1736;
+  `tools/wd_witch_trials.py`.
+- **REACHES Chinese Historical Climate Database**: Pao K. Wang, Kuan-Hui Elaine Lin and others, "Construction of the
+  REACHES climate database based on historical documents of China", Scientific Data 5, 180288 (2018),
+  doi:10.1038/sdata.2018.288; the database at NOAA's World Data Service for Paleoclimatology,
+  https://www.ncei.noaa.gov/access/paleo-search/study/23410 (noaa-reaches-vol234.xlsx, read on 21 December 2026;
+  "Users may access and download these data free of charge; please cite the original references"), coded from Zhang
+  De'er (ed.), A Compendium of Chinese Meteorological Records of the Last 3,000 Years (2004; 2nd ed. 2013): famines,
+  epidemics, locusts, great floods and droughts in China, 1368-1911; `tools/reaches_china.py`, with today's county
+  names in English from Wikidata (CC0).
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

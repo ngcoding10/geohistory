@@ -188,6 +188,10 @@ NORTH = {'DK', 'SE', 'NO', 'FI', 'IS', 'RU', 'BY', 'UA', 'PL', 'LT', 'LV', 'EE'}
 CAP_YEAR = {'P571': 50, 'P1249': 30, 'P576': 30}     # records a year, the best known first
 CAP_COUNTRY = {'P571': 12, 'P1249': 8, 'P576': 8}    # of them in one of today's countries (of the inceptions, 6 towns
                                                      # at most)
+# The cap of a year is the world's, and Europe's best-known items fill it: a temple in Japan or a mosque in Iran on
+# 2 or 3 Wikipedia editions lost its place to a church in Germany on 5. The regions outside these keep what the cap
+# of a year leaves out (the cap of a country still holds); Europe's selection is the same as before.
+DENSE = {'Europe', 'North America'} if '--modern' in sys.argv else {'Europe'}
 # the end of a thing (P576, "dissolved, abolished or demolished"), by kind, and its type. The kinds are tried in
 # another order for an end: a Greek city that is also an archaeological site was abandoned, not dissolved
 ENDED = {'site': ('{} abandoned', 'other'), 'house': ('{} dissolved', 'religion'), 'worship': ('{} ends', 'religion'),
@@ -274,6 +278,7 @@ def select(raw, have):
     from build_events import to_date, to_date_coarse
     from open_data import Modern
     modern = Modern(DATA_DIR[0])
+    region = json.load(open(os.path.join(DATA_DIR[0], 'meta.json'), encoding='utf-8'))['regionOf']
     qids, titles, names = have
     out = {}
     both = set(raw['cands']['P571']) & set(raw['cands']['P1249'])
@@ -312,20 +317,26 @@ def select(raw, have):
         if prop != 'P576':
             rows = [r for r in rows if not (r[0] in close and (r[1] in ('town', 'admin')) == (prop == 'P571'))]
         rows.sort(key=lambda r: (-r[3], int(r[0][1:])))
-        per_y, per_yc, kept = collections.Counter(), collections.Counter(), []
+        per_y, per_yc, kept, extra = collections.Counter(), collections.Counter(), [], 0
         for r in rows:
             y = r[2][0]
             mc = modern.near(*r[4])
             town = prop == 'P571' and r[1] == 'town'
-            if per_y[y] >= CAP_YEAR[prop] or per_yc[(y, mc)] >= CAP_COUNTRY[prop] or (town and per_yc[(y, mc, 'town')] >= 6):
+            if per_yc[(y, mc)] >= CAP_COUNTRY[prop] or (town and per_yc[(y, mc, 'town')] >= 6):
                 continue
-            per_y[y] += 1
+            if per_y[y] >= CAP_YEAR[prop]:
+                if not mc or region.get(mc, 'Europe') in DENSE:
+                    continue
+                extra += 1            # a thin region's, past the cap of the year (see DENSE)
+            else:
+                per_y[y] += 1
             per_yc[(y, mc)] += 1
             if town:
                 per_yc[(y, mc, 'town')] += 1
             kept.append(r + [mc])
         out[prop] = kept
-        log(f'{prop}: {len(rows)} candidates with a date and a point, {len(kept)} kept by the caps')
+        log(f'{prop}: {len(rows)} candidates with a date and a point, {len(kept)} kept by the caps '
+            f'({extra} of them past the cap of the year, outside {" and ".join(sorted(DENSE))})')
     return out
 
 
