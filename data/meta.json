@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 1227047,
+  "events": 1278830,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -76,17 +76,17 @@
   "curatedRulerTerms": 323,
   "rulerTermsAttached": 3483,
   "headlines": 26,
-  "birthsDeaths": 295845,
+  "birthsDeaths": 347628,
   "foundings": 3785,
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 1110087,
-  "coordinatesFromLocation": 790379,
+  "withCoordinates": 1161870,
+  "coordinatesFromLocation": 842167,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 1134103,
+  "placedInModernCountry": 1185886,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -139,8 +139,8 @@
   "religion": 22506,
   "founding": 338550,
   "culture": 195249,
-  "birth": 207029,
-  "death": 88346,
+  "birth": 244389,
+  "death": 102769,
   "other": 167448
  },
  "eventsByEra": {
@@ -149,8 +149,8 @@
   "500 BC to AD 500": 10064,
   "500 to 1500": 37739,
   "1500 to 1800": 100829,
-  "1800 to 1900": 231122,
-  "1900 to today": 845162
+  "1800 to 1900": 244873,
+  "1900 to today": 883194
  },
  "eventsByRegionEra": {
   "Antarctica": {

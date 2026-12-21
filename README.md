@@ -1651,6 +1651,10 @@ the references left out) with the revision read, which is what
   `dump_places_2.json`, …): 309,324 records from 298,633 articles. With them the repository is over the
   1 GB that GitHub Pages publishes, so `_config.yml` leaves `tools/` out of the published site (the site reads
   nothing there; the tools and their sources stay in the repository).
+- To keep the published site under that 1 GB, `tools/event_patch.py` keeps a record's source that is a revision
+  of the Wikipedia article the record names (`srcn`) as "@" and the revision's id, and `js/main.js` (`srcUrl`)
+  puts the link together again (`https://en.wikipedia.org/w/index.php?title=…&oldid=…`, the title quoted as
+  Python's `urllib.parse.quote` quotes it): about 50 MB less for the 750,000 records read from the dump.
 - Births and deaths from the whole Wikipedia dump: `tools/dump_people.py` reads every article of the dump's 71
   data files again and keeps those whose infobox gives a birth or death date and a birth or death place, and
   `tools/people_places.py` makes a birth (a death) of each, from 1500 on: dated as the infobox dates it (a "c.",
@@ -1661,10 +1665,10 @@ the references left out) with the revision read, which is what
   article's short description ("Brazilian racing driver, born in São Paulo."). Topics from the infobox's kind
   (a football biography sport, a musical artist music, …) and the short description's words (actor screen,
   painter art, physicist science, …). A person our events or the other added records already have a birth
-  (death) for is left out, and a year takes at most 700 (one from each town in turn, the towns with the fewest
+  (death) for is left out, and a year takes at most 1,000 (one from each town in turn, the towns with the fewest
   of our events in that decade first, the longest articles first in a town). Births and deaths stay off on the
   map until turned on, and are in the topic views. Output: `tools/curated/added/people.json` (ids 'tpp…'; past
-  30 MB `people_2.json`, …): 167,787 records from 155,631 articles.
+  30 MB `people_2.json`, …): 219,659 records from 202,340 articles.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
