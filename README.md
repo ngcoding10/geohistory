@@ -2012,6 +2012,37 @@ neither say
   with no place (274), with a place the tool does not know (about 20) or with no year (4). The prefectures are named
   in pinyin with today's town (Dizhou (Huimin)), the counties by today's county of that name, so a county moved or
   renamed since may be put a little off; everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the New Tang History, 618 to 907: our events had about 800 for China in these
+  three centuries, two in five of them births and deaths, and 14 disasters. `tools/xintangshu_wuxing.py` reads the
+  treatise of the Five Elements (五行志, 卷三十四–三十六) of the New Tang History (新唐書, by Ouyang Xiu and Song Qi, 1060) from
+  the punctuated text of Wikisource as `tools/songshi_wuxing.py` reads the Song History's, with its words, rules and
+  labels where nothing else is said here. 710 records ('tp1v…') from 423 sentences, 619 to 904: floods (315),
+  droughts (91), earthquakes (60), locusts (60), famines (48), hail (29), storms (29), epidemics (28), great fires
+  (13), killing frosts (10), crop pests (8), landslides (6), heavy snow and cold (5), rats that ate the crops (4)
+  and heavy rains that did harm (4). The places are the prefectures and counties of the treatise of geography (地理志,
+  卷三十七–四十三上, the realm of about 742 with later changes; the loose-rein prefectures of 卷四十三下 are not read), under
+  their names, their commanderies' names (睢陽郡 is 宋州) and the earlier names the treatise gives them (本荊州: 江陵府; 唐州
+  is its 泌州), and five more set by hand that were gone by then (鴻州, 穀州, 戴州, 觀州 and 仙州). The seats are the
+  Song tool's seat of the prefecture of that name where it lies in the same circuit (217), today's unit of the seat county or of the name (14), or set by hand (65: the capitals, the frontier,
+  Vietnam, the military governorships, and eight where the Song's prefecture of the name or today's unit is another
+  place, such as 振州 on Hainan and 威州 on the Yellow River); 43 prefectures of the far south and west get none, and
+  the treatise names none of them. Lists are read out as for the Song, and so are the names of the military
+  governorships that join two prefectures (鄜坊, 淄青, 宣歙, 鄂岳 → two each; two characters are taken for two prefectures
+  only if these lie within 300 km of each other, or 800 km inside a list that ends in 州, so 新豐 stays the county); a
+  circuit or region written just before a list (河南陳、許、蔡等州) only says where the prefectures are. 385 records are put
+  at the seat of a prefecture, 24 at a county (8 of them at the seat of its prefecture), 200 at the middle of a
+  circuit or region (河南 36, 河北 22, 淮南 19, 關中 12, 關內, 河東 and 浙西 10 each…), 74 at a capital (Chang'an, Luoyang from
+  904, or the eastern capital, Luoyang, when the sentence names it), 11 floods told only by a river at its city (伊,
+  洛, 瀍, 澗 and 穀 at Luoyang, 灞, 滻 and 渭 at Chang'an, 澧 at Lizhou, 浙江 at Hangzhou), and 3 disasters of the whole realm
+  and 1 earthquake told without a place at the capital. The treatise often says only "again" (又震): 12 such records
+  follow the record before them under the same heading if it is at most five years older, and say so ("It names no
+  place: it follows the treatise's record for …"). The records follow the treatise, which tells most of the years
+  800-849 (253 records) and little after 850 (79). What our events already tell is left out (10 records: the famine
+  of 682 in Guanzhong, the earthquakes of 734, 777, 788, 814 and 876, and the fire of Chang'an of 843). Left out on
+  purpose, as for the Song: the omens that are not disasters, the sentences that tell no harm (160), the comments of
+  the treatise (32: 占曰…), the sentences with no place (111) or no year (3), and the places the tool does not know
+  (基州, 卿州, 北永州, the Yu pass, Mount Huo, Mount Dawei). The labels, the region middles and the hand seats are ours;
+  everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

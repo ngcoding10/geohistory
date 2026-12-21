@@ -853,7 +853,9 @@ def en_of_unit(u):
 READING = {'會稽': 'Kuaiji', '單父': 'Shanfu', '樂清': 'Yueqing', '番禺': 'Panyu', '鉛山': 'Yanshan', '解': 'Xie',
            '莘': 'Shen', '歙': 'She', '樂陵': 'Laoling', '泌陽': 'Biyang', '犍為': 'Qianwei', '六合': 'Luhe',
            '涉': 'She', '繁畤': 'Fanshi', '鄠': 'Hu', '盩厔': 'Zhouzhi', '郃陽': 'Heyang', '大庾': 'Dayu',
-           '費': 'Fei', '長': 'Chang', '重': 'Chong', '朝': 'Chao', '洞': 'Dong'}
+           '費': 'Fei', '長': 'Chang', '重': 'Chong', '朝': 'Chao', '洞': 'Dong',
+           # the readings of place names where Unihan gives another first (中都, 單州, 蔚州, 東阿)
+           '都': 'Du', '單': 'Shan', '蔚': 'Yu', '泊': 'Bo', '薄': 'Bo', '東阿': "Dong'e"}
 MANDARIN = None
 
 
@@ -1080,19 +1082,22 @@ def join_en(xs):
     return ', '.join(xs[:-1]) + ', and ' + xs[-1]
 
 
-def names_en(c):
+def names_en(c, most=3):
+    """The names of a cluster's places for a label: all of them, or the first three and how many more when there are
+    more than most (the Song's records have most 3, as they went into our events; the New Tang History's 4, so that
+    four places are named in full rather than as three 'and 1 more')."""
     if len(c) == 1 and c[0]['kind'] != 'region':
         return c[0]['en']
     names = ['the capital' if s['kind'] == 'capital' else re.sub(r' \(.*\)$', '', s['en']) if s['kind'] == 'region' else
              re.sub(r' county in .*$', ' county', s['en']) for s in c]
-    if len(names) > 3:
+    if len(names) > most:
         return ', '.join(names[:3]) + f', and {len(names) - 3} more'
     return join_en(names)
 
 
 def quote_of(sent):
     s = sent if len(sent) <= 300 else sent[:300] + '…'
-    return '「' + s + '」'
+    return '「' + s.replace('「', '『').replace('」', '』') + '」'      # a quote within: 號『聖米』
 
 
 def read(gaz):
