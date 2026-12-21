@@ -21,7 +21,9 @@ Usage:
       JOBS.json: [{"name": "wp_omdurman", "url": "https://..."}, ...], processed in order. Saves DIR/name.raw (body),
       DIR/name.meta.json (url, final url, status, time; 'refused' with the reason when rule 9 refuses it) and, for
       HTML or plain text, DIR/name.txt (blocks on their own lines; scripts, styles, reference markers, navboxes
-      dropped). A job whose .meta.json already records status 200 is skipped.
+      dropped). A job whose .meta.json already records status 200 is skipped. A job may carry "range":
+      "bytes=A-B" (sent as a Range header, for one part of a large file such as a Wikipedia dump stream; the
+      answer 206 counts as done) and "timeout" in seconds (default 60).
 """
 import fcntl
 import html.parser
@@ -86,8 +88,11 @@ def _cool(host, seconds):
         fcntl.flock(f, fcntl.LOCK_UN)
 
 
-def _get(url, timeout=60):
-    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Encoding': 'identity'})
+def _get(url, timeout=60, rng=None):
+    h = {'User-Agent': UA, 'Accept-Encoding': 'identity'}
+    if rng:
+        h['Range'] = rng
+    req = urllib.request.Request(url, headers=h)
     try:
         with urllib.request.urlopen(req, context=CTX, timeout=timeout) as r:
             return r.status, r.geturl(), dict(r.headers), r.read()
@@ -267,7 +272,7 @@ def run(jobs, out, delay):
     for j in jobs:
         name, url = j['name'], j['url']
         mp = os.path.join(out, name + '.meta.json')
-        if os.path.exists(mp) and json.load(open(mp)).get('status') == 200:
+        if os.path.exists(mp) and json.load(open(mp)).get('status') in (200, 206):
             continue
         ok, why = verdict(url)
         if not ok:
@@ -277,7 +282,7 @@ def run(jobs, out, delay):
         wait, tries, host = 90, 0, urllib.parse.urlsplit(url).hostname
         while True:
             _space(host, delay)
-            st, final, hdr, body = _get(url)
+            st, final, hdr, body = _get(url, j.get('timeout', 60), j.get('range'))
             tries += 1
             if st in (429, 503) and tries < 6:
                 ra = hdr.get('Retry-After') or hdr.get('retry-after')
@@ -290,6 +295,8 @@ def run(jobs, out, delay):
         ctype = hdr.get('Content-Type') or hdr.get('content-type') or ''
         meta = {'name': name, 'url': url, 'final': final, 'status': st, 'ctype': ctype,
                 'time': time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()), 'bytes': len(body), 'note': j.get('note')}
+        if j.get('range'):
+            meta['range'] = j['range']
         if final != url:
             ok2, why2 = verdict(final)
             if not ok2:

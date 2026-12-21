@@ -5,8 +5,11 @@
                                     [--report]
 
 PAGES_DIR holds the articles as tools/context/fetch_pages.py saves them (tl_<city>.raw and .meta.json, the address
-read in "final"). A line goes in when its year is told ("1955 – The Village Voice newspaper begins publication",
-or a line under a year: "1950" / "May 25: Brooklyn-Battery Tunnel opens"), with the day where the line gives one.
+read in "final"), or as tools/wiki_dump.py writes them from the Wikipedia dump (the title in "title", the revision
+read in "final"; a page of the dump goes in only when its categories make it a city's timeline, "Timelines of
+cities in India", and the city's point is in that country). A line goes in when its year is told ("1955 – The
+Village Voice newspaper begins publication", or a line under a year: "1950" / "May 25: Brooklyn-Battery Tunnel
+opens"), with the day where the line gives one.
 It is placed at the city: the point our own events already give the city's name ("Chicago"; a US town only as
 "Portland, Maine", the name with its state); a city our events do not have yet is read in POINTS_FILE
 ({"Dallas": [lon, lat, "US"]}, each from a fetched page) or else left out. Left out: population counts, lines of
@@ -109,6 +112,7 @@ def main():
             G[5].setdefault(e['y'], []).append(T.content_words(e['d'] + ' ' + e['l']))
     this_year = datetime.date.today().year
     recs, seen, unplaced, per = [], set(), [], {}
+    not_city, elsewhere = [], []
     for f in sorted(os.listdir(pages)):
         if not f.endswith('.meta.json'):
             continue
@@ -117,14 +121,38 @@ def main():
             continue
         name = f[:-len('.meta.json')]
         src = meta.get('final') or meta['url']
-        title = urllib.parse.unquote(src.rsplit('/', 1)[1]).replace('_', ' ')
+        # a page read from the dump (tools/wiki_dump.py) gives its title; its 'final' is the revision read
+        title = meta.get('title') or urllib.parse.unquote(src.rsplit('/', 1)[1]).replace('_', ' ')
         if not title.startswith('Timeline of '):
             continue
         city = title[len('Timeline of '):]
+        cats = meta.get('cats')
+        if cats is not None:
+            # a page from the dump: a city's timeline only ("Timelines of cities in India"), and the point found
+            # must be in the country its categories give (not a town of the same name elsewhere)
+            if not any(c.startswith('Timelines of cities in ') or c in ('Timelines of capitals', 'Megacity timelines')
+                       for c in cats):
+                not_city.append(city)
+                continue
         pt = city_point(city, G, points)
         if pt is None:
             unplaced.append(city)
             continue
+        if cats:
+            isos = set()
+            for c in cats:
+                if c.startswith('Timelines of cities in '):
+                    x = c[len('Timelines of cities in '):]
+                    x = x if x in G[1] or x in G[3] else re.sub(r'^the ', '', x)
+                    if x in G[3]:
+                        isos.add('US')
+                    elif x in G[1]:
+                        isos.add(G[1][x])
+                    elif 'the ' + x in G[1]:
+                        isos.add(G[1]['the ' + x])
+            if isos and pt[2] not in isos:
+                elsewhere.append(f'{city} ({pt[2]}, not {"/".join(sorted(isos))})')
+                continue
         short = city if city.endswith('D.C.') else city.split(',')[0]
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         n = 0
@@ -200,6 +228,10 @@ def main():
     print(len(recs), 'records;', ', '.join(f'{k} {v}' for k, v in per.items()))
     if unplaced:
         print('no point for:', ', '.join(unplaced))
+    if not_city:
+        print('not a city\'s timeline:', ', '.join(not_city))
+    if elsewhere:
+        print('point in another country:', ', '.join(elsewhere))
 
 
 if __name__ == '__main__':

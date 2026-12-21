@@ -1507,7 +1507,7 @@ neither say
   English Wikipedia article (which the panel then links). Companies' branches are left out.
 - Much-cited papers from OpenAlex: `tools/open_openalex.py` (run with `python3 -I`) reads answers of the OpenAlex
   works API (CC0; the 100 most-cited articles, books and chapters of each year since 1900, and the 6 most-cited
-  of each year since 1950 with an author in each of 59 countries) and the ROR dump, and writes
+  of each year since 1950 with an author in each of 135 countries) and the ROR dump, and writes
   `open_openalex.json` ('tpoa…', topic science): 40 works a year overall at the first author's institution, and
   3 a year for each country at the first institution there, with 25 citations or more and at most 3 a year in
   one town.
@@ -1764,6 +1764,20 @@ neither say
   point our events already give the city; a US town only with its state). Population counts, decades, "c." years
   and lines already among our events or the year-page records are left out; each record is typed from its words
   and takes the topics tools/topics.py reads in it. Output: `tools/curated/added/city_timelines.json` (ids 'tpc…').
+- The Wikipedia dump: `tools/wiki_dump.py` reads chosen articles out of the English Wikipedia
+  "pages-articles-multistream" dump of 1 December 2026 (https://dumps.wikimedia.org/enwiki/20261201/; the text is
+  under CC BY-SA 4.0, as the dumps' legal page says). It looks the titles up in the dump's index files ("Timeline
+  of …", "YEAR in …"), takes the bz2 streams that hold them out of the data files, and writes each article as plain
+  HTML (headings, lists, links; templates, tables and references left out) with the revision read, which is what
+  a record cites (https://en.wikipedia.org/w/index.php?title=…&oldid=…). tools/city_timelines.py reads the city
+  timelines it writes (only an article in a "Timelines of cities in …" category, with the city's point in that
+  country), and `tools/country_years.py` the "YEAR in COUNTRY" articles ("1950 in India", "1890 in Chile"): each
+  line of their lists that gives its month, outside births, deaths and office-holders, at the town it names in
+  that country (our events' places, or the towns of tools/open_more.py) or else at the country's centre point
+  ('mi'); a line that tells something abroad with no town is left out, and one already among our events too.
+  A year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
+  recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
+  'tpcy…'; 89,481 records from 9,979 articles), and city_timelines.json now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
