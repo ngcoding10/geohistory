@@ -115,7 +115,7 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   dates and capitals for linked territories.
 - **Source:** Wikidata Query Service, https://query.wikidata.org/ (`tools/fetch_events.py`,
   `fetch_extra.py`, `fetch_rulers.py`, `fetch_famous.py`, `fetch_regions.py`, `fetch_places.py`,
-  `tools/link_wikidata.py`)
+  `tools/link_wikidata.py`; foundings, buildings and first written mentions before 1600 by `tools/wd_early.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons
@@ -152,6 +152,14 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
 - `tools/supplement_events.json`: 76 events from 1763 to 1789, written for GeoHistory and checked against
   the Wikipedia article linked from each entry. They add day, approximate place and colony where
   Wikidata lacks them. Same licence as the app code.
+
+### Wikipedia lists of antiquity (text under CC BY-SA 4.0)
+- English Wikipedia's "List of ancient Olympic victors" (`tools/ancient_olympics.py`: the Games of each Olympiad,
+  776 BC to AD 385) and "List of Roman consuls" (`tools/roman_consuls.py`: the consuls of each year, 509 BC to
+  AD 541), fetched as REST HTML with `tools/context/fetch_pages.py`. The names, events and cities in these records
+  come from the lists' tables, © Wikipedia contributors,
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); every record names its article, whose history
+  lists the authors, and is marked unverified.
 
 ### Wikipedia year articles (text under CC BY-SA 4.0)
 - The "Events" sections of English Wikipedia's year articles ("1776", "44 BC") are read by

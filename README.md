@@ -1544,6 +1544,37 @@ neither say
   where our events already have an earthquake (tsunami, eruption) of that year, and day where both give one, within
   about 300 km (150 km for an eruption), and so are three rows whose point lies on land far outside the country they
   name (Rome and Lake Vico placed on Crete). Dates before AD 1 without a month are shown as approximate.
+- Ancient Olympic Games: `tools/ancient_olympics.py` (run with `python3 -I`) reads Wikipedia's "List of ancient
+  Olympic victors" (REST HTML, fetched with `tools/context/fetch_pages.py`) and writes `ancient_olympics.json`
+  ('tp1o…'): one record for each Olympiad the list names a victor of, 776 BC to AD 385 (271 Games, 1,004 victors),
+  at Olympia under sport. The label names the winner of the stadion, after whom the Greeks named the Olympiad; the
+  text lists every victor the table gives, with the event, the victor's city and the ancient sources it names. Our
+  events had no ancient Games before.
+- Roman consuls: `tools/roman_consuls.py` (run with `python3 -I`) reads Wikipedia's "List of Roman consuls" the same
+  way and writes `roman_consuls.json` ('tp1c…'): one record a year at Rome under politics, 509 BC to AD 541, with the
+  ordinary consuls (or the consular tribunes, the decemvirs, or the dictator of one of the four "dictator years") in
+  the label and the suffect consuls in the text, the names as the list writes them ("L. Junius Brutus"). Years in
+  which our events already have a consul taking office (887 consuls, from Wikidata's "position held") are left out,
+  so it fills the other 520 years. An annulled election stays in the text, and the label names the consuls who
+  replaced them. The lines of both lists are marked unverified, like the other lines taken from Wikipedia's lists,
+  and the panel names the article.
+- Towns, buildings and religious houses before 1600: `tools/wd_early.py` asks Wikidata (CC0) for items with a point
+  on 2 or more Wikipedia editions whose inception (P571) or earliest written record (P1249) falls before 1600, walks
+  their classes up to a few roots (monastery, place of worship, fortification, settlement, organisation, structure,
+  administrative unit, archaeological site) and writes `wd_early_built.json` ('tp1b…': "Rouen Cathedral built",
+  "Kloster Ihlow founded", "Alpes Maritimae established") and `wd_early_mentions.json` ('tp1m…': "Diefenbach first
+  mentioned in writing"). The earlier passes took such items only when very well known or in the thin regions, so
+  Europe, the Middle East and Asia had almost none of them. An item of another class (an object, a pottery type, a
+  cave, a mine) is left out. An item with both dates within ten years gets one record: a town its first mention, a
+  building its date. In Romania, Moldova, Ukraine, Belarus, Russia and Slovakia a village's inception on Wikidata is
+  mostly the year a document first names it (the Romanian items cite lists of first attestations; of the items with
+  both dates, 96% of the Slovak ones, 63% of the Ukrainian and half of the Russian give the same year for both), so a
+  settlement there dated from 1000 on is "first recorded", and its text says why. Left out: a date before 800 in the
+  north and east for a place on fewer than 10 editions (Wikidata has Russian villages "founded" in AD 2 to 70,
+  centuries typed as years), items our events already have (by Wikidata item, by English Wikipedia title within ten
+  years, or by name within five), and a second item of one name and year. At most 50 inceptions a year (12 in one of
+  today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first:
+  18,548 and 8,810 records. The text is the item's English description and the date Wikidata gives.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
