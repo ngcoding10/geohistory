@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Records from Wikipedia's "Timeline of <city>" articles: each dated line of the article, at the city's point.
 
-    python3 tools/city_timelines.py PAGES_DIR OUT.json --data data [--topics tools/curated/added/topic_pages.json]
+    python3 tools/city_timelines.py PAGES_DIR OUT.json --data data [--topics tools/curated/added/topic_pages.json]...
                                     [--report]
 
 PAGES_DIR holds the articles as tools/context/fetch_pages.py saves them (tl_<city>.raw and .meta.json, the address
@@ -36,6 +36,10 @@ POINTS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated'
 
 YEAR_LINE = re.compile(r'^(?P<y>1\d{3}|20\d{2}|[5-9]\d{2})(?!s)(?:\s*\([^)]*\))?\s*(?:[–—:-]|—)\s*(?P<rest>.+)$')
 YEAR_ONLY = re.compile(r'^(?P<y>1\d{3}|20\d{2}|[5-9]\d{2})(?:\s*\([^)]*\))?\s*[.:]?\s*$')
+# timelines of a city (or a borough of one) that no "Timelines of cities in …" category holds ("Timelines of
+# Brussels", "Timelines of New York City", "History of Surat")
+TOWNS_TOO = {'Brussels', 'Brooklyn', 'Queens', 'Staten Island', 'Surat'}
+YEAR_SP = re.compile(r'^(?P<y>1\d{3}|20\d{2})\s+(?P<rest>[A-Z][a-z].+)$')     # "1824 Oxley discovers Parsons …"
 SKIP_LINE = re.compile(r'^(?:population|census|pop\.)\b|^the city(?:\'s)? population (?:is|was|reaches)', re.I)
 
 KINDS = [
@@ -86,6 +90,20 @@ def kind_of(text, gs):
     return 'other'
 
 
+def lines_of(raw):
+    """Each item of the page with its text; a table's cell that holds a whole list ("Roman Empire – * 6 CE: … * 86:
+    …", as the dump's table rows read) gives each of its dated lines."""
+    for it in T.extract(raw):
+        text = T.clean(it['text'])
+        if re.search(r'(?:^|\s)\*\s+\d{1,4}\b', text):
+            for piece in re.split(r'(?:^|\s)\*\s+', text)[1:]:
+                m = re.match(r'^(\d{3,4})(?:\s*(?:CE|AD))?\s*:\s*(.+)$', piece.strip())
+                if m:
+                    yield dict(it, parent=None), m.group(1) + ' – ' + m.group(2)
+            continue
+        yield it, text
+
+
 def city_point(city, G, points):
     if city in points:
         lo, la, iso = points[city]
@@ -98,7 +116,8 @@ def city_point(city, G, points):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    args = [a for i, a in enumerate(sys.argv[1:])
+            if not a.startswith('--') and sys.argv[i] not in ('--data', '--topics')]
     pages, out = args[0], args[1]
     data = sys.argv[sys.argv.index('--data') + 1]
     G = T.gazetteer(data)
@@ -106,8 +125,9 @@ def main():
     points = json.load(open(POINTS_FILE, encoding='utf-8')) if os.path.exists(POINTS_FILE) else {}
     # the year-page records (tools/topic_years.py): the same line is not put in twice
     theirs = set()
-    if '--topics' in sys.argv:
-        for e in json.load(open(sys.argv[sys.argv.index('--topics') + 1], encoding='utf-8'))['events']:
+    tops = [sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == '--topics']    # given once a file
+    for tp in tops:
+        for e in json.load(open(tp, encoding='utf-8'))['events']:
             theirs.add((e['y'], T.norm(e['d'])))
             G[5].setdefault(e['y'], []).append(T.content_words(e['d'] + ' ' + e['l']))
     this_year = datetime.date.today().year
@@ -125,13 +145,13 @@ def main():
         title = meta.get('title') or urllib.parse.unquote(src.rsplit('/', 1)[1]).replace('_', ' ')
         if not title.startswith('Timeline of '):
             continue
-        city = title[len('Timeline of '):]
+        city = re.sub(r' history$', '', title[len('Timeline of '):])
         cats = meta.get('cats')
         if cats is not None:
             # a page from the dump: a city's timeline only ("Timelines of cities in India"), and the point found
             # must be in the country its categories give (not a town of the same name elsewhere)
             if not any(c.startswith('Timelines of cities in ') or c in ('Timelines of capitals', 'Megacity timelines')
-                       for c in cats):
+                       for c in cats) and city not in TOWNS_TOO:
                 not_city.append(city)
                 continue
         pt = city_point(city, G, points)
@@ -156,12 +176,11 @@ def main():
         short = city if city.endswith('D.C.') else city.split(',')[0]
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         n = 0
-        for it in T.extract(raw):
+        for it, text in lines_of(raw):
             heads = it['heads']
             if any(T.SKIP_SEC.search(v) for v in heads.values()):
                 continue
-            text = T.clean(it['text'])
-            m = YEAR_LINE.match(text)
+            m = YEAR_LINE.match(text) or YEAR_SP.match(text)
             if m:
                 year, body = int(m.group('y')), m.group('rest')
             elif it['parent']:

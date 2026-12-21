@@ -1,5 +1,5 @@
 {
- "_note": "Points for cities the gazetteer resolves to the wrong place: [longitude, latitude, modern country]. Washington, D.C. is the point our data already uses for 51 events there (the gazetteer's 'Washington' is the state). Dallas: https://en.wikipedia.org/api/rest_v1/page/summary/Dallas (coordinates 32.779, -96.809).",
+ "_note": "Points for cities the gazetteer resolves to the wrong place: [longitude, latitude, modern country]. Washington, D.C. is the point our data already uses for 51 events there (the gazetteer's 'Washington' is the state). Dallas: https://en.wikipedia.org/api/rest_v1/page/summary/Dallas (coordinates 32.779, -96.809). San Antonio: tools/curated/places_us.json (San Antonio, TX, from the Census Bureau and Stanford's historical city populations). Kingston, Ontario: https://en.wikipedia.org/w/index.php?title=Kingston,_Ontario&oldid=1386492701 (coordinates 44.2306, -76.4811). Lincoln, Nebraska: https://en.wikipedia.org/w/index.php?title=Lincoln,_Nebraska&oldid=1386669269 (coordinates 40.8103, -96.6747); both read from the Wikipedia dump of 1 December 2026. Kaliningrad: https://en.wikipedia.org/w/index.php?title=Kaliningrad&oldid=1387170499 (coordinates 54.7003, 20.4531), from the same dump.",
  "Washington, D.C.": [
   -77.037,
   38.895,
@@ -9,5 +9,25 @@
   -96.809,
   32.779,
   "US"
+ ],
+ "San Antonio": [
+  -98.525,
+  29.472,
+  "US"
+ ],
+ "Kingston, Ontario": [
+  -76.4811,
+  44.2306,
+  "CA"
+ ],
+ "Lincoln, Nebraska": [
+  -96.6747,
+  40.8103,
+  "US"
+ ],
+ "Kaliningrad": [
+  20.4531,
+  54.7003,
+  "RU"
  ]
 }

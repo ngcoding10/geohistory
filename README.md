@@ -1838,6 +1838,28 @@ neither say
   pinyin (pypinyin, with the readings of some characters set by hand), so some will not be the forms English
   histories use; an entry that names no subject is read as Lu's. The year is the conventional one (Duke Yin 1 = 722
   BC); the description gives the season and month of the Zhou calendar in words, with the entry in Chinese.
+- The year tables of the Shiji, 841 to 207 BC: `tools/shiji_tables.py` reads the Table of the Twelve Feudal Lords
+  (十二諸侯年表, 841 to 477 BC: Zhou and thirteen states) and the Table of the Six States (六國年表, 476 to 207 BC:
+  Zhou, Qin, Wei, Han, Zhao, Chu, Yan and Qi) of Sima Qian's Shiji, from Wikisource's punctuated edition (public
+  domain; read like the Chunqiu above). 713 records ('tp1t…'): 362 first years of rulers ("Duke Wu of Lu begins his
+  reign", with the personal name in the description; 63 of them before 722 BC, when our events had a handful for
+  China), 21 events of 841 to 723 BC translated by hand (the Gonghe regency, the earthquake of 780 BC, the fall of
+  the Western Zhou in 771 BC and the move east, Qin made a state), 4 of 722 to 477 BC that the Annals do not have,
+  and 326 of 476 to 207 BC: 139 attacks, sieges and towns taken, 38 battles, 26 conquests and moved capitals, 28
+  meetings and treaties and 95 others, from the formulas of the cells (attacks, invasions, battles, sieges, towns
+  taken, walls, deaths of rulers, comets, earthquakes, floods, droughts, locusts, epidemics, meetings) and from
+  about 140 sentences translated by hand (the partition of Jin, Shang Yang's reforms, the battles of Maling,
+  Changping and Huayang, the conquests of 230 to 221 BC). The same event in several columns is one record (60
+  merged: "Zhao, Wei and Han attack Qi, reaching Sangqiu"; "Battle of Chongqiu: Qin, Han, Wei and Qi defeat Chu and
+  its general Tang Mei"), and what our events of the year or the next or last already tell is left out (38). Also
+  left out: 294 sentences of other formulas, and the first years of the rulers of Wei, Qi and Song from 450 to 280 BC
+  (15), where the Shiji's reigns are known to be wrong by up to 22 years. The table's first year of Viscount Xiang of
+  Zhao (457 BC) is moved to 475 BC, where the Shiji's own Hereditary House of Zhao and modern chronologies put it;
+  other years are as the Shiji gives them, which modern reconstructions sometimes move by a year or two. In Qin's
+  column "Jin" is read as Wei after 403 BC. A war is put at the capital of the state attacked, with the capital of
+  its time (Qin at Yong, Yueyang and from 350 BC Xianyang; Chu at Ying, Chen, Juyang and Shouchun), a battle or a
+  town taken at its place when it is known (84 records), everything marked approximate; names are in pinyin as for
+  the Chunqiu, and the English is this tool's.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
@@ -2010,7 +2032,29 @@ the references left out) with the revision read, which is what
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
   'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 135,375 records from 11,618
   articles), and city_timelines.json
-  now 48,040 records from 523 timelines.
+  now 49,547 records from 533 timelines (a table cell holding a whole list, "Roman Empire – * 6 CE: … * 86: …",
+  read line by line; "1824 Oxley discovers …" with no dash read too; the timelines of Brussels, Surat and the
+  boroughs of New York City, which no "Timelines of cities in …" category holds, by name; San Antonio, Kingston,
+  Ontario, Lincoln, Nebraska and Kaliningrad at points of `tools/curated/city_points.json`, not at the towns of the same
+  name elsewhere).
+- Infobox places from the whole Wikipedia dump: `tools/dump_scan.py` reads every article of each of the dump's 71
+  data files (fetched one at a time with `tools/context/fetch_pages.py`, scanned, then deleted) and keeps those
+  whose infobox gives a date and a place (coordinates, a town, a band's origin, a record's studio), and
+  `tools/dump_places.py` makes a record of each: a theatre, a stadium, a museum, a library, a station, a
+  university, a radio station or a club opening (or being founded, built, completed) and closing; a band formed
+  in its town; an album or a song recorded at its studio's town; a town founded, settled or incorporated (an
+  infobox's "established_title1 = Incorporated (city)"); and an event of one day or a few with its own infobox (a
+  battle, an attack, a crash, a fire, a football final, a horse race), dated as the infobox dates it (a "c.",
+  a decade or a century left out; a war of several years left out). Placed at the article's coordinates (or the
+  town its infobox names, as our events place it), told with the article's first sentence and the date, citing
+  the revision read; topics from the kind of place (a stadium sport, a theatre stage, a cinema or a television
+  station screen, a museum art or science, a library books) and the words that say what it is. An article our
+  events or the other added records already tell in that year is left out, and a year takes at most 2,000 (one
+  from each place of one degree in turn, the places with the fewest of our events in that decade first), so the
+  thin places fill first. Output: `tools/curated/added/dump_places.json` (ids 'tpw…'; past 30 MB
+  `dump_places_2.json`, …): 309,324 records from 298,633 articles. With them the repository is over the
+  1 GB that GitHub Pages publishes, so `_config.yml` leaves `tools/` out of the published site (the site reads
+  nothing there; the tools and their sources stay in the repository).
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

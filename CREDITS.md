@@ -195,6 +195,12 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   [Wikipedia dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/) (`tools/wiki_dump.py`;
   the dumps' [legal page](https://dumps.wikimedia.org/legal.html) gives the CC BY-SA 4.0 licence). Each such
   record links the revision of the article it was read from; its text stays under CC BY-SA 4.0.
+- **Infoboxes of articles on places, buildings, groups and events:** the dates English Wikipedia's infoboxes give
+  for when a theatre, stadium, museum, station, university or club opened or closed, a band was formed, a record
+  was made, a town was founded, or a battle, attack or accident happened, at the article's coordinates, with the
+  article's first sentence (`tools/dump_scan.py`, `tools/dump_places.py`), read from the same
+  [dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/). Each record links the revision it was
+  read from; its text stays under CC BY-SA 4.0.
 
 ### Curated files (written for GeoHistory, `tools/curated/`)
 Written from general knowledge, conservatively, and checked by `tools/build_curated.py` and
@@ -334,6 +340,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://zh.wikisource.org/wiki/春秋經 (public domain; read on 21 December 2026): events of 722-481 BC in the
   chronicle's own entries, with English labels made by `tools/chunqiu.py` from their formulas and names in pinyin
   by pypinyin (https://github.com/mozillazg/python-pinyin, MIT License).
+- **Shiji (史記) of Sima Qian, the year tables** (卷十四 十二諸侯年表 and 卷十五 六國年表), Wikisource's punctuated edition,
+  https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷014 and https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷015
+  (public domain; read on 21 December 2026): first years of rulers and events of 841-207 BC, with English labels made
+  by `tools/shiji_tables.py` from the formulas of the cells or translated by hand, names in pinyin by pypinyin.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
