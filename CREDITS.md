@@ -185,6 +185,9 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   article's first sentence (`tools/dump_scan.py`, `tools/dump_places.py`), read from the same
   [dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/). Each record links the revision it was
   read from; its text stays under CC BY-SA 4.0.
+- **Births and deaths of people with Wikipedia articles:** the birth and death dates and places their articles'
+  infoboxes give, with each article's short description (`tools/dump_people.py`, `tools/people_places.py`), from
+  the same dump. Each record links the revision it was read from; its text stays under CC BY-SA 4.0.
 
 ### Curated files (written for GeoHistory, `tools/curated/`)
 Written from general knowledge, conservatively, and checked by `tools/build_curated.py` and
