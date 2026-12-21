@@ -99,7 +99,41 @@ EVENTS = [
     (r'(?:football match|sports event|match|race|tournament|bout|boxing match|horse race|olympic event)', 'other',
      ['sport']),
     (r'(?:concert)\b(?! tour)', 'culture', ['music']),
+    # a game, a race, a card of bouts, a tournament of one place, a draft (a games' events one by one are not
+    # told: "Sambo at the 2018 Asian Games – Men's 52 kg")
+    (r'(?:tennis event|tennis tournament year|padel tournament event|wrestling event|professional wrestling event|'
+     r'mma event|grand prix race report|grand prix motorcycle race report|nascar race report|'
+     r'american championship car race report|v8 supercar race report|superbike race report|world rx event report|'
+     r'wec race|speedway grand prix event|isle of man tt races|cycling championships?|xc championships|'
+     r'cross country championships|athletics competition|athletics championships|cricket series|'
+     r'sports? tournament|sport event|basketball game|ice hockey game|canadian football game|'
+     r'rugby league football match|australian rules football match|australian rules football grand final|'
+     r'nfl single game|nfl game|nflchamp|super bowl|pro bowl|world bowl|gridiron football single game|'
+     r'american football game|mlb all-star game|nba all-star game|wnba all-star game|baseball game|'
+     r'world series expanded|baseball championship series|baseball championship tournament|japan series|'
+     r'ncaa basketball game|ncaabasketballsinglegame|cricket final|limited overs final|rugby match|'
+     r'rugby tournament|mlb home run derby|sports draft|npf draft|ski tour report|sports competition event|'
+     r'multi-sport competition event|(?:asian|commonwealth|pan american|southeast asian|sea|world|paralympic|'
+     r'universiade) games event|paralympic event|universiade event|judo competition event|swimming event|'
+     r'skating event|gaa championship)', 'other', ['sport']),
+    (r'(?:halftime show)', 'culture', ['music']),
+    (r'(?:award|awards|award ceremony|convention|film or theatre festival)', 'culture', []),
+    (r'(?:national political convention|leadership election|speech)', 'politics', []),
+    (r'(?:aircraft accident|aircraft crash)', 'disaster', []),
+    (r'(?:military attack)', 'violence', []),
     (r'(?:event|news event|historical event|conference|summit|treaty)', 'other', []),
+]
+# an award ceremony's field, from its name
+AWARD_TOPICS = [
+    (r'Grammy|Billboard|Juno Award|Brit Award|MTV|American Music Award|Country Music|ARIA Music|Echo Award|'
+     r'Eurovision|Mercury Prize|Polaris|Soul Train|BET Award|Melon Music|Golden Disc|Mnet', 'music'),
+    (r'Tony Award|Olivier Award|Drama Desk|Obie Award|Helpmann', 'stage'),
+    (r'Academy Award|Golden Globe|BAFTA|British Academy (?:Film|Television)|Emmy|César|Screen Actors|'
+     r'Critics\' Choice|Streamy|Saturn Award|Golden Raspberry|National Film Award|Filmfare|Goya Award|'
+     r'David di Donatello|Asian Film Award|Golden Horse|Hong Kong Film Award|Blue Dragon|Japan Academy|'
+     r'Independent Spirit|Annie Award|Genie Award|Canadian Screen|AACTA|Kids\' Choice|Teen Choice|'
+     r'Logie|Peabody|Zee Cine|IIFA|Screen Award|Star Screen|Nandi Award|SIIMA|Baeksang', 'screen'),
+    (r'Hugo Award|Nebula Award|Booker|Pulitzer|National Book|Newbery|Caldecott', 'books'),
 ]
 EVENT_RX = [(re.compile('^' + rx + r'\b', re.I), t, g) for rx, t, g in EVENTS]
 KIND_RX = [(re.compile('^' + rx + r'\b', re.I), k, g) for rx, k, g in KINDS]
@@ -239,7 +273,7 @@ def topics_of(text):
 
 
 def first_sentence(lead):
-    t = text_of(lead)
+    t = re.sub(r'\b(vs?)\.(?=\s)', r'\1', text_of(lead))       # "dos Santos vs. Tuivasa" goes on
     t = re.sub(r'\(\s*[;,]?\s*\)|\(\s*[;,][^()]*\)', '', t)     # what is left of a pronunciation or another name
     t = re.sub(r'\s+([,.;:])', r'\1', ' '.join(t.split()))
     m = re.match(r'(.{30,400}?(?:(?<=[a-z]{2})|(?<=[0-9)”"\']))\.)(?=\s+[A-Z]|$)', t)
@@ -330,6 +364,8 @@ def main():
     data = sys.argv[sys.argv.index('--data') + 1]
     report = '--report' in sys.argv
     G = T.gazetteer(data)
+    import people_places as PP
+    PP.load_towns(data)
     mod = json.load(open(os.path.join(data, 'base', 'modern.json'), encoding='utf-8'))
     mod_index = PolyIndex([(f['properties']['iso'], f['geometry']) for f in mod['features']])
     # the other added records: an article they already tell in a year is not told again
@@ -399,8 +435,17 @@ def main():
                 continue
             events = []
             if kind == 'event':
+                if ' – ' in title and re.search(r' at the \d{4} ', title):
+                    stats['one event of games'] += 1
+                    continue
                 dv = f.get('date') or f.get('start_date') or f.get('first') or ''
                 d = date_in(dv)
+                if not d and not re.search(r'(?<!\d)\d{3,4}(?!\d)', text_of(dv)):
+                    # "date = July 7" in "2002 Molson Indy Toronto": the year the title gives
+                    ty = re.match(r'^(\d{4})(?:\s|–)', title)
+                    if ty and re.search(MON_RX, text_of(dv)):
+                        dv = text_of(dv) + ' ' + ty.group(1)
+                        d = date_in(dv)
                 yrs = {int(x) for x in re.findall(r'(?<!\d)(\d{4})(?!\d)', text_of(dv))}
                 if not d or len(yrs) > 1 and max(yrs) - min(yrs) > 1:
                     stats['no date' if not d else 'event of years'] += 1      # a war is not told at one point
@@ -514,7 +559,18 @@ def main():
                     tw = founded_place(fv, G)
                 elif kind in ('band', 'club', 'station_air', 'press', 'label', 'festival', 'university', 'venue',
                               'theatre', 'museum', 'library', 'cinema', 'building', 'event'):
-                    tw = town_of(f, G)
+                    if kind == 'event':
+                        # an event: the town its city (location, venue, …) field names first, checked against
+                        # the country, US state or region it names after it ("[[Brooklyn, Michigan]]" is not New
+                        # York's Brooklyn, "[[Durango, Colorado]]" not Mexico's; tools/people_places.py town())
+                        tw = None
+                        for k in ('city', 'location', 'location_city', 'venue', 'stadium', 'arena', 'place'):
+                            if f.get(k):
+                                tw = PP.town(f[k], G)
+                                if tw:
+                                    break
+                    else:
+                        tw = town_of(f, G)
                 if not tw:
                     stats['no place'] += 1
                     continue
@@ -533,7 +589,13 @@ def main():
             # those of what it is near ("… a mosque close to Arsenal Football Club's stadium")
             m = re.search(r'\b(?:is|was|are|were)\s+(?:(?:a|an|the|one of the)\s+)?((?:\S+\s+){0,7}\S+)', sent)
             # (an accident, an attack or a battle: no topic from its words, "a Lockheed aircraft")
-            for g in topics_of(m.group(1) if m and not (kind == 'event' and events[0][3] != 'other') else ''):
+            words = m.group(1) if m and not (kind == 'event' and events[0][3] not in ('other', 'culture')) else ''
+            if kind == 'event' and events[0][3] == 'culture' and not gs0:
+                words += ' ' + name      # an award ceremony: the "Grammy Awards", the "Academy Awards" of its name
+                for rx, g in AWARD_TOPICS:
+                    if re.search(rx, name) and g not in gs:
+                        gs.append(g)
+            for g in topics_of(words):
                 if g not in gs:
                     gs.append(g)
             if kind == 'museum' and re.search(r'science|natural history|technology|aviation|railway|transport|'
