@@ -1609,9 +1609,14 @@ the references left out) with the revision read, which is what
   It also reads the countries' own timelines ("Timeline of Sri Lankan history", "Timeline of Kenya": the list
   NATIONAL in the tool names each and its land): each line that begins with its year, as a city's timeline is
   read, placed the same way (the timelines of Korea, Ireland, Tibet, Catalonia and Yugoslavia only at a town).
-  A year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
+  And a country's year of one topic ("1985 in British television", "2003 in Japanese music", "1990 in Brazilian
+  football"), its records tagged with that topic (a line of "Debuts" or "Albums released" told with its section:
+  "Debuts, BBC1: Grange Hill (1978–2008)."), at most 600 a year besides the cap of the others:
+  a year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
-  'tpcy…'; 100,993 records from 10,064 articles, 12,745 of them from 81 national timelines), and city_timelines.json now 48,040 records from 523 timelines.
+  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 133,855 records from 11,623
+  articles, 12,745 of them from 81 national timelines and 32,977 from the topic years), and city_timelines.json
+  now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

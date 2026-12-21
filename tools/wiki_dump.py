@@ -147,6 +147,20 @@ def _split_args(body):
     return out
 
 
+# {{USA}}, {{FRA}}: a flag and the country's name
+COUNTRY_CODES = {'usa': 'United States', 'chn': 'China', 'rus': 'Russia', 'fra': 'France', 'ind': 'India',
+                 'ger': 'Germany', 'gbr': 'Great Britain', 'eng': 'England', 'sco': 'Scotland', 'wal': 'Wales',
+                 'ita': 'Italy', 'esp': 'Spain', 'jpn': 'Japan', 'aus': 'Australia', 'can': 'Canada',
+                 'bra': 'Brazil', 'arg': 'Argentina', 'ned': 'Netherlands', 'swe': 'Sweden', 'nor': 'Norway',
+                 'sui': 'Switzerland', 'aut': 'Austria', 'bel': 'Belgium', 'den': 'Denmark', 'fin': 'Finland',
+                 'irl': 'Ireland', 'nzl': 'New Zealand', 'rsa': 'South Africa', 'mex': 'Mexico', 'kor': 'South Korea',
+                 'pol': 'Poland', 'hun': 'Hungary', 'tch': 'Czechoslovakia', 'cze': 'Czech Republic',
+                 'urs': 'Soviet Union', 'frg': 'West Germany', 'gdr': 'East Germany', 'yug': 'Yugoslavia',
+                 'por': 'Portugal', 'gre': 'Greece', 'tur': 'Turkey', 'egy': 'Egypt', 'ken': 'Kenya',
+                 'eth': 'Ethiopia', 'jam': 'Jamaica', 'cub': 'Cuba', 'chi': 'Chile', 'uru': 'Uruguay',
+                 'col': 'Colombia', 'rom': 'Romania', 'rou': 'Romania', 'bul': 'Bulgaria', 'ukr': 'Ukraine'}
+
+
 def _template(body, unknown):
     a = _split_args(body)
     name = a[0].strip().replace('_', ' ')
@@ -216,7 +230,19 @@ def _template(body, unknown):
         return '£' + (pos[0] if pos else '')
     if low in ('inflation',):
         return ''
-    if low in ('start date', 'birth date', 'death date', 'dts', 'date'):
+    if low == 'sortname':                           # {{sortname|Roger|Federer}}: Roger Federer, linked
+        if len(pos) >= 2:
+            shown = f'{pos[0]} {pos[1]}'
+            if 'nolink' in named or (len(pos) > 2 and pos[2] == 'nolink'):
+                return shown
+            return f'[[{pos[2] if len(pos) > 2 and pos[2] else shown}|{shown}]]'
+        return ''
+    if low in ('sort', 'sortkey'):                  # {{sort|key|shown}}
+        return pos[1] if len(pos) > 1 else (pos[0] if pos else '')
+    if low in COUNTRY_CODES and name.isupper():     # {{USA}}: the flag and the name
+        return COUNTRY_CODES[low]
+    if low in ('start date', 'birth date', 'death date', 'dts', 'date', 'date table sorting', 'dtsort'):
+        pos = [str(MONTHS.index(p.capitalize()) + 1) if p.capitalize() in MONTHS else p for p in pos]
         nums = [p for p in pos if re.fullmatch(r'\d{1,4}', p)]
         if len(nums) >= 3 and 1 <= int(nums[1]) <= 12:
             return f'{MONTHS[int(nums[1]) - 1]} {int(nums[2])}, {nums[0]}'

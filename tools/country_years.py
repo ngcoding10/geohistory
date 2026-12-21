@@ -5,6 +5,8 @@ list NATIONAL names them and their lands): each dated line of the article's list
 
     python3 tools/country_years.py PAGES_DIR [PAGES_DIR ...] OUT.json --data data [--also FILE.json ...] [--report]
 
+The records go to OUT.json and, past 30 MB, on to OUT_2.json, OUT_3.json, … (the years in order).
+
 Each PAGES_DIR holds articles as tools/wiki_dump.py writes them from the Wikipedia dump (NAME.raw, NAME.meta.json
 with the title, and the revision read as 'final'), or as tools/context/fetch_pages.py saves them.
 
@@ -14,6 +16,11 @@ and it is not in a section of births, deaths, office-holders (incumbents, govern
 A line of a country's timeline goes in when it begins with its year ("1957 – March – Ghana becomes independent",
 a table row of year and event) or stands under a line of its year alone, as tools/city_timelines.py reads a city's
 timeline (four words at least; the month and day when it gives them; not in a section of legends or myths).
+A country's year of one topic ("1985 in British television", "2003 in Japanese music", "1990 in Brazilian
+football": the lists ADJ and TOPIC) is read as a "YEAR in COUNTRY" article, its records tagged with the topic (a
+football year's lines only at a place they name); a line of a section that lists works or channels ("Debuts" /
+"BBC", "Albums released") is told with its section ("Debuts, BBC: Grange Hill (1978–2008).") and needs two words
+only. These take at most 600 records a year, besides the 1,500 of the other articles.
 Left out too: a line our own events (or the records of the --also files) already tell in that year, by its text,
 the article it links first, or most of its longer words.
 
@@ -138,6 +145,14 @@ TOPIC = {'music': 'music', 'music charts': 'music', 'television': 'screen', 'tel
          'association football': 'sport', 'sport': 'sport', 'sports': 'sport', 'rules football': 'sport'}
 TOPICAL = re.compile(r'^(?P<a>' + '|'.join(sorted(map(re.escape, ADJ), key=len, reverse=True)) + r') (?P<t>' +
                      '|'.join(sorted(map(re.escape, TOPIC), key=len, reverse=True)) + r')$')
+# a section of such an article that lists works or channels ("Debuts" / "BBC", "Albums released", "Number one
+# singles", "Endings", "Launches"): its line, often a title alone, is told with its section ("Debuts, BBC: Grange
+# Hill (1978–2008).")
+LIST_SEC = re.compile(r'debut|launch|ending|ended|closure|closing|album|single|number.one|release|premiere|'
+                      r'programme|program|channel|station|network', re.I)
+MONTH_HEAD = re.compile(r'^(?:january|february|march|april|may|june|july|august|september|october|november|'
+                        r'december)(?:\s+\d{4})?$', re.I)
+PART_MB = 30         # megabytes a file of the output at most
 TOPIC_CAP = 600      # records a year at most from these articles, besides the YEAR_CAP of the others
 # lands that are no single country of today: only lines that name a known town go in
 NO_CENTRE = {'Czechoslovakia', 'Yugoslavia', 'the Soviet Union', 'Palestine', 'Mandatory Palestine',
@@ -279,7 +294,13 @@ def main():
                 continue
             if len(body) > 2 and body[0] in '"“' and body[-1] in '"”':
                 body = body[1:-1].strip()
-            if not body or C.SKIP_LINE.search(body) or len(body.split()) < (5 if m else 4) or \
+            lst = ''
+            if topic:
+                secs = [heads[k].strip() for k in sorted(heads) if not MONTH_HEAD.match(heads[k].strip())]
+                at = next((i for i, v in enumerate(secs) if LIST_SEC.search(v)), None)
+                if at is not None:
+                    lst = ', '.join(secs[at:])
+            if not body or C.SKIP_LINE.search(body) or len(body.split()) < (2 if lst else 5 if m else 4) or \
                     not re.search(r'[a-z]{3}', body):
                 continue
             body = body[0].upper() + body[1:]
@@ -334,9 +355,10 @@ def main():
             if topic and topic not in gs:
                 gs = [k for k in TOP_ORDER if k in gs or k == topic]
             label = T.label_of(body)
+            told = lst + ': ' + body if lst else body
             rid = 'tpcy' + str(year) + '-' + hashlib.sha1((title + '|' + body).encode()).hexdigest()[:8]
-            rec = {'i': rid, 'l': label, 'y': year, 't': C.kind_of(body, gs), 's': 2, 'src': src,
-                   'srcn': title, 'uv': 1, 'wx': 1, 'd': body, 'lo': e['lo'], 'la': e['la'], 'mc': e['mc']}
+            rec = {'i': rid, 'l': label, 'y': year, 't': C.kind_of(told, gs), 's': 2, 'src': src,
+                   'srcn': title, 'uv': 1, 'wx': 1, 'd': told, 'lo': e['lo'], 'la': e['la'], 'mc': e['mc']}
             if mo:
                 rec['m'] = mo
             if mo and dd:
@@ -379,11 +401,26 @@ def main():
         e.pop('_cap', None)
     print(capped, 'lines over the caps of', YEAR_CAP, 'and', TOPIC_CAP, 'a year left out')
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
-    doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in COUNTRY" articles, as tools/country_years.py reads '
-                     'them', 'events': recs}
-    with open(out, 'w', encoding='utf-8') as fh:      # a record to a line: the file stays small and diffs well
-        fh.write('{"source": ' + json.dumps(doc['source'], ensure_ascii=False) + ', "events": [\n')
-        fh.write(',\n'.join(json.dumps(e, ensure_ascii=False) for e in recs) + '\n]}\n')
+    source = ('Wikipedia (CC BY-SA 4.0): the "YEAR in COUNTRY" articles and the countries\' timelines, as '
+              'tools/country_years.py reads them')
+    # a record to a line, and parts of at most PART_MB each (OUT.json, OUT_2.json, …), years in order: GitHub
+    # warns of a file over 50 MB
+    lines = [json.dumps(e, ensure_ascii=False) for e in recs]
+    parts, cur, size = [], [], 0
+    for ln in lines:
+        if cur and size + len(ln.encode()) > PART_MB * 1e6:
+            parts.append(cur)
+            cur, size = [], 0
+        cur.append(ln)
+        size += len(ln.encode()) + 2
+    parts.append(cur)
+    stem = out[:-len('.json')] if out.endswith('.json') else out
+    for i, part in enumerate(parts):
+        name = out if i == 0 else f'{stem}_{i + 1}.json'
+        with open(name, 'w', encoding='utf-8') as fh:
+            fh.write('{"source": ' + json.dumps(source, ensure_ascii=False) + ', "events": [\n')
+            fh.write(',\n'.join(part) + '\n]}\n')
+        print('wrote', name, len(part), 'records')
     print(len(recs), 'records;', how, ';', ', '.join(f'{k} {v}' for k, v in sorted(per.items(), key=lambda kv: -kv[1])))
     if skipped:
         from collections import Counter
