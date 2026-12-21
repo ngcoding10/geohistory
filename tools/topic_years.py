@@ -8,7 +8,8 @@ A PAGES_DIR holds NAME.raw / NAME.meta.json pairs, NAME being TOPIC_YEAR (sports
 HTML, or articles that tools/wiki_dump.py wrote from the Wikipedia dump (their meta gives the title: "1925 in jazz",
 "1890 in baseball", "1850 in poetry"; DUMP_KIND names the topics read and the kind of article each is read as). An
 article in two folders is read from the first. The records go to OUT.json, a record to a line, and past 30 MB on to
-OUT_2.json, OUT_3.json, … The pages are
+OUT_2.json, OUT_3.json, …; a year gives at most 1,000 (the articles in turn, the lines placed on the map first,
+then the dated ones). A crash or collision in an aviation, rail or spaceflight article is a disaster, not science. The pages are
 untrusted input: run this with python3 -I, from a directory that holds no Python files.
 
 What goes in:
@@ -67,6 +68,10 @@ DUMP_KIND = {'sports': 'sports', 'sport': 'sports', 'baseball': 'sports', 'assoc
              'science': 'science', 'archaeology': 'science', 'paleontology': 'science', 'spaceflight': 'science',
              'aviation': 'science', 'rail transport': 'science'}
 TODAY = datetime.date.today()
+YEAR_CAP = 1000      # records a year at most (a recent year's file of events must stay quick to load)
+ACCIDENT = re.compile(r'\b(?:crash(?:es|ed)?|collid\w*|collision|derail\w*|explo(?:des|ded|sion)|killing|killed|'
+                      r'fatalities|disaster|accident)\b', re.I)
+ATTACK = re.compile(r'\b(?:hijack\w*|bomb(?:s|ed|ing)?|shot down|terrorist)\b', re.I)
 PART_MB = 30         # megabytes a file of the output at most (OUT.json, OUT_2.json, …)
 TYPE_OF = {'sport': 'other', 'music': 'culture', 'screen': 'culture', 'stage': 'culture', 'books': 'culture',
            'art': 'culture', 'science': 'invention'}
@@ -587,11 +592,12 @@ def main():
             if tm.group(2) not in DUMP_KIND:
                 continue
             kind, year, title = DUMP_KIND[tm.group(2)], int(tm.group(1)), meta['title']
+            phrase = tm.group(2)
         else:
             kind, year = name.rsplit('_', 1)
             if kind not in TOPIC_OF:
                 continue
-            year = int(year)
+            year, phrase = int(year), kind
             title = TITLE_OF[kind].format(year)
         if title in titles or year > TODAY.year:
             continue                # read already, or a year still to come
@@ -614,6 +620,12 @@ def main():
             rid = 'tp' + str(year) + '-' + hashlib.sha1((gs[0] + '|' + body).encode()).hexdigest()[:8]
             e = {'i': rid, 'l': label, 'y': year, 't': TYPE_OF[gs[0]], 's': 2, 'src': src, 'srcn': title,
                  'uv': 1, 'wx': 1, 'd': body, 'g': gs}
+            if phrase in ('aviation', 'rail transport', 'spaceflight') and (ACCIDENT.search(body) or
+                                                                           ATTACK.search(body)):
+                e['t'] = 'violence' if ATTACK.search(body) else 'disaster'   # not a work of technology
+                e['g'] = [k for k in gs if k != 'science']
+                if not e['g']:
+                    del e['g']
             if m:
                 e['m'] = m
                 if d:
@@ -803,6 +815,23 @@ def main():
                                                   tsec)
     drop = {id(e) for k, e in work_seen.items() if e is not None and k in ev_links}
     recs = [e for e in recs if id(e) not in drop]
+    # at most YEAR_CAP a year: the articles in turn, each giving first its lines on the map, then its dated ones
+    by_year, kept, capped = {}, [], 0
+    for n, e in enumerate(recs):
+        by_year.setdefault(e['y'], {}).setdefault(e['srcn'], []).append((0 if 'lo' in e else 1, 0 if e.get('m') else 1,
+                                                                          n, e))
+    for y, arts in by_year.items():
+        queues = [sorted(v, key=lambda t: t[:3]) for _, v in sorted(arts.items(), key=lambda kv: len(kv[1]))]
+        take, k = [], 0
+        while len(take) < YEAR_CAP and any(k < len(q) for q in queues):
+            for q in queues:
+                if k < len(q) and len(take) < YEAR_CAP:
+                    take.append(q[k][3])
+            k += 1
+        capped += sum(len(q) for q in queues) - len(take)
+        kept += take
+    recs = kept
+    print(capped, 'lines over the cap of', YEAR_CAP, 'a year left out')
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in sports", "YEAR in music" and like articles, as '
                      'tools/topic_years.py reads them', 'events': recs}

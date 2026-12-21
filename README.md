@@ -1447,10 +1447,17 @@ neither say
   and deaths of that topic are shown and the war layer is off. Run it after `tools/event_patch.py`.
 - More events per topic come from Wikipedia's "YEAR in sports", "YEAR in music", "YEAR in film", "YEAR in
   theatre", "YEAR in literature", "YEAR in art", "YEAR in science" and "YEAR in television" articles (fetched as
-  REST HTML with `tools/context/fetch_pages.py`; Wikipedia limits the rate, so they come in a few at a time).
+  REST HTML with `tools/context/fetch_pages.py`; Wikipedia limits the rate, so they come in a few at a time),
+  and since December 2026 from the Wikipedia dump (`tools/wiki_dump.py`, see below): 5,944 articles of "YEAR
+  in" music, film, sports, literature, art, science and television and of their kin (jazz, rock, classical and
+  country music, poetry, comics, animation, radio, architecture, baseball, football, golf, chess, aviation,
+  rail transport, archaeology, paleontology: `DUMP_KIND` in the tool names each and the kind it is read as).
+  A year takes at most 1,000 of these records (the articles in turn, those on the map first), and a crash or a
+  hijacking in an aviation or rail article is a disaster or an attack, not science.
   `tools/topic_years.py` (run with `python3 -I`) keeps the dated lines of their lists, not those under births,
-  deaths or references, nor lines under another dated line, nor lines that link no article, and writes them to
-  `tools/curated/added/topic_pages.json`; `tools/event_patch.py` puts each one in the data with the state on the
+  deaths, anniversaries or references, nor lines under another dated line, nor lines that link no article, and writes them to
+  `tools/curated/added/topic_pages.json` (past 30 MB on to `topic_pages_2.json`; 99,590 records);
+  `tools/event_patch.py` puts each one in the data with the state on the
   map at its place. The text is the line itself (CC BY-SA), its date is the article's (marked unverified), and
   the panel names the article it came from. A line is placed at the first town our own events already have
   coordinates for (a US town only with its state, a town name only where our events give it one place), else at
@@ -1618,7 +1625,7 @@ the references left out) with the revision read, which is what
   "Debuts, BBC1: Grange Hill (1978–2008)."), at most 600 a year besides the cap of the others:
   a year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
-  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 137,720 records from 11,672
+  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 135,375 records from 11,618
   articles), and city_timelines.json
   now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones

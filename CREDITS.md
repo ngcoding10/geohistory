@@ -169,6 +169,9 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   not about sport or entertainment (`tools/build_yearpages.py`). They are tagged "unverified" in the app
   and ranked below everything else. Their place on the map is the first linked article with coordinates.
 - Event types for both kinds come from keyword rules (`tools/classify.py`).
+- **"YEAR in" topic articles from the dump:** "YEAR in music", "YEAR in film", "YEAR in literature", "YEAR in
+  baseball", "YEAR in aviation" and like articles (`tools/topic_years.py`), read from the same dump; each record
+  links the revision it was read from (CC BY-SA 4.0).
 - **City timelines and "YEAR in COUNTRY" articles:** the dated lines of English Wikipedia's "Timeline of
   <city>" articles (`tools/city_timelines.py`), "YEAR in COUNTRY" articles (also of one topic: "1985 in British
   television"), and the countries' own "Timeline of …" articles (`tools/country_years.py`), read
