@@ -1889,12 +1889,12 @@ neither say
   deaths. `tools/goryeosa.py` reads the annals (世家, 卷一–四十六) of the Goryeo-sa (高麗史, compiled for the kings of Joseon
   by 1451) and, for the reigns of U and Chang, whom its compilers did not count as kings, their biographies
   (卷一百三十三–一百三十七), from Wikisource like the Samguk sagi; every year of a reign opens with its sexagenary year, so the
-  year AD is certain. 591 records ('tp1n…'): 30 accessions ("Hyeonjong becomes king of Goryeo", with the sentence of
+  year AD is certain. 593 records ('tp1n…'): 30 accessions ("Hyeonjong becomes king of Goryeo", with the sentence of
   the annals that tells it); 292 raids, sieges and towns taken and 6 battles from the formulas of the sentences, 222
   of them by the Japanese pirates (wokou) of 1350-1391 ("20 Japanese pirate ships raid Happo (Masan)", "Japanese
   pirates raid Ganghwa, killing more than 300 people, and are beaten off"), the rest by the Khitan, Jurchen,
   Dongzhen, Mongols, Sambyeolcho, Red Turbans, earlier pirates and bandits; 8 rebellions, 9 temples, the move of the
-  capital to Hanyang in 1390; 172 disasters, 4 epidemics and 37 comets, one record for a sentence and one for a year
+  capital to Hanyang in 1390; 174 disasters, 4 epidemics and 37 comets, one record for a sentence and one for a year
   where the annals tell the same thing at the same place again ("Drought and locusts in the capital province
   (Gyeonggi)", "Famine in Tamna (Jeju)"); and 32 events translated by hand (the capital at Gaegyeong in 919, the
   first civil service examination in 958, the Khitan sack of Gaegyeong in 1011 and the battle of Gwiju in 1019, the
@@ -1903,13 +1903,37 @@ neither say
   wars, Yi Seong-gye's taking of Liaoyang in 1370). What our events of the year or the next or last already tell is
   left out (10: three accessions, the battle of Hongsan, the killing of Jeong Mong-ju, Halley's comet of 989, some
   earthquakes). Left out on purpose: embassies and tributes (several a month), appointments, examinations, amnesties,
-  royal visits and rites, deaths of officials, eclipses and omens. A place in the tool's gazetteer (310 old names of
+  royal visits and rites, deaths of officials, eclipses and omens. A place in the tool's gazetteer (318 old names of
   towns, counties, fortresses and islands, put at the towns that keep or took over the names, checked against
   Wikidata's coordinates) is put at its site, a province at its middle; a raid or battle anywhere else is left out
   (50), and disasters, rebellions and comets the annals give no place for are put at the capital (Gaegyeong; Ganghwa
-  from 1232 to 1270), as the description says (182 records). Everything is marked approximate, the months are the
+  from 1232 to 1270), as the description says (170 records). Everything is marked approximate, the months are the
   lunar months of the annals, and the names are the tool's Revised Romanization of the Sino-Korean readings (as for
-  the Samguk sagi), with the modern name of a place after it where it differs.
+  the Samguk sagi), with the modern name of a place after it where it differs. The first version of these records put
+  at the capital thirteen disasters whose sentences name their place in ways the tool did not read then (the
+  frontiers, 西北界 and 東北路; lists of provinces, 慶尙、江陵、全羅道, and of counties, 金、慶二州; 是道, "this province", after the
+  sentence that names it), and the famine of Goryeong in 1381 at its province (慶尙道高靈郡), and quoted the wrong sentence
+  of the day for three records; these are corrected, and a name that two places share is now given with the modern
+  name (Dongju Fortress (Sohung), Dongju Mountain Fortress (Cheorwon), Goseong (South Gyeongsang)).
+- The treatise of the Five Elements of the Goryeo-sa, 918 to 1392: the annals tell few of the storms, floods, hail
+  and frosts of Goryeo; the treatise of the Five Elements (五行志, 卷五十三–五十五), which lists the omens of the dynasty by
+  kind, a paragraph to a reign, tells most of them. `tools/goryeosa_ohaeng.py` reads its sections of disasters from
+  Wikisource like the annals; the year is that of the reign as the annals count it (a king's second reign, 後, counted
+  anew), the month the lunar month. An entry is a record when its words tell the disaster of its section (a flood:
+  大水, 水溢, 漂沒…; not the well of 1186 that boiled over), and its place is the name at its head (金、慶二州 → Geumju and
+  Gyeongju; 慶尙道安東界 → Andong), after the weather it begins with (大雨，東京苻仁寺北山… → Gyeongju), where the hail or frost fell
+  (雨雹于寧越縣) or where the king was, from the gazetteer of the annals; an entry that names no place is the capital's
+  (Gaegyeong; Ganghwa in 1232-1270), as the treatise tells what the court saw. 372 entries, 327 after folding the
+  same disaster of a year at a place ("The treatise tells of it 2 times more that year"); 141 of them our events
+  already tell (138 in the annals, 83 of them earthquakes), so 186 records ('tp1f…'): storms that uprooted trees,
+  unroofed houses or flattened the crops (56), floods (47), hail that did harm (24), droughts (14), famines (12),
+  locusts and pests (11), epidemics (6), earthquakes (5), landslides (5), killing frosts (4), and the eruption off
+  Jeju of 1002 and the island that rose from the sea there in 1007; 134 at the capital, 17 at the middle of a
+  province, 35 at a town. Left out on purpose: the omens that are not disasters (colours, strange beasts and plants,
+  rainbows, thunder, snow, fog, dust rains, fires); at the capital, the droughts told only by the prayers for rain
+  (the dry springs of most years) and the rains, hail and frosts it tells no harm of; anywhere, the winds that did no
+  harm and the rocks that fell from the hills by the capital, which it tells as omens; and 4 entries that name only a
+  region (江南, the south) or a county the gazetteer lacks. Everything is marked approximate.
 - The National Histories of Japan, 697 to 887: our events had about 270 for Japan in these two centuries besides
   foundings, births and deaths, and 31 disasters and epidemics. `tools/rikkokushi.py` reads the five later of the Six
   National Histories (六國史), the annals the court kept in classical Chinese: the Shoku Nihongi (續日本紀, 697-791), the
@@ -1935,6 +1959,32 @@ neither say
   in edicts and prayers or as something past. A province is put at its provincial capital (kokufu), roughly, and a
   circuit at its middle; everything is marked approximate, the months are the lunar months of the annals, and the
   names are in Hepburn.
+- The Veritable Records of the Joseon dynasty, 1392 to 1800: our events had about 950 for Korea in these four
+  centuries, more than half of them births and deaths, and 17 disasters. `tools/joseon_sillok.py` reads the records
+  of the kings from Taejo to Jeongjo (朝鮮王朝實錄; the records of each reign as first compiled, and the draft of
+  Gwanghaegun's) from Wikisource like the Goryeo-sa, 427 pages of years with about 318,000 entries; the years are
+  those of the reigns, checked against the sexagenary year each page opens with. 3,425 records ('tp1y…') of the
+  disasters the provinces reported and the court saw: hail (860, 69 of them with a storm), earthquakes (815), storms
+  (315), floods (297), famines (285), locusts (226), epidemics (225), killing frosts (206), droughts (162), storm
+  surges (88), crop pests (82), cattle plague (62) and landslides (37). A record is made for each province an entry
+  names with a disaster, with the counties it names (慶尙道大丘、永川、慶山等郡縣地震: an earthquake in Gyeongsang province, at
+  Daegu, Yeongcheon and Gyeongsan), for a county named alone (without its province only where the name is one county
+  of Joseon, or one city or county of today), for the relief sent to a province (賑豐海道飢), for what a governor reports
+  (慶尙道觀察使馳啓：「龍宮、軍威…大水), and for the whole country (中外大疫); the same disaster told again of a place in a year is one
+  record ("The records tell of it twice more that year, at …"). 2,100 records are put at the seat of a county (a
+  former county of Joseon in Wikidata with the reading of its name in its province, else the gazetteer of the
+  Goryeo-sa, else the one city, county or township of today with the reading in the province), 1,084 at the middle of
+  their province, 215 at the capital (Hanseong; Kaesong in 1392-1394 and 1399-1405: the earthquakes, famines and
+  epidemics told without a place, and the floods, hail, frosts, storms and cattle plague that did damage there), and
+  26 of the whole country at the capital too. The records of some reigns give far fewer disasters as entries of their
+  own than others (Seongjong's 25 years give 68 records, Hyeonjong's 15 give 377), so the counts by reign tell more
+  of the records than of the disasters. What our events already tell is left out (26: seventeen records of eleven
+  earthquakes of 1455-1727 in NOAA's catalogue, and nine of the famine of 1671, which our events tell as the Great
+  Famine of 1670 and 1671). Left out on purpose: omens, fires, the weather of the capital without damage, its
+  droughts (the records tell of prayers for rain most summers), and the disasters told in memorials, edicts, orders
+  and speeches or only as the reason for something. A county merged into another often has its successor's site in
+  Wikidata, and a few names the tool cannot place (寧遠, 鍾城) are put at their province's middle; everything is marked
+  approximate, the months and days are lunar, and the names are the Revised Romanization of the Sino-Korean readings.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

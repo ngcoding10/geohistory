@@ -352,17 +352,22 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   the proofread pages of the scan of the Oksan Seowon print, https://zh.wikisource.org/wiki/Page:三國史記(玉山書院本)_卷第二十八.pdf/1):
   events of AD 300-935 in Korea, with English labels made by `tools/samguk_sagi.py` from the formulas of the entries
   or translated by hand, Chinese places in pinyin by pypinyin.
-- **Goryeo-sa (高麗史), the annals and the biographies of U and Chang** (世家 卷一–四十六, 列傳 卷一百三十三–一百三十七), the
-  text on Chinese Wikisource, https://zh.wikisource.org/wiki/高麗史 (public domain; read on 21 December 2026): events
-  of 918-1392 in Korea, with English labels made by `tools/goryeosa.py` from the formulas of the sentences or
-  translated by hand.
+- **Goryeo-sa (高麗史), the annals, the biographies of U and Chang and the treatise of the Five Elements** (世家 卷一–四十六,
+  列傳 卷一百三十三–一百三十七, 五行志 卷五十三–五十五), the text on Chinese Wikisource, https://zh.wikisource.org/wiki/高麗史 (public domain;
+  read on 21 December 2026): events and disasters of 918-1392 in Korea, with English labels made by
+  `tools/goryeosa.py` and `tools/goryeosa_ohaeng.py` from the formulas of the sentences or translated by hand.
 - **The National Histories of Japan (六國史): Shoku Nihongi, Nihon Kōki, Shoku Nihon Kōki, Nihon Montoku Tennō Jitsuroku
   and Nihon Sandai Jitsuroku**, the texts on Chinese Wikisource, https://zh.wikisource.org/wiki/六國史 (public domain;
   read on 21 December 2026): disasters, epidemics and some events of 697-887 in Japan, with English labels made by
   `tools/rikkokushi.py` from the formulas of the entries or translated by hand.
+- **The Veritable Records of the Joseon Dynasty (朝鮮王朝實錄)**, the records of Taejo to Jeongjo on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/朝鮮王朝實錄 (public domain; read on 21 December 2026): disasters of 1392-1800 in Korea,
+  with English labels made by `tools/joseon_sillok.py` from the formulas of the entries; the seats of the former
+  counties of Joseon and the places of today's cities, counties and townships of Korea from Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
-  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi and the Goryeo-sa.
+  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and
+  the Veritable Records of the Joseon Dynasty.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

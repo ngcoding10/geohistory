@@ -387,17 +387,17 @@
   },
   {
    "i": "tp1n1009x25",
-   "l": "Locusts in Goryeo",
+   "l": "Locusts in the Eastern Frontier (Donggye)",
    "y": 1009,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year of his accession (1009), the sixth month: 「六月東北界，蝗。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year of his accession (1009), the sixth month: 「六月東北界，蝗。」.",
+   "lo": 127.5,
+   "la": 39.3,
+   "loc": "Donggye",
    "ap": 1,
    "mc": "KP"
   },
@@ -531,19 +531,19 @@
   },
   {
    "i": "tp1n1013x34",
-   "l": "Earthquake in Goryeo",
+   "l": "Earthquake in Geumju (Gimhae) and elsewhere",
    "y": 1013,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 4 of his reign (1013), the twelfth month: 「丙戌，金、慶二州地震。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 4 of his reign (1013), the twelfth month: 「丙戌，金、慶二州地震。」.",
+   "lo": 128.88,
+   "la": 35.23,
+   "loc": "Gimhae",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
    "i": "tp1n1014x35",
@@ -659,17 +659,17 @@
   },
   {
    "i": "tp1n1018x42",
-   "l": "Locusts in Goryeo",
+   "l": "Locusts in the Northern Frontier (Bukgye)",
    "y": 1018,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 9 of his reign (1018), the fifth month: 「西北界，螟。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 9 of his reign (1018), the fifth month: 「西北界，螟。」.",
+   "lo": 125.5,
+   "la": 39.8,
+   "loc": "Bukgye",
    "ap": 1,
    "mc": "KP"
   },
@@ -739,17 +739,17 @@
   },
   {
    "i": "tp1n1020x47",
-   "l": "Locusts in Goryeo",
+   "l": "Locusts in the Northern Frontier (Bukgye)",
    "y": 1020,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 11 of his reign (1020), the sixth month: 「六月西北界，蝗。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 11 of his reign (1020), the sixth month: 「六月西北界，蝗。」.",
+   "lo": 125.5,
+   "la": 39.8,
+   "loc": "Bukgye",
    "ap": 1,
    "mc": "KP"
   },
@@ -835,22 +835,38 @@
   },
   {
    "i": "tp1n1025x53",
-   "l": "Earthquake in Goryeo",
+   "l": "Earthquake in Yeongnam (Gyeongsang province)",
    "y": 1025,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%94",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 16 of his reign (1025), the fourth month: 「辛未，嶺南道廣平、河濱等十縣地震。」. The annals tell of it once more that year. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 16 of his reign (1025), the fourth month: 「辛未，嶺南道廣平、河濱等十縣地震。」.",
+   "lo": 128.6,
+   "la": 35.9,
+   "loc": "Gyeongsang",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
-   "i": "tp1n1027x54",
+   "i": "tp1n1025x54",
+   "l": "Earthquake in Gyeongju and elsewhere",
+   "y": 1025,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%94",
+   "srcn": "Goryeo-sa, annals of King Hyeonjong",
+   "ds": "public domain",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 16 of his reign (1025), the seventh month: 「丁亥，慶、尙、淸州，安東、密城地震。」.",
+   "lo": 129.21,
+   "la": 35.84,
+   "loc": "Gyeongju",
+   "ap": 1,
+   "mc": "KR"
+  },
+  {
+   "i": "tp1n1027x55",
    "l": "Frost kills the crops in Gongju",
    "y": 1027,
    "t": "disaster",
@@ -866,7 +882,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1028x55",
+   "i": "tp1n1028x56",
    "l": "The Jurchen attack Pyeonghae but fail to take it",
    "y": 1028,
    "t": "war",
@@ -882,23 +898,23 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1028x56",
-   "l": "Locusts in Goryeo",
+   "i": "tp1n1028x57",
+   "l": "Locusts in the Northern Frontier (Bukgye)",
    "y": 1028,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%94",
    "srcn": "Goryeo-sa, annals of King Hyeonjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 19 of his reign (1028), the eighth month: 「八月西北界，蝗。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Hyeonjong (顯宗世家), the year 19 of his reign (1028), the eighth month: 「八月西北界，蝗。」.",
+   "lo": 125.5,
+   "la": 39.8,
+   "loc": "Bukgye",
    "ap": 1,
    "mc": "KP"
   },
   {
-   "i": "tp1n1029x57",
+   "i": "tp1n1029x58",
    "l": "Landslides in Goryeo",
    "y": 1029,
    "t": "disaster",
@@ -914,7 +930,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1029x58",
+   "i": "tp1n1029x59",
    "l": "The outer walls of Gaegyeong are finished, twenty-one years after they were begun",
    "y": 1029,
    "t": "founding",
@@ -930,8 +946,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1030x59",
-   "l": "Earthquake in Gyoju (Hoeyang)",
+   "i": "tp1n1030x60",
+   "l": "Earthquake in Gyoju (Hoeyang) and elsewhere",
    "y": 1030,
    "t": "disaster",
    "s": 1,
@@ -946,7 +962,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1031x60",
+   "i": "tp1n1031x61",
    "l": "Deokjong becomes king of Goryeo",
    "y": 1031,
    "t": "ruler",
@@ -962,8 +978,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1032x61",
-   "l": "Earthquake in Sangju",
+   "i": "tp1n1032x62",
+   "l": "Earthquake in Sangju and elsewhere",
    "y": 1032,
    "t": "disaster",
    "s": 1,
@@ -978,7 +994,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1033x62",
+   "i": "tp1n1033x63",
    "l": "Pirates raid Samcheok",
    "y": 1033,
    "t": "war",
@@ -994,8 +1010,8 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1033x63",
-   "l": "Earthquake in Andong",
+   "i": "tp1n1033x64",
+   "l": "Earthquake in Andong and elsewhere",
    "y": 1033,
    "t": "disaster",
    "s": 1,
@@ -1010,7 +1026,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1034x64",
+   "i": "tp1n1034x65",
    "l": "Jeongjong becomes king of Goryeo",
    "y": 1034,
    "t": "ruler",
@@ -1026,7 +1042,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1035x65",
+   "i": "tp1n1035x66",
    "l": "Earthquake in the capital, Gaegyeong",
    "y": 1035,
    "t": "disaster",
@@ -1042,8 +1058,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1035x66",
-   "l": "Earthquake in Gyeongju",
+   "i": "tp1n1035x67",
+   "l": "Earthquake in Gyeongju and elsewhere",
    "y": 1035,
    "t": "disaster",
    "s": 1,
@@ -1058,7 +1074,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1037x67",
+   "i": "tp1n1037x68",
    "l": "Earthquake in Goryeo",
    "y": 1037,
    "t": "disaster",
@@ -1074,7 +1090,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1041x68",
+   "i": "tp1n1041x69",
    "l": "A comet is seen in Goryeo",
    "y": 1041,
    "t": "other",
@@ -1090,7 +1106,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1047x69",
+   "i": "tp1n1047x70",
    "l": "Drought in Goryeo",
    "y": 1047,
    "t": "disaster",
@@ -1106,7 +1122,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1052x70",
+   "i": "tp1n1052x71",
    "l": "Earthquake in Anseodoho (Haeju)",
    "y": 1052,
    "t": "disaster",
@@ -1122,23 +1138,23 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1053x71",
-   "l": "Flood in Goryeo",
+   "i": "tp1n1053x72",
+   "l": "Flood in the Eastern Frontier (Donggye)",
    "y": 1053,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%83",
    "srcn": "Goryeo-sa, annals of King Munjong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Munjong (文宗世家), the year 7 of his reign (1053), the intercalary seventh month: 「閏月癸未，東北路文、湧二州大水，漂沒民戶百餘，遣使宣慰。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Munjong (文宗世家), the year 7 of his reign (1053), the intercalary seventh month: 「閏月癸未，東北路文、湧二州大水，漂沒民戶百餘，遣使宣慰。」.",
+   "lo": 127.5,
+   "la": 39.3,
+   "loc": "Donggye",
    "ap": 1,
    "mc": "KP"
   },
   {
-   "i": "tp1n1058x72",
+   "i": "tp1n1058x73",
    "l": "Earthquake in Goryeo",
    "y": 1058,
    "t": "disaster",
@@ -1154,7 +1170,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1066x73",
+   "i": "tp1n1066x74",
    "l": "A comet is seen in Goryeo",
    "y": 1066,
    "t": "other",
@@ -1170,7 +1186,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1066x74",
+   "i": "tp1n1066x75",
    "l": "Earthquake in the capital, Gaegyeong",
    "y": 1066,
    "t": "disaster",
@@ -1186,7 +1202,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1067x75",
+   "i": "tp1n1067x76",
    "l": "The temple of Heungwangsa, of 2,800 bays, is finished by Gaegyeong after twelve years of building",
    "y": 1067,
    "t": "religion",
@@ -1202,7 +1218,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1069x76",
+   "i": "tp1n1069x77",
    "l": "Drought in Goryeo",
    "y": 1069,
    "t": "disaster",
@@ -1218,7 +1234,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1072x77",
+   "i": "tp1n1072x78",
    "l": "Geosin plots rebellion and is put to death",
    "y": 1072,
    "t": "revolt",
@@ -1234,7 +1250,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1073x78",
+   "i": "tp1n1073x79",
    "l": "Earthquake in Goryeo",
    "y": 1073,
    "t": "disaster",
@@ -1250,7 +1266,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1075x79",
+   "i": "tp1n1075x80",
    "l": "A comet is seen in Goryeo",
    "y": 1075,
    "t": "other",
@@ -1266,7 +1282,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1081x80",
+   "i": "tp1n1081x81",
    "l": "Hail destroys the crops in Goryeo",
    "y": 1081,
    "t": "disaster",
@@ -1282,7 +1298,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1083x81",
+   "i": "tp1n1083x82",
    "l": "Sunjong becomes king of Goryeo",
    "y": 1083,
    "t": "ruler",
@@ -1298,7 +1314,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1083x82",
+   "i": "tp1n1083x83",
    "l": "Seonjong becomes king of Goryeo",
    "y": 1083,
    "t": "ruler",
@@ -1314,7 +1330,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1084x83",
+   "i": "tp1n1084x84",
    "l": "The Jurchen raid Heunghae and are beaten off",
    "y": 1084,
    "t": "war",
@@ -1330,7 +1346,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1086x84",
+   "i": "tp1n1086x85",
    "l": "Drought in Goryeo",
    "y": 1086,
    "t": "disaster",
@@ -1346,7 +1362,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1092x85",
+   "i": "tp1n1092x86",
    "l": "Earthquake in Goryeo",
    "y": 1092,
    "t": "disaster",
@@ -1362,7 +1378,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1094x86",
+   "i": "tp1n1094x87",
    "l": "Heonjong becomes king of Goryeo",
    "y": 1094,
    "t": "ruler",
@@ -1378,7 +1394,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1094x87",
+   "i": "tp1n1094x88",
    "l": "A comet is seen in Goryeo",
    "y": 1094,
    "t": "other",
@@ -1394,7 +1410,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1095x88",
+   "i": "tp1n1095x89",
    "l": "Sukjong becomes king of Goryeo",
    "y": 1095,
    "t": "ruler",
@@ -1410,7 +1426,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1095x89",
+   "i": "tp1n1095x90",
    "l": "A comet is seen in Goryeo",
    "y": 1095,
    "t": "other",
@@ -1426,7 +1442,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1095x90",
+   "i": "tp1n1095x91",
    "l": "Yi Ja-ui plots rebellion and is put to death",
    "y": 1095,
    "t": "revolt",
@@ -1442,7 +1458,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1097x91",
+   "i": "tp1n1097x92",
    "l": "The temple of Gukcheongsa is finished",
    "y": 1097,
    "t": "religion",
@@ -1458,7 +1474,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1097x92",
+   "i": "tp1n1097x93",
    "l": "A comet is seen in Goryeo",
    "y": 1097,
    "t": "other",
@@ -1474,7 +1490,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1103x93",
+   "i": "tp1n1103x94",
    "l": "Earthquake in the capital, Gaegyeong",
    "y": 1103,
    "t": "disaster",
@@ -1490,7 +1506,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1105x94",
+   "i": "tp1n1105x95",
    "l": "Yejong becomes king of Goryeo",
    "y": 1105,
    "t": "ruler",
@@ -1506,7 +1522,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1106x95",
+   "i": "tp1n1106x96",
    "l": "A comet is seen in Goryeo",
    "y": 1106,
    "t": "other",
@@ -1522,7 +1538,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1107x96",
+   "i": "tp1n1107x97",
    "l": "Yun Gwan defeats the Jurchen and walls four towns on the land he takes from them, the first of the Nine Fortresses",
    "y": 1107,
    "t": "war",
@@ -1538,7 +1554,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1109x97",
+   "i": "tp1n1109x98",
    "l": "The Jurchen besiege Gilju (Kilju)",
    "y": 1109,
    "t": "war",
@@ -1554,7 +1570,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1109x98",
+   "i": "tp1n1109x99",
    "l": "Goryeo gives the Nine Fortresses back to the Jurchen and takes their arms and stores away, from Gilju first",
    "y": 1109,
    "t": "war",
@@ -1570,7 +1586,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1110x99",
+   "i": "tp1n1110x100",
    "l": "A comet is seen in Goryeo",
    "y": 1110,
    "t": "other",
@@ -1586,7 +1602,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1117x100",
+   "i": "tp1n1117x101",
    "l": "Earthquake in Goryeo",
    "y": 1117,
    "t": "disaster",
@@ -1602,7 +1618,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1118x101",
+   "i": "tp1n1118x102",
    "l": "The temple of Anhwasa is rebuilt",
    "y": 1118,
    "t": "religion",
@@ -1618,7 +1634,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1120x102",
+   "i": "tp1n1120x103",
    "l": "Drought in Goryeo",
    "y": 1120,
    "t": "disaster",
@@ -1634,7 +1650,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1122x103",
+   "i": "tp1n1122x104",
    "l": "Injong becomes king of Goryeo",
    "y": 1122,
    "t": "ruler",
@@ -1650,7 +1666,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1126x104",
+   "i": "tp1n1126x105",
    "l": "Yi Ja-gyeom and Cheok Jun-gyeong crush a plot of King Injong's men against them, burn the palace of Gaegyeong and take the king into their keeping",
    "y": 1126,
    "t": "revolt",
@@ -1666,7 +1682,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1127x105",
+   "i": "tp1n1127x106",
    "l": "Locusts in Seogyeong (Pyongyang)",
    "y": 1127,
    "t": "disaster",
@@ -1682,7 +1698,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1132x106",
+   "i": "tp1n1132x107",
    "l": "Famine in the capital, Gaegyeong",
    "y": 1132,
    "t": "disaster",
@@ -1698,7 +1714,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1132x107",
+   "i": "tp1n1132x108",
    "l": "A comet is seen in Goryeo",
    "y": 1132,
    "t": "other",
@@ -1714,7 +1730,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1134x108",
+   "i": "tp1n1134x109",
    "l": "Earthquake in Goryeo",
    "y": 1134,
    "t": "disaster",
@@ -1730,7 +1746,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1134x109",
+   "i": "tp1n1134x110",
    "l": "Earthquake in Donggyeong (Gyeongju)",
    "y": 1134,
    "t": "disaster",
@@ -1746,7 +1762,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1135x110",
+   "i": "tp1n1135x111",
    "l": "The monk Myocheong and Yu Cham rise in rebellion at Seogyeong (Pyongyang)",
    "y": 1135,
    "t": "revolt",
@@ -1762,7 +1778,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1136x111",
+   "i": "tp1n1136x112",
    "l": "Kim Bu-sik takes Seogyeong (Pyongyang) and ends the rising of Myocheong; Jo Gwang burns himself to death",
    "y": 1136,
    "t": "battle",
@@ -1778,7 +1794,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1137x112",
+   "i": "tp1n1137x113",
    "l": "Earthquake in Seogyeong (Pyongyang)",
    "y": 1137,
    "t": "disaster",
@@ -1794,7 +1810,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1145x113",
+   "i": "tp1n1145x114",
    "l": "Locusts in the Northern Frontier (Bukgye)",
    "y": 1145,
    "t": "disaster",
@@ -1810,7 +1826,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1146x114",
+   "i": "tp1n1146x115",
    "l": "Uijong becomes king of Goryeo",
    "y": 1146,
    "t": "ruler",
@@ -1826,7 +1842,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1147x115",
+   "i": "tp1n1147x116",
    "l": "Locusts in Haeju",
    "y": 1147,
    "t": "disaster",
@@ -1842,7 +1858,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1152x116",
+   "i": "tp1n1152x117",
    "l": "Earthquake in Goryeo",
    "y": 1152,
    "t": "disaster",
@@ -1858,7 +1874,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1152x117",
+   "i": "tp1n1152x118",
    "l": "Epidemic and famine in Goryeo",
    "y": 1152,
    "t": "epidemic",
@@ -1874,7 +1890,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1154x118",
+   "i": "tp1n1154x119",
    "l": "Goryeo founds the temple of Jungheungsa",
    "y": 1154,
    "t": "religion",
@@ -1890,7 +1906,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1156x119",
+   "i": "tp1n1156x120",
    "l": "A comet is seen in Goryeo",
    "y": 1156,
    "t": "other",
@@ -1906,7 +1922,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1159x120",
+   "i": "tp1n1159x121",
    "l": "Earthquake in Goryeo",
    "y": 1159,
    "t": "disaster",
@@ -1922,7 +1938,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1162x121",
+   "i": "tp1n1162x122",
    "l": "Drought in Goryeo",
    "y": 1162,
    "t": "disaster",
@@ -1938,7 +1954,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1163x122",
+   "i": "tp1n1163x123",
    "l": "Earthquake in Goryeo",
    "y": 1163,
    "t": "disaster",
@@ -1954,7 +1970,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1169x123",
+   "i": "tp1n1169x124",
    "l": "Drought in Goryeo",
    "y": 1169,
    "t": "disaster",
@@ -1970,7 +1986,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1170x124",
+   "i": "tp1n1170x125",
    "l": "Myeongjong becomes king of Goryeo",
    "y": 1170,
    "t": "ruler",
@@ -1986,7 +2002,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1174x125",
+   "i": "tp1n1174x126",
    "l": "Jo Wi-chong of Seogyeong (Pyongyang) rises in rebellion",
    "y": 1174,
    "t": "revolt",
@@ -2002,7 +2018,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1176x126",
+   "i": "tp1n1176x127",
    "l": "Bandits take Yesan",
    "y": 1176,
    "t": "war",
@@ -2018,7 +2034,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1177x127",
+   "i": "tp1n1177x128",
    "l": "Bandits raid Hwangnyeo (Yeoju)",
    "y": 1177,
    "t": "war",
@@ -2034,7 +2050,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1177x128",
+   "i": "tp1n1177x129",
    "l": "Bandits take Aju (Asan)",
    "y": 1177,
    "t": "war",
@@ -2050,7 +2066,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1179x129",
+   "i": "tp1n1179x130",
    "l": "Frost kills the crops in Goryeo",
    "y": 1179,
    "t": "disaster",
@@ -2066,7 +2082,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1179x130",
+   "i": "tp1n1179x131",
    "l": "Earthquake in Goryeo",
    "y": 1179,
    "t": "disaster",
@@ -2082,7 +2098,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1184x131",
+   "i": "tp1n1184x132",
    "l": "Earthquake in the capital, Gaegyeong",
    "y": 1184,
    "t": "disaster",
@@ -2098,7 +2114,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1184x132",
+   "i": "tp1n1184x133",
    "l": "Drought in Goryeo",
    "y": 1184,
    "t": "disaster",
@@ -2114,7 +2130,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1187x133",
+   "i": "tp1n1187x134",
    "l": "Jo Won-jeong plots rebellion and is put to death",
    "y": 1187,
    "t": "revolt",
@@ -2130,7 +2146,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1196x134",
+   "i": "tp1n1196x135",
    "l": "Earthquake in the capital, Gaegyeong",
    "y": 1196,
    "t": "disaster",
@@ -2146,7 +2162,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1197x135",
+   "i": "tp1n1197x136",
    "l": "Sinjong becomes king of Goryeo",
    "y": 1197,
    "t": "ruler",
@@ -2162,7 +2178,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1199x136",
+   "i": "tp1n1199x137",
    "l": "Locusts in Goryeo",
    "y": 1199,
    "t": "disaster",
@@ -2178,7 +2194,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1204x137",
+   "i": "tp1n1204x138",
    "l": "Huijong becomes king of Goryeo",
    "y": 1204,
    "t": "ruler",
@@ -2194,7 +2210,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1211x138",
+   "i": "tp1n1211x139",
    "l": "Gangjong becomes king of Goryeo",
    "y": 1211,
    "t": "ruler",
@@ -2210,7 +2226,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1213x139",
+   "i": "tp1n1213x140",
    "l": "Gojong becomes king of Goryeo",
    "y": 1213,
    "t": "ruler",
@@ -2226,7 +2242,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1213x140",
+   "i": "tp1n1213x141",
    "l": "Earthquake in Naju",
    "y": 1213,
    "t": "disaster",
@@ -2242,7 +2258,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1216x141",
+   "i": "tp1n1216x142",
    "l": "Earthquake in Goryeo",
    "y": 1216,
    "t": "disaster",
@@ -2258,7 +2274,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1216x142",
+   "i": "tp1n1216x143",
    "l": "Drought in Goryeo",
    "y": 1216,
    "t": "disaster",
@@ -2274,7 +2290,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1216x143",
+   "i": "tp1n1216x144",
    "l": "The Khitan massacre the people of Hwangju",
    "y": 1216,
    "t": "war",
@@ -2290,7 +2306,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1217x144",
+   "i": "tp1n1217x145",
    "l": "The Khitan raid Ubong (Kumchon)",
    "y": 1217,
    "t": "war",
@@ -2306,7 +2322,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1217x145",
+   "i": "tp1n1217x146",
    "l": "The Khitan take Dongju (Cheorwon)",
    "y": 1217,
    "t": "war",
@@ -2322,7 +2338,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1217x146",
+   "i": "tp1n1217x147",
    "l": "The Khitan raid Uiju, Jeongju and Inju",
    "y": 1217,
    "t": "war",
@@ -2338,7 +2354,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1218x147",
+   "i": "tp1n1218x148",
    "l": "The Khitan raid Yangju",
    "y": 1218,
    "t": "war",
@@ -2354,7 +2370,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1219x148",
+   "i": "tp1n1219x149",
    "l": "Earthquake in Goryeo",
    "y": 1219,
    "t": "disaster",
@@ -2370,7 +2386,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1219x149",
+   "i": "tp1n1219x150",
    "l": "Goryeo troops under Jo Chung and Kim Chwi-ryeo, with Mongol and Dongzhen troops, besiege Gangdong Fortress, and the Khitan invaders in it surrender",
    "y": 1219,
    "t": "battle",
@@ -2386,7 +2402,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1222x150",
+   "i": "tp1n1222x151",
    "l": "A comet is seen in Goryeo",
    "y": 1222,
    "t": "other",
@@ -2402,7 +2418,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1223x151",
+   "i": "tp1n1223x152",
    "l": "Japanese pirates raid Geumju (Gimhae)",
    "y": 1223,
    "t": "war",
@@ -2418,7 +2434,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1223x152",
+   "i": "tp1n1223x153",
    "l": "Locusts in Goryeo",
    "y": 1223,
    "t": "disaster",
@@ -2434,7 +2450,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1223x153",
+   "i": "tp1n1223x154",
    "l": "Earthquake in Seogyeong (Pyongyang)",
    "y": 1223,
    "t": "disaster",
@@ -2450,7 +2466,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1225x154",
+   "i": "tp1n1225x155",
    "l": "The temple of Geonwonsa is finished",
    "y": 1225,
    "t": "religion",
@@ -2466,7 +2482,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1226x155",
+   "i": "tp1n1226x156",
    "l": "Earthquake in Goryeo",
    "y": 1226,
    "t": "disaster",
@@ -2482,7 +2498,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1226x156",
+   "i": "tp1n1226x157",
    "l": "Japanese pirates raid Gyeongsang province and are beaten off",
    "y": 1226,
    "t": "war",
@@ -2498,7 +2514,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1226x157",
+   "i": "tp1n1226x158",
    "l": "Japanese pirates raid Geumju (Gimhae)",
    "y": 1226,
    "t": "war",
@@ -2514,7 +2530,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1226x158",
+   "i": "tp1n1226x159",
    "l": "Drought in Goryeo",
    "y": 1226,
    "t": "disaster",
@@ -2530,7 +2546,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1227x159",
+   "i": "tp1n1227x160",
    "l": "Earthquake in Goryeo",
    "y": 1227,
    "t": "disaster",
@@ -2546,7 +2562,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1227x160",
+   "i": "tp1n1227x161",
    "l": "Japanese pirates raid Geumju (Gimhae) and are beaten off",
    "y": 1227,
    "t": "war",
@@ -2562,7 +2578,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1227x161",
+   "i": "tp1n1227x162",
    "l": "Japanese pirates raid Ungsin (Ungcheon) and are beaten off",
    "y": 1227,
    "t": "war",
@@ -2578,7 +2594,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1228x162",
+   "i": "tp1n1228x163",
    "l": "Earthquake in Goryeo",
    "y": 1228,
    "t": "disaster",
@@ -2594,7 +2610,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1229x163",
+   "i": "tp1n1229x164",
    "l": "The Dongzhen (Eastern Xia) raid Hwaju (Kumya)",
    "y": 1229,
    "t": "war",
@@ -2610,7 +2626,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1230x164",
+   "i": "tp1n1230x165",
    "l": "Famine in Goryeo",
    "y": 1230,
    "t": "disaster",
@@ -2626,7 +2642,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1231x165",
+   "i": "tp1n1231x166",
    "l": "Drought in Goryeo",
    "y": 1231,
    "t": "disaster",
@@ -2642,7 +2658,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1231x166",
+   "i": "tp1n1231x167",
    "l": "The Mongols besiege Guju Fortress (Kusong) but fail to take it",
    "y": 1231,
    "t": "war",
@@ -2658,8 +2674,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1231x167",
-   "l": "The Mongols attack Seogyeong Fortress but fail to take it",
+   "i": "tp1n1231x168",
+   "l": "The Mongols attack Seogyeong Fortress (Pyongyang) but fail to take it",
    "y": 1231,
    "t": "war",
    "s": 1,
@@ -2674,7 +2690,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1231x168",
+   "i": "tp1n1231x169",
    "l": "The Mongols besiege Yongju (Ryongchon) and take the Goryeo officers there captive",
    "y": 1231,
    "t": "war",
@@ -2690,7 +2706,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1231x169",
+   "i": "tp1n1231x170",
    "l": "The Mongols take Seonju (Sonchon) and Gwakju (Kwaksan)",
    "y": 1231,
    "t": "war",
@@ -2706,7 +2722,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1232x170",
+   "i": "tp1n1232x171",
    "l": "King Gojong and the court of Goryeo move to Ganghwa Island to hold out against the Mongols",
    "y": 1232,
    "t": "politics",
@@ -2722,7 +2738,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1232x171",
+   "i": "tp1n1232x172",
    "l": "The people of Seogyeong (Pyongyang) rebel, fearing that the Mongols will destroy their city as they destroyed Pyeongju",
    "y": 1232,
    "t": "revolt",
@@ -2738,7 +2754,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1235x172",
+   "i": "tp1n1235x173",
    "l": "The Mongols take Yonggang Fortress (Ryonggang), Hamjong Fortress (Kangso) and Samdeung Fortress (Kangdong)",
    "y": 1235,
    "t": "war",
@@ -2754,7 +2770,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1235x173",
+   "i": "tp1n1235x174",
    "l": "The Dongzhen (Eastern Xia) take Jinmyeong Fortress (Wonsan)",
    "y": 1235,
    "t": "war",
@@ -2770,8 +2786,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1235x174",
-   "l": "The Mongols take Dongju Fortress",
+   "i": "tp1n1235x175",
+   "l": "The Mongols take Dongju Fortress (Sohung)",
    "y": 1235,
    "t": "war",
    "s": 1,
@@ -2786,7 +2802,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1236x175",
+   "i": "tp1n1236x176",
    "l": "The Mongols take Jaju (Jasan) and kill the Goryeo officers there",
    "y": 1236,
    "t": "war",
@@ -2802,7 +2818,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1236x176",
+   "i": "tp1n1236x177",
    "l": "The Mongols besiege Onsu (Asan) and are beaten off",
    "y": 1236,
    "t": "war",
@@ -2818,7 +2834,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1238x177",
+   "i": "tp1n1238x178",
    "l": "The Mongols reach Donggyeong (Gyeongju) and burn the nine-storey pagoda of Hwangnyongsa",
    "y": 1238,
    "t": "war",
@@ -2834,7 +2850,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1242x178",
+   "i": "tp1n1242x179",
    "l": "Drought in Goryeo",
    "y": 1242,
    "t": "disaster",
@@ -2850,7 +2866,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1243x179",
+   "i": "tp1n1243x180",
    "l": "Goryeo founds the temple of Heungguksa",
    "y": 1243,
    "t": "religion",
@@ -2866,7 +2882,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1246x180",
+   "i": "tp1n1246x181",
    "l": "Earthquake in Goryeo",
    "y": 1246,
    "t": "disaster",
@@ -2882,7 +2898,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1249x181",
+   "i": "tp1n1249x182",
    "l": "The Dongzhen (Eastern Xia) raid Dongju (Cheorwon)",
    "y": 1249,
    "t": "war",
@@ -2898,7 +2914,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1253x182",
+   "i": "tp1n1253x183",
    "l": "300 Dongzhen horsemen besiege Deungju (Anbyon)",
    "y": 1253,
    "t": "war",
@@ -2914,7 +2930,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1253x183",
+   "i": "tp1n1253x184",
    "l": "The Mongols take Yaksan Fortress",
    "y": 1253,
    "t": "war",
@@ -2930,8 +2946,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1253x184",
-   "l": "The Mongols take Dongju Mountain Fortress",
+   "i": "tp1n1253x185",
+   "l": "The Mongols take Dongju Mountain Fortress (Cheorwon)",
    "y": 1253,
    "t": "war",
    "s": 1,
@@ -2946,7 +2962,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1253x185",
+   "i": "tp1n1253x186",
    "l": "The Mongols massacre the people of Chunju Fortress (Chuncheon)",
    "y": 1253,
    "t": "war",
@@ -2962,7 +2978,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1253x186",
+   "i": "tp1n1253x187",
    "l": "The Mongols besiege Deungju (Anbyon)",
    "y": 1253,
    "t": "war",
@@ -2978,7 +2994,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1253x187",
+   "i": "tp1n1253x188",
    "l": "The Mongols besiege Yanggeun Fortress (Yangpyeong)",
    "y": 1253,
    "t": "war",
@@ -2994,7 +3010,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1253x188",
+   "i": "tp1n1253x189",
    "l": "The Mongols take Yangju (Yangyang)",
    "y": 1253,
    "t": "war",
@@ -3010,7 +3026,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1254x189",
+   "i": "tp1n1254x190",
    "l": "Drought in Goryeo",
    "y": 1254,
    "t": "disaster",
@@ -3026,7 +3042,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1254x190",
+   "i": "tp1n1254x191",
    "l": "Epidemic in the capital, Ganghwa",
    "y": 1254,
    "t": "epidemic",
@@ -3042,7 +3058,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1254x191",
+   "i": "tp1n1254x192",
    "l": "Earthquake in Goryeo",
    "y": 1254,
    "t": "disaster",
@@ -3058,7 +3074,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1254x192",
+   "i": "tp1n1254x193",
    "l": "In this year the Mongols carry off more than 206,800 people from Goryeo and kill more than can be counted",
    "y": 1254,
    "t": "war",
@@ -3074,7 +3090,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1255x193",
+   "i": "tp1n1255x194",
    "l": "Famine in Goryeo",
    "y": 1255,
    "t": "disaster",
@@ -3090,7 +3106,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1255x194",
+   "i": "tp1n1255x195",
    "l": "More than 300 Mongol horsemen raid Yonggang (Ryonggang) and Hamjong (Kangso)",
    "y": 1255,
    "t": "war",
@@ -3106,7 +3122,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1255x195",
+   "i": "tp1n1255x196",
    "l": "More than 100 Dongzhen horsemen raid Go and Hwaju (Kumya)",
    "y": 1255,
    "t": "war",
@@ -3122,15 +3138,15 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1255x196",
-   "l": "Epidemic in Goryeo",
+   "i": "tp1n1255x197",
+   "l": "Epidemic in the capital, Ganghwa",
    "y": 1255,
    "t": "epidemic",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Gojong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gojong (高宗世家), the year 42 of his reign (1255), the twelfth month: 「是歲，冬無雪，京城大疫。」. The annals name no place; the map puts it at Ganghwa, the capital then.",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gojong (高宗世家), the year 42 of his reign (1255), the twelfth month: 「是歲，冬無雪，京城大疫。」.",
    "lo": 126.49,
    "la": 37.75,
    "loc": "Ganghwa",
@@ -3138,7 +3154,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1256x197",
+   "i": "tp1n1256x198",
    "l": "The Mongols raid Chungju",
    "y": 1256,
    "t": "war",
@@ -3154,7 +3170,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1257x198",
+   "i": "tp1n1257x199",
    "l": "Famine in Goryeo",
    "y": 1257,
    "t": "disaster",
@@ -3170,7 +3186,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1257x199",
+   "i": "tp1n1257x200",
    "l": "The Dongzhen (Eastern Xia) raid Dongju (Cheorwon)",
    "y": 1257,
    "t": "war",
@@ -3186,7 +3202,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1257x200",
+   "i": "tp1n1257x201",
    "l": "More than 3,000 Dongzhen horsemen raid Deungju (Anbyon)",
    "y": 1257,
    "t": "war",
@@ -3202,7 +3218,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1257x201",
+   "i": "tp1n1257x202",
    "l": "The Mongols raid Taeju (Taechon) and kill the Goryeo officers there",
    "y": 1257,
    "t": "war",
@@ -3218,7 +3234,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1257x202",
+   "i": "tp1n1257x203",
    "l": "Earthquake in the capital, Ganghwa",
    "y": 1257,
    "t": "disaster",
@@ -3234,7 +3250,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1258x203",
+   "i": "tp1n1258x204",
    "l": "Earthquake in Goryeo",
    "y": 1258,
    "t": "disaster",
@@ -3250,7 +3266,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1258x204",
+   "i": "tp1n1258x205",
    "l": "The Mongols attack Gasugul and Yangpahyeol",
    "y": 1258,
    "t": "war",
@@ -3258,7 +3274,7 @@
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%9B%9B",
    "srcn": "Goryeo-sa, annals of King Gojong",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gojong (高宗世家), the year 45 of his reign (1258), the eighth month: 「王曰：「太子有病，豈能出哉？」乙巳，蒙兵攻西海道嘉殊窟、陽波穴，皆降之。」.",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gojong (高宗世家), the year 45 of his reign (1258), the eighth month: 「乙巳，蒙兵攻西海道嘉殊窟、陽波穴，皆降之。」.",
    "lo": 125.7,
    "la": 38.4,
    "loc": "Seohae",
@@ -3266,7 +3282,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1258x205",
+   "i": "tp1n1258x206",
    "l": "Yu Gyeong and Kim Jun kill Choe Ui and give power back to the king, ending the rule of the Choe house",
    "y": 1258,
    "t": "violence",
@@ -3282,7 +3298,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1258x206",
+   "i": "tp1n1258x207",
    "l": "The Mongols set up the Ssangseong commandery at Hwaju (now Kumya) to rule the north-east of Goryeo",
    "y": 1258,
    "t": "state",
@@ -3298,7 +3314,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1259x207",
+   "i": "tp1n1259x208",
    "l": "The Mongols attack Seongju (Songchon) and are beaten off",
    "y": 1259,
    "t": "war",
@@ -3314,7 +3330,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1259x208",
+   "i": "tp1n1259x209",
    "l": "The Mongols raid Papyeong (Paju)",
    "y": 1259,
    "t": "war",
@@ -3330,7 +3346,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1259x209",
+   "i": "tp1n1259x210",
    "l": "Earthquake in Goryeo",
    "y": 1259,
    "t": "disaster",
@@ -3346,7 +3362,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1259x210",
+   "i": "tp1n1259x211",
    "l": "Famine in the capital, Ganghwa",
    "y": 1259,
    "t": "disaster",
@@ -3362,7 +3378,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1259x211",
+   "i": "tp1n1259x212",
    "l": "The Mongols raid Gaegyeong, the old capital, and are beaten off",
    "y": 1259,
    "t": "war",
@@ -3378,7 +3394,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1260x212",
+   "i": "tp1n1260x213",
    "l": "Wonjong becomes king of Goryeo",
    "y": 1260,
    "t": "ruler",
@@ -3394,7 +3410,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1260x213",
+   "i": "tp1n1260x214",
    "l": "Drought in Goryeo",
    "y": 1260,
    "t": "disaster",
@@ -3410,7 +3426,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1260x214",
+   "i": "tp1n1260x215",
    "l": "Drought and locusts in the capital province (Gyeonggi)",
    "y": 1260,
    "t": "disaster",
@@ -3426,7 +3442,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1260x215",
+   "i": "tp1n1260x216",
    "l": "Earthquake in Goryeo",
    "y": 1260,
    "t": "disaster",
@@ -3442,7 +3458,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1261x216",
+   "i": "tp1n1261x217",
    "l": "Earthquake in Goryeo",
    "y": 1261,
    "t": "disaster",
@@ -3458,7 +3474,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1263x217",
+   "i": "tp1n1263x218",
    "l": "Japanese pirates raid Ungsin (Ungcheon)",
    "y": 1263,
    "t": "war",
@@ -3474,7 +3490,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1264x218",
+   "i": "tp1n1264x219",
    "l": "Earthquake in the capital, Ganghwa",
    "y": 1264,
    "t": "disaster",
@@ -3490,7 +3506,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1264x219",
+   "i": "tp1n1264x220",
    "l": "A comet is seen in Goryeo",
    "y": 1264,
    "t": "other",
@@ -3506,7 +3522,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1264x220",
+   "i": "tp1n1264x221",
    "l": "Earthquake in Goryeo",
    "y": 1264,
    "t": "disaster",
@@ -3522,7 +3538,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1270x221",
+   "i": "tp1n1270x222",
    "l": "Earthquake in Goryeo",
    "y": 1270,
    "t": "disaster",
@@ -3538,7 +3554,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1270x222",
+   "i": "tp1n1270x223",
    "l": "King Wonjong returns to Gaegyeong; the court leaves Ganghwa after thirty-eight years",
    "y": 1270,
    "t": "politics",
@@ -3554,7 +3570,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1270x223",
+   "i": "tp1n1270x224",
    "l": "Bae Jung-son and the Sambyeolcho rise against the peace with the Mongols and make Wang On, Marquis Seunghwa, their king",
    "y": 1270,
    "t": "revolt",
@@ -3570,7 +3586,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1270x224",
+   "i": "tp1n1270x225",
    "l": "The Sambyeolcho seize Jindo Island and raid the counties around it",
    "y": 1270,
    "t": "war",
@@ -3586,7 +3602,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1271x225",
+   "i": "tp1n1271x226",
    "l": "The Sambyeolcho raid Jangheung",
    "y": 1271,
    "t": "war",
@@ -3602,7 +3618,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1271x226",
+   "i": "tp1n1271x227",
    "l": "The Sambyeolcho raid Happo (Masan)",
    "y": 1271,
    "t": "war",
@@ -3618,7 +3634,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1271x227",
+   "i": "tp1n1271x228",
    "l": "The Sambyeolcho raid Dongnae",
    "y": 1271,
    "t": "war",
@@ -3634,7 +3650,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1271x228",
+   "i": "tp1n1271x229",
    "l": "The Sambyeolcho raid Geumju (Gimhae)",
    "y": 1271,
    "t": "war",
@@ -3650,7 +3666,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1272x229",
+   "i": "tp1n1272x230",
    "l": "Earthquake in Goryeo",
    "y": 1272,
    "t": "disaster",
@@ -3666,7 +3682,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1272x230",
+   "i": "tp1n1272x231",
    "l": "The Sambyeolcho burn Tamjin (Gangjin)",
    "y": 1272,
    "t": "war",
@@ -3682,7 +3698,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1272x231",
+   "i": "tp1n1272x232",
    "l": "The Sambyeolcho raid Happo (Masan)",
    "y": 1272,
    "t": "war",
@@ -3698,7 +3714,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1272x232",
+   "i": "tp1n1272x233",
    "l": "The Sambyeolcho raid Geoje",
    "y": 1272,
    "t": "war",
@@ -3714,7 +3730,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1273x233",
+   "i": "tp1n1273x234",
    "l": "The Sambyeolcho raid Happo (Masan), killing more than 10 people",
    "y": 1273,
    "t": "war",
@@ -3730,7 +3746,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1273x234",
+   "i": "tp1n1273x235",
    "l": "A comet is seen in Goryeo",
    "y": 1273,
    "t": "other",
@@ -3746,7 +3762,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1273x235",
+   "i": "tp1n1273x236",
    "l": "Kim Bang-gyeong, Xindu and Hong Da-gu land on Tamna (Jeju) with 160 ships and more than 10,000 men and crush the last of the Sambyeolcho",
    "y": 1273,
    "t": "battle",
@@ -3762,7 +3778,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1274x236",
+   "i": "tp1n1274x237",
    "l": "Chungnyeol becomes king of Goryeo",
    "y": 1274,
    "t": "ruler",
@@ -3778,7 +3794,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1276x237",
+   "i": "tp1n1276x238",
    "l": "Earthquake in Goryeo",
    "y": 1276,
    "t": "disaster",
@@ -3794,7 +3810,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1277x238",
+   "i": "tp1n1277x239",
    "l": "Famine in Tamna (Jeju)",
    "y": 1277,
    "t": "disaster",
@@ -3810,7 +3826,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1277x239",
+   "i": "tp1n1277x240",
    "l": "Earthquake in Goryeo",
    "y": 1277,
    "t": "disaster",
@@ -3826,23 +3842,23 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1277x240",
-   "l": "Famine in Goryeo",
+   "i": "tp1n1277x241",
+   "l": "Famine in Gyeongsang province",
    "y": 1277,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%BA%8C%E5%8D%81%E5%85%AB",
    "srcn": "Goryeo-sa, annals of King Chungnyeol",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Chungnyeol (忠烈王世家), the year 3 of his reign (1277), the eleventh month: 「甲寅，以慶尙道饑，减租稅。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Chungnyeol (忠烈王世家), the year 3 of his reign (1277), the eleventh month: 「甲寅，以慶尙道饑，减租稅。」.",
+   "lo": 128.6,
+   "la": 35.9,
+   "loc": "Gyeongsang",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
-   "i": "tp1n1278x241",
+   "i": "tp1n1278x242",
    "l": "Earthquake in Goryeo",
    "y": 1278,
    "t": "disaster",
@@ -3858,7 +3874,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1280x242",
+   "i": "tp1n1280x243",
    "l": "Frost kills the crops in Goryeo",
    "y": 1280,
    "t": "disaster",
@@ -3874,8 +3890,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1280x243",
-   "l": "Japanese pirates raid Goseong",
+   "i": "tp1n1280x244",
+   "l": "Japanese pirates raid Goseong (South Gyeongsang)",
    "y": 1280,
    "t": "war",
    "s": 1,
@@ -3890,7 +3906,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1280x244",
+   "i": "tp1n1280x245",
    "l": "Japanese pirates raid Happo (Masan)",
    "y": 1280,
    "t": "war",
@@ -3906,7 +3922,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1280x245",
+   "i": "tp1n1280x246",
    "l": "Drought and locusts in Goryeo",
    "y": 1280,
    "t": "disaster",
@@ -3922,7 +3938,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1281x246",
+   "i": "tp1n1281x247",
    "l": "Earthquake in Goryeo",
    "y": 1281,
    "t": "disaster",
@@ -3938,7 +3954,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1281x247",
+   "i": "tp1n1281x248",
    "l": "Drought in Goryeo",
    "y": 1281,
    "t": "disaster",
@@ -3954,7 +3970,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1284x248",
+   "i": "tp1n1284x249",
    "l": "Earthquake in Goryeo",
    "y": 1284,
    "t": "disaster",
@@ -3970,7 +3986,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1285x249",
+   "i": "tp1n1285x250",
    "l": "Earthquake in Goryeo",
    "y": 1285,
    "t": "disaster",
@@ -3986,7 +4002,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1290x250",
+   "i": "tp1n1290x251",
    "l": "Qadan's troops raid Haeyang (Gwangju)",
    "y": 1290,
    "t": "war",
@@ -4002,7 +4018,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1290x251",
+   "i": "tp1n1290x252",
    "l": "Qadan, a Mongol prince in revolt against the Yuan, invades Goryeo with tens of thousands of men and takes Hwaju and Deungju",
    "y": 1290,
    "t": "war",
@@ -4018,7 +4034,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1290x252",
+   "i": "tp1n1290x253",
    "l": "King Chungnyeol takes refuge on Ganghwa from the army of Qadan",
    "y": 1290,
    "t": "politics",
@@ -4034,7 +4050,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1291x253",
+   "i": "tp1n1291x254",
    "l": "Locusts in Goryeo",
    "y": 1291,
    "t": "disaster",
@@ -4050,7 +4066,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1292x254",
+   "i": "tp1n1292x255",
    "l": "Famine in Goryeo",
    "y": 1292,
    "t": "disaster",
@@ -4066,7 +4082,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1293x255",
+   "i": "tp1n1293x256",
    "l": "Earthquake in Goryeo",
    "y": 1293,
    "t": "disaster",
@@ -4082,7 +4098,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1293x256",
+   "i": "tp1n1293x257",
    "l": "A comet is seen in Goryeo",
    "y": 1293,
    "t": "other",
@@ -4098,7 +4114,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1295x257",
+   "i": "tp1n1295x258",
    "l": "Frost kills the crops in Goryeo",
    "y": 1295,
    "t": "disaster",
@@ -4114,7 +4130,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1295x258",
+   "i": "tp1n1295x259",
    "l": "Earthquake in Goryeo",
    "y": 1295,
    "t": "disaster",
@@ -4130,7 +4146,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1297x259",
+   "i": "tp1n1297x260",
    "l": "A comet is seen in Goryeo",
    "y": 1297,
    "t": "other",
@@ -4146,7 +4162,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1298x260",
+   "i": "tp1n1298x261",
    "l": "Chungseon becomes king of Goryeo",
    "y": 1298,
    "t": "ruler",
@@ -4162,7 +4178,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1298x261",
+   "i": "tp1n1298x262",
    "l": "A comet is seen in Goryeo",
    "y": 1298,
    "t": "other",
@@ -4178,7 +4194,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1298x262",
+   "i": "tp1n1298x263",
    "l": "Famine in Goryeo",
    "y": 1298,
    "t": "disaster",
@@ -4194,7 +4210,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1301x263",
+   "i": "tp1n1301x264",
    "l": "A comet is seen in Goryeo",
    "y": 1301,
    "t": "other",
@@ -4210,7 +4226,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1301x264",
+   "i": "tp1n1301x265",
    "l": "Drought in the Eastern Frontier (Donggye)",
    "y": 1301,
    "t": "disaster",
@@ -4226,7 +4242,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1303x265",
+   "i": "tp1n1303x266",
    "l": "A comet is seen in Goryeo",
    "y": 1303,
    "t": "other",
@@ -4242,7 +4258,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1304x266",
+   "i": "tp1n1304x267",
    "l": "A comet is seen in Goryeo",
    "y": 1304,
    "t": "other",
@@ -4258,7 +4274,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1307x267",
+   "i": "tp1n1307x268",
    "l": "A comet is seen in Goryeo",
    "y": 1307,
    "t": "other",
@@ -4274,7 +4290,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1308x268",
+   "i": "tp1n1308x269",
    "l": "Earthquake in Goryeo",
    "y": 1308,
    "t": "disaster",
@@ -4290,7 +4306,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1312x269",
+   "i": "tp1n1312x270",
    "l": "Drought in Goryeo",
    "y": 1312,
    "t": "disaster",
@@ -4306,7 +4322,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1313x270",
+   "i": "tp1n1313x271",
    "l": "Chungsuk becomes king of Goryeo",
    "y": 1313,
    "t": "ruler",
@@ -4322,7 +4338,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1314x271",
+   "i": "tp1n1314x272",
    "l": "Earthquake in Goryeo",
    "y": 1314,
    "t": "disaster",
@@ -4338,7 +4354,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1318x272",
+   "i": "tp1n1318x273",
    "l": "Earthquake in Goryeo",
    "y": 1318,
    "t": "disaster",
@@ -4354,7 +4370,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1323x273",
+   "i": "tp1n1323x274",
    "l": "Japanese pirates plunder Gunsando (Gunsan)",
    "y": 1323,
    "t": "war",
@@ -4370,7 +4386,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1328x274",
+   "i": "tp1n1328x275",
    "l": "Earthquake in Goryeo",
    "y": 1328,
    "t": "disaster",
@@ -4386,7 +4402,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1330x275",
+   "i": "tp1n1330x276",
    "l": "Chunghye becomes king of Goryeo",
    "y": 1330,
    "t": "ruler",
@@ -4402,7 +4418,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1330x276",
+   "i": "tp1n1330x277",
    "l": "Earthquake in Goryeo",
    "y": 1330,
    "t": "disaster",
@@ -4418,7 +4434,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1331x277",
+   "i": "tp1n1331x278",
    "l": "Earthquake in Goryeo",
    "y": 1331,
    "t": "disaster",
@@ -4434,7 +4450,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1332x278",
+   "i": "tp1n1332x279",
    "l": "Earthquake in Goryeo",
    "y": 1332,
    "t": "disaster",
@@ -4450,7 +4466,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1335x279",
+   "i": "tp1n1335x280",
    "l": "Drought in Goryeo",
    "y": 1335,
    "t": "disaster",
@@ -4466,7 +4482,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1337x280",
+   "i": "tp1n1337x281",
    "l": "A comet is seen in Goryeo",
    "y": 1337,
    "t": "other",
@@ -4482,7 +4498,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1337x281",
+   "i": "tp1n1337x282",
    "l": "Earthquake in Goryeo",
    "y": 1337,
    "t": "disaster",
@@ -4498,7 +4514,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1338x282",
+   "i": "tp1n1338x283",
    "l": "Earthquake in Goryeo",
    "y": 1338,
    "t": "disaster",
@@ -4514,7 +4530,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1340x283",
+   "i": "tp1n1340x284",
    "l": "A comet is seen in Goryeo",
    "y": 1340,
    "t": "other",
@@ -4530,7 +4546,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1343x284",
+   "i": "tp1n1343x285",
    "l": "Earthquake in Goryeo",
    "y": 1343,
    "t": "disaster",
@@ -4546,7 +4562,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1344x285",
+   "i": "tp1n1344x286",
    "l": "Chungmok becomes king of Goryeo",
    "y": 1344,
    "t": "ruler",
@@ -4562,7 +4578,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1345x286",
+   "i": "tp1n1345x287",
    "l": "Earthquake in Goryeo",
    "y": 1345,
    "t": "disaster",
@@ -4578,7 +4594,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1345x287",
+   "i": "tp1n1345x288",
    "l": "A comet is seen in Goryeo",
    "y": 1345,
    "t": "other",
@@ -4594,7 +4610,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1348x288",
+   "i": "tp1n1348x289",
    "l": "Famine in Goryeo",
    "y": 1348,
    "t": "disaster",
@@ -4610,7 +4626,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1348x289",
+   "i": "tp1n1348x290",
    "l": "Epidemic and famine in the capital, Gaegyeong",
    "y": 1348,
    "t": "epidemic",
@@ -4626,7 +4642,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1349x290",
+   "i": "tp1n1349x291",
    "l": "Chungjeong becomes king of Goryeo",
    "y": 1349,
    "t": "ruler",
@@ -4642,8 +4658,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1350x291",
-   "l": "Japanese pirates raid Goseong and Geoje and are beaten off",
+   "i": "tp1n1350x292",
+   "l": "Japanese pirates raid Goseong (South Gyeongsang) and Geoje and are beaten off",
    "y": 1350,
    "t": "war",
    "s": 1,
@@ -4658,7 +4674,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1350x292",
+   "i": "tp1n1350x293",
    "l": "More than 100 Japanese pirate ships raid Suncheon",
    "y": 1350,
    "t": "war",
@@ -4674,7 +4690,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1350x293",
+   "i": "tp1n1350x294",
    "l": "66 Japanese pirate ships raid Suncheon and are beaten off",
    "y": 1350,
    "t": "war",
@@ -4690,7 +4706,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1350x294",
+   "i": "tp1n1350x295",
    "l": "20 Japanese pirate ships raid Happo (Masan)",
    "y": 1350,
    "t": "war",
@@ -4706,7 +4722,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1350x295",
+   "i": "tp1n1350x296",
    "l": "Japanese pirates raid Jangheung",
    "y": 1350,
    "t": "war",
@@ -4722,7 +4738,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1350x296",
+   "i": "tp1n1350x297",
    "l": "Japanese pirates raid Dongnae",
    "y": 1350,
    "t": "war",
@@ -4738,7 +4754,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1351x297",
+   "i": "tp1n1351x298",
    "l": "Gongmin becomes king of Goryeo",
    "y": 1351,
    "t": "ruler",
@@ -4754,7 +4770,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1351x298",
+   "i": "tp1n1351x299",
    "l": "130 Japanese pirate ships raid Jayeondo (Yeongjongdo) and Sammokdo",
    "y": 1351,
    "t": "war",
@@ -4770,7 +4786,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1351x299",
+   "i": "tp1n1351x300",
    "l": "Japanese pirates raid Namyang (Hwaseong)",
    "y": 1351,
    "t": "war",
@@ -4786,7 +4802,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1352x300",
+   "i": "tp1n1352x301",
    "l": "Japanese pirates burn Gyodong",
    "y": 1352,
    "t": "war",
@@ -4802,7 +4818,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1352x301",
+   "i": "tp1n1352x302",
    "l": "Earthquake in Goryeo",
    "y": 1352,
    "t": "disaster",
@@ -4818,7 +4834,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1352x302",
+   "i": "tp1n1352x303",
    "l": "Japanese pirates raid Moduryang",
    "y": 1352,
    "t": "war",
@@ -4834,7 +4850,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1352x303",
+   "i": "tp1n1352x304",
    "l": "Japanese pirates raid Gangneung province",
    "y": 1352,
    "t": "war",
@@ -4850,7 +4866,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1353x304",
+   "i": "tp1n1353x305",
    "l": "Earthquake in Goryeo",
    "y": 1353,
    "t": "disaster",
@@ -4866,7 +4882,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1354x305",
+   "i": "tp1n1354x306",
    "l": "Japanese pirates plunder Jeolla province",
    "y": 1354,
    "t": "war",
@@ -4882,7 +4898,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1354x306",
+   "i": "tp1n1354x307",
    "l": "Famine in Goryeo",
    "y": 1354,
    "t": "disaster",
@@ -4898,7 +4914,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1355x307",
+   "i": "tp1n1355x308",
    "l": "Japanese pirates raid Jeolla province",
    "y": 1355,
    "t": "war",
@@ -4914,7 +4930,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1355x308",
+   "i": "tp1n1355x309",
    "l": "Japanese pirates plunder Jeolla province",
    "y": 1355,
    "t": "war",
@@ -4930,7 +4946,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1355x309",
+   "i": "tp1n1355x310",
    "l": "Earthquake in Goryeo",
    "y": 1355,
    "t": "disaster",
@@ -4938,7 +4954,7 @@
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%89%E5%8D%81%E5%85%AB",
    "srcn": "Goryeo-sa, annals of King Gongmin",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gongmin (恭愍王世家), the year 4 of his reign (1355), the sixth month: 「旭曰：「若欲罪我，須罷宗門，今宗門僧，誰非我乎？」辛巳，地震。」. The annals name no place; the map puts it at Kaesong, the capital then.",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gongmin (恭愍王世家), the year 4 of his reign (1355), the sixth month: 「辛巳，地震。」. The annals name no place; the map puts it at Kaesong, the capital then.",
    "lo": 126.55,
    "la": 37.97,
    "loc": "Kaesong",
@@ -4946,7 +4962,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1356x310",
+   "i": "tp1n1356x311",
    "l": "King Gongmin has Gi Cheol, brother of the Yuan empress, Gwon Gyeom and No Chaek put to death for plotting against him",
    "y": 1356,
    "t": "violence",
@@ -4962,7 +4978,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1356x311",
+   "i": "tp1n1356x312",
    "l": "Yu In-u takes Ssangseong: Goryeo recovers the north-east from the Mongol commandery that had held it since 1258",
    "y": 1356,
    "t": "war",
@@ -4978,7 +4994,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1357x312",
+   "i": "tp1n1357x313",
    "l": "Japanese pirates raid Gyodong; the capital is put on alert",
    "y": 1357,
    "t": "war",
@@ -4994,7 +5010,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1357x313",
+   "i": "tp1n1357x314",
    "l": "Japanese pirates raid Seungcheon (Kaepung)",
    "y": 1357,
    "t": "war",
@@ -5010,7 +5026,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1357x314",
+   "i": "tp1n1357x315",
    "l": "Earthquake in Goryeo",
    "y": 1357,
    "t": "disaster",
@@ -5026,7 +5042,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1357x315",
+   "i": "tp1n1357x316",
    "l": "Japanese pirates raid Gyodong",
    "y": 1357,
    "t": "war",
@@ -5042,7 +5058,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1357x316",
+   "i": "tp1n1357x317",
    "l": "Famine in the Northeastern Frontier (Dongbungmyeon)",
    "y": 1357,
    "t": "disaster",
@@ -5058,7 +5074,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1358x317",
+   "i": "tp1n1358x318",
    "l": "Drought in Goryeo",
    "y": 1358,
    "t": "disaster",
@@ -5074,7 +5090,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1358x318",
+   "i": "tp1n1358x319",
    "l": "Japanese pirates raid Hanju (Seocheon)",
    "y": 1358,
    "t": "war",
@@ -5090,7 +5106,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1358x319",
+   "i": "tp1n1358x320",
    "l": "Japanese pirates raid Myeonju (Dangjin)",
    "y": 1358,
    "t": "war",
@@ -5106,7 +5122,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1358x320",
+   "i": "tp1n1358x321",
    "l": "Japanese pirates burn Gyodong; the capital is put on alert",
    "y": 1358,
    "t": "war",
@@ -5122,7 +5138,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1358x321",
+   "i": "tp1n1358x322",
    "l": "Japanese pirates raid Inju (Incheon)",
    "y": 1358,
    "t": "war",
@@ -5138,7 +5154,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1358x322",
+   "i": "tp1n1358x323",
    "l": "Earthquake in Goryeo",
    "y": 1358,
    "t": "disaster",
@@ -5154,7 +5170,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1359x323",
+   "i": "tp1n1359x324",
    "l": "Japanese pirates raid Haenam",
    "y": 1359,
    "t": "war",
@@ -5170,7 +5186,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1359x324",
+   "i": "tp1n1359x325",
    "l": "Japanese pirates raid Yeseonggang (Yesong River)",
    "y": 1359,
    "t": "war",
@@ -5186,7 +5202,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1359x325",
+   "i": "tp1n1359x326",
    "l": "Japanese pirates burn Ongjin",
    "y": 1359,
    "t": "war",
@@ -5202,7 +5218,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1359x326",
+   "i": "tp1n1359x327",
    "l": "Goryeo troops defeat Japanese pirates at Boyakdo",
    "y": 1359,
    "t": "battle",
@@ -5218,23 +5234,23 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1359x327",
-   "l": "Drought in Goryeo",
+   "i": "tp1n1359x328",
+   "l": "Drought in Yanggwang province and elsewhere",
    "y": 1359,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%89%E5%8D%81%E4%B9%9D",
    "srcn": "Goryeo-sa, annals of King Gongmin",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gongmin (恭愍王世家), the year 8 of his reign (1359), the sixth month: 「楊廣、全羅、慶尙道大旱。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the annals of King Gongmin (恭愍王世家), the year 8 of his reign (1359), the sixth month: 「楊廣、全羅、慶尙道大旱。」.",
+   "lo": 127.2,
+   "la": 37.0,
+   "loc": "Yanggwang",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
-   "i": "tp1n1359x328",
+   "i": "tp1n1359x329",
    "l": "Famine in Goryeo",
    "y": 1359,
    "t": "disaster",
@@ -5250,7 +5266,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1359x329",
+   "i": "tp1n1359x330",
    "l": "The Red Turbans take Seogyeong (Pyongyang)",
    "y": 1359,
    "t": "war",
@@ -5266,7 +5282,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1360x330",
+   "i": "tp1n1360x331",
    "l": "The Red Turbans raid Anju",
    "y": 1360,
    "t": "war",
@@ -5282,7 +5298,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1360x331",
+   "i": "tp1n1360x332",
    "l": "The Red Turbans raid Hwangju and are beaten off",
    "y": 1360,
    "t": "war",
@@ -5298,7 +5314,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1360x332",
+   "i": "tp1n1360x333",
    "l": "Japanese pirates raid Saju (Sacheon)",
    "y": 1360,
    "t": "war",
@@ -5314,7 +5330,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x333",
+   "i": "tp1n1360x334",
    "l": "Famine in Gyeongsang and Jeolla provinces",
    "y": 1360,
    "t": "disaster",
@@ -5330,7 +5346,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x334",
+   "i": "tp1n1360x335",
    "l": "Japanese pirates raid Hoemi and Okgu (Gunsan)",
    "y": 1360,
    "t": "war",
@@ -5346,7 +5362,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x335",
+   "i": "tp1n1360x336",
    "l": "Japanese pirates raid Pyeongtaek, Aju (Asan) and Sinpyeong (Dangjin); the capital is put on alert",
    "y": 1360,
    "t": "war",
@@ -5362,7 +5378,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x336",
+   "i": "tp1n1360x337",
    "l": "Japanese pirates raid Ganghwa, killing more than 300 people, and are beaten off",
    "y": 1360,
    "t": "war",
@@ -5378,7 +5394,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x337",
+   "i": "tp1n1360x338",
    "l": "Japanese pirates burn Gyodong",
    "y": 1360,
    "t": "war",
@@ -5394,7 +5410,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1360x338",
+   "i": "tp1n1360x339",
    "l": "Flood in Goryeo",
    "y": 1360,
    "t": "disaster",
@@ -5410,7 +5426,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1360x339",
+   "i": "tp1n1360x340",
    "l": "Famine in the capital, Gaegyeong",
    "y": 1360,
    "t": "disaster",
@@ -5426,7 +5442,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1361x340",
+   "i": "tp1n1361x341",
    "l": "Japanese pirates burn Namhae",
    "y": 1361,
    "t": "war",
@@ -5442,8 +5458,8 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1361x341",
-   "l": "Japanese pirates raid Goseong, Ulju (Ulsan) and Geoje",
+   "i": "tp1n1361x342",
+   "l": "Japanese pirates raid Goseong (South Gyeongsang), Ulju (Ulsan) and Geoje",
    "y": 1361,
    "t": "war",
    "s": 1,
@@ -5458,7 +5474,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1361x342",
+   "i": "tp1n1361x343",
    "l": "Japanese pirates burn Dongnae and Ulju (Ulsan)",
    "y": 1361,
    "t": "war",
@@ -5474,7 +5490,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1361x343",
+   "i": "tp1n1361x344",
    "l": "Park Ui of Dongnogang (Kanggye) rebels",
    "y": 1361,
    "t": "revolt",
@@ -5490,7 +5506,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1361x344",
+   "i": "tp1n1361x345",
    "l": "Earthquake in Goryeo",
    "y": 1361,
    "t": "disaster",
@@ -5506,7 +5522,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1361x345",
+   "i": "tp1n1361x346",
    "l": "More than 300 Red Turban horsemen take Wonju and kill the Goryeo officers there",
    "y": 1361,
    "t": "war",
@@ -5522,7 +5538,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1361x346",
+   "i": "tp1n1361x347",
    "l": "As the Red Turbans draw near, King Gongmin, the queen and the queen mother flee south across the Imjin",
    "y": 1361,
    "t": "politics",
@@ -5538,7 +5554,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1362x347",
+   "i": "tp1n1362x348",
    "l": "Japanese pirates burn Agyang (Hadong)",
    "y": 1362,
    "t": "war",
@@ -5554,7 +5570,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1362x348",
+   "i": "tp1n1362x349",
    "l": "Earthquake in Goryeo",
    "y": 1362,
    "t": "disaster",
@@ -5570,7 +5586,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1362x349",
+   "i": "tp1n1362x350",
    "l": "Famine in Goryeo",
    "y": 1362,
    "t": "disaster",
@@ -5586,7 +5602,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1362x350",
+   "i": "tp1n1362x351",
    "l": "A comet is seen in Goryeo",
    "y": 1362,
    "t": "other",
@@ -5602,7 +5618,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1362x351",
+   "i": "tp1n1362x352",
    "l": "Goryeo generals with 200,000 men take Gaegyeong back from the Red Turbans; Yi Seong-gye is first over the walls, and the annals count more than 100,000 of the enemy killed",
    "y": 1362,
    "t": "battle",
@@ -5618,7 +5634,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1363x352",
+   "i": "tp1n1363x353",
    "l": "Earthquake in Goryeo",
    "y": 1363,
    "t": "disaster",
@@ -5634,7 +5650,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1364x353",
+   "i": "tp1n1364x354",
    "l": "A comet is seen in Goryeo",
    "y": 1364,
    "t": "other",
@@ -5650,7 +5666,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1364x354",
+   "i": "tp1n1364x355",
    "l": "Famine in Goryeo",
    "y": 1364,
    "t": "disaster",
@@ -5666,7 +5682,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1364x355",
+   "i": "tp1n1364x356",
    "l": "Japanese pirates raid Hadong",
    "y": 1364,
    "t": "war",
@@ -5682,8 +5698,8 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x356",
-   "l": "Japanese pirates raid Goseong",
+   "i": "tp1n1364x357",
+   "l": "Japanese pirates raid Goseong (South Gyeongsang)",
    "y": 1364,
    "t": "war",
    "s": 1,
@@ -5698,7 +5714,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x357",
+   "i": "tp1n1364x358",
    "l": "Japanese pirates raid Gimhae",
    "y": 1364,
    "t": "war",
@@ -5714,7 +5730,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x358",
+   "i": "tp1n1364x359",
    "l": "Japanese pirates raid Milseong (Miryang)",
    "y": 1364,
    "t": "war",
@@ -5730,7 +5746,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x359",
+   "i": "tp1n1364x360",
    "l": "Japanese pirates raid Yangju (Yangsan)",
    "y": 1364,
    "t": "war",
@@ -5746,7 +5762,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x360",
+   "i": "tp1n1364x361",
    "l": "Japanese pirates raid Haepung (Kaepung)",
    "y": 1364,
    "t": "war",
@@ -5762,7 +5778,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1364x361",
+   "i": "tp1n1364x362",
    "l": "Japanese pirates raid Changnyang (Ganghwa)",
    "y": 1364,
    "t": "war",
@@ -5778,7 +5794,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1364x362",
+   "i": "tp1n1364x363",
    "l": "Choe Yu crosses the Yalu with 10,000 Yuan troops to put Deokheung-gun on the throne of Goryeo, and besieges Uiju",
    "y": 1364,
    "t": "war",
@@ -5794,7 +5810,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1365x363",
+   "i": "tp1n1365x364",
    "l": "Earthquake in Goryeo",
    "y": 1365,
    "t": "disaster",
@@ -5810,7 +5826,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1365x364",
+   "i": "tp1n1365x365",
    "l": "Japanese pirates raid Gyodong and Ganghwa",
    "y": 1365,
    "t": "war",
@@ -5826,7 +5842,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1365x365",
+   "i": "tp1n1365x366",
    "l": "Japanese pirates raid Changneung (Kaesong)",
    "y": 1365,
    "t": "war",
@@ -5842,7 +5858,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1365x366",
+   "i": "tp1n1365x367",
    "l": "Japanese pirates raid Gyodong and Ganghwa",
    "y": 1365,
    "t": "war",
@@ -5858,7 +5874,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1365x367",
+   "i": "tp1n1365x368",
    "l": "Drought in Goryeo",
    "y": 1365,
    "t": "disaster",
@@ -5874,7 +5890,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1365x368",
+   "i": "tp1n1365x369",
    "l": "Locusts in the capital province (Gyeonggi)",
    "y": 1365,
    "t": "disaster",
@@ -5890,7 +5906,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1366x369",
+   "i": "tp1n1366x370",
    "l": "Earthquake in Goryeo",
    "y": 1366,
    "t": "disaster",
@@ -5906,7 +5922,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1366x370",
+   "i": "tp1n1366x371",
    "l": "Japanese pirates massacre the people of Gyodong",
    "y": 1366,
    "t": "war",
@@ -5922,7 +5938,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1366x371",
+   "i": "tp1n1366x372",
    "l": "Japanese pirates raid Yangcheon (Seoul)",
    "y": 1366,
    "t": "war",
@@ -5938,7 +5954,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1367x372",
+   "i": "tp1n1367x373",
    "l": "A comet is seen in Goryeo",
    "y": 1367,
    "t": "other",
@@ -5954,7 +5970,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1367x373",
+   "i": "tp1n1367x374",
    "l": "Japanese pirates plunder Ganghwa",
    "y": 1367,
    "t": "war",
@@ -5970,7 +5986,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1367x374",
+   "i": "tp1n1367x375",
    "l": "Earthquake in Goryeo",
    "y": 1367,
    "t": "disaster",
@@ -5986,7 +6002,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1368x375",
+   "i": "tp1n1368x376",
    "l": "A comet is seen in Goryeo",
    "y": 1368,
    "t": "other",
@@ -6002,7 +6018,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1368x376",
+   "i": "tp1n1368x377",
    "l": "Frost kills the crops in Goryeo",
    "y": 1368,
    "t": "disaster",
@@ -6018,7 +6034,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1369x377",
+   "i": "tp1n1369x378",
    "l": "Drought in Goryeo",
    "y": 1369,
    "t": "disaster",
@@ -6034,7 +6050,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1369x378",
+   "i": "tp1n1369x379",
    "l": "Japanese pirates plunder Yeongju, Onsu (Asan) and Yesan",
    "y": 1369,
    "t": "war",
@@ -6050,7 +6066,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1370x379",
+   "i": "tp1n1370x380",
    "l": "A comet is seen in Goryeo",
    "y": 1370,
    "t": "other",
@@ -6066,7 +6082,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1370x380",
+   "i": "tp1n1370x381",
    "l": "Japanese pirates raid Seonju (Sonchon) and are beaten off",
    "y": 1370,
    "t": "war",
@@ -6082,7 +6098,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1370x381",
+   "i": "tp1n1370x382",
    "l": "Yi Seong-gye and Ji Yong-su cross the Yalu on a bridge of boats and take the city of Liaoyang",
    "y": 1370,
    "t": "war",
@@ -6098,7 +6114,7 @@
    "mc": "CN"
   },
   {
-   "i": "tp1n1371x382",
+   "i": "tp1n1371x383",
    "l": "Japanese pirates raid Haeju",
    "y": 1371,
    "t": "war",
@@ -6114,7 +6130,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1371x383",
+   "i": "tp1n1371x384",
    "l": "Japanese pirates raid Yeseonggang (Yesong River)",
    "y": 1371,
    "t": "war",
@@ -6130,7 +6146,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1371x384",
+   "i": "tp1n1371x385",
    "l": "Japanese pirates raid Bongju (Pongsan)",
    "y": 1371,
    "t": "war",
@@ -6146,7 +6162,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1372x385",
+   "i": "tp1n1372x386",
    "l": "Japanese pirates raid Baekju (Paechon)",
    "y": 1372,
    "t": "war",
@@ -6162,7 +6178,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1372x386",
+   "i": "tp1n1372x387",
    "l": "Japanese pirates raid Suncheon, Jangheung, Tamjin (Gangjin) and Dogang (Gangjin)",
    "y": 1372,
    "t": "war",
@@ -6178,7 +6194,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1372x387",
+   "i": "tp1n1372x388",
    "l": "Japanese pirates plunder Jinmyeongchang (Wonsan)",
    "y": 1372,
    "t": "war",
@@ -6194,7 +6210,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1372x388",
+   "i": "tp1n1372x389",
    "l": "Japanese pirates raid Gangneung and Yeongdeok",
    "y": 1372,
    "t": "war",
@@ -6210,7 +6226,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1372x389",
+   "i": "tp1n1372x390",
    "l": "Japanese pirates raid the Eastern Frontier (Donggye)",
    "y": 1372,
    "t": "war",
@@ -6226,7 +6242,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1372x390",
+   "i": "tp1n1372x391",
    "l": "Japanese pirates raid Bukcheongju (Pukchong) and are beaten off",
    "y": 1372,
    "t": "war",
@@ -6242,7 +6258,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1372x391",
+   "i": "tp1n1372x392",
    "l": "Japanese pirates raid Hongju (Hongseong)",
    "y": 1372,
    "t": "war",
@@ -6258,7 +6274,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1372x392",
+   "i": "tp1n1372x393",
    "l": "Japanese pirates raid Yanggwang province",
    "y": 1372,
    "t": "war",
@@ -6274,7 +6290,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1373x393",
+   "i": "tp1n1373x394",
    "l": "Japanese pirates raid Hadong",
    "y": 1373,
    "t": "war",
@@ -6290,7 +6306,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1373x394",
+   "i": "tp1n1373x395",
    "l": "Frost kills the crops in Goryeo",
    "y": 1373,
    "t": "disaster",
@@ -6306,7 +6322,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1373x395",
+   "i": "tp1n1373x396",
    "l": "Famine in Jeolla and Gyeongsang provinces",
    "y": 1373,
    "t": "disaster",
@@ -6322,7 +6338,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1373x396",
+   "i": "tp1n1373x397",
    "l": "Japanese pirates take Gyodong",
    "y": 1373,
    "t": "war",
@@ -6338,7 +6354,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1373x397",
+   "i": "tp1n1373x398",
    "l": "Japanese pirates raid Haeju",
    "y": 1373,
    "t": "war",
@@ -6354,7 +6370,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x398",
+   "i": "tp1n1374x399",
    "l": "U becomes king of Goryeo",
    "y": 1374,
    "t": "ruler",
@@ -6370,7 +6386,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x399",
+   "i": "tp1n1374x400",
    "l": "A comet is seen in Goryeo",
    "y": 1374,
    "t": "other",
@@ -6386,7 +6402,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x400",
+   "i": "tp1n1374x401",
    "l": "Japanese pirates raid Anju and are beaten off",
    "y": 1374,
    "t": "war",
@@ -6402,7 +6418,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x401",
+   "i": "tp1n1374x402",
    "l": "Earthquake in Goryeo",
    "y": 1374,
    "t": "disaster",
@@ -6418,7 +6434,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x402",
+   "i": "tp1n1374x403",
    "l": "Japanese pirates raid Anju",
    "y": 1374,
    "t": "war",
@@ -6434,7 +6450,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x403",
+   "i": "tp1n1374x404",
    "l": "Japanese pirates raid Gyeongsang province",
    "y": 1374,
    "t": "war",
@@ -6450,7 +6466,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x404",
+   "i": "tp1n1374x405",
    "l": "Japanese pirates raid Jayeondo (Yeongjongdo)",
    "y": 1374,
    "t": "war",
@@ -6466,7 +6482,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x405",
+   "i": "tp1n1374x406",
    "l": "Japanese pirates raid Gangneung",
    "y": 1374,
    "t": "war",
@@ -6482,7 +6498,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x406",
+   "i": "tp1n1374x407",
    "l": "Japanese pirates raid Gyeongju and Ulju (Ulsan)",
    "y": 1374,
    "t": "war",
@@ -6498,7 +6514,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x407",
+   "i": "tp1n1374x408",
    "l": "Japanese pirates raid Samcheok",
    "y": 1374,
    "t": "war",
@@ -6514,7 +6530,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x408",
+   "i": "tp1n1374x409",
    "l": "Japanese pirates raid Yangju (Yangyang) and are beaten off",
    "y": 1374,
    "t": "war",
@@ -6530,7 +6546,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1374x409",
+   "i": "tp1n1374x410",
    "l": "Japanese pirates raid Hoeyang",
    "y": 1374,
    "t": "war",
@@ -6546,7 +6562,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x410",
+   "i": "tp1n1374x411",
    "l": "Japanese pirates raid Anju",
    "y": 1374,
    "t": "war",
@@ -6562,7 +6578,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1374x411",
+   "i": "tp1n1374x412",
    "l": "Japanese pirates raid Milseong (Miryang)",
    "y": 1374,
    "t": "war",
@@ -6578,7 +6594,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1375x412",
+   "i": "tp1n1375x413",
    "l": "Japanese pirates burn Milseong (Miryang)",
    "y": 1375,
    "t": "war",
@@ -6594,7 +6610,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1375x413",
+   "i": "tp1n1375x414",
    "l": "Famine in Goryeo",
    "y": 1375,
    "t": "disaster",
@@ -6610,7 +6626,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1375x414",
+   "i": "tp1n1375x415",
    "l": "Japanese pirates raid Nagan and Boseong",
    "y": 1375,
    "t": "war",
@@ -6626,7 +6642,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1375x415",
+   "i": "tp1n1375x416",
    "l": "Japanese pirates raid Yeongju, Mokju (Cheonan), Seoju (Seosan) and Gyeolseong (Hongseong)",
    "y": 1375,
    "t": "war",
@@ -6642,7 +6658,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1375x416",
+   "i": "tp1n1375x417",
    "l": "Japanese pirates raid Yanggwang province",
    "y": 1375,
    "t": "war",
@@ -6658,7 +6674,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x417",
+   "i": "tp1n1376x418",
    "l": "Famine in Goryeo",
    "y": 1376,
    "t": "disaster",
@@ -6674,7 +6690,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1376x418",
+   "i": "tp1n1376x419",
    "l": "Earthquake in Goryeo",
    "y": 1376,
    "t": "disaster",
@@ -6690,8 +6706,8 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1376x419",
-   "l": "Japanese pirates burn Goseong",
+   "i": "tp1n1376x420",
+   "l": "Japanese pirates burn Goseong (South Gyeongsang)",
    "y": 1376,
    "t": "war",
    "s": 1,
@@ -6706,7 +6722,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x420",
+   "i": "tp1n1376x421",
    "l": "Japanese pirates raid Buyeo and defeat the Goryeo troops",
    "y": 1376,
    "t": "war",
@@ -6722,7 +6738,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x421",
+   "i": "tp1n1376x422",
    "l": "Japanese pirates raid Nangsan (Iksan) and Pungje and are beaten off",
    "y": 1376,
    "t": "war",
@@ -6738,7 +6754,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x422",
+   "i": "tp1n1376x423",
    "l": "Japanese pirates raid Gobu (Jeongeup), Taesan and Heungdeok (Gochang)",
    "y": 1376,
    "t": "war",
@@ -6754,7 +6770,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x423",
+   "i": "tp1n1376x424",
    "l": "Locusts in the Northwestern Frontier (Seobungmyeon)",
    "y": 1376,
    "t": "disaster",
@@ -6770,7 +6786,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1376x424",
+   "i": "tp1n1376x425",
    "l": "Japanese pirates raid Jinpo (Gunsan)",
    "y": 1376,
    "t": "war",
@@ -6786,7 +6802,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x425",
+   "i": "tp1n1376x426",
    "l": "Japanese pirates raid Ganghwa",
    "y": 1376,
    "t": "war",
@@ -6802,7 +6818,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x426",
+   "i": "tp1n1376x427",
    "l": "Japanese pirates raid Hanju (Seocheon) and are beaten off",
    "y": 1376,
    "t": "war",
@@ -6818,7 +6834,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x427",
+   "i": "tp1n1376x428",
    "l": "Japanese pirates raid Jinju",
    "y": 1376,
    "t": "war",
@@ -6834,7 +6850,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x428",
+   "i": "tp1n1376x429",
    "l": "Japanese pirates raid Jinju",
    "y": 1376,
    "t": "war",
@@ -6850,7 +6866,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x429",
+   "i": "tp1n1376x430",
    "l": "Japanese pirates raid Milseong (Miryang) and Dongnae",
    "y": 1376,
    "t": "war",
@@ -6866,7 +6882,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1376x430",
+   "i": "tp1n1376x431",
    "l": "Japanese pirates burn Happoyeong (Masan)",
    "y": 1376,
    "t": "war",
@@ -6882,7 +6898,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x431",
+   "i": "tp1n1377x432",
    "l": "Japanese pirates raid Sinpyeong (Dangjin)",
    "y": 1377,
    "t": "war",
@@ -6898,7 +6914,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x432",
+   "i": "tp1n1377x433",
    "l": "Drought in Goryeo",
    "y": 1377,
    "t": "disaster",
@@ -6914,7 +6930,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x433",
+   "i": "tp1n1377x434",
    "l": "Japanese pirates raid Changnyang (Ganghwa)",
    "y": 1377,
    "t": "war",
@@ -6930,7 +6946,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x434",
+   "i": "tp1n1377x435",
    "l": "Japanese pirates raid Ulju (Ulsan) and Gyerim (Gyeongju)",
    "y": 1377,
    "t": "war",
@@ -6946,7 +6962,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x435",
+   "i": "tp1n1377x436",
    "l": "Japanese pirates raid Ulju (Ulsan), Yangju (Yangsan) and Milseong (Miryang)",
    "y": 1377,
    "t": "war",
@@ -6962,7 +6978,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x436",
+   "i": "tp1n1377x437",
    "l": "Japanese pirates burn Eonyang and are beaten off",
    "y": 1377,
    "t": "war",
@@ -6978,7 +6994,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x437",
+   "i": "tp1n1377x438",
    "l": "Japanese pirates raid Seogang (Yesong River) and are beaten off",
    "y": 1377,
    "t": "war",
@@ -6994,7 +7010,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x438",
+   "i": "tp1n1377x439",
    "l": "Japanese pirates raid Milseong (Miryang)",
    "y": 1377,
    "t": "war",
@@ -7010,7 +7026,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x439",
+   "i": "tp1n1377x440",
    "l": "Goryeo troops under Yi Seong-gye defeat Japanese pirates at Jirisan",
    "y": 1377,
    "t": "battle",
@@ -7026,7 +7042,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x440",
+   "i": "tp1n1377x441",
    "l": "Japanese pirates raid Ganghwa; the capital is put on alert",
    "y": 1377,
    "t": "war",
@@ -7042,7 +7058,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x441",
+   "i": "tp1n1377x442",
    "l": "Japanese pirates raid Ganghwa",
    "y": 1377,
    "t": "war",
@@ -7058,7 +7074,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x442",
+   "i": "tp1n1377x443",
    "l": "Japanese pirates raid Anju and are beaten off",
    "y": 1377,
    "t": "war",
@@ -7074,7 +7090,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x443",
+   "i": "tp1n1377x444",
    "l": "Japanese pirates raid Jangtaek (Jangheung) and are beaten off",
    "y": 1377,
    "t": "war",
@@ -7090,7 +7106,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x444",
+   "i": "tp1n1377x445",
    "l": "More than 200 Japanese pirate ships raid Jeju and are beaten off",
    "y": 1377,
    "t": "war",
@@ -7106,7 +7122,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x445",
+   "i": "tp1n1377x446",
    "l": "Japanese pirates raid Yeonggang and Jangyeon (Changyon)",
    "y": 1377,
    "t": "war",
@@ -7122,7 +7138,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x446",
+   "i": "tp1n1377x447",
    "l": "Japanese pirates raid Pungju (Kwail) and Anak",
    "y": 1377,
    "t": "war",
@@ -7138,7 +7154,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x447",
+   "i": "tp1n1377x448",
    "l": "Japanese pirates raid Hamjong (Kangso), Samhwa and Gangseo",
    "y": 1377,
    "t": "war",
@@ -7154,7 +7170,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x448",
+   "i": "tp1n1377x449",
    "l": "Japanese pirates raid Pungju (Kwail)",
    "y": 1377,
    "t": "war",
@@ -7170,7 +7186,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x449",
+   "i": "tp1n1377x450",
    "l": "Japanese pirates raid Sinju (Sinchon), Munhwa (Sinchon), Anak and Bongju (Pongsan)",
    "y": 1377,
    "t": "war",
@@ -7186,7 +7202,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x450",
+   "i": "tp1n1377x451",
    "l": "Japanese pirates raid Haeju",
    "y": 1377,
    "t": "war",
@@ -7202,7 +7218,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1377x451",
+   "i": "tp1n1377x452",
    "l": "Japanese pirates raid Yeonggwang, Jangsa (Gochang), Mopyeong and Hampung (Hampyeong)",
    "y": 1377,
    "t": "war",
@@ -7218,7 +7234,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x452",
+   "i": "tp1n1377x453",
    "l": "Japanese pirates raid Agyang (Hadong)",
    "y": 1377,
    "t": "war",
@@ -7234,7 +7250,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x453",
+   "i": "tp1n1377x454",
    "l": "40 Japanese pirate ships raid Dongnae",
    "y": 1377,
    "t": "war",
@@ -7250,7 +7266,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x454",
+   "i": "tp1n1377x455",
    "l": "Japanese pirates raid Hamyeol (Iksan)",
    "y": 1377,
    "t": "war",
@@ -7266,7 +7282,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1377x455",
+   "i": "tp1n1377x456",
    "l": "Japanese pirates raid Suan, Dongseong and Tongjin (Gimpo)",
    "y": 1377,
    "t": "war",
@@ -7282,7 +7298,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x456",
+   "i": "tp1n1378x457",
    "l": "Japanese pirates raid Yeonan (Yonan)",
    "y": 1378,
    "t": "war",
@@ -7298,7 +7314,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1378x457",
+   "i": "tp1n1378x458",
    "l": "Japanese pirates raid Ansan, Inju (Incheon), Bupyeong (Incheon) and Geumju (Seoul)",
    "y": 1378,
    "t": "war",
@@ -7314,7 +7330,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x458",
+   "i": "tp1n1378x459",
    "l": "Earthquake in Goryeo",
    "y": 1378,
    "t": "disaster",
@@ -7330,7 +7346,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1378x459",
+   "i": "tp1n1378x460",
    "l": "Japanese pirates raid Bupyeong (Incheon)",
    "y": 1378,
    "t": "war",
@@ -7346,7 +7362,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x460",
+   "i": "tp1n1378x461",
    "l": "Japanese pirates raid Namyang (Hwaseong)",
    "y": 1378,
    "t": "war",
@@ -7362,7 +7378,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x461",
+   "i": "tp1n1378x462",
    "l": "Japanese pirates raid Imju (Buyeo) and Hanju (Seocheon)",
    "y": 1378,
    "t": "war",
@@ -7378,7 +7394,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x462",
+   "i": "tp1n1378x463",
    "l": "Japanese pirates raid Deokpung and Hapdeok (Dangjin)",
    "y": 1378,
    "t": "war",
@@ -7394,7 +7410,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x463",
+   "i": "tp1n1378x464",
    "l": "Japanese pirates raid Biin (Seocheon)",
    "y": 1378,
    "t": "war",
@@ -7410,7 +7426,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x464",
+   "i": "tp1n1378x465",
    "l": "Japanese pirates raid Cheongju",
    "y": 1378,
    "t": "war",
@@ -7426,7 +7442,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x465",
+   "i": "tp1n1378x466",
    "l": "Japanese pirates raid Mokju (Cheonan), Yeongju and Onsu (Asan)",
    "y": 1378,
    "t": "war",
@@ -7442,7 +7458,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x466",
+   "i": "tp1n1378x467",
    "l": "Japanese pirates raid Aju (Asan) and are beaten off",
    "y": 1378,
    "t": "war",
@@ -7458,7 +7474,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x467",
+   "i": "tp1n1378x468",
    "l": "Japanese pirates raid Yeonan (Yonan) and Haeju",
    "y": 1378,
    "t": "war",
@@ -7474,7 +7490,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1378x468",
+   "i": "tp1n1378x469",
    "l": "Japanese pirates raid Seoju (Seosan)",
    "y": 1378,
    "t": "war",
@@ -7490,7 +7506,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x469",
+   "i": "tp1n1378x470",
    "l": "Japanese pirates raid Cheolju (Cholsan)",
    "y": 1378,
    "t": "war",
@@ -7506,7 +7522,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1378x470",
+   "i": "tp1n1378x471",
    "l": "Japanese pirates raid Yeonsan (Nonsan), Isan (Nonsan) and Gongju",
    "y": 1378,
    "t": "war",
@@ -7522,7 +7538,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x471",
+   "i": "tp1n1378x472",
    "l": "Japanese pirates raid Ikju (Iksan) and Jeonju",
    "y": 1378,
    "t": "war",
@@ -7538,7 +7554,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x472",
+   "i": "tp1n1378x473",
    "l": "Japanese pirates raid Okju (Okcheon), Jindong, Hoedeok (Daejeon), Cheongsan (Okcheon) and Imju (Buyeo) and are beaten off",
    "y": 1378,
    "t": "war",
@@ -7554,7 +7570,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x473",
+   "i": "tp1n1378x474",
    "l": "Japanese pirates raid Ikju (Iksan)",
    "y": 1378,
    "t": "war",
@@ -7570,7 +7586,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1378x474",
+   "i": "tp1n1378x475",
    "l": "Japanese pirates raid Hadong and Jinju and are beaten off",
    "y": 1378,
    "t": "war",
@@ -7586,7 +7602,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x475",
+   "i": "tp1n1379x476",
    "l": "Japanese pirates raid Suncheon, Joyang and Jinwon and defeat the Goryeo troops",
    "y": 1379,
    "t": "war",
@@ -7602,7 +7618,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x476",
+   "i": "tp1n1379x477",
    "l": "Japanese pirates raid Dogang (Gangjin)",
    "y": 1379,
    "t": "war",
@@ -7618,7 +7634,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x477",
+   "i": "tp1n1379x478",
    "l": "Japanese pirates raid Gokseong",
    "y": 1379,
    "t": "war",
@@ -7634,7 +7650,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x478",
+   "i": "tp1n1379x479",
    "l": "Earthquake in Goryeo",
    "y": 1379,
    "t": "disaster",
@@ -7650,7 +7666,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1379x479",
+   "i": "tp1n1379x480",
    "l": "Japanese pirates burn Pungcheon (Kwail), carrying off more than 60 people",
    "y": 1379,
    "t": "war",
@@ -7666,7 +7682,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1379x480",
+   "i": "tp1n1379x481",
    "l": "Japanese pirates raid Sinju (Sinchon)",
    "y": 1379,
    "t": "war",
@@ -7682,7 +7698,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1379x481",
+   "i": "tp1n1379x482",
    "l": "Japanese pirates raid Ulju (Ulsan) and Gyerim (Gyeongju)",
    "y": 1379,
    "t": "war",
@@ -7698,7 +7714,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x482",
+   "i": "tp1n1379x483",
    "l": "Japanese pirates raid Cheongdo and are beaten off",
    "y": 1379,
    "t": "war",
@@ -7714,7 +7730,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x483",
+   "i": "tp1n1379x484",
    "l": "Japanese pirates raid Yongju (Ryongchon) and Uiju and are beaten off",
    "y": 1379,
    "t": "war",
@@ -7730,7 +7746,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1379x484",
+   "i": "tp1n1379x485",
    "l": "Japanese pirates raid Nagan",
    "y": 1379,
    "t": "war",
@@ -7746,7 +7762,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x485",
+   "i": "tp1n1379x486",
    "l": "Japanese pirates raid Mureungdo (Ulleungdo)",
    "y": 1379,
    "t": "war",
@@ -7762,7 +7778,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x486",
+   "i": "tp1n1379x487",
    "l": "Japanese pirates raid Yeomi (Haemi)",
    "y": 1379,
    "t": "war",
@@ -7778,7 +7794,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x487",
+   "i": "tp1n1379x488",
    "l": "Japanese pirates raid Dangye (Sancheong), Geochang and Yaro (Hapcheon)",
    "y": 1379,
    "t": "war",
@@ -7794,7 +7810,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1379x488",
+   "i": "tp1n1379x489",
    "l": "Japanese pirates raid Saneum (Sancheong), Jinju, Saju (Sacheon) and Hamyang",
    "y": 1379,
    "t": "war",
@@ -7810,7 +7826,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x489",
+   "i": "tp1n1380x490",
    "l": "Japanese pirates raid Boseong",
    "y": 1380,
    "t": "war",
@@ -7826,7 +7842,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x490",
+   "i": "tp1n1380x491",
    "l": "Japanese pirates raid Suncheon",
    "y": 1380,
    "t": "war",
@@ -7842,7 +7858,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x491",
+   "i": "tp1n1380x492",
    "l": "Japanese pirates raid Gwangju, Neungseong (Hwasun) and Hwasun",
    "y": 1380,
    "t": "war",
@@ -7858,7 +7874,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x492",
+   "i": "tp1n1380x493",
    "l": "Japanese pirates raid Jeongeup",
    "y": 1380,
    "t": "war",
@@ -7874,7 +7890,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x493",
+   "i": "tp1n1380x494",
    "l": "Famine in the capital, Gaegyeong",
    "y": 1380,
    "t": "disaster",
@@ -7890,7 +7906,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1380x494",
+   "i": "tp1n1380x495",
    "l": "Japanese pirates plunder Cheongyang, Sinpung and Hongsan (Buyeo)",
    "y": 1380,
    "t": "war",
@@ -7906,7 +7922,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x495",
+   "i": "tp1n1380x496",
    "l": "Japanese pirates raid Geumju (Geumsan) and Okju (Okcheon)",
    "y": 1380,
    "t": "war",
@@ -7922,7 +7938,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x496",
+   "i": "tp1n1380x497",
    "l": "Japanese pirates raid Gongju and are beaten off",
    "y": 1380,
    "t": "war",
@@ -7938,7 +7954,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x497",
+   "i": "tp1n1380x498",
    "l": "Japanese pirates burn Hwanggan (Yeongdong), Eomo, Jungmo, Hwaryeong, Gongseong and Cheongni",
    "y": 1380,
    "t": "war",
@@ -7954,7 +7970,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x498",
+   "i": "tp1n1380x499",
    "l": "Japanese pirates massacre the people of Hamyang",
    "y": 1380,
    "t": "war",
@@ -7970,7 +7986,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x499",
+   "i": "tp1n1380x500",
    "l": "Japanese pirates burn Unbong",
    "y": 1380,
    "t": "war",
@@ -7986,7 +8002,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1380x500",
+   "i": "tp1n1380x501",
    "l": "Japanese pirates burn Gimhae",
    "y": 1380,
    "t": "war",
@@ -8002,7 +8018,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x501",
+   "i": "tp1n1381x502",
    "l": "Japanese pirates burn Yeonghae",
    "y": 1381,
    "t": "war",
@@ -8018,23 +8034,23 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x502",
-   "l": "Famine in Goryeo",
+   "i": "tp1n1381x503",
+   "l": "Famine in Gyeongsang province and elsewhere",
    "y": 1381,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%9B%9B",
    "srcn": "Goryeo-sa, biography of U",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 7 (1381), the second month: 「遣使賑慶尙、全羅道饑。」. The annals tell of it once more that year. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 7 (1381), the second month: 「遣使賑慶尙、全羅道饑。」.",
+   "lo": 128.6,
+   "la": 35.9,
+   "loc": "Gyeongsang",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
-   "i": "tp1n1381x503",
+   "i": "tp1n1381x504",
    "l": "Japanese pirates raid Gangneung province",
    "y": 1381,
    "t": "war",
@@ -8050,7 +8066,23 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x504",
+   "i": "tp1n1381x505",
+   "l": "Famine in Gangneung province",
+   "y": 1381,
+   "t": "disaster",
+   "s": 1,
+   "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%9B%9B",
+   "srcn": "Goryeo-sa, biography of U",
+   "ds": "public domain",
+   "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 7 (1381), the third month: 「時是道大饑，備禦甚䟽，遣同知密直李崇，率交州道兵，以助之。」. \"This province\" (是道) is Gangneung province (江陵道), which the sentence before names.",
+   "lo": 128.9,
+   "la": 37.75,
+   "loc": "Gangneung",
+   "ap": 1,
+   "mc": "KR"
+  },
+  {
+   "i": "tp1n1381x506",
    "l": "Famine in Jeolla province",
    "y": 1381,
    "t": "disaster",
@@ -8066,7 +8098,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x505",
+   "i": "tp1n1381x507",
    "l": "Japanese pirates raid Songsaeng, Uljin, Samcheok, Pyeonghae, Yeonghae and Yeongdeok",
    "y": 1381,
    "t": "war",
@@ -8082,7 +8114,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x506",
+   "i": "tp1n1381x508",
    "l": "Japanese pirates raid Samcheok and Uljin",
    "y": 1381,
    "t": "war",
@@ -8098,7 +8130,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x507",
+   "i": "tp1n1381x509",
    "l": "Japanese pirates raid Yeonghae",
    "y": 1381,
    "t": "war",
@@ -8114,8 +8146,8 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x508",
-   "l": "Famine in Gyeongsang province",
+   "i": "tp1n1381x510",
+   "l": "Famine in Goryeong",
    "y": 1381,
    "t": "disaster",
    "s": 1,
@@ -8123,14 +8155,14 @@
    "srcn": "Goryeo-sa, biography of U",
    "ds": "public domain",
    "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 7 (1381), the fifth month: 「慶尙道高靈郡饑，棄兒滿路，餓死者不可勝計。」.",
-   "lo": 128.6,
-   "la": 35.9,
-   "loc": "Gyeongsang",
+   "lo": 128.26,
+   "la": 35.73,
+   "loc": "Goryeong",
    "ap": 1,
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x509",
+   "i": "tp1n1381x511",
    "l": "Japanese pirates raid Biin (Seocheon)",
    "y": 1381,
    "t": "war",
@@ -8146,7 +8178,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x510",
+   "i": "tp1n1381x512",
    "l": "Japanese pirates burn Yeongju (Yeongcheon)",
    "y": 1381,
    "t": "war",
@@ -8162,7 +8194,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x511",
+   "i": "tp1n1381x513",
    "l": "Japanese pirates raid Uljin and are beaten off",
    "y": 1381,
    "t": "war",
@@ -8178,7 +8210,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x512",
+   "i": "tp1n1381x514",
    "l": "Japanese pirates raid Gimhae",
    "y": 1381,
    "t": "war",
@@ -8194,7 +8226,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x513",
+   "i": "tp1n1381x515",
    "l": "Japanese pirates raid Chuksando (Chuksan)",
    "y": 1381,
    "t": "war",
@@ -8210,8 +8242,8 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x514",
-   "l": "Japanese pirates raid Goseong and are beaten off",
+   "i": "tp1n1381x516",
+   "l": "Japanese pirates raid Goseong (South Gyeongsang) and are beaten off",
    "y": 1381,
    "t": "war",
    "s": 1,
@@ -8226,7 +8258,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x515",
+   "i": "tp1n1381x517",
    "l": "Japanese pirates raid Yeongju (Yeongcheon) and Seoju (Seosan)",
    "y": 1381,
    "t": "war",
@@ -8242,7 +8274,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x516",
+   "i": "tp1n1381x518",
    "l": "Japanese pirates raid Imha (Andong)",
    "y": 1381,
    "t": "war",
@@ -8258,7 +8290,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x517",
+   "i": "tp1n1381x519",
    "l": "A comet is seen in Goryeo",
    "y": 1381,
    "t": "other",
@@ -8274,7 +8306,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1381x518",
+   "i": "tp1n1381x520",
    "l": "Japanese pirates raid Boryeong",
    "y": 1381,
    "t": "war",
@@ -8290,7 +8322,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1381x519",
+   "i": "tp1n1381x521",
    "l": "Japanese pirates raid Milseong (Miryang) and are beaten off",
    "y": 1381,
    "t": "war",
@@ -8306,23 +8338,23 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x520",
-   "l": "Famine in Goryeo",
+   "i": "tp1n1382x522",
+   "l": "Famine in Gyeongsang province and elsewhere",
    "y": 1382,
    "t": "disaster",
    "s": 1,
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E5%9B%9B",
    "srcn": "Goryeo-sa, biography of U",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 8 (1382), the first month: 「賑慶尙、江陵、全羅道饑。」. The annals name no place; the map puts it at Kaesong, the capital then.",
-   "lo": 126.55,
-   "la": 37.97,
-   "loc": "Kaesong",
+   "d": "Recorded in the Goryeo-sa (高麗史), the biography of U (辛禑), his year 8 (1382), the first month: 「賑慶尙、江陵、全羅道饑。」.",
+   "lo": 128.6,
+   "la": 35.9,
+   "loc": "Gyeongsang",
    "ap": 1,
-   "mc": "KP"
+   "mc": "KR"
   },
   {
-   "i": "tp1n1382x521",
+   "i": "tp1n1382x523",
    "l": "Japanese pirates raid Imju (Buyeo)",
    "y": 1382,
    "t": "war",
@@ -8338,7 +8370,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x522",
+   "i": "tp1n1382x524",
    "l": "Japanese pirates raid Pyeonghae",
    "y": 1382,
    "t": "war",
@@ -8354,7 +8386,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x523",
+   "i": "tp1n1382x525",
    "l": "Japanese pirates raid Samcheok, Uljin and Ugye (Okgye)",
    "y": 1382,
    "t": "war",
@@ -8370,7 +8402,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x524",
+   "i": "tp1n1382x526",
    "l": "Japanese pirates raid Yeongwol, Yean (Andong), Yeongju, Sunheung (Yeongju), Boju (Yecheon) and Andong",
    "y": 1382,
    "t": "war",
@@ -8386,7 +8418,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x525",
+   "i": "tp1n1382x527",
    "l": "Japanese pirates raid Yeongchun (Danyang)",
    "y": 1382,
    "t": "war",
@@ -8402,7 +8434,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x526",
+   "i": "tp1n1382x528",
    "l": "Japanese pirates raid Hoeyang",
    "y": 1382,
    "t": "war",
@@ -8418,7 +8450,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1382x527",
+   "i": "tp1n1382x529",
    "l": "Japanese pirates raid Gyeongsan, Daegu, Hwawon (Daegu) and Gyerim (Gyeongju)",
    "y": 1382,
    "t": "war",
@@ -8434,7 +8466,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1382x528",
+   "i": "tp1n1382x530",
    "l": "A comet is seen in Goryeo",
    "y": 1382,
    "t": "other",
@@ -8450,7 +8482,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1382x529",
+   "i": "tp1n1382x531",
    "l": "Japanese pirates raid Namwon and are beaten off",
    "y": 1382,
    "t": "war",
@@ -8466,7 +8498,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x530",
+   "i": "tp1n1383x532",
    "l": "Japanese pirates raid Giran, Angang, Gigye, Yeongju (Yeongcheon), Sillyeong (Sinnyeong), Jangsu, Uiheung (Gunwi), Uiseong and Seonju (Gumi)",
    "y": 1383,
    "t": "war",
@@ -8482,7 +8514,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x531",
+   "i": "tp1n1383x533",
    "l": "Japanese pirates raid Danyang, Jeju (Jecheon), Jucheon (Yeongwol), Pyeongchang, Hoengcheon (Hoengseong), Yeongju and Sunheung (Yeongju)",
    "y": 1383,
    "t": "war",
@@ -8498,7 +8530,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x532",
+   "i": "tp1n1383x534",
    "l": "Japanese pirates raid Daegu, Gyeongsan (Seongju), Seonju (Gumi), Indong (Gumi), Jirye (Gimcheon) and Gimsan (Gimcheon)",
    "y": 1383,
    "t": "war",
@@ -8514,7 +8546,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x533",
+   "i": "tp1n1383x535",
    "l": "Japanese pirates take Georyeong and Jangsu and are beaten off",
    "y": 1383,
    "t": "war",
@@ -8530,7 +8562,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x534",
+   "i": "tp1n1383x536",
    "l": "Flood in Goryeo",
    "y": 1383,
    "t": "disaster",
@@ -8546,7 +8578,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1383x535",
+   "i": "tp1n1383x537",
    "l": "Japanese pirates raid Imsil",
    "y": 1383,
    "t": "war",
@@ -8562,7 +8594,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x536",
+   "i": "tp1n1383x538",
    "l": "Japanese pirates take Okju (Okcheon) and Boryeong",
    "y": 1383,
    "t": "war",
@@ -8578,7 +8610,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x537",
+   "i": "tp1n1383x539",
    "l": "Goryeo troops under Kim Sa-hyeok defeat Japanese pirates at Mokju (Cheonan)",
    "y": 1383,
    "t": "battle",
@@ -8594,7 +8626,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x538",
+   "i": "tp1n1383x540",
    "l": "Japanese pirates raid Gangneung",
    "y": 1383,
    "t": "war",
@@ -8610,7 +8642,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x539",
+   "i": "tp1n1383x541",
    "l": "Japanese pirates take Hoeyang",
    "y": 1383,
    "t": "war",
@@ -8626,7 +8658,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1383x540",
+   "i": "tp1n1383x542",
    "l": "Japanese pirates raid Gimhwa",
    "y": 1383,
    "t": "war",
@@ -8642,7 +8674,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x541",
+   "i": "tp1n1383x543",
    "l": "Japanese pirates take Hongcheon and are beaten off",
    "y": 1383,
    "t": "war",
@@ -8658,7 +8690,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x542",
+   "i": "tp1n1383x544",
    "l": "Japanese pirates defeat the Goryeo troops under Nam Jwa-si at Gimhwa",
    "y": 1383,
    "t": "battle",
@@ -8674,7 +8706,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x543",
+   "i": "tp1n1383x545",
    "l": "Japanese pirates defeat the Goryeo troops under Jeong Seung-ga at Yanggu",
    "y": 1383,
    "t": "battle",
@@ -8690,7 +8722,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x544",
+   "i": "tp1n1383x546",
    "l": "Japanese pirates raid Cheongpung (Jecheon) and are beaten off",
    "y": 1383,
    "t": "war",
@@ -8706,7 +8738,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1383x545",
+   "i": "tp1n1383x547",
    "l": "Yi Seong-gye defeats the raiders of Hu Badu at Gilju",
    "y": 1383,
    "t": "battle",
@@ -8722,7 +8754,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1384x546",
+   "i": "tp1n1384x548",
    "l": "Japanese pirates raid Jinpo (Gunsan), carrying off 25 people",
    "y": 1384,
    "t": "war",
@@ -8738,7 +8770,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x547",
+   "i": "tp1n1384x549",
    "l": "Earthquake in Goryeo",
    "y": 1384,
    "t": "disaster",
@@ -8754,7 +8786,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1384x548",
+   "i": "tp1n1384x550",
    "l": "Japanese pirates take Gurye",
    "y": 1384,
    "t": "war",
@@ -8770,7 +8802,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x549",
+   "i": "tp1n1384x551",
    "l": "Japanese pirates raid Yeongdong, Jugye and Mupung",
    "y": 1384,
    "t": "war",
@@ -8786,7 +8818,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x550",
+   "i": "tp1n1384x552",
    "l": "Japanese pirates raid Yangsan",
    "y": 1384,
    "t": "war",
@@ -8802,7 +8834,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x551",
+   "i": "tp1n1384x553",
    "l": "Japanese pirates raid Euncheonso, Yeongdong, Cheongsan (Okcheon) and Aneup",
    "y": 1384,
    "t": "war",
@@ -8818,7 +8850,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x552",
+   "i": "tp1n1384x554",
    "l": "Japanese pirates raid Nodo",
    "y": 1384,
    "t": "war",
@@ -8834,7 +8866,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1384x553",
+   "i": "tp1n1384x555",
    "l": "Japanese pirates raid Gwallyang",
    "y": 1384,
    "t": "war",
@@ -8850,7 +8882,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1384x554",
+   "i": "tp1n1384x556",
    "l": "Japanese pirates raid Jangyeon (Changyon) and defeat the Goryeo troops",
    "y": 1384,
    "t": "war",
@@ -8866,7 +8898,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1384x555",
+   "i": "tp1n1384x557",
    "l": "Japanese pirates raid Cheongha",
    "y": 1384,
    "t": "war",
@@ -8882,7 +8914,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x556",
+   "i": "tp1n1384x558",
    "l": "Japanese pirates raid Dongbok (Hwasun) and are beaten off",
    "y": 1384,
    "t": "war",
@@ -8898,7 +8930,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1384x557",
+   "i": "tp1n1384x559",
    "l": "Japanese pirates raid Suwon",
    "y": 1384,
    "t": "war",
@@ -8914,7 +8946,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1385x558",
+   "i": "tp1n1385x560",
    "l": "Japanese pirates raid Pigot",
    "y": 1385,
    "t": "war",
@@ -8930,7 +8962,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1385x559",
+   "i": "tp1n1385x561",
    "l": "Japanese pirates raid Gyoju province",
    "y": 1385,
    "t": "war",
@@ -8946,7 +8978,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1385x560",
+   "i": "tp1n1385x562",
    "l": "Japanese pirates raid Yangju (Yangyang)",
    "y": 1385,
    "t": "war",
@@ -8962,7 +8994,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1385x561",
+   "i": "tp1n1385x563",
    "l": "Japanese pirates raid Ongjin and are beaten off",
    "y": 1385,
    "t": "war",
@@ -8978,7 +9010,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1385x562",
+   "i": "tp1n1385x564",
    "l": "Japanese pirates raid Pyeonghae and are beaten off",
    "y": 1385,
    "t": "war",
@@ -8994,7 +9026,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1385x563",
+   "i": "tp1n1385x565",
    "l": "Japanese pirates raid Danju (Tanchon)",
    "y": 1385,
    "t": "war",
@@ -9010,7 +9042,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1385x564",
+   "i": "tp1n1385x566",
    "l": "Japanese pirates raid Hamju (Hamhung), Hongwon, Bukcheong (Pukchong) and Hamnanbuk and are beaten off",
    "y": 1385,
    "t": "war",
@@ -9026,7 +9058,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1386x565",
+   "i": "tp1n1386x567",
    "l": "Earthquake in Goryeo",
    "y": 1386,
    "t": "disaster",
@@ -9042,7 +9074,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1387x566",
+   "i": "tp1n1387x568",
    "l": "Japanese pirates raid Ganghwa",
    "y": 1387,
    "t": "war",
@@ -9058,7 +9090,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1387x567",
+   "i": "tp1n1387x569",
    "l": "Japanese pirates raid Imju (Buyeo), Hanju (Seocheon), Seoju and Hongsan (Buyeo) and defeat the Goryeo troops",
    "y": 1387,
    "t": "war",
@@ -9074,7 +9106,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1387x568",
+   "i": "tp1n1387x570",
    "l": "Japanese pirates raid Jeongeup",
    "y": 1387,
    "t": "war",
@@ -9090,7 +9122,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x569",
+   "i": "tp1n1388x571",
    "l": "Japanese pirates raid Chodo (Cho Island)",
    "y": 1388,
    "t": "war",
@@ -9106,7 +9138,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1388x570",
+   "i": "tp1n1388x572",
    "l": "Japanese pirates raid Jeonju",
    "y": 1388,
    "t": "war",
@@ -9122,7 +9154,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x571",
+   "i": "tp1n1388x573",
    "l": "Japanese pirates take Gwangju",
    "y": 1388,
    "t": "war",
@@ -9138,7 +9170,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x572",
+   "i": "tp1n1388x574",
    "l": "Japanese pirates raid Geoje and are beaten off",
    "y": 1388,
    "t": "war",
@@ -9154,7 +9186,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x573",
+   "i": "tp1n1388x575",
    "l": "Japanese pirates raid Yeonsan (Nonsan)",
    "y": 1388,
    "t": "war",
@@ -9162,7 +9194,7 @@
    "src": "https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2/%E5%8D%B7%E4%B8%80%E7%99%BE%E4%B8%89%E5%8D%81%E4%B8%83",
    "srcn": "Goryeo-sa, biography of Chang",
    "ds": "public domain",
-   "d": "Recorded in the Goryeo-sa (高麗史), the biography of Chang (辛昌), the year of his accession (1388), the eighth month: 「下書曰：「予以幼冲，叨居臣民之上，任大責重，惟不克負荷，是懼。輔臣、憲臣，交章以爲：『近權姦用事，好惡由己，賞罰無章，有功不賞，有罪不罰。法毁弊生，民受其害，宜分遣大臣，巡行方鎭州郡，以申黜陟。』予聞是言，良用惕然，命卿等，爲諸道都觀察黜陟使，授鉞以遣。嗚呼！賞罰國家之大柄，所以勸有功懲有罪也。凡大小軍民官，苟能禦寇制勝，施惠安民，戎功政跡，最殊者，在所當勸，具狀以聞。其或失律喪師，望敵畏避，州郡陷沒，不及赴救者，贓汚不法，惰慢不任，方命虐民者，在所當懲。兩府以上，監禁聽候，奉翊以下，以其所犯，輕重直斷之。卿等之行，猶予親往，當體至懷，敬哉！」倭寇連山縣開泰寺，又寇淸州、儒城、鎭岑。」.",
+   "d": "Recorded in the Goryeo-sa (高麗史), the biography of Chang (辛昌), the year of his accession (1388), the eighth month: 「倭寇連山縣開泰寺，又寇淸州、儒城、鎭岑。」.",
    "lo": 127.1,
    "la": 36.2,
    "loc": "Nonsan",
@@ -9170,7 +9202,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x574",
+   "i": "tp1n1388x576",
    "l": "Japanese pirates raid Nagan, Goheung and Pungan",
    "y": 1388,
    "t": "war",
@@ -9186,7 +9218,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x575",
+   "i": "tp1n1388x577",
    "l": "Japanese pirates raid Okju (Okcheon), Hwanggan (Yeongdong) and Yeongdong",
    "y": 1388,
    "t": "war",
@@ -9202,7 +9234,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1388x576",
+   "i": "tp1n1388x578",
    "l": "Japanese pirates raid Gurye",
    "y": 1388,
    "t": "war",
@@ -9218,7 +9250,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1389x577",
+   "i": "tp1n1389x579",
    "l": "Gongyang becomes king of Goryeo",
    "y": 1389,
    "t": "ruler",
@@ -9234,7 +9266,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1389x578",
+   "i": "tp1n1389x580",
    "l": "Japanese pirates raid Gurye",
    "y": 1389,
    "t": "war",
@@ -9250,7 +9282,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1389x579",
+   "i": "tp1n1389x581",
    "l": "Japanese pirates raid Hamyang and Jinju and defeat the Goryeo troops",
    "y": 1389,
    "t": "war",
@@ -9266,7 +9298,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1389x580",
+   "i": "tp1n1389x582",
    "l": "Goryeo troops under Park Ja-an fight Japanese pirates in Jeolla province",
    "y": 1389,
    "t": "battle",
@@ -9282,7 +9314,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1389x581",
+   "i": "tp1n1389x583",
    "l": "Earthquake in Goryeo",
    "y": 1389,
    "t": "disaster",
@@ -9298,7 +9330,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1390x582",
+   "i": "tp1n1390x584",
    "l": "Flood in Goryeo",
    "y": 1390,
    "t": "disaster",
@@ -9314,7 +9346,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1390x583",
+   "i": "tp1n1390x585",
    "l": "Japanese pirates raid Yanggwang province",
    "y": 1390,
    "t": "war",
@@ -9330,7 +9362,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1390x584",
+   "i": "tp1n1390x586",
    "l": "Japanese pirates raid Jeolla province and are beaten off",
    "y": 1390,
    "t": "war",
@@ -9346,7 +9378,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1390x585",
+   "i": "tp1n1390x587",
    "l": "Goryeo moves its capital to Hanyang (Seoul)",
    "y": 1390,
    "t": "politics",
@@ -9362,7 +9394,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1391x586",
+   "i": "tp1n1391x588",
    "l": "A comet is seen in Goryeo",
    "y": 1391,
    "t": "other",
@@ -9378,7 +9410,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1391x587",
+   "i": "tp1n1391x589",
    "l": "Drought in Goryeo",
    "y": 1391,
    "t": "disaster",
@@ -9394,7 +9426,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1391x588",
+   "i": "tp1n1391x590",
    "l": "Earthquake in Goryeo",
    "y": 1391,
    "t": "disaster",
@@ -9410,7 +9442,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1391x589",
+   "i": "tp1n1391x591",
    "l": "Japanese pirates raid Namyang (Hwaseong) and are beaten off",
    "y": 1391,
    "t": "war",
@@ -9426,7 +9458,7 @@
    "mc": "KR"
   },
   {
-   "i": "tp1n1392x590",
+   "i": "tp1n1392x592",
    "l": "A comet is seen in Goryeo",
    "y": 1392,
    "t": "other",
@@ -9442,7 +9474,7 @@
    "mc": "KP"
   },
   {
-   "i": "tp1n1392x591",
+   "i": "tp1n1392x593",
    "l": "Japanese pirates raid Gyeongsang province and are beaten off",
    "y": 1392,
    "t": "war",

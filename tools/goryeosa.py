@@ -578,31 +578,88 @@ PROVINCES = ('慶尙', '全羅', '楊廣', '忠淸', '交州', '西海', '朔方
 
 
 def nature(s):
-    """[(type, noun list, label nouns, where (hanja or None), eat)] of the disasters of a sentence (one record) and
-    its comet."""
+    """[(type, noun list, label nouns, where (hanja or None), eat, more (other places are named too))] of the disasters
+    of a sentence (one record) and its comet."""
     if re.search(r'曰|報|奏|書|敎|詔|禳|祈|禱|道場|故也|盖以|蓋以|相仍', s):     # speech, rites, reasons
         return []
     out = []
     if re.search(COMET, s):
-        out.append(('other', ['comet'], ['A comet is seen'], None, False))
+        out.append(('other', ['comet'], ['A comet is seen'], None, False, False))
     t = re.sub(NOT_NATURE, '', s)
     hits = [(typ, noun, alone) for rx, typ, noun, alone in NATURE if re.search(rx, t)]
     if not hits or len(s) > 40:
         return out
     if 'famine' in [h[1] for h in hits] and re.search(r'賑|發倉|發廩|振', s) and len(hits) == 1:
         pass
-    where = None
-    m = re.match(r'^((?:' + '|'.join(sorted(PROVINCE, key=len, reverse=True)) + r')|[^，。]{1,6}?(?:州|府|郡|縣|京|鎭|界))',
-                 s)
+    s = LEAD_RE.sub('', s, count=1) or s                     # 六月東北界，蝗: the place after the date
+    s = expand_short(s)
+    # the subject is at the head of the clause of the first disaster word, with the clauses before it that only name
+    # places (慶州、尙州、淸州，安東、密城地震); else at the head of the sentence (東北界，蝗; 定誅奇轍功臣，楊廣、全羅、
+    # 慶尙道大旱 is read at 楊廣)
+    cl = s.split('，')
+    k = next((j for j, c in enumerate(cl) if any(re.search(rx, re.sub(NOT_NATURE, '', c)) for rx, *_ in NATURE)), 0)
+    j = k
+    while j > 0 and cl[j - 1] and all(x and (x in PROVINCE or place_key(x)) for x in cl[j - 1].split('、')):
+        j -= 1
+    first = min((m.start() for m in (re.search(rx, cl[k]) for rx, *_ in NATURE) if m), default=len(cl[k]))
+    where = head_place('，'.join(cl[j:]))
+    subj = '，'.join(cl[j:k] + [cl[k][:first]])
+    if not where and k:
+        where, subj = head_place(s), cl[0]
+    # other places named with it: other provinces with a province (楊廣、全羅、慶尙道), other towns with a town (金、慶二州;
+    # 慶州等處十九州); the towns of a province are in it (嶺南道廣平、河濱等十縣)
+    more = False
+    if where:
+        rest = subj.replace(where, '', 1)
+        if where in PROVINCE:
+            more = any(PROVINCE_SHORT.get(x, x) != where for x in list(PROVINCE) + list(PROVINCE_SHORT) if x in rest)
+        else:
+            more = bool(re.search(r'[、及與]|等|餘(?:州|郡|縣)|[二三四五六七八九十](?:州|郡|縣)', rest))
+    eat = bool(re.search(r'(?:人|民)(?:饑|飢)?相食', s))
+    out.append((hits[0][0], [h[1] for h in hits], [h[2] for h in hits], where, eat, more))
+    return out
+
+
+SHORT_RE = re.compile(r'(?<![^，。、\s])((?:[^，。、\s]、)+)([^，。、\s])([二三四五六七八九十]?)(州|府|郡|縣)')
+
+
+def expand_short(s):
+    """The names a list shortens written out: 慶、尙、淸州 → 慶州、尙州、淸州; 金、慶二州 → 金州、慶州."""
+    return SHORT_RE.sub(lambda m: '、'.join(c + m.group(4) for c in m.group(1).split('、')[:-1] + [m.group(2)]), s)
+
+
+def head_place(s):
+    """The place (a province, or a name PLACES knows) a clause begins with, or None."""
+    if re.match(r'^(?:大旱|大水|大疫|大饑|大雹|地震|地大震)', s):
+        return None
+    if re.match(r'^時?(?:是|此|其)道', s):            # 時是道大饑: the province the sentence before names
+        return '是道'
+    short = '|'.join(PROVINCE_SHORT)
+    m = re.match(r'^(' + short + r')(?:、(?:' + short + r'))+道', s)
+    if m and m.group(0) not in PROVINCE:              # 交州、江陵道饑: provinces, not the town of Gyoju
+        return PROVINCE_SHORT[m.group(1)]
+    prov_re = '|'.join(sorted(PROVINCE, key=len, reverse=True))
+    m = re.match(r'^((?:' + prov_re + r')|[^，。、]{1,6}?(?:州|府|郡|縣|京|鎭|界))', s)
     if not m:
         m = next((re.match('(' + s[:j] + ')', s) for j in (4, 3, 2) if s[:j] in PLACES), None)     # 耽羅大饑
-    if m and not re.match(r'^(?:大旱|大水|大疫|大饑|大雹|地震|地大震)', s):
+    if not m:
+        # 楊廣、全羅、慶尙道大旱; 賑慶尙、江陵、全羅道饑; 以慶尙道饑: the first province named
+        m = re.match(r'^(?:遣使|命)?(?:賑|以)?((?:' + '|'.join(PROVINCE_SHORT) + r'))(?=[、，]|道)', s)
+        if m:
+            return PROVINCE_SHORT[m.group(1)]
+    if m:
         w = m.group(1)
+        if w in PROVINCE and w.endswith('道'):          # 慶尙道安東界: the county the province is followed by
+            rest = s[len(w):]
+            k = next((rest[:j] for j in (4, 3, 2) if rest[:j] in PLACES), None)
+            if not k:
+                c = re.match(r'^[^，。、]{1,3}?(?:州|府|郡|縣|鎭|界)', rest)
+                k = place_key(c.group(0)) if c else None
+            if k and k not in PROVINCE and k not in CAPITAL_NOW + CAPITAL_OLD:
+                return k
         if w in PROVINCE or locate([w], None) or w in ('京城', '京都', '京師', '開京', '王京'):
-            where = '京城' if w == '王京' else w
-    eat = bool(re.search(r'(?:人|民)(?:饑|飢)?相食', s))
-    out.append((hits[0][0], [h[1] for h in hits], [h[2] for h in hits], where, eat))
-    return out
+            return '京城' if w == '王京' else w
+    return None
 
 
 def load_unihan():
@@ -780,6 +837,11 @@ PLACES = {
     '椒島': ('Cho Island', 124.86, 38.53, 'KP'), '朗山': ('Iksan', 127.00, 36.06, 'KR'),
     '合德縣': ('Dangjin', 126.78, 36.79, 'KR'), '昌陵': ('Kaesong', 126.50, 37.97, 'KP'),
     '長澤縣': ('Jangheung', 126.95, 34.75, 'KR'), '保寧': ('Boryeong', 126.61, 36.33, 'KR'),
+    # of the treatise of the Five Elements (tools/goryeosa_ohaeng.py)
+    '江陽': ('Hapcheon', 128.16, 35.57, 'KR'), '漳州': ('Yeoncheon', 127.08, 38.09, 'KR'),
+    '文州': ('Munchon', 127.36, 39.26, 'KP'), '麻田': ('Majeon (Yeoncheon)', 126.98, 38.03, 'KR'),
+    '積城': ('Jeokseong (Paju)', 126.93, 37.96, 'KR'), '土山': ('Tosan', 126.74, 38.28, 'KP'),
+    '平康': ('Pyonggang', 127.29, 38.42, 'KP'), '鹽州': ('Yonan', 126.16, 37.91, 'KP'),
 }
 # the provinces and frontier circuits, at their middle (roughly)
 PROVINCE = {
@@ -791,8 +853,16 @@ PROVINCE = {
     '北界': ('Bukgye', 125.50, 39.80, 'KP'), '西北面': ('Seobuk-myeon', 125.50, 39.80, 'KP'),
     '京畿': ('Gyeonggi', 126.55, 37.97, 'KP'), '慶尙全羅道': ('Gyeongsang', 128.00, 35.50, 'KR'),
     '全羅、慶尙道': ('Gyeongsang', 128.00, 35.50, 'KR'), '江陵府屬縣': ('Gangneung', 128.90, 37.75, 'KR'),
+    '西北界': ('Bukgye', 125.50, 39.80, 'KP'), '東北界': ('Donggye', 127.50, 39.30, 'KP'),
+    '嶺南道': ('Gyeongsang', 128.60, 35.90, 'KR'),
+    '西北路': ('Bukgye', 125.50, 39.80, 'KP'), '東北路': ('Donggye', 127.50, 39.30, 'KP'),
 }
+# a province by the first part of its name, in lists (楊廣、全羅、慶尙道)
+PROVINCE_SHORT = {k[:-1]: k for k in PROVINCE if k.endswith('道') and len(k) == 3}
 PROVINCE_EN = {'東界': 'the Eastern Frontier (Donggye)', '北界': 'the Northern Frontier (Bukgye)',
+               '西北界': 'the Northern Frontier (Bukgye)', '東北界': 'the Eastern Frontier (Donggye)',
+               '嶺南道': 'Yeongnam (Gyeongsang province)',
+               '西北路': 'the Northern Frontier (Bukgye)', '東北路': 'the Eastern Frontier (Donggye)',
                '東北面': 'the Northeastern Frontier (Dongbungmyeon)', '西北面': 'the Northwestern Frontier (Seobungmyeon)',
                '慶尙全羅道': 'Gyeongsang and Jeolla provinces', '全羅、慶尙道': 'Jeolla and Gyeongsang provinces',
                '江陵府屬縣': 'the counties of Gangneung', '京畿': 'the capital province (Gyeonggi)'}
@@ -830,9 +900,14 @@ def place_name(nm, y=None):
     if not rr:
         return None
     en = rr + suffix
-    hit = PLACES.get(nm)
-    if hit and hit[0] and norm(hit[0].split(' (')[0]) != norm(rr):
-        en += f' ({hit[0]})'
+    hit = PLACES.get(nm) or (PLACES.get(key) if key else None)
+    if hit and hit[0]:                                # 江陽郡 → Gangyang (Hapcheon); 麻田 → Majeon (Yeoncheon)
+        base, _, note = hit[0].partition(' (')
+        note = note[:-1] if note.endswith(')') else note
+        if norm(base) != norm(rr):
+            en += f' ({base}, {note})' if note else f' ({base})'
+        elif note:
+            en += f' ({note})'
     return en
 
 
@@ -916,7 +991,7 @@ def piece(sent, words):
 def records(rows):
     """The records of the rules: dicts with y, t, s, l, names (place names), prov, vol, king, num, month, sent."""
     out = []
-    for vol, king, y, num, month, sent in rows:
+    for n, (vol, king, y, num, month, sent) in enumerate(rows):
         c = clean(sent)
         if not c or len(c) > 160:
             continue
@@ -1000,12 +1075,21 @@ def records(rows):
                     label = f'The temple of {en}sa is rebuilt'
                 out.append(dict(base, t='religion', l=label, names=where))
             continue
-        for typ, nouns, alones, where, eat in nature(c):
+        for typ, nouns, alones, where, eat, more in nature(c):
+            if where == '是道':
+                before = rows[n - 1][5] if n else ''
+                hits = sorted((before.rfind(k), PROVINCE_SHORT.get(k, k)) for k in list(PROVINCE) + list(PROVINCE_SHORT)
+                              if k in before and PROVINCE_SHORT.get(k, k) in PROVINCE)
+                if not hits:
+                    continue                    # the province is not known: no record rather than one at the capital
+                where = ref = hits[-1][1]
+            else:
+                ref = None
             pl = place_name(where, y) if where else None
             if where in PROVINCE:
                 pl = prov_en(where)
             at = f' in {pl}' if pl else ' in Goryeo'
-            if pl and re.search(r'[及、]', where) and where not in PROVINCE:
+            if pl and more:
                 at += ' and elsewhere'
             if len(nouns) == 1:
                 label = alones[0] + at
@@ -1015,7 +1099,7 @@ def records(rows):
             if eat:
                 label += '; people eat one another'
             out.append(dict(base, t=typ, l=label, names=[where] if where and where not in PROVINCE else [],
-                            prov=where if where in PROVINCE else None, nouns=nouns))
+                            prov=where if where in PROVINCE else None, nouns=nouns, ref=ref))
     return out
 
 
@@ -1130,7 +1214,7 @@ def main():
         hand_words[h[0]].extend(h[1].split('…'))
     rule_rows = [r for r in rows if not any(w in r[5] for w in hand_words[r[2]])]
     for r in fold_repeats(records(rule_rows)):
-        ps = [p.lstrip('」』 ') for p in re.split(r'(?<=。)', r['sent'])]
+        ps = [p.lstrip('」』 ') for p in re.split(r'(?<=。)|(?<=」)', r['sent'])]
         ps = [p for p in ps if p.strip('」』 ')]
         if len(ps) > 1:
             for p in ps:
@@ -1140,6 +1224,8 @@ def main():
         when = month_en(r['month'])
         d = (f'Recorded in the Goryeo-sa (高麗史), {reign_en(r["king"], r["num"], r["y"])}'
              f'{", " + when if when else ""}: 「{quote(r["sent"])}」.')
+        if r.get('ref'):
+            d += f' "This province" (是道) is {prov_en(r["ref"])} ({r["ref"]}), which the sentence before names.'
         if r.get('again'):
             n = len(r['again'])
             d += f' The annals tell of it {"once" if n == 1 else f"{n} times"} more that year.'
