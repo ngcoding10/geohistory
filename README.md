@@ -1453,7 +1453,8 @@ neither say
   country music, poetry, comics, animation, radio, architecture, baseball, football, golf, chess, aviation,
   rail transport, archaeology, paleontology: `DUMP_KIND` in the tool names each and the kind it is read as).
   A year takes at most 1,000 of these records (the articles in turn, those on the map first), and a crash or a
-  hijacking in an aviation or rail article is a disaster or an attack, not science.
+  hijacking in an aviation or rail article is a disaster or an attack, not science. A line of a baseball
+  article that names no place goes at the town of the first club it names ("the Louisville Colonels").
   `tools/topic_years.py` (run with `python3 -I`) keeps the dated lines of their lists, not those under births,
   deaths, anniversaries or references, nor lines under another dated line, nor lines that link no article, and writes them to
   `tools/curated/added/topic_pages.json` (past 30 MB on to `topic_pages_2.json`; 99,590 records);

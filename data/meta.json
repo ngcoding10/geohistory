@@ -81,12 +81,12 @@
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 625491,
-  "coordinatesFromLocation": 305766,
+  "withCoordinates": 631645,
+  "coordinatesFromLocation": 311920,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 649507,
+  "placedInModernCountry": 655661,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -230,8 +230,8 @@
    "1000-1500": 67,
    "1500-1700": 969,
    "1700s": 2663,
-   "1800s": 22393,
-   "1900-today": 96707
+   "1800s": 22877,
+   "1900-today": 102377
   },
   "Oceania": {
    "before 500 BC": 40,
@@ -286,8 +286,8 @@
    "1000-1500": 2936,
    "1500-1700": 3609,
    "1700s": 3236,
-   "1800s": 9282,
-   "1900-today": 75958
+   "1800s": 8798,
+   "1900-today": 70288
   }
  },
  "yearRange": {

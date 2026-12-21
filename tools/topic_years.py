@@ -9,7 +9,8 @@ HTML, or articles that tools/wiki_dump.py wrote from the Wikipedia dump (their m
 "1890 in baseball", "1850 in poetry"; DUMP_KIND names the topics read and the kind of article each is read as). An
 article in two folders is read from the first. The records go to OUT.json, a record to a line, and past 30 MB on to
 OUT_2.json, OUT_3.json, …; a year gives at most 1,000 (the articles in turn, the lines placed on the map first,
-then the dated ones). A crash or collision in an aviation, rail or spaceflight article is a disaster, not science. The pages are
+then the dated ones). A line of a baseball article that names no place is put at the town of the first club it
+names ("the Louisville Colonels": Louisville). A crash or collision in an aviation, rail or spaceflight article is a disaster, not science. The pages are
 untrusted input: run this with python3 -I, from a directory that holds no Python files.
 
 What goes in:
@@ -350,6 +351,25 @@ PLACE = re.compile(r'\b(?:in|at)\s+((?:the\s+)?[A-ZÀ-Þ][\w.\'’ÀÁÂÃÄÅÆ
                    r'(?:,\s*[A-ZÀ-Þ][\w.\'’\-]*(?:\s+[A-ZÀ-Þ][\w.\'’\-]*)*)?)')
 
 
+# a club of a baseball article by its town and name: "the Louisville Colonels", "St. Louis Browns", "Boston Red Sox"
+TEAM = re.compile(r"\b(?:The )?((?:St\. )?[A-Z][a-z]+(?: [A-Z][a-z]+){0,2}) (?:Red |White |Blue )?(?:[A-Z][a-z]+s|Sox)\b")
+
+
+def team_town(e, G):
+    """Put a line of a baseball article that names no place at the town of the first club it names, a town of
+    the United States or Canada that our events know ("the Louisville Colonels": Louisville). Returns how."""
+    for m in TEAM.finditer(e['d']):
+        words = m.group(1).split()
+        for k in range(len(words), 0, -1):       # "New York Giants": New York before York
+            name = ' '.join(words[:k])
+            rows = [r for r in G[0].get(name, []) if r[2] in ('US', 'CA')]
+            if rows and name not in G[1]:
+                lo, la, mc, _ = max(rows, key=lambda r: r[3])
+                e['lo'], e['la'], e['mc'], e['ap'], e['loc'] = lo, la, mc, 1, name
+                return 'team'
+    return None
+
+
 def place(e, links, G, cands=None):
     """Put a record at the first place named in its text (or its links) that GAZ knows; else at the centre of the
     first country named (mi); else nowhere. Returns how it was placed."""
@@ -632,6 +652,8 @@ def main():
                     e['dd'] = d
             if G:
                 k = place(e, links, G, cands)
+                if k is None and phrase == 'baseball':
+                    k = team_town(e, G)
                 how[k] = how.get(k, 0) + 1
             if report:
                 e['_sec'] = sec
