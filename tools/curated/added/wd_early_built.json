@@ -42507,22 +42507,6 @@
    "w": "Castle Acre Priory"
   },
   {
-   "i": "tp1b5269933",
-   "l": "Dhuvjan Monastery founded",
-   "y": 1089,
-   "t": "founding",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q5269933",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Byzantine monastery in southern Albania. Wikidata gives 1089 as the date it was founded.",
-   "lo": 20.217,
-   "la": 39.889,
-   "mc": "AL",
-   "loc": "Dhuvjan",
-   "w": "Dhuvjan Monastery"
-  },
-  {
    "i": "tp1b5965212",
    "l": "La Seca founded",
    "y": 1089,
@@ -51116,22 +51100,6 @@
    "mc": "DE",
    "loc": "Walkenried",
    "w": "Walkenried Abbey"
-  },
-  {
-   "i": "tp1b476178",
-   "l": "Park Abbey founded",
-   "y": 1129,
-   "t": "founding",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q476178",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Monastery. Wikidata gives 1129 as the date it was founded.",
-   "lo": 4.718,
-   "la": 50.864,
-   "mc": "BE",
-   "loc": "Leuven",
-   "w": "Park Abbey"
   },
   {
    "i": "tp1b4815603",
@@ -191889,22 +191857,6 @@
    "la": 49.306,
    "mc": "UA",
    "loc": "Iunashkiv"
-  },
-  {
-   "i": "tp1b545383",
-   "l": "Armenian Patriarchate of Constantinople founded",
-   "y": 1461,
-   "t": "founding",
-   "s": 10,
-   "src": "https://www.wikidata.org/wiki/Q545383",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Canonical See of the Armenian Apostolic Church. Wikidata gives 1461 as the date it was founded.",
-   "lo": 28.961,
-   "la": 41.005,
-   "mc": "TR",
-   "loc": "Istanbul",
-   "w": "Armenian Patriarchate of Constantinople"
   },
   {
    "i": "tp1b547955",

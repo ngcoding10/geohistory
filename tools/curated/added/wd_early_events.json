@@ -1983,22 +1983,6 @@
    "mc": "FR"
   },
   {
-   "i": "tp1e7662542",
-   "l": "Synod of Rouen",
-   "y": 650,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q7662542",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "w": "Synod of Rouen",
-   "loc": "Rouen",
-   "ap": 1,
-   "lo": 1.103,
-   "la": 49.443,
-   "mc": "FR"
-  },
-  {
    "i": "tp1e142614263",
    "l": "Siege of Benevento",
    "y": 663,
@@ -6205,30 +6189,6 @@
    "po": "Kaidu–Kublai War"
   },
   {
-   "i": "tp1e48841740",
-   "l": "1273 imperial election",
-   "y": 1273,
-   "t": "politics",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q48841740",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 10,
-   "dd": 1,
-   "d": "1273 Holy Roman Empire royal election",
-   "w": "1273 imperial election",
-   "loc": "Frankfurt",
-   "ap": 1,
-   "lo": 8.682,
-   "la": 50.111,
-   "mc": "DE",
-   "pa": [
-    "Albert II, Duke of Saxony",
-    "Ottokar II of Bohemia",
-    "Louis II, Duke of Bavaria"
-   ]
-  },
-  {
    "i": "tp1e96761588",
    "l": "Assembly at Alsnö hus, 1280",
    "y": 1280,
@@ -8175,27 +8135,6 @@
    "lo": 16.366,
    "la": 56.664,
    "mc": "SE"
-  },
-  {
-   "i": "tp1e131462982",
-   "l": "Sack of Singapore",
-   "y": 1398,
-   "t": "violence",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q131462982",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "1398 sack",
-   "w": "Sack of Singapore",
-   "loc": "Singapore",
-   "ap": 1,
-   "lo": 103.8,
-   "la": 1.3,
-   "mc": "SG",
-   "pa": [
-    "Majapahit",
-    "Kingdom of Singapura"
-   ]
   },
   {
    "i": "tp1e129854808",

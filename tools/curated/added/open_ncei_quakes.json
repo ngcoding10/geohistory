@@ -5725,23 +5725,6 @@
    "mc": "IT"
   },
   {
-   "i": "tp2q9947",
-   "l": "Earthquake at Kathmandu, Nepal",
-   "y": 1255,
-   "t": "disaster",
-   "s": 3,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/9947",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 7 June 1255 at Kathmandu, Nepal. The database records many deaths (about 101 to 1,000) and many houses destroyed (about 101 to 1,000). It rates the damage as severe.",
-   "lo": 85.3,
-   "la": 27.7,
-   "m": 6,
-   "dd": 7,
-   "loc": "Kathmandu",
-   "mc": "NP"
-  },
-  {
    "i": "tp2q5938",
    "l": "Earthquake in Sanriku, Japan",
    "y": 1257,
@@ -8944,23 +8927,6 @@
    "mc": "JP"
   },
   {
-   "i": "tp2q678",
-   "l": "Earthquake at Cividale del Fruili, Italy",
-   "y": 1511,
-   "t": "disaster",
-   "s": 5,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/678",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 8 August 1511 at Cividale del Fruili, Italy: intensity 10 on the Modified Mercalli scale. The database records 3,000 deaths and many houses destroyed (about 101 to 1,000). It rates the damage as severe.",
-   "lo": 13.4,
-   "la": 46.1,
-   "m": 8,
-   "dd": 8,
-   "loc": "Cividale del Fruili",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q7928",
    "l": "Earthquake in Yunnan Province, China",
    "y": 1511,
@@ -9583,23 +9549,6 @@
    "dd": 7,
    "loc": "Izu Peninsula",
    "mc": "JP"
-  },
-  {
-   "i": "tp2q718",
-   "l": "Earthquake at Al-Karak, Israel",
-   "y": 1546,
-   "t": "disaster",
-   "s": 4,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/718",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 14 January 1546 at Al-Karak, Israel: surface-wave magnitude 6.5 (estimated), intensity 11 on the Modified Mercalli scale. The database records many deaths (about 101 to 1,000) and many houses destroyed (about 101 to 1,000). It rates the damage as severe. It raised a tsunami.",
-   "lo": 35.5,
-   "la": 32,
-   "m": 1,
-   "dd": 14,
-   "loc": "Al-Karak",
-   "mc": "PS"
   },
   {
    "i": "tp2q720",
@@ -11105,23 +11054,6 @@
    "m": 12,
    "loc": "Chile",
    "mc": "CL"
-  },
-  {
-   "i": "tp2q833",
-   "l": "Earthquake at Nankaido, Japan",
-   "y": 1605,
-   "t": "disaster",
-   "s": 5,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/833",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 3 February 1605 at Nankaido, Japan: surface-wave magnitude 7.9 (estimated). The database records 5,000 deaths (with those of the events it set off) and many houses destroyed (about 101 to 1,000). It raised a tsunami, with waves up to 10 m.",
-   "lo": 134.9,
-   "la": 33,
-   "m": 2,
-   "dd": 3,
-   "loc": "Nankaido",
-   "mc": "JP"
   },
   {
    "i": "tp2q836",
@@ -15054,23 +14986,6 @@
    "dd": 14,
    "loc": "Yunnan Province",
    "mc": "CN"
-  },
-  {
-   "i": "tp2q1116",
-   "l": "Earthquake in Aegean Sea, Greece",
-   "y": 1688,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/1116",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 12 July 1688 in Aegean Sea, Greece: magnitude 7.5 (estimated).",
-   "lo": 26.9,
-   "la": 38.4,
-   "m": 7,
-   "dd": 12,
-   "loc": "Aegean Sea",
-   "mc": "TR"
   },
   {
    "i": "tp2q1117",
@@ -19250,23 +19165,6 @@
    "mc": "PH"
   },
   {
-   "i": "tp2q1409",
-   "l": "Earthquake at Port Royal and Kingston, Jamaica",
-   "y": 1771,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/1409",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 3 September 1771 at Port Royal, Kingston, Jamaica. It rates the damage as moderate.",
-   "lo": -76.5,
-   "la": 17.6,
-   "m": 9,
-   "dd": 3,
-   "loc": "Port Royal",
-   "mc": "JM"
-  },
-  {
    "i": "tp2q11005",
    "l": "Earthquake in Kola Peninsula, Nw Russia",
    "y": 1772,
@@ -19583,23 +19481,6 @@
    "mc": "MX"
   },
   {
-   "i": "tp2q10910",
-   "l": "Earthquake in El Salvador",
-   "y": 1776,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10910",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 30 May 1776 in El Salvador: magnitude 7.9 (estimated), intensity 8 on the Modified Mercalli scale. It rates the damage as severe.",
-   "lo": -89.083,
-   "la": 13.833,
-   "m": 5,
-   "dd": 30,
-   "loc": "El Salvador",
-   "mc": "SV"
-  },
-  {
    "i": "tp2q1429",
    "l": "Earthquake at Jiayi and Kagi, Taiwan",
    "y": 1776,
@@ -19661,23 +19542,6 @@
    "dd": 30,
    "loc": "Kashan",
    "mc": "IR"
-  },
-  {
-   "i": "tp2q1433",
-   "l": "Earthquake in Turkey",
-   "y": 1778,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/1433",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 16 June 1778 in Turkey: intensity 10 on the Modified Mercalli scale.",
-   "lo": 27,
-   "la": 38.5,
-   "m": 6,
-   "dd": 16,
-   "loc": "Turkey",
-   "mc": "TR"
   },
   {
    "i": "tp2q1436",
@@ -22623,23 +22487,6 @@
    "mc": "IT"
   },
   {
-   "i": "tp2q7894",
-   "l": "Earthquake at Luroy, Norway",
-   "y": 1819,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/7894",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 31 August 1819 at Luroy, Norway: moment magnitude 5.9 (estimated), intensity 8 on the Modified Mercalli scale. It rates the damage as limited. It raised a tsunami.",
-   "lo": 13.63,
-   "la": 66.39,
-   "m": 8,
-   "dd": 31,
-   "loc": "Luroy",
-   "mc": "NO"
-  },
-  {
    "i": "tp2q1648",
    "l": "Earthquake at Mazandaran, Iran",
    "y": 1820,
@@ -23121,23 +22968,6 @@
    "dd": 10,
    "loc": "Kingston",
    "mc": "JM"
-  },
-  {
-   "i": "tp2q8242",
-   "l": "Earthquake at Kazirun and Shahpur, Iran",
-   "y": 1824,
-   "t": "disaster",
-   "s": 4,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/8242",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 2 June 1824 at Kazirun, Shahpur, Iran. The database records very many deaths (over 1,000) and very many houses destroyed (over 1,000). It rates the damage as extreme.",
-   "lo": 51.6,
-   "la": 29.7,
-   "m": 6,
-   "dd": 2,
-   "loc": "Kazirun",
-   "mc": "IR"
   },
   {
    "i": "tp2q6614",
@@ -25206,23 +25036,6 @@
    "dd": 2,
    "loc": "Apscheron Peninsula",
    "mc": "AZ"
-  },
-  {
-   "i": "tp2q1834",
-   "l": "Earthquake at Jalalabad, Afghanistan",
-   "y": 1842,
-   "t": "disaster",
-   "s": 3,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/1834",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 19 February 1842 at Jalalabad, Afghanistan. The database records 500 deaths. It rates the damage as severe.",
-   "lo": 70.5,
-   "la": 34.4,
-   "m": 2,
-   "dd": 19,
-   "loc": "Jalalabad",
-   "mc": "AF"
   },
   {
    "i": "tp2q1836",
@@ -29502,23 +29315,6 @@
    "mc": "US"
   },
   {
-   "i": "tp2q2099",
-   "l": "Earthquake at Santa Cruz, California",
-   "y": 1865,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/2099",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 8 October 1865 at Santa Cruz, California: local magnitude 6.3 (estimated), intensity 8 on the Modified Mercalli scale. The database records some houses destroyed (about 51 to 100). It rates the damage as limited. It raised a tsunami.",
-   "lo": -121.9,
-   "la": 37.2,
-   "m": 10,
-   "dd": 8,
-   "loc": "Santa Cruz",
-   "mc": "US"
-  },
-  {
    "i": "tp2q2100",
    "l": "Earthquake at Tiwi, Luban and other places, Philippines",
    "y": 1865,
@@ -31939,23 +31735,6 @@
    "mc": "PR"
   },
   {
-   "i": "tp2q2244",
-   "l": "Earthquake in Turkey",
-   "y": 1876,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/2244",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 13 May 1876 in Turkey: intensity 10 on the Modified Mercalli scale.",
-   "lo": 30.5,
-   "la": 38.8,
-   "m": 5,
-   "dd": 13,
-   "loc": "Turkey",
-   "mc": "TR"
-  },
-  {
    "i": "tp2q6184",
    "l": "Earthquake in Buru Island and Ceram Sea, Indonesia",
    "y": 1876,
@@ -32579,23 +32358,6 @@
    "dd": 29,
    "loc": "Turkey",
    "mc": "TR"
-  },
-  {
-   "i": "tp2q2283",
-   "l": "Earthquake at Pasig River and Pampanga, Philippines",
-   "y": 1880,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/2283",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 18 July 1880 at Pasig River, Pampanga, Philippines: surface-wave magnitude 7.5 (estimated), intensity 9 on the Modified Mercalli scale, 100 km deep. The database records 20 deaths, 50 injured and many houses destroyed (about 101 to 1,000). It rates the damage as severe. It raised a tsunami.",
-   "lo": 121.85,
-   "la": 16,
-   "m": 7,
-   "dd": 18,
-   "loc": "Pasig River",
-   "mc": "PH"
   },
   {
    "i": "tp2q2284",
@@ -39265,23 +39027,6 @@
    "mc": "MX"
   },
   {
-   "i": "tp2q3002",
-   "l": "Earthquake at Catania and Etna, Italy",
-   "y": 1914,
-   "t": "disaster",
-   "s": 3,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/3002",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 8 May 1914 at Catania, Etna, Italy: surface-wave magnitude 4.9, intensity 10 on the Modified Mercalli scale. The database records 120 deaths and 223 houses destroyed. It rates the damage as severe (about $5 to 24 million).",
-   "lo": 15.2,
-   "la": 37.7,
-   "m": 5,
-   "dd": 8,
-   "loc": "Catania",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q3007",
    "l": "Earthquake at Gemerek, Turkey",
    "y": 1914,
@@ -41964,23 +41709,6 @@
    "dd": 16,
    "loc": "Italy",
    "mc": "IT"
-  },
-  {
-   "i": "tp2q3329",
-   "l": "Earthquake in Taiwan",
-   "y": 1927,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/3329",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 24 August 1927 in Taiwan: magnitude 6.8. The database records 30 deaths, 190 injured and 200 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 120.5,
-   "la": 23,
-   "m": 8,
-   "dd": 24,
-   "loc": "Taiwan",
-   "mc": "TW"
   },
   {
    "i": "tp2q10614",
@@ -44796,23 +44524,6 @@
    "m": 5,
    "dd": 8,
    "loc": "Atlantic"
-  },
-  {
-   "i": "tp2q3642",
-   "l": "Earthquake at Accra, Ghana",
-   "y": 1939,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/3642",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 22 June 1939 at Accra, Ghana: moment magnitude 6.4, intensity 9 on the Modified Mercalli scale, 13 km deep. The database records 22 deaths, 130 injured and 1,500 houses destroyed. It rates the damage as severe (about $5 to 24 million).",
-   "lo": -0.625,
-   "la": 5.568,
-   "m": 6,
-   "dd": 22,
-   "loc": "Accra",
-   "mc": "GH"
   },
   {
    "i": "tp2q3644",
@@ -47735,23 +47446,6 @@
    "dd": 31,
    "loc": "Ilirska Bistrica",
    "mc": "SI"
-  },
-  {
-   "i": "tp2q4092",
-   "l": "Earthquake at Eskisehir, Turkey",
-   "y": 1956,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/4092",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 20 February 1956 at Eskisehir, Turkey: magnitude 5.8, intensity 8 on the Modified Mercalli scale. The database records 4 deaths. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 30.5,
-   "la": 40,
-   "m": 2,
-   "dd": 20,
-   "loc": "Eskisehir",
-   "mc": "TR"
   },
   {
    "i": "tp2q10063",
@@ -51965,23 +51659,6 @@
    "mc": "TW"
   },
   {
-   "i": "tp2q4593",
-   "l": "Earthquake at Central and Ancona, Italy",
-   "y": 1972,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/4593",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 4 February 1972 at Central, Ancona, Italy: body-wave magnitude 4.8, 25 km deep. The database records 1 death and 2 injured. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 13.3,
-   "la": 43.8,
-   "m": 2,
-   "dd": 4,
-   "loc": "Central",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q4594",
    "l": "Earthquake at Deh Kohneh, Sa'Dabad and other places, Iran",
    "y": 1972,
@@ -52014,23 +51691,6 @@
    "dd": 20,
    "loc": "Juanjui",
    "mc": "PE"
-  },
-  {
-   "i": "tp2q4606",
-   "l": "Earthquake at Ancona, Italy",
-   "y": 1972,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/4606",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 21 June 1972 at Ancona, Italy: body-wave magnitude 4.4, 4 km deep. The database records 2 deaths. Damage: about $300 million (in the dollars of the time).",
-   "lo": 13.3,
-   "la": 43.8,
-   "m": 6,
-   "dd": 21,
-   "loc": "Ancona",
-   "mc": "IT"
   },
   {
    "i": "tp2q4607",
@@ -53171,23 +52831,6 @@
    "mc": "CO"
   },
   {
-   "i": "tp2q4781",
-   "l": "Earthquake at Velingrad, Romania",
-   "y": 1977,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/4781",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 3 November 1977 at Velingrad, Romania: surface-wave magnitude 5.1, intensity 7 on the Modified Mercalli scale, 6 km deep. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 23.97,
-   "la": 42.11,
-   "m": 11,
-   "dd": 3,
-   "loc": "Velingrad",
-   "mc": "BG"
-  },
-  {
    "i": "tp2q4782",
    "l": "Earthquake at Gorgan, Iran",
    "y": 1977,
@@ -53203,23 +52846,6 @@
    "dd": 9,
    "loc": "Gorgan",
    "mc": "IR"
-  },
-  {
-   "i": "tp2q4788",
-   "l": "Earthquake at Tokkaido and Oshima, Japan",
-   "y": 1978,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/4788",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 14 January 1978 at Tokkaido, Oshima, Japan: surface-wave magnitude 6.6, intensity 5 on the Modified Mercalli scale, 14 km deep. The database records 25 deaths, 129 injured and 85 houses destroyed. It rates the damage as severe (about $5 to 24 million). It raised a tsunami, with waves up to 0.35 m.",
-   "lo": 139.259,
-   "la": 34.809,
-   "m": 1,
-   "dd": 14,
-   "loc": "Tokkaido",
-   "mc": "JP"
   },
   {
    "i": "tp2q4790",
@@ -55143,23 +54769,6 @@
    "mc": "PG"
   },
   {
-   "i": "tp2q5035",
-   "l": "Earthquake at Perugia-Assissi-Gubbio, Italy",
-   "y": 1984,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5035",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 29 April 1984 at Perugia-Assissi-Gubbio, Italy: surface-wave magnitude 5.3, intensity 8 on the Modified Mercalli scale, 12 km deep. The database records 3 deaths and 200 injured. Damage: about $25 million (in the dollars of the time).",
-   "lo": 12.558,
-   "la": 43.26,
-   "m": 4,
-   "dd": 29,
-   "loc": "Perugia-Assissi-Gubbio",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q5036",
    "l": "Earthquake at Abruzzo, Italy",
    "y": 1984,
@@ -56041,23 +55650,6 @@
    "dd": 25,
    "loc": "Strmica",
    "mc": "BA"
-  },
-  {
-   "i": "tp2q5118",
-   "l": "Earthquake at Joao Camara and Natal, Brazil",
-   "y": 1986,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5118",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 30 November 1986 at Joao Camara, Natal, Brazil: surface-wave magnitude 4.8, 5 km deep. The database records 1 death and 500 houses destroyed. Damage: about $5 million (in the dollars of the time).",
-   "lo": -35.769,
-   "la": -5.494,
-   "m": 11,
-   "dd": 30,
-   "loc": "Joao Camara",
-   "mc": "BR"
   },
   {
    "i": "tp2q5120",
@@ -57127,23 +56719,6 @@
    "dd": 5,
    "loc": "Potenza",
    "mc": "IT"
-  },
-  {
-   "i": "tp2q5236",
-   "l": "Earthquake at Dannevirke and Wellington, New Zealand",
-   "y": 1990,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5236",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 13 May 1990 at Dannevirke, Wellington, New Zealand: surface-wave magnitude 6.3, intensity 8 on the Modified Mercalli scale, 21 km deep. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 176.064,
-   "la": -40.296,
-   "m": 5,
-   "dd": 13,
-   "loc": "Dannevirke",
-   "mc": "NZ"
   },
   {
    "i": "tp2q5243",
@@ -60611,23 +60186,6 @@
    "mc": "KG"
   },
   {
-   "i": "tp2q5648",
-   "l": "Earthquake at Palermo, Italy",
-   "y": 2002,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5648",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 6 September 2002 at Palermo, Italy: moment magnitude 6.0, 5 km deep. The database records 2 deaths and 20 injured. Damage: about $500 million (in the dollars of the time).",
-   "lo": 13.701,
-   "la": 38.381,
-   "m": 9,
-   "dd": 6,
-   "loc": "Palermo",
-   "mc": "IT"
-  },
-  {
    "i": "tp2q5650",
    "l": "Earthquake at Rongat, Diglipur and other places, India",
    "y": 2002,
@@ -61289,23 +60847,6 @@
    "dd": 26,
    "loc": "Buldan",
    "mc": "TR"
-  },
-  {
-   "i": "tp2q5711",
-   "l": "Earthquake at Rangamati, Bangladesh",
-   "y": 2003,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5711",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 26 July 2003 at Rangamati, Bangladesh: moment magnitude 5.7, 10 km deep. The database records 2 deaths, 25 injured and 500 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 92.306,
-   "la": 22.854,
-   "m": 7,
-   "dd": 26,
-   "loc": "Rangamati",
-   "mc": "BD"
   },
   {
    "i": "tp2q5713",
@@ -62379,23 +61920,6 @@
    "mc": "JP"
   },
   {
-   "i": "tp2q5826",
-   "l": "Earthquake in northern Bulgaria, Romania",
-   "y": 2004,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5826",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 27 October 2004 in northern Bulgaria, Romania: moment magnitude 5.8, 96 km deep. It rates the damage as limited (under about $1 million).",
-   "lo": 26.622,
-   "la": 45.787,
-   "m": 10,
-   "dd": 27,
-   "loc": "Bulgaria",
-   "mc": "RO"
-  },
-  {
    "i": "tp2q7403",
    "l": "Earthquake in Vancouver Island, Canada",
    "y": 2004,
@@ -62700,23 +62224,6 @@
    "dd": 23,
    "loc": "Palu",
    "mc": "ID"
-  },
-  {
-   "i": "tp2q5840",
-   "l": "Earthquake at Puerto Lopez and Salango, Ecuador",
-   "y": 2005,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5840",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 24 January 2005 at Puerto Lopez, Salango, Ecuador: moment magnitude 6.1, 17 km deep. The database records some houses destroyed (about 51 to 100). It rates the damage as moderate (about $1 to 5 million).",
-   "lo": -80.785,
-   "la": -1.364,
-   "m": 1,
-   "dd": 24,
-   "loc": "Puerto Lopez",
-   "mc": "EC"
   },
   {
    "i": "tp2q5841",
@@ -63686,23 +63193,6 @@
    "dd": 3,
    "loc": "Qeshm",
    "mc": "IR"
-  },
-  {
-   "i": "tp2q7247",
-   "l": "Earthquake at Hakkari, Turkey",
-   "y": 2006,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/7247",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 3 June 2006 at Hakkari, Turkey: body-wave magnitude 4.1, 10 km deep. It rates the damage as limited (under about $1 million).",
-   "lo": 43.787,
-   "la": 37.605,
-   "m": 6,
-   "dd": 3,
-   "loc": "Hakkari",
-   "mc": "TR"
   },
   {
    "i": "tp2q7407",
@@ -66338,23 +65828,6 @@
    "mc": "CN"
   },
   {
-   "i": "tp2q8752",
-   "l": "Earthquake at Moxi, China",
-   "y": 2010,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/8752",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 30 January 2010 at Moxi, China: surface-wave magnitude 4.7, 10 km deep. The database records 1 death, 15 injured and 200 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 105.668,
-   "la": 30.268,
-   "m": 1,
-   "dd": 30,
-   "loc": "Moxi",
-   "mc": "CN"
-  },
-  {
    "i": "tp2q9052",
    "l": "Earthquake in Yunnan Province, China",
    "y": 2010,
@@ -66387,23 +65860,6 @@
    "dd": 30,
    "loc": "Diglipur",
    "mc": "IN"
-  },
-  {
-   "i": "tp2q9012",
-   "l": "Earthquake in Samangan Province, Afghanistan",
-   "y": 2010,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/9012",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 18 April 2010 in Samangan Province, Afghanistan: moment magnitude 5.6, 13 km deep. The database records 11 deaths, 70 injured and 2,000 houses destroyed. It rates the damage as extreme (about $25 million or more).",
-   "lo": 67.658,
-   "la": 35.633,
-   "m": 4,
-   "dd": 18,
-   "loc": "Samangan Province",
-   "mc": "AF"
   },
   {
    "i": "tp2q9512",
@@ -67256,23 +66712,6 @@
    "mc": "NC"
   },
   {
-   "i": "tp2q9905",
-   "l": "Earthquake in Masbate Island, Philippines",
-   "y": 2012,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/9905",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 5 March 2012 in Masbate Island, Philippines: moment magnitude 5.6, 37 km deep. The database records 10 injured and 1 houses destroyed. It rates the damage as limited (under about $1 million).",
-   "lo": 123.7,
-   "la": 12.354,
-   "m": 3,
-   "dd": 5,
-   "loc": "Masbate Island",
-   "mc": "PH"
-  },
-  {
    "i": "tp2q10573",
    "l": "Earthquake at Xinjiang, China",
    "y": 2012,
@@ -67322,23 +66761,6 @@
    "dd": 14,
    "loc": "Hokkaido",
    "mc": "JP"
-  },
-  {
-   "i": "tp2q9877",
-   "l": "Earthquake at Surigao, Philippines",
-   "y": 2012,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/9877",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 16 March 2012 at Surigao, Philippines: moment magnitude 5.8, 18 km deep. The database records 55 injured and 4 houses destroyed. It rates the damage as limited (under about $1 million).",
-   "lo": 125.633,
-   "la": 10.037,
-   "m": 3,
-   "dd": 16,
-   "loc": "Surigao",
-   "mc": "PH"
   },
   {
    "i": "tp2q10978",
@@ -69006,23 +68428,6 @@
    "mc": "JP"
   },
   {
-   "i": "tp2q10164",
-   "l": "Earthquake at Lefkada, Kefalonia and other places, Greece",
-   "y": 2015,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10164",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 17 November 2015 at Lefkada, Kefalonia, Ithaca, Greece: moment magnitude 6.5, intensity 7 on the Modified Mercalli scale, 11 km deep. The database records 2 deaths, 8 injured and 1 houses destroyed. It rates the damage as moderate (about $1 to 5 million). It raised a tsunami, with waves up to 0.15 m.",
-   "lo": 20.6,
-   "la": 38.67,
-   "m": 11,
-   "dd": 17,
-   "loc": "Lefkada",
-   "mc": "GR"
-  },
-  {
    "i": "tp2q10344",
    "l": "Earthquake at Osh, Kyrgyzstan",
    "y": 2015,
@@ -69159,23 +68564,6 @@
    "mc": "DZ"
   },
   {
-   "i": "tp2q10365",
-   "l": "Earthquake at Pesisir Selatan, Indonesia",
-   "y": 2016,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10365",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 1 June 2016 at Pesisir Selatan, Indonesia: moment magnitude 6.6, intensity 5 on the Modified Mercalli scale, 50 km deep. The database records 1 death and 30 injured. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 100.665,
-   "la": -2.097,
-   "m": 6,
-   "dd": 1,
-   "loc": "Pesisir Selatan",
-   "mc": "ID"
-  },
-  {
    "i": "tp2q10185",
    "l": "Earthquake in Ternate Island, Indonesia",
    "y": 2016,
@@ -69225,23 +68613,6 @@
    "dd": 31,
    "loc": "West Nusa Tenggara",
    "mc": "ID"
-  },
-  {
-   "i": "tp2q10366",
-   "l": "Earthquake in Guangxi Province, China",
-   "y": 2016,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10366",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 31 July 2016 in Guangxi Province, China: body-wave magnitude 4.9, intensity 5 on the Modified Mercalli scale, 25 km deep. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 111.478,
-   "la": 24.134,
-   "m": 7,
-   "dd": 31,
-   "loc": "Guangxi Province",
-   "mc": "CN"
   },
   {
    "i": "tp2q10481",
@@ -69327,23 +68698,6 @@
    "dd": 1,
    "loc": "Mansehra",
    "mc": "PK"
-  },
-  {
-   "i": "tp2q10201",
-   "l": "Earthquake at Visso and Ussita, Italy",
-   "y": 2016,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10201",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 26 October 2016 at Visso, Ussita, Italy: moment magnitude 6.1, intensity 9 on the Modified Mercalli scale, 10 km deep. The database records 1 death. It rates the damage as extreme (about $25 million or more).",
-   "lo": 13.067,
-   "la": 42.956,
-   "m": 10,
-   "dd": 26,
-   "loc": "Visso",
-   "mc": "IT"
   },
   {
    "i": "tp2q10204",
@@ -69803,23 +69157,6 @@
    "dd": 28,
    "loc": "Saruhanli",
    "mc": "TR"
-  },
-  {
-   "i": "tp2q10317",
-   "l": "Earthquake at Dhading, Nepal",
-   "y": 2017,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10317",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 21 June 2017 at Dhading, Nepal: magnitude 3.2. The database records 1 death and 1 injured.",
-   "lo": 85.17,
-   "la": 27.64,
-   "m": 6,
-   "dd": 21,
-   "loc": "Dhading",
-   "mc": "NP"
   },
   {
    "i": "tp2q10256",
@@ -71216,23 +70553,6 @@
    "mc": "CN"
   },
   {
-   "i": "tp2q10446",
-   "l": "Earthquake at Durres, Albania",
-   "y": 2019,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10446",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 21 September 2019 at Durres, Albania: moment magnitude 5.6, 10 km deep. The database records 132 injured and a few houses destroyed (about 1 to 50). Damage: about $45 million (in the dollars of the time).",
-   "lo": 19.454,
-   "la": 41.381,
-   "m": 9,
-   "dd": 21,
-   "loc": "Durres",
-   "mc": "AL"
-  },
-  {
    "i": "tp2q10450",
    "l": "Earthquake at South Central, Chile",
    "y": 2019,
@@ -71350,23 +70670,6 @@
    "dd": 18,
    "loc": "Neijiang",
    "mc": "CN"
-  },
-  {
-   "i": "tp2q10483",
-   "l": "Earthquake at Sukabumi and Bogor, Indonesia",
-   "y": 2020,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10483",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 10 March 2020 at Sukabumi, Bogor, Indonesia: body-wave magnitude 5.0, intensity 7 on the Modified Mercalli scale, 10 km deep. The database records 4 injured. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 106.681,
-   "la": -6.785,
-   "m": 3,
-   "dd": 10,
-   "loc": "Sukabumi",
-   "mc": "ID"
   },
   {
    "i": "tp2q10769",
@@ -72064,23 +71367,6 @@
    "mc": "ID"
   },
   {
-   "i": "tp2q10650",
-   "l": "Earthquake at Piura, Peru",
-   "y": 2022,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10650",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 5 October 2022 at Piura, Peru: moment magnitude 5.8, intensity 8 on the Modified Mercalli scale, 35 km deep. The database records 1 death, 2 injured and 7 houses destroyed. It rates the damage as limited (under about $1 million).",
-   "lo": -80.6,
-   "la": -4.855,
-   "m": 10,
-   "dd": 5,
-   "loc": "Piura",
-   "mc": "PE"
-  },
-  {
    "i": "tp2q10651",
    "l": "Earthquake at Abra, Philippines",
    "y": 2022,
@@ -72147,40 +71433,6 @@
    "dd": 30,
    "loc": "Taupo",
    "mc": "NZ"
-  },
-  {
-   "i": "tp2q10729",
-   "l": "Earthquake at Azarbaijan, Iran",
-   "y": 2023,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10729",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 18 January 2023 at Azarbaijan, Iran: moment magnitude 5.7, 19 km deep. The database records 252 injured and 370 houses destroyed. Damage: about $50 million (in the dollars of the time).",
-   "lo": 44.946,
-   "la": 38.433,
-   "m": 1,
-   "dd": 18,
-   "loc": "Azarbaijan",
-   "mc": "IR"
-  },
-  {
-   "i": "tp2q10659",
-   "l": "Earthquake in Sudurpashchim Province, India",
-   "y": 2023,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10659",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 24 January 2023 in Sudurpashchim Province, India: body-wave magnitude 5.6, intensity 7 on the Modified Mercalli scale, 25 km deep. The database records 4 deaths and a few houses destroyed (about 1 to 50). It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 81.652,
-   "la": 29.597,
-   "m": 1,
-   "dd": 24,
-   "loc": "Sudurpashchim Province",
-   "mc": "NP"
   },
   {
    "i": "tp2q10661",
@@ -72455,23 +71707,6 @@
    "mc": "JP"
   },
   {
-   "i": "tp2q10710",
-   "l": "Earthquake at Herat, Afghanistan",
-   "y": 2023,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10710",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 11 October 2023 at Herat, Afghanistan: moment magnitude 6.3, 9 km deep. The database records 3 deaths and 164 injured. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 62.045,
-   "la": 34.557,
-   "m": 10,
-   "dd": 11,
-   "loc": "Herat",
-   "mc": "AF"
-  },
-  {
    "i": "tp2q10712",
    "l": "Earthquake at Herat, Afghanistan",
    "y": 2023,
@@ -72504,23 +71739,6 @@
    "dd": 22,
    "loc": "Maewo",
    "mc": "VU"
-  },
-  {
-   "i": "tp2q10989",
-   "l": "Earthquake at Sumedang, Indonesia",
-   "y": 2024,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10989",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 1 January 2024 at Sumedang, Indonesia: body-wave magnitude 4.5, intensity 4 on the Modified Mercalli scale, 10 km deep. The database records 69 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 107.751,
-   "la": -6.625,
-   "m": 1,
-   "dd": 1,
-   "loc": "Sumedang",
-   "mc": "ID"
   },
   {
    "i": "tp2q10802",
@@ -72557,23 +71775,6 @@
    "mc": "AT"
   },
   {
-   "i": "tp2q10804",
-   "l": "Earthquake at Bursa, Turkey",
-   "y": 2024,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10804",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 4 March 2024 at Bursa, Turkey: moment magnitude 4.3, 15 km deep. The database records 1 death.",
-   "lo": 27.446,
-   "la": 39.97,
-   "m": 3,
-   "dd": 4,
-   "loc": "Bursa",
-   "mc": "TR"
-  },
-  {
    "i": "tp2q10805",
    "l": "Earthquake at Maharashtra, India",
    "y": 2024,
@@ -72589,23 +71790,6 @@
    "dd": 21,
    "loc": "Maharashtra",
    "mc": "IN"
-  },
-  {
-   "i": "tp2q10787",
-   "l": "Earthquake at Timur, Indonesia",
-   "y": 2024,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10787",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 22 March 2024 at Timur, Indonesia: moment magnitude 6.4, intensity 9 on the Modified Mercalli scale, 9 km deep. The database records 4 injured and 774 houses destroyed. Damage: about $40 million (in the dollars of the time).",
-   "lo": 112.365,
-   "la": -5.875,
-   "m": 3,
-   "dd": 22,
-   "loc": "Timur",
-   "mc": "ID"
   },
   {
    "i": "tp2q10806",
@@ -72914,40 +72098,6 @@
    "mc": "NP"
   },
   {
-   "i": "tp2q10954",
-   "l": "Earthquake at Ningxia, China",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10954",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 2 January 2025 at Ningxia, China: moment magnitude 4.8, intensity 8 on the Modified Mercalli scale, 10 km deep. The database records 6 injured. Damage: about $1,180 million (in the dollars of the time).",
-   "lo": 106.236,
-   "la": 38.515,
-   "m": 1,
-   "dd": 2,
-   "loc": "Ningxia",
-   "mc": "CN"
-  },
-  {
-   "i": "tp2q10799",
-   "l": "Earthquake at Afar, Oromia and other places, Ethiopia",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10799",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 4 January 2025 at Afar, Oromia, Amahara, Ethiopia: moment magnitude 5.7, 8 km deep. The database records 2 deaths. It rates the damage as severe (about $5 to 24 million).",
-   "lo": 40.122,
-   "la": 9.459,
-   "m": 1,
-   "dd": 4,
-   "loc": "Afar",
-   "mc": "ET"
-  },
-  {
    "i": "tp2q10767",
    "l": "Earthquake at Miyazaki, Japan",
    "y": 2025,
@@ -72999,40 +72149,6 @@
    "mc": "NZ"
   },
   {
-   "i": "tp2q10828",
-   "l": "Earthquake at Rasht, Tajikistan",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10828",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 13 April 2025 at Rasht, Tajikistan: moment magnitude 5.8, 12 km deep. The database records 1 death, 16 injured and 67 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 70.663,
-   "la": 39.014,
-   "m": 4,
-   "dd": 13,
-   "loc": "Rasht",
-   "mc": "TJ"
-  },
-  {
-   "i": "tp2q10845",
-   "l": "Earthquake at Esmeraldas, Ecuador",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10845",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 25 April 2025 at Esmeraldas, Ecuador: moment magnitude 6.3, 35 km deep. The database records 49 injured. It rates the damage as moderate (about $1 to 5 million). It raised a tsunami, with waves up to 0.42 m.",
-   "lo": -79.535,
-   "la": 1.105,
-   "m": 4,
-   "dd": 25,
-   "loc": "Esmeraldas",
-   "mc": "EC"
-  },
-  {
    "i": "tp2q10864",
    "l": "Earthquake at Crete, Greece",
    "y": 2025,
@@ -73082,23 +72198,6 @@
    "dd": 8,
    "loc": "Cundinamarca",
    "mc": "CO"
-  },
-  {
-   "i": "tp2q10911",
-   "l": "Earthquake at Lima and Callao, Peru",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10911",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 15 June 2025 at Lima, Callao, Peru: moment magnitude 5.6, intensity 4 on the Modified Mercalli scale, 53 km deep. The database records 1 death, 135 injured and 21 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": -77.315,
-   "la": -12.147,
-   "m": 6,
-   "dd": 15,
-   "loc": "Lima",
-   "mc": "PE"
   },
   {
    "i": "tp2q10915",
@@ -73167,23 +72266,6 @@
    "dd": 30,
    "loc": "Sumenep",
    "mc": "ID"
-  },
-  {
-   "i": "tp2q10953",
-   "l": "Earthquake at Berahile, Ethiopia",
-   "y": 2025,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/10953",
-   "srcn": "NCEI/WDS Global Significant Earthquake Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An earthquake on 11 October 2025 at Berahile, Ethiopia: moment magnitude 5.6, 10 km deep. The database records 1 death and 9 injured. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": 39.882,
-   "la": 13.806,
-   "m": 10,
-   "dd": 11,
-   "loc": "Berahile",
-   "mc": "ET"
   },
   {
    "i": "tp2q10940",

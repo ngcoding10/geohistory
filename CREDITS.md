@@ -184,7 +184,8 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   and ranked below everything else. Their place on the map is the first linked article with coordinates.
 - Event types for both kinds come from keyword rules (`tools/classify.py`).
 - **City timelines and "YEAR in COUNTRY" articles:** the dated lines of English Wikipedia's "Timeline of
-  <city>" articles (`tools/city_timelines.py`) and "YEAR in COUNTRY" articles (`tools/country_years.py`), read
+  <city>" articles (`tools/city_timelines.py`), "YEAR in COUNTRY" articles (also of one topic: "1985 in British
+  television"), and the countries' own "Timeline of …" articles (`tools/country_years.py`), read
   from the article pages or from the
   [Wikipedia dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/) (`tools/wiki_dump.py`;
   the dumps' [legal page](https://dumps.wikimedia.org/legal.html) gives the CC BY-SA 4.0 licence). Each such

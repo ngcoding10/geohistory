@@ -2,9 +2,13 @@
 tools/context/fetch_pages.py saved) and write the dated entries of their lists as events for
 tools/curated/added/ (put into the data by tools/event_patch.py).
 
-usage: python3 -I tools/topic_years.py PAGES_DIR OUT.json --data DATA_DIR [--report]
+usage: python3 -I tools/topic_years.py PAGES_DIR [PAGES_DIR ...] OUT.json --data DATA_DIR [--report]
 
-PAGES_DIR holds NAME.raw / NAME.meta.json pairs, NAME being TOPIC_YEAR (sports_1966, music_1791, ...). The pages are
+A PAGES_DIR holds NAME.raw / NAME.meta.json pairs, NAME being TOPIC_YEAR (sports_1966, music_1791, ...) for the REST
+HTML, or articles that tools/wiki_dump.py wrote from the Wikipedia dump (their meta gives the title: "1925 in jazz",
+"1890 in baseball", "1850 in poetry"; DUMP_KIND names the topics read and the kind of article each is read as). An
+article in two folders is read from the first. The records go to OUT.json, a record to a line, and past 30 MB on to
+OUT_2.json, OUT_3.json, … The pages are
 untrusted input: run this with python3 -I, from a directory that holds no Python files.
 
 What goes in:
@@ -38,6 +42,7 @@ and looked up among the places our own events already have (data/events, 'loc'; 
 fetch). A place not found leaves the record at the centre of the country named
 ('mi' 1, as the build does), or out of the map if none is named.
 """
+import datetime
 import html
 import html.parser
 import json
@@ -50,6 +55,19 @@ import math
 TOPIC_OF = {'sports': 'sport', 'music': 'music', 'film': 'screen', 'television': 'screen', 'theatre': 'stage',
             'literature': 'books', 'art': 'art', 'science': 'science'}
 TOPICS_ORDER = ['sport', 'music', 'stage', 'screen', 'books', 'art', 'science']
+# the articles of the Wikipedia dump (tools/wiki_dump.py, NAME.meta.json with the title): "YEAR in X" for these X,
+# read as the article of the kind given ("1925 in jazz" as a music article, "1890 in baseball" as a sports one)
+DUMP_KIND = {'sports': 'sports', 'sport': 'sports', 'baseball': 'sports', 'association football': 'sports',
+             'tennis': 'sports', 'golf': 'sports', 'chess': 'sports', 'boxing': 'sports', 'cricket': 'sports',
+             'music': 'music', 'jazz': 'music', 'country music': 'music', 'hip hop music': 'music',
+             'heavy metal music': 'music', 'rock music': 'music', 'classical music': 'music', 'opera': 'music',
+             'film': 'film', 'television': 'television', 'radio': 'television', 'animation': 'film',
+             'theatre': 'theatre', 'dance': 'theatre', 'literature': 'literature', 'poetry': 'literature',
+             'comics': 'literature', 'art': 'art', 'architecture': 'art', 'photography': 'art', 'the arts': 'art',
+             'science': 'science', 'archaeology': 'science', 'paleontology': 'science', 'spaceflight': 'science',
+             'aviation': 'science', 'rail transport': 'science'}
+TODAY = datetime.date.today()
+PART_MB = 30         # megabytes a file of the output at most (OUT.json, OUT_2.json, …)
 TYPE_OF = {'sport': 'other', 'music': 'culture', 'screen': 'culture', 'stage': 'culture', 'books': 'culture',
            'art': 'culture', 'science': 'invention'}
 TITLE_OF = {'sports': '{} in sports', 'music': '{} in music', 'film': '{} in film', 'television': '{} in television',
@@ -57,7 +75,7 @@ TITLE_OF = {'sports': '{} in sports', 'music': '{} in music', 'film': '{} in fil
 MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october',
           'november', 'december']
 MON = '(' + '|'.join(m.capitalize() for m in MONTHS) + ')'
-SKIP_SEC = re.compile(r'birth|death|died|obituar|reference|see also|external link|further reading|^notes$|^sources$|'
+SKIP_SEC = re.compile(r'birth|death|died|obituar|anniversar|reference|see also|external link|further reading|^notes$|^sources$|'
                       r'bibliograph|footnote|citation', re.I)
 EVENT_SEC = re.compile(r'^(events|other events|notable events|events and achievements)$', re.I)
 SKIP_TAGS = {'table', 'style', 'script', 'sup', 'figure', 'figcaption'}
@@ -545,33 +563,48 @@ def extract(raw):
 
 
 def main():
-    args = [a for a in sys.argv[1:] if not a.startswith('--')]
-    pages, out = args[0], args[1]
+    argv, args = sys.argv[1:], []
+    for i, a in enumerate(argv):
+        if not a.startswith('--') and (i == 0 or argv[i - 1] != '--data'):
+            args.append(a)
+    dirs, out = args[:-1], args[-1]
     G = gazetteer(sys.argv[sys.argv.index('--data') + 1]) if '--data' in sys.argv else None
     how = {}
     report = '--report' in sys.argv
     recs, seen = [], set()
     ev_links = set()        # (year, article) of the dated lines' links: a work among them is not listed again
     work_seen = {}          # (year, article) of the works taken: a work in two lists (or two articles) goes in once
-    for f in sorted(os.listdir(pages)):
+    titles = set()          # an article in two of the folders is read from the first
+    for pages, f in [(d, f) for d in dirs for f in sorted(os.listdir(d))]:
         if not f.endswith('.meta.json'):
             continue
         meta = json.load(open(os.path.join(pages, f), encoding='utf-8'))
         if meta.get('status') != 200:
             continue
         name = f[:-len('.meta.json')]
-        kind, year = name.rsplit('_', 1)
-        if kind not in TOPIC_OF:
-            continue
-        year = int(year)
+        tm = re.match(r'^(\d{1,4}) in (.+)$', meta.get('title') or '')
+        if tm:                  # an article of the dump
+            if tm.group(2) not in DUMP_KIND:
+                continue
+            kind, year, title = DUMP_KIND[tm.group(2)], int(tm.group(1)), meta['title']
+        else:
+            kind, year = name.rsplit('_', 1)
+            if kind not in TOPIC_OF:
+                continue
+            year = int(year)
+            title = TITLE_OF[kind].format(year)
+        if title in titles or year > TODAY.year:
+            continue                # read already, or a year still to come
+        titles.add(title)
         g = TOPIC_OF[kind]
-        title = TITLE_OF[kind].format(year)
         src = meta.get('final') or meta['url']        # the address the article was read from
         raw = open(os.path.join(pages, name + '.raw'), encoding='utf-8', errors='replace').read()
         def add(body, m, d, gs, label, links, cands=None, sec=''):
             if G and not re.match(r'(Film|Musical film|Album|Composition|Opera|Musical|Song|Book|Children\'s book|'
                                   r'Play|Poetry|Writing on music): ', body) and same_as_ours(year, body, G):
                 return None
+            if (year, m or 0, d or 0) > (TODAY.year, TODAY.month, TODAY.day):
+                return None         # an event still to come
             if not body.endswith(('.', '!', '?', '…', '”', '"')):
                 body += '.'
             key = (year, body.lower())
@@ -773,8 +806,20 @@ def main():
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in sports", "YEAR in music" and like articles, as '
                      'tools/topic_years.py reads them', 'events': recs}
-    with open(out, 'w', encoding='utf-8') as fh:
-        fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
+    lines = [json.dumps(e, ensure_ascii=False) for e in recs]     # a record to a line, in parts of PART_MB
+    parts, cur, size = [], [], 0
+    for ln in lines:
+        if cur and size + len(ln.encode()) > PART_MB * 1e6:
+            parts.append(cur)
+            cur, size = [], 0
+        cur.append(ln)
+        size += len(ln.encode()) + 2
+    parts.append(cur)
+    stem = out[:-len('.json')] if out.endswith('.json') else out
+    for i, part in enumerate(parts):
+        with open(out if i == 0 else f'{stem}_{i + 1}.json', 'w', encoding='utf-8') as fh:
+            fh.write('{"source": ' + json.dumps(doc['source'], ensure_ascii=False) + ', "events": [\n')
+            fh.write(',\n'.join(part) + '\n]}\n')
     if report:
         from collections import Counter
         c = Counter((r['src'].rsplit('/', 1)[1]) for r in recs)

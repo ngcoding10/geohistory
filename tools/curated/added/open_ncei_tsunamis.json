@@ -2879,23 +2879,6 @@
    "mc": "CA"
   },
   {
-   "i": "tp2t5827",
-   "l": "Tsunami in Tonga Islands",
-   "y": 2022,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/5827",
-   "srcn": "NCEI/WDS Global Historical Tsunami Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "A tsunami on 13 January 2022 in Tonga Islands, which the database rates as definite and caused by a volcanic eruption. Waves up to 0.15 m.",
-   "lo": -175.382,
-   "la": -20.536,
-   "m": 1,
-   "dd": 13,
-   "loc": "Tonga Islands",
-   "mc": "TO"
-  },
-  {
    "i": "tp2t5914",
    "l": "Tsunami in Abuyog, Leyte",
    "y": 2022,

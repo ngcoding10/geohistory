@@ -1006,21 +1006,6 @@
    "mc": "JP"
   },
   {
-   "i": "tp2v117",
-   "l": "Eruption of Kelud",
-   "y": 1334,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/117",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Kelud, a stratovolcano in Java, Indonesia, in 1334: Volcanic Explosivity Index 3. The database records a few deaths (about 1 to 50). It gives the causes of death as mudflows (lahars).",
-   "lo": 112.314,
-   "la": -7.935,
-   "loc": "Kelud",
-   "mc": "ID"
-  },
-  {
    "i": "tp2v4245",
    "l": "Eruption of Hekla",
    "y": 1341,
@@ -2066,23 +2051,6 @@
    "m": 4,
    "dd": 15,
    "mc": "JP"
-  },
-  {
-   "i": "tp2v6246",
-   "l": "Eruption of Etna",
-   "y": 1669,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/6246",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Etna, a stratovolcano in Italy, on 19 March 1669: Volcanic Explosivity Index 3. The database records 2 deaths and 5 injured. It gives the causes of death as lava flows.",
-   "lo": 14.999,
-   "la": 37.748,
-   "loc": "Etna",
-   "m": 3,
-   "dd": 19,
-   "mc": "IT"
   },
   {
    "i": "tp2v4447",
@@ -5024,23 +4992,6 @@
    "mc": "ID"
   },
   {
-   "i": "tp2v4305",
-   "l": "Eruption of Askja",
-   "y": 1875,
-   "t": "disaster",
-   "s": 4,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4305",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Askja, a stratovolcano in Iceland, on 29 March 1875: Volcanic Explosivity Index 5. It rates the damage as limited.",
-   "lo": -16.783,
-   "la": 65.033,
-   "loc": "Askja",
-   "m": 3,
-   "dd": 29,
-   "mc": "IS"
-  },
-  {
    "i": "tp2v3432",
    "l": "Eruption of Mauna Loa",
    "y": 1877,
@@ -5176,23 +5127,6 @@
    "mc": "KM"
   },
   {
-   "i": "tp2v2429",
-   "l": "Eruption of Krakatau",
-   "y": 1883,
-   "t": "disaster",
-   "s": 8,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/2429",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Krakatau, a caldera in Indonesia, on 27 August 1883: Volcanic Explosivity Index 6. The database records 2,000 deaths (36,417 with those of the tsunami or other events it set off) and many houses destroyed (about 101 to 1,000). It gives the causes of death as waves (tsunami), pyroclastic flows and famine and disease after it. It rates the damage as severe. It raised a tsunami, with waves up to 41 m.",
-   "lo": 105.423,
-   "la": -6.101,
-   "loc": "Krakatau",
-   "m": 8,
-   "dd": 27,
-   "mc": "ID"
-  },
-  {
    "i": "tp2v3268",
    "l": "Eruption of Augustine",
    "y": 1883,
@@ -5208,23 +5142,6 @@
    "m": 10,
    "dd": 6,
    "mc": "US"
-  },
-  {
-   "i": "tp2v5264",
-   "l": "Eruption of Krakatau",
-   "y": 1883,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/5264",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Krakatau, a caldera in Indonesia, on 10 October 1883.",
-   "lo": 105.423,
-   "la": -6.101,
-   "loc": "Krakatau",
-   "m": 10,
-   "dd": 10,
-   "mc": "ID"
   },
   {
    "i": "tp2v2190",
@@ -5961,23 +5878,6 @@
    "mc": "WS"
   },
   {
-   "i": "tp2v1344",
-   "l": "Eruption of Vesuvius",
-   "y": 1906,
-   "t": "disaster",
-   "s": 3,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/1344",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Vesuvius, a complex volcano in Italy, on 4 April 1906: Volcanic Explosivity Index 3. The database records 350 deaths and 300 injured. It gives the causes of death as falling ash and rock (tephra) and lava flows. It raised a tsunami, with waves up to 0.4 m.",
-   "lo": 14.426,
-   "la": 40.821,
-   "loc": "Vesuvius",
-   "m": 4,
-   "dd": 4,
-   "mc": "IT"
-  },
-  {
    "i": "tp2v7529",
    "l": "Eruption of Savaii",
    "y": 1906,
@@ -6632,23 +6532,6 @@
    "loc": "Banua Wuhu",
    "m": 4,
    "dd": 3,
-   "mc": "ID"
-  },
-  {
-   "i": "tp2v138",
-   "l": "Eruption of Kelud",
-   "y": 1919,
-   "t": "disaster",
-   "s": 5,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/138",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Kelud, a stratovolcano in Java, Indonesia, on 19 May 1919: Volcanic Explosivity Index 4. The database records 5,110 deaths and 9,000 houses destroyed. It gives the causes of death as mudflows (lahars).",
-   "lo": 112.314,
-   "la": -7.935,
-   "loc": "Kelud",
-   "m": 5,
-   "dd": 19,
    "mc": "ID"
   },
   {
@@ -8622,23 +8505,6 @@
    "mc": "ID"
   },
   {
-   "i": "tp2v6607",
-   "l": "Eruption of Irazu",
-   "y": 1963,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/6607",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Irazu, a stratovolcano in Costa Rica, on 17 March 1963: Volcanic Explosivity Index 3. The database records 15 deaths. It gives the causes of death as falling ash and rock (tephra).",
-   "lo": -83.852,
-   "la": 9.979,
-   "loc": "Irazu",
-   "m": 3,
-   "dd": 17,
-   "mc": "CR"
-  },
-  {
    "i": "tp2v201",
    "l": "Eruption of Semeru",
    "y": 1963,
@@ -8722,23 +8588,6 @@
    "m": 9,
    "dd": 28,
    "mc": "GT"
-  },
-  {
-   "i": "tp2v3821",
-   "l": "Eruption of Irazu",
-   "y": 1963,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/3821",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Irazu, a stratovolcano in Costa Rica, on 10 December 1963: Volcanic Explosivity Index 3. The database records 40 deaths and 400 houses destroyed. It gives the causes of death as mudflows (lahars) and falling ash and rock (tephra). It rates the damage as moderate (about $1 to 5 million).",
-   "lo": -83.852,
-   "la": 9.979,
-   "loc": "Irazu",
-   "m": 12,
-   "dd": 10,
-   "mc": "CR"
   },
   {
    "i": "tp2v395",
@@ -9230,23 +9079,6 @@
    "loc": "Paluweh",
    "m": 1,
    "mc": "ID"
-  },
-  {
-   "i": "tp2v4509",
-   "l": "Eruption of Vestmannaeyjar",
-   "y": 1973,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4509",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Vestmannaeyjar, a submarine volcano in Iceland, on 27 January 1973: Volcanic Explosivity Index 3. The database records 1 death and 300 houses destroyed. It gives the causes of death as gas.",
-   "lo": -20.266,
-   "la": 63.416,
-   "loc": "Vestmannaeyjar",
-   "m": 1,
-   "dd": 27,
-   "mc": "IS"
   },
   {
    "i": "tp2v6224",
@@ -9785,23 +9617,6 @@
    "m": 9,
    "dd": 12,
    "mc": "IT"
-  },
-  {
-   "i": "tp2v4255",
-   "l": "Eruption of Hekla",
-   "y": 1980,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4255",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Hekla, a stratovolcano in Iceland, on 17 August 1980: Volcanic Explosivity Index 3. It rates the damage as limited (under about $1 million).",
-   "lo": -19.666,
-   "la": 63.983,
-   "loc": "Hekla",
-   "m": 8,
-   "dd": 17,
-   "mc": "IS"
   },
   {
    "i": "tp2v6565",
@@ -11597,40 +11412,6 @@
    "mc": "RU"
   },
   {
-   "i": "tp2v3906",
-   "l": "Eruption of Guagua Pichincha",
-   "y": 1999,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/3906",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Guagua Pichincha, a stratovolcano in Ecuador, on 5 October 1999: Volcanic Explosivity Index 3. The database records 2 deaths. It gives the causes of death as falling ash and rock (tephra).",
-   "lo": -78.598,
-   "la": -0.171,
-   "loc": "Guagua Pichincha",
-   "m": 10,
-   "dd": 5,
-   "mc": "EC"
-  },
-  {
-   "i": "tp2v3970",
-   "l": "Eruption of Tungurahua",
-   "y": 1999,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/3970",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Tungurahua, a stratovolcano in Ecuador, on 16 October 1999: Volcanic Explosivity Index 3. The database records 1 death and 4 injured. It gives the causes of death as falling ash and rock (tephra).",
-   "lo": -78.442,
-   "la": -1.467,
-   "loc": "Tungurahua",
-   "m": 10,
-   "dd": 16,
-   "mc": "EC"
-  },
-  {
    "i": "tp2v5104",
    "l": "Eruption of Miyakejima",
    "y": 2000,
@@ -12830,23 +12611,6 @@
    "mc": "US"
   },
   {
-   "i": "tp2v6084",
-   "l": "Eruption of Fogo",
-   "y": 2014,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/6084",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Fogo, a stratovolcano in Cape Verde, on 23 November 2014: Volcanic Explosivity Index 2. The database records 230 houses destroyed. It rates the damage as moderate (about $1 to 5 million).",
-   "lo": -24.35,
-   "la": 14.95,
-   "loc": "Fogo",
-   "m": 11,
-   "dd": 23,
-   "mc": "CV"
-  },
-  {
    "i": "tp2v6165",
    "l": "Eruption of Gamalama",
    "y": 2014,
@@ -13116,23 +12880,6 @@
    "m": 6,
    "dd": 6,
    "mc": "GT"
-  },
-  {
-   "i": "tp2v6784",
-   "l": "Eruption of Dieng Volcanic Complex",
-   "y": 2017,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/6784",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Dieng Volcanic Complex, a complex volcano in Java, Indonesia, on 1 July 2017: Volcanic Explosivity Index 1. The database records 8 deaths and 11 injured.",
-   "lo": 109.879,
-   "la": -7.2,
-   "loc": "Dieng Volcanic Complex",
-   "m": 7,
-   "dd": 1,
-   "mc": "ID"
   },
   {
    "i": "tp2v6804",
@@ -13577,22 +13324,6 @@
    "mc": "ID"
   },
   {
-   "i": "tp2v7543",
-   "l": "Eruption of Pacaya",
-   "y": 2021,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/7543",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of Pacaya, a complex volcano in Guatemala, in March 2021: Volcanic Explosivity Index 1. It rates the damage as limited (under about $1 million).",
-   "lo": -90.601,
-   "la": 14.382,
-   "loc": "Pacaya",
-   "m": 3,
-   "mc": "GT"
-  },
-  {
    "i": "tp2v7527",
    "l": "Eruption of Sangay",
    "y": 2021,
@@ -13693,23 +13424,6 @@
    "m": 12,
    "dd": 4,
    "mc": "ID"
-  },
-  {
-   "i": "tp2v7562",
-   "l": "Eruption of East Epi",
-   "y": 2023,
-   "t": "disaster",
-   "s": 2,
-   "src": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/7562",
-   "srcn": "NCEI/WDS Global Significant Volcanic Eruptions Database (NOAA National Centers for Environmental Information)",
-   "ds": "NOAA NCEI, U.S. Government work, public domain",
-   "d": "An eruption of East Epi, a stratovolcano in Vanuatu, on 31 January 2023: Volcanic Explosivity Index 1. It raised a tsunami, with waves up to 0.05 m.",
-   "lo": 168.389,
-   "la": -16.68,
-   "loc": "East Epi",
-   "m": 1,
-   "dd": 31,
-   "mc": "VU"
   },
   {
    "i": "tp2v7560",
