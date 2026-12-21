@@ -1599,6 +1599,19 @@ neither say
   Yuan dynasty's), and so are those our events already have: 207 Japanese eras and 285 others. Our events had one
   Japanese era before (Kyōroku). The text is Wikidata's description and the dates it gives; the score is a third of
   the item's Wikipedia editions.
+- Events before 1600 on one or two Wikipedia editions: `tools/wd_early_events.py` asks Wikidata (CC0) for items
+  with a point in time or start time before 1600 on 1 or 2 editions that have a point or a located place (the event
+  pass, `tools/fetch_events.py`, starts at 3), classes them with the event pass's own roots and keeps battles, wars,
+  revolts, massacres, treaties, councils and synods, diets and other political events, epidemics and disasters, with
+  the details the event pass gives (participants, the war it is part of, the place). Of 4,678 candidates, 2,849
+  were already in our events; 815 are written to `wd_early_events.json` ('tp1e…'): 260 battles and sieges, 224
+  political events (the Cortes of Aragon and Catalonia, the Polish Sejm, Swedish Riksdag and imperial diets), 92
+  councils and synods, 58 treaties, 58 wars, 51 massacres. A name in another language has its head word put in
+  English where the rest is a plain proper name ("Bataille de Montlhéry" -> "Battle of Montlhéry", "Premier concile
+  de Mâcon" -> "First Council of Mâcon", "Riksdagen 1544" -> "Riksdag of 1544"); about 20 stay as they are. Left
+  out: a date that its own description or name contradicts (an 1895 colliery disaster dated 189), earthquakes,
+  eruptions and storm floods (NOAA's catalogues have them), and events whose name our events of that year already
+  give.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
