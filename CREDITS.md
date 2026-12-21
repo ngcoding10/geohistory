@@ -169,6 +169,12 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   not about sport or entertainment (`tools/build_yearpages.py`). They are tagged "unverified" in the app
   and ranked below everything else. Their place on the map is the first linked article with coordinates.
 - Event types for both kinds come from keyword rules (`tools/classify.py`).
+- **City timelines and "YEAR in COUNTRY" articles:** the dated lines of English Wikipedia's "Timeline of
+  <city>" articles (`tools/city_timelines.py`) and "YEAR in COUNTRY" articles (`tools/country_years.py`), read
+  from the article pages or from the
+  [Wikipedia dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/) (`tools/wiki_dump.py`;
+  the dumps' [legal page](https://dumps.wikimedia.org/legal.html) gives the CC BY-SA 4.0 licence). Each such
+  record links the revision of the article it was read from; its text stays under CC BY-SA 4.0.
 
 ### Curated files (written for GeoHistory, `tools/curated/`)
 Written from general knowledge, conservatively, and checked by `tools/build_curated.py` and
@@ -235,7 +241,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   institutions of OpenAlex's papers.
 - **OpenAlex** works API (https://api.openalex.org/works; "Our complete dataset is free under the CC0 license",
   https://github.com/ourresearch/openalex-docs): the most-cited papers and books of each year, overall and for
-  each of 59 countries, with their authors' institutions; `tools/open_openalex.py`.
+  each of 135 countries, with their authors' institutions; `tools/open_openalex.py`.
 - **UCDP Georeferenced Event Dataset (GED) Global, version 26.1**, Uppsala Conflict Data Program, Uppsala
   University (https://ucdp.uu.se/downloads/ged/ged261-csv.zip, CC BY 4.0). Cited as the programme asks: Davies,
   Shawn, Therése Pettersson and Magnus Öberg (2026), "Organized violence 1989–2025, and violent political

@@ -138,8 +138,8 @@ class Towns:
     """A town of a country: Natural Earth's first, then our gazetteer's; none where two share the name and
     neither is three times the other."""
 
-    def __init__(self, data):
-        G = T.gazetteer(data)
+    def __init__(self, data, G=None):
+        G = G or T.gazetteer(data)
         self.gaz, self.countries = G[0], G[1]
         self.ne = collections.defaultdict(list)
         doc = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'places_ne.json'),
