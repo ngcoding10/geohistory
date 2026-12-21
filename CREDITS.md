@@ -115,7 +115,8 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   dates and capitals for linked territories.
 - **Source:** Wikidata Query Service, https://query.wikidata.org/ (`tools/fetch_events.py`,
   `fetch_extra.py`, `fetch_rulers.py`, `fetch_famous.py`, `fetch_regions.py`, `fetch_places.py`,
-  `tools/link_wikidata.py`; foundings, buildings and first written mentions before 1600 by `tools/wd_early.py`)
+  `tools/link_wikidata.py`; foundings, buildings and first written mentions before 1600 by `tools/wd_early.py`,
+  births and deaths before 1600 by `tools/wd_people_early.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons

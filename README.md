@@ -1574,7 +1574,20 @@ neither say
   centuries typed as years), items our events already have (by Wikidata item, by English Wikipedia title within ten
   years, or by name within five), and a second item of one name and year. At most 50 inceptions a year (12 in one of
   today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first:
-  18,548 and 8,810 records. The text is the item's English description and the date Wikidata gives.
+  18,548 and 8,810 records. The text is the item's English description and the date Wikidata gives. A building
+  scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
+  bots wrote stubs of most villages of Central and Eastern Europe in a score of wikis (a Slovak village on 25
+  editions scores 2, Funchal on 110 scores 36).
+- People before 1600: `tools/wd_people_early.py` asks Wikidata (CC0), slice by slice of time, for people on 8 or
+  more Wikipedia editions born or dead before 1600 whose place of birth or death has a point, and writes
+  `wd_people_early.json`: births ('tp1pb…') and deaths ('tp1pd…') at that place, dated as the build dates people
+  (a preferred statement first; a date known only to the century is left out, one known to the decade is shown as
+  "c."). The people pass of `tools/fetch_extra.py` takes people on 40 editions or more, which left one or two
+  births a year before 1400 (185 in the whole 13th century). People our events already have (by Wikidata item, or
+  the same name within a year) are left out, and so are those without an English name; at most 40 births and 40
+  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,626 births and
+  12,936 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
+  The text is Wikidata's description; the score is a third of the editions, as for the other people.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

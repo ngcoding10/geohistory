@@ -354,7 +354,10 @@ def main():
             text = (text + ' ' if text else '') + f'Wikidata gives {when(y, m, d, approx, note)} {says}.'
             if recorded:
                 text += ' For a place in this region that is usually the year of the earliest document that names it.'
-            e = {'i': files[prop][1] + q[1:], 'l': label, 'y': y, 't': 'founding', 's': max(1, int(sl * 0.4)),
+            # a village is on 20 to 30 editions in many countries, most of them stubs that bots wrote in a few
+            # wikis: a settlement's score counts the editions beyond 20 (Funchal 110 -> 36, a Slovak village 25 -> 2)
+            score = max(1, int((sl - 20) * 0.4)) if k in ('town', 'admin') else max(1, int(sl * 0.4))
+            e = {'i': files[prop][1] + q[1:], 'l': label, 'y': y, 't': 'founding', 's': score,
                  'src': f'https://www.wikidata.org/wiki/{q}', 'srcn': 'Wikidata', 'ds': 'CC0', 'd': text,
                  'lo': lo, 'la': la}
             if m:

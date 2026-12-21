@@ -1,0 +1,227 @@
+#!/usr/bin/env python3
+"""Births and deaths of people of the years before 1600, from Wikidata (CC0).
+
+The people pass of tools/fetch_extra.py asks for people on 40 or more Wikipedia editions, and the build keeps the 12
+best known of each year. Before 1400 that left one or two births a year (185 for the whole 13th century) and as
+many deaths: the scholars, poets, bishops, nobles and artists of antiquity and the Middle Ages on fewer editions were
+not there, and the open datasets added since (the Met, the Getty, the Library of Congress, MusicBrainz) are mostly
+modern. This pass asks Wikidata for people born or dead before 1600 on 8 or more editions, with a place of birth or
+death that has a point:
+
+  A. slice by slice of time, people (P31 human) with a date of birth (P569) or death (P570) in the slice, its
+     precision, calendar and rank, on 8+ editions, and the point of the place of birth (P19) or death (P20);
+  B. the English label, description and Wikipedia title, and the place's English label.
+
+    python3 tools/wd_people_early.py [--fetch] [--data data]
+
+Writes tools/curated/added/wd_people_early.json: births ('tp1pb…') and deaths ('tp1pd…'), dated as the build dates
+people (a preferred statement first; a date known only to the century is no year of birth or death and is left out;
+one known to the decade is shown as "c."), at the place of birth or death. People our events already have (by the
+Wikidata item, or the same name within a year) are left out; at most 40 births and 40 deaths a year, the best known
+first, and 12 of one of today's countries.
+"""
+import collections
+import json
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
+from fetch_events import xsd                                    # noqa: E402
+
+RAW = os.path.join(CACHE, 'wd_people_early_raw.json')
+MINSL = 8
+CAP_YEAR = 40
+CAP_COUNTRY = 12
+
+
+def slices():
+    out = []
+
+    def span(a, b, step):
+        y = a
+        while y < b:
+            out.append((y, min(b, y + step)))
+            y += step
+    span(-3000, -500, 500)
+    span(-500, 500, 50)
+    span(500, 1000, 25)
+    span(1000, 1300, 10)
+    span(1300, 1600, 5)
+    return out
+
+
+def rows(prop, place, a, b):
+    q = f'''SELECT ?p ?sl ?d ?prec ?cal ?rank (SAMPLE(?pl) AS ?place) (SAMPLE(?pc) AS ?pt) WHERE {{
+  ?p p:{prop} ?st . ?st psv:{prop} ?v . ?v wikibase:timeValue ?d ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal .
+  FILTER(?d >= "{xsd(a)}"^^xsd:dateTime && ?d < "{xsd(b)}"^^xsd:dateTime)
+  ?st wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
+  ?p wikibase:sitelinks ?sl . FILTER(?sl >= {MINSL}) ?p wdt:P31 wd:Q5 .
+  OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}
+}} GROUP BY ?p ?sl ?d ?prec ?cal ?rank'''
+    try:
+        return sparql(q)
+    except Exception as e:      # noqa: BLE001
+        if b - a <= 1:
+            log(f'  {prop} {a}..{b} failed: {e}; skipped')
+            return []
+        m = (a + b) // 2 or 1
+        log(f'  {prop} {a}..{b} failed ({e}); splitting at {m}')
+        return rows(prop, place, a, m) + rows(prop, place, m, b)
+
+
+def stage_a():
+    out = {'birth': {}, 'death': {}}
+    for kind, prop, place in (('birth', 'P569', 'P19'), ('death', 'P570', 'P20')):
+        for a, b in slices():
+            rs = rows(prop, place, a, b)
+            for r in rs:
+                k = qid(r['p'])
+                rec = out[kind].setdefault(k, {'sl': int(r['sl']), 'dates': [], 'place': qid(r.get('place')),
+                                               'pt': r.get('pt')})
+                d = [r['d'], int(r['prec']), qid(r['cal']), 1 if r['rank'].endswith('PreferredRank') else 0]
+                if d not in rec['dates']:
+                    rec['dates'].append(d)
+                if not rec['pt'] and r.get('pt'):
+                    rec['pt'], rec['place'] = r['pt'], qid(r.get('place'))
+            log(f'{kind} {a}..{b}: {len(rs)} rows -> {len(out[kind])} people')
+    return out
+
+
+def stage_c(qids):
+    out = {}
+    qids = sorted(qids, key=lambda q: int(q[1:]))
+    for i in range(0, len(qids), 150):
+        batch = qids[i:i + 150]
+        vals = ' '.join('wd:' + q for q in batch)
+        q = f"""SELECT ?item ?label ?desc ?enwiki WHERE {{
+  VALUES ?item {{ {vals} }}
+  OPTIONAL {{ ?item rdfs:label ?label FILTER(LANG(?label) = "en") }}
+  OPTIONAL {{ ?item schema:description ?desc FILTER(LANG(?desc) = "en") }}
+  OPTIONAL {{ ?enwikiUrl schema:about ?item; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?enwiki }}
+}}"""
+        try:
+            rs = sparql(q)
+        except Exception as e:      # noqa: BLE001
+            log(f'  details batch {i} failed ({e}); trying smaller batches')
+            rs = []
+            for j in range(0, len(batch), 25):
+                try:
+                    rs += sparql(q.replace(vals, ' '.join('wd:' + x for x in batch[j:j + 25])))
+                except Exception as e2:     # noqa: BLE001
+                    log(f'    sub-batch failed: {e2}')
+        for r in rs:
+            out.setdefault(qid(r['item']), {'label': r.get('label'), 'desc': r.get('desc'), 'enwiki': r.get('enwiki')})
+        if i % 3000 == 0:
+            log(f'  details {i + len(batch)}/{len(qids)}')
+    return out
+
+
+def ours(data):
+    """Wikidata items of our births and deaths, and the names of our births and deaths with their years."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from event_patch import person_key
+    qids, names = set(), collections.defaultdict(list)
+    d = os.path.join(data, 'events')
+    for f in os.listdir(d):
+        if not re.match(r'-?\d+_-?\d+\.json$', f):
+            continue
+        for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
+            if e['i'].startswith('tp1p'):
+                continue
+            qids.update(re.findall(r'Q\d+', e['i']))
+            if e['t'] in ('birth', 'death'):
+                names[(e['t'], person_key(e['l']))].append(e['y'])
+    return qids, names, person_key
+
+
+def main():
+    data = sys.argv[sys.argv.index('--data') + 1] if '--data' in sys.argv else 'data'
+    raw = json.load(open(RAW, encoding='utf-8')) if os.path.exists(RAW) else {}
+    if '--fetch' in sys.argv or 'people' not in raw:
+        raw['people'] = stage_a()
+        with open(RAW, 'w', encoding='utf-8') as f:
+            json.dump(raw, f)
+    from build_events import to_date
+    from open_data import Modern
+    modern = Modern(data)
+    qids, names, person_key = ours(data)
+    picked = {}
+    for kind, people in raw['people'].items():
+        cand = []
+        for q, v in people.items():
+            if q in qids or not v.get('pt'):
+                continue
+            m = re.match(r'Point\(([-\d.eE]+) ([-\d.eE]+)\)', v['pt'])
+            if not m:
+                continue
+            dt = None
+            for val, prec, cal, pref in sorted(v['dates'], key=lambda r: -r[3]):
+                if int(prec) < 8:
+                    continue
+                dt = to_date(val, prec, cal)
+                if dt:
+                    break
+            if not dt or dt[0] >= 1600:
+                continue
+            cand.append((q, v['sl'], dt, (round(float(m[1]), 3), round(float(m[2]), 3))))
+        cand.sort(key=lambda r: (-r[1], int(r[0][1:])))
+        per_y, per_yc, keep = collections.Counter(), collections.Counter(), []
+        for q, sl, dt, pt in cand:
+            mc = modern.near(*pt)
+            if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
+                continue
+            per_y[dt[0]] += 1
+            per_yc[(dt[0], mc)] += 1
+            keep.append((q, sl, dt, pt, mc))
+        picked[kind] = keep
+        log(f'{kind}: {len(cand)} with a year and a place, {len(keep)} kept by the caps')
+    places = {raw['people'][k][r[0]]['place'] for k, ks in picked.items() for r in ks} - {None}
+    need = sorted(({r[0] for ks in picked.values() for r in ks} | places) - set(raw.get('det', {})))
+    if need:
+        det = raw.get('det', {})
+        det.update(stage_c(need))
+        raw['det'] = det
+        with open(RAW, 'w', encoding='utf-8') as f:
+            json.dump(raw, f)
+    recs, stats = [], collections.Counter()
+    for kind, keep in picked.items():
+        for q, sl, (y, m, d, approx), (lo, la), mc in keep:
+            r = raw['det'].get(q) or {}
+            name = (r.get('label') or '').strip()
+            if not name or re.fullmatch(r'Q\d+', name):
+                stats['no English name'] += 1
+                continue
+            label = f'{"Birth" if kind == "birth" else "Death"} of {name}'
+            if any(abs(y0 - y) <= 1 for y0 in names.get((kind, person_key(label)), ())):
+                stats['same name'] += 1
+                continue
+            e = {'i': f'tp1p{kind[0]}{q[1:]}', 'l': label, 'y': y, 't': kind, 's': max(1, sl // 3),
+                 'src': f'https://www.wikidata.org/wiki/{q}', 'srcn': 'Wikidata', 'ds': 'CC0', 'lo': lo, 'la': la}
+            if m:
+                e['m'] = m
+                if d:
+                    e['dd'] = d
+            if approx:
+                e['ya'] = 1
+            if r.get('desc'):
+                e['d'] = short_desc(r['desc'])
+            if mc:
+                e['mc'] = mc
+            if r.get('enwiki'):
+                e['w'] = r['enwiki']
+            pl = (raw['det'].get(raw['people'][kind][q].get('place') or '') or {}).get('label')
+            if pl:
+                e['loc'] = pl
+            recs.append(e)
+            stats[kind] += 1
+    recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
+    doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_people_early.py reads it', 'events': recs}
+    with open(os.path.join(TOOLS, 'curated', 'added', 'wd_people_early.json'), 'w', encoding='utf-8') as fh:
+        fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
+    log(f'wd_people_early.json: {len(recs)} records; ' + ', '.join(f'{k}: {v}' for k, v in sorted(stats.items())))
+
+
+if __name__ == '__main__':
+    main()
