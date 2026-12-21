@@ -1985,6 +1985,33 @@ neither say
   and speeches or only as the reason for something. A county merged into another often has its successor's site in
   Wikidata, and a few names the tool cannot place (寧遠, 鍾城) are put at their province's middle; everything is marked
   approximate, the months and days are lunar, and the names are the Revised Romanization of the Sino-Korean readings.
+- The treatise of the Five Elements of the Song History, 960 to 1279: our events had about 950 for China in these three
+  centuries, a third of them births and deaths, and 26 disasters. `tools/songshi_wuxing.py` reads the treatise of the
+  Five Elements (五行志, 卷六十一–六十七) of the Song History (宋史, compiled under the Yuan in 1343-1345) from the punctuated
+  text of Wikisource (維基文庫點校本), where the omens and disasters are listed by kind, a paragraph to a reign or so, by
+  era name and year, so the years are exact. 1,758 records ('tp1q…') from 1,211 sentences: floods (574), droughts
+  (359), famines (270, 16 of them failed harvests), locusts (123), earthquakes (88), storms (60), crop pests (57),
+  great fires (52: a thousand houses or more, a town or market burned out, or deaths), hail (51), heavy rains that did
+  harm (45), epidemics (33), heavy snow and cold (14), landslides (13), rats that ate the crops (11) and killing frosts
+  (8). The places are the prefectures (州, 府, 軍, 監) a sentence names, under their names of the time or of later (杭州 and
+  臨安府 are one), with its lists read out (江陵、常德、德安府、復、嶽、澧州 → six prefectures), and the counties it names, from
+  the county lists of the treatise of geography (宋史 卷八十五–九十: 1,212 counties of 363 prefectures); places within 150
+  km of each other make one record (an earthquake's within 400 km), and places farther apart records of their own, so
+  one sentence can give several (the drought of 1182 in 39 prefectures and counties gives 14). 932 records are put at
+  the seat of a prefecture (set by hand, at today's unit of the town the seat was in, Wikidata), 233 at a county
+  (today's county of the same name near the seat, or the seat itself for 46), 409 at the middle of a circuit or
+  region (兩浙, 江東, 淮南, 河北…; most of them famines and droughts), 145 at the capital (Kaifeng to 1126, then the court's
+  seat: Yangzhou, Hangzhou, Shaoxing, and from 1132 Lin'an, today's Hangzhou), 24 earthquakes told without a place at
+  the capital too, and 14 disasters told of the whole realm (天下, 諸路…: "across the realm") there as well. The same
+  disaster told again of a place in a year is one record ("The treatise tells of it once more that year"). The
+  records follow the treatise, which tells far more of some reigns than of others: 1020-1059 give 97 records and
+  1220-1279 give 105, but 1160-1199 give 515. What our events already tell is left out (11 records: the earthquakes
+  of 999, 1038, 1057, 1068 and 1125 and the fires of Hangzhou of 1132 and 1208). Left out on purpose: the omens that
+  are not disasters (the Yellow River running clear, odd births, thunder, colours, strange beasts and plants), the
+  prayers for rain that tell no drought, the locusts that did no harm (不爲災), the smaller fires, and the sentences
+  with no place (274), with a place the tool does not know (about 20) or with no year (4). The prefectures are named
+  in pinyin with today's town (Dizhou (Huimin)), the counties by today's county of that name, so a county moved or
+  renamed since may be put a little off; everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
