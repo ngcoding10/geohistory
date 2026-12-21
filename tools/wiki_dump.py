@@ -13,10 +13,11 @@ list "offset:page id:title" for every page, the offset being where the page's st
     python3 tools/wiki_dump.py jobs FOUND.json OUT_JOBS.json [--only TITLES.json]
         the fetch_pages.py jobs that fetch those streams, one job a stream ("range": "bytes=A-B");
         --only keeps the titles of a JSON list.
-    python3 tools/wiki_dump.py pages FOUND.json STREAMS_DIR OUT_DIR [--prefix tl_]
+    python3 tools/wiki_dump.py pages FOUND.json STREAMS_DIR OUT_DIR [--prefix tl_] [--table-rows]
         reads each fetched stream, takes the wanted pages out of it (not a redirect) and writes OUT_DIR/NAME.raw,
         the article's wikitext turned into plain HTML (headings, lists, paragraphs, links; templates, tables,
-        references and files left out), and NAME.meta.json: status 200, the title, the revision, and as 'final'
+        references and files left out; with --table-rows each row of a table is a list line, its cells joined by
+        " – ", as a timeline's "Year | Date | Event" table reads), and NAME.meta.json: status 200, the title, the revision, and as 'final'
         the address of that revision on Wikipedia (https://en.wikipedia.org/w/index.php?title=…&oldid=…), which
         is what a record cites; 'via' is the dump file read and 'cats' the article's categories.
 
@@ -167,6 +168,8 @@ def _template(body, unknown):
         return ' '
     if low in ('shy', 'zwsp', 'wbr'):
         return ''
+    if low in ('*', '•', 'dot', 'middot'):
+        return ' · '
     if low == 'okina':
         return 'ʻ'
     if low in ('ldq',):
@@ -187,7 +190,8 @@ def _template(body, unknown):
         return 'As of ' + ' '.join(pos[:3])
     if low in ('flag', 'flagcountry', 'flagu'):
         return pos[0] if pos else ''
-    if low in ('hms', 'uss'):                       # {{USS|Dallas|SSN-700}}: USS Dallas (SSN-700)
+    if low in ('hms', 'uss', 'rms', 'sms', 'hmcs', 'hmas', 'hmnzs', 'hmt', 'ss', 'usns', 'usrc', 'usat', 'hnlms',
+               'ins', 'jds', 'mv', 'rmmv'):    # {{USS|Dallas|SSN-700}}: USS Dallas (SSN-700)
         return (low.upper() + ' ' + (pos[0] if pos else '') + (f' ({pos[1]})' if len(pos) > 1 and pos[1] else ''))
     if low == 'ship':                               # {{ship|USS|Dallas|SSN-700}}
         return ' '.join(pos[:2]) + (f' ({pos[2]})' if len(pos) > 2 and pos[2] else '')
@@ -197,7 +201,7 @@ def _template(body, unknown):
         return pos[-1] if pos else ''
     if low.startswith('lang-'):
         return pos[0] if pos else ''
-    if low in ('ill', 'ill2', 'interlanguage link', 'interlanguage link multi'):
+    if low in ('ill', 'ill2', 'illm', 'interlanguage link', 'interlanguage link multi'):
         if pos:
             shown = named.get('lt') or pos[0]
             return f'[[{pos[0]}|{shown}]]'
@@ -241,31 +245,121 @@ def _templates(t, unknown):
     return t
 
 
-def _tables(t):
+def _split_top(s, sep):
+    """s split at sep where it is outside {{ }} and [[ ]]."""
+    out, cur, depth, i = [], [], 0, 0
+    while i < len(s):
+        two = s[i:i + 2]
+        if two in ('{{', '[['):
+            depth += 1
+            cur.append(two)
+            i += 2
+            continue
+        if two in ('}}', ']]') and depth:
+            depth -= 1
+            cur.append(two)
+            i += 2
+            continue
+        if not depth and s.startswith(sep, i):
+            out.append(''.join(cur))
+            cur = []
+            i += len(sep)
+            continue
+        cur.append(s[i])
+        i += 1
+    out.append(''.join(cur))
+    return out
+
+
+def _cell(c):
+    """(content, rowspan) of a table cell: 'style="…" rowspan=2 | 1957' gives ('1957', 2)."""
+    parts = _split_top(c, '|')
+    attrs, body = (parts[0], '|'.join(parts[1:])) if len(parts) > 1 and '=' in parts[0] else ('', c)
+    m = re.search(r'rowspan\s*=\s*"?(\d+)', attrs)
+    return body.strip(), int(m.group(1)) if m else 1
+
+
+def _tables(t, rows=False):
+    """Leave out tables; with rows, write each row of a table as a list line, its cells joined by " – " (a
+    cell that spans rows ("1957" over three rows) is repeated on each), rows of header cells alone left out."""
     out, depth = [], 0
+    row, carry, header = None, {}, False
+
+    def end_row():
+        nonlocal row
+        if row is not None and rows and not header:
+            cells, col, k = [], 0, 0
+            while k < len(row) or col in carry:
+                if col in carry:
+                    txt, left = carry[col]
+                    cells.append(txt)
+                    if left <= 1:
+                        del carry[col]
+                    else:
+                        carry[col] = (txt, left - 1)
+                else:
+                    txt, span = row[k]
+                    k += 1
+                    cells.append(txt)
+                    if span > 1:
+                        carry[col] = (txt, span - 1)
+                col += 1
+            cells = [' '.join(x.split()) for x in cells]
+            cells = [x for x in cells if x and x not in ('-', '–', '—')]
+            if cells:
+                out.append('* ' + ' – '.join(cells))
+        row = None
+
     for line in t.split('\n'):
         s = line.lstrip()
         if s.startswith('{|'):
             depth += 1
+            if depth == 1:
+                row, carry, header = None, {}, False
             continue
-        if depth:
-            if s.startswith('|}'):
-                depth -= 1
+        if not depth:
+            out.append(line)
             continue
-        out.append(line)
+        if s.startswith('|}'):
+            if depth == 1:
+                end_row()
+            depth -= 1
+            continue
+        if depth > 1:
+            continue
+        if s.startswith('|-'):
+            end_row()
+            row, header = [], True                  # a header row until a data cell comes
+            continue
+        if s.startswith('|+'):
+            continue
+        if s.startswith('!'):                       # header cells: a header row, or a row's own heading cell
+            if row is None:
+                row, header = [], True
+            for c in _split_top(s[1:].replace('!!', '||'), '||'):
+                row.append(_cell(c))
+            continue
+        if s.startswith('|'):
+            if row is None:
+                row = []
+            header = False
+            for c in _split_top(s[1:], '||'):
+                row.append(_cell(c))
+            continue
+        if row:                                     # a cell's text goes on over more lines
+            txt, span = row[-1]
+            row[-1] = (txt + ' ' + s, span)
     return '\n'.join(out)
 
 
 def _drop_bracketed(t, opener):
     """Leave out [[File:…]] and the like, links in their captions with them."""
-    low = t.lower()
+    # searched in t itself: t.lower() is not always as long as t ("İ" lowers to two characters)
+    rx = re.compile(r'\[\[\s*(?:' + '|'.join(re.escape(o) for o in opener) + ')', re.I)
     out, i = [], 0
     while True:
-        j = -1
-        for o in opener:
-            k = low.find('[[' + o, i)
-            if k >= 0 and (j < 0 or k < j):
-                j = k
+        m = rx.search(t, i)
+        j = m.start() if m else -1
         if j < 0:
             out.append(t[i:])
             break
@@ -326,13 +420,13 @@ def _html_line(t, links):
     return out.replace('\x01', '').replace('\x02', '').replace('\x03', '')
 
 
-def to_html(text, unknown):
+def to_html(text, unknown, rows=False):
     t = re.sub(r'<!--.*?(?:-->|$)', '', text, flags=re.S)
     t = DROP_BLOCKS.sub('', t)
     t = re.sub(r'<ref\b[^>]*/>', '', t, flags=re.I)
     t = re.sub(r'</?nowiki\s*/?>', '', t, flags=re.I)
     t = re.sub(r'__[A-Z]+__', '', t)
-    t = _tables(t)
+    t = _tables(t, rows)
     t = _templates(t, unknown)
     t = _tables(t)                                  # a table a template held
     t = _drop_bracketed(t, ('file:', 'image:', 'category:', 'media:'))
@@ -401,7 +495,7 @@ def to_html(text, unknown):
 
 # ---------------------------------------------------------------- the streams
 
-def pages(found, streams, out_dir, prefix):
+def pages(found, streams, out_dir, prefix, rows=False):
     found = json.load(open(found, encoding='utf-8'))
     want = {}
     for f in found:
@@ -427,8 +521,16 @@ def pages(found, streams, out_dir, prefix):
         if '<!DOCTYPE' in xml or '<!ENTITY' in xml:
             print('stream with a DTD left out', sname)
             continue
-        root = ET.fromstring('<pages>' + xml + '</pages>')
-        for pg in root.findall('page'):
+        # each <page> on its own: a file's first stream starts with the dump's header, its last ends the document
+        for chunk in re.findall(r'<page>.*?</page>', xml, re.S):
+            m = re.search(r'<title>(.*?)</title>', chunk)
+            if not m or html.unescape(m.group(1)) not in titles:
+                continue
+            try:
+                pg = ET.fromstring(chunk)
+            except ET.ParseError:
+                print('bad page in', sname)
+                continue
             title = pg.findtext('title') or ''
             if title not in titles or pg.findtext('ns') != '0':
                 continue
@@ -445,7 +547,7 @@ def pages(found, streams, out_dir, prefix):
                     'cats': [c.strip() for c in re.findall(r'\[\[\s*Category\s*:\s*([^\]|]+)', text, re.I)],
                     'time': meta.get('time'), 'note': 'read from the Wikipedia dump (CC BY-SA 4.0)'}
             with open(os.path.join(out_dir, name + '.raw'), 'w', encoding='utf-8') as fh:
-                fh.write(to_html(text, unknown))
+                fh.write(to_html(text, unknown, rows))
             with open(os.path.join(out_dir, name + '.meta.json'), 'w', encoding='utf-8') as fh:
                 json.dump(meta, fh, ensure_ascii=False, indent=1)
             n += 1
@@ -465,7 +567,7 @@ def main():
         jobs(a[1], a[2], only)
     elif a and a[0] == 'pages':
         prefix = a[a.index('--prefix') + 1] if '--prefix' in a else ''
-        pages(a[1], a[2], a[3], prefix)
+        pages(a[1], a[2], a[3], prefix, '--table-rows' in a)
     else:
         print(__doc__)
         sys.exit(2)

@@ -21,10 +21,16 @@ there is left out (it happened abroad). An article about a land that is no singl
 today (Czechoslovakia, Yugoslavia, the Soviet Union, Korea before 1948, Palestine, …) gives only its lines that name
 a known town in a country of today.
 
+A year takes at most 1,500 such records (the recent years have hundreds of articles, the year's file of events
+must stay quick to load): the year's articles in turn, each giving first its lines placed at a town. A line of a
+sports section goes in only at a place it names (a win abroad is not at home), and sections of anniversaries and of
+predicted or scheduled events are left out, and so is a line dated after today.
+
 Each record is typed from its words as tools/city_timelines.py types a line, with the topics tools/topics.py reads
 in it; 'd' is the line (Wikipedia, CC BY-SA 4.0), 'src' the revision read, 'srcn' the title, 'uv' 1 and 'wx' 1. Its
 id is 'tpcy' + year + a hash of the title and the line.
 """
+import datetime
 import hashlib
 import json
 import os
@@ -39,8 +45,13 @@ import open_more                 # noqa: E402  the towns of a country (Natural E
 
 TITLE = re.compile(r'^(?P<y>1\d{3}|20\d{2}) in (?P<c>.+)$')
 SKIP = re.compile(r'incumbent|governor|office.?holder|leaders?$|heads? of|monarchs?$|cabinet|ministers?$|'
-                  r'holidays?|calendar|^population|statistics|see also|^births?|^deaths?|by month|'
-                  r'^notable people|^sources|^further reading|^external|^references|^notes', re.I)
+                  r'holidays?|calendar|^population|statistics|see also|^births?|^deaths?|^born|^died|by month|'
+                  r'^notable people|^sources|^further reading|^external|^references|^notes|predicted|scheduled|'
+                  r'upcoming|anniversar', re.I)
+# a line of a sports section often tells a win abroad: it goes in only at a place it names
+SPORT_SEC = re.compile(r'sport|olympic|games|championship|football|soccer|cricket|rugby|athletic|tennis|golf|'
+                       r'boxing|racing|cycling|swimming', re.I)
+YEAR_CAP = 1500      # records a year at most, taken from the articles in turn (a town named first)
 # the names of lands in the titles that are not in our list of today's countries
 LANDS = {'England': 'GB', 'Scotland': 'GB', 'Wales': 'GB', 'Northern Ireland': 'GB', 'Great Britain': 'GB',
          'the United Kingdom': 'GB', 'the United States': 'US', 'Persia': 'IR', 'Malaya': 'MY',
@@ -78,8 +89,11 @@ def main():
     pages, out = args[0], args[1]
     data = sys.argv[sys.argv.index('--data') + 1]
     report = '--report' in sys.argv
+    today = datetime.date.today()
     G = T.gazetteer(data)
     towns = open_more.Towns(data, G)
+    # the parts of the United Kingdom: a line with no town at the part's own point, not at London (the UK's)
+    REGIONS = {r: tuple(G[0][r][0][:2]) for r in ('England', 'Scotland', 'Wales', 'Northern Ireland') if G[0].get(r)}
     theirs = set()
     for i, a in enumerate(sys.argv):
         if a == '--also':
@@ -124,6 +138,8 @@ def main():
             if dt is None:
                 continue
             mo, dd, body = dt
+            if (year, mo, dd) > (today.year, today.month, today.day):
+                continue                # an event still to come
             body = T.clean(body).strip(' –—-:;')
             if re.match(r'^(1\d{3}|20\d{2})\s*[–—-]\s', body) or re.search(r'\bc\.\s*$', body):
                 continue
@@ -167,10 +183,12 @@ def main():
                 how['place'] += 1        # where the line says it happened, in this country or abroad
             elif got == 'country' and e['mc'] != iso:
                 continue                 # abroad, no town told
-            elif iso and iso in G[2]:
+            elif any(SPORT_SEC.search(v) for v in heads.values()):
+                continue
+            elif iso and (land in REGIONS or iso in G[2]):
                 for k in ('loc', 'ap', 'mi'):
                     e.pop(k, None)
-                e['lo'], e['la'] = G[2][iso]
+                e['lo'], e['la'] = REGIONS[land] if land in REGIONS else G[2][iso]
                 e['mc'], e['mi'] = iso, 1
                 how['centre'] += 1
             else:
@@ -191,15 +209,38 @@ def main():
                 rec['g'] = gs
             if report:
                 rec['_sec'] = ' / '.join(heads[k] for k in sorted(heads))
+            rec['_rank'] = (0 if not rec.get('mi') else 1, len(recs))
+            rec['_page'] = title
             recs.append(rec)
             G[5].setdefault(year, []).append(T.content_words(body + ' ' + label))
             n += 1
         per[short] = per.get(short, 0) + n
+    # at most YEAR_CAP a year: the articles of the year in turn, each giving its lines placed at a town first
+    by_year, kept = {}, []
+    for e in recs:
+        by_year.setdefault(e['y'], {}).setdefault(e['_page'], []).append(e)
+    capped = 0
+    for y, pages_ in by_year.items():
+        queues = [sorted(v, key=lambda e: e['_rank']) for _, v in sorted(pages_.items(), key=lambda kv: len(kv[1]))]
+        take, k = [], 0
+        while len(take) < YEAR_CAP and any(k < len(q) for q in queues):
+            for q in queues:
+                if k < len(q) and len(take) < YEAR_CAP:
+                    take.append(q[k])
+            k += 1
+        capped += sum(len(q) for q in queues) - len(take)
+        kept += take
+    recs = kept
+    for e in recs:
+        e.pop('_rank', None)
+        e.pop('_page', None)
+    print(capped, 'lines over the cap of', YEAR_CAP, 'a year left out')
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     doc = {'source': 'Wikipedia (CC BY-SA 4.0): the "YEAR in COUNTRY" articles, as tools/country_years.py reads '
                      'them', 'events': recs}
-    with open(out, 'w', encoding='utf-8') as fh:
-        fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
+    with open(out, 'w', encoding='utf-8') as fh:      # a record to a line: the file stays small and diffs well
+        fh.write('{"source": ' + json.dumps(doc['source'], ensure_ascii=False) + ', "events": [\n')
+        fh.write(',\n'.join(json.dumps(e, ensure_ascii=False) for e in recs) + '\n]}\n')
     print(len(recs), 'records;', how, ';', ', '.join(f'{k} {v}' for k, v in sorted(per.items(), key=lambda kv: -kv[1])))
     if skipped:
         from collections import Counter

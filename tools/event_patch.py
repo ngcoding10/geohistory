@@ -813,23 +813,28 @@ def main(check=False):
     # where the corrected events have rows now (a correction made by hand earlier may have left one behind)
     ids = {e['i'] for _, e in changed + synced} | gone | renamed | {e['i'] for e in added}
     file_key = {f: k for k, f in ti.items()}
-    pat = re.compile(r'\["(' + '|'.join(re.escape(i) for i in sorted(ids)) + r')",')
+    # (every row's id read and looked up: one pattern of all the ids is slow once they are many thousands)
+    pat = re.compile(r'\["((?:[^"\\]|\\.)*)",')
     found = defaultdict(set)
     for f in os.listdir(TL):
         if f != 'index.json' and f in file_key:
             with open(os.path.join(TL, f), encoding='utf-8') as fh:
-                for i in set(pat.findall(fh.read())):
+                for i in set(pat.findall(fh.read())) & ids:
                     found[i].add(file_key[f])
 
     tl_note, resynced = [], set()
+    gone_by_key = {}
     for i in sorted(gone):
         for k in found[i]:
-            t = tl(k)
-            rows = [r for r in t[1]['events'] if r[0] != i]
-            if rows != t[1]['events']:
-                t[1]['events'] = rows
-                t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
-                t[2] = True
+            gone_by_key.setdefault(k, set()).add(i)
+    for k, ids in gone_by_key.items():
+        t = tl(k)
+        rows = [r for r in t[1]['events'] if r[0] not in ids]
+        if rows != t[1]['events']:
+            t[1]['events'] = rows
+            t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
+            t[2] = True
+    pending = {}
     for before, e in changed + synced + [(copy.deepcopy(e), e) for e in added]:
         if e['t'] in ('birth', 'death'):
             new_keys = set()
@@ -850,17 +855,34 @@ def main(check=False):
                     continue
                 else:
                     continue
-            rows = [r for r in t[1]['events'] if r[0] != e['i']]
+            # the changes of a timeline are gathered and made at once below (one record at a time, a country's
+            # timeline of tens of thousands of rows was sorted again for each of its new records)
+            pend = pending.setdefault(k, ({}, {}, []))
+            pend[0][e['i']] = True
+            pend[1].pop(e['i'], None)
             if k in new_keys:
-                rows.append(row)
-            rows.sort(key=lambda r: (r[1], r[2]))
-            if rows != t[1]['events']:
-                # (rows that differ only in naming the new block of a block cut anew were not out of line)
-                if before is e and repoint(rows) != repoint(t[1]['events']):
-                    resynced.add(e['i'])
-                t[1]['events'] = rows
-                t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
-                t[2] = True
+                pend[1][e['i']] = row
+            if before is e:
+                pend[2].append(e['i'])
+    for k, (gone_ids, new_rows, synced_ids) in pending.items():
+        t = tl(k)
+        old = t[1]['events']
+        rows = [r for r in old if r[0] not in gone_ids] + list(new_rows.values())
+        rows.sort(key=lambda r: (r[1], r[2]))
+        if rows != old:
+            # (rows that differ only in naming the new block of a block cut anew were not out of line)
+            if synced_ids:
+                mine_old, mine_new = {}, {}
+                for r in old:
+                    mine_old.setdefault(r[0], []).append(r)
+                for r in rows:
+                    mine_new.setdefault(r[0], []).append(r)
+                for i in synced_ids:
+                    if repoint(mine_old.get(i, [])) != repoint(mine_new.get(i, [])):
+                        resynced.add(i)
+            t[1]['events'] = rows
+            t[1]['wars'] = [r for r in rows if r[3] == 'war'][:80]
+            t[2] = True
     # a tidied name: the rows it already has in the timelines take it (in their year, in the order of the names)
     for i in sorted(renamed - gone):
         for k in found[i]:

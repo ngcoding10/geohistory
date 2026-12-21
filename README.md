@@ -1605,7 +1605,9 @@ neither say
   line of their lists that gives its month, outside births, deaths and office-holders, at the town it names in
   that country (our events' places, or the towns of tools/open_more.py) or else at the country's centre point
   ('mi'); a line that tells something abroad with no town is left out, and one already among our events too.
-  Output: `tools/curated/added/country_years.json` (ids 'tpcy…').
+  A year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
+  recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
+  'tpcy…'; 89,481 records from 9,979 articles), and city_timelines.json now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
