@@ -1668,7 +1668,12 @@ neither say
   whose place is in the regions our early events have least of (Africa, South, Southeast and Central Asia, the
   Americas and Oceania; not Europe, the Middle East or East Asia): at most 12 births and 12 deaths a year and 4 in
   one country, written to `wd_people_far.json` (350 births and 533 deaths: princes and queens of Ava and Pegu,
-  scholars of Cairo, a Zapotec king of Zaachila, bishops and conquistadors of the Spanish Indies). `--unplaced`
+  scholars of Cairo, a Zapotec king of Zaachila, bishops and conquistadors of the Spanish Indies). `--east` does the
+  same for the Middle East and East Asia (with Iran), with the same caps, written to `wd_people_east.json` (696
+  births and 859 deaths: 934 in the Middle East, 530 in East Asia and 91 in Iran; Abbasid and Mamluk scholars,
+  Byzantine princes, Ming officials, Japanese monks and samurai, Joseon scholars). The names of these lesser-known
+  people are less often in English: 235 with none are left out, and some kept are in another language or a rough
+  transliteration ("Aḥmad ibn ʻUmar almzjd"), and some places are a province or country. `--unplaced`
   lists the people of the first pass whose place of birth or death has no point, or who have none, without a place
   ('tp1ub…', 'tp1ud…'), when the date is known to the year: at most 12 births and 12 deaths a year, the best known
   first, unless another event of ours of that year or the next or last tells of the birth or death ("King
@@ -1813,6 +1818,26 @@ neither say
   (1528, 1615, 1640 to 1641, 1786, 1877), but the database follows the surviving texts, thin before 1500 and in the
   west: the number of counties measures the records as much as the disaster. Our events had 27 records of such
   disasters in China in these years.
+- The Spring and Autumn Annals, 722 to 481 BC: `tools/chunqiu.py` reads the twelve sections of the Chunqiu
+  (春秋經), the chronicle of the state of Lu, from Chinese Wikisource (the text is in the public domain; the pages
+  are read as /wiki/TITLE?action=raw, which its robots.txt allows, twelve seconds apart) and turns the entries of its
+  fixed formulas into events, in English of its own making: deaths of rulers (named by the burial the chronicle
+  records after them, "葬宋穆公", or by their personal name from a table of the rulers of the period), of the kings
+  of Zhou and of the great officers of Lu, murders of rulers, attacks, invasions, sieges, conquests and battles,
+  covenants and the meetings of three states or more, rulers and officers fleeing their state or seized, capitals
+  moved, towns walled, floods, droughts, locusts, earthquakes, landslides, fires, comets, the meteor shower of 687
+  BC, the five meteorites that fell on Song in 644 BC, and the reforms of Lu (the tax on land of 594 BC, the three
+  armies of 562 BC). 863 records ('tp1a…') of the 1,883 entries: 323 attacks and other wars, 21 battles, 140
+  deaths, 58 murders and killings, 73 covenants, 86 meetings, flights and seizures, 41 conquests and moved capitals,
+  60 disasters, 27 walled towns and 34 others. Left out: what our events of the year or the next or last already
+  tell (42: the battles of Chengpu, Bi, Yanling and Boju, the deaths of the kings of Zhou), entries of other formulas
+  (972: visits, embassies, marriages, burials, sacrifices and rites, and eclipses, which come from a catalogue of
+  all of them), and a label repeated in one year (6). Our events had about 40 of China for these 242 years. Each
+  record is put at the capital of the state it concerns (705, with the capital of its time: Jin at Xintian from 585
+  BC, Wey at Diqiu from 629 BC) or at a known battle or covenant site, and always marked approximate; names are in
+  pinyin (pypinyin, with the readings of some characters set by hand), so some will not be the forms English
+  histories use; an entry that names no subject is read as Lu's. The year is the conventional one (Duke Yin 1 = 722
+  BC); the description gives the season and month of the Zhou calendar in words, with the entry in Chinese.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

@@ -330,6 +330,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   De'er (ed.), A Compendium of Chinese Meteorological Records of the Last 3,000 Years (2004; 2nd ed. 2013): famines,
   epidemics, locusts, great floods and droughts in China, 1368-1911; `tools/reaches_china.py`, with today's county
   names in English from Wikidata (CC0).
+- **Spring and Autumn Annals (Chunqiu, 春秋經)**, the text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/春秋經 (public domain; read on 21 December 2026): events of 722-481 BC in the
+  chronicle's own entries, with English labels made by `tools/chunqiu.py` from their formulas and names in pinyin
+  by pypinyin (https://github.com/mozillazg/python-pinyin, MIT License).
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
