@@ -37,7 +37,7 @@ import dump_places as P          # noqa: E402  date_in, text_of, place_in, town_
 
 WIKI = P.WIKI
 PART_MB = 30
-YEAR_CAP = 1000        # (the published site must stay under the 1 GB GitHub Pages serves)
+YEAR_CAP = 1500        # (the published site must stay under the 1 GB GitHub Pages serves)
 Y0 = 1500
 
 # the infobox kinds that tell a person's field
