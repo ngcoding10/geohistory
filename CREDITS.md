@@ -179,6 +179,12 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   [Wikipedia dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/) (`tools/wiki_dump.py`;
   the dumps' [legal page](https://dumps.wikimedia.org/legal.html) gives the CC BY-SA 4.0 licence). Each such
   record links the revision of the article it was read from; its text stays under CC BY-SA 4.0.
+- **Infoboxes of articles on places, buildings, groups and events:** the dates English Wikipedia's infoboxes give
+  for when a theatre, stadium, museum, station, university or club opened or closed, a band was formed, a record
+  was made, a town was founded, or a battle, attack or accident happened, at the article's coordinates, with the
+  article's first sentence (`tools/dump_scan.py`, `tools/dump_places.py`), read from the same
+  [dump of 1 December 2026](https://dumps.wikimedia.org/enwiki/20261201/). Each record links the revision it was
+  read from; its text stays under CC BY-SA 4.0.
 
 ### Curated files (written for GeoHistory, `tools/curated/`)
 Written from general knowledge, conservatively, and checked by `tools/build_curated.py` and

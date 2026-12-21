@@ -1628,7 +1628,29 @@ the references left out) with the revision read, which is what
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
   'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 135,375 records from 11,618
   articles), and city_timelines.json
-  now 48,040 records from 523 timelines.
+  now 49,547 records from 533 timelines (a table cell holding a whole list, "Roman Empire – * 6 CE: … * 86: …",
+  read line by line; "1824 Oxley discovers …" with no dash read too; the timelines of Brussels, Surat and the
+  boroughs of New York City, which no "Timelines of cities in …" category holds, by name; San Antonio, Kingston,
+  Ontario, Lincoln, Nebraska and Kaliningrad at points of `tools/curated/city_points.json`, not at the towns of the same
+  name elsewhere).
+- Infobox places from the whole Wikipedia dump: `tools/dump_scan.py` reads every article of each of the dump's 71
+  data files (fetched one at a time with `tools/context/fetch_pages.py`, scanned, then deleted) and keeps those
+  whose infobox gives a date and a place (coordinates, a town, a band's origin, a record's studio), and
+  `tools/dump_places.py` makes a record of each: a theatre, a stadium, a museum, a library, a station, a
+  university, a radio station or a club opening (or being founded, built, completed) and closing; a band formed
+  in its town; an album or a song recorded at its studio's town; a town founded, settled or incorporated (an
+  infobox's "established_title1 = Incorporated (city)"); and an event of one day or a few with its own infobox (a
+  battle, an attack, a crash, a fire, a football final, a horse race), dated as the infobox dates it (a "c.",
+  a decade or a century left out; a war of several years left out). Placed at the article's coordinates (or the
+  town its infobox names, as our events place it), told with the article's first sentence and the date, citing
+  the revision read; topics from the kind of place (a stadium sport, a theatre stage, a cinema or a television
+  station screen, a museum art or science, a library books) and the words that say what it is. An article our
+  events or the other added records already tell in that year is left out, and a year takes at most 2,000 (one
+  from each place of one degree in turn, the places with the fewest of our events in that decade first), so the
+  thin places fill first. Output: `tools/curated/added/dump_places.json` (ids 'tpw…'; past 30 MB
+  `dump_places_2.json`, …): 309,324 records from 298,633 articles. With them the repository is over the
+  1 GB that GitHub Pages publishes, so `_config.yml` leaves `tools/` out of the published site (the site reads
+  nothing there; the tools and their sources stay in the repository).
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had
