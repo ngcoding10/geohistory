@@ -327,6 +327,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   nuclear explosions 1945-1998 (`tools/open_data.py`), the Meteoritical Society's meteorite landings as NASA
   publishes them, the tornado records of NOAA's Storm Prediction Center 1950-2022, and a table of world's
   fairs taken from Wikipedia's list of world expositions (CC BY-SA 4.0) (`tools/open_more.py`).
+- **Biraben's inventory of plague outbreaks**, 1347 to 1900: Jean-Noël Biraben, *Les hommes et la peste en
+  France et dans les pays européens et méditerranéens* (1975 to 1976), as digitised by Büntgen et al., *Digitizing
+  historical plague*, Clinical Infectious Diseases (2012), data by Ulf Büntgen and Christian Ginzler on EnviDat
+  (doi:10.16904/envidat.181, Open Database License with the Database Contents License), and as repaired by
+  Tristan Hotham, *The Plague Years* (Zenodo, 2026, https://doi.org/10.5281/zenodo.24136717, data tables under the
+  Open Database License 1.0): one record per outbreak episode in each town; `tools/biraben_plague.py`. Contains
+  information from the Digitizing historical plague database, which is made available under the Open Database
+  License (https://opendatacommons.org/licenses/odbl/1-0/). The records we derived from it
+  (`tools/curated/added/biraben_plague.json`, ids 'tpbp…' in `data/events/`) are shared under the same licence.
 - **Natural Earth** populated places (public domain) give the points of towns the datasets only name
   (`tools/places_ne.py`).
 

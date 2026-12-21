@@ -1679,6 +1679,19 @@ neither say
   of Pompeii and Herculaneum "destroyed" in AD 79 (the eruption is NOAA's) are left out, as are events of an item
   our events already have within a year and coronations of a king our events already crown: 483 records. The score
   is 0.4 a Wikipedia edition of the item, as for the foundings.
+- Plague, 1347 to 1900: `tools/biraben_plague.py` reads Biraben's inventory of plague outbreaks (1975 to 1976) as
+  Büntgen and colleagues digitised it (2012) and Tristan Hotham repaired it (Zenodo, 2026, ODbL 1.0): 6,848
+  town-years in 1,172 towns. It writes `biraben_plague.json` ('tpbp…'), one record per episode (a run of
+  consecutive years with plague in a town, as Hotham counts them): "Plague at Lyon" under epidemics, from the
+  episode's first year to its last, at the town, and "Black Death at Genoa" for a town's first episode when it
+  starts in 1347 to 1353 (191). The geocoding was done by name, so each town is checked against Wikidata: 37 towns
+  (64 episodes) whose name has a better known namesake far from the point ("Newcastle" put at Newcastle on Clun,
+  "Reggio" put in Piedmont) or that are regions or parishes read as villages ("Thüringen" in Vorarlberg) are left
+  out, Sarlat is moved to Sarlat-la-Canéda, and names get their accents back from the place at the point
+  ("Poznań"). Episodes our events have already (the Great Plague of London, the Black Death in Paris) are left
+  out (23): 4,288 records in 1,133 towns. The inventory records surviving documents: France holds 40% of it,
+  eastern Europe is thin and Moscow and Constantinople are absent, so the map shows where plague was written down,
+  not all of where it was. The score is 1, 2 for the Black Death.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
