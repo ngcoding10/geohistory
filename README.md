@@ -2023,10 +2023,11 @@ neither say
   卷三十七–四十三上, the realm of about 742 with later changes; the loose-rein prefectures of 卷四十三下 are not read), under
   their names, their commanderies' names (睢陽郡 is 宋州) and the earlier names the treatise gives them (本荊州: 江陵府; 唐州
   is its 泌州), and five more set by hand that were gone by then (鴻州, 穀州, 戴州, 觀州 and 仙州). The seats are the
-  Song tool's seat of the prefecture of that name where it lies in the same circuit (217), today's unit of the seat county or of the name (14), or set by hand (65: the capitals, the frontier,
-  Vietnam, the military governorships, and eight where the Song's prefecture of the name or today's unit is another
-  place, such as 振州 on Hainan and 威州 on the Yellow River); 43 prefectures of the far south and west get none, and
-  the treatise names none of them. Lists are read out as for the Song, and so are the names of the military
+  Song tool's seat of the prefecture of that name where it lies in the same circuit (217), today's unit of the seat
+  county or of the name (14), or set by hand (65: the capitals, the frontier, Vietnam, the military governorships,
+  and eight where the Song's prefecture of the name or today's unit is another place, such as 振州 on Hainan and 威州 on
+  the Yellow River); 43 prefectures of the far south and west get none, and the treatise names none of them. Lists
+  are read out as for the Song, and so are the names of the military
   governorships that join two prefectures (鄜坊, 淄青, 宣歙, 鄂岳 → two each; two characters are taken for two prefectures
   only if these lie within 300 km of each other, or 800 km inside a list that ends in 州, so 新豐 stays the county); a
   circuit or region written just before a list (河南陳、許、蔡等州) only says where the prefectures are. 385 records are put
@@ -2043,6 +2044,39 @@ neither say
   the treatise (32: 占曰…), the sentences with no place (111) or no year (3), and the places the tool does not know
   (基州, 卿州, 北永州, the Yu pass, Mount Huo, Mount Dawei). The labels, the region middles and the hand seats are ours;
   everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the Yuan History, 1260 to 1368: our events had about 430 for China in these
+  years, a third of them births and deaths, and 42 disasters (18 earthquakes, 16 records of the Song History's
+  treatise to 1279, and 8 more). `tools/yuanshi_wuxing.py` reads the treatise of the Five Elements (五行志, 卷五十–五十一) of
+  the Yuan History (元史, by Song Lian and others, 1370) from the punctuated text of Wikisource as
+  `tools/songshi_wuxing.py` reads the Song History's, with its words, rules and labels where nothing else is said
+  here. 1,677 records ('tp1z…') from 1,089 sentences, 1260 to 1368: floods (463), famines (363), locusts (205),
+  droughts (178), hail (158), earthquakes (95), crop pests (46), killing frosts (44), heavy rains that did harm (42),
+  landslides (39), epidemics (19), storms (13), great fires (4), heavy snow (4), rats that ate the crops (3) and a
+  dust storm that killed (1). The places are the routes, superior prefectures, prefectures and counties of the
+  treatise of geography (地理志, 卷五十八–六十三), under their names, the shorter forms the treatise writes (大都 for 大都路, 溧水縣 for
+  溧水州) and the earlier names it uses (太原 for 冀寧路, 平陽 for 晉寧路, 南京 for 汴梁路, 開平 for 上都路, 中都 for 大都路…). A unit's seat is
+  set by hand (69: the capitals, Karakorum, Liaodong and the steppe, and the units whose Song namesake or today's unit
+  of the name is another place, such as 南康 at Xingzi, not Nankang, and 興化 at Putian, not Xinghua in Jiangsu), else the
+  Song tool's seat of the prefecture of that name (206) or of its earlier name (31), else today's unit of the seat
+  county or of the name near the unit's parent (161), else the seat of the route it is under (62, which the records
+  say); 124 units get none, nearly all of them chieftaincies of the south-west or units of the steppe. A county is at
+  today's county of the name near its unit, or else at its unit's seat, which the record says. Lists are read out as
+  for the Song; a unit named before its counties (汴梁之祥符、原武…七縣; 東平須城; 鄭之滎陽、汜水) or a region named before a list
+  (江西江、撫、袁、瑞) says where they are, the unit of a name nearest the list's others is taken (平江 among 杭州、鎮江: 平江路, not
+  Hunan's 平江州), and a part far from all the others is left out (3, and 3 units far from the unit named before them,
+  and 6 counties far from the sentence's first place); of two units of a name the higher is taken when nothing else
+  tells (a route before a prefecture; 通州 is Dadu's, 太平路 Dangtu's, 開州 Daming's). 1,124 records are put at a unit's seat
+  (6 of them at the seat of the route it was under), 470 at a county (85 at its unit's seat), 54 at the middle of a
+  region (山東 6, 陝西 5, 河南 4…), 23 at the capital, Dadu (京師 16, 京畿 5, and 2 earthquakes told without a place), and 6 at
+  landmarks (白茅口, where the Yellow River broke through in 1343, the Liupan mountains, the hunting palace of Liulin,
+  Tianquan and Jiming mountain). The records follow the treatise, which tells most of the 1320s (395 records) and
+  little before 1290 (180). What our events already tell is left out (19 records: the earthquakes of 1289, 1290, 1291,
+  1303, 1305, 1314, 1327, 1337, 1347, 1351, 1352 and 1368). Left out on purpose: the omens that are not disasters and
+  the sentences that tell no harm (119), the comments of the treatise (2), and the sentences with no place we can tell
+  (28: the famines of the Mongol appanages, 塔察兒部, 水達達部…, the rivers told alone, 沁水溢, 漳水溢, 涇水溢, Goryeo's drought…).
+  Slips of the text are kept as written and put at the unit the text names (東昌封丘: "Fengqiu county in Dongchang";
+  輝州龍山縣, likely 大寧路's 惠州, is put at Huixian). The labels, the region middles and the hand seats are ours; everything
+  is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

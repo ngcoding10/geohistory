@@ -376,13 +376,19 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   China, with English labels made by `tools/xintangshu_wuxing.py` as for the Song History, and the prefectures,
   commanderies and counties of the treatise of geography, put at the Song History's seats or at today's units of
   China from Wikidata (CC0).
+- **The Yuan History (元史), the treatise of the Five Elements and the treatise of geography** (五行志 卷五十–五十一,
+  地理志 卷五十八–六十三), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/元史_(維基文庫點校本) (public domain; read on 21 December 2026): disasters of 1260-1368
+  in China, with English labels made by `tools/yuanshi_wuxing.py` as for the Song History, and the routes,
+  prefectures and counties of the treatise of geography, put at the Song History's seats or at today's units of
+  China from Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and
   the Veritable Records of the Joseon Dynasty; and the Mandarin readings (kMandarin) and traditional forms
   (kTraditionalVariant), from which `tools/songshi_wuxing.py` gives the names of the Song History in pinyin (and
-  `tools/xintangshu_wuxing.py` those of the New Tang History) and reads the volumes of its treatise that Wikisource
-  gives in simplified characters.
+  `tools/xintangshu_wuxing.py` and `tools/yuanshi_wuxing.py` those of the New Tang History and the Yuan History) and
+  reads the volumes of its treatise that Wikisource gives in simplified characters.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
