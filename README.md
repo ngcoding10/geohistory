@@ -1544,6 +1544,18 @@ neither say
   where our events already have an earthquake (tsunami, eruption) of that year, and day where both give one, within
   about 300 km (150 km for an eruption), and so are three rows whose point lies on land far outside the country they
   name (Rome and Lake Vico placed on Crete). Dates before AD 1 without a month are shown as approximate.
+- European earthquakes of 1000 to 1899: `tools/epica_quakes.py` (run with `python3 -I`) reads the spreadsheet of
+  EPICA, the European PreInstrumental earthquake CAtalogue (Rovida and Antonucci, INGV, version 1.1, CC BY 4.0;
+  5,703 earthquakes of Mw 4 or more in Europe, western Turkey and the seas around them), takes the 706 that were
+  heavily damaging or worse at the epicentre (intensity 8 or more) or reached Mw 6.0, and writes `epica_quakes.json`
+  ('tp2k…'): 371 records at the epicentre, with the date, Mw, the epicentral intensity in the scale's words and the
+  number of places the estimate rests on, linking the earthquake's page on the AHEAD portal. The catalogue's area
+  names are put into English ("Calabria meridionale": southern Calabria; "Reatino": the country around Rieti;
+  "V af Heklu": west of Hekla; "Redestos": Rodosto (Tekirdağ)), the name it gives quoted in the text. The deep earthquakes under the bend of the
+  Carpathians, which EPICA leaves unnamed, are put at Vrancea (25), and 25 others with no name, or only a region's
+  code, are named by their country. The country is the one the place lies in where the point falls in another's
+  outline (Corfu off Albania, Kos off Turkey). Left out: 333 our events already have (an earthquake of that year,
+  and day where both give one, within 300 km; nearly all are NOAA's) and two second shocks of one day within 50 km.
 - Ancient Olympic Games: `tools/ancient_olympics.py` (run with `python3 -I`) reads Wikipedia's "List of ancient
   Olympic victors" (REST HTML, fetched with `tools/context/fetch_pages.py`) and writes `ancient_olympics.json`
   ('tp1o…'): one record for each Olympiad the list names a victor of, 776 BC to AD 385 (271 Games, 1,004 victors),
@@ -1574,7 +1586,7 @@ neither say
   centuries typed as years), items our events already have (by Wikidata item, by English Wikipedia title within ten
   years, or by name within five), and a second item of one name and year. At most 50 inceptions a year (12 in one of
   today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first:
-  18,475 and 8,809 records. A building whose name many towns share (a church named for its saint, "Stadtkirche",
+  18,474 and 8,809 records. A building whose name many towns share (a church named for its saint, "Stadtkirche",
   "Kloster") gets its town in brackets: "Marienkirche (Lödla) first mentioned in writing". The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
   bots wrote stubs of most villages of Central and Eastern Europe in a score of wikis (a Slovak village on 25
@@ -1638,7 +1650,7 @@ neither say
   pass, `tools/fetch_events.py`, starts at 3), classes them with the event pass's own roots and keeps battles, wars,
   revolts, massacres, treaties, councils and synods, diets and other political events, epidemics and disasters, with
   the details the event pass gives (participants, the war it is part of, the place). Of 4,678 candidates, 2,849
-  were already in our events; 797 are written to `wd_early_events.json` ('tp1e…'): 260 battles and sieges, 211
+  were already in our events; 796 are written to `wd_early_events.json` ('tp1e…'): 259 battles and sieges, 211
   political events (the Cortes of Aragon and Catalonia, the Polish Sejm, Swedish Riksdag and imperial diets), 90
   councils and synods, 56 treaties, 58 wars, 50 massacres. A name in another language has its head word put in
   English where the rest is a plain proper name ("Bataille de Montlhéry" -> "Battle of Montlhéry", "Premier concile
@@ -1670,7 +1682,9 @@ neither say
   (Quebec) are left out, as are khans that
   Wikidata files as governors, a person's second term in one office and terms our events already have (the same
   person or name becoming something within a year); one term that Wikidata gives under two titles ("Patriarch of
-  Aquileia" and "Patriarch of Patriarchate of Aquileia") is told once, under the office's own. At most 30 a year, the best known first, and 10 in one of
+  Aquileia" and "Patriarch of Patriarchate of Aquileia") is told once, under the office's own. A name's
+  disambiguation ("Rudolph, Count of Montfort-Feldkirch (d.1334)", "Vicente (obispo de Huesca)") is left off, and
+  French ordinals are put in English ("Jean Ier" -> "Jean I"). At most 30 a year, the best known first, and 10 in one of
   today's countries: 10,598 records (9,888 church offices, 710 civic), mostly of the 13th to 16th centuries, from
   Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
   the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
@@ -1716,7 +1730,7 @@ neither say
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
   422). The Wikidata passes above take them with `--modern`, under the same rules and caps unless said here, and the
   records count the city timelines and "YEAR in COUNTRY" articles as ours (an event they already name is left out):
-  `wd_early.py --modern` writes `wd_modern_built.json` ('tp2b…': 9,744 buildings, towns, districts and
+  `wd_early.py --modern` writes `wd_modern_built.json` ('tp2b…': 9,741 buildings, towns, districts and
   organisations, "Amalienborg built", "Piscataway founded", "Arkhangelsk Governorate established", and the villages
   of Ukraine, Russia and Romania "first recorded" as the steppe and Siberia were settled), `wd_modern_mentions.json`
   ('tp2m…': 2,591 first written mentions, most of them villages of Russia and Bohemia) and `wd_modern_ends.json`
@@ -1732,7 +1746,19 @@ neither say
   2 or more editions whose place is outside Europe, at most 24 births and 24 deaths a year and 8 in one country, the
   best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,804 births and 4,348 deaths: daimyo
   and scholars of Edo Japan, Qing officials and princes, Mughal commanders and poets, Ottoman and Safavid figures,
-  the people of the Spanish and Portuguese Americas, New France and the English colonies).
+  the people of the Spanish and Portuguese Americas, New France and the English colonies). `wd_offices.py --modern`
+  takes the terms of office that start in 1600 to 1799 at a see or seat outside Europe (Europe had 7,824 of the
+  9,173 with a place; Istanbul is counted with Turkey, and Russia east of the Urals as Asia) and writes
+  `wd_modern_offices.json` ('tp2r…': 1,192 records, 674 civic and 518 of the church): the Ottoman governors of Egypt
+  at Cairo (99), the Mayors of New York City, the Governors of Bombay, Jamaica, New France and the Philippines, the
+  colonial and state governors of the English colonies, the archbishops and bishops of the Spanish and Portuguese
+  Indies, Goa and Manila, the Coptic popes and the patriarchs of the Eastern churches. Seats that moved are placed
+  by year (the Governors of Virginia at Jamestown, at Williamsburg from 1699 and at Richmond from 1780; the
+  Governors-General of India at Calcutta from 1773; the Maronite patriarchs at Qannoubine), titles that Wikidata
+  gives in a later form are put in the form of the time ("Archbishop of Singapore" -> "Bishop of Malacca",
+  "Bishop of Ayacucho" -> "Bishop of Huamanga"), and offices that were then only a title or that Wikidata files
+  wrongly (the Latin patriarchs of Constantinople and Antioch, a viceroyalty of the Caucasus) are left out. Wikidata
+  files the khans of Bukhara and the kings of Champasak as governors; they are told as khans and kings.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
@@ -1809,13 +1835,17 @@ the references left out) with the revision read, which is what
   It also reads the countries' own timelines ("Timeline of Sri Lankan history", "Timeline of Kenya": the list
   NATIONAL in the tool names each and its land): each line that begins with its year, as a city's timeline is
   read, placed the same way (the timelines of Korea, Ireland, Tibet, Catalonia and Yugoslavia only at a town).
+  The timelines of a part of a country are read so too, a line with no town at the part's own point: the
+  states of the United States ("Timeline of Colorado history", "Timeline of women's suffrage in Iowa") and
+  the list REGIONAL (Quebec, Ontario, Kerala, Assam, Sussex, Cornwall, County Durham, Galicia, …); and the
+  history of the United States by period, LGBTQ history by country and a few empires as the country's.
   And a country's year of one topic ("1985 in British television", "2003 in Japanese music", "1990 in Brazilian
   football"), its records tagged with that topic (a line of "Debuts" or "Albums released" told with its section:
   "Debuts, BBC1: Grange Hill (1978–2008)."), at most 600 a year besides the cap of the others:
   a year takes at most 1,500 of these (the articles of the year in turn, lines at a town first), so that a
   recent year's file of events stays quick to load. Output: `tools/curated/added/country_years.json` (ids
-  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 133,855 records from 11,623
-  articles, 12,745 of them from 81 national timelines and 32,977 from the topic years), and city_timelines.json
+  'tpcy…', and past 30 MB `country_years_2.json`, `country_years_3.json`; 137,720 records from 11,672
+  articles), and city_timelines.json
   now 48,040 records from 523 timelines.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;

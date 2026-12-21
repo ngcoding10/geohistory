@@ -17,6 +17,7 @@ Wikidata has some 35,000 such terms. This pass asks Wikidata for them:
      else its own point (P625) when it is a diocese, a religious house or a settlement; and the English names.
 
     python3 tools/wd_offices.py [--fetch] [--data data]
+    python3 tools/wd_offices.py --modern [--fetch] [--data data]
 
 Writes tools/curated/added/wd_offices.json ('tp1r…'): "X becomes Bishop of Y" (religion) or "X becomes Lord Mayor
 of London" (politics), in the year the term starts (a date known only to the decade is shown as "c."; one known
@@ -25,6 +26,12 @@ the same name, becoming something within a year) is left out, and so is a person
 at most 30 a year, the best known first, and 10 in one of today's countries. The score is a fifth of the person's
 Wikipedia editions (a birth or a death scores a third): an office is less news than the person, and a pope's
 earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
+
+--modern does the same for the terms that start from 1600 to 1800 at a place outside Europe (the colonial governors
+of the Americas, Africa and Asia, the Ottoman governors of Egypt and the Levant, the bishops of New Spain, Peru and
+the Philippines, the patriarchs of the East), where our events of those years are thinnest, and writes
+wd_modern_offices.json ('tp2r…'). Europe's terms of those years (Swedish county governors, English lords
+lieutenant, Catholic bishops) are left out.
 """
 import collections
 import json
@@ -37,9 +44,23 @@ from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_offices_raw.json')
 OUT = 'wd_offices.json'
+PREFIX = 'tp1r'
 CAP_YEAR = 30
 CAP_COUNTRY = 10
-BEFORE = '1600-01-01T00:00:00Z'
+AFTER, BEFORE = None, '1600-01-01T00:00:00Z'
+MODERN = '--modern' in sys.argv
+if MODERN:
+    RAW = os.path.join(CACHE, 'wd_offices_modern_raw.json')
+    OUT = 'wd_modern_offices.json'
+    PREFIX = 'tp2r'
+    AFTER, BEFORE = '1600-01-01T00:00:00Z', '1800-01-01T00:00:00Z'
+EUROPE = set('AL AD AT BY BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT LV LI LT LU MT MD MC ME NL MK NO PL PT RO '
+             'RU SM RS SK SI ES SE CH UA GB VA XK FO GI IM JE GG AX SJ'.split())
+
+
+def in_time(var):
+    """The SPARQL filter on a term's start."""
+    return f'?{var} < "{BEFORE}"^^xsd:dateTime' + (f' && ?{var} >= "{AFTER}"^^xsd:dateTime' if AFTER else '')
 
 CHURCH = {'Q29182': 'Bishop', 'Q49476': 'Archbishop', 'Q171692': 'Patriarch', 'Q103163': 'Abbot', 'Q1646408': 'Abbess'}
 CIVIC = {'Q30185': 'Mayor', 'Q132050': 'Governor', 'Q258045': 'Captain Regent', 'Q7495002': 'Sheriff'}
@@ -47,6 +68,15 @@ CIVIC = {'Q30185': 'Mayor', 'Q132050': 'Governor', 'Q258045': 'Captain Regent', 
 NOT_HELD = {'Q948657', 'Q50362553', 'Q75178', 'Q4010330', 'Q1993358', 'Q19546'}
 NOT_HELD_LABEL = re.compile(r'titular|auxiliary|coadjutor|\belect\b|administrator|emerit|vicar|suffragan|'
                             r'\bdean\b|chapter|canon|archdeacon|chorbishop|cardinal|nuncio|legate|inquisitor', re.I)
+# a name's disambiguation ("Azmzâde Abdullah Pasha (died 1809)", "Pedro (obispo de Huesca)") is not part of it, and
+# a few names are labels in another language
+DISAMBIG = re.compile(r'\s*\((?:[^()]*\b(?:d\.|died|born|b\.|fl\.|bishop|archbishop|abbot|abbess|abbesse|obispo|'
+                      r'piiskop)[^()]*|[^()]*\d{3,4}[^()]*|\?[^()]*)\)', re.I)
+NAME_FIX = {'Muhàmmad': 'Muhammad', 'Abdulmoʻminxon (Ashtarxoniy)': 'Abdul Mumin Khan', 'Fozilbiy': 'Fazil Bi',
+            ' de Constantinople': ' of Constantinople', " d'Antioche": ' of Antioch', ' de Jérusalem': ' of Jerusalem',
+            ' de Sourmari': ' of Surmari', ' von Tokat': ' of Tokat', 'Cavero von Toledo': 'Cavero de Toledo',
+            'Cyrille ': 'Cyril ', 'Abrame ': 'Abraham '}
+FRENCH_NUMBER = re.compile(r'\b([IVX]+)(?:er|e)\b')     # "Daniel Ier" -> "Daniel I"
 # a place of its own: a diocese, a religious house or a settlement (the point of a province is its middle)
 OWN_POINT = ['Q665487', 'Q2288631', 'Q44613', 'Q160742', 'Q16970', 'Q486972', 'Q1549591', 'Q515', 'Q3957']
 
@@ -81,11 +111,97 @@ DROP_TITLES = {'Primate of Poland', 'Syriac Patriarch of Antioch', 'Archbishop o
 LOC_NAMES = {'Coop of Brussels': 'Brussels', 'Toledo city': 'Toledo', 'Zamora city': 'Zamora'}
 # khans that Wikidata files as governors
 NOT_GOVERNOR = re.compile(r'^Governor of (the )?(Golden Horde|Chagatai Khanate|Ilkhanate|Karakhanid Khanate)$')
+if MODERN:
+    # the same seats until 1800; New France's governors sat at Quebec, the Philippines' at Manila, Rio de la
+    # Plata's at Asuncion and, from the division of 1617, at Buenos Aires; and the rulers filed as governors
+    SEAT_YEARS = {t: [(1800 if u == 1600 else u, l_, p_) for u, l_, p_ in v] for t, v in SEAT_YEARS.items()}
+    SEAT_YEARS['Governor of New France'] = [(1800, 'Quebec City', (-71.208, 46.814))]
+    SEAT_YEARS['Governor-General of the Philippines'] = [(1800, 'Manila', (120.977, 14.596))]
+    SEAT_YEARS['Governor of Rio de la Plata'] = [(1617, 'Asunción', (-57.636, -25.282)),
+                                                 (1800, 'Buenos Aires', (-58.382, -34.604))]
+    DROP_TITLES = DROP_TITLES - {'Governor-General of the Philippines', 'Governor of Rio de la Plata'}
+    NOT_GOVERNOR = re.compile(r'^(Governor of (the )?.*\b(Golden Horde|Khanate|Horde|Ilkhanate)\b.*|Khan\b.*)$')
+    # titles of those years: sees Wikidata names by their rank or name of today (Olinda became an archdiocese in
+    # 1910, Malacca's bishops are filed under Singapore), rulers filed as governors, and titles made from a
+    # jurisdiction's name
+    MODERN_TITLE = {
+        'Archbishop of Singapore': 'Bishop of Malacca', 'Archbishop of Tehran–Isfahan': 'Bishop of Isfahan',
+        'Archbishop of Nanking': 'Bishop of Nanking', 'Metropolitan Archbishop of Manila': 'Archbishop of Manila',
+        'Archbishop of Olinda e Recife': 'Bishop of Olinda', 'Archbishop of Belém do Pará': 'Bishop of Belém do Pará',
+        'Archbishop of São Paulo': 'Bishop of São Paulo', 'Archbishop of Caceres': 'Bishop of Nueva Cáceres',
+        'Bishop of New Caceres': 'Bishop of Nueva Cáceres', 'Archbishop of Concepción': 'Bishop of Concepción',
+        'Bishop of Concepción, Chile': 'Bishop of Concepción', 'Archbishop of Yucatán': 'Bishop of Yucatán',
+        'Archbishop of Panamá': 'Bishop of Panamá', 'Archbishop of Asunción': 'Bishop of Asunción',
+        'Bishop of Santísima Asunción': 'Bishop of Asunción', 'Bishop of Paraguay and Río de la Plata': 'Bishop of Asunción',
+        'Archbishop of Nueva Segovia': 'Bishop of Nueva Segovia', 'Archbishop of Quebec': 'Bishop of Quebec',
+        'Archbishop of Popayán': 'Bishop of Popayán', 'Archbishop of Ayacucho': 'Bishop of Huamanga',
+        'Archbishop of Córdoba': 'Bishop of Córdoba', 'Archbishop of Antequera, Oaxaca': 'Bishop of Antequera, Oaxaca',
+        'Bishop of Apostolic Prefecture of the United States': 'Prefect Apostolic of the United States',
+        'Governor of Bukhara': 'Khan of Bukhara', 'Governor of Kingdom of Champasak': 'King of Champasak',
+        'Governor of California': 'Governor of the Californias', 'Governor of Kingdom of Kartli': 'Governor of Kartli'}
+    MODERN_DROP = {
+        'Governor-General of the Caucasus Viceroyalty',     # its seat was Yekaterinograd, in Russia
+        'Bishop of Angra', 'Bishop of Funchal',             # the Azores and Madeira, Portugal
+        'Patriarch of Latin Patriarchate of Constantinople', 'Patriarch of Latin Patriarchate of Antioch',
+        'Patriarch of Jerusalem',                           # the Latin patriarchs, then titular
+        'Bishop of Patriarchal Exarchate of Jerusalem', 'Archbishop of Apostolic Vicariate of Aleppo',
+        'Governor of Provincia de Nueva España', "Mayor of M'banza-Kongo"}
+    KEEP = 'KEEP'      # the place found as usual
+    SEAT_YEARS.update({
+        'Bishop of Malacca': [(1641, 'Malacca', (102.249, 2.196)), (1800, None, None)],   # Dutch from 1641
+        'Governor of Jamaica': [(1800, 'Spanish Town', (-76.956, 17.991))],
+        'Deputy Governor of Jamaica': [(1800, 'Spanish Town', (-76.956, 17.991))],
+        'Governor of Bermuda': [(1800, "St. George's", (-64.677, 32.381))],
+        'Colonial governor of Virginia': [(1699, 'Jamestown', (-76.78, 37.21)),
+                                          (1800, 'Williamsburg', (-76.707, 37.271))],
+        'Governor of Virginia': [(1780, 'Williamsburg', (-76.707, 37.271)), (1800, 'Richmond', (-77.436, 37.541))],
+        'Governor of North Carolina': [(1794, 'New Bern', (-77.044, 35.108)), (1800, 'Raleigh', (-78.639, 35.78))],
+        'Governor of South Carolina': [(1790, 'Charleston', (-79.931, 32.776)), (1800, 'Columbia', (-81.035, 34.0))],
+        'Governor of Georgia': [(1783, 'Savannah', (-81.091, 32.081)), (1796, 'Augusta', (-81.975, 33.471)),
+                                (1800, 'Louisville', (-82.411, 33.001))],
+        'Governor of Pennsylvania': [(1799, 'Philadelphia', (-75.164, 39.953)), (1800, 'Lancaster', (-76.306, 40.038))],
+        'Governor of New York': [(1797, 'New York City', (-74.006, 40.713)), (1800, 'Albany', (-73.756, 42.653))],
+        'Governor of New Jersey': [(1790, 'Burlington', (-74.865, 40.071)), (1800, 'Trenton', (-74.764, 40.217))],
+        'Governor of Delaware': [(1777, 'New Castle', (-75.566, 39.662)), (1800, 'Dover', (-75.524, 39.158))],
+        'Colonial Governor of Maryland': [(1695, "St. Mary's City", (-76.422, 38.187)),
+                                          (1800, 'Annapolis', (-76.492, 38.978))],
+        'Governor of Maryland': [(1695, "St. Mary's City", (-76.422, 38.187)), (1800, 'Annapolis', (-76.492, 38.978))],
+        'Governor of the Californias': [(1777, 'Loreto', (-111.343, 26.012)), (1800, 'Monterey', (-121.894, 36.6))],
+        'Governor-General of India': [(1773, None, None), (1800, 'Calcutta', (88.363, 22.573))],
+        'Governor of the Dutch Gold Coast': [(1637, KEEP, None), (1800, 'Elmina', (-1.348, 5.083))],
+        'Bishop of the Tucumán': [(1699, KEEP, None), (1800, 'Córdoba', (-64.183, -31.417))],
+        'Bishop of Puerto Rico': [(1800, 'San Juan', (-66.105, 18.466))],
+        'Bishop of Santiago de Cabo Verde': [(1800, 'Ribeira Grande', (-23.605, 14.915))],
+        'Bishop of South Carolina': [(1800, 'Charleston', (-79.931, 32.776))],
+        'Beylerbey of Sidon': [(1775, 'Sidon', (35.371, 33.561)), (1800, 'Acre', (35.07, 32.927))],
+        'Armenian Catholic Patriarch of Cilicia': [(1800, 'Bzommar', (35.669, 33.979))],
+        'Armenian Patriarch of Constantinople': [(1800, 'Constantinople', (28.976, 41.012))],
+        'Maronite Patriarch of Antioch': [(1800, 'Qannoubine', (35.984, 34.25))],
+        'Chaldean Catholic Patriarch of Babylon': [(1800, 'Diyarbakır', (40.218, 37.914))]})
+    LOC_NAMES = {**LOC_NAMES, 'Diocese of Cochin': 'Cochin', 'Roman Catholic Archdiocese of Nanking': 'Nanjing',
+                 'Archdiocese of Nueva Segovia': 'Nueva Segovia', 'Portuguese Ceuta': 'Ceuta',
+                 'Séminaire de Québec': 'Quebec City'}
 
 
 def statements_count():
+    if MODERN:      # all offices at once times out: the offices of each root, a century at a time
+        out = collections.Counter()
+        for root in list(CHURCH) + list(CIVIC):
+            for a in (1600, 1700):
+                for r in sparql(f'''SELECT ?pos (COUNT(?st) AS ?n) WHERE {{
+  ?pos (wdt:P31|wdt:P279)/wdt:P279* wd:{root} .
+  ?st ps:P39 ?pos ; pq:P580 ?s . FILTER(?s >= "{a}-01-01T00:00:00Z"^^xsd:dateTime &&
+  ?s < "{a + 100}-01-01T00:00:00Z"^^xsd:dateTime) }} GROUP BY ?pos'''):
+                    out[qid(r['pos'])] += int(r['n'])
+                log(f'  {root} {a}s: {len(out)} offices so far')
+        for root in list(CHURCH) + list(CIVIC):      # the roots themselves ("mayor" held of a town)
+            for r in sparql(f'''SELECT (COUNT(?st) AS ?n) WHERE {{ ?st ps:P39 wd:{root} ; pq:P580 ?s .
+  FILTER({in_time('s')}) }}'''):
+                if int(r['n']):
+                    out[root] = int(r['n'])
+        return dict(out)
     rows = sparql(f'''SELECT ?pos (COUNT(?st) AS ?n) WHERE {{
-  ?st ps:P39 ?pos ; pq:P580 ?s . FILTER(?s < "{BEFORE}"^^xsd:dateTime) }} GROUP BY ?pos''')
+  ?st ps:P39 ?pos ; pq:P580 ?s . FILTER({in_time('s')}) }} GROUP BY ?pos''')
     return {qid(r['pos']): int(r['n']) for r in rows}
 
 
@@ -129,7 +245,7 @@ def statements(positions, counts):
         q = f'''SELECT ?person ?pos ?s ?sp ?sc ?e ?ep ?j708 ?j642 ?j1001 ?sl WHERE {{ VALUES ?pos {{ {v} }}
   ?st ps:P39 ?pos . ?person p:P39 ?st . ?person wdt:P31 wd:Q5 .
   ?st pqv:P580 [ wikibase:timeValue ?s; wikibase:timePrecision ?sp; wikibase:timeCalendarModel ?sc ] .
-  FILTER(?s < "{BEFORE}"^^xsd:dateTime)
+  FILTER({in_time('s')})
   ?st wikibase:rank ?rk . FILTER(?rk != wikibase:DeprecatedRank)
   OPTIONAL {{ ?st pqv:P582 [ wikibase:timeValue ?e; wikibase:timePrecision ?ep ] }}
   OPTIONAL {{ ?st pq:P708 ?j708 }} OPTIONAL {{ ?st pq:P642 ?j642 }} OPTIONAL {{ ?st pq:P1001 ?j1001 }}
@@ -292,7 +408,7 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith('tp1r') or ' becomes ' not in e['l']:
+            if e['i'].startswith(PREFIX) or ' becomes ' not in e['l']:
                 continue
             for q in re.findall(r'Q\d+', e['i']):
                 by_q.add((q, e['y']))
@@ -306,7 +422,7 @@ def main():
     fetch = '--fetch' in sys.argv
     if fetch or 'counts' not in raw:
         raw['counts'] = statements_count()
-        log(f'{len(raw["counts"])} offices with a term before 1600')
+        log(f'{len(raw["counts"])} offices with a term in the years')
     if fetch or 'roots' not in raw:
         raw['roots'] = classify(raw['counts'])
         log(f'{len(raw["roots"])} of them of the church or of a city')
@@ -414,6 +530,11 @@ def main():
             stats['no see, or not the office'] += 1
             continue
         title = re.sub(r'\s+', ' ', title).strip()
+        if MODERN:
+            title = MODERN_TITLE.get(title, title)
+            if title in MODERN_DROP:
+                stats['no see, or not the office'] += 1
+                continue
         pending.append((person, pos, root, title, dt, e, ep, sc, opts, jur, sl, bool(own_opts)))
     need = {seat_of(p[3]) for p in pending} - set(raw.get('seats', {}))
     if need:
@@ -424,6 +545,8 @@ def main():
     for person, pos, root, title, dt, e, ep, sc, opts, jur, sl, own in pending:
         if title in SEAT_YEARS:
             pt, loc = next(((p_, l_) for until, l_, p_ in SEAT_YEARS[title] if dt[0] < until), (None, None))
+            if MODERN and loc == KEEP:
+                pt, loc = place(title, opts, root in CIVIC)
             if not pt:
                 stats['a title only, then'] += 1
                 continue
@@ -442,9 +565,19 @@ def main():
     for person, pos, root, title, (y, m, d, approx), end, (lo, la), loc, jur, sl, own in cand:
         r = names.get(person) or {}
         name = (r.get('label') or (re.sub(r' \([^)]*\)$', '', r['enwiki']) if r.get('enwiki') else '') or '').strip()
+        for a, b in NAME_FIX.items():
+            name = name.replace(a, b)
+        name = FRENCH_NUMBER.sub(r'\1', DISAMBIG.sub('', name)).strip()
         if not name or re.fullmatch(r'Q\d+', name):
             stats['no English name'] += 1
             continue
+        if MODERN:
+            mc0 = modern.near(lo, la)
+            # Siberia is Asia: Russia east of the Urals (Tobolsk, Irkutsk) is kept
+            if (mc0 in EUROPE and not (mc0 == 'RU' and lo >= 60)) or \
+                    (mc0 is None and -25 <= lo <= 45 and 34 <= la <= 72):
+                stats['in Europe'] += 1
+                continue
         if (person, title.lower()) in seen:
             stats['second term'] += 1
             continue
@@ -470,7 +603,7 @@ def main():
         per_y[y] += 1
         per_yc[(y, mc)] += 1
         first.setdefault((person, jur), y)
-        ev = {'i': f'tp1r{person[1:]}x{jur[1:]}' + (f'x{pos[1:]}' if again else ''), 'l': f'{name} becomes {title}', 'y': y,
+        ev = {'i': f'{PREFIX}{person[1:]}x{jur[1:]}' + (f'x{pos[1:]}' if again else ''), 'l': f'{name} becomes {title}', 'y': y,
               't': 'religion' if root in CHURCH else 'politics', 's': max(1, sl // 5),
               'src': f'https://www.wikidata.org/wiki/{person}', 'srcn': 'Wikidata', 'ds': 'CC0', 'lo': lo, 'la': la}
         if m:

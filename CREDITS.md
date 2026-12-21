@@ -121,7 +121,8 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   bishops, abbots and city offices before 1600 by `tools/wd_offices.py`, marriages before 1600 by
   `tools/wd_marriages.py`, coronations, fires, sieges and other significant events of places before 1600 by
   `tools/wd_place_events.py`; the same for 1600 to 1800 with `--modern`, and with it births and deaths of 1600 to
-  1800 outside Europe by `tools/wd_people_early.py`)
+  1800 and church and city offices of 1600 to 1800 outside Europe by `tools/wd_people_early.py` and
+  `tools/wd_offices.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons
@@ -295,6 +296,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   (doi:10.7289/V5TD9V7K), NCEI/WDS Global Historical Tsunami Database (doi:10.7289/V5PN93H7) and NCEI/WDS Global
   Significant Volcanic Eruptions Database (doi:10.7289/V5JW8BSH), NOAA National Centers for Environmental
   Information: earthquakes from 2150 BC, tsunamis and volcanic eruptions from 4360 BC; `tools/open_ncei.py`.
+- **EPICA**, European PreInstrumental earthquake CAtalogue, version 1.1: Rovida A., Antonucci A. (2021),
+  Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/epica.1.1 (Creative Commons
+  Attribution 4.0); described in Rovida A., Antonucci A., Locati M. (2022), Earth System Science Data 14,
+  5213-5231, https://doi.org/10.5194/essd-14-5213-2022: damaging European earthquakes of 1000 to 1899;
+  `tools/epica_quakes.py`.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

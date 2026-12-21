@@ -16,6 +16,11 @@ and it is not in a section of births, deaths, office-holders (incumbents, govern
 A line of a country's timeline goes in when it begins with its year ("1957 – March – Ghana becomes independent",
 a table row of year and event) or stands under a line of its year alone, as tools/city_timelines.py reads a city's
 timeline (four words at least; the month and day when it gives them; not in a section of legends or myths).
+Timelines of a part of a country (a state of the United States: "Timeline of Michigan history", "Timeline of
+women's suffrage in Iowa"; and REGIONAL: Quebec, Kerala, Sussex, …) are read in the same way, a line with no town
+at the part's own point (or left out where we have none), its label naming the part. The timelines of the
+history of the United States by period, of LGBTQ history in a country, and of some empires (NATIONAL) are read
+as the country's.
 A country's year of one topic ("1985 in British television", "2003 in Japanese music", "1990 in Brazilian
 football": the lists ADJ and TOPIC) is read as a "YEAR in COUNTRY" article, its records tagged with the topic (a
 football year's lines only at a place they name); a line of a section that lists works or channels ("Debuts" /
@@ -122,7 +127,38 @@ NATIONAL = {
     'Timeline of Thai history': 'Thailand', 'Timeline of the history of North Macedonia': 'North Macedonia',
     'Timeline of Tibetan history': 'Tibet', 'Timeline of Tongan history': 'Tonga',
     'Timeline of Vietnamese history': 'Vietnam', 'Timeline of Welsh history': 'Wales',
-    'Timeline of Yemeni history': 'Yemen', 'Timeline of Yugoslavia': 'Yugoslavia'}
+    'Timeline of Yemeni history': 'Yemen', 'Timeline of Yugoslavia': 'Yugoslavia',
+    'Timeline of the Ethiopian Empire': 'Ethiopia', 'Timeline of the German Empire': 'Germany',
+    'Timeline of the Sasanian Empire': 'Iran', 'Timeline of the Ottoman Empire': 'Turkey',
+    'Timeline of Ottoman Syria history': 'Syria', 'Timeline of Hispania': 'Spain', 'Timeline of Greenland': 'Greenland',
+    'Timeline of New Zealand': 'New Zealand', 'Timeline of the Thirteen Colonies': 'the United States',
+    'Timeline of pre–United States history': 'the United States'}
+# "Timeline of the history of the United States (1790–1819)" and the like, and "Timeline of LGBTQ history in Kenya":
+# the land is the country's
+NATIONAL_RX = re.compile(r'^Timeline of (?:the history of (?P<us>the United States) \(.+\)|LGBTQ history in (?P<c>.+))$')
+# a part of a country, its timeline read as a country's is, its lines with no town at the part's own point:
+# a state of the United States ("Timeline of Michigan history", "Timeline of women's suffrage in Iowa"; only
+# "Timeline of Washington (state) history" for that state), and these (not "Timeline of Bihar": lines at odds with
+# its own other lines, as "House of Windsor is made the new Imperial Royal Family" in 1877)
+REGIONAL = {'Timeline of Quebec history': ('Quebec', 'Canada'), 'Timeline of Alberta history': ('Alberta', 'Canada'),
+            'Timeline of Ontario history': ('Ontario', 'Canada'), 'Timeline of Manitoba history': ('Manitoba', 'Canada'),
+            'Timeline of Maharashtra history': ('Maharashtra', 'India'), 'Timeline of Karnataka': ('Karnataka', 'India'),
+            'Timeline of Kerala': ('Kerala', 'India'),
+            'Timeline of history of Assam': ('Assam', 'India'), 'Timeline of Sussex history': ('Sussex', 'England'),
+            'Timeline of Somerset history': ('Somerset', 'England'),
+            'Timeline of County Durham': ('County Durham', 'England'),
+            'Timeline of Cornish history': ('Cornwall', 'England'), 'Timeline of Galician history': ('Galicia', 'Spain')}
+US_STATE_TL = re.compile(r"^Timeline of (?:women's suffrage in )?(?P<s>.+?)(?: \(state\))?(?: history)?$")
+
+
+def regional(title, G):
+    """(the part, its land) of a timeline of a part of a country, or None."""
+    if title in REGIONAL:
+        return REGIONAL[title]
+    m = US_STATE_TL.match(title)
+    if m and m.group('s') in G[3] and (m.group('s') != 'Washington' or '(state)' in title):
+        return m.group('s'), 'the United States'
+    return None
 # "YEAR in British television", "YEAR in Japanese football": a country's year of one topic. The adjective's land
 # (as a "YEAR in" title names it; None: only lines at a town) and the topic its lines get
 ADJ = {'Australian': 'Australia', 'Norwegian': 'Norway', 'British': 'the United Kingdom', 'Brazilian': 'Brazil',
@@ -234,6 +270,8 @@ def timeline_lines(raw, today):
                 body = dt[2]
         if year > today.year or (mo and (year, mo, dd) > (today.year, today.month, today.day)):
             continue
+        if re.match(r'^\d{3,4}(?:s\b|\s*[:–—-]|\s+[A-Z])', body):
+            continue                # a line that begins with another year ("1526: Magadh … come under …")
         yield it, year, mo, dd, body
 
 
@@ -266,7 +304,7 @@ def main():
         src = meta.get('final') or meta['url']
         title = meta.get('title') or urllib.parse.unquote(src.rsplit('/', 1)[1]).replace('_', ' ')
         m = TITLE.match(title)
-        topic = None
+        topic, part = None, None
         if m:
             year, land = int(m.group('y')), m.group('c')
             tm = TOPICAL.match(land)
@@ -274,8 +312,11 @@ def main():
                 land, topic = ADJ[tm.group('a')], TOPIC[tm.group('t')]
                 if land is None:
                     land = 'Europe'          # a land of NO_CENTRE: only lines at a town
-        elif title in NATIONAL:
-            year, land = None, NATIONAL[title]
+        elif title in NATIONAL or NATIONAL_RX.match(title):
+            nm = NATIONAL_RX.match(title)
+            year, land = None, NATIONAL.get(title) or (nm.group('us') or nm.group('c'))
+        elif regional(title, G):
+            year, (part, land) = None, regional(title, G)
         else:
             continue
         iso = country_of(land, year or 1949, G)
@@ -343,6 +384,15 @@ def main():
                 continue                 # abroad, no town told
             elif topic == 'sport' or any(SPORT_SEC.search(v) for v in heads.values()):
                 continue
+            elif iso and part:
+                pts = [p for p in G[0].get(part, []) if p[2] == iso]
+                if not pts:
+                    continue            # a part we have no point for: only its lines at a town
+                for k in ('loc', 'ap', 'mi'):
+                    e.pop(k, None)
+                e['lo'], e['la'] = pts[0][0], pts[0][1]
+                e['mc'], e['mi'] = iso, 1
+                how['centre'] += 1
             elif iso and (land in REGIONS or iso in G[2]):
                 for k in ('loc', 'ap', 'mi'):
                     e.pop(k, None)
@@ -355,6 +405,8 @@ def main():
             if topic and topic not in gs:
                 gs = [k for k in TOP_ORDER if k in gs or k == topic]
             label = T.label_of(body)
+            if part and part.lower() not in body.lower():
+                label = label.rstrip('.') + ' (' + part + ')'
             told = lst + ': ' + body if lst else body
             rid = 'tpcy' + str(year) + '-' + hashlib.sha1((title + '|' + body).encode()).hexdigest()[:8]
             rec = {'i': rid, 'l': label, 'y': year, 't': C.kind_of(told, gs), 's': 2, 'src': src,
