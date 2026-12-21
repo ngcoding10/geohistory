@@ -1588,6 +1588,17 @@ neither say
   deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,626 births and
   12,936 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
   The text is Wikidata's description; the score is a third of the editions, as for the other people.
+- Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
+  China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
+  `wd_eras.json` ('tp1j…'): "Meiō era begins in Japan" (July 1492), "Jingtai era begins in Ming China", under
+  politics, at the seat of the court that used it: Asuka, Naniwa, Nara, Kyoto and Tokyo for Japan, with the eras of
+  the Southern Court of 1336 to 1392 at Yoshino; for China the capital of the dynasty its Wikidata country or its
+  description names ("era name of the Eastern Han dynasty": Luoyang; the Tang at Chang'an, at Luoyang under Wu
+  Zetian; the Ming at Nanjing until 1421, then Beijing), and Gyeongju, Kaesong, Seoul and the capitals of Balhae and
+  Taebong for Korea. An era whose dynasty is named nowhere is left out (54, and "era name of Yuan Shikai" is not the
+  Yuan dynasty's), and so are those our events already have: 207 Japanese eras and 285 others. Our events had one
+  Japanese era before (Kyōroku). The text is Wikidata's description and the dates it gives; the score is a third of
+  the item's Wikipedia editions.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
