@@ -344,6 +344,14 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷014 and https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷015
   (public domain; read on 21 December 2026): first years of rulers and events of 841-207 BC, with English labels made
   by `tools/shiji_tables.py` from the formulas of the cells or translated by hand, names in pinyin by pypinyin.
+- **Samguk sagi (三國史記) of Kim Busik, the annals and the year tables** (本紀 卷三–二十八, 年表 卷二十九–三十一), the text
+  on Chinese Wikisource, https://zh.wikisource.org/wiki/三國史記 (public domain; read on 21 December 2026; 卷二十八 from
+  the proofread pages of the scan of the Oksan Seowon print, https://zh.wikisource.org/wiki/Page:三國史記(玉山書院本)_卷第二十八.pdf/1):
+  events of AD 300-935 in Korea, with English labels made by `tools/samguk_sagi.py` from the formulas of the entries
+  or translated by hand, Chinese places in pinyin by pypinyin.
+- **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
+  Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
+  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

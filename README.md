@@ -1860,6 +1860,31 @@ neither say
   its time (Qin at Yong, Yueyang and from 350 BC Xianyang; Chu at Ying, Chen, Juyang and Shouchun), a battle or a
   town taken at its place when it is known (84 records), everything marked approximate; names are in pinyin as for
   the Chunqiu, and the English is this tool's.
+- The annals of the Samguk sagi, AD 300 to 935: `tools/samguk_sagi.py` reads the annals (本紀) of Silla, Goguryeo
+  and Baekje in Kim Busik's Samguk sagi (三國史記, 1145) from Wikisource (public domain; read like the Chunqiu above,
+  卷二十八 from the proofread pages of its scan), dates them with the book's own year tables (年表: the first year of
+  every reign from 57 BC to AD 936, checked against the sixty-year cycle) and romanizes the Korean names from the
+  Korean readings of the Unicode Han Database (`tools/korean_rr.py`: Revised Romanization, with the sound changes
+  between syllables, so 近肖古 is Geunchogo and 武烈 Muyeol). 506 records ('tp1g…'): 42 first years of kings and
+  queens ("King Geunchogo of Baekje begins his reign", with the opening words of the reign in the description); 98
+  raids, attacks, sieges and fortresses taken and 10 battles from the formulas of the entries ("The Wa besiege
+  Geumseong of Silla for 5 days", "King Uija of Baekje raids Silla and takes more than 40 fortresses (Mihu Fortress
+  among them)"); 34 fortresses built, 4 capitals and 3 royal residences moved, 13 rebellions and 12 temples; 232 disasters,
+  17 epidemics and 28 comets, one record for an entry ("Flood and landslides in Silla", "Drought and famine in
+  Goguryeo; people eat one another"); and 26 events translated by hand (Buddhism reaching Goguryeo in 372, the fall
+  of Hanseong in 475, the battle of Gwansan Fortress in 554, the battle of Gibeolpo in 676, Jang Bogo's Cheonghae
+  garrison, Gyeon Hwon's sack of the Silla capital in 927; 22 more such events were on the map already). It begins
+  in 300 for Goguryeo, 346 for Baekje and 356 for Silla, as the earlier centuries of the annals, with their long
+  reigns, are not taken as history by most historians. The same raid or battle in the annals of two kingdoms is one
+  record citing both (22), and what our events of the year or the next or last already tell is left out (59: 31
+  accessions, the falls of Baekje and Goguryeo, the battles of Hwangsanbeol, Baekgang and Maeso, the earthquake of
+  779). Left out on purpose: eclipses, embassies and tributes, appointments, amnesties, hunts and omens. Where the
+  annals put a king's death in another year than the tables (2), the tables are followed and the description says
+  so; months are those of the lunar calendar, given in words with the entry in Chinese. A fortress or town in the
+  tool's gazetteer (about 120 names) is put at its site, anything else at the capital of the kingdom concerned (450
+  of the 506 records, most of them the disasters "in Silla"), and everything is marked approximate. The names are the
+  tool's romanization, which can differ from the usual spelling of a name, Chinese places are in pinyin, and the
+  English is the tool's; the Wikisource text drops a character here and there, which the quoted entry keeps.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
