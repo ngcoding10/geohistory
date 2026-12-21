@@ -118,7 +118,9 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   `tools/link_wikidata.py`; foundings, buildings, first written mentions and endings before 1600 by
   `tools/wd_early.py`, births and deaths before 1600 by `tools/wd_people_early.py`, era names of Japan, China and
   Korea by `tools/wd_eras.py`, events before 1600 on one or two Wikipedia editions by `tools/wd_early_events.py`,
-  bishops, abbots and city offices before 1600 by `tools/wd_offices.py`)
+  bishops, abbots and city offices before 1600 by `tools/wd_offices.py`, marriages before 1600 by
+  `tools/wd_marriages.py`, coronations, fires, sieges and other significant events of places before 1600 by
+  `tools/wd_place_events.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons

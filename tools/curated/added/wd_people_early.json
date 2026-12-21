@@ -45239,7 +45239,6 @@
    "ds": "CC0",
    "lo": 19.02,
    "la": 44.9,
-   "d": "473",
    "mc": "RS",
    "loc": "Pannonia"
   },
@@ -48145,7 +48144,6 @@
    "ds": "CC0",
    "lo": 12.483,
    "la": 41.893,
-   "d": "473",
    "mc": "IT",
    "loc": "Western Roman Empire"
   },
@@ -54208,7 +54206,6 @@
    "ds": "CC0",
    "lo": 6.177,
    "la": 49.12,
-   "d": "567-585",
    "mc": "FR",
    "w": "Ingund (wife of Hermenegild)",
    "loc": "Metz"
@@ -55832,7 +55829,6 @@
    "ds": "CC0",
    "lo": 10.313,
    "la": 36.847,
-   "d": "567-585",
    "mc": "TN",
    "w": "Ingund (wife of Hermenegild)",
    "loc": "Carthage"
@@ -58523,7 +58519,6 @@
    "ds": "CC0",
    "lo": 13.435,
    "la": 46.09,
-   "d": "Peerage person ID=672231",
    "mc": "IT",
    "w": "Romilda of Friuli",
    "loc": "Cividale del Friuli"
@@ -85868,7 +85863,6 @@
    "la": 55.05,
    "m": 7,
    "dd": 20,
-   "d": "778-834",
    "mc": "GB",
    "w": "Alpín mac Echdach",
    "loc": "Galloway"
@@ -86230,7 +86224,6 @@
    "ds": "CC0",
    "lo": -1.65,
    "la": 42.817,
-   "d": "845 -",
    "mc": "ES",
    "loc": "Pamplona"
   },
@@ -90778,7 +90771,6 @@
    "la": 49.12,
    "m": 11,
    "dd": 11,
-   "d": "Peerage person ID=713063",
    "mc": "FR",
    "w": "Teutberga",
    "loc": "Metz"
@@ -92436,7 +92428,6 @@
    "lo": 10.4,
    "la": 63.44,
    "ya": 1,
-   "d": "Peerage person ID=42739",
    "mc": "NO",
    "w": "Ragnhild the Mighty",
    "loc": "Trondheim"
@@ -92847,7 +92838,6 @@
    "ds": "CC0",
    "lo": -0.409,
    "la": 42.14,
-   "d": "845 -",
    "mc": "ES",
    "loc": "Huesca"
   },
@@ -92926,7 +92916,6 @@
    "ds": "CC0",
    "lo": 4.875,
    "la": 45.526,
-   "d": "-896",
    "mc": "FR",
    "w": "Ermengard of Italy",
    "loc": "Vienne"
@@ -95791,7 +95780,6 @@
    "ds": "CC0",
    "lo": 12.729,
    "la": 51.238,
-   "d": "916-976",
    "mc": "DE",
    "w": "Theodoric I of Wettin",
    "loc": "Grimma"
@@ -96940,7 +96928,6 @@
    "ds": "CC0",
    "lo": 1.153,
    "la": 49.023,
-   "d": "930-973",
    "mc": "FR",
    "w": "Amaury, Count of Valenciennes",
    "loc": "Évreux"
@@ -97674,7 +97661,6 @@
    "ds": "CC0",
    "lo": 3.286,
    "la": 49.848,
-   "d": "891-935",
    "mc": "FR",
    "loc": "Saint-Quentin"
   },
@@ -98551,7 +98537,6 @@
    "ds": "CC0",
    "lo": 0.533,
    "la": 42.45,
-   "d": "Peerage person ID=416500",
    "mc": "ES",
    "w": "Ava of Ribagorza, Countess of Castile",
    "loc": "Ribagorza"
@@ -102575,7 +102560,7 @@
    "ds": "CC0",
    "lo": 27.265,
    "la": 44.109,
-   "d": "(died 971)",
+   "d": "died 971",
    "mc": "RO",
    "w": "Anemas (died 971)",
    "loc": "Silistra"
@@ -102771,7 +102756,6 @@
    "la": 34.997,
    "m": 10,
    "dd": 20,
-   "d": "903-972",
    "mc": "JP",
    "w": "Kūya",
    "loc": "Rokuharamitsu-ji Temple"
@@ -102968,7 +102952,6 @@
    "la": 49.295,
    "m": 2,
    "dd": 12,
-   "d": "930-973",
    "mc": "FR",
    "w": "Amaury, Count of Valenciennes",
    "loc": "Montfort-sur-Risle"
@@ -113627,7 +113610,6 @@
    "ds": "CC0",
    "lo": 19.0,
    "la": 47.0,
-   "d": "950-1030",
    "mc": "HU",
    "w": "Ladislas the Bald",
    "loc": "Kingdom of Hungary"
@@ -116209,7 +116191,7 @@
    "lo": -0.35,
    "la": 49.183,
    "ya": 1,
-   "d": "Son of Richard, Peerage person ID=483311",
+   "d": "Son of Richard",
    "mc": "FR",
    "w": "William of Évreux",
    "loc": "Normandy"
@@ -118430,7 +118412,6 @@
    "ds": "CC0",
    "lo": 3.078,
    "la": 44.098,
-   "d": "1055-1111",
    "mc": "FR",
    "loc": "Millau"
   },
@@ -128360,7 +128341,6 @@
    "ds": "CC0",
    "lo": 30.525,
    "la": 50.45,
-   "d": "(1100–1137)",
    "mc": "UA",
    "w": "Ingeborg of Kiev",
    "loc": "Kievan Rus'"
@@ -130824,7 +130804,6 @@
    "ds": "CC0",
    "lo": 11.667,
    "la": 45.233,
-   "d": "(1110-1193)",
    "mc": "IT",
    "loc": "Este"
   },
@@ -131549,7 +131528,6 @@
    "ds": "CC0",
    "lo": 8.362,
    "la": 49.63,
-   "d": "(1112-1140)",
    "mc": "DE",
    "w": "Wilhelm von Ballenstedt",
    "loc": "Worms"
@@ -132715,7 +132693,7 @@
    "ds": "CC0",
    "lo": -3.585,
    "la": 42.314,
-   "d": "noblewoman. Peerage person ID=420468",
+   "d": "noblewoman",
    "mc": "ES",
    "w": "Jimena Díaz",
    "loc": "Castrillo del Val"
@@ -135452,7 +135430,6 @@
    "ds": "CC0",
    "lo": 4.808,
    "la": 43.949,
-   "d": "(1050-1129)",
    "mc": "FR",
    "w": "William III of Forcalquier",
    "loc": "Avignon"
@@ -136269,7 +136246,7 @@
    "la": 43.492,
    "m": 10,
    "dd": 16,
-   "d": "Kingdom of Castile magnate Peerage person ID=113323",
+   "d": "Kingdom of Castile magnate",
    "mc": "FR",
    "w": "Pedro González de Lara",
    "loc": "Bayonne"
@@ -136778,7 +136755,6 @@
    "la": 52.091,
    "m": 10,
    "dd": 26,
-   "d": "1115 - 26 Oct 1132",
    "mc": "NL",
    "w": "Floris the Black",
    "loc": "Utrecht"
@@ -138761,7 +138737,6 @@
    "la": 50.147,
    "m": 2,
    "dd": 13,
-   "d": "(1112-1140)",
    "mc": "DE",
    "w": "Wilhelm von Ballenstedt",
    "loc": "Cochem"
@@ -143592,7 +143567,6 @@
    "la": 56.421,
    "m": 5,
    "dd": 2,
-   "d": "(1105-1159)",
    "mc": "RU",
    "w": "Boris Yurevich",
    "loc": "Suzdal"
@@ -146165,7 +146139,6 @@
    "ds": "CC0",
    "lo": 8.431,
    "la": 52.893,
-   "d": "(1110-1167)",
    "mc": "DE",
    "loc": "Wildeshausen"
   },
@@ -149323,7 +149296,6 @@
    "ds": "CC0",
    "lo": 30.524,
    "la": 50.45,
-   "d": "-1179",
    "mc": "UA",
    "w": "Maria Mstislavna of Kiev",
    "loc": "Kyiv"
@@ -149994,7 +149966,6 @@
    "la": 50.764,
    "m": 1,
    "dd": 23,
-   "d": "(1125-1180)",
    "mc": "DE",
    "w": "Eberhard I of Berg-Altena",
    "loc": "Altenberg"
@@ -150500,7 +150471,6 @@
    "ds": "CC0",
    "lo": -0.883,
    "la": 41.65,
-   "d": "(1182-1226)",
    "mc": "ES",
    "w": "Eleanor of Aragon, Countess of Toulouse",
    "loc": "Zaragoza"
@@ -154653,7 +154623,6 @@
    "la": 44.839,
    "m": 12,
    "dd": 25,
-   "d": "(1110-1193)",
    "mc": "IT",
    "loc": "Ferrara"
   },
@@ -163612,7 +163581,6 @@
    "ds": "CC0",
    "lo": 31.821,
    "la": 31.417,
-   "d": "(1150-1218)",
    "mc": "EG",
    "w": "William III, Count of Jülich",
    "loc": "Damietta"
@@ -166183,7 +166151,6 @@
    "ds": "CC0",
    "lo": 1.441,
    "la": 44.447,
-   "d": "(1173-1226)",
    "mc": "FR",
    "w": "Louis IV of Chiny",
    "loc": "Cahors"
@@ -171651,7 +171618,6 @@
    "ds": "CC0",
    "lo": -6.26,
    "la": 53.348,
-   "d": "(1176-1242)",
    "mc": "IE",
    "w": "Hugh de Lacy, 1st Earl of Ulster",
    "loc": "Leinster"
@@ -174110,7 +174076,6 @@
    "la": 38.0,
    "m": 10,
    "dd": 9,
-   "d": "(1209-1249)",
    "w": "Pierre Charlot",
    "loc": "Mediterranean Sea"
   },
@@ -176751,7 +176716,6 @@
    "ds": "CC0",
    "lo": 7.796,
    "la": 47.554,
-   "d": "(1257-1322)",
    "mc": "CH",
    "w": "Agnes of Habsburg",
    "loc": "Rheinfelden"
@@ -178029,7 +177993,6 @@
    "ds": "CC0",
    "lo": -1.633,
    "la": 41.35,
-   "d": "(1222-1260)",
    "mc": "ES",
    "loc": "Calatayud"
   },
@@ -184344,7 +184307,6 @@
    "la": 51.752,
    "m": 10,
    "dd": 17,
-   "d": "Peerage person ID=102225",
    "mc": "GB",
    "w": "Beatrice of Falkenburg",
    "loc": "Oxford"
@@ -187580,7 +187542,6 @@
    "ds": "CC0",
    "lo": 28.976,
    "la": 41.012,
-   "d": "(1286-1307)",
    "mc": "TR",
    "w": "John Palaiologos (son of Andronikos II)",
    "loc": "Constantinople"
@@ -188791,7 +188752,7 @@
    "la": 54.0,
    "m": 5,
    "dd": 27,
-   "d": "Co-ruler of Mecklenburg; Peerage person ID=41860",
+   "d": "Co-ruler of Mecklenburg",
    "mc": "DE",
    "w": "John III of Mecklenburg",
    "loc": "Poel"
@@ -191910,7 +191871,6 @@
    "ds": "CC0",
    "lo": 0.131,
    "la": 48.226,
-   "d": "1250-",
    "mc": "FR",
    "w": "Louis of Brienne",
    "loc": "Beaumont-sur-Sarthe"
@@ -193636,7 +193596,6 @@
    "la": 39.47,
    "m": 4,
    "dd": 4,
-   "d": "(1300-1327)",
    "mc": "ES",
    "w": "Constance of Aragon, Princess of Villena",
    "loc": "Valencia"
@@ -194828,7 +194787,6 @@
    "ds": "CC0",
    "lo": 3.99,
    "la": 50.75,
-   "d": "1298 - 30 Sep 1336",
    "mc": "BE",
    "w": "Catherine of Savoy"
   },
@@ -194964,7 +194922,6 @@
    "la": 50.479,
    "m": 8,
    "dd": 18,
-   "d": "Peerage person ID=43071",
    "mc": "FR",
    "w": "William of Jülich",
    "loc": "Mons-en-Pévèle"
@@ -195402,7 +195359,6 @@
    "la": 50.087,
    "m": 6,
    "dd": 15,
-   "d": "Peerage person ID=113831",
    "mc": "CZ",
    "w": "Agnes of Bohemia, Duchess of Jawor",
    "loc": "Prague"
@@ -195944,7 +195900,6 @@
    "ds": "CC0",
    "lo": 22.936,
    "la": 40.64,
-   "d": "(1286-1307)",
    "mc": "GR",
    "w": "John Palaiologos (son of Andronikos II)",
    "loc": "Thessaloniki"
@@ -199430,7 +199385,6 @@
    "la": 53.702,
    "m": 5,
    "dd": 1,
-   "d": "Peerage person ID=40893",
    "mc": "DE",
    "w": "Margaret of Brandenburg",
    "loc": "Ratzeburg"
@@ -202738,7 +202692,6 @@
    "la": 51.867,
    "m": 10,
    "dd": 11,
-   "d": "(1257-1322)",
    "mc": "DE",
    "w": "Agnes of Habsburg",
    "loc": "Lutherstadt Wittenberg"
@@ -203634,7 +203587,6 @@
    "ds": "CC0",
    "lo": 8.934,
    "la": 44.407,
-   "d": "(1325-1407)",
    "mc": "IT",
    "w": "Rainier II of Monaco",
    "loc": "Genoa"
@@ -204416,7 +204368,6 @@
    "la": 48.229,
    "m": 9,
    "dd": 15,
-   "d": "(1326-1395)",
    "mc": "FR",
    "w": "Yolande of Dampierre",
    "loc": "Alluyes"
@@ -205000,7 +204951,6 @@
    "la": 39.66,
    "m": 10,
    "dd": 19,
-   "d": "(1300-1327)",
    "mc": "ES",
    "w": "Constance of Aragon, Princess of Villena",
    "loc": "Castillo de Garcimuñoz"
@@ -206740,7 +206690,6 @@
    "la": 47.554,
    "m": 6,
    "dd": 12,
-   "d": "1298 - 30 Sep 1336",
    "mc": "CH",
    "w": "Catherine of Savoy",
    "loc": "Rheinfelden"
@@ -211550,7 +211499,6 @@
    "ds": "CC0",
    "lo": 9.18,
    "la": 48.778,
-   "d": "(1342-1388)",
    "mc": "DE",
    "loc": "Stuttgart"
   },
@@ -212690,7 +212638,6 @@
    "la": 47.667,
    "m": 12,
    "dd": 4,
-   "d": "(1327-1344)",
    "mc": "AT"
   },
   {
@@ -213031,7 +212978,6 @@
    "la": 48.409,
    "m": 2,
    "dd": 5,
-   "d": "(1345-1404)",
    "mc": "FR",
    "w": "John I of Penthièvre",
    "loc": "Jugon-les-Lacs"
@@ -221656,7 +221602,6 @@
    "la": 52.55,
    "m": 6,
    "dd": 2,
-   "d": "(1301-1364)",
    "mc": "PL",
    "loc": "Płock"
   },
@@ -224716,7 +224661,6 @@
    "la": 50.855,
    "m": 1,
    "dd": 11,
-   "d": "(1318-1372)",
    "mc": "GB",
    "w": "Eleanor of Lancaster",
    "loc": "Arundel"
@@ -228840,7 +228784,6 @@
    "la": 49.444,
    "m": 10,
    "dd": 27,
-   "d": "(1381-1409)",
    "mc": "DE",
    "loc": "Amberg"
   },
@@ -231909,7 +231852,6 @@
    "la": 48.778,
    "m": 8,
    "dd": 23,
-   "d": "(1342-1388)",
    "mc": "DE",
    "loc": "Stuttgart"
   },
@@ -232456,7 +232398,6 @@
    "ds": "CC0",
    "lo": 10.521,
    "la": 52.269,
-   "d": "(1390-1432)",
    "mc": "DE",
    "loc": "Brunswick"
   },
@@ -237389,7 +237330,6 @@
    "la": 45.156,
    "m": 2,
    "dd": 28,
-   "d": "(1370-1399)",
    "mc": "IT",
    "w": "Margherita Malatesta",
    "loc": "Mantua"
@@ -240199,7 +240139,6 @@
    "la": 48.469,
    "m": 1,
    "dd": 16,
-   "d": "(1345-1404)",
    "mc": "FR",
    "w": "John I of Penthièvre",
    "loc": "Lamballe"
@@ -241655,7 +241594,6 @@
    "lo": 7.5,
    "la": 43.775,
    "m": 6,
-   "d": "(1325-1407)",
    "mc": "IT",
    "w": "Rainier II of Monaco",
    "loc": "Menton"
@@ -241726,7 +241664,6 @@
    "la": 42.826,
    "m": 9,
    "dd": 7,
-   "d": "1407-",
    "mc": "ES",
    "loc": "Burlada/Burlata"
   },
@@ -242221,7 +242158,6 @@
    "la": 47.268,
    "m": 12,
    "dd": 31,
-   "d": "(1381-1409)",
    "mc": "AT",
    "loc": "Innsbruck"
   },
@@ -244642,7 +244578,6 @@
    "ds": "CC0",
    "lo": 20.75,
    "la": 37.8,
-   "d": "Peerage person ID=220246",
    "w": "Leonardo II Tocco",
    "loc": "Zakynthos"
   },
@@ -247457,7 +247392,6 @@
    "la": 44.839,
    "m": 4,
    "dd": 2,
-   "d": "(1419-1440)",
    "mc": "IT",
    "w": "Ginevra d'Este",
    "loc": "Ferrara"
@@ -253184,7 +253118,6 @@
    "ds": "CC0",
    "lo": 11.254,
    "la": 43.771,
-   "d": "(1430-1476)",
    "mc": "IT",
    "w": "Pierfrancesco the Elder",
    "loc": "Florence"
@@ -254721,7 +254654,6 @@
    "la": 47.268,
    "m": 8,
    "dd": 10,
-   "d": "(1390-1432)",
    "mc": "AT",
    "loc": "Innsbruck"
   },
@@ -256812,7 +256744,7 @@
    "la": 55.25,
    "m": 9,
    "dd": 1,
-   "d": "(died 1435)",
+   "d": "died 1435",
    "mc": "LT",
    "loc": "Ukmergė"
   },
@@ -257287,7 +257219,6 @@
    "la": 50.855,
    "m": 5,
    "dd": 26,
-   "d": "(1412-1436)",
    "mc": "FR",
    "w": "Jeanne, Dauphine d'Auvergne",
    "loc": "Ardres"
@@ -259802,7 +259733,6 @@
    "la": 44.059,
    "m": 10,
    "dd": 21,
-   "d": "(1419-1440)",
    "mc": "IT",
    "w": "Ginevra d'Este",
    "loc": "Rimini"
@@ -276631,7 +276561,6 @@
    "la": 43.771,
    "m": 10,
    "dd": 21,
-   "d": "(1467-1498)",
    "mc": "IT",
    "w": "Giovanni il Popolano",
    "loc": "Florence"
@@ -281359,7 +281288,6 @@
    "la": 44.839,
    "m": 8,
    "dd": 16,
-   "d": "(1410-1474)",
    "mc": "IT",
    "w": "Ricciarda of Saluzzo",
    "loc": "Ferrara"
@@ -283190,7 +283118,6 @@
    "la": 43.771,
    "m": 7,
    "dd": 19,
-   "d": "(1430-1476)",
    "mc": "IT",
    "w": "Pierfrancesco the Elder",
    "loc": "Florence"
@@ -301175,7 +301102,6 @@
    "la": 43.835,
    "m": 9,
    "dd": 14,
-   "d": "(1467-1498)",
    "mc": "IT",
    "w": "Giovanni il Popolano",
    "loc": "San Piero in Bagno"
@@ -318933,7 +318859,6 @@
    "ds": "CC0",
    "lo": 23.117,
    "la": 52.633,
-   "d": "(1431-1517)",
    "mc": "PL",
    "loc": "Dubno, Podlaskie Voivodeship"
   },
@@ -320263,7 +320188,6 @@
    "la": 47.414,
    "m": 9,
    "dd": 21,
-   "d": "Peerage person ID=101483",
    "mc": "FR",
    "w": "Louise of Valois",
    "loc": "Château d'Amboise"
@@ -323665,7 +323589,6 @@
    "la": 48.861,
    "m": 8,
    "dd": 27,
-   "d": "1521",
    "mc": "FR",
    "w": "Charles II, Count of Nevers",
    "loc": "Louvre Palace"
@@ -331107,7 +331030,6 @@
    "la": 49.662,
    "m": 7,
    "dd": 16,
-   "d": "(1528-1557)",
    "mc": "FR",
    "w": "Jean de Bourbon, Count of Enghien",
    "loc": "La Fère"
@@ -345084,7 +345006,6 @@
    "la": 56.339,
    "m": 4,
    "dd": 21,
-   "d": "(1540-1541)",
    "mc": "GB",
    "w": "James, Duke of Rothesay (1540–1541)",
    "loc": "St Andrews"
@@ -349580,7 +349501,6 @@
    "la": 41.893,
    "m": 5,
    "dd": 23,
-   "d": "1500 - 23 May 1545",
    "mc": "IT",
    "w": "Costanza Farnese",
    "loc": "Rome"
@@ -349598,7 +349518,6 @@
    "la": 48.443,
    "m": 5,
    "dd": 24,
-   "d": "Peerage person ID=7681",
    "mc": "FR",
    "w": "Dorothea of Lorraine",
    "loc": "Deneuvre"
@@ -354968,7 +354887,6 @@
    "la": 44.641,
    "m": 3,
    "dd": 12,
-   "d": "(fl. 1597)",
    "mc": "IT",
    "w": "Giulio Cesare Croce",
    "loc": "San Giovanni in Persiceto"
@@ -357092,7 +357010,6 @@
    "la": 48.52,
    "m": 3,
    "dd": 22,
-   "d": "(1552-1618)",
    "mc": "DE",
    "w": "Eleonore of Württemberg",
    "loc": "Tübingen"
@@ -358235,7 +358152,6 @@
    "lo": 11.254,
    "la": 43.771,
    "m": 3,
-   "d": "(1553-1576)",
    "mc": "IT",
    "w": "Eleonora di Garzia di Toledo",
    "loc": "Florence"
@@ -362887,7 +362803,6 @@
    "la": 49.848,
    "m": 8,
    "dd": 10,
-   "d": "(1528-1557)",
    "mc": "FR",
    "w": "Jean de Bourbon, Count of Enghien",
    "loc": "Saint-Quentin"
@@ -381828,7 +381743,6 @@
    "ds": "CC0",
    "lo": 12.878,
    "la": 54.187,
-   "d": "(1574-1623)",
    "mc": "DE",
    "w": "Clara Maria of Pomerania-Barth",
    "loc": "Franzburg"
@@ -385027,7 +384941,6 @@
    "la": 43.96,
    "m": 7,
    "dd": 11,
-   "d": "(1553-1576)",
    "mc": "IT",
    "w": "Eleonora di Garzia di Toledo",
    "loc": "San Piero a Sieve"
@@ -388305,7 +388218,6 @@
    "la": 54.687,
    "m": 7,
    "dd": 21,
-   "d": "(1579-1620)",
    "mc": "LT",
    "w": "Janusz Radziwiłł (1579–1620)",
    "loc": "Vilnius"
@@ -393171,7 +393083,6 @@
    "la": 53.915,
    "m": 6,
    "dd": 27,
-   "d": "(1583-1637)",
    "mc": "PL",
    "w": "Christopher von Dohna",
    "loc": "Morąg"
@@ -408170,7 +408081,6 @@
    "la": 45.78,
    "m": 4,
    "dd": 28,
-   "d": "(1596-1653)",
    "mc": "FR",
    "w": "Louis-Emmanuel d'Angoulême",
    "loc": "Clermont-Ferrand"
@@ -412101,7 +412011,6 @@
    "la": 51.25,
    "m": 11,
    "dd": 1,
-   "d": "(1545-1599)",
    "mc": "PL",
    "loc": "Lublin"
   },

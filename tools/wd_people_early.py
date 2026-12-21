@@ -19,8 +19,8 @@ people (a preferred statement first; a date known only to the century is no year
 one known to the decade is shown as "c."), at the place of birth or death. People our events already have (by the
 Wikidata item, or the same name within a year) are left out; at most 40 births and 40 deaths a year, the best known
 first, and 12 of one of today's countries. People whose description calls them legendary, mythical or fictional are
-left out (their dates are tradition, not record), and a description that is only a database number ("CBDB ID=…")
-is cut to what is left of it.
+left out (their dates are tradition, not record), and a description that is only a database number ("CBDB ID=…",
+"Peerage person ID=…") or dates is cut to what is left of it.
 
     python3 tools/wd_people_early.py --thin [--fetch] [--data data]
 
@@ -134,13 +134,19 @@ def stage_c(qids):
 
 
 LEGEND = re.compile(r'\b(legendary|semi-legendary|mythical|mythological|fictional|fictitious)\b', re.I)
-DBNUM = re.compile(r'[\s;,.(]*\bCBDB\b(\s*ID)?\s*=?\s*\d+\)?', re.I)
+DBNUM = re.compile(r'[\s;,.(]*\b(CBDB|Peerage person)\b(\s*ID)?\s*=?\s*\d+\)?', re.I)
 
 
 def description(t):
     """Wikidata's description without a database number; None when nothing but "person" is left."""
     t = DBNUM.sub('', t or '').strip(' ;,.')
     if not t or re.fullmatch(r'(chin(a|ese) )?person', t, re.I):
+        return None
+    if t.startswith('(') and t.endswith(')') and t.count('(') == 1:
+        t = t[1:-1].strip()
+    # "(1557-1599)", "- 9 Feb 1618": dates only, which the record gives better
+    if not re.search(r'[^\W\d_]{3,}', re.sub(r'\b(January|February|March|April|May|June|July|August|September|October|'
+                                            r'November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept?|Oct|Nov|Dec)\b\.?', '', t)):
         return None
     return short_desc(t)
 

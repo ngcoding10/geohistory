@@ -1652,6 +1652,29 @@ neither say
   Ambrose at Milan in 374 and Bernard at Clairvaux to the Lord Mayors of London and York. The score is a fifth of
   the person's Wikipedia editions (a birth or death scores a third): the office is less news than the person, and
   a pope's earlier sees ("Julius II becomes Bishop of Mende") should not lead a year.
+- Marriages before 1600: `tools/wd_marriages.py` asks Wikidata (CC0) for the spouse statements (P26) with a start
+  before 1600 and a place of marriage (P2842), about one in fourteen of the 15,000 such statements, and writes
+  `wd_marriages.json` ('tp1w…'): "Marriage of Augustus and Livia" (Rome, 38 BC), "Marriage of Albrecht Dürer and
+  Agnes Dürer" (Nuremberg, 1494), "Marriage of James VI and I and Anne of Denmark" (the Old Bishop's Palace in Oslo,
+  1589), under other events, at the place of the marriage (or the place it lies in), the better known spouse
+  first, with both descriptions. A marriage stated from both sides gives one record, the fuller date first; one
+  dated only to the decade, one of a person without a name ("first wife of Ibn Battuta") or an English name, and
+  one our events already have (both first names in a marriage of the same year or the next) are left out: 540
+  records, mostly of the 15th and 16th centuries and half of them German nobility, as Wikidata has them. The score
+  is a quarter of the better known spouse's Wikipedia editions. Wikidata puts Henry II and Eleanor of Aquitaine's
+  wedding of 1152 at Bordeaux Cathedral, where she had married Louis VII; an entry in
+  `tools/curated/event_overrides.json` moves it to Poitiers.
+- Significant events of places before 1600: `tools/wd_place_events.py` asks Wikidata (CC0) for the significant
+  events (P793) with a point in time before 1600 of a few kinds, which sit on an item (a castle, an abbey, a church,
+  a town, a king) rather than being items of their own, so the event passes never saw them, and writes
+  `wd_place_events.json` ('tp1s…'): "Coronation of Henry III of England" (at Gloucester, the location the statement
+  gives; 59), "Fire at Clonmacnoise" and the burnings, plunderings and lightning strikes of the Irish church sites
+  from the annals (99 in Ireland), castles "slighted" (68) or licensed to be crenellated, sieges (22), churches consecrated
+  (51) or rebuilt (44), towns given their town rights (11), at the item's point, with its description and the date
+  Wikidata gives. A date known only to the century, an item without an English name or a point, and the 138 houses
+  of Pompeii and Herculaneum "destroyed" in AD 79 (the eruption is NOAA's) are left out, as are events of an item
+  our events already have within a year and coronations of a king our events already crown: 483 records. The score
+  is 0.4 a Wikipedia edition of the item, as for the foundings.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
