@@ -2224,12 +2224,14 @@ the references left out) with the revision read, which is what
   data files (fetched one at a time with `tools/context/fetch_pages.py`, scanned, then deleted) and keeps those
   whose infobox gives a date and a place (coordinates, a town, a band's origin, a record's studio), and
   `tools/dump_places.py` makes a record of each: a theatre, a stadium, a museum, a library, a station, a
-  university, a radio station or a club opening (or being founded, built, completed) and closing; a band formed
+  university, a school, a radio station or a club opening (or being founded, built, completed) and closing; a band formed
   in its town; an album or a song recorded at its studio's town; a town founded, settled or incorporated (an
   infobox's "established_title1 = Incorporated (city)"); and an event of one day or a few with its own infobox (a
   battle, an attack, a crash, a fire, a football final, a horse race, a tennis tournament, a Grand Prix, a NASCAR or
   IndyCar race, a wrestling or mixed martial arts card, a draft, an all-star game, an award ceremony, a film or
-  theatre festival, a convention, a leadership election, a speech; one event of a multi-sport games left out),
+  theatre festival, a convention, a leadership election, a speech, a referendum or an election, a beauty pageant,
+  a train or bus crash, one year's golf tournament, cycling race or marathon (the race of every year, "Riga
+  Marathon", left out); one event of a multi-sport games left out),
   placed where its infobox's city, venue or stadium is a town we know (as the births below are placed), dated as the infobox dates it (a "c.",
   a decade or a century left out; a war of several years left out). Placed at the article's coordinates (or the
   town its infobox names, as our events place it), told with the article's first sentence and the date, citing
@@ -2239,7 +2241,7 @@ the references left out) with the revision read, which is what
   events or the other added records already tell in that year is left out, and a year takes at most 3,000 (one
   from each place of one degree in turn, the places with the fewest of our events in that decade first), so the
   thin places fill first. Output: `tools/curated/added/dump_places.json` (ids 'tpw…'; past 30 MB
-  `dump_places_2.json`, …): 353,854 records from 351,347 articles. With them the repository is over the
+  `dump_places_2.json`, …): 376,488 records from 373,740 articles. With them the repository is over the
   1 GB that GitHub Pages publishes, so `_config.yml` leaves `tools/` out of the published site (the site reads
   nothing there; the tools and their sources stay in the repository).
 - The timelines the tools keep (`data/timelines/`, a row of each event of each state and modern country, about
@@ -2255,14 +2257,18 @@ the references left out) with the revision read, which is what
   an "or", two years or a Julian date left out), placed at the town the field names first (a town our events
   place, else one of Natural Earth's or the US census's towns; checked against the country, US state or region
   the field names after it, so "[[Heidelberg, Victoria]]" is not put in Germany and "Yingcheng County, Hubei" is
-  not put at Hubei; a US town named without its state that is in two states is left out), and told with the
-  article's short description ("Brazilian racing driver, born in São Paulo."). Topics from the infobox's kind
+  not put at Hubei; a US town named without its state that is in two states is left out; a link that is a
+  Wikipedia redirect read as the article it leads to, "[[Bombay]]" as Mumbai, "[[Breslau]]" as Wrocław, from
+  `tools/curated/place_redirects.json`, which `tools/place_redirects.py` writes from the same dump's redirect
+  table and page index), and told with the article's short description ("Brazilian racing driver, born in São
+  Paulo."; "Indian classical musician, born in Benares (Varanasi)." where the field gives a former name). An
+  article in no births or deaths category (a chemical test with its discoverer's infobox) is left out. Topics from the infobox's kind
   (a football biography sport, a musical artist music, …) and the short description's words (actor screen,
   painter art, physicist science, …). A person our events or the other added records already have a birth
   (death) for is left out, and a year takes at most 1,500 (one from each town in turn, the towns with the fewest
   of our events in that decade first, the longest articles first in a town). Births and deaths stay off on the
   map until turned on, and are in the topic views. Output: `tools/curated/added/people.json` (ids 'tpp…'; past
-  30 MB `people_2.json`, …): 299,496 records from 271,890 articles.
+  30 MB `people_2.json`, …): 301,178 records from 273,367 articles.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

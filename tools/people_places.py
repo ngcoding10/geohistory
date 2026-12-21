@@ -28,6 +28,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 import urllib.parse
 from collections import Counter
 
@@ -135,6 +136,8 @@ TOWNS = {}          # name -> [(lo, la, iso)]: Natural Earth's populated places 
 US_AT = {}          # (name, state code) -> (lo, la)
 STATE_CODE = {}
 US_BIG = set()      # US cities known well enough by their name alone
+PERSON_CAT = re.compile(r'births$|deaths$|^Living people$|^Possibly living people$|^Year of (?:birth|death)')
+REDIR = {}          # a place link's Wikipedia redirect: "Bombay" -> "Mumbai" (tools/place_redirects.py)
 MODERN = {}         # today's country names (data/base/modern.json) and a few other names for them -> iso
 MODERN_ALSO = {'United States': 'US', 'United States of America': 'US', 'USA': 'US', 'U.S.': 'US', 'UK': 'GB',
                'United Kingdom': 'GB', 'Great Britain': 'GB', 'Britain': 'GB', 'Republic of Ireland': 'IE',
@@ -161,6 +164,10 @@ def load_towns(data):
             US_BIG.add(nm)
     US_BIG.update({'New York City', 'Manhattan', 'Brooklyn', 'Hollywood', 'Washington, D.C.', 'The Bronx',
                    'Queens', 'Staten Island'})
+    rp = os.path.join(cur, 'place_redirects.json')
+    if os.path.exists(rp):
+        REDIR.update(json.load(open(rp, encoding='utf-8'))['redirects'])
+        P.REDIR.update(REDIR)
     import open_more
     for k, v in open_more.STATES.items():
         STATE_CODE[v.replace('the ', '')] = k
@@ -212,10 +219,21 @@ def us_town(pieces, links):
     return None
 
 
-def town(v, G):
+def plain(t):
+    return ''.join(c for c in unicodedata.normalize('NFKD', T.norm(t)) if not unicodedata.combining(c))
+
+
+def rd_key(t):
+    t = t.split('#')[0].replace('_', ' ').strip()
+    return t[:1].upper() + t[1:]
+
+
+def town(v, G, said=None):
     """The town a birth_place/death_place field names first ("[[Zvolen]], [[Czechoslovakia]]": Zvolen), checked
     against the country, US state or region the field names after it; None when the first piece is not a town
-    our gazetteer places ("[[Yingcheng|Yingcheng County]], [[Hubei]]" is not taken as Hubei)."""
+    our gazetteer places ("[[Yingcheng|Yingcheng County]], [[Hubei]]" is not taken as Hubei). A link is read
+    through its Wikipedia redirect ("[[Bombay]]" is the article Mumbai, "[[Leningrad]]" Saint Petersburg); the
+    name the field gives then goes in said['as'] (a dict the caller passes)."""
     t = P.text_of(v)
     pieces = [x.strip() for x in re.split(r'[,()\n;*]|\bnow\b|\btoday\b|\bpresent-day\b|<br', t) if x.strip()]
     pieces = [x for x in pieces if not re.match(r'^(?:in|near|at|then|the|modern|present|U\.?S\.?A?\.?)$', x, re.I)]
@@ -223,6 +241,8 @@ def town(v, G):
         return None
     first = pieces[0]
     lk = P.links_of(v)
+    redirected = bool(lk) and rd_key(lk[0][0]) in REDIR
+    lk = [(REDIR.get(rd_key(t), t), d) for t, d in lk]
     links = [x for x, _ in lk]
     u = us_town(pieces, links)
     if u is False:
@@ -239,7 +259,9 @@ def town(v, G):
         isos.add('US')
     got = None
     # the first link, when it is the first piece (its target names the town in full: "Heidelberg, Victoria")
-    if lk and (P.text_of(lk[0][1]) == first or lk[0][0].split(' (')[0].split(',')[0] == first):
+    by_link = bool(lk) and (P.text_of(lk[0][1]) == first or P.text_of(lk[0][1]).split(',')[0].strip() == first
+                            or lk[0][0].split(' (')[0].split(',')[0] == first)
+    if by_link:
         got = P.town_of({'location': '[[' + lk[0][0] + ']]'}, G)
     if not got:
         nxt = pieces[1] if len(pieces) > 1 else None
@@ -249,10 +271,14 @@ def town(v, G):
     # else (or where the town found is in another country than the field names) a town of the lists our events
     # have not named yet ("[[Belo Horizonte]], [[Minas Gerais]], Brazil", "[[Perth]], [[Western Australia]]"):
     # the one of that name in the country the field names, else the only one of that name
-    if not got or isos and got[3] not in isos:
+    # (a link read through a redirect names its town as the article does: "[[Breslau]], Germany" is Wrocław, in
+    # Poland today, so the country the field names is not checked)
+    via_redirect = bool(got) and redirected and by_link and \
+        plain(got[0].split(',')[0]) == plain(lk[0][0].split(' (')[0].split(',')[0])
+    if not got or isos and got[3] not in isos and not via_redirect:
         got = None
         nm0 = lk[0][0].split(' (')[0].split(',')[0] if lk else ''
-        for nm in ([nm0] if nm0 == first else []) + [first]:
+        for nm in ([nm0] if nm0 == first or by_link and redirected else []) + [first]:
             c = [x for x in TOWNS.get(nm, ()) if not isos or x[2] in isos]
             if len(c) == 1 or c and len({(round(x[0]), round(x[1])) for x in c}) == 1:
                 got = nm, c[0][0], c[0][1], c[0][2]
@@ -266,8 +292,11 @@ def town(v, G):
         return None     # a US town named without its state or the country ("[[Lasalle (Gard)]]" is in France)
     if not a_town(name, lo, la, mc) and not near_town(lo, la, mc):
         return None
-    if isos and mc not in isos:
+    if isos and mc not in isos and not via_redirect:
         return None
+    a, b = plain(first), plain(name.split(',')[0])
+    if redirected and by_link and said is not None and not (a.startswith(b) or b.startswith(a)):
+        said['as'] = first      # "Bombay (Mumbai)", not "Frankfurt am Main (Frankfurt)" or "Zürich (Zurich)"
     # a region named after it ("Heidelberg, Victoria"): where our gazetteer has that name, it is in the same country
     # (the disambiguation of its link, or the piece after it unless that is a former state: "[[Kyiv]], [[Soviet
     # Union]]" is not checked against the point our events give the Soviet Union)
@@ -360,6 +389,11 @@ def main():
                         r'Execution|Shooting|Kidnapping|Abduction|Lynching) of ', title) or title in seen:
                 continue
             seen.add(title)
+            # a person's article is in a births or deaths category ("Jaffe reaction", a chemical test, has its
+            # discoverer's infobox; "Lumière brothers" two people)
+            if not any(PERSON_CAT.search(c) for c in p.get('cats') or []):
+                stats['not a person'] += 1
+                continue
             name = P.short_name(title)
             if len(name.split()) > 8:
                 stats['not a name'] += 1
@@ -388,7 +422,8 @@ def main():
                 if (t, T.norm(name)) in have or (t, T.norm(title)) in have:
                     stats[t + ': have it'] += 1
                     continue
-                tw = town(pv, G)
+                said = {}
+                tw = town(pv, G, said)
                 if not tw:
                     stats[t + ': no town'] += 1
                     continue
@@ -397,6 +432,8 @@ def main():
                 y, mo, dd = d
                 what = 'born' if t == 'birth' else 'died'
                 where = loc.split(',')[0]
+                if said.get('as'):
+                    where = f'{said["as"]} ({where})'     # "born in Bombay (Mumbai)"
                 if sd:
                     d_txt = f'{sd}, {what} in {where}.'
                 else:

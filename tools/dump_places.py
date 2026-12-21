@@ -65,7 +65,8 @@ KINDS = [
     (r'(?:observatory|telescope|planetarium|laboratory|research institute|scientific organization)', 'lab',
      ['science']),
     (r'(?:zoo|aquarium|botanical garden|garden)', 'garden', ['science']),
-    (r'(?:university|college|academic|conservatory|music school|art school|seminary)', 'university', []),
+    (r'(?:university|college|academic|conservatory|music school|art school|seminary|school(?! district))',
+     'university', []),
     (r'(?:musical artist|band|orchestra|choir|musical ensemble)', 'band', ['music']),
     (r'(?:album|single|song|ep)', 'album', ['music']),
     (r'(?:football club|sports team|rugby (?:league|union) club|basketball club|ice hockey team|'
@@ -117,6 +118,10 @@ EVENTS = [
      r'universiade) games event|paralympic event|universiade event|judo competition event|swimming event|'
      r'skating event|gaa championship)', 'other', ['sport']),
     (r'(?:halftime show)', 'culture', ['music']),
+    (r'(?:golf tournament|cycling race|athletics race|marathon)', 'other', ['sport']),
+    (r'(?:beauty pageant)', 'culture', []),
+    (r'(?:referendum|election)', 'politics', []),
+    (r'(?:public transit accident)', 'disaster', []),
     (r'(?:award|awards|award ceremony|convention|film or theatre festival)', 'culture', []),
     (r'(?:national political convention|leadership election|speech)', 'politics', []),
     (r'(?:aircraft accident|aircraft crash)', 'disaster', []),
@@ -294,13 +299,20 @@ TOWN_FIELDS = ('city', 'town', 'location_city', 'location', 'origin', 'settlemen
                'home_town', 'hometown', 'place', 'city_of_license', 'hq_location_city', 'address')
 
 
+REDIR = {}      # Wikipedia redirects of place links (tools/place_redirects.py), read in main()
+
+
 def town_of(f, G):
     """The town an infobox names (a link or the text of a field), as our gazetteer has it: (name, lo, la, iso)."""
     for k in TOWN_FIELDS:
         v = f.get(k)
         if not v:
             continue
-        cands = [t for t, _ in links_of(v)]
+        cands = []
+        for t, _ in links_of(v):
+            # a link that is a redirect: the article it leads to first ("[[Bombay]]": Mumbai)
+            r = REDIR.get(t.split('#')[0].replace('_', ' ').strip()[:1].upper() + t.split('#')[0].replace('_', ' ').strip()[1:])
+            cands += [r, t] if r else [t]
         txt = text_of(v)
         cands.append(txt)
         cands.append(txt.split(',')[0].strip())
@@ -366,6 +378,7 @@ def main():
     G = T.gazetteer(data)
     import people_places as PP
     PP.load_towns(data)
+    REDIR.update(PP.REDIR)
     mod = json.load(open(os.path.join(data, 'base', 'modern.json'), encoding='utf-8'))
     mod_index = PolyIndex([(f['properties']['iso'], f['geometry']) for f in mod['features']])
     # the other added records: an article they already tell in a year is not told again
@@ -451,6 +464,10 @@ def main():
                     stats['no date' if not d else 'event of years'] += 1      # a war is not told at one point
                     continue
                 ev_t = next(t for rx, t, g in EVENT_RX if rx.match(p['box']))
+                if re.match(r'(?:golf tournament|cycling race|athletics race|marathon)\b', p['box']) and \
+                        not re.match(r'^\d{4}\s', title):
+                    stats['a race held every year'] += 1      # "Riga Marathon": the race, not one year's race
+                    continue
                 if ev_t == 'other' and not gs0:     # an "Infobox event" that its name tells the kind of
                     if re.search(r'disaster|crash|derail\w*|explosion|fire|flood|earthquake|collapse|sinking',
                                  title, re.I):
