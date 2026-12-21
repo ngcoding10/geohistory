@@ -1533,6 +1533,17 @@ neither say
 - Storm landfalls: `tools/open_hurricanes.py` reads HURDAT2 (public domain) and writes `open_hurricanes.json`
   ('tp9…'): each row marked as a landfall of a hurricane or tropical storm, with its wind and pressure; storms
   our events already name are left out.
+- Historical earthquakes, tsunamis and eruptions: `tools/open_ncei.py` (run with `python3 -I`) reads the answers of
+  NOAA NCEI's Hazard Service API (the Global Significant Earthquake Database from 2150 BC, the Global Historical
+  Tsunami Database and the Significant Volcanic Eruptions Database from 4360 BC; U.S. Government work, public domain;
+  fetched with `tools/context/fetch_pages.py`) and writes `open_ncei_quakes.json` ('tp2q…'), `open_ncei_tsunamis.json`
+  ('tp2t…') and `open_ncei_eruptions.json` ('tp2v…'): each event with a point, worded from its row (the place as the
+  database names it, magnitude or Volcanic Explosivity Index, deaths, injuries, houses destroyed, or the database's
+  coded estimate where it gives no figure: "many deaths (about 101 to 1,000)"). A tsunami raised by an earthquake or
+  an eruption of these files is told in that record; only definite and probable tsunamis are taken. One is left out
+  where our events already have an earthquake (tsunami, eruption) of that year, and day where both give one, within
+  about 300 km (150 km for an eruption), and so are three rows whose point lies on land far outside the country they
+  name (Rome and Lake Vico placed on Crete). Dates before AD 1 without a month are shown as approximate.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

@@ -268,6 +268,12 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **HURDAT2** best-track database of the U.S. National Hurricane Center
   (https://www.nhc.noaa.gov/data/hurdat/, public domain): landfalls of hurricanes and tropical storms from
   1851; `tools/open_hurricanes.py`.
+- **NCEI/WDS Global Historical Hazards databases**, NOAA National Centers for Environmental Information
+  (https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/, U.S. Government work, public domain): National
+  Geophysical Data Center / World Data Service (NGDC/WDS): NCEI/WDS Global Significant Earthquake Database
+  (doi:10.7289/V5TD9V7K), NCEI/WDS Global Historical Tsunami Database (doi:10.7289/V5PN93H7) and NCEI/WDS Global
+  Significant Volcanic Eruptions Database (doi:10.7289/V5JW8BSH), NOAA National Centers for Environmental
+  Information: earthquakes from 2150 BC, tsunamis and volcanic eruptions from 4360 BC; `tools/open_ncei.py`.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
