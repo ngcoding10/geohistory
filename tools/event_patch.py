@@ -317,6 +317,19 @@ def meta_delta(meta, pairs, by_id_before, by_id_after):
     return unknown
 
 
+WIKI_REV = re.compile(r'https://en\.wikipedia\.org/w/index\.php\?title=([^&]+)&oldid=(\d+)$')
+
+
+def compact_src(evs):
+    """A source that is a revision of the Wikipedia article the record names (srcn) is kept as '@' and the
+    revision's id; js/main.js puts the link together again (about 50 MB less to publish)."""
+    import urllib.parse
+    for e in evs:
+        m = WIKI_REV.match(e.get('src') or '')
+        if m and e.get('srcn') and urllib.parse.quote(e['srcn'].replace(' ', '_'), safe='') == m.group(1):
+            e['src'] = '@' + m.group(2)
+
+
 def main(check=False):
     overrides = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     drops = [o for o in overrides if o.get('drop')]
@@ -1035,6 +1048,7 @@ def main(check=False):
                     os.remove(os.path.join(EV, f))
                     wrote.append(f'-{f}')
                 continue
+            compact_src(d['events'])
             raw = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
             if raw != raw0.get(f):
                 write_json(os.path.join(EV, f), d)

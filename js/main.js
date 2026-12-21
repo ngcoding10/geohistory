@@ -1709,6 +1709,13 @@ async function openEvent(id, { fly, stay = false }) {
   renderEvent();
 }
 
+// a source kept as '@' + a revision id (tools/event_patch.py compact_src): that revision of the article srcn names
+function srcUrl(e) {
+  if (!e.src || e.src[0] !== '@' || !e.srcn) return e.src;
+  const t = encodeURIComponent(e.srcn.replace(/ /g, '_')).replace(/[!'()*]/g, (c) => '%' + c.charCodeAt(0).toString(16).toUpperCase());
+  return `https://en.wikipedia.org/w/index.php?title=${t}&oldid=${e.src.slice(1)}`;
+}
+
 async function renderEvent() {
   const e = await findEvent(state.eventId);
   if (!e) { state.view = state.sel ? 'sel' : 'year'; return render(); }
@@ -1741,8 +1748,8 @@ async function renderEvent() {
   nodes.push(wuSlot);
   const blk = (await loadEventsIndex().catch(() => null))?.blocks?.find((b) => b.a <= e.y && e.y < b.b);
   writeupFor(e, blk?.f).then((w) => { if (state.eventId === e.i) wuSlot.replaceWith(writeupBlock(w)); }).catch(() => wuSlot.remove());
-  if (e.src && e.ds) nodes.push(h('p.note', null, 'From the open dataset ', h('a', { href: e.src, target: '_blank', rel: 'noopener' }, e.srcn || 'source'), ` (${e.ds}).`));
-  else if (e.src) nodes.push(h('p.note', null, e.wx ? 'Text from ' : 'Listed in ', h('a', { href: e.src, target: '_blank', rel: 'noopener' }, e.srcn ? `Wikipedia's article "${e.srcn}"` : "Wikipedia's article for this year"),
+  if (e.src && e.ds) nodes.push(h('p.note', null, 'From the open dataset ', h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn || 'source'), ` (${e.ds}).`));
+  else if (e.src) nodes.push(h('p.note', null, e.wx ? 'Text from ' : 'Listed in ', h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn ? `Wikipedia's article "${e.srcn}"` : "Wikipedia's article for this year"),
     e.wx ? ' (Wikipedia contributors, CC BY-SA 4.0), shortened to one sentence' : '',
     e.uv ? '. Its date could not be confirmed in Wikidata (unverified).' : e.wx && !/^Q\d+$/.test(e.i) ? '.' : ', and its date matches Wikidata.'));
   if (e.on) nodes.push(h('p.note', null, h('span.unver', null, 'corrected by hand'), ' ', e.on));
