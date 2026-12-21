@@ -1834,7 +1834,11 @@ neither say
   spouse is on 8 or more editions (541 of 1,583 with a place: the rest are burghers and minor nobles of Germany,
   Sweden and the Netherlands from parish registers). `wd_people_early.py --modern` takes the people of 1600 to 1800 on
   2 or more editions whose place is outside Europe, at most 24 births and 24 deaths a year and 8 in one country, the
-  best known first, and writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 3,784 births and 4,336 deaths: daimyo
+  best known first; but the cap of a year is the world's, and the colonists of North America filled it (2,037 of the
+  first 8,120), so outside North America a person past the cap of the year is kept, the cap of the country still
+  holding (3,077 more: 1,486 in Latin America, most of them born in the late 1700s, 446 in East Asia, 406 in the
+  Middle East, 366 in South Asia). It writes `wd_people_modern.json` ('tp2pb…', 'tp2pd…': 6,190 births and 5,007
+  deaths: daimyo
   and scholars of Edo Japan, Qing officials and princes, Mughal commanders and poets, Ottoman and Safavid figures,
   the people of the Spanish and Portuguese Americas, New France and the English colonies). `--europe` takes those
   on 8 or more editions whose place is in Europe, as the first pass does before 1600, where our births of Europe had
@@ -1869,6 +1873,31 @@ neither say
   of only some cases, so the text says "recorded as executed"). Left out: 79 people with no place with a point,
   17 with no date, and one already in the people files. Our events named only a handful of Scottish witch trials
   before (the Witchcraft Act of 1563, North Berwick, the hunt of 1597, Forfar).
+- Lords of the domains of Edo Japan, 1600 to 1871: `tools/wd_daimyo.py` asks Wikidata (CC0) for the terms
+  (P39, with a start time) of the lordships of the domains of the Edo period, each an item that is a subclass of
+  kinsei daimyō (Q24887524) and heads its domain (P2389): 4,055 terms of 521 lordships. A domain's lord is no bishop,
+  mayor or governor in Wikidata's classes, and the offices passes found 13 offices in East Asia from 1600 to 1800. It
+  writes `wd_daimyo.json` ('tp2d…', politics): "Maeda Tsunanori becomes lord of the Kaga Domain", at the domain's
+  castle or jin'ya (P159) or seat (P36), or, for 348 terms of domains with no point of their own, in the town or province
+  Wikidata puts the domain in, as an approximate place; with the lord's description, the ordinal, the lord replaced
+  (P1365) and the year the term ended. 3,476 records (2,512 of 1600 to 1799). A person's second term in one domain is
+  told once; a lord moved to another domain has a record for each. Left out: 280 terms whose lord has no English name
+  and 69 whose domain has none, 108 of domains with no place, 93 that start before 1600 or after 1871, and one that
+  starts after the lord's death. Wikidata dates almost all of them to the year only (one to the day). The score is 1,
+  2 for a lord on 10 Wikipedia editions or more (90) and 3 on 25 (Date Masamune, the Tokugawa lords of Kishū who
+  became shoguns).
+- Ottoman court offices and the Peshwas, before 1800: `tools/wd_court_offices.py` asks Wikidata (CC0) for the terms
+  of the offices of an empire's court that the rulers pass (heads of state) and the offices passes (the church, the
+  cities and provinces) both miss, those with more than a handful of dated terms: the grand viziers of the Ottoman
+  Empire (under the general "grand vizier" item only for a subject of the Ottoman Empire), the Kapudan Pashas
+  (grand admirals), the Kizlar Aghas (chief black eunuchs of the harem, from 1574) and the Peshwas of the Marathas.
+  It writes `wd_court_offices.json` ('tp2o…', politics) at the seat of the court that year (the grand viziers at
+  Söğüt, Bursa from 1326, Edirne from 1365 and Constantinople from 1453; the admirals at Gallipoli and at
+  Constantinople from 1515; the Peshwas at Satara and at Pune from 1728): 229 records (115 grand viziers from 1320, 61
+  admirals, 52 chief eunuchs and 1 Peshwa). A grand vizier dismissed and recalled has a record for each term. 82
+  terms our events already tell (the person named in an event of the year or the next or last, other than a birth or
+  death: most Peshwas and the best-known grand viziers) are left out, and so are 3 that start after the holder's
+  death and 22 grand viziers of other states.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.

@@ -41,6 +41,11 @@ takes the people before 1600 on 2 or 3 editions whose place is in Africa, South,
 Americas or Oceania, the regions our early events have least of (not Europe, the Middle East or East Asia; at most
 12 births and 12 deaths a year, 4 in one country), and writes tools/curated/added/wd_people_far.json.
 
+    python3 tools/wd_people_early.py --east [--fetch] [--data data]
+
+takes the people before 1600 on 2 or 3 editions whose place is in the Middle East or East Asia, which --far left out
+(the same caps), and writes tools/curated/added/wd_people_east.json.
+
     python3 tools/wd_people_early.py --unplaced [--data data]
 
 takes the people of the first pass whose place of birth or death has no point on Wikidata, or who have none, with
@@ -114,6 +119,15 @@ if FAR:
     OUT = 'wd_people_far.json'
     MINSL, MAXSL, FROM, UNTIL = 2, 3, -10000, 1600
     CAP_YEAR, CAP_COUNTRY = 12, 4
+# --east: the people before 1600 on 2 or 3 editions whose place is in the Middle East or East Asia, which --far left
+# out: their early events were fuller than the other regions', but still a fifth to a third of Europe's
+EAST = '--east' in sys.argv
+IN_EAST = '(?lon > 25 && ?lon < 64 && ?lat > 12 && ?lat < 44) || (?lon > 97 && ?lon < 146 && ?lat > 18 && ?lat < 54)'
+if EAST:
+    RAW = os.path.join(CACHE, 'wd_people_east_raw.json')
+    OUT = 'wd_people_east.json'
+    MINSL, MAXSL, FROM, UNTIL = 2, 3, -10000, 1600
+    CAP_YEAR, CAP_COUNTRY = 12, 4
 # --unplaced: the people of the first pass (8 or more editions) whose place of birth or death has no point, or who
 # have none, listed without a place (written to wd_people_unplaced.json; the first pass's answers are read)
 UNPLACED = '--unplaced' in sys.argv
@@ -130,6 +144,10 @@ if MODERN:
     OUT = 'wd_people_modern.json'
     MINSL, MAXSL, FROM, UNTIL = 2, None, 1600, 1800
     CAP_YEAR, CAP_COUNTRY = 24, 8
+# the cap of a year is the world's, and the colonists of North America filled it (a quarter of this pass): outside
+# North America a person past the cap of the year is kept, the cap of the country still holding, as in
+# tools/wd_early.py
+DENSE = {'Europe', 'North America'} if MODERN else None
 # --europe: the people of 1600 to 1800 on 8 or more editions whose place is in Europe, where the first pass stopped:
 # each year is filled up to 60 births and 60 deaths in Europe and 15 in one of today's countries, counting those our
 # events already have (about what the late 16th century has; the 17th had 37 to 40 births a year)
@@ -163,8 +181,8 @@ def slices():
 
 
 def rows(prop, place, a, b):
-    if FAR or MODERN or EUROPE_PASS:
-        box = IN_EUROPE if EUROPE_PASS else f'!({NOT_FAR if FAR else NOT_WORLD})'
+    if FAR or MODERN or EUROPE_PASS or EAST:
+        box = IN_EUROPE if EUROPE_PASS else IN_EAST if EAST else f'!({NOT_FAR if FAR else NOT_WORLD})'
         where = (f'?p wdt:{place} ?pl . ?pl wdt:P625 ?pc . BIND(geof:longitude(?pc) AS ?lon) '
                  f'BIND(geof:latitude(?pc) AS ?lat) FILTER({box})')
     else:
@@ -322,13 +340,15 @@ def main():
     from build_events import to_date
     from open_data import Modern
     modern = Modern(data)
+    region = json.load(open(os.path.join(data, 'meta.json'), encoding='utf-8'))['regionOf']
     countries = {n.lower() for name, iso, alts in json.load(open(os.path.join(data, 'modern_names.json'),
                                                                   encoding='utf-8')) for n in [name] + list(alts)}
     qids, names, person_key = ours(data)
     taken = set()       # people the other two passes write (Wikidata's editions change between fetches)
-    if WORLD or FAR or UNPLACED:
+    if WORLD or FAR or UNPLACED or EAST:
         for f in ('wd_people_early.json', 'wd_people_thin.json') + (('wd_people_world.json',) if FAR else ()) + (
-                ('wd_people_world.json', 'wd_people_far.json') if UNPLACED else ()):
+                ('wd_people_world.json', 'wd_people_far.json') if UNPLACED or EAST else ()) + (
+                ('wd_people_east.json',) if UNPLACED else ()):
             if not os.path.exists(os.path.join(TOOLS, 'curated', 'added', f)):
                 continue
             for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', f), encoding='utf-8'))['events']:
@@ -340,7 +360,7 @@ def main():
     taken_kind = set()
     if MODERN or EUROPE_PASS:
         for f in ('wd_people_early.json', 'wd_people_thin.json', 'wd_people_world.json', 'wd_people_far.json',
-                  'wd_people_unplaced.json') + (('wd_people_europe.json',) if MODERN else ()):
+                  'wd_people_east.json', 'wd_people_unplaced.json') + (('wd_people_europe.json',) if MODERN else ()):
             if os.path.exists(os.path.join(TOOLS, 'curated', 'added', f)):
                 for e in json.load(open(os.path.join(TOOLS, 'curated', 'added', f), encoding='utf-8'))['events']:
                     taken_kind.add((e['i'][4], 'Q' + e['i'][5:]))
@@ -366,7 +386,7 @@ def main():
                 dt = dt[:3] + (True,)       # shown as "c."
             cand.append((q, v['sl'], dt, (round(float(m[1]), 3), round(float(m[2]), 3)) if m else None))
         cand.sort(key=lambda r: (-r[1], int(r[0][1:])))
-        per_y, per_yc, keep = collections.Counter(), collections.Counter(), []
+        per_y, per_yc, keep, past = collections.Counter(), collections.Counter(), [], collections.Counter()
         if EUROPE_PASS:  # the room our events leave in each year
             for k, n in EXISTING.items():
                 if k[0] == kind:
@@ -388,19 +408,28 @@ def main():
                 continue        # (an island or a coast of Europe that the country shapes miss)
             if FAR and (mc in EUROPE or mc in MIDDLE_EAST or mc in EAST_ASIA or mc is None or q in taken):
                 continue
+            if EAST and (not (mc in MIDDLE_EAST or mc in EAST_ASIA) or q in taken):
+                continue
             if (kind[0], q) in taken_kind:
                 continue
             if MODERN and (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
                 continue
             if EUROPE_PASS and not (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
                 continue
-            if per_y[dt[0]] >= CAP_YEAR or per_yc[(dt[0], mc)] >= CAP_COUNTRY:
+            if per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
-            per_y[dt[0]] += 1
+            if per_y[dt[0]] >= CAP_YEAR:
+                if not (DENSE and mc and region.get(mc, 'Europe') not in DENSE):
+                    continue
+                past[region.get(mc)] += 1
+            else:
+                per_y[dt[0]] += 1
             per_yc[(dt[0], mc)] += 1
             keep.append((q, sl, dt, pt, mc))
         picked[kind] = keep
-        log(f"{kind}: {len(cand)} with a year{'' if UNPLACED else ' and a place'}, {len(keep)} kept by the caps")
+        log(f"{kind}: {len(cand)} with a year{'' if UNPLACED else ' and a place'}, {len(keep)} kept by the caps"
+            + (f" ({sum(past.values())} of them past the cap of the year: "
+               + ', '.join(f'{r} {n}' for r, n in past.most_common()) + ')' if past else ''))
     places = {raw['people'][k][r[0]]['place'] for k, ks in picked.items() for r in ks} - {None}
     need = sorted(({r[0] for ks in picked.values() for r in ks} | places) - set(raw.get('det', {})))
     if need:
