@@ -1595,7 +1595,7 @@ neither say
   "c."). The people pass of `tools/fetch_extra.py` takes people on 40 editions or more, which left one or two
   births a year before 1400 (185 in the whole 13th century). People our events already have (by Wikidata item, or
   the same name within a year) are left out, and so are those without an English name; at most 40 births and 40
-  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,608 births and
+  deaths a year are kept, the best known first, and 12 of them in one of today's countries: 11,607 births and
   12,917 deaths, from Hasdrubal the Fair and Zhao Yun to the bishops, scholars, poets and nobles of the Middle Ages.
   People whose description calls them legendary, mythical or fictional are left out (37: the mythical kings of
   Sparta and Alba Longa, a "legendary first king" of the Shang), as their dates are tradition, not record. The text
@@ -1607,7 +1607,18 @@ neither say
   is outside Europe, as 79% of the first pass's records of those centuries are European (China had 364 for six
   centuries): at most 24 births and 24 deaths a year and 8 in one country, written to `wd_people_world.json`
   (1,069 births and 1,178 deaths: samurai and daimyo, Ottoman poets, Song and Ming officials, Mamluk scholars,
-  kings of Pinya and Ava, an Inca queen at Quito).
+  kings of Pinya and Ava, an Inca queen at Quito). `--far` goes down to the people on 2 or 3 editions before 1600
+  whose place is in the regions our early events have least of (Africa, South, Southeast and Central Asia, the
+  Americas and Oceania; not Europe, the Middle East or East Asia): at most 12 births and 12 deaths a year and 4 in
+  one country, written to `wd_people_far.json` (359 births and 535 deaths: princes and queens of Ava and Pegu,
+  scholars of Cairo, a Zapotec king of Zaachila, bishops and conquistadors of the Spanish Indies). `--unplaced`
+  lists the people of the first pass whose place of birth or death has no point, or who have none, without a place
+  ('tp1ub…', 'tp1ud…'), when the date is known to the year: at most 12 births and 12 deaths a year, the best known
+  first, unless another event of ours of that year or the next or last tells of the birth or death ("King
+  Phriapatius of Parthia dies", 67). Births before AD 1 are left out, as the birth years of the rulers of antiquity
+  are mostly reckoned back from a reign, and deaths before 500 BC are shown as "c.": 2,812 births and 5,547 deaths
+  in `wd_people_unplaced.json`. People whose description calls them longevity claimants ("Old Tom Parr") are left
+  out with the legendary ones, and so is the stock description "person represented in or related to a manuscript".
 - Era names: `tools/wd_eras.py` asks Wikidata (CC0) for the Japanese eras (Q24706) and the other era names of
   China, Korea and their neighbours (Q256408, Q845538, Q698350, Q2420465) that have a start time, and writes
   `wd_eras.json` ('tp1j…'): "Meiō era begins in Japan" (July 1492), "Jingtai era begins in Ming China", under
