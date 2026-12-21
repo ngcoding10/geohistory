@@ -1885,6 +1885,31 @@ neither say
   of the 506 records, most of them the disasters "in Silla"), and everything is marked approximate. The names are the
   tool's romanization, which can differ from the usual spelling of a name, Chinese places are in pinyin, and the
   English is the tool's; the Wikisource text drops a character here and there, which the quoted entry keeps.
+- The annals of the Goryeo-sa, 918 to 1392: our events had about 150 for Korea in these centuries besides births and
+  deaths. `tools/goryeosa.py` reads the annals (世家, 卷一–四十六) of the Goryeo-sa (高麗史, compiled for the kings of Joseon
+  by 1451) and, for the reigns of U and Chang, whom its compilers did not count as kings, their biographies
+  (卷一百三十三–一百三十七), from Wikisource like the Samguk sagi; every year of a reign opens with its sexagenary year, so the
+  year AD is certain. 591 records ('tp1n…'): 30 accessions ("Hyeonjong becomes king of Goryeo", with the sentence of
+  the annals that tells it); 292 raids, sieges and towns taken and 6 battles from the formulas of the sentences, 222
+  of them by the Japanese pirates (wokou) of 1350-1391 ("20 Japanese pirate ships raid Happo (Masan)", "Japanese
+  pirates raid Ganghwa, killing more than 300 people, and are beaten off"), the rest by the Khitan, Jurchen,
+  Dongzhen, Mongols, Sambyeolcho, Red Turbans, earlier pirates and bandits; 8 rebellions, 9 temples, the move of the
+  capital to Hanyang in 1390; 172 disasters, 4 epidemics and 37 comets, one record for a sentence and one for a year
+  where the annals tell the same thing at the same place again ("Drought and locusts in the capital province
+  (Gyeonggi)", "Famine in Tamna (Jeju)"); and 32 events translated by hand (the capital at Gaegyeong in 919, the
+  first civil service examination in 958, the Khitan sack of Gaegyeong in 1011 and the battle of Gwiju in 1019, the
+  Nine Fortresses of Yun Gwan, Myocheong's rising, the court's flight to Ganghwa in 1232 and its return in 1270, the
+  burning of Hwangnyongsa, the Sambyeolcho, Qadan's invasion, the recovery of Ssangseong in 1356, the Red Turban
+  wars, Yi Seong-gye's taking of Liaoyang in 1370). What our events of the year or the next or last already tell is
+  left out (10: three accessions, the battle of Hongsan, the killing of Jeong Mong-ju, Halley's comet of 989, some
+  earthquakes). Left out on purpose: embassies and tributes (several a month), appointments, examinations, amnesties,
+  royal visits and rites, deaths of officials, eclipses and omens. A place in the tool's gazetteer (310 old names of
+  towns, counties, fortresses and islands, put at the towns that keep or took over the names, checked against
+  Wikidata's coordinates) is put at its site, a province at its middle; a raid or battle anywhere else is left out
+  (50), and disasters, rebellions and comets the annals give no place for are put at the capital (Gaegyeong; Ganghwa
+  from 1232 to 1270), as the description says (182 records). Everything is marked approximate, the months are the
+  lunar months of the annals, and the names are the tool's Revised Romanization of the Sino-Korean readings (as for
+  the Samguk sagi), with the modern name of a place after it where it differs.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

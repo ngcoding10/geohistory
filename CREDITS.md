@@ -349,9 +349,13 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   the proofread pages of the scan of the Oksan Seowon print, https://zh.wikisource.org/wiki/Page:三國史記(玉山書院本)_卷第二十八.pdf/1):
   events of AD 300-935 in Korea, with English labels made by `tools/samguk_sagi.py` from the formulas of the entries
   or translated by hand, Chinese places in pinyin by pypinyin.
+- **Goryeo-sa (高麗史), the annals and the biographies of U and Chang** (世家 卷一–四十六, 列傳 卷一百三十三–一百三十七), the
+  text on Chinese Wikisource, https://zh.wikisource.org/wiki/高麗史 (public domain; read on 21 December 2026): events
+  of 918-1392 in Korea, with English labels made by `tools/goryeosa.py` from the formulas of the sentences or
+  translated by hand.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
-  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi.
+  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi and the Goryeo-sa.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

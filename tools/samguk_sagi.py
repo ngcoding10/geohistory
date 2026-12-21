@@ -1348,6 +1348,8 @@ def load_known(data):
         with open(os.path.join(data, 'events', f), encoding='utf-8') as fh:
             block = json.load(fh)
         for e in block.get('events', []) + block.get('ongoing', []):
+            if re.match(r'tp1g\d+x\d+$', str(e.get('i', ''))):     # ours, from an earlier run
+                continue
             y, la, lo = e.get('y'), e.get('la'), e.get('lo')
             if y is None or not (290 <= y <= 945) or la is None or lo is None:
                 continue
