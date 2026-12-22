@@ -2449,6 +2449,22 @@ neither say
   older part, on the wanderings from Tulan, is legend and left out. The chronicle speaks for one of the two ruling
   houses of one people. Labels, places and notes are ours, and some of the notes come from general knowledge; 33
   records are marked approximate.
+- Novgorod and its neighbours, 1015 to 1471: between 28° and 35° east, 56.5° and 61.5° north, our events had 178 for
+  these years, 116 of them foundings, and not one fire, flood, famine or plague. `tools/novgorod.py` takes 313 records
+  ('tp1nv…', 234 of them in that box) from the Chronicle of Novgorod, kept year by year at the archbishop's court, in
+  the English translation of Robert Michell and Nevill Forbes (1914, public domain), scanned by the Internet Archive.
+  The entries are chosen by hand and quoted in the translators' words: fires, floods, famines, plagues and eclipses,
+  the town assembly with its riots and its hired princes, wars with Swedes, Germans, Lithuanians and Karelians, the
+  Mongols, and Moscow drawing near. The tool looks for the words of every entry on the scanned pages and stops when a
+  passage is not found; all quotations were compared with the scan word by word. The years of the chronicle begin in
+  March, and in places it runs a year ahead, once two: 34 records stand in another year than in the book, by weekdays,
+  feasts, eclipses and other sources, and each says under which year the book has it. Of the twelve eclipses of the
+  sun taken in, ten fall on the day that we reckon. 85 records have a day. The chronicle speaks for Novgorod, and its
+  numbers of dead enemies are its own; the last part, on 1471, was written in Moscow and speaks for Ivan III. The
+  translation is old and has slips; the notes name those we saw. Some events that we already had in a line from
+  elsewhere (the Neva, the ice of Lake Peipus, Landskrona, Orekhov, Kulikovo, the Shelon) are told again as Novgorod
+  told them. Labels, places and notes are ours, and some of the notes come from general knowledge; 64 records are
+  marked approximate.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

@@ -476,6 +476,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   scanned by the Internet Archive (read on 22 December 2026), https://archive.org/details/annalsofcakchiqu00darich: 95
   events of about 1450-1560 in Guatemala and Honduras, chosen and labelled by hand in `tools/cakchiquels.py`; places
   set by hand and checked on Wikidata (CC0).
+- **The Chronicle of Novgorod** (public domain): The Chronicle of Novgorod 1016-1471, translated from the Russian by
+  Robert Michell and Nevill Forbes, with an introduction by C. Raymond Beazley and an account of the text by A. A.
+  Shakhmatov (Camden Third Series, volume XXV, London 1914), as scanned by the Internet Archive (read on 22 December
+  2026), https://archive.org/details/chronicleofnovgo00michrich: 313 events of 1015-1471 in Novgorod, Pskov and their
+  neighbours, chosen and labelled by hand in `tools/novgorod.py`; places set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
