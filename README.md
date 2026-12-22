@@ -1051,7 +1051,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,367 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,368 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2413,6 +2413,25 @@ neither say
   elsewhere (the Neva, the ice of Lake Peipus, Landskrona, Orekhov, Kulikovo, the Shelon) are told again as Novgorod
   told them. Labels, places and notes are ours, and some of the notes come from general knowledge; 64 records are
   marked approximate.
+- Siam and its wars with Burma, 1324 to 1754: for these years our events had 202 in today's Thailand, 130 of them
+  births, deaths, foundings and rulers, and not one fire, flood, earthquake or epidemic. `tools/siam.py` takes 230
+  records ('tp1ay…') from two court chronicles in early translations of the Journal of the Siam Society (public
+  domain), scanned by the Internet Archive: the annals of Ayutthaya drawn up in 1680 for King Narai, called the Luang
+  Prasoet chronicle (O. Frankfurter, 1909; 128 records, and three from an inscription of 1681 printed with them), and
+  what the Hmannan Yazawin, the chronicle of the kings of Burma, tells of Siam, Laos and Chiang Mai (Nai Thien, 1908
+  and 1911; 98 records, and one from A. P. Phayre, whom he quotes). The Siamese annals are short and dry but good on
+  dates; the Burmese chronicle tells stories, and Nai Thien retells more than he translates and puts in remarks of his
+  own. The two often tell the same war, and not the same way (the fall of Ayutthaya in 1569, the elephant duel of
+  1593): both are taken, and the notes say where they part. The entries are chosen by hand and quoted in the
+  translators' words. The tool looks for the words of every entry on the scanned pages and stops when a passage is not
+  found; all quotations were compared with the scans word by word. 50 records have a day. The chronicles give days by
+  the moon; they are turned into ours with reckoned new moons, the beginning of the year by the rule of the Surya
+  Siddhanta, and the day of the week. The method gives all fifteen days that Thailand's Fine Arts Department has
+  worked out for the annals, and the eclipse of the sun of 1601 and the two places of Saturn that the annals name fit
+  the sky. Nine stories to which the Burmese book gives no year stand under one that we worked out or guessed, and
+  their texts say "about". Some known events that we already had in a line from elsewhere (the founding of Ayutthaya,
+  its fall, the duel) are told again as the chronicles have them. Labels, places and notes are ours, and some of the
+  notes come from general knowledge; 45 records are marked approximate.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

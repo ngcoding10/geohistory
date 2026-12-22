@@ -477,6 +477,13 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   Shakhmatov (Camden Third Series, volume XXV, London 1914), as scanned by the Internet Archive (read on 22 December
   2026), https://archive.org/details/chronicleofnovgo00michrich: 313 events of 1015-1471 in Novgorod, Pskov and their
   neighbours, chosen and labelled by hand in `tools/novgorod.py`; places set by hand and checked on Wikidata (CC0).
+- **Annals of Siam and Burma** (public domain): O. Frankfurter, Events in Ayuddhya from Chulasakaraj 686-966 (Journal
+  of the Siam Society 6, 1909), https://archive.org/details/in.ernet.dli.2015.530664; Nai Thien, Burmese Invasions of
+  Siam, translated from the Hmannan Yazawin Dawgyi (the same journal 5, 1908),
+  https://archive.org/details/in.ernet.dli.2015.530662, and Intercourse between Burma and Siam as recorded in Hmannan
+  Yazawindawgyi (8, 1911), https://archive.org/details/in.ernet.dli.2015.530665; all as scanned by the Internet
+  Archive (read on 22 December 2026): 230 events of 1324-1754 in Siam, Burma, Laos and Cambodia, chosen and labelled
+  by hand in `tools/siam.py`; places set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

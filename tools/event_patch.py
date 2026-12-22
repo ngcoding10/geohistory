@@ -674,6 +674,9 @@ def main(check=False):
         if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
             continue
         e = dict(e0)
+        e['l'] = tidy_label(e['l'])
+        if e.get('d'):
+            e['d'] = tidy_desc(e['d'])
         if e.get('mc') and e.get('lo') is not None:
             e['mc'] = modern_today(e['mc'], e['lo'], e['la'])
         if e.get('lo') is not None and not e.get('p'):
