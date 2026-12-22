@@ -174,7 +174,8 @@ def year_of(reign_base, word, raw):
 def clean(raw):
     raw = re.sub(r'\{\{quote\|.*?\}\}', '', raw, flags=re.S)             # memorials, edicts, letters
     raw = re.sub(r'<ref[^>]*>.*?</ref>|<ref[^>]*/>', '', raw, flags=re.S)
-    raw = re.sub(r'\{\{\*\|[^{}]*\}\}', '', raw)                        # notes
+    # notes and the historians' comments (史臣曰), which can hold another template
+    raw = re.sub(r'\{\{\*\|(?:[^{}]|\{\{[^{}]*\}\})*\}\}', '', raw)
     raw = re.sub(r'\{\{校\|[^|{}]*\|([^|{}]*)\}\}', r'\1', raw)            # corrections: the corrected text
     raw = re.sub(r'\{\{[參参!]\|([^|{}]*)(?:\|[^{}]*)?\}\}', r'\1', raw)      # characters supplied, rare ones
     raw = re.sub(r'\{\{\?\|[^{}]*\}\}', '□', raw)

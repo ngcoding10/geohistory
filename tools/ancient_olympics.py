@@ -6,9 +6,10 @@ CC BY-SA 4.0), fetched with tools/context/fetch_pages.py as REST HTML into DIR (
 
 Each Olympiad the list names a victor of (776 BC to AD 385) becomes a record ('tp1o…') at Olympia in its year, under
 the topic sport: the label names the winner of the stadion, whose name the Greeks gave the Olympiad, and the text
-lists every victor the table gives for it, with the event, the victor's city and the ancient sources the table
-names. Nothing else is added: the year is the list's (marked unverified, as for the other lines taken from
-Wikipedia's lists), and the panel names the article.
+lists every victor the table gives for it, with the event, the victor's city and the sources the table names. What the
+table leaves open ("Unknown name", "Unknown event", "Unknown location") is told in words or left away. Nothing else is
+added: the year is the list's (marked unverified, as for the other lines taken from Wikipedia's lists), and the panel
+names the article.
 """
 import json
 import os
@@ -49,14 +50,43 @@ def rows(text):
         y = year(r[1])
         if y is None:
             continue
-        keep.append({'n': int(re.match(r'\d+', r[0])[0]), 'y': y, 'event': r[2].strip(), 'victor': r[3].strip(),
-                     'city': r[4].strip(), 'src': r[5].strip() if len(r) > 5 else ''})
+        event, victor, city, src = [c.strip() for c in (r[2:] + [''])[:4]]
+        if re.search(r'\d', city):
+            # the cell of the victor was empty: a chariot of the city itself, and the source one cell to the left
+            victor, city, src = '', victor, city
+        if victor == 'No recorded victors':
+            continue
+        keep.append({'n': int(re.match(r'\d+', r[0])[0]), 'y': y, 'event': event, 'victor': victor,
+                     'city': '' if city == 'Unknown location' else city, 'src': src})
     return keep
 
 
 def event_name(e):
     """'Horse Race' -> 'horse race', "Boys' Boxing" -> "boys' boxing" (the events have no proper names)."""
-    return e.strip().lower()
+    e = e.strip().lower()
+    return 'event not known' if e == 'unknown event' else e
+
+
+def person(r, unnamed='an unnamed victor'):
+    """The victor of a row with the city: "Krokinas of Larissa" (city "Larisa") needs no second "of"."""
+    who, city = r['victor'], r['city']
+    if who == 'Oligaithidai (family)':
+        return f'the family of the Oligaithidai of {city}'
+    if not who:
+        return f'the city of {city}'
+    who = re.sub(r'^Unknown name$', unnamed, who)
+    who = re.sub(r'\b1$', 'I', who)                                     # "Theochrestos 1"
+    woman = who.endswith(' (Woman)')
+    who = who.removesuffix(' (Woman)')
+    if city and not re.search(r' of (Macedon|Larissa)$', who):
+        who += f' of {city}'
+    return who + (', a woman' if woman else '')
+
+
+def source(t):
+    """The name of a source without the table's remark on its wording, and with its last stop left to the sentence."""
+    t = re.sub(r' has (?=["\[]).*$', '', t.strip())
+    return re.sub(r' Disputed as fictional$', ' (disputed as fictional)', t).rstrip('. ')
 
 
 def main():
@@ -80,24 +110,23 @@ def main():
         stad = [r for r in rs if r['event'].lower() == 'stadion' and r['victor'] and r['victor'].lower() != 'unknown']
         when = f'{-y} BC' if y < 0 else f'AD {y}'
         if stad:
-            v = stad[0]
-            label = f'Olympic Games: {v["victor"]} of {v["city"]} wins the stadion' if v['city'] else \
-                f'Olympic Games: {v["victor"]} wins the stadion'
+            label = f'Olympic Games: {person(stad[0], "an unnamed runner")} wins the stadion'
         else:
             label = f'Olympic Games: the {ordinal(n)} Olympiad'
         parts = []
         for r in rs:
-            who = r['victor'] + (f' of {r["city"]}' if r['city'] else '')
-            parts.append(f'{event_name(r["event"])}, {who}')
+            parts.append(f'{event_name(r["event"])}, {person(r)}')
+        parts = [p + (' (named twice)' if parts.count(p) > 1 else '') for p in dict.fromkeys(parts)]
         srcs = []
         for r in rs:
             for s in re.split(r';\s*', r['src']):
+                s = source(s)
                 if s and s not in srcs:
                     srcs.append(s)
         d = (f'The {ordinal(n)} Olympiad at Olympia, {when}. Known victors, as Wikipedia\'s list of ancient Olympic '
              f'victors gives them: ' + '; '.join(parts) + '.')
         if srcs:
-            d += ' Ancient sources it names: ' + '; '.join(srcs) + '.'
+            d += ' Sources it names: ' + '; '.join(srcs) + '.'
         recs.append({'i': f'tp1o{n}', 'l': label, 'y': y, 't': 'other', 's': 2, 'src': SRC,
                      'srcn': 'List of ancient Olympic victors', 'uv': 1, 'wx': 1, 'd': d,
                      'lo': OLYMPIA[0], 'la': OLYMPIA[1], 'mc': 'GR', 'loc': 'Olympia', 'g': ['sport']})

@@ -752,19 +752,6 @@
    ]
   },
   {
-   "i": "tp1e119691996",
-   "l": "Massaker an Usipetern und Tenkterern",
-   "y": -55,
-   "t": "violence",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q119691996",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 5.397,
-   "la": 51.812,
-   "mc": "NL"
-  },
-  {
    "i": "tp1e18465889",
    "l": "Treaty of Tarento",
    "y": -37,
@@ -1799,7 +1786,7 @@
   },
   {
    "i": "tp1e20102537",
-   "l": "Koncil v Huesci",
+   "l": "Council of Huesca",
    "y": 598,
    "t": "religion",
    "s": 1,
@@ -1809,7 +1796,8 @@
    "loc": "Huesca",
    "lo": -0.409,
    "la": 42.14,
-   "mc": "ES"
+   "mc": "ES",
+   "d": "Wikidata has it as “Koncil v Huesci”."
   },
   {
    "i": "tp1e7662525",
@@ -2689,7 +2677,7 @@
   },
   {
    "i": "tp1e104807811",
-   "l": "Battesimo dei quattordici duchi boemi",
+   "l": "Baptism of fourteen Bohemian dukes at Regensburg",
    "y": 845,
    "t": "politics",
    "s": 2,
@@ -2702,7 +2690,8 @@
    "ap": 1,
    "lo": 12.083,
    "la": 49.017,
-   "mc": "DE"
+   "mc": "DE",
+   "d": "Wikidata has it as “Battesimo dei quattordici duchi boemi”."
   },
   {
    "i": "tp1e16551004",
@@ -3529,7 +3518,7 @@
   },
   {
    "i": "tp1e20103848",
-   "l": "Sínodes de Tolugues",
+   "l": "Synods of Toulouges",
    "y": 1027,
    "t": "religion",
    "s": 1,
@@ -3541,7 +3530,8 @@
    "ap": 1,
    "lo": 2.832,
    "la": 42.671,
-   "mc": "FR"
+   "mc": "FR",
+   "d": "Wikidata has it as “Sínodes de Tolugues”."
   },
   {
    "i": "tp1e142572227",
@@ -3864,9 +3854,9 @@
   },
   {
    "i": "tp1e95978668",
-   "l": "Vlaardingse toiletmoord",
+   "l": "Duke Godfrey the Hunchback of Lower Lorraine is stabbed in a latrine at Vlaardingen",
    "y": 1076,
-   "t": "disaster",
+   "t": "violence",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q95978668",
    "srcn": "Wikidata",
@@ -3877,7 +3867,8 @@
    "ap": 1,
    "lo": 4.35,
    "la": 51.917,
-   "mc": "NL"
+   "mc": "NL",
+   "d": "Wikidata has it as “Vlaardingse toiletmoord”."
   },
   {
    "i": "tp1e133865416",
@@ -3982,7 +3973,7 @@
   },
   {
    "i": "tp1e117260944",
-   "l": "Pogrom von 1096 in Mainz",
+   "l": "Massacre of the Jews of Mainz (1096)",
    "y": 1096,
    "t": "violence",
    "s": 2,
@@ -3993,7 +3984,8 @@
    "ap": 1,
    "lo": 8.274,
    "la": 49.999,
-   "mc": "DE"
+   "mc": "DE",
+   "d": "Wikidata has it as “Pogrom von 1096 in Mainz”."
   },
   {
    "i": "tp1e24907444",
@@ -4196,7 +4188,7 @@
   },
   {
    "i": "tp1e6107286",
-   "l": "Revueltas burguesas de Sahagún",
+   "l": "Revolts of the burghers of Sahagún",
    "y": 1111,
    "t": "battle",
    "s": 1,
@@ -4208,7 +4200,8 @@
    "ap": 1,
    "lo": -5.033,
    "la": 42.371,
-   "mc": "ES"
+   "mc": "ES",
+   "d": "Wikidata has it as “Revueltas burguesas de Sahagún”."
   },
   {
    "i": "tp1e133800055",
@@ -5137,7 +5130,7 @@
   },
   {
    "i": "tp1e141368521",
-   "l": "Cort de Cervera (1202)",
+   "l": "Cortes of Cervera (1202)",
    "y": 1202,
    "t": "politics",
    "s": 1,
@@ -5151,7 +5144,8 @@
    "mc": "ES",
    "pa": [
     "Peter II of Aragon"
-   ]
+   ],
+   "d": "Wikidata has it as “Cort de Cervera (1202)”."
   },
   {
    "i": "tp1e11915293",
@@ -5489,14 +5483,14 @@
   },
   {
    "i": "tp1e3817459",
-   "l": "Campagne froide vers Reval de 1219",
+   "l": "Winter campaign to Reval, the “cold campaign”",
    "y": 1219,
    "t": "battle",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q3817459",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "1219 battle",
+   "d": "1219 battle. Wikidata has it as “Campagne froide vers Reval de 1219”.",
    "loc": "Revala",
    "ap": 1,
    "lo": 25.0,
@@ -5868,21 +5862,6 @@
    "mc": "GB"
   },
   {
-   "i": "tp1e104176885",
-   "l": "Pogrom von 1241 in Frankfurt am Main",
-   "y": 1241,
-   "t": "violence",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q104176885",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "loc": "Frankfurt",
-   "ap": 1,
-   "lo": 8.682,
-   "la": 50.111,
-   "mc": "DE"
-  },
-  {
    "i": "tp1e141443222",
    "l": "Cortes of Gerona (1241)",
    "y": 1241,
@@ -5980,7 +5959,7 @@
   },
   {
    "i": "tp1e14744205",
-   "l": "1248 floodings",
+   "l": "Floods of 1248 in the Netherlands",
    "y": 1248,
    "t": "disaster",
    "s": 2,
@@ -5994,7 +5973,8 @@
    "ap": 1,
    "lo": 5.55,
    "la": 52.317,
-   "mc": "NL"
+   "mc": "NL",
+   "d": "Wikidata has it as “1248 floodings”."
   },
   {
    "i": "tp1e736259",
@@ -6515,7 +6495,7 @@
   },
   {
    "i": "tp1e126895287",
-   "l": "Swedish Brother's Feud",
+   "l": "Feud of the brothers in Sweden's royal house",
    "y": 1302,
    "t": "war",
    "s": 1,
@@ -6523,7 +6503,7 @@
    "srcn": "Wikidata",
    "ds": "CC0",
    "y2": 1319,
-   "d": "war of succession in Sweden",
+   "d": "war of succession in Sweden. Wikidata has it as “Swedish Brother's Feud”.",
    "w": "Inter-Nordic conflict of 1302–1319",
    "loc": "Sweden",
    "ap": 1,
@@ -7314,26 +7294,6 @@
    "mc": "FR"
   },
   {
-   "i": "tp1e2866963",
-   "l": "Assassinat de Charles de La Cerda",
-   "y": 1354,
-   "t": "violence",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2866963",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 1,
-   "dd": 8,
-   "loc": "L'Aigle",
-   "ap": 1,
-   "lo": 0.628,
-   "la": 48.765,
-   "mc": "FR",
-   "pa": [
-    "Philip, Count of Longueville"
-   ]
-  },
-  {
    "i": "tp1e3591906",
    "l": "Estates General of 1355",
    "y": 1355,
@@ -7547,7 +7507,7 @@
   },
   {
    "i": "tp1e3541390",
-   "l": "Trêve d'Avignon",
+   "l": "Truce of Avignon (1365)",
    "y": 1365,
    "t": "treaty",
    "s": 2,
@@ -7560,11 +7520,12 @@
    "ap": 1,
    "lo": 4.808,
    "la": 43.949,
-   "mc": "FR"
+   "mc": "FR",
+   "d": "Wikidata has it as “Trêve d'Avignon”."
   },
   {
    "i": "tp1e115605366",
-   "l": "Osmanlı-Bizans Savaşı",
+   "l": "Ottoman–Byzantine war (1366)",
    "y": 1366,
    "t": "war",
    "s": 1,
@@ -7583,7 +7544,8 @@
     "Ottoman Empire",
     "Byzantine Empire"
    ],
-   "po": "Byzantine–Ottoman wars"
+   "po": "Byzantine–Ottoman wars",
+   "d": "Wikidata has it as “Osmanlı-Bizans Savaşı”."
   },
   {
    "i": "tp1e3536724",
@@ -7649,7 +7611,7 @@
   },
   {
    "i": "tp1e1795882",
-   "l": "Kölner Weberaufstand",
+   "l": "Uprising of the weavers of Cologne",
    "y": 1369,
    "t": "war",
    "s": 1,
@@ -7662,7 +7624,8 @@
    "ap": 1,
    "lo": 6.958,
    "la": 50.942,
-   "mc": "DE"
+   "mc": "DE",
+   "d": "Wikidata has it as “Kölner Weberaufstand”."
   },
   {
    "i": "tp1e667739",
@@ -8055,7 +8018,7 @@
   },
   {
    "i": "tp1e1304284",
-   "l": "Landfrieden von Eger",
+   "l": "Public peace of Eger (Cheb)",
    "y": 1389,
    "t": "treaty",
    "s": 2,
@@ -8068,7 +8031,8 @@
    "ap": 1,
    "lo": 12.374,
    "la": 50.08,
-   "mc": "CZ"
+   "mc": "CZ",
+   "d": "Wikidata has it as “Landfrieden von Eger”."
   },
   {
    "i": "tp1e132452184",
@@ -8594,7 +8558,7 @@
   },
   {
    "i": "tp1e9203241",
-   "l": "Defenestracja wrocławska",
+   "l": "Defenestration of Wrocław",
    "y": 1418,
    "t": "revolt",
    "s": 1,
@@ -8607,7 +8571,8 @@
    "ap": 1,
    "lo": 17.032,
    "la": 51.11,
-   "mc": "PL"
+   "mc": "PL",
+   "d": "Wikidata has it as “Defenestracja wrocławska”."
   },
   {
    "i": "tp1e133234774",
@@ -8698,7 +8663,7 @@
   },
   {
    "i": "tp1e141582787",
-   "l": "Porážka Chodů",
+   "l": "Defeat of the Chods",
    "y": 1420,
    "t": "battle",
    "s": 1,
@@ -8712,7 +8677,8 @@
    "lo": 13.2,
    "la": 49.7,
    "mc": "CZ",
-   "po": "Hussite Wars"
+   "po": "Hussite Wars",
+   "d": "Wikidata has it as “Porážka Chodů”."
   },
   {
    "i": "tp1e55594413",
@@ -8799,7 +8765,7 @@
   },
   {
    "i": "tp1e2338949",
-   "l": "Ditte Elisabethenflut",
+   "l": "Third St Elizabeth's flood",
    "y": 1424,
    "t": "disaster",
    "s": 2,
@@ -8812,7 +8778,8 @@
    "ap": 1,
    "lo": 5.55,
    "la": 52.317,
-   "mc": "NL"
+   "mc": "NL",
+   "d": "Wikidata has it as “Ditte Elisabethenflut”."
   },
   {
    "i": "tp1e113146104",
@@ -8913,7 +8880,7 @@
   },
   {
    "i": "tp1e60840178",
-   "l": "Massacre du Chiavelli",
+   "l": "Massacre of the Chiavelli, lords of Fabriano",
    "y": 1435,
    "t": "violence",
    "s": 1,
@@ -8924,7 +8891,8 @@
    "dd": 26,
    "lo": 12.904,
    "la": 43.335,
-   "mc": "IT"
+   "mc": "IT",
+   "d": "Wikidata has it as “Massacre du Chiavelli”."
   },
   {
    "i": "tp1e96474813",
@@ -9090,7 +9058,7 @@
   },
   {
    "i": "tp1e16698862",
-   "l": "Smolensko maištas",
+   "l": "Smolensk uprising",
    "y": 1440,
    "t": "battle",
    "s": 2,
@@ -9102,7 +9070,8 @@
    "ap": 1,
    "lo": 32.045,
    "la": 54.783,
-   "mc": "RU"
+   "mc": "RU",
+   "d": "Wikidata has it as “Smolensko maištas”."
   },
   {
    "i": "tp1e52636558",
@@ -9290,7 +9259,7 @@
   },
   {
    "i": "tp1e126182847",
-   "l": "Procès de Pierre Chavaz",
+   "l": "Trial of Pierre Chavaz",
    "y": 1448,
    "t": "violence",
    "s": 1,
@@ -9307,7 +9276,8 @@
     "Louis de Riez",
     "Pierre de Mont",
     "Jean de Vergy, Seigneur de Champvent"
-   ]
+   ],
+   "d": "Wikidata has it as “Procès de Pierre Chavaz”."
   },
   {
    "i": "tp1e96474864",
@@ -9571,7 +9541,7 @@
   },
   {
    "i": "tp1e11457496",
-   "l": "Kanshō upspring",
+   "l": "Kanshō uprising",
    "y": 1462,
    "t": "battle",
    "s": 2,
@@ -9582,7 +9552,8 @@
    "ap": 1,
    "lo": 135.767,
    "la": 35.011,
-   "mc": "JP"
+   "mc": "JP",
+   "d": "Wikidata has it as “Kanshō upspring”."
   },
   {
    "i": "tp1e1456657",
@@ -9657,7 +9628,7 @@
   },
   {
    "i": "tp1e109023418",
-   "l": "Émeutes de 1467 à Malines",
+   "l": "Riots at Mechelen (1467)",
    "y": 1467,
    "t": "revolt",
    "s": 1,
@@ -9668,7 +9639,8 @@
    "ap": 1,
    "lo": 4.48,
    "la": 51.028,
-   "mc": "BE"
+   "mc": "BE",
+   "d": "Wikidata has it as “Émeutes de 1467 à Malines”."
   },
   {
    "i": "tp1e96474869",
@@ -9943,7 +9915,7 @@
   },
   {
    "i": "tp1e1717027",
-   "l": "Rostocks Cathedral Feud",
+   "l": "Rostock Cathedral Feud",
    "y": 1483,
    "t": "revolt",
    "s": 1,
@@ -9955,7 +9927,8 @@
    "ap": 1,
    "lo": 12.133,
    "la": 54.083,
-   "mc": "DE"
+   "mc": "DE",
+   "d": "Wikidata has it as “Rostocks Cathedral Feud”."
   },
   {
    "i": "tp1e141462500",
@@ -10063,7 +10036,7 @@
   },
   {
    "i": "tp1e141265830",
-   "l": "Pokój koszycki",
+   "l": "Peace of Košice",
    "y": 1491,
    "t": "treaty",
    "s": 1,
@@ -10076,11 +10049,12 @@
    "ap": 1,
    "lo": 21.25,
    "la": 48.717,
-   "mc": "SK"
+   "mc": "SK",
+   "d": "Wikidata has it as “Pokój koszycki”."
   },
   {
    "i": "tp1e5748549",
-   "l": "Capitulation d'Alfacar",
+   "l": "Capitulation of Alfacar",
    "y": 1491,
    "t": "treaty",
    "s": 1,
@@ -10094,7 +10068,8 @@
    "lo": -3.571,
    "la": 37.237,
    "mc": "ES",
-   "po": "Granada War"
+   "po": "Granada War",
+   "d": "Wikidata has it as “Capitulation d'Alfacar”."
   },
   {
    "i": "tp1e133546298",
@@ -10232,21 +10207,23 @@
   },
   {
    "i": "tp1e20101654",
-   "l": "Rebel·lió de Roldán",
-   "y": 1498,
+   "l": "Roldán's rebellion against the Columbus brothers",
+   "y": 1497,
    "t": "war",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q20101654",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "loc": "Antilles",
+   "loc": "La Isabela",
    "ap": 1,
-   "lo": -67.864,
-   "la": 18.218,
+   "lo": -71.08,
+   "la": 19.888,
    "pa": [
     "Francisco Roldán",
     "Christopher Columbus"
-   ]
+   ],
+   "d": "Wikidata has it as “Rebel·lió de Roldán”.",
+   "mc": "DO"
   },
   {
    "i": "tp1e2534215",
@@ -10340,7 +10317,7 @@
   },
   {
    "i": "tp1e114222493",
-   "l": "Katzenelnbogener Erbfolgekrieg",
+   "l": "War of the Katzenelnbogen Succession",
    "y": 1500,
    "t": "war",
    "s": 2,
@@ -10359,7 +10336,8 @@
    "pa": [
     "Nassau-Dillenburg",
     "Landgraviate of Hesse"
-   ]
+   ],
+   "d": "Wikidata has it as “Katzenelnbogener Erbfolgekrieg”."
   },
   {
    "i": "tp1e15125616",
@@ -11256,7 +11234,7 @@
   },
   {
    "i": "tp1e1570372",
-   "l": "Ittingersturm",
+   "l": "Storming of the charterhouse of Ittingen",
    "y": 1524,
    "t": "revolt",
    "s": 1,
@@ -11265,14 +11243,14 @@
    "ds": "CC0",
    "m": 7,
    "dd": 19,
-   "d": "event",
+   "d": "Wikidata has it as “Ittingersturm”.",
    "lo": 8.867,
    "la": 47.584,
    "mc": "CH"
   },
   {
    "i": "tp1e110980378",
-   "l": "Großer Stadtbrand (Görlitz)",
+   "l": "Great fire of Görlitz (1525)",
    "y": 1525,
    "t": "disaster",
    "s": 1,
@@ -11283,7 +11261,8 @@
    "ap": 1,
    "lo": 14.991,
    "la": 51.156,
-   "mc": "PL"
+   "mc": "PL",
+   "d": "Wikidata has it as “Großer Stadtbrand (Görlitz)”."
   },
   {
    "i": "tp1e136547692",
@@ -11437,7 +11416,7 @@
   },
   {
    "i": "tp1e108076400",
-   "l": "Görlitzer Tuchmacheraufstand",
+   "l": "Uprising of the clothmakers of Görlitz",
    "y": 1527,
    "t": "war",
    "s": 1,
@@ -11448,7 +11427,8 @@
    "ap": 1,
    "lo": 14.991,
    "la": 51.156,
-   "mc": "PL"
+   "mc": "PL",
+   "d": "Wikidata has it as “Görlitzer Tuchmacheraufstand”."
   },
   {
    "i": "tp1e139940273",
@@ -11571,7 +11551,7 @@
   },
   {
    "i": "tp1e3115010",
-   "l": "Grande Rebeyne",
+   "l": "Grande Rebeyne, a grain riot at Lyon",
    "y": 1529,
    "t": "revolt",
    "s": 1,
@@ -11583,7 +11563,8 @@
    "ap": 1,
    "lo": 4.835,
    "la": 45.767,
-   "mc": "FR"
+   "mc": "FR",
+   "d": "Wikidata has it as “Grande Rebeyne”."
   },
   {
    "i": "tp1e96474896",
@@ -11716,7 +11697,7 @@
   },
   {
    "i": "tp1e134616122",
-   "l": "Primera misa en Perú",
+   "l": "First Mass in Peru",
    "y": 1533,
    "t": "politics",
    "s": 1,
@@ -11733,7 +11714,8 @@
    "pa": [
     "Vincente de Valverde"
    ],
-   "po": "Evangelization in the Americas"
+   "po": "Evangelization in the Americas",
+   "d": "Wikidata has it as “Primera misa en Perú”."
   },
   {
    "i": "tp1e110428615",
@@ -12240,7 +12222,7 @@
   },
   {
    "i": "tp1e114839803",
-   "l": "Ontploffing van de Zandpoort",
+   "l": "Explosion of the Zandpoort at Mechelen",
    "y": 1546,
    "t": "disaster",
    "s": 1,
@@ -12253,7 +12235,8 @@
    "ap": 1,
    "lo": 4.48,
    "la": 51.027,
-   "mc": "BE"
+   "mc": "BE",
+   "d": "Wikidata has it as “Ontploffing van de Zandpoort”."
   },
   {
    "i": "tp1e96474897",
@@ -12433,9 +12416,9 @@
   },
   {
    "i": "tp1e11996524",
-   "l": "Výprava české šlechty do Janova",
+   "l": "Journey of the Bohemian nobility to Genoa",
    "y": 1551,
-   "t": "discovery",
+   "t": "politics",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q11996524",
    "srcn": "Wikidata",
@@ -12451,7 +12434,8 @@
     "Vratislav von Pernstein",
     "William of Rosenberg",
     "Zacharias of Hradec"
-   ]
+   ],
+   "d": "Wikidata has it as “Výprava české šlechty do Janova”."
   },
   {
    "i": "tp1e118188174",
@@ -12901,7 +12885,7 @@
   },
   {
    "i": "tp1e3187018",
-   "l": "Journée des mouchoirs",
+   "l": "Day of the Handkerchiefs at Angers",
    "y": 1560,
    "t": "revolt",
    "s": 1,
@@ -12914,7 +12898,8 @@
    "ap": 1,
    "lo": -0.552,
    "la": 47.471,
-   "mc": "FR"
+   "mc": "FR",
+   "d": "Wikidata has it as “Journée des mouchoirs”."
   },
   {
    "i": "tp1e3591913",
@@ -13013,7 +12998,7 @@
   },
   {
    "i": "tp1e97190564",
-   "l": "Epidemia de catarro en Barcelona de 1562",
+   "l": "Epidemic of catarrh at Barcelona (1562)",
    "y": 1562,
    "t": "epidemic",
    "s": 1,
@@ -13024,7 +13009,8 @@
    "ap": 1,
    "lo": 2.177,
    "la": 41.383,
-   "mc": "ES"
+   "mc": "ES",
+   "d": "Wikidata has it as “Epidemia de catarro en Barcelona de 1562”."
   },
   {
    "i": "tp1e96474900",
@@ -13084,7 +13070,7 @@
   },
   {
    "i": "tp1e140285985",
-   "l": "Första sjöslaget vid Bornholm",
+   "l": "First naval battle off Bornholm",
    "y": 1563,
    "t": "battle",
    "s": 1,
@@ -13099,7 +13085,8 @@
     "Kingdom of Denmark",
     "Sweden"
    ],
-   "po": "Northern Seven Years' War"
+   "po": "Northern Seven Years' War",
+   "d": "Wikidata has it as “Första sjöslaget vid Bornholm”."
   },
   {
    "i": "tp1e96474901",
@@ -13359,7 +13346,7 @@
   },
   {
    "i": "tp1e6086402",
-   "l": "Primera expedición española a las Salomón",
+   "l": "First Spanish expedition to the Solomon Islands",
    "y": 1567,
    "t": "discovery",
    "s": 1,
@@ -13374,7 +13361,8 @@
    "mc": "SB",
    "pa": [
     "Álvaro de Mendaña de Neira"
-   ]
+   ],
+   "d": "Wikidata has it as “Primera expedición española a las Salomón”."
   },
   {
    "i": "tp1e96474905",
@@ -13415,22 +13403,6 @@
     "Hispanic Monarchy"
    ],
    "po": "Ottoman–Spanish War"
-  },
-  {
-   "i": "tp1e136296680",
-   "l": "Zaraza w Poznaniu",
-   "y": 1568,
-   "t": "epidemic",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q136296680",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 7,
-   "loc": "Poznań",
-   "ap": 1,
-   "lo": 16.934,
-   "la": 52.408,
-   "mc": "PL"
   },
   {
    "i": "tp1e96474906",
@@ -13590,7 +13562,7 @@
   },
   {
    "i": "tp1e23042713",
-   "l": "1571. aasta katk",
+   "l": "Plague of 1571 at Tallinn",
    "y": 1571,
    "t": "epidemic",
    "s": 1,
@@ -13601,7 +13573,8 @@
    "ap": 1,
    "lo": 24.745,
    "la": 59.437,
-   "mc": "EE"
+   "mc": "EE",
+   "d": "Wikidata has it as “1571. aasta katk”."
   },
   {
    "i": "tp1e96474908",
@@ -13622,14 +13595,14 @@
   },
   {
    "i": "tp1e1243810",
-   "l": "Eerste Vrije Statenvergadering",
+   "l": "First free assembly of the States of Holland",
    "y": 1572,
    "t": "politics",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q1243810",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "first freedom meeting in 1572 (resistance to Spanish Netherlands)",
+   "d": "first freedom meeting in 1572 (resistance to Spanish Netherlands). Wikidata has it as “Eerste Vrije Statenvergadering”.",
    "loc": "Dordrecht",
    "ap": 1,
    "lo": 4.678,
@@ -14340,21 +14313,6 @@
    "mc": "PL"
   },
   {
-   "i": "tp1e60836405",
-   "l": "Assassinat d'Henri III",
-   "y": 1589,
-   "t": "violence",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q60836405",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "m": 8,
-   "dd": 1,
-   "lo": 2.215,
-   "la": 48.837,
-   "mc": "FR"
-  },
-  {
    "i": "tp1e10942507",
    "l": "Ōshū Punishment",
    "y": 1590,
@@ -14701,7 +14659,7 @@
   },
   {
    "i": "tp1e2577609",
-   "l": "Explosion von Rheinberg",
+   "l": "Explosion at Rheinberg",
    "y": 1598,
    "t": "disaster",
    "s": 1,
@@ -14710,7 +14668,8 @@
    "ds": "CC0",
    "lo": 6.602,
    "la": 51.55,
-   "mc": "DE"
+   "mc": "DE",
+   "d": "Wikidata has it as “Explosion von Rheinberg”."
   },
   {
    "i": "tp1e133793201",

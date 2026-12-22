@@ -30,7 +30,8 @@
    "d": "poet of the Sangam period",
    "mc": "IN",
    "w": "Kalladar",
-   "loc": "Kerala"
+   "loc": "Kerala",
+   "mi": 1
   },
   {
    "i": "tp1pb7600432",
@@ -62,7 +63,8 @@
    "d": "hùng Vương XVIII",
    "mc": "VN",
    "w": "Hùng Duệ Vương",
-   "loc": "Hong Bang dynasty"
+   "loc": "Hong Bang dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pd7849270",
@@ -355,7 +357,8 @@
    "d": "4th-century Egyptian Christian monk",
    "mc": "EG",
    "w": "Petronius of Egypt",
-   "loc": "Upper Egypt"
+   "loc": "Upper Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pd16965184",
@@ -371,7 +374,8 @@
    "d": "Roman martyr in Egypt in 363 AD",
    "mc": "EG",
    "w": "Saint Gallicanus",
-   "loc": "Roman Egypt"
+   "loc": "Roman Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pd126366770",
@@ -387,7 +391,8 @@
    "d": "4th-century Egyptian Christian monk",
    "mc": "EG",
    "w": "Horsiesius",
-   "loc": "Upper Egypt"
+   "loc": "Upper Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pb6875040",
@@ -404,7 +409,7 @@
    "mc": "EG",
    "w": "Misael the Anchorite",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd9009472",
@@ -460,11 +465,12 @@
    "src": "https://www.wikidata.org/wiki/Q4069400",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 15.0,
-   "la": 0.0,
+   "lo": 10.331,
+   "la": 36.855,
    "d": "Christian martyr",
-   "mc": "CG",
-   "loc": "Africa"
+   "mc": "TN",
+   "loc": "Vandal Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pd100272932",
@@ -512,7 +518,8 @@
    "d": "vandal prince and military commander",
    "mc": "TN",
    "w": "Gibamund",
-   "loc": "Byzacena"
+   "loc": "Byzacena",
+   "mi": 1
   },
   {
    "i": "tp1pd25444681",
@@ -589,7 +596,7 @@
    "d": "Wife of Emperor Harshvardhana",
    "mc": "IN",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd42332171",
@@ -653,7 +660,8 @@
    "la": 15.0,
    "d": "Indian Jain monk",
    "mc": "IN",
-   "loc": "Karnataka"
+   "loc": "Karnataka",
+   "mi": 1
   },
   {
    "i": "tp1pb6470148",
@@ -683,7 +691,8 @@
    "lo": 62.0,
    "la": 31.0,
    "mc": "AF",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd16822220",
@@ -699,7 +708,8 @@
    "d": "Afrighid ruler",
    "mc": "TM",
    "w": "Azkajwar II",
-   "loc": "Khwarazm"
+   "loc": "Khwarazm",
+   "mi": 1
   },
   {
    "i": "tp1pb12218762",
@@ -757,7 +767,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd6322426",
@@ -910,7 +920,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb106713894",
@@ -939,7 +949,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd6360066",
@@ -1043,7 +1053,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12190891",
@@ -1088,7 +1098,7 @@
    "dd": 25,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb97143901",
@@ -1103,7 +1113,8 @@
    "la": 31.0,
    "d": "Sistani Islamic scholar, writer and poet",
    "mc": "AF",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd28716329",
@@ -1148,7 +1159,8 @@
    "la": 35.333,
    "mc": "DZ",
    "w": "Ghazwiyya ibn Yusuf",
-   "loc": "Aures"
+   "loc": "Aures",
+   "mi": 1
   },
   {
    "i": "tp1pb3954732",
@@ -1164,7 +1176,8 @@
    "d": "Vietnamese general and administrator",
    "mc": "VN",
    "w": "Nguyễn Bặc",
-   "loc": "Gia Viễn"
+   "loc": "Gia Viễn",
+   "mi": 1
   },
   {
    "i": "tp1pd12240093",
@@ -1223,7 +1236,8 @@
    "la": 34.445,
    "m": 10,
    "mc": "AF",
-   "loc": "Chishti Sharif District"
+   "loc": "Chishti Sharif District",
+   "mi": 1
   },
   {
    "i": "tp1pb52556307",
@@ -1392,7 +1406,8 @@
    "d": "10th century Paramara ruler of India",
    "mc": "IN",
    "w": "Vakpati Munja",
-   "loc": "Deccan Plateau"
+   "loc": "Deccan Plateau",
+   "mi": 1
   },
   {
    "i": "tp1pd57316754",
@@ -1438,7 +1453,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12821443",
@@ -1499,7 +1514,8 @@
    "m": 7,
    "dd": 8,
    "mc": "AF",
-   "loc": "Chishti Sharif District"
+   "loc": "Chishti Sharif District",
+   "mi": 1
   },
   {
    "i": "tp1pd5242598",
@@ -1620,7 +1636,8 @@
    "la": 14.0,
    "mc": "VN",
    "w": "Vikrantavarman IV",
-   "loc": "Champa"
+   "loc": "Champa",
+   "mi": 1
   },
   {
    "i": "tp1pb117286082",
@@ -1961,7 +1978,7 @@
    "mc": "EG",
    "w": "Sar Shalom ben Moses",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4779450",
@@ -1992,7 +2009,8 @@
    "la": 13.433,
    "d": "Ruler of Sukhothai",
    "mc": "KH",
-   "loc": "Khmer Empire"
+   "loc": "Khmer Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb20384601",
@@ -2130,7 +2148,7 @@
    "la": 32.0,
    "mc": "MA",
    "loc": "Morocco",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd11955478",
@@ -2208,7 +2226,8 @@
    "d": "chief queen consort of Burma",
    "mc": "MM",
    "w": "Weluwaddy",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pb5661693",
@@ -2288,7 +2307,8 @@
    "d": "Indian sufi saint",
    "mc": "AF",
    "w": "Baba Fakruddin",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd56885718",
@@ -2414,7 +2434,8 @@
    "la": 24.1,
    "d": "Egyptian mathematician",
    "mc": "EG",
-   "loc": "Upper Egypt"
+   "loc": "Upper Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pb6127497",
@@ -2632,7 +2653,8 @@
    "d": "Litterateur",
    "mc": "IN",
    "w": "Rudra Kandali",
-   "loc": "Kamrup district"
+   "loc": "Kamrup district",
+   "mi": 1
   },
   {
    "i": "tp1pd28713023",
@@ -2648,7 +2670,7 @@
    "m": 11,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd96358793",
@@ -2694,7 +2716,8 @@
    "d": "Indian Vaishnavite leader",
    "mc": "IN",
    "w": "Pillai Lokacharya",
-   "loc": "Srirangam"
+   "loc": "Srirangam",
+   "mi": 1
   },
   {
    "i": "tp1pd120210947",
@@ -2708,7 +2731,8 @@
    "lo": 68.306,
    "la": 37.106,
    "mc": "TJ",
-   "loc": "Amu Darya"
+   "loc": "Amu Darya",
+   "mi": 1
   },
   {
    "i": "tp1pb107356660",
@@ -2767,7 +2791,8 @@
    "d": "Second empress of Trần Dynasty",
    "mc": "VN",
    "w": "Thuận Thiên (Trần dynasty empress)",
-   "loc": "Yên Mỹ"
+   "loc": "Yên Mỹ",
+   "mi": 1
   },
   {
    "i": "tp1pd54875385",
@@ -2797,7 +2822,8 @@
    "la": 44.977,
    "d": "Merkit noyan, one of Toqto'a beki's sons",
    "mc": "KZ",
-   "loc": "Chu River"
+   "loc": "Chu River",
+   "mi": 1
   },
   {
    "i": "tp1pb68169387",
@@ -2857,7 +2883,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd765435",
@@ -3006,7 +3032,7 @@
    "mc": "EG",
    "w": "Ulrich II (bishop of Passau)",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd111678312",
@@ -3128,7 +3154,8 @@
    "la": 40.901,
    "d": "Central Asian mystic",
    "mc": "UZ",
-   "loc": "Ferghana Valley"
+   "loc": "Ferghana Valley",
+   "mi": 1
   },
   {
    "i": "tp1pd4664584",
@@ -3291,7 +3318,8 @@
    "d": "Persian author and poet",
    "mc": "AF",
    "w": "Husseini Heravi",
-   "loc": "Ghor Province"
+   "loc": "Ghor Province",
+   "mi": 1
   },
   {
    "i": "tp1pb65963061",
@@ -3437,7 +3465,7 @@
    "d": "Roman Catholic bishop",
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb123985702",
@@ -3687,7 +3715,8 @@
    "d": "Monarch of Myinsaing Kingdom",
    "mc": "MM",
    "w": "Yazathingyan",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pd431323",
@@ -3718,7 +3747,8 @@
    "d": "princess consort of Prome",
    "mc": "MM",
    "w": "Atula Dewi of Prome",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pb57749726",
@@ -3779,7 +3809,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3172709",
@@ -3809,7 +3839,8 @@
    "lo": 105.833,
    "la": 20.25,
    "mc": "VN",
-   "loc": "Ninh Bình"
+   "loc": "Ninh Bình",
+   "mi": 1
   },
   {
    "i": "tp1pd12178090",
@@ -3905,7 +3936,8 @@
    "d": "Burmese army general",
    "mc": "MM",
    "w": "Yanda Pyissi",
-   "loc": "Tagaung, Mandalay"
+   "loc": "Tagaung, Mandalay",
+   "mi": 1
   },
   {
    "i": "tp1pd42402712",
@@ -4226,7 +4258,8 @@
    "d": "Indian scholar (1299-1385)",
    "mc": "IN",
    "w": "Kutubi Muhammed Musliyar",
-   "loc": "Kerala"
+   "loc": "Kerala",
+   "mi": 1
   },
   {
    "i": "tp1pd46617585",
@@ -4274,7 +4307,7 @@
    "d": "faqih",
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd8050574",
@@ -4351,7 +4384,7 @@
    "la": 34.0,
    "mc": "TN",
    "loc": "Tunisia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb22936353",
@@ -4601,7 +4634,8 @@
    "d": "Vietnamese philosopher",
    "mc": "VN",
    "w": "Lê Quát",
-   "loc": "Thanh Hóa"
+   "loc": "Thanh Hóa",
+   "mi": 1
   },
   {
    "i": "tp1pb18149483",
@@ -4743,7 +4777,8 @@
    "d": "14th-century Vietnamese monk, physician, and writer",
    "mc": "VN",
    "w": "Tuệ Tĩnh",
-   "loc": "Hải Dương"
+   "loc": "Hải Dương",
+   "mi": 1
   },
   {
    "i": "tp1pb6537462",
@@ -4911,7 +4946,7 @@
    "la": 34.0,
    "mc": "TN",
    "loc": "Tunisia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd57749726",
@@ -5069,7 +5104,8 @@
    "d": "mother of Tamerlane (Timur)",
    "mc": "UZ",
    "w": "Tekina Khatun",
-   "loc": "Shahrisabz District"
+   "loc": "Shahrisabz District",
+   "mi": 1
   },
   {
    "i": "tp1pd22936353",
@@ -5114,7 +5150,8 @@
    "lo": 105.9,
    "la": 18.333,
    "mc": "VN",
-   "loc": "Hà Tĩnh"
+   "loc": "Hà Tĩnh",
+   "mi": 1
   },
   {
    "i": "tp1pd20991927",
@@ -5146,7 +5183,8 @@
    "d": "third Kabaka (King) of the Kingdom of Buganda between 1374 and 1404",
    "mc": "UG",
    "w": "Kimera of Buganda",
-   "loc": "Kibulala, Ssingo"
+   "loc": "Kibulala, Ssingo",
+   "mi": 1
   },
   {
    "i": "tp1pd29075890",
@@ -5194,7 +5232,8 @@
    "dd": 13,
    "d": "bishop of Verdun",
    "mc": "EG",
-   "loc": "Sinai Peninsula"
+   "loc": "Sinai Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pb25453593",
@@ -5209,7 +5248,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd134599484",
@@ -5242,7 +5281,7 @@
    "mc": "NP",
    "w": "Jayadharma Malla",
    "loc": "Nepal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd5622710",
@@ -5403,7 +5442,8 @@
    "d": "Ethiopian Orthodox Monk",
    "mc": "ET",
    "w": "Abba Estifanos",
-   "loc": "Agame"
+   "loc": "Agame",
+   "mi": 1
   },
   {
    "i": "tp1pd29277969",
@@ -5699,7 +5739,7 @@
    "la": 11.8,
    "mc": "DJ",
    "loc": "Djibouti",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb115780363",
@@ -5792,7 +5832,8 @@
    "d": "timurid prince (c. 1383 – 1407)",
    "mc": "TM",
    "w": "Umar (son of Miran Shah)",
-   "loc": "Khorasan"
+   "loc": "Khorasan",
+   "mi": 1
   },
   {
    "i": "tp1pd6537462",
@@ -5935,7 +5976,8 @@
    "d": "15th-century king of Maui",
    "mc": "US",
    "w": "Kamaloʻohua",
-   "loc": "Maui"
+   "loc": "Maui",
+   "mi": 1
   },
   {
    "i": "tp1pb25532303",
@@ -6119,7 +6161,7 @@
    "d": "Muslim scholar",
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd28716838",
@@ -6193,7 +6235,8 @@
    "lo": 106.333,
    "la": 20.5,
    "mc": "VN",
-   "loc": "Thái Bình"
+   "loc": "Thái Bình",
+   "mi": 1
   },
   {
    "i": "tp1pd61598084",
@@ -6238,7 +6281,8 @@
    "lo": 105.5,
    "la": 20.0,
    "mc": "VN",
-   "loc": "Thanh Hóa"
+   "loc": "Thanh Hóa",
+   "mi": 1
   },
   {
    "i": "tp1pd4663634",
@@ -6254,7 +6298,8 @@
    "d": "Ethiopian Orthodox Monk",
    "mc": "ET",
    "w": "Abba Estifanos",
-   "loc": "Wegera"
+   "loc": "Wegera",
+   "mi": 1
   },
   {
    "i": "tp1pd95683579",
@@ -6333,7 +6378,8 @@
    "la": 30.52,
    "d": "16th Century Islamic jurist",
    "mc": "EG",
-   "loc": "Monufia Governorate"
+   "loc": "Monufia Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pd16863391",
@@ -6380,7 +6426,8 @@
    "d": "Vaisnavite poet",
    "mc": "IN",
    "w": "Pitambar Dvija",
-   "loc": "Kamrup district"
+   "loc": "Kamrup district",
+   "mi": 1
   },
   {
    "i": "tp1pd28712807",
@@ -6426,7 +6473,8 @@
    "d": "Marian visionary (ca. 1456 – 1544)",
    "mc": "MX",
    "w": "Juan Bernardino",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd115780363",
@@ -6551,7 +6599,8 @@
    "d": "Malik of Sistan",
    "mc": "AF",
    "w": "Sultan Mahmud ibn Nizam al-Din Yahya",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd107011968",
@@ -6580,7 +6629,8 @@
    "la": 12.017,
    "d": "poet and theologian",
    "mc": "IN",
-   "loc": "Malabar"
+   "loc": "Malabar",
+   "mi": 1
   },
   {
    "i": "tp1pd28713188",
@@ -6608,7 +6658,8 @@
    "lo": 72.967,
    "la": 39.667,
    "mc": "KG",
-   "loc": "Alay Valley"
+   "loc": "Alay Valley",
+   "mi": 1
   },
   {
    "i": "tp1pb17068795",
@@ -6688,7 +6739,8 @@
    "la": -7.7,
    "d": "King of Majapahit",
    "mc": "ID",
-   "loc": "Majapahit"
+   "loc": "Majapahit",
+   "mi": 1
   },
   {
    "i": "tp1pb5637706",
@@ -6890,7 +6942,7 @@
    "la": -1.0,
    "mc": "EC",
    "loc": "Ecuador",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd7493255",
@@ -7078,7 +7130,8 @@
    "d": "Aztec priest",
    "mc": "MX",
    "w": "Martín Ocelotl",
-   "loc": "Puebla"
+   "loc": "Puebla",
+   "mi": 1
   },
   {
    "i": "tp1pb62789562",
@@ -7125,7 +7178,8 @@
    "la": -12.971,
    "d": "European settler in Brazil (fl. 1530s)",
    "mc": "BR",
-   "loc": "Colonial Brazil"
+   "loc": "Colonial Brazil",
+   "mi": 1
   },
   {
    "i": "tp1pb1655912",
@@ -7172,7 +7226,8 @@
    "d": "Native Colombian lover of a conquistador",
    "mc": "CO",
    "w": "Zoratama",
-   "loc": "Lake Guatavita"
+   "loc": "Lake Guatavita",
+   "mi": 1
   },
   {
    "i": "tp1pb5584211",
@@ -7426,7 +7481,8 @@
    "la": 45.3,
    "ya": 1,
    "mc": "KZ",
-   "loc": "Central Asia"
+   "loc": "Central Asia",
+   "mi": 1
   },
   {
    "i": "tp1pb6088021",
@@ -7488,7 +7544,8 @@
    "la": 19.0,
    "mc": "DO",
    "w": "Alonso Vélez de Mendoza",
-   "loc": "Hispaniola"
+   "loc": "Hispaniola",
+   "mi": 1
   },
   {
    "i": "tp1pd113330096",
@@ -7503,7 +7560,7 @@
    "la": 32.0,
    "mc": "MA",
    "loc": "Morocco",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb10261715",
@@ -7547,7 +7604,8 @@
    "lo": 69.0,
    "la": 37.833,
    "mc": "TJ",
-   "loc": "Khatlon Province"
+   "loc": "Khatlon Province",
+   "mi": 1
   },
   {
    "i": "tp1pd3484497",
@@ -7685,7 +7743,8 @@
    "d": "Burmese politician and general",
    "mc": "MM",
    "w": "Binnya Dala (minister-general)",
-   "loc": "Hanthawaddy Kingdom"
+   "loc": "Hanthawaddy Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pb3850217",
@@ -7700,7 +7759,7 @@
    "la": -9.4,
    "mc": "PE",
    "loc": "Peru",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb13067017",
@@ -7780,7 +7839,8 @@
    "d": "African Maroon leader",
    "mc": "CV",
    "w": "Alonso de Illescas",
-   "loc": "Portuguese Cape Verde"
+   "loc": "Portuguese Cape Verde",
+   "mi": 1
   },
   {
    "i": "tp1pd121128634",
@@ -7795,7 +7855,8 @@
    "la": -19.0,
    "d": "Portuguese explorer",
    "mc": "MZ",
-   "loc": "Sofala"
+   "loc": "Sofala",
+   "mi": 1
   },
   {
    "i": "tp1pd13075018",
@@ -7893,7 +7954,8 @@
    "m": 11,
    "dd": 8,
    "mc": "ID",
-   "loc": "Tidore Island"
+   "loc": "Tidore Island",
+   "mi": 1
   },
   {
    "i": "tp1pb117212811",
@@ -8045,12 +8107,13 @@
    "src": "https://www.wikidata.org/wiki/Q6380577",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 85.141,
-   "la": 25.592,
+   "lo": 31.755,
+   "la": -0.335,
    "d": "7th Kabaka (King) of the Kingdom of Buganda, between 1494 and 1524",
-   "mc": "IN",
+   "mc": "UG",
    "w": "Kayima of Buganda",
-   "loc": "Shunga Empire"
+   "loc": "Nyendo",
+   "ap": 1
   },
   {
    "i": "tp1pb125494508",
@@ -8082,7 +8145,8 @@
    "d": "poet",
    "mc": "IN",
    "w": "Chandra Bharati",
-   "loc": "Barpeta district"
+   "loc": "Barpeta district",
+   "mi": 1
   },
   {
    "i": "tp1pd25344532",
@@ -8163,7 +8227,8 @@
    "m": 3,
    "dd": 21,
    "mc": "US",
-   "loc": "Florida"
+   "loc": "Florida",
+   "mi": 1
   },
   {
    "i": "tp1pd116457116",
@@ -8180,7 +8245,8 @@
    "dd": 11,
    "d": "16th-century Spanish explorer, partial leader of the Loaysa Expedition (d. 1527)",
    "mc": "ID",
-   "loc": "Tidore Island"
+   "loc": "Tidore Island",
+   "mi": 1
   },
   {
    "i": "tp1pb74415755",
@@ -8207,12 +8273,13 @@
    "src": "https://www.wikidata.org/wiki/Q27841643",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -172.583,
-   "la": -13.65,
+   "lo": 8.693,
+   "la": 42.112,
    "d": "Roman Catholic bishop",
-   "mc": "WS",
+   "mc": "FR",
    "w": "Agostino Fieschi (bishop of Sagone)",
-   "loc": "Sagone"
+   "loc": "Sagone",
+   "ap": 1
   },
   {
    "i": "tp1pd1564694",
@@ -8355,7 +8422,8 @@
    "lo": 67.09,
    "la": 39.7,
    "mc": "UZ",
-   "loc": "Jomboy District"
+   "loc": "Jomboy District",
+   "mi": 1
   },
   {
    "i": "tp1pd4219164",
@@ -8398,7 +8466,8 @@
    "la": 19.4,
    "d": "Franciscan missionary in New Spain",
    "mc": "MX",
-   "loc": "Tlaxcala"
+   "loc": "Tlaxcala",
+   "mi": 1
   },
   {
    "i": "tp1pb26997499",
@@ -8463,7 +8532,7 @@
    "mc": "CO",
    "w": "Alonso de Herrera",
    "loc": "Colombia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd25344534",
@@ -8681,7 +8750,8 @@
    "d": "Spanish XVI century conquistador and gobernor of Trinidad",
    "mc": "VE",
    "w": "Antonio Sedeño",
-   "loc": "Guárico"
+   "loc": "Guárico",
+   "mi": 1
   },
   {
    "i": "tp1pd51886260",
@@ -8779,7 +8849,8 @@
    "d": "Spanish friar and sailor of the 16th Century",
    "mc": "CL",
    "w": "Francisco de la Ribera",
-   "loc": "Strait of Magellan"
+   "loc": "Strait of Magellan",
+   "mi": 1
   },
   {
    "i": "tp1pd2890275",
@@ -8842,7 +8913,8 @@
    "lo": -48.479,
    "la": -27.552,
    "mc": "BR",
-   "loc": "Santa Catarina Island"
+   "loc": "Santa Catarina Island",
+   "mi": 1
   },
   {
    "i": "tp1pd5866971",
@@ -8954,7 +9026,8 @@
    "d": "Sultan of Ternate",
    "mc": "MY",
    "w": "Tabariji of Ternate",
-   "loc": "Malacca"
+   "loc": "Malacca",
+   "mi": 1
   },
   {
    "i": "tp1pd5890437",
@@ -9002,7 +9075,8 @@
    "d": "Spanish explorer",
    "mc": "US",
    "w": "Juan de Padilla",
-   "loc": "Kansas"
+   "loc": "Kansas",
+   "mi": 1
   },
   {
    "i": "tp1pd30303352",
@@ -9085,7 +9159,7 @@
    "mc": "MX",
    "w": "Jacobo de Testera",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12223186",
@@ -9110,12 +9184,13 @@
    "src": "https://www.wikidata.org/wiki/Q26997491",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -172.583,
-   "la": -13.65,
+   "lo": 8.693,
+   "la": 42.112,
    "d": "Roman Catholic bishop",
-   "mc": "WS",
+   "mc": "FR",
    "w": "Imperiale Doria",
-   "loc": "Sagone"
+   "loc": "Sagone",
+   "ap": 1
   },
   {
    "i": "tp1pd3796443",
@@ -9160,7 +9235,8 @@
    "la": -12.06,
    "d": "Costa Rican politician",
    "mc": "PE",
-   "loc": "Viceroyalty of Peru"
+   "loc": "Viceroyalty of Peru",
+   "mi": 1
   },
   {
    "i": "tp1pd25534501",
@@ -9224,7 +9300,7 @@
    "la": -9.4,
    "mc": "PE",
    "loc": "Peru",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd25809303",
@@ -9412,7 +9488,8 @@
    "d": "Portuguese navigator",
    "mc": "IN",
    "w": "António de Faria",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pd23022542",
@@ -9494,7 +9571,8 @@
    "d": "Spanish conquistador",
    "mc": "MX",
    "w": "Juan Díaz (conquistador)",
-   "loc": "Puebla"
+   "loc": "Puebla",
+   "mi": 1
   },
   {
    "i": "tp1pd5725946",
@@ -9523,7 +9601,8 @@
    "la": -28.469,
    "d": "Spanish politician",
    "mc": "AR",
-   "loc": "Catamarca Province"
+   "loc": "Catamarca Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5859661",
@@ -9637,7 +9716,8 @@
    "d": "16th-century indigenous rebel from Venezuela",
    "mc": "VE",
    "w": "Apacuana",
-   "loc": "Valles del Tuy"
+   "loc": "Valles del Tuy",
+   "mi": 1
   },
   {
    "i": "tp1pd125445913",
@@ -9667,7 +9747,8 @@
    "lo": -97.888,
    "la": 19.004,
    "mc": "MX",
-   "loc": "Puebla"
+   "loc": "Puebla",
+   "mi": 1
   },
   {
    "i": "tp1pd3619568",
@@ -9854,12 +9935,12 @@
    "src": "https://www.wikidata.org/wiki/Q7795353",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 2.183,
-   "la": 8.833,
+   "lo": 5.0,
+   "la": 5.8,
    "d": "English naval officer and navigator",
-   "mc": "BJ",
+   "mc": "NG",
    "w": "Thomas Wyndham (Royal Navy officer)",
-   "loc": "Benin",
+   "loc": "Kingdom of Benin",
    "ap": 1
   },
   {
@@ -9893,7 +9974,8 @@
    "d": "Native American Inuit, captured by Frobisher in 1577",
    "mc": "CA",
    "w": "Kalicho",
-   "loc": "Baffin Island"
+   "loc": "Baffin Island",
+   "mi": 1
   },
   {
    "i": "tp1pb18379663",
@@ -10068,7 +10150,7 @@
    "mc": "MX",
    "w": "Diego Carranza",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5484086",
@@ -10165,7 +10247,7 @@
    "la": -13.745,
    "mc": "WS",
    "loc": "Samoa",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3572931",
@@ -10198,7 +10280,7 @@
    "mc": "MX",
    "w": "Gonzalo Hernandez y Hermosillo y Gonzalez",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd7936019",
@@ -10231,7 +10313,7 @@
    "mc": "VE",
    "w": "Melchior Grübel",
    "loc": "Venezuela",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd57677328",
@@ -10281,7 +10363,8 @@
    "d": "Spanish captain",
    "mc": "MX",
    "w": "Andrés de Tapia",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pb105338234",
@@ -10311,7 +10394,8 @@
    "d": "Mexican Roman Catholic prelate",
    "mc": "MX",
    "w": "Diego de Contreras",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pb4694666",
@@ -10343,7 +10427,8 @@
    "d": "Zapotec king of Zaachila",
    "mc": "MX",
    "w": "Cosijopii I",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd5983735",
@@ -10536,7 +10621,8 @@
    "la": 30.05,
    "d": "Muslim writer",
    "mc": "EG",
-   "loc": "Egypt eyalet"
+   "loc": "Egypt eyalet",
+   "mi": 1
   },
   {
    "i": "tp1pd3796445",
@@ -10568,7 +10654,8 @@
    "d": "Spanish conquistador",
    "mc": "MX",
    "w": "Alonso Valiente",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd4852617",
@@ -10579,12 +10666,13 @@
    "src": "https://www.wikidata.org/wiki/Q4852617",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 102.384,
-   "la": 2.189,
+   "lo": 73.883,
+   "la": 15.443,
    "d": "Portuguese colonial administrator",
-   "mc": "MY",
+   "mc": "IN",
    "w": "Baltasar Guedes de Sousa",
-   "loc": "Portuguese India"
+   "loc": "Portuguese India",
+   "mi": 1
   },
   {
    "i": "tp1pd10284712",
@@ -10683,7 +10771,8 @@
    "d": "Pashtun revolutionary leader",
    "mc": "PK",
    "w": "Gaju Khan",
-   "loc": "Swabi District"
+   "loc": "Swabi District",
+   "mi": 1
   },
   {
    "i": "tp1pb39080819",
@@ -10872,7 +10961,8 @@
    "lo": -77.865,
    "la": -4.594,
    "mc": "PE",
-   "loc": "Nieva District"
+   "loc": "Nieva District",
+   "mi": 1
   },
   {
    "i": "tp1pd24885046",
@@ -11254,7 +11344,7 @@
    "mc": "CW",
    "w": "Jean Bontemps",
    "loc": "Curaçao",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb21069497",
@@ -11459,7 +11549,8 @@
    "d": "Royal Governor of La Florida",
    "mc": "US",
    "w": "Diego de Velasco",
-   "loc": "Florida"
+   "loc": "Florida",
+   "mi": 1
   },
   {
    "i": "tp1pd5879533",
@@ -11568,7 +11659,8 @@
    "lo": 106.25,
    "la": 20.25,
    "mc": "VN",
-   "loc": "Nam Định"
+   "loc": "Nam Định",
+   "mi": 1
   },
   {
    "i": "tp1pd53866701",
@@ -11584,7 +11676,8 @@
    "d": "16th-century indigenous rebel from Venezuela",
    "mc": "VE",
    "w": "Apacuana",
-   "loc": "Valles del Tuy"
+   "loc": "Valles del Tuy",
+   "mi": 1
   },
   {
    "i": "tp1pd5849212",
@@ -11690,11 +11783,12 @@
    "src": "https://www.wikidata.org/wiki/Q10268868",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 9.682,
-   "la": 30.441,
+   "lo": -6.0,
+   "la": 32.0,
    "d": "Portuguese colonial administrator in Pernambuco, Brazil",
-   "mc": "TN",
-   "loc": "North Africa"
+   "mc": "MA",
+   "loc": "Morocco",
+   "mi": 1
   },
   {
    "i": "tp1pd123690139",
@@ -11740,7 +11834,8 @@
    "m": 1,
    "dd": 18,
    "mc": "IN",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pb16601545",
@@ -11840,7 +11935,7 @@
    "mc": "MX",
    "w": "Bartolomé González Soltero",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb66428184",
@@ -11968,7 +12063,8 @@
    "lo": -100.391,
    "la": 20.591,
    "mc": "MX",
-   "loc": "Querétaro"
+   "loc": "Querétaro",
+   "mi": 1
   },
   {
    "i": "tp1pb4923327",
@@ -11999,7 +12095,8 @@
    "la": 19.433,
    "d": "Spanish conquistador",
    "mc": "MX",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd5953449",
@@ -12015,7 +12112,8 @@
    "d": "Spanish conquistador",
    "mc": "PE",
    "w": "Juan de Salinas y Loyola",
-   "loc": "Viceroyalty of Peru"
+   "loc": "Viceroyalty of Peru",
+   "mi": 1
   },
   {
    "i": "tp1pd7491678",
@@ -12138,12 +12236,12 @@
    "src": "https://www.wikidata.org/wiki/Q11960101",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 102.384,
-   "la": 2.189,
+   "lo": 73.883,
+   "la": 15.443,
    "m": 1,
    "dd": 9,
-   "mc": "MY",
-   "loc": "Portuguese India"
+   "mc": "IN",
+   "loc": "Goa"
   },
   {
    "i": "tp1pd28729568",
@@ -12248,7 +12346,7 @@
    "d": "Hejazi Muslim scholar and poet",
    "mc": "IN",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd13067017",
@@ -12328,7 +12426,8 @@
    "la": 19.433,
    "d": "New Spain monk, poet and philologist",
    "mc": "MX",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pb9649475",
@@ -12360,7 +12459,7 @@
    "mc": "EC",
    "w": "Alonso de Illescas",
    "loc": "Ecuador",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd9023675",
@@ -12392,7 +12491,8 @@
    "la": -33.45,
    "d": "Spanish military personnel",
    "mc": "CL",
-   "loc": "Captaincy General of Chile"
+   "loc": "Captaincy General of Chile",
+   "mi": 1
   },
   {
    "i": "tp1pd123138691",
@@ -12557,7 +12657,8 @@
    "d": "Spanish Roman Catholic prelate",
    "mc": "MX",
    "w": "Juan de Medina Rincón y de la Vega",
-   "loc": "Michoacán"
+   "loc": "Michoacán",
+   "mi": 1
   },
   {
    "i": "tp1pb30303528",
@@ -12573,7 +12674,7 @@
    "mc": "MX",
    "w": "Nicolás de la Torre Muñoz",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd15260043",
@@ -12780,7 +12881,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4694665",
@@ -12878,7 +12979,8 @@
    "d": "Roman Catholic bishop",
    "mc": "BO",
    "w": "Alfonso de la Cerda (bishop)",
-   "loc": "Chuquisaca Department"
+   "loc": "Chuquisaca Department",
+   "mi": 1
   },
   {
    "i": "tp1pd16572637",
@@ -13123,7 +13225,8 @@
    "lo": -107.503,
    "la": 25.003,
    "mc": "MX",
-   "loc": "Sinaloa"
+   "loc": "Sinaloa",
+   "mi": 1
   },
   {
    "i": "tp1pd23585463",
@@ -13157,7 +13260,7 @@
    "mc": "IN",
    "w": "Payag",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb127272240",
@@ -13234,7 +13337,8 @@
    "la": 8.517,
    "d": "Spanish navigator and explorer (d. 1595)",
    "mc": "VE",
-   "loc": "Mérida"
+   "loc": "Mérida",
+   "mi": 1
   },
   {
    "i": "tp1pd16185934",
@@ -13512,7 +13616,8 @@
    "la": -12.06,
    "mc": "PE",
    "w": "Pedro Gómez de Don Benito",
-   "loc": "Viceroyalty of Peru"
+   "loc": "Viceroyalty of Peru",
+   "mi": 1
   },
   {
    "i": "tp1pd6844473",

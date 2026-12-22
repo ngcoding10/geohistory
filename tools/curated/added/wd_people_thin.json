@@ -2,22 +2,6 @@
  "source": "Wikidata (CC0), https://query.wikidata.org/, as tools/wd_people_early.py reads it",
  "events": [
   {
-   "i": "tp1pb4460484",
-   "l": "Birth of Thondaradippodi Alvar",
-   "y": -2814,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4460484",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 78.678,
-   "la": 10.828,
-   "d": "poet-saint of the Tamil Vaishnava tradition",
-   "mc": "IN",
-   "w": "Thondaradippodi Alvar",
-   "loc": "Uraiyur"
-  },
-  {
    "i": "tp1pd410294",
    "l": "Death of Etakkama",
    "y": -1312,
@@ -79,7 +63,8 @@
    "d": "ancient ruler of Chalcis",
    "mc": "GR",
    "w": "Amphidamas (king of Chalcis)",
-   "loc": "Euboea"
+   "loc": "Euboea",
+   "mi": 1
   },
   {
    "i": "tp1pd11788594",
@@ -169,7 +154,8 @@
    "la": 18.951,
    "d": "Daughter of Kyros II",
    "mc": "SD",
-   "loc": "Nubia"
+   "loc": "Nubia",
+   "mi": 1
   },
   {
    "i": "tp1pd3395035",
@@ -199,7 +185,8 @@
    "la": 40.35,
    "d": "politician",
    "mc": "TR",
-   "loc": "Gallipoli"
+   "loc": "Gallipoli",
+   "mi": 1
   },
   {
    "i": "tp1pd832081",
@@ -215,7 +202,8 @@
    "d": "Chinese assassin of King Liao of Wu (died 515 BC)",
    "mc": "CN",
    "w": "Zhuan Zhu",
-   "loc": "Wu"
+   "loc": "Wu",
+   "mi": 1
   },
   {
    "i": "tp1pd2552685",
@@ -230,7 +218,8 @@
    "la": 38.0,
    "d": "military",
    "mc": "GR",
-   "loc": "Attica"
+   "loc": "Attica",
+   "mi": 1
   },
   {
    "i": "tp1pd2398245",
@@ -863,7 +852,8 @@
    "d": "Master of the Horse",
    "mc": "IT",
    "w": "Publius Cornelius Scipio (magister equitum 350 BC)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd2860079",
@@ -893,7 +883,8 @@
    "la": 39.737,
    "d": "wife of King Arybbas of Epirus",
    "mc": "GR",
-   "loc": "Epirus"
+   "loc": "Epirus",
+   "mi": 1
   },
   {
    "i": "tp1pb17401818",
@@ -924,7 +915,8 @@
    "d": "Roman dictator in 337 BC",
    "mc": "IT",
    "w": "Gaius Claudius Crassus",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd6707327",
@@ -940,7 +932,8 @@
    "d": "4th-century BC Greek Mantinean politician",
    "mc": "GR",
    "w": "Lycomedes of Mantinea",
-   "loc": "Peloponnese"
+   "loc": "Peloponnese",
+   "mi": 1
   },
   {
    "i": "tp1pd10291570",
@@ -1111,7 +1104,8 @@
    "d": "satrap",
    "mc": "AF",
    "w": "Amyntas (son of Nicolaus)",
-   "loc": "Bactria"
+   "loc": "Bactria",
+   "mi": 1
   },
   {
    "i": "tp1pd205556",
@@ -1207,7 +1201,8 @@
    "d": "ancient Greek general",
    "mc": "TR",
    "w": "Eupolemus (son of Simalus)",
-   "loc": "Caria"
+   "loc": "Caria",
+   "mi": 1
   },
   {
    "i": "tp1pd11905417",
@@ -1302,7 +1297,8 @@
    "d": "Ionian poet",
    "mc": "TR",
    "w": "Aristodama of Smyrna",
-   "loc": "Ionia"
+   "loc": "Ionia",
+   "mi": 1
   },
   {
    "i": "tp1pd436840",
@@ -1379,7 +1375,8 @@
    "d": "Han dynasty advisor",
    "mc": "CN",
    "w": "Li Yiji",
-   "loc": "Qi County"
+   "loc": "Qi County",
+   "mi": 1
   },
   {
    "i": "tp1pb1069986",
@@ -1395,7 +1392,8 @@
    "d": "Chinese general",
    "mc": "CN",
    "w": "Lu Wan",
-   "loc": "Feng County"
+   "loc": "Feng County",
+   "mi": 1
   },
   {
    "i": "tp1pb8249140",
@@ -1412,7 +1410,8 @@
    "d": "Qing, the widow from Bashu",
    "mc": "CN",
    "w": "Widow Qing",
-   "loc": "Qin"
+   "loc": "Qin",
+   "mi": 1
   },
   {
    "i": "tp1pb3621304",
@@ -1457,7 +1456,8 @@
    "la": 41.89,
    "d": "tribune of the plebs 216 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd393081",
@@ -1488,7 +1488,7 @@
    "la": 34.0,
    "mc": "TN",
    "loc": "Tunisia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb1894191",
@@ -1502,7 +1502,8 @@
    "lo": 12.48,
    "la": 41.89,
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11020542",
@@ -1517,7 +1518,8 @@
    "la": 41.89,
    "d": "praetor 196 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1894399",
@@ -1531,7 +1533,8 @@
    "lo": 12.48,
    "la": 41.89,
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11016959",
@@ -1546,7 +1549,8 @@
    "la": 41.89,
    "d": "tribune of the plebs in 196 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb2788703",
@@ -1561,7 +1565,8 @@
    "la": 41.89,
    "d": "praetor 192 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb7226248",
@@ -1624,7 +1629,8 @@
    "la": 41.89,
    "d": "Roman politician, tribune of the plebs and praetor, father of Achaicus",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd11948158",
@@ -1635,10 +1641,11 @@
    "src": "https://www.wikidata.org/wiki/Q11948158",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 12.74,
-   "la": 31.8,
-   "mc": "LY",
-   "loc": "Africa"
+   "lo": 10.331,
+   "la": 36.855,
+   "mc": "TN",
+   "loc": "Africa",
+   "mi": 1
   },
   {
    "i": "tp1pb1937568",
@@ -1653,7 +1660,8 @@
    "la": 41.89,
    "d": "tribune of the plebs 187 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd20100978",
@@ -1684,7 +1692,8 @@
    "d": "2nd Century BC Ancient Roman Politician",
    "mc": "IT",
    "w": "Lucius Villius Annalis",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb3625112",
@@ -1699,7 +1708,8 @@
    "la": 41.89,
    "d": "tribunus militum 190 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd4118145",
@@ -1731,7 +1741,8 @@
    "d": "Chinese general",
    "mc": "CN",
    "w": "Song Yi (Qin dynasty)",
-   "loc": "Dongping County"
+   "loc": "Dongping County",
+   "mi": 1
   },
   {
    "i": "tp1pb11017974",
@@ -1747,7 +1758,8 @@
    "ya": 1,
    "d": "praetor in 167 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb2396596",
@@ -1762,7 +1774,8 @@
    "la": 41.89,
    "d": "Praetor 166 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd1066734",
@@ -1778,7 +1791,8 @@
    "d": "Han dynasty advisor",
    "mc": "CN",
    "w": "Li Yiji",
-   "loc": "Shandong"
+   "loc": "Shandong",
+   "mi": 1
   },
   {
    "i": "tp1pd4984891",
@@ -1825,7 +1839,8 @@
    "la": 41.89,
    "d": "Roman noble",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd1073852",
@@ -1840,7 +1855,8 @@
    "la": 38.5,
    "d": "Ancient Rhodian admiral",
    "w": "Theophiliscus",
-   "loc": "Aegean Sea"
+   "loc": "Aegean Sea",
+   "mi": 1
   },
   {
    "i": "tp1pb1878976",
@@ -1916,7 +1932,8 @@
    "la": 41.89,
    "d": "ancient Roman quaestor",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd11232504",
@@ -1931,7 +1948,7 @@
    "la": 40.2,
    "mc": "ES",
    "loc": "Spain",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd1894209",
@@ -1946,7 +1963,8 @@
    "la": 45.0,
    "d": "196 BC prefect in Cisalpine Gaul",
    "mc": "IT",
-   "loc": "Cisalpine Gaul"
+   "loc": "Cisalpine Gaul",
+   "mi": 1
   },
   {
    "i": "tp1pd1565665",
@@ -1995,7 +2013,7 @@
    "mc": "CN",
    "w": "Liu Xingju",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd80707",
@@ -2045,7 +2063,8 @@
    "d": "triumvir monetalis in 127 BC",
    "mc": "IT",
    "w": "Gaius Servilius Vatia",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11035375",
@@ -2061,7 +2080,8 @@
    "d": "Roman philosopher and politician",
    "mc": "IT",
    "w": "Quintus Aelius Tubero (Stoic)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb332842",
@@ -2076,7 +2096,8 @@
    "la": 41.89,
    "d": "tribune of the plebs",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb20002267",
@@ -2092,7 +2113,8 @@
    "d": "ancient Roman blind jurist",
    "mc": "IT",
    "w": "Gaius Livius Drusus (jurist)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1894202",
@@ -2106,7 +2128,8 @@
    "lo": 12.48,
    "la": 41.89,
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1164987",
@@ -2137,7 +2160,8 @@
    "la": 41.89,
    "d": "legate of Marius in 90 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd4210089",
@@ -2167,7 +2191,8 @@
    "la": 41.89,
    "d": "Roman praetor in 100 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11058232",
@@ -2182,7 +2207,8 @@
    "la": 41.89,
    "d": "people tribune 95 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1158748",
@@ -2198,7 +2224,8 @@
    "d": "Roman senator in the late 80s BC",
    "mc": "IT",
    "w": "Gaius Caecilius Metellus",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd3851320",
@@ -2229,7 +2256,8 @@
    "d": "tribune of the plebs 104 BC",
    "mc": "IT",
    "w": "Lucius Cassius Longinus (tribune 105 BC)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb958946",
@@ -2244,7 +2272,8 @@
    "la": 41.89,
    "d": "praetor 82 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1338934",
@@ -2261,7 +2290,8 @@
    "d": "Roman palace owner and adoptive father of Atticus",
    "mc": "IT",
    "w": "Quintus Caecilius (adoptive father of Atticus)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb344826",
@@ -2277,7 +2307,8 @@
    "d": "1st century BC Roman politician",
    "mc": "IT",
    "w": "Publius Cornelius Cethegus (political boss)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb3925304",
@@ -2292,7 +2323,8 @@
    "la": 41.89,
    "d": "1st century BC moneyer",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb4281785",
@@ -2308,7 +2340,8 @@
    "d": "Roman aedile 91 BC",
    "mc": "IT",
    "w": "Marcus Claudius Marcellus (aedile 91 BC)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb3655278",
@@ -2324,7 +2357,8 @@
    "d": "tribe of the plebs in 98 BC",
    "mc": "IT",
    "w": "Gaius Appuleius Decianus",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb868079",
@@ -2339,7 +2373,8 @@
    "la": 41.89,
    "d": "ancient Rome politician",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd11919221",
@@ -2434,7 +2469,8 @@
    "la": 41.89,
    "d": "judge against Publius Sestius 56 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb772930",
@@ -2465,7 +2501,8 @@
    "ya": 1,
    "d": "ancient Roman politician, praetor in 59 BCE",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb2389098",
@@ -2481,7 +2518,8 @@
    "d": "dancer during the late Roman Republic and early Empire who became over 104 years old",
    "mc": "IT",
    "w": "Galeria Copiola",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11905711",
@@ -2497,7 +2535,8 @@
    "d": "tribune of the plebs in 68 BC",
    "mc": "IT",
    "w": "Gaius Antius Restio",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb6697574",
@@ -2513,7 +2552,8 @@
    "d": "Roman general and consul (died 46 BC)",
    "mc": "IT",
    "w": "Lucius Manlius Torquatus (praetor 49 BC)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11943248",
@@ -2528,7 +2568,8 @@
    "la": 41.89,
    "d": "tribune of the plebs 53 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb16542257",
@@ -2558,7 +2599,8 @@
    "la": 41.89,
    "d": "Roman quaestor in 58 BC and son-in-law of Cicero",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb1399138",
@@ -2574,7 +2616,8 @@
    "d": "Roman praetor in 45 BC",
    "mc": "IT",
    "w": "Lucius Minucius Basilus",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb2933370",
@@ -2590,7 +2633,8 @@
    "d": "roman centurion",
    "mc": "IT",
    "w": "Gaius Crastinus",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd3655289",
@@ -2622,7 +2666,8 @@
    "d": "praetor in Sicily in 82 BC",
    "mc": "IT",
    "w": "Quintus Antonius Balbus",
-   "loc": "Sicilia"
+   "loc": "Sicilia",
+   "mi": 1
   },
   {
    "i": "tp1pd5517432",
@@ -2653,7 +2698,8 @@
    "la": 37.567,
    "d": "praetor 88 BC",
    "mc": "IT",
-   "loc": "Sicily"
+   "loc": "Sicily",
+   "mi": 1
   },
   {
    "i": "tp1pb3477642",
@@ -2669,7 +2715,8 @@
    "d": "1st-century BCE Gallic chief",
    "mc": "FR",
    "w": "Sedullos",
-   "loc": "Gaul"
+   "loc": "Gaul",
+   "mi": 1
   },
   {
    "i": "tp1pb4684015",
@@ -2685,7 +2732,8 @@
    "d": "wife of Brogitarus",
    "mc": "TR",
    "w": "Adobogiona",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pb611638",
@@ -2700,7 +2748,8 @@
    "la": 41.89,
    "d": "quaestor in 49 BC",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb11923347",
@@ -2716,7 +2765,8 @@
    "ya": 1,
    "d": "first wife of Mark Antony",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb347310",
@@ -2731,7 +2781,8 @@
    "la": 41.89,
    "d": "supporter of Brutus and Cassius",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd11024933",
@@ -2827,7 +2878,8 @@
    "d": "1st-century BCE Gallic chief",
    "mc": "FR",
    "w": "Sedullos",
-   "loc": "Gaul"
+   "loc": "Gaul",
+   "mi": 1
   },
   {
    "i": "tp1pb12152218",
@@ -2859,7 +2911,8 @@
    "d": "son of Fulvia, step-son of Mark Antony",
    "mc": "IT",
    "w": "Gaius Scribonius Curio (son of Fulvia)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd2933370",
@@ -2907,7 +2960,8 @@
    "d": "1st century BC Roman politician",
    "mc": "AL",
    "w": "Titus Antistius",
-   "loc": "Corfu"
+   "loc": "Corfu",
+   "mi": 1
   },
   {
    "i": "tp1pd11943248",
@@ -2918,11 +2972,12 @@
    "src": "https://www.wikidata.org/wiki/Q11943248",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 15.0,
-   "la": 0.0,
+   "lo": 7.75,
+   "la": 36.95,
    "d": "tribune of the plebs 53 BC",
-   "mc": "CG",
-   "loc": "Africa"
+   "mc": "DZ",
+   "loc": "Hippo Regius",
+   "ap": 1
   },
   {
    "i": "tp1pd6697574",
@@ -3050,7 +3105,8 @@
    "d": "father of empress Lollia Paulina",
    "mc": "IT",
    "w": "Marcus Lollius (father of Lollia Paulina)",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb2171665",
@@ -3081,7 +3137,8 @@
    "la": 36.985,
    "d": "actor in the Augustan period",
    "mc": "TR",
-   "loc": "Cilicia"
+   "loc": "Cilicia",
+   "mi": 1
   },
   {
    "i": "tp1pd1958965",
@@ -3127,9 +3184,10 @@
    "lo": 12.48,
    "la": 41.89,
    "ya": 1,
-   "d": "Roman consul consul 27 AD",
+   "d": "Roman consul 27 AD",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pb4341271",
@@ -3208,7 +3266,8 @@
    "d": "rabbi",
    "mc": "IL",
    "w": "Simeon ben Hillel",
-   "loc": "Judaea"
+   "loc": "Judaea",
+   "mi": 1
   },
   {
    "i": "tp1pd895831",
@@ -3224,7 +3283,8 @@
    "d": "senior centurion in XVIII Roman Legion who was killed in the Battle of the Teutoburg Forest",
    "mc": "DE",
    "w": "Marcus Caelius",
-   "loc": "Teutoburg Forest"
+   "loc": "Teutoburg Forest",
+   "mi": 1
   },
   {
    "i": "tp1pd3757285",
@@ -3274,7 +3334,8 @@
    "d": "1st century Batavian chieftain",
    "mc": "DE",
    "w": "Chariovalda",
-   "loc": "Germania"
+   "loc": "Germania",
+   "mi": 1
   },
   {
    "i": "tp1pb317273",
@@ -3354,7 +3415,8 @@
    "la": 41.89,
    "d": "Ancient Roman political figure",
    "mc": "IT",
-   "loc": "Ancient Rome"
+   "loc": "Ancient Rome",
+   "mi": 1
   },
   {
    "i": "tp1pd545003",
@@ -3386,7 +3448,8 @@
    "d": "2nd century Jewish Tanna sage",
    "mc": "IL",
    "w": "Jeshbab the Scribe",
-   "loc": "Land of Israel"
+   "loc": "Land of Israel",
+   "mi": 1
   },
   {
    "i": "tp1pd317273",
@@ -3451,7 +3514,8 @@
    "la": 39.5,
    "d": "banished by Claudius for conspiracy",
    "mc": "ES",
-   "loc": "Hispania Balearica"
+   "loc": "Hispania Balearica",
+   "mi": 1
   },
   {
    "i": "tp1pd6885941",
@@ -3560,7 +3624,8 @@
    "d": "friend of Agrippina the Younger",
    "mc": "IT",
    "w": "Acerronia Polla",
-   "loc": "Gulf of Naples"
+   "loc": "Gulf of Naples",
+   "mi": 1
   },
   {
    "i": "tp1pd544399",
@@ -3607,7 +3672,8 @@
    "la": 39.6,
    "d": "Christian Saint, early ages martyr",
    "mc": "AL",
-   "loc": "Corfu"
+   "loc": "Corfu",
+   "mi": 1
   },
   {
    "i": "tp1pd1096207",
@@ -3686,7 +3752,8 @@
    "d": "1st century AD Roman senator and governor",
    "mc": "GR",
    "w": "Publius Sulpicius Scribonius Proculus",
-   "loc": "Achaea"
+   "loc": "Achaea",
+   "mi": 1
   },
   {
    "i": "tp1pd4321632",
@@ -3701,7 +3768,8 @@
    "la": 37.89,
    "d": "politician",
    "mc": "GR",
-   "loc": "Achaea"
+   "loc": "Achaea",
+   "mi": 1
   },
   {
    "i": "tp1pd12409848",
@@ -3732,7 +3800,8 @@
    "la": 42.15,
    "d": "politician",
    "mc": "FR",
-   "loc": "Corsica"
+   "loc": "Corsica",
+   "mi": 1
   },
   {
    "i": "tp1pd3769511",
@@ -3748,7 +3817,8 @@
    "d": "Batavian who commanded auxiliary cavalry in the Roman Army",
    "mc": "BE",
    "w": "Julius Briganticus",
-   "loc": "Germania Inferior"
+   "loc": "Germania Inferior",
+   "mi": 1
   },
   {
    "i": "tp1pd548380",
@@ -3763,7 +3833,8 @@
    "la": 43.96,
    "d": "Roman consul 58 AD",
    "mc": "RS",
-   "loc": "Moesia"
+   "loc": "Moesia",
+   "mi": 1
   },
   {
    "i": "tp1pd3271640",
@@ -3794,7 +3865,8 @@
    "d": "king of Pagan",
    "mc": "MM",
    "w": "Thamoddarit",
-   "loc": "Pyu city-states"
+   "loc": "Pyu city-states",
+   "mi": 1
   },
   {
    "i": "tp1pd5517437",
@@ -4016,7 +4088,8 @@
    "la": 38.4,
    "d": "Roman politician, suffect consul in 95",
    "mc": "TR",
-   "loc": "Asia"
+   "loc": "Asia",
+   "mi": 1
   },
   {
    "i": "tp1pb1376479",
@@ -4032,7 +4105,8 @@
    "d": "Roman senator, general and governor (died 179)",
    "mc": "HR",
    "w": "Gnaeus Julius Verus",
-   "loc": "Dalmatia"
+   "loc": "Dalmatia",
+   "mi": 1
   },
   {
    "i": "tp1pd1328244",
@@ -4112,7 +4186,8 @@
    "d": "Christian martyr",
    "mc": "AL",
    "w": "Philetus (martyr)",
-   "loc": "Illyria"
+   "loc": "Illyria",
+   "mi": 1
   },
   {
    "i": "tp1pb3818137",
@@ -4271,7 +4346,8 @@
    "d": "Han dynasty official and commentator (150-195)",
    "mc": "CN",
    "w": "Xu Shao",
-   "loc": "Pingyu County"
+   "loc": "Pingyu County",
+   "mi": 1
   },
   {
    "i": "tp1pb3625041",
@@ -4336,7 +4412,8 @@
    "d": "Cao Wei state official (died 238)",
    "mc": "CN",
    "w": "Han Ji",
-   "loc": "Fangcheng County"
+   "loc": "Fangcheng County",
+   "mi": 1
   },
   {
    "i": "tp1pb712591",
@@ -4383,7 +4460,8 @@
    "d": "Cao Wei politician and writer (158–241)",
    "mc": "CN",
    "w": "Guan Ning",
-   "loc": "Linqu County"
+   "loc": "Linqu County",
+   "mi": 1
   },
   {
    "i": "tp1pb16167328",
@@ -4449,7 +4527,8 @@
    "d": "3rd century official of the state of Eastern Wu",
    "mc": "CN",
    "w": "Shi Yi (Eastern Wu)",
-   "loc": "Changle County"
+   "loc": "Changle County",
+   "mi": 1
   },
   {
    "i": "tp1pd16167328",
@@ -4496,7 +4575,8 @@
    "d": "Cao Wei state official and general (died 230)",
    "mc": "CN",
    "w": "Liang Xi",
-   "loc": "Zhecheng County"
+   "loc": "Zhecheng County",
+   "mi": 1
   },
   {
    "i": "tp1pb713685",
@@ -4576,7 +4656,8 @@
    "d": "Cao Wei politician (172-249)",
    "mc": "CN",
    "w": "Xu Miao",
-   "loc": "Jizhou District"
+   "loc": "Jizhou District",
+   "mi": 1
   },
   {
    "i": "tp1pb713570",
@@ -4592,7 +4673,8 @@
    "d": "Chinese Cao Wei official (174-263)",
    "mc": "CN",
    "w": "Gao Rou",
-   "loc": "Qi County"
+   "loc": "Qi County",
+   "mi": 1
   },
   {
    "i": "tp1pd2211620",
@@ -4642,7 +4724,8 @@
    "d": "Roman general, senator and consul (c.134–c.176)",
    "mc": "RS",
    "w": "Marcus Macrinius Avitus Catonius Vindex",
-   "loc": "Moesia"
+   "loc": "Moesia",
+   "mi": 1
   },
   {
    "i": "tp1pb1039517",
@@ -4796,7 +4879,8 @@
    "d": "3rd century Chinese official and military commander",
    "mc": "CN",
    "w": "Wen Hui",
-   "loc": "Qi County"
+   "loc": "Qi County",
+   "mi": 1
   },
   {
    "i": "tp1pd6666562",
@@ -4924,7 +5008,8 @@
    "d": "Chinese official, general, writer and poet of the Three Kingdoms period (183-243)",
    "mc": "CN",
    "w": "Hu Zong",
-   "loc": "Gushi County"
+   "loc": "Gushi County",
+   "mi": 1
   },
   {
    "i": "tp1pd11953946",
@@ -5015,7 +5100,8 @@
    "lo": 113.5,
    "la": 33.9,
    "mc": "CN",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb11534622",
@@ -5079,7 +5165,8 @@
    "d": "Han dynasty politician (died c. 190)",
    "mc": "CN",
    "w": "Kong Zhou",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pd713616",
@@ -5128,7 +5215,8 @@
    "d": "Han dynasty official and warlord (died 192)",
    "mc": "CN",
    "w": "Yuan Yi (Han dynasty)",
-   "loc": "Pei County"
+   "loc": "Pei County",
+   "mi": 1
   },
   {
    "i": "tp1pd1397182",
@@ -5221,7 +5309,8 @@
    "d": "Chinese Eastern Han dynasty official (died 194)",
    "mc": "CN",
    "w": "Ma Midi",
-   "loc": "Shou County"
+   "loc": "Shou County",
+   "mi": 1
   },
   {
    "i": "tp1pb11097593",
@@ -5349,7 +5438,8 @@
    "d": "Military officer serving Chinese warlord Lü Bu (died 199)",
    "mc": "CN",
    "w": "Qin Yilu",
-   "loc": "Pei County"
+   "loc": "Pei County",
+   "mi": 1
   },
   {
    "i": "tp1pd907837",
@@ -5365,7 +5455,8 @@
    "d": "General serving warlord Gongsun Zan (died 199)",
    "mc": "CN",
    "w": "Guan Jing",
-   "loc": "Xiong County"
+   "loc": "Xiong County",
+   "mi": 1
   },
   {
    "i": "tp1pb19841119",
@@ -5398,7 +5489,7 @@
    "mc": "SA",
    "w": "Afira bint 'Abbad",
    "loc": "Saudi Arabia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd2112087",
@@ -5462,7 +5553,8 @@
    "d": "Chinese Buddhist monk and translator",
    "mc": "CN",
    "w": "Zhu Zixing",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb713670",
@@ -5511,7 +5603,7 @@
    "mc": "CN",
    "w": "Gu Tan",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd6746023",
@@ -5559,7 +5651,8 @@
    "d": "Cao Wei state official (209-255)",
    "mc": "CN",
    "w": "Fu Gu",
-   "loc": "Yaozhou District"
+   "loc": "Yaozhou District",
+   "mi": 1
   },
   {
    "i": "tp1pd708436",
@@ -5591,7 +5684,8 @@
    "d": "Chinese general serving warlord Cao Cao (168-209)",
    "mc": "CN",
    "w": "Li Tong (Wenda)",
-   "loc": "Jiangling County"
+   "loc": "Jiangling County",
+   "mi": 1
   },
   {
    "i": "tp1pb3339298",
@@ -5607,7 +5701,8 @@
    "d": "Saint and bishop",
    "mc": "RS",
    "w": "Terence of Pesaro",
-   "loc": "Pannonia"
+   "loc": "Pannonia",
+   "mi": 1
   },
   {
    "i": "tp1pd5362367",
@@ -5623,7 +5718,8 @@
    "d": "Chinese official and politician (died 213)",
    "mc": "CN",
    "w": "Wei Kang",
-   "loc": "Gangu County"
+   "loc": "Gangu County",
+   "mi": 1
   },
   {
    "i": "tp1pd11068476",
@@ -5703,7 +5799,8 @@
    "d": "politician (0200-0219)",
    "mc": "TR",
    "w": "Marcus Munatius Sulla Cerialis",
-   "loc": "Cappadocia"
+   "loc": "Cappadocia",
+   "mi": 1
   },
   {
    "i": "tp1pd3949253",
@@ -5798,7 +5895,8 @@
    "d": "Chinese Shu Han official (died 225)",
    "mc": "CN",
    "w": "Lü Kai",
-   "loc": "Yunnan"
+   "loc": "Yunnan",
+   "mi": 1
   },
   {
    "i": "tp1pb6122790",
@@ -5828,7 +5926,8 @@
    "d": "Babylonian Jewish Talmudist",
    "mc": "IQ",
    "w": "Rav Chisda",
-   "loc": "Asuristan"
+   "loc": "Asuristan",
+   "mi": 1
   },
   {
    "i": "tp1pd3554331",
@@ -5892,7 +5991,8 @@
    "d": "Greek saint",
    "mc": "TR",
    "w": "Thespesius of Cappadocia",
-   "loc": "Cappadocia"
+   "loc": "Cappadocia",
+   "mi": 1
   },
   {
    "i": "tp1pd16076404",
@@ -5941,7 +6041,7 @@
    "mc": "PS",
    "w": "Rav Nachman",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb7883921",
@@ -5989,7 +6089,8 @@
    "d": "Western Jin dynasty governor",
    "mc": "CN",
    "w": "Liu Hong (Jin dynasty)",
-   "loc": "Suixi County"
+   "loc": "Suixi County",
+   "mi": 1
   },
   {
    "i": "tp1pb3615108",
@@ -6052,7 +6153,8 @@
    "m": 8,
    "d": "Military general",
    "mc": "CN",
-   "loc": "Chinese Empire"
+   "loc": "Chinese Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd1062209",
@@ -6278,7 +6380,8 @@
    "d": "monk",
    "mc": "TR",
    "w": "Awtel",
-   "loc": "Lycia"
+   "loc": "Lycia",
+   "mi": 1
   },
   {
    "i": "tp1pb437390",
@@ -6352,7 +6455,8 @@
    "lo": 32.245,
    "la": 37.19,
    "mc": "TR",
-   "loc": "Isauria"
+   "loc": "Isauria",
+   "mi": 1
   },
   {
    "i": "tp1pd3748935",
@@ -6451,7 +6555,8 @@
    "d": "Taoist religious leader and founder of the Shangqing school",
    "mc": "CN",
    "w": "Wei Huacun",
-   "loc": "Weishan County"
+   "loc": "Weishan County",
+   "mi": 1
   },
   {
    "i": "tp1pb5414262",
@@ -6499,7 +6604,8 @@
    "d": "Western Jin politician",
    "mc": "CN",
    "w": "Ji Shao",
-   "loc": "Suixi County"
+   "loc": "Suixi County",
+   "mi": 1
   },
   {
    "i": "tp1pd107444476",
@@ -6530,7 +6636,8 @@
    "d": "Eastern Wu general",
    "mc": "CN",
    "w": "Zhuge Rong",
-   "loc": "Gong'an County"
+   "loc": "Gong'an County",
+   "mi": 1
   },
   {
    "i": "tp1pd11578574",
@@ -6546,7 +6653,8 @@
    "d": "Chinese Eastern Wu state general (183–255)",
    "mc": "CN",
    "w": "Liu Zan",
-   "loc": "Anhui"
+   "loc": "Anhui",
+   "mi": 1
   },
   {
    "i": "tp1pd1390627",
@@ -6753,7 +6861,8 @@
    "d": "Jewish sage (3rd-4th century CE)",
    "mc": "IL",
    "w": "Judah III",
-   "loc": "Syria Palaestina"
+   "loc": "Syria Palaestina",
+   "mi": 1
   },
   {
    "i": "tp1pb3947991",
@@ -6815,7 +6924,8 @@
    "d": "jin dynasty minister and warlord",
    "mc": "CN",
    "w": "Zu Yue",
-   "loc": "Qiu County"
+   "loc": "Qiu County",
+   "mi": 1
   },
   {
    "i": "tp1pb3278132",
@@ -6831,7 +6941,8 @@
    "d": "Jin dynasty general",
    "mc": "CN",
    "w": "Zu Ti",
-   "loc": "Qiu County"
+   "loc": "Qiu County",
+   "mi": 1
   },
   {
    "i": "tp1pb4385580",
@@ -6847,7 +6958,8 @@
    "d": "jin dynasty minister and Xuanxue thinker",
    "mc": "CN",
    "w": "Pei Wei (Jin dynasty)",
-   "loc": "Wenxi County"
+   "loc": "Wenxi County",
+   "mi": 1
   },
   {
    "i": "tp1pb7250598",
@@ -6863,7 +6975,8 @@
    "d": "Eastern Jin dynasty person",
    "mc": "CN",
    "w": "Zhou Yi (Jin dynasty)",
-   "loc": "Runan County"
+   "loc": "Runan County",
+   "mi": 1
   },
   {
    "i": "tp1pd11534622",
@@ -6879,7 +6992,8 @@
    "d": "Shu Han military officer (c. 190 – 269)",
    "mc": "CN",
    "w": "Liu Yin (Shu Han)",
-   "loc": "Shanxi"
+   "loc": "Shanxi",
+   "mi": 1
   },
   {
    "i": "tp1pd48808820",
@@ -6926,7 +7040,8 @@
    "d": "Croatian saint",
    "mc": "HR",
    "w": "Pelagius of Constance",
-   "loc": "Istria"
+   "loc": "Istria",
+   "mi": 1
   },
   {
    "i": "tp1pd4454593",
@@ -6942,7 +7057,8 @@
    "d": "Roman soldier and governor of Egypt (died 270)",
    "mc": "EG",
    "w": "Tenagino Probus",
-   "loc": "Roman Egypt"
+   "loc": "Roman Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pd3655387",
@@ -6959,7 +7075,7 @@
    "mc": "MD",
    "w": "Cannabaudes",
    "loc": "Moldova",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd7267614",
@@ -6975,7 +7091,8 @@
    "d": "Cao Wei general and official (died 271)",
    "mc": "CN",
    "w": "Qian Hong (Jin dynasty)",
-   "loc": "Yuzhong County"
+   "loc": "Yuzhong County",
+   "mi": 1
   },
   {
    "i": "tp1pd1565748",
@@ -7041,7 +7158,8 @@
    "d": "Roman bishop of Montefeltro",
    "mc": "HR",
    "w": "Leo of Montefeltro",
-   "loc": "Dalmatia"
+   "loc": "Dalmatia",
+   "mi": 1
   },
   {
    "i": "tp1pb3940570",
@@ -7300,7 +7418,8 @@
    "d": "Chinese military commander",
    "mc": "CN",
    "w": "Li Xiu",
-   "loc": "Santai County"
+   "loc": "Santai County",
+   "mi": 1
   },
   {
    "i": "tp1pb3697042",
@@ -7391,12 +7510,13 @@
    "src": "https://www.wikidata.org/wiki/Q1451726",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 15.0,
-   "la": 0.0,
+   "lo": 10.331,
+   "la": 36.855,
    "d": "Roman grammarian",
-   "mc": "CG",
+   "mc": "TN",
    "w": "Aelius Festus Aphthonius",
-   "loc": "Africa"
+   "loc": "Africa",
+   "mi": 1
   },
   {
    "i": "tp1pb16663501",
@@ -7428,7 +7548,8 @@
    "d": "monk",
    "mc": "TR",
    "w": "Julian Sabas",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pd10916600",
@@ -7726,7 +7847,8 @@
    "d": "saint",
    "mc": "TR",
    "w": "Saint Emmanuel",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pd3816961",
@@ -7891,7 +8013,8 @@
    "la": 44.9,
    "d": "bishop of Antioch",
    "mc": "RS",
-   "loc": "Pannonia"
+   "loc": "Pannonia",
+   "mi": 1
   },
   {
    "i": "tp1pd2906429",
@@ -8153,7 +8276,8 @@
    "d": "jin dynasty bandit and Later Zhao general",
    "mc": "CN",
    "w": "Wang Mi",
-   "loc": "Ningling County"
+   "loc": "Ningling County",
+   "mi": 1
   },
   {
    "i": "tp1pd16188667",
@@ -8346,7 +8470,8 @@
    "d": "monk",
    "mc": "TR",
    "w": "Awtel",
-   "loc": "Lycia"
+   "loc": "Lycia",
+   "mi": 1
   },
   {
    "i": "tp1pd2193648",
@@ -8409,7 +8534,8 @@
    "d": "Jewish sage (3rd-4th century CE)",
    "mc": "IL",
    "w": "Judah III",
-   "loc": "Syria Palaestina"
+   "loc": "Syria Palaestina",
+   "mi": 1
   },
   {
    "i": "tp1pd4011186",
@@ -8492,7 +8618,8 @@
    "d": "4th-century bishop of Cyprus",
    "mc": "FR",
    "w": "Philagrius (comes Orientis)",
-   "loc": "Gallia Aquitania"
+   "loc": "Gallia Aquitania",
+   "mi": 1
   },
   {
    "i": "tp1pd16933180",
@@ -8524,7 +8651,8 @@
    "d": "Chinese empress",
    "mc": "CN",
    "w": "He Fani",
-   "loc": "Huoshan County"
+   "loc": "Huoshan County",
+   "mi": 1
   },
   {
    "i": "tp1pd2193641",
@@ -8792,7 +8920,8 @@
    "la": 39.98,
    "mc": "TR",
    "w": "Tirit of Armenia",
-   "loc": "Phasiane"
+   "loc": "Phasiane",
+   "mi": 1
   },
   {
    "i": "tp1pb10900239",
@@ -8808,7 +8937,8 @@
    "d": "Jin dynasty official (360 - 417)",
    "mc": "CN",
    "w": "Liu Muzhi",
-   "loc": "Pei County"
+   "loc": "Pei County",
+   "mi": 1
   },
   {
    "i": "tp1pb2193701",
@@ -8987,7 +9117,8 @@
    "la": 39.0,
    "d": "saint",
    "mc": "TR",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pd5414262",
@@ -9101,7 +9232,8 @@
    "d": "Monk and hermit",
    "mc": "TR",
    "w": "Hypatius of Bithynia",
-   "loc": "Phrygia"
+   "loc": "Phrygia",
+   "mi": 1
   },
   {
    "i": "tp1pd21208636",
@@ -9149,7 +9281,8 @@
    "d": "Roman general",
    "mc": "TR",
    "w": "Serenianus",
-   "loc": "Lydia"
+   "loc": "Lydia",
+   "mi": 1
   },
   {
    "i": "tp1pd2784187",
@@ -9180,7 +9313,8 @@
    "la": 34.651,
    "d": "Chinese government official and scholar of mathematics",
    "mc": "CN",
-   "loc": "Tancheng County"
+   "loc": "Tancheng County",
+   "mi": 1
   },
   {
    "i": "tp1pd1872819",
@@ -9291,7 +9425,8 @@
    "la": 45.0,
    "d": "Orthodox martyr and saint",
    "mc": "UA",
-   "loc": "Crimea"
+   "loc": "Crimea",
+   "mi": 1
   },
   {
    "i": "tp1pd24960479",
@@ -9322,7 +9457,8 @@
    "la": 38.671,
    "d": "Syriac bishop of Carras and Edessa",
    "mc": "TR",
-   "loc": "Cappadocia"
+   "loc": "Cappadocia",
+   "mi": 1
   },
   {
    "i": "tp1pb722366",
@@ -9338,7 +9474,8 @@
    "d": "Military general of the Jin dynasty (379–418)",
    "mc": "CN",
    "w": "Zhu Lingshi",
-   "loc": "Pei County"
+   "loc": "Pei County",
+   "mi": 1
   },
   {
    "i": "tp1pd2193701",
@@ -9390,7 +9527,7 @@
    "mc": "JP",
    "w": "Princess Iitoyo",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb40749451",
@@ -9469,7 +9606,8 @@
    "d": "French bishop and saint",
    "mc": "FR",
    "w": "Illidius",
-   "loc": "Auvergne"
+   "loc": "Auvergne",
+   "mi": 1
   },
   {
    "i": "tp1pd3827548",
@@ -9516,7 +9654,8 @@
    "la": 30.867,
    "d": "Liu Song general",
    "mc": "CN",
-   "loc": "Wuxing District"
+   "loc": "Wuxing District",
+   "mi": 1
   },
   {
    "i": "tp1pd2866890",
@@ -9644,7 +9783,8 @@
    "d": "Egyptian Eastern Orthodox Christian monk",
    "mc": "EG",
    "w": "Or of Nitria",
-   "loc": "Roman Egypt"
+   "loc": "Roman Egypt",
+   "mi": 1
   },
   {
    "i": "tp1pd2182901",
@@ -9993,7 +10133,8 @@
    "d": "French saint",
    "mc": "FR",
    "w": "Germanus of Man",
-   "loc": "Brittany"
+   "loc": "Brittany",
+   "mi": 1
   },
   {
    "i": "tp1pb2696411",
@@ -10169,7 +10310,8 @@
    "d": "5th-century female Welsh saint",
    "mc": "GB",
    "w": "Keyne",
-   "loc": "Kingdom of Brycheiniog"
+   "loc": "Kingdom of Brycheiniog",
+   "mi": 1
   },
   {
    "i": "tp1pd1993079",
@@ -10294,7 +10436,8 @@
    "d": "Welsh saint",
    "mc": "GB",
    "w": "Saint Materiana",
-   "loc": "Kingdom of Gwynedd"
+   "loc": "Kingdom of Gwynedd",
+   "mi": 1
   },
   {
    "i": "tp1pb3837003",
@@ -10361,7 +10504,7 @@
    "mc": "SY",
    "w": "Thalassius of Syria",
    "loc": "Syria",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3606308",
@@ -10445,7 +10588,7 @@
    "mc": "IE",
    "w": "Efflamm",
    "loc": "Ireland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3613633",
@@ -10496,7 +10639,8 @@
    "la": 30.441,
    "d": "Vandalic noble",
    "mc": "TN",
-   "loc": "North Africa"
+   "loc": "North Africa",
+   "mi": 1
   },
   {
    "i": "tp1pd20811152",
@@ -10530,7 +10674,8 @@
    "d": "coptic saint",
    "mc": "EG",
    "w": "Saint Karas",
-   "loc": "Wadi El Natrun"
+   "loc": "Wadi El Natrun",
+   "mi": 1
   },
   {
    "i": "tp1pd22909400",
@@ -10564,7 +10709,8 @@
    "d": "crown Prince of Japan",
    "mc": "JP",
    "w": "Prince Kinashi no Karu",
-   "loc": "Iyo Province"
+   "loc": "Iyo Province",
+   "mi": 1
   },
   {
    "i": "tp1pd3064195",
@@ -10614,7 +10760,8 @@
    "d": "German monk",
    "mc": "HU",
    "w": "Anthony the Hermit",
-   "loc": "Pannonia Valeria"
+   "loc": "Pannonia Valeria",
+   "mi": 1
   },
   {
    "i": "tp1pd15788481",
@@ -10742,7 +10889,8 @@
    "d": "Babylonian rabi",
    "mc": "IR",
    "w": "Mar bar Rav Ashi",
-   "loc": "Sasanian Empire"
+   "loc": "Sasanian Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd3464537",
@@ -10774,7 +10922,8 @@
    "dd": 3,
    "mc": "PS",
    "w": "Theoctistus of Palestine",
-   "loc": "Judaean Desert"
+   "loc": "Judaean Desert",
+   "mi": 1
   },
   {
    "i": "tp1pb454682",
@@ -10806,7 +10955,8 @@
    "d": "Chinese poet",
    "mc": "CN",
    "w": "Zhong Rong",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb10920980",
@@ -10821,7 +10971,8 @@
    "la": 40.0,
    "d": "Chinese poet of the Liang Dynasty",
    "mc": "CN",
-   "loc": "Chinese Empire"
+   "loc": "Chinese Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb11954702",
@@ -10838,7 +10989,8 @@
    "d": "saint and hermit",
    "mc": "IT",
    "w": "Victorinus of Camerino",
-   "loc": "Province of Macerata"
+   "loc": "Province of Macerata",
+   "mi": 1
   },
   {
    "i": "tp1pb3958514",
@@ -10854,7 +11006,7 @@
    "mc": "IT",
    "w": "Severinus of Sanseverino",
    "loc": "Italy",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3638206",
@@ -10902,7 +11054,8 @@
    "d": "French saint",
    "mc": "FR",
    "w": "Germanus of Man",
-   "loc": "Normandy"
+   "loc": "Normandy",
+   "mi": 1
   },
   {
    "i": "tp1pd2840815",
@@ -10920,7 +11073,8 @@
    "d": "Christian saint (5th century)",
    "mc": "FR",
    "w": "Amabilis of Riom",
-   "loc": "Aquitania prima"
+   "loc": "Aquitania prima",
+   "mi": 1
   },
   {
    "i": "tp1pb5200390",
@@ -10952,7 +11106,8 @@
    "d": "Christian saint",
    "mc": "IT",
    "w": "Hilary of Galeata",
-   "loc": "Lazio"
+   "loc": "Lazio",
+   "mi": 1
   },
   {
    "i": "tp1pd17180714",
@@ -11065,7 +11220,8 @@
    "ya": 1,
    "d": "Archbishop of Seville",
    "mc": "IT",
-   "loc": "Ostrogothic Kingdom"
+   "loc": "Ostrogothic Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pd15971890",
@@ -11173,7 +11329,8 @@
    "d": "Cornish-Welsh bishop and saint",
    "mc": "GB",
    "w": "Cybi",
-   "loc": "Cornwall"
+   "loc": "Cornwall",
+   "mi": 1
   },
   {
    "i": "tp1pb6265840",
@@ -11318,7 +11475,8 @@
    "d": "Irish bishop and abbot",
    "mc": "IE",
    "w": "Mél of Ardagh",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd16864004",
@@ -11400,7 +11558,8 @@
    "d": "Eastern Wei general",
    "mc": "CN",
    "w": "Gao Aocao",
-   "loc": "Jing County"
+   "loc": "Jing County",
+   "mi": 1
   },
   {
    "i": "tp1pd622146",
@@ -11433,7 +11592,8 @@
    "d": "Welsh saint",
    "mc": "GB",
    "w": "Cynog ap Brychan",
-   "loc": "Wales"
+   "loc": "Wales",
+   "mi": 1
   },
   {
    "i": "tp1pd3881780",
@@ -11618,7 +11778,8 @@
    "lo": 3.3,
    "la": 45.7,
    "mc": "FR",
-   "loc": "Auvergne"
+   "loc": "Auvergne",
+   "mi": 1
   },
   {
    "i": "tp1pb3592056",
@@ -11650,7 +11811,8 @@
    "d": "Northern Wei and Eastern Wei general (500–537)",
    "mc": "CN",
    "w": "Dou Tai",
-   "loc": "Shouyang County"
+   "loc": "Shouyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb6932179",
@@ -11715,7 +11877,8 @@
    "la": 39.833,
    "mc": "CN",
    "w": "Murong Shaozong",
-   "loc": "Yu County"
+   "loc": "Yu County",
+   "mi": 1
   },
   {
    "i": "tp1pb6131181",
@@ -11813,7 +11976,8 @@
    "d": "father of Chinese emperor Wen of Sui",
    "mc": "CN",
    "w": "Yang Zhong",
-   "loc": "Wuchuan County"
+   "loc": "Wuchuan County",
+   "mi": 1
   },
   {
    "i": "tp1pd618214",
@@ -11891,7 +12055,8 @@
    "lo": -3.633,
    "la": 52.35,
    "mc": "GB",
-   "loc": "Wales"
+   "loc": "Wales",
+   "mi": 1
   },
   {
    "i": "tp1pb5928135",
@@ -11989,7 +12154,7 @@
    "mc": "IQ",
    "w": "Nawfal ibn Abd Manaf",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3836982",
@@ -12121,7 +12286,8 @@
    "d": "Western Wei and Northern Zhou general (513–563)",
    "mc": "CN",
    "w": "Houmochen Chong",
-   "loc": "Wuchuan County"
+   "loc": "Wuchuan County",
+   "mi": 1
   },
   {
    "i": "tp1pd3389435",
@@ -12278,7 +12444,8 @@
    "d": "judge in pre-Islamic Arabia",
    "mc": "SA",
    "w": "Khaled bin Sinan",
-   "loc": "Al-Yamama"
+   "loc": "Al-Yamama",
+   "mi": 1
   },
   {
    "i": "tp1pd27972812",
@@ -12375,7 +12542,8 @@
    "d": "bishop of Verdun",
    "mc": "FR",
    "w": "Agericus of Verdun",
-   "loc": "Lorraine"
+   "loc": "Lorraine",
+   "mi": 1
   },
   {
    "i": "tp1pd3179917",
@@ -12406,7 +12574,8 @@
    "d": "Breton saint",
    "mc": "GB",
    "w": "Melor",
-   "loc": "Cornwall"
+   "loc": "Cornwall",
+   "mi": 1
   },
   {
    "i": "tp1pb7841468",
@@ -12490,7 +12659,8 @@
    "d": "martyred Korean Buddhist monk (506~ 527)",
    "mc": "KR",
    "w": "Ichadon",
-   "loc": "Silla"
+   "loc": "Silla",
+   "mi": 1
   },
   {
    "i": "tp1pd28113851",
@@ -12565,7 +12735,8 @@
    "lo": 43.588,
    "la": 24.291,
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pb1277655",
@@ -12581,7 +12752,8 @@
    "d": "Irish poet and saint",
    "mc": "IE",
    "w": "Dallán Forgaill",
-   "loc": "Magh Slécht"
+   "loc": "Magh Slécht",
+   "mi": 1
   },
   {
    "i": "tp1pb7401926",
@@ -12598,7 +12770,7 @@
    "mc": "IE",
    "w": "Moluag",
    "loc": "Ireland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd2086826",
@@ -12614,7 +12786,8 @@
    "d": "Breton saint",
    "mc": "GB",
    "w": "Miliau",
-   "loc": "Cornwall"
+   "loc": "Cornwall",
+   "mi": 1
   },
   {
    "i": "tp1pd11569490",
@@ -12678,7 +12851,8 @@
    "d": "tribal chief from Banu Bakr in the pre-Islamic period",
    "mc": "SA",
    "w": "Jassas ibn Murrah",
-   "loc": "Arabian Peninsula"
+   "loc": "Arabian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pd6131040",
@@ -12694,7 +12868,8 @@
    "d": "Northern Wei general (died 534)",
    "mc": "CN",
    "w": "Heba Yue",
-   "loc": "Zhongning County"
+   "loc": "Zhongning County",
+   "mi": 1
   },
   {
    "i": "tp1pd61759955",
@@ -12710,7 +12885,8 @@
    "d": "Byzantine officer",
    "mc": "TN",
    "w": "Aigan (Hun commander)",
-   "loc": "North Africa"
+   "loc": "North Africa",
+   "mi": 1
   },
   {
    "i": "tp1pb3463964",
@@ -12726,7 +12902,8 @@
    "d": "Celtic bishop and saint",
    "mc": "GB",
    "w": "Magloire",
-   "loc": "Glamorgan"
+   "loc": "Glamorgan",
+   "mi": 1
   },
   {
    "i": "tp1pb16603493",
@@ -12789,7 +12966,8 @@
    "d": "King of Champa",
    "mc": "VN",
    "w": "Devavarman (Champa)",
-   "loc": "Champa"
+   "loc": "Champa",
+   "mi": 1
   },
   {
    "i": "tp1pd949650",
@@ -12869,7 +13047,8 @@
    "d": "Northern Wei and Eastern Wei general (500–537)",
    "mc": "CN",
    "w": "Dou Tai",
-   "loc": "Tongguan County"
+   "loc": "Tongguan County",
+   "mi": 1
   },
   {
    "i": "tp1pb11664057",
@@ -13033,7 +13212,8 @@
    "d": "Sui dynasty person",
    "mc": "CN",
    "w": "Cao Xian (scholar)",
-   "loc": "Yanzhou District"
+   "loc": "Yanzhou District",
+   "mi": 1
   },
   {
    "i": "tp1pb864973",
@@ -13081,7 +13261,8 @@
    "d": "Irish confessor",
    "mc": "IE",
    "w": "Diarmaid the Just",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd4797308",
@@ -13131,7 +13312,8 @@
    "d": "Byzantine silentiarius and military officer",
    "mc": "AM",
    "w": "Adolius",
-   "loc": "Sasanian Armenia"
+   "loc": "Sasanian Armenia",
+   "mi": 1
   },
   {
    "i": "tp1pb4070172",
@@ -13324,7 +13506,8 @@
    "d": "Sasanian marzban",
    "mc": "AM",
    "w": "Mjej I Gnuni",
-   "loc": "Sasanian Armenia"
+   "loc": "Sasanian Armenia",
+   "mi": 1
   },
   {
    "i": "tp1pd18222237",
@@ -13487,7 +13670,8 @@
    "d": "Breton Catholic saint",
    "mc": "FR",
    "w": "Tremorus of Brittany",
-   "loc": "Armorica"
+   "loc": "Armorica",
+   "mi": 1
   },
   {
    "i": "tp1pd510489",
@@ -13634,7 +13818,8 @@
    "d": "Irish saint, abbot of Rahan",
    "mc": "IE",
    "w": "Mo Chutu of Lismore",
-   "loc": "County Kerry"
+   "loc": "County Kerry",
+   "mi": 1
   },
   {
    "i": "tp1pb810433",
@@ -13650,7 +13835,8 @@
    "d": "French Benedictine monk and hermit",
    "mc": "FR",
    "w": "Basolus",
-   "loc": "Aquitania prima"
+   "loc": "Aquitania prima",
+   "mi": 1
   },
   {
    "i": "tp1pd336094",
@@ -13684,7 +13870,8 @@
    "d": "Cornish-Welsh bishop and saint",
    "mc": "GB",
    "w": "Cybi",
-   "loc": "Anglesey"
+   "loc": "Anglesey",
+   "mi": 1
   },
   {
    "i": "tp1pb1079625",
@@ -13943,7 +14130,8 @@
    "d": "stylite",
    "mc": "IT",
    "w": "Wulflaich",
-   "loc": "Lombardy"
+   "loc": "Lombardy",
+   "mi": 1
   },
   {
    "i": "tp1pb3066480",
@@ -13959,7 +14147,8 @@
    "d": "Irish saint",
    "mc": "IE",
    "w": "Molaise of Leighlin",
-   "loc": "Leinster"
+   "loc": "Leinster",
+   "mi": 1
   },
   {
    "i": "tp1pd3629889",
@@ -13990,7 +14179,8 @@
    "d": "chancellor of Tang Dynasty (568-627)",
    "mc": "CN",
    "w": "Feng Deyi",
-   "loc": "Jing County"
+   "loc": "Jing County",
+   "mi": 1
   },
   {
    "i": "tp1pb701539",
@@ -14006,7 +14196,8 @@
    "d": "Chinese chancellor (568-619)",
    "mc": "CN",
    "w": "Liu Wenjing",
-   "loc": "Wugong County"
+   "loc": "Wugong County",
+   "mi": 1
   },
   {
    "i": "tp1pd3824785",
@@ -14084,7 +14275,8 @@
    "la": 24.291,
    "d": "poet",
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd3730957",
@@ -14148,7 +14340,8 @@
    "d": "Chinese politician during the Sui and Tang dynasties (571-639)",
    "mc": "CN",
    "w": "Wang Gui (Tang chancellor)",
-   "loc": "Qi County"
+   "loc": "Qi County",
+   "mi": 1
   },
   {
    "i": "tp1pd20041361",
@@ -14212,7 +14405,8 @@
    "d": "Ethiopian ruler of Yemen",
    "mc": "YE",
    "w": "Masruq ibn Abraha",
-   "loc": "Hadhramaut"
+   "loc": "Hadhramaut",
+   "mi": 1
   },
   {
    "i": "tp1pd133884",
@@ -14339,7 +14533,8 @@
    "d": "princess of Austrasia and Queen of the Lombards and then the Visigoths",
    "mc": "FR",
    "w": "Chlodosinda (daughter of Sigebert I)",
-   "loc": "Moselle"
+   "loc": "Moselle",
+   "mi": 1
   },
   {
    "i": "tp1pb1562462",
@@ -14355,7 +14550,8 @@
    "d": "Sui Dynasty politician (575-637)",
    "mc": "CN",
    "w": "Wen Yanbo (Tang dynasty)",
-   "loc": "Qi County"
+   "loc": "Qi County",
+   "mi": 1
   },
   {
    "i": "tp1pd3463964",
@@ -14489,7 +14685,8 @@
    "d": "French monk",
    "mc": "FR",
    "w": "Agilus",
-   "loc": "Franche-Comté"
+   "loc": "Franche-Comté",
+   "mi": 1
   },
   {
    "i": "tp1pb5192697",
@@ -14603,7 +14800,8 @@
    "la": 34.827,
    "mc": "CN",
    "w": "Shan Xiongxin",
-   "loc": "Cao County"
+   "loc": "Cao County",
+   "mi": 1
   },
   {
    "i": "tp1pd22212885",
@@ -14684,7 +14882,8 @@
    "d": "Italian Roman Catholic saint",
    "mc": "IT",
    "w": "Menas of Samnium",
-   "loc": "Samnium"
+   "loc": "Samnium",
+   "mi": 1
   },
   {
    "i": "tp1pb3440790",
@@ -14748,7 +14947,8 @@
    "d": "Japanese warrior of the Asuka period",
    "mc": "JP",
    "w": "Totoribe no Yorozu",
-   "loc": "Izumi Province"
+   "loc": "Izumi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2828763",
@@ -14764,7 +14964,8 @@
    "d": "bishop of Verdun",
    "mc": "FR",
    "w": "Agericus of Verdun",
-   "loc": "Lorraine"
+   "loc": "Lorraine",
+   "mi": 1
   },
   {
    "i": "tp1pb16242429",
@@ -14798,7 +14999,7 @@
    "ya": 1,
    "mc": "ET",
    "loc": "Ethiopia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd15222235",
@@ -14959,7 +15160,8 @@
    "d": "Tang dynasty person",
    "mc": "CN",
    "w": "Zhang Gongjin",
-   "loc": "Daming County"
+   "loc": "Daming County",
+   "mi": 1
   },
   {
    "i": "tp1pb12212654",
@@ -14991,7 +15193,8 @@
    "d": "chancellor during the reign of Emperor Taizong of Tang",
    "mc": "CN",
    "w": "Cen Wenben",
-   "loc": "Xinye County"
+   "loc": "Xinye County",
+   "mi": 1
   },
   {
    "i": "tp1pd3021930",
@@ -15074,7 +15277,8 @@
    "d": "6th-century bishop and Christian saint",
    "mc": "IT",
    "w": "Cetteus",
-   "loc": "Aterno-Pescara"
+   "loc": "Aterno-Pescara",
+   "mi": 1
   },
   {
    "i": "tp1pb11125437",
@@ -15152,7 +15356,8 @@
    "d": "Count of Hainaut and Frankish saint",
    "mc": "BE",
    "w": "Walbert IV",
-   "loc": "Hainaut"
+   "loc": "Hainaut",
+   "mi": 1
   },
   {
    "i": "tp1pb5196756",
@@ -15168,7 +15373,8 @@
    "d": "Anglo-Saxon royal",
    "mc": "GB",
    "w": "Cuthwulf (son of Cuthwine)",
-   "loc": "Kingdom of Wessex"
+   "loc": "Kingdom of Wessex",
+   "mi": 1
   },
   {
    "i": "tp1pb5977660",
@@ -15184,7 +15390,8 @@
    "d": "Chinese poet",
    "mc": "CN",
    "w": "Wang Fanzhi",
-   "loc": "Xun County"
+   "loc": "Xun County",
+   "mi": 1
   },
   {
    "i": "tp1pb6140690",
@@ -15327,7 +15534,8 @@
    "d": "Prince of Jiangxia; Prince of Rencheng County; military general of Tang Dynasty, royal clan",
    "mc": "CN",
    "w": "Li Daozong",
-   "loc": "Longxi County"
+   "loc": "Longxi County",
+   "mi": 1
   },
   {
    "i": "tp1pb6519029",
@@ -15359,7 +15567,8 @@
    "d": "Irish saint of Leinster",
    "mc": "IE",
    "w": "Fintan of Clonenagh",
-   "loc": "County Laois"
+   "loc": "County Laois",
+   "mi": 1
   },
   {
    "i": "tp1pd4821868",
@@ -15421,7 +15630,8 @@
    "d": "Prince, possibly a King, from Kingdom of Gwent",
    "mc": "GB",
    "w": "Athrwys ap Meurig",
-   "loc": "Kingdom of Gwent"
+   "loc": "Kingdom of Gwent",
+   "mi": 1
   },
   {
    "i": "tp1pd43809",
@@ -15454,7 +15664,7 @@
    "mc": "SY",
    "w": "Pausicacus of Synada",
    "loc": "Syria",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd5682298",
@@ -15486,7 +15696,8 @@
    "d": "6th-century pre-Islamic Arab poet and sailor",
    "mc": "SA",
    "w": "Al-Munakhal",
-   "loc": "Arabian Peninsula"
+   "loc": "Arabian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pb18818564",
@@ -15502,7 +15713,8 @@
    "d": "priest, solitary, saint from Germany, saxon slave (c608-702)",
    "mc": "DE",
    "w": "Thillo",
-   "loc": "Westphalia"
+   "loc": "Westphalia",
+   "mi": 1
   },
   {
    "i": "tp1pd22935187",
@@ -15518,7 +15730,8 @@
    "d": "arab nobleman (died 608)",
    "mc": "SA",
    "w": "Ibn Sinan",
-   "loc": "Arabian Peninsula"
+   "loc": "Arabian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pb12228621",
@@ -15887,7 +16100,8 @@
    "d": "Abbot of Hautvillers",
    "mc": "FR",
    "w": "Bercharius of Hautvillers",
-   "loc": "Aquitania Secunda"
+   "loc": "Aquitania Secunda",
+   "mi": 1
   },
   {
    "i": "tp1pb3570161",
@@ -15996,7 +16210,8 @@
    "d": "Chinese general during the Sui and Tang dynasties",
    "mc": "CN",
    "w": "Yin Kaishan",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pd12184325",
@@ -16076,7 +16291,8 @@
    "lo": 43.588,
    "la": 24.291,
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd12223557",
@@ -16135,12 +16351,12 @@
    "src": "https://www.wikidata.org/wiki/Q13582379",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 4.629,
-   "la": 43.677,
+   "lo": -3.186,
+   "la": 48.473,
    "d": "Irish Saint",
    "mc": "FR",
    "w": "Briag",
-   "loc": "Arles"
+   "loc": "Bourbriac"
   },
   {
    "i": "tp1pd1562521",
@@ -16484,7 +16700,8 @@
    "d": "companion of the Prophet Muhammad",
    "mc": "SA",
    "w": "Al-Sāʾib bin ʿUthmān bin Maẓʿūn",
-   "loc": "Al-Yamama"
+   "loc": "Al-Yamama",
+   "mi": 1
   },
   {
    "i": "tp1pd11904684",
@@ -16514,7 +16731,8 @@
    "la": 24.148,
    "mc": "SA",
    "w": "Abdullah ibn Atik",
-   "loc": "Al-Yamama"
+   "loc": "Al-Yamama",
+   "mi": 1
   },
   {
    "i": "tp1pd12236273",
@@ -16777,7 +16995,8 @@
    "d": "Irish saint",
    "mc": "IE",
    "w": "Molaise of Leighlin",
-   "loc": "Leinster"
+   "loc": "Leinster",
+   "mi": 1
   },
   {
    "i": "tp1pd6322447",
@@ -16857,7 +17076,8 @@
    "d": "Irish monk",
    "mc": "GB",
    "w": "Cumianus",
-   "loc": "Scotland"
+   "loc": "Scotland",
+   "mi": 1
   },
   {
    "i": "tp1pd4249310",
@@ -16923,7 +17143,8 @@
    "d": "7th-century Irish monarch",
    "mc": "IE",
    "w": "Cúán mac Amalgado",
-   "loc": "Munster"
+   "loc": "Munster",
+   "mi": 1
   },
   {
    "i": "tp1pb16124047",
@@ -17099,7 +17320,8 @@
    "d": "Count of Hainaut and Frankish saint",
    "mc": "BE",
    "w": "Walbert IV",
-   "loc": "Hainaut"
+   "loc": "Hainaut",
+   "mi": 1
   },
   {
    "i": "tp1pd1018002",
@@ -17131,7 +17353,8 @@
    "lo": 46.0,
    "la": 23.0,
    "mc": "SA",
-   "loc": "Arabian Peninsula"
+   "loc": "Arabian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pd4897781",
@@ -17161,7 +17384,8 @@
    "lo": 114.499,
    "la": 37.44,
    "mc": "CN",
-   "loc": "Lincheng County"
+   "loc": "Lincheng County",
+   "mi": 1
   },
   {
    "i": "tp1pb2930022",
@@ -17206,7 +17430,8 @@
    "la": 31.8,
    "d": "bishop of Caesarea (7th century)",
    "mc": "LY",
-   "loc": "Africa"
+   "loc": "Africa",
+   "mi": 1
   },
   {
    "i": "tp1pd3296024",
@@ -17305,7 +17530,8 @@
    "d": "Irish poet",
    "mc": "IE",
    "w": "Líadan (poet)",
-   "loc": "Corkaguiny"
+   "loc": "Corkaguiny",
+   "mi": 1
   },
   {
    "i": "tp1pd1567067",
@@ -17403,7 +17629,8 @@
    "d": "Visigothic Queen consort",
    "mc": "ES",
    "w": "Recciberga",
-   "loc": "Kingdom of Toledo"
+   "loc": "Kingdom of Toledo",
+   "mi": 1
   },
   {
    "i": "tp1pb4313257",
@@ -17483,7 +17710,8 @@
    "d": "Chinese general",
    "mc": "CN",
    "w": "Guo Yuanzhen",
-   "loc": "Yangqu County"
+   "loc": "Yangqu County",
+   "mi": 1
   },
   {
    "i": "tp1pd20425828",
@@ -17548,7 +17776,8 @@
    "d": "Egyptian commander in the assassination of Uthman",
    "mc": "IL",
    "w": "Abd al-Rahman ibn Udays",
-   "loc": "Galilee"
+   "loc": "Galilee",
+   "mi": 1
   },
   {
    "i": "tp1pd6851010",
@@ -17645,7 +17874,8 @@
    "dd": 11,
    "d": "son of emperor Kotoku",
    "mc": "JP",
-   "loc": "Kii Province"
+   "loc": "Kii Province",
+   "mi": 1
   },
   {
    "i": "tp1pb12183307",
@@ -17827,7 +18057,8 @@
    "d": "Irish king",
    "mc": "IE",
    "w": "Blathmac mac Áedo Sláine",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd3100766",
@@ -17911,7 +18142,8 @@
    "d": "Islamic preacher",
    "mc": "SA",
    "w": "Al-Suddī",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd3010217",
@@ -17927,7 +18159,8 @@
    "d": "7th-century Italian Benedictine monk",
    "mc": "FR",
    "w": "Serenicus",
-   "loc": "Gaul"
+   "loc": "Gaul",
+   "mi": 1
   },
   {
    "i": "tp1pd3010233",
@@ -17977,7 +18210,8 @@
    "lo": 107.744,
    "la": 34.274,
    "mc": "CN",
-   "loc": "Mei County"
+   "loc": "Mei County",
+   "mi": 1
   },
   {
    "i": "tp1pd3302416",
@@ -18009,7 +18243,8 @@
    "d": "Goguryeo military leader",
    "mc": "KP",
    "w": "Geom Mojam",
-   "loc": "Chaeryong County"
+   "loc": "Chaeryong County",
+   "mi": 1
   },
   {
    "i": "tp1pd741501",
@@ -18121,7 +18356,8 @@
    "d": "Anglo-Saxon anchoress",
    "mc": "GB",
    "w": "Pega",
-   "loc": "Kingdom of Mercia"
+   "loc": "Kingdom of Mercia",
+   "mi": 1
   },
   {
    "i": "tp1pb57674584",
@@ -18199,7 +18435,8 @@
    "d": "umayyad commander",
    "mc": "LY",
    "w": "Ruwayfi ibn Thabit",
-   "loc": "Cyrenaica"
+   "loc": "Cyrenaica",
+   "mi": 1
   },
   {
    "i": "tp1pd251442",
@@ -18468,7 +18705,8 @@
    "d": "Japanese Buddhist monk",
    "mc": "JP",
    "w": "Taichō",
-   "loc": "Echizen Province"
+   "loc": "Echizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pd12244250",
@@ -18543,7 +18781,8 @@
    "d": "Korean Buddhist monk who visited Tang China",
    "mc": "KR",
    "w": "Kim Hwasang",
-   "loc": "Silla"
+   "loc": "Silla",
+   "mi": 1
   },
   {
    "i": "tp1pd1034250",
@@ -18562,7 +18801,7 @@
    "mc": "IM",
    "w": "Saint Conan",
    "loc": "Isle of Man",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb55484054",
@@ -18578,7 +18817,8 @@
    "d": "Jewish General of the 8th Century",
    "mc": "ES",
    "w": "Kaula al-Yahudi",
-   "loc": "al-Andalus"
+   "loc": "al-Andalus",
+   "mi": 1
   },
   {
    "i": "tp1pd2629959",
@@ -18660,7 +18900,8 @@
    "d": "7th-century Christian saint",
    "mc": "GB",
    "w": "Herbert of Derwentwater",
-   "loc": "Derwentwater"
+   "loc": "Derwentwater",
+   "mi": 1
   },
   {
    "i": "tp1pd2057464",
@@ -18752,7 +18993,8 @@
    "lo": 42.1,
    "la": 36.467,
    "mc": "IQ",
-   "loc": "Upper Mesopotamia"
+   "loc": "Upper Mesopotamia",
+   "mi": 1
   },
   {
    "i": "tp1pb2912461",
@@ -18815,7 +19057,7 @@
    "mc": "FR",
    "w": "Bertha of Val d'Or",
    "loc": "France",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4702234",
@@ -18877,7 +19119,8 @@
    "la": 38.146,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Zhengding County"
+   "loc": "Zhengding County",
+   "mi": 1
   },
   {
    "i": "tp1pb6537923",
@@ -18891,7 +19134,8 @@
    "lo": 43.588,
    "la": 24.291,
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd705384",
@@ -18971,7 +19215,8 @@
    "d": "Silla prince and Buddhist monk",
    "mc": "KR",
    "w": "Kim Gyo-gak",
-   "loc": "Silla"
+   "loc": "Silla",
+   "mi": 1
   },
   {
    "i": "tp1pd2896937",
@@ -19004,7 +19249,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3570161",
@@ -19054,7 +19299,7 @@
    "d": "Japanese politician (699-734)",
    "mc": "JP",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb11926339",
@@ -19164,7 +19409,8 @@
    "d": "abbasid governor of Medina and Mecca (750)",
    "mc": "SA",
    "w": "Dawud ibn Ali al-Hashimi",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pb5309696",
@@ -19180,7 +19426,8 @@
    "d": "Northumbrian saint",
    "mc": "GB",
    "w": "Dryhthelm",
-   "loc": "Cunninghame"
+   "loc": "Cunninghame",
+   "mi": 1
   },
   {
    "i": "tp1pd263082",
@@ -19325,7 +19572,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd6470580",
@@ -19453,7 +19700,8 @@
    "d": "abbasid governor of Egypt and scholar",
    "mc": "DZ",
    "w": "Musa ibn Ulayy ibn Rabah al-Lakhmi",
-   "loc": "Ifriqiya"
+   "loc": "Ifriqiya",
+   "mi": 1
   },
   {
    "i": "tp1pd7244845",
@@ -19505,7 +19753,8 @@
    "ya": 1,
    "d": "Valí of Zaragoza",
    "mc": "ES",
-   "loc": "Kingdom of Toledo"
+   "loc": "Kingdom of Toledo",
+   "mi": 1
   },
   {
    "i": "tp1pb3540951",
@@ -19521,7 +19770,8 @@
    "d": "imperial consort of Emperor Xuanzong of Tang",
    "mc": "CN",
    "w": "Jiang Caipin",
-   "loc": "Putian County"
+   "loc": "Putian County",
+   "mi": 1
   },
   {
    "i": "tp1pd1563103",
@@ -19537,7 +19787,8 @@
    "d": "8th-century Irish monarch",
    "mc": "IE",
    "w": "Congal Cennmagair",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd2594962",
@@ -19553,7 +19804,8 @@
    "d": "queen of the West Saxons",
    "mc": "GB",
    "w": "Wuna of Wessex",
-   "loc": "Kingdom of Wessex"
+   "loc": "Kingdom of Wessex",
+   "mi": 1
   },
   {
    "i": "tp1pd3120841",
@@ -19569,7 +19821,8 @@
    "d": "Archbishop of Toledo",
    "mc": "ES",
    "w": "Gunderic (bishop)",
-   "loc": "Kingdom of Toledo"
+   "loc": "Kingdom of Toledo",
+   "mi": 1
   },
   {
    "i": "tp1pd6743629",
@@ -19892,7 +20145,8 @@
    "d": "Irish monk and martyr",
    "mc": "GB",
    "w": "Máel Ruba",
-   "loc": "Applecross peninsula"
+   "loc": "Applecross peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pd11631980",
@@ -19922,7 +20176,8 @@
    "lo": 36.0,
    "la": 34.0,
    "mc": "LB",
-   "loc": "Levant"
+   "loc": "Levant",
+   "mi": 1
   },
   {
    "i": "tp1pd12229879",
@@ -20030,7 +20285,8 @@
    "d": "Abbasid official and military leader (died 818/9)",
    "mc": "TM",
    "w": "Khuzayma ibn Khazim",
-   "loc": "Khorasan"
+   "loc": "Khorasan",
+   "mi": 1
   },
   {
    "i": "tp1pb12220518",
@@ -20061,7 +20317,8 @@
    "d": "English monk and saint",
    "mc": "GB",
    "w": "Saint Solus",
-   "loc": "Southern England"
+   "loc": "Southern England",
+   "mi": 1
   },
   {
    "i": "tp1pd6322449",
@@ -20093,7 +20350,8 @@
    "d": "Tang dynasty person",
    "mc": "CN",
    "w": "Jiaoran",
-   "loc": "Wuxing District"
+   "loc": "Wuxing District",
+   "mi": 1
   },
   {
    "i": "tp1pb12177744",
@@ -20125,7 +20383,8 @@
    "d": "minister",
    "mc": "SA",
    "w": "Al-Rabi ibn Yunus",
-   "loc": "Medina Province"
+   "loc": "Medina Province",
+   "mi": 1
   },
   {
    "i": "tp1pb48772415",
@@ -20549,7 +20808,8 @@
    "d": "Military commander",
    "mc": "AF",
    "w": "Ibrahim ibn Asim al-Uqayli",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd6399605",
@@ -20566,7 +20826,8 @@
    "d": "Umayyad general",
    "mc": "DZ",
    "w": "Khalid ibn Abi Habib al-Fihri",
-   "loc": "Chelif River"
+   "loc": "Chelif River",
+   "mi": 1
   },
   {
    "i": "tp1pb11674365",
@@ -20582,7 +20843,8 @@
    "d": "tang dynasty Chan Buddhist monk",
    "mc": "CN",
    "w": "Niaoke Daolin",
-   "loc": "Fuyang District"
+   "loc": "Fuyang District",
+   "mi": 1
   },
   {
    "i": "tp1pd7876653",
@@ -20696,7 +20958,8 @@
    "lo": 0.076,
    "la": 43.233,
    "mc": "FR",
-   "loc": "County of Bigorre"
+   "loc": "County of Bigorre",
+   "mi": 1
   },
   {
    "i": "tp1pb871897",
@@ -20712,7 +20975,8 @@
    "d": "Soto Zen patriarch",
    "mc": "CN",
    "w": "Yaoshan Weiyan",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd12182232",
@@ -20994,7 +21258,8 @@
    "d": "Iro-Scottish monk and scholar who was in the service of Charlemagne from 774",
    "mc": "IE",
    "w": "Clement of Ireland",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pb4925510",
@@ -21011,7 +21276,7 @@
    "mc": "IE",
    "w": "Blathmac",
    "loc": "Ireland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb8038963",
@@ -21126,7 +21391,7 @@
    "mc": "PS",
    "w": "Ahai of Shabha",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6857194",
@@ -21156,7 +21421,8 @@
    "lo": 66.0,
    "la": 36.75,
    "mc": "AF",
-   "loc": "Jowzjan Province"
+   "loc": "Jowzjan Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6694945",
@@ -21202,7 +21468,8 @@
    "d": "Umayyad prince and a pretender to the Umayyad Caliphate (died c.754)",
    "mc": "SA",
    "w": "Abu Muhammad al-Sufyani",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd2852498",
@@ -21251,7 +21518,8 @@
    "d": "Emir of Ifriqiya in 755",
    "mc": "DZ",
    "w": "Ilyas ibn Habib al-Fihri",
-   "loc": "Maghreb"
+   "loc": "Maghreb",
+   "mi": 1
   },
   {
    "i": "tp1pd6400746",
@@ -21267,7 +21535,8 @@
    "d": "third ruler of the Bavand dynasty",
    "mc": "IR",
    "w": "Mihr Mardan",
-   "loc": "Tabaristan"
+   "loc": "Tabaristan",
+   "mi": 1
   },
   {
    "i": "tp1pb11143645",
@@ -21283,7 +21552,8 @@
    "d": "Chinese Pure Land Buddhist patriarch",
    "mc": "CN",
    "w": "Fazhao",
-   "loc": "Sichuan"
+   "loc": "Sichuan",
+   "mi": 1
   },
   {
    "i": "tp1pd12252240",
@@ -21394,7 +21664,8 @@
    "d": "tang Dynasty chancellor",
    "mc": "CN",
    "w": "Wu Yuanheng",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb12217126",
@@ -21410,7 +21681,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12251700",
@@ -21533,7 +21804,8 @@
    "lo": 44.75,
    "la": 32.35,
    "mc": "IQ",
-   "loc": "Hashimiya District"
+   "loc": "Hashimiya District",
+   "mi": 1
   },
   {
    "i": "tp1pd89383013",
@@ -21581,7 +21853,8 @@
    "d": "Tang dynasty poet",
    "mc": "CN",
    "w": "Song Ruozhao",
-   "loc": "Qingyang Xian"
+   "loc": "Qingyang Xian",
+   "mi": 1
   },
   {
    "i": "tp1pd12216694",
@@ -21610,7 +21883,8 @@
    "la": 36.7,
    "d": "Sufi",
    "mc": "AF",
-   "loc": "Balkh Province"
+   "loc": "Balkh Province",
+   "mi": 1
   },
   {
    "i": "tp1pd20403921",
@@ -21906,7 +22180,8 @@
    "d": "Georgian nobleman",
    "mc": "GE",
    "w": "Konstanti Kakhi",
-   "loc": "Kartli"
+   "loc": "Kartli",
+   "mi": 1
   },
   {
    "i": "tp1pb8249811",
@@ -21922,7 +22197,8 @@
    "d": "Tang Dynasty poet",
    "mc": "CN",
    "w": "Song Ruoshen",
-   "loc": "Qingyang Xian"
+   "loc": "Qingyang Xian",
+   "mi": 1
   },
   {
    "i": "tp1pd118192599",
@@ -22124,7 +22400,8 @@
    "la": 34.162,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Lantian County"
+   "loc": "Lantian County",
+   "mi": 1
   },
   {
    "i": "tp1pd16863984",
@@ -22139,7 +22416,8 @@
    "la": 36.0,
    "mc": "IR",
    "w": "Surkhab II",
-   "loc": "Tabaristan"
+   "loc": "Tabaristan",
+   "mi": 1
   },
   {
    "i": "tp1pd96091823",
@@ -22280,7 +22558,7 @@
    "mc": "PS",
    "w": "Theophanes the Branded",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd2966686",
@@ -22405,7 +22683,7 @@
    "mc": "FR",
    "w": "Angelomus of Luxeuil",
    "loc": "France",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb701220",
@@ -22421,7 +22699,8 @@
    "d": "Chinese zen master",
    "mc": "CN",
    "w": "Yunyan Tansheng",
-   "loc": "Jianchang County"
+   "loc": "Jianchang County",
+   "mi": 1
   },
   {
    "i": "tp1pd1309400",
@@ -22567,7 +22846,7 @@
    "d": "Milan Catholic archbishop",
    "mc": "FR",
    "loc": "France",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12219615",
@@ -22657,7 +22936,7 @@
    "mc": "IQ",
    "w": "Al-Rabi ibn Yunus",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb24942499",
@@ -22703,7 +22982,8 @@
    "d": "Chinese chancellor",
    "mc": "CN",
    "w": "Zhang Yanshang",
-   "loc": "Chang'an County"
+   "loc": "Chang'an County",
+   "mi": 1
   },
   {
    "i": "tp1pb28713384",
@@ -22717,7 +22997,8 @@
    "lo": 51.0,
    "la": 36.0,
    "mc": "IR",
-   "loc": "Tabaristan"
+   "loc": "Tabaristan",
+   "mi": 1
   },
   {
    "i": "tp1pb5897714",
@@ -22821,11 +23102,12 @@
    "src": "https://www.wikidata.org/wiki/Q31860",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Norwegian viking leader",
    "mc": "NO",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pd1795694",
@@ -22857,7 +23139,8 @@
    "d": "Indian mathematician, astronomer and astrologer (720-790)",
    "mc": "IN",
    "w": "Lalla",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pb12187688",
@@ -22872,7 +23155,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb27975589",
@@ -22901,7 +23184,8 @@
    "lo": 7.0,
    "la": 35.0,
    "mc": "DZ",
-   "loc": "Ifriqiya"
+   "loc": "Ifriqiya",
+   "mi": 1
   },
   {
    "i": "tp1pd539422",
@@ -22920,7 +23204,7 @@
    "mc": "HU",
    "w": "Angilram (bishop of Metz)",
    "loc": "Hungary",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd187711",
@@ -22938,7 +23222,8 @@
    "d": "Bishop of Trier",
    "mc": "RS",
    "w": "Wermad",
-   "loc": "Pannonia"
+   "loc": "Pannonia",
+   "mi": 1
   },
   {
    "i": "tp1pb4843146",
@@ -23183,7 +23468,8 @@
    "d": "provincial Abbasid governor",
    "mc": "SA",
    "w": "Musa ibn Isa ibn Musa al-Hashimi",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pb5589914",
@@ -23199,7 +23485,8 @@
    "d": "Indian mathematician",
    "mc": "IN",
    "w": "Govindasvāmi",
-   "loc": "Kerala"
+   "loc": "Kerala",
+   "mi": 1
   },
   {
    "i": "tp1pd12181692",
@@ -23352,7 +23639,7 @@
    "la": 32.0,
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5423032",
@@ -23368,7 +23655,8 @@
    "d": "Norwegian petty king",
    "mc": "NO",
    "w": "Eystein Glumra",
-   "loc": "Nord-Trøndelag"
+   "loc": "Nord-Trøndelag",
+   "mi": 1
   },
   {
    "i": "tp1pd12220518",
@@ -23479,7 +23767,8 @@
    "d": "king of Ceredigion, Wales",
    "mc": "GB",
    "w": "Gwgon ap Meurig",
-   "loc": "Kingdom of Ceredigion"
+   "loc": "Kingdom of Ceredigion",
+   "mi": 1
   },
   {
    "i": "tp1pd11701012",
@@ -23525,7 +23814,8 @@
    "d": "Benedictine abbot",
    "mc": "IT",
    "w": "Bertharius of Monte Cassino",
-   "loc": "Lombardy"
+   "loc": "Lombardy",
+   "mi": 1
   },
   {
    "i": "tp1pb6825132",
@@ -23658,7 +23948,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Tomo no Yoshio",
-   "loc": "Sado Province"
+   "loc": "Sado Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3464566",
@@ -23674,7 +23965,8 @@
    "d": "Greek saint (10th century)",
    "mc": "GR",
    "w": "Thomais of Lesbos",
-   "loc": "Lesbos"
+   "loc": "Lesbos",
+   "mi": 1
   },
   {
    "i": "tp1pd11021468",
@@ -23787,7 +24079,8 @@
    "la": 48.0,
    "mc": "FR",
    "w": "Frodoald",
-   "loc": "Brittany"
+   "loc": "Brittany",
+   "mi": 1
   },
   {
    "i": "tp1pd48772415",
@@ -23990,7 +24283,8 @@
    "d": "Tang Dynasty empress dowager",
    "mc": "CN",
    "w": "Empress Dowager Wang (Xianzong)",
-   "loc": "Chang'an County"
+   "loc": "Chang'an County",
+   "mi": 1
   },
   {
    "i": "tp1pb7781549",
@@ -24086,7 +24380,8 @@
    "d": "Irish writer and historian",
    "mc": "IE",
    "w": "Martin of Laon",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd12201426",
@@ -24244,7 +24539,7 @@
    "la": 39.0,
    "mc": "TR",
    "loc": "Turkey",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd83277438",
@@ -24338,7 +24633,7 @@
    "mc": "NO",
    "w": "Auðunn illskælda",
    "loc": "Norway",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb9048833",
@@ -24385,7 +24680,8 @@
    "d": "king of Tagaung",
    "mc": "MM",
    "w": "Abhiyaza",
-   "loc": "Tagaung, Mandalay"
+   "loc": "Tagaung, Mandalay",
+   "mi": 1
   },
   {
    "i": "tp1pd205216",
@@ -24463,7 +24759,8 @@
    "d": "Benedictine monk of the Abbey of Saint Bertin",
    "mc": "BE",
    "w": "Grimbald of Saint-Bertin",
-   "loc": "Flanders"
+   "loc": "Flanders",
+   "mi": 1
   },
   {
    "i": "tp1pb3852403",
@@ -24682,7 +24979,8 @@
    "d": "Indian mathematician",
    "mc": "IN",
    "w": "Prithudaka",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pb8061307",
@@ -24698,7 +24996,8 @@
    "d": "Soto Zen patriarch",
    "mc": "CN",
    "w": "Yunju Daoying",
-   "loc": "Hubei"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pd16200308",
@@ -24947,7 +25246,8 @@
    "la": 48.0,
    "m": 6,
    "mc": "FR",
-   "loc": "Brittany"
+   "loc": "Brittany",
+   "mi": 1
   },
   {
    "i": "tp1pb11572298",
@@ -25043,7 +25343,8 @@
    "lo": 1.198,
    "la": 42.447,
    "mc": "ES",
-   "loc": "Pallars"
+   "loc": "Pallars",
+   "mi": 1
   },
   {
    "i": "tp1pb16160173",
@@ -25059,7 +25360,8 @@
    "d": "Abbasid magnate and vizier (837–923)",
    "mc": "TM",
    "w": "Hamid ibn al-Abbas",
-   "loc": "Khorasan"
+   "loc": "Khorasan",
+   "mi": 1
   },
   {
    "i": "tp1pd3850941",
@@ -25119,12 +25421,13 @@
    "src": "https://www.wikidata.org/wiki/Q2020625",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "9th-century Viking, a son of Thorkel",
    "mc": "NO",
    "w": "Ketil Trout (Iceland)",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pb3630631",
@@ -25140,7 +25443,8 @@
    "d": "Indian astronomer and mathematician",
    "mc": "IN",
    "w": "Śaṅkaranārāyaṇa",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pb9184473",
@@ -25187,7 +25491,8 @@
    "d": "Japanese monk",
    "mc": "JP",
    "w": "Annen (monk)",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd107313611",
@@ -25267,7 +25572,8 @@
    "d": "Japanese calligrapher (0782-0844)",
    "mc": "JP",
    "w": "Tachibana no Hayanari",
-   "loc": "Tōtōmi Province"
+   "loc": "Tōtōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb2974976",
@@ -25298,7 +25604,7 @@
    "mc": "NO",
    "w": "Hjörleifr Hróðmarsson",
    "loc": "Norway",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd20418287",
@@ -25354,12 +25660,13 @@
    "src": "https://www.wikidata.org/wiki/Q2472709",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Icelandic explorer",
    "mc": "NO",
    "w": "Thorolf Kveldulfsson",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pd5374477",
@@ -25375,7 +25682,8 @@
    "d": "Chinese empress dowager；唐人﹐女﹐字郭皇后(憲宗后)。古今女史﹐蘭閨寶錄有著錄。",
    "mc": "CN",
    "w": "Empress Dowager Guo (Tang dynasty)",
-   "loc": "Chang'an County"
+   "loc": "Chang'an County",
+   "mi": 1
   },
   {
    "i": "tp1pb517036",
@@ -25393,7 +25701,8 @@
    "d": "Tang Dynasty general (846-898)",
    "mc": "CN",
    "w": "Wang Chao (Tang dynasty)",
-   "loc": "Gushi County"
+   "loc": "Gushi County",
+   "mi": 1
   },
   {
    "i": "tp1pd7308939",
@@ -25457,7 +25766,8 @@
    "d": "warlord in the Tang Empire",
    "mc": "CN",
    "w": "Dong Chang (warlord)",
-   "loc": "Lin'an District"
+   "loc": "Lin'an District",
+   "mi": 1
   },
   {
    "i": "tp1pd21994693",
@@ -25741,7 +26051,8 @@
    "d": "governor of Adharbayjan and Arminiyah for the Abbasid Caliphate",
    "mc": "AM",
    "w": "Yusuf ibn Muhammad ibn Yusuf al-Marwazi",
-   "loc": "Ostikanate of Arminiya"
+   "loc": "Ostikanate of Arminiya",
+   "mi": 1
   },
   {
    "i": "tp1pd2843786",
@@ -25873,7 +26184,8 @@
    "d": "Chancellor during the reign of Emperor Zhaozong of Tang",
    "mc": "CN",
    "w": "Cui Yin",
-   "loc": "Wucheng County"
+   "loc": "Wucheng County",
+   "mi": 1
   },
   {
    "i": "tp1pd12232295",
@@ -26176,7 +26488,8 @@
    "d": "Indian mathematician",
    "mc": "IN",
    "w": "Govindasvāmi",
-   "loc": "Kerala"
+   "loc": "Kerala",
+   "mi": 1
   },
   {
    "i": "tp1pd775270",
@@ -26394,7 +26707,8 @@
    "lo": 48.694,
    "la": 31.327,
    "mc": "IR",
-   "loc": "Khuzestan Province"
+   "loc": "Khuzestan Province",
+   "mi": 1
   },
   {
    "i": "tp1pd16118461",
@@ -26442,7 +26756,8 @@
    "d": "son of Japanese emperor Heizei",
    "mc": "TH",
    "w": "Prince Takaoka",
-   "loc": "Malay Peninsula"
+   "loc": "Malay Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pd12224272",
@@ -26556,7 +26871,8 @@
    "d": "9th-century monarch",
    "mc": "GB",
    "w": "Auisle",
-   "loc": "Scotland"
+   "loc": "Scotland",
+   "mi": 1
   },
   {
    "i": "tp1pb22684097",
@@ -26587,7 +26903,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Tomo no Yoshio",
-   "loc": "Izu Province"
+   "loc": "Izu Province",
+   "mi": 1
   },
   {
    "i": "tp1pb21623727",
@@ -26635,7 +26952,7 @@
    "d": "Persian poet",
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb7606207",
@@ -26730,7 +27047,8 @@
    "d": "Abbasid governor",
    "mc": "IR",
    "w": "Al-Harith ibn Sima al-Sharabi",
-   "loc": "Fars Province"
+   "loc": "Fars Province",
+   "mi": 1
   },
   {
    "i": "tp1pd56727968",
@@ -26762,7 +27080,8 @@
    "ya": 1,
    "d": "Saint of the Eastern Orthodox Church and the Catholic Church",
    "w": "Theoktiste of Lesbos",
-   "loc": "Paros"
+   "loc": "Paros",
+   "mi": 1
   },
   {
    "i": "tp1pb6535626",
@@ -26838,7 +27157,8 @@
    "d": "king of Ceredigion, Wales",
    "mc": "GB",
    "w": "Gwgon ap Meurig",
-   "loc": "Gower Peninsula"
+   "loc": "Gower Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pd5897714",
@@ -27186,7 +27506,8 @@
    "d": "abbasid Vizier and civil officer",
    "mc": "GR",
    "w": "Ahmad ibn al-Khasib al-Jarjara'i",
-   "loc": "Crete"
+   "loc": "Crete",
+   "mi": 1
   },
   {
    "i": "tp1pd18325461",
@@ -27412,7 +27733,7 @@
    "la": 27.0,
    "mc": "EG",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd26701870",
@@ -27456,7 +27777,8 @@
    "d": "Tang dynasty person",
    "mc": "CN",
    "w": "Huang Chonggu",
-   "loc": "Linqiong"
+   "loc": "Linqiong",
+   "mi": 1
   },
   {
    "i": "tp1pb504624",
@@ -27516,7 +27838,8 @@
    "lo": 67.117,
    "la": 36.7,
    "mc": "AF",
-   "loc": "Balkh Province"
+   "loc": "Balkh Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4115985",
@@ -27657,7 +27980,8 @@
    "d": "Indian mathematician",
    "mc": "IN",
    "w": "Prithudaka",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pb11904621",
@@ -27688,7 +28012,8 @@
    "la": 23.504,
    "mc": "SA",
    "w": "Al-Murtada Muhammad",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd324494",
@@ -27895,7 +28220,8 @@
    "d": "Ealdorman of Devon in England",
    "mc": "GB",
    "w": "Ordgar",
-   "loc": "Devon"
+   "loc": "Devon",
+   "mi": 1
   },
   {
    "i": "tp1pb29351",
@@ -27906,11 +28232,12 @@
    "src": "https://www.wikidata.org/wiki/Q29351",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Viking leader",
    "mc": "NO",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pd12181560",
@@ -27924,7 +28251,8 @@
    "lo": 51.669,
    "la": 32.658,
    "mc": "IR",
-   "loc": "Isfahan Province"
+   "loc": "Isfahan Province",
+   "mi": 1
   },
   {
    "i": "tp1pd4770603",
@@ -28024,7 +28352,8 @@
    "d": "Armenian ruler",
    "mc": "TR",
    "w": "Gevorg II of Armenia",
-   "loc": "Vaspurakan"
+   "loc": "Vaspurakan",
+   "mi": 1
   },
   {
    "i": "tp1pd5359590",
@@ -28056,7 +28385,8 @@
    "d": "Serbian rival Prince",
    "mc": "RS",
    "w": "Klonimir",
-   "loc": "Principality of Serbia"
+   "loc": "Principality of Serbia",
+   "mi": 1
   },
   {
    "i": "tp1pb11682452",
@@ -28201,7 +28531,8 @@
    "d": "Indian astronomer and mathematician",
    "mc": "IN",
    "w": "Śaṅkaranārāyaṇa",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pb1403934",
@@ -28296,7 +28627,8 @@
    "d": "Early 10th-century Qarmatian leader",
    "mc": "IQ",
    "w": "Yahya ibn Zakarawayh",
-   "loc": "Syrian Desert"
+   "loc": "Syrian Desert",
+   "mi": 1
   },
   {
    "i": "tp1pb4923774",
@@ -28312,7 +28644,8 @@
    "d": "Queen Consort of Goryeo",
    "mc": "KP",
    "w": "Queen Sinjeong (Goryeo)",
-   "loc": "Hwangju County"
+   "loc": "Hwangju County",
+   "mi": 1
   },
   {
    "i": "tp1pd12223448",
@@ -28426,7 +28759,8 @@
    "d": "King of Dublin",
    "mc": "GB",
    "w": "Ímar ua Ímair",
-   "loc": "Strathearn"
+   "loc": "Strathearn",
+   "mi": 1
   },
   {
    "i": "tp1pb20383681",
@@ -28517,7 +28851,8 @@
    "la": 20.945,
    "mc": "VN",
    "w": "Nguyễn Khoan",
-   "loc": "Thanh Trì"
+   "loc": "Thanh Trì",
+   "mi": 1
   },
   {
    "i": "tp1pb85202186",
@@ -28737,12 +29072,13 @@
    "src": "https://www.wikidata.org/wiki/Q4806359",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Norwegian monarch",
    "mc": "NO",
    "w": "Gamle Eirikssen",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pb7777810",
@@ -28921,7 +29257,7 @@
    "mc": "JP",
    "w": "Kamo no Yasunori",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd2399435",
@@ -28971,7 +29307,8 @@
    "d": "Warrior and ruler of Sindh and Kutch",
    "mc": "IN",
    "w": "Lakho Phulani",
-   "loc": "Kutch district"
+   "loc": "Kutch district",
+   "mi": 1
   },
   {
    "i": "tp1pd15431115",
@@ -29096,7 +29433,7 @@
    "mc": "CN",
    "w": "Zhao Yan (Later Liang)",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd716988",
@@ -29271,7 +29608,7 @@
    "mc": "YE",
    "w": "Abu al-Hasan al-Tamimi",
    "loc": "Yemen",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb8257965",
@@ -29448,7 +29785,8 @@
    "la": 27.4,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Yihuang County"
+   "loc": "Yihuang County",
+   "mi": 1
   },
   {
    "i": "tp1pd104783529",
@@ -29672,7 +30010,8 @@
    "d": "Hospital physician from Baghdad",
    "mc": "IQ",
    "w": "Al-Kashkari",
-   "loc": "Mesopotamia"
+   "loc": "Mesopotamia",
+   "mi": 1
   },
   {
    "i": "tp1pb2014256",
@@ -29687,7 +30026,8 @@
    "la": 48.6,
    "mc": "FR",
    "w": "Gerberge of Lorraine",
-   "loc": "Lorraine"
+   "loc": "Lorraine",
+   "mi": 1
   },
   {
    "i": "tp1pb5302554",
@@ -29703,7 +30043,8 @@
    "d": "Anglo-Saxon noble",
    "mc": "GB",
    "w": "Wulfrun",
-   "loc": "Kingdom of Mercia"
+   "loc": "Kingdom of Mercia",
+   "mi": 1
   },
   {
    "i": "tp1pb1952506",
@@ -29719,7 +30060,8 @@
    "d": "countess of Holland (ca. 938 - 10 april 990) (936-990)",
    "mc": "BE",
    "w": "Hildegard of Flanders",
-   "loc": "County of Flanders"
+   "loc": "County of Flanders",
+   "mi": 1
   },
   {
    "i": "tp1pd28716385",
@@ -29766,7 +30108,8 @@
    "la": 30.034,
    "mc": "CN",
    "w": "Qiji (monk)",
-   "loc": "Jiangling County"
+   "loc": "Jiangling County",
+   "mi": 1
   },
   {
    "i": "tp1pd12178193",
@@ -29816,7 +30159,7 @@
    "mc": "IQ",
    "w": "David ben Boaz",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5538932",
@@ -29848,7 +30191,8 @@
    "d": "Exilarch",
    "mc": "IR",
    "w": "David ben Zakkai",
-   "loc": "Khorasan Province"
+   "loc": "Khorasan Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2896352",
@@ -29960,7 +30304,8 @@
    "d": "spouse of Emperor Taizong of Song",
    "mc": "CN",
    "w": "Empress Yide (Song dynasty)",
-   "loc": "Huaiyang District"
+   "loc": "Huaiyang District",
+   "mi": 1
   },
   {
    "i": "tp1pd105642654",
@@ -30055,7 +30400,8 @@
    "d": "Vietnamese General",
    "mc": "VN",
    "w": "Phạm Cự Lạng",
-   "loc": "Hải Dương"
+   "loc": "Hải Dương",
+   "mi": 1
   },
   {
    "i": "tp1pb4702918",
@@ -30117,7 +30463,8 @@
    "la": 49.122,
    "mc": "FR",
    "w": "Turold de Pont-Audemer",
-   "loc": "Normandy"
+   "loc": "Normandy",
+   "mi": 1
   },
   {
    "i": "tp1pb6134593",
@@ -30216,7 +30563,8 @@
    "d": "King of Dublin",
    "mc": "IE",
    "w": "Blácaire mac Gofraid",
-   "loc": "Republic of Ireland"
+   "loc": "Republic of Ireland",
+   "mi": 1
   },
   {
    "i": "tp1pd60040730",
@@ -30311,7 +30659,8 @@
    "la": 40.24,
    "mc": "ES",
    "w": "Moninho Viegas, o Gasco",
-   "loc": "Iberian Peninsula"
+   "loc": "Iberian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pb3126888",
@@ -30328,7 +30677,7 @@
    "mc": "IT",
    "w": "Hanoch ben Moses",
    "loc": "Italy",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6116875",
@@ -30344,7 +30693,7 @@
    "d": "Andalusian Muslim poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb1238073",
@@ -30410,7 +30759,7 @@
    "mc": "YE",
    "w": "Abu al-Fadl al-Tamimi",
    "loc": "Yemen",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb109614948",
@@ -30441,7 +30790,8 @@
    "la": 36.0,
    "d": "Shafi'i jurist based in Baghdad",
    "mc": "TM",
-   "loc": "Khorasan"
+   "loc": "Khorasan",
+   "mi": 1
   },
   {
    "i": "tp1pb1228484",
@@ -30506,7 +30856,8 @@
    "d": "archbishop of the Roman Catholic Church",
    "mc": "IT",
    "w": "Dominic (archbishop of Esztergom)",
-   "loc": "Kingdom of Italy"
+   "loc": "Kingdom of Italy",
+   "mi": 1
   },
   {
    "i": "tp1pd4806359",
@@ -30653,7 +31004,8 @@
    "d": "Song dynasty politician",
    "mc": "CN",
    "w": "Wang Dan (Song dynasty)",
-   "loc": "Wei County"
+   "loc": "Wei County",
+   "mi": 1
   },
   {
    "i": "tp1pb28406670",
@@ -30702,7 +31054,7 @@
    "mc": "EG",
    "w": "Al-Hasan al-Katib",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd1343257",
@@ -30779,7 +31131,8 @@
    "la": 40.24,
    "mc": "ES",
    "w": "Aboazar Lovesendes",
-   "loc": "Iberian Peninsula"
+   "loc": "Iberian Peninsula",
+   "mi": 1
   },
   {
    "i": "tp1pb17122486",
@@ -30795,7 +31148,7 @@
    "mc": "IS",
    "w": "Bjorn Asbrandsson",
    "loc": "Iceland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb22684048",
@@ -30902,12 +31255,13 @@
    "src": "https://www.wikidata.org/wiki/Q1776423",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Norwegian explorer",
    "mc": "NO",
    "w": "Raud the Strong",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pb843931",
@@ -31046,11 +31400,12 @@
    "src": "https://www.wikidata.org/wiki/Q3481588",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
-   "mc": "NO",
+   "lo": -19.0,
+   "la": 65.0,
+   "mc": "IS",
    "w": "Skarphéðinn Njálsson",
-   "loc": "Old Norse"
+   "loc": "Iceland",
+   "mi": 1
   },
   {
    "i": "tp1pb5493526",
@@ -31061,12 +31416,13 @@
    "src": "https://www.wikidata.org/wiki/Q5493526",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.38,
-   "la": 63.42,
+   "lo": 10.683,
+   "la": 59.933,
    "d": "Norwegian farmer and chieftain",
    "mc": "NO",
    "w": "Hárek of Tjøtta",
-   "loc": "Old Norse"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1pb10864404",
@@ -31147,7 +31503,7 @@
   },
   {
    "i": "tp1pb6470485",
-   "l": "Birth of Pan",
+   "l": "Birth of Lady Pan",
    "y": 968,
    "t": "birth",
    "s": 2,
@@ -31156,7 +31512,7 @@
    "ds": "CC0",
    "lo": 112.971,
    "la": 28.199,
-   "d": "noblewoman; Song dynasty empress, wife of Song Zhenzong",
+   "d": "First wife of the later Emperor Zhenzong of Song",
    "mc": "CN",
    "w": "Princess Pan",
    "loc": "Changsha"
@@ -31194,7 +31550,7 @@
    "mc": "EG",
    "w": "George El Mozahem",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb16930965",
@@ -31350,7 +31706,8 @@
    "d": "Viking warlord from Norway",
    "mc": "ES",
    "w": "Gunrod",
-   "loc": "Kingdom of Galicia"
+   "loc": "Kingdom of Galicia",
+   "mi": 1
   },
   {
    "i": "tp1pd6839207",
@@ -31567,7 +31924,8 @@
    "d": "Welsh King",
    "mc": "GB",
    "w": "Elystan Glodrydd",
-   "loc": "Wales"
+   "loc": "Wales",
+   "mi": 1
   },
   {
    "i": "tp1pb5374528",
@@ -31730,7 +32088,7 @@
    "mc": "JP",
    "w": "Kamo no Yasunori",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd323597",
@@ -31840,7 +32198,8 @@
    "d": "Ealdorman of York",
    "mc": "GB",
    "w": "Thored",
-   "loc": "Kingdom of Wessex"
+   "loc": "Kingdom of Wessex",
+   "mi": 1
   },
   {
    "i": "tp1pd10840098",
@@ -31967,7 +32326,8 @@
    "la": 59.0,
    "d": "Norwegian Earl of Orkney",
    "w": "Brusi Sigurdsson",
-   "loc": "Orkney Islands"
+   "loc": "Orkney Islands",
+   "mi": 1
   },
   {
    "i": "tp1pb4670019",
@@ -32016,7 +32376,8 @@
    "d": "Portuguese knight born c. 980",
    "mc": "PT",
    "w": "Trastamiro Aboazar",
-   "loc": "County of Portugal"
+   "loc": "County of Portugal",
+   "mi": 1
   },
   {
    "i": "tp1pd12177880",
@@ -32160,7 +32521,8 @@
    "d": "ealdorman of Sussex",
    "mc": "GB",
    "w": "Eadwine of Sussex",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp1pd6026805",
@@ -32209,7 +32571,8 @@
    "d": "10th-century ruler of Dvin and Azerbaijan",
    "mc": "IR",
    "w": "Ibrahim I ibn Marzuban I",
-   "loc": "Azerbaijan (Iran)"
+   "loc": "Azerbaijan (Iran)",
+   "mi": 1
   },
   {
    "i": "tp1pd20987720",
@@ -32318,7 +32681,8 @@
    "d": "Vietnamese General",
    "mc": "VN",
    "w": "Phạm Cự Lạng",
-   "loc": "Yên Định"
+   "loc": "Yên Định",
+   "mi": 1
   },
   {
    "i": "tp1pd3838334",
@@ -32352,7 +32716,8 @@
    "d": "medieval Burgundian nobleman",
    "mc": "FR",
    "w": "Dalmas I of Semur",
-   "loc": "Duchy of Burgundy"
+   "loc": "Duchy of Burgundy",
+   "mi": 1
   },
   {
    "i": "tp1pb12145343",
@@ -32399,7 +32764,8 @@
    "d": "Sufi saint",
    "mc": "AF",
    "w": "Abu Yusuf ibn Saman",
-   "loc": "Chishti Sharif District"
+   "loc": "Chishti Sharif District",
+   "mi": 1
   },
   {
    "i": "tp1pd1927072",
@@ -32495,7 +32861,8 @@
    "d": "Chinese Northern Song Dynasty official (988–1063)",
    "mc": "CN",
    "w": "Pang Ji (Song dynasty)",
-   "loc": "Chengwu County"
+   "loc": "Chengwu County",
+   "mi": 1
   },
   {
    "i": "tp1pd2823899",
@@ -32513,7 +32880,7 @@
    "d": "bishop of Verdun",
    "mc": "IT",
    "loc": "Italy",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3049450",
@@ -32528,7 +32895,8 @@
    "la": 59.0,
    "d": "Norwegian Earl of Orkney",
    "w": "Einar Sigurdsson",
-   "loc": "Orkney Islands"
+   "loc": "Orkney Islands",
+   "mi": 1
   },
   {
    "i": "tp1pd10195137",
@@ -32544,7 +32912,8 @@
    "d": "Song dynasty person",
    "mc": "CN",
    "w": "Song Wo",
-   "loc": "Bazhou"
+   "loc": "Bazhou",
+   "mi": 1
   },
   {
    "i": "tp1pd10897887",
@@ -32563,7 +32932,7 @@
   },
   {
    "i": "tp1pd6470485",
-   "l": "Death of Pan",
+   "l": "Death of Lady Pan",
    "y": 989,
    "t": "death",
    "s": 2,
@@ -32572,7 +32941,7 @@
    "ds": "CC0",
    "lo": 114.345,
    "la": 34.795,
-   "d": "noblewoman; Song dynasty empress, wife of Song Zhenzong",
+   "d": "First wife of the later Emperor Zhenzong of Song",
    "mc": "CN",
    "w": "Princess Pan",
    "loc": "Kaifeng"
@@ -32674,7 +33043,7 @@
    "mc": "EG",
    "w": "Al-Tamimi (physician)",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4116613",
@@ -32867,7 +33236,8 @@
    "d": "Ealdorman of York",
    "mc": "GB",
    "w": "Thored",
-   "loc": "Kingdom of Wessex"
+   "loc": "Kingdom of Wessex",
+   "mi": 1
   },
   {
    "i": "tp1pd2531550",
@@ -33030,7 +33400,8 @@
    "d": "French priest",
    "mc": "FR",
    "w": "Halinard",
-   "loc": "Burgundy"
+   "loc": "Burgundy",
+   "mi": 1
   },
   {
    "i": "tp1pd109614948",

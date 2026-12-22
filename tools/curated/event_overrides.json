@@ -33949,6 +33949,33 @@
    "source": "https://archive.org/details/in.ernet.dli.2015.530664/page/n118",
    "source2": "https://www.wikidata.org/wiki/Q448084",
    "verified": true
+  },
+  {
+   "q": "tp1e95978668",
+   "set": {
+    "t": "violence"
+   },
+   "note": "A murder, which the pass had filed as a disaster.",
+   "source": "https://www.wikidata.org/wiki/Q95978668",
+   "verified": "2026-12-22"
+  },
+  {
+   "q": "tp1e11996524",
+   "set": {
+    "t": "politics"
+   },
+   "note": "A journey of nobles to meet Archduke Maximilian at Genoa, not a voyage of discovery.",
+   "source": "https://cs.wikipedia.org/wiki/Výprava_české_šlechty_do_Janova",
+   "verified": "2026-12-22"
+  },
+  {
+   "q": "tp2e16360969",
+   "set": {
+    "t": "religion"
+   },
+   "note": "A council of the Catholic clergy of Albania, 14 and 15 January 1703.",
+   "source": "https://sq.wikipedia.org/wiki/Kuvendi_Kishtar_i_Arbërit",
+   "verified": "2026-12-22"
   }
  ]
 }

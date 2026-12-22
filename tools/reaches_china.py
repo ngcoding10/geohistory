@@ -438,7 +438,8 @@ def record(prov, pname, y, kinds, famine, counties, modern, stats):
     else:
         head = f'{pname}, {y}: '
         ntexts = len({t for v in places.values() for _, e in v for t in e['texts'] if t})
-        tail = f' From {ntexts} local gazetteers and histories (REACHES); county names are today\'s.'
+        books = 'one local gazetteer or history' if ntexts == 1 else f'{ntexts} local gazetteers and histories'
+        tail = f' From {books} (REACHES); county names are today\'s.'
     for cut in ((5, 2), (3, 1), (2, 0), (0, 0)):
         bits = [part(kind, got, cut[0] if kind in main_kinds else cut[1]) for kind, got in parts]
         body = head + '; '.join(bits) + '.' + tail

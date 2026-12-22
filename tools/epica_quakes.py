@@ -35,8 +35,8 @@ DS = 'CC BY 4.0'
 MONTH = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October',
          'November', 'December']
 # the scales' words for the degrees (EMS-98; MCS reads alike at these degrees)
-DEGREE = {6: 'slightly damaging', 7: 'damaging', 8: 'heavily damaging', 9: 'destructive', 10: 'very destructive',
-          11: 'devastating', 12: 'completely devastating'}
+DEGREE = {4: 'largely observed', 5: 'strong', 6: 'slightly damaging', 7: 'damaging', 8: 'heavily damaging',
+          9: 'destructive', 10: 'very destructive', 11: 'devastating', 12: 'completely devastating'}
 
 # the catalogue's area names put into English: the whole phrase after "Earthquake", and the place for 'loc'
 PLACES = {

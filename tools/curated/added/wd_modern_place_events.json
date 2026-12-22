@@ -7673,12 +7673,15 @@
    "src": "https://www.wikidata.org/wiki/Q278087",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "1784 Roebuck-class fifth-rate frigate. Wikidata gives 12 April 1790 as the date of its wreck.",
-   "lo": 41.0,
-   "la": -44.0,
+   "d": "Fifth-rate frigate of 1784, a store ship on its way to Australia. It hit an iceberg in December 1789, was brought back to the Cape in nine weeks and run aground; a storm drove it onto the beach of Table Bay on 12 April 1790.",
+   "lo": 18.43,
+   "la": -33.9,
    "m": 4,
    "dd": 12,
-   "w": "HMS Guardian (1784)"
+   "w": "HMS Guardian (1784)",
+   "loc": "Table Bay",
+   "mc": "ZA",
+   "ap": 1
   },
   {
    "i": "tp2s10547857x906512x1790",

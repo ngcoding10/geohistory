@@ -854,6 +854,13 @@ neither say
   Kaffa) and 18 on the Golan Heights "today Israel" (Gamla, Banias, the Valley of Tears); the modern country of an
   event (`mc`) is now looked up on the redrawn map (`modern_patch.today`, used by `tools/build_events.py` and by
   `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
+  The outlines are coarse at the borders and leave out small islands besides: until 22 December 2026 Basel's events
+  read "today France", El Paso's "today Mexico", those of the Vatican "today Italy", and Orkney's and the Azores'
+  had no country at all. `tools/curated/modern_towns.json` lists 923 points of our events near a border with the
+  country each is in (found by comparing the map with Natural Earth's finer one, 1:10m, and settled by Wikidata's
+  country of the place or by hand, as the finer map errs too), and 105 boxes around islands; about 2,090 events have
+  another country by it and about 1,260 have one at last. Macau has a rule of its own beside Gibraltar's. Events at
+  sea have none, nor have those on islands that several countries claim.
   The 1:50m map also leaves out Gibraltar, Ceuta, Melilla, the Peñón de Vélez de la Gomera and Alboran
   Island, so an event there was given the nearest country: until 8 December 2026 the 44 events at Gibraltar
   (the sieges, Operation Flavius, the referendum of 2002) read "today Spain" and the 39 at Ceuta,
@@ -1499,7 +1506,10 @@ neither say
   an eruption of these files is told in that record; only definite and probable tsunamis are taken. One is left out
   where our events already have an earthquake (tsunami, eruption) of that year, and day where both give one, within
   about 300 km (150 km for an eruption), and so are three rows whose point lies on land far outside the country they
-  name (Rome and Lake Vico placed on Crete). Dates before AD 1 without a month are shown as approximate.
+  name (Rome and Lake Vico placed on Crete). Dates before AD 1 without a month are shown as approximate. The third
+  database also lists what a volcano did without erupting, and marks it so: 61 records are named for what happened
+  ("Volcanic gas at Hakkodasan", "Mudflow at Merapi"), and 12 that another record tells are left out (until
+  22 December 2026 all 73 read "Eruption of …").
 - European earthquakes of 1000 to 1899: `tools/epica_quakes.py` (run with `python3 -I`) reads the spreadsheet of
   EPICA, the European PreInstrumental earthquake CAtalogue (Rovida and Antonucci, INGV, version 1.1, CC BY 4.0;
   5,703 earthquakes of Mw 4 or more in Europe, western Turkey and the seas around them), takes the 706 that were
@@ -2585,7 +2595,16 @@ neither say
   be or is not the person's (eleven living manga artists born in AD 7 to 28; the first year of a reign given as a
   birth), each checked against the person's article or what the item itself says. Found by odd signs in the names, by
   professions too modern for the year, by lives too short or too long and by reigns outside a life; what none of these
-  show may still be there.
+  show may still be there. The same file puts places right by hand: 132 records whose item linked a namesake, a
+  language or a continent for a place (a monk of the abbey of Montserrat stood on the Caribbean island, the bishops
+  of Sagone in Corsica at a village in Samoa, Marlborough's death at the wrong Munster), found by reading every birth
+  and death outside the country its description names; 28 records it could not save or another record tells are left
+  out as well, among them a birth in 2814 BC. And 79 events that had a name only in Czech, Polish, French or another
+  language have an English one (our own translation), the old name kept in the text.
+- Births and deaths known by region: Wikidata often gives a region, an island or a country as the place, and the
+  passes put such a person at its middle or capital as if it were the town. `tools/wd_regions.py` marks these records
+  ('mi', "placed at the centre or capital of a country or region it names"): 6,699 births, deaths and marriages, of
+  which 5,585 had looked exact until 22 December 2026.
 - Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the
   completion of dams 60 m high or more (or 200 MW, or 1,000 million cubic metres); before 1900 of every dam of
   15 m; at most 25 a year.

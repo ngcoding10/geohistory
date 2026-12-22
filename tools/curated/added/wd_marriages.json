@@ -78,7 +78,8 @@
    "la": 47.0,
    "mc": "FR",
    "w": "Louis the Pious",
-   "loc": "France"
+   "loc": "France",
+   "mi": 1
   },
   {
    "i": "tp1w826380x449846",
@@ -127,7 +128,8 @@
    "la": 47.0,
    "mc": "FR",
    "w": "Richard I of Normandy",
-   "loc": "France"
+   "loc": "France",
+   "mi": 1
   },
   {
    "i": "tp1w153023x254545",
@@ -145,7 +147,8 @@
    "dd": 10,
    "mc": "DE",
    "w": "Henry III, Holy Roman Emperor",
-   "loc": "Germany"
+   "loc": "Germany",
+   "mi": 1
   },
   {
    "i": "tp1w72824x52504190",
@@ -161,7 +164,8 @@
    "la": 48.0,
    "mc": "AT",
    "w": "Dedi I of the Saxon Ostmark",
-   "loc": "Austria"
+   "loc": "Austria",
+   "mi": 1
   },
   {
    "i": "tp1w220994x1405862",
@@ -177,7 +181,8 @@
    "la": 41.009,
    "mc": "IT",
    "w": "Robert Curthose",
-   "loc": "Apulia"
+   "loc": "Apulia",
+   "mi": 1
   },
   {
    "i": "tp1w150872x151707",
@@ -210,7 +215,8 @@
    "lo": 116.3,
    "la": 35.908,
    "mc": "CN",
-   "loc": "Qinghe County"
+   "loc": "Qinghe County",
+   "mi": 1
   },
   {
    "i": "tp1w362113x4446110",
@@ -295,7 +301,8 @@
    "la": 59.933,
    "mc": "NO",
    "w": "Bård Guttormsson",
-   "loc": "Norway"
+   "loc": "Norway",
+   "mi": 1
   },
   {
    "i": "tp1w129308x242636",
@@ -451,7 +458,8 @@
    "la": 48.5,
    "mc": "FR",
    "w": "Rudolf I of Germany",
-   "loc": "Alsace"
+   "loc": "Alsace",
+   "mi": 1
   },
   {
    "i": "tp1w28530x813295",
@@ -757,7 +765,8 @@
    "la": 51.103,
    "mc": "PL",
    "w": "Louis IV, Holy Roman Emperor",
-   "loc": "Silesia"
+   "loc": "Silesia",
+   "mi": 1
   },
   {
    "i": "tp1w25425150x75245831",
@@ -2098,7 +2107,8 @@
    "dd": 20,
    "mc": "LU",
    "w": "Louis I, Count Palatine of Zweibrücken",
-   "loc": "Luxembourg"
+   "loc": "Luxembourg",
+   "mi": 1
   },
   {
    "i": "tp1w4711367x116030720",
@@ -4442,7 +4452,8 @@
    "lo": -9.183,
    "la": 38.7,
    "mc": "PT",
-   "loc": "Kingdom of Portugal"
+   "loc": "Kingdom of Portugal",
+   "mi": 1
   },
   {
    "i": "tp1w104539850x104539861",
@@ -4457,7 +4468,8 @@
    "lo": -9.183,
    "la": 38.7,
    "mc": "PT",
-   "loc": "Kingdom of Portugal"
+   "loc": "Kingdom of Portugal",
+   "mi": 1
   },
   {
    "i": "tp1w29381182x54882974",
@@ -5344,13 +5356,13 @@
    "srcn": "Wikidata",
    "ds": "CC0",
    "d": "George Frederick, Margrave of Brandenburg-Ansbach (Margrave of Brandenburg-Ansbach, Regent of Prussia (1539-1603)) marries Elisabeth of Brandenburg-Küstrin…",
-   "lo": 14.611,
-   "la": 52.569,
+   "lo": 14.647,
+   "la": 52.588,
    "m": 12,
    "dd": 26,
    "mc": "PL",
    "w": "George Frederick, Margrave of Brandenburg-Ansbach",
-   "loc": "Küstrin-Kietz"
+   "loc": "Küstrin"
   },
   {
    "i": "tp1w72936x1330110",
@@ -5620,7 +5632,7 @@
    "src": "https://www.wikidata.org/wiki/Q949051",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "Piyale Pasha (Ottoman admiral (15..–1578)) marries Gevherhan Sultan (Ottoman princess, daughter of Selim II) at Istanbul.",
+   "d": "Piyale Pasha (Ottoman admiral (died 1578)) marries Gevherhan Sultan (Ottoman princess, daughter of Selim II) at Istanbul.",
    "lo": 28.96,
    "la": 41.01,
    "m": 9,
@@ -8876,7 +8888,8 @@
    "m": 1,
    "dd": 8,
    "mc": "DE",
-   "loc": "Saxony-Anhalt"
+   "loc": "Saxony-Anhalt",
+   "mi": 1
   },
   {
    "i": "tp1w1902660x19756252",
@@ -8922,14 +8935,14 @@
    "src": "https://www.wikidata.org/wiki/Q68666",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "John Ernest, Duke of Saxe-Eisenach (German duke) marries Christine of Hesse-Kassel (duchess consort of Saxe-Eisenach) at Rothenburg.",
-   "lo": 14.967,
-   "la": 51.333,
+   "d": "John Ernest, Duke of Saxe-Eisenach (German duke) marries Christine of Hesse-Kassel (duchess consort of Saxe-Eisenach) at Rotenburg an der Fulda.",
+   "lo": 9.73,
+   "la": 50.996,
    "m": 5,
    "dd": 14,
    "mc": "DE",
    "w": "John Ernest, Duke of Saxe-Eisenach",
-   "loc": "Rothenburg"
+   "loc": "Rotenburg an der Fulda"
   },
   {
    "i": "tp1w44192068x54960204",

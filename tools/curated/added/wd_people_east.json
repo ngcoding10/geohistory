@@ -151,7 +151,8 @@
    "la": 36.733,
    "d": "legate to consul Lucius Cornelius Scipio in 190 BC",
    "mc": "TR",
-   "loc": "Lycia"
+   "loc": "Lycia",
+   "mi": 1
   },
   {
    "i": "tp1pd7257104",
@@ -214,7 +215,7 @@
    "la": 31.625,
    "mc": "PS",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb2655113",
@@ -354,7 +355,8 @@
    "d": "Chinese politician",
    "mc": "CN",
    "w": "He Pan (Jin dynasty)",
-   "loc": "Pidu District"
+   "loc": "Pidu District",
+   "mi": 1
   },
   {
    "i": "tp1pb15912621",
@@ -385,7 +387,8 @@
    "la": 33.332,
    "mc": "CN",
    "w": "Li Xiang (Xuanxu)",
-   "loc": "Lueyang County"
+   "loc": "Lueyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb15912439",
@@ -433,7 +436,8 @@
    "d": "Chinese military general (259–313)",
    "mc": "CN",
    "w": "Zhang Guang",
-   "loc": "Hengnan County"
+   "loc": "Hengnan County",
+   "mi": 1
   },
   {
    "i": "tp1pb15914743",
@@ -635,7 +639,8 @@
    "dd": 27,
    "d": "Christian martyr",
    "mc": "TR",
-   "loc": "Cilicia"
+   "loc": "Cilicia",
+   "mi": 1
   },
   {
    "i": "tp1pb10396912",
@@ -730,7 +735,8 @@
    "d": "military general and rebel of the Jin dynasty (266–420)",
    "mc": "CN",
    "w": "Zhao Xin (Jin dynasty)",
-   "loc": "Shuangliu District"
+   "loc": "Shuangliu District",
+   "mi": 1
   },
   {
    "i": "tp1pd20688046",
@@ -824,7 +830,8 @@
    "d": "prince Zhuang of Xinye",
    "mc": "CN",
    "w": "Sima Xin (Hongshu)",
-   "loc": "Fancheng District"
+   "loc": "Fancheng District",
+   "mi": 1
   },
   {
    "i": "tp1pd51166841",
@@ -916,7 +923,8 @@
    "la": 36.985,
    "d": "Christian martyr",
    "mc": "TR",
-   "loc": "Cilicia"
+   "loc": "Cilicia",
+   "mi": 1
   },
   {
    "i": "tp1pd16076201",
@@ -932,7 +940,8 @@
    "d": "Western Jin official (died 305)",
    "mc": "CN",
    "w": "Huangfu Zhong",
-   "loc": "Gangu County"
+   "loc": "Gangu County",
+   "mi": 1
   },
   {
    "i": "tp1pd3950291",
@@ -965,7 +974,8 @@
    "d": "han Zhao politician",
    "mc": "CN",
    "w": "Liu Xuan (Han-Zhao)",
-   "loc": "Xi County"
+   "loc": "Xi County",
+   "mi": 1
   },
   {
    "i": "tp1pd9256456",
@@ -995,7 +1005,8 @@
    "la": 34.683,
    "d": "Japanese prince",
    "mc": "JP",
-   "loc": "Yodo River"
+   "loc": "Yodo River",
+   "mi": 1
   },
   {
    "i": "tp1pd11739843",
@@ -1072,7 +1083,8 @@
    "d": "jin dynasty minister",
    "mc": "CN",
    "w": "Liu Tun",
-   "loc": "Dong'e County"
+   "loc": "Dong'e County",
+   "mi": 1
   },
   {
    "i": "tp1pd10916686",
@@ -1167,7 +1179,8 @@
    "d": "Jin dynasty general",
    "mc": "CN",
    "w": "Qi Hong (Jin dynasty)",
-   "loc": "Guangzong County"
+   "loc": "Guangzong County",
+   "mi": 1
   },
   {
    "i": "tp1pd15912621",
@@ -1199,7 +1212,8 @@
    "d": "jin dynasty general (died 313)",
    "mc": "CN",
    "w": "Wei Jun (Jin dynasty)",
-   "loc": "Mengjin District"
+   "loc": "Mengjin District",
+   "mi": 1
   },
   {
    "i": "tp1pd48781002",
@@ -1359,7 +1373,8 @@
    "d": "jin dynasty official and general (died 326)",
    "mc": "CN",
    "w": "Liu Xia (Jin dynasty)",
-   "loc": "Jiangsu"
+   "loc": "Jiangsu",
+   "mi": 1
   },
   {
    "i": "tp1pd24870166",
@@ -1375,7 +1390,8 @@
    "d": "jin dynasty general (died 328)",
    "mc": "CN",
    "w": "Wei Gai",
-   "loc": "Wuling District"
+   "loc": "Wuling District",
+   "mi": 1
   },
   {
    "i": "tp1pd3604573",
@@ -1391,7 +1407,7 @@
    "d": "Christian saint",
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd10900525",
@@ -1407,7 +1423,8 @@
    "d": "Chinese Jin and Later Zhao dynasties official (273-333)",
    "mc": "CN",
    "w": "Liu Wei (Jin dynasty)",
-   "loc": "Tongguan County"
+   "loc": "Tongguan County",
+   "mi": 1
   },
   {
    "i": "tp1pb3074048",
@@ -1422,7 +1439,8 @@
    "la": 37.19,
    "d": "4th-century Phrygian saint",
    "mc": "TR",
-   "loc": "Isauria"
+   "loc": "Isauria",
+   "mi": 1
   },
   {
    "i": "tp1pd9367436",
@@ -1437,7 +1455,7 @@
    "la": 32.0,
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd6644303",
@@ -1455,7 +1473,8 @@
    "d": "saint",
    "mc": "IR",
    "w": "Pusai",
-   "loc": "Sasanian Empire"
+   "loc": "Sasanian Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd4664713",
@@ -1472,7 +1491,7 @@
    "mc": "IR",
    "w": "Abdecalas",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd13442541",
@@ -1519,7 +1538,7 @@
    "mc": "PS",
    "w": "Hoshaiah II",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4860637",
@@ -1597,7 +1616,8 @@
    "la": 39.833,
    "mc": "CN",
    "w": "Yizhan Jian",
-   "loc": "Yu County"
+   "loc": "Yu County",
+   "mi": 1
   },
   {
    "i": "tp1pd65465027",
@@ -1655,7 +1675,7 @@
    "la": 33.0,
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb1119540",
@@ -1732,7 +1752,8 @@
    "la": 38.671,
    "mc": "TR",
    "w": "Theognius of Bethany",
-   "loc": "Cappadocia"
+   "loc": "Cappadocia",
+   "mi": 1
   },
   {
    "i": "tp1pb10800096",
@@ -1761,7 +1782,8 @@
    "la": 30.867,
    "d": "Liu Song general",
    "mc": "CN",
-   "loc": "Wuxing District"
+   "loc": "Wuxing District",
+   "mi": 1
   },
   {
    "i": "tp1pb11938736",
@@ -1791,7 +1813,8 @@
    "la": 40.0,
    "d": "Chinese mathematician",
    "mc": "CN",
-   "loc": "Chinese Empire"
+   "loc": "Chinese Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb18225790",
@@ -1870,7 +1893,7 @@
   },
   {
    "i": "tp1pb10919366",
-   "l": "Birth of Jun Wu",
+   "l": "Birth of Wu Jun",
    "y": 469,
    "t": "birth",
    "s": 1,
@@ -1968,7 +1991,8 @@
    "la": 23.504,
    "d": "judge",
    "mc": "SA",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd4284955",
@@ -2042,7 +2066,8 @@
    "lo": 112.3,
    "la": 31.2,
    "mc": "CN",
-   "loc": "Hubei"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pb12192793",
@@ -2057,7 +2082,8 @@
    "la": 24.291,
    "d": "Jahili poet",
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd16327428",
@@ -2076,7 +2102,7 @@
   },
   {
    "i": "tp1pb11552395",
-   "l": "Birth of Shen, Buhai",
+   "l": "Birth of Shen Buhai",
    "y": 518,
    "t": "birth",
    "s": 1,
@@ -2087,7 +2113,8 @@
    "la": 30.538,
    "d": "politician of Liang and Chen states (during the Northern and Southern dynasties period)",
    "mc": "CN",
-   "loc": "Deqing County"
+   "loc": "Deqing County",
+   "mi": 1
   },
   {
    "i": "tp1pb11658648",
@@ -2148,7 +2175,7 @@
    "mc": "PS",
    "w": "Theognius of Bethany",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd30128280",
@@ -2197,7 +2224,8 @@
    "m": 11,
    "dd": 11,
    "mc": "JP",
-   "loc": "Mii district"
+   "loc": "Mii district",
+   "mi": 1
   },
   {
    "i": "tp1pd330870",
@@ -2226,7 +2254,8 @@
    "lo": 43.588,
    "la": 24.291,
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd123569748",
@@ -2242,7 +2271,8 @@
    "d": "5th century Palestinian abbot",
    "mc": "PS",
    "w": "Seridus of Gaza",
-   "loc": "Gaza Strip"
+   "loc": "Gaza Strip",
+   "mi": 1
   },
   {
    "i": "tp1pd6710779",
@@ -2301,7 +2331,8 @@
    "la": 42.357,
    "d": "Byzantine general",
    "mc": "GE",
-   "loc": "Lazica"
+   "loc": "Lazica",
+   "mi": 1
   },
   {
    "i": "tp1pd3338355",
@@ -2348,7 +2379,8 @@
    "la": 35.96,
    "d": "Japanese ancient military officer",
    "mc": "KR",
-   "loc": "Silla"
+   "loc": "Silla",
+   "mi": 1
   },
   {
    "i": "tp1pd25437975",
@@ -2427,7 +2459,8 @@
    "la": 24.291,
    "d": "Jahili poet",
    "mc": "SA",
-   "loc": "Najd"
+   "loc": "Najd",
+   "mi": 1
   },
   {
    "i": "tp1pd12237384",
@@ -2531,7 +2564,8 @@
    "d": "Chinese chancellor (596-654)",
    "mc": "CN",
    "w": "Gao Jifu",
-   "loc": "Jing County"
+   "loc": "Jing County",
+   "mi": 1
   },
   {
    "i": "tp1pd20045739",
@@ -2668,7 +2702,8 @@
    "la": 23.78,
    "d": "Sahaba",
    "mc": "SA",
-   "loc": "Badr"
+   "loc": "Badr",
+   "mi": 1
   },
   {
    "i": "tp1pd60565122",
@@ -2684,7 +2719,8 @@
    "m": 3,
    "dd": 13,
    "mc": "SA",
-   "loc": "Badr"
+   "loc": "Badr",
+   "mi": 1
   },
   {
    "i": "tp1pb62207918",
@@ -2768,7 +2804,8 @@
    "ds": "CC0",
    "lo": 39.263,
    "la": 25.748,
-   "mc": "SA"
+   "mc": "SA",
+   "mi": 1
   },
   {
    "i": "tp1pd124745803",
@@ -2870,7 +2907,8 @@
    "lo": 40.35,
    "la": 21.433,
    "mc": "SA",
-   "loc": "Hunayn"
+   "loc": "Hunayn",
+   "mi": 1
   },
   {
    "i": "tp1pd90696746",
@@ -2885,7 +2923,8 @@
    "la": 23.504,
    "ya": 1,
    "mc": "SA",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd20391783",
@@ -2899,7 +2938,8 @@
    "lo": 47.305,
    "la": 24.148,
    "mc": "SA",
-   "loc": "Al-Yamama"
+   "loc": "Al-Yamama",
+   "mi": 1
   },
   {
    "i": "tp1pd97729226",
@@ -2977,7 +3017,8 @@
    "la": 30.0,
    "d": "Arab poet and companion of the prophet Muhammad",
    "mc": "IR",
-   "loc": "Persis"
+   "loc": "Persis",
+   "mi": 1
   },
   {
    "i": "tp1pd111313629",
@@ -3141,7 +3182,8 @@
    "d": "7th-century Kharijite military leader",
    "mc": "IQ",
    "w": "Zayd ibn Hisn al-Ta'i",
-   "loc": "Lower Mesopotamia"
+   "loc": "Lower Mesopotamia",
+   "mi": 1
   },
   {
    "i": "tp1pb12219618",
@@ -3376,7 +3418,8 @@
    "dd": 29,
    "d": "son of emperor Gaozu",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb28715042",
@@ -3589,7 +3632,8 @@
    "lo": 49.02,
    "la": 15.982,
    "mc": "YE",
-   "loc": "Hadhramaut"
+   "loc": "Hadhramaut",
+   "mi": 1
   },
   {
    "i": "tp1pd97462586",
@@ -3678,7 +3722,8 @@
    "la": 34.659,
    "d": "Tang dynasty general of Baekje descent (676 - July 7, 706)",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd12224756",
@@ -3722,7 +3767,8 @@
    "m": 5,
    "dd": 29,
    "mc": "JP",
-   "loc": "Echigo Province"
+   "loc": "Echigo Province",
+   "mi": 1
   },
   {
    "i": "tp1pd106929884",
@@ -3750,7 +3796,8 @@
    "lo": 47.305,
    "la": 24.148,
    "mc": "SA",
-   "loc": "Al-Yamama"
+   "loc": "Al-Yamama",
+   "mi": 1
   },
   {
    "i": "tp1pb16904041",
@@ -4117,7 +4164,8 @@
    "la": 41.013,
    "d": "bishop of Parion",
    "mc": "TR",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd85512339",
@@ -4147,7 +4195,8 @@
    "m": 5,
    "dd": 17,
    "mc": "JP",
-   "loc": "Haga district"
+   "loc": "Haga district",
+   "mi": 1
   },
   {
    "i": "tp1pb22687525",
@@ -4234,7 +4283,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb124772146",
@@ -4278,7 +4328,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd20422864",
@@ -4322,7 +4373,7 @@
    "d": "Hadith narrator (56-126H)",
    "mc": "LB",
    "loc": "Syria",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd110720127",
@@ -4524,7 +4575,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd15924790",
@@ -4539,7 +4591,8 @@
    "la": 34.158,
    "d": "daughter of Wei Yuan Gui",
    "mc": "CN",
-   "loc": "Chang'an County"
+   "loc": "Chang'an County",
+   "mi": 1
   },
   {
    "i": "tp1pb7967776",
@@ -4555,7 +4608,8 @@
    "d": "Tang Dynasty general",
    "mc": "CN",
    "w": "Wang Zhixing",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb9258941",
@@ -4668,7 +4722,8 @@
    "lo": 135.906,
    "la": 34.328,
    "mc": "JP",
-   "loc": "Yamato Province"
+   "loc": "Yamato Province",
+   "mi": 1
   },
   {
    "i": "tp1pd10566889",
@@ -4683,7 +4738,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd106368291",
@@ -4814,7 +4870,8 @@
    "lo": 108.305,
    "la": 22.799,
    "mc": "CN",
-   "loc": "Jiangnan District"
+   "loc": "Jiangnan District",
+   "mi": 1
   },
   {
    "i": "tp1pb11609981",
@@ -4830,7 +4887,8 @@
    "d": "Japanese Buddhist monk (781–833)",
    "mc": "JP",
    "w": "Gishin (monk)",
-   "loc": "Sagami Province"
+   "loc": "Sagami Province",
+   "mi": 1
   },
   {
    "i": "tp1pd28715858",
@@ -4872,7 +4930,8 @@
    "lo": 51.0,
    "la": 36.0,
    "mc": "IR",
-   "loc": "Tabaristan"
+   "loc": "Tabaristan",
+   "mi": 1
   },
   {
    "i": "tp1pb28716256",
@@ -4888,7 +4947,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd28741779",
@@ -4932,7 +4991,8 @@
    "la": 34.229,
    "d": "Japanese Shingon monk of the Heian period (786–847)",
    "mc": "JP",
-   "loc": "Sanuki Province"
+   "loc": "Sanuki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd44966238",
@@ -4962,7 +5022,8 @@
    "m": 3,
    "dd": 15,
    "mc": "JP",
-   "loc": "Sanuki Province"
+   "loc": "Sanuki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd125493865",
@@ -4991,7 +5052,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb108309481",
@@ -5006,7 +5068,8 @@
    "la": 37.6,
    "d": "muhaddith",
    "mc": "IR",
-   "loc": "Azerbaijan (Iran)"
+   "loc": "Azerbaijan (Iran)",
+   "mi": 1
   },
   {
    "i": "tp1pb11657231",
@@ -5094,7 +5157,8 @@
    "lo": 135.801,
    "la": 34.882,
    "mc": "JP",
-   "loc": "Yamashiro Province"
+   "loc": "Yamashiro Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11786870",
@@ -5155,7 +5219,8 @@
    "la": 34.158,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Chang'an County"
+   "loc": "Chang'an County",
+   "mi": 1
   },
   {
    "i": "tp1pd11904583",
@@ -5215,7 +5280,8 @@
    "dd": 17,
    "d": "Emishi's chief",
    "mc": "JP",
-   "loc": "Kawachi Province"
+   "loc": "Kawachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb37727567",
@@ -5499,7 +5565,8 @@
    "d": "Chinese general",
    "mc": "CN",
    "w": "Li Guangyan",
-   "loc": "Taiyuan County"
+   "loc": "Taiyuan County",
+   "mi": 1
   },
   {
    "i": "tp1pd108142873",
@@ -5528,7 +5595,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb108546087",
@@ -5574,7 +5642,8 @@
    "m": 3,
    "dd": 21,
    "mc": "JP",
-   "loc": "Honjima"
+   "loc": "Honjima",
+   "mi": 1
   },
   {
    "i": "tp1pb126423759",
@@ -5652,7 +5721,8 @@
    "la": 32.9,
    "d": "Iraqi linguist and poet",
    "mc": "IQ",
-   "loc": "Al Anbar Governorate"
+   "loc": "Al Anbar Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pb11106160",
@@ -5667,7 +5737,8 @@
    "la": 25.963,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Changle District"
+   "loc": "Changle District",
+   "mi": 1
   },
   {
    "i": "tp1pb16378590",
@@ -5725,7 +5796,8 @@
    "la": 32.9,
    "d": "Iraqi Islamic scholar and poet",
    "mc": "IQ",
-   "loc": "Al Anbar Governorate"
+   "loc": "Al Anbar Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pd17029853",
@@ -5784,7 +5856,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd11452747",
@@ -5801,7 +5873,8 @@
    "dd": 24,
    "d": "Japanese Shingon monk of the Heian period (786–847)",
    "mc": "JP",
-   "loc": "Kawachi Province"
+   "loc": "Kawachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd31301553",
@@ -5875,7 +5948,8 @@
    "la": 33.0,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Nanyang County"
+   "loc": "Nanyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb11630579",
@@ -5903,7 +5977,8 @@
    "lo": 43.5,
    "la": 33.7,
    "mc": "IQ",
-   "loc": "Mesopotamia"
+   "loc": "Mesopotamia",
+   "mi": 1
   },
   {
    "i": "tp1pd3141447",
@@ -5933,7 +6008,7 @@
    "la": 33.0,
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd131338059",
@@ -6056,7 +6131,8 @@
    "lo": 114.509,
    "la": 38.042,
    "mc": "CN",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pb22684344",
@@ -6147,7 +6223,8 @@
    "la": 34.659,
    "d": "Tang dynasty person",
    "mc": "CN",
-   "loc": "Luoyang County"
+   "loc": "Luoyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd22078405",
@@ -6334,7 +6411,8 @@
    "lo": 108.305,
    "la": 22.799,
    "mc": "CN",
-   "loc": "Jiangnan District"
+   "loc": "Jiangnan District",
+   "mi": 1
   },
   {
    "i": "tp1pd11436894",
@@ -6502,7 +6580,8 @@
    "ya": 1,
    "d": "Hadith master",
    "mc": "IR",
-   "loc": "Hyrcania"
+   "loc": "Hyrcania",
+   "mi": 1
   },
   {
    "i": "tp1pd12223835",
@@ -6560,7 +6639,8 @@
    "lo": 47.433,
    "la": 34.583,
    "mc": "IR",
-   "loc": "Dinavar District"
+   "loc": "Dinavar District",
+   "mi": 1
   },
   {
    "i": "tp1pd12212139",
@@ -6788,7 +6868,8 @@
    "d": "Goryeo official (907 - 987)",
    "mc": "KR",
    "w": "Choi Ji-mong",
-   "loc": "Yeongam County"
+   "loc": "Yeongam County",
+   "mi": 1
   },
   {
    "i": "tp1pb105516751",
@@ -6848,7 +6929,8 @@
    "d": "Song dynasty person",
    "mc": "CN",
    "w": "Shen Lun",
-   "loc": "Taikang County"
+   "loc": "Taikang County",
+   "mi": 1
   },
   {
    "i": "tp1pb28714944",
@@ -6925,8 +7007,8 @@
    "d": "Soto Zen patriarch",
    "mc": "CN",
    "w": "Tongan Guanzhi",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pd5278134",
@@ -6957,7 +7039,8 @@
    "lo": 135.349,
    "la": 35.228,
    "mc": "JP",
-   "loc": "Tamba Province"
+   "loc": "Tamba Province",
+   "mi": 1
   },
   {
    "i": "tp1pb97224321",
@@ -6987,7 +7070,8 @@
    "d": "Tang dynasty military officer who later served the Wuyue kingdom during the Five Dynasties period",
    "mc": "CN",
    "w": "Cheng Ji (Wuyue)",
-   "loc": "Wuyue"
+   "loc": "Wuyue",
+   "mi": 1
   },
   {
    "i": "tp1pb15911968",
@@ -7003,7 +7087,8 @@
    "d": "Southern Tang person",
    "mc": "CN",
    "w": "Chen Hongjin",
-   "loc": "Xianyou County"
+   "loc": "Xianyou County",
+   "mi": 1
   },
   {
    "i": "tp1pd107044074",
@@ -7051,7 +7136,7 @@
   },
   {
    "i": "tp1pd28698841",
-   "l": "Death of Kang",
+   "l": "Death of Lady Kang",
    "y": 915,
    "t": "death",
    "s": 1,
@@ -7060,10 +7145,11 @@
    "ds": "CC0",
    "lo": 127.218,
    "la": 38.209,
-   "d": "queen; lady Kang",
+   "d": "Wife of Gung Ye, king of Taebong",
    "mc": "KR",
    "w": "Consort Kang (Kung Ye's wife)",
-   "loc": "Cheorwon County"
+   "loc": "Cheorwon County",
+   "mi": 1
   },
   {
    "i": "tp1pd106674479",
@@ -7121,7 +7207,8 @@
    "la": 30.267,
    "mc": "CN",
    "w": "Ma Chuo",
-   "loc": "Wuyue"
+   "loc": "Wuyue",
+   "mi": 1
   },
   {
    "i": "tp1pb130968245",
@@ -7165,7 +7252,8 @@
    "la": 32.9,
    "d": "Iraqi linguist and poet",
    "mc": "IQ",
-   "loc": "Al Anbar Governorate"
+   "loc": "Al Anbar Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pd67932968",
@@ -7228,7 +7316,8 @@
    "d": "Song Dynasty general",
    "mc": "CN",
    "w": "Yang Guangmei",
-   "loc": "Wenshui County"
+   "loc": "Wenshui County",
+   "mi": 1
   },
   {
    "i": "tp1pd16076100",
@@ -7243,7 +7332,8 @@
    "la": 30.267,
    "mc": "CN",
    "w": "Gu Quanwu",
-   "loc": "Wuyue"
+   "loc": "Wuyue",
+   "mi": 1
   },
   {
    "i": "tp1pd12177922",
@@ -7274,8 +7364,8 @@
    "d": "army commander in ancient China",
    "mc": "CN",
    "w": "Xu Zhixun (younger)",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pd6536568",
@@ -7383,8 +7473,8 @@
    "ya": 1,
    "mc": "CN",
    "w": "Zhang Juyong",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pb28716623",
@@ -7430,8 +7520,8 @@
    "dd": 5,
    "mc": "CN",
    "w": "Zhang Yanhan",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pb28414656",
@@ -7526,8 +7616,8 @@
    "d": "Liao dynasty person",
    "mc": "CN",
    "w": "Zhang Li (Liao dynasty)",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pb12223774",
@@ -7891,7 +7981,8 @@
    "la": 36.968,
    "d": "Hadith master",
    "mc": "IR",
-   "loc": "Hyrcania"
+   "loc": "Hyrcania",
+   "mi": 1
   },
   {
    "i": "tp1pb57694637",
@@ -8026,7 +8117,8 @@
    "la": 34.826,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Mengjin District"
+   "loc": "Mengjin District",
+   "mi": 1
   },
   {
    "i": "tp1pd111629020",
@@ -8506,7 +8598,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd124773820",
@@ -8730,7 +8822,8 @@
    "d": "Song Dynasty Buddhist patriarch",
    "mc": "CN",
    "w": "Touzi Yiqing",
-   "loc": "Yanshi District"
+   "loc": "Yanshi District",
+   "mi": 1
   },
   {
    "i": "tp1pb22684050",
@@ -8817,12 +8910,12 @@
    "src": "https://www.wikidata.org/wiki/Q6507845",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 109.488,
-   "la": 36.591,
+   "lo": 106.17,
+   "la": 21.06,
    "d": "Vietnamese court official",
-   "mc": "CN",
+   "mc": "VN",
    "w": "Lê Văn Thịnh",
-   "loc": "Baota District"
+   "loc": "Đông Cứu"
   },
   {
    "i": "tp1pd16904062",
@@ -8930,7 +9023,8 @@
    "la": 27.977,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Linchuan District"
+   "loc": "Linchuan District",
+   "mi": 1
   },
   {
    "i": "tp1pd20420079",
@@ -9034,7 +9128,8 @@
    "la": 41.013,
    "d": "Byzantine nobleman, son of Caesar John Doukas",
    "mc": "TR",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb108733998",
@@ -9143,7 +9238,7 @@
    "mc": "IQ",
    "w": "Ala al-Din Abu'l-Ghana'im Sa'd",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12223113",
@@ -9416,7 +9511,8 @@
    "la": 32.9,
    "d": "Iraqi Islamic scholar and poet",
    "mc": "IQ",
-   "loc": "Al Anbar Governorate"
+   "loc": "Al Anbar Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pb11091489",
@@ -9431,7 +9527,8 @@
    "la": 25.841,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Ganxian District"
+   "loc": "Ganxian District",
+   "mi": 1
   },
   {
    "i": "tp1pd111095352",
@@ -9477,7 +9574,8 @@
    "d": "Song dynasty person",
    "mc": "CN",
    "w": "Zhu Bian",
-   "loc": "Wuyuan County"
+   "loc": "Wuyuan County",
+   "mi": 1
   },
   {
    "i": "tp1pd12240217",
@@ -9539,7 +9637,8 @@
    "d": "Japanese nobleman (1090–1155)",
    "mc": "JP",
    "w": "Fujiwara no Suenori",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pd111384278",
@@ -9965,7 +10064,7 @@
    "la": 33.0,
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5362046",
@@ -10248,7 +10347,8 @@
    "dd": 19,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Al-Mahawil District"
+   "loc": "Al-Mahawil District",
+   "mi": 1
   },
   {
    "i": "tp1pb16126291",
@@ -10552,7 +10652,7 @@
    "d": "Iraqi linguist and poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb67092995",
@@ -10616,7 +10716,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd54861399",
@@ -10708,7 +10808,8 @@
    "la": 32.502,
    "d": "Iraqi poet",
    "mc": "IQ",
-   "loc": "Wasit Governorate"
+   "loc": "Wasit Governorate",
+   "mi": 1
   },
   {
    "i": "tp1pd108733439",
@@ -10880,7 +10981,8 @@
    "m": 10,
    "dd": 26,
    "mc": "TR",
-   "loc": "Eskişehir Province"
+   "loc": "Eskişehir Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2127876",
@@ -11086,7 +11188,8 @@
    "la": 34.798,
    "d": "12th century scholar",
    "mc": "IR",
-   "loc": "Hamadan Province"
+   "loc": "Hamadan Province",
+   "mi": 1
   },
   {
    "i": "tp1pd135242038",
@@ -11305,7 +11408,7 @@
    "d": "1108 - certain 18 Oct 1159",
    "mc": "PS",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12251900",
@@ -11320,7 +11423,7 @@
    "la": 33.0,
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12898656",
@@ -11366,7 +11469,8 @@
    "dd": 23,
    "d": "Shirabyoshi (Japanese traditional dancer)",
    "mc": "JP",
-   "loc": "Kaga Province"
+   "loc": "Kaga Province",
+   "mi": 1
   },
   {
    "i": "tp1pb126018956",
@@ -11886,7 +11990,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12898656",
@@ -11916,7 +12020,7 @@
    "d": "12th century scholar",
    "mc": "SA",
    "loc": "Saudi Arabia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd110899147",
@@ -11975,7 +12079,8 @@
    "lo": 31.0,
    "la": 40.5,
    "mc": "TR",
-   "loc": "Bithynia"
+   "loc": "Bithynia",
+   "mi": 1
   },
   {
    "i": "tp1pb27665735",
@@ -12069,7 +12174,7 @@
    "d": "French bishop",
    "mc": "PS",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd5362046",
@@ -12136,7 +12241,8 @@
    "la": 37.619,
    "d": "Yuan dynasty person",
    "mc": "CN",
-   "loc": "Ningjin County, Hebei"
+   "loc": "Ningjin County, Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pd1410488",
@@ -12178,7 +12284,8 @@
    "lo": 35.23,
    "la": 31.778,
    "mc": "PS",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd22343024",
@@ -12253,7 +12360,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd2899404",
@@ -12462,7 +12569,8 @@
    "la": 40.529,
    "d": "Yuan dynasty person",
    "mc": "CN",
-   "loc": "Liangcheng County"
+   "loc": "Liangcheng County",
+   "mi": 1
   },
   {
    "i": "tp1pd100272214",
@@ -12605,7 +12713,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb28713013",
@@ -12864,7 +12972,8 @@
    "la": 35.475,
    "d": "Buddhist monk of the Kamakura period Japan",
    "mc": "JP",
-   "loc": "Inaba Province"
+   "loc": "Inaba Province",
+   "mi": 1
   },
   {
    "i": "tp1pd67136715",
@@ -13021,7 +13130,8 @@
    "d": "Japanese Buddhist nun. daughter of Shinran",
    "mc": "JP",
    "w": "Kakushinni",
-   "loc": "Hitachi Province"
+   "loc": "Hitachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd67196633",
@@ -13128,7 +13238,7 @@
    "ds": "CC0",
    "lo": 44.366,
    "la": 33.315,
-   "d": "Iraqi poet poet, writer and Muslim jurist",
+   "d": "Iraqi poet, writer and Muslim jurist",
    "mc": "IQ",
    "loc": "Baghdad"
   },
@@ -13161,7 +13271,8 @@
    "d": "writer and poet",
    "mc": "CN",
    "w": "Hu Zhiyu",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pd126018956",
@@ -13393,7 +13504,8 @@
    "la": 40.429,
    "ya": 1,
    "mc": "TR",
-   "loc": "Empire of Nicaea"
+   "loc": "Empire of Nicaea",
+   "mi": 1
   },
   {
    "i": "tp1pb28713211",
@@ -13678,7 +13790,8 @@
    "la": 28.457,
    "d": "poet",
    "mc": "CN",
-   "loc": "Songyang County"
+   "loc": "Songyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb56669064",
@@ -13772,7 +13885,8 @@
    "lo": 29.719,
    "la": 40.429,
    "mc": "TR",
-   "loc": "Empire of Nicaea"
+   "loc": "Empire of Nicaea",
+   "mi": 1
   },
   {
    "i": "tp1pd69669170",
@@ -13818,7 +13932,7 @@
    "la": 31.625,
    "mc": "PS",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd96889310",
@@ -14077,7 +14191,8 @@
    "d": "Italian noble",
    "mc": "PS",
    "w": "Biaquino II da Camino",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd6407847",
@@ -14090,7 +14205,7 @@
    "ds": "CC0",
    "lo": 44.366,
    "la": 33.315,
-   "d": "Iraqi poet poet, writer and Muslim jurist",
+   "d": "Iraqi poet, writer and Muslim jurist",
    "mc": "IQ",
    "loc": "Baghdad"
   },
@@ -14218,7 +14333,8 @@
    "dd": 16,
    "mc": "JP",
    "w": "Shōni Suketoki",
-   "loc": "Iki Island"
+   "loc": "Iki Island",
+   "mi": 1
   },
   {
    "i": "tp1pd56346464",
@@ -14264,7 +14380,8 @@
    "lo": 35.23,
    "la": 31.778,
    "mc": "PS",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd13054235",
@@ -14325,7 +14442,8 @@
    "la": 31.59,
    "d": "Yuan dynasty person",
    "mc": "CN",
-   "loc": "Wuxi County"
+   "loc": "Wuxi County",
+   "mi": 1
   },
   {
    "i": "tp1pb6025510",
@@ -14401,7 +14519,8 @@
    "m": 2,
    "dd": 27,
    "mc": "JP",
-   "loc": "Akino River"
+   "loc": "Akino River",
+   "mi": 1
   },
   {
    "i": "tp1pb11403849",
@@ -14512,7 +14631,7 @@
    "mc": "CN",
    "w": "Hu Zhiyu",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd57481404",
@@ -14576,7 +14695,8 @@
    "lo": 130.558,
    "la": 31.56,
    "mc": "JP",
-   "loc": "Kagoshima Prefecture"
+   "loc": "Kagoshima Prefecture",
+   "mi": 1
   },
   {
    "i": "tp1pb12252153",
@@ -14695,7 +14815,8 @@
    "lo": 120.15,
    "la": 30.267,
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb11066467",
@@ -14710,7 +14831,8 @@
    "la": 26.617,
    "d": "Yuan dynasty person",
    "mc": "CN",
-   "loc": "Gutian County"
+   "loc": "Gutian County",
+   "mi": 1
   },
   {
    "i": "tp1pd6021186",
@@ -14805,7 +14927,8 @@
    "lo": 139.791,
    "la": 36.659,
    "mc": "JP",
-   "loc": "Shimotsuke Province"
+   "loc": "Shimotsuke Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11635732",
@@ -14820,7 +14943,7 @@
    "la": 35.0,
    "mc": "JP",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd61058204",
@@ -14895,7 +15018,8 @@
    "lo": 138.998,
    "la": 36.517,
    "mc": "JP",
-   "loc": "Kōzuke Province"
+   "loc": "Kōzuke Province",
+   "mi": 1
   },
   {
    "i": "tp1pb94907581",
@@ -14925,7 +15049,8 @@
    "m": 1,
    "dd": 31,
    "mc": "JP",
-   "loc": "Kai Province"
+   "loc": "Kai Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11064052",
@@ -14970,7 +15095,8 @@
    "la": 29.456,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Pujiang County"
+   "loc": "Pujiang County",
+   "mi": 1
   },
   {
    "i": "tp1pd7536122",
@@ -15169,7 +15295,8 @@
    "lo": 28.98,
    "la": 41.013,
    "mc": "TR",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb11067692",
@@ -15248,7 +15375,8 @@
    "m": 6,
    "dd": 15,
    "mc": "JP",
-   "loc": "Haya River"
+   "loc": "Haya River",
+   "mi": 1
   },
   {
    "i": "tp1pd28714721",
@@ -15293,7 +15421,8 @@
    "lo": 138.487,
    "la": 35.127,
    "mc": "JP",
-   "loc": "Suruga Province"
+   "loc": "Suruga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd11541197",
@@ -15311,7 +15440,8 @@
    "d": "Samurai warlord (died 1336)",
    "mc": "JP",
    "w": "Kusunoki Masasue",
-   "loc": "Minato River"
+   "loc": "Minato River",
+   "mi": 1
   },
   {
    "i": "tp1pd15985013",
@@ -15358,7 +15488,8 @@
    "m": 6,
    "dd": 10,
    "mc": "JP",
-   "loc": "Ishizu River"
+   "loc": "Ishizu River",
+   "mi": 1
   },
   {
    "i": "tp1pd104420345",
@@ -15448,7 +15579,8 @@
    "la": 17.605,
    "d": "Yemeni faqih and poet",
    "mc": "SA",
-   "loc": "Wadi Lajab"
+   "loc": "Wadi Lajab",
+   "mi": 1
   },
   {
    "i": "tp1pb16635923",
@@ -15539,7 +15671,8 @@
    "d": "Chinese painter",
    "mc": "CN",
    "w": "Xie Jin (painter)",
-   "loc": "Wu County"
+   "loc": "Wu County",
+   "mi": 1
   },
   {
    "i": "tp1pd11176001",
@@ -15616,7 +15749,8 @@
    "d": "Chinese rebel and warlord",
    "mc": "CN",
    "w": "Mao Gui",
-   "loc": "Shandong"
+   "loc": "Shandong",
+   "mi": 1
   },
   {
    "i": "tp1pd25452421",
@@ -15646,7 +15780,8 @@
    "la": 27.3,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd6538165",
@@ -15708,7 +15843,8 @@
    "la": 14.75,
    "d": "Poet from Bura district",
    "mc": "YE",
-   "loc": "Bura District"
+   "loc": "Bura District",
+   "mi": 1
   },
   {
    "i": "tp1pb124747950",
@@ -16157,7 +16293,8 @@
    "d": "noblewoman; Princess (1385 - 1460)",
    "mc": "KP",
    "w": "Princess Chŏngsun",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb28714701",
@@ -16220,7 +16357,8 @@
    "d": "prince of Joseon (1330-1388)",
    "mc": "KP",
    "w": "Yi Wŏn'gye",
-   "loc": "Kumya County"
+   "loc": "Kumya County",
+   "mi": 1
   },
   {
    "i": "tp1pd3526436",
@@ -16298,7 +16436,8 @@
    "la": 14.75,
    "d": "Poet from Bura district",
    "mc": "YE",
-   "loc": "Bura District"
+   "loc": "Bura District",
+   "mi": 1
   },
   {
    "i": "tp1pd6534437",
@@ -16328,7 +16467,8 @@
    "la": 38.042,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pd11090105",
@@ -16387,7 +16527,8 @@
    "la": 37.58,
    "d": "prince of Joseon (1405 ~ 1418)",
    "mc": "KR",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd11114944",
@@ -16610,7 +16751,8 @@
    "la": 27.383,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Anfu County"
+   "loc": "Anfu County",
+   "mi": 1
   },
   {
    "i": "tp1pb25450198",
@@ -16655,7 +16797,8 @@
    "la": 39.775,
    "d": "politician",
    "mc": "CN",
-   "loc": "Huo County"
+   "loc": "Huo County",
+   "mi": 1
   },
   {
    "i": "tp1pd16603757",
@@ -16749,7 +16892,8 @@
    "lo": 43.614,
    "la": 13.268,
    "mc": "YE",
-   "loc": "Mawza District"
+   "loc": "Mawza District",
+   "mi": 1
   },
   {
    "i": "tp1pd25473199",
@@ -16977,7 +17121,8 @@
    "la": 27.6,
    "d": "Ming dynasty politician, died 1516",
    "mc": "CN",
-   "loc": "Hunan"
+   "loc": "Hunan",
+   "mi": 1
   },
   {
    "i": "tp1pb28713184",
@@ -17054,7 +17199,8 @@
    "la": 35.54,
    "d": "Korean music theoretician, author of the \"Akhak gwebeom\" music treaty",
    "mc": "KR",
-   "loc": "Changnyeong County"
+   "loc": "Changnyeong County",
+   "mi": 1
   },
   {
    "i": "tp1pd26650871",
@@ -17223,7 +17369,8 @@
    "la": 38.862,
    "ya": 1,
    "mc": "JP",
-   "loc": "Mutsu Province"
+   "loc": "Mutsu Province",
+   "mi": 1
   },
   {
    "i": "tp1pd110732653",
@@ -17389,7 +17536,8 @@
    "lo": 141.166,
    "la": 38.862,
    "mc": "JP",
-   "loc": "Mutsu Province"
+   "loc": "Mutsu Province",
+   "mi": 1
   },
   {
    "i": "tp1pb12843262",
@@ -17500,7 +17648,7 @@
    "d": "painter (1456-1526)",
    "mc": "CN",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd126000085",
@@ -17563,7 +17711,8 @@
    "m": 12,
    "dd": 18,
    "mc": "JP",
-   "loc": "Yoshino district"
+   "loc": "Yoshino district",
+   "mi": 1
   },
   {
    "i": "tp1pb15909511",
@@ -17613,21 +17762,6 @@
    "loc": "Damascus"
   },
   {
-   "i": "tp1pb3619006",
-   "l": "Birth of Antonia del Balzo",
-   "y": 1461,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3619006",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.976,
-   "la": 41.012,
-   "d": "Italian noble (1461-1538)",
-   "mc": "TR",
-   "loc": "Constantinople"
-  },
-  {
    "i": "tp1pb45496009",
    "l": "Birth of Xu Lin",
    "y": 1462,
@@ -17640,7 +17774,8 @@
    "la": 31.009,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Huating Xian"
+   "loc": "Huating Xian",
+   "mi": 1
   },
   {
    "i": "tp1pb5848108",
@@ -17672,7 +17807,8 @@
    "la": 35.644,
    "d": "Joseon scholar & civil servant (1464 - 1498)",
    "mc": "KR",
-   "loc": "Cheongdo County"
+   "loc": "Cheongdo County",
+   "mi": 1
   },
   {
    "i": "tp1pb11067343",
@@ -17703,7 +17839,8 @@
    "la": 38.317,
    "d": "Korean painter",
    "mc": "KP",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pd6581122",
@@ -17749,7 +17886,8 @@
    "m": 9,
    "dd": 23,
    "mc": "JP",
-   "loc": "Gogo Island"
+   "loc": "Gogo Island",
+   "mi": 1
   },
   {
    "i": "tp1pb104872042",
@@ -17794,7 +17932,8 @@
    "la": 37.03,
    "mc": "TR",
    "w": "İbrahim Şâhidî",
-   "loc": "Muğla Province"
+   "loc": "Muğla Province",
+   "mi": 1
   },
   {
    "i": "tp1pd17362604",
@@ -18020,7 +18159,8 @@
    "la": 30.267,
    "d": "Chinese scientists",
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pd16368567",
@@ -18201,7 +18341,8 @@
    "la": 31.313,
    "d": "Ming dynasty politician and scholar, 1490-1540",
    "mc": "CN",
-   "loc": "Wu County"
+   "loc": "Wu County",
+   "mi": 1
   },
   {
    "i": "tp1pb112765505",
@@ -18371,7 +18512,8 @@
    "dd": 8,
    "d": "Japanese Buddhist monk (1500-1495)",
    "mc": "JP",
-   "loc": "Ryukyu Kingdom"
+   "loc": "Ryukyu Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pb21600909",
@@ -18402,7 +18544,8 @@
    "d": "politician",
    "mc": "CN",
    "w": "Ouyang De",
-   "loc": "Taihe County"
+   "loc": "Taihe County",
+   "mi": 1
   },
   {
    "i": "tp1pd6094973",
@@ -18493,7 +18636,8 @@
    "la": 30.528,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Haiyan"
+   "loc": "Haiyan",
+   "mi": 1
   },
   {
    "i": "tp1pb20383593",
@@ -18598,7 +18742,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Amano Takashige",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb12842206",
@@ -18626,7 +18771,8 @@
    "lo": 136.608,
    "la": 36.326,
    "mc": "JP",
-   "loc": "Kaga Province"
+   "loc": "Kaga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd109625444",
@@ -18670,7 +18816,8 @@
    "la": 35.54,
    "d": "Korean music theoretician, author of the \"Akhak gwebeom\" music treaty",
    "mc": "KR",
-   "loc": "Changnyeong County"
+   "loc": "Changnyeong County",
+   "mi": 1
   },
   {
    "i": "tp1pd50359692",
@@ -18702,7 +18849,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Qiu Luan",
-   "loc": "Gansu"
+   "loc": "Gansu",
+   "mi": 1
   },
   {
    "i": "tp1pb15927711",
@@ -18718,7 +18866,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Lu Tang",
-   "loc": "Henan"
+   "loc": "Henan",
+   "mi": 1
   },
   {
    "i": "tp1pb7813572",
@@ -18735,7 +18884,8 @@
    "d": "daimyo in a kabuki play",
    "mc": "JP",
    "w": "Toki Jurozayemon Mitsuchika",
-   "loc": "Tamba Province"
+   "loc": "Tamba Province",
+   "mi": 1
   },
   {
    "i": "tp1pd125994778",
@@ -18865,7 +19015,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kaihō Tsunachika",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3473964",
@@ -18881,7 +19032,8 @@
    "d": "Japanese poet",
    "mc": "JP",
    "w": "Satomura Shōkyū",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd16145957",
@@ -18912,7 +19064,7 @@
    "d": "Iranian poet",
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd48756922",
@@ -18991,7 +19143,7 @@
    "la": 32.0,
    "mc": "IR",
    "loc": "Iran",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb122830284",
@@ -19024,7 +19176,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Fukubara Sadatoshi",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11580716",
@@ -19039,7 +19192,8 @@
    "la": 34.718,
    "mc": "JP",
    "w": "Momochi Tanba",
-   "loc": "Iga Province"
+   "loc": "Iga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd25454520",
@@ -19188,7 +19342,8 @@
    "d": "16th-century Persian cleric",
    "mc": "IR",
    "w": "Sayyed Sharif al-Din Ali Shirazi",
-   "loc": "Chaldoran County"
+   "loc": "Chaldoran County",
+   "mi": 1
   },
   {
    "i": "tp1pd135478980",
@@ -19219,7 +19374,8 @@
    "la": 35.211,
    "d": "wet nurse of Oda Nobunaga, wife",
    "mc": "JP",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd134064995",
@@ -19291,8 +19447,7 @@
    "la": 22.19,
    "d": "Italian merchant and traveller in Portuguese Asia",
    "mc": "CN",
-   "loc": "Macau",
-   "ap": 1
+   "loc": "Macau"
   },
   {
    "i": "tp1pd6076601",
@@ -19399,7 +19554,8 @@
    "la": 38.749,
    "d": "b. 1521 d. 1561 daughter of Sultan Süleyman and Mahidevran Gülbahar Hatun",
    "mc": "TR",
-   "loc": "Manisa Province"
+   "loc": "Manisa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd6818619",
@@ -19613,7 +19769,7 @@
    "d": "painter (1456-1526)",
    "mc": "CN",
    "loc": "China",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd98843172",
@@ -19693,7 +19849,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Hiraga Hirosuke",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11572273",
@@ -19724,7 +19881,7 @@
    "mc": "PS",
    "w": "Abraham ben Eliezer Halevi",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd122811039",
@@ -19873,7 +20030,8 @@
    "la": 35.963,
    "d": "Japanese Buddhist monk",
    "mc": "JP",
-   "loc": "Echizen Province"
+   "loc": "Echizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pb60844562",
@@ -19903,7 +20061,8 @@
    "d": "Ming Dynasty scholar",
    "mc": "CN",
    "w": "Ye Chunji",
-   "loc": "Huiyang District"
+   "loc": "Huiyang District",
+   "mi": 1
   },
   {
    "i": "tp1pd125098093",
@@ -19936,7 +20095,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Sugihara Morishige",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7800148",
@@ -19952,7 +20112,8 @@
    "d": "Imperial court eunuch during the Ming Dynasty",
    "mc": "CN",
    "w": "Tian Yi",
-   "loc": "Shaanxi"
+   "loc": "Shaanxi",
+   "mi": 1
   },
   {
    "i": "tp1pb16077275",
@@ -20101,7 +20262,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Togawa Hideyasu",
-   "loc": "Bizen Province"
+   "loc": "Bizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pb16172972",
@@ -20132,7 +20294,8 @@
    "la": 35.652,
    "d": "Japanese Zen priest",
    "mc": "JP",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1297938",
@@ -20228,7 +20391,8 @@
    "la": 27.7,
    "ya": 1,
    "mc": "CN",
-   "loc": "Chongren County"
+   "loc": "Chongren County",
+   "mi": 1
   },
   {
    "i": "tp1pb13050841",
@@ -20258,7 +20422,8 @@
    "d": "Korean commander",
    "mc": "KR",
    "w": "Yi Gwang (general)",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pb11630860",
@@ -20307,7 +20472,7 @@
    "la": 35.0,
    "mc": "JP",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb57631789",
@@ -20459,7 +20624,8 @@
    "d": "Korean military leader (1547–1600)",
    "mc": "KR",
    "w": "Chŏng Hyŏllyong",
-   "loc": "Yesan County"
+   "loc": "Yesan County",
+   "mi": 1
   },
   {
    "i": "tp1pd116451426",
@@ -20493,7 +20659,8 @@
    "d": "Japanese commander",
    "mc": "JP",
    "w": "Kasahara Kiyoshige",
-   "loc": "Shinano Province"
+   "loc": "Shinano Province",
+   "mi": 1
   },
   {
    "i": "tp1pb10895377",
@@ -20508,7 +20675,8 @@
    "la": 30.267,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb116233292",
@@ -20673,7 +20841,7 @@
    "ds": "CC0",
    "lo": 28.96,
    "la": 41.01,
-   "d": "Turkish religious leader (14..–1568)",
+   "d": "Turkish religious leader (died 1568)",
    "mc": "TR",
    "loc": "Istanbul"
   },
@@ -20755,7 +20923,8 @@
    "la": 28.546,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Xinjian District"
+   "loc": "Xinjian District",
+   "mi": 1
   },
   {
    "i": "tp1pb12611867",
@@ -20925,7 +21094,8 @@
    "la": 32.8,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Ming dynasty"
+   "loc": "Ming dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pb11549905",
@@ -20939,7 +21109,8 @@
    "lo": 137.037,
    "la": 35.122,
    "mc": "JP",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pd16049406",
@@ -20985,7 +21156,8 @@
    "la": 31.2,
    "d": "Ming dynasty politician",
    "mc": "CN",
-   "loc": "Hubei"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pb45451677",
@@ -21032,7 +21204,8 @@
    "la": 36.96,
    "d": "Ming dynasty politician (1561-1653)",
    "mc": "CN",
-   "loc": "Huantai County"
+   "loc": "Huantai County",
+   "mi": 1
   },
   {
    "i": "tp1pb6101477",
@@ -21127,7 +21300,8 @@
    "dd": 25,
    "d": "politician of Ming Dynasty",
    "mc": "CN",
-   "loc": "Sui County"
+   "loc": "Sui County",
+   "mi": 1
   },
   {
    "i": "tp1pb11359925",
@@ -21205,7 +21379,8 @@
    "d": "Korean military officer",
    "mc": "KP",
    "w": "Kim Ŭngsŏ",
-   "loc": "Ryonggang County"
+   "loc": "Ryonggang County",
+   "mi": 1
   },
   {
    "i": "tp1pb20680006",
@@ -21298,7 +21473,8 @@
    "lo": 126.978,
    "la": 37.58,
    "mc": "KR",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pb10923573",
@@ -21331,7 +21507,8 @@
    "la": 25.9,
    "d": "politician",
    "mc": "CN",
-   "loc": "Fujian"
+   "loc": "Fujian",
+   "mi": 1
   },
   {
    "i": "tp1pb57268563",
@@ -21410,7 +21587,8 @@
    "dd": 4,
    "d": "Roman Catholic patriarch",
    "mc": "LB",
-   "loc": "Kadisha Valley"
+   "loc": "Kadisha Valley",
+   "mi": 1
   },
   {
    "i": "tp1pb11094647",
@@ -21474,7 +21652,8 @@
    "dd": 22,
    "mc": "JP",
    "w": "Tsuda Kazunaga",
-   "loc": "Kii Province"
+   "loc": "Kii Province",
+   "mi": 1
   },
   {
    "i": "tp1pb29913862",
@@ -21612,7 +21791,8 @@
    "la": 34.531,
    "d": "Ming dynasty scientist and Catholic convert",
    "mc": "CN",
-   "loc": "Jingyang County"
+   "loc": "Jingyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb626755",
@@ -21747,7 +21927,8 @@
    "lo": 139.791,
    "la": 36.659,
    "mc": "JP",
-   "loc": "Shimotsuke Province"
+   "loc": "Shimotsuke Province",
+   "mi": 1
   },
   {
    "i": "tp1pb17219530",
@@ -21824,7 +22005,8 @@
    "lo": 29.0,
    "la": 41.0,
    "mc": "TR",
-   "loc": "Ottoman Empire"
+   "loc": "Ottoman Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb122704632",
@@ -21946,7 +22128,8 @@
    "la": 35.122,
    "d": "martyr",
    "mc": "JP",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pd10903144",
@@ -21978,7 +22161,8 @@
    "la": 37.58,
    "d": "Korean Jesuit catechist martyred in Japan",
    "mc": "KR",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd11555488",
@@ -22207,7 +22391,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Sugihara Morishige",
-   "loc": "Iwami Province"
+   "loc": "Iwami Province",
+   "mi": 1
   },
   {
    "i": "tp1pd11598746",
@@ -22444,7 +22629,7 @@
    "mc": "JP",
    "w": "Agnes Takeya",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb8515273",
@@ -22520,7 +22705,8 @@
    "lo": 130.491,
    "la": 33.767,
    "mc": "JP",
-   "loc": "Munakata district"
+   "loc": "Munakata district",
+   "mi": 1
   },
   {
    "i": "tp1pb116508262",
@@ -22774,7 +22960,8 @@
    "la": 35.036,
    "d": "[内藤信照] daimyo of the early Edo period; 1st lord of Tanagura",
    "mc": "JP",
-   "loc": "Izu Province"
+   "loc": "Izu Province",
+   "mi": 1
   },
   {
    "i": "tp1pb85991422",
@@ -22803,7 +22990,8 @@
    "la": 40.197,
    "d": "Joseon royal family (1578 - 1592)",
    "mc": "KP",
-   "loc": "Uiju County"
+   "loc": "Uiju County",
+   "mi": 1
   },
   {
    "i": "tp1pd12185902",
@@ -22880,7 +23068,8 @@
    "d": "Korean scholar-official (1524–1592)",
    "mc": "KP",
    "w": "Kim Yŏn'gwang",
-   "loc": "Hoeyang County"
+   "loc": "Hoeyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd16261863",
@@ -23036,7 +23225,8 @@
    "m": 8,
    "dd": 6,
    "mc": "KR",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd10446576",
@@ -23054,7 +23244,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Fukubara Sadatoshi",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd20988645",
@@ -23150,7 +23341,8 @@
    "la": 33.0,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangsu"
+   "loc": "Jiangsu",
+   "mi": 1
   },
   {
    "i": "tp1pd118957063",
@@ -23180,7 +23372,8 @@
    "d": "Ming Dynasty scholar",
    "mc": "CN",
    "w": "Ye Chunji",
-   "loc": "Boluo County"
+   "loc": "Boluo County",
+   "mi": 1
   },
   {
    "i": "tp1pb4489943",
@@ -23272,7 +23465,8 @@
    "lo": 136.992,
    "la": 35.652,
    "mc": "JP",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11832842",
@@ -23302,7 +23496,8 @@
    "la": 28.546,
    "d": "Qing dynasty person",
    "mc": "CN",
-   "loc": "Xinjian District"
+   "loc": "Xinjian District",
+   "mi": 1
   },
   {
    "i": "tp1pd12615496",
@@ -23399,7 +23594,8 @@
    "d": "Roman Catholic bishop",
    "mc": "CN",
    "w": "Leonardo Fernandes de Sá",
-   "loc": "Portuguese Macau"
+   "loc": "Portuguese Macau",
+   "mi": 1
   },
   {
    "i": "tp1pd15916682",
@@ -23461,7 +23657,8 @@
    "lo": 133.401,
    "la": 33.616,
    "mc": "JP",
-   "loc": "Tosa Province"
+   "loc": "Tosa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd20473182",

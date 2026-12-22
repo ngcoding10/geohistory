@@ -188,11 +188,11 @@
    "src": "https://www.wikidata.org/wiki/Q10942390",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 100.733,
-   "la": 4.85,
+   "lo": 110.91,
+   "la": 23.37,
    "d": "Song dynasty Chinese Chan Buddhist monk (1007–1072)",
-   "mc": "MY",
-   "loc": "Taiping"
+   "mc": "CN",
+   "loc": "Teng County"
   },
   {
    "i": "tp1pb2898749",
@@ -273,7 +273,8 @@
    "d": "Zen Master",
    "mc": "VN",
    "w": "Không Lộ",
-   "loc": "Nam Định"
+   "loc": "Nam Định",
+   "mi": 1
   },
   {
    "i": "tp1pb20962699",
@@ -324,7 +325,7 @@
    "mc": "IQ",
    "w": "Ibn Nāqiyā",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd110880909",
@@ -468,7 +469,7 @@
    "mc": "GE",
    "w": "Demetrius of Klarjeti",
    "loc": "Georgia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb2821755",
@@ -516,7 +517,8 @@
    "d": "Korean noblewoman",
    "mc": "KP",
    "w": "Queen Inye",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb2898768",
@@ -610,7 +612,8 @@
    "d": "11th-century Bulgarian clergyman",
    "mc": "TR",
    "w": "John of Debar",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd4907274",
@@ -642,7 +645,8 @@
    "d": "husam al-Dawla",
    "mc": "IR",
    "w": "Shahriyar IV",
-   "loc": "Mazandaran Province"
+   "loc": "Mazandaran Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6792338",
@@ -658,7 +662,8 @@
    "d": "11th-century Afghan Sufi saint",
    "mc": "AF",
    "w": "Maudood Chishti",
-   "loc": "Chishti Sharif District"
+   "loc": "Chishti Sharif District",
+   "mi": 1
   },
   {
    "i": "tp1pd1107011",
@@ -704,7 +709,8 @@
    "lo": 96.842,
    "la": 30.602,
    "mc": "CN",
-   "loc": "Kham"
+   "loc": "Kham",
+   "mi": 1
   },
   {
    "i": "tp1pb4272129",
@@ -719,7 +725,8 @@
    "la": 34.162,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Lantian County"
+   "loc": "Lantian County",
+   "mi": 1
   },
   {
    "i": "tp1pb12450364",
@@ -735,7 +742,8 @@
    "d": "king of Champa",
    "mc": "VN",
    "w": "Harivarman IV",
-   "loc": "Quảng Nam"
+   "loc": "Quảng Nam",
+   "mi": 1
   },
   {
    "i": "tp1pb15912473",
@@ -750,7 +758,8 @@
    "la": 30.0,
    "d": "Chinese scholar and historian during the Song dynasty",
    "mc": "CN",
-   "loc": "Sichuan"
+   "loc": "Sichuan",
+   "mi": 1
   },
   {
    "i": "tp1pd25513062",
@@ -765,7 +774,8 @@
    "la": 42.43,
    "d": "scientist",
    "mc": "UZ",
-   "loc": "Transoxiana"
+   "loc": "Transoxiana",
+   "mi": 1
   },
   {
    "i": "tp1pd35371471",
@@ -812,7 +822,8 @@
    "d": "Samurai of the Minamoto clan",
    "mc": "JP",
    "w": "Minamoto no Yoshitsuna",
-   "loc": "Kawachi Province"
+   "loc": "Kawachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd612776",
@@ -910,7 +921,8 @@
    "d": "deified Chan Buddhist monk, tutelary god of people from Anxi, Fujian",
    "mc": "CN",
    "w": "Patriarch Ching Chwee",
-   "loc": "Yongchun County"
+   "loc": "Yongchun County",
+   "mi": 1
   },
   {
    "i": "tp1pd25453555",
@@ -989,7 +1001,8 @@
    "la": 33.266,
    "d": "Song dynasty person",
    "mc": "CN",
-   "loc": "Shangcai County"
+   "loc": "Shangcai County",
+   "mi": 1
   },
   {
    "i": "tp1pb65046904",
@@ -1037,7 +1050,8 @@
    "d": "emir of Hamadan",
    "mc": "IR",
    "w": "Garshasp I",
-   "loc": "Khuzestan Province"
+   "loc": "Khuzestan Province",
+   "mi": 1
   },
   {
    "i": "tp1pb24954623",
@@ -1053,7 +1067,8 @@
    "d": "vizier of Seljuk sultan Berkyaruq and Muhammad Tapar",
    "mc": "TM",
    "w": "Mu'ayyid al-Mulk",
-   "loc": "Khorasan"
+   "loc": "Khorasan",
+   "mi": 1
   },
   {
    "i": "tp1pb8258354",
@@ -1100,7 +1115,8 @@
    "la": 33.0,
    "d": "poet",
    "mc": "CN",
-   "loc": "Jiangsu"
+   "loc": "Jiangsu",
+   "mi": 1
   },
   {
    "i": "tp1pb4537818",
@@ -1115,11 +1131,12 @@
    "la": 26.729,
    "d": "Chinese historian and scholar of the Song dynasty",
    "mc": "CN",
-   "loc": "Jiangle County"
+   "loc": "Jiangle County",
+   "mi": 1
   },
   {
    "i": "tp1pb8251789",
-   "l": "Birth of Qinci",
+   "l": "Birth of Empress Qinci",
    "y": 1054,
    "t": "birth",
    "s": 1,
@@ -1209,7 +1226,8 @@
    "la": 36.0,
    "mc": "IR",
    "w": "Al-Kiya al-Harrasi",
-   "loc": "Tabaristan"
+   "loc": "Tabaristan",
+   "mi": 1
   },
   {
    "i": "tp1pb6532961",
@@ -1446,7 +1464,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb62630871",
@@ -1510,7 +1528,8 @@
    "d": "ruler of Kashmir",
    "mc": "IN",
    "w": "Ananta (king)",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pb53705458",
@@ -1527,7 +1546,7 @@
    "mc": "EG",
    "w": "Ridwan ibn Walakhshi",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12188398",
@@ -1557,7 +1576,8 @@
    "d": "''Ispahbadh'' of the Bavand dynasty",
    "mc": "IR",
    "w": "Ali I (Bavandid ruler)",
-   "loc": "Mazandaran Province"
+   "loc": "Mazandaran Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11917799",
@@ -1602,7 +1622,8 @@
    "la": 28.467,
    "d": "Song dynasty Buddhist monk",
    "mc": "CN",
-   "loc": "Yifeng County"
+   "loc": "Yifeng County",
+   "mi": 1
   },
   {
    "i": "tp1pb7862852",
@@ -1668,7 +1689,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd21995457",
@@ -1701,7 +1722,8 @@
    "d": "12th-century Japanese Buddhist monk; founder of Yuzu Nembutsu",
    "mc": "JP",
    "w": "Ryōnin",
-   "loc": "Chita district"
+   "loc": "Chita district",
+   "mi": 1
   },
   {
    "i": "tp1pd19997996",
@@ -2070,7 +2092,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3178580",
@@ -2131,8 +2153,8 @@
    "d": "Soto Zen patriarch",
    "mc": "CN",
    "w": "Zhenxie Qingliao",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pd112660881",
@@ -2196,7 +2218,8 @@
    "d": "Hintata tribal chief (1090–1175/6)",
    "mc": "MA",
    "w": "Abu Hafs Umar ibn Yahya al-Hintati",
-   "loc": "Sous"
+   "loc": "Sous",
+   "mi": 1
   },
   {
    "i": "tp1pd3120417",
@@ -2213,7 +2236,8 @@
    "d": "Norman feudal baron of Topcliffe in Yorkshire",
    "mc": "PS",
    "w": "William de Percy",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd28713066",
@@ -2370,7 +2394,8 @@
    "la": 22.0,
    "d": "King of Chad",
    "w": "Dunama I Umemi",
-   "loc": "Red Sea"
+   "loc": "Red Sea",
+   "mi": 1
   },
   {
    "i": "tp1pd5687346",
@@ -2402,7 +2427,7 @@
    "d": "Arab poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6533428",
@@ -2465,7 +2490,7 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3607433",
@@ -2516,7 +2541,8 @@
    "d": "maharaja of Kashmir",
    "mc": "IN",
    "w": "Harsha of Kashmir",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pd1957878",
@@ -2535,7 +2561,7 @@
    "mc": "GE",
    "w": "Ephrem Mtsire",
    "loc": "Georgia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6533502",
@@ -2600,7 +2626,8 @@
    "la": 41.013,
    "d": "Russian metropolitan bishop",
    "mc": "TR",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb699266",
@@ -2649,7 +2676,8 @@
    "d": "Viscount of Narbonne (ca 1071-1104/5)",
    "mc": "PS",
    "w": "Aimery I of Narbonne",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd1991574",
@@ -2678,7 +2706,8 @@
    "la": 14.0,
    "mc": "VN",
    "w": "Jaya Indravarman III",
-   "loc": "Champa"
+   "loc": "Champa",
+   "mi": 1
   },
   {
    "i": "tp1pb4501983",
@@ -2801,7 +2830,8 @@
    "d": "wife and Queen Consort of king Injong of Goryeo the 17th monarch of the Goryeo Dynasty",
    "mc": "KR",
    "w": "Queen Gongye",
-   "loc": "Jangheung County"
+   "loc": "Jangheung County",
+   "mi": 1
   },
   {
    "i": "tp1pb11921514",
@@ -2818,7 +2848,8 @@
    "d": "malik of Bamiyan",
    "mc": "AF",
    "w": "Fakhr al-Din Masud",
-   "loc": "Ghor Province"
+   "loc": "Ghor Province",
+   "mi": 1
   },
   {
    "i": "tp1pd22686019",
@@ -2849,7 +2880,8 @@
    "d": "Song dynasty person (1053-1110)",
    "mc": "CN",
    "w": "Chao Buzhi",
-   "loc": "Xuyi County"
+   "loc": "Xuyi County",
+   "mi": 1
   },
   {
    "i": "tp1pb24970671",
@@ -2895,7 +2927,8 @@
    "la": 35.963,
    "d": "Japanese samurai",
    "mc": "JP",
-   "loc": "Echizen Province"
+   "loc": "Echizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2369949",
@@ -3021,7 +3054,8 @@
    "d": "Southern Song Dynasty historian and scholar-official (1115–1184)",
    "mc": "CN",
    "w": "Li Tao (historian)",
-   "loc": "Danling County"
+   "loc": "Danling County",
+   "mi": 1
   },
   {
    "i": "tp1pb5374620",
@@ -3216,7 +3250,7 @@
    "mc": "PS",
    "w": "Raimbaut II of Orange",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb1296955",
@@ -3311,7 +3345,8 @@
    "d": "Goryeo politician (? ~ 1127)",
    "mc": "KR",
    "w": "Yi Chagyŏm",
-   "loc": "Yeonggwang County"
+   "loc": "Yeonggwang County",
+   "mi": 1
   },
   {
    "i": "tp1pb387856",
@@ -3327,7 +3362,8 @@
    "d": "Buddhist monk",
    "mc": "IN",
    "w": "Śākyaśribhadra",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pb5959022",
@@ -3375,7 +3411,8 @@
    "d": "Ismaili missionary",
    "mc": "LB",
    "w": "Bahram al-Da'i",
-   "loc": "Wadi al-Taym"
+   "loc": "Wadi al-Taym",
+   "mi": 1
   },
   {
    "i": "tp1pd4515473",
@@ -3473,7 +3510,8 @@
    "d": "12th-century Japanese Buddhist monk; founder of Yuzu Nembutsu",
    "mc": "JP",
    "w": "Ryōnin",
-   "loc": "Yamato Province"
+   "loc": "Yamato Province",
+   "mi": 1
   },
   {
    "i": "tp1pd6792338",
@@ -3491,7 +3529,8 @@
    "d": "11th-century Afghan Sufi saint",
    "mc": "AF",
    "w": "Maudood Chishti",
-   "loc": "Chishti Sharif District"
+   "loc": "Chishti Sharif District",
+   "mi": 1
   },
   {
    "i": "tp1pd116959959",
@@ -3701,7 +3740,8 @@
    "d": "King of the Western Chalukya Empire and Sanskrit author and Emperor-author who composed a vast Sanskrit encyclopedia on arts, cuisine, and medicine",
    "mc": "IN",
    "w": "Someshvara III",
-   "loc": "Bidar district"
+   "loc": "Bidar district",
+   "mi": 1
   },
   {
    "i": "tp1pd12452612",
@@ -3780,7 +3820,8 @@
    "m": 1,
    "d": "scholar",
    "mc": "TM",
-   "loc": "Khwarazm"
+   "loc": "Khwarazm",
+   "mi": 1
   },
   {
    "i": "tp1pd76662532",
@@ -3890,7 +3931,8 @@
    "d": "''Ispahbadh'' of the Bavand dynasty",
    "mc": "IR",
    "w": "Ali I (Bavandid ruler)",
-   "loc": "Mazandaran Province"
+   "loc": "Mazandaran Province",
+   "mi": 1
   },
   {
    "i": "tp1pd12428136",
@@ -3939,7 +3981,7 @@
    "mc": "PS",
    "w": "William of Malines",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb16118364",
@@ -3955,7 +3997,8 @@
    "d": "Moroccan philologist and grammarian",
    "mc": "MA",
    "w": "Abu Musa al-Jazuli",
-   "loc": "Sous"
+   "loc": "Sous",
+   "mi": 1
   },
   {
    "i": "tp1pd3507700",
@@ -3987,7 +4030,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Wada Yoshimori",
-   "loc": "Sagami Province"
+   "loc": "Sagami Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4725322",
@@ -4036,7 +4080,7 @@
    "mc": "PS",
    "w": "Herman of Tournai",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd27481354",
@@ -4117,7 +4161,7 @@
    "mc": "PS",
    "w": "Cacciaguida",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd53705458",
@@ -4185,7 +4229,8 @@
    "d": "Iranian poet",
    "mc": "TM",
    "w": "Majd al-Din Baghdadi",
-   "loc": "Khwarazm"
+   "loc": "Khwarazm",
+   "mi": 1
   },
   {
    "i": "tp1pb3633648",
@@ -4203,7 +4248,8 @@
    "d": "Court poet of Prithvi Raj Chauhan",
    "mc": "IN",
    "w": "Chand Bardai",
-   "loc": "Rajasthan"
+   "loc": "Rajasthan",
+   "mi": 1
   },
   {
    "i": "tp1pb16641274",
@@ -4346,7 +4392,7 @@
    "mc": "EG",
    "w": "Ibn Sanāʾ al-Mulk",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3483202",
@@ -4409,7 +4455,8 @@
    "la": 42.3,
    "d": "author",
    "mc": "TM",
-   "loc": "Khwarazm"
+   "loc": "Khwarazm",
+   "mi": 1
   },
   {
    "i": "tp1pb3810290",
@@ -4457,7 +4504,8 @@
    "d": "Main disciple of Lingchen Repa Pema Dorj",
    "mc": "CN",
    "w": "Tsangpa Gyare",
-   "loc": "Gyantse County"
+   "loc": "Gyantse County",
+   "mi": 1
   },
   {
    "i": "tp1pd54875282",
@@ -4604,7 +4652,7 @@
    "mc": "EG",
    "w": "Bashnouna",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb10335078",
@@ -4620,7 +4668,8 @@
    "d": "Song dynasty historian",
    "mc": "CN",
    "w": "Li Xinchuan",
-   "loc": "Jingyan County"
+   "loc": "Jingyan County",
+   "mi": 1
   },
   {
    "i": "tp1pb7285611",
@@ -4746,7 +4795,8 @@
    "lo": 87.125,
    "la": 28.66,
    "mc": "CN",
-   "loc": "Tingri County"
+   "loc": "Tingri County",
+   "mi": 1
   },
   {
    "i": "tp1pb4702327",
@@ -4925,7 +4975,8 @@
    "m": 10,
    "mc": "JP",
    "w": "Kawazu Sukeyasu",
-   "loc": "Izu Province"
+   "loc": "Izu Province",
+   "mi": 1
   },
   {
    "i": "tp1pb28713119",
@@ -4954,7 +5005,8 @@
    "lo": 28.98,
    "la": 41.013,
    "mc": "TR",
-   "loc": "Byzantine Empire"
+   "loc": "Byzantine Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb7506163",
@@ -5021,7 +5073,7 @@
    "mc": "EG",
    "w": "Alam al-Din al-Hanafi",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd5952745",
@@ -5152,7 +5204,8 @@
    "la": 38.146,
    "d": "Jin dynasty physician (1180-1251)",
    "mc": "CN",
-   "loc": "Zhengding County"
+   "loc": "Zhengding County",
+   "mi": 1
   },
   {
    "i": "tp1pd6863147",
@@ -5263,7 +5316,8 @@
    "d": "Japanese Buddhist nun. wife of Shinran",
    "mc": "JP",
    "w": "Eshinni",
-   "loc": "Echigo Province"
+   "loc": "Echigo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb61065695",
@@ -5312,7 +5366,8 @@
    "dd": 22,
    "d": "Japanese samurai",
    "mc": "JP",
-   "loc": "Kaga Province"
+   "loc": "Kaga Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7833326",
@@ -5328,7 +5383,8 @@
    "d": "Head of the Trần clan and high-ranking mandarin during the reign of Lý Huệ Tông",
    "mc": "VN",
    "w": "Trần Thừa",
-   "loc": "Hưng Hà"
+   "loc": "Hưng Hà",
+   "mi": 1
   },
   {
    "i": "tp1pd11097372",
@@ -5407,7 +5463,8 @@
    "d": "son of Yoshinaka",
    "mc": "JP",
    "w": "Shimizu no kanja Yoshitaka",
-   "loc": "Iruma River"
+   "loc": "Iruma River",
+   "mi": 1
   },
   {
    "i": "tp1pd11352814",
@@ -5444,7 +5501,7 @@
    "mc": "PS",
    "w": "William de Beaumont, 3rd Earl of Warwick",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12178215",
@@ -5905,7 +5962,8 @@
    "d": "Iranian physician and cleric",
    "mc": "IR",
    "w": "Afdal al-Din Khunaji",
-   "loc": "Azerbaijan (Iran)"
+   "loc": "Azerbaijan (Iran)",
+   "mi": 1
   },
   {
    "i": "tp1pb60832196",
@@ -5953,7 +6011,8 @@
    "d": "general and leader of the Trần clan",
    "mc": "VN",
    "w": "Trần Thủ Độ",
-   "loc": "Hưng Hà"
+   "loc": "Hưng Hà",
+   "mi": 1
   },
   {
    "i": "tp1pb7183942",
@@ -5969,7 +6028,8 @@
    "d": "French noble",
    "mc": "PS",
    "w": "Philippa of Champagne",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pb4702477",
@@ -6143,7 +6203,8 @@
    "d": "Yuan dynasty physician (c. 1200-1264)",
    "mc": "CN",
    "w": "Wang Haogu",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pd5374524",
@@ -6193,7 +6254,8 @@
    "d": "samurai of the Kamakura period",
    "mc": "JP",
    "w": "Mōri Suemitsu",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd106762677",
@@ -6244,7 +6306,7 @@
    "mc": "PS",
    "w": "Aymar the Monk",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12849442",
@@ -6293,7 +6355,8 @@
    "d": "son of Minamoto no Yoritomo; monk of the early Kamakura period",
    "mc": "JP",
    "w": "Ano Zenjō",
-   "loc": "Shimotsuke Province"
+   "loc": "Shimotsuke Province",
+   "mi": 1
   },
   {
    "i": "tp1pd11376431",
@@ -6329,7 +6392,7 @@
    "mc": "NP",
    "w": "Jayadeva Malla",
    "loc": "Nepal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd14419061",
@@ -6362,7 +6425,7 @@
    "mc": "SY",
    "w": "Geoffrey V of Joinville",
    "loc": "Syria",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd7499023",
@@ -6475,7 +6538,8 @@
    "la": 37.0,
    "d": "holy virgin martyr",
    "mc": "TR",
-   "loc": "Pamphylia"
+   "loc": "Pamphylia",
+   "mi": 1
   },
   {
    "i": "tp1pd1224207",
@@ -6555,7 +6619,8 @@
    "d": "Ruler of Kirman (r. 1257-1282)",
    "mc": "UZ",
    "w": "Kutlugh Turkan",
-   "loc": "Transoxiana"
+   "loc": "Transoxiana",
+   "mi": 1
   },
   {
    "i": "tp1pd17062924",
@@ -6607,7 +6672,7 @@
    "mc": "EG",
    "w": "Pope Gabriel III of Alexandria",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6402436",
@@ -6687,7 +6752,7 @@
    "mc": "EG",
    "w": "Ibn Sanāʾ al-Mulk",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd10942611",
@@ -6703,7 +6768,8 @@
    "d": "ruler of Transoxiana",
    "mc": "UZ",
    "w": "Uthman ibn Ibrahim",
-   "loc": "Transoxiana"
+   "loc": "Transoxiana",
+   "mi": 1
   },
   {
    "i": "tp1pd3336164",
@@ -6805,7 +6871,7 @@
    "mc": "MA",
    "w": "Pedro Fernández de Castro (died 1214)",
    "loc": "Morocco",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4725322",
@@ -7160,7 +7226,7 @@
    "mc": "MA",
    "w": "Berard of Carbio",
    "loc": "Morocco",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3385516",
@@ -7258,7 +7324,8 @@
    "d": "queen; Korean noblewoman",
    "mc": "KP",
    "w": "Queen Jeongsun (Wonjong)",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb8012922",
@@ -7274,7 +7341,8 @@
    "d": "member of the royal family of Goryeo",
    "mc": "KP",
    "w": "Duke An'gyŏng",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pd705695",
@@ -7322,7 +7390,8 @@
    "d": "Patriarch of the Church of the East",
    "mc": "IQ",
    "w": "Denha I",
-   "loc": "Adiabene"
+   "loc": "Adiabene",
+   "mi": 1
   },
   {
    "i": "tp1pd387856",
@@ -7338,7 +7407,8 @@
    "d": "Buddhist monk",
    "mc": "IN",
    "w": "Śākyaśribhadra",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pd521402",
@@ -7448,7 +7518,8 @@
    "la": 31.778,
    "d": "German count",
    "mc": "PS",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pd4695524",
@@ -7526,7 +7597,8 @@
    "lo": 88.0,
    "la": 29.0,
    "mc": "CN",
-   "loc": "Tsang"
+   "loc": "Tsang",
+   "mi": 1
   },
   {
    "i": "tp1pb1111882",
@@ -7749,7 +7821,8 @@
    "la": 30.267,
    "d": "Chinese scholar during the Yuan dynasty",
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pd14933250",
@@ -7863,7 +7936,7 @@
    "mc": "JO",
    "w": "Ibn al-Quff",
    "loc": "Jordan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb90696278",
@@ -7879,7 +7952,8 @@
    "d": "Ilkhanate prince",
    "mc": "MN",
    "w": "Jumghur",
-   "loc": "Mongol Empire"
+   "loc": "Mongol Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd7833326",
@@ -7994,7 +8068,8 @@
    "d": "queen; Korean noblewoman",
    "mc": "KP",
    "w": "Queen Jeongsun (Wonjong)",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb1984130",
@@ -8155,7 +8230,8 @@
    "d": "Jewish kabbalist",
    "mc": "IL",
    "w": "Isaac ben Samuel of Acre",
-   "loc": "Land of Israel"
+   "loc": "Land of Israel",
+   "mi": 1
   },
   {
    "i": "tp1pd20383930",
@@ -8251,7 +8327,7 @@
    "mc": "YE",
    "w": "Al-Ashraf Umar II",
    "loc": "Yemen",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd10335078",
@@ -8382,7 +8458,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kikuchi Takefusa",
-   "loc": "Higo Province"
+   "loc": "Higo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb97169755",
@@ -8490,7 +8567,8 @@
    "d": "Indian theologian",
    "mc": "IN",
    "w": "Safi al-Din al-Hindi",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pd17479473",
@@ -8506,7 +8584,8 @@
    "d": "Founder of Bukkur",
    "mc": "PK",
    "w": "Muhammad al-Makki",
-   "loc": "Sindh"
+   "loc": "Sindh",
+   "mi": 1
   },
   {
    "i": "tp1pd4702477",
@@ -8786,7 +8865,7 @@
    "mc": "EG",
    "w": "Geoffrey VI of Châteaudun",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd1421845",
@@ -9013,7 +9092,8 @@
    "d": "Indo-persian poet",
    "mc": "AF",
    "w": "Hasan Sijzi",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd13052921",
@@ -9079,7 +9159,8 @@
    "d": "Vietnamese commander",
    "mc": "VN",
    "w": "Phạm Ngũ Lão",
-   "loc": "Ân Thi"
+   "loc": "Ân Thi",
+   "mi": 1
   },
   {
    "i": "tp1pb7418403",
@@ -9096,7 +9177,7 @@
    "mc": "EG",
    "w": "Sanjar al-Jawli",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5960615",
@@ -9145,7 +9226,8 @@
    "d": "Ilkhanate prince (1256-1282)",
    "mc": "IQ",
    "w": "Möngke Temür (Ilkhanate)",
-   "loc": "Ilkhanate"
+   "loc": "Ilkhanate",
+   "mi": 1
   },
   {
    "i": "tp1pb7140010",
@@ -9273,7 +9355,8 @@
    "d": "General of the Trần Dynasty",
    "mc": "VN",
    "w": "Trần Bình Trọng",
-   "loc": "Hà Nam"
+   "loc": "Hà Nam",
+   "mi": 1
   },
   {
    "i": "tp1pb4117785",
@@ -9335,7 +9418,8 @@
    "d": "Co-Regent of Myinsaing",
    "mc": "MM",
    "w": "Athinkhaya",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pb2389294",
@@ -9352,7 +9436,7 @@
    "mc": "JP",
    "w": "Takatsukasa Kanetada",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3825668",
@@ -9430,7 +9514,8 @@
    "d": "King of Myinsaing–Pinya",
    "mc": "MM",
    "w": "Thihathu",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pb31725928",
@@ -9477,7 +9562,8 @@
    "la": 29.883,
    "d": "Yuan dynasty person",
    "mc": "CN",
-   "loc": "Haishu District"
+   "loc": "Haishu District",
+   "mi": 1
   },
   {
    "i": "tp1pb100257940",
@@ -9770,7 +9856,8 @@
    "d": "Korean general",
    "mc": "KR",
    "w": "Pae Chung-son",
-   "loc": "Jindo"
+   "loc": "Jindo",
+   "mi": 1
   },
   {
    "i": "tp1pb3192053",
@@ -9839,7 +9926,8 @@
    "d": "Korean military figure of antiquity",
    "mc": "KR",
    "w": "Kim T'ongjŏng",
-   "loc": "Jeju Island"
+   "loc": "Jeju Island",
+   "mi": 1
   },
   {
    "i": "tp1pd488666",
@@ -9874,7 +9962,7 @@
    "mc": "EG",
    "w": "Pope Gabriel III of Alexandria",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd11451894",
@@ -10170,7 +10258,8 @@
    "d": "Hindu guru",
    "mc": "IN",
    "w": "Akshobhya Tirtha",
-   "loc": "North Karnataka"
+   "loc": "North Karnataka",
+   "mi": 1
   },
   {
    "i": "tp1pd16573246",
@@ -10285,7 +10374,8 @@
    "d": "Japanese Zen Buddhist teacher",
    "mc": "JP",
    "w": "Shūhō Myōchō",
-   "loc": "Harima Province"
+   "loc": "Harima Province",
+   "mi": 1
   },
   {
    "i": "tp1pb25531071",
@@ -10316,7 +10406,8 @@
    "d": "Tibetan religious figure",
    "mc": "CN",
    "w": "Yungtön Dorjepel",
-   "loc": "Tibet"
+   "loc": "Tibet",
+   "mi": 1
   },
   {
    "i": "tp1pd6407503",
@@ -10349,7 +10440,8 @@
    "d": "Ilkhanid Prince",
    "mc": "IQ",
    "w": "Qonqurtai",
-   "loc": "Ilkhanate"
+   "loc": "Ilkhanate",
+   "mi": 1
   },
   {
    "i": "tp1pd6534962",
@@ -10452,7 +10544,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kikuchi Takefusa",
-   "loc": "Higo Province"
+   "loc": "Higo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5103926",
@@ -10585,7 +10678,8 @@
    "d": "13th-century Mongol princess and principal wife of Ilkhanid ruler, Abaqa",
    "mc": "IR",
    "w": "Buluqhan Khatun",
-   "loc": "Kor River"
+   "loc": "Kor River",
+   "mi": 1
   },
   {
    "i": "tp1pb4666226",
@@ -10763,7 +10857,8 @@
    "d": "Governor of Yunnan",
    "mc": "CN",
    "w": "Nasr al-Din (Yunnan)",
-   "loc": "Yunnan"
+   "loc": "Yunnan",
+   "mi": 1
   },
   {
    "i": "tp1pd3036367",
@@ -10840,7 +10935,8 @@
    "la": 39.0,
    "d": "Wife of the second Ottoman Sultan Orhan",
    "mc": "TR",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pb29512691",
@@ -10917,7 +11013,8 @@
    "lo": 133.104,
    "la": 35.427,
    "mc": "JP",
-   "loc": "Izumo Province"
+   "loc": "Izumo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5934574",
@@ -10994,7 +11091,7 @@
    "mc": "YE",
    "w": "Al-Ashraf Umar II",
    "loc": "Yemen",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd131133751",
@@ -11010,7 +11107,8 @@
    "d": "Islamic scholar, preacher and Sufi saint",
    "mc": "IN",
    "w": "Adam Sufi",
-   "loc": "Patna district"
+   "loc": "Patna district",
+   "mi": 1
   },
   {
    "i": "tp1pd5675767",
@@ -11056,7 +11154,8 @@
    "d": "Chinese poet of Yuan dynasty (1298–1369)",
    "mc": "CN",
    "w": "Zhou Boqi",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pb3552812",
@@ -11106,7 +11205,8 @@
    "d": "queen; Queen consort of Goryeo",
    "mc": "KP",
    "w": "Queen Gongwon",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb12178189",
@@ -11265,7 +11365,8 @@
    "d": "Indian poet and Sanskrit scholar",
    "mc": "IN",
    "w": "Viswanatha Kaviraja",
-   "loc": "Odisha"
+   "loc": "Odisha",
+   "mi": 1
   },
   {
    "i": "tp1pb8273182",
@@ -11358,7 +11459,8 @@
    "d": "Chinese painter (1302-1393)",
    "mc": "CN",
    "w": "Fang Congyi",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pb56314930",
@@ -11442,7 +11544,7 @@
    "mc": "JP",
    "w": "Takatsukasa Fuyunori",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb29919643",
@@ -11459,7 +11561,8 @@
    "d": "14th century Emir of Mecca",
    "mc": "SA",
    "w": "Ajlan ibn Rumaythah",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pd24952036",
@@ -11540,7 +11643,7 @@
    "mc": "PS",
    "w": "Ibn Muflih",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6677812",
@@ -11556,7 +11659,8 @@
    "d": "Yuan dynasty person",
    "mc": "CN",
    "w": "Princess Joguk",
-   "loc": "Yuan dynasty"
+   "loc": "Yuan dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pd2846377",
@@ -11605,7 +11709,8 @@
    "la": 37.0,
    "d": "Queen Consort of Armenia and Princess of Cyprus",
    "mc": "TR",
-   "loc": "Armenian Kingdom of Cilicia"
+   "loc": "Armenian Kingdom of Cilicia",
+   "mi": 1
   },
   {
    "i": "tp1pd5374586",
@@ -11787,7 +11892,8 @@
    "d": "Co-Regent of Myinsaing",
    "mc": "MM",
    "w": "Athinkhaya",
-   "loc": "Kyaukse District"
+   "loc": "Kyaukse District",
+   "mi": 1
   },
   {
    "i": "tp1pd12530134",
@@ -11961,7 +12067,8 @@
    "d": "Ming and Yuan dynasty Chinese scholar (1316/22/29 to 1403/10), author of the Nancun Chuogenglu",
    "mc": "CN",
    "w": "Tao Zongyi",
-   "loc": "Luqiao District"
+   "loc": "Luqiao District",
+   "mi": 1
   },
   {
    "i": "tp1pd12610735",
@@ -11977,7 +12084,8 @@
    "d": "royal consort of the Goryeo dynasty",
    "mc": "KP",
    "w": "Yasokjin",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pd15446588",
@@ -12089,7 +12197,8 @@
    "d": "malik of Mihrabanid dynasty",
    "mc": "AF",
    "w": "Nasir al-Din Muhammad",
-   "loc": "Sistan"
+   "loc": "Sistan",
+   "mi": 1
   },
   {
    "i": "tp1pd12205849",
@@ -12153,7 +12262,8 @@
    "d": "Yuan dynasty person",
    "mc": "KP",
    "w": "Princess Bokguk",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pd90055087",
@@ -12251,7 +12361,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kusunoki Masatsura",
-   "loc": "Kawachi Province"
+   "loc": "Kawachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1085482",
@@ -12397,7 +12508,8 @@
    "d": "Queen consort of Goryeo",
    "mc": "CN",
    "w": "Princess Deongnyeong",
-   "loc": "Yuan dynasty"
+   "loc": "Yuan dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pd1111882",
@@ -12623,7 +12735,8 @@
    "d": "Yuan dynasty person",
    "mc": "KP",
    "w": "Princess Joguk",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb1335613",
@@ -12641,7 +12754,8 @@
    "d": "Japanese monk and writer",
    "mc": "JP",
    "w": "Gidō Shūshin",
-   "loc": "Tosa Province"
+   "loc": "Tosa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb1091163",
@@ -12657,7 +12771,8 @@
    "d": "Tibetan writer",
    "mc": "CN",
    "w": "Karma Lingpa",
-   "loc": "Tibet"
+   "loc": "Tibet",
+   "mi": 1
   },
   {
    "i": "tp1pd2994994",
@@ -12789,7 +12904,8 @@
    "d": "son of Trần Thái Tông, the first emperor of the Trần dynasty (1254–1329)",
    "mc": "CN",
    "w": "Trần Ích Tắc",
-   "loc": "Yuan dynasty"
+   "loc": "Yuan dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pb3499157",
@@ -12805,7 +12921,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Feng Sheng (general)",
-   "loc": "Dingyuan County"
+   "loc": "Dingyuan County",
+   "mi": 1
   },
   {
    "i": "tp1pb7494136",
@@ -12952,7 +13069,8 @@
    "d": "poet (1254-1332)",
    "mc": "JP",
    "w": "Fujiwara no Tamekane",
-   "loc": "Kawachi Province"
+   "loc": "Kawachi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11068970",
@@ -12967,7 +13085,8 @@
    "la": 27.3,
    "d": "Ming dynasty person (1333–1385)",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pb3336028",
@@ -13032,7 +13151,8 @@
    "m": 12,
    "dd": 9,
    "mc": "JP",
-   "loc": "Tosa Province"
+   "loc": "Tosa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3571055",
@@ -13162,7 +13282,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Deng Yu (Ming dynasty)",
-   "loc": "Si County"
+   "loc": "Si County",
+   "mi": 1
   },
   {
    "i": "tp1pd7244257",
@@ -13279,7 +13400,8 @@
    "d": "chief minister of Ava from 1379-80",
    "mc": "MM",
    "w": "Min Yaza of Wun Zin",
-   "loc": "Meiktila District"
+   "loc": "Meiktila District",
+   "mi": 1
   },
   {
    "i": "tp1pb428705",
@@ -13311,7 +13433,8 @@
    "d": "Jain astronomer",
    "mc": "IN",
    "w": "Mahendra Sūri",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pd17521123",
@@ -13455,11 +13578,12 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Qiu Fu",
-   "loc": "Fengyang County"
+   "loc": "Fengyang County",
+   "mi": 1
   },
   {
    "i": "tp1pb7316961",
-   "l": "Birth of Cheng Mu",
+   "l": "Birth of Noble Consort Chengmu",
    "y": 1343,
    "t": "birth",
    "s": 1,
@@ -13518,7 +13642,8 @@
    "d": "Mongol princess of Yuan dynasty and spouse of Goryeo Chungsuk king",
    "mc": "KP",
    "w": "Princess Gyeonghwa",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pd7531870",
@@ -13705,7 +13830,8 @@
    "d": "prince of Joseon (1348 ~ 1408)",
    "mc": "KP",
    "w": "Grand Prince Ŭian (born 1348)",
-   "loc": "Kumya County"
+   "loc": "Kumya County",
+   "mi": 1
   },
   {
    "i": "tp1pd16846784",
@@ -13878,7 +14004,8 @@
    "d": "yuan darughachi (governor) of Luchuan Prefecture in Rongzhou, Guangxi Province",
    "mc": "CN",
    "w": "Ramadan ibn Alauddin",
-   "loc": "Rong County"
+   "loc": "Rong County",
+   "mi": 1
   },
   {
    "i": "tp1pd5984264",
@@ -13912,7 +14039,8 @@
    "d": "Vietnamese general of Later Trần dynasty",
    "mc": "VN",
    "w": "Nguyễn Biểu",
-   "loc": "Hà Tĩnh"
+   "loc": "Hà Tĩnh",
+   "mi": 1
   },
   {
    "i": "tp1pb3184679",
@@ -14041,7 +14169,7 @@
    "mc": "AM",
    "w": "Ewostatewos",
    "loc": "Armenia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb483908",
@@ -14294,7 +14422,8 @@
    "d": "Korean general (1360 ~ 1425)",
    "mc": "KP",
    "w": "Yi Chongmu",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pb488670",
@@ -14340,7 +14469,8 @@
    "d": "king of Champa",
    "mc": "VN",
    "w": "Maha Sawa",
-   "loc": "Champa"
+   "loc": "Champa",
+   "mi": 1
   },
   {
    "i": "tp1pb12251239",
@@ -14451,8 +14581,7 @@
    "d": "Raja of Singapura",
    "mc": "SG",
    "w": "Sri Wikrama Wira",
-   "loc": "Singapore",
-   "ap": 1
+   "loc": "Singapore"
   },
   {
    "i": "tp1pd5984233",
@@ -14702,7 +14831,7 @@
    "mc": "JP",
    "w": "Takatsukasa Fuyuie",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3492957",
@@ -14718,7 +14847,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Huang Huai",
-   "loc": "Yongjia County"
+   "loc": "Yongjia County",
+   "mi": 1
   },
   {
    "i": "tp1pd12223451",
@@ -14753,7 +14883,8 @@
    "d": "King of Ava",
    "mc": "MM",
    "w": "Thado Minbya",
-   "loc": "Nyaung-U District"
+   "loc": "Nyaung-U District",
+   "mi": 1
   },
   {
    "i": "tp1pd3075674",
@@ -14771,7 +14902,8 @@
    "d": "Japanese monk and poet",
    "mc": "JP",
    "w": "Jakushitsu Genkō",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd12178189",
@@ -14917,7 +15049,8 @@
    "d": "15th Century Emir of Mecca",
    "mc": "SA",
    "w": "Hasan ibn Ajlan",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pb6728408",
@@ -14933,7 +15066,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Hu Guang (scholar)",
-   "loc": "Jishui County"
+   "loc": "Jishui County",
+   "mi": 1
   },
   {
    "i": "tp1pb6747104",
@@ -14949,7 +15083,8 @@
    "d": "Indian Hindu leader",
    "mc": "IN",
    "w": "Manavala Mamunigal",
-   "loc": "Tamil Nadu"
+   "loc": "Tamil Nadu",
+   "mi": 1
   },
   {
    "i": "tp1pd29512691",
@@ -15045,7 +15180,8 @@
    "la": 27.3,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd4502476",
@@ -15126,7 +15262,8 @@
    "d": "Vietnamese scholar, statesman and engineer",
    "mc": "VN",
    "w": "Hồ Nguyên Trừng",
-   "loc": "Dai Viet"
+   "loc": "Dai Viet",
+   "mi": 1
   },
   {
    "i": "tp1pb7497195",
@@ -15279,7 +15416,8 @@
    "d": "Korean Buddhist (1376 – 1431)",
    "mc": "KP",
    "w": "Kihwa",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pb7560999",
@@ -15312,7 +15450,8 @@
    "d": "concubine of king Gongmin of Goryeo",
    "mc": "KR",
    "w": "Banya (Goryeo)",
-   "loc": "Imjin River"
+   "loc": "Imjin River",
+   "mi": 1
   },
   {
    "i": "tp1pb31003843",
@@ -15364,7 +15503,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Deng Yu (Ming dynasty)",
-   "loc": "Shou County"
+   "loc": "Shou County",
+   "mi": 1
   },
   {
    "i": "tp1pb20003194",
@@ -15396,7 +15536,8 @@
    "d": "Korean scholar-official (1378–1458)",
    "mc": "KP",
    "w": "Pak Yŏn",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pb6965416",
@@ -15428,7 +15569,8 @@
    "d": "Ming dynasty politician, 1379-1462",
    "mc": "CN",
    "w": "Wang Zhi (minister)",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd1392012",
@@ -15492,7 +15634,8 @@
    "d": "Mir of the Marashis",
    "mc": "IR",
    "w": "Mir-i Buzurg",
-   "loc": "Mazandaran Province"
+   "loc": "Mazandaran Province",
+   "mi": 1
   },
   {
    "i": "tp1pb13050929",
@@ -15554,7 +15697,8 @@
    "d": "queen; Queen consort of Goryeo",
    "mc": "KP",
    "w": "Queen Gongwon",
-   "loc": "Goryeo"
+   "loc": "Goryeo",
+   "mi": 1
   },
   {
    "i": "tp1pb1692314",
@@ -15731,7 +15875,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Wang Ao (Viceroy)",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pb13077593",
@@ -15748,7 +15893,8 @@
    "d": "15th-century Burmese military commander",
    "mc": "MM",
    "w": "Smin Bayan",
-   "loc": "Hanthawaddy Kingdom"
+   "loc": "Hanthawaddy Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pb6670151",
@@ -15763,7 +15909,8 @@
    "la": 27.3,
    "d": "Ming dynasty politician, jin shi 1415",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd63197202",
@@ -16350,7 +16497,8 @@
    "d": "king of Nanzan",
    "mc": "KP",
    "w": "Shōsatto",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pd498707",
@@ -16610,7 +16758,8 @@
    "d": "Ming and Yuan dynasty Chinese scholar (1316/22/29 to 1403/10), author of the Nancun Chuogenglu",
    "mc": "CN",
    "w": "Tao Zongyi",
-   "loc": "Songjiang"
+   "loc": "Songjiang",
+   "mi": 1
   },
   {
    "i": "tp1pb16346414",
@@ -16626,7 +16775,8 @@
    "m": 8,
    "dd": 2,
    "mc": "CN",
-   "loc": "Tibet"
+   "loc": "Tibet",
+   "mi": 1
   },
   {
    "i": "tp1pd4062234",
@@ -16689,7 +16839,8 @@
    "d": "Japanese poet and writer",
    "mc": "JP",
    "w": "Shinkei",
-   "loc": "Kii Province"
+   "loc": "Kii Province",
+   "mi": 1
   },
   {
    "i": "tp1pb50402694",
@@ -16785,7 +16936,8 @@
    "d": "Japanese monk",
    "mc": "JP",
    "w": "Nisshin (monk)",
-   "loc": "Kazusa Province"
+   "loc": "Kazusa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5847266",
@@ -16915,7 +17067,8 @@
    "d": "explorer and diplomat",
    "mc": "CN",
    "w": "Yishiha",
-   "loc": "Heilongjiang"
+   "loc": "Heilongjiang",
+   "mi": 1
   },
   {
    "i": "tp1pb11023748",
@@ -16963,7 +17116,8 @@
    "d": "Jain astronomer",
    "mc": "IN",
    "w": "Mahendra Sūri",
-   "loc": "Indian subcontinent"
+   "loc": "Indian subcontinent",
+   "mi": 1
   },
   {
    "i": "tp1pd8250435",
@@ -16979,7 +17133,8 @@
    "d": "consort Xian (賢妃)",
    "mc": "CN",
    "w": "Consort Gwon (Ming dynasty)",
-   "loc": "Lincheng County"
+   "loc": "Lincheng County",
+   "mi": 1
   },
   {
    "i": "tp1pd11903772",
@@ -17123,7 +17278,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Shang Lu",
-   "loc": "Chun'an County"
+   "loc": "Chun'an County",
+   "mi": 1
   },
   {
    "i": "tp1pb5269003",
@@ -17155,7 +17311,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Guo Ai",
-   "loc": "Fengyang County"
+   "loc": "Fengyang County",
+   "mi": 1
   },
   {
    "i": "tp1pd31723891",
@@ -17187,7 +17344,8 @@
    "d": "Ming dynasty politician (1416-1475)",
    "mc": "CN",
    "w": "Peng Shi (mandarin)",
-   "loc": "Anfu County"
+   "loc": "Anfu County",
+   "mi": 1
   },
   {
    "i": "tp1pd4664586",
@@ -17219,7 +17377,8 @@
    "d": "King of Hokuzan",
    "mc": "JP",
    "w": "Han'anchi",
-   "loc": "Hokuzan"
+   "loc": "Hokuzan",
+   "mi": 1
   },
   {
    "i": "tp1pb20397177",
@@ -17301,7 +17460,8 @@
    "d": "Korean civil servant (1418 -1456)",
    "mc": "KR",
    "w": "Sŏng Sammun",
-   "loc": "Hongseong County"
+   "loc": "Hongseong County",
+   "mi": 1
   },
   {
    "i": "tp1pd20562426",
@@ -17333,7 +17493,8 @@
    "d": "son of Ivan Shishman",
    "mc": "TR",
    "w": "Alexander (son of Ivan Shishman)",
-   "loc": "Ottoman Empire"
+   "loc": "Ottoman Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb624747",
@@ -17351,7 +17512,8 @@
    "d": "Queen Consort of Munjong of Joseon and mother of Danjong of Joseon",
    "mc": "KR",
    "w": "Queen Hyeondeok",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pb3314974",
@@ -17470,7 +17632,7 @@
    "mc": "IN",
    "w": "Madhavendra Puri",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd8250863",
@@ -17518,7 +17680,8 @@
    "la": 37.58,
    "d": "Joseon eunuch (1421 - 1505)",
    "mc": "KR",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd13070636",
@@ -17894,7 +18057,8 @@
    "d": "philosopher",
    "mc": "CN",
    "w": "Gorampa",
-   "loc": "Kham"
+   "loc": "Kham",
+   "mi": 1
   },
   {
    "i": "tp1pd6050510",
@@ -17942,7 +18106,8 @@
    "d": "King of Nanzan",
    "mc": "JP",
    "w": "Taromai",
-   "loc": "Okinawa Prefecture"
+   "loc": "Okinawa Prefecture",
+   "mi": 1
   },
   {
    "i": "tp1pb21523650",
@@ -18163,7 +18328,8 @@
    "la": 31.778,
    "d": "military (1390-1432)",
    "mc": "PS",
-   "loc": "Holy Land"
+   "loc": "Holy Land",
+   "mi": 1
   },
   {
    "i": "tp1pb3607504",
@@ -18195,7 +18361,7 @@
    "d": "1375 - Apr 1433 Palestine (-1433)",
    "mc": "PS",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb16076190",
@@ -18210,7 +18376,8 @@
    "la": 27.3,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd2616301",
@@ -18227,7 +18394,7 @@
    "mc": "MN",
    "w": "Arughtai",
    "loc": "Mongolia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4054430",
@@ -18471,7 +18638,8 @@
    "d": "Founder of Goto school of sword fitting (1440–1512)",
    "mc": "JP",
    "w": "Goto Yujo",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7709035",
@@ -18504,7 +18672,8 @@
    "d": "Portuguese explorer",
    "mc": "MR",
    "w": "Gonçalo de Sintra",
-   "loc": "Nair"
+   "loc": "Nair",
+   "mi": 1
   },
   {
    "i": "tp1pd6532983",
@@ -18572,7 +18741,8 @@
    "d": "King of Champa",
    "mc": "VN",
    "w": "Indravarman VI",
-   "loc": "Champa"
+   "loc": "Champa",
+   "mi": 1
   },
   {
    "i": "tp1pd624747",
@@ -18657,7 +18827,8 @@
    "d": "Indian Imam Mahdi",
    "mc": "IN",
    "w": "Muhammad Jaunpuri",
-   "loc": "Hindustan"
+   "loc": "Hindustan",
+   "mi": 1
   },
   {
    "i": "tp1pb367532",
@@ -18674,7 +18845,7 @@
    "mc": "JP",
    "w": "Konoe Masaie",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6951120",
@@ -18690,7 +18861,8 @@
    "d": "Kokujin ryoshu (local samurai lord)",
    "mc": "JP",
    "w": "Mōri Toyomoto",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd4260752",
@@ -18706,7 +18878,8 @@
    "d": "Sultan of Malacca",
    "mc": "MY",
    "w": "Muhammad Shah of Malacca",
-   "loc": "Malacca"
+   "loc": "Malacca",
+   "mi": 1
   },
   {
    "i": "tp1pb10947819",
@@ -18722,7 +18895,8 @@
    "d": "Japanese businessperson (died 1525)",
    "mc": "CN",
    "w": "Song Suqing",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pd6086665",
@@ -18789,7 +18963,8 @@
    "d": "Sultan of Malacca",
    "mc": "MY",
    "w": "Abu Syahid Shah of Malacca",
-   "loc": "Malacca"
+   "loc": "Malacca",
+   "mi": 1
   },
   {
    "i": "tp1pd7560999",
@@ -18886,7 +19061,8 @@
    "la": 35.127,
    "d": "Japanese poet and writer",
    "mc": "JP",
-   "loc": "Suruga Province"
+   "loc": "Suruga Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5785712",
@@ -18965,7 +19141,8 @@
    "d": "sultan of Pahang",
    "mc": "MY",
    "w": "Muhammad Shah of Pahang",
-   "loc": "Malacca sultanate"
+   "loc": "Malacca sultanate",
+   "mi": 1
   },
   {
    "i": "tp1pb3198454",
@@ -18982,7 +19159,8 @@
    "d": "great Fulo",
    "mc": "MR",
    "w": "Koli Tenguella",
-   "loc": "Futa Tooro"
+   "loc": "Futa Tooro",
+   "mi": 1
   },
   {
    "i": "tp1pb3633680",
@@ -18999,7 +19177,8 @@
    "d": "Indian saint",
    "mc": "IN",
    "w": "Haridasa Thakur",
-   "loc": "East Bengal"
+   "loc": "East Bengal",
+   "mi": 1
   },
   {
    "i": "tp1pb5173925",
@@ -19032,7 +19211,8 @@
    "dd": 11,
    "d": "Ming dynasty politician",
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb16209128",
@@ -19048,7 +19228,8 @@
    "d": "Indian writer",
    "mc": "PK",
    "w": "Makhdoom Bilawal",
-   "loc": "Sindh"
+   "loc": "Sindh",
+   "mi": 1
   },
   {
    "i": "tp1pd1159957",
@@ -19191,7 +19372,8 @@
    "d": "Vietnamese historian",
    "mc": "VN",
    "w": "Vũ Quỳnh",
-   "loc": "Hải Dương"
+   "loc": "Hải Dương",
+   "mi": 1
   },
   {
    "i": "tp1pb4210699",
@@ -19473,8 +19655,8 @@
    "d": "Chinese princess",
    "mc": "CN",
    "w": "Hang Li Po",
-   "loc": "People's Republic of China",
-   "ap": 1
+   "loc": "China",
+   "mi": 1
   },
   {
    "i": "tp1pb16075667",
@@ -19521,7 +19703,8 @@
    "d": "Korean scholar-official (1378–1458)",
    "mc": "KP",
    "w": "Pak Yŏn",
-   "loc": "Pyonggang County"
+   "loc": "Pyonggang County",
+   "mi": 1
   },
   {
    "i": "tp1pb11643047",
@@ -19537,7 +19720,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Shao Yuanjie",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pb15898351",
@@ -19569,7 +19753,8 @@
    "d": "Chinese Grand Secretary",
    "mc": "CN",
    "w": "Yang Tinghe",
-   "loc": "Xindu District"
+   "loc": "Xindu District",
+   "mi": 1
   },
   {
    "i": "tp1pd25452040",
@@ -19651,7 +19836,8 @@
    "d": "Saint, sheikh and islamic scholar",
    "mc": "MA",
    "w": "Sidi Ahmed Ou Moussa (saint)",
-   "loc": "Id aw-Semlal"
+   "loc": "Id aw-Semlal",
+   "mi": 1
   },
   {
    "i": "tp1pd5370407",
@@ -19915,7 +20101,8 @@
    "d": "Japanese doctor of kampo and the founder of the Gosei-ha school of medicine",
    "mc": "JP",
    "w": "Tashiro Sanki",
-   "loc": "Musashi Province"
+   "loc": "Musashi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb28713152",
@@ -19962,7 +20149,8 @@
    "d": "Japanese poet",
    "mc": "JP",
    "w": "Yamazaki Sōkan",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb957734",
@@ -20043,7 +20231,8 @@
    "la": 40.65,
    "d": "Ottoman princess, daughter of Sultan Bayezid II",
    "mc": "TR",
-   "loc": "Amasya Province"
+   "loc": "Amasya Province",
+   "mi": 1
   },
   {
    "i": "tp1pb13553235",
@@ -20059,7 +20248,8 @@
    "d": "Chinese philosopher, educator and Confucian scholar (1466-1560)",
    "mc": "CN",
    "w": "Zhan Ruoshui",
-   "loc": "Zengcheng District"
+   "loc": "Zengcheng District",
+   "mi": 1
   },
   {
    "i": "tp1pb4900730",
@@ -20202,7 +20392,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Fei Hong",
-   "loc": "Yanshan County"
+   "loc": "Yanshan County",
+   "mi": 1
   },
   {
    "i": "tp1pb25452064",
@@ -20381,7 +20572,8 @@
    "d": "zaque",
    "mc": "CO",
    "w": "Hunzahúa",
-   "loc": "Muisca Confederations"
+   "loc": "Muisca Confederations",
+   "mi": 1
   },
   {
    "i": "tp1pd31310887",
@@ -20460,7 +20652,8 @@
    "d": "King of Champa",
    "mc": "VN",
    "w": "Maha Sajan",
-   "loc": "Nghệ An"
+   "loc": "Nghệ An",
+   "mi": 1
   },
   {
    "i": "tp1pb4308882",
@@ -20569,7 +20762,8 @@
    "d": "Guru Nanak's wife",
    "mc": "IN",
    "w": "Mata Sulakhni",
-   "loc": "Punjab"
+   "loc": "Punjab",
+   "mi": 1
   },
   {
    "i": "tp1pd4021830",
@@ -20616,7 +20810,8 @@
    "la": 40.65,
    "d": "Ottoman princess,daughter of Bayezid II",
    "mc": "TR",
-   "loc": "Amasya Province"
+   "loc": "Amasya Province",
+   "mi": 1
   },
   {
    "i": "tp1pb39056280",
@@ -20695,7 +20890,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Kang Hai",
-   "loc": "Wugong County"
+   "loc": "Wugong County",
+   "mi": 1
   },
   {
    "i": "tp1pb15897675",
@@ -20793,7 +20989,8 @@
    "d": "sultan of Pahang",
    "mc": "ID",
    "w": "Muhammad Shah of Pahang",
-   "loc": "Riau"
+   "loc": "Riau",
+   "mi": 1
   },
   {
    "i": "tp1pd3620408",
@@ -20893,7 +21090,7 @@
    "mc": "PS",
    "w": "John Butler, 6th Earl of Ormond",
    "loc": "Palestine",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12813052",
@@ -20908,7 +21105,8 @@
    "la": 40.65,
    "d": "son of Bayezid II",
    "mc": "TR",
-   "loc": "Amasya Province"
+   "loc": "Amasya Province",
+   "mi": 1
   },
   {
    "i": "tp1pd12812410",
@@ -21035,7 +21233,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Ii Naohira",
-   "loc": "Tōtōmi Province"
+   "loc": "Tōtōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4895760",
@@ -21307,7 +21506,8 @@
    "d": "ottoman prince",
    "mc": "TR",
    "w": "Şehzade Abdullah (son of Bayezid II)",
-   "loc": "Karaman eyalet"
+   "loc": "Karaman eyalet",
+   "mi": 1
   },
   {
    "i": "tp1pb6872150",
@@ -21339,22 +21539,6 @@
    "d": "Persian writer, historian, poet",
    "mc": "AF",
    "loc": "Herat"
-  },
-  {
-   "i": "tp1pb16482861",
-   "l": "Birth of Diego Alvarez de Osorio",
-   "y": 1485,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16482861",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -77.46,
-   "la": 7.9,
-   "d": "Nicaraguan prelate (1485–1536)",
-   "mc": "PA",
-   "w": "Diego Álvarez de Osorio",
-   "loc": "Darien Gap"
   },
   {
    "i": "tp1pd3100163",
@@ -21455,7 +21639,8 @@
    "d": "Ancient Odia poet and philosopher",
    "mc": "IN",
    "w": "Jasobanta Dasa",
-   "loc": "Jagatsinghpur district"
+   "loc": "Jagatsinghpur district",
+   "mi": 1
   },
   {
    "i": "tp1pb15913926",
@@ -21471,7 +21656,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Nie Bao",
-   "loc": "Yongfeng County"
+   "loc": "Yongfeng County",
+   "mi": 1
   },
   {
    "i": "tp1pb20101301",
@@ -21487,7 +21673,8 @@
    "d": "member of Timrid dynasty in Mughal Empire",
    "mc": "UZ",
    "w": "Nasir Mirza",
-   "loc": "Ferghana Valley"
+   "loc": "Ferghana Valley",
+   "mi": 1
   },
   {
    "i": "tp1pb3570976",
@@ -21519,7 +21706,8 @@
    "d": "African conquistador who was born in the Kingdom of Kongo",
    "mc": "AO",
    "w": "Juan Garrido",
-   "loc": "Kingdom of Kongo"
+   "loc": "Kingdom of Kongo",
+   "mi": 1
   },
   {
    "i": "tp1pb5950484",
@@ -21535,7 +21723,8 @@
    "d": "Chinese philosopher",
    "mc": "CN",
    "w": "Xu Ai",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pd6125987",
@@ -21631,7 +21820,8 @@
    "d": "Japanese monk",
    "mc": "JP",
    "w": "Nisshin (monk)",
-   "loc": "Kai Province"
+   "loc": "Kai Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1613724",
@@ -21727,7 +21917,8 @@
    "d": "Mystic saint and Islamic preacher",
    "mc": "IN",
    "w": "Nagore Shahul Hamid",
-   "loc": "Pratapgarh district"
+   "loc": "Pratapgarh district",
+   "mi": 1
   },
   {
    "i": "tp1pb6127060",
@@ -21777,7 +21968,7 @@
    "mc": "IN",
    "w": "Madhavendra Puri",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd123250018",
@@ -21795,7 +21986,8 @@
    "d": "Wife of Uzun Hassan",
    "mc": "AZ",
    "w": "Seljuk Shah Begum",
-   "loc": "Karabakh"
+   "loc": "Karabakh",
+   "mi": 1
   },
   {
    "i": "tp1pb12810590",
@@ -21827,7 +22019,8 @@
    "d": "Odia poet and litterateur",
    "mc": "IN",
    "w": "Jagannatha Dasa (Odia poet)",
-   "loc": "Puri district"
+   "loc": "Puri district",
+   "mi": 1
   },
   {
    "i": "tp1pb16904486",
@@ -21842,7 +22035,8 @@
    "la": 27.3,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd55707161",
@@ -21906,7 +22100,8 @@
    "la": 0.0,
    "d": "captain of Acero",
    "w": "Tanausu",
-   "loc": "Atlantic Ocean"
+   "loc": "Atlantic Ocean",
+   "mi": 1
   },
   {
    "i": "tp1pd531326",
@@ -21938,7 +22133,8 @@
    "d": "Hungarian-Croatian nobleman and soldier",
    "mc": "TR",
    "w": "Emerik Derenčin",
-   "loc": "Anatolia"
+   "loc": "Anatolia",
+   "mi": 1
   },
   {
    "i": "tp1pb4450973",
@@ -22054,7 +22250,8 @@
    "d": "Hindu guru",
    "mc": "BD",
    "w": "Raghunatha dasa Goswami",
-   "loc": "Sultanate of Bengal"
+   "loc": "Sultanate of Bengal",
+   "mi": 1
   },
   {
    "i": "tp1pd1068268",
@@ -22102,7 +22299,8 @@
    "d": "philosopher",
    "mc": "CN",
    "w": "Qian Dehong",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pd13407950",
@@ -22138,7 +22336,8 @@
    "d": "Vietnamese scholar and mathematician",
    "mc": "VN",
    "w": "Lương Thế Vinh",
-   "loc": "Vụ Bản"
+   "loc": "Vụ Bản",
+   "mi": 1
   },
   {
    "i": "tp1pb54388542",
@@ -22224,7 +22423,8 @@
    "d": "Chinese philosopher and writer (1498–1583)",
    "mc": "CN",
    "w": "Wang Ji (philosopher)",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb8053434",
@@ -22240,7 +22440,8 @@
    "d": "16th century korean painter",
    "mc": "KR",
    "w": "Yi Am",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd28713187",
@@ -22291,7 +22492,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Katsura Motozumi",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb1546855",
@@ -22308,7 +22510,7 @@
    "mc": "IQ",
    "w": "Joseph Sulaqa",
    "loc": "Iraq",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb16652948",
@@ -22385,7 +22587,8 @@
    "la": 0.0,
    "d": "Portuguese explorer",
    "w": "Vasco de Ataíde",
-   "loc": "Atlantic Ocean"
+   "loc": "Atlantic Ocean",
+   "mi": 1
   },
   {
    "i": "tp1pd584181",
@@ -22401,7 +22604,8 @@
    "d": "Spanish conquistador",
    "mc": "MX",
    "w": "Francisco Cano",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pb15391383",
@@ -22498,7 +22702,8 @@
    "d": "Japanese diplomat (1501–1579)",
    "mc": "JP",
    "w": "Sakugen Shūryō",
-   "loc": "Tamba Province"
+   "loc": "Tamba Province",
+   "mi": 1
   },
   {
    "i": "tp1pb131403589",
@@ -22530,7 +22735,8 @@
    "d": "Japanese tea master",
    "mc": "JP",
    "w": "Takeno Jō'ō",
-   "loc": "Yoshino district"
+   "loc": "Yoshino district",
+   "mi": 1
   },
   {
    "i": "tp1pb131392675",
@@ -22593,7 +22799,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Andō Morinari",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5785712",
@@ -22657,7 +22864,8 @@
    "m": 8,
    "d": "son of Bayezid II",
    "mc": "TR",
-   "loc": "Manisa Province"
+   "loc": "Manisa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6001824",
@@ -22753,7 +22961,7 @@
    "mc": "SN",
    "w": "Juan Valiente",
    "loc": "Senegal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6398519",
@@ -22886,7 +23094,8 @@
    "d": "Korean Crown Prince",
    "mc": "KR",
    "w": "Deposed Crown Prince Yi Hwang",
-   "loc": "Jeongseon County"
+   "loc": "Jeongseon County",
+   "mi": 1
   },
   {
    "i": "tp1pb11568708",
@@ -22902,7 +23111,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kumagai Nobunao",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5366204",
@@ -22918,7 +23128,8 @@
    "d": "[里見義堯] daimyo of the Sengoku period",
    "mc": "JP",
    "w": "Satomi Yoshitaka",
-   "loc": "Awa Province"
+   "loc": "Awa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1349375",
@@ -22951,7 +23162,8 @@
    "d": "Ming dynasty person (1507–1560)",
    "mc": "CN",
    "w": "Tang Shunzhi",
-   "loc": "Wujin District"
+   "loc": "Wujin District",
+   "mi": 1
   },
   {
    "i": "tp1pb15545218",
@@ -22983,7 +23195,8 @@
    "d": "Queen consort of Moghulistan",
    "mc": "TJ",
    "w": "Shah Begum",
-   "loc": "Badakhshan"
+   "loc": "Badakhshan",
+   "mi": 1
   },
   {
    "i": "tp1pd3026864",
@@ -23177,7 +23390,8 @@
    "d": "Chief of the Mi'kmaq",
    "mc": "CA",
    "w": "Henri Membertou",
-   "loc": "St. Marys Bay"
+   "loc": "St. Marys Bay",
+   "mi": 1
   },
   {
    "i": "tp1pb6019580",
@@ -23225,7 +23439,7 @@
    "mc": "PR",
    "w": "Agüeybaná I",
    "loc": "Puerto Rico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb11467611",
@@ -23241,7 +23455,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Yamana Suketoyo",
-   "loc": "Tajima Province"
+   "loc": "Tajima Province",
+   "mi": 1
   },
   {
    "i": "tp1pb20397982",
@@ -23303,7 +23518,7 @@
    "mc": "PR",
    "w": "Agüeybaná II",
    "loc": "Puerto Rico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6642702",
@@ -23337,7 +23552,8 @@
    "d": "Samurai and member of the Mino Triumvirate",
    "mc": "JP",
    "w": "Ujiie Naomoto",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd10333057",
@@ -23419,7 +23635,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kuchiba Michiyoshi",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb8189863",
@@ -23435,7 +23652,8 @@
    "d": "Japanese daimyo of the Sengoku period",
    "mc": "JP",
    "w": "Imagawa Ujiteru",
-   "loc": "Suruga Province"
+   "loc": "Suruga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd23684575",
@@ -23483,7 +23701,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Li Panlong",
-   "loc": "Licheng District"
+   "loc": "Licheng District",
+   "mi": 1
   },
   {
    "i": "tp1pb15222228",
@@ -23515,7 +23734,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Akao Kiyotsuna",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4761544",
@@ -23531,7 +23751,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Andō Kiyosue",
-   "loc": "Dewa Province"
+   "loc": "Dewa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd19666164",
@@ -23563,7 +23784,8 @@
    "d": "tribal ruler",
    "mc": "CO",
    "w": "Nemequene",
-   "loc": "Muisca Confederations"
+   "loc": "Muisca Confederations",
+   "mi": 1
   },
   {
    "i": "tp1pd31300836",
@@ -23581,7 +23803,8 @@
    "d": "Safavid governor of Baghdad",
    "mc": "IR",
    "w": "Khadem Beg Talish",
-   "loc": "Chaldoran County"
+   "loc": "Chaldoran County",
+   "mi": 1
   },
   {
    "i": "tp1pb11547617",
@@ -23597,7 +23820,8 @@
    "d": "Daimyo of Aki Province, Japan (1515–1523)",
    "mc": "JP",
    "w": "Mōri Kōmatsumaru",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb12835351",
@@ -23661,7 +23885,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Inaba Yoshimichi",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pb99693447",
@@ -23743,7 +23968,8 @@
    "d": "Chinese statesman",
    "mc": "CN",
    "w": "Yang Jisheng (Ming dynasty)",
-   "loc": "Rongcheng County"
+   "loc": "Rongcheng County",
+   "mi": 1
   },
   {
    "i": "tp1pb265181",
@@ -23759,7 +23985,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "He Xinyin",
-   "loc": "Yongfeng County"
+   "loc": "Yongfeng County",
+   "mi": 1
   },
   {
    "i": "tp1pb3208949",
@@ -23791,7 +24018,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Natsume Yoshinobu",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd6419467",
@@ -23825,7 +24053,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Hayashi Narinaga",
-   "loc": "Bingo Province"
+   "loc": "Bingo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb10947969",
@@ -23840,7 +24069,8 @@
    "la": 34.399,
    "mc": "JP",
    "w": "Shishido Takaie",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11251450",
@@ -23854,7 +24084,8 @@
    "lo": 137.948,
    "la": 34.96,
    "mc": "JP",
-   "loc": "Tōtōmi Province"
+   "loc": "Tōtōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4818797",
@@ -23934,7 +24165,8 @@
    "d": "Indonesian sultan",
    "mc": "ID",
    "w": "Raden Patah",
-   "loc": "Sultanate of Demak"
+   "loc": "Sultanate of Demak",
+   "mi": 1
   },
   {
    "i": "tp1pb19628688",
@@ -24153,7 +24385,7 @@
    "mc": "NP",
    "w": "Ratna Malla",
    "loc": "Nepal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd26239685",
@@ -24171,7 +24403,8 @@
    "d": "Spanish Marine",
    "mc": "AR",
    "w": "Gaspar de Quesada",
-   "loc": "San Julian Bay"
+   "loc": "San Julian Bay",
+   "mi": 1
   },
   {
    "i": "tp1pd323254",
@@ -24207,7 +24440,8 @@
    "d": "Ming Dynasty general",
    "mc": "CN",
    "w": "Tan Lun",
-   "loc": "Yihuang County"
+   "loc": "Yihuang County",
+   "mi": 1
   },
   {
    "i": "tp1pb11487190",
@@ -24223,7 +24457,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Hironaka Takakane",
-   "loc": "Nagato Province"
+   "loc": "Nagato Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11516823",
@@ -24239,7 +24474,8 @@
    "d": "Japanese Daimyo from Hizen",
    "mc": "JP",
    "w": "Arima Yoshisada",
-   "loc": "Hizen Province"
+   "loc": "Hizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5289188",
@@ -24305,7 +24541,8 @@
    "d": "Ruler of Eastern Arabia",
    "mc": "BH",
    "w": "Muqrin ibn Zamil",
-   "loc": "Bahrain Island"
+   "loc": "Bahrain Island",
+   "mi": 1
   },
   {
    "i": "tp1pd19628688",
@@ -24451,7 +24688,8 @@
    "d": "Japanese Daimyo",
    "mc": "JP",
    "w": "Tsutsui Junshō",
-   "loc": "Yamato Province"
+   "loc": "Yamato Province",
+   "mi": 1
   },
   {
    "i": "tp1pd11547617",
@@ -24483,7 +24721,8 @@
    "lo": 136.992,
    "la": 35.652,
    "mc": "JP",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3810907",
@@ -24779,7 +25018,8 @@
    "d": "Sufi saint",
    "mc": "IN",
    "w": "Mir Shams-ud-Din Araqi",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pd9002938",
@@ -24813,7 +25053,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kawajiri Hidetaka",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pb64031619",
@@ -24945,7 +25186,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Miyabe Keijun",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7188353",
@@ -25009,7 +25251,8 @@
    "d": "Eldest son of Emperor Humayun",
    "mc": "TJ",
    "w": "Al-aman Mirza",
-   "loc": "Badakhshan"
+   "loc": "Badakhshan",
+   "mi": 1
   },
   {
    "i": "tp1pb11372740",
@@ -25042,7 +25285,7 @@
    "mc": "JP",
    "w": "Akaike Nagatō",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3503402",
@@ -25107,7 +25350,7 @@
    "mc": "JP",
    "w": "Takeda Nobuzane",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb2407102",
@@ -25125,7 +25368,7 @@
    "mc": "YE",
    "w": "Zechariah Dhahiri",
    "loc": "Yemen",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb3898721",
@@ -25157,7 +25400,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Kōriki Kiyonaga",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4670458",
@@ -25189,7 +25433,8 @@
    "d": "daimyo of the Sengoku period",
    "mc": "JP",
    "w": "Satomi Yoshihiro",
-   "loc": "Awa Province"
+   "loc": "Awa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd3622253",
@@ -25205,7 +25450,8 @@
    "d": "Spanish navigator",
    "mc": "SV",
    "w": "Andrés Niño",
-   "loc": "San Miguel Department"
+   "loc": "San Miguel Department",
+   "mi": 1
   },
   {
    "i": "tp1pd47541977",
@@ -25222,7 +25468,7 @@
    "mc": "NP",
    "w": "Surya Malla",
    "loc": "Nepal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd531056",
@@ -25321,7 +25567,8 @@
    "dd": 6,
    "d": "Ming dynasty politician",
    "mc": "CN",
-   "loc": "Yuyao"
+   "loc": "Yuyao",
+   "mi": 1
   },
   {
    "i": "tp1pd6642702",
@@ -25371,7 +25618,8 @@
    "d": "Azeri Turkish philosopher and translator",
    "mc": "AZ",
    "w": "Yusif Qarabaghi",
-   "loc": "Karabakh"
+   "loc": "Karabakh",
+   "mi": 1
   },
   {
    "i": "tp1pd15898351",
@@ -25403,7 +25651,8 @@
    "d": "Portuguese explorer",
    "mc": "IR",
    "w": "Cristóvão de Mendonça",
-   "loc": "Ormus"
+   "loc": "Ormus",
+   "mi": 1
   },
   {
    "i": "tp1pd7514873",
@@ -25501,7 +25750,8 @@
    "d": "Sufi and Islamic scholar (1533 - 1638)",
    "mc": "AF",
    "w": "Akhund Darweza",
-   "loc": "Nangarhar Province"
+   "loc": "Nangarhar Province",
+   "mi": 1
   },
   {
    "i": "tp1pb29441057",
@@ -25594,7 +25844,8 @@
    "la": 39.775,
    "d": "Khanate of Bukhara statesman, general, and patron of the arts (1534-1598)",
    "mc": "UZ",
-   "loc": "Khanate of Bukhara"
+   "loc": "Khanate of Bukhara",
+   "mi": 1
   },
   {
    "i": "tp1pb5637100",
@@ -25610,7 +25861,8 @@
    "d": "Samurai who served the Oda clan",
    "mc": "JP",
    "w": "Hachiya Yoritaka",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1905334",
@@ -25657,7 +25909,8 @@
    "d": "person associated with Hebrew manuscripts",
    "mc": "TR",
    "w": "Aaron Abiob",
-   "loc": "Ottoman Empire"
+   "loc": "Ottoman Empire",
+   "mi": 1
   },
   {
    "i": "tp1pb624010",
@@ -25673,7 +25926,8 @@
    "d": "Korean Joseon Dynasty politician, Neo-Confucian scholar (1535–1623)",
    "mc": "KR",
    "w": "Chŏng Inhong",
-   "loc": "Hapcheon County"
+   "loc": "Hapcheon County",
+   "mi": 1
   },
   {
    "i": "tp1pd12840655",
@@ -25705,7 +25959,8 @@
    "d": "Portuguese explorer",
    "mc": "AR",
    "w": "Simón de Alcazaba y Sotomayor",
-   "loc": "Chubut Province"
+   "loc": "Chubut Province",
+   "mi": 1
   },
   {
    "i": "tp1pd6127060",
@@ -25788,7 +26043,7 @@
    "mc": "GE",
    "w": "Siyâvush Beg Gorji",
    "loc": "Georgia",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd15374728",
@@ -25883,7 +26138,8 @@
    "la": 31.006,
    "d": "painter (1539-1587)",
    "mc": "CN",
-   "loc": "Songjiang"
+   "loc": "Songjiang",
+   "mi": 1
   },
   {
    "i": "tp1pb29577167",
@@ -25899,7 +26155,8 @@
    "d": "politician",
    "mc": "CN",
    "w": "Xu Xianqing",
-   "loc": "Changzhou County"
+   "loc": "Changzhou County",
+   "mi": 1
   },
   {
    "i": "tp1pb4352847",
@@ -25915,7 +26172,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Amano Yasukage",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5354334",
@@ -25931,7 +26189,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Katō Mitsuyasu",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pb62567020",
@@ -25978,7 +26237,8 @@
    "la": 0.0,
    "d": "Spanish explorer",
    "w": "Hernando de Grijalva",
-   "loc": "Pacific Ocean"
+   "loc": "Pacific Ocean",
+   "mi": 1
   },
   {
    "i": "tp1pd5838985",
@@ -26144,7 +26404,8 @@
    "la": 37.8,
    "d": "Portuguese explorer",
    "w": "Manuel de Mederos",
-   "loc": "São Miguel Island"
+   "loc": "São Miguel Island",
+   "mi": 1
   },
   {
    "i": "tp1pd11643047",
@@ -26207,7 +26468,7 @@
    "la": -20.0,
    "mc": "MG",
    "loc": "Madagascar",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd3514244",
@@ -26323,7 +26584,8 @@
    "d": "Portuguese writer",
    "mc": "IN",
    "w": "Fernão Álvares do Oriente",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pb16435188",
@@ -26370,7 +26632,8 @@
    "d": "Pirate and General",
    "mc": "JP",
    "w": "Ohama Kagetaka",
-   "loc": "Shima Province"
+   "loc": "Shima Province",
+   "mi": 1
   },
   {
    "i": "tp1pb28924011",
@@ -26449,7 +26712,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Koide Hidemasa",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pd14864865",
@@ -26512,7 +26776,8 @@
    "d": "African conquistador who was born in the Kingdom of Kongo",
    "mc": "MX",
    "w": "Juan Garrido",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd9077025",
@@ -26576,7 +26841,8 @@
    "d": "Samurai in the service of Tokugawa Ieyasu",
    "mc": "JP",
    "w": "Toda Kazuaki",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb699303",
@@ -26592,7 +26858,8 @@
    "d": "Ming Dynasty phonologist and bibliophile, his most important contribution is in phonology",
    "mc": "CN",
    "w": "Chen Di",
-   "loc": "Fujian"
+   "loc": "Fujian",
+   "mi": 1
   },
   {
    "i": "tp1pd10261145",
@@ -26622,7 +26889,8 @@
    "d": "Spanish explorer",
    "mc": "MX",
    "w": "Melchor Díaz",
-   "loc": "Gran Desierto de Altar"
+   "loc": "Gran Desierto de Altar",
+   "mi": 1
   },
   {
    "i": "tp1pd17068504",
@@ -26672,7 +26940,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Watanabe Moritsuna",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5956060",
@@ -26800,7 +27069,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kinoshita Iesada",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pd99693447",
@@ -26864,7 +27134,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Tokuyama Norihide",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd19666573",
@@ -26911,7 +27182,8 @@
    "d": "Spanish conquistador in Colombia",
    "mc": "CO",
    "w": "Hernán Pérez de Quesada",
-   "loc": "Cabo de la Vela"
+   "loc": "Cabo de la Vela",
+   "mi": 1
   },
   {
    "i": "tp1pb10933606",
@@ -26927,7 +27199,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Ōuchi Sadatsuna",
-   "loc": "Mutsu Province"
+   "loc": "Mutsu Province",
+   "mi": 1
   },
   {
    "i": "tp1pb24578809",
@@ -26944,7 +27217,7 @@
    "mc": "MX",
    "w": "Juan de Zapata y Sandoval",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb25999363",
@@ -27008,7 +27281,7 @@
    "mc": "SH",
    "w": "Fernão Lopes (soldier)",
    "loc": "Saint Helena",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd54388187",
@@ -27090,7 +27363,7 @@
    "mc": "MX",
    "w": "Alfonso de la Mota y Escobar",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd115742960",
@@ -27292,7 +27565,8 @@
    "d": "Devotee of Guruvayurappan",
    "mc": "IN",
    "w": "Poonthanam Nambudiri",
-   "loc": "Kerala"
+   "loc": "Kerala",
+   "mi": 1
   },
   {
    "i": "tp1pb4712253",
@@ -27307,7 +27581,8 @@
    "la": 38.733,
    "d": "Portuguese explorer",
    "w": "Alberto del Canto",
-   "loc": "Terceira Island"
+   "loc": "Terceira Island",
+   "mi": 1
   },
   {
    "i": "tp1pd16120965",
@@ -27369,7 +27644,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Yamana Toyokuni",
-   "loc": "Tajima Province"
+   "loc": "Tajima Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11629368",
@@ -27492,7 +27768,8 @@
    "la": 31.743,
    "d": "Ming dynasty physician, jinshi 1589",
    "mc": "CN",
-   "loc": "Jintan District"
+   "loc": "Jintan District",
+   "mi": 1
   },
   {
    "i": "tp1pb4261631",
@@ -27574,7 +27851,8 @@
    "d": "Portuguese nobleman, soldier (military officer), explorer, fidalgo of the Royal Household",
    "mc": "IN",
    "w": "Garcia de Sá",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pd6700403",
@@ -27592,7 +27870,8 @@
    "d": "Spanish missionary",
    "mc": "US",
    "w": "Luis Cáncer",
-   "loc": "Tampa Bay"
+   "loc": "Tampa Bay",
+   "mi": 1
   },
   {
    "i": "tp1pd3707159",
@@ -27673,7 +27952,7 @@
    "mc": "PE",
    "w": "Pedro de Añazco",
    "loc": "Peru",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd12219176",
@@ -27766,7 +28045,8 @@
    "d": "playwright",
    "mc": "CN",
    "w": "Zang Maoxun",
-   "loc": "Changxing County"
+   "loc": "Changxing County",
+   "mi": 1
   },
   {
    "i": "tp1pd2883189",
@@ -27803,7 +28083,7 @@
    "mc": "JP",
    "w": "Ishikawa Akimitsu",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd10993377",
@@ -28077,7 +28357,8 @@
    "d": "Spanish conquistador",
    "mc": "PE",
    "w": "Garcí Manuel de Carbajal",
-   "loc": "Arequipa Department"
+   "loc": "Arequipa Department",
+   "mi": 1
   },
   {
    "i": "tp1pb6932654",
@@ -28129,7 +28410,8 @@
    "d": "paulista explorer (1553–1634)",
    "mc": "BR",
    "w": "Susana Dias",
-   "loc": "São Vicente Captaincy"
+   "loc": "São Vicente Captaincy",
+   "mi": 1
   },
   {
    "i": "tp1pd39056280",
@@ -28232,7 +28514,7 @@
    "mc": "MX",
    "w": "Juan de Cervantes (bishop)",
    "loc": "Mexico",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd23583926",
@@ -28268,7 +28550,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Andō Kiyosue",
-   "loc": "Dewa Province"
+   "loc": "Dewa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb8512828",
@@ -28318,7 +28601,8 @@
    "d": "Japanese physician",
    "mc": "JP",
    "w": "Yamazaki Nikyū",
-   "loc": "Echizen Province"
+   "loc": "Echizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4336120",
@@ -28365,7 +28649,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Kani Saizō",
-   "loc": "Mino Province"
+   "loc": "Mino Province",
+   "mi": 1
   },
   {
    "i": "tp1pd1291930",
@@ -28496,7 +28781,8 @@
    "d": "captain, merchant and writer born on Santiago, Cape Verde",
    "mc": "CV",
    "w": "André Álvares de Almada",
-   "loc": "Santiago"
+   "loc": "Santiago",
+   "mi": 1
   },
   {
    "i": "tp1pb20605128",
@@ -28511,7 +28797,8 @@
    "la": 34.505,
    "ya": 1,
    "mc": "JP",
-   "loc": "Ise Province"
+   "loc": "Ise Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4757680",
@@ -28527,7 +28814,8 @@
    "d": "Japanese Ninja and member of the main Oda clan of Owari Province during the Sengoku (16th century) and Azuchi-Momoyama periods",
    "mc": "JP",
    "w": "Tsuda Nobuzumi",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6395011",
@@ -28710,7 +28998,8 @@
    "d": "Spanish conquistador",
    "mc": "PA",
    "w": "Jerónimo de Alderete",
-   "loc": "Taboga Island"
+   "loc": "Taboga Island",
+   "mi": 1
   },
   {
    "i": "tp1pd4215814",
@@ -28744,7 +29033,8 @@
    "d": "Mayor of Algiers and caliph of Salah Rais",
    "mc": "DZ",
    "w": "Hasan Corso",
-   "loc": "Regency of Algiers"
+   "loc": "Regency of Algiers",
+   "mi": 1
   },
   {
    "i": "tp1pd3816766",
@@ -28838,7 +29128,8 @@
    "d": "Chinese Ming dynasty official",
    "mc": "CN",
    "w": "He Qiaoyuan",
-   "loc": "Fujian"
+   "loc": "Fujian",
+   "mi": 1
   },
   {
    "i": "tp1pb30241790",
@@ -28870,7 +29161,8 @@
    "d": "writer",
    "mc": "IN",
    "w": "Bhattadeva",
-   "loc": "Barpeta district"
+   "loc": "Barpeta district",
+   "mi": 1
   },
   {
    "i": "tp1pb701468",
@@ -28885,7 +29177,8 @@
    "la": 27.3,
    "d": "Ming dynasty person",
    "mc": "CN",
-   "loc": "Jiangxi"
+   "loc": "Jiangxi",
+   "mi": 1
   },
   {
    "i": "tp1pd11904629",
@@ -29047,7 +29340,8 @@
    "d": "Korean diplomat",
    "mc": "KR",
    "w": "O Yun'gyŏm",
-   "loc": "Gyeonggi Province"
+   "loc": "Gyeonggi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2866685",
@@ -29078,7 +29372,8 @@
    "la": 42.43,
    "d": "Kazakh khan",
    "mc": "UZ",
-   "loc": "Transoxiana"
+   "loc": "Transoxiana",
+   "mi": 1
   },
   {
    "i": "tp1pd5494036",
@@ -29127,7 +29422,8 @@
    "dd": 22,
    "mc": "JP",
    "w": "Itō Suketaka",
-   "loc": "Hyūga Province"
+   "loc": "Hyūga Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4702822",
@@ -29226,7 +29522,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Harada Nobutane",
-   "loc": "Kyushu"
+   "loc": "Kyushu",
+   "mi": 1
   },
   {
    "i": "tp1pd13553235",
@@ -29242,7 +29539,8 @@
    "d": "Chinese philosopher, educator and Confucian scholar (1466-1560)",
    "mc": "CN",
    "w": "Zhan Ruoshui",
-   "loc": "Panyu District"
+   "loc": "Panyu District",
+   "mi": 1
   },
   {
    "i": "tp1pd15921658",
@@ -29321,7 +29619,8 @@
    "d": "Japanese noblewoman, daughter of Takeda Shigen",
    "mc": "JP",
    "w": "Matsuhime",
-   "loc": "Kai Province"
+   "loc": "Kai Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7238612",
@@ -29337,7 +29636,8 @@
    "d": "Hindu king",
    "mc": "BD",
    "w": "Pratapaditya",
-   "loc": "Jashore District"
+   "loc": "Jashore District",
+   "mi": 1
   },
   {
    "i": "tp1pd15089910",
@@ -29434,7 +29734,8 @@
    "d": "Samurai and daimyo of Kawachi province",
    "mc": "JP",
    "w": "Sogō Kazumasa",
-   "loc": "Izumi Province"
+   "loc": "Izumi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb8961259",
@@ -29532,7 +29833,8 @@
    "m": 12,
    "dd": 22,
    "mc": "IN",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pb10566965",
@@ -29564,7 +29866,8 @@
    "d": "Iranian poet",
    "mc": "IR",
    "w": "Naw'i Khabushani",
-   "loc": "Carmania (Satrapy)"
+   "loc": "Carmania (Satrapy)",
+   "mi": 1
   },
   {
    "i": "tp1pb6884227",
@@ -29580,7 +29883,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Miyake Yasunobu",
-   "loc": "Tōtōmi Province"
+   "loc": "Tōtōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6958350",
@@ -29612,7 +29916,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Sakazaki Naomori",
-   "loc": "Bizen Province"
+   "loc": "Bizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pd25539411",
@@ -29742,7 +30047,8 @@
    "d": "Spanish colonial aadministrator",
    "mc": "MX",
    "w": "Gonzalo de Salazar",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd1059165",
@@ -29876,7 +30182,8 @@
    "d": "Bendahara of the royal Court of Johor Sultanate",
    "mc": "MY",
    "w": "Tun Sri Lanang",
-   "loc": "Johor"
+   "loc": "Johor",
+   "mi": 1
   },
   {
    "i": "tp1pd5032506",
@@ -29942,7 +30249,7 @@
    "mc": "GT",
    "w": "Francisco de Montejo the Younger",
    "loc": "Guatemala",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb4844450",
@@ -29960,7 +30267,8 @@
    "d": "Imperial concubine of Ming dynasty (1565-1611)",
    "mc": "CN",
    "w": "Empress Xiaojing (Wanli)",
-   "loc": "Hebei"
+   "loc": "Hebei",
+   "mi": 1
   },
   {
    "i": "tp1pb923033",
@@ -29979,7 +30287,7 @@
    "mc": "JP",
    "w": "Takatsukasa Nobufusa",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb4777086",
@@ -30105,7 +30413,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kagawa Chikakazu",
-   "loc": "Tosa Province"
+   "loc": "Tosa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb42727895",
@@ -30121,7 +30430,8 @@
    "d": "emir of Mecca",
    "mc": "SA",
    "w": "Idris ibn Hasan",
-   "loc": "Hejaz"
+   "loc": "Hejaz",
+   "mi": 1
   },
   {
    "i": "tp1pb893316",
@@ -30153,7 +30463,8 @@
    "d": "Ottoman statesman from Bosnia",
    "mc": "EG",
    "w": "Mahmud Pasha (governor)",
-   "loc": "Egypt eyalet"
+   "loc": "Egypt eyalet",
+   "mi": 1
   },
   {
    "i": "tp1pd3592383",
@@ -30187,7 +30498,8 @@
    "d": "Iranian dignitary of Turkoman origin",
    "mc": "AZ",
    "w": "Abdollah Khan Ustajlu",
-   "loc": "Shirvan"
+   "loc": "Shirvan",
+   "mi": 1
   },
   {
    "i": "tp1pb10791131",
@@ -30203,7 +30515,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Matsudaira Yasushige",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3128071",
@@ -30219,7 +30532,8 @@
    "d": "Japanese painter (1568-1593)",
    "mc": "JP",
    "w": "Hasegawa Kyūzō",
-   "loc": "Noto Province"
+   "loc": "Noto Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3769401",
@@ -30234,7 +30548,8 @@
    "la": 33.161,
    "d": "Christian samurai of the Sengoku period, member of Tenshō embassy",
    "mc": "JP",
-   "loc": "Hizen Province"
+   "loc": "Hizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6077821",
@@ -30267,7 +30582,7 @@
    "mc": "JP",
    "w": "Akaike Nagatō",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd15545218",
@@ -30301,7 +30616,8 @@
    "d": "De facto Daimyo of Imagawa clan (Sengoku Period)",
    "mc": "JP",
    "w": "Jukei-ni",
-   "loc": "Suruga Province"
+   "loc": "Suruga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd4818797",
@@ -30334,7 +30650,8 @@
    "la": 35.122,
    "d": "daimyo of the Azuchi-Momoyama period",
    "mc": "JP",
-   "loc": "Owari Province"
+   "loc": "Owari Province",
+   "mi": 1
   },
   {
    "i": "tp1pb23685188",
@@ -30381,7 +30698,8 @@
    "la": 30.355,
    "d": "Ming dynasty politician and governor, died 1625",
    "mc": "CN",
-   "loc": "Jiangxia District"
+   "loc": "Jiangxia District",
+   "mi": 1
   },
   {
    "i": "tp1pb911880",
@@ -30431,7 +30749,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Irobe Katsunaga",
-   "loc": "Niigata Prefecture"
+   "loc": "Niigata Prefecture",
+   "mi": 1
   },
   {
    "i": "tp1pd5953642",
@@ -30593,7 +30912,8 @@
    "d": "Chinese painter (1570-1633)",
    "mc": "CN",
    "w": "Zhao Zuo",
-   "loc": "Songjiang"
+   "loc": "Songjiang",
+   "mi": 1
   },
   {
    "i": "tp1pb4023278",
@@ -30689,7 +31009,8 @@
    "d": "Chinese poet (1570-1624)",
    "mc": "CN",
    "w": "Yuan Zhongdao",
-   "loc": "Hubei"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pb98399069",
@@ -30721,7 +31042,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Li Panlong",
-   "loc": "Licheng District"
+   "loc": "Licheng District",
+   "mi": 1
   },
   {
    "i": "tp1pd12187052",
@@ -30784,7 +31106,8 @@
    "la": 32.8,
    "d": "16th century Chinese cartographer",
    "mc": "CN",
-   "loc": "Ming dynasty"
+   "loc": "Ming dynasty",
+   "mi": 1
   },
   {
    "i": "tp1pb1963394",
@@ -30820,7 +31143,8 @@
    "d": "Japanese samurai of the Sengoku period, who served the Oda clan",
    "mc": "JP",
    "w": "Oda Nobuharu",
-   "loc": "Ōmi Province"
+   "loc": "Ōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pd7402767",
@@ -30869,7 +31193,8 @@
    "d": "Korean Catholic layman, Japanese Martyr (1571-1624)",
    "mc": "KR",
    "w": "Caius of Korea",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd11059284",
@@ -30886,7 +31211,7 @@
    "mc": "IN",
    "w": "Melchior Nunes Barreto",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd113623975",
@@ -30950,7 +31275,8 @@
    "d": "Spanish conquistador",
    "mc": "MX",
    "w": "Francisco de Aguilar (conquistador)",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd85976936",
@@ -31353,7 +31679,8 @@
    "d": "Korean general (1573-1654)",
    "mc": "KR",
    "w": "An Pangjun",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pd6100611",
@@ -31386,7 +31713,8 @@
    "la": 24.447,
    "d": "Ming dynasty scholar (1574-1640)",
    "mc": "CN",
-   "loc": "Longhai District"
+   "loc": "Longhai District",
+   "mi": 1
   },
   {
    "i": "tp1pb15918220",
@@ -31402,23 +31730,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Zhong Xing",
-   "loc": "Hubei"
-  },
-  {
-   "i": "tp1pb6215492",
-   "l": "Birth of Johan van Dorth",
-   "y": 1574,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q6215492",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -38.493,
-   "la": -12.983,
-   "d": "Dutch noble",
-   "mc": "BR",
-   "w": "Johan van Dorth",
-   "loc": "Salvador"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pb7982258",
@@ -31552,7 +31865,8 @@
    "d": "Daimo who was vice-commander of the shogunate forces during the Shimabara Rebellion",
    "mc": "JP",
    "w": "Toda Ujikane",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb4149026",
@@ -31598,7 +31912,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Akita Sanesue",
-   "loc": "Dewa Province"
+   "loc": "Dewa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd20563534",
@@ -31665,7 +31980,8 @@
    "d": "Archbishop of Goa",
    "mc": "IN",
    "w": "Gaspar Jorge de Leão Pereira",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pb4177941",
@@ -31716,7 +32032,8 @@
    "la": 48.78,
    "mc": "MN",
    "w": "Sholoi Khan",
-   "loc": "Khentii Mountains"
+   "loc": "Khentii Mountains",
+   "mi": 1
   },
   {
    "i": "tp1pb2467875",
@@ -31902,7 +32219,8 @@
    "d": "Chinese Neo-Confucian scholar (1579–1645)",
    "mc": "CN",
    "w": "Liu Zongzhou",
-   "loc": "Shanyin County"
+   "loc": "Shanyin County",
+   "mi": 1
   },
   {
    "i": "tp1pb11138276",
@@ -31918,7 +32236,8 @@
    "d": "Chinese writer",
    "mc": "CN",
    "w": "Shen Defu",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb22912016",
@@ -31997,7 +32316,8 @@
    "d": "Iranian calligrapher",
    "mc": "IR",
    "w": "Ahmad Mashhadi",
-   "loc": "Mazandaran Province"
+   "loc": "Mazandaran Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2828930",
@@ -32033,7 +32353,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Aoyama Tadatoshi",
-   "loc": "Tōtōmi Province"
+   "loc": "Tōtōmi Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5359433",
@@ -32087,7 +32408,8 @@
    "d": "daimyo of the Sengoku period",
    "mc": "JP",
    "w": "Satomi Yoshihiro",
-   "loc": "Kazusa Province"
+   "loc": "Kazusa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd5546700",
@@ -32202,7 +32524,7 @@
    "mc": "IN",
    "w": "Raghunatha Bhatta Goswami",
    "loc": "India",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb850601",
@@ -32220,7 +32542,8 @@
    "d": "Court noble of Japan during the Sengoku Period (1579-1629)",
    "mc": "JP",
    "w": "Prince Hachijō Toshihito",
-   "loc": "Yamashiro Province"
+   "loc": "Yamashiro Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5363423",
@@ -32238,7 +32561,8 @@
    "d": "Ming dynasty general (1579-1629)",
    "mc": "CN",
    "w": "Mao Wenlong",
-   "loc": "Shangcheng District"
+   "loc": "Shangcheng District",
+   "mi": 1
   },
   {
    "i": "tp1pd23580676",
@@ -32396,7 +32720,7 @@
    "mc": "LB",
    "w": "Victor Scialac",
    "loc": "Lebanon",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb8254555",
@@ -32529,7 +32853,8 @@
    "d": "samurai",
    "mc": "JP",
    "w": "Fuwa Mitsuharu",
-   "loc": "Echizen Province"
+   "loc": "Echizen Province",
+   "mi": 1
   },
   {
    "i": "tp1pb5959085",
@@ -32627,7 +32952,8 @@
    "d": "Ming dynasty politician",
    "mc": "CN",
    "w": "Sun Yuanhua",
-   "loc": "Jiading"
+   "loc": "Jiading",
+   "mi": 1
   },
   {
    "i": "tp1pb11120493",
@@ -32676,7 +33002,7 @@
    "mc": "JP",
    "w": "Jacobo Kyushei Tomonaga",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb5858032",
@@ -32791,7 +33117,7 @@
    "mc": "MA",
    "w": "Thomas of Jesus",
    "loc": "Morocco",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pd4757680",
@@ -32916,7 +33242,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kuchiba Michiyoshi",
-   "loc": "Ochi district"
+   "loc": "Ochi district",
+   "mi": 1
   },
   {
    "i": "tp1pd12810590",
@@ -32933,7 +33260,8 @@
    "dd": 23,
    "d": "Ottoman poet and bibliographer",
    "w": "Latifî",
-   "loc": "Red Sea"
+   "loc": "Red Sea",
+   "mi": 1
   },
   {
    "i": "tp1pb6788072",
@@ -32949,7 +33277,8 @@
    "d": "[松平忠明] daimyo of the early Edo period",
    "mc": "JP",
    "w": "Matsudaira Tadaaki",
-   "loc": "Mikawa Province"
+   "loc": "Mikawa Province",
+   "mi": 1
   },
   {
    "i": "tp1pd11547719",
@@ -33047,7 +33376,8 @@
    "m": 8,
    "dd": 29,
    "w": "Stephanus Parmenius",
-   "loc": "Atlantic Ocean"
+   "loc": "Atlantic Ocean",
+   "mi": 1
   },
   {
    "i": "tp1pd6123039",
@@ -33243,7 +33573,7 @@
    "d": "one of 26 Martyrs of Japan",
    "mc": "JP",
    "loc": "Japan",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb24589873",
@@ -33275,7 +33605,8 @@
    "d": "Samurai of the clan of Tokugawa",
    "mc": "JP",
    "w": "Tozawa Masamori",
-   "loc": "Dewa Province"
+   "loc": "Dewa Province",
+   "mi": 1
   },
   {
    "i": "tp1pb544605",
@@ -33324,7 +33655,7 @@
    "mc": "EG",
    "w": "Hayyim ben Abraham ha-Kohen",
    "loc": "Egypt",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb6934061",
@@ -33340,7 +33671,8 @@
    "d": "astronomer",
    "mc": "IN",
    "w": "Mulla Mahmud Jaunpuri",
-   "loc": "Jaunpur district"
+   "loc": "Jaunpur district",
+   "mi": 1
   },
   {
    "i": "tp1pb835818",
@@ -33523,7 +33855,8 @@
    "d": "Ming dynasty person",
    "mc": "CN",
    "w": "Tan Yuanchun",
-   "loc": "Hubei"
+   "loc": "Hubei",
+   "mi": 1
   },
   {
    "i": "tp1pb16703038",
@@ -33571,7 +33904,8 @@
    "d": "Chinese tailor, merchant and fugitive",
    "mc": "CN",
    "w": "Yan Siqi",
-   "loc": "Haicang District"
+   "loc": "Haicang District",
+   "mi": 1
   },
   {
    "i": "tp1pd5795069",
@@ -33639,7 +33973,8 @@
    "d": "timurid Princess",
    "mc": "IN",
    "w": "Sultan-un-Nissa Begum",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pb30527926",
@@ -33657,7 +33992,8 @@
    "d": "Sanshikan of Ryukyu",
    "mc": "JP",
    "w": "Tomigusuku Seiryō",
-   "loc": "Ryukyu Kingdom"
+   "loc": "Ryukyu Kingdom",
+   "mi": 1
   },
   {
    "i": "tp1pb623637",
@@ -33675,7 +34011,8 @@
    "d": "Korean politician (1586-1647)",
    "mc": "KR",
    "w": "Ch'oe Myŏnggil",
-   "loc": "Joseon"
+   "loc": "Joseon",
+   "mi": 1
   },
   {
    "i": "tp1pb15908098",
@@ -33723,7 +34060,8 @@
    "d": "Daimyo who ruled the Uruido Domain, Koga Domain and Yodo Domains",
    "mc": "JP",
    "w": "Nagai Naomasa",
-   "loc": "Suruga Province"
+   "loc": "Suruga Province",
+   "mi": 1
   },
   {
    "i": "tp1pd35585711",
@@ -33773,7 +34111,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Sogō Masayasu",
-   "loc": "Bungo Province"
+   "loc": "Bungo Province",
+   "mi": 1
   },
   {
    "i": "tp1pb11092923",
@@ -33917,7 +34256,8 @@
    "dd": 15,
    "d": "Viceroy of Portuguese India",
    "mc": "IN",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pd3200346",
@@ -34183,7 +34523,8 @@
    "d": "16th-century Sindhi poet Saint",
    "mc": "PK",
    "w": "Makhdoom Lutufullah",
-   "loc": "Sindh"
+   "loc": "Sindh",
+   "mi": 1
   },
   {
    "i": "tp1pd5698638",
@@ -34325,7 +34666,8 @@
    "d": "Mexican archbishop (1590-1665)",
    "mc": "MX",
    "w": "Juan Alonso de Cuevas y Dávalos",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pb15909216",
@@ -34491,7 +34833,8 @@
    "d": "17th-century Korean Christian former lady-in-waiting",
    "mc": "KP",
    "w": "Julia Ota",
-   "loc": "Korea"
+   "loc": "Korea",
+   "mi": 1
   },
   {
    "i": "tp1pd11522385",
@@ -34507,7 +34850,8 @@
    "d": "Korean military leader (?–1592)",
    "mc": "KR",
    "w": "Yi Kak",
-   "loc": "Imjin River"
+   "loc": "Imjin River",
+   "mi": 1
   },
   {
    "i": "tp1pd15254003",
@@ -34538,7 +34882,8 @@
    "la": 24.811,
    "d": "Spanish diplomat and academic",
    "w": "Juan Cobo",
-   "loc": "Taiwan Strait"
+   "loc": "Taiwan Strait",
+   "mi": 1
   },
   {
    "i": "tp1pd5362066",
@@ -34605,7 +34950,8 @@
    "dd": 18,
    "mc": "JP",
    "w": "Shishido Takaie",
-   "loc": "Aki Province"
+   "loc": "Aki Province",
+   "mi": 1
   },
   {
    "i": "tp1pd2866681",
@@ -34711,7 +35057,8 @@
    "d": "ruler of Kashmir",
    "mc": "IN",
    "w": "Yousuf Shah Chak",
-   "loc": "Bihar"
+   "loc": "Bihar",
+   "mi": 1
   },
   {
    "i": "tp1pd16556963",
@@ -34794,7 +35141,8 @@
    "d": "primary Consort of Hong Taiji",
    "mc": "CN",
    "w": "Consort Yuan (Hong Taiji)",
-   "loc": "Manchuria"
+   "loc": "Manchuria",
+   "mi": 1
   },
   {
    "i": "tp1pb8250244",
@@ -34842,7 +35190,8 @@
    "d": "Japanese samurai",
    "mc": "JP",
    "w": "Kōsokabe Chikayasu",
-   "loc": "Nagato Province"
+   "loc": "Nagato Province",
+   "mi": 1
   },
   {
    "i": "tp1pd22935668",
@@ -34977,7 +35326,8 @@
    "la": 30.267,
    "d": "Qing dynasty person",
    "mc": "CN",
-   "loc": "Zhejiang"
+   "loc": "Zhejiang",
+   "mi": 1
   },
   {
    "i": "tp1pb16052580",
@@ -35007,7 +35357,8 @@
    "d": "Mexican priest",
    "mc": "MX",
    "w": "Miguel Sánchez (priest)",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd4207778",
@@ -35060,7 +35411,7 @@
    "mc": "LB",
    "w": "George Beseb'ely",
    "loc": "Lebanon",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp1pb12442024",
@@ -35092,7 +35443,8 @@
    "d": "Ethiopian priest and lexicographer",
    "mc": "ET",
    "w": "Abba Gorgoryos",
-   "loc": "Amhara Province"
+   "loc": "Amhara Province",
+   "mi": 1
   },
   {
    "i": "tp1pb3343380",
@@ -35139,7 +35491,8 @@
    "d": "Spanish missionary",
    "mc": "MX",
    "w": "Juan de Córdova",
-   "loc": "Oaxaca"
+   "loc": "Oaxaca",
+   "mi": 1
   },
   {
    "i": "tp1pd3810905",
@@ -35239,7 +35592,8 @@
    "d": "architect and military engineering (died 1596)",
    "mc": "IN",
    "w": "Giovanni Battista Cairati",
-   "loc": "Goa"
+   "loc": "Goa",
+   "mi": 1
   },
   {
    "i": "tp1pd3027459",
@@ -35254,7 +35608,8 @@
    "la": 19.433,
    "d": "Spanish explorer",
    "mc": "MX",
-   "loc": "New Spain"
+   "loc": "New Spain",
+   "mi": 1
   },
   {
    "i": "tp1pd6553598",
@@ -35305,7 +35660,8 @@
    "d": "Spanish Roman Catholic bishop",
    "mc": "MX",
    "w": "Alfonso Guerra (bishop)",
-   "loc": "Michoacán"
+   "loc": "Michoacán",
+   "mi": 1
   },
   {
    "i": "tp1pd96050999",
@@ -35354,7 +35710,8 @@
    "d": "Chinese poet",
    "mc": "CN",
    "w": "Wang Wei (Gējì)",
-   "loc": "Jiangdu District"
+   "loc": "Jiangdu District",
+   "mi": 1
   },
   {
    "i": "tp1pb3570960",
@@ -35600,7 +35957,8 @@
    "dd": 8,
    "mc": "CN",
    "w": "Poshan Haiming",
-   "loc": "Dazhu County"
+   "loc": "Dazhu County",
+   "mi": 1
   },
   {
    "i": "tp1pb11571491",
@@ -35669,7 +36027,8 @@
    "d": "shahzadi of Mughal Empire",
    "mc": "IN",
    "w": "Luzzat-un-Nissa Begum",
-   "loc": "Kashmir"
+   "loc": "Kashmir",
+   "mi": 1
   },
   {
    "i": "tp1pd4734593",
@@ -35767,7 +36126,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Akita Toshisue",
-   "loc": "Yamashiro Province"
+   "loc": "Yamashiro Province",
+   "mi": 1
   },
   {
    "i": "tp1pd10844783",
@@ -35814,7 +36174,8 @@
    "la": 39.775,
    "d": "Khanate of Bukhara statesman, general, and patron of the arts (1534-1598)",
    "mc": "UZ",
-   "loc": "Khanate of Bukhara"
+   "loc": "Khanate of Bukhara",
+   "mi": 1
   },
   {
    "i": "tp1pd4062851",
@@ -35963,7 +36324,8 @@
    "lo": -28.703,
    "la": 38.577,
    "d": "Portuguese Jesuit missionary, 1603?-1666",
-   "loc": "Faial Island"
+   "loc": "Faial Island",
+   "mi": 1
   },
   {
    "i": "tp1pb4024380",
@@ -36011,7 +36373,8 @@
    "d": "Japanese swordsman",
    "mc": "JP",
    "w": "Araki Mataemon",
-   "loc": "Iga Province"
+   "loc": "Iga Province",
+   "mi": 1
   },
   {
    "i": "tp1pb7961364",
@@ -36027,7 +36390,8 @@
    "d": "Ethiopian philosopher",
    "mc": "ET",
    "w": "Walda Heywat",
-   "loc": "Ethiopian Empire"
+   "loc": "Ethiopian Empire",
+   "mi": 1
   },
   {
    "i": "tp1pd168596",
@@ -36094,7 +36458,8 @@
    "d": "daimyo",
    "mc": "JP",
    "w": "Miyabe Keijun",
-   "loc": "Inaba Province"
+   "loc": "Inaba Province",
+   "mi": 1
   },
   {
    "i": "tp1pb6749450",

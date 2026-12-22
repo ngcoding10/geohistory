@@ -668,7 +668,8 @@
    "d": "Maryland colonist",
    "mc": "GB",
    "w": "Margaret Brent",
-   "loc": "Gloucestershire"
+   "loc": "Gloucestershire",
+   "mi": 1
   },
   {
    "i": "tp2pb7171687",
@@ -921,7 +922,7 @@
    "mc": "MT",
    "w": "Martín Garzés",
    "loc": "Malta",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd437917",
@@ -1421,7 +1422,8 @@
    "d": "Duke of Cieszyn",
    "mc": "CZ",
    "w": "Frederick William, Duke of Cieszyn",
-   "loc": "Duchy of Teschen"
+   "loc": "Duchy of Teschen",
+   "mi": 1
   },
   {
    "i": "tp2pb441714",
@@ -2192,7 +2194,8 @@
    "d": "explorer for Spain from Kefalonia, Ionian Islands",
    "mc": "GR",
    "w": "Juan de Fuca",
-   "loc": "Cephalonia"
+   "loc": "Cephalonia",
+   "mi": 1
   },
   {
    "i": "tp2pd1066570",
@@ -2645,7 +2648,8 @@
    "d": "British writer",
    "mc": "GB",
    "w": "Richard Hathwaye",
-   "loc": "Kingdom of England"
+   "loc": "Kingdom of England",
+   "mi": 1
   },
   {
    "i": "tp2pd88733",
@@ -3996,7 +4000,8 @@
    "d": "Scottish nobleman (1537-1604)",
    "mc": "GB",
    "w": "John Hamilton, 1st Marquess of Hamilton",
-   "loc": "Isle of Arran"
+   "loc": "Isle of Arran",
+   "mi": 1
   },
   {
    "i": "tp2pb1334778",
@@ -4104,8 +4109,7 @@
    "d": "Governor of the Habsburg Netherlands (1517-1604)",
    "mc": "LU",
    "w": "Peter Ernst I von Mansfeld-Vorderort",
-   "loc": "Luxembourg",
-   "ap": 1
+   "loc": "Luxembourg"
   },
   {
    "i": "tp2pd77472",
@@ -4625,8 +4629,7 @@
    "d": "Monegasque noble (1562-1604)",
    "mc": "FR",
    "w": "Ercole, Lord of Monaco",
-   "loc": "Monaco",
-   "ap": 1
+   "loc": "Monaco"
   },
   {
    "i": "tp2pb145030",
@@ -4658,7 +4661,8 @@
    "d": "Flemish painter (1605–1660)",
    "mc": "BE",
    "w": "Joos van Craesbeeck",
-   "loc": "Neerlinter"
+   "loc": "Neerlinter",
+   "mi": 1
   },
   {
    "i": "tp2pb2620447",
@@ -4701,12 +4705,13 @@
    "src": "https://www.wikidata.org/wiki/Q588880",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 13.817,
-   "la": 50.633,
+   "lo": 18.796,
+   "la": 49.225,
    "d": "(1605–1667) Hungarian military commander",
-   "mc": "CZ",
+   "mc": "SK",
    "w": "Ferenc Wesselényi",
-   "loc": "Teplice"
+   "loc": "Teplička nad Váhom",
+   "ap": 1
   },
   {
    "i": "tp2pb711770",
@@ -5111,7 +5116,8 @@
    "d": "English peer (1605–1675)",
    "mc": "GB",
    "w": "Cecil Calvert, 2nd Baron Baltimore",
-   "loc": "Kent"
+   "loc": "Kent",
+   "mi": 1
   },
   {
    "i": "tp2pd73366",
@@ -5288,7 +5294,8 @@
    "d": "English noble (1558-1605)",
    "mc": "GB",
    "w": "George Clifford, 3rd Earl of Cumberland",
-   "loc": "Middlesex"
+   "loc": "Middlesex",
+   "mi": 1
   },
   {
    "i": "tp2pd68238",
@@ -5360,7 +5367,8 @@
    "d": "English conspirator (died 1605)",
    "mc": "GB",
    "w": "Robert Catesby",
-   "loc": "Staffordshire"
+   "loc": "Staffordshire",
+   "mi": 1
   },
   {
    "i": "tp2pd527486",
@@ -6270,7 +6278,8 @@
    "d": "English baronet, traveller, artist and historian (1606–1682)",
    "mc": "GB",
    "w": "Sir Thomas Herbert, 1st Baronet",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd980560",
@@ -6358,7 +6367,8 @@
    "d": "French writer and mathematician",
    "mc": "FR",
    "w": "Antoine Gombaud",
-   "loc": "Poitou"
+   "loc": "Poitou",
+   "mi": 1
   },
   {
    "i": "tp2pd1685890",
@@ -6390,7 +6400,8 @@
    "d": "English writer",
    "mc": "GB",
    "w": "Henry Chettle",
-   "loc": "Kingdom of England"
+   "loc": "Kingdom of England",
+   "mi": 1
   },
   {
    "i": "tp2pd266017",
@@ -6552,7 +6563,8 @@
    "d": "Dutch explorer",
    "mc": "ES",
    "w": "Jacob van Heemskerck",
-   "loc": "Bay of Gibraltar"
+   "loc": "Bay of Gibraltar",
+   "mi": 1
   },
   {
    "i": "tp2pd5342682",
@@ -7492,7 +7504,8 @@
    "d": "English diplomat and politician (1608-1666)",
    "mc": "GB",
    "w": "Sir Richard Fanshawe, 1st Baronet",
-   "loc": "Hertfordshire"
+   "loc": "Hertfordshire",
+   "mi": 1
   },
   {
    "i": "tp2pd432727",
@@ -7994,7 +8007,8 @@
    "d": "Danish diplomat (1609-1666)",
    "mc": "EE",
    "w": "Hannibal Sehested (governor)",
-   "loc": "Saaremaa"
+   "loc": "Saaremaa",
+   "mi": 1
   },
   {
    "i": "tp2pb624802",
@@ -8027,7 +8041,7 @@
    "mc": "CY",
    "w": "Murat Reis the Elder",
    "loc": "Cyprus",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd5362982",
@@ -8183,7 +8197,8 @@
    "d": "Scottish soldier, statesman, diplomat, judge, spy and philosopher",
    "mc": "GB",
    "w": "Robert Moray",
-   "loc": "Perthshire"
+   "loc": "Perthshire",
+   "mi": 1
   },
   {
    "i": "tp2pd333372",
@@ -8417,7 +8432,8 @@
    "d": "English soldier",
    "mc": "GB",
    "w": "Francis Vere",
-   "loc": "Essex"
+   "loc": "Essex",
+   "mi": 1
   },
   {
    "i": "tp2pb1345289",
@@ -8579,7 +8595,8 @@
    "d": "Duke of Nevers and Rethel (1609-1631)",
    "mc": "FR",
    "w": "Charles II Gonzaga of Nevers",
-   "loc": "Kingdom of France"
+   "loc": "Kingdom of France",
+   "mi": 1
   },
   {
    "i": "tp2pb258501",
@@ -10019,7 +10036,8 @@
    "d": "English astrologer, occultist and herbalist",
    "mc": "GB",
    "w": "Simon Forman",
-   "loc": "River Thames"
+   "loc": "River Thames",
+   "mi": 1
   },
   {
    "i": "tp2pd75562",
@@ -10456,7 +10474,8 @@
    "d": "Scottish noble and admiral (1612-1655)",
    "mc": "GB",
    "w": "James Stewart, 1st Duke of Richmond",
-   "loc": "Scotland"
+   "loc": "Scotland",
+   "mi": 1
   },
   {
    "i": "tp2pd170394",
@@ -10582,7 +10601,8 @@
    "d": "English noble (1561-1612)",
    "mc": "GB",
    "w": "Edward Seymour, Lord Beauchamp",
-   "loc": "Wiltshire"
+   "loc": "Wiltshire",
+   "mi": 1
   },
   {
    "i": "tp2pd71172",
@@ -10924,7 +10944,8 @@
    "d": "English courtier, Queens godson and author",
    "mc": "GB",
    "w": "John Harington (writer)",
-   "loc": "Somerset"
+   "loc": "Somerset",
+   "mi": 1
   },
   {
    "i": "tp2pb561662",
@@ -11755,7 +11776,8 @@
    "d": "Haseki Sultan of Sultan Murad IV of the Ottoman Empire",
    "mc": "GR",
    "w": "Ayşe Sultan (Haseki of Murad IV)",
-   "loc": "Cephalonia"
+   "loc": "Cephalonia",
+   "mi": 1
   },
   {
    "i": "tp2pb445879",
@@ -11988,7 +12010,7 @@
    "mc": "FI",
    "w": "Ebba Stenbock",
    "loc": "Finland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd984253",
@@ -12701,7 +12723,8 @@
    "la": 37.833,
    "d": "Ecumenical Patriarch of Constantinople",
    "w": "Dionysius III of Constantinople",
-   "loc": "Andros"
+   "loc": "Andros",
+   "mi": 1
   },
   {
    "i": "tp2pb704384",
@@ -14025,7 +14048,8 @@
    "d": "English botanist, herbalist, physician, and astrologer (1616-1654)",
    "mc": "GB",
    "w": "Nicholas Culpeper",
-   "loc": "Surrey"
+   "loc": "Surrey",
+   "mi": 1
   },
   {
    "i": "tp2pb365909",
@@ -15165,7 +15189,8 @@
    "d": "Grand Master of the Knights Hospitaller",
    "mc": "FR",
    "w": "Adrien de Wignacourt",
-   "loc": "Kingdom of France"
+   "loc": "Kingdom of France",
+   "mi": 1
   },
   {
    "i": "tp2pb730067",
@@ -16594,14 +16619,14 @@
    "src": "https://www.wikidata.org/wiki/Q67777",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 12.5,
-   "la": 48.0,
+   "lo": 11.97,
+   "la": 51.483,
    "m": 10,
    "dd": 10,
    "d": "German princess (1619–1680)",
    "mc": "DE",
    "w": "Princess Elisabeth Sophie of Saxe-Altenburg",
-   "loc": "Bavarian"
+   "loc": "Halle (Saale)"
   },
   {
    "i": "tp2pd954735",
@@ -17597,7 +17622,8 @@
    "d": "Welsh philosopher",
    "mc": "GB",
    "w": "Thomas Vaughan (philosopher)",
-   "loc": "Brecknockshire"
+   "loc": "Brecknockshire",
+   "mi": 1
   },
   {
    "i": "tp2pb545363",
@@ -18007,7 +18033,8 @@
    "d": "Dutch painter (1622-1668)",
    "mc": "NL",
    "w": "Quirijn van Brekelenkam",
-   "loc": "South Holland"
+   "loc": "South Holland",
+   "mi": 1
   },
   {
    "i": "tp2pb330210",
@@ -18716,7 +18743,8 @@
    "dd": 14,
    "d": "Grand Master of the Knights Hospitaller",
    "mc": "MT",
-   "w": "Alof de Wignacourt"
+   "w": "Alof de Wignacourt",
+   "mi": 1
   },
   {
    "i": "tp2pd368993",
@@ -18965,7 +18993,7 @@
    "mc": "PT",
    "w": "Bartolomeu Português",
    "loc": "Portugal",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pb60215",
@@ -20389,7 +20417,8 @@
    "d": "Scottish noble",
    "mc": "GB",
    "w": "Esmé Stewart, 3rd Duke of Lennox",
-   "loc": "Northamptonshire"
+   "loc": "Northamptonshire",
+   "mi": 1
   },
   {
    "i": "tp2pd704178",
@@ -20479,7 +20508,8 @@
    "d": "French Jesuit priest (1624-1709)",
    "mc": "FR",
    "w": "François de la Chaise",
-   "loc": "Forez"
+   "loc": "Forez",
+   "mi": 1
   },
   {
    "i": "tp2pd5401202",
@@ -20920,7 +20950,8 @@
    "d": "British academic, diplomat and spy",
    "mc": "GB",
    "w": "Samuel Morland",
-   "loc": "Berkshire"
+   "loc": "Berkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd262257",
@@ -21714,7 +21745,8 @@
    "d": "early American colonist of English descent",
    "mc": "GB",
    "w": "Daniel Denton",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd676541",
@@ -22429,7 +22461,8 @@
    "d": "German noble and military commander (c.1580-1626)",
    "mc": "BA",
    "w": "Ernst von Mansfeld",
-   "loc": "Bosnia"
+   "loc": "Bosnia",
+   "mi": 1
   },
   {
    "i": "tp2pd69449",
@@ -23177,7 +23210,8 @@
    "d": "Dutch admiral in the Polish navy (1572-1627)",
    "mc": "PL",
    "w": "Arend Dickmann",
-   "loc": "Gdańsk Bay"
+   "loc": "Gdańsk Bay",
+   "mi": 1
   },
   {
    "i": "tp2pd457553",
@@ -23993,7 +24027,7 @@
    "mc": "PL",
    "w": "Muazzez Sultan",
    "loc": "Poland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pb1352012",
@@ -24109,7 +24143,8 @@
    "d": "eldest son of Frederick V, the Winter King, and his wife, Elizabeth Stuart, daughter of King James I of England",
    "mc": "NL",
    "w": "Frederick Henry, Hereditary Prince of the Palatinate",
-   "loc": "North Holland"
+   "loc": "North Holland",
+   "mi": 1
   },
   {
    "i": "tp2pd2076749",
@@ -24431,7 +24466,8 @@
    "dd": 18,
    "d": "Dutch admiral (1578-1629)",
    "w": "Piet Pieterszoon Hein",
-   "loc": "English Channel"
+   "loc": "English Channel",
+   "mi": 1
   },
   {
    "i": "tp2pd264593",
@@ -25777,7 +25813,8 @@
    "d": "American puritan minister (1631-1705)",
    "mc": "GB",
    "w": "Michael Wigglesworth",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pb695352",
@@ -27600,7 +27637,8 @@
    "d": "English politician (1633-1695)",
    "mc": "GB",
    "w": "George Savile, 1st Marquess of Halifax",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd1374720",
@@ -28239,7 +28277,8 @@
    "d": "English writer 1575?-1634",
    "mc": "GB",
    "w": "John Marston (playwright)",
-   "loc": "Hampshire"
+   "loc": "Hampshire",
+   "mi": 1
   },
   {
    "i": "tp2pd571155",
@@ -28810,7 +28849,8 @@
    "d": "American woman captured by Native Americans during King Philip's War",
    "mc": "GB",
    "w": "Mary Rowlandson",
-   "loc": "Somerset"
+   "loc": "Somerset",
+   "mi": 1
   },
   {
    "i": "tp2pb568943",
@@ -29081,7 +29121,8 @@
    "d": "Scottish general, diplomat and writer",
    "mc": "GB",
    "w": "Patrick Gordon",
-   "loc": "Aberdeenshire"
+   "loc": "Aberdeenshire",
+   "mi": 1
   },
   {
    "i": "tp2pd33619",
@@ -29493,7 +29534,8 @@
    "d": "English ornithologist and ichthyologist",
    "mc": "GB",
    "w": "Francis Willughby",
-   "loc": "Warwickshire"
+   "loc": "Warwickshire",
+   "mi": 1
   },
   {
    "i": "tp2pd2986611",
@@ -29510,7 +29552,8 @@
    "d": "Prince of Wallachia",
    "mc": "RO",
    "w": "Gabriel Movilă",
-   "loc": "Transylvania"
+   "loc": "Transylvania",
+   "mi": 1
   },
   {
    "i": "tp2pd92388",
@@ -29974,7 +30017,8 @@
    "d": "British orientalist (1636-1703)",
    "mc": "GB",
    "w": "Thomas Hyde",
-   "loc": "Shropshire"
+   "loc": "Shropshire",
+   "mi": 1
   },
   {
    "i": "tp2pb63484",
@@ -30326,7 +30370,8 @@
    "d": "Mistress of Louis XIV of France",
    "mc": "FR",
    "w": "Claude de Vin, Mademoiselle des Œillets",
-   "loc": "Provence"
+   "loc": "Provence",
+   "mi": 1
   },
   {
    "i": "tp2pb741104",
@@ -31422,7 +31467,7 @@
    "mc": "CH",
    "w": "Carlo Fontana",
    "loc": "Switzerland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd819606",
@@ -32267,7 +32312,8 @@
    "d": "English naturalist and physician (1639–1712)",
    "mc": "GB",
    "w": "Martin Lister",
-   "loc": "Buckinghamshire"
+   "loc": "Buckinghamshire",
+   "mi": 1
   },
   {
    "i": "tp2pb91839",
@@ -32337,7 +32383,8 @@
    "d": "Patriarch of Alexandria",
    "mc": "RO",
    "w": "Patriarch Metrophanes of Alexandria",
-   "loc": "Wallachia"
+   "loc": "Wallachia",
+   "mi": 1
   },
   {
    "i": "tp2pd73013",
@@ -33113,7 +33160,8 @@
    "d": "English Historiographer Royal; (1641-1713)",
    "mc": "GB",
    "w": "Thomas Rymer",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd454172",
@@ -33145,7 +33193,8 @@
    "d": "Barbary pirate of Dutch descent",
    "mc": "ES",
    "w": "Jan Janszoon",
-   "loc": "Strait of Gibraltar"
+   "loc": "Strait of Gibraltar",
+   "mi": 1
   },
   {
    "i": "tp2pd352944",
@@ -33324,7 +33373,8 @@
    "d": "English politician, diplomat, and writer (1641-1711)",
    "mc": "GB",
    "w": "Laurence Hyde, 1st Earl of Rochester",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pb560731",
@@ -33897,7 +33947,8 @@
    "d": "English plant anatomist and physiologist (1641-1712)",
    "mc": "GB",
    "w": "Nehemiah Grew",
-   "loc": "Warwickshire"
+   "loc": "Warwickshire",
+   "mi": 1
   },
   {
    "i": "tp2pb91584",
@@ -34147,7 +34198,8 @@
    "d": "English poet and playwright (1642-1692)",
    "mc": "GB",
    "w": "Thomas Shadwell",
-   "loc": "Norfolk"
+   "loc": "Norfolk",
+   "mi": 1
   },
   {
    "i": "tp2pb124421",
@@ -36834,7 +36886,8 @@
    "d": "Belarusian printer",
    "mc": "RO",
    "w": "Spiridon Sobol",
-   "loc": "Muntenia"
+   "loc": "Muntenia",
+   "mi": 1
   },
   {
    "i": "tp2pd3174290",
@@ -37189,7 +37242,8 @@
    "d": "British nobleman and politician (1587–1645)",
    "mc": "GB",
    "w": "Robert Carr, Earl of Somerset",
-   "loc": "Dorset"
+   "loc": "Dorset",
+   "mi": 1
   },
   {
    "i": "tp2pd371833",
@@ -38139,7 +38193,8 @@
    "d": "Portuguese composer",
    "mc": "PT",
    "w": "Duarte Lobo",
-   "loc": "Kingdom of Portugal"
+   "loc": "Kingdom of Portugal",
+   "mi": 1
   },
   {
    "i": "tp2pd166517",
@@ -38334,7 +38389,8 @@
    "d": "Royal Navy admiral (c. 1648-1716)",
    "mc": "GB",
    "w": "Arthur Herbert, 1st Earl of Torrington",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pb457511",
@@ -38382,7 +38438,8 @@
    "d": "Norwegian priest and poet",
    "mc": "NO",
    "w": "Petter Dass",
-   "loc": "Helgeland"
+   "loc": "Helgeland",
+   "mi": 1
   },
   {
    "i": "tp2pb933657",
@@ -38954,14 +39011,14 @@
    "src": "https://www.wikidata.org/wiki/Q2405577",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 3.157,
-   "la": 46.992,
+   "lo": 21.011,
+   "la": 52.23,
    "m": 8,
    "dd": 9,
    "d": "Polish prince",
-   "mc": "FR",
+   "mc": "PL",
    "w": "Sigismund Casimir Vasa",
-   "loc": "Nevers"
+   "loc": "Warsaw"
   },
   {
    "i": "tp2pd3239699",
@@ -39069,7 +39126,8 @@
    "d": "Director of New Netherland (1597–1647)",
    "mc": "GB",
    "w": "Willem Kieft",
-   "loc": "Bristol Channel"
+   "loc": "Bristol Channel",
+   "mi": 1
   },
   {
    "i": "tp2pd729315",
@@ -39246,7 +39304,7 @@
    "mc": "FR",
    "w": "Anne de Rohan-Chabot",
    "loc": "France",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pb569955",
@@ -40509,7 +40567,8 @@
    "d": "Italian Roman Catholic cardinal",
    "mc": "IT",
    "w": "Giuseppe Maria Tomasi",
-   "loc": "Sicily"
+   "loc": "Sicily",
+   "mi": 1
   },
   {
    "i": "tp2pb734446",
@@ -42240,7 +42299,8 @@
    "d": "Marshal of France (1652-1728)",
    "mc": "FR",
    "w": "Camille d'Hostun, duc de Tallard",
-   "loc": "Dauphiné"
+   "loc": "Dauphiné",
+   "mi": 1
   },
   {
    "i": "tp2pb955217",
@@ -42312,7 +42372,8 @@
    "d": "Salem witch trial judge; early abolitionist; chief justice of Massachusetts",
    "mc": "GB",
    "w": "Samuel Sewall",
-   "loc": "Hampshire"
+   "loc": "Hampshire",
+   "mi": 1
   },
   {
    "i": "tp2pb476219",
@@ -42722,7 +42783,8 @@
    "d": "philosopher",
    "mc": "GB",
    "w": "Matthew Tindal",
-   "loc": "Devon"
+   "loc": "Devon",
+   "mi": 1
   },
   {
    "i": "tp2pb2145838",
@@ -43716,7 +43778,7 @@
    "mc": "NL",
    "w": "Herman Moll",
    "loc": "Netherlands",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd1334667",
@@ -44479,7 +44541,8 @@
    "d": "Scottish noble and admiral (1612-1655)",
    "mc": "GB",
    "w": "James Stewart, 1st Duke of Richmond",
-   "loc": "Scotland"
+   "loc": "Scotland",
+   "mi": 1
   },
   {
    "i": "tp2pb58755",
@@ -45019,7 +45082,8 @@
    "d": "Swedish noble and general",
    "mc": "SE",
    "w": "Carl Gustaf Roos",
-   "loc": "Västergötland"
+   "loc": "Västergötland",
+   "mi": 1
   },
   {
    "i": "tp2pd561662",
@@ -45285,7 +45349,8 @@
    "d": "Welsh composer",
    "mc": "GB",
    "w": "Thomas Tomkins",
-   "loc": "Worcestershire"
+   "loc": "Worcestershire",
+   "mi": 1
   },
   {
    "i": "tp2pd697963",
@@ -45445,7 +45510,8 @@
    "d": "English noble",
    "mc": "NL",
    "w": "Charles FitzCharles, 1st Earl of Plymouth",
-   "loc": "Dutch Republic"
+   "loc": "Dutch Republic",
+   "mi": 1
   },
   {
    "i": "tp2pb275268",
@@ -45462,7 +45528,7 @@
    "mc": "GB",
    "w": "Elizabeth Hamilton, Countess of Orkney",
    "loc": "United Kingdom",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd2569476",
@@ -45763,7 +45829,8 @@
    "dd": 14,
    "d": "Grand Master of the Knights Hospitaller",
    "mc": "MT",
-   "w": "Giovanni Paolo Lascaris"
+   "w": "Giovanni Paolo Lascaris",
+   "mi": 1
   },
   {
    "i": "tp2pd714416",
@@ -46279,7 +46346,8 @@
    "d": "Scottish trader and banker",
    "mc": "GB",
    "w": "William Paterson (banker)",
-   "loc": "Dumfries and Galloway"
+   "loc": "Dumfries and Galloway",
+   "mi": 1
   },
   {
    "i": "tp2pd3087430",
@@ -46907,7 +46975,8 @@
    "d": "Dutch admiral (1599–1658)",
    "mc": "DK",
    "w": "Witte de With",
-   "loc": "Øresund"
+   "loc": "Øresund",
+   "mi": 1
   },
   {
    "i": "tp2pb1535264",
@@ -47058,7 +47127,8 @@
    "la": 36.8,
    "d": "Patriarch of Constantinople",
    "w": "Joannicius II of Constantinople",
-   "loc": "South Aegean Region"
+   "loc": "South Aegean Region",
+   "mi": 1
   },
   {
    "i": "tp2pb286441",
@@ -47238,7 +47308,8 @@
    "d": "British botanist (1659-1728)",
    "mc": "GB",
    "w": "William Sherard",
-   "loc": "Leicestershire"
+   "loc": "Leicestershire",
+   "mi": 1
   },
   {
    "i": "tp2pd3173610",
@@ -48437,7 +48508,8 @@
    "d": "mistress of Louis XIV",
    "mc": "FR",
    "w": "Marie Angélique de Scorailles",
-   "loc": "Auvergne"
+   "loc": "Auvergne",
+   "mi": 1
   },
   {
    "i": "tp2pb657563",
@@ -49397,7 +49469,8 @@
    "d": "Ottoman general (1663–1733)",
    "mc": "GR",
    "w": "Topal Osman Pasha",
-   "loc": "Morea"
+   "loc": "Morea",
+   "mi": 1
   },
   {
    "i": "tp2pb390071",
@@ -49517,7 +49590,8 @@
    "d": "Royal Navy admiral (1663-1733)",
    "mc": "GB",
    "w": "George Byng, 1st Viscount Torrington",
-   "loc": "Kent"
+   "loc": "Kent",
+   "mi": 1
   },
   {
    "i": "tp2pd472619",
@@ -49642,7 +49716,7 @@
    "d": "English writer, editor",
    "w": "Delarivier Manley",
    "loc": "Jersey",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd2447071",
@@ -50145,7 +50219,8 @@
    "d": "Icelandic scholar and manuscript collector (1663-1730)",
    "mc": "IS",
    "w": "Árni Magnússon",
-   "loc": "Dalasýsla"
+   "loc": "Dalasýsla",
+   "mi": 1
   },
   {
    "i": "tp2pd326605",
@@ -51463,7 +51538,8 @@
    "d": "English naturalist, antiquarian and geologist (1665-1728)",
    "mc": "GB",
    "w": "John Woodward (naturalist)",
-   "loc": "Derbyshire"
+   "loc": "Derbyshire",
+   "mi": 1
   },
   {
    "i": "tp2pb449530",
@@ -52693,7 +52769,8 @@
    "d": "German politician (1668-1719)",
    "mc": "DE",
    "w": "Georg Heinrich von Görtz",
-   "loc": "Holstein"
+   "loc": "Holstein",
+   "mi": 1
   },
   {
    "i": "tp2pd20685752",
@@ -53202,14 +53279,14 @@
    "src": "https://www.wikidata.org/wiki/Q3300136",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 9.0,
-   "la": 40.0,
+   "lo": -3.1,
+   "la": 51.019,
    "m": 11,
    "dd": 17,
    "d": "English Nonconformist pastor and author of religious works",
-   "mc": "IT",
+   "mc": "GB",
    "w": "Joseph Alleine",
-   "loc": "Sardinia"
+   "loc": "Taunton"
   },
   {
    "i": "tp2pb3089550",
@@ -54283,7 +54360,8 @@
    "d": "Irish harpist and composer",
    "mc": "IE",
    "w": "Turlough O'Carolan",
-   "loc": "County Meath"
+   "loc": "County Meath",
+   "mi": 1
   },
   {
    "i": "tp2pb561445",
@@ -54778,7 +54856,8 @@
    "d": "English actress and soprano (1671-1748)",
    "mc": "GB",
    "w": "Anne Bracegirdle",
-   "loc": "Northamptonshire"
+   "loc": "Northamptonshire",
+   "mi": 1
   },
   {
    "i": "tp2pd388619",
@@ -55508,7 +55587,8 @@
    "d": "British noble (1671-1740)",
    "mc": "GB",
    "w": "Henry Grey, 1st Duke of Kent",
-   "loc": "Kent"
+   "loc": "Kent",
+   "mi": 1
   },
   {
    "i": "tp2pd553897",
@@ -55757,7 +55837,8 @@
    "d": "British writer and whist authority (1672–1769)",
    "mc": "GB",
    "w": "Edmond Hoyle",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pb1553394",
@@ -56399,7 +56480,8 @@
    "d": "British Field Marshal (1673-1748)",
    "mc": "IE",
    "w": "George Wade",
-   "loc": "County Westmeath"
+   "loc": "County Westmeath",
+   "mi": 1
   },
   {
    "i": "tp2pb2438324",
@@ -56513,7 +56595,8 @@
    "d": "English politician (1673-1744)",
    "mc": "GB",
    "w": "James Brydges, 1st Duke of Chandos",
-   "loc": "Herefordshire"
+   "loc": "Herefordshire",
+   "mi": 1
   },
   {
    "i": "tp2pb62259",
@@ -56891,7 +56974,8 @@
    "d": "British clockmaker, inventor, and geophysicist (1673-1751)",
    "mc": "GB",
    "w": "George Graham (clockmaker)",
-   "loc": "Cumberland"
+   "loc": "Cumberland",
+   "mi": 1
   },
   {
    "i": "tp2pd69440",
@@ -57835,7 +57919,8 @@
    "d": "Scottish general (1675-1732)",
    "mc": "GB",
    "w": "John Erskine, Earl of Mar (1675–1732)",
-   "loc": "Kingdom of Scotland"
+   "loc": "Kingdom of Scotland",
+   "mi": 1
   },
   {
    "i": "tp2pb113747",
@@ -59584,7 +59669,8 @@
    "d": "17th and 18th-century Danish nobleman and admiral (1678–1719)",
    "mc": "DK",
    "w": "Ulrik Christian Gyldenløve, Count of Samsø",
-   "loc": "Samsø"
+   "loc": "Samsø",
+   "mi": 1
   },
   {
    "i": "tp2pb465131",
@@ -60420,7 +60506,8 @@
    "d": "English pirate (1680–1719)",
    "mc": "GB",
    "w": "Benjamin Hornigold",
-   "loc": "Norfolk"
+   "loc": "Norfolk",
+   "mi": 1
   },
   {
    "i": "tp2pb726385",
@@ -60436,7 +60523,8 @@
    "d": "English mathematician",
    "mc": "GB",
    "w": "John Machin",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pb739652",
@@ -60790,7 +60878,8 @@
    "d": "British noblewoman and royal mistress",
    "mc": "GB",
    "w": "Henrietta Howard, Countess of Suffolk",
-   "loc": "Norfolk"
+   "loc": "Norfolk",
+   "mi": 1
   },
   {
    "i": "tp2pb76572",
@@ -61145,7 +61234,8 @@
    "d": "English peer (1681-1733)",
    "mc": "GB",
    "w": "Henrietta Godolphin, 2nd Duchess of Marlborough",
-   "loc": "Kent"
+   "loc": "Kent",
+   "mi": 1
   },
   {
    "i": "tp2pb1544732",
@@ -62665,7 +62755,8 @@
    "d": "French nobleman, legitimate son of Louis XIV, admiral of France (1667-1683)",
    "mc": "BE",
    "w": "Louis, Count of Vermandois",
-   "loc": "Flanders"
+   "loc": "Flanders",
+   "mi": 1
   },
   {
    "i": "tp2pb111986",
@@ -62845,7 +62936,8 @@
    "d": "English Parliamentary general and politician (1619-1683)",
    "mc": "GB",
    "w": "John Lambert (general)",
-   "loc": "Plymouth Sound"
+   "loc": "Plymouth Sound",
+   "mi": 1
   },
   {
    "i": "tp2pb560142",
@@ -62899,7 +62991,8 @@
    "d": "English politician (1684-1764)",
    "mc": "GB",
    "w": "William Pulteney, 1st Earl of Bath",
-   "loc": "Leicestershire"
+   "loc": "Leicestershire",
+   "mi": 1
   },
   {
    "i": "tp2pb314221",
@@ -63277,7 +63370,8 @@
    "d": "French writer and mathematician",
    "mc": "FR",
    "w": "Antoine Gombaud",
-   "loc": "Poitou"
+   "loc": "Poitou",
+   "mi": 1
   },
   {
    "i": "tp2pb445433",
@@ -63808,7 +63902,7 @@
    "mc": "IE",
    "w": "Edward England",
    "loc": "Ireland",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd317910",
@@ -64717,7 +64811,8 @@
    "d": "English statesman and poet (1628-1687)",
    "mc": "GB",
    "w": "George Villiers, 2nd Duke of Buckingham",
-   "loc": "Yorkshire"
+   "loc": "Yorkshire",
+   "mi": 1
   },
   {
    "i": "tp2pd126906",
@@ -65544,7 +65639,8 @@
    "dd": 16,
    "d": "Estonian writer (1660-1688)",
    "w": "Bengt Gottfried Forselius",
-   "loc": "Baltic Sea"
+   "loc": "Baltic Sea",
+   "mi": 1
   },
   {
    "i": "tp2pd4979691",
@@ -65681,7 +65777,8 @@
    "dd": 6,
    "d": "Ecumenical Patriarch of Constantinople",
    "w": "Gerasimus II of Constantinople",
-   "loc": "Naxos Island"
+   "loc": "Naxos Island",
+   "mi": 1
   },
   {
    "i": "tp2pd2939240",
@@ -66574,7 +66671,8 @@
    "d": "Marshal of France (1615-1690)",
    "mc": "IE",
    "w": "Frederick Schomberg, 1st Duke of Schomberg",
-   "loc": "River Boyne"
+   "loc": "River Boyne",
+   "mi": 1
   },
   {
    "i": "tp2pb57768",
@@ -67669,7 +67767,8 @@
    "d": "last known native speaker of the Cornish language prior to its revival in 1904",
    "mc": "GB",
    "w": "Dolly Pentreath",
-   "loc": "Cornwall"
+   "loc": "Cornwall",
+   "mi": 1
   },
   {
    "i": "tp2pb218322",
@@ -68153,7 +68252,8 @@
    "d": "British actor and writer (1693-1756), editor",
    "mc": "GB",
    "w": "Eliza Haywood",
-   "loc": "Shropshire"
+   "loc": "Shropshire",
+   "mi": 1
   },
   {
    "i": "tp2pb275947",
@@ -68169,7 +68269,8 @@
    "d": "French letter writer",
    "mc": "RU",
    "w": "Charlotte Aïssé",
-   "loc": "Circassia"
+   "loc": "Circassia",
+   "mi": 1
   },
   {
    "i": "tp2pb335577",
@@ -68185,7 +68286,8 @@
    "d": "British Army general (1693-1770)",
    "mc": "GB",
    "w": "John Campbell, 4th Duke of Argyll",
-   "loc": "Scotland"
+   "loc": "Scotland",
+   "mi": 1
   },
   {
    "i": "tp2pb465997",
@@ -69527,7 +69629,8 @@
    "d": "Welsh author, physician and metaphysical poet (1621–1695)",
    "mc": "GB",
    "w": "Henry Vaughan",
-   "loc": "Monmouthshire"
+   "loc": "Monmouthshire",
+   "mi": 1
   },
   {
    "i": "tp2pd360010",
@@ -69615,7 +69718,8 @@
    "d": "Scottish philosopher, judge and agricultural improver (1696–1782)",
    "mc": "GB",
    "w": "Henry Home, Lord Kames",
-   "loc": "Berwickshire"
+   "loc": "Berwickshire",
+   "mi": 1
   },
   {
    "i": "tp2pd3742529",
@@ -69843,7 +69947,8 @@
    "d": "English scientist",
    "mc": "GB",
    "w": "Robert Plot",
-   "loc": "Kent"
+   "loc": "Kent",
+   "mi": 1
   },
   {
    "i": "tp2pb71479",
@@ -70470,7 +70575,7 @@
    "mc": "MT",
    "w": "Adrien de Wignacourt",
    "loc": "Malta",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pb61462",
@@ -71024,7 +71129,8 @@
    "d": "English economist, physician and financial speculator",
    "mc": "GB",
    "w": "Nicholas Barbon",
-   "loc": "Middlesex"
+   "loc": "Middlesex",
+   "mi": 1
   },
   {
    "i": "tp2pd1361139",
@@ -71447,7 +71553,7 @@
    "mc": "NL",
    "w": "Franciscus Mercurius van Helmont",
    "loc": "Netherlands",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd456882",
@@ -71463,7 +71569,8 @@
    "d": "English captain and pirate",
    "mc": "GB",
    "w": "Henry Every",
-   "loc": "Devon"
+   "loc": "Devon",
+   "mi": 1
   },
   {
    "i": "tp2pb70417",
@@ -72057,7 +72164,8 @@
    "d": "French philosopher",
    "mc": "GB",
    "w": "Antoine Le Grand",
-   "loc": "Oxfordshire"
+   "loc": "Oxfordshire",
+   "mi": 1
   },
   {
    "i": "tp2pd72532",
@@ -72341,7 +72449,7 @@
    "mc": "MD",
    "w": "James of Constantinople",
    "loc": "Moldova",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd456519",
@@ -73001,7 +73109,8 @@
    "d": "ottoman-Spanish military and political official",
    "mc": "GR",
    "w": "Mezzomorto",
-   "loc": "Lesbos"
+   "loc": "Lesbos",
+   "mi": 1
   },
   {
    "i": "tp2pd731556",
@@ -75753,7 +75862,8 @@
    "d": "British Army general (1706-1781)",
    "mc": "GB",
    "w": "James Abercrombie (British Army officer, born 1706)",
-   "loc": "Banffshire"
+   "loc": "Banffshire",
+   "mi": 1
   },
   {
    "i": "tp2pd362239",
@@ -76234,7 +76344,8 @@
    "d": "17th-century French opera singer",
    "mc": "FR",
    "w": "Julie d'Aubigny",
-   "loc": "Provence"
+   "loc": "Provence",
+   "mi": 1
   },
   {
    "i": "tp2pd367798",
@@ -76410,7 +76521,8 @@
    "d": "Scottish physician",
    "mc": "GB",
    "w": "Sir John Pringle, 1st Baronet",
-   "loc": "Roxburghshire"
+   "loc": "Roxburghshire",
+   "mi": 1
   },
   {
    "i": "tp2pd3084997",
@@ -76997,7 +77109,8 @@
    "d": "English chemist and physician",
    "mc": "GB",
    "w": "William Lewis (chemist, died 1781)",
-   "loc": "Surrey"
+   "loc": "Surrey",
+   "mi": 1
   },
   {
    "i": "tp2pb20680",
@@ -77625,7 +77738,8 @@
    "d": "Dutch and English nobleman (1649-1709)",
    "mc": "GB",
    "w": "William Bentinck, 1st Earl of Portland",
-   "loc": "Buckinghamshire"
+   "loc": "Buckinghamshire",
+   "mi": 1
   },
   {
    "i": "tp2pd61137",
@@ -77999,7 +78113,8 @@
    "d": "Dano-Norwegian naval officer (1665–1710)",
    "mc": "DK",
    "w": "Iver Huitfeldt",
-   "loc": "Køge Bay"
+   "loc": "Køge Bay",
+   "mi": 1
   },
   {
    "i": "tp2pd3978255",
@@ -80286,7 +80401,8 @@
    "d": "British mathematician",
    "mc": "GB",
    "w": "Joseph Raphson",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pd3850445",
@@ -80840,7 +80956,8 @@
    "d": "Swedish scientist and priest (1716-1779)",
    "mc": "SE",
    "w": "Pehr Kalm",
-   "loc": "Ångermanland"
+   "loc": "Ångermanland",
+   "mi": 1
   },
   {
    "i": "tp2pb62043",
@@ -80894,7 +81011,8 @@
    "d": "Royal Navy admiral (c. 1648-1716)",
    "mc": "GB",
    "w": "Arthur Herbert, 1st Earl of Torrington",
-   "loc": "England"
+   "loc": "England",
+   "mi": 1
   },
   {
    "i": "tp2pd2855776",
@@ -83981,14 +84099,15 @@
    "src": "https://www.wikidata.org/wiki/Q469571",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 11.078,
-   "la": 60.795,
+   "lo": 15.45,
+   "la": 52.15,
    "m": 12,
    "dd": 1,
    "d": "German poet (1722-1791)",
-   "mc": "NO",
+   "mc": "PL",
    "w": "Anna Louisa Karsch",
-   "loc": "Hamar Municipality"
+   "loc": "Hammer",
+   "ap": 1
   },
   {
    "i": "tp2pd2653133",
@@ -84634,8 +84753,7 @@
    "d": "Monegasque princess (1674-1724)",
    "mc": "FR",
    "w": "Marie of Lorraine",
-   "loc": "Monaco",
-   "ap": 1
+   "loc": "Monaco"
   },
   {
    "i": "tp2pd5941597",
@@ -86051,8 +86169,7 @@
    "d": "Monegasque prince (1661-1731)",
    "mc": "FR",
    "w": "Antonio I of Monaco",
-   "loc": "Monaco",
-   "ap": 1
+   "loc": "Monaco"
   },
   {
    "i": "tp2pd529211",
@@ -86430,8 +86547,7 @@
    "d": "Princess regnant of Monaco and Monegasque princess (1697-1731)",
    "mc": "FR",
    "w": "Louise Hippolyte, Princess of Monaco",
-   "loc": "Monaco",
-   "ap": 1
+   "loc": "Monaco"
   },
   {
    "i": "tp2pd2549791",
@@ -90611,7 +90727,8 @@
    "d": "English politician (1673-1744)",
    "mc": "GB",
    "w": "James Brydges, 1st Duke of Chandos",
-   "loc": "Middlesex"
+   "loc": "Middlesex",
+   "mi": 1
   },
   {
    "i": "tp2pd2254750",
@@ -94168,14 +94285,14 @@
    "src": "https://www.wikidata.org/wiki/Q514460",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": 10.091,
-   "la": 52.989,
+   "lo": 7.626,
+   "la": 51.962,
    "m": 10,
    "dd": 20,
    "d": "British Army general (1706-1758)",
    "mc": "DE",
    "w": "Charles Spencer, 3rd Duke of Marlborough",
-   "loc": "Munster, Lower Saxony"
+   "loc": "Münster"
   },
   {
    "i": "tp2pd349352",
@@ -96417,7 +96534,8 @@
    "d": "last known native speaker of the Cornish language prior to its revival in 1904",
    "mc": "GB",
    "w": "Dolly Pentreath",
-   "loc": "Cornwall"
+   "loc": "Cornwall",
+   "mi": 1
   },
   {
    "i": "tp2pd57841",
@@ -96452,7 +96570,7 @@
    "mc": "FR",
    "w": "John Kay (flying shuttle)",
    "loc": "France",
-   "ap": 1
+   "mi": 1
   },
   {
    "i": "tp2pd559",

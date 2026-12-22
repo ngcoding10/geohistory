@@ -36,6 +36,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 from people_sanity import all_dates, event_doubt                # noqa: E402
 from wd_names import mend                                       # noqa: E402
+from wd_regions import mark                                       # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_marriages_raw.json')
 OUT, PREFIX, FROM, UNTIL = 'wd_marriages.json', 'tp1w', None, 1600
@@ -139,7 +140,7 @@ def main():
     # every date of birth and death Wikidata has for the spouses: a marriage before one was 2, or after one died
     # ("Marriage of Samuel Koechlin and Élisabeth Hofer" in 175, for 1750), is a wrong year (tools/people_sanity.py)
     dates = all_dates(q for k in best for q in k)
-    recs = []
+    recs, place_of = [], {}
     for (a, b), ((y, mo, d, approx), (lo, la), pl, sls) in best.items():
         na, nb = (names.get(a) or {}), (names.get(b) or {})
         if not na.get('label') or not nb.get('label') or re.fullmatch(r'Q\d+', na['label'] + nb['label']):
@@ -185,9 +186,11 @@ def main():
             e['w'] = na['enwiki']
         if place and not re.fullmatch(r'Q\d+', place):
             e['loc'] = place
+        place_of[e['i']] = pl
         recs.append(e)
         stats['kept'] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
+    stats.update(mark(recs, place_of))
     recs = mend(recs)
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_marriages.py reads it', 'events': recs}
     with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:

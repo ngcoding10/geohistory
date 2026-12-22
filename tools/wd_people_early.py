@@ -82,6 +82,7 @@ from common import CACHE, TOOLS, log, qid, short_desc, sparql   # noqa: E402
 from fetch_events import xsd                                    # noqa: E402
 from people_sanity import all_dates, doubt                      # noqa: E402
 from wd_names import mend                                       # noqa: E402
+from wd_regions import mark                                       # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_people_early_raw.json')
 OUT = 'wd_people_early.json'
@@ -342,8 +343,6 @@ def main():
     from open_data import Modern
     modern = Modern(data)
     region = json.load(open(os.path.join(data, 'meta.json'), encoding='utf-8'))['regionOf']
-    countries = {n.lower() for name, iso, alts in json.load(open(os.path.join(data, 'modern_names.json'),
-                                                                  encoding='utf-8')) for n in [name] + list(alts)}
     qids, names, person_key = ours(data)
     taken = set()       # people the other two passes write (Wikidata's editions change between fetches)
     if WORLD or FAR or UNPLACED or EAST:
@@ -442,7 +441,7 @@ def main():
     # every date of birth and death Wikidata has for the people kept: a wrong one ("3" for a modern officer) is
     # taken as a person of that year (tools/people_sanity.py)
     dates = all_dates(r[0] for ks in picked.values() for r in ks)
-    recs, stats = [], collections.Counter()
+    recs, stats, place_of = [], collections.Counter(), {}
     for kind, keep in picked.items():
         for q, sl, (y, m, d, approx), pt, mc in keep:
             r = raw['det'].get(q) or {}
@@ -486,15 +485,15 @@ def main():
             pl = (raw['det'].get(raw['people'][kind][q].get('place') or '') or {}).get('label')
             if pl:
                 e['loc'] = pl
-                if pl.lower() in countries and pt:
-                    e['ap'] = 1         # born "in Japan": the point is the country's, not the place's
             if (kind[0], q) in NAMESAKE:
                 e['lo'], e['la'], e['loc'], e['mc'] = NAMESAKE[(kind[0], q)]
-                e.pop('ap', None)
                 stats['a namesake place put right'] += 1
+            else:
+                place_of[e['i']] = raw['people'][kind][q].get('place')
             recs.append(e)
             stats[kind] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
+    stats.update(mark(recs, place_of))      # born "in Japan": the point is the country's, not a town's
     recs = mend(recs)
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_people_early.py reads it', 'events': recs}
     with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:

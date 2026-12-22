@@ -17,7 +17,7 @@ writes, into tools/curated/added/:
                           point that no earthquake or eruption of these files already tells (that record then says
                           the tsunami followed).
   open_ncei_eruptions.json ('tp2v…') the Significant Volcanic Eruptions Database: every eruption it lists (4360 BC to
-                          today).
+                          today), and the gas, mudflows and avalanches at volcanoes that it lists without an eruption.
 
 A record says only what its row gives: the place as the database names it, the date, the magnitude or the Volcanic
 Explosivity Index, deaths, injuries, houses destroyed, and the database's coded estimate where it gives no figure
@@ -61,9 +61,15 @@ def damage(r):
     return (DAMAGE if r['year'] >= 1900 else DAMAGE_OLD)[r['damageAmountOrder']]
 HOUSES = {1: 'a few houses destroyed (about 1 to 50)', 2: 'some houses destroyed (about 51 to 100)',
           3: 'many houses destroyed (about 101 to 1,000)', 4: 'very many houses destroyed (over 1,000)'}
-AGENT = {'A': 'avalanches', 'E': 'lightning', 'F': 'floods', 'G': 'gas', 'I': 'famine and disease after it',
-         'L': 'lava flows', 'M': 'mudflows (lahars)', 'P': 'pyroclastic flows', 'S': 'earthquakes',
+AGENT = {'A': 'avalanches', 'E': 'lightning', 'F': 'floods', 'G': 'gas', 'I': 'indirect causes', 'L': 'lava flows',
+         'M': 'mudflows (lahars)', 'm': 'later mudflows (lahars)', 'P': 'pyroclastic flows', 'S': 'earthquakes',
          'T': 'falling ash and rock (tephra)', 'W': 'waves (tsunami)'}
+# what the database lists at a volcano without an eruption (its field "eruption" is false), by its agents
+QUIET = {'G': 'Volcanic gas', 'm': 'Mudflow', 'A': 'Avalanche', 'S': 'Earthquake', 'W': 'Tsunami',
+         'A,F': 'Avalanche and flood', 'W,A': 'Avalanche and waves'}
+# of those, the ones another record tells: Lake Taupo's waves of 1846 and 1910, Tangiwai 1953, Otaki 1984, Mount
+# Parker 1995, the earthquakes of 1857, 1994 and off Torishima (Sumisujima)
+TOLD = {4906, 6268, 6269, 6270, 6424, 6473, 7537, 7538, 7539, 7540, 7541, 7573}
 CAUSE = {1: 'an earthquake', 2: 'perhaps an earthquake', 3: 'an earthquake and a landslide',
          4: 'a volcano and an earthquake', 5: 'a volcano, an earthquake and a landslide', 6: 'a volcanic eruption',
          7: 'a volcano and a landslide', 8: 'a landslide', 9: 'the weather (a meteotsunami)', 10: 'an explosion',
@@ -77,11 +83,28 @@ DIRS = {'CENTRAL': 'central', 'NORTHERN': 'northern', 'SOUTHERN': 'southern', 'E
         'NORTHWEST': 'north-western', 'SOUTHEAST': 'south-eastern', 'SOUTHWEST': 'south-western',
         'N CENTRAL': 'north-central', 'S CENTRAL': 'south-central', 'E CENTRAL': 'east-central',
         'W CENTRAL': 'west-central'}
+# the same at the head of a name: 'NE OF DARWIN', 'S. LUZON', 'S COAST'
+SIDE = {'N': 'north', 'S': 'south', 'E': 'east', 'W': 'west', 'NE': 'north-east', 'NW': 'north-west',
+        'SE': 'south-east', 'SW': 'south-west', 'NNE': 'north-north-east', 'NNW': 'north-north-west',
+        'SSE': 'south-south-east', 'SSW': 'south-south-west', 'ENE': 'east-north-east', 'ESE': 'east-south-east',
+        'WNW': 'west-north-west', 'WSW': 'west-south-west'}
+STATE = {'AK': 'Alaska', 'BC': 'British Columbia', 'CA': 'California', 'HI': 'Hawaii', 'MI': 'Michigan',
+         'NY': 'New York', 'OR': 'Oregon', 'WA': 'Washington'}
+# names the databases misspell or shorten beyond a rule, by the row's text; a whole row, by its id
+NAME = {'BRITIAN': 'Britain', 'S HIGHLANDS': 'Southern Highlands', 'N SANTANDER': 'Norte de Santander',
+        'CHIOS (E SPORADES)': 'Chios (eastern Sporades)',
+        'S. CHINA SEA': 'South China Sea', 'E. CHINA SEA': 'East China Sea', 'S. GERMANO': 'San Germano',
+        'N. MARIANA ISLANDS': 'Northern Mariana Islands', 'NEAR ISLANDS': 'Near Islands', 'SW TABLAS': 'Tablas',
+        'NW. HONSHU I. (SADO)': 'north-western Honshu Island (Sado)', 'IN (LAKE MICHIGAN)': 'Indiana (Lake Michigan)',
+        'OFF COAST SW AVALON PENINSULA': 'off the south-west coast of the Avalon Peninsula',
+        'OFF COAST CENTRAL': 'off the coast of central Chile'}
+PLACE = {10078: ('at Saint Helena', 'Saint Helena', 'Saint Helena')}    # "UNITED KINGDOM: BRITIAN", at the island
 ABBR = {'E.': 'East', 'W.': 'West', 'N.': 'North', 'S.': 'South', 'ST.': 'St.', 'MT.': 'Mount', 'MT': 'Mount',
         'IS.': 'Island', 'IS': 'Islands'}
 COUNTRY = {'USA': 'United States', 'USA TERRITORY': 'United States', 'UK': 'United Kingdom',
            'BOSNIA-HERZEGOVINA': 'Bosnia and Herzegovina', 'MYANMAR (BURMA)': 'Myanmar', 'CONGO': 'DR Congo',
-           'DEMOCRATIC REPUBLIC OF THE CONGO': 'DR Congo'}
+           'DEMOCRATIC REPUBLIC OF THE CONGO': 'DR Congo', 'CONGO, DRC': 'DR Congo',
+           'MICRONESIA, FED. STATES OF': 'Federated States of Micronesia', 'SOLOMON ISLAND': 'Solomon Islands'}
 # (the databases' 'CONGO' is the Democratic Republic of the Congo: Bukavu, Goma, Kalemie)
 ISO = {'USA': 'US', 'USA TERRITORY': 'US', 'UK': 'GB', 'RUSSIA': 'RU', 'SOUTH KOREA': 'KR', 'NORTH KOREA': 'KP',
        'TAIWAN': 'TW', 'IRAN': 'IR', 'SYRIA': 'SY', 'TURKEY': 'TR', 'VIETNAM': 'VN', 'LAOS': 'LA', 'BOLIVIA': 'BO',
@@ -97,8 +120,8 @@ def word(w, first):
     if not first and lw in SMALL:
         return lw
     out = []
-    for part in re.split(r'(-|\'|\()', lw):
-        out.append(part[:1].upper() + part[1:] if part not in ('-', "'", '(') else part)
+    for part in re.split(r'(-|\'|\(|/)', lw):
+        out.append(part[:1].upper() + part[1:] if part not in ('-', "'", '(', '/') else part)
     t = ''.join(out)
     # roman numerals and 'Mc' names
     if re.fullmatch(r'(?i)[ivx]+', w) and len(w) <= 4:
@@ -113,20 +136,59 @@ def nice(s):
     return ' '.join(word(w, i == 0) for i, w in enumerate(ws)).replace(' ,', ',')
 
 
+def compass(names, ctx):
+    """The names of a row, nicely written, with the points of the compass in words: 'S. LUZON' is 'southern Luzon',
+    'NE OF DARWIN' 'north-east of Darwin', 'OFF S COAST' 'off the south coast of ' the country. A part of the country
+    that stands before its towns ('S, MESSINIA, BERGA') is left out, and a state's letters are written out."""
+    while len(names) > 1 and names[0].upper().rstrip('.') in DIRS and names[1].upper().rstrip('.') not in DIRS:
+        names = names[1:]
+    if re.search(r'(?i)\bof$', names[0]):
+        names = [f'{names[0]} {names[1] if len(names) > 1 else ctx}'] + names[2:]
+    out = []
+    for n in names:
+        t = NAME.get(n.upper()) or STATE.get(n.upper())
+        coast = re.match(r'(?i)(near |off )?(?:the )?([a-z]+\.? )?coast(?: (of|near) (.+)| ([^(]+))?$', n)
+        m = re.match(r'(?i)(near |off )?([NSEW]{1,3})\.? (.+)$', n)
+        side = (coast[2] or '').strip().upper().rstrip('.') if coast else m[2].upper() if m else None
+        near = ((coast or m)[1] or '').lower() if coast or m else ''
+        if t:
+            if n.upper() in STATE and (t == ctx or out and t in out[-1]):
+                continue
+        elif coast and (side in SIDE or side in DIRS or not side) and (near or side in SIDE):
+            side = SIDE.get(side) or {'NORTHWEST': 'north-west', 'NORTHEAST': 'north-east', 'SOUTHWEST': 'south-west',
+                                      'SOUTHEAST': 'south-east'}.get(side) or side.lower()
+            t = f'{near}the ' + (f'{side} ' if side else '') + f'coast {(coast[3] or "of").lower()} ' + \
+                (nice(coast[4] or coast[5]) if coast[4] or coast[5] else ctx)
+        elif side in SIDE and m and m[3].lower().startswith('of '):
+            t = f'{near}{SIDE[side]} of {nice(m[3][3:])}'
+        elif side in SIDE and m:
+            t = f'{near}{DIRS.get(side, SIDE[side])} {nice(m[3])}'
+        else:
+            t = nice(re.sub(r' I\.?$', ' ISLAND', n))
+            t = re.sub(r'\((N|S|E|W|Ne|Nw|Se|Sw) (?=\w{4})', lambda k: f'({SIDE[k[1].upper()]} of ', t)
+            t = re.sub(r'^(Near|Off) ', lambda k: k[0].lower(), t)
+        out.append(t)
+    return out
+
+
 def segments(name):
     return [x.strip() for x in re.split(r'[:;]', name or '') if x.strip()]
 
 
-def place_label(name, country):
+def place_label(name, country, row=None):
     """(label words after 'Earthquake', the place as a phrase for the text, loc)."""
+    if row in PLACE:
+        return PLACE[row]
     segs = segments(name)
     if not segs:
         c = nice(COUNTRY.get(country, country or ''))
         return (f'in {c}' if c else '', c, c)
     ctx = nice(COUNTRY.get(segs[0], segs[0]))
     if len(segs) == 1:
-        if re.match(r'(?i)(near|off)\b', ctx):
-            ctx = ctx[0].lower() + ctx[1:]
+        if segs[0] not in COUNTRY:
+            ctx = ', '.join(compass([x.strip() for x in segs[0].split(',') if x.strip()], ''))
+        lead = re.match(r'(near|off|north|south|east|west)\S* (of )?', ctx)
+        if lead and (lead[1] in ('near', 'off') or lead[2]):
             return ctx, ctx, ctx
         return f'in {ctx}', ctx, ctx
     spec = segs[-1]
@@ -134,17 +196,20 @@ def place_label(name, country):
         mid = nice(segs[-2]) if len(segs) > 2 else ctx
         phrase = f'{DIRS[spec.upper()]} {mid}' + (f', {ctx}' if len(segs) > 2 else '')
         return f'in {phrase}', phrase, mid
-    names = [nice(x) for x in spec.split(',') if x.strip()]
+    names = [x.strip() for x in spec.split(',') if x.strip()]
     if not names:
         return f'in {ctx}', ctx, ctx
-    first = names[0]
-    if re.match(r'(?i)(near|off)\b', first):
-        lead, first_ = '', first
-    else:
-        lead, first_ = 'at ', first
-    if re.search(r'(?i)\b(province|provinces|region|state|coast|island|islands|sea|gulf|valley|prefecture|'
-                 r'district|department|county|area|peninsula|mountains|basin|strait|bay)\b', first):
-        lead = 'in ' if lead else lead
+    if all(x.upper().rstrip('.') in DIRS for x in names):
+        phrase = ' and '.join(DIRS[x.upper().rstrip('.')] for x in names) + ' ' + ctx
+        return f'in {phrase}', phrase, ctx
+    names = compass(names, ctx)
+    first_ = names[0]
+    side = re.match(r'(north|south|east|west)\S* (of )?', first_)
+    lead = '' if re.match(r'(near|off) ', first_) or side and side[2] else 'on ' if first_.startswith('the ') else \
+        'in ' if side else 'at '
+    if lead == 'at ' and re.search(r'(?i)\b(province|provinces|region|state|coast|island|islands|sea|gulf|valley|prefecture|'
+                 r'district|department|county|area|peninsula|mountains|highlands|basin|strait|bay)\b', first_):
+        lead = 'in '
     more = ''
     if len(names) == 2:
         more = f' and {names[1]}'
@@ -157,13 +222,16 @@ def place_label(name, country):
 
 def where_words(label, phrase):
     """'at Antakya (Antioch) (Turkey)', 'in Greece', 'off Kamchatka (Russia)': the preposition the label chose."""
-    if phrase.lower().startswith(('near ', 'off ')):
-        return phrase
-    return ('in ' if label.startswith('in ') else 'at ') + phrase
+    m = re.match(r'(in|at|on) ', label)
+    return (m[0] if m else '') + phrase
 
 
 def num(n):
     return f'{int(n):,}' if float(n).is_integer() else f'{n:,}'
+
+
+def houses(n):
+    return f'{num(n)} house{"" if n == 1 else "s"} destroyed'
 
 
 def year_text(y):
@@ -301,7 +369,7 @@ def quake_records(rows, ts_by_eq, by, modern, iso_names, out_dup):
         if far_off(modern, iso_names, r, lo, la):
             out_dup['far'] += 1
             continue
-        label, phrase, loc = place_label(r.get('locationName'), r.get('country'))
+        label, phrase, loc = place_label(r.get('locationName'), r.get('country'), r['id'])
         mag, what = magnitude(r)
         bits = []
         if mag is not None:
@@ -319,7 +387,7 @@ def quake_records(rows, ts_by_eq, by, modern, iso_names, out_dup):
         if r.get('injuries') is not None:
             harm.append(f'{num(r["injuries"])} injured')
         if r.get('housesDestroyed') is not None:
-            harm.append(f'{num(r["housesDestroyed"])} houses destroyed')
+            harm.append(houses(r['housesDestroyed']))
         elif r.get('housesDestroyedAmountOrder'):
             harm.append(HOUSES[r['housesDestroyedAmountOrder']])
         if harm:
@@ -355,21 +423,36 @@ def eruption_records(rows, ts_by_vo, by, modern, iso_names, out_dup):
     for r in rows.values():
         if r.get('latitude') is None or not r.get('year') or not r.get('name'):
             continue
-        name = nice(r['name'])
+        if r['id'] in TOLD:
+            out_dup['v'] += 1
+            continue
+        name = ' '.join(nice(x) for x in reversed(r['name'].split(',')))      # 'Ruiz, Nevado del'
+        name = re.sub(r'^Soufriere (St\. Vincent|Guadeloupe)$', r'Soufriere (\1)', name)
         if have(by, r, r'erupt|volcan|' + re.escape(r['name'].lower().split(',')[0].strip()), 150):
             out_dup['v'] += 1
             continue
         lo, la = round(r['longitude'], 3), round(r['latitude'], 3)
-        where = nice(COUNTRY.get((r.get('country') or '').upper(), r.get('country') or ''))
-        region = nice(re.sub(r'-.*$', '', r.get('location') or ''))
+        land = 'Grenada' if name.startswith("Kick 'Em") else r.get('country') or ''        # not the Netherlands
+        where = COUNTRY.get(land.upper()) or nice(land)
+        region = re.sub(r'-.*$', '', r.get('location') or '')
+        region = '' if region == 'US' else {'W Indies': 'West Indies', 'SE Asia': 'South-East Asia',
+                                            'Indian O': 'Indian Ocean'}.get(region) or nice(region)
         if region and where and region.lower() != where.lower() and where.lower() not in region.lower():
             where = f'{region}, {where}'
-        kind = (r.get('morphology') or '').strip().lower()
-        text = f'An eruption of {name}' + (f', a {kind}' if kind else '') + (f' in {where}' if where else '') + \
-            f', {date_text(r)}'
+        kind = (r.get('morphology') or '').strip().lower().replace('volcanoes', 'volcano').replace('rows', 'row')
+        where = re.sub(r'^(?=(United States|Philippines|West Indies|Indian Ocean|Red Sea|Banda Sea|Azores|'
+                       r'Alaska Peninsula|[A-Z][\w ]+ Islands)\b)', 'the ', where)
+        quiet = None
+        if not r.get('eruption'):
+            quiet = QUIET.get((r.get('agent') or '').split(',S')[0].replace('S,', '')) or \
+                ('Death' if r.get('deaths') == 1 else 'Deaths')
+        text = (f'{quiet} at {name}' if quiet else f'An eruption of {name}') + (f', a {kind}' if kind else '') + \
+            (f' in {where}' if where else '') + f', {date_text(r)}'
         if r.get('vei') is not None:
             text += f': Volcanic Explosivity Index {r["vei"]}'
         text += '.'
+        if quiet:
+            text += ' The database lists it with the volcanic eruptions, but says that there was none.'
         harm = []
         dp = deaths_phrase(r)
         if dp:
@@ -377,21 +460,22 @@ def eruption_records(rows, ts_by_vo, by, modern, iso_names, out_dup):
         if r.get('injuries') is not None:
             harm.append(f'{num(r["injuries"])} injured')
         if r.get('housesDestroyed') is not None:
-            harm.append(f'{num(r["housesDestroyed"])} houses destroyed')
+            harm.append(houses(r['housesDestroyed']))
         elif r.get('housesDestroyedAmountOrder'):
             harm.append(HOUSES[r['housesDestroyedAmountOrder']])
         if harm:
             text += ' The database records ' + ', '.join(harm[:-1]) + (' and ' if len(harm) > 1 else '') + harm[-1] + '.'
         ag = [AGENT[a.strip()] for a in (r.get('agent') or '').split(',') if a.strip() in AGENT]
         if ag and (r.get('deaths') or r.get('deathsTotal') or r.get('deathsAmountOrder')):
-            text += ' It gives the causes of death as ' + ', '.join(ag[:-1]) + (' and ' if len(ag) > 1 else '') + ag[-1] + '.'
+            text += f' It gives the cause{"s" if len(ag) > 1 else ""} of death as ' + ', '.join(ag[:-1]) + \
+                (' and ' if len(ag) > 1 else '') + ag[-1] + '.'
         if r.get('damageAmountOrder') and not r.get('damageMillionsDollars'):
             text += f' It rates the damage as {damage(r)}.'
         ts = ts_by_vo.get(r['id'])
         if ts:
             hgt = f', with waves up to {num(ts["maxWaterHeight"])} m' if ts.get('maxWaterHeight') else ''
             text += f' It raised a tsunami{hgt}.'
-        e = {'i': f'tp2v{r["id"]}', 'l': f'Eruption of {name}', 'y': r['year'], 't': 'disaster',
+        e = {'i': f'tp2v{r["id"]}', 'l': f'{quiet} at {name}' if quiet else f'Eruption of {name}', 'y': r['year'], 't': 'disaster',
              's': score(r, vei=r.get('vei')), 'src': PAGE['v'].format(r['id']), 'srcn': SRCN['v'], 'ds': DS,
              'd': text, 'lo': lo, 'la': la, 'loc': name}
         if r.get('month'):
@@ -432,7 +516,7 @@ def tsunami_records(rows, told, by, modern, iso_names, out_dup):
         if dp:
             harm.append(dp)
         if r.get('housesDestroyed') is not None:
-            harm.append(f'{num(r["housesDestroyed"])} houses destroyed')
+            harm.append(houses(r['housesDestroyed']))
         elif r.get('housesDestroyedAmountOrder'):
             harm.append(HOUSES[r['housesDestroyedAmountOrder']])
         if harm:
