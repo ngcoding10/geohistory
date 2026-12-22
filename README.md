@@ -2077,6 +2077,33 @@ neither say
   Slips of the text are kept as written and put at the unit the text names (東昌封丘: "Fengqiu county in Dongchang";
   輝州龍山縣, likely 大寧路's 惠州, is put at Huixian). The labels, the region middles and the hand seats are ours; everything
   is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the Book of Jin, 220 to 420: our events had about 570 for China in these years,
+  half of them births and deaths, and 15 disasters (4 earthquakes, of 294, 319 and 344, and 11 of Goguryeo from the
+  Samguk sagi). `tools/jinshu_wuxing.py` reads the treatise of the Five Elements (五行志, 卷二十七–二十九) of the Book of Jin
+  (晉書, by Fang Xuanling and others, 648) from the punctuated text of Wikisource as `tools/songshi_wuxing.py` reads the
+  Song History's, with its words, rules and labels where nothing else is said here. 390 records ('tp1l…') from 266
+  sentences, 222 to 417: floods (103), earthquakes (86), hail (51), locusts (27), landslides (24), storms (23),
+  droughts (22), crop pests (16), killing frosts (13), heavy rains that did harm (11), great fires (6), famines (5)
+  and heavy snow (3). The treatise tells of Wei, Shu and Wu (25 records) and of the Jin (365, with one of Liu Cong's
+  Han), most of all of the Western Jin (229 records in 265–316, 137 in 317–420). Its era names repeat (太和 is Wei's 227
+  and the Jin's 366; 建興 is Shu's, Wu's and the Jin's): the ruler a sentence names (魏明帝, 孫皓, 海西公), or else the state of
+  the sentence before, says which. The places are the commanderies and kingdoms of the treatise of geography (地理志,
+  卷十四–十五) and a few of the Eastern Jin's (永嘉, 尋陽, 晉陵…), at their seats, set by hand from the historical atlases (about
+  170, checked against today's places of the names of their counties); their counties, at a town set by hand or
+  today's county of the name within 160 km of the seat, or else at the seat, which the record says; towns and
+  landmarks set by hand (壽春, 江陵, 石頭, the Yi and the Luo…); the provinces and a few regions (江東, 淮北, 沔中…) at their
+  middles; and the capital (Luoyang for Wei and the Western Jin, Chang'an in 313–316, Jiankang for the Eastern Jin,
+  Jianye for Wu, or Wuchang in 221–228 and 265–266). 156 records are put at a commandery's seat, 101 at the middle of
+  a province (荊州 14, 徐州 12, 冀州 11, 兗州 11…), 40 at a county or town (3 of them at their commandery's seat), 18 at
+  landmarks (石頭 8, the Yi and the Luo 4, Mount Tai, Qishan…), 11 at the middle of a region, and 64 at the capital (23
+  that name it, its arsenal, temple, altars or bridge; 31 earthquakes told without a place; 7 that count the
+  commanderies, 郡國十三大旱; 3 famines of the whole realm). Each record says where the map puts it and why. What our events
+  already tell is left out (3: the earthquakes of Shanggu and Shouchun in 294 and of Qishan in 319). Left out on
+  purpose: the omens that are not disasters and the sentences that tell no harm (421), the comments of the treatise
+  (402: 是時…之應也, the quotations of 京房…), the sentences an era's middle dates (11), and the sentences with no place we
+  can tell (146, most of them droughts, floods and hail of the capital told alone: 旱 28, 大水 17, 雨雹 11…). A province is
+  a wide place (荊州 ran from the Han river to the south of Hunan): a record at its middle marks the province, not a
+  town. The labels, the seats and the middles are ours; everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
