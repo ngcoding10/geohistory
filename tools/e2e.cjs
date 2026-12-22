@@ -1081,6 +1081,18 @@ async function r32Run(page, from, to) {
     const n1570 = await mapNames();
     ok(plc.year === 1570 && plc.shown.includes(1569) && n1570.includes(PLC) && !n1570.includes(JAG),
       `1568 -> 1570 shows the change of 1569, in which Poland and Lithuania become the Polish–Lithuanian Commonwealth on the same border map (seen ${plc.seen.join(',')}, animated ${plc.shown.join(',')})`);
+    // a map that is still being put in when the years run (the opening one, on a slow device) must not come on over
+    // them: here the map of 1570, held back for 4 s
+    await page.evaluate(() => {
+      const g = window.__geo, m = g.map, stage = m.stage;
+      let n = 0;
+      m.stage = async (doc) => { const late = !n++, id = await stage.call(m, doc); if (late) await new Promise((r) => setTimeout(r, 4000)); return id; };
+      window.__late = m.setSnapshot(g.state.snapDoc, { fade: false }).then(() => { delete m.stage; window.__lateIn = true; });
+      g.travelTo(1567);
+    });
+    await page.waitForFunction(() => window.__lateIn && !window.__geo.travel.running, null, { timeout: 60000 });
+    const late = await page.evaluate(() => ({ year: window.__geo.state.year, right: window.__geo.map.shownDoc() === window.__geo.state.snapDoc }));
+    ok(late.year === 1567 && late.right, `a map still being put in when the years run does not come on over them (1570 -> 1567 rests on the map of ${late.year}: ${late.right})`);
     // at world zoom a large name moves aside from an event marker on its label point (it was fixed there, and hidden)
     await page.goto(BASE + '?y=1903&v=flat');
     await waitH1(page, 'The world in 1903');

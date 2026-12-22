@@ -910,6 +910,9 @@ export class HistoryMap extends EventTarget {
     const m = this.map;
     if (dur > 0 && !lite) wantFrames(dur + 150);   // (lite: a slow device, where keeping pace comes first)
     this._held?.delete(id);
+    // (a map setSnapshot is still putting in is older than this one, and must not come on over it: a jump made while
+    // the opening map was loading ended, on a slow device, with the opening map and its names on screen)
+    this._snapTok = (this._snapTok || 0) + 1;
     this._finish();
     const prev = this.active;
     const oldDoc = this._docs?.[prev];
