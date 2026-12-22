@@ -2300,6 +2300,46 @@ neither say
   and others) are put by hand at today's units of their old seats on Wikidata; the marches of Gia Hưng and Đà Giang,
   whose seats we do not know, at Mộc Châu and Lai Châu. None was already in our events. The labels and the seats are
   ours; everything is marked approximate, and the months are lunar.
+- The Ryukyu kingdom, 1259 to 1874: our events had 92 for its islands before 1880, more than half of them births,
+  deaths and buildings, 8 of them disasters, and none of the missions of China that invested its kings.
+  `tools/kyuyo.py` takes 244 records ('tp1ry…', 77 before 1600, 78 from 1600 to 1799, 89 after) from the Kyūyō (球陽記事),
+  the Chinese chronicle that the kingdom kept at Shuri from 1743 to 1876, in the text of Wikisource. It tells the
+  kingdom under the years of its kings, whose first years it gives in the eras of China; the one that disagrees with
+  its sexagenary name (King Shō Nei's: 萬曆十七年 is 1589, not 乙丑) goes by the era. Most of its 2,356 entries are
+  appointments, rites and praise of villagers, so these were read by hand and chosen: 27 accessions that we did not
+  have; the 23 investitures by the envoys of China, 1404 to 1866; the wars, the tribute, the temples, gates and
+  quarters, the sweet potato (1605), brown sugar (1623) and the first plays (kumi odori, 1718); the ships that called;
+  and 110 disasters: the famines of 1709 (3,199 dead), 1825 (3,358) and 1832 (3,928 with the epidemic), the epidemics
+  of 1772 (4,560) and 1851-1852 (8,224), typhoons, hail and even snow, earthquakes, and the droughts for which the
+  king had prayers for rain said. The tool finds each entry by its year and a phrase that no other entry of the year
+  has, and stops when it is not there. Where an entry gives a day, the Gregorian day is given with the lunar one, and
+  a day that falls in the next Gregorian year takes its year. The chronicle never names the ships of the West, and we
+  do from their own records: HMS Alceste and Lyra (1816), HMS Blossom (1827), the Lord Amherst (1832), the Indian Oak
+  (1840), HMS Samarang (1843) and the Robert Bowne (1852). Two of its strange tides fall on the night after the great
+  earthquake of Peru (21 October 1687) and two days after that of Arica (15 August 1868), and on 20 August 1831 it saw
+  the blue sun that America and Europe saw that month; the notes say so, but the link is ours. The great tsunami of
+  1771 and the earthquakes of 1667 and 1768 were already in our events. The labels are ours; the villages are put by
+  hand near their places, and those are marked approximate.
+- Central and southern Vietnam, 1558 to 1820: our events had 154 for the land from the Gianh River to Hà Tiên between
+  1550 and 1820, and one disaster among them. `tools/dainam_thucluc.py` takes 267 records ('tp1pn…', 7 before 1600,
+  165 from 1600 to 1799, 95 after) from the Đại Nam thực lục (大南寔錄), the veritable records of the Nguyễn, in the text
+  of Wikisource: the early annals of the lords of the South (前編, 12 volumes, 1558 to 1777) and the reign of Nguyễn
+  Ánh, the emperor Gia Long (正編第一紀, 60 volumes, 1777 to 1820). It is the other side of the Complete Annals, which are
+  the North's. A year is the next with the sexagenary name at the head of its first entry; one head is a slip of the
+  text (丙寅八月 for 丙寅八年, 1746) and is read as a year. Most entries are appointments, rites, taxes and orders, so these
+  were read by hand and chosen: the eight successions of the lords and the moves of their court (Ái Tử in 1558, Trà
+  Bát, Phước Yên, Kim Long, Phú Xuân in 1687, Bác Vọng); the walls of Đồng Hới (1630 and 1631) and the wars with the
+  Trịnh from 1627 to 1672; the ends of Champa (1611, 1653, 1693 and 1794); the wars in Cambodia and with Siam; the
+  towns, canals and post road of the South; the ships of the English at Côn Đảo (1702 and 1703) and Đà Nẵng; the Tây
+  Sơn and the way back of Nguyễn Ánh; the citadels of Diên Khánh, Hanoi, Nam Định and Huế; and 127 disasters and
+  epidemics (typhoons, floods, famines, landslides, droughts, earthquakes, fires, locusts, hail). The tool finds each
+  entry by its year and a phrase that no other entry of the year has, and stops when it is not there; a disaster that
+  our events already tell (the flood of 1559, in the Complete Annals) is dropped. The record speaks for the Nguyễn:
+  its Tây Sơn are 'bandits', its numbers of dead and taken are the victor's, and it dates the end of the English fort
+  to 1703 where English records have 1705. Its few entries on the islands of the sea east of Vietnam (from 1711 on)
+  are left out, because states quarrel over them today. Most disasters name no place or only 'the inner districts'
+  and are put at the court of the time. The labels, places and notes are ours; the places that only stand for a
+  region are marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

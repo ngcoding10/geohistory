@@ -428,6 +428,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   (public domain; read on 22 December 2026; Wikisource marks it as half proofread): disasters of 978-1785 in Vietnam,
   with English labels made by `tools/toanthu_viet.py`, put at the court of the time or at seats set by hand from
   today's units of Vietnam on Wikidata (CC0).
+- **The Kyūyō (球陽記事)**, the chronicle of the Ryukyu kingdom (compiled from 1743, kept up to 1876), volumes 1-24, the
+  text on Chinese Wikisource, https://zh.wikisource.org/wiki/球陽記事 (public domain; read on 22 December 2026): 244
+  events of the Ryukyu Islands, Fuzhou and Amami of 1259-1874, chosen and labelled in English by hand in
+  `tools/kyuyo.py`; places from Wikidata (CC0) or set by hand.
+- **The Đại Nam thực lục (大南寔錄)**, the veritable records of the Nguyễn: the early annals (大南寔錄前編, volumes 1-12,
+  compiled in 1844) and the principal annals of the first reign (大南寔錄正編第一紀, volumes 1-60, compiled in 1848), the text
+  on Chinese Wikisource, https://zh.wikisource.org/wiki/大南寔錄 (public domain; read on 22 December 2026): 267 events of
+  central and southern Vietnam, Cambodia, Siam and Luzon of 1558-1820, chosen and labelled in English by hand in
+  `tools/dainam_thucluc.py`; places set by hand.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
