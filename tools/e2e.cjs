@@ -294,13 +294,17 @@ async function r31Run(page, from, to, kind) {
         return show0.call(this, id, doc, opts);
       };
     }
+    // (durScale does not stretch the US fade: main.js gives it 0.75 s at most, two frames of the software renderer,
+    // and now and then neither fell between the two colours: it is slowed down here)
+    const us0 = M.setUSDate;
+    if (kind === 'us') M.setUSDate = function (d, sel, o) { return us0.call(this, d, sel, o?.dur ? { ...o, dur: o.dur * 5 } : o); };
     const t = G.travel; t.full = true; t.durScale = 4;
     G.travelTo(to);
     const t0 = performance.now();
     await new Promise((r) => setTimeout(r, 300));
     while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
     await new Promise((r) => setTimeout(r, 1500));   // (the US fade and the occupations' ends may outlast the change)
-    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    M.show = show0; M.setUSDate = us0; m.off('render', onRender); t.durScale = 1;
     for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
     const luma = (c) => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
     return {
@@ -1288,7 +1292,9 @@ async function r32Run(page, from, to) {
     const top45 = await page.evaluate(async () => {
       const M = window.__geo.map, t = window.__geo.travel, load0 = M._load;
       let data = null;
-      M._load = function (id, fs) { if (id === 'leave' && fs.length && !data) data = fs; return load0.call(this, id, fs); };
+      // (_run: the change's own land. The map's warm-up puts a line of its own in that source some seconds after the
+      // page opens, _warmUp in js/map.js; on a slow run it came just before the change and was taken for its land)
+      M._load = function (id, fs) { if (id === 'leave' && fs.length && this._run && !data) data = fs; return load0.call(this, id, fs); };
       t.full = true; t.durScale = 6;
       window.__geo.travelTo(1487);
       const t0 = performance.now();
