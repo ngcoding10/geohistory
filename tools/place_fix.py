@@ -1,0 +1,214 @@
+#!/usr/bin/env python3
+"""Records that stand at a namesake of their town, put where their own text says.
+
+The passes find a town by its name, at the point our own events have for that name (tools/topic_years.py, gazetteer
+and place). One battle at Sacramento in Kentucky put the Sacramento Kings there, a slip of one digit put 767 events
+of Indianapolis into Kentucky, and a town of the United States named with its state took the first of its name within
+700 km of the middle of the state: Newark in New Jersey stood in Delaware, Lexington in Kentucky in Tennessee. This
+puts them right in memory whenever tools/event_patch.py reads tools/curated/added; the files stay as written:
+
+  - a record listed under 'one' in tools/curated/place_fix.json goes to the place given there: these were read one
+    by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name;
+  - a record whose label, text or article names its town with a state, a province or a country ("in Perth, Western
+    Australia"), and which stands outside it and FAR or more from the town of that name there, goes to that town: the
+    largest of the name in tools/curated/places_us.json and places_ne.json, or the one listed under 'towns' in
+    place_fix.json;
+  - a record at one of the points listed there under 'groups' (the name, the wrong point, the region, the right
+    point), whose text names no other region, goes to the right one: what was read of the group says it belongs there;
+  - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number.
+
+A record that names its town with two regions stays, and so do those listed under 'stay' (read, and right where they
+stand) and, but for 'one', the catalogues that give a point of their own (OWN).
+
+    from place_fix import mend          mend(records, files) changes the records and returns what it moved
+    python3 tools/place_fix.py [FILE]   says what it would move, and writes the list to FILE
+"""
+import collections
+import glob
+import json
+import math
+import os
+import re
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import DATA, TOOLS, log, read_json   # noqa: E402
+from modern_patch import today   # noqa: E402
+from us_place import us_state   # noqa: E402
+
+FAR = 100           # km: a transmitter or a suburb across the border stands nearer and is right
+OWN = ('open_ncei_', 'epica_', 'cfti_', 'edh_', 'reaches_', 'open_places_us', 'wd_')    # these have their own points
+STATES = {
+    'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado',
+    'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho',
+    'IL': 'Illinois', 'IN': 'Indiana', 'IA': 'Iowa', 'KS': 'Kansas', 'KY': 'Kentucky', 'LA': 'Louisiana',
+    'ME': 'Maine', 'MD': 'Maryland', 'MA': 'Massachusetts', 'MI': 'Michigan', 'MN': 'Minnesota', 'MS': 'Mississippi',
+    'MO': 'Missouri', 'MT': 'Montana', 'NE': 'Nebraska', 'NV': 'Nevada', 'NH': 'New Hampshire', 'NJ': 'New Jersey',
+    'NM': 'New Mexico', 'NY': 'New York', 'NC': 'North Carolina', 'ND': 'North Dakota', 'OH': 'Ohio',
+    'OK': 'Oklahoma', 'OR': 'Oregon', 'PA': 'Pennsylvania', 'RI': 'Rhode Island', 'SC': 'South Carolina',
+    'SD': 'South Dakota', 'TN': 'Tennessee', 'TX': 'Texas', 'UT': 'Utah', 'VT': 'Vermont', 'VA': 'Virginia',
+    'WA': 'Washington', 'WV': 'West Virginia', 'WI': 'Wisconsin', 'WY': 'Wyoming'}
+PROVINCES = {
+    'CA': ('Ontario', 'Quebec', 'British Columbia', 'Alberta', 'Manitoba', 'Saskatchewan', 'Nova Scotia',
+           'New Brunswick', 'Newfoundland and Labrador', 'Newfoundland', 'Prince Edward Island', 'Yukon',
+           'Northwest Territories', 'Nunavut'),
+    'AU': ('New South Wales', 'Victoria', 'Queensland', 'South Australia', 'Western Australia', 'Tasmania',
+           'Northern Territory', 'Australian Capital Territory')}
+ALSO = {'United States': 'US', 'USA': 'US', 'England': 'GB', 'Scotland': 'GB', 'Wales': 'GB', 'UK': 'GB',
+        'Northern Ireland': 'GB', 'Netherlands': 'NL', 'Philippines': 'PH', 'Czech Republic': 'CZ',
+        'South Korea': 'KR', 'Russia': 'RU', 'Ireland': 'IE'}
+
+LONGER = re.compile(r'\b(?:North|South|East|West|New|Old|Upper|Lower|Fort|Port|Mount|Lake|San|Santa|St\.|Saint|'
+                    r'El|La|Los|Las) $')
+
+_D = {}
+
+
+def km(a, b):
+    dx = abs(a[0] - b[0])
+    return math.hypot(min(dx, 360 - dx) * math.cos(math.radians((a[1] + b[1]) / 2)), a[1] - b[1]) * 111.2
+
+
+def load():
+    if _D:
+        return _D
+    region = {}                                     # its name in a text: (country, state or province)
+    for name, iso, also in read_json(os.path.join(DATA, 'modern_names.json')):
+        for x in [name] + list(also):
+            if len(x) > 3 and not x.endswith('.'):
+                region.setdefault(x, (iso, None))
+    region.update({x: (iso, None) for x, iso in ALSO.items()})
+    region.update({x: (iso, x) for iso, xs in PROVINCES.items() for x in xs})
+    region.update({x: ('US', x) for x in STATES.values()})
+    names = '|'.join(re.escape(x) for x in sorted(region, key=len, reverse=True))
+    towns = collections.defaultdict(list)           # (town, country, state or province): its points, largest first
+    cur = os.path.join(TOOLS, 'curated')
+    for town, st, lo, la, pop in read_json(os.path.join(cur, 'places_us.json'))['places']:
+        if lo or la:
+            towns[(town, 'US', STATES.get(st))].append((pop or 0, lo, la))
+    for name, plain, other, iso, lo, la, pop in read_json(os.path.join(cur, 'places_ne.json'))['places']:
+        for x in {name, plain, *other}:
+            towns[(x, iso, None)].append((pop or 0, lo, la))
+    fix = read_json(os.path.join(cur, 'place_fix.json'))
+    for town, reg, lo, la in fix['towns']:
+        towns[(town,) + region[reg]] = [(0, lo, la)]
+    groups = {(r[0], r[1], r[2]): r for r in fix['groups']}
+    # not "New York City", "Missouri City", "Mississippi River", "Washington D.C."
+    after = re.compile(r"(?:[A-Z][\w.’' -]+ (?:County|Parish|Township), )?(" + names +
+                       r')(?![\w-])(?! D\.? ?C| City| River)')
+    one = {r[0]: r[1:] for r in fix['one']}
+    _D.update(region=region, towns=towns, groups=groups, one=one, stay=set(fix['stay']), after=after)
+    return _D
+
+
+def named(town, text):
+    """The regions a text names the town with: {(country, state or province or None)}, the finer ones if any. Not of
+    a name that has another before it ("West Quincy, Missouri")."""
+    d, out, at = load(), set(), text.find(town + ', ')
+    while at >= 0:
+        if at == 0 or not (text[at - 1].isalnum() or text[at - 1] in '-’\'' or LONGER.search(text, 0, at)):
+            m = d['after'].match(text, at + len(town) + 2)
+            if m:
+                out.add(d['region'][m.group(1)])
+        at = text.find(town + ', ', at + 1)
+    if town in d['region']:                         # "Nevada, Indiana and Mississippi": a list of states
+        out = {x for x in out if not x[1]}
+    if ('US', 'Georgia') in out and (town, 'US', 'Georgia') not in d['towns'] and (town, 'GE', None) in d['towns']:
+        out = out - {('US', 'Georgia')} | {('GE', None)}
+    return {x for x in out if x[1]} or out
+
+
+def town_in(town, iso, part, point):
+    """The town of that name in the country, and in the state or province if one is named: the point, or None."""
+    d = load()
+    rows = d['towns'].get((town, iso, part))
+    if not rows:
+        rows = d['towns'].get((town, iso, None), [])
+        if iso == 'US' and part:
+            rows = [r for r in rows if (us_state(2000, 1, 1, r[1], r[2]) or (None,))[0] == part]
+        elif part and len({(round(r[1]), round(r[2])) for r in rows}) > 1:
+            rows = []                               # two of the name in Canada: the file does not say which is where
+    if not rows or min(km(point, r[1:]) for r in rows) < FAR:
+        return None
+    return max(rows)[1:]
+
+
+def right_place(e):
+    """(longitude, latitude, country) where a record belongs that stands at a namesake of its town, else None."""
+    d = load()
+    town, point = e['loc'].split(',')[0], (e['lo'], e['la'])
+    text = ' | '.join(str(e.get(k) or '') for k in ('l', 'd', 'w', 'srcn'))
+    regions = named(town, text) if town + ', ' in text else set()
+    if len(regions) > 1:
+        return None
+    if regions:
+        iso, part = next(iter(regions))
+        there = town_in(town, iso, part, point)
+        if there:
+            here = today(e.get('mc'), *point)
+            inside = here == iso and (iso != 'US' or not part or
+                                      (us_state(2000, 1, 1, *point) or (None,))[0] == part)
+            if not inside or part and iso != 'US':  # a town of the name in another province of the same country
+                return (*there, iso)
+    g = d['groups'].get((e['loc'], e['lo'], e['la']))
+    if g and (not regions or regions <= {d['region'][g[3]], (d['region'][g[3]][0], None)}):
+        return g[4], g[5], d['region'][g[3]][0]
+    return None
+
+
+def put(e, lo, la, mc, loc, near):
+    """Puts a record at the place set by hand, under its name if one is given; False if it stands there already."""
+    before = dict(e)
+    e['lo'], e['la'], e['mc'] = lo, la, mc
+    if loc and loc != e.get('loc'):
+        if e.get('loc'):
+            e['l'] = e['l'].replace(f"({e['loc']})", f'({loc})')
+        e['loc'] = loc
+    e.pop('mi', None)
+    e.pop('ap', None)
+    if near:
+        e['ap' if near == 1 else 'mi'] = 1
+    return e != before
+
+
+def mend(recs, files):
+    """Puts the records right in place; returns [(record, its file, old point, new point)]."""
+    d, moved = load(), []
+    for e, f in zip(recs, files):
+        old = (e.get('lo'), e.get('la'), e.get('mc'))
+        if e['i'] in d['one']:
+            if put(e, *d['one'][e['i']]):
+                moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
+        elif old[:2] == (0, 0):
+            for k in ('lo', 'la', 'mc', 'ap', 'mi'):
+                e.pop(k, None)
+            moved.append((e, f, old, (None, None, None)))
+        elif e.get('loc') and old[0] is not None and not (e.get('mi') or f.startswith(OWN) or e['i'] in d['stay']):
+            p = right_place(e)
+            if p:
+                e['lo'], e['la'], e['mc'] = p
+                moved.append((e, f, old, p))
+    return moved
+
+
+def main(argv):
+    recs, files = [], []
+    for f in sorted(glob.glob(os.path.join(TOOLS, 'curated', 'added', '*.json'))):
+        rows = read_json(f)['events']
+        recs += rows
+        files += [os.path.basename(f)] * len(rows)
+    moved = mend(recs, files)
+    log(f'{len(moved)} of {len(recs)} records moved; a second look moves {len(mend(recs, files))}')
+    n = collections.Counter((e.get('loc'), *old, *new) for e, _, old, new in moved)
+    for (loc, lo, la, mc, lo2, la2, mc2), k in n.most_common(None if argv else 40):
+        if not argv:
+            print(f'{k:5} {loc}: {lo}, {la} {mc} -> {lo2}, {la2} {mc2}')
+    if argv:
+        with open(argv[0], 'w', encoding='utf-8') as out:
+            for e, f, old, new in moved:
+                row = [e['i'], f, e.get('loc'), old, new, e['y'], e['l'], e.get('d')]
+                out.write(json.dumps(row, ensure_ascii=False) + '\n')
+
+
+if __name__ == '__main__':
+    main(sys.argv[1:])

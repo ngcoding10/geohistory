@@ -57,6 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
+from place_fix import mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -75,7 +76,8 @@ TL = os.path.join(DATA, 'timelines')
 
 
 def added_records():
-    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order."""
+    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order, those at
+    a namesake of their town put where they belong (tools/place_fix.py)."""
     d = os.path.join(TOOLS, 'curated', 'added')
     out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
@@ -83,6 +85,7 @@ def added_records():
             recs = read_json(os.path.join(d, f))['events']
             out += recs
             files += [f] * len(recs)
+    mend_places(out, files)
     # one left out by hand must not push its twin out
     cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     left_out = {o['q'] for o in cur if o.get('drop')}
@@ -667,12 +670,17 @@ def main(check=False):
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
     # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in
     # music" and like articles, tools/topic_years.py): one not in the data yet goes in, with the state on the map at
-    # its point in its year and the modern country there at the recognised border
+    # its point in its year and the modern country there at the recognised border, and with its corrections by hand
+    # (one that dedupe_events.py takes out comes in again here each time)
     added = []
+    fixes = defaultdict(list)
+    for o in overrides:
+        fixes[o['q']].append(o)
     for e0 in added_records():
         if e0['i'] in by_id or e0['i'] in dropped:
             continue
-        if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
+        on = {**e0, **{k: v for o in fixes.get(e0['i'], ()) for k, v in o['set'].items()}}
+        if (on['y'], on.get('m') or 0, on.get('dd') or 0) > (today.year, today.month, today.day):
             continue
         e = dict(e0)
         e['l'] = tidy_label(e['l'])
@@ -688,6 +696,8 @@ def main(check=False):
             st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
             if st:
                 e['c'], e['ci'] = st
+        for o in fixes.get(e['i'], ()):
+            apply_override(e, o)
         by_id[e['i']] = e
         added.append(e)
         meta_pairs.append((None, copy.deepcopy(e)))
@@ -749,7 +759,7 @@ def main(check=False):
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
     # events corrected earlier: their timeline rows and search entries are checked too (one patched by hand may still
     # show the old label or year there)
-    done = {e['i'] for _, e in changed}
+    done = {e['i'] for _, e in changed} | added_ids
     synced = [(e, e) for e in {o['q']: by_id[o['q']] for o in overrides if o['q'] in by_id}.values() if e['i'] not in done]
 
     # blocks: the same cut as before, or stop
