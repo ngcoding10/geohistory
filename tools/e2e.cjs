@@ -768,7 +768,8 @@ async function r32Run(page, from, to) {
     ok(grp.india.g === grp.canada.g && grp.india.c === grp.canada.c && grp.india.s === grp.canada.s && grp.india.c !== grp.france.c,
       '1914: India and Canada share the empire colour and draw slot, France has another colour');
     await page.evaluate(() => window.__geo.map.map.jumpTo({ center: [60, 25], zoom: 1.6 }));
-    await page.waitForTimeout(4000);
+    await page.waitForFunction(() => window.__geo.map.map.queryRenderedFeatures({ layers: ['lbl-emp', 'lbl-emp-fb', 'lbl-emp-line'] }).some((f) => f.properties.n === 'British Empire'), null, { timeout: 40000 }).catch(() => {});
+    await page.waitForTimeout(1500);
     const lowZoom = await page.evaluate(() => {
       const m = window.__geo.map.map;
       const names = (ls) => m.queryRenderedFeatures({ layers: ls }).map((f) => f.properties.n);
