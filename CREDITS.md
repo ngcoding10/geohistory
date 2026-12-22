@@ -437,6 +437,13 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   on Chinese Wikisource, https://zh.wikisource.org/wiki/大南寔錄 (public domain; read on 22 December 2026): 267 events of
   central and southern Vietnam, Cambodia, Siam and Luzon of 1558-1820, chosen and labelled in English by hand in
   `tools/dainam_thucluc.py`; places set by hand.
+- **The Annals of Ulster**, otherwise Annála Senait, edited with a translation and notes by William M. Hennessy
+  (volume 1, 431-1056, Dublin 1887) and B. Mac Carthy (volume 2, 1057-1378, 1893; volume 3, 1379-1541, 1895), printed
+  for Her Majesty's Stationery Office (public domain), as scanned and read by the Internet Archive,
+  https://archive.org/details/annalauladhannal01royauoft, https://archive.org/details/annalauladhannal02magu and
+  https://archive.org/details/annalauladhannal03royauoft (read on 22 December 2026): 1,932 events of Ireland, western
+  Scotland and Man of 458-1541, quoted from the translation, chosen and labelled by hand in `tools/ulster.py`; places
+  set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

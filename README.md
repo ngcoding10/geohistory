@@ -2340,6 +2340,30 @@ neither say
   are left out, because states quarrel over them today. Most disasters name no place or only 'the inner districts'
   and are put at the court of the time. The labels, places and notes are ours; the places that only stand for a
   region are marked approximate, and the months are lunar.
+- Ireland and western Scotland, 458 to 1541: our events had 984 for Ireland in these years, most of them church
+  offices, buildings, births and deaths, with 68 battles and 79 disasters. `tools/ulster.py` takes 1,932 records
+  ('tp1au…', 1,763 before 1500) from the Annals of Ulster, the chronicle that Cathal Mac Magnusa (died 1498) compiled
+  on Belle Isle in Lough Erne from older ones and that others carried on to 1541, in the edition and translation of W.
+  M. Hennessy and B. Mac Carthy (3 volumes, Dublin 1887 to 1895), scanned by the Internet Archive. The Irish text and
+  the translation stand on facing pages with notes under both, so the tool reads the place and size of every word on
+  the page and keeps the English without the notes. The year the annals print is not always the true one: it is one
+  short from 487 to 1013 and two to five short between 1265 and 1373. The weekday that the edition prints for 1
+  January fits the corrected year in 682 of the 690 years that have one, and the eclipses of 664, 865, 878, 885 and
+  921 fit too; a record gives both years where they differ. Between 676 and 691 the entries stand a year too late, as
+  a comet and two eclipses show, and the records of those years say that theirs may be one too high; before about 550
+  the entries were written down long after, and their years are uncertain. Every year was read and the entries chosen
+  by hand: 501 battles, 434 raids on churches and killings, 355 marches, sieges and harryings, 238 disasters (more
+  than a hundred of them fires of churches and towns), 43 plagues, and synods, foundings, treaties, comets and
+  eclipses, from the first Viking raids (795 to 807) and Brian Boru to the coming of the Anglo-Normans, the Black
+  Death and the wars of the Ua Néill, Ua Domnaill and Mag Uidir. Plain deaths of abbots and kings, the largest part of
+  the annals, are mostly left out. Each record quotes its entry from the translation: slips of the scan are mended by
+  hand, words the edition supplies stand in brackets, and "…" marks what we left out. Two disasters that our events
+  already tell are dropped (Armagh in 996 and Downpatrick in 1016). The labels, places and notes are ours. The places
+  are set by hand, 506 of them, and checked against the places of the same or a neighbouring name on Wikidata; 1,242
+  records are marked approximate, because the point stands for a kingdom, or for a place that is not known for
+  certain. News of all Ireland that names no place is put at Tara, and in the last centuries at Belle Isle. The annals
+  speak for the north, where they were written: the south and the towns of the English appear mostly when an army went
+  there.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
