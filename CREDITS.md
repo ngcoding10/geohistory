@@ -444,6 +444,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/annalauladhannal03royauoft (read on 22 December 2026): 1,932 events of Ireland, western
   Scotland and Man of 458-1541, quoted from the translation, chosen and labelled by hand in `tools/ulster.py`; places
   set by hand and checked on Wikidata (CC0).
+- **Royal chronicles of Ethiopia** (public domain), as scanned by the Internet Archive (read on 22 December 2026): the
+  short chronicle of the kings, translated into French by René Basset, "Études sur l'histoire d'Éthiopie", Journal
+  asiatique, 7th series, volume 18 (1881), pp. 93-183 and 285-389,
+  https://archive.org/details/in.ernet.dli.2015.317244 (compared with https://archive.org/details/in.gov.ignca.26211);
+  the chronicle of Fasilides, translated into French by Jules Perruchon, "Le règne de Fasiladas", Revue sémitique 6
+  (1898), pp. 84-92, https://archive.org/details/in.ernet.dli.2015.533701; and James Bruce, Travels to Discover the
+  Source of the Nile, 2nd edition, volume 4 (Edinburgh 1804), https://archive.org/details/b22012254_0004: 210 events
+  of Ethiopia and Eritrea of 1413-1769 (one of them in France), chosen, put into English and labelled by hand in
+  `tools/ethiopia.py`; places set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
