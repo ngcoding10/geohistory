@@ -147,6 +147,8 @@ const COLORS = {
     text: '#f4f4f4', textPart: '#f4f4f4', textUnder: '#c2c8d0', textSea: '#5b7389',
     us: '#e8edf4', modern: '#9cc3ef', sel: '#ffffff', marker: '#10161d', cluster: '#f3f5f8', clusterText: '#1b2430' },
 };
+/** The colour of the map's pale, italic names (peoples, regions, rough borders); the key's sample name uses it. */
+export const underInk = (dark) => COLORS[dark ? 'dark' : 'light'].textUnder;
 // map labels: Inter (tools/make_glyphs.cjs), one weight per role. State and empire names are bold, black on
 // light land and white on dark land, with no halo.
 const POWER = ['Atlas Sans Bold'];          // empires and major powers, in capitals
@@ -241,7 +243,7 @@ export class HistoryMap extends EventTarget {
     this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     this.map.addControl(new maplibregl.AttributionControl({
       compact: true,
-      customAttribution: 'Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (GPL-3.0), <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, <a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener">Cliopatria</a> (CC BY 4.0), <a href="https://publications.newberry.org/ahcb/" target="_blank" rel="noopener">Newberry AHCB</a>, <a href="https://icr.ethz.ch/data/cshapes/" target="_blank" rel="noopener">CShapes 2.0</a> (CC BY-NC-SA) · Events: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>',
+      customAttribution: 'Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (GPL-3.0), <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, <a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener">Cliopatria</a> (CC BY 4.0), <a href="https://publications.newberry.org/ahcb/" target="_blank" rel="noopener">Newberry AHCB</a> · Events: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>',
     }), 'bottom-left');
     // on a phone the sources' credits start folded behind their (i) button (MapLibre folds them on the first drag):
     // unfolded, their text was redrawn each time a source loaded, which counted as the page's largest paint
@@ -1947,6 +1949,10 @@ export class HistoryMap extends EventTarget {
         el.addEventListener('click', (e) => { e.stopPropagation(); this.dispatchEvent(new CustomEvent('event', { detail: mk.id })); });
         wrap.append(el);
         w = new maplibregl.Marker({ element: wrap, anchor: 'center' }).setLngLat([mk.lo, mk.la]).addTo(m);
+        // MapLibre makes a marker's element a button named "Map marker"; here it only positions the real button,
+        // and a button inside a button is announced twice and confuses screen readers
+        wrap.removeAttribute('role');
+        wrap.removeAttribute('aria-label');
         this._wm.set(mk.id, w);
         if (!this._zoomHook) {
           this._zoomHook = () => this.el.classList.toggle('zlow', m.getZoom() < 3.2);

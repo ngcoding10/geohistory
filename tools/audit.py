@@ -30,7 +30,7 @@ def main():
             by_name[norm(al)].append(e)
     tcache = {}
     bindex = read_json(os.path.join(DATA, 'borders', 'index.json'))['snapshots']
-    cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    cs = read_json(os.path.join(DATA, 'dated', 'index.json'))
     import yearly
 
     NEAR_KM = 8.0   # coastal cities: outlines are simplified by about 3 km and rounded to 1 km

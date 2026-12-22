@@ -161,6 +161,18 @@
    "source": "https://en.wikipedia.org/wiki/Ghaznavids",
    "verified": true,
    "note": "The sketch map of 1200 still has a Ghaznavid emirate in Khorasan and Afghanistan; the Ghurids took Lahore, the last Ghaznavid city, in 1186."
+  },
+  {
+   "name": "Kong",
+   "to": 1897,
+   "source": "https://en.wikipedia.org/wiki/Kong_Empire",
+   "verified": false
+  },
+  {
+   "name": "Kong Empire",
+   "to": 1897,
+   "source": "https://en.wikipedia.org/wiki/Kong_Empire",
+   "verified": false
   }
  ],
  "rename": [
@@ -278,6 +290,26 @@
    "as": "Greek city-states of the Aegean",
    "source": "https://en.wikipedia.org/wiki/Polis",
    "verified": false
+  },
+  {
+   "name": "Harer (Egypt)",
+   "from": 1885,
+   "to": 1886,
+   "as": "Emirate of Harar",
+   "source": "https://en.wikipedia.org/wiki/Emirate_of_Harar",
+   "verified": false,
+   "note": "The sketch map of 1880 shows Harar under Egypt, which held it from 1875 and left in 1885; the emirate stood again until Menelik took the city in January 1887."
+  },
+  {
+   "name": "Harer (Egypt)",
+   "from": 1887,
+   "to": 1889,
+   "as": "Harar",
+   "ruler": "Ethiopia",
+   "key": "ethiopia",
+   "source": "https://en.wikipedia.org/wiki/Emirate_of_Harar",
+   "verified": false,
+   "note": "Menelik of Shewa, emperor of Ethiopia from 1889, took Harar in January 1887."
   }
  ],
  "borrow": [
@@ -536,7 +568,7 @@
    "as": "Tuareg and other Saharan peoples",
    "source": "https://en.wikipedia.org/wiki/Tuareg_people",
    "verified": false,
-   "note": "The outline is the sketch map's of 1279. The Sahara between the states of the Maghreb and the Sahel was held by Tuareg, Arab and Toubou nomads until the French conquest around 1900 (on the CShapes maps from 1886, where no state is drawn: tools/build_cs_fill.py)."
+   "note": "The outline is the sketch map's of 1279. The Sahara between the states of the Maghreb and the Sahel was held by Tuareg, Arab and Toubou nomads until the French conquest around 1900 (on the maps from 1886, where no state is drawn: tools/build_dated_fill.py)."
   },
   {
    "name": "Arabs",

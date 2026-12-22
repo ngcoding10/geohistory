@@ -3,11 +3,11 @@
 Natural Earth's countries at 1:50m, from which tools/build_borders.py makes data/base/modern.json (the outlines of
 today's countries, and the 'today' of a state, a place and an event), draw the line of control: Crimea inside
 Russia, the Golan Heights inside Israel. The yearly maps keep Ukraine's and Syria's recognised borders and hatch
-the occupation (tools/curated/cshapes_keep.json, occupations.json), so today's map is redrawn the same way:
+the occupation (tools/dated_units.py, tools/curated/occupations.json), so today's map is redrawn the same way:
   - a 'move' rule takes the pieces of a country inside a box to another, joined to its outline along the border they
     share (Crimea to Ukraine, at the Perekop isthmus, the Chonhar peninsula and the Arabat Spit);
   - a 'cut' rule cuts a country along a line and gives the part beyond it to another, whose border there becomes
-    the line (the Golan Heights to Syria, along Syria's border of before 1967 as CShapes draws it).
+    the line (the Golan Heights to Syria, along the western edge of Natural Earth's disputed area, simplified).
 The patched file lists the rules it has had ('fixed'), so a rule is applied once. An 'area' rule does not redraw
 the map: it names a territory that Natural Earth leaves out at 1:50m (Gibraltar, Ceuta, Melilla), so that an event
 there, which the nearest country placed in its neighbour, has its own country today.

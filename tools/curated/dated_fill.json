@@ -1,0 +1,68 @@
+{
+ "about": "States that Cliopatria (CC BY 4.0) draws and no row of tools/dated_units.py covers: African states on land that no empire held yet, 1886 to 1908. Each row: name shown, Cliopatria polity name (clio), map years (from, to), clio_years {map year: Cliopatria year} where the outline of another year stands in. A note says why where a row goes beyond Cliopatria. tools/build_dated_fill.py draws the part of the outline that no state of the year covers.",
+ "rows": [
+  {
+   "name": "Mahdist State",
+   "clio": "Mahdist State",
+   "from": 1886,
+   "to": 1898,
+   "clio_years": {
+    "1886": 1890,
+    "1887": 1890,
+    "1888": 1890,
+    "1889": 1890
+   },
+   "note": "Cliopatria draws the Mahdist State from 1890; it held the Sudan from the fall of Khartoum in January 1885 until the Anglo-Egyptian conquest of 1898, so its outline of 1890 stands in for 1886-1889",
+   "source": "https://en.wikipedia.org/wiki/Mahdist_State"
+  },
+  {
+   "name": "Sokoto Caliphate",
+   "clio": "Sokoto Caliphate",
+   "from": 1886,
+   "to": 1902,
+   "source": "https://en.wikipedia.org/wiki/Sokoto_Caliphate"
+  },
+  {
+   "name": "Wadai Empire",
+   "clio": "Wadai Empire",
+   "from": 1886,
+   "to": 1908,
+   "source": "https://en.wikipedia.org/wiki/Wadai_Empire"
+  },
+  {
+   "name": "Bornu Empire",
+   "clio": "Bornu Empire",
+   "from": 1886,
+   "to": 1894,
+   "source": "https://en.wikipedia.org/wiki/Kanem%E2%80%93Bornu_Empire"
+  },
+  {
+   "name": "Ashanti Empire",
+   "clio": "Ashanti Empire",
+   "from": 1886,
+   "to": 1896,
+   "source": "https://en.wikipedia.org/wiki/Ashanti_Empire"
+  },
+  {
+   "name": "Sultanate of Hobyo",
+   "clio": "Sultanate of Hobyo",
+   "from": 1886,
+   "to": 1894,
+   "source": "https://en.wikipedia.org/wiki/Sultanate_of_Hobyo"
+  },
+  {
+   "name": "Majeerteen Sultanate",
+   "clio": "Majeerteen Sultanate",
+   "from": 1886,
+   "to": 1889,
+   "source": "https://en.wikipedia.org/wiki/Majeerteen_Sultanate"
+  },
+  {
+   "name": "Kingdom of Lunda",
+   "clio": "Kingdom of Lunda",
+   "from": 1886,
+   "to": 1889,
+   "source": "https://en.wikipedia.org/wiki/Kingdom_of_Lunda"
+  }
+ ]
+}

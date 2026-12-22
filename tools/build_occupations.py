@@ -1,7 +1,7 @@
 """Occupations: data/occupations.json from tools/curated/occupations.json.
 
-Checks every row against the yearly maps (the named territory must be on the CShapes map in those years, or
-the row must name an older CShapes outline to draw instead), resolves those outlines to a shape file and id,
+Checks every row against the yearly maps (the named territory must be on the map in those years, or
+the row must name an older outline of the dated maps to draw instead), resolves those outlines to a shape file and id,
 and compares the years with the Wikidata item of the article the row cites (start and end time, or inception
 and dissolution): "verified" when both years agree.
 
@@ -11,22 +11,19 @@ data/occupation_shapes.json (Manchukuo inside China).
 
 "areas" are the occupied parts of a country: Cliopatria has one outline per calendar year of everything a
 power held (the German Empire of 1915 to 1918, Nazi Germany, the Empire of Japan). That outline is cut to the
-country as CShapes draws it on 1 July of the year (geo.clip_geom) and written to data/occupations/<id>.json.
+country as the map draws it on 1 July of the year (geo.clip_geom) and written to data/occupations/<id>.json.
 Nothing is drawn by hand.
 
-A row with "cs_gain" draws what a CShapes unit gained on a date that most states do not recognise: the polygons of
-its outline from that day that lie outside its outline of the day before (Crimea, which CShapes gives to Russia
-from 18 March 2014). tools/curated/cshapes_keep.json keeps the recognised border on the map itself; this row
-hatches the part in the other state's colour, written to data/occupations/<key>-<label>.json like the parts of
-countries above. A row whose "to" is 99991231 has not ended. A row with "cs_loss" draws the land a CShapes unit lost on
-a date: its outline of the day before less its outline from that day, in a box (the Golan Heights and Sinai, which
-CShapes moves from Syria and Egypt into Israel on 10 June 1967); one with "ne" draws the outline Natural Earth's
-countries at 1:50m give a unit that CShapes does not draw (northern Cyprus).
+A row with "part" draws one region of the dated maps (tools/dated_units.py PARTS, tools/curated/dated_parts.json):
+Crimea, the Golan Heights and Sinai, whose occupier's border most states do not recognise. The map itself keeps the
+recognised border; the row hatches the region in the other state's colour, written to
+data/occupations/<key>-<label>.json like the parts of countries above. A row whose "to" is 99991231 has not ended. A row
+with "ne" draws the outline Natural Earth's countries at 1:50m give a unit the maps do not draw (northern Cyprus).
 
 Each part of an "areas" entry ("over") may name, in "clio_years", the year of Cliopatria's outline to cut for a map year (its outline
 of 1940 for 1939: Cliopatria gives each calendar year one outline, and the year in which an occupation began may
 have none), and in "omit" boxes [west, south, east, north]: the parts of the cut that lie wholly inside one are
-left out (land the two sources' borders disagree on, such as British Aden's hinterland, which CShapes draws in
+left out (land the two sources' borders disagree on, such as British Aden's hinterland, which the map draws outside
 the Ottoman Empire, or land the outline of the year has that was taken only later in it: the south of Palestine
 before 31 October 1917). A part may name in "source2" a second article, for what its note says that the first
 (its own "source", else its entry's) does not cover; the panel then links both by title. A part that covers its own country's row is left out of the year panel's legend, where that
@@ -44,7 +41,7 @@ import re
 import sys
 
 from common import DATA, TOOLS, read_json, write_json, sparql, qid, log, fetch
-from geo import simplify_geom, polygon_area_km2, polys_of
+from geo import decode_geom, simplify_geom, polygon_area_km2, polys_of
 from link_wikidata import year_of
 from build_empires import titles_to_q
 
@@ -52,49 +49,6 @@ from build_empires import titles_to_q
 from ohm import OVERPASS, ohm_shape   # noqa: F401 (shared with build_clio.py)
 
 OPEN = 99991231   # the "to" of a row that has not ended
-
-
-def cs_gain(spec, idx):
-    """The polygons the CShapes unit spec['cs'] gained on spec['date']: those of its outline from that day whose
-    label point is outside its outline of the day before. None when CShapes has no such change."""
-    from build_cshapes import day_before
-    from geo import decode_geom, label_point, point_in_polys
-    d0 = day_before(spec['date'])
-    new = old = None
-    for c in idx['chunks']:
-        for s in read_json(os.path.join(DATA, 'cshapes', c['f'])).values():
-            if s['cs'] == spec['cs'] and s['s'] == spec['date']:
-                new = decode_geom(s['g'])
-            if s['cs'] == spec['cs'] and s['s'] <= d0 <= s['e']:
-                old = decode_geom(s['g'])
-    if not new or not old:
-        return None
-    olds = polys_of(old)
-    part = [p for p in polys_of(new) if not point_in_polys(*label_point({'type': 'Polygon', 'coordinates': p}), olds)]
-    return {'type': 'MultiPolygon', 'coordinates': part} if part else None
-
-
-def cs_loss(spec, idx):
-    """The land the CShapes unit spec['cs'] lost on spec['date']: its outline of the day before less its outline
-    from that day (geo.clip_geom, every spec['step'] degrees), only the parts that start inside the box spec['box']
-    [west, south, east, north] (where the two outlines run apart elsewhere, a sliver could be left). None when
-    CShapes has no such change."""
-    from build_cshapes import day_before
-    from geo import decode_geom, clip_geom
-    d0 = day_before(spec['date'])
-    new = old = None
-    for c in idx['chunks']:
-        for s in read_json(os.path.join(DATA, 'cshapes', c['f'])).values():
-            if s['cs'] == spec['cs'] and s['s'] == spec['date']:
-                new = decode_geom(s['g'])
-            if s['cs'] == spec['cs'] and s['s'] <= d0 <= s['e']:
-                old = decode_geom(s['g'])
-    if not new or not old:
-        return None
-    g = clip_geom(old, old, new, step=spec.get('step', 0.02))
-    b = spec['box']
-    part = [p for p in polys_of(g) if b[0] <= p[0][0][0] <= b[2] and b[1] <= p[0][0][1] <= b[3]] if g else []
-    return {'type': 'MultiPolygon', 'coordinates': part} if part else None
 
 
 def ne_shape(name):
@@ -114,13 +68,14 @@ def main(offline=False):
     else:
         ohm_of = ohm_shape
     cur = read_json(path)
-    idx = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    idx = read_json(os.path.join(DATA, 'dated', 'index.json'))
+    parts = read_json(os.path.join(TOOLS, 'curated', 'dated_parts.json'))
     names = {}
     for y in range(idx['from'], idx['to'] + 1):
-        names[y] = {r[1] for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']}
+        names[y] = {r[1] for r in read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']}
     shapes = {}
     for c in idx['chunks']:
-        for sid, s in read_json(os.path.join(DATA, 'cshapes', c['f'])).items():
+        for sid, s in read_json(os.path.join(DATA, 'dated', c['f'])).items():
             shapes.setdefault(s['cs'], []).append((s['s'], s['e'], c['f'], int(sid)))
     titles = [re.sub('_', ' ', r['source'].rsplit('/wiki/', 1)[-1]) for r in cur['rows']]
     dates = {}
@@ -178,27 +133,16 @@ def main(offline=False):
                 row['n'] = []   # drawn from its own outline, never by re-tinting a whole country
             else:
                 log('  OpenHistoricalMap relation does not fit the row:', r['label'], info)
-        if r.get('cs_gain'):
-            g = cs_gain(r['cs_gain'], idx)
+        if r.get('part') or r.get('ne'):
+            g = decode_geom(parts[r['part']]) if r.get('part') else ne_shape(r['ne'])
             if g:
                 sid = r['key'] + '-' + re.sub(r'[^a-z0-9]+', '-', r['label'].lower()).strip('-')
-                gains[sid] = {'g': g, 'km2': round(sum(polygon_area_km2(q) for q in polys_of(g))),
-                              'from': f"CShapes 2.0, {r['cs_gain']['cs']} from {r['cs_gain']['date']}, less its outline of the day before", 'cut': None}
-                row['shape'] = {'src': 'area', 'id': sid}
-                row['n'] = []
-            else:
-                log('  CShapes has no such change:', r['label'], r['cs_gain'])
-        if r.get('cs_loss') or r.get('ne'):
-            g = cs_loss(r['cs_loss'], idx) if r.get('cs_loss') else ne_shape(r['ne'])
-            if g:
-                sid = r['key'] + '-' + re.sub(r'[^a-z0-9]+', '-', r['label'].lower()).strip('-')
-                src = (f"CShapes 2.0, {r['cs_loss']['cs']} on the day before {r['cs_loss']['date']}, less its outline from that day" if r.get('cs_loss')
-                       else f"Natural Earth 1:50m, {r['ne']}")
+                src = f"Natural Earth 1:10m, {r['part']}" if r.get('part') else f"Natural Earth 1:50m, {r['ne']}"
                 gains[sid] = {'g': g, 'km2': round(sum(polygon_area_km2(q) for q in polys_of(g))), 'from': src, 'cut': None}
                 row['shape'] = {'src': 'area', 'id': sid}
                 row['n'] = []
             else:
-                log('  no outline for:', r['label'], r.get('cs_loss') or r.get('ne'))
+                log('  no outline for:', r['label'], r.get('part') or r.get('ne'))
         if not on_map and 'shape' not in row:
             missing.append(r['label'])
             continue
@@ -240,7 +184,7 @@ def main(offline=False):
                 while sid in written:   # two parts of one year (an "over" that ends within the year and the next that starts)
                     sid += 'b'
                 written.add(sid)
-                write_json(os.path.join(odir, sid + '.json'), {'g': g, 'km2': km2, 'from': f"Cliopatria, {ar['clio']} {cy}", 'cut': f"CShapes, {vic['n']} on 1 July {y}"})
+                write_json(os.path.join(odir, sid + '.json'), {'g': g, 'km2': km2, 'from': f"Cliopatria, {ar['clio']} {cy}", 'cut': f"{vic['n']} on 1 July {y}, as the map draws it"})
                 out.append({'label': ov['label'], 'n': [], 'in': [vic['n']], 'covers': ov.get('covers', []), 'quiet': ov.get('quiet', vic['n'] in ov.get('covers', [])),
                             'by': ar['by'], 'key': ar['key'], 'from': max(ov['from'], y * 10000 + 101), 'to': min(ov['to'], y * 10000 + 1231),
                             'kind': ar['kind'], 'note': ov['note'], 'src': ov.get('source') or ar['source'],

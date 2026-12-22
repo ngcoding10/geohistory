@@ -28,7 +28,7 @@ tools/build_all.sh
 ```
 
 Steps (see `tools/build_all.sh`): download the border sources; simplify borders; build the sea layer, US
-states, colonial counties, the CShapes years and the Cliopatria years; query Wikidata (events, rulers, the
+states, colonial counties, the dated years (1886 to 2019) and the Cliopatria years; query Wikidata (events, rulers, the
 deep pass, the famous-items pass, the per-region passes, places for events without coordinates: a few
 thousand queries, one at a time, all cached); read Wikipedia's year articles; link territories to Wikidata;
 limit sketch-map names to their Wikidata years and build the Cliopatria years a second time with those limits;
@@ -57,11 +57,12 @@ next), `tools/build_history.py` (who held each territory, map notes),
 `tools/event_patch.py` (events move to the state drawn at their point, timelines follow) and `tools/map_patch.py`
 (the search index: the years each name is drawn, a row for a name newly drawn, none for a name no longer
 drawn); the flags, the state context, the empires and the before-and-after lists need Wikidata and the
-population model in the full run. A curated change of the CShapes maps (`tools/curated/cshapes_early.json`) goes in
-with `tools/cshapes_patch.py` (the year maps, without the CShapes source), then `tools/build_ranks.mjs`,
-`tools/build_colors.mjs` and `tools/event_patch.py`. A change of the filled land (`tools/curated/cs_fill.json`)
-goes in with `tools/build_cs_fill.py`, then `tools/build_ranks.mjs`, `tools/build_colors.mjs`,
-`tools/build_history.py`, `tools/event_patch.py` and `tools/map_patch.py`. `tools/context/excerpt_clean.py` cleans the
+population model in the full run. A change of the table behind the maps of 1886 to 2019
+(`tools/dated_units.py`) goes in with `tools/build_dated.py` and `tools/build_dated_fill.py`, then `tools/link_dated.py`,
+`tools/build_empires.py`, `tools/build_occupations.py --offline`, `tools/build_ranks.mjs`, `tools/build_colors.mjs`,
+`tools/event_patch.py`, `tools/map_patch.py`, `tools/build_history.py` and `tools/slim_timelines.py`, and `tools/build_pages.cjs --force` with the
+years of the era pages it touches; a change of the filled
+land (`tools/curated/dated_fill.json`) with the same steps from `tools/build_dated_fill.py` on. `tools/context/excerpt_clean.py` cleans the
 Wikipedia excerpts already in the data in place (no dump needed either) of what the dump's plain text runs on
 into: reference lists, "See also" titles, sister-project and navigation boxes, map legends, coordinates and
 "[citation needed]" marks, and the sentence an excerpt was cut off in after an abbreviation ("... Cardinal-Deacon
@@ -612,7 +613,8 @@ banner or standard). What has none, and why: almost every state before 1600 and 
 Americas before 1800 (no national flag, or only a modern drawing on Wikidata: the Ottoman flags before 1844 are
 filed as "fictitious", the Mughal Empire, the Qing before 1862, Tokugawa Japan, the Roman Empire have none);
 colonies whose Wikidata item has no flag; and 29 runs whose image Wikimedia Commons refused to serve to the
-build (`tools/cache/flags_refused.json`; rerun `tools/build_flags.py --retry`). Three such images are replaced by
+build (`tools/cache/flags_refused.json`; rerun `tools/build_flags.py --retry`; `--add` fetches flags
+only for names new on the maps from 1886). Three such images are replaced by
 the same design (`same_design`: France 1976 to 2020 and Italy 1946 to 2003, which differ only in shade).
 
 Spot check (round 9): 85 state-years were read against Wikipedia's flag articles and the Commons file pages,
@@ -693,6 +695,18 @@ and several such runs can go at once (with `--force` a year takes several minute
 are written when a run ends). The pages and
 their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
+## Page heads
+
+`index.html` and `about.html` describe the site for search engines in schema.org JSON-LD (a `WebSite` and a free
+`WebApplication`; an `AboutPage`). Keep their names, addresses and descriptions in step with the pages' meta tags.
+`404.html` is served for a missing address at any depth, so its icons and links use absolute paths under
+`/geohistory/`; its small script points them at `/` when the site is served from the root.
+Every page at the top level has a Content-Security-Policy meta tag (the era and region pages under `pages/` get
+the same line from `tools/build_pages.cjs` the next time they are built) that only forbids plugins (`object-src 'none'`) and changes of
+the page's base address (`base-uri 'self'`), and lets forms submit only to the site (`form-action 'self'`; every
+form here is handled by script). It deliberately limits no scripts, connections or images: the map tiles,
+Firebase, reCAPTCHA and analytics must keep working.
+
 ## Empires and their parts
 
 At world zoom an empire is drawn as one power: one colour, one name, no inner borders. Zoom in (past
@@ -707,10 +721,10 @@ an item of the empire as its country, as what it is part of, as its administrati
 or what it is a member of, in a statement of any rank but deprecated, or one "part of" step further up).
 - 142 come from Cliopatria's member-of field (the Holy Roman Empire and its states, the fiefs of the French
   crown, the Portuguese, Dutch and British possessions before 1886).
-- 158 are the CShapes dependencies of 1886 to 2019 with the owners in `tools/curated/dependency_owners.json`,
-  and 12 come from the sketch maps.
+- 211 are the dependencies of 1886 to 2019 with the rulers in `tools/dated_units.py`, and 9 come from the sketch
+  maps.
 - 111 are written for GeoHistory in `tools/curated/empires.json`, each with a source article: the British
-  dominions until the Statute of Westminster (1931), the Ottoman vassals, personal unions, and 71 parts that
+  dominions until the Statute of Westminster (1931), the Ottoman vassals, personal unions, and 70 parts that
   no source draws (New Spain and Peru, the two halves of Austria-Hungary, the Crown and Lithuania, the Soviet
   republics, the four Mongol khanates of 1260 to 1293). These are listed in the empire's panel and never drawn.
 Not merged although the sources colour them alike: Egypt after the British occupation of 1882, the Congo Free
@@ -721,9 +735,8 @@ In round 7 the check also accepts statements of any rank (a place's former count
 kept beside its current one at a lower rank) and one "part of" step further up: 14 more confirmed (Angola,
 Mozambique, Cape Verde and East Timor in the Portuguese Empire, Madagascar in the French, Malta, Brunei, the
 Malay states, Australia, South Africa and others in the British); the 187 still unconfirmed were read again and
-left as they are (most are CShapes colonies whose Wikidata item has no historical country; arguable rather than
-wrong: East Timor in Indonesia in 1976, Gaza in Egypt and the West Bank in Jordan in 1948 to 1966, which CShapes
-draws as dependencies). In round 6 the unverified memberships were read one by one; 15 that were wrong were removed or re-dated
+left as they are (most are colonies whose Wikidata item has no historical country; arguable rather than wrong: Gaza
+in Egypt and the West Bank in Jordan in 1948 to 1966). In round 6 the unverified memberships were read one by one; 15 that were wrong were removed or re-dated
 (`"exclude"` in `tools/curated/empires.json`, each with its reason): the Carolingian realms count as one
 empire only until 887, not 987; the Kingdom of Arles is imperial from 1033, not French; Bahrain is British
 from 1861, not 1783; three Silesian duchies were not in the Kingdom of Poland in 1305 to 1313.
@@ -814,8 +827,8 @@ neither say
 
 ## Known limits
 
-- Borders: 1886 to 2019 come from CShapes 2.0, one map per year as on 1 July; later years show its map of 1 July
-  2019 (changes since then are not drawn). Events of 2020 and later had been filed under the states of an older
+- Borders: 1886 to 2019 have one map per year as on 1 July, drawn for GeoHistory (`tools/build_dated.py`, see below);
+  later years show the map of 1 July 2019 (changes since then are not drawn). Events of 2020 and later had been filed under the states of an older
   sketch map of 2010 (without South Sudan, Kosovo or East Timor, and with the World Health Organization's seat in
   Geneva inside France): `tools/event_patch.py`
   gives one at its own point the state drawn there now where that state is in its modern country (41 events: the
@@ -835,8 +848,8 @@ neither say
   Sahara, whose own outline is the land east of it. Natural Earth draws the line of control in two places where
   the yearly maps keep the recognised border and hatch the occupation, so today's map is redrawn there
   (`tools/curated/modern_fix.json`, applied by `tools/modern_patch.py`, which `tools/build_borders.py` calls):
-  Crimea is joined to Ukraine along the border the two outlines share, and Israel is cut along Syria's border of
-  before 1967 as CShapes draws it (the western edge of the hatched Golan Heights), the Heights going to Syria.
+  Crimea is joined to Ukraine along the border the two outlines share, and Israel is cut along the western
+  edge of the hatched Golan Heights (Natural Earth's disputed areas), the Heights going to Syria.
   Until 8 December 2026 the 213 events in and off Crimea read "today Russia" (the Yalta Conference, the Battle of
   Kaffa) and 18 on the Golan Heights "today Israel" (Gamla, Banias, the Valley of Tears); the modern country of an
   event (`mc`) is now looked up on the redrawn map (`modern_patch.today`, used by `tools/build_events.py` and by
@@ -897,14 +910,13 @@ neither say
   Réunion to India. `tools/event_patch.py` gives the 22 events on a split-off part the state drawn there now (six
   in Dutch Brazil, two of 1654 to the Portuguese Empire, three in Gorizia, three in Suriname, one each in
   Cochinchina, New Caledonia and India) or none (five in the Comoros). Known source errors are listed in
-  `tools/curated/map_notes.json` (79 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
+  `tools/curated/map_notes.json` (73 notes, one of them that Cliopatria draws Ireland, a kingdom of its own under
   the English crown from 1542, inside England until 1800, and one that both sources draw the princely states, 565
   in 1947 and ruled by their own princes under British paramountcy, inside the East India Company, the British Raj
   and, from 1886, India) and shown in the panel of the territory concerned (round 17's spot
   check of 1500, 1815, 1914 and 1945 added three: the Kazakh Khanate drawn over Samarkand before 1502, the German
   Confederation drawn as one state over Prussia's land and kept in 1867, and one Republic of Haiti over all of
-  western Hispaniola in 1807 to 1820; 1914 and 1945 matched CShapes, which counts Outer Mongolia as part of China
-  until 1921; a fourth followed: the Kabul region that Cliopatria names "Kapisa" in 1475 to 1502); three rows
+  western Hispaniola in 1807 to 1820; 1914 and 1945 needed none; a fourth followed: the Kabul region that Cliopatria names "Kapisa" in 1475 to 1502); three rows
   that Cliopatria files under a wrong name are renamed (`tools/curated/names.json`: "Assyrian Egypt" for the
   whole Assyrian Empire of 650 to 616 BC, "Ptolemaic Kingdom" for Alexander's conquests of 331 to 324 BC,
   "Western Jin" for the Eastern Jin after 317).
@@ -923,7 +935,7 @@ neither say
   (1940 to 1942; all of France after), the German and the Soviet parts of Poland (September 1939 to June 1941;
   all of Poland after, as no source found has an outline of what Germany still held in 1944 and 1945), the
   occupied west of the Soviet Union (1942 to 1944), the occupied parts of China (1938 to 1945), northern France
-  and western Russia in 1915 to 1918, and the parts of the Ottoman Empire, which CShapes draws whole until the
+  and western Russia in 1915 to 1918, and the parts of the Ottoman Empire, which the maps draw whole until the
   mandates of 1920, held by the United Kingdom (the land around Basra from November 1914, Mesopotamia from the fall
   of Baghdad in March 1917 and southern Palestine from the capture of Beersheba on 31 October 1917, Palestine, Syria
   and Mesopotamia from October 1918, with the
@@ -951,131 +963,67 @@ neither say
   stands for, and a front moved within a year (the 1942 outline is the front before the summer offensive towards
   Stalingrad; the 1941 outline predates the invasion of the Soviet Union, so 1941 shows only the Baltic states);
   its outlines are coarse (tens of kilometres), and boxes drop the pieces of a cut that do not belong to the part
-  named (`omit` in the curated file: British Aden's hinterland, which CShapes draws in the Ottoman Empire until
-  1918, Cyprus and Kuwait, which it draws there in 1914, the island of Imbros, and the south of Palestine before
+  named (`omit` in the curated file: British Aden's hinterland, Cyprus and Kuwait, the island of Imbros, and the south of Palestine before
   31 October 1917, which the outline of 1917 has though Beersheba fell only that day); Romania in 1916 to 1918 and Italy in 1943 to 1945 are not cut
   to the occupied part; no source found has the front lines themselves.
-- CShapes draws the states of the Gleditsch–Ward list and their dependencies, each from the day it was
-  established, so land in neither was blank on its maps (1886 to 2019): most of inland Africa until the colonial
-  borders were agreed (the map lost about 8 million km² of Africa and Arabia from 1885 to 1886), the Arabian
-  interior until Saudi Arabia in 1932, the Aden Protectorate until 1937, Greenland and Svalbard throughout.
-  `tools/build_cs_fill.py` fills it as the maps before 1886 are filled. 30 states that Cliopatria draws and
-  CShapes lacks (`tools/curated/cs_fill.json`: the Mahdist State, the Sokoto Caliphate, Wadai, Bornu, Ashanti,
-  Hobyo, the Majeerteen Sultanate, Zanzibar, Swaziland, Zululand, the Nieuwe Republiek, the Emirates of Nejd
-  and Jabal Shammar, Ibn Saud's state under the name of each year, the Kingdom of Hejaz, Asir, Kuwait, Qatar,
-  the Trucial States, the Aden Protectorate, Hawaii, Sarawak, Brunei, Pahang, Greenland) are drawn with
-  Cliopatria's outline of the year where no CShapes unit is;
-  peoples and regions of the nearest earlier sketch map are drawn where neither covers more than 40% of them
-  (the underlay rule of the Cliopatria years: 204 rows in 33 years, the Great Lakes kingdoms and the Saharan
-  peoples among them). The panel names the source and the years of the outline. A filled state with a ruler in
-  the curated file (Kuwait, Qatar in 1916, the Trucial States, Aden, Greenland) is drawn as a dependency of
-  that ruler's empire, in its colour ("unverified" in the panel), as `tools/build_empires.py` makes of map rows
-  that name a ruler. Cliopatria draws the Mahdist State only from 1890, so its outline of 1890 stands in for
-  1886 to 1889 (it held the Sudan from the fall of Khartoum in January 1885), and Greenland only along its
-  coasts until 1935, so the inland ice is blank until then (map notes say both). Where CShapes draws a state over
-  part of the land only the rest is filled: the Kingdom of Hejaz in 1916 to 1919 is the land inland of the
-  Ottoman Hejaz, and Menelik's Ethiopia beyond CShapes' outline (about 270 000 km² until May 1897) is drawn in
-  Ethiopia's colour under its name. Names and dates beyond Cliopatria's come from the cited articles (the second
-  Saudi state ends at the Battle of Mulayda in January 1891, and its land, which Cliopatria keeps apart until
-  1894, is drawn in Jabal Shammar from then; Jabal Shammar ends with the Saudi conquest of November 1921).
-  Svalbard, which no source draws, is drawn in Norway's colour as part of it from 1926 with today's outline
-  (Natural Earth's, an entry with `modern`): the Svalbard Treaty, which recognised Norway's sovereignty, came
-  into force on 14 August 1925; before that the islands belonged to no state and are blank. Cliopatria starts
-  Ibn Saud's state in 1905, so the maps of 1902 to 1904 show Riyadh in Jabal Shammar although he retook it in
-  January 1902 (a map note says so). One gap is
-  CShapes' own: it ends French West Africa on 7 April 1904 and starts French Sudan and Niger on 1 January 1905,
-  so its map of 1 July 1904 had 2.9 million km² of West Africa blank; its outline of 7 April 1904 is drawn there
-  in the French Empire's colour (an entry with `cs` in the curated file).
-- Some changes that CShapes draws are not drawn as borders, because most states do not recognise them.
-  `tools/curated/cshapes_keep.json` keeps a state's outline of the day before on the map from the date of the
-  change (until the rule's `to`, where CShapes gives the land back), and the land taken is an occupation overlay
-  instead (`tools/cshapes_patch.py` applies the rules to the stored data):
-  - Crimea, which CShapes gives to Russia from 18 March 2014: Ukraine keeps its outline, and the annexation is an
-    overlay row (from CShapes' own outline of the peninsula, `cs_gain` in `tools/curated/occupations.json`),
-    hatched in Russia's colour since 18 March 2014. The other land Russia has held since 2014 (in the Donbas) and
-    since its invasion of 2022 is not drawn, as its front lines move: a map note in Ukraine's panel says so.
-  - The West Bank with East Jerusalem, the Gaza Strip, the Golan Heights and the Sinai Peninsula, which CShapes
-    draws inside Israel from 10 June 1967 (the Sinai until 25 May 1979): Israel keeps the armistice lines of
-    1949, Syria and Egypt their outlines of before the war, the West Bank and Gaza are drawn in CShapes' own
-    outlines of 1948 to 1967 (`tools/curated/cs_fill.json`), and all four are hatched in Israel's colour, the
-    Sinai until Israel's withdrawal was completed on 25 April 1982 (`cs_loss` rows cut the Golan Heights and the
-    Sinai from CShapes' outlines of Syria and Egypt).
-  - East Timor, which CShapes draws inside Indonesia from 17 July 1976 until its independence on 20 May 2002:
-    it keeps its own outline and is hatched in Indonesia's colour from the invasion of 7 December 1975 to the end
+- The maps of 1886 to 2019 are drawn for GeoHistory (since 22 December 2026; before that they were CShapes 2.0, whose
+  licence, CC BY-NC-SA, forbids commercial use, so a site with ads could not show them). `tools/dated_units.py` is the
+  table behind them: the land is cut once into 361 regions that never change shape, each with its holders and the day
+  each began, and each state or territory with its name and its ruler, again by day. The dates are the commonly cited
+  ones (independence days, the days treaties took effect or land changed hands), written from general history and checked
+  by eye against the maps, not against a dataset. A state's outline is the union of its regions, so two neighbours share
+  one edge and no gap or overlap can open between them (`tools/build_dated.py` counts the edges that do not match: 0).
+  The outlines come from Natural Earth's provinces at 1:10m (public domain) and, for the borders that no longer exist,
+  from Cliopatria (CC BY 4.0); the land Germany and Hungary took from Czechoslovakia in 1938 (the Sudetenland, the south
+  of Slovakia) and Hungary from Romania in 1940 is cut along OpenHistoricalMap's lines (CC0, `tools/curated/ohm_borders.json`).
+  Limits:
+  - a line taken from Cliopatria is some kilometres from the true one: measured against today's borders, half of it lies
+    within 4 km and nine tenths within 12 km. Pieces thinner than that along another border are not drawn;
+  - a border that follows today's province where the old one ran a little beside it is off by as much (the Saar, South
+    Tyrol, Alsace-Lorraine, the Kars region). Map notes say so where it matters;
+  - outlines are simplified to about 2 km. Only the line of 1949 round the West Bank keeps its detail (about 200 m), as
+    it runs through Jerusalem: East Jerusalem is drawn with the West Bank, occupied from June 1967;
+  - in Africa and Arabia until about 1914 a colony is drawn with the land Cliopatria gives it that year, which is
+    what its ruler held or claimed, and moves in steps of a few years.
+- Land that no state or colony of the table covers is filled as the maps before 1886 are (`tools/build_dated_fill.py`): eight
+  African states that Cliopatria draws (`tools/curated/dated_fill.json`: the Mahdist State, the Sokoto Caliphate, Wadai, Bornu,
+  Ashanti, Hobyo, the Majeerteen Sultanate and the Kingdom of Lunda), with its outline of the year where no unit is, and the
+  peoples and regions of the nearest earlier sketch map where neither covers more than 40% of them (240 rows in 19 years).
+  The panel names the source and the years of the outline. Cliopatria draws the Mahdist State only from 1890, so its outline
+  of 1890 stands in for 1886 to 1889 (it held the Sudan from the fall of Khartoum in January 1885).
+  Svalbard belonged to no state until the Svalbard Treaty came into force on 14 August 1925 and is blank until then.
+  Cliopatria starts Ibn Saud's state in 1905, so the maps of 1902 to 1904 show Riyadh in Jabal Shammar although he retook it
+  in January 1902 (a map note says so).
+- Changes that most states do not recognise are not drawn as borders; the land taken is an occupation overlay
+  (`tools/curated/occupations.json`), cut from the same regions (`tools/curated/dated_parts.json`):
+  - Crimea stays in Ukraine and is hatched in Russia's colour since 18 March 2014. The other land Russia has held since
+    2014 (in the Donbas) and since its invasion of 2022 is not drawn, as its front lines move: a map note in Ukraine's
+    panel says so.
+  - Israel keeps the armistice lines of 1949; the West Bank with East Jerusalem and the Gaza Strip are drawn in outlines of
+    their own, the Golan Heights in Syria and the Sinai in Egypt, and all four are hatched in Israel's colour, the Sinai
+    until Israel's withdrawal was completed on 25 April 1982.
+  - East Timor keeps its own outline and is hatched in Indonesia's colour from the invasion of 7 December 1975 to the end
     of October 1999, and its panel's status reads "Occupied by Indonesia".
-  Northern Cyprus, which CShapes leaves inside Cyprus, is an overlay row from Natural Earth's outline (`ne`),
-  hatched in Turkey's colour since 20 July 1974. Western Sahara is drawn inside Morocco from 1976 (its southern
-  third inside Mauritania until August 1979), as CShapes has it; a map note in those panels says that its status
-  is disputed.
-  Events are filed under the state the map draws at their point, so an event in the land kept out takes the state
-  drawn there (`tools/event_patch.py`, as the full build places it): until 8 December 2026, 265 events placed
-  before these rules were still under the occupier (179 in Gaza, 39 in the West Bank, 19 in the Sinai of 1967 to
-  1979 and 6 on the Golan Heights under Israel, 13 in East Timor under Indonesia, 9 in Crimea under Russia).
-  Jerusalem waits: the outlines draw the line of 1949 through the city too coarsely to tell its west from its
-  east (a point at Zion Square falls in the West Bank), so events there keep their state for now.
-- CShapes dates a change of borders to the treaty that made it law, which can come long after the land changed
-  hands. On 1 July 1919 it still drew Austria with Galicia, Slovenia, Dalmatia, South Tyrol, Trentino and Trieste,
-  and Bukovina inside Hungary; it moves them to Poland, the Kingdom of Serbs, Croats and Slovenes, Italy and
-  Romania on 10 September 1919, the day of the Treaty of Saint-Germain, which formalized the collapse of
-  Austria-Hungary (on the ground the empire had come apart in October and November 1918). So the map of 1919
-  showed a large Austria that no longer existed, and events in Galicia, such as the Polish–Soviet War, were filed
-  under it. `tools/curated/cshapes_early.json` draws the six units that change that day (Austria, Hungary, Italy,
-  Poland, Romania and the Kingdom of Serbs, Croats and Slovenes) on the map of 1919 as they are on that day
-  (`tools/cshapes_patch.py` puts it into the data). The build stops if any other unit changes between 1 July and
-  that day, so the outlines still fit together (no other unit does: on a 0.1-degree grid over central Europe the
-  map has 2 points covered twice and 1 uncovered where the simplified outlines meet, the map before 1 covered
-  twice). Their panels and the year's note say so and why (from the Wikipedia article Dissolution of
-  Austria-Hungary). Nine events of 1919 take the state now drawn at their point (`tools/event_patch.py`): the
-  Polish–Soviet War, the Battle of Berezhany and the end of the Komańcza Republic go from Austria to Poland;
-  Marburg's Bloody Sunday, the Republic of Vinica and the Fiume enterprise to the Kingdom of Serbs, Croats and
-  Slovenes; the end of the Austrian Littoral and of Gorizia and Gradisca to Italy. Hungary keeps its pre-war
-  borders on the map of 1919, as CShapes has them until the Treaty of Trianon (June 1920): Croatia-Slavonia,
-  Vojvodina and Transylvania are drawn in Hungary, and a map note in the panels of Hungary, Romania and the
-  Kingdom of Serbs, Croats and Slovenes says so. (Moving them too would mean drawing the map of 4 June 1920,
-  with every other change of that year.) Hungary's largest outline is now its outline of 10 September 1919
-  without Bukovina, so it chooses its colour a little later (`data/ranks.json`: 270 to 258 thousand km²).
-  Two more map notes cover land that CShapes moves later still, or never. It gives Italy its eastern border of
-  today from 10 September 1919, so every map from 1919 to 1946 draws Istria with Pula, Rijeka, Zadar and the
-  islands of Cres, Lošinj and Lastovo, Italian between the two world wars (Treaty of Rapallo, 1920; Rijeka from
-  1924), in the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia: the note is in the panels of all three.
-  And it moves Bessarabia, which joined Romania in April 1918, from Russia to Romania only on 28 October
-  1920: the note is in the panels of Russia and Romania from 1918 to 1920. Three more notes cover land that it
-  moves too early or never. Burgenland is drawn in Austria from 1919, as the peace treaties assigned it, though
-  Hungary held it until late 1921 (in the panels of Austria and Hungary, 1919 to 1921). The Klaipėda Region
-  (Memel) is drawn in Lithuania from 1918 to 1939 and in the Soviet Union from 1940 to 1944, though it was German
-  until January 1920, under the Allies' Conference of Ambassadors until January 1923 and German again from March
-  1939 to 1945 (in the panels of Lithuania, Germany and the Soviet Union). The Sanjak of Alexandretta (Hatay) is
-  drawn in the Ottoman Empire and, from 1923, in Turkey, though it was part of French-mandated Syria until it
-  became the Hatay State in September 1938, which joined Turkey in 1939 (in the panels of all three, 1920 to 1938).
-  And the Dodecanese (Rhodes, Kos and the islands near them) are drawn in Greece from 1914, though Italy held them
-  from 1912 (annexed in 1923) until the Treaty of Paris ceded them to Greece in 1947 (in the panels of Greece and
-  Italy, 1914 to 1946). It draws Trieste in Italy and the north-west of Istria in Yugoslavia, as they were divided
-  in 1954, so the maps of 1948 to 1954 leave out the Free Territory of Trieste (from 15 September 1947: Zone A under
-  British and American, Zone B under Yugoslav administration; in the panels of Italy and Yugoslavia). The Saar,
-  round Saarbrücken, is drawn in Germany, though from 10 January 1920 it was the Territory of the Saar Basin,
-  governed by a commission under the League of Nations, until it rejoined Germany on 1 March 1935 after its
-  plebiscite (in Germany's panel, 1920 to 1934). Vilnius is drawn in Lithuania on the maps of 1919 and 1920 and in
-  Poland from 1921, though it changed hands in the Polish–Soviet War, was Lithuanian from late August 1920 and was
-  taken in Żeligowski's mutiny in October 1920, to be the seat of the Republic of Central Lithuania, a Polish
-  puppet state, until Poland incorporated it on 18 April 1922 (in the panels of Lithuania and Poland, 1919 to
-  1921). The map of
-  1 July 1913 leaves blank Macedonia, Epirus, Kosovo, western Thrace and the Aegean
-  islands, ceded by the Ottoman Empire to the Balkan League in the Treaty of London (30 May 1913) but divided among
-  the allies only by the Treaty of Bucharest (10 August 1913), after the Second Balkan War: a note for the whole map
-  of 1913 says so. Three notes in China's panel cover land that CShapes draws inside China from 1886: Hong Kong, British from 1841
-  (Kowloon from 1860, the New Territories leased in 1898), held by Japan from 1941 to 1945 and handed over on
-  1 July 1997 (to 1997); Macau, Portuguese until 20 December 1999 (to 1999); and the ports leased to foreign
-  powers from 1898 (to 1945): Kiautschou Bay with Qingdao, German until the siege of 1914, Weihaiwei, British until
-  1930, Guangzhouwan, French until 1945, and Port Arthur, leased to Russia in 1898 and Japan's from 1905 as the
-  Kwantung Leased Territory. A note can name more articles than its own in `sources`; its panel then links each one
-  by its title (the leased ports note draws on six).
-- Colonies carry the name they had at the time (`tools/curated/cshapes_names.json`) and their ruler comes
-  from a curated table of 176 dated rules (`tools/curated/dependency_owners.json`), written from general
-  knowledge and not checked against a dataset.
+  Northern Cyprus is an overlay row from Natural Earth's outline (`ne`), hatched in Turkey's colour since 20 July 1974.
+  Western Sahara is drawn as a territory of its own from 1976, ruled by nobody; a map note says that its status is disputed.
+  Events are filed under the state the map draws at their point (`tools/event_patch.py`, as the full build places them), so an
+  event in Gaza in 1970 is filed under Gaza, not Israel. Jerusalem waits: the line of 1949 runs through the city too
+  coarsely to tell its west from its east (a point at Zion Square falls in the West Bank), so events there keep their state.
+- A territory changes hands on the day it did, also where the treaty that made it law came later: Austria-Hungary's lands
+  go to Poland, the Kingdom of Serbs, Croats and Slovenes, Italy, Romania and Czechoslovakia in October and November 1918,
+  so no map after 1918 draws a large Austria or Hungary that no longer existed (a note in Hungary's panel says that the
+  Treaty of Trianon made it final only in June 1920). The League of Nations' and the Allies' territories are drawn under
+  their own names: the Saar (1920 to 1935 and 1947 to 1956), Danzig, the Free Territory of Trieste (1947 to 1954), the zones
+  of Germany and Korea. The Klaipėda Region is drawn in Germany until January 1923; Vilnius in Russia on the maps of 1919 and
+  1920 and in Poland from 1921; both have notes. The ports in China leased to foreign powers from 1898 (Kiautschou Bay with
+  Qingdao, Weihaiwei, Guangzhouwan, Port Arthur) are too small for the maps and stay in China: a note in its panel lists them.
+  A note can name more articles than its own in `sources`; its panel then links each one by its title.
+- Colonies carry the name they had at the time and their ruler comes from the same table (`tools/dated_units.py`),
+  written from general knowledge; `tools/build_empires.py` marks those that Wikidata confirms.
 - Inside the United States the eleven seceded states are filled in the Confederacy's colour from the day of
   each ordinance of secession until 26 May 1865; the border states and Union-held areas are not drawn apart.
-- **Licences:** CShapes 2.0 is CC BY-NC-SA (non-commercial). NC sources must be cleared or replaced
-  before ads are added to this site (see CREDITS.md). Cliopatria is CC BY 4.0.
+- **Licences:** no source with a non-commercial licence is used for the maps (see CREDITS.md). Cliopatria is CC BY 4.0: its
+  credit in the Sources window must stay.
 - US state borders come from the Newberry atlas from 1783. For 1763 to 1783 the thirteen colonies are
   drawn from their 1783 outlines and marked approximate.
 - Events come from Wikidata and follow Wikipedia's coverage: strong for Europe and North America, thin
@@ -2601,7 +2549,9 @@ neither say
   of it (its birth, death, start or end, or the event itself) are one, for a birth or death whatever the two years,
   for all else when they are at most a year apart. The one with the fuller date stays; of two alike it is, for
   anything but a person, the one with an end year, with topics or exactly placed, else the one of the earlier file. It
-  takes over who took part in a battle and the war it belongs to.
+  takes over who took part in a battle and the war it belongs to. What two sources tell in the same words, for the
+  same year and place, is taken out afterwards by `tools/dedupe_events.py --write`: run it after every
+  `tools/event_patch.py`, which puts back what is in the files.
 - What a file mends reaches the data: for a record that the data already has, `tools/event_patch.py` takes the name,
   date, place, text and rank from its file as it is now, except what a hand correction sets. Until 22 December 2026 it
   took neither names nor dates, so some 1,850 names, most of them with a better town in brackets ("WZRC goes on the

@@ -1,5 +1,5 @@
 {
- "about": "Empires and their parts. 'empires': each sovereign power, the ruler names the border sources use for it ('rulers'), the map rows that are its core ('core') and the Wikipedia articles whose Wikidata items count as the empire when a membership is checked. 'memberships': dated memberships written for GeoHistory from general knowledge, each with the Wikipedia article that supports it. With 'rows' the membership applies to the named map territories and they are merged into the empire at world zoom (unless 'merge' is false); without 'rows' the part has no shape of its own in the sources and is only listed in the empire's panel. Further memberships are read from the border sources themselves (Cliopatria's member-of field; CShapes dependencies with the owners in dependency_owners.json or the sketch maps). 'verified' is set by tools/build_empires.py: true when the Wikidata item of the part names an item of the empire as its country, as what it is part of, or as its administrative parent.",
+ "about": "Empires and their parts. 'empires': each sovereign power, the ruler names the border sources use for it ('rulers'), the map rows that are its core ('core') and the Wikipedia articles whose Wikidata items count as the empire when a membership is checked. 'names' gives a power's name on the map by year: an empire is called one until the end usually given for it (the British in 1997, when Hong Kong was handed over; the French in 1962, with Algeria's independence; the Dutch in 1975, with Suriname's), and by the country's own name after that, though it keeps some overseas territories. 'memberships': dated memberships written for GeoHistory from general knowledge, each with the Wikipedia article that supports it. With 'rows' the membership applies to the named map territories and they are merged into the empire at world zoom (unless 'merge' is false); without 'rows' the part has no shape of its own in the sources and is only listed in the empire's panel. Further memberships are read from the border sources themselves (Cliopatria's member-of field; the dependencies of 1886 to 2019 with the rulers of tools/dated_units.py). 'verified' is set by tools/build_empires.py: true when the Wikidata item of the part names an item of the empire as its country, as what it is part of, or as its administrative parent.",
  "empires": [
   {
    "id": "britain",
@@ -37,8 +37,13 @@
     ],
     [
      1707,
-     null,
+     1997,
      "British Empire"
+    ],
+    [
+     1998,
+     null,
+     "United Kingdom"
     ]
    ]
   },
@@ -87,8 +92,13 @@
     ],
     [
      1534,
-     null,
+     1962,
      "French Empire"
+    ],
+    [
+     1963,
+     null,
+     "France"
     ]
    ]
   },
@@ -149,7 +159,19 @@
     "Dutch Republic",
     "Batavian Republic"
    ],
-   "source": "https://en.wikipedia.org/wiki/Dutch_colonial_empire"
+   "source": "https://en.wikipedia.org/wiki/Dutch_colonial_empire",
+   "names": [
+    [
+     null,
+     1975,
+     "Dutch Empire"
+    ],
+    [
+     1976,
+     null,
+     "Kingdom of the Netherlands"
+    ]
+   ]
   },
   {
    "id": "germany",
@@ -1429,7 +1451,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Russian_Soviet_Federative_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1439,7 +1461,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Ukrainian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1449,7 +1471,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Byelorussian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1459,7 +1481,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Transcaucasian_Socialist_Federative_Soviet_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1469,7 +1491,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Uzbek_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1479,7 +1501,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Turkmen_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1489,7 +1511,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Tajik_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1499,7 +1521,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Kazakh_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1509,7 +1531,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Kirghiz_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1519,7 +1541,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Georgian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1529,7 +1551,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Armenian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1539,7 +1561,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Azerbaijan_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1549,7 +1571,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Lithuanian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1559,7 +1581,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Latvian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1569,7 +1591,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Estonian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1579,7 +1601,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Moldavian_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "soviet union",
@@ -1589,7 +1611,7 @@
    "kind": "union republic",
    "source": "https://en.wikipedia.org/wiki/Karelo-Finnish_Soviet_Socialist_Republic",
    "verified": true,
-   "note": "CShapes draws the Soviet Union as one state; its republics are listed but not drawn apart."
+   "note": "The maps draw the Soviet Union as one state; its republics are listed but not drawn apart."
   },
   {
    "empire": "japan",
@@ -1600,7 +1622,7 @@
    "source": "https://en.wikipedia.org/wiki/Manchukuo",
    "verified": false,
    "merge": false,
-   "note": "A puppet state set up by Japan in Manchuria; CShapes draws the area as part of China."
+   "note": "A puppet state set up by Japan in Manchuria; the maps draw the area as part of China."
   },
   {
    "empire": "qing",
@@ -1628,7 +1650,9 @@
    "kind": "colony",
    "source": "https://en.wikipedia.org/wiki/Greenland",
    "verified": true,
-   "note": "CShapes 2.0 has no outline for Greenland in these years, so it is listed here but not drawn."
+   "rows": [
+    "Greenland"
+   ]
   },
   {
    "empire": "britain",

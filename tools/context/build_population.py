@@ -1,7 +1,7 @@
 """Population of every state on the map, for every year it is drawn: zonal sums of the HYDE 3.2.1 population
 grid over the map's own outlines, plus Maddison's figures for today's countries for comparison.
 
-1. Every shape the yearly maps use (Cliopatria and CShapes) is turned once into runs of grid cells: a cell of
+1. Every shape the yearly maps use (data/clio and data/dated) is turned once into runs of grid cells: a cell of
    the 5 arc-minute HYDE grid belongs to a shape when its centre is inside the outline (even-odd rule, so
    holes count). A shape too small to hold a cell centre takes the share of the cell under its label point
    that its area covers.
@@ -115,15 +115,15 @@ def sum_spans(pre, spans):
 
 
 def shapes():
-    """{key: geometry} for every Cliopatria and CShapes shape ('c<id>' and 's<id>')."""
+    """{key: geometry} for every shape of data/clio and data/dated ('c<id>' and 's<id>')."""
     out = {}
     ci = read_json(os.path.join(DATA, 'clio', 'index.json'))
     for f in ci['files']:
         for sid, s in read_json(os.path.join(DATA, 'clio', f)).items():
             out['c' + sid] = (decode_geom(s['g']), s['a'])
-    cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    cs = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for c in cs['chunks']:
-        for sid, s in read_json(os.path.join(DATA, 'cshapes', c['f'])).items():
+        for sid, s in read_json(os.path.join(DATA, 'dated', c['f'])).items():
             out['s' + sid] = (decode_geom(s['g']), s['a'])
     for f in read_json(os.path.join(DATA, 'base', 'modern.json'))['features']:
         out['m' + f['properties']['iso']] = (f['geometry'], None)
@@ -214,7 +214,7 @@ def main():
     maps = st['maps']
 
     def shape_key(mi, sid):
-        return ('s' if maps[mi][2] == 'cshapes' else 'c') + str(sid)
+        return ('s' if maps[mi][2] == 'dated' else 'c') + str(sid)
 
     def years_of(a, b):
         """Sample years for one map shown a..b: its first year and every HYDE step inside."""

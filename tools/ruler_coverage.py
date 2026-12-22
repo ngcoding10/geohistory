@@ -1,4 +1,4 @@
-"""Ruler coverage review. The most significant states on the maps (years on the Cliopatria and CShapes
+"""Ruler coverage review. The most significant states on the maps (years on the Cliopatria and dated
 maps x Wikipedia editions of the linked Wikidata item) and, for each, the share of its map years in which
 data/rulers/terms.json names a ruler.
 
@@ -31,9 +31,9 @@ def state_years():
         for r in read_json(os.path.join(DATA, 'clio', 'years', f'{y}.json'))['rows']:
             if len(r) < 5:
                 out.setdefault(r[1], set()).update(v for v in range(y, end + 1) if v != 0)
-    cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    cs = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for y in range(cs['from'], cs['to'] + 1):
-        for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']:
+        for r in read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']:
             if not r[3]:      # independent states only
                 out.setdefault(r[1], set()).add(y)
     return out

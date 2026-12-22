@@ -55,21 +55,18 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   a polity is redrawn only every few years (every few decades in antiquity), so a border change can show
   some years late or early. Errors we know of are in `tools/curated/map_notes.json`.
 
-### State borders by date, 1886 to 2019: CShapes 2.0 (non-commercial licence)
-- **What:** borders of states and dependent territories with exact start and end dates.
-- **Source:** Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch, *Mapping the International
-  System, 1886-2019: The CShapes 2.0 Dataset*, Journal of Conflict Resolution (2022).
-  https://icr.ethz.ch/data/cshapes/
-- **Licence:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0). The derived
-  files in `data/cshapes/` are shared under the same licence.
-- **Changes we made:** geometry simplified (0.012 degrees) and stored as encoded strings, one map per year as of 1 July, display names for renamed states
-  (`tools/curated/cshapes_names.json`), rulers of dependencies from the world snapshots or from
-  `tools/curated/dependency_owners.json` (curated, marked unverified in the app) (`tools/build_cshapes.py`).
-
-### Independent states list: Gleditsch and Ward
-- **What:** start and end dates of independence for each state code, used to tell states from dependencies.
-- **Source:** Kristian S. Gleditsch and Michael D. Ward, *A revised list of independent states since the
-  Congress of Vienna* (1999), http://ksgleditsch.com/data/iisystem.dat (free academic data; cited here).
+### State borders by date, 1886 to 2019: drawn for GeoHistory from Natural Earth and Cliopatria
+- **What:** one map per year, as of 1 July, of the states and dependent territories.
+- **Who held which land, from which day, and under which name and ruler:** `tools/dated_units.py`, written for GeoHistory
+  from general history (independence days, the days treaties took effect or land changed hands).
+- **Outlines:** the provinces and countries of Natural Earth at 1:10m (admin-1 states and provinces, and disputed areas;
+  public domain) and, for borders that no longer exist, Cliopatria (CC BY 4.0, see above) and, for Czechoslovakia in the
+  winter of 1938 and Romania in 1940, OpenHistoricalMap (relations 2857482 and 2693256, CC0, `tools/curated/ohm_borders.json`).
+- **Changes we made:** the land is cut into 361 regions, joined into states by the table above and simplified together
+  (about 0.02 degrees), so that neighbours share one edge (`tools/build_dated.py`, files in `data/dated/`).
+- **Licence of the derived files:** CC BY 4.0, as they contain parts of Cliopatria.
+- Until 22 December 2026 these years were drawn from CShapes 2.0 (Schvitz and others, 2022), whose licence, CC BY-NC-SA 4.0,
+  does not allow commercial use. No file of it is used any more.
 
 ### Coastlines, lakes and today's countries: Natural Earth
 - **What:** the 1:10m ocean polygon (drawn above the territories, so every state meets the sea along the same
@@ -81,7 +78,7 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
 ### Outlines of occupied areas: Cliopatria's yearly outlines and OpenHistoricalMap
 - **Cliopatria** (see above, CC BY 4.0) also has, for the years of the two world wars, one outline per
   calendar year of everything a power held (German Empire 1915 to 1918, Nazi Germany 1940 to 1944, Empire of
-  Japan 1938 to 1945). `tools/build_occupations.py` cuts that outline to the country concerned as CShapes
+  Japan 1938 to 1945). `tools/build_occupations.py` cuts that outline to the country concerned as the map
   draws it on 1 July (France, the Soviet Union, Russia, China) and stores the part in `data/occupations/`
   (24 parts). **Changes we made:** the cut is done along horizontal lines 0.04 degrees apart, so the part
   follows both sources to about 4 km; parts under 15,000 km² (slivers where the two sources' borders differ)
@@ -230,18 +227,17 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   from Wikidata). `aliases.json`: extra search names for 11 events.
 - `territory_changes.json`: 81 dated border changes before 1886 (70 match). `event_overrides.json`: 394 hand
   corrections to single Wikidata events (dates, names, places), each with a source and a note shown in the
-  app. `dependency_owners.json`: rulers of 1886-2019 dependencies (unverified). `cshapes_names.json`: era
-  names of renamed states. `centuries.json`: a short "state of the world" per century (narrative, unverified).
+  app. `centuries.json`: a short "state of the world" per century (narrative, unverified).
   Plus `tools/supplement_events.json` (American Revolution, hand-checked against the linked articles).
 
 ### Empires, occupations, before and after (written for GeoHistory, checked against Wikidata)
 - `tools/curated/empires.json`: the sovereign powers and 106 dated memberships (dominions, vassals, personal
   unions, and parts that no source draws), each with the Wikipedia article that supports it. Further memberships
-  are read from Cliopatria's member-of field and from the CShapes dependencies. `tools/build_empires.py` marks a
+  are read from Cliopatria's member-of field and from the rulers in `tools/dated_units.py`. `tools/build_empires.py` marks a
   membership verified when the Wikidata item of the part names an item of the empire as its country (P17), as
   what it is part of (P361), as its administrative parent (P131), owner (P127) or jurisdiction (P1001).
-- `tools/curated/occupations.json`: 39 dated occupations and wartime annexations of whole countries (17 with
-  both years confirmed by Wikidata; 38 re-tint an existing CShapes outline, Manchukuo is OpenHistoricalMap's),
+- `tools/curated/occupations.json`: 51 dated occupations and wartime annexations of whole countries (17 with
+  both years confirmed by Wikidata; the rest re-tint an outline of the map, Manchukuo is OpenHistoricalMap's),
   and three "areas" that give 24 occupied parts of countries from Cliopatria (see above). The dates are the
   commonly cited ones from the Wikipedia article in each row, and a row is verified when the Wikidata item of
   that article has the same start and end years.
@@ -613,6 +609,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Wikipedia article summaries**: the API is heavily rate-limited from the build machine. Only single
   sentences from year articles are used (see above); the app links to Wikipedia for everything else.
 
-## Non-commercial licences: clear or replace before ads
-CShapes 2.0 is licensed CC BY-NC-SA 4.0. **Every NC-licensed source listed here must be cleared with its
-authors or replaced before ads are added to this site.**
+## Non-commercial licences
+No source with a non-commercial licence is used for the maps, the events or the texts. If one is ever added, **clear it with its authors or
+replace it before the site shows ads.** The licences that ask for something in return are Cliopatria (CC BY 4.0) and HYDE (credit), Wikipedia
+(CC BY-SA 4.0: credit and the same licence for the sentences) and historical-basemaps (GPL-3.0: its licence travels with `data/borders/`).

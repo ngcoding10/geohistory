@@ -27,7 +27,7 @@ let csIndex = null;
 let clioIndex = null;
 export async function loadBordersIndex() {
   if (!bordersIndex) {
-    const [b, cs, clio] = await Promise.all([getJSON('borders/index.json'), getJSON('cshapes/index.json'),
+    const [b, cs, clio] = await Promise.all([getJSON('borders/index.json'), getJSON('dated/index.json'),
       getJSON('clio/index.json').catch(() => null)]);
     bordersIndex = b.snapshots;
     csIndex = cs;
@@ -36,9 +36,9 @@ export async function loadBordersIndex() {
   return bordersIndex;
 }
 
-/** Yearly border sources: 'cshapes' (dated, as on 1 July) or 'clio' (Cliopatria, one map per year), else null. */
+/** Yearly border sources: 'dated' (1886 to 2019, as on 1 July: tools/dated_units.py) or 'clio' (Cliopatria, one map per year), else null. */
 export function yearlySource(y) {
-  if (csIndex && y >= csIndex.from && y <= csIndex.to) return 'cshapes';
+  if (csIndex && y >= csIndex.from && y <= csIndex.to) return 'dated';
   if (clioIndex && y >= clioIndex.from && y <= clioIndex.to) return 'clio';
   return null;
 }
@@ -46,14 +46,14 @@ export const isDatedYear = (y) => !!yearlySource(y);
 export const datedRange = () => csIndex && [csIndex.from, csIndex.to];
 export const clioRange = () => clioIndex && [clioIndex.from, clioIndex.to];
 
-/** The border map for a year: a yearly map (CShapes or Cliopatria), else the latest snapshot at or before it.
- *  After CShapes ends (2019) its last map stands: the newest sketch map (2010) is older and out of date there
+/** The border map for a year: a yearly map (dated or Cliopatria), else the latest snapshot at or before it.
+ *  After 2019 the last dated map stands: the newest sketch map (2010) is older and out of date there
  *  (Zaire, no South Sudan). tools/yearly.py places events by the same rule. */
 export function snapshotFor(year) {
   const src = yearlySource(year);
   if (src === 'clio') return { y: clioStored(year), cs: true, src };
   if (src) return { y: year, cs: true, src };
-  if (csIndex && year > csIndex.to) return { y: csIndex.to, cs: true, src: 'cshapes' };
+  if (csIndex && year > csIndex.to) return { y: csIndex.to, cs: true, src: 'dated' };
   let best = null;
   for (const s of bordersIndex || []) if (s.y <= year) best = s;
   return best;
@@ -125,7 +125,7 @@ async function loadCsYear(y, src) {
   const features = [];
   const clio = src === 'clio';
   // territories without a state point at a polity of an older world snapshot: rows with a snapshot year in the
-  // Cliopatria years, the 'under' rows in the CShapes years (tools/build_cs_fill.py)
+  // Cliopatria years, the 'under' rows in the years from 1886 (tools/build_dated_fill.py)
   const under = new Map();
   const uRows = clio ? yr.rows.filter((r) => r[4]) : yr.under || [];
   await Promise.all([...new Set(uRows.map((r) => r[4]))].map(async (sy) => {
@@ -160,13 +160,10 @@ async function loadCsYear(y, src) {
       if (sh.ohm) pol.ohm = sh.ohm;
       if (sh.src) pol.src = sh.src;
     }
-    else if (sh.fill) {   // land CShapes leaves blank: a Cliopatria state's outline (tools/build_cs_fill.py)
-      pol.fill = sh.fill;
-      if (extra) pol.cur = 1;
-    } else if (!clio) {   // CShapes: the dates (YYYYMMDD) these borders held
+    else if (sh.fill) pol.fill = sh.fill;   // land no row of the dated table covers: a Cliopatria state's outline (tools/build_dated_fill.py)
+    else if (!clio) {   // the dated maps: the days (YYYYMMDD) these borders held
       pol.dated = [sh.s, sh.e];
-      if (sh.kept) pol.kept = sh.kept;   // kept past its end as the recognised border (tools/curated/cshapes_keep.json)
-      if (yr.early?.ids.includes(id)) pol.early = yr.early;   // drawn as on a later day of the year (curated/cshapes_early.json)
+      if (sh.ap) pol.ap = 1;   // cut to a Cliopatria outline, which stands for a range of years
       if (extra) pol.cur = 1;
     }
     if (s) pol.s = s;
@@ -175,11 +172,11 @@ async function loadCsYear(y, src) {
   if (!clio) for (const [id, n, p, s, sy, alt] of uRows) polities.push(underPol(id, n, p, s, sy, alt, polities.length));
   // what is drawn, independent of the year: consecutive years with the same rows look the same
   const key = src + ':' + yr.rows.map((r) => r.slice(0, 5).join(',')).join('|') + (clio ? '' : '|' + uRows.map((r) => r.slice(0, 5).join(',')).join('|'));
-  return { type: 'FeatureCollection', year: y, cs: true, src, date: yr.date, features, polities, largest: yr.largest, changes: yr.changes, early: yr.early || null, key };
+  return { type: 'FeatureCollection', year: y, cs: true, src, date: yr.date, features, polities, largest: yr.largest, changes: yr.changes, key };
 }
 
 export async function loadSnapshot(s) {
-  if (s.cs) return loadCsYear(s.y, s.src || 'cshapes');
+  if (s.cs) return loadCsYear(s.y, s.src || 'dated');
   // a world sketch map (before 3400 BC): every territory is a people or culture, and each feature gets its
   // power key so that it can be coloured like the yearly maps
   const d = await getJSON('borders/' + s.f);
