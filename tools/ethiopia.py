@@ -1,23 +1,30 @@
 #!/usr/bin/env python3
-"""Ethiopia, 1413-1769, from the royal chronicles in public-domain translations that the Internet Archive scanned.
+"""Ethiopia, 1413-1840: royal chronicles and eyewitnesses, from public-domain books on the Internet Archive.
 
     B  the short chronicle of the kings, translated by Rene Basset, "Etudes sur l'histoire d'Ethiopie", Journal
        asiatique, 7e serie, vol. 18 (1881), pp. 93-183 and 285-389 (to 1729); N is told by Basset in his notes on it
     P  the reign of Fasilides (1632-1667), translated by Jules Perruchon, Revue semitique 6 (1898), pp. 84-92
     J  James Bruce, Travels to Discover the Source of the Nile, 2nd ed., vol. 4 (1804), who retold the royal annals
        of 1730-1769 and heard the last years from men who had been there
+    A  Francisco Alvares, priest of the Portuguese embassy of 1520-1526, translated by Lord Stanley of Alderley,
+       "Narrative of the Portuguese Embassy to Abyssinia" (Hakluyt Society, 1881)
+    C  Miguel de Castanhoso, one of the 400 men of Cristovao da Gama, translated by R. S. Whiteway, "The Portuguese
+       Expedition to Abyssinia in 1541-1543" (Hakluyt Society, 1902)
+    W  the royal chronicle of 1769-1840, translated by H. Weld Blundell, "The Royal Chronicle of Abyssinia,
+       1769-1840" (Cambridge, 1922)
 
-What is taken is chosen by hand (PICKS, at the end): each block has a head with the source, the date, the type and
-the place, a label, the passage (our English of the French, or Bruce's own words), and after "=" the French words of
-the scan it translates. Those words must stand on the scanned pages (the _djvu.xml files): letters are compared
-without accents, spaces and signs, since the scans are poor, and the tool stops when they are not there. The page
-found is the page cited. Of Bruce the quotation itself is looked for. "%" gives words for a date that is not a day or
-a reign year, "~" our note.
+What is taken is chosen by hand (PICKS, at the end): each block has a head with the source, the date, the type and the
+place, a label, the passage (our English of the French, or the words of the English books), and after "=" the French
+words of the scan it translates. Those words must stand on the scanned pages (the _djvu.xml files): letters are
+compared without accents, spaces and signs, since the scans are poor, and the tool stops when they are not there. The
+page found is the page cited. Of the English books the quotation itself is looked for. "%" gives words for a date that
+is not a day or a reign year, "~" our note.
 
 Dates are the Ethiopian calendar's, turned into ours here: 13 months, the year of the Incarnation beginning on 29 or
 30 August, 7 or 8 years behind ours.  "D31" is year 31 of a reign (KINGS), "=1541" a year of ours set by hand.  A day
 gives the day, a month or a reign year only the year (of a reign year the later of the two it touches).  Days before
-15 October 1582 are Julian.  The weekdays the chronicle prints fit (--weekdays).
+15 October 1582 are Julian.  Of the 17 weekdays that stand beside a date in the quotations 16 fit (--weekdays); the
+other, a Thursday for 7 genbot 1609, is a day off.
 
 In the quotations the old names for some peoples, now felt as insults, are replaced in square brackets.  Names of
 people and places have their usual English forms.  Labels, places and notes are ours.
@@ -42,23 +49,37 @@ from common import fetch  # noqa: E402
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 IDS = 'tp1et'
 
-# scan: item, page file, leaf - printed page, printed pages searched
-BASSET = [('in.ernet.dli.2015.317244', '2015.317244.Journal-Asiatique_djvu.xml', 4, [(93, 183), (285, 389)]),
-          ('in.gov.ignca.26211', '26211_djvu.xml', 0, [(93, 183), (285, 389)])]
+# scan: item, page file, and the stretches searched: (first printed page, last, leaf - printed page)
+BASSET = [('in.ernet.dli.2015.317244', '2015.317244.Journal-Asiatique_djvu.xml', [(93, 183, 4), (285, 389, 4)]),
+          ('in.gov.ignca.26211', '26211_djvu.xml', [(93, 183, 0), (285, 389, 0)])]
 SCANS = {'B': BASSET, 'N': BASSET,
-         'P': [('in.ernet.dli.2015.533701', '2015.533701.revue-semitique_djvu.xml', 6, [(84, 92)])],
-         'J': [('b22012254_0004', 'b22012254_0004_djvu.xml', 17, [(95, 200)])]}
+         'P': [('in.ernet.dli.2015.533701', '2015.533701.revue-semitique_djvu.xml', [(84, 92, 6)])],
+         'J': [('b22012254_0004', 'b22012254_0004_djvu.xml', [(95, 200, 17)])],
+         # (the book has no pages 305 and 306, and in this scan the leaves of 308-321 are out of order)
+         'A': [('narrativeofportu00alvarich', 'narrativeofportu00alvarich_djvu.xml',
+                [(1, 304, 33), (307, 307, 31), (308, 309, 35), (310, 311, 31), (312, 313, 27), (314, 315, 31),
+                 (316, 317, 35), (318, 319, 31), (320, 321, 27), (322, 410, 31)])],
+         'C': [('portugueseexpedi00whitrich', 'portugueseexpedi00whitrich_djvu.xml', [(3, 104, 135)])],
+         'W': [('royalchronicleof00welduoft', 'royalchronicleof00welduoft_djvu.xml', [(203, 492, 5)])]}
+ENGLISH = 'JACW'   # sources whose own words are quoted
 TOLD = {'B': 'Recorded in the short chronicle of the kings of Ethiopia (French translation by R. Basset, 1881, {p}; '
              'English ours)',
         'N': 'Told by R. Basset in his notes on the short chronicle of the kings of Ethiopia (1881, {p}; English '
              'ours)',
         'P': 'Recorded in the chronicle of Emperor Fasilides (French translation by J. Perruchon, 1898, {p}; English '
              'ours)',
-        'J': 'Told by James Bruce (Travels to Discover the Source of the Nile, 2nd ed., vol. 4, 1804, {p})'}
+        'J': 'Told by James Bruce (Travels to Discover the Source of the Nile, 2nd ed., vol. 4, 1804, {p})',
+        'A': 'Told by Francisco Álvares, the priest of the Portuguese embassy (transl. Lord Stanley of Alderley, '
+             '1881, {p})',
+        'C': 'Told by Miguel de Castanhoso, who was there with the Portuguese (transl. R. S. Whiteway, 1902, {p})',
+        'W': 'Recorded in the royal chronicle of Ethiopia (transl. H. Weld Blundell, 1922, {p})'}
 CITED = {'B': "R. Basset, Études sur l'histoire d'Éthiopie (1881), {p}",
          'N': "R. Basset, Études sur l'histoire d'Éthiopie (1881), {p}",
          'P': 'J. Perruchon, Le règne de Fasiladas (1898), {p}',
-         'J': 'J. Bruce, Travels to Discover the Source of the Nile, vol. 4 (1804), {p}'}
+         'J': 'J. Bruce, Travels to Discover the Source of the Nile, vol. 4 (1804), {p}',
+         'A': 'F. Álvares, Narrative of the Portuguese Embassy to Abyssinia (1881), {p}',
+         'C': 'R. S. Whiteway, The Portuguese Expedition to Abyssinia in 1541–1543 (1902), {p}',
+         'W': 'H. Weld Blundell, The Royal Chronicle of Abyssinia, 1769–1840 (1922), {p}'}
 
 MONTHS = 'maskaram teqemt hedar tahsas ter yakatit magabit miyazya genbot sane hamle nahase pagumen'.split()
 WEEK = 'Monday Tuesday Wednesday Thursday Friday Saturday Sunday'.split()
@@ -70,29 +91,38 @@ KINGS = {'D': ('Lebna Dengel', 1500), 'G': ('Galawdewos', 1532), 'M': ('Minas', 
 # name: longitude, latitude, whether the spot is only near, modern country
 PLACES = {
     'Achefer': (36.95, 11.6, 1, 'ET'), 'Adwa': (38.9, 14.167, 0, 'ET'), 'Agawmeder': (36.9, 10.95, 1, 'ET'),
-    'Aksum': (38.72, 14.13, 0, 'ET'), 'Amba Geshen': (39.318, 11.499, 0, 'ET'), 'Angot': (39.6, 12.0, 1, 'ET'),
-    'Aringo': (38.0, 11.93, 1, 'ET'), 'Atronsa Maryam': (39.276, 10.756, 0, 'ET'), 'Ayba': (37.6, 12.75, 1, 'ET'),
-    'Azazo': (37.431, 12.559, 0, 'ET'), 'Begemder': (38.0, 11.85, 1, 'ET'), 'Daga': (37.313, 11.893, 0, 'ET'),
+    'Akkele Guzay': (39.3, 14.85, 1, 'ER'), 'Aksum': (38.72, 14.13, 0, 'ET'),
+    'Amba Geshen': (39.318, 11.499, 0, 'ET'), 'Amhara': (39.25, 10.95, 1, 'ET'), 'Angot': (39.6, 12.0, 1, 'ET'),
+    'Aringo': (38.0, 11.93, 1, 'ET'), 'Arkiko': (39.45, 15.533, 0, 'ER'), 'Atronsa Maryam': (39.276, 10.756, 0, 'ET'),
+    'Ayba': (37.6, 12.75, 1, 'ET'), 'Azazo': (37.431, 12.559, 0, 'ET'), 'Bashilo': (39.1, 11.4, 1, 'ET'),
+    'Begemder': (38.0, 11.85, 1, 'ET'), 'Cairo': (31.25, 30.05, 0, 'EG'), 'Daga': (37.313, 11.893, 0, 'ET'),
     'Dambya': (37.3, 12.35, 1, 'ET'), 'Damot': (37.2, 10.5, 1, 'ET'), 'Danqaz': (37.617, 12.466, 0, 'ET'),
-    'Dara': (37.5, 11.75, 1, 'ET'), 'Debarwa': (38.833, 15.092, 0, 'ER'),
-    'Debre Berhan Selassie': (37.482, 12.618, 0, 'ET'), 'Debre Damo': (39.29, 14.374, 0, 'ET'),
-    'Debre Libanos': (38.847, 9.712, 0, 'ET'), 'Debre Werq': (38.167, 10.667, 0, 'ET'),
-    'Dek': (37.267, 11.917, 0, 'ET'), 'Ebenat': (38.05, 12.117, 0, 'ET'), 'Enarya': (36.9, 8.2, 1, 'ET'),
-    'Enderta': (39.5, 13.47, 1, 'ET'), 'Enfraz': (37.629, 12.258, 0, 'ET'), 'Faggeta': (36.9, 11.05, 1, 'ET'),
+    'Dara': (37.5, 11.75, 1, 'ET'), 'Dawunt': (38.95, 11.6, 1, 'ET'), 'Debarwa': (38.833, 15.092, 0, 'ER'),
+    'Debre Abbay': (37.983, 13.867, 0, 'ET'), 'Debre Berhan Selassie': (37.482, 12.618, 0, 'ET'),
+    'Debre Bizen': (39.083, 15.333, 0, 'ER'), 'Debre Damo': (39.29, 14.374, 0, 'ET'),
+    'Debre Libanos': (38.847, 9.712, 0, 'ET'), 'Debre Tabor': (38.017, 11.85, 0, 'ET'),
+    'Debre Werq': (38.167, 10.667, 0, 'ET'), 'Dek': (37.267, 11.917, 0, 'ET'), 'Doba': (39.6, 12.65, 1, 'ET'),
+    'Ebenat': (38.05, 12.117, 0, 'ET'), 'Enarya': (36.9, 8.2, 1, 'ET'), 'Enderta': (39.5, 13.47, 1, 'ET'),
+    'Enfraz': (37.629, 12.258, 0, 'ET'), 'Faggeta': (36.9, 11.05, 1, 'ET'), 'Fatagar': (39.4, 8.9, 1, 'ET'),
     'Galila': (37.27, 12.2, 1, 'ET'), 'Gish Abay': (37.217, 10.983, 0, 'ET'), 'Gojam': (37.6, 10.6, 1, 'ET'),
     'Gondar': (37.467, 12.6, 0, 'ET'), 'Gorgora': (37.3, 12.233, 0, 'ET'), 'Gudru': (37.5, 9.533, 1, 'ET'),
-    'Harar': (42.128, 9.311, 0, 'ET'), 'Hayq': (39.697, 11.339, 0, 'ET'), 'Kambata': (37.9, 7.25, 1, 'ET'),
-    'Kossoge': (37.55, 12.76, 1, 'ET'), 'Lamalmo': (37.87, 13.2, 1, 'ET'), 'Lasta': (39.047, 12.036, 1, 'ET'),
-    'Libo': (37.783, 12.117, 1, 'ET'), 'Magwina': (36.9, 13.0, 1, 'ET'), 'Makana Selasse': (39.3, 10.8, 1, 'ET'),
-    'Mareb': (37.6, 14.8, 1, 'ER'), 'Massawa': (39.45, 15.61, 0, 'ER'), 'Modjo': (39.083, 8.65, 1, 'ET'),
-    'Nefas Mewcha': (38.467, 11.733, 0, 'ET'), 'Rueil': (2.181, 48.877, 0, 'FR'), 'Sarawe': (38.817, 14.883, 1, 'ER'),
-    'Semien': (38.2, 13.2, 1, 'ET'), 'Shewa': (39.0, 9.6, 1, 'ET'), 'Sire': (38.283, 14.1, 1, 'ET'),
+    'Hadiya': (37.75, 7.67, 1, 'ET'), 'Harar': (42.128, 9.311, 0, 'ET'), 'Hayq': (39.697, 11.339, 0, 'ET'),
+    'Jarte': (39.67, 13.17, 1, 'ET'), 'Kambata': (37.9, 7.25, 1, 'ET'), 'Kossoge': (37.55, 12.76, 1, 'ET'),
+    'Lake Tana': (37.3, 12.0, 1, 'ET'), 'Lalibela': (39.047, 12.036, 0, 'ET'), 'Lamalmo': (37.87, 13.2, 1, 'ET'),
+    'Lasta': (39.047, 12.036, 1, 'ET'), 'Libo': (37.783, 12.117, 1, 'ET'), 'Magwina': (36.9, 13.0, 1, 'ET'),
+    'Mahdere Maryam': (37.93, 11.72, 1, 'ET'), 'Makana Selasse': (39.3, 10.8, 1, 'ET'),
+    'Mareb': (37.6, 14.8, 1, 'ER'), 'Massawa': (39.45, 15.61, 0, 'ER'), 'Metemma': (36.149, 12.961, 0, 'ET'),
+    'Modjo': (39.083, 8.65, 1, 'ET'), 'Nefas Mewcha': (38.467, 11.733, 0, 'ET'), 'Rueil': (2.181, 48.877, 0, 'FR'),
+    'Santarém': (-8.687, 39.236, 0, 'PT'), 'Sarawe': (38.817, 14.883, 1, 'ER'), 'Semien': (38.2, 13.2, 1, 'ET'),
+    'Shewa': (39.0, 9.6, 1, 'ET'), 'Sire': (38.283, 14.1, 1, 'ET'), 'Suakin': (37.33, 19.1, 1, 'SD'),
     'Tadbaba Maryam': (38.753, 11.114, 0, 'ET'), 'Tamben': (39.0, 13.625, 1, 'ET'),
     'Tana Qirqos': (37.491, 11.864, 0, 'ET'), 'Tchaqla Manzo': (37.3, 11.98, 1, 'ET'),
     'Tcherqin': (36.85, 13.12, 1, 'ET'), 'Tigray': (39.0, 13.9, 1, 'ET'), 'Tsadda': (37.45, 12.47, 1, 'ET'),
-    'Tulu Amara': (37.2, 10.6, 1, 'ET'), 'Wag': (39.03, 12.63, 1, 'ET'), 'Wagara': (37.7, 12.9, 1, 'ET'),
-    'Wahni': (37.767, 12.15, 0, 'ET'), 'Waldebba': (37.9, 13.8, 1, 'ET'), 'Wayna Daga': (37.6, 12.25, 1, 'ET'),
-    'Yebaba': (37.45, 11.35, 1, 'ET'), 'Zata': (39.0, 12.65, 1, 'ET'), 'Zigam': (36.6, 10.95, 1, 'ET'),
+    'Tsegede': (37.167, 13.5, 1, 'ET'), 'Tulu Amara': (37.2, 10.6, 1, 'ET'), 'Wadla': (38.833, 11.833, 1, 'ET'),
+    'Wag': (39.03, 12.63, 1, 'ET'), 'Wagara': (37.7, 12.9, 1, 'ET'), 'Wahni': (37.767, 12.15, 0, 'ET'),
+    'Waldebba': (37.9, 13.8, 1, 'ET'), 'Wayna Daga': (37.6, 12.25, 1, 'ET'), 'Wofla': (39.333, 12.5, 1, 'ET'),
+    'Wollo': (39.4, 11.1, 1, 'ET'), 'Yebaba': (37.45, 11.35, 1, 'ET'), 'Zata': (39.0, 12.65, 1, 'ET'),
+    'Zigam': (36.6, 10.95, 1, 'ET'), 'Zur Amba': (38.35, 11.78, 1, 'ET'),
 }
 
 
@@ -154,34 +184,35 @@ def letters(s):
 
 
 HEADS = ('etudessurlhistoiredethiopie', 'octobrenovembredecembre', 'aoutseptembre', 'thesourceofthenile',
-         'travelstodiscover', 'lereignedefasiladas', 'revuesemitique')
+         'travelstodiscover', 'lereignedefasiladas', 'revuesemitique', 'portugueseexpeditiontoabyssinia',
+         'castanhoso')
 
 
-def running_head(line):
+def running_head(line, heads):
     a = letters(line)
-    return len(a) < 45 and any(difflib.SequenceMatcher(None, a, h, autojunk=False).ratio() > 0.6 for h in HEADS)
+    return len(a) < 45 and any(difflib.SequenceMatcher(None, a, h, autojunk=False).ratio() > 0.6 for h in heads)
 
 
-def scan(item, name, shift, spans):
+def scan(item, name, spans, heads=HEADS):
     """One scan: the letters of its pages in a row, and where each page begins [(offset, printed page, leaf)]."""
     raw = fetch(f'https://archive.org/download/{item}/{name}', cache_key=f'archive.org|{item}|{name}', ext='.xml',
                 min_gap=12.0)
     if isinstance(raw, bytes):
         raw = raw.decode('utf-8', 'replace')
-    text, marks, n = [], [], 0
+    found = []
     for leaf, page in enumerate(raw.split('<OBJECT ')[1:]):
-        no = leaf - shift
-        if not any(a <= no <= b for a, b in spans):
+        no = next((leaf - shift for a, b, shift in spans if a <= leaf - shift <= b), None)
+        if no is None:
             continue
         lines = [' '.join(re.findall(r'<WORD[^>]*>(.*?)</WORD>', x, re.S))
                  for x in re.findall(r'<LINE[^>]*>(.*?)</LINE>', page, re.S)]
-        if lines and running_head(lines[0]):
+        if lines and running_head(lines[0], heads):
             lines = lines[1:]
-        t = letters(''.join(lines))
-        marks.append((n, no, leaf))
-        text.append(t)
-        n += len(t)
-    text = ''.join(text)
+        found.append((no, leaf, letters(''.join(lines))))
+    text, marks = '', []
+    for no, leaf, t in sorted(found):
+        marks.append((len(text), no, leaf))
+        text += t
     grams = collections.defaultdict(list)
     for i in range(len(text) - 3):
         grams[text[i:i + 4]].append(i)
@@ -219,10 +250,10 @@ def pages(marks, i, k):
 
 
 # ---- the picks
-def picks():
-    """The blocks of PICKS as dicts.  A line that begins with four spaces goes on from the one before."""
+def picks(text):
+    """The blocks of the text as dicts.  A line that begins with four spaces goes on from the one before."""
     out = []
-    for block in PICKS.strip().split('\n\n'):
+    for block in text.strip().split('\n\n'):
         lines = []
         for x in block.split('\n'):
             if x.startswith('    '):
@@ -241,7 +272,7 @@ def picks():
                 o[k] = x[2:]
             else:
                 o[k].append(x[2:])
-        if o['src'] == 'J' and not o['find']:
+        if o['src'] in ENGLISH and not o['find']:
             o['find'] = [x.replace('[Oromo]', 'Galla') for x in re.split(r'…|\[[^\]]*\](?<!\[Oromo\])', quote)]
             o['find'] = [x for x in o['find'] if len(letters(x)) > 11]
         out.append(o)
@@ -259,75 +290,87 @@ def weekdays(ps):
                 log(o['date'], WEEK[j % 7], '| said:', *said)
 
 
-def main():
-    args = sys.argv[1:]
-    ps = picks()
-    if '--weekdays' in args:
-        return weekdays(ps)
-    out_path = args[args.index('--out') + 1] if '--out' in args else os.path.join(TOOLS, 'curated', 'added',
-                                                                                 'ethiopia.json')
-    scans, faults, recs = {}, [], []
+def records(ps, scans, places, date, told, cited, heads=HEADS):
+    """The records of the picks, each with the likeness of its worst passage.  Stops when a passage is not found."""
+    read, faults, recs = {}, [], []
     for o in ps:
         key = o['src']
-        for name in (x[0] for x in SCANS[key]):
-            if name not in scans:
-                scans[name] = scan(*[x for x in SCANS[key] if x[0] == name][0])
+        for x in scans[key]:
+            if x[0] not in read:
+                read[x[0]] = scan(*x, heads)
         got = []
         for words in o['find']:
-            hits = [(find(words, scans[x[0]]), x[0]) for x in SCANS[key][:1]]
-            if hits[0][0][0] < 0.86 and len(SCANS[key]) > 1:
-                hits.append((find(words, scans[SCANS[key][1][0]]), SCANS[key][1][0]))
+            hits = [(find(words, read[x[0]]), x[0]) for x in scans[key][:1]]
+            if hits[0][0][0] < 0.86 and len(scans[key]) > 1:
+                hits.append((find(words, read[scans[key][1][0]]), scans[key][1][0]))
             (r, i, k), item = max(hits)
             if r < 0.76:
                 faults.append(f'{o["date"]} {o["label"][:40]}: not found ({r:.2f}): {words[:70]}')
                 continue
-            a, b = pages(scans[item][2], i, k)
+            a, b = pages(read[item][2], i, k)
             got.append((a[1], b[1], r))
         if not got:
             continue
         p0, p1 = min(g[0] for g in got), max(g[1] for g in got)
         if p1 - p0 > 2:
             faults.append(f'{o["date"]} {o["label"][:40]}: its words stand on pages {got}')
-        y, m, d, when = dated(o['date'], o['when'])
-        lon, lat, near, mc = PLACES[o['place']]
+        y, m, d, when = date(o['date'], o['when'])
+        lon, lat, near, mc = places[o['place']]
         p = f'p. {p0}' if p0 == p1 else f'pp. {p0}–{p1}'
-        text = TOLD[key].format(p=p) + (f', {when}' if when else '') + ': ' + o['q']
+        text = told[key].format(p=p) + (f', {when}' if when else '') + ': ' + o['q']
         text = ' '.join([text] + o['note'])
-        item, _, shift, _ = SCANS[key][0]
+        item, _, spans = scans[key][0]
+        leaf = next(p0 + shift for a, b, shift in spans if a <= p0 <= b)
         r = {'y': y}
         if d:
             r.update(m=m, dd=d)
-        r.update(l=o['label'], t=o['t'], src=f'https://archive.org/details/{item}/page/n{p0 + shift}',
-                 srcn=CITED[key].format(p=p), ds='public domain', d=text, lo=lon, la=lat)
+        r.update(l=o['label'], t=o['t'], src=f'https://archive.org/details/{item}/page/n{leaf}',
+                 srcn=cited[key].format(p=p), ds='public domain', d=text, lo=lon, la=lat)
         if near or o['near']:
             r['ap'] = 1
         r['mc'] = mc
         recs.append((r, min(g[2] for g in got)))
     if faults:
         raise SystemExit('\n'.join(faults))
-    if '--worst' in args:
+    if '--worst' in sys.argv:
         for r, x in sorted(recs, key=lambda a: a[1])[:25]:
             log(f'{x:.2f}', r['y'], r['srcn'][-12:], r['l'])
-    recs = [r for r, _ in recs]
+    return [r for r, _ in recs]
+
+
+def write(recs, ids, source, name):
+    """Numbers the records within their years and writes them to curated/added/NAME, or to the file after --out."""
+    path = os.path.join(TOOLS, 'curated', 'added', name)
+    if '--out' in sys.argv:
+        path = sys.argv[sys.argv.index('--out') + 1]
     recs.sort(key=lambda r: (r['y'], r.get('m', 13), r.get('dd', 0)))   # (without a day: at the end of its year)
     count, events = collections.Counter(), []
     for r in recs:
         count[r['y']] += 1
-        e = {'i': f'{IDS}{r["y"]}x{count[r["y"]]}', 'l': r['l'], 'y': r['y']}
+        e = {'i': f'{ids}{r["y"]}x{count[r["y"]]}', 'l': r['l'], 'y': r['y']}
         e.update({k: r[k] for k in ('m', 'dd') if k in r})
         e.update({'t': r['t'], 's': 1})
         e.update({k: r[k] for k in r if k not in e})
         events.append(e)
     log(f'{len(events)} records, {events[0]["y"]} to {events[-1]["y"]}')
     log(' '.join(f'{k}:{v}' for k, v in collections.Counter(e['t'] for e in events).most_common()))
-    obj = {'source': ("the short chronicle of the kings of Ethiopia, transl. R. Basset (Journal asiatique, 1881); "
-                      "the chronicle of Fasilides, transl. J. Perruchon (Revue sémitique, 1898); J. Bruce, Travels "
-                      "to Discover the Source of the Nile, 2nd ed., vol. 4 (1804); all public domain, scanned by "
-                      'the Internet Archive, as tools/ethiopia.py reads them'),
-           'events': events}
-    with open(out_path, 'w', encoding='utf-8') as f:
-        f.write(json.dumps(obj, ensure_ascii=False, indent=1) + '\n')
-    log('wrote', out_path)
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(json.dumps({'source': source, 'events': events}, ensure_ascii=False, indent=1) + '\n')
+    log('wrote', path)
+
+
+SOURCE = ('the short chronicle of the kings of Ethiopia, transl. R. Basset (Journal asiatique, 1881); the chronicle '
+          'of Fasilides, transl. J. Perruchon (Revue sémitique, 1898); J. Bruce, Travels to Discover the Source of '
+          'the Nile, 2nd ed., vol. 4 (1804); F. Álvares, transl. Lord Stanley of Alderley (1881); M. de Castanhoso, '
+          'transl. R. S. Whiteway (1902); the royal chronicle of 1769–1840, transl. H. Weld Blundell (1922); all '
+          'public domain, scanned by the Internet Archive, as tools/ethiopia.py reads them')
+
+
+def main():
+    ps = picks(PICKS)
+    if '--weekdays' in sys.argv:
+        return weekdays(ps)
+    write(records(ps, SCANS, PLACES, dated, TOLD, CITED), IDS, SOURCE, 'ethiopia.json')
 
 
 # @source date | type | place (~: only near); label; “passage”; % words for the date; = words of the scan; ~ note
@@ -1924,11 +1967,913 @@ Emperor Yohannes II, old and one-handed, weeps, hides and will not go to war
 ~ To those who said that a maimed man could not reign, Ras Mikael answered: “What is it that a king has to do with his
     hands?” Bruce says that Mikael had him poisoned at breakfast after less than six months.
 
-@J 1769-12-09 | battle | ~Faggeta
-A drunken jester's lucky shot starts a rout, and Ras Mikael wins the battle of Faggeta
-“The cry of Zibib Ali! Zibib Ali! was repeated through the whole, spreading terror and dismay wherever it was heard.
-    Nobody knew the misfortune that had befallen them.”
-~ Zibib, grape, was the Oromo word for a bullet. The beaten Fasil of Damot fled past the springs of the Blue Nile.
+@C =1541 | politics | Debarwa
+Queen Sabla Wangel rides into the Portuguese camp under a canopy of silk
+“she was all covered to the ground with silk, with a large flowing cloak … and some men bore a silk canopy … that
+    covered her and the mule to the ground, with an opening in front for her to see through.”
+% in the rainy season of 1541
+~ She was the widow of Emperor Lebna Dengel and mother of the young Galawdewos. She had come down from Debre Damo, a
+    mountain that is climbed by rope, with about thirty women and fifty men.
+
+@C =1541 | violence | Debarwa
+Cristóvão da Gama has two of Ahmad Gragn's spies torn apart by carts
+“we took two spies of the King of Zeila, who were among us, clothed like Abyssinians; from them we learned where the
+    enemy was … When D. Christovão had learned this from them, he ordered them to be pulled to pieces by the carts: at
+    which sentence the Abyssinians were terrified”
+% in the rainy season of 1541
+~ “The King of Zeila” is Ahmad Gragn.
+
+@C 1541-12-15 | war | Debarwa
+Four hundred Portuguese march from Debarwa to save the Ethiopian empire
+“On December 15th, 1541, when the winter had ended, and all preparations were completed, we began to march with the
+    Queen and her women and attendants, and two hundred Abyssinians, who helped us to convey the baggage and
+    transport.”
+~ “Winter” is the rainy season. Where the oxen could not drag the carts with the guns, the men carried them “on our
+    shoulders”.
+
+@C 1541-12-25 | religion | Akkele Guzay
+Queen Sabla Wangel slips out of her tent to watch the Portuguese at midnight Mass
+“she was so delighted to see them and our Mass that, to get a better view, she and one of her ladies, both muffled,
+    left the tent so secretly that her own servants did not miss her”
+~ The army kept Christmas on a mountain eight days' march from Debarwa. There were bagpipes, kettledrums, flutes and
+    trumpets.
+
+@C =1542 | politics | Jarte
+Ahmad Gragn sends the Portuguese a monk's cowl, and gets tweezers and a mirror back
+“he sent him a friar's cowl and a rosary of beads, making us all out friars … tweezers for the eyebrows, and a very
+    large looking-glass — making him out a woman.”
+% in the first days of April 1542
+= With this he sent him a friar's cowl and a rosary of beads, making us all out friars
+= and a very large looking-glass — making him out a woman. The slave carried this message, but it did not please the
+    Moor
+~ When he had won, in August, Ahmad Gragn had da Gama's eyebrows and lashes pulled out with those tweezers.
+
+@C 1542-04-04 | battle | Jarte
+After the battle Queen Sabla Wangel binds up the wounded with her own head-cloths
+“she and her women went about binding up the wounded with their own head-gear, and weeping with pleasure at the great
+    mercy our Lord God had done them that day, for truly she had found herself in great fear and tribulation.”
+~ It was the first of two battles in twelve days. Eleven Portuguese were dead and over fifty wounded.
+
+@C 1542-04-16 | battle | Jarte
+Burning powder scares the horses, and Ahmad Gragn loses the second battle of Jarte
+“By the will of our Lord, at this time, a little powder accidentally caught fire in the part where we were weakest. …
+    the horses were so frightened that they bolted over the plain with their riders.”
+~ Ahmad Gragn, wounded in the first battle, was carried to this one on a bed. The fire killed two Portuguese and
+    burned eight.
+
+@C =1542 | battle | Wofla
+The Portuguese are beaten at Wofla, and a wounded man blows himself up with the victors
+“He raised himself and crept on all fours, with a lighted match that lay handy, and went to where the powder was, and
+    fired it. The house blew up, none escaping”
+% at the end of August 1542
+~ More than forty wounded lay in the queen's house, where the powder was kept, and the Turks had begun to kill them.
+    Castanhoso puts the battle on 28 August, the Ethiopian chronicle on the 31st; his translator thinks it was the
+    29th.
+
+@C =1542 | politics | Semien
+Emperor Galawdewos comes to the last 120 Portuguese on the Mountain of the Jews
+“Ten days later, the Preste arrived, bringing very few people; so few that, had not D. Christovão captured the hill,
+    it would have been impossible for us to have joined him, or for the kingdom to have been restored.”
+% in the autumn of 1542
+~ “The Preste” is Prester John, as the Portuguese called the emperor. The mountain, in the Semien, was a stronghold of
+    the Beta Israel, the Ethiopian Jews. The Portuguese made gunpowder there, since it had saltpetre and sulphur.
+
+@C 1543-02-06 | war | Semien
+With their wounds still open, 120 Portuguese set out to avenge Cristóvão da Gama
+“we began our march on Shrove Tuesday, February 6th, 1543, with eight thousand footmen with bows and bucklers, and
+    five hundred horse, all very fine and well-found men, and one hundred and twenty Portuguese, some maimed, with
+    wounds still open”
+
+@C =1543 | violence | Wayna Daga
+Hidden Turks shoot the emperor's best captain under a flag of truce
+“two horsemen, with a white flag, rode to the edge of the small stream, and called for the Captain of the camp by
+    name. … while the Moors were feigning some tale, the Turks all fired their matchlocks at him; when they saw him
+    fall over his saddlebow, they turned and went off at full gallop.”
+% in February 1543
+~ His name was Azmach Keflo. His men were so shaken that the emperor had to fight before his army melted away.
+
+@C 1543-02-21 | violence | Wayna Daga
+Ahmad Gragn's head is stuck on a spear and shown all over Ethiopia
+“He ordered that the head of the late King of Zeila should be set on a spear, and carried round and shown in all his
+    country, in order that the people might know that he was indeed dead who had wrought them such evils. It was first
+    taken to the Queen”
+~ Ahmad Gragn was shot that day in the battle of Wayna Daga, and his army fled.
+
+@C =1543 | religion | Wofla
+A tree that fell the day da Gama died is said to stand up again when Ahmad Gragn falls
+“that very day the tree raised itself, planted its roots in the earth whence they had been drawn, and at the same
+    moment threw out green leaves.”
+% of the day of the victory, 21 February 1543
+~ A legend, told of a monastery that is not named. It is put here where da Gama fought his last battle. A healing
+    spring was said to rise where his blood was spilt.
+
+@C =1543 | violence | Dambya
+Portuguese stab a turncoat lord in his tent, though the emperor has promised him safety
+“they understood by this that he would not be very annoyed if they did kill him; consequently, two or three men went
+    to his tent and poignarded him. His death did not annoy the Preste.”
+% in the weeks after the victory of February 1543
+~ The Ethiopian chronicle names him: Yoram, who had hunted Emperor Lebna Dengel across the Takkaze in 1539.
+
+@C 1543-03-25 | religion | Dambya
+Ethiopia keeps its first Easter in peace, with more wax candles than all Portugal has
+“On the day of the resurrection there was a very solemn procession, with many wax candles, and very large ones, so
+    many, that truly I say there are more wax candles collected there than there could be in all Portugal. None should
+    be astonished at this, for there is an immense quantity of honey.”
+~ The emperor and his army kept the feast by Lake Tana, a month after the end of the war with Ahmad Gragn.
+
+@C =1543 | discovery | Dambya
+A Portuguese soldier describes the hippopotamuses of Lake Tana
+“they are as large as big horses, and of the fashion and colour of elephants; their heads are exceedingly broad, with
+    very wide mouths … truly a man of ordinary stature, standing on the lower jaw, would not touch the upper with his
+    head”
+% in the spring of 1543
+
+@C =1543 | religion | Dambya
+Six hundred monks mourn Cristóvão da Gama, and six thousand poor are fed and clothed
+“the Preste celebrated a great funeral, for there came for the solemnity more than six hundred friars, and several
+    tents were pitched on the plain. … there collected over six thousand persons, and for all he ordered food and
+    raiment.”
+% at the end of August 1543, a year after his death
+
+@C 1543-09-13 | religion | Dambya
+On the eve of the feast of the Cross fires burn all night round the emperor's house
+“All the chief lords visit him on this night, with a parade of their estate and worth. Each by himself parades around
+    the Preste's house, they on horseback and their followers on foot, with many lighted torches”
+~ After the lords came the people, two hundred at a time, and then the women, singing, with candles in their hands.
+    The feast, Meskel, is still kept with great fires.
+
+@C =1543 | culture | Lalibela
+The emperor's Portuguese soldiers marvel at Lalibela, twelve churches cut from the rock
+“Each church was formed from one stone, excavated on the inside with a pick; like ours are, with two lofty naves and
+    pillars, and vaulted, all from a single rock, with no other piece of any kind”
+% in October 1543
+~ They were told that the king who made them found three cubits cut every morning for each one his men had cut by day,
+    and that when two of Ahmad Gragn's horsemen tried to ride in, their horses burst at the door.
+
+@C 1544-02-16 | other | Massawa
+Fifty Portuguese find one small boat at Massawa, and turn back into Ethiopia for good
+“They took leave of each other with many good wishes; … and, it concluded, they turned with sobs, and, mounting their
+    horses and mules, rode inland towards where the Preste was”
+= They and those in the foist took leave of each other with many good wishes
+= it concluded, they turned with sobs, and, mounting their horses and mules, rode inland towards where the Preste was
+~ Castanhoso, whose wounded arm would not heal, sailed with the emperor's letter to the king of Portugal, and wrote
+    the story down.
+
+@A 1487-05-07 | politics | Santarém
+King João II secretly sends two men to find Prester John and the land of cinnamon
+“that he and another companion, who was named Afonso de Payva, should both go to discover and learn about Prester
+    John, and where cinnamon is to be found, and the other spices which from those parts went to Venice through the
+    countries of the Moors”
+~ The other was Pêro da Covilhã, who told the story to Álvares in Ethiopia thirty-three years later. They had a map,
+    four hundred ducats and, for a disguise, a load of honey.
+
+@A =1490 | discovery | Cairo
+In Cairo two Jews find the king's lost spy, who sends word that ships can reach India
+“he had been in the cities of Cananor, Calicut, and Goa, all on the coast, and to this they could navigate by their
+    coast and the seas of Guinea, coming to make the coast of Sofala”
+% about 1490
+~ Pêro da Covilhã had come back from India, and heard that his companion was dead. The shoemaker Josef of Lamego took
+    his report to Portugal; whether it arrived is not known. Covilhã went on to Hormuz, Mecca, Medina and Sinai, and
+    then to Ethiopia, which he was never allowed to leave.
+
+@A =1517 | battle | Fatagar
+A monk with half a tongue kills Mahfuz of Adal in single combat and cuts off his head
+“Mahfuz came out to speak to the Christians, asking if there was among them any knight who was willing to fight with
+    him to the death. A friar of the name of Gabri-Andreas came forth for this purpose, and he killed Mahfuz, and cut
+    off his head.”
+% in July 1517, if it was on the day the Portuguese burned Zeila, as he was told
+~ Emperor Na'od had had the end of the monk's tongue cut off “because he talked a great deal”. Mahfuz had told his
+    king to flee when he saw the red tents: the emperor himself was there. Other books put the battle in 1516.
+
+@A 1520-04-12 | religion | Massawa
+Monks come down to the Portuguese ships at Massawa: their books foretold them, they say
+“they had prophecies written in their books, which said that Christians were to come to this port, and that they would
+    open a well in it, and that when this well was opened there would be no more Moors there.”
+~ They came from Debre Bizen, a monastery on a mountain in sight of the sea.
+
+@A 1520-04-13 | religion | Massawa
+The Portuguese say Mass in the chief mosque of Massawa and name it after Saint Mary
+“he ordered mass to be said in the principal mosque, in honour of the five wounds, as it was Friday. At the end of the
+    mass the Captain General said that the mosque should be named St. Mary of the Conception”
+~ The Muslims of the island had fled to the mainland before the fleet came in.
+
+@A 1520-04-30 | politics | Arkiko
+The first Portuguese embassy to Ethiopia sets out, with a map of the world and an organ
+“first, a gold sword with a rich hilt, four pieces of tapestry, some rich cuirasses, a helmet and two swivel guns,
+    four chambers, some balls, two barrels of powder, a map of the world, some organs.”
+~ Rodrigo de Lima led it; Francisco Álvares, its priest, wrote this account. A better present had been lost on the
+    way. They stayed six years.
+
+@A 1520-05-23 | death | Debre Bizen
+Matthew, Ethiopia's ambassador to Portugal, dies on the way home, after ten years abroad
+“at the end of the three days he died, on the 23rd of May 1520; and he made his will in the Portuguese language … and
+    also in the Abyssinian language by a friar of the said monastery.”
+~ Queen Eleni had sent him out, and he had gone by India to Lisbon. The monks of Debre Bizen buried him.
+
+@A =1520 | disaster | Doba
+Under a clear sky a wall of water as high as a lance sweeps away the embassy's baggage
+“we saw water coming, of the height of a lance (without any doubt), and quite straight and square … This river brought
+    down stones as big as barrels of twelve almudes, and from the noise made by these stones it seemed that the earth
+    was being overwhelmed, and that the heavens were falling.”
+% at the end of August 1520
+~ There had been only thunder, far off in the mountains. A man of the country climbed a willow and saved their silver
+    chalice.
+
+@A =1520 | discovery | Lalibela
+Francisco Álvares sees Lalibela's rock churches, and swears by God that it is all true
+“It wearied me to write more of these works, because it seems to me that they will not believe me if I write more, and
+    because as to what I have already written they may accuse me of untruth, therefore I swear by God, in whose power
+    I am, that all that is written is the truth”
+% in September 1520
+~ His is the first description of the churches by a European.
+
+@A =1520 | violence | Amba Geshen
+Villagers stone the Portuguese at night, below the mountain where the princes are kept
+“if any of you were to pass inside this door, there would be nothing for it but to cut off his feet and his hands, and
+    put out his eyes, and leave him lying there … we are the guardians of this door.”
+% in September 1520
+~ So said a guard who hid Álvares from the stones in his garden, and showed him the way up in the morning. All the
+    emperor's male relations had to live on the mountain, so that none could rise against him.
+
+@A 1520-10-20 | politics | Shewa
+Twenty thousand people and four chained lions receive the Portuguese in the emperor's camp
+“there were four captive lions where we had to pass, and in fact passed. These lions were bound with great chains.”
+= they would exceed twenty thousand persons
+= there were four captive lions where we had to pass, and in fact passed. These lions were bound with great chains
+~ That day they saw only his tents. They had to wait a month to see the emperor.
+
+@A 1520-11-20 | politics | Shewa
+Emperor Lebna Dengel lets the Portuguese see his face, a blue veil lifted now and then
+“there we saw Prester John sitting on a platform of six steps very richly adorned. He had on his head a high crown of
+    gold and silver … and a silver cross in his hand; there was a piece of blue tafetan before his face which covered
+    his mouth and beard, and from time to time they lowered it and the whole of his face appeared, and again they
+    raised it.”
+~ He was about twenty-three. Álvares writes that it was a Tuesday, and that the next day was the 20th; the Tuesday was
+    the 20th.
+
+@A 1520-12-03 | culture | Shewa
+At wrestling the emperor's page breaks a Portuguese leg on Sunday and an arm on Monday
+“Ayras Diz entered first to wrestle with the man who broke the painter's leg, and he broke his arm, so he at once
+    returned to our tent with his broken arm. Estevan Palharte did not wrestle, because he found himself alone and was
+    afraid.”
+~ The emperor sent the painter, Lázaro de Andrade, a robe of rich brocade for his broken leg.
+
+@A 1520-12-29 | culture | Amhara
+The emperor shows the Portuguese a church painted all over by a Venetian
+“It is a large church, with all the walls painted with pictures of subjects and very good stories, well proportioned,
+    made by a Venetian whom I mentioned before, named Nicolas Brancaliam, and his name is on these pictures, and the
+    people here call him Marcoreos.”
+~ Niccolò Brancaleon had come to Ethiopia about forty years earlier and was never allowed to go home. The church was
+    Saint George's, where the emperor's grandfather was buried.
+
+@A 1521-01-01 | religion | Makana Selasse
+A sea of crosses: twenty thousand monks and priests receive the emperor at Makana Selasse
+“The people could not be reckoned, the crosses were innumerable, clergy and friars exceeding twenty thousand divided
+    into bands … There would be among this clergy fully a hundred mitres, that is high caps; and there were here
+    sixty-four umbrellas”
+~ The church of the Trinity was new, and no Mass had yet been said in it. Ahmad Gragn burned it ten years later.
+
+@A 1521-01-06 | religion | Makana Selasse
+On a night of sharp frost the Ethiopian court is baptised once more in a tank of water
+“all this night till dawn a great number of priests never ceased chaunting over the said tank, saying that they were
+    blessing the water, and about midnight, a little earlier or later, they began the baptism. They say, and I believe
+    that such is the truth, that the first person baptized is the Prester”
+~ The old priest who baptised them stood in the water to his shoulders, “quite dead of cold”. Álvares told the emperor
+    that once in a life was enough. The feast, Timkat, is still the greatest of the Ethiopian year.
+
+@A 1521-01-08 | religion | Makana Selasse
+Abuna Marqos, the old Egyptian bishop, makes 2,357 men priests in one day
+“he gave the communion to these priests, who were two thousand three hundred and fifty seven, all mass priests”
+~ He was the only bishop in Ethiopia, and men came to him from every province. Each had to read two or three words and
+    was stamped on the right arm.
+
+@A 1521-01-15 | religion | Makana Selasse
+With loud weeping the bones of Emperor Na'od are carried into the church his son finished
+“All the people also were covered with black cloths, and wept and uttered loud cries … They said this so dolefully,
+    that we, standing where we were, all wept.”
+~ He had been dead for twelve years. Queen Eleni walked in the procession under a black parasol, and two men held up
+    the old bishop.
+
+@A =1523 | disaster | Debarwa
+Locusts turn the sun yellow over Debarwa; a Portuguese priest reads them an excommunication
+“they spread over a width of eight leagues … it called upon and invoked the birds of the air and the animals of the
+    earth, and the stones and tempests to disperse and break and devour their bodies.”
+% in about 1523, when he had been three years in the country
+= for they spread over a width of eight leagues, according to what we learned later
+= invoked the birds of the air and the animals of the earth, and the stones and tempests to disperse and break and
+    devour their bodies
+~ A storm of rain and hail then killed them, and they lay two ells deep along the river. Some neighbours called the
+    Portuguese holy, and others called them sorcerers.
+
+@A =1523 | politics | Shewa
+Ethiopia's emperor shuts all shops for three days: the king of Portugal is dead
+“In that hour proclamations were made that all the shops should be shut where bread and wine and other merchandise
+    were sold, and also that all the offices should be closed; and this shutting up lasted three days”
+% in April 1523
+~ King Manuel had been dead for sixteen months. The Portuguese shaved their heads and put on black, as was the custom
+    of the country. The camp's place is not known.
+
+@A =1523 | politics | Shewa
+For years the head of Mahfuz, who raided Ethiopia every Lent, is danced round the camp
+“every Saturday and Sunday and days of observance, the common people and boys and girls made great festivity with it,
+    and at this day it is about the Court, and it seems to me that it will be there for ever, so enamoured are they of
+    it.”
+% as he saw it in the years 1520 to 1526
+~ Mahfuz of Adal came during the great fast, when people were too weak to fight. He did so for some twenty-five years,
+    until a monk killed him in single combat about 1517.
+
+@A =1524 | politics | Shewa
+Three thousand horses and three thousand mules: Gojam's tribute takes ten days to go by
+“three thousand mules, three thousand horses, and three thousand basutos — these are some cloths which the great
+    people have upon their beds … They also said that they brought thirty thousand ouquias of gold”
+% towards the end of 1524, eight or nine months after the death of Queen Eleni
+~ Other books have her die in 1522. Most of the horses were poor nags, “not worth two drachms”, and few were good. The
+    gold went by on three covered trays. Where the camp stood is not told.
+
+@A =1524 | violence | Shewa
+The emperor flogs his chief justice, who let a runaway husband of his sister turn monk
+“Reckoning this time, I have seen the Chief Justice flogged three times, and after that, two days later, return to his
+    office, because they do not hold it to be a dishonour; rather they say the king is fond of him, because he
+    remembers him”
+% in the second half of 1524
+~ The man had gone back to his first wife, and then into a monastery. He and the old abbot who had taken him in were
+    flogged too, and he was sent back to the emperor's sister.
+
+@A =1524 | politics | Shewa
+The queen of Muslim Hadiya rides to the emperor's camp to ask for help against a rebel
+“She was dressed twice that day, once at the hour of prime, and the other time at hour of vespers: both dresses were
+    of brocade and velvet and Moorish shirts from India.”
+% towards the end of 1524
+~ Her husband's brother was taking the kingdom. She came with fifty nobles on mules under a black canopy. Her sister
+    had once been sent to marry the emperor, who refused her for her two long front teeth.
+
+@A =1525 | war | Hadiya
+Lebna Dengel marches to Muslim Hadiya to put its king back on the throne
+“as soon as the Prester had entered the Kingdom of Adea all the people came in, obeying him as their sovereign … it
+    was a very fruitful kingdom, very wooded, so much so that they could not travel without cutting trees and making
+    roads.”
+% early in 1525
+= as soon as the Prester had entered the Kingdom of Adea all the people came in, obeying him as their sovereign
+= it was a very fruitful kingdom, very wooded, so much so that they could not travel without cutting trees and making
+    roads
+~ Some Portuguese and Genoese went with him and told Álvares of it. The king's own people had run from him to the
+    mountains.
+
+@A =1524 | religion | Debre Libanos
+A monk who was born a Muslim becomes abbot of Debre Libanos, the first of all monasteries
+“when he was in his sect he heard a revelation, which said to him: You are not following the path; go to the Abima
+    Marcos, who is head of the priests of Ethiopia, and he will teach you another path.”
+% at some time between 1520 and 1526
+~ Álvares calls him Jacob, and says that he learned Portuguese and wrote out the Creed in Latin. He is probably
+    Enbaqom, a merchant from Yemen, whom Ethiopia honours as a scholar.
+
+@A =1524 | politics | Shewa
+The greatest lord of Ethiopia, his own chain in his hand, asks a foreign priest to pray for him
+“Father, pray to God for me, for I shall die of this. … the restraint under which he was consisted of a very slender
+    chain a fathom long, just like a chain for holding dogs, and a small thin ring at the wrist, and he carried the
+    chain itself in his hand”
+% at the end of 1524
+~ He had just brought in the tribute of Gojam. The emperor had both of his chief ministers and the governor of Tigray
+    arrested in one day. The governor was left on a cold mountain in Damot, where he starved. People said that all
+    this came of the death of old Queen Eleni.
+
+@A =1525 | violence | Suakin
+Robbers fall on 336 monks and nuns walking to Jerusalem; only fifteen are left
+“they took all the pilgrims, and killed the old men, and made captives of the young ones, and sold them; and of 348
+    friars there did not escape more than fifteen. These did the pilgrimage”
+% in one of the years from 1521 to 1525
+~ They had set out from Debarwa soon after Epiphany, with three tent churches on camels, and were attacked past
+    Suakin. After this no caravan of pilgrims went from Ethiopia. The number is given once as 336 and once as 348.
+
+@A =1526 | violence | Shewa
+A monk and two hundred guards are flogged for a letter from the captive princes
+“They flogged this friar every two days, and they also flogged these men, distributing them in two parties. … The
+    wretched friar said that it was sixteen years since he had come out of the mountain, and that they had then given
+    him that letter”
+% at some time between 1520 and 1526
+~ One guard died under it, and it went on for two weeks. The princes were shut up on Amba Geshen, and no word from
+    them might reach the court.
+
+@A 1526-04-28 | politics | Massawa
+After six years the Portuguese embassy sails from Massawa, with an envoy of Ethiopia aboard
+“he replied that by no means would he return without us, because he would order him to be thrown to the lions.”
+~ Messengers had come galloping, a week before, to call them back to court with promises of gold. The envoy, Saga
+    Za'ab, was thinking of what the emperor would do to him. The ships sailed on 28 April.
+
+@W =1766 | other | ~Waldebba
+A boy of thirteen slips away from home and kills two elephants
+“he went into the midst of the herd of Elephants and let fly his spear at one and killed one … he shot at another
+    Elephant, and killed him”
+% when he was thirteen (he was born in January 1753)
+~ His elder brother had killed one, and he was jealous of the songs. Khaylu Eshete grew up to be one of the great
+    lords of the land and had this chronicle written.
+
+@W 1762 hedar 16 | battle | ~Faggeta
+One ball of lead wins the battle of Faggeta, while Ras Mikael plays chess
+“His victory was not through a multitude of soldiers and of lances, but by a ball of lead which brought down a
+    horseman on a white horse; and when they saw the cavalier fall, all the enemy fled … while this terrible slaughter
+    was being enacted Ras Mika'el played at chess, according to his custom.”
+~ The chronicle counts more than 10,000 dead; Fasil of Damot got away. James Bruce, who puts the battle on 9 December,
+    heard who had fired the shot: Walda Gabriel, a steward, drunk and playing the fool. The horsemen fled with the
+    shout “Zibib Ali!”; zibib, grape, was the Oromo word for a bullet.
+
+@W 1762 ter | war | ~Gojam
+Ras Mikael burns the land of Qolala from one end to the other
+“Ras Mika'el, a midday fire that cools not, set fire to the land of Qolala … Those that were afar, seeing the smoke of
+    the fire, said, ‘Beware, beware of Qualala, because from henceforth there will be nothing but thorns and brambles,
+    and no man will traverse it.’”
+
+@W 1762 yakatit 25 | culture | Azazo
+Monks sing of the general who rolls lead into balls and hurls them at the enemy
+“The high General Mika'el who rolls up lead in balls for a gun, and hurls them on the face of the enemy.”
+~ They had come to sing for the young emperor, who sent them on: “Go first to my father and my chief, who has made me
+    King”.
+
+@W 1762 sane 7 | politics | Gondar
+Old Empress Mentewab will not choose a new emperor for the rebels
+“I do not desire that that should be done, because I should be answerable for their crime”
+~ Ras Mikael had left Gondar for Tigray with the emperor five days before, and the lords of Amhara and Begemder had
+    come in behind him.
+
+@W 1762 sane 25 | culture | Adwa
+Ras Mikael begins to feast the emperor and his army at Adwa, for three months and two days
+“those that daily slaughtered bullocks and sheep reposed not a single day, nor did any other work, neither did their
+    dogs go to drink at the river, for they drank and saturated themselves with the blood of the slaughtered beasts.”
+
+@W =1770 | violence | Gondar
+Abba Salama, the high churchman who spoke evil of the emperor, is hanged before the palace
+“condemned them to death because the Abba Salama had disturbed the whole world, and had spoken evil of the Negus. Then
+    they were crucified, Abba Salama and Germa Tseyon.”
+% when the court came back to Gondar in the last days of 1770
+~ James Bruce, who was in the town, writes that he was “immediately hanged, in the garment of a priest, on a tree at
+    the door of the king's palace” (vol. 4, p. 467). The Ethiopic verb means both to hang and to crucify.
+
+@W =1771 | battle | ~Tsadda
+Weeks of fighting at Sarbakusa end the power of Ras Mikael, the maker of emperors
+“There they fought for fifteen days and thence they marched towards Daguasa: there they fought for thirty days and
+    there was a great battle … After this Ras Mika'el was defeated and entered Gondar: then he was captured and
+    brought by Wand Bawasan to his province”
+% in the spring of 1771
+~ James Bruce, who was there, calls the place Serbraxos. Mikael was sent home to Tigray after a year and governed it
+    until he died.
+
+@W =1775 | culture | ~Gondar
+The royal chronicles, burnt with the palace, are gathered again from monasteries and islands
+“we have collected it with pains and care from all the monasteries and islands and the houses of the Azaj … Dajazmach
+    Goshu, Chief of the Captains, collected all the books of the Kings which perished when the Royal Palace was burnt
+    through the anger of Ras Mika'el”
+% without a date, some time in the 1770s
+
+@W 1769 miyazya 7 | religion | ~Waldebba
+Emperor Takla Haymanot II leaves his throne to live as a hermit
+“he preferred the kingdom of heaven, for he hated the kingdom of earth … whereupon his name was changed and he
+    received the name of Abba Takla Haymanot of Waldebba.”
+% on 7 miyazya 1769 of the Ethiopian calendar by the book's table of kings (13 April 1777)
+~ He died there before the rainy season was over.
+
+@W 1770 tahsas 2 | death | ~Gondar
+Wand Bewossen, who once took Ras Mikael prisoner, dies of a fall from his horse
+“Dajazmach Wand Bawasan fell from his horse and received fractures (lit. was broken) at Ashawa and died and was buried
+    in accordance with his orders.”
+
+@W =1779 | battle | ~Begemder
+Emperor Salomon II and his crown are captured together at the battle of Sabisa Bar
+“there Ras Khaylu was defeated and Negus Salomon was captured, and the crown of the kingdom with the fillet of his
+    head, and all the regalia of the crown”
+% soon after Easter, as we reckon that of 1779
+~ The victor, Kenfu Adam of Damot, chose the next emperor.
+
+@W 1771 sane | violence | Wahni
+A prince is starved until he comes down from the prison mountain of the royal family
+“He tormented him with hunger and thirst and with much contumely made him our Negus Takla Giyorgis descend. He did not
+    make him descend with a good but an evil object; yet God changed the counsel of death and made it a counsel of
+    rejoicing”
+~ Some weeks later the men of Damot and Mecha would obey nobody else, and Kenfu Adam had to make him emperor. The book
+    prints 1778, but the year of the world 7271 is 1779.
+
+@W 1773 ter 24 | war | ~Tsegede
+A rebel in flight leaves tusks, rhinoceros horns, war drums, honey and wine behind
+“Here were found the goods of the rebels: many elephant tusks and rhinoceros horns, cushions, cooking pots and iron
+    braziers and carpets, and iron basins, tents, war drums, honey, butter and wine.”
+~ The rebel was Gadlu, whom the emperor hunted through the hills of the north-west that winter.
+
+@W 1773 yakatit 27 | violence | ~Waldebba
+A rebel gives a robe to the man who killed an old hermit of Waldebba
+“Gadlu's men killed an old monk, one of the monks of Waldebba in Dalshaha, and this one they impaled … Gadlu, who was
+    much elated and gave a robe to the man who had killed him”
+
+@W 1773 yakatit 30 | politics | ~Waldebba
+Arabs from the Sudan, elephant trainers and lion tamers among them, bring a white camel
+“some of these train elephants to work and tame lions … Adris joined the King with many Arabs, who presented the Negus
+    with a white camel”
+~ The emperor gave Idris back his old lands five days later.
+
+@W 1773 magabit 6 | religion | ~Waldebba
+A fire in the emperor's camp stops before the picture of Christ, the chronicle says
+“A fire broke out in the camp and burnt the habitations of many. When it reached the spot of the picture of the
+    Kuer'ata Re'su, the fire subsided.”
+~ The Kwer'ata Re'esu, Christ with the crown of thorns, went to war with the emperors. An Englishman took it at
+    Maqdala in 1868.
+
+@W 1773 miyazya 8 | disaster | ~Waldebba
+Rain and hail bring down many houses on Easter Eve
+“The same day a violent rain fell with hail; so great that many houses were ruined.”
+~ On Easter Day the emperor “refused to eat”: Kenfu Adam, a rebel by now, was stopping his supplies.
+
+@W 1773 genbot 18 | battle | ~Libo
+Kenfu Adam, who made and unmade emperors, is beaten at Maryam Weha
+“yesterday there was a great battle at Maryam Weha, and Dajazmach Bagatu has defeated Kenfu Adam and Efrem”
+~ A deserter brought the news to the emperor's camp the next night. The day was the feast of the Ascension.
+
+@W 1774 sane 18 | disaster | ~Damot
+The Blue Nile in flood drowns the animals of the emperor's army
+“arrived at the River Abay, and found it in flood (full) and many animals were drowned.”
+~ On the same march the troops killed and robbed Oromo farmers; the emperor “was much grieved” and had it cried that
+    the booty must be given back.
+
+@W 1774 hamle | violence | Gondar
+A “merciful and kind-hearted” emperor has two rebels blinded instead of killed
+“the Negus meted out punishment to Kenfu Adam and Adera Khaylu, and he put out their eyes having mercifully remitted
+    their death sentence. For he was a merciful and kind-hearted man.”
+
+@W 1775 yakatit 7 | religion | ~Wollo
+“Whoso desires, let him be a Christian”: the emperor forces no one in Wollo to be baptised
+“Whoso desires, let him be a Christian. Whoso desires not, let him remain as his Father was … if anyone killed a
+    [Oromo], without a lawful sentence, he would execute severe vengeance on him.”
+~ Manasho, a Muslim chief of Wollo, had given himself up but did not want to change his faith.
+
+@W 1775 yakatit 13 | culture | ~Wollo
+A pearl that once was on the crown of the emperors comes back as a gift
+“Dajazmach Lubo arrived bringing two pearls, one that was placed on the crowns of the Negus's in former times”
+
+@W 1775 magabit 5 | battle | ~Wollo
+Emperor Takla Giyorgis storms the hill of Legot and burns it
+“we could not estimate the numbers that were killed of the pagans, they were as many as the stars of the heavens, and
+    sands of the sea … Who is he who with the power of the flame of fire has fought with the Wechale?”
+~ The Wechale were an Oromo people of Wollo. The emperor had gone to war, the chronicle says, because Christians were
+    sold as slaves there.
+
+@W 1775 magabit 11 | other | ~Bashilo
+The moon turns the colour of blood over the emperor's camp
+“on the same night the moon was the colour of blood. Now that (portent) signified the submission of rebel and powerful
+    chiefs.”
+~ The date is right: on the night of 18 March 1783 the moon was totally eclipsed, at its darkest about midnight in
+    Ethiopia.
+
+@W 1775 magabit 14 | disaster | ~Dawunt
+Men and animals of the emperor's army sink in a bog on the way home from Wollo
+“many men and animals were suffocated in the morass.”
+
+@W =1784 | battle | ~Begemder
+Takla Giyorgis loses the battle of Afarwanat, and with it his throne
+“a battle took place there, the Negus was defeated and fled, and went to Ambasal.”
+% shortly before 18 February 1784
+~ On that day the winners made Iyasu III emperor. Takla Giyorgis was to come back again and again.
+
+@W =1787 | war | ~Begemder
+The lord of Tigray joins the emperor's army with cannon that nobody there understands
+“terrible cannon that it would be hard to describe. For there was no man who understood it”
+% about 1787
+~ Walda Gabriel was the son of Ras Mikael. “The craft of foreigners brought weapons of war”, says the chronicle.
+
+@W 1780 miyazya 18 | battle | ~Begemder
+Ras Ali of Yejju wins the battle of Madab and takes two rival emperors prisoner
+“when Ras 'Ali saw their great army, he shouted out saying, ‘I am a Jawi — I am a Jawi. Look at me, my boys.’ …
+    Dajazmach Walda Gabre'el was killed … he was discovered by his dress.”
+% on Maundy Thursday 1788 (24 April)
+~ The two were Iyasu III and Ba'eda Maryam, both set up against Takla Giyorgis. The dead man was the lord of Tigray.
+
+@W =1789 | disaster | ~Begemder
+Famine in all the provinces: a lord settles the hungry in his villages as guards
+“there was a famine over all the provinces, there came over to him many needy people in their great distress, whom he
+    settled in his villages as guards.”
+% in the year of Matthew, 1781 of the Ethiopian calendar (September 1788 to September 1789)
+~ The lord was Khaylu Eshete, whose deeds this part of the chronicle praises.
+
+@W =1790 | violence | ~Damot
+A woman is hanged on a tree with her crime written below her, and seven more after her
+“First of all a woman was crucified on a tree, and her crime [written] below, and behind her were crucified seven
+    enemies like her, who also perished for their crimes.”
+% in the rainy season of 1790
+~ An officer of the court did it “to show his power and as a warning”. The Ethiopic verb means both to hang and to
+    crucify.
+
+@W =1790 | violence | ~Tigray
+Men of Tigray lay a trap with a cannon for their lord Walda Selassie
+“As for Dajazmach Walda Sellase the men of Tigre laid a trap to kill him with a cannon.”
+% in the rainy season of 1790
+~ He lived, and was the strongest man in the north until he died in 1816.
+
+@W =1792 | battle | ~Wollo
+Ras Aligaz loses his whole army in a fog
+“there was a fog so that men could not be distinguished from men, master from servant, friend from friend. At that
+    time Ras Aligaz was defeated and all his men perished”
+% about the beginning of 1792
+~ His people asked him how he could do what none of their fathers had done. He answered: “Are spears always pointed?”
+
+@W =1792 | religion | Gondar
+The bishop forbids all Ethiopia to serve the Oromo lords, but has to make peace with them
+“Do not serve or mingle with the [Oromo] for we have no part or lot (with them) (otherwise) we curse you by the power
+    of Peter and Paul”
+% in the first half of 1792
+~ The lords of Yejju, Oromo by descent, now governed in the emperors' name. The men of Gondar came out to fight, were
+    beaten, and made it up, “for there was no help for it”.
+
+@W 1784 nahase | politics | ~Lasta
+Emperor Takla Giyorgis leaves his mountain prison after two years and eight months
+“so that he might be set free after two years and eight months … That indeed was like our Lord when he came down from
+    the Mount, and his disciples and many people came out to meet Him.”
+~ He had been shut up on Emkina “on the plea that none should know his affairs”.
+
+@W 1785 maskaram 22 | battle | ~Nefas Mewcha
+Walda Gabriel of Begemder is beaten near Chachaho when his rearguard deserts him
+“there was a great battle and Gerazmach Walda Gabre'el was defeated and the cause of his defeat was that Wale who was
+    on his rear deserted him.”
+
+@W =1794 | violence | Gondar
+A house of the emperor's is burnt in Gondar; the bishop and the abbot part the fighters
+“he set fire to the Royal Takal (hut) and broke down the Negus' wall, but he was unable to stop the rush of the
+    violent attack of the Negus' retainers with guns and spears … at that moment the Abun and the Echage came out of
+    their houses, and put them apart”
+% late in 1794 or early in 1795
+
+@W 1787 miyazya 9 | violence | Gondar
+A nobleman is speared at the bishop's house in a quarrel about a woman
+“Abeto Gabra Abib, the son of Dajazmach Nacho Chelqin was killed by a spear on the house of the Abun, about an affair
+    of a woman.”
+
+@W 1787 sane | war | ~Semien
+The guns of Walda Selassie break open the mountain strongholds of Semien
+“he split the darkness of the mountains (convents) with a multitude of guns whose roar was heard like lightning bolts
+    and thunder … And they found people chained in those convents, so they set them free”
+~ The chronicle names Hay, Tazan, Saganat and Batal, untouched “since the days of the Negus Ishaq” (1414–1429).
+
+@W 1787 sane 30 | death | ~Gojam
+Ras Khaylu of Gojam dies, and his effigy is carried with banner and drums
+“Ras Khaylu died suddenly on the 30th of Sane, the nourisher of the whole world. And the Negus hearing of this wept
+    with his army, and caused an effigy to be made (to be borne) with banner and drums.”
+
+@W 1788 teqemt 8 | battle | ~Wadla
+The men of Lasta and the Oromo beat Ras Walda Gabriel and sell prisoners as slaves
+“In the fight Ras Walda Gabre'el was beaten and victory declared for the Lasta men and the [Oromo] … some were sold
+    (as slaves) others were killed, others were fettered, and others made good their escape.”
+
+@W 1788 genbot 25 | other | ~Gondar
+Dust rains from the sky, as nobody in Ethiopia had seen before
+“it rained dust (ashes) such as had not been heard or seen in the land of Etyopiya, and as for other countries we do
+    not know if it rains so”
+~ We do not know whether it was dust of the desert or the ash of a volcano. The writer thought of a prophecy of thirty
+    angels who cast down ashes with their wings.
+
+@W 1788 nahase 7 | other | ~Lake Tana
+A lord clings to a capsized reed boat on Lake Tana for two days and a night
+“when they were upset he clung on to its keel for two days and a night, naked, while the waves of the lake dashed over
+    him”
+~ The monk who was with Khaylu Eshete drowned. After three days the wind drove him on to an island.
+
+@W 1789 maskaram | disaster | ~Gondar
+Locusts lay waste many districts of Ethiopia
+“when King of Kings Solomon was at Gondar, locusts came and destroyed many districts.”
+
+@W 1789 miyazya 24 | religion | ~Mahdere Maryam
+Ras Aligaz is put in chains in the sanctuary of Mahdere Maryam, whatever the monks say
+“There has been no man chained in our land since King of Kings Sartsa Dengel to this day; wilt thou break through the
+    (customs) decrees of our fathers and our Kings … But he refused for his heart was hard”
+~ Sarsa Dengel had died two hundred years before.
+
+@W 1789 hamle 10 | war | Gondar
+Aserat plunders Gondar and puts the emperor to flight
+“he knocked down the walls of the house and burnt the property of the Negus Takla Giyorgis … And again he put Negus
+    Solomon to flight, and sacked Gondar.”
+
+@W 1789 nahase | disaster | ~Begemder
+A famine kills more people than can be counted
+“at that time there was a famine, and more men perished than could be numbered.”
+
+@W 1790 tahsas 30 | politics | Gondar
+Gondar comes out dancing to meet its old emperor Takla Giyorgis
+“men of the city, pedlars and singing girls of Islam and Gondar issued forth to his reception, dancing, and all the
+    priests made festival with canticles and psalms.”
+
+@W 1790 yakatit 3 | politics | Gondar
+The emperor seats Salomon, his rival of last year, beside him on the throne
+“seated him — King of Kings Solomon — on the throne beside himself, and there were great rejoicings”
+
+@W 1790 pagumen 1 | violence | ~Gondar
+Soldiers of the rebel Wahedu kill Muslims and pedlars at Gondar and burn the town
+“let loose the soldiery in Qaha and many men of Islam and pedlars were killed, as well as of the King's retainers …
+    burning down the city of the Negus, just as his brother Ras Aserat had burnt the Gates of the Negus”
+
+@W 1791 maskaram 18 | war | Gondar
+Gondar is set on fire at its four corners
+“he set fire to the Negus' city in four corners, but the Negus restrained himself”
+~ Two days later there was a battle in the town “for three hours to the setting of the sun”, and the rebel Wahedu had
+    to go.
+
+@W 1791 yakatit | economy | ~Wagara
+The lord of Tigray brings the emperor robes, gold and carpets, and gets four years' taxes
+“100 catapults and many precious robes, that caught the eye, 200 dinars of gold, and many carpets … I have given to
+    Walda Sellase the revenue of Tigre for four years because he came to my assistance”
+~ (“Catapults” is the translator's word.)
+
+@W 1791 miyazya | culture | Gondar
+The emperor feeds all Gondar for three days at Easter, with 200 oxen
+“they slaughtered 200 bullocks in Adababay and he gave every man in the city to eat”
+
+@W 1791 hamle 15 | battle | ~Wagara
+Two Rases fall in one battle, Walda Gabriel by a shot and Mared by a spear
+“There was a great slaughter on the 15th Hamle, on Saturday, for a space of three hours, Ras Walda Gabre'el was killed
+    the first of all by a gunshot and spears; then Ras Mare'ed was killed by a spear wound while fighting most
+    valiantly.”
+~ Mared of Gojam was 27. Power went to Gugsa of Yejju, who kept it until 1825.
+
+@W 1791 nahase 13 | disaster | ~Gondar
+An earthquake is felt at cockcrow
+“On the 13th of Nahase, on Saturday, at cock crow, there was an earthquake.”
+
+@W 1792 tahsas | politics | Gondar
+The bishop scolds a Muslim lord, who answers him gently and well
+“Wherefore hast thou come here, thou who art nothing but a heathen … his discourse was gentle and his tongue eloquent”
+~ The lord was Amade, an ally of Gugsa's.
+
+@W 1792 miyazya 2 | other | ~Gondar
+The moon is eclipsed at nightfall
+“There was an eclipse of the moon, and that month Dajazmach Zawede sent presents of horses”
+% in miyazya 1792 of the Ethiopian calendar, without the day
+~ It must be the eclipse of 9 April 1800. Just after sunset at Gondar more than half of the moon was hidden.
+
+@W 1792 genbot 22 | religion | ~Zur Amba
+Liban, son of Amade, lays waste three monasteries and kills many of their monks
+“laying waste three sanctuaries; their names were Saga, Zuraamba, and Goraf, and after massacring a great number of
+    monks”
+
+@W 1792 sane 27 | religion | ~Gondar
+A soldier's spear is thrust into the picture of Mary in the church of Ledata
+“desecrated the image (picture) of Our Lady Maryam by a spear of an attendant of Gugsa”
+~ Emperor Yostos (1711–1716) had built the church.
+
+@W 1792 hamle | disaster | ~Gondar
+Violent rains kill men and oxen of the emperor's army by the Angareb
+“there were violent rains and many men perished as well as bullocks.”
+~ Defeat, hunger and a dying of the horses followed. It was the last campaign of Takla Giyorgis as emperor.
+
+@W 1793 magabit 6 | violence | ~Gojam
+Attacked in his sleep, Zawede of Gojam tears the guns and spears from the traitors' hands
+“during the hours of slumber, riflemen played traitors to Dajazmach Zawede, all unconscious, since he was in his
+    house; but he bore himself valiantly … he snatched away the guns and spears from their hands, and came in triumph
+    and joy back to his house.”
+
+@W =1801 | politics | Gondar
+A chronicler weeps for the throne, “a worthless flower that children pluck”
+“How is it that the kingdom is the image of a worthless flower that children pluck in the autumn rains? I indeed
+    lament as I ponder over the kingdom, for I was present in that day, in its trial and tribulation.”
+% at the change of emperors in 1801
+~ That September one former emperor was a hermit and three were kept in chains, each by another lord.
+
+@W 1794 sane 24 | disaster | ~Gondar
+An earthquake is felt in Ethiopia
+“on the 24th of the month, there was an earthquake.”
+
+@W 1794 hamle 27 | battle | ~Agawmeder
+Left alone on the field, Zawede of Gojam frightens the victors away and frees his men
+“Dajazmach Zawede was left by himself … when the Agaw men saw Dajazmach Zawede, they exclaimed ‘Zawede Yentegua’
+    openly. They fled from before his face.”
+~ In the language of the Agaw the shout meant “Zawede has come”.
+
+@W 1795 teqemt | religion | Gondar
+The bishop closes the churches of all Ethiopia
+“Abba Yosab, Patriarch of Ethiopia, excommunicated all Christians, so that they could not celebrate the Eucharist, or
+    pray in the churches.”
+~ The lords were to obey the kings and “do justice to the widows and the children”. After two months nobody had done
+    so, and he gave up.
+
+@W 1803-08-17 | other | ~Gondar
+The sun is eclipsed on an August morning
+“On the 20th of this month there was an eclipse of the moon.”
+% under nahase 1795 of the Ethiopian calendar (August to September 1803)
+~ The moon was not eclipsed that summer, but the sun was, on 17 August: at Gondar two thirds of it were hidden in the
+    middle of the morning. The day and the word “moon” must be slips.
+
+@W 1796 maskaram 1 | death | Gondar
+Abuna Yosab dies, and people tell of a light that came down on his grave at midnight
+“a light descended in the middle of the night on his grave, I indeed was not in the habitations but those who were
+    there in them related it to me, as they saw and heard it.”
+~ Yosab, an Egyptian like all heads of the Ethiopian church, had come to Gondar in June 1770.
+
+@W =1803 | religion | Gondar
+The dead bishop's teaching is turned round: who believes in two births of Christ must go
+“no one may remain who professes the double Birth, only those that profess the triple Birth may remain in the land of
+    Gugsa.”
+% in the autumn of 1803
+~ The church was split over whether Christ was born twice, of the Father and of Mary, or a third time of the Holy
+    Spirit. Yosab had cursed the men of the three births.
+
+@W 1796 miyazya | religion | ~Begemder
+A hundred pieces of gold are given to fetch a new bishop from Egypt
+“brought 100 (pieces) of gold for the sake of his friend the Patriarch and gave it to Abba Robe'am whom the monks of
+    the convent of Ewostatewos (Eustathios) had chosen, that he might go back to Egypt to bring back a Patriarch”
+
+@W =1806 | politics | ~Gojam
+Told to send his wife, Zawede of Gojam weeps, and his enemies go home
+“Send me your wife, Princess Denqenash, daughter of Ras Khaylu … So saying his eyes shed tears like water in the rain.
+    Through that shedding of tears all his enemies were dispersed.”
+% about 1806
+~ Later Gugsa took 300 dinars of gold for her, and kept both the gold and the princess.
+
+@W =1807 | violence | ~Gojam
+Gugsa lays waste the land of the Gafat
+“Dajazmach Gugsa surrounded the land of Gafat and devastated it, and all the men of Gafat perished.”
+% about 1807
+~ The Gafat, by the bend of the Blue Nile, had a language of their own, which has since died out.
+
+@W 1801 yakatit 20 | battle | ~Gondar
+Betrayed by his allies, Zawede of Gojam is beaten and gets away on foot and by boat
+“in the evening of Saturday the Gojamese betrayed him … Dajazmach Zawede escaped on foot to his village and came to
+    the house of Demetros Khaylu and he sent him by boat to Mecha”
+~ In the end he was handed over to Gugsa and died in prison.
+
+@W 1810 tahsas 12 | death | ~Aksum
+Takla Giyorgis, six times emperor of Ethiopia, dies in exile and is buried at Aksum
+“Takla Giyorgis having preceded him on the 12th Takhsas. The latter was buried at Axum.”
+~ “Him” is Emperor Egwala Seyon, who died on 3 June 1818.
+
+@W =1820 | religion | Gondar
+Abuna Qerlos loses a debate on the nature of Christ and is driven out of Gondar
+“Abuna Qerlos was expelled; he was vanquished in a matter of Faith, when he professed, ‘His Son by Unction,’ and he
+    went away to Tigre”
+% in the year of John, 1812 of the Ethiopian calendar (September 1819 to September 1820)
+
+@W 1817 genbot 16 | death | Debre Tabor
+Ras Gugsa of Yejju, who ruled in the emperors' name for 27 years, is buried
+“Ras Gugsa died at Debra Tabor and was buried 16th of Genbot on a Monday, and the period of his dominion was 27
+    years.”
+
+@W 1818 tahsas 29 | battle | ~Gondar
+An army before Gondar is cut off from the river and flees on Christmas Day
+“they shut him out from the water of the (river) Angareb, as it is written, ‘Shutting out water is the beginning of
+    strife.’ And on the 29th Takhsas on the Day of the Nativity of Our Lord, Dajazmach Khaylu took to flight in fear
+    and trembling”
+~ Khaylu Maryam of Semien had wanted to put Ba'eda Maryam on the throne. He died a few months later, “sick from
+    poison”.
+
+@W =1831 | battle | Debre Abbay
+Ras Marye is shot dead at Debre Abbay; his prisoner Sabagadis of Tigray is speared next day
+“Dajazmach Sabe Gadis was taken and remained one day and was put to death with spears before sentence (had been given)
+    … The thirsting men drank of this water and fell ill of the disease called fatsant”
+% in February 1831
+~ In the great heat a cloudburst had mixed with the blood on the field. One manuscript has 1829; the usual date is 14
+    February 1831.
+
+@W =1831 | disaster | ~Lasta
+Starving on the march home, soldiers sell their horses for bread or a bowl of milk
+“some of his troops died of fatigue and hunger; there were some who sold their horses for bread, others for a bowl of
+    milk.”
+% in the spring of 1831
+~ Ras Dori let nobody rob the poor: who took a bowl of milk by force had to give his horse for it. Dori died in June.
+
+@W =1832 | religion | ~Wollo
+Lightning strikes among the guests of a Muslim lord who feasts in a church
+“While they were there eating and drinking, a thunderbolt fell and terrified them, even as it had terrified Paul.”
+% about 1832
+~ Amade of Wollo had burnt churches, the chronicle says, and turned others into mosques.
+
+@W 1824 magabit 10 | politics | Gondar
+An emperor who rides to war like a king of old is driven from the throne
+“he betook him to riding on horseback and to go on campaigns. Ras Ali heard that he did all these things”
+% by the book's table of kings on 10 magabit 1824 of the Ethiopian calendar (18 March 1832)
+~ Iyasu IV had reigned since 1830. The lords wanted emperors who did nothing.
+
+@W =1833 | violence | Gondar
+A pretender blows a horn, “I am the King whose name is Theodore”, and loses his head
+“I am the King whose name is Theodore … killed him with blows of his sabre, cut off his head and stuck it on a tree in
+    Adababay.”
+% about 1833
+~ An old prophecy promised a king Theodore who would bring peace to the world. In 1855 another man took the name,
+    Tewodros II.
+
+@W =1837 | battle | Metemma
+Kenfu of Dambya kills the garrison that Egypt has put into Metemma
+“The numbers of the Turks were 400. He gave battle to them and he slaughtered them and the inhabitants of Matemma.”
+% about 1837
+~ The Franks, says the chronicle, then warned Muhammad Ali of Egypt: “If the Christians are molested, we shall no
+    longer be friends with you.”
+
+@W =1839 | death | ~Dambya
+Kenfu of Dambya, who beat the Egyptians, dies, and nobody grieves
+“When he died none of his followers showed any grief, although they divided amongst them his riches.”
+% about 1839
+
+@W =1840 | economy | Gondar
+A warlord buys up the harvest and lets no grain into Gondar
+“he bought up the crops and forbad the introduction of cereals into the city.”
+% about 1840
+~ Berru of Gojam did it because the clergy had not paid him. They complained to Ras Ali, who sent him home.
+
+@W 1832 nahase 24 | disaster | Gondar
+Soldiers eat up all the food in Gondar, and many people starve
+“the soldiers broke into all the houses and ate up all that the inhabitants of the city had to eat. There was a great
+    famine and many people perished of hunger.”
+~ Empress Manan had taken the town the day before and made her husband emperor. Here the chronicle ends.
 '''
 
 

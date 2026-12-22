@@ -2364,26 +2364,33 @@ neither say
   certain. News of all Ireland that names no place is put at Tara, and in the last centuries at Belle Isle. The annals
   speak for the north, where they were written: the south and the towns of the English appear mostly when an army went
   there.
-- Ethiopia, 1413 to 1769: our events had 147 for Ethiopia and Eritrea in these years, 32 of them accessions and 31
-  battles. `tools/ethiopia.py` takes 210 records ('tp1et…', 54 before 1600) from the royal chronicles, in
-  public-domain translations scanned by the Internet Archive: 170 from the short chronicle of the kings, which René
-  Basset put into French in 1881 (ten of these are told in his notes on it), 18 from the chronicle of Fasilides (Jules
-  Perruchon, 1898) and 22, for the years from 1730, from James Bruce, who lived at Gondar in 1770 and 1771 and retold
-  the royal annals in his Travels. The entries are chosen by hand: battles, raids and killings, coups, church
-  quarrels, famines, epidemics, storms, comets and eclipses, from the kick of the horse that killed Dawit I to the
-  battle of Faggeta. They are quoted in our own English of the French, or in Bruce's words. The tool looks for the
-  French words of every entry on the scanned page, takes the page number from there, and stops when a passage is not
-  found. It turns the Ethiopian dates into ours (days before 15 October 1582 are Julian): 90 records have a day, and
-  of the 13 where the chronicle prints the weekday too, 12 fit. The eclipses of 1553 and 1727 fit as well; the one
-  that Bruce puts in 1736 must be that of 1738. The other records have a year of a reign, which touches two of our
+- Ethiopia, 1413 to 1840: our events had 190 for Ethiopia and Eritrea in these years, 57 of them accessions and 32
+  battles. `tools/ethiopia.py` takes 344 records ('tp1et…', 104 before 1600) from royal chronicles and from
+  eyewitnesses, in public-domain books scanned by the Internet Archive: 170 from the short chronicle of the kings,
+  which René Basset put into French in 1881 (ten of these are told in his notes on it), 18 from the chronicle of
+  Fasilides (Jules Perruchon, 1898), 21, for the years from 1730, from James Bruce, who lived at Gondar in 1770 and
+  1771 and retold the royal annals in his Travels, 85, for 1766 to 1840, from the royal chronicle that H. Weld
+  Blundell translated in 1922, 30 from Francisco Álvares, the priest of the Portuguese embassy of 1520 to 1526, and 20
+  from Miguel de Castanhoso, who marched with the 400 men of Cristóvão da Gama in 1541 to 1543. The entries are chosen
+  by hand: battles, raids and killings, coups, church quarrels, famines, epidemics, storms, comets and eclipses, from
+  the kick of the horse that killed Dawit I to the hunger of Gondar in 1840. (Of the 290 pages of the chronicle of
+  1766 to 1840 a good third were read through, mainly those on its first and last years; the rest were searched by key
+  words, so more could be taken from it.) They are quoted in the words of the English books, or in our own English of
+  the French. The tool looks for the words of every entry on the scanned page, takes the page number from there, and
+  stops when a passage is not found. It turns the Ethiopian dates into ours (days before 15 October 1582 are Julian):
+  159 records have a day, and of the 17 whose quotation has the weekday too, 16 fit (the other is a day off). The
+  eclipses of 1553, 1727, 1783 and 1800 fit as well; the one that Bruce puts in 1736 must be that of 1738, and the
+  eclipse “of the moon” of August 1803 was one of the sun. For the battle of Faggeta the day is the royal chronicle's
+  (23 November 1769), not Bruce's (9 December). The other records have a year of a reign, which touches two of our
   years, and stand in the later one; the few that the chronicles leave undated stand at the end of their reign, or
-  where Bruce's story puts them, and say so. Bruce's years between 1743 and 1746 may be a year or two out. In the
-  quotations, old names of peoples that are now felt as insults are replaced in square brackets ([Beta Israel],
-  [Oromo], [people of the lowlands]). The labels, places and notes are ours. The places are set by hand and checked
-  against Wikidata where it has them; 135 records are marked approximate, because the name stands for a province or a
-  spot that is not known for certain, or because the chronicle names no place: such news is mostly put at Gondar, the
-  capital. The chronicles speak for the court and its Church: the Oromo, the Beta Israel, the Muslims and the
-  Catholics appear in them as enemies.
+  where the story puts them, and say so, as do the stories that Álvares tells of "a time" in his six years. Bruce's
+  years between 1743 and 1746 may be a year or two out. In the quotations, old names of peoples that are now felt as
+  insults are replaced in square brackets ([Beta Israel], [Oromo], [people of the lowlands]). The labels, places and
+  notes are ours. The places are set by hand and checked against Wikidata where it has them; 226 records are marked
+  approximate, because the name stands for a province or a spot that is not known for certain, or because the source
+  names no place: such news is mostly put at Gondar, the capital, and in the years before it, when the court lived in
+  tents, in Shewa. The chronicles speak for the court and its Church, and the Portuguese for themselves: the Oromo,
+  the Beta Israel, the Muslims and the Catholics appear in the one, and the Muslims in the other, as enemies.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

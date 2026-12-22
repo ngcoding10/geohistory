@@ -444,14 +444,20 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/annalauladhannal03royauoft (read on 22 December 2026): 1,932 events of Ireland, western
   Scotland and Man of 458-1541, quoted from the translation, chosen and labelled by hand in `tools/ulster.py`; places
   set by hand and checked on Wikidata (CC0).
-- **Royal chronicles of Ethiopia** (public domain), as scanned by the Internet Archive (read on 22 December 2026): the
-  short chronicle of the kings, translated into French by René Basset, "Études sur l'histoire d'Éthiopie", Journal
-  asiatique, 7th series, volume 18 (1881), pp. 93-183 and 285-389,
+- **Royal chronicles of Ethiopia and two Portuguese eyewitnesses** (public domain), as scanned by the Internet Archive
+  (read on 22 December 2026): the short chronicle of the kings, translated into French by René Basset, "Études sur
+  l'histoire d'Éthiopie", Journal asiatique, 7th series, volume 18 (1881), pp. 93-183 and 285-389,
   https://archive.org/details/in.ernet.dli.2015.317244 (compared with https://archive.org/details/in.gov.ignca.26211);
   the chronicle of Fasilides, translated into French by Jules Perruchon, "Le règne de Fasiladas", Revue sémitique 6
-  (1898), pp. 84-92, https://archive.org/details/in.ernet.dli.2015.533701; and James Bruce, Travels to Discover the
-  Source of the Nile, 2nd edition, volume 4 (Edinburgh 1804), https://archive.org/details/b22012254_0004: 210 events
-  of Ethiopia and Eritrea of 1413-1769 (one of them in France), chosen, put into English and labelled by hand in
+  (1898), pp. 84-92, https://archive.org/details/in.ernet.dli.2015.533701; James Bruce, Travels to Discover the Source
+  of the Nile, 2nd edition, volume 4 (Edinburgh 1804), https://archive.org/details/b22012254_0004; H. Weld Blundell,
+  The Royal Chronicle of Abyssinia, 1769-1840 (Cambridge 1922),
+  https://archive.org/details/royalchronicleof00welduoft; Francisco Álvares, Narrative of the Portuguese Embassy to
+  Abyssinia during the Years 1520-1527, translated by Lord Stanley of Alderley (Hakluyt Society, London 1881),
+  https://archive.org/details/narrativeofportu00alvarich; and R. S. Whiteway, The Portuguese Expedition to Abyssinia
+  in 1541-1543 as Narrated by Castanhoso (Hakluyt Society, London 1902),
+  https://archive.org/details/portugueseexpedi00whitrich: 344 events of Ethiopia and Eritrea of 1413-1840 (four of
+  them in Portugal, Egypt, Sudan and France), chosen, put into English where they were not, and labelled by hand in
   `tools/ethiopia.py`; places set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
