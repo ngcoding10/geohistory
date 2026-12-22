@@ -33957,7 +33957,7 @@
    },
    "note": "A murder, which the pass had filed as a disaster.",
    "source": "https://www.wikidata.org/wiki/Q95978668",
-   "verified": "2026-12-22"
+   "verified": true
   },
   {
    "q": "tp1e11996524",
@@ -33966,7 +33966,7 @@
    },
    "note": "A journey of nobles to meet Archduke Maximilian at Genoa, not a voyage of discovery.",
    "source": "https://cs.wikipedia.org/wiki/Výprava_české_šlechty_do_Janova",
-   "verified": "2026-12-22"
+   "verified": true
   },
   {
    "q": "tp2e16360969",
@@ -33975,7 +33975,4027 @@
    },
    "note": "A council of the Catholic clergy of Albania, 14 and 15 January 1703.",
    "source": "https://sq.wikipedia.org/wiki/Kuvendi_Kishtar_i_Arbërit",
-   "verified": "2026-12-22"
+   "verified": true
+  },
+  {
+   "q": "tpw1-3c935fe48e",
+   "set": {
+    "y": 2002,
+    "dd": 1,
+    "d": "The Wolf Fire was a large wildfire in Southern California 's Ventura County, north of Ojai, in June 2002. The article dates it to June 1, 2002."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Wolf_Fire_(2002)",
+   "verified": true
+  },
+  {
+   "q": "tpw1-4e79532229",
+   "set": {
+    "y": 2017,
+    "dd": 1,
+    "d": "The La Tuna Fire was a wildfire in the Verdugo Mountains in Los Angeles County, Southern California, in September 2017. The article dates it to September 1, 2017."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/La_Tuna_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw1-e9d3393949",
+   "set": {
+    "y": 2002,
+    "dd": 1,
+    "d": "The Curve Fire was a destructive wildfire in the Angeles National Forest in Los Angeles County, California, in September of 2002. The article dates it to September 1, 2002."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Curve_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw2-4b559058f5",
+   "set": {
+    "y": 2016,
+    "dd": 2,
+    "d": "The 2016 Long Beach ePrix (formally the 2016 Faraday Future Long Beach ePrix) was a Formula E electric car race held on April 2, 2016, before a crowd of 17,000 spectators, at the Long Beach Street Circuit, in Long Beach, California. The article dates it to April 2, 2016."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2016_Long_Beach_ePrix",
+   "verified": true
+  },
+  {
+   "q": "tpw4-2b2629523d",
+   "set": {
+    "y": 2020,
+    "dd": 4,
+    "d": "The 2020 Creek Fire was a very large wildfire in central California 's Sierra National Forest, in Fresno and Madera counties. The article dates it to September 4, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Creek_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw4-baf15cadae",
+   "set": {
+    "y": 2016,
+    "dd": 4,
+    "d": "The Little Valley Fire was a fast–moving wildfire that burned in Washoe Valley, Nevada, United States, in October 2016. The article dates it to October 4, 2016."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Little_Valley_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw5-00780fceb5",
+   "set": {
+    "y": 2002,
+    "dd": 5,
+    "d": "The Copper Fire was a wildfire in Los Angeles County, Southern California, in June 2002. The article dates it to June 5, 2002."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Copper_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw5-76d3aa2b31",
+   "set": {
+    "y": 2022,
+    "dd": 5,
+    "d": "The Fairview Fire was a deadly and destructive wildfire that burned during the 2022 California wildfire season southwest of Valle Vista and east of Hemet in Riverside County, California in the United States. The article dates it to September 5, 2022."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Fairview_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw5-bf2ac4313e",
+   "set": {
+    "y": 2024,
+    "dd": 5,
+    "d": "The Line Fire was a large wildfire that burned in San Bernardino County, California. The article dates it to September 5, 2024."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Line_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw5-cb288df825",
+   "set": {
+    "y": 2020,
+    "dd": 5,
+    "d": "The El Dorado Fire was a wildfire that burned 22,744 acre in San Bernardino and Riverside counties of California, United States, from September to November 2020. The article dates it to September 5, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/El_Dorado_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw6-52f9181c34",
+   "set": {
+    "y": 2022,
+    "dd": 6,
+    "d": "The Mosquito Fire was California's largest wildfire in 2022. The article dates it to September 6, 2022."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Mosquito_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw6-91e50a51ea",
+   "set": {
+    "y": 2001,
+    "dd": 6,
+    "d": "The 2001 Poe Fire was a destructive wildfire in Butte County, Northern California. The article dates it to September 6, 2001."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Poe_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw6-f61863152c",
+   "set": {
+    "y": 2020,
+    "dd": 6,
+    "d": "The Bobcat Fire was a large wildfire in Los Angeles County during the 2020 California wildfire season. The article dates it to September 6, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Bobcat_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw6-58914f8ee1",
+   "set": {
+    "y": 2004,
+    "dd": 6,
+    "d": "The Power Fire was a large wildfire in Northern California 's Amador County in October 2004. The article dates it to October 6, 2004."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Power_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw6-099f98463a",
+   "set": {
+    "y": 2024,
+    "dd": 6,
+    "d": "The Mountain Fire was a destructive and fast-moving wildfire in Ventura County, Southern California, in November 2024. The article dates it to November 6, 2024."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Mountain_Fire_(2024)",
+   "verified": true
+  },
+  {
+   "q": "tpw7-83a7b781a3",
+   "set": {
+    "y": 2025,
+    "dd": 7,
+    "d": "The Eaton Fire was a fatal and destructive wildfire in Los Angeles County, Southern California. The article dates it to January 7, 2025."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Eaton_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw8-09b7ae9284",
+   "set": {
+    "y": 2020,
+    "dd": 8,
+    "d": "The Almeda Drive Fire was a devastating wildfire in Jackson County, Oregon. The article dates it to September 8, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Almeda_Drive_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw8-72468d58f5",
+   "set": {
+    "y": 2018,
+    "dd": 8,
+    "d": "The 2018 Camp Fire in Northern California 's Butte County was the deadliest and most destructive wildfire in California history. The article dates it to November 8, 2018."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Camp_Fire_(2018)",
+   "verified": true
+  },
+  {
+   "q": "tpw9-1fe816f31b",
+   "set": {
+    "y": 2025,
+    "dd": 9,
+    "d": "The Forsyth Fire was a wildfire that burned 30 mile north of St. George, Utah. The article dates it to June 9, 2025."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Forsyth_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw9-208a96b004",
+   "set": {
+    "y": 2021,
+    "dd": 9,
+    "d": "The 2021 KNP Complex Fire was a large wildfire in Sequoia National Park and the Sequoia National Forest in Central California 's Tulare County. The article dates it to September 9, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/KNP_Complex_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw9-b961655fa6",
+   "set": {
+    "y": 2024,
+    "dd": 9,
+    "d": "The Airport Fire was a wildfire that burned 24000 acre in the Santa Ana Mountains in Southern California in September and October 2024. The article dates it to September 9, 2024."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Airport_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw9-d33b4dc522",
+   "set": {
+    "y": 2021,
+    "dd": 9,
+    "d": "The 2021 Windy Fire was a large wildfire in the Sequoia National Forest in Central California 's Tulare County. The article dates it to September 9, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Windy_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw10-33778a2ed7",
+   "set": {
+    "y": 1961,
+    "dd": 10,
+    "d": "The Harlow Fire was a large wildfire in Central California 's Mariposa and Madera counties in mid-July 1961. The article dates it to July 10, 1961."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Harlow_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw10-f82287a002",
+   "set": {
+    "y": 2025,
+    "dd": 10,
+    "d": "The South Rim Fire was a wildfire that burned in Black Canyon of the Gunnison National Park, Colorado, United States. The article dates it to July 10, 2025."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/South_Rim_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw11-51cc2ca022",
+   "set": {
+    "y": 1988,
+    "dd": 11,
+    "d": "The 49er Fire was a destructive wildfire in 1988 in Northern California 's Nevada County and Yuba County. The article dates it to September 11, 1988."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/49er_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw13-37d3051894",
+   "set": {
+    "y": 2025,
+    "dd": 13,
+    "d": "The Monroe Canyon Fire was a large and destructive wildfire that burned 3 mile east of Monroe, Utah, United States. The article dates it to July 13, 2025."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Monroe_Canyon_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw13-60607b29c5",
+   "set": {
+    "y": 2021,
+    "dd": 13,
+    "d": "The 2021 Dixie Fire was an enormous wildfire in Butte, Plumas, Lassen, Shasta, and Tehama counties in Northern California. The article dates it to July 13, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Dixie_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw13-612254565c",
+   "set": {
+    "y": 2014,
+    "dd": 13,
+    "d": "The 2014 King Fire was a large wildfire in El Dorado County, California, which burned 97717 acres primarily in the Eldorado National Forest. The article dates it to September 13, 2014."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/King_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw13-8d2e6254e6",
+   "set": {
+    "y": 2025,
+    "dd": 13,
+    "d": "The Pack Fire was a wildfire that burned in Mono County, California, United States. The article dates it to November 13, 2025."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Pack_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw14-38e4f04f9c",
+   "set": {
+    "y": 2015,
+    "dd": 14,
+    "d": "The 2015 Miami ePrix, formally the 2015 FIA Formula E Miami ePrix, was a Formula E motor race held on March 14, 2015 at the Biscayne Bay Street Circuit, Miami, United States. The article dates it to March 14, 2015."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2015_Miami_ePrix",
+   "verified": true
+  },
+  {
+   "q": "tpw14-234275e7ac",
+   "set": {
+    "y": 2021,
+    "dd": 14,
+    "d": "The Caldor Fire was a large wildfire that burned 221,835 acre in the Eldorado National Forest and other areas of the Sierra Nevada in El Dorado, Amador, and Alpine County, California, in the United States during the 2021 California wildfire season. The article dates it to August 14, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Caldor_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw14-40431d4537",
+   "set": {
+    "y": 2020,
+    "dd": 14,
+    "d": "The 2020 East Troublesome Fire was a massive and destructive wildfire, and the second-largest in the history of the U.S. state of Colorado. The article dates it to October 14, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/East_Troublesome_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw15-2b782924b6",
+   "set": {
+    "y": 2020,
+    "dd": 15,
+    "d": "The 2020 Dome Fire was a large and ecologically destructive wildfire in the Mojave National Preserve in California's San Bernardino County. The article dates it to August 15, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Dome_Fire_(2020)",
+   "verified": true
+  },
+  {
+   "q": "tpw16-0d3dae723f",
+   "set": {
+    "y": 1999,
+    "dd": 16,
+    "d": "The 1999 Jones Fire was a destructive wildfire in the U.S. state of California 's Shasta County. The article dates it to October 16, 1999."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Jones_Fire_(1999)",
+   "verified": true
+  },
+  {
+   "q": "tpw16-febc44dd36",
+   "set": {
+    "y": 1999,
+    "dd": 16,
+    "d": "The Pendola Fire was a large wildfire in Northern California 's Yuba County in October 1999. The article dates it to October 16, 1999."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Pendola_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw17-54e0472513",
+   "set": {
+    "y": 2013,
+    "dd": 17,
+    "d": "The Rim Fire was a massive wildfire that started in a remote canyon in the Stanislaus National Forest in California 's Tuolumne County. The article dates it to August 17, 2013."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Rim_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw17-d8f55c8e63",
+   "set": {
+    "y": 2020,
+    "dd": 17,
+    "d": "The North Complex Fire was a massive wildfire complex that burned in the Plumas National Forest in Northern California in the counties of Plumas and Butte. The article dates it to August 17, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/North_Complex_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw17-f388865758",
+   "set": {
+    "y": 2000,
+    "dd": 17,
+    "d": "The Storrie Fire was a sizeable wildfire in Northern California 's Plumas County and the second-largest of California's 2000 wildfire season. The article dates it to August 17, 2000."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Storrie_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw17-b0dd15e391",
+   "set": {
+    "y": 2020,
+    "dd": 17,
+    "d": "The Pinehaven Fire was a small wildfire that burned in Southwest Reno, Nevada in November 2020. The article dates it to November 17, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Pinehaven_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw18-002e07c1c3",
+   "set": {
+    "y": 2011,
+    "dd": 18,
+    "d": "The Caughlin Fire was a short-lived wildfire that burned in Southwest Reno in November 2011. The article dates it to November 18, 2011."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Caughlin_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw20-d378e720a2",
+   "set": {
+    "y": 1992,
+    "dd": 20,
+    "d": "The Fountain Fire was a large and destructive wildfire in Shasta County, California, United States, in 1992. The article dates it to August 20, 1992."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Fountain_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw21-ce066e01f2",
+   "set": {
+    "y": 2007,
+    "dd": 21,
+    "d": "The Buckweed Fire was a large wildfire in Los Angeles County, Southern California, in late October of 2007. The article dates it to October 21, 2007."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Buckweed_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw22-0ad31c4e19",
+   "set": {
+    "y": 2022,
+    "dd": 22,
+    "d": "The Oak Fire was a destructive wildfire in Mariposa County and the Sierra National Forest in Central California during the 2022 California wildfire season. The article dates it to July 22, 2022."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Oak_Fire_(2022)",
+   "verified": true
+  },
+  {
+   "q": "tpw22-45647d0de1",
+   "set": {
+    "y": 2021,
+    "dd": 22,
+    "d": "The Fawn Fire was a destructive wildfire from September 22 to October 2, 2021, in Shasta County near Redding, California, United States. The article dates it to September 22, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Fawn_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw23-f81329bcdf",
+   "set": {
+    "y": 2012,
+    "dd": 23,
+    "d": "The 2012 Reading Fire was a large wildfire in Lassen Volcanic National Park and the Lassen National Forest in Northern California. The article dates it to July 23, 2012."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Reading_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw24-3297d19027",
+   "set": {
+    "y": 2024,
+    "dd": 24,
+    "d": "The Park Fire was an extremely large and destructive wildfire in Northern California 's Butte and Tehama counties. The article dates it to July 24, 2024."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Park_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw25-0c06238267",
+   "set": {
+    "y": 2008,
+    "dd": 25,
+    "d": "The Telegraph Fire was a destructive wildfire in Mariposa County, Central California, in the summer of 2008. The article dates it to July 25, 2008."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Telegraph_Fire_(2008)",
+   "verified": true
+  },
+  {
+   "q": "tpw25-8fa9912ab9",
+   "set": {
+    "y": 2004,
+    "dd": 25,
+    "d": "The Andrew Fire was a wildfire that burned in Pleasant Valley, Washoe County, Nevada. The article dates it to August 25, 2004."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Andrew_Fire_(2004)",
+   "verified": true
+  },
+  {
+   "q": "tpw27-2bfe2e927d",
+   "drop": true,
+   "note": "Left out: the infobox gives the day where the year should stand, and it had been read as the year; the fire is told by another record (Q116030585).",
+   "source": "https://en.wikipedia.org/wiki/Kinneloa_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw27-8099a1570f",
+   "set": {
+    "y": 1993,
+    "dd": 27,
+    "d": "The 1993 Laguna Fire or Laguna Canyon Fire was a destructive wildfire in Orange County, California. The article dates it to October 27, 1993."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Laguna_Fire_(1993)",
+   "verified": true
+  },
+  {
+   "q": "tpw29-0333034803",
+   "set": {
+    "y": 2012,
+    "dd": 29,
+    "d": "The 2012 Chips Fire was a large wildfire in California's Plumas County. The article dates it to July 29, 2012."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Chips_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw29-c77bfdefe5",
+   "set": {
+    "y": 2022,
+    "dd": 29,
+    "d": "The McKinney Fire was a destructive wildfire in the Klamath National Forest in western Siskiyou County during the 2022 California wildfire season. The article dates it to July 29, 2022."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/McKinney_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw29-da9a178a3c",
+   "set": {
+    "y": 2015,
+    "dd": 29,
+    "d": "The Rocky Fire was a large wildfire in Lake, Colusa, and Yolo counties in Northern California in 2015. The article dates it to July 29, 2015."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Rocky_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw29-41ea33c7fa",
+   "set": {
+    "y": 1992,
+    "dd": 29,
+    "d": "The Cleveland Fire was a large wildfire in Northern California 's El Dorado County in the fall of 1992. The article dates it to September 29, 1992."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Cleveland_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw1378-5aae2fba7f",
+   "set": {
+    "y": 2000,
+    "m": 2,
+    "dd": 21,
+    "d": "The Emam Khomeini Metro Station is the junction of Tehran Metro Line 1 and Line 2. The article gives it as opened on February 21, 2000 (2 Esfand 1378 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (2 Esfand 1378), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Imam_Khomeini_station",
+   "verified": true
+  },
+  {
+   "q": "tpw1378-bc48d24afb",
+   "set": {
+    "y": 1999,
+    "d": "Shademan Metro Station is a station on Tehran Metro Line 2 and Line 4. The article gives it as opened in 1999 (1378 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1378), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shademan_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-04046831ed",
+   "set": {
+    "y": 2001,
+    "d": "Shush Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shush_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-069e05ca79",
+   "set": {
+    "y": 2001,
+    "d": "Beheshti Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Beheshti_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-1a9ae7aca0",
+   "set": {
+    "y": 2001,
+    "d": "Panzdah-e Khordad Metro Station (15th Khordad metro station) is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Panzdah-e-Khordad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-25cc049a85",
+   "set": {
+    "y": 2001,
+    "d": "Ali Abad Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ali_Abad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-3a1d3d366a",
+   "set": {
+    "y": 2001,
+    "d": "Darvazeh Dowlat Metro Station is the junction of Tehran Metro Line 1 and Tehran Metro Line 4. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Darvazeh_Dowlat_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-4184559027",
+   "set": {
+    "y": 2001,
+    "d": "Payane Jonoob (South Terminal) Metro Station, formerly called Terminal-e Jonoob is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Payane_Jonoob_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-488ce87ffe",
+   "set": {
+    "y": 2001,
+    "d": "Shahid Haghani Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Haghani_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-4b5aaa9a1e",
+   "set": {
+    "y": 2001,
+    "d": "Mofatteh Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Mofatteh_Metro_Station_(Tehran)",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-4d067c39ec",
+   "set": {
+    "y": 2001,
+    "d": "Khayyam Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Khayam_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-5178d8ec6b",
+   "set": {
+    "y": 2001,
+    "m": 8,
+    "dd": 28,
+    "d": "Meydan-e Mohammadiyeh Metro Station is a station in Tehran Metro Line 1 and Line 7. The article gives it as opened on August 28, 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Mohammadiyeh_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-5d425ce2b8",
+   "set": {
+    "y": 2001,
+    "d": "Hemmat Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Hemmat_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-6e7c34f2cf",
+   "set": {
+    "y": 2001,
+    "d": "Taleghani Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Taleghani_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-78e968bd7d",
+   "set": {
+    "y": 2001,
+    "d": "Shahid Bokharaei Metro Station is a station in Tehran Metro Line 1 and was formerly named Khazane Metro Station until 2016. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Bokharaei_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-8b33ac5006",
+   "set": {
+    "y": 2001,
+    "d": "Shohada-ye Haftom-e Tir Metro Station, also simply called Haft-e Tir Metro Station is a railway station on Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shohada-ye_Haftom-e_Tir_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-d47eba7466",
+   "set": {
+    "y": 2001,
+    "d": "Mosalla Imam Khomeini Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Mosalla_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1380-eb0bda9d7c",
+   "set": {
+    "y": 2001,
+    "d": "Shahr-e-Rey Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2001 (1380 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1380), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahr-e-Rey_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1381-e6c92964d4",
+   "set": {
+    "y": 2002,
+    "d": "Javanmard-e-Ghassab Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2002 (1381 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1381), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Javanmard-e-Ghassab_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1382-2ac2972d96",
+   "set": {
+    "y": 2003,
+    "d": "Haram-e Motahhar-e Emam Khomeini Metro station, formerly simply called Haram-e Motahhar Metro Station, is a station of Tehran Metro Line 1. The article gives it as opened in 2003 (1382 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1382), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Haram-e_Motahhar-e_Emam_Khomeini_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1382-a17cbb4be0",
+   "set": {
+    "y": 2003,
+    "d": "Mellat Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2003 (1382 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1382), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Mellat_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1382-e788646068",
+   "set": {
+    "y": 2003,
+    "d": "Baharestan Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2003 (1382 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1382), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Baharestan_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1384-4894c3a80b",
+   "set": {
+    "y": 2005,
+    "d": "Shahid Madani Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2005 (1384 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1384), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Madani_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1384-7db70e54a6",
+   "set": {
+    "y": 2005,
+    "d": "Palayeshgah Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2005 (1384 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1384), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Palayeshgah_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1384-961caae0e0",
+   "set": {
+    "y": 2005,
+    "d": "Sarsabz Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2005 (1384 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1384), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Sarsabz_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1384-a01024c5b2",
+   "set": {
+    "y": 2005,
+    "d": "Elm-o-Sanat University Metro Station transcribed officially as Daneshgah-e Elm-o San'at Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2005 (1384 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1384), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Elm-o-Sanat_University_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1385-02d47317e1",
+   "set": {
+    "y": 2006,
+    "d": "Darvazeh Shemiran Metro Station is the junction of Tehran Metro Line 2 and Tehran Metro Line 4. The article gives it as opened in 2006 (1385 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1385), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Darvazeh_Shemiran_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1385-77cdab1dfc",
+   "set": {
+    "y": 2006,
+    "d": "Fadak Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2006 (1385 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1385), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Fadak_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1385-8de4b54db0",
+   "set": {
+    "y": 2006,
+    "d": "Imam Hossein Metro Station is a station in Tehran, Metro Line 2. The article gives it as opened in 2006 (1385 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1385), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Imam_Hossein_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1385-98ba8a9701",
+   "set": {
+    "y": 2006,
+    "d": "Sabalan Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2006 (1385 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1385), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Sabalan_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1385-a96bb8d6e4",
+   "set": {
+    "y": 2006,
+    "d": "Janbazan Metro Station is a station in Tehran Metro Line 2. The article gives it as opened in 2006 (1385 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1385), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Janbazan_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1386-638398c146",
+   "set": {
+    "y": 2007,
+    "d": "Shahed - Bagher Shahr Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2007 (1386 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1386), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahed_-_Bagher_Shahr_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1386-aee90c346f",
+   "set": {
+    "y": 2007,
+    "d": "Ferdowsi Metro Station is a station in Tehran Metro Line 4. The article gives it as opened in 2007 (1386 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1386), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ferdowsi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1387-105cd357a3",
+   "set": {
+    "y": 2009,
+    "m": 3,
+    "dd": 16,
+    "d": "Meydan-e Shohada Metro Station is an interchange station between Tehran Metro Line 4 and Line 6. The article gives it as opened on March 16, 2009 (1387 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1387), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Shohada_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1387-5038d12d43",
+   "set": {
+    "y": 2008,
+    "d": "Shahidan Bagheri Metro Station is a station in Tehran Metro Line 2, in Iran. The article gives it as opened in 2008 (1387 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1387), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Bagheri_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1387-9fe4b7b115",
+   "set": {
+    "y": 2008,
+    "d": "Tehranpars Metro Station is the eastern end of Tehran Metro Line 2, in Iran. The article gives it as opened in 2008 (1387 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1387), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Tehranpars_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1387-c7d651c53b",
+   "set": {
+    "y": 2008,
+    "d": "Teatr-e Shahr Metro Station is a station in Tehran Metro Line 4 and Line 3. The article gives it as opened in 2008 (1387 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1387), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Teatr-e_Shahr_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1388-18c62a4870",
+   "set": {
+    "y": 2009,
+    "d": "Doctor Shariati Metro Station is a station in Tehran Metro Line 1. The article gives it as opened in 2009 (1388 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1388), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shariati_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1388-691a4aa74a",
+   "set": {
+    "y": 2009,
+    "d": "Mirdamad Metro Station is a station in Tehran Metro Line 1, located next to Mirdamad Boulevard. The article gives it as opened in 2009 (1388 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1388), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Mirdamad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1388-6e31d1d555",
+   "set": {
+    "y": 2009,
+    "d": "Gholhak Metro Station is a station of Tehran Metro Line 1. The article gives it as opened in 2009 (1388 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1388), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Gholhak_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1388-bb6d055d6b",
+   "set": {
+    "y": 2009,
+    "m": 5,
+    "d": "Enghelab Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in May 2009 (1388 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1388), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Enghelab-e_Eslami_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-0ffde5f43f",
+   "set": {
+    "y": 2010,
+    "d": "Nabard Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in 2010 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Nabard_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-46a7097af5",
+   "set": {
+    "y": 2010,
+    "d": "Farhangsara Metro Station is the eastern end of Tehran Metro Line 2, in Iran. The article gives it as opened in 2010 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Farhangsara_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-82e00e8da7",
+   "set": {
+    "y": 2011,
+    "d": "Towhid Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in 2011 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Towhid_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-9575507895",
+   "set": {
+    "y": 2010,
+    "d": "Shahid Kolahdooz (Tehran Noo) Metro Station is the eastern end of Tehran Metro Line 4. The article gives it as opened in 2010 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Kolahdooz_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-aac96a4ed6",
+   "set": {
+    "y": 2010,
+    "d": "Shahid Sadr Metro Station is a station of Tehran Metro Line 1. The article gives it as opened in 2010 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Sadr_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1389-bfdd7148ce",
+   "set": {
+    "y": 2010,
+    "d": "Meydan-e Azadi Metro Station is the sixteenth station of the Tehran Metro Line 4 and is located in Azadi Square, Shaheed Baradaran Rahmani Highway, between Ostad Moein and before Bimeh. The article gives it as opened in 2010 (1389 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1389), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Azadi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-0132c03561",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Basij Metro Station is an urban rail station of the Mashhad Metro, Line 1, opened on 10 October 2011 and located on Basij Square. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Basij_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-02940ac326",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Parvin-e-Etessami Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Parvin-e-Etessami_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-05fecdae65",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Palestine Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Palestine_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-0dddf39fca",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Haft-e-Tir Metro Station, meaning 7th of Month of Tir, is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Haft-e-Tir_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-0ee00be41f",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Sadaf Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Sadaf_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-10a05925ed",
+   "set": {
+    "y": 2011,
+    "d": "Ostad Moein Station is a station of Tehran Metro Line 4. The article gives it as opened in 2011 (1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ostad_Moein_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-186dea0412",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Vakil Abad Metro Station is the western terminus of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Vakil_Abad_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-43307825fc",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Kuhestan Park Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kuhestan_Park_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-47f08c08d8",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Ghaem Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ghaem_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-5064e2f222",
+   "set": {
+    "y": 2011,
+    "d": "Ebn-e Sina Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in 2011 (1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ebn-e_Sina_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-5934fc1592",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Seyed Razi Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Seyed_Razi_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-615c303d72",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "International Exposition Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Int._Exposition_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-7ae5ce29f0",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Ghadir Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ghadir_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-8625860aa9",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Park-e-Mellat Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Park-e-Mellat_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-915aaf8306",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Iqbal Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Iqbal_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-92e2d017f3",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Sayyad-e Shirazi Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Sayyad-e-Shirazi_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-94d90ad850",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Taleghani Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Taleghani_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-aabbd32f03",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Seyyed Razi Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kowsar_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-ab186659ac",
+   "set": {
+    "y": 2011,
+    "d": "Doctor Habib-o-llah Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in 2011 (1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Doctor_Habib-o-llah_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-b37f829bb9",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Hefdah-e-Shahrivar Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Hefdah-e-Shahrivar_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-bc7d4c8671",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Imam Khomeini Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Imam_Khomeini_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-c97f991219",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Shariati Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shariati_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-d222ee8d30",
+   "set": {
+    "y": 2012,
+    "m": 1,
+    "dd": 7,
+    "d": "Piroozi Metro Station is a station of Tehran Metro Line 4. The article gives it as opened on January 7, 2012 (17 Dey 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (17 Dey 1390), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Piroozi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-d401da9edb",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Danesh Amuz Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Danesh_Amuz_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-db9e20fee3",
+   "set": {
+    "y": 2012,
+    "m": 2,
+    "dd": 19,
+    "d": "Tajrish Metro Station is the northern terminus station of Tehran Metro Line 1. The article gives it as opened on February 19, 2012 (30 Bahman 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (30 Bahman 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Tajrish_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-dbd10c300c",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Azadi Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Azadi_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1390-e792748a1f",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 10,
+    "d": "Khayyam Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on October 10, 2011 (18 Mehr 1390 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mehr 1390), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Khayyam_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1391-0474a3516c",
+   "set": {
+    "y": 2012,
+    "d": "Nirooye Havaei Metro Station is a station of Tehran Metro Line 4. The article gives it as opened in 2012 (1391 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1391), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Nirooye_Havaei_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1393-288eafc96a",
+   "set": {
+    "y": 2014,
+    "d": "Zam Zam Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened in 2014 (1393 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1393), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Zam_Zam_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1393-6c6b70acd5",
+   "set": {
+    "y": 2014,
+    "m": 4,
+    "dd": 22,
+    "d": "Azadegan Metro Station is the southern terminus in line 3 of the Tehran metro. The article gives it as opened on April 22, 2014 (2 Ordibehesht 1393 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (2 Ordibehesht 1393), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Azadegan_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1393-78da532c7f",
+   "set": {
+    "y": 2014,
+    "m": 4,
+    "dd": 22,
+    "d": "Javadiyeh Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on April 22, 2014 (2 Ordibehesht 1393 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (2 Ordibehesht 1393), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Javadiyeh_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1393-e842a4af27",
+   "set": {
+    "y": 2015,
+    "m": 3,
+    "dd": 2,
+    "d": "Shahrak-e Shari'ati Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on March 2, 2015 (11 Esfand 1393 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (11 Esfand 1393), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahrak-e_Shari'ati_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-06a5734700",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Qods Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Qods_(Malek_Shahr)_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-0bcb0079cf",
+   "set": {
+    "y": 2016,
+    "m": 3,
+    "dd": 15,
+    "d": "Mehrabad Airport Terminal 4 and 6 station is a station in Tehran Metro Line 4 's Mehrabad Branch, branching off from Bimeh Metro Station. The article gives it as opened on March 15, 2016 (25 Esfand 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (25 Esfand 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Mehrabad_Airport_Terminal_4_and_6_station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-0c235e23f2",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Shohada Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shohada_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-0e9b5b422c",
+   "set": {
+    "y": 2015,
+    "m": 9,
+    "dd": 22,
+    "d": "Ghaem Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on September 22, 2015 (31 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (31 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ghaem_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-24c4558d78",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "Emam Reza Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Emam_Reza_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-2d90b7bc65",
+   "set": {
+    "y": 2016,
+    "m": 2,
+    "dd": 6,
+    "d": "Bustan-e Reyhaneh Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on February 6, 2016 (17 Bahman 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (17 Bahman 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Bustan-e_Reyhaneh_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-4c3819713e",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Jaber Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Jaber_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-7e030a478c",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Central station or Kaveh Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kaveh_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-83d19ce414",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "Ostad Shariar Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Ostad_Shahriar_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-88df4373e0",
+   "set": {
+    "y": 2016,
+    "m": 3,
+    "dd": 15,
+    "d": "Bimeh Metro Station is a station in Tehran Metro Line 4. The article gives it as opened on March 15, 2016 (25 Esfand 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (25 Esfand 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Bimeh_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-91b0dc33e7",
+   "set": {
+    "y": 2016,
+    "m": 3,
+    "dd": 15,
+    "d": "Mehrabad Airport Terminal 1 and 2 station is a station in Tehran Metro Line 4 's Mehrabad Branch, branching off from Bimeh Metro Station. The article gives it as opened on March 15, 2016 (25 Esfand 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (25 Esfand 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Mehrabad_Airport_Terminal_1_and_2_station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-955e84b3be",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Shahid Alikhani Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Alikhani_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-a43fb0f092",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Shahid Bahonar Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Bahonar_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-ad00fb38ab",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "Sahand Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Sahand_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-b764b3326c",
+   "set": {
+    "y": 2015,
+    "m": 9,
+    "dd": 22,
+    "d": "Nobonyad Metro Station is one of the main stations of Line 3 of Tehran Metro, located on Nobonyad Square at the interface of Sadr and Babayi Highways in Northern Tehran. The article gives it as opened on September 22, 2015 (31 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (31 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Nobonyad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-c333511eee",
+   "set": {
+    "y": 2015,
+    "m": 10,
+    "dd": 15,
+    "d": "Shahid Mofateh Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on October 15, 2015 (23 Mehr 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (23 Mehr 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Mofateh_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-c66fbf0e7c",
+   "set": {
+    "y": 2016,
+    "m": 2,
+    "dd": 6,
+    "d": "Hasheminejad Airport Metro Station is a station of Mashhad Metro Line 1. The article gives it as opened on February 6, 2016 (17 Bahman 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (17 Bahman 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Hasheminejad_Airport_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-d665ac15bb",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "29 Bahman Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/29_Bahman_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-e68e8d15e9",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "El Goli Metro Station is a station on Tabriz Metro Line 1 next to Tabriz Southern Freeway and opened on 27 August 2015. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/El_Goli_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-ed606e8e68",
+   "set": {
+    "y": 2015,
+    "m": 9,
+    "dd": 22,
+    "d": "Shahid Zeyn-o-ddin Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on September 22, 2015 (31 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (31 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Zeyn-o-ddin_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-f439aa6cf5",
+   "set": {
+    "y": 2015,
+    "m": 8,
+    "dd": 27,
+    "d": "Khayyam Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on August 27, 2015 (5 Shahrivar 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (5 Shahrivar 1394), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Khayyam_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1394-fe1ce1909f",
+   "set": {
+    "y": 2015,
+    "m": 6,
+    "dd": 29,
+    "d": "Abdol Abad Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on June 29, 2015 (8 Tir 1394 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (8 Tir 1394), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Abdol_Abad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-010cf130c8",
+   "set": {
+    "y": 2016,
+    "m": 11,
+    "dd": 2,
+    "d": "Takhti Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on November 2, 2016 (12 Aban 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (12 Aban 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Takhti_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-123933f7dc",
+   "set": {
+    "y": 2016,
+    "m": 9,
+    "dd": 25,
+    "d": "Shahid Beheshti Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on September 25, 2016 (4 Mehr 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (4 Mehr 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Beheshti_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-1cbd92739c",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Nabovvat Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Nabovvat_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-3a4fc96729",
+   "set": {
+    "y": 2016,
+    "m": 11,
+    "dd": 7,
+    "d": "Shahid Sayyad Shirazi Metro Station, also referred to as Sayyad is a station in line 3 of the Tehran Metro. The article gives it as opened on November 7, 2016 (17 Aban 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (17 Aban 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Sayyad-e_Shirazi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-3ce954fb0c",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Velayat Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Velayat_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-5d1a181746",
+   "set": {
+    "y": 2016,
+    "m": 11,
+    "dd": 2,
+    "d": "Baharestan Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on November 2, 2016 (12 Aban 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (12 Aban 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Baharestan_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-716a9d10f1",
+   "set": {
+    "y": 2016,
+    "m": 9,
+    "dd": 14,
+    "d": "Shahid Ghoddoosi Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on September 14, 2016 (24 Shahrivar 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (24 Shahrivar 1395), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Ghoddoosi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-73f181c795",
+   "set": {
+    "y": 2016,
+    "m": 6,
+    "dd": 6,
+    "d": "Khajeh Abdollah-e Ansari Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on June 6, 2016 (17 Khordad 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (17 Khordad 1395), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Khajeh_Abdollah-e_Ansari_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-a096631e6a",
+   "set": {
+    "y": 2016,
+    "m": 11,
+    "dd": 2,
+    "d": "Golestan Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on November 2, 2016 (12 Aban 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (12 Aban 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Golestan_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-a2658564f4",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Tabarsi Metro Station is the northern terminus of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Tabarsi_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-b2054cb092",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Shohada Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shohada_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-b58b1e08ca",
+   "set": {
+    "y": 2016,
+    "m": 9,
+    "dd": 25,
+    "d": "Meydan-e Sa'at Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on September 25, 2016 (4 Mehr 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (4 Mehr 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Sa'at_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-bd1b2733bd",
+   "set": {
+    "y": 2016,
+    "m": 11,
+    "dd": 2,
+    "d": "Shahid Chamran Metro Station is a station on Isfahan Metro Line 1, Iran. The article gives it as opened on November 2, 2016 (12 Aban 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (12 Aban 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Chamran_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-c0b7e80850",
+   "set": {
+    "y": 2016,
+    "m": 12,
+    "dd": 12,
+    "d": "Hossein Abad Metro Station is a metro train station in line 3 of the Tehran Metro. The article gives it as opened on December 12, 2016 (22 Azar 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (22 Azar 1395), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Hossein_Abad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-c6f9d555c5",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 4,
+    "d": "Heravi Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on February 4, 2017 (16 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (16 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Heravi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-d5e6c3fc53",
+   "set": {
+    "y": 2016,
+    "m": 9,
+    "dd": 25,
+    "d": "Abresan Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on September 25, 2016 (4 Mehr 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (4 Mehr 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Abresan_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-ee1d333ed0",
+   "set": {
+    "y": 2016,
+    "m": 8,
+    "dd": 8,
+    "d": "Sohrevardi Metro Station is a station in line 3 of the Tehran Metro. The article gives it as opened on August 8, 2016 (18 Mordad 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Mordad 1395), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Sohrevardi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-f5ca6b0ff4",
+   "set": {
+    "y": 2016,
+    "m": 4,
+    "dd": 18,
+    "d": "Shahr-e Aftab Metro Station is a station in Tehran Metro Line 1. The article gives it as opened on April 18, 2016 (30 Farvardin 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (30 Farvardin 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahr-e_Aftab_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-f7fa340d23",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Raah Ahan Metro Station or Railway Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Raah_Ahan_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1395-fea7c117fc",
+   "set": {
+    "y": 2017,
+    "m": 2,
+    "dd": 15,
+    "d": "Fajr Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on February 15, 2017 (27 Bahman 1395 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Bahman 1395), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Fajr_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-05297674db",
+   "set": {
+    "y": 2017,
+    "m": 8,
+    "dd": 20,
+    "d": "Shari'ati Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on August 20, 2017 (29 Mordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (29 Mordad 1396), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Shari'ati_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-0b09e03bcc",
+   "set": {
+    "y": 2017,
+    "m": 6,
+    "dd": 17,
+    "d": "Shahid Mahallati Metro Station is one of the stations of Line 3 of Tehran Metro, located at Artesh Expressway in Northeastern Tehran. The article gives it as opened on June 17, 2017 (27 Khordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Khordad 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Mahallati_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-0f4eac14a2",
+   "set": {
+    "y": 2017,
+    "m": 6,
+    "dd": 10,
+    "d": "Basij Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on June 10, 2017 (20 Khordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (20 Khordad 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Basij_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-1bb9ffc3c7",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 18,
+    "d": "Defa'-e Moqaddas (Soffeh) Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on March 18, 2018 (27 Esfand 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Esfand 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Defa'-e_Moqaddas_(Soffeh)_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-3947065196",
+   "set": {
+    "y": 2017,
+    "m": 6,
+    "dd": 10,
+    "d": "Komeyl Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on June 10, 2017 (20 Khordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (20 Khordad 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Komeyl_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-5670f194f3",
+   "set": {
+    "y": 2017,
+    "m": 8,
+    "dd": 20,
+    "d": "Azadi Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on August 20, 2017 (29 Mordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (29 Mordad 1396), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Azadi_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-65fc59472f",
+   "set": {
+    "y": 2017,
+    "m": 9,
+    "dd": 21,
+    "d": "Daneshgah-e Tarbiat Modares Metro Station is a station in Tehran Metro Line 7 & 6 It is located on the intersection of Chamran Expressway and Jalal-e-Ale Ahmad Expressway, near its namesake Tarbiat Modares University. The article gives it as opened on September 21, 2017 (30 Shahrivar 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (30 Shahrivar 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Daneshgah-e_Tarbiat_Modares_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-6773c72d06",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 18,
+    "d": "Kargar Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on March 18, 2018 (27 Esfand 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Esfand 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kargar_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-6ff8728a73",
+   "set": {
+    "y": 2017,
+    "m": 9,
+    "dd": 13,
+    "d": "Daneshgah Metro Station is a station on Tabriz Metro Line 1. The article gives it as opened on September 13, 2017 (22 Shahrivar 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (22 Shahrivar 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Daneshgah_Metro_Station_(Tabriz)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-9b066d18e5",
+   "set": {
+    "y": 2017,
+    "m": 7,
+    "d": "Beryanak Metro Station is a station in Tehran Metro Line 7. The article gives it as opened in July 2017 (Tir 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (Tir 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Beryanak_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-a1dec8870d",
+   "set": {
+    "y": 2017,
+    "m": 8,
+    "dd": 7,
+    "d": "Imam Khomeini Airport station is a station on a branch of Line 1 of the Tehran Metro. The article gives it as opened on August 7, 2017 (16 Mordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (16 Mordad 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Imam_Khomeini_Airport_station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-a7bc5b4a7e",
+   "set": {
+    "y": 2017,
+    "m": 9,
+    "dd": 25,
+    "d": "Roudaki Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on September 25, 2017 (3 Mehr 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (3 Mehr 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Roudaki_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-ad4fc6090f",
+   "set": {
+    "y": 2017,
+    "m": 8,
+    "dd": 20,
+    "d": "Si-o-se Pol Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on August 20, 2017 (29 Mordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (29 Mordad 1396), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Si-o-se_Pol_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-af23d34c6c",
+   "set": {
+    "y": 2017,
+    "m": 6,
+    "dd": 10,
+    "d": "Meydan-e San'at Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on June 10, 2017 (20 Khordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (20 Khordad 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_San'at_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-b9cfeb1021",
+   "set": {
+    "y": 2017,
+    "m": 8,
+    "dd": 19,
+    "d": "Mofatteh is a station of Mashhad Metro Line 2. The article gives it as opened on August 19, 2017 (28 Mordad 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (28 Mordad 1396), which had been read as a year of ours. The day it gives in ours does not fit that date; the Iranian one stands here.",
+   "source": "https://en.wikipedia.org/wiki/Shahid_Mofatteh_Metro_Station_(Mashhad)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-c193c4349b",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 18,
+    "d": "Daneshgah-e Esfahan (Isfahan University) Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on March 18, 2018 (27 Esfand 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Esfand 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Daneshgah-e_Esfahan_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-c894c1dc2b",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 20,
+    "d": "Saadi Metro Station is a station of Mashhad Metro Line 2. The article gives it as opened on March 20, 2018 (29 Esfand 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (29 Esfand 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Saadi_Metro_Station_(Mashhad_Metro)",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-e19d14de64",
+   "set": {
+    "y": 2018,
+    "m": 3,
+    "dd": 18,
+    "d": "Kuy-e Emam Metro Station is a station on Isfahan Metro Line 1. The article gives it as opened on March 18, 2018 (27 Esfand 1396 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Esfand 1396), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kuy-e_Emam_Metro_Station_(Isfahan)",
+   "verified": true
+  },
+  {
+   "q": "tpw1397-3fe06d9c35",
+   "set": {
+    "y": 2019,
+    "m": 3,
+    "dd": 16,
+    "d": "Helal-e Ahmar Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on March 16, 2019 (25 Esfand 1397 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (25 Esfand 1397), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Helal-e_Ahmar_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1398-1965d14f3d",
+   "set": {
+    "y": 2019,
+    "m": 4,
+    "dd": 7,
+    "d": "Shohada-ye Dowlat Abad Metro Station is the southern terminus of Tehran Metro Line 6. The article gives it as opened on April 7, 2019 (18 Farvardin 1398 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Farvardin 1398), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Dowlat_Abad_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1398-8314262317",
+   "set": {
+    "y": 2019,
+    "m": 12,
+    "dd": 23,
+    "d": "Molavi Metro Station is a station in Tehran Metro Line 7. The article gives it as opened on December 23, 2019 (2 Dey 1398 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (2 Dey 1398), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Molavi_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1398-b0ab9dc783",
+   "set": {
+    "y": 2020,
+    "m": 2,
+    "dd": 17,
+    "d": "Kiyan Shahr Metro Station is a station of Tehran Metro Line 6. The article gives it as opened on February 17, 2020 (28 Bahman 1398 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (28 Bahman 1398), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Kiyan_Shahr_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1398-ebdeedbc6f",
+   "set": {
+    "y": 2019,
+    "m": 4,
+    "dd": 7,
+    "d": "Besat Metro Station is a station of Tehran Metro Line 6, and currently the line's only intermediate station. The article gives it as opened on April 7, 2019 (18 Farvardin 1398 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (18 Farvardin 1398), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Besat_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1399-a2dc7b5c0c",
+   "set": {
+    "y": 2020,
+    "m": 12,
+    "dd": 17,
+    "d": "Tehran Milad Tower Metro Station (Also transcribed as Borj-e Milad-e Tehran) is a station in Tehran Metro Line 7. The article gives it as opened on December 17, 2020 (27 Azar 1399 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (27 Azar 1399), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Tehran_Milad_Tower_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw2-abd3acba7f",
+   "set": {
+    "y": 2016,
+    "m": 2,
+    "d": "Deadline is the second studio album by the Mexican heavy metal band S7N, released on June 17, 2016. The article gives it as recorded in February–March 2016 at SMStudios in Mexico City, and released in 2016."
+   },
+   "note": "The month had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Deadline_(S7N_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw4-fe5261bf1b",
+   "set": {
+    "y": 2013,
+    "m": 4,
+    "d": "Fearless is the debut studio album by the Mexican heavy metal band S7N, released on November 25, 2013. The article gives it as recorded in April–May 2013 at TRM Lab in Mexico City, and released in 2013."
+   },
+   "note": "The month had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Fearless_(S7N_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw8-db10eb55b4",
+   "set": {
+    "y": 2006,
+    "m": 6,
+    "dd": 8
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/In_the_Absence_of_Truth",
+   "verified": true
+  },
+  {
+   "q": "tpw15-21aaf37b8b",
+   "set": {
+    "y": 1976,
+    "dd": 15
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Tom_Traubert's_Blues",
+   "verified": true
+  },
+  {
+   "q": "tpw17-abfb49b739",
+   "drop": true,
+   "note": "Left out: the infobox gives the day where the year should stand, and it had been read as the year; the event is told by another record (the timeline, 17 February 1966).",
+   "source": "https://en.wikipedia.org/wiki/Good_Vibrations",
+   "verified": true
+  },
+  {
+   "q": "tpw101-36a3bbb9cf",
+   "set": {
+    "y": 2007,
+    "m": 7
+   },
+   "note": "The number of the studio or its street had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Hey_Boys_and_Girls_(Truth_of_the_World_pt.2)",
+   "verified": true
+  },
+  {
+   "q": "tpw101-88ae513b0a",
+   "set": {
+    "y": 2007,
+    "m": 7
+   },
+   "note": "The number of the studio or its street had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Truth_of_the_World:_Welcome_to_the_Show",
+   "verified": true
+  },
+  {
+   "q": "tpw101-e7d4a5e58b",
+   "set": {
+    "y": 2007,
+    "m": 7
+   },
+   "note": "The number of the studio or its street had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Between_the_Lines_(Evermore_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw139-425f544fb2",
+   "set": {
+    "y": 2002,
+    "m": 1
+   },
+   "note": "The number of the hotel room had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Christmas_Is_Almost_Here",
+   "verified": true
+  },
+  {
+   "q": "tpw799-31faa59f56",
+   "set": {
+    "y": 1978
+   },
+   "note": "The number of the studio or its street had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Zanzibar_(song)",
+   "verified": true
+  },
+  {
+   "q": "tpw1014-e04e35e800",
+   "set": {
+    "y": 1999,
+    "m": 1
+   },
+   "note": "The number of the studio or its street had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Tiger_Army_(album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-cfa4632f95",
+   "set": {
+    "y": 1987
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/South_(Shona_Laing_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw196-000cdb9c36",
+   "set": {
+    "y": 1962,
+    "d": "Soul Merchant is an album recorded by organist Sam Lazar and released on the Argo label. The article gives it as recorded in November (the last figure of the year is missing) at Tel Mar Recording Studios, Chicago, Illinois, and released in 1962."
+   },
+   "note": "The infobox breaks the year of the recording off (“November 21, 196”); the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Soul_Merchant",
+   "verified": true
+  },
+  {
+   "q": "tpw101-9afb30a0ab",
+   "set": {
+    "y": 2009
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Evermore_(Evermore_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw102-ecfe38da7c",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Raise_Your_Fist",
+   "verified": true
+  },
+  {
+   "q": "tpw104-5e4fb96116",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/W_(Whigfield_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw108-e389dd384e",
+   "set": {
+    "y": 2007
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Little_Jabs",
+   "verified": true
+  },
+  {
+   "q": "tpw150-8fc9696e1e",
+   "set": {
+    "y": 1995
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Lamprey_(album)",
+   "verified": true
+  },
+  {
+   "q": "tpw227-d2fd447977",
+   "set": {
+    "y": 1993
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Caressing_Swine",
+   "verified": true
+  },
+  {
+   "q": "tpw301-061f0208d2",
+   "set": {
+    "y": 1999
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Black_the_Sun",
+   "verified": true
+  },
+  {
+   "q": "tpw301-0e8cd3d957",
+   "set": {
+    "y": 1994
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Right_Here_and_Now_(Marcia_Hines_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-13ec882ec1",
+   "set": {
+    "y": 1984
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Dancing_Until_Midnight",
+   "verified": true
+  },
+  {
+   "q": "tpw301-193d788c39",
+   "set": {
+    "y": 1987
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Ulta_Mixes",
+   "verified": true
+  },
+  {
+   "q": "tpw301-2bb1d3a972",
+   "drop": true,
+   "note": "Left out: the number of the studio or its street had been read as the year; the event is told by another record (the record of 1987).",
+   "source": "https://en.wikipedia.org/wiki/Danced_in_the_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw301-2dd7694885",
+   "set": {
+    "y": 1981
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Errol_(song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-2ebb48be2d",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Spirit_Bird",
+   "verified": true
+  },
+  {
+   "q": "tpw301-3b92366f10",
+   "set": {
+    "y": 1994
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/All_Come_Together",
+   "verified": true
+  },
+  {
+   "q": "tpw301-3f51bcc229",
+   "set": {
+    "y": 2000
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Exquisite_Stereo",
+   "verified": true
+  },
+  {
+   "q": "tpw301-49c77b2526",
+   "set": {
+    "y": 1989
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/So_Good_(Wa_Wa_Nee_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-564cc15846",
+   "set": {
+    "y": 1995
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Incarnations_(album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-5d92c07e90",
+   "set": {
+    "y": 1996
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Tellin'_Everybody",
+   "verified": true
+  },
+  {
+   "q": "tpw301-6ddf649be4",
+   "set": {
+    "y": 2002
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Electric_Rodeo_(Lee_Kernaghan_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-6fb73e2df0",
+   "set": {
+    "y": 2003
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Stockholm_Syndrome_(Backyard_Babies_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-70323db220",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Shout_It_Out_(Reece_Mastin_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-76ebfcc5a4",
+   "set": {
+    "y": 2014
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/White_Deer_Park",
+   "verified": true
+  },
+  {
+   "q": "tpw301-7968e90488",
+   "set": {
+    "y": 1986
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Wa_Wa_Nee_(album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-80dc2ccae5",
+   "set": {
+    "y": 1989
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Blush_(Wa_Wa_Nee_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-8201bab895",
+   "set": {
+    "y": 1986
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/I_Could_Make_You_Love_Me",
+   "verified": true
+  },
+  {
+   "q": "tpw301-8dfc349eab",
+   "set": {
+    "y": 1995
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/15_Feet_of_Snow",
+   "verified": true
+  },
+  {
+   "q": "tpw301-8ebf709382",
+   "set": {
+    "y": 1993
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Touch_of_Water",
+   "verified": true
+  },
+  {
+   "q": "tpw301-93419ce464",
+   "set": {
+    "y": 1984
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Stranger_in_Me",
+   "verified": true
+  },
+  {
+   "q": "tpw301-98585ea9f7",
+   "set": {
+    "y": 1987
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Physical_Favours",
+   "verified": true
+  },
+  {
+   "q": "tpw301-9e0e8bd367",
+   "set": {
+    "y": 2007
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Petroleum_och_tång",
+   "verified": true
+  },
+  {
+   "q": "tpw301-9e3ac6c04e",
+   "set": {
+    "y": 1982
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Smash_Palace_(EP)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-a5f4b105ff",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Music_Won't_Break_Your_Heart",
+   "verified": true
+  },
+  {
+   "q": "tpw301-b015846ae6",
+   "set": {
+    "y": 1989
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/All_I_Wanna_Do_Is_Dance",
+   "verified": true
+  },
+  {
+   "q": "tpw301-b074690d21",
+   "set": {
+    "y": 2012
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/No_Plans",
+   "verified": true
+  },
+  {
+   "q": "tpw301-be757ddd35",
+   "set": {
+    "y": 1986
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Stimulation_(song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-c4998b0d42",
+   "set": {
+    "y": 1989
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/I_Want_You_(Wa_Wa_Nee_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-c60a916013",
+   "set": {
+    "y": 2004
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Let_Love_Rain_on_Me",
+   "verified": true
+  },
+  {
+   "q": "tpw301-c768e246bc",
+   "set": {
+    "y": 2013
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Timeless_(Reece_Mastin_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-cf05f3d7a9",
+   "set": {
+    "y": 1997
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Whisper_Your_Name",
+   "verified": true
+  },
+  {
+   "q": "tpw301-d1a76db2ae",
+   "set": {
+    "y": 1989
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/That's_What_I_Like_About_You_(Collette_song)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-e05ef11005",
+   "set": {
+    "y": 2014
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/ITunes_Session_(Jessica_Mauboy_EP)",
+   "verified": true
+  },
+  {
+   "q": "tpw301-e8bf045994",
+   "set": {
+    "y": 1995
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/The_Deepest_Blue",
+   "verified": true
+  },
+  {
+   "q": "tpw301-ed920e1b13",
+   "set": {
+    "y": 1974
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/It's_All_a_Game",
+   "verified": true
+  },
+  {
+   "q": "tpw308-5049b28ab0",
+   "set": {
+    "y": 2005
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Unleash_the_Fury",
+   "verified": true
+  },
+  {
+   "q": "tpw308-f996480ba8",
+   "set": {
+    "y": 1997
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Facing_the_Animal",
+   "verified": true
+  },
+  {
+   "q": "tpw328-0a509b5c4e",
+   "set": {
+    "y": 1997
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Now_the_Road_of_Knives",
+   "verified": true
+  },
+  {
+   "q": "tpw328-143a06fdee",
+   "set": {
+    "y": 1995
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Gravitaativarravitar",
+   "verified": true
+  },
+  {
+   "q": "tpw360-8137b9e092",
+   "set": {
+    "y": 1996
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Violated_(EP)",
+   "verified": true
+  },
+  {
+   "q": "tpw360-c3e3961d4d",
+   "set": {
+    "y": 1998
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Rising_(Stuck_Mojo_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw360-ceeabcedcb",
+   "set": {
+    "y": 1996
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Pigwalk",
+   "verified": true
+  },
+  {
+   "q": "tpw456-d10d1b75d0",
+   "set": {
+    "y": 2011
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Conviction_(The_Crimson_Armada_album)",
+   "verified": true
+  },
+  {
+   "q": "tpw504-735dfb4206",
+   "set": {
+    "y": 2026,
+    "d": "O.M: Operation Mole is the soundtrack album composed by Sai Abhyankkar to the 2026 Tamil -language spy action thriller film of the same name directed by Rajkumar Periasamy and produced by Wunderbar Films and RTake Studios starring Mammootty, Dhanush, Sai Pallavi, Sreeleela, Naseeruddin Shah and Indrans. The article gives it as recorded in Yolo Records, AM Studios, Synergy Studios and others in Chennai, and released in 2026."
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/O.M:_Operation_Mole_(soundtrack)",
+   "verified": true
+  },
+  {
+   "q": "tpw606-5c2fcbc931",
+   "set": {
+    "y": 2014
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Transgender_Dysphoria_Blues",
+   "verified": true
+  },
+  {
+   "q": "tpw623-688e49cab9",
+   "set": {
+    "y": 2003
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/CAB_4",
+   "verified": true
+  },
+  {
+   "q": "tpw811-612a839604",
+   "set": {
+    "y": 2002
+   },
+   "note": "The number of the studio or its street had been read as the year. The article names no year for the recording; the year of its release stands here.",
+   "source": "https://en.wikipedia.org/wiki/Holes_in_the_Wall",
+   "verified": true
+  },
+  {
+   "q": "tpw12-55fa3d1f45",
+   "set": {
+    "y": 1866,
+    "m": 12,
+    "dd": 3,
+    "d": "Karur Junction railway station (station code: KRR) is an NSG–4 category Indian railway station in Salem railway division of Southern Railway zone. The article gives it as opened on December 3, 1866."
+   },
+   "note": "The infobox writes the year behind a word without a space, and the month had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Karur_Junction_railway_station",
+   "verified": true
+  },
+  {
+   "q": "tpw107-0b4eea4ac1",
+   "set": {
+    "y": 1998,
+    "m": 3,
+    "dd": 27,
+    "d": "Capital Brighton was a local radio station owned and operated by Global Radio as part of the Capital radio network. The article gives it as first went on the air on March 27, 1998, as Surf 107."
+   },
+   "note": "The frequency had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Capital_Brighton",
+   "verified": true
+  },
+  {
+   "q": "tpw111-bc2e4cafeb",
+   "set": {
+    "y": 2026,
+    "m": 9,
+    "dd": 16,
+    "d": "The 2026 edition of the Atlantic International Film Festival, the 46th edition in the event's history, took place from September 16 to 23, 2026, in Halifax, Nova Scotia, Canada. The article gives it as opened on September 16, 2026."
+   },
+   "note": "The number in the name of the opening film had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2026_Atlantic_International_Film_Festival",
+   "verified": true
+  },
+  {
+   "q": "tpw125-d8c5fdb0cf",
+   "set": {
+    "y": 2026,
+    "m": 6,
+    "dd": 22,
+    "d": "The 2026 Porto Open, known as the Eupago Porto Open (for sponsorship reasons), was a professional tennis tournament played on outdoor hardcourts. The article dates it to June 22, 2026."
+   },
+   "note": "The number in the class of the tournament (WTA 125) had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2026_Porto_Open",
+   "verified": true
+  },
+  {
+   "q": "tpw139-ae6a1816f3",
+   "drop": true,
+   "note": "Left out: the number of the decree had been read as the year; the event is told by another record (the record of 2003).",
+   "source": "https://en.wikipedia.org/wiki/American_University_of_Kuwait",
+   "verified": true
+  },
+  {
+   "q": "tpw142-0d6b74fb60",
+   "drop": true,
+   "note": "Left out: the article gives a year of the Hijra (142), which had been read as a year of ours; the event is told by another record (Q127824536, 763).",
+   "source": "https://en.wikipedia.org/wiki/Medina_slave_rebellion",
+   "verified": true
+  },
+  {
+   "q": "tpw145-be5706bdb1",
+   "set": {
+    "y": 1881,
+    "m": 1,
+    "dd": 1,
+    "d": "Dhupguri Railway Station is one of the major railway station between New Jalpaiguri & New Cooch Behar which serves the city of Dhupguri in Jalpaiguri district of West Bengal. The article gives it as opened on January 1, 1881."
+   },
+   "note": "The age of the station had been read as its year.",
+   "source": "https://en.wikipedia.org/wiki/Dhupguri_railway_station",
+   "verified": true
+  },
+  {
+   "q": "tpw150-9205004565",
+   "set": {
+    "y": 1150,
+    "d": "The Irene Mound is a historical site in Georgia associated with the Mississippian culture. The article gives it as built in 1150."
+   },
+   "note": "The infobox has “1,150–1,300 AD”; the figures behind the comma had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Irene_Mound_site",
+   "verified": true
+  },
+  {
+   "q": "tpw190-50af9bdc15",
+   "set": {
+    "y": 1906,
+    "d": "The A. W. Patterson House is a historic house in Muskogee, Oklahoma. The article gives it as built in 1906."
+   },
+   "note": "The infobox breaks the year off (“190”); the article’s text gives 1906.",
+   "source": "https://en.wikipedia.org/wiki/A._W._Patterson_House",
+   "verified": true
+  },
+  {
+   "q": "tpw192-0cbae24adc",
+   "set": {
+    "y": 1929,
+    "d": "is a railway station in the city of Kanuma, Tochigi, Japan, operated by the private railway operator Tobu Railway. The article gives it as opened on April 1, 1929."
+   },
+   "note": "The infobox breaks the year off (“1 April 192”); the article’s text gives 1929.",
+   "source": "https://en.wikipedia.org/wiki/Niregi_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw326-c593a36ee4",
+   "drop": true,
+   "note": "Left out: the days, 3 to 26 July, had been read as the year; the event is told by another record (Q4299200, Siege of Mahilow, 3 July 1941).",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Mogilev",
+   "verified": true
+  },
+  {
+   "q": "tpw400-38b59321af",
+   "set": {
+    "y": -400,
+    "d": "Manda is a village and an archaeological site in the Jammu district of the Union Territory of Jammu and Kashmir, India, a region disputed between India and Pakistan. The article gives it as built in 400 BC."
+   },
+   "note": "The infobox has “400BC”, which had been read as AD 400.",
+   "source": "https://en.wikipedia.org/wiki/Manda,_Jammu",
+   "verified": true
+  },
+  {
+   "q": "tpw500-2b0ffc83fa",
+   "set": {
+    "y": 2009,
+    "m": 8,
+    "dd": 5,
+    "d": "The 62nd Locarno Film Festival was held from 5 to 15 August 2009 in Locarno, Switzerland. The article gives it as opened on August 5, 2009, with (500) Days of Summer."
+   },
+   "note": "The number in the name of the opening film had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/62nd_Locarno_Film_Festival",
+   "verified": true
+  },
+  {
+   "q": "tpw500-48cc3b07f0",
+   "set": {
+    "y": -500,
+    "d": "Dhurnal is a town of Tehsil Lawa, Talagang District in Punjab, Pakistan. The article gives it as founded in 500 BC."
+   },
+   "note": "The infobox has “500BC”, which had been read as AD 500.",
+   "source": "https://en.wikipedia.org/wiki/Dhurnal",
+   "verified": true
+  },
+  {
+   "q": "tpw500-cefa7305a6",
+   "set": {
+    "y": -500,
+    "d": "Burton Fleming is an Iron Age archaeological site from the Arras culture of East Yorkshire. The article gives it as built in 500 BC."
+   },
+   "note": "The infobox has “500BC”, which had been read as AD 500.",
+   "source": "https://en.wikipedia.org/wiki/Burton_Fleming_(archaeological_site)",
+   "verified": true
+  },
+  {
+   "q": "tpw501-f746b7261e",
+   "set": {
+    "y": 1874,
+    "d": "The Warnaco Group, Inc. was an American textile/clothing corporation which designed, sourced, marketed, licensed, and distributed a wide range of underwear, sportswear, and swimwear worldwide. The article gives it as founded in 1874."
+   },
+   "note": "The number of its address, 501 Seventh Avenue, had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Warnaco_Group",
+   "verified": true
+  },
+  {
+   "q": "tpw512-77befe30a3",
+   "set": {
+    "y": 1150,
+    "d": "The Thatbyinnyu Temple is a Theravadin Buddhist temple in Bagan (Pagan), Myanmar. The article gives it as completed in 1150 or 1151, 512 of the Burmese era."
+   },
+   "note": "The article gives the year of the Burmese era (512), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Thatbyinnyu_Temple",
+   "verified": true
+  },
+  {
+   "q": "tpw600-2218a24a7b",
+   "set": {
+    "y": -600,
+    "d": "Lion tombs (Arabic: مقابر الأسود الدادنية) are ancient Dadanitic tombs cut from rock, with over than 20 tombs, located in the temple of Mahlab al-Naqa area of al-Ula, Saudi Arabia. The article gives it as built between 600 and 500 BC."
+   },
+   "note": "The infobox has “600BCE”, which had been read as AD 600.",
+   "source": "https://en.wikipedia.org/wiki/Lion_tombs_of_Dedan",
+   "verified": true
+  },
+  {
+   "q": "tpw691-1ceb41c6dd",
+   "drop": true,
+   "note": "Left out: the article gives a year of the Hijra (691), which had been read as a year of ours; the event is told by another record (Q124118369, 1292).",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rumkale",
+   "verified": true
+  },
+  {
+   "q": "tpw710-849cd234a2",
+   "set": {
+    "y": 2025,
+    "dd": 7,
+    "d": "The 2025 U.S. National Gymnastics Championships, known as the 2025 Xfinity U.S. Gymnastics Championships, was the 61st edition of the U.S. National Gymnastics Championships. The article dates it to August 7, 2025."
+   },
+   "note": "The days, 7 to 10 August, had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2025_U.S._National_Gymnastics_Championships",
+   "verified": true
+  },
+  {
+   "q": "tpw797-a39d077654",
+   "set": {
+    "y": 1394,
+    "d": "The Maḥmūdīyah Library, also known as the Maḥmūdīyah Madrasa Library, was established in Cairo, Egypt, in 1394-1395 CE (797 A.H.). The article gives it as founded in 797 of the Hijra, 1394 or 1395."
+   },
+   "note": "The article gives a year of the Hijra (797), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Maḥmūdīyah_Library",
+   "verified": true
+  },
+  {
+   "q": "tpw870-50c6942d03",
+   "set": {
+    "y": 1940,
+    "m": 2,
+    "dd": 1,
+    "d": "is a passenger railway station located in the city of Chigasaki, Kanagawa Prefecture, Japan, operated by the East Japan Railway Company (JR East). The article gives it as opened on February 1, 1940, as Nittō Station."
+   },
+   "note": "The number of passengers a day (2,870) had been read as the year; the article’s text gives the day.",
+   "source": "https://en.wikipedia.org/wiki/Kita-Chigasaki_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw910-cfa62ba91b",
+   "set": {
+    "y": 1960,
+    "m": 10,
+    "dd": 5,
+    "d": "KBGN (1060 AM) is a daytime only radio station licensed to Caldwell, Idaho, and serving the Boise metropolitan area. The article gives it as first went on the air on October 5, 1960."
+   },
+   "note": "The frequency had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/KBGN",
+   "verified": true
+  },
+  {
+   "q": "tpw1075-2ba219857e",
+   "set": {
+    "y": 1975,
+    "d": "KTCH (104.9 FM) is a radio station licensed to Emerson, Nebraska, United States. The article gives it as first went on the air in October 1975."
+   },
+   "note": "The infobox has October 1075, a slip; the article’s text gives October 1975.",
+   "source": "https://en.wikipedia.org/wiki/KTCH",
+   "verified": true
+  },
+  {
+   "q": "tpw1150-4c8f2a7fe8",
+   "set": {
+    "y": 1850,
+    "d": "The Rorick House Museum, also known as the Malcolm A. Moody House, is a museum located in The Dalles, Oregon, United States. The article gives it as built in 1850."
+   },
+   "note": "The infobox has 1150, a slip; the article’s text gives 1850.",
+   "source": "https://en.wikipedia.org/wiki/Rorick_House_Museum",
+   "verified": true
+  },
+  {
+   "q": "tpw1220-da2fcc8ba3",
+   "set": {
+    "y": 1937,
+    "m": 10,
+    "dd": 31,
+    "d": "KTMS (990 AM, \"Fox Sports 990/97.9\") is a commercial radio station in Santa Barbara, California. The article gives it as first went on the air on October 31, 1937."
+   },
+   "note": "The frequency had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/KTMS",
+   "verified": true
+  },
+  {
+   "q": "tpw1286-17da0f7ef4",
+   "set": {
+    "y": 1869,
+    "d": "Berkeh Haj Asadollah or Berkeh Kashkool (lit. The article gives it as built in 1286 of the Hijra, 1869 AD."
+   },
+   "note": "The article gives a year of the Hijra (1286), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Berkeh_Haj_Asadollah",
+   "verified": true
+  },
+  {
+   "q": "tpw1295-5aef0e45e3",
+   "set": {
+    "y": 1878,
+    "d": "Shekl-e Shah is a rock relief near Haraz Road, Iran. The article gives it as built in 1295 of the Hijra, 1878 AD."
+   },
+   "note": "The article gives a year of the Hijra (1295), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shekl-e_Shah",
+   "verified": true
+  },
+  {
+   "q": "tpw1311-544c88f150",
+   "drop": true,
+   "note": "Left out: the article gives the year of the Iranian calendar (1311), which had been read as a year of ours; the event is told by another record (the record of 1932).",
+   "source": "https://en.wikipedia.org/wiki/Kabul_University_of_Medical_Sciences",
+   "verified": true
+  },
+  {
+   "q": "tpw1324-77c42d31ea",
+   "set": {
+    "y": 1945,
+    "d": "The Fakhr-ol-dowleh Mosque also known as the Fakhr Mosque, originally named as the Amin-ol-dowleh Mosque, is a Shi'ite mosque on Fakhrabad Street in the Shemiran Gate neighborhood of Tehran, in the province of Tehran, Iran. The article gives it as founded in 1945 (1324 of the Iranian calendar)."
+   },
+   "note": "The article gives the year of the Iranian calendar (1324), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Fakhr-ol-dowleh_Mosque",
+   "verified": true
+  },
+  {
+   "q": "tpw1526-70bf3d0f2e",
+   "set": {
+    "y": 2015,
+    "m": 11,
+    "dd": 15,
+    "d": "The 2015 Esperance bushfires were a series of catastrophic bushfires that burned from 15 to 26 November and affected the Goldfields-Esperance region in the Australian state of Western Australia. The article dates it to November 15, 2015."
+   },
+   "note": "The days, 15 to 26 November, had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/2015_Esperance_bushfires",
+   "verified": true
+  },
+  {
+   "q": "tpw100-5cbcb69fe7",
+   "set": {
+    "y": 1923,
+    "d": "Robb is a hamlet in west- central Alberta, Canada within Yellowhead County. It celebrated its hundredth year on June 24, 2023, by the article."
+   },
+   "note": "The age of the hamlet had been read as its year.",
+   "source": "https://en.wikipedia.org/wiki/Robb,_Alberta",
+   "verified": true
+  },
+  {
+   "q": "tpw109-4cd7ef6021",
+   "set": {
+    "y": 1874,
+    "l": "Little Sable Point Light first lit",
+    "d": "The Little Sable Point Light is a lighthouse located south of Pentwater in the lower peninsula of the U.S. state of Michigan. It was first lit in 1874."
+   },
+   "note": "The number of its wooden piles had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Little_Sable_Point_Light",
+   "verified": true
+  },
+  {
+   "q": "tpw190-a83ac295cc",
+   "set": {
+    "y": 1902,
+    "ya": 1,
+    "d": "Stewart Ranch, also known as Stewart-Hewlett Ranch, near Woodland, Utah in Wasatch and Summit counties, includes eight buildings which were separately listed on the National Register of Historic Places in 1985. The article gives it as built around 1902."
+   },
+   "note": "The infobox breaks the year off (“190x”); the article’s text gives about 1902.",
+   "source": "https://en.wikipedia.org/wiki/Stewart_Ranch",
+   "verified": true
+  },
+  {
+   "q": "tpw195-b39769c3a7",
+   "set": {
+    "y": 1995,
+    "l": "Orle Botanical Garden founded (Gdańsk)",
+    "d": "Orle Botanical Garden – was founded in 1995 is located around Orle village. It was founded in 1995 and became a botanical garden in 2010."
+   },
+   "note": "The infobox breaks the year off (“195”); the article’s text gives 1995.",
+   "source": "https://en.wikipedia.org/wiki/Orle_Botanical_Garden",
+   "verified": true
+  },
+  {
+   "q": "tpw400-5a94deb3a2",
+   "set": {
+    "y": -400,
+    "ya": 1,
+    "d": "Old Sarum, in Wiltshire, South West England, is the ruined and deserted site of the earliest settlement of Salisbury. The article gives it as built about 400 BC."
+   },
+   "note": "The infobox has “about 400BC”, which had been read as AD 400.",
+   "source": "https://en.wikipedia.org/wiki/Old_Sarum",
+   "verified": true
+  },
+  {
+   "q": "tpw600-a95c531227",
+   "set": {
+    "y": -9500,
+    "ya": 1,
+    "d": "Nanzhuangtou, dated to 12,600.00–11,300 cal BP or 11,500–11,000 cal BP, roughly 9,500–9,000 BC, or 10,700–9,500 BP, roughly 8,700–7,500 BC, is an Initial Neolithic site near Lake Baiyangdian in Xushui County, Hebei, China. The article gives it as built about 9500 to 9000 BC."
+   },
+   "note": "The infobox has “12,600 BP” (years before the present), of which the last three figures had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Nanzhuangtou",
+   "verified": true
+  },
+  {
+   "q": "tpw600-b86aaab22b",
+   "set": {
+    "y": -600,
+    "ya": 1,
+    "d": "Copilco was an important Mesoamerican ceremonial center, southwest of Mexico City, Mexico. The article gives it as built from about 600 BC to AD 100."
+   },
+   "note": "The infobox has “600 to 100 CE”, which can only mean 600 BC.",
+   "source": "https://en.wikipedia.org/wiki/Copilco",
+   "verified": false
+  },
+  {
+   "q": "tpw850-78c523f0b7",
+   "set": {
+    "y": -9800,
+    "ya": 1,
+    "d": "Tibitó is the second-oldest dated archaeological site on the Altiplano Cundiboyacense, Colombia. The article gives it as built about 11,740 years ago."
+   },
+   "note": "The infobox has “~11,850 BP” (years before the present), of which the last three figures had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Tibitó",
+   "verified": true
+  },
+  {
+   "q": "tpw890-49e5876994",
+   "set": {
+    "y": 1485,
+    "d": "Kodža Mehmet Beg Mosque is a Sunni mosque in the village of Tabanovce, Kumanovo Municipality, North Macedonia. The article gives it as completed in 890, which can only be a year of the Hijra (1485)."
+   },
+   "note": "The article gives a year of the Hijra (890), which had been read as a year of ours. The article does not name the calendar, but the Ottomans came there about 1390.",
+   "source": "https://en.wikipedia.org/wiki/Kodža_Mehmet_Beg_Mosque",
+   "verified": false
+  },
+  {
+   "q": "tpw17-6b9a0c8969",
+   "drop": true,
+   "note": "Left out: 17 is the day; another record tells the event under 17 September 2011.",
+   "source": "https://en.wikipedia.org/wiki/Occupy_Wall_Street",
+   "verified": true
+  },
+  {
+   "q": "tpw28-e7a4d24767",
+   "drop": true,
+   "note": "Left out: the infobox has the year 28 of the Vikram era for a shrine of unknown age.",
+   "source": "https://en.wikipedia.org/wiki/Vaishno_Devi_Temple",
+   "verified": true
+  },
+  {
+   "q": "tpw130-63b5851328",
+   "drop": true,
+   "note": "Left out: 130 was a slip of the reading; another record tells the battle under 21 October 1962.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Walong",
+   "verified": true
+  },
+  {
+   "q": "tpw143-562f8aa56c",
+   "drop": true,
+   "note": "Left out: the infobox has “B.C 143” for a suburb of our time, without a source.",
+   "source": "https://en.wikipedia.org/wiki/Vepagunta",
+   "verified": true
+  },
+  {
+   "q": "tpw150-66380196d2",
+   "drop": true,
+   "note": "Left out: the infobox has only “150”, which may as well be the age of the temple.",
+   "source": "https://en.wikipedia.org/wiki/Alappancode_Easwara_Kala_Bhoothathan_Temple",
+   "verified": true
+  },
+  {
+   "q": "tpw196-297710af1d",
+   "drop": true,
+   "note": "Left out: the infobox breaks the year off (“196”).",
+   "source": "https://en.wikipedia.org/wiki/South_Umpqua_High_School",
+   "verified": true
+  },
+  {
+   "q": "tpw253-712d6791c4",
+   "drop": true,
+   "note": "Left out: the infobox has “about 5,253 years ago”, a year of legend.",
+   "source": "https://en.wikipedia.org/wiki/Yogmaya_Temple,_Delhi",
+   "verified": true
+  },
+  {
+   "q": "tpw300-d5939b9198",
+   "drop": true,
+   "note": "Left out: the number read as the year is no date.",
+   "source": "https://en.wikipedia.org/wiki/Old_Man_of_the_Mountain",
+   "verified": true
+  },
+  {
+   "q": "tpw300-f2a857f1df",
+   "drop": true,
+   "note": "Left out: the infobox has “about 300 years ago”, not a year.",
+   "source": "https://en.wikipedia.org/wiki/Tsing_Chuen_Wai",
+   "verified": true
+  },
+  {
+   "q": "tpw330-61aaffd485",
+   "drop": true,
+   "note": "Left out: the article gives no year; the number read was another.",
+   "source": "https://en.wikipedia.org/wiki/Sagamore_Hills_Township,_Summit_County,_Ohio",
+   "verified": true
+  },
+  {
+   "q": "tpw400-a4a9f08a32",
+   "drop": true,
+   "note": "Left out: 400 is a number in the name of the opening film; other records tell the festival of 1959.",
+   "source": "https://en.wikipedia.org/wiki/1959_Cannes_Film_Festival",
+   "verified": true
+  },
+  {
+   "q": "tpw450-197952d5fa",
+   "drop": true,
+   "note": "Left out: the infobox has “450 years ago”, not a year.",
+   "source": "https://en.wikipedia.org/wiki/Kala_Sanghian",
+   "verified": true
+  },
+  {
+   "q": "tpw450-c62f86a9fe",
+   "drop": true,
+   "note": "Left out: the infobox has “about 450 years ago”, not a year.",
+   "source": "https://en.wikipedia.org/wiki/Kakrala",
+   "verified": true
+  },
+  {
+   "q": "tpw474-88d75fb825",
+   "drop": true,
+   "note": "Left out: the article gives no year; the number read was another.",
+   "source": "https://en.wikipedia.org/wiki/Poço_Fundo",
+   "verified": true
+  },
+  {
+   "q": "tpw500-2ae3d7df0d",
+   "drop": true,
+   "note": "Left out: the infobox has “500 years ago”, not a year.",
+   "source": "https://en.wikipedia.org/wiki/Rol_Nagaur",
+   "verified": true
+  },
+  {
+   "q": "tpw764-78785f5534",
+   "drop": true,
+   "note": "Left out: the infobox has 764,800 years ago.",
+   "source": "https://en.wikipedia.org/wiki/Bishop_Tuff",
+   "verified": true
+  },
+  {
+   "q": "tpw917-ef8a4399fa",
+   "drop": true,
+   "note": "Left out: 917 is the year of the Hijra; other records tell the capture under 1511.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Malacca_(1511)",
+   "verified": true
+  },
+  {
+   "q": "tpw1000-899dc4a5bd",
+   "drop": true,
+   "note": "Left out: the infobox has 1000 for a school of our time.",
+   "source": "https://en.wikipedia.org/wiki/Cashmere_High_School_(Washington)",
+   "verified": true
+  },
+  {
+   "q": "tpw1327-e3994d476b",
+   "drop": true,
+   "note": "Left out: the article gives 1327 CE, but most likely means 1327 of the Iranian calendar, 1948, when Mahmoud Taleghani was appointed there.",
+   "source": "https://en.wikipedia.org/wiki/Hedayat_Mosque",
+   "verified": true
+  },
+  {
+   "q": "tpw1396-6860611be3",
+   "drop": true,
+   "note": "Left out: the station of Tehran has not closed; the infobox gives the opening of its second line.",
+   "source": "https://en.wikipedia.org/wiki/Meydan-e_Mohammadiyeh_Metro_Station",
+   "verified": true
+  },
+  {
+   "q": "tpw1103-57c093f038",
+   "drop": true,
+   "note": "Left out: the article gives 1103 without naming the calendar; a year of the Hijra (1691) is likelier than one of ours.",
+   "source": "https://en.wikipedia.org/wiki/Jawid_Dam",
+   "verified": true
+  },
+  {
+   "q": "tpw1103-7762deac20",
+   "drop": true,
+   "note": "Left out: the article gives 1103 without naming the calendar; a year of the Hijra (1691) is likelier than one of ours.",
+   "source": "https://en.wikipedia.org/wiki/Jaber_Dam",
+   "verified": true
+  },
+  {
+   "q": "tpw1103-bdc1c2c330",
+   "drop": true,
+   "note": "Left out: the article gives 1103 without naming the calendar; a year of the Hijra (1691) is likelier than one of ours.",
+   "source": "https://en.wikipedia.org/wiki/Shamo_Dam",
+   "verified": true
+  },
+  {
+   "q": "tpw1103-ca7b383bcb",
+   "drop": true,
+   "note": "Left out: the article gives 1103 without naming the calendar; a year of the Hijra (1691) is likelier than one of ours.",
+   "source": "https://en.wikipedia.org/wiki/Boz_Dam",
+   "verified": true
+  },
+  {
+   "q": "tpw945-ea4d5c7d91",
+   "set": {
+    "y": 1538,
+    "d": "Lions' Gate, also St Stephen's Gate, is one of the seven open Gates of the Old City of Jerusalem. The article gives it as completed in 945 of the Hijra, 1538 or 1539."
+   },
+   "note": "The article gives a year of the Hijra (945), which had been read as a year of ours.",
+   "source": "https://en.wikipedia.org/wiki/Lions'_Gate",
+   "verified": true
+  },
+  {
+   "q": "tpw651-cc7304cee0",
+   "drop": true,
+   "note": "Left out: the article’s own text has the battle in 655, where another record tells it (Q1278576).",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Masts",
+   "verified": true
+  },
+  {
+   "q": "Q138502858",
+   "set": {
+    "lo": 78.146,
+    "la": 11.664,
+    "mc": "IN",
+    "ap": null
+   },
+   "note": "Stood at Salem in Oregon; the event belongs to Salem in Tamil Nadu.",
+   "source": "https://www.wikidata.org/wiki/Q138502858",
+   "verified": false
+  },
+  {
+   "q": "Q7837080",
+   "set": {
+    "lo": -84.633,
+    "la": 40.103,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "Stood at a Greenville in Indiana; the event belongs to Greenville in Ohio.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Greenville_(1814)",
+   "verified": true
+  },
+  {
+   "q": "Q7837100",
+   "set": {
+    "lo": -82.849,
+    "la": 34.667,
+    "mc": "US",
+    "ap": null,
+    "loc": "Hopewell (South Carolina)"
+   },
+   "note": "Stood at Hopewell in Virginia; the event belongs to the plantation of Hopewell in South Carolina.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Hopewell",
+   "verified": true
+  },
+  {
+   "q": "Q1644435",
+   "set": {
+    "lo": -75.21,
+    "la": 40.69,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "Stood at Easton in New Hampshire; the event belongs to Easton in Pennsylvania.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Easton",
+   "verified": false
+  },
+  {
+   "q": "Q110425627",
+   "set": {
+    "lo": 44.39,
+    "la": 33.34,
+    "mc": "IQ",
+    "ap": null
+   },
+   "note": "Stood two degrees north of Baghdad, a slip in the latitude.",
+   "source": "https://www.wikidata.org/wiki/Q110425627",
+   "verified": false
+  },
+  {
+   "q": "Q17031626",
+   "set": {
+    "lo": 108.33,
+    "la": 22.82,
+    "mc": "CN",
+    "ap": null
+   },
+   "note": "Stood two degrees north of Nanning, a slip in the latitude.",
+   "source": "https://www.wikidata.org/wiki/Q17031626",
+   "verified": false
+  },
+  {
+   "q": "Q4872808",
+   "set": {
+    "lo": 25.34,
+    "la": 45.567,
+    "mc": "RO",
+    "ap": null
+   },
+   "note": "Stood one degree north of Zărnești, a slip in the latitude.",
+   "source": "https://www.wikidata.org/wiki/Q4872808",
+   "verified": false
+  },
+  {
+   "q": "Q65083753",
+   "set": {
+    "lo": 33.2,
+    "la": 0.42,
+    "mc": "UG",
+    "ap": null
+   },
+   "note": "Stood south of the equator; Jinja lies as far north of it.",
+   "source": "https://www.wikidata.org/wiki/Q65083753",
+   "verified": false
+  },
+  {
+   "q": "Q60524458",
+   "set": {
+    "lo": 34.18,
+    "la": 0.69,
+    "mc": "UG",
+    "ap": null
+   },
+   "note": "Stood south of the equator, in Kenya; Tororo lies as far north of it.",
+   "source": "https://www.wikidata.org/wiki/Q60524458",
+   "verified": false
+  },
+  {
+   "q": "Q96392325",
+   "set": {
+    "lo": 22.82,
+    "la": 4.73,
+    "mc": "CF",
+    "ap": null
+   },
+   "note": "Stood one degree east of Bangassou, across the border, a slip in the longitude.",
+   "source": "https://www.wikidata.org/wiki/Q96392325",
+   "verified": false
+  },
+  {
+   "q": "Q9389452",
+   "set": {
+    "lo": 36.31,
+    "la": 33.51,
+    "mc": "SY",
+    "ap": null
+   },
+   "note": "Stood two degrees east of Damascus, a slip in the longitude.",
+   "source": "https://www.wikidata.org/wiki/Q9389452",
+   "verified": false
+  },
+  {
+   "q": "Q135234514",
+   "set": {
+    "lo": -112.07,
+    "la": 33.45,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "Stood in the Atlantic, a hundred degrees east of Phoenix, a slip in the longitude.",
+   "source": "https://www.wikidata.org/wiki/Q135234514",
+   "verified": false
+  },
+  {
+   "q": "Q4872177",
+   "set": {
+    "lo": 28.22,
+    "la": 36.44,
+    "mc": "GR",
+    "ap": null
+   },
+   "note": "Stood one degree west of Rhodes, a slip in the longitude.",
+   "source": "https://www.wikidata.org/wiki/Q4872177",
+   "verified": false
+  },
+  {
+   "q": "Q842796",
+   "set": {
+    "lo": -0.339,
+    "la": 51.755,
+    "mc": "GB",
+    "ap": null
+   },
+   "note": "Stood in Essex, as far east of Greenwich as St Albans lies west of it.",
+   "source": "https://www.wikidata.org/wiki/Q842796",
+   "verified": false
+  },
+  {
+   "q": "Q4118734",
+   "set": {
+    "lo": -105.078,
+    "la": 40.585,
+    "mc": "US",
+    "ap": 1
+   },
+   "note": "Stood at Denver; the aeroplane came down in the mountains west of Fort Collins.",
+   "source": "https://www.wikidata.org/wiki/Q4118734",
+   "verified": false
+  },
+  {
+   "q": "Q2440191",
+   "set": {
+    "lo": 123.17,
+    "la": 41.27,
+    "mc": "CN",
+    "ap": null
+   },
+   "note": "Stood at Shenyang (Mukden); the battle was fought at Liaoyang, to the south.",
+   "source": "https://www.wikidata.org/wiki/Q2440191",
+   "verified": false
+  },
+  {
+   "q": "Q4872069",
+   "set": {
+    "lo": -86.158,
+    "la": 39.768,
+    "mc": "US",
+    "ap": null
+   },
+   "note": "Stood in Kentucky, three degrees south of Indianapolis, a slip in the latitude.",
+   "source": "https://www.wikidata.org/wiki/Q4872069",
+   "verified": false
+  },
+  {
+   "q": "Q111427067",
+   "set": {
+    "lo": 31.995,
+    "la": 46.975,
+    "mc": "UA",
+    "ap": null
+   },
+   "note": "Stood at a Mykolaiv in the Donets region; the event belongs to the city of Mykolaiv on the Southern Bug.",
+   "source": "https://www.wikidata.org/wiki/Q111427067",
+   "verified": false
+  },
+  {
+   "q": "Q703081",
+   "set": {
+    "lo": 13.43,
+    "la": 48.57,
+    "mc": "DE",
+    "ap": null
+   },
+   "note": "Stood near Frankfurt; the peace was made at Passau on the Danube.",
+   "source": "https://www.wikidata.org/wiki/Q703081",
+   "verified": false
+  },
+  {
+   "q": "Q1248226",
+   "set": {
+    "lo": 6.45,
+    "la": 48.173,
+    "mc": "FR",
+    "ap": null
+   },
+   "note": "Stood one degree west of Épinal, a slip in the longitude.",
+   "source": "https://www.wikidata.org/wiki/Q1248226",
+   "verified": false
+  },
+  {
+   "q": "Q2657479",
+   "set": {
+    "lo": -1.21,
+    "la": 54.686,
+    "mc": "GB",
+    "ap": null
+   },
+   "note": "Stood in the North Sea, east of Greenwich; Hartlepool lies west of it.",
+   "source": "https://www.wikidata.org/wiki/Q2657479",
+   "verified": false
+  },
+  {
+   "q": "Q1330310",
+   "set": {
+    "lo": 112.2,
+    "la": 31.035,
+    "mc": "CN",
+    "ap": 1
+   },
+   "note": "Stood one degree north of Jingmen, a slip in the latitude.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Changban",
+   "verified": true
+  },
+  {
+   "q": "yp1736-88aff564",
+   "set": {
+    "lo": -78.32,
+    "la": -0.16,
+    "mc": "EC",
+    "ap": null,
+    "loc": "Yaruquí"
+   },
+   "note": "Stood at 0°, 0°, in the Gulf of Guinea; the base line was measured in the plain of Yaruquí, near Quito.",
+   "source": "https://en.wikipedia.org/wiki/French_Geodesic_Mission_to_the_Equator",
+   "verified": true
+  },
+  {
+   "q": "yp1749-0f51e83a",
+   "set": {
+    "lo": 22.3,
+    "la": 77.6,
+    "mc": "NO",
+    "ap": null,
+    "loc": "Edgeøya"
+   },
+   "note": "Stood at the North Pole, the middle of the Arctic Ocean; Edgeøya is an island of Svalbard.",
+   "source": "https://en.wikipedia.org/wiki/Edgeøya",
+   "verified": false
+  },
+  {
+   "q": "yp1816-9dd2ada4",
+   "set": {
+    "lo": -16.97,
+    "la": 19.95,
+    "mc": null,
+    "ap": 1,
+    "loc": "Bank of Arguin"
+   },
+   "note": "Stood far out in the Atlantic; the ship ran aground on the Bank of Arguin, off what is now Mauritania.",
+   "source": "https://en.wikipedia.org/wiki/French_frigate_Méduse_(1810)",
+   "verified": true
+  },
+  {
+   "q": "yp1879-37d9ae94",
+   "set": {
+    "lo": -122.42,
+    "la": 37.77,
+    "mc": "US",
+    "ap": null,
+    "loc": "San Francisco"
+   },
+   "note": "Stood at the North Pole, which the ship never reached; the text tells of its leaving San Francisco.",
+   "source": "https://en.wikipedia.org/wiki/Jeannette_expedition",
+   "verified": true
+  },
+  {
+   "q": "yp1899-28a8a844",
+   "set": {
+    "lo": 18.07,
+    "la": 59.33,
+    "mc": "SE",
+    "ap": null,
+    "loc": "Stockholm"
+   },
+   "note": "Stood at the North Pole; the conference met at Stockholm.",
+   "source": "https://en.wikipedia.org/wiki/International_Council_for_the_Exploration_of_the_Sea",
+   "verified": false
+  },
+  {
+   "q": "yp1944-4bd884b1",
+   "set": {
+    "lo": -123.12,
+    "la": 49.28,
+    "mc": "CA",
+    "ap": null,
+    "loc": "Vancouver"
+   },
+   "note": "Stood at the North Pole; the text tells of the return to Vancouver.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Larsen_(explorer)",
+   "verified": true
+  },
+  {
+   "q": "yp1941-b1a6bf32",
+   "set": {
+    "lo": 3.38,
+    "la": -54.42,
+    "mc": null,
+    "ap": 1,
+    "loc": "Bouvet Island"
+   },
+   "note": "Stood in the Arabian Sea; the ships were taken in the Southern Ocean, near Bouvet Island, as the text says.",
+   "source": "https://en.wikipedia.org/wiki/German_auxiliary_cruiser_Pinguin",
+   "verified": true
+  },
+  {
+   "q": "dQ926",
+   "set": {
+    "lo": 19.5,
+    "la": 73.0,
+    "mc": null,
+    "ap": 1,
+    "loc": "Barents Sea"
+   },
+   "note": "Stood at the North Pole; the seaplane left Tromsø on 18 June 1928 and was lost over the Barents Sea.",
+   "source": "https://en.wikipedia.org/wiki/Latham_47",
+   "verified": true
+  },
+  {
+   "q": "yp1175-62661f0d",
+   "set": {
+    "lo": 18.15,
+    "la": 44.01,
+    "mc": "BA",
+    "ap": 1,
+    "loc": "Visoko"
+   },
+   "note": "Stood at the Vatican Archives, where the note was found; the school was at Moštre near Visoko, in Bosnia.",
+   "source": "https://en.wikipedia.org/wiki/Moštre",
+   "verified": false
+  },
+  {
+   "q": "Q505802",
+   "set": {
+    "loc": "Camp Dubois"
+   },
+   "note": "Named Great Falls, Montana; the point and the day are those of the start at Camp Dubois, across from the mouth of the Missouri.",
+   "source": "https://www.wikidata.org/wiki/Q505802",
+   "verified": false
+  },
+  {
+   "q": "tpp1647-aa65e0072b",
+   "set": {
+    "d": "Polish prince and the only legitimate son of King Wladislaus IV, died in Warsaw."
+   },
+   "note": "The record had him die at Nevers, the birthplace of his stepmother Marie Louise Gonzaga; he died at Warsaw.",
+   "source": "https://en.wikipedia.org/wiki/Sigismund_Casimir_Vasa",
+   "verified": false
+  },
+  {
+   "q": "tpw30-b6f1854a69",
+   "set": {
+    "y": 2016,
+    "dd": 30,
+    "d": "The Range 12 Fire was a large wildfire that burned 176,600 acre in Benton and Yakima County, Washington, United States, from July 30 to August 8, 2016. The article dates it to July 30, 2016."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Range_12_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw31-20a4d5a9d8",
+   "set": {
+    "y": 2020,
+    "dd": 31,
+    "d": "The Apple Fire was a wildfire that burned during the 2020 California wildfire season in Cherry Valley south of Oak Glen and north of Beaumont and Banning in Riverside County, California in the United States. The article dates it to July 31, 2020."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Apple_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw31-4a91f854ed",
+   "set": {
+    "y": 2021,
+    "dd": 31,
+    "d": "The McCash Fire was a large wildfire in Siskiyou County in Northern California during the 2021 California wildfire season. The article dates it to July 31, 2021."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/McCash_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw31-4ec6dd07a6",
+   "set": {
+    "y": 2015,
+    "dd": 31,
+    "d": "The Rough Fire was a major wildfire in Fresno County, California, and the largest of the 2015 California wildfire season. The article dates it to July 31, 2015."
+   },
+   "note": "The infobox gives the day where the year should stand, and it had been read as the year.",
+   "source": "https://en.wikipedia.org/wiki/Rough_Fire",
+   "verified": true
+  },
+  {
+   "q": "tpw1825-ca7a976b75",
+   "set": {
+    "l": "Kennebec Journal newspaper begins publication (Augusta)",
+    "d": "The Kennebec Journal (KJ) is a six-day morning daily newspaper published in Augusta, Maine. The article gives it as launched in January 1825."
+   },
+   "note": "Had been read as a radio station; it is a newspaper.",
+   "source": "https://en.wikipedia.org/wiki/Kennebec_Journal",
+   "verified": true
+  },
+  {
+   "q": "tpw1800-2146e0c447",
+   "drop": true,
+   "note": "Left out: the infobox has the station open in 1800, half a century before Danzig had a railway.",
+   "source": "https://en.wikipedia.org/wiki/Gdańsk_Południowy_railway_station",
+   "verified": true
+  },
+  {
+   "q": "tpw1270-688321a932",
+   "drop": true,
+   "note": "Left out: the infobox has 1270, most likely a year of the Bengali era (1863); the text has a landlord of the nineteenth century build the temple and gives no clear year.",
+   "source": "https://en.wikipedia.org/wiki/Shiva_temple_of_stone",
+   "verified": true
+  },
+  {
+   "q": "Q116030585",
+   "set": {
+    "m": 10,
+    "dd": 27
+   },
+   "note": "Wikidata gives only the year; the article dates the fire 27 October to 1 November 1993.",
+   "source": "https://en.wikipedia.org/wiki/Kinneloa_Fire",
+   "verified": true
+  },
+  {
+   "q": "fQ549817",
+   "set": {
+    "lo": 42.05,
+    "la": 55.575,
+    "mc": "RU",
+    "loc": "Murom",
+    "ap": null
+   },
+   "note": "Stood at Saint Petersburg, which was founded in 1703; the principality had its seat at Murom on the Oka.",
+   "source": "https://www.wikidata.org/wiki/Q549817",
+   "verified": false
+  },
+  {
+   "q": "xQ549817",
+   "set": {
+    "lo": 42.05,
+    "la": 55.575,
+    "mc": "RU",
+    "loc": "Murom",
+    "ap": null
+   },
+   "note": "Stood at Saint Petersburg, which was founded in 1703; the principality had its seat at Murom on the Oka.",
+   "source": "https://www.wikidata.org/wiki/Q549817",
+   "verified": false
+  },
+  {
+   "q": "yp1267-c869b3ce",
+   "set": {
+    "lo": 97.201,
+    "la": 5.134,
+    "mc": "ID",
+    "loc": "Samudra Pasai",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Indonesia; Samudra Pasai lay on the north coast of Sumatra.",
+   "source": "https://en.wikipedia.org/wiki/Samudera_Pasai_Sultanate",
+   "verified": false
+  },
+  {
+   "q": "yp1456-c30414c6",
+   "set": {
+    "m": 3,
+    "dd": 7,
+    "lo": 39.533,
+    "la": 9.683,
+    "mc": "ET",
+    "loc": "Debre Birhan",
+    "mi": null
+   },
+   "note": "Stood at Gondar, the later capital; the infobox of the article on Debre Birhan gives the day.",
+   "source": "https://en.wikipedia.org/wiki/Debre_Birhan",
+   "verified": false
+  },
+  {
+   "q": "tpw1456-6185545dff",
+   "drop": true,
+   "note": "Left out: another record tells the founding of the town (Emperor Zara Yaqob founds Debre Berhan, 1456).",
+   "source": "https://en.wikipedia.org/wiki/Debre_Birhan",
+   "verified": true
+  },
+  {
+   "q": "yp1508-8ae52748",
+   "set": {
+    "lo": -90.997,
+    "la": 14.736,
+    "mc": "GT",
+    "loc": "Iximche",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Guatemala; the two kings of the Kaqchikel ruled at Iximche.",
+   "source": "https://en.wikipedia.org/wiki/Iximche",
+   "verified": false
+  },
+  {
+   "q": "yp1565-fa13319c",
+   "drop": true,
+   "note": "Left out: the same conquest a year late; another record tells it under 25 November 1564, the day the Burmese chronicle gives.",
+   "source": "https://en.wikipedia.org/wiki/Burmese–Siamese_War_(1563–1564)",
+   "verified": false
+  },
+  {
+   "q": "tpcy1815-26fc3b29",
+   "drop": true,
+   "note": "Left out: Gia Long ruled until his death in February 1820, which another record tells.",
+   "source": "https://en.wikipedia.org/wiki/Gia_Long",
+   "verified": false
   }
  ]
 }

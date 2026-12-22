@@ -118,6 +118,10 @@ NAMES = {
 # an office's record that numbers its holder otherwise than his death does
 LABELS = {'tp2r2821885x632602': ('Abraham I of Jerusalem', 'Abraham II of Jerusalem'),
           'tp2pd2821885': ('Abrame Ier de Jérusalem', 'Abraham II of Jerusalem')}
+# the see of Lincoln stood at Dorchester on Thames until 1072 or so
+DORCHESTER = ['tp1r%dx3618594' % q for q in (741447, 2826852, 7106445, 5324927, 16146403, 5324924, 7878925, 8039194,
+                                             3143224)]
+LABELS.update(dict.fromkeys(DORCHESTER, ('Bishop of Lincoln', 'Bishop of Dorchester')))
 # the name of a place as other records give it
 PLACES = {'Kazerun7kj': 'Kazerun', 'MIKEL GARIN': 'Ordizia', 'Baryshivska': 'Baryshivka', 'Sengs': 'Sennar',
           "People's Republic of China": 'China'}
@@ -204,6 +208,10 @@ OUT = {
     'tp2e125619061': 'told by the timeline of Paris (30 May 1770)',
     'tp2e137187459': 'told by the timelines (the Duff at Tahiti, 5 March 1797)',
     'tp1e136296680': "told by Biraben's list of plague years",
+    'tp1e6086402': 'told by the timelines (Mendaña at Santa Isabel, 7 February 1568)',
+    'tp2e20035135': 'told by the main list (Q7837280)', 'tp2e124635369': 'told by the timelines (15 September 1716)',
+    'tp1r4020378x3618594': 'he was Bishop of Winchester, as another record tells',
+    'tp1r741447x23774082': 'his see was at Dorchester, as another record tells',
     'tp2e120863434': 'a carnival custom of the Middle Ages, not an event of 1650',
     # tradition and legend
     'tp1pb4460484': 'the year 2814 BC of tradition; he lived in the eighth century AD or so',
@@ -333,6 +341,7 @@ AT = {
     'tp2e109065540': (12.931, 49.888, 'Kokašice', 'CZ', None),      # longitude and latitude were changed about
     'tp2s278087x906512x1790': (18.43, -33.9, 'Table Bay', 'ZA', 'ap'),      # the point was the iceberg's
 }
+AT.update(dict.fromkeys(DORCHESTER, (-1.166, 51.643, 'Dorchester on Thames', 'GB', None)))
 # record id: the year, month and day
 WHEN = {'tp2pd468419': (1643, 8, 7),            # Hendrik Brouwer
         'tp1pd1710458': (1559, None, None),     # Juan Ladrillero
@@ -395,6 +404,7 @@ ENGLISH = {
 SAYS = {
     'tp1b734505': 'Province of the Roman Empire in northwest Africa, made of the eastern part of the kingdom of '
                   'Mauretania under Claudius, about AD 42 (Wikidata gives about AD 100).',
+    'tp1r3143224x3618594': 'Norman monk of Fécamp; the see was moved to Lincoln in his time.',
     'tp2s278087x906512x1790': 'Fifth-rate frigate of 1784, a store ship on its way to Australia. It hit an iceberg '
                               'in December 1789, was brought back to the Cape in nine weeks and run aground; a '
                               'storm drove it onto the beach of Table Bay on 12 April 1790.',

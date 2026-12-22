@@ -856,7 +856,7 @@ neither say
   `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
   The outlines are coarse at the borders and leave out small islands besides: until 22 December 2026 Basel's events
   read "today France", El Paso's "today Mexico", those of the Vatican "today Italy", and Orkney's and the Azores'
-  had no country at all. `tools/curated/modern_towns.json` lists 923 points of our events near a border with the
+  had no country at all. `tools/curated/modern_towns.json` lists 943 points of our events near a border with the
   country each is in (found by comparing the map with Natural Earth's finer one, 1:10m, and settled by Wikidata's
   country of the place or by hand, as the finer map errs too), and 105 boxes around islands; about 2,090 events have
   another country by it and about 1,260 have one at last. Macau has a rule of its own beside Gibraltar's. Events at
@@ -1058,7 +1058,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,368 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,753 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2587,7 +2587,8 @@ neither say
   air (New York City)", not Ridgefield Park), and the exact days of 1,556 births and deaths of mathematicians had
   stayed behind in the files. It also corrected the modern country by the recognised border and then, in the same run,
   put the file's country back: 177 events stood under the wrong one (Gibraltar under Spain, Ceuta and Melilla under
-  Morocco).
+  Morocco). A record that comes in anew has its hand correction at once; until then it had it only from the next
+  run on, so that a corrected twin of another record came back every other time.
 - Spoiled names and impossible lives: Wikidata can be edited by anyone, and some names, towns and descriptions were
   spoiled on the day we read it (a joke, an advertisement, a string of letters), and some lives are misdated there.
   `tools/wd_names.py` holds what we found, and the passes that read Wikidata mend their records with it: 98 records
@@ -2598,13 +2599,36 @@ neither say
   show may still be there. The same file puts places right by hand: 132 records whose item linked a namesake, a
   language or a continent for a place (a monk of the abbey of Montserrat stood on the Caribbean island, the bishops
   of Sagone in Corsica at a village in Samoa, Marlborough's death at the wrong Munster), found by reading every birth
-  and death outside the country its description names; 28 records it could not save or another record tells are left
-  out as well, among them a birth in 2814 BC. And 79 events that had a name only in Czech, Polish, French or another
+  and death outside the country its description names; 33 records it could not save or another record tells are left
+  out as well, among them a birth in 2814 BC; and nine bishops from before 1072 stand at Dorchester on Thames, where
+  the see of Lincoln was then. And 79 events that had a name only in Czech, Polish, French or another
   language have an English one (our own translation), the old name kept in the text.
 - Births and deaths known by region: Wikidata often gives a region, an island or a country as the place, and the
   passes put such a person at its middle or capital as if it were the town. `tools/wd_regions.py` marks these records
   ('mi', "placed at the centre or capital of a country or region it names"): 6,699 births, deaths and marriages, of
   which 5,585 had looked exact until 22 December 2026.
+- Events at a namesake of their town: the passes that place an event by the name of its town take the town's point
+  from our own events, or the first town of that name in a list, and where that point was wrong, every event of the
+  town went with it: 767 of Indianapolis stood in Kentucky (a slip in the latitude of one battle), San Antonio's in
+  Colombia, those of Gloucester in Massachusetts in New Jersey, Harvard and the MIT in Cambridge in England.
+  `tools/place_fix.py`, which `tools/event_patch.py` calls for every record of `tools/curated/added`, puts 4,441 of
+  them right by `tools/curated/place_fix.json`: where the text names the state or country of one of 112 towns that
+  others share their name with; 35 groups of events at one wrong point; and 828 single records, settled by the
+  place Wikidata gives the event's article or by hand. A record found at exactly 0°, 0° has no point. Found by
+  listing every town that our data has at two places, by the places in Wikidata of the articles, and by the states
+  and countries the texts name. Not found by it: a record at a namesake whose text names no state or country and
+  whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than four events
+  were not read. The passes themselves still take a town's point as they did.
+- Years that were none: the pass over the infoboxes took the first number of a date for the year, and some were
+  something else: 304 events stood in a wrong year, nearly all of them before 1400, until 22 December 2026. 145
+  stations of the metros of Tehran, Mashhad, Isfahan and Tabriz opened in "1378" to "1399", years of the Iranian
+  calendar; fires in California burnt in the years 1 to 31, the days of the month; and albums were recorded in 301,
+  the number of a studio in Sydney. `tools/curated/event_overrides.json` gives them their year, each with a note
+  (where a station's Iranian day and ours contradict each other, the Iranian one; for a recording without a date,
+  the year of its release); 35 more are left out, because another record tells the event or the article has no
+  year. Read were all infobox events of the years 1 to 999, and of 1000 to 1700 those with a modern word or in Iran,
+  Iraq, Afghanistan and Azerbaijan; years of other calendars that look like ours (the Vikram era, say) would not
+  show. The pass itself still reads a date as it did.
 - Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the
   completion of dams 60 m high or more (or 200 MW, or 1,000 million cubic metres); before 1900 of every dam of
   15 m; at most 25 a year.

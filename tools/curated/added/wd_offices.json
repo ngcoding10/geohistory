@@ -4326,36 +4326,20 @@
    "loc": "Jerusalem"
   },
   {
-   "i": "tp1r741447x23774082",
-   "l": "Birinus becomes Bishop of Winchester",
-   "y": 634,
-   "t": "religion",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q741447",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -1.309,
-   "la": 51.063,
-   "d": "British bishop; in office until 650",
-   "mc": "GB",
-   "w": "Birinus",
-   "loc": "Winchester"
-  },
-  {
    "i": "tp1r741447x3618594",
-   "l": "Birinus becomes Bishop of Lincoln",
+   "l": "Birinus becomes Bishop of Dorchester",
    "y": 634,
    "t": "religion",
    "s": 3,
    "src": "https://www.wikidata.org/wiki/Q741447",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "British bishop",
    "mc": "GB",
    "w": "Birinus",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r132148x141554502",
@@ -4686,19 +4670,19 @@
   },
   {
    "i": "tp1r2826852x3618594",
-   "l": "Agilbert becomes Bishop of Lincoln",
+   "l": "Agilbert becomes Bishop of Dorchester",
    "y": 650,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q2826852",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Bishop of Paris",
    "mc": "GB",
    "w": "Agilbert",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r52389423x155699",
@@ -5147,22 +5131,6 @@
    "mc": "GB",
    "w": "Wine (bishop)",
    "loc": "Winchester"
-  },
-  {
-   "i": "tp1r4020378x3618594",
-   "l": "Wine becomes Bishop of Lincoln",
-   "y": 663,
-   "t": "religion",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q4020378",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
-   "d": "medieval Bishop of London",
-   "mc": "GB",
-   "w": "Wine (bishop)",
-   "loc": "Lincoln"
   },
   {
    "i": "tp1r139583891x63930446",
@@ -14559,19 +14527,19 @@
   },
   {
    "i": "tp1r7106445x3618594",
-   "l": "Oscytel becomes Bishop of Lincoln",
+   "l": "Oscytel becomes Bishop of Dorchester",
    "y": 950,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q7106445",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Bishop of Dorchester; Archbishop of York",
    "mc": "GB",
    "w": "Oscytel",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r9587738x632602",
@@ -18524,19 +18492,19 @@
   },
   {
    "i": "tp1r5324927x3618594",
-   "l": "Eadnoth the Younger becomes Bishop of Lincoln",
+   "l": "Eadnoth the Younger becomes Bishop of Dorchester",
    "y": 1006,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q5324927",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Abbot of Ramsey; Bishop of Dorchester",
    "mc": "GB",
    "w": "Eadnoth the Younger",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r8077402x23774082",
@@ -19264,19 +19232,19 @@
   },
   {
    "i": "tp1r16146403x3618594",
-   "l": "Æthelric becomes Bishop of Lincoln",
+   "l": "Æthelric becomes Bishop of Dorchester",
    "y": 1016,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q16146403",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Bishop of Dorchester",
    "mc": "GB",
    "w": "Æthelric (bishop of Dorchester)",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r3089513x871118",
@@ -20717,19 +20685,19 @@
   },
   {
    "i": "tp1r5324924x3618594",
-   "l": "Eadnoth II becomes Bishop of Lincoln",
+   "l": "Eadnoth II becomes Bishop of Dorchester",
    "y": 1034,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q5324924",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "British bishop",
    "mc": "GB",
    "w": "Eadnoth II",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r563247x250224",
@@ -22076,19 +22044,19 @@
   },
   {
    "i": "tp1r7878925x3618594",
-   "l": "Ulfus Normanus becomes Bishop of Lincoln",
+   "l": "Ulfus Normanus becomes Bishop of Dorchester",
    "y": 1050,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q7878925",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Medieval Bishop of Dorchester; in office until 1052",
    "mc": "GB",
    "w": "Ulfus Normanus",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r1341841x253765",
@@ -22295,19 +22263,19 @@
   },
   {
    "i": "tp1r8039194x3618594",
-   "l": "Wulfwig becomes Bishop of Lincoln",
+   "l": "Wulfwig becomes Bishop of Dorchester",
    "y": 1053,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q8039194",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
+   "lo": -1.166,
+   "la": 51.643,
    "d": "Bishop of Dorchester",
    "mc": "GB",
    "w": "Wulfwig",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r347173x114889742",
@@ -23335,19 +23303,19 @@
   },
   {
    "i": "tp1r3143224x3618594",
-   "l": "Remigius de Fécamp becomes Bishop of Lincoln",
+   "l": "Remigius de Fécamp becomes Bishop of Dorchester",
    "y": 1067,
    "t": "religion",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q3143224",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "lo": -0.55,
-   "la": 53.25,
-   "d": "Bishop of Lincoln",
+   "lo": -1.166,
+   "la": 51.643,
+   "d": "Norman monk of Fécamp; the see was moved to Lincoln in his time.",
    "mc": "GB",
    "w": "Remigius de Fécamp",
-   "loc": "Lincoln"
+   "loc": "Dorchester on Thames"
   },
   {
    "i": "tp1r2024514x836894",
