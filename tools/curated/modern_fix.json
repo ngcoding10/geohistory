@@ -67,6 +67,15 @@
    "box": [-3.06, 35.925, -3.02, 35.95],
    "why": "Alboran Island, in the western Mediterranean, belongs to the Spanish province of Almería; Natural Earth's map at 1:50m leaves it out, and the nearest coast is Morocco's.",
    "source": "https://www.wikidata.org/wiki/Q743570"
+  },
+  {
+   "name": "Macau",
+   "kind": "area",
+   "from": "CN",
+   "to": "MO",
+   "box": [113.528, 22.108, 113.6, 22.216],
+   "why": "Macau, Portuguese from 1557 to 1999 and since then a special administrative region of China with a code of its own, is on Natural Earth's map at 1:50m, but so coarsely that events in the old town were placed in China. The box holds the peninsula up to the Border Gate, Taipa and Coloane, not the shore of Zhuhai to the west and north.",
+   "source": "https://www.wikidata.org/wiki/Q14773"
   }
  ]
 }

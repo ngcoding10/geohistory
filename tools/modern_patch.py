@@ -12,6 +12,12 @@ The patched file lists the rules it has had ('fixed'), so a rule is applied once
 the map: it names a territory that Natural Earth leaves out at 1:50m (Gibraltar, Ceuta, Melilla), so that an event
 there, which the nearest country placed in its neighbour, has its own country today.
 
+The borders of the 1:50m map are coarse besides: Basel lies in its France, El Paso in its Mexico. The points near a
+border where our events stand, and the country each is in, are listed in tools/curated/modern_towns.json; an event
+within REACH of a listed point takes the country of the nearest one, if the coarse map gave it the one listed there.
+It leaves out small islands as well (Orkney, the Azores, Patmos), where an event had no country: the same file lists
+them by boxes, and a point that the coarse map gave none takes the country of its box, or of the land within SHORE.
+
 apply(fc) redraws a FeatureCollection in place (tools/build_borders.py calls it before it writes the file).
 today(mc, lon, lat) is the modern country of an event that Natural Earth's own map gave 'mc', as the redrawn map
 has it (tools/build_events.py; tools/event_patch.py for the data as built).
@@ -25,6 +31,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, TOOLS, read_json, write_json  # noqa: E402
+from geo import PolyIndex  # noqa: E402
 
 MODERN = os.path.join(DATA, 'base', 'modern.json')
 
@@ -256,16 +263,57 @@ def apply(fc):
 
 
 _fc = None
+REACH = 0.005                       # degrees: about 500 metres, so that a town's other points find the listed one
+SHORE = 0.1                         # degrees: about 11 km, for a point off the coast or on an islet
+_towns = _islands = _land = None
+
+
+def island(lon, lat):
+    """The country of a point that the coarse map gave none: that of the small island it stands on, else of the land
+    within SHORE; None at sea."""
+    global _islands, _land
+    if _land is None:
+        _islands = read_json(os.path.join(TOOLS, 'curated', 'modern_towns.json'))['islands']
+        _land = PolyIndex([(f['properties']['iso'], f['geometry']) for f in read_json(MODERN)['features']])
+    for b in _islands:
+        if b[0] <= lon <= b[2] and b[1] <= lat <= b[3]:
+            return b[4]
+    return _land.nearest(lon, lat, SHORE)
+
+
+def towns():
+    """The points of tools/curated/modern_towns.json by the cells of a hundredth of a degree they reach into."""
+    global _towns
+    if _towns is None:
+        _towns = {}
+        for p in read_json(os.path.join(TOOLS, 'curated', 'modern_towns.json'))['points']:
+            for i in range(math.floor((p[0] - REACH) * 100), math.floor((p[0] + REACH) * 100) + 1):
+                for j in range(math.floor((p[1] - REACH) * 100), math.floor((p[1] + REACH) * 100) + 1):
+                    _towns.setdefault((i, j), []).append(p)
+    return _towns
+
+
+def near_border(mc, lon, lat):
+    """The country of a point near a border that the coarse map gave mc: that of the nearest listed point."""
+    best = None
+    for p in towns().get((math.floor(lon * 100), math.floor(lat * 100)), ()):
+        d = math.hypot((lon - p[0]) * math.cos(math.radians(lat)), lat - p[1])
+        if d <= REACH and (best is None or d < best[0]):
+            best = d, p
+    return best[1][3] if best and best[1][2] == mc else mc
 
 
 def today(mc, lon, lat):
     """The modern country of a point that Natural Earth's own map gave mc, on the redrawn map (data/base/modern.json):
     within a rule's box, a point of 'from' that the redrawn map has in 'to', or nearer to 'to' than to what is left of
     'from' (a point off the coast, within 0.8 degrees as tools/build_events.py looks), is in 'to'; within the box of
-    an 'area' rule, a point of 'from' is in 'to'."""
+    an 'area' rule, a point of 'from' is in 'to'. Else the towns near a border (near_border). A point without a
+    country may be on an island the map leaves out (island)."""
     global _fc
-    if mc is None or lon is None:
+    if lon is None:
         return mc
+    if not mc:
+        return island(lon, lat)
     for r in rules():
         b = r['box']
         if mc != r['from'] or not (b[0] <= lon <= b[2] and b[1] <= lat <= b[3]):
@@ -288,7 +336,7 @@ def today(mc, lon, lat):
         dd = d(dst)
         if dd <= 0.8 and dd < d(src):
             return r['to']
-    return mc
+    return near_border(mc, lon, lat)
 
 
 def main(check=False):

@@ -452,14 +452,14 @@ def main(check=False):
             first.setdefault(e['i'], before)
         e['mc'] = mc
         meta_pairs.append((before, copy.deepcopy(e)))
-        redrawn[(before['mc'], mc)] += 1
-        log.append(f'{e["i"]} {e["l"]}: mc {before["mc"]!r} -> {mc!r} ({why})')
+        redrawn[(before.get('mc'), mc)] += 1
+        log.append(f'{e["i"]} {e["l"]}: mc {before.get("mc")!r} -> {mc!r} ({why})')
 
     for e in by_id.values():
-        if e['i'] in mc_by_hand or not e.get('mc') or e.get('lo') is None:
+        if e['i'] in mc_by_hand or e.get('lo') is None:
             continue
-        mc = modern_today(e['mc'], e['lo'], e['la'])
-        if mc != e['mc']:
+        mc = modern_today(e.get('mc'), e['lo'], e['la'])
+        if mc != e.get('mc'):
             set_mc(e, mc, "today's map at the recognised border")
     # the state at an event's point, after a change of the maps, as build_events.py places it: a point on a part
     # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
@@ -627,7 +627,8 @@ def main(check=False):
                 (r['to'], r['from']) for r in modern_rules()}:
             set_mc(e, par['mc'], f'the country of {par["i"]}, the war it is filed under')
     if redrawn:
-        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in sorted(redrawn.items())))
+        moves = sorted(redrawn.items(), key=lambda x: (str(x[0][0]), str(x[0][1])))      # some had no country
+        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in moves))
     changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []
@@ -677,8 +678,9 @@ def main(check=False):
         e['l'] = tidy_label(e['l'])
         if e.get('d'):
             e['d'] = tidy_desc(e['d'])
-        if e.get('mc') and e.get('lo') is not None:
-            e['mc'] = modern_today(e['mc'], e['lo'], e['la'])
+        mc = modern_today(e.get('mc'), e.get('lo'), e.get('la'))
+        if mc:
+            e['mc'] = mc
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:
@@ -703,8 +705,7 @@ def main(check=False):
             continue
         now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
         now['l'] = tidy_label(e0['l'])
-        if now['mc'] and now['lo'] is not None:
-            now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
+        now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
         if e0.get('d'):
             now['d'] = tidy_desc(e0['d'])
         if e0.get('s') is not None:
