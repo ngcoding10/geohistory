@@ -1175,7 +1175,6 @@ async function r32Run(page, from, to) {
     if (inStep.rest > 0) await waitH1(page, `The world in ${inStep.rest}`);
     ok(inStep.rest === inStep.y, `Pause pressed as the map of ${inStep.y} comes in rests on ${inStep.rest} (map ${inStep.snap}); it rested on the year before, whose map came back`);
 
-    {
     ok(errors.length === 0, `no console errors in desktop part 3${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
     await page.context().close();
     }
@@ -1192,27 +1191,32 @@ async function r32Run(page, from, to) {
     // a fixed spot in China (unchanged in 1991-1992) and the map's stack opacities, sampled through the change
     const spot = await page.evaluate(() => { const p = window.__geo.map.map.project([104, 33]); return [Math.round(p.x), Math.round(p.y)]; });
     const mbox = await page.locator("#map").boundingBox();
+    // the leaving land's lines, in every frame: in the leave source with the id of their land (w: the unseen line that
+    // the map draws once beforehand, so that the first real one does not stutter)
+    await page.evaluate(() => {
+      const m = window.__geo.map.map, seen = window.__leave = { land: 0, lines: 0, orphan: 0 };
+      window.__leaveOff = () => m.off('render', look);
+      const look = () => {
+        const fs = m.querySourceFeatures('leave').filter((f) => f.properties.w !== 1), land = new Set(fs.filter((f) => f.properties.ol !== 1).map((f) => f.id));
+        const ls = fs.filter((f) => f.properties.ol === 1);
+        if (ls.length > seen.lines) Object.assign(seen, { land: land.size, lines: ls.length, orphan: ls.filter((f) => !land.has(f.id)).length });
+      };
+      m.on('render', look);
+    });
     await page.evaluate(() => { const t = window.__geo.travel; t.full = true; t.durScale = 6; window.__mid = []; window.__geo.travelTo(1992); });
     const px = [];
     const opac = [];
     const fxSeen = { a: new Set(), e: new Set(), o: new Set() };
-    const leaveSeen = { land: 0, lines: 0, orphan: 0 };
     for (let i = 0; i < 8; i++) {
       const buf = await page.screenshot({ clip: { x: mbox.x + spot[0], y: mbox.y + spot[1], width: 2, height: 2 } });
       px.push(buf.toString('base64'));
       opac.push(await page.evaluate(() => { const M = window.__geo.map, m = M.map; return ['A', 'B', 'C'].map((s) => m.getPaintProperty('fill0' + s, 'fill-opacity')).join(','); }));
       const st = await page.evaluate(() => { const m = window.__geo.map.map; const out = []; for (let j = 0; j < 40; j++) { out.push(m.getFeatureState({ source: 'fx', id: j }), m.getFeatureState({ source: 'leave', id: j })); } return out; });
       for (const x of st) for (const k of ['a', 'e', 'o']) if (typeof x[k] === 'number') fxSeen[k].add(x[k]);
-      // the leaving land's lines: in the leave source with the id of their land
-      const lv = await page.evaluate(() => {
-        const fs = window.__geo.map.map.querySourceFeatures('leave'), land = new Set(fs.filter((f) => f.properties.ol !== 1).map((f) => f.id));
-        const ls = fs.filter((f) => f.properties.ol === 1);
-        return { land: land.size, lines: ls.length, orphan: ls.filter((f) => !land.has(f.id)).length };
-      });
-      if (lv.lines > leaveSeen.lines) Object.assign(leaveSeen, lv);
       await page.waitForTimeout(250);
     }
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 120000 });
+    const leaveSeen = await page.evaluate(() => { window.__leaveOff(); return window.__leave; });
     const lc = await page.evaluate(() => ({ ...window.__geo.map.lastChange, n: window.__geo.state.snapDoc.features.length }));
     ok(new Set(px).size === 1, `while 1991 -> 1992 runs, unchanged land (China) never changes colour (${new Set(px).size} distinct samples in ${px.length})`);
     ok(opac.every((o) => o.split(',').every((v) => v === '0' || v === '1')), `stacks are only ever fully on or off, never cross-faded (${[...new Set(opac)].join(' | ')})`);
@@ -1406,8 +1410,12 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'Ottoman Empire');
     await page.waitForFunction(() => document.querySelectorAll('#panelBody .occ').length >= 2, null, { timeout: 30000 }).catch(() => {});
     const ot19 = await page.evaluate(() => ({ occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), t: document.querySelector('#panelBody').innerText }));
-    ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && /King of the Hejaz/.test(ot19.t),
-      `1919: the Ottoman Empire panel lists the British and the French parts and has the note on the Hejaz (${ot19.occ.slice(0, 200)})`);
+    ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && !/King of the Hejaz/.test(ot19.t),
+      `1919: the Ottoman Empire panel lists the British and the French parts (${ot19.occ.slice(0, 200)})`);
+    await page.goto(BASE + '?y=1919&v=flat&c=Kingdom+of+Hejaz');
+    await waitH1(page, 'Kingdom of Hejaz');
+    const hj19 = await page.waitForFunction(() => /King of the Hejaz in June 1916/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).then(() => true, () => false);
+    ok(hj19, '1919: the Kingdom of Hejaz is drawn apart from the Ottoman Empire, with the note on its king');
     // round 38: the land no state or colony had reached (inland Africa in 1886) is filled as the maps before 1886
     // are: states Cliopatria has (tools/curated/dated_fill.json) and the sketch maps' peoples and regions
     await page.goto(BASE + '?y=1886&v=flat');
@@ -1602,7 +1610,6 @@ async function r32Run(page, from, to) {
     await page.click('#key .key-toggle');
     ok(await page.locator('#keyBody').isHidden(), 'the key collapses');
     await page.click('#key .key-toggle');
-    }
     // ---------------- flags: fills from today's country's flag, badges with the flag at the time ----------------
     const { page: fp, errors: fErr, ctx: fCtx } = await newPage(browser, { width: 1280, height: 800 });
     const atYear = async (y, view, fill = '') => {
@@ -1719,8 +1726,8 @@ async function r32Run(page, from, to) {
     };
     const otNow = await tnOf(() => window.__geo.selectPolityByName('Ottoman Empire', { fly: false }));
     const brNow = await tnOf(() => window.__geo.selectEmpire('britain', { fly: false }));
-    ok(/Today, largely in ?Turkey and Saudi Arabia/.test(otNow) && /Ruled from today's ?United Kingdom/.test(brNow),
-      `1914: the Ottoman Empire's land is today largely in Turkey and Saudi Arabia (not "mostly Turkey": ${otNow}); the British Empire is ruled from today's United Kingdom (${brNow})`);
+    ok(/Today, largely in ?Turkey, Saudi Arabia and Iraq/.test(otNow) && /Ruled from today's ?United Kingdom/.test(brNow),
+      `1914: the Ottoman Empire's land is today largely in Turkey, Saudi Arabia and Iraq (not "mostly Turkey": ${otNow}); the British Empire is ruled from today's United Kingdom (${brNow})`);
     ok(egMf === null && /Today, mostly\s*Democratic Republic of the Congo/.test(bcNow), `1914: Egypt under British occupation has no flag of today after its name (not the United Kingdom's: ${egMf}), and the Belgian Congo's panel says today mostly DR Congo, not Belgium (${bcNow})`);
 
     // ---------------- round 11: flag fill (today's successor's flag over the land), kept behind ?fill=flag ----------------
