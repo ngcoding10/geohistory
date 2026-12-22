@@ -398,6 +398,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   December 2026): disasters of 206 BC-AD 23 in China, with English labels made by `tools/hanshu_wuxing.py` as for the
   Song History, and the commanderies and kingdoms of the treatise of geography, put at seats set by hand or at today's
   units of China from Wikidata (CC0).
+- **The Book of Wei (魏書), the treatise of omens and the treatise of geography** (靈徵志 卷一百一十二上, 地形志
+  卷一百六上中下), the punctuated text on Chinese Wikisource, https://zh.wikisource.org/wiki/魏書_(維基文庫點校本) (public
+  domain; read on 22 December 2026): disasters of 409-549 in north China, with English labels made by
+  `tools/weishu_lingzheng.py` as for the Song History, and the provinces, garrisons, commanderies and counties it
+  names, put at seats set by hand.
+- **The Book of Song (宋書), the treatise of the Five Elements** (五行志 卷三十至三十四), the punctuated text on Chinese
+  Wikisource, https://zh.wikisource.org/wiki/宋書_(維基文庫點校本) (public domain; read on 22 December 2026; Wikisource
+  marks these volumes as not yet proofread): disasters of 420-479 in south China, with English labels made by
+  `tools/songshu_wuxing.py` as for the Song History, put at seats set by hand.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
@@ -406,7 +415,8 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `tools/hanshu_wuxing.py`, `tools/houhanshu_wuxing.py`, `tools/jinshu_wuxing.py`, `tools/xintangshu_wuxing.py` and
   `tools/yuanshi_wuxing.py` those of the Book of Han, the Book of the Later Han, the Book of Jin, the New Tang History
   and the Yuan History) and reads the volumes of its treatise (and of the Book of the Later Han's) that Wikisource
-  gives in simplified characters.
+  gives in simplified characters; `tools/weishu_lingzheng.py` and `tools/songshu_wuxing.py` read the Book of Wei and
+  the Book of Song through the same traditional forms (恒 as 恆).
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews

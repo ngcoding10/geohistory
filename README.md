@@ -2152,6 +2152,54 @@ neither say
   「燕，壞民室八千餘所，殺三百餘人」, with no word of water, and that clause is left out (other editions may read 漢水出, the Han river
   came out; we could not check one). The labels and the seats are ours; everything is marked approximate, and the
   months are lunar.
+- The treatise of omens of the Book of Wei, 386 to 550: our events had about 355 for China in these years and 50
+  disasters, all but two of them before 420 (the Book of Jin's, most of them in the south, and Goguryeo's from the
+  Samguk sagi); after 420 only NOAA's earthquakes of 499 (Jiangsu) and 512 (Yingxian), and nothing for the north under
+  the Northern Wei before 512. `tools/weishu_lingzheng.py` reads the first part of the treatise of omens (靈徵志上,
+  卷一百一十二上) of the Book of Wei (魏書, by Wei Shou) from the punctuated text of Wikisource, heading by heading (地震,
+  山崩, 大風, 大水, 雨雹, 雪, 霜, 火不炎上, 人痾, 蝗蟲螟), as `tools/houhanshu_wuxing.py` reads the Book of the Later Han's,
+  and places it at the provinces (州), garrisons (鎮), commanderies and counties it names, at seats set by hand after the
+  notes of the treatise of geography (地形志, 卷一百六) and as each province sat in the year of the record (洛州 at Luoyang
+  until 493 and at Shangluo after; 汾州 at Puzi until 525 and at Xihe after; 朔州 at Shengle until 524 and at Huaishuo
+  after; 司州, the capital's province, at the capital of the time: Pingcheng until 493, Luoyang until 534, Ye after).
+  203 records ('tp1lw…') from 146 sentences, 409 to 549: earthquakes (57), floods (35), storms (26), locusts (26),
+  killing frosts (16), hail (15), crop pests (15: armyworms, borers, and the inchworms that ate the jujube flowers),
+  landslides and falls of mountains (6), fires (3), heavy snow and cold (2) and epidemics (2: Yu province in 468, where
+  the treatise counts 140,000 or 150,000 dead, 民死十四五萬, and two counties of Pingyang in 510). A sentence that names
+  places far apart makes a record for each group of them within 150 km (400 km for earthquakes), so the floods and the
+  locusts of 482, in seven provinces and four garrisons, make eight records each. 138 records are put at a province's
+  seat (3 of them at the capital, for 司州), 15 at a garrison, 13 at commanderies (3 of them at their province's seat:
+  秀容, 廣業 and 仇池, which the map has no seat for), 4 at counties, 6 at three mountains (恒山, then the northern sacred
+  mountain, at its peak above Quyang; 華山; 泰山) and at Yongning Temple, 1 at the middle of the northern garrisons (北鎮),
+  and 26 at the capital (24 that name it; 1 earthquake told without a place; 1 that only counts twenty provinces and
+  commanderies). What our events already tell is left out (4: the parts of the earthquake of 512 within 300 km of
+  NOAA's Yingxian; its record at the capital and Bing and Xiang provinces stays). Left out on purpose: the comments of
+  the treatise (34), the sentences that tell no disaster or no harm (87: the omens' sequels, most of the frosts, 霣霜
+  with no harm told though many fell in summer, and the winds and snows with none) and the sentences with no place we
+  can tell (4). Fires of single buildings and of burning ground are left out, but for the burning of Yongning Temple's
+  nine-storey pagoda in Luoyang in 534, kept by hand. Provinces the map cannot place in their year (南豫州; 梁州 before
+  505) are named in the record but not mapped. Five pairs of provinces read alike in English (冀 and 濟 Ji, 瀛 and 營
+  Ying, 齊 and 岐 Qi, 涇 and 荊 Jing, 涼 and 梁 Liang): a label that names them without their seats adds the character.
+  The treatise's second part (靈徵志下) tells of good omens and is not read, and the first has no part on droughts. The
+  labels and the seats are ours; everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the Book of Song, 420 to 479: our events had no disaster in south China for
+  these years (the Book of Jin's end in 419, and NOAA's next is the earthquake of 499 in Jiangsu).
+  `tools/songshu_wuxing.py` reads the treatise of the Five Elements (五行志, 卷三十至三十四) of the Book of Song (宋書, by
+  Shen Yue) from the punctuated text of Wikisource, which marks these volumes as not yet proofread, as
+  `tools/houhanshu_wuxing.py` reads the Book of the Later Han's, but only the Liu Song's entries: under each heading the
+  treatise first tells of Wei, Wu and the Jin, which are the Book of Jin's and are not read. 泰始 is both the Jin's era
+  (265-274) and the Song's (465-471), and is read as the Song's only under the Song's 明帝 or after an entry of the
+  Song under its heading (泰始七年十二月，大雪 is the Jin's 271); the text also writes it 太始. 49 records ('tp1ls…') from
+  47 sentences, 427 to 479: floods (20), earthquakes (11), droughts (6), hail (4), epidemics (3), storms (3) and fires
+  (2). The treatise tells mostly of the capital, Jiankang: 29 records are put there (20 that name it; 9 earthquakes
+  told without a place, as felt there), 5 at provinces' seats as the Song had them (雍州 at Xiangyang, 南徐州 at
+  Jingkou, 南兗州 at Guangling, 豫州 at Shouyang), 5 at commanderies' seats (淮南 at Yuhu, south of the Yangtze, where it
+  had been moved), 5 at towns (Shouyang, Xuyi, Yuqian, Tonglu), 3 at the middle of the commanderies east of the capital
+  (東諸郡) or of Yang province's, and 2 at Shitou and at the Chuning mausoleum. A date of two years (元嘉十九年、二十年) is
+  put in the first, and the record says so. Left out on purpose: the comments (6), the sentences that tell no disaster
+  or no harm (27: the omens' sequels, and the capital's great fires and great winds with no harm told) and the
+  sentences with no place (7: two droughts, the Yangtze's flood of 441, a hail, a snow and two storms). The labels and
+  the seats are ours; everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
