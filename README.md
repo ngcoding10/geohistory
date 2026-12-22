@@ -2200,6 +2200,59 @@ neither say
   or no harm (27: the omens' sequels, and the capital's great fires and great winds with no harm told) and the
   sentences with no place (7: two droughts, the Yangtze's flood of 441, a hail, a snow and two storms). The labels and
   the seats are ours; everything is marked approximate, and the months are lunar.
+- The treatises of the Five Elements of the Book of Southern Qi and the Book of Sui, 479 to 618: between the Book of
+  Song's last year and the New Tang History's first, our events had three earthquakes from NOAA (499, 512 and 600) and
+  the Book of Wei's disasters of the north to 549, and nothing else. `tools/qi_sui_wuxing.py` reads the treatise of
+  the Five Elements (五行志) of the Book of Southern Qi (南齊書 卷十九, by Xiao Zixian) and that of the Book of Sui (隋書
+  卷二十二、二十三), which tells the omens of the Liang, the Chen, the Eastern Wei, the Northern Qi, the Northern Zhou and the
+  Sui, from the punctuated text of Wikisource (which marks the Book of Sui's volumes as not yet proofread), as
+  `tools/songshu_wuxing.py` reads the Book of Song's. The Book of Southern Qi's treatise has no headings: a table
+  turns the sentence of the commentary each part begins with (貌傳曰…, 思心傳曰…) into the part's heading. A sentence is the
+  state's whose era it names (no era name is shared by two of these states). 77 records: 15 for the Southern Qi
+  ('tp1lq…', 480 to 501: floods (8), landslides (2), storms (2), fires (2) and an earthquake) and 62 from the Book of
+  Sui ('tp1lu…', 503 to 617; 15 of the Liang, 4 of the Chen, 5 of the Eastern Wei, 16 of the Northern Qi, 2 of the
+  Northern Zhou and 20 of the Sui: floods (15), earthquakes (14), droughts (10), locusts (6), fires (4), famines (4),
+  storms (4), landslides (3), a snow and an epidemic). The seats are the states' own, set by hand: provinces' (18),
+  commanderies' (10), counties' and landmarks' (7: Shangyu, Shiyang, Qujiang, Taimo, Shitou, Dizhu); the regions the
+  Book of Sui names (山東, the plain east of the mountains; 河南; 河北; 關中; the commanderies of Yan, Dai, Qi and Lu; 三吳) are
+  put at their middles (17), and the provinces we cannot place (the Liang's Xu, Yan and Yu; the Eastern Wei's 絳 and 秦)
+  are named in the description and not put on the map. The capital is the state's at the time: 14 records name it, 5
+  earthquakes told without a place are put there as felt there, 2 droughts of the whole realm are put there with a
+  note, and 4 fires of palace halls are put at its palace. Three disasters told under the omens' headings are kept by
+  hand: the floods of 485 in Shangyu and of 495 in Jian'an that followed the great birds, and the drought and epidemic
+  of 547-548 in the Liang's provinces. A date of more than one year (建武二年、三年、四年) is put in the first, and the record
+  says so; the storm the Book of Sui dates to the sixth month of 禎明三年 (589), after the Chen fell, is kept as the text
+  has it, with a note. Left out on purpose: the comments (183), the sentences that tell no disaster or no harm (93:
+  the observatory's winds, the will-o'-the-wisps, the palace gates' fires with no harm told), the sentences with no
+  place (31: most of the snows, hail, frosts and droughts) and those we cannot date to a year (8: 至德中…); 3 more are
+  already in our events (NOAA's earthquakes of 499 and 600, and the Book of Wei's of 522 in Xu province, within 300 km
+  of Jiankang). The labels and the seats are ours; everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the History of Jin, 1115 to 1234: for north China under the Jin our events had
+  five earthquakes from NOAA, the Yellow River's flood of 1168 from Wikipedia's year pages and half a dozen records of
+  the Song History's treatise, and nothing else. `tools/jinshi_wuxing.py` reads the treatise of the Five Elements
+  (五行志, 卷二十三) of the History of Jin (金史, by Toqto'a and others, 1344) from the punctuated text of Wikisource, which
+  does not mark it as proofread; the tool corrects the errors we saw in it (髮屋 for 發屋, 日歲 for 是歲, 八月五月 for 八年五月, 七年辛丑
+  for 七月辛丑, 十餘裏 for 十餘里). The treatise is one chronology of omens and disasters with no headings: a sentence is read
+  as a disaster of every kind whose words it holds (its places' names left out: 扶風 is not a wind), with the words and
+  the harm of `tools/songshu_wuxing.py`, and a record tells all the kinds of its sentence (drought and locusts); an
+  earthquake's sentence is not also a storm's, and what was said or quoted (the court astronomers' answer on the
+  earthquake of 1160, a censor's memorial) is not a record. 90 records ('tp1pj…', 1124 to 1233): droughts (25),
+  earthquakes (14), floods (13), locusts (13), storms (11), great fires (4), hail (4), famines (3), heavy rains (2)
+  and crop pests (1). The seats are set by hand from today's units of the old seats on Wikidata: 20 records are put at
+  prefectures' seats, 2 at counties' (Yangwu, Yuanwu), 5 at rivers, passes and gates (the Anchuhu by Shangjing, the
+  Hutuo at Zhending, the Lugou by Zhongdu, the Gubeikou pass, the Chengtian gate of Kaifeng), 3 at circuits' seats
+  (the Xihe circuit at Lintao, the Helan circuit at Hamhung; the Yilan circuit is named and not placed) and 31 at the
+  middles of the regions it names (Hedong, Shaanxi, Shandong, Hebei, Liaodong, Henan, the Zhongdu and Nanjing
+  circuits, the eight circuits south of Zhongdu). The capital is Shangjing (Acheng, Harbin) until 1152, Zhongdu
+  (Beijing) from 1153 to 1214 and Kaifeng from 1215: 14 records name it, 6 earthquakes told without a place are put
+  there as felt there, and 9 fires and storms that name only a hall, a gate or a building of the capital (寢殿, 宣陽門,
+  大悲閣) are put there. Three disasters told without their place are kept by hand: the storm of 1149 in Lizhou (told
+  after the dragons that fought over the Yulin river), and the rains and the drought of 1233 on the emperor's flight
+  from Guide to Caizhou. Left out on purpose: the omens; the sentences that tell no harm (the fires of halls and gates
+  told without it, the snows, the frosts on the trees); the sentences with no place (28: most of the droughts, the
+  hail and the rains); the locusts of 1182 in Qingdu, which a wind blew away the same night; 3 more are already in our
+  events (NOAA's earthquakes of 1209 at Pingyang and of 1219 at Pingliang, and the flood of 1168 at Caozhou). The
+  labels and the seats are ours; everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
