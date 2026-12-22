@@ -693,6 +693,18 @@ and several such runs can go at once (with `--force` a year takes several minute
 are written when a run ends). The pages and
 their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
+## Page heads
+
+`index.html` and `about.html` describe the site for search engines in schema.org JSON-LD (a `WebSite` and a free
+`WebApplication`; an `AboutPage`). Keep their names, addresses and descriptions in step with the pages' meta tags.
+`404.html` is served for a missing address at any depth, so its icons and links use absolute paths under
+`/geohistory/`; its small script points them at `/` when the site is served from the root.
+Every page at the top level has a Content-Security-Policy meta tag (the era and region pages under `pages/` get
+the same line from `tools/build_pages.cjs` the next time they are built) that only forbids plugins (`object-src 'none'`) and changes of
+the page's base address (`base-uri 'self'`), and lets forms submit only to the site (`form-action 'self'`; every
+form here is handled by script). It deliberately limits no scripts, connections or images: the map tiles,
+Firebase, reCAPTCHA and analytics must keep working.
+
 ## Empires and their parts
 
 At world zoom an empire is drawn as one power: one colour, one name, no inner borders. Zoom in (past

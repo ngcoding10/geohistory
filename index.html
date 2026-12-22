@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="f25d057048">
+  <meta name="build" content="99d2625ae0">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>GeoHistory · a world history map you can scroll through time</title>
   <meta name="description" content="Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -22,6 +23,37 @@
   <meta name="twitter:title" content="GeoHistory · the world in any year">
   <meta name="twitter:description" content="Type a year and the map changes to show the empires, borders and events of that time.">
   <meta name="twitter:image" content="https://ngcoding10.github.io/geohistory/assets/share.png">
+  <!-- for search engines: what the site and the app are (schema.org structured data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ngcoding10.github.io/geohistory/#website",
+        "url": "https://ngcoding10.github.io/geohistory/",
+        "name": "GeoHistory",
+        "description": "Type a year and the map changes to show the empires, borders and events of that time.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://ngcoding10.github.io/geohistory/#app",
+        "url": "https://ngcoding10.github.io/geohistory/",
+        "name": "GeoHistory",
+        "description": "Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and WebGL",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://ngcoding10.github.io/geohistory/assets/share.png",
+        "inLanguage": "en",
+        "isPartOf": { "@id": "https://ngcoding10.github.io/geohistory/#website" }
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -44,9 +76,9 @@
   "./js/geo.js": "./js/geo.js?v=c6de447041",
   "./js/glyphw.js": "./js/glyphw.js?v=05f66dd7e0",
   "./js/groups.js": "./js/groups.js?v=6e28ca9f5b",
-  "./js/key.js": "./js/key.js?v=c0efab1a73",
-  "./js/main.js": "./js/main.js?v=bb30ffb431",
-  "./js/map.js": "./js/map.js?v=ed56149549",
+  "./js/key.js": "./js/key.js?v=bae0f848a6",
+  "./js/main.js": "./js/main.js?v=b84f4b5054",
+  "./js/map.js": "./js/map.js?v=ff0912fd6f",
   "./js/outline.js": "./js/outline.js?v=1da4eef13b",
   "./js/prepare.js": "./js/prepare.js?v=f271cd7e0b",
   "./js/search.js": "./js/search.js?v=cfe92c2124",
@@ -60,8 +92,8 @@
  }
 }
   </script>
-  <link rel="modulepreload" href="js/main.js?v=bb30ffb431">
-  <link rel="modulepreload" href="js/map.js?v=ed56149549">
+  <link rel="modulepreload" href="js/main.js?v=b84f4b5054">
+  <link rel="modulepreload" href="js/map.js?v=ff0912fd6f">
   <link rel="modulepreload" href="js/data.js?v=597b2e09a5">
   <link rel="modulepreload" href="js/prepare.js?v=f271cd7e0b">
   <link rel="modulepreload" href="js/groups.js?v=6e28ca9f5b">
@@ -71,7 +103,7 @@
   <link rel="modulepreload" href="js/ui.js?v=6f04cca640">
   <link rel="modulepreload" href="js/year.js?v=5484306e43">
   <link rel="modulepreload" href="js/travel.js?v=715f76f55a">
-  <link rel="modulepreload" href="js/key.js?v=c0efab1a73">
+  <link rel="modulepreload" href="js/key.js?v=bae0f848a6">
   <link rel="modulepreload" href="js/search.js?v=cfe92c2124">
   <link rel="modulepreload" href="js/types.js?v=a07b92049a">
   <link rel="modulepreload" href="js/store.js?v=7581abfcbe">
@@ -81,7 +113,7 @@
   <link rel="modulepreload" href="js/data-version.js?v=ef6c810fd5">
   <link rel="modulepreload" href="js/flagfill.js?v=c2adc5fb06">
   <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
-  <link rel="stylesheet" href="css/style.css?v=1df3e2ad57">
+  <link rel="stylesheet" href="css/style.css?v=8d3c1c9f2d">
 </head>
 <body>
   <a class="skip" href="#panel">Skip to the year panel</a>
@@ -123,6 +155,8 @@
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.4 15.4 12 9.8l5.6 5.6 1.4-1.4-7-7-7 7z"/></svg></button>
     </div>
     <div id="panelBody" class="panel-body">
+      <!-- the page's heading in the HTML itself; the panel replaces it with its own (The world in 1776) -->
+      <h1 class="sr">GeoHistory: a world history map</h1>
       <p class="muted">Loading the year…</p>
     </div>
   </aside>
@@ -174,7 +208,7 @@
 
   <noscript><p class="noscript">GeoHistory needs JavaScript and WebGL to draw the map.</p></noscript>
   <script defer src="vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
-  <script type="module" src="js/main.js?v=bb30ffb431"></script>
+  <script type="module" src="js/main.js?v=b84f4b5054"></script>
   <script defer src="analytics.js"></script>
 </body>
 </html>
