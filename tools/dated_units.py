@@ -73,7 +73,9 @@ REGIONS = {
             ('Dodecanese', ('and', ('atoms', 'Notio Aigaio'), ('box', 26.2, 35.2, 29.7, 37.55)))],
     'TUR': [('Hatay', ('atoms', 'Hatay')), ('Kars', ('atoms', 'Kars', 'Ardahan', 'Artvin', 'Iğdir'))],
     # --- the Middle East ---
-    'ISR': [('Golan', ('and', ('atoms', 'HaZafon'), ('ne-disputed', 'Golan Heights')))],
+    # (Natural Earth's provinces count East Jerusalem as Israel; it goes with the West Bank, by the line of 1949)
+    'ISR': [('Golan', ('and', ('atoms', 'HaZafon'), ('ne-disputed', 'Golan Heights'))),
+            ('East Jerusalem', ('ne-disputed', 'East Jerusalem', 'Mount Scopus'))],
     # east of the Suez Canal: Israel held it from 1967 to 1982 (tools/build_occupations.py hatches it)
     'EGY': [('Sinai', ('poly', [(32.31, 31.6), (32.31, 30.8), (32.3, 30.6), (32.36, 30.4), (32.5, 30.15), (32.57, 29.95), (32.6, 29.8), (33.0, 28.8), (33.9, 27.6), (34.5, 27.6), (35.2, 29.4), (35.0, 29.8), (34.6, 31.6)]))],
     'PSX': [('Gaza', ('atoms', 'Gaza Strip')), ('West Bank', ('atoms', 'West Bank'))],
@@ -237,7 +239,7 @@ OWNERS = {
     # --- the Middle East ---
     'SYR': [(0, 'Ottoman Empire'), (19200425, 'Syria')], 'LBN': [(0, 'Ottoman Empire'), (19200425, 'Lebanon')], 'Golan': [(0, 'Ottoman Empire'), (19200425, 'Syria')],
     'ISR': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'Israel')],
-    'West Bank': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'West Bank')], 'Gaza': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'Gaza')],
+    'West Bank': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'West Bank')], 'East Jerusalem': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'West Bank')], 'Gaza': [(0, 'Ottoman Empire'), (19200425, 'Palestine'), (19480514, 'Gaza')],
     'JOR': [(0, 'Ottoman Empire'), (19200425, 'Jordan')], 'IRQ': [(0, 'Ottoman Empire'), (19200425, 'Iraq')],
     'KWT': [(0, 'Ottoman Empire'), (18990123, 'Kuwait')], 'BHR': [(0, 'Bahrain')], 'QAT': [(0, 'Ottoman Empire'), (19130729, 'Qatar')],
     'ARE': [(0, 'United Arab Emirates')], 'OMN': [(0, 'Oman')], 'SAU': [(0, 'Arabia'), (19320923, 'Saudi Arabia')],

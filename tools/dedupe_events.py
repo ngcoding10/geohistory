@@ -98,8 +98,11 @@ def main():
     meta = read_json(os.path.join(DATA, 'meta.json'))
     before = {e['i']: e for es in groups.values() for e in es}
     after = {i: e for i, e in before.items() if i not in drop}
-    meta['counts']['events'] -= len(drop)
     meta_delta(meta, [(before[i], None) for i in drop], before, after)
+    types = Counter(e['t'] for e in after.values())       # counted, not subtracted, so that they cannot drift
+    meta['counts']['events'] = len(after)
+    meta['counts']['birthsDeaths'] = types['birth'] + types['death']
+    meta['eventsByType'] = {t: types[t] for t in meta['eventsByType']}
     with open(os.path.join(DATA, 'meta.json'), 'w', encoding='utf-8') as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
     rows = 0

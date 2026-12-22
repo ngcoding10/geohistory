@@ -7,11 +7,12 @@ const path = require('path');
 const fs = require('fs');
 
 const ROOT = path.join(__dirname, '..');
-const PORT = 8765 + Math.floor(Math.random() * 200);
+const PORT = 8765 + (process.pid % 1000);   // parts run side by side
 const BASE = `http://127.0.0.1:${PORT}/`;
 const SHOTS = path.join(__dirname, 'screens');
 let failures = 0;
 const ONLY = process.env.E2E_ONLY || '';   // 'phone': only the phone, sheet, fill fallback and asset checks; 'suggest': only the suggestion form and admin page; 'desktop': the rest (the three can run side by side)
+const part = (n) => !ONLY || ONLY === 'desktop' || ONLY === 'desktop' + n;
 const crypto = require('crypto');
 const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!cond) failures++; };
 
@@ -418,7 +419,7 @@ async function r32Run(page, from, to) {
     browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 
     // ---------------- desktop ----------------
-    if (!ONLY || ONLY === 'desktop') {   // E2E_ONLY=phone runs only the phone checks (round 12) below
+    if (part(1)) {   // the desktop checks are in five parts, each with a page of its own (E2E_ONLY=desktop3 runs only the third)
     const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
     await page.goto(BASE + '?y=1700');
     await waitH1(page, 'The world in 1700');
@@ -754,6 +755,14 @@ async function r32Run(page, from, to) {
     ok(/^Byzantine Empire\s*Territory/.test(firstHit), `searching "bizantine empir" puts the territory first ("${firstHit.replace(/\n/g, ' ')}")`);
     await page.keyboard.press('Escape');
 
+    ok(errors.length === 0, `no console errors in desktop part 1${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(2)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    const polAt = async (y) => { await page.goto(BASE + '?y=' + y); await waitH1(page, 'The world in ' + (y < 0 ? (-y).toLocaleString('en-US') + ' BC' : y)); await page.waitForFunction((yy) => window.__geo?.state.year === yy && window.__geo.state.snapDoc && window.__geo.map?.ready, y, { timeout: 60000 }); await page.waitForTimeout(600); return page.evaluate(() => window.__geo.state.snapDoc.polities.map((p) => ({ n: p.n, s: p.s || '', u: !!p.under }))); };
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- empires and their parts ----------------
     await page.goto(BASE + '?y=1914&v=flat');
     await waitH1(page, 'The world in 1914');
@@ -930,7 +939,7 @@ async function r32Run(page, from, to) {
         const at = Object.fromEntries(Object.entries(pts).map(([k, [x, y]]) => { const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry)); return [k, f ? doc.polities[f.properties.k].n : null]; }));
         return { at, by: [...new Set(window.__geo.map.map.querySourceFeatures('occ').map((ft) => ft.properties.by))],
           occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), facts: document.querySelector('#panelBody .facts')?.innerText || '' };
-      }, { ramallah: [35.2034, 31.9038], oldCity: [35.2354, 31.7781], westJm: [35.2053, 31.7767], gaza: [34.4668, 31.5017], arish: [33.80, 31.13], quneitra: [35.824, 33.125], dili: [125.57, -8.56], kupang: [123.6, -10.17], kyrenia: [33.32, 35.34] });
+      }, { ramallah: [35.2034, 31.9038], oldCity: [35.2354, 31.7781], westJm: [35.2053, 31.7767], gaza: [34.4668, 31.5017], arish: [33.80, 31.13], quneitra: [35.824, 33.125], dili: [125.57, -8.56], kupang: [123.6, -10.17], kyrenia: [33.32, 35.33] });
     };
     const wb75 = await at41('?y=1975&v=flat&c=West%20Bank', 'West Bank');
     ok(wb75.at.ramallah === 'West Bank' && wb75.at.oldCity === 'West Bank' && wb75.at.westJm === 'Israel' && wb75.at.gaza === 'Gaza' && wb75.at.arish === 'Egypt' && wb75.at.quneitra === 'Syria'
@@ -1042,6 +1051,15 @@ async function r32Run(page, from, to) {
     await page.waitForFunction(() => /In office in 1935/i.test(document.querySelector('#panelBody').innerText), null, { timeout: 30000 });
     ok(/Stalin/.test(await page.locator('#panelBody').innerText()), '1935: Stalin is listed in office for the Soviet Union');
 
+    ok(errors.length === 0, `no console errors in desktop part 2${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(3)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    const PLC = 'Polish–Lithuanian Commonwealth', JAG = 'Poland and Lithuania (Jagiellon union)';
+    const mapNames = () => page.evaluate(() => window.__geo.map.map.querySourceFeatures('labels').filter((f) => f.properties.t === 'e').map((f) => f.properties.n));
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- time travel: the map runs through every stored map between two years ----------------
     await page.goto(BASE + '?y=1914&v=flat');
     await waitH1(page, 'The world in 1914');
@@ -1158,6 +1176,13 @@ async function r32Run(page, from, to) {
     ok(inStep.rest === inStep.y, `Pause pressed as the map of ${inStep.y} comes in rests on ${inStep.rest} (map ${inStep.snap}); it rested on the year before, whose map came back`);
 
     {
+    ok(errors.length === 0, `no console errors in desktop part 3${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(4)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- round 8: only changed land animates; next/previous change; timeline ticks ----------------
     await page.goto(BASE + '?y=1990&v=flat');
     await waitH1(page, 'The world in 1990');
@@ -1513,6 +1538,13 @@ async function r32Run(page, from, to) {
     ok(tk.length >= 8 && tk.some((t) => / BC$/.test(t)) && tk.some((t) => /^AD /.test(t)) && tk.includes('1900'), `the timeline has labelled ticks (${tk.join(', ')})`);
     ok((await page.locator('[data-step]').count()) === 0 && (await page.locator('#speedSel option').count()) === 4, 'no +1/+10/+100 buttons; one speed control with 4 named speeds');
 
+    ok(errors.length === 0, `no console errors in desktop part 4${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(5)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- round 8: war on the map and the key ----------------
     await page.goto(BASE + '?y=1916&v=flat');
     await waitH1(page, 'The world in 1916');

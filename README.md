@@ -968,7 +968,7 @@ neither say
   to the occupied part; no source found has the front lines themselves.
 - The maps of 1886 to 2019 are drawn for GeoHistory (since 22 December 2026; before that they were CShapes 2.0, whose
   licence, CC BY-NC-SA, forbids commercial use, so a site with ads could not show them). `tools/dated_units.py` is the
-  table behind them: the land is cut once into 360 regions that never change shape, each with its holders and the day
+  table behind them: the land is cut once into 361 regions that never change shape, each with its holders and the day
   each began, and each state or territory with its name and its ruler, again by day. The dates are the commonly cited
   ones (independence days, the days treaties took effect or land changed hands), written from general history and checked
   by eye against the maps, not against a dataset. A state's outline is the union of its regions, so two neighbours share
@@ -981,6 +981,8 @@ neither say
     within 4 km and nine tenths within 12 km. Pieces thinner than that along another border are not drawn;
   - a border that follows today's province where the old one ran a little beside it is off by as much (the Saar, South
     Tyrol, Alsace-Lorraine, the Kars region). Map notes say so where it matters;
+  - outlines are simplified to about 2 km. Only the line of 1949 round the West Bank keeps its detail (about 200 m), as
+    it runs through Jerusalem: East Jerusalem is drawn with the West Bank, occupied from June 1967;
   - in Africa and Arabia until about 1914 a colony is drawn with the land Cliopatria gives it that year, which is
     what its ruler held or claimed, and moves in steps of a few years.
 - Land that no state or colony of the table covers is filled as the maps before 1886 are (`tools/build_dated_fill.py`): eight

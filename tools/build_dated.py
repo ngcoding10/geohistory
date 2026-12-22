@@ -35,6 +35,8 @@ FIRST, LAST = 1886, 2019
 CHUNK = 90
 OUT = os.path.join(DATA, 'dated')
 SIMPLIFY = 0.022        # degrees (coverage_simplify: about the size of the detail dropped)
+# borders where two kilometres matter keep more of their detail: the line of 1949 runs through Jerusalem
+FINE = {('ISR', 'West Bank'): 0.002, ('ISR', 'East Jerusalem'): 0.002}
 THIN = 0.13             # degrees: a cut-off piece narrower than this along a border is the sources' difference
 GRID = 0.0005
 
@@ -108,7 +110,7 @@ class Cuts:
         if k == 'poly':
             return shapely.Polygon(sel[1])
         if k == 'ne-disputed':
-            return self.disputed[sel[1]]
+            return shapely.union_all([self.disputed[n] for n in sel[1:]])
         if k == 'ohm':
             from shapely.geometry import shape
             return shapely.make_valid(shape(decode_geom(read_json(os.path.join(TOOLS, 'curated', 'ohm_borders.json'))['shapes'][sel[1]]['g'])))
@@ -211,7 +213,29 @@ def build_regions(t, cuts):
     simple = shapely.coverage_simplify(geoms, SIMPLIFY)
     log(f'dated: {len(names)} regions, {nbad} with an edge that does not match, '
         f'{shapely.get_num_coordinates(geoms).sum()} -> {shapely.get_num_coordinates(simple).sum()} points')
-    return dict(zip(names, simple))
+    out = dict(zip(names, simple))
+    full = dict(zip(names, geoms))
+    for (a, b), tol in FINE.items():
+        out[a], out[b] = redraw_line(out[a], out[b], full[a], full[b], tol)
+    return out
+
+
+def redraw_line(a, b, full_a, full_b, tol):
+    """Two simplified neighbours with the line between them drawn again from the full outlines, in finer detail."""
+    import shapely
+    fine = shapely.simplify(shapely.line_merge(shapely.intersection(full_a.boundary, full_b.boundary)), tol)
+    rest = shapely.difference(shapely.union(a.boundary, b.boundary), shapely.intersection(a.boundary, b.boundary))
+    faces = pieces(shapely.polygonize([shapely.union_all([rest, fine], grid_size=GRID)]))
+    both = ([], [])
+    for f in faces:
+        inside = [shapely.area(shapely.intersection(f, g)) for g in (full_a, full_b)]
+        if max(inside) > 0.5 * f.area:
+            both[inside.index(max(inside))].append(f)
+    new = [shapely.union_all(ps) for ps in both]
+    for full, g in zip((full_a, full_b), new):
+        if abs(g.area - full.area) > 0.03 * full.area:
+            raise SystemExit(f'dated: a redrawn line changed an area too much ({full.area:.4f} -> {g.area:.4f})')
+    return new
 
 
 def to_geojson(g):

@@ -62,7 +62,7 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
 - **Outlines:** the provinces and countries of Natural Earth at 1:10m (admin-1 states and provinces, and disputed areas;
   public domain) and, for borders that no longer exist, Cliopatria (CC BY 4.0, see above) and, for Czechoslovakia in the
   winter of 1938 and Romania in 1940, OpenHistoricalMap (relations 2857482 and 2693256, CC0, `tools/curated/ohm_borders.json`).
-- **Changes we made:** the land is cut into 360 regions, joined into states by the table above and simplified together
+- **Changes we made:** the land is cut into 361 regions, joined into states by the table above and simplified together
   (about 0.02 degrees), so that neighbours share one edge (`tools/build_dated.py`, files in `data/dated/`).
 - **Licence of the derived files:** CC BY 4.0, as they contain parts of Cliopatria.
 - Until 22 December 2026 these years were drawn from CShapes 2.0 (Schvitz and others, 2022), whose licence, CC BY-NC-SA 4.0,

@@ -1142,6 +1142,8 @@ def main(check=False):
           + (f', {len(renamed)} name(s) tidied' if renamed else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
           + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
+    if added and not check:
+        print('now run dedupe_events.py --write: a curated event it had left out as a double is added again here')
 
 
 if __name__ == '__main__':
