@@ -137,7 +137,8 @@ def main():
     write(records(ps, SCANS, PLACES, dated, TOLD, CITED, HEADS), IDS, SOURCE, 'timbuktu.json')
 
 
-# @S date | type | place (~: only near); label; “passage”; % words for the date; = words of the scan; ~ note
+# @S date | type | place (~: only near); label; “passage”; % words for the date (%~: the year is a likely one);
+# = words of the scan; ~ note
 PICKS = '''
 @S 400 | religion | ~Koukiya
 A king of the Songhay, Zâ Kosoi, takes up Islam of his own free will
@@ -152,7 +153,7 @@ A king of the Songhay, Zâ Kosoi, takes up Islam of his own free will
 The king of Jenne turns Muslim before 4,200 scholars and pulls down his palace for a mosque
 “He gave the order to gather all the learned men who were then in the land of the town; their number came to four
     thousand two hundred. He gave up paganism in their presence”
-% “towards the end of the sixth century” of the Hijra (about 1200)
+%~ “towards the end of the sixth century” of the Hijra (about 1200)
 = il donna l'ordre de rassembler tous les ulémas
 = qui étaient alors sur le territoire de la ville ; leur nombre s'éleva à quatre mille deux cents. Il abjura le
     paganisme en leur présence
@@ -183,7 +184,7 @@ The king of the Mossi sacks and burns Timbuktu, and the garrison of Mali runs aw
 “Seized with fright, the men of Mali took to flight and left Timbuktu to the attackers. The sultan of the Mossi then
     entered the town, sacked it, burned it, ruined it, and when he had put to death all those he could reach and taken
     all the riches he found, he went back to his country.”
-% without a date, under one of the kings after Mansa Musa
+%~ without a date, under one of the kings after Mansa Musa
 = Saisis d'effroi, les gens de Melli prirent la fuite et abandonnèrent Tombouctou aux assaillants. Le sultan du Mossi
     pénétra alors dans la ville, la saccagea, l'incendia, la ruina
 ~ We put it at about 1337, because the men of Mali came back and then, says the chronicle, ruled for a hundred years
@@ -236,7 +237,7 @@ Sonni Ali has thirty scholars' daughters killed because they cannot walk on to h
 “One day he gave the order to bring him thirty virgins, daughters of learned men, to make them his concubines. He was
     then at the port of Kabara and wanted these girls to come on foot. So they set out, leaving the women's rooms for
     the first time.”
-% of the first years after he took Timbuktu
+%~ of the first years after he took Timbuktu
 = Un jour il donna l'ordre de lui amener, pour en faire ses concubines, trente vierges, filles de savants. Il se
     trouvait alors au port de Kabara et voulut que ces jeunes filles fissent la route à pied.
 ~ The place where they stopped was called “the threshold of the virgins' fate”. The chronicle, written by scholars of
@@ -254,7 +255,7 @@ Scholars who flee from Timbuktu are overtaken at Tajit, and the best of them are
 Thirty starving fugitives dream of supper in paradise, and Sonni Ali's horsemen find them
 “One of them soon woke up and said to his companions: ‘I have just seen all of us in a dream, breaking our fast this
     very night in paradise.’ He had hardly said these words when horsemen came … and put them all to death.”
-% without a date, among the persecutions up to about 1471
+%~ without a date, among the persecutions up to about 1471
 = L'un d'eux s'éveilla bientôt et dit à ses compagnons : Je viens de nous voir tous en songe rompant notre jeune cette
     nuit même dans le paradis
 ~ They were the leading men of Alfa Konko, asleep under a tree. Yet Sonni Ali also said: “Without the scholars there
@@ -264,7 +265,7 @@ Thirty starving fugitives dream of supper in paradise, and Sonni Ali's horsemen 
 After seven years Jenne gives in to Sonni Ali, who finds that he has been fighting a boy
 “When he saw that it was quite a young man, the Sonni, who had taken him by the hand and made him sit down beside him
     on his carpet, cried: ‘What! It is against a child that this fight has lasted so long!’”
-% without a date; other books put it at about 1473
+%~ without a date; other books put it at about 1473
 = En voyant un tout jeune homme, le Sonni, qui l'avait pris par la main et fait asseoir auprès de lui sur son tapis,
     s'écria
 ~ Hunger had decided it. The siege had lasted seven years, seven months and seven days, people said, the last seven
@@ -284,7 +285,7 @@ The king of the Mossi besieges Walata in the desert for a month and makes it giv
 Sonni Ali digs a canal into the desert so that his boats can reach Walata
 “Then the prince Sonni Ali undertook to dig a canal from Ras el-Ma, to get to Walata by water. He put all his strength
     into this work and spent the greatest energy on it”
-% of the time before his victory over the Mossi in 1483
+%~ of the time before his victory over the Mossi in 1483
 = le prince Sonni-'Ali entreprit de creuser un canal à partir de Ras-el-ma pour arriver par eau jusqu'à Biro. Il
     déploya pour cette œuvre tous ses efforts
 ~ Walata lies some 300 km away. He was at work when he heard that the king of the Mossi was marching against him, and
@@ -494,7 +495,7 @@ With all the cadi's books on his head a prince begs for his life, and the Askia 
 A saint lifts his hands to curse Askia Musa, who sees two lions on the man's shoulders
 “It was to hold back two lions that stood on his shoulders and stretched their paws towards me with their jaws wide
     open. Never have I seen lions of such a size, with such teeth and such claws.”
-% of Askia Musa's march home after the battle, about 1530
+%~ of Askia Musa's march home after the battle, about 1530
 = c'était pour repousser deux lions qui, placés sur ses épaules, tendaient leurs pattes vers moi
 = Jamais je n'ai vu lions de pareille taille et ayant telles dents et telles griffes.
 ~ The saint had asked in vain for the lives of two lords who had joined the rebels only because they were forced.
@@ -521,7 +522,7 @@ Askia Benkan runs from Kanta on an officer's shoulders and dreads what Timbuktu 
 “This defeat that I have just suffered, and all the pains it causes me, vex me less than what the people of Timbuktu
     will say when they hear the news, above all what certain malcontents who gather behind the mosque of Sankore will
     say to one another.”
-% of one of the years 1531 to 1537
+%~ of one of the years 1531 to 1537
 = Cette défaite que je viens de subir et toutes les peines qu'elle m'occassionne m'irritent moins que ce que vont dire
     les gens de Tombouctou quand ils en apprendront la nouvelle
 ~ He had been a student there and could name them. From that time on, says the chronicle, no Askia marched against
@@ -530,7 +531,7 @@ Askia Benkan runs from Kanta on an officer's shoulders and dreads what Timbuktu 
 @S =1535 | battle | ~Gourma
 The enemy is at hand, but the Askia's general finishes his game of chess first
 “What does this mean? The pagans are close to us, and this man says nothing before he has ended his game.”
-% of one of the years 1531 to 1537
+%~ of one of the years 1531 to 1537
 = Qu'est-ce que cela signifie ? les païens sont près de nous et cet homme ne dit rien avant d'avoir terminé sa partie.
 ~ So cried the messenger. The general, Dankolko, beat the pagans of Gourma all the same. The Askia, who feared him,
     soon found him a post far away.
@@ -539,7 +540,7 @@ The enemy is at hand, but the Askia's general finishes his game of chess first
 On his prison island old Askia Muhammad begs his son to free him from mosquitoes and frogs
 “O Heaven! How can an arm like this one let the mosquitoes eat me up and the frogs jump on me, when that is what
     disgusts me most in the world?”
-% of the time of Askia Benkan, not long before 1537
+%~ of the time of Askia Benkan, not long before 1537
 = comment un bras comme celui-ci laisse-t-il les moustiques me dévorer et les grenouilles sauter sur moi, alors que
     c'est cela qui me répugne le plus au monde
 ~ He had taken hold of the arm of Ismail, who had come at night. He told him which of his eunuchs kept gold for him,
@@ -587,7 +588,7 @@ Askia Muhammad, the greatest king of Songhay, dies nine years after his son deth
 So many captives come out of Gourma that a slave costs 300 cowries at Gao
 “Bakabula, who had killed nine hundred of their horsemen, was killed in his turn with all the infidels he had with
     him; his camp was plundered, and the booty was such that a slave was then sold at Gao for 300 cowries.”
-% of the reign of Askia Ismail (1537 to 1539)
+%~ of the reign of Askia Ismail (1537 to 1539)
 = Bakaboula, qui leur avait tué neuf cents cavaliers, fut tué à son tour ainsi que tous les infidèles qu'il avait avec
     lui ; son camp fut pillé et le butin fut tel qu'un esclave à Kâgho se vendit alors 300 cauries.
 
@@ -605,7 +606,7 @@ Askia Ishaq pays a man thirty heifers to murder a rival, and has him killed on h
 No prayer in Jenne until the dung heap by the mosque is gone, orders Askia Ishaq
 “‘Throw all this out!’ he cried. And the Friday prayer was not said before his servants had cleared away all this
     filth; afterwards it seemed that there had never been the least trace of it”
-% of his march home from Ta'ba, about 1542
+%~ of his march home from Ta'ba, about 1542
 = Qu'on jette tout cela dehors! » s'écria-t-il. Et la prière du vendredi ne fut pas faite avant que ses serviteurs
     n'eussent enlevé toutes ces immondices
 ~ He then questioned the town's judge, and the man beside him answered every time, too fast. When the judge died the
@@ -615,7 +616,7 @@ No prayer in Jenne until the dung heap by the mosque is gone, orders Askia Ishaq
 A governor who sold free men is sold himself, and leaps into the well when a trader knows him
 “‘Why do you sell free men? Are you not afraid that the same may happen to you in your turn?’ … ‘How could it be that
     I should be sold?’”
-% without a date, of the reign of Askia Ishaq (1539 to 1549)
+%~ without a date, of the reign of Askia Ishaq (1539 to 1549)
 = Pourquoi vends-tu des hommes libres? ne crains-tu pas qu'à ton tour pareil sort ne t arrive?
 = Comment se pourrait-il que je fusse vendu
 ~ The first to speak is the cadi of Timbuktu. The governor, Ali Kochiya, had wanted to murder the Askia and had to
@@ -636,7 +637,7 @@ Songhay's soldiers use the king of Mali's palace as their latrine for seven days
 Asked for his salt mines, the Askia has 2,000 Tuareg plunder a Moroccan market, killing nobody
 “The Ahmed who has listened to this advice can hardly be the present emperor of Morocco, and as for the Ishaq who will
     listen to it, that is not me; that Ishaq is still to be born.”
-% without a date, of the reign of Askia Ishaq (1539 to 1549)
+%~ without a date, of the reign of Askia Ishaq (1539 to 1549)
 = quant à l' Ishâq qui l'écoutera ce n'est pas moi ; cet Ishâq-là est encore à naître
 ~ The Tuareg fell on the market of the Beni Asbih on the Draa as soon as it was set up, carried everything off and, as
     they had been told, killed nobody. The mines were those of Taghaza.
@@ -688,7 +689,7 @@ Only one officer did his whole duty, says the new Askia, and has that very man k
 The Askia says that God told him whom to appoint, and a courtier gives him the lie
 “Does a prince need to dissemble? By God! It is not the Most High who put this choice into your mind; you made it by
     yourself.”
-% without a date, of the first years of his reign
+%~ without a date, of the first years of his reign
 = Est-ce qu'un prince a besoin de dissimuler? Par Dieu! ce n'est pas le Très-Haut qui t'a suggéré ce choix, c'est de
     toi-même que tu l'as fait.
 ~ The man who said it had been promised the post. He strewed earth before the king, as custom asked, and went back to
@@ -808,7 +809,7 @@ The great comet of 1577 is seen at Timbuktu
 Morocco's new Sultan asks for a year of the Askia's salt mines and sends 10,000 pieces of gold
 “Askia Daoud was quite surprised by this mark of attention and by this generosity, and it was the cause of the
     friendship that joined the two princes.”
-% of the time after Ahmad al-Mansur came to the throne (in August 1578)
+%~ of the time after Ahmad al-Mansur came to the throne (in August 1578)
 = Askia-Daoud fut tout surpris de cette marque d'attention et de cette générosité, et cela fut la cause de l'amitié
     qui unit les deux princes.
 ~ When Daoud died the Sultan wore mourning and received his court's condolences. Eight years later he sent an army to
@@ -891,7 +892,7 @@ Warned that an ignorant man will judge if he refuses, a scholar weeps and become
 An army of 20,000 that Morocco sent against the Niger towns melts away from hunger and thirst
 “This news caused the greatest fright among the people; but soon God thinned out this army, which, tried by hunger and
     thirst, scattered in all directions.”
-% without a date, of the years before 1586
+%~ without a date, of the years before 1586
 = Cette nouvelle causa le plus grand effroi parmi la population ; mais bientôt Dieu décima cette armée qui, éprouvée
     parla faim et la soif, s'éparpilla de tous côtés.
 ~ It had been sent toward Wadan, to take every town on the river as far as Timbuktu. Shortly before, a Moroccan
@@ -975,7 +976,7 @@ Morocco claims the salt of Taghaza, and the Askia answers with javelins and two 
 Maghan quarrels with his brother the king over a widow, rides off, and founds Masina
 “The next day they went on their way, driving the oxen before them, and so came to a hill called Masina, in the
     territory of the Baghena-Fari.”
-% without a date in the chronicle; others put it at about 1400
+%~ without a date in the chronicle; others put it at about 1400
 = Le lendemain, ils poursuivirent leur marche, chassant devant eux les bœufs et arrivèrent ainsi à une colline appelée
     Mâsina et située sur le territoire du Bâghena-Fâri
 ~ He had two or five horsemen with him and some men on foot; the oxen were strays that had stopped at their fire.
@@ -1122,7 +1123,7 @@ Asked to dinner by the pasha, the new Askia and his men are seized and crushed u
 Called a traitor, the Askia's old secretary calls God to witness that he was deceived himself
 “He alone was a traitor, and he betrayed me at the same time as he betrayed Mohammed Kagho. Soon we shall all find
     ourselves in the presence of God most high, and at that meeting the truth will come to light.”
-% told later of the secretary, who had gone to live at Timbuktu
+%~ told later of the secretary, who had gone to live at Timbuktu
 = Lui seul a été un traître et il m'a trahi en même temps qu'il trahissait Mohammed-Kâgho. Bientôt nous nous
     retrouverons tous en présence du Dieu très-haut
 ~ He had advised the Askia to trust the pasha's oath.
@@ -1284,7 +1285,7 @@ A Christian captive who never smiled bursts out laughing at Timbuktu's veiled sc
 @S =1595 | economy | ~Dra
 20,000 pieces of Timbuktu's gold are found buried in a garden in Morocco
 “It was only then that the gold was discovered which he had stolen and buried.”
-% after the thief had died in prison; without a date
+%~ after the thief had died in prison; without a date
 = ce fut alors seulement que l'on découvrit l'or qu'il avait volé et enfoui
 ~ The treasurer of Timbuktu had put it in his own garden on the Draa and blamed the pasha for all the losses.
 
@@ -1334,7 +1335,7 @@ Sent ahead to rest, a sick Moroccan general is strangled in the port of Timbuktu
 An officer hit by a poisoned arrow smokes tobacco, vomits up the poison and smokes ever after
 “The caid, who was suffering from this wound, having begun to smoke tobacco, was seized with vomiting, which rid him
     completely of the poison and made sure of his recovery.”
-% of about 1598
+%~ of about 1598
 = s'étant mis à fumer du tabac fut pris de vomissements qui le débarrassèrent complètement du poison et assurèrent sa
     guérison
 ~ That was at Chininkou on the Niger, among the earliest mentions of smoking in West Africa. In the same fight a
@@ -1344,7 +1345,7 @@ An officer hit by a poisoned arrow smokes tobacco, vomits up the poison and smok
 @S =1598 | disaster | ~Araouane
 500 Andalusian soldiers take another way through the desert and all die
 “The others, who had gone in another direction, lost their way and all perished.”
-% of about 1595 to 1598
+%~ of about 1595 to 1598
 = les autres, qui s'étaient dirigés d'un autre côté, s'égarèrent et périrent tous
 ~ They were half of a force of a thousand. The other half, converts from Christian Europe, took the right way through
     the Azawad and came through safely.
@@ -1362,7 +1363,7 @@ Two enemies overtake the fleeing king of Mali, take off their caps to him and wi
 A scholar of Timbuktu promises paradise to whoever gives the hungry 1,000 pieces of gold
 “‘Whoever will give 1,000 mithqals in alms, I undertake to get him paradise.’ It was then that the generous man in
     question gave this sum, which was shared out among the poor.”
-% without a date, about the middle of the fifteenth century, when there was a famine
+%~ without a date, about the middle of the fifteenth century, when there was a famine
 = Quiconque fera l'aumône de 1000 mitsqals, je me charge de lui procurer le paradis
 ~ Later, people told, the scholar, Muhammad al-Kabari, was addressed by somebody in a dream: “In future make no more
     promises in our name.”
@@ -1425,7 +1426,7 @@ The dead cadi of Timbuktu has a sealed letter handed to the Sultan: ‘You are a
 A new Askia hears children playing at night, takes it for a revolt and runs from his throne
 “One night he heard the voices of children who were playing, and imagined that it was the people of Songhay rising
     against him. At once he left the town and fled.”
-% without a date, about 1599
+%~ without a date, about 1599
 = Une certaine nuit il entendit les voix d'enfants qui jouaient et s'imagina
 ~ This was in Dendi, where the free part of Songhay lived on. Shortly before he had led its best troops against his
     own brother, the Askia before him.
@@ -1441,7 +1442,7 @@ The new pasha has a caid's fine clothes torn off him in the audience hall, and c
 The pasha lies awake every night, and no soldier may sleep in Timbuktu
 “Any man of the army who stayed in the town after sunset was sure to get for it whatever beating God had decreed that
     he should get. The pasha spent all his nights awake, watching over both the camp and the town”
-% of pasha Seliman, who governed from 1600 to 1604
+%~ of pasha Seliman, who governed from 1600 to 1604
 = Tout individu de l'armée qui restait dans la ville après le coucher du soleil recevait à coup sûr pour ce fait telle
     bastonnade
 = Le pacha passa toutes ses nuits en éveil, surveillant à la fois et le camp et la ville
@@ -1458,7 +1459,7 @@ The Niger's flood reaches Ma'doko, a mark that the chronicler of Timbuktu notes 
 @S =1603 | epidemic | Marrakesh
 Plague nearly empties Marrakesh; the mosque of prosperity is called the mosque of ruin
 “The sickness, which spread and lasted a long time, nearly made the whole population die, young people and old.”
-% without a date, about the last years of Sultan Ahmad al-Mansur, who died in 1603
+%~ without a date, about the last years of Sultan Ahmad al-Mansur, who died in 1603
 = La maladie, qui se répandit et persista pendant longtemps, faillit faire périr toute la population, jeunes gens et
     vieillards
 ~ He had begun the great mosque to a marvellous plan and died before it was finished. In Arabic the two names differ
@@ -1469,7 +1470,7 @@ Plague nearly empties Marrakesh; the mosque of prosperity is called the mosque o
 23,000 of his best soldiers the Sultan has sent across the Sahara, and 500 have come home
 “All that, added Mulay Zidan, was done at a pure loss, and all these men perished in the Sudan, except about five
     hundred men who came back to Marrakesh and who died in that town.”
-% of the years from 1590 to 1603, as the next Sultan told the scholar Ahmad Baba
+%~ of the years from 1590 to 1603, as the next Sultan told the scholar Ahmad Baba
 = a été fait en pure perte et tous ces hommes ont péri au Soudan', sauf environ cinq cents hommes
 ~ It stood so in a register that his father, the old Sultan, had shown him. Many of the soldiers must have settled on
     the Niger with their families: their children, the Arma, kept the power at Timbuktu.
@@ -1509,7 +1510,7 @@ Two Tuareg throw their javelins at each other at Ras el-Ma, and both die
 A usurper opens the royal granaries to hungry Marrakesh and is called the man with the barley
 “He had all the foodstuffs given out to them that had been put in store in the royal granaries. That is why he was
     surnamed Bou ech-Cha'ir”
-% without a date; others put it in 1608
+%~ without a date; others put it in 1608
 = il leur fit distribuer toutes les denrées comestibles qui avaient été mises en réserve dans les greniers royaux
 ~ Mulay Abu Hassun had held the town for about forty days when Mulay Zidan came, killed him and took the throne.
 
@@ -1562,7 +1563,7 @@ Timbuktu cures its toothache with earth from a saint's tomb
 The furniture of the Sultan's plundered palace in Marrakesh is sold at Timbuktu
 “A great number of these things were brought to the town of Timbuktu to be sold there by merchants. Everybody wanted
     to buy some of these things and to have them in his possession.”
-% without a date; the rebels took Marrakesh in 1612
+%~ without a date; the rebels took Marrakesh in 1612
 = Un grand nombre de ces objets furent apportés dans la ville de Tombouctou pour y être vendus par des commerçants
 ~ Some of it ended in the house of the very scholars whose homes the Sultan's pasha had plundered in 1593.
 
@@ -1587,7 +1588,7 @@ A fallen pasha to the next: you have opened a door by which you will go out as y
 Timbuktu and Jenne swear loyalty to a rebel in Marrakesh, who is dead six months later
 “Six months had gone by since this event when the news came of the resistance offered by Seyyid Yahya es-Soussi, of
     the success that he had won over es-Saouri, whom he had killed”
-% without a date, of 1613 or soon after
+%~ without a date, of 1613 or soon after
 = Six mois s'étaient écoulés depuis cet événement lorsque l'on reçut la nouvelle de la résistance opposée par Seyyid
     Yahya-Es-Soussi
 ~ Gao had stayed true to the Sultan. Jenne blamed Timbuktu for making it break its oath for nothing, and Timbuktu,
@@ -1605,7 +1606,7 @@ The rebel who drove out the Sultan is beaten, and children of Marrakesh play wit
 In a famine the Askia of Dendi feeds his poor: eight cattle a day and the milk of 1,000 cows
 “Each day he had eight head of cattle slaughtered, four in the morning and four in the evening, and gave out the meat
     together with 200,000 cowries.”
-% without a date, of the reign of Askia El-Amin (about 1611 to 1618)
+%~ without a date, of the reign of Askia El-Amin (about 1611 to 1618)
 = Chaque jour il égorgeait huit têtes de bétail
 ~ The famine lasted six months. “He was a blessed prince”, says the chronicle, “who brought his people luck.”
 
@@ -1668,7 +1669,7 @@ A comet is seen at Timbuktu, at dawn at first and in the end high in the evening
 @S =1619 | violence | Timbuktu
 The pasha's nephew plans to kill him, but the pasha is quicker with a cup of poison
 “Told of this plan, the pasha got in first and made his nephew drink a violent poison that killed him on the spot.”
-% of about 1619
+%~ of about 1619
 = le pacha prit les devants et fit boire à son neveu un poison violent qui le tua sur-le-champ
 ~ He had just put this nephew at the head of the Marrakesh regiment.
 
@@ -1725,7 +1726,7 @@ A desert chief attacks Timbuktu and falls; his hand is sent to Gao, his slave's 
 The pasha makes peace with the free Askia of Dendi and gets a bride from his family
 “From that moment the best relations of trust, friendship and cordiality were set up between the Askia and the pasha,
     and they lasted all the time that the latter stayed in power.”
-% of the time after October 1629
+%~ of the time after October 1629
 = les meilleures relations de confiance, d'amitié et de cordialité s'établirent entre l'askia et le pacha
 ~ The two sides had been at war on and off since 1591. The bride came by boat. The pasha had just built a mosque at
     Timbuktu and called it el-Hana, like the Sultan's in Marrakesh.
@@ -1799,7 +1800,7 @@ The king of Masina rides to the wall of Jenne at night and lays his hand on it, 
 @S =1636 | politics | ~Dendi
 A prince of Dendi wins the throne with Moroccan soldiers and sends them home with insults
 “Then he sent the soldiers home, insulting them and letting himself go in his speech to abusive and coarse words.”
-% of the government of pasha Said (1635 to 1637)
+%~ of the government of pasha Said (1635 to 1637)
 = Puis il renvoya les soldats en les insultant et en se laissant aller dans son discours à des paroles injurieuses et
     grossières
 ~ The brother whom he drove out, Daoud, had been Askia since 1618, and “not a day went by without his having somebody
@@ -1809,7 +1810,7 @@ A prince of Dendi wins the throne with Moroccan soldiers and sends them home wit
 A caid is so greedy that all merchants leave Jenne, and the chronicler loses his post as imam
 “He went so far that all the merchants left Jenne and went to settle in the town of Bina. He removed me violently and
     unjustly from my office of imam”
-% of the time before March 1637
+%~ of the time before March 1637
 = Il fit si bien que tous les négociants quittèrent Dienné et allèrent s'établir dans la ville de
 ~ At Timbuktu the cadi sat him down beside him on his own bed: the caid, he said, had become “a cheat, an informer and
     an envious man”. He was dismissed in April, and in 1639 drowned in the Niger by the pasha's order.

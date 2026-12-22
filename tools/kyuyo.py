@@ -92,7 +92,7 @@ PICKS = [
     (1261, '始築墳墓于浦添', 'The first royal tombs of Ryukyu are built at Urasoe (Urasoe Yōdore)', 'Urasoe',
      'founding', {}),
     (1261, '一僧名禪鑑', 'Zenkan, the first Buddhist monk in Ryukyu, founds Gokuraku-ji at Urasoe', 'Urasoe', 'religion',
-     {'year': 1265, 'note': 'The chronicle sets it in the years Xianchun (1265-1274).'}),
+     {'year': 1265, 'about': 1, 'note': 'The chronicle sets it in the years Xianchun (1265-1274).'}),
     (1264, '伊比屋等島皆始入貢', 'Kume, Kerama and Iheya send their first tribute to King Eiso', 'Kume', 'politics', {}),
     (1266, '大島等處皆始來朝入貢', 'Amami Ōshima and the islands of the north send their first tribute to King Eiso',
      'Amami', 'politics', {}),
@@ -621,13 +621,15 @@ def main():
     known = load_known(data)
     recs, dropped = [], []
 
-    def add(y, label, place, t, src_vol, d, ap=0):
+    def add(y, label, place, t, src_vol, d, ap=0, about=0):
         lon, lat, near = PLACES[place]
         r = {'y': y, 'l': label, 't': t, 'lo': lon, 'la': lat, 'src': link(src_vol),
              'srcn': f'Kyūyō, vol. {NUMS.index(src_vol) + 1}', 'ds': 'public domain', 'd': d,
              'mc': 'CN' if lon < 120.5 else 'JP'}
         if ap or near:
             r['ap'] = 1
+        if about:
+            r['ya'] = 1
         recs.append(r)
 
     for king in CROWNED:
@@ -657,13 +659,13 @@ def main():
             if hit:
                 dropped.append((yy, label, hit))
                 continue
-        add(yy, label, place, t, e[0], describe(e, o, o.get('start', key)), o.get('ap', 0))
+        add(yy, label, place, t, e[0], describe(e, o, o.get('start', key)), o.get('ap', 0), o.get('about', 0))
     recs.sort(key=lambda r: r['y'])
     events = []
     for r in recs:
         events.append({'i': f'{IDS}{r["y"]}x{len(events) + 1}', 'l': r['l'], 'y': r['y'], 't': r['t'], 's': 1,
                        'src': r['src'], 'srcn': r['srcn'], 'ds': r['ds'], 'd': r['d'], 'lo': r['lo'], 'la': r['la']})
-        for k in ('ap', 'mc'):
+        for k in ('ap', 'ya', 'mc'):
             if k in r:
                 events[-1][k] = r[k]
     for x in dropped:

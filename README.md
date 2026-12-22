@@ -88,7 +88,7 @@ without coordinates is placed). The border, ruler and year-article steps give id
 second state: after the run from scratch `fetch_extra.py` was refreshed from Wikidata, which added 240 births
 that an old failed query had left out.
 
-Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (244 checks; uses the globally installed Playwright; starts its
+Test: `NODE_PATH=$(npm root -g) node tools/e2e.cjs` (297 checks; uses the globally installed Playwright; starts its
 own `python3 -m http.server`).
 
 ## How it fits with the other apps
@@ -2341,14 +2341,15 @@ neither say
   eclipse “of the moon” of August 1803 was one of the sun. For the battle of Faggeta the day is the royal chronicle's
   (23 November 1769), not Bruce's (9 December). The other records have a year of a reign, which touches two of our
   years, and stand in the later one; the few that the chronicles leave undated stand at the end of their reign, or
-  where the story puts them, and say so, as do the stories that Álvares tells of "a time" in his six years. Bruce's
-  years between 1743 and 1746 may be a year or two out. In the quotations, old names of peoples that are now felt as
-  insults are replaced in square brackets ([Beta Israel], [Oromo], [people of the lowlands]). The labels, places and
-  notes are ours. The places are set by hand and checked against Wikidata where it has them; 226 records are marked
-  approximate, because the name stands for a province or a spot that is not known for certain, or because the source
-  names no place: such news is mostly put at Gondar, the capital, and in the years before it, when the court lived in
-  tents, in Shewa. The chronicles speak for the court and its Church, and the Portuguese for themselves: the Oromo,
-  the Beta Israel, the Muslims and the Catholics appear in the one, and the Muslims in the other, as enemies.
+  where the story puts them, and say so, as do the stories that Álvares tells of "a time" in his six years; the 23
+  whose year is only a likely one show "c.". Bruce's years between 1743 and 1746 may be a year or two out. In the
+  quotations, old names of peoples that are now felt as insults are replaced in square brackets ([Beta Israel],
+  [Oromo], [people of the lowlands]). The labels, places and notes are ours. The places are set by hand and checked
+  against Wikidata where it has them; 226 records are marked approximate, because the name stands for a province or a
+  spot that is not known for certain, or because the source names no place: such news is mostly put at Gondar, the
+  capital, and in the years before it, when the court lived in tents, in Shewa. The chronicles speak for the court and
+  its Church, and the Portuguese for themselves: the Oromo, the Beta Israel, the Muslims and the Catholics appear in
+  the one, and the Muslims in the other, as enemies.
 - Timbuktu and Songhay, 1010 to 1656: between 13° west and 9° east, 9° and 25° north, our events had 100 in these
   years, 8 of them eclipses. `tools/timbuktu.py` takes 223 records ('tp1tb…', 146 before 1600) from the Tarikh
   es-Sudan, the history of his country that Abderrahman es-Sa'di of Timbuktu, imam at Jenne and later secretary to the
@@ -2363,13 +2364,14 @@ neither say
   take the day that bears the name. The chronicle's own solar dates for the floods agree to a day or two, and the
   eclipse it saw on a Tuesday was that of 2 July 1647, a Tuesday. For 1496 to 1530 the chronicle counts the years of
   the century, from 901 of the Hijra, as a weekday shows; the translator counted from 900, so 14 records stand a year
-  later here than in his book. One of them is the fall of Askia Muhammad, on 15 August 1529 and not in 1528. Stories
-  without a date stand in a year that we took from their context, and say so. Labels, places and notes are ours, and
-  some of the notes and a few years (the founding of Masina about 1400, the fall of Jenne about 1473) come from
-  general knowledge, not from the chronicle. 100 records are marked approximate: the name stands for a province, the
-  town is on no map that we know, or the source names no place. The chronicle speaks for the scholars of Timbuktu. It
-  hates Sonni Ali, reveres Askia Muhammad and has little good to say of the pashas, and what it tells of the time
-  before 1500 is hearsay.
+  later here than in his book. A note to one of them puts the fall of Askia Muhammad on 15 August 1529; an older
+  record has it in 1528. Stories without a date stand in a year that we took from their context, and say so; the 35
+  whose year is only a likely one show "c.". Labels, places and notes are ours, and some of the notes and a few years
+  (the founding of Masina about 1400, the fall of Jenne about 1473) come from general knowledge, not from the
+  chronicle. The places of 100 records are marked approximate: the name stands for a province, the town is on no map
+  that we know, or the source names no place. The chronicle speaks for the scholars of Timbuktu. It hates Sonni Ali,
+  reveres Askia Muhammad and has little good to say of the pashas, and what it tells of the time before 1500 is
+  hearsay.
 - Chalco and Mexico, 1261 to 1612: between 101.5° and 95° west, 17° and 21.5° north, our events had 110 for the years
   1250 to 1520. `tools/mexico.py` takes 199 records ('tp1mx…', 115 before the fall of Tenochtitlan, 194 before 1600)
   from the sixth and seventh relations of Domingo Chimalpahin Quauhtlehuanitzin, who was born at Amecameca in 1579 and
@@ -2403,10 +2405,10 @@ neither say
   earlier: they have the Spaniards enter Iximche on 12 April 1524, we on 14 April. Where a name comes twice in the
   chronicle's year and nothing decides, the record has only the year and the note gives both days. In places Brinton
   misread the counts, which go by scores of days; the notes say so where the Kaqchikel text beside his shows it. What
-  happened before the rising of 1493 has no date in the chronicle; the years of those nine records are guesses. The
-  older part, on the wanderings from Tulan, is legend and left out. The chronicle speaks for one of the two ruling
-  houses of one people. Labels, places and notes are ours, and some of the notes come from general knowledge; 33
-  records are marked approximate.
+  happened before the rising of 1493 has no date in the chronicle; the years of those nine records are guesses and
+  show "c.". The older part, on the wanderings from Tulan, is legend and left out. The chronicle speaks for one of the
+  two ruling houses of one people. Labels, places and notes are ours, and some of the notes come from general
+  knowledge; the places of 33 records are marked approximate.
 - Novgorod and its neighbours, 1015 to 1471: between 28° and 35° east, 56.5° and 61.5° north, our events had 178 for
   these years, 116 of them foundings, and not one fire, flood, famine or plague. `tools/novgorod.py` takes 313 records
   ('tp1nv…', 234 of them in that box) from the Chronicle of Novgorod, kept year by year at the archbishop's court, in
@@ -2439,9 +2441,10 @@ neither say
   Siddhanta, and the day of the week. The method gives all fifteen days that Thailand's Fine Arts Department has
   worked out for the annals, and the eclipse of the sun of 1601 and the two places of Saturn that the annals name fit
   the sky. Nine stories to which the Burmese book gives no year stand under one that we worked out or guessed, and
-  their texts say "about". Some known events that we already had in a line from elsewhere (the founding of Ayutthaya,
-  its fall, the duel) are told again as the chronicles have them. Labels, places and notes are ours, and some of the
-  notes come from general knowledge; 45 records are marked approximate.
+  their texts say "about"; the seven that may be more than a year out show "c.". Some known events that we already had
+  in a line from elsewhere (the founding of Ayutthaya, its fall, the duel) are told again as the chronicles have them.
+  Labels, places and notes are ours, and some of the notes come from general knowledge; 45 records are marked
+  approximate.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

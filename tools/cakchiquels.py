@@ -131,14 +131,15 @@ def main():
     write(records(ps, SCANS, PLACES, dated, TOLD, CITED, HEADS, scan), IDS, SOURCE, 'cakchiquels.json')
 
 
-# @A date | type | place (~: only near); label; “passage”; % words for the date; = words of the scan; ~ note
+# @A date | type | place (~: only near); label; “passage”; % words for the date (%~: the year is a likely one);
+# = words of the scan; ~ note
 PICKS = '''
 @A 1450 | war | Q'umarkaj
 King Quikab of the K'iche' and his Kaqchikel captains bring the highlands under their rule
 “Truly many were the cities and peoples who submitted to them, and over whom they had triumphed with the king Qikab
     and all the warriors. For this great monarch inspired terror throughout the seven nations, and his warriors
     carried war in all directions”
-% without a date
+%~ without a date
 ~ Quikab is usually put between about 1425 and 1475. The chronicle goes on to name more than thirty towns that he
     took.
 
@@ -147,7 +148,7 @@ King Quikab's two sons turn against him, and he gives up his power to the K'iche
 “Thus Tatayac and Ahitza were opposed to their father, for they coveted the royal power, and desired the precious
     stones, the metals, the slaves and people of their father. … He gave up the power of the rulers to the people and
     divided with them his royal rights.”
-% without a date, shortly before the founding of Iximche
+%~ without a date, shortly before the founding of Iximche
 ~ The year is a guess: Iximche is usually said to have been founded about 1470.
 
 @A 1470 | politics | Q'umarkaj
@@ -155,7 +156,7 @@ A Kaqchikel bread-seller beats off a K'iche' guard, and the quarrel parts the tw
 “This woman had come to sell bread in the town of Gumarcah, and one of the guards of the Quiche prince had tried to
     take the bread from her by force; the woman had refused to give up the bread to the guard, and the man was driven
     away with a stick by the woman.”
-% without a date, shortly before the founding of Iximche
+%~ without a date, shortly before the founding of Iximche
 ~ The K'iche' asked for her death, and the Kaqchikel captains would not hand her over. Her name was Nimapam Xcacauh.
 
 @A 1470 | founding | Iximche
@@ -163,7 +164,7 @@ Warned by old King Quikab, the Kaqchikel leave Chiavar and found Iximche
 “Abandon this city to the revolted populace. Let your words no more be heard, my children. Go to where you can
     establish yourselves, to Iximche, on the Ratzamut. Build there houses and a city … It was on the 13th day of the
     month Yg that they abandoned the town of Chiavar”
-% without a year
+%~ without a year
 = Abandon this city to the revolted populace. Let your words no more be heard, my children. Go to where you can
     establish yourselves
 = imche, on the Ratzamut. Build there houses and a city
@@ -175,14 +176,14 @@ Warned by old King Quikab, the Kaqchikel leave Chiavar and found Iximche
 The Kaqchikel take two K'iche' strongholds in the first war between the two peoples
 “Soon after the Quiches were established, two of their strongholds were seized by our ancestors; Qizqab having been
     killed by our ancestors at Xechituh, the Quiches abandoned Chakihya and Xivanul.”
-% without a date, soon after the founding of Iximche
+%~ without a date, soon after the founding of Iximche
 ~ The year is a guess. The chronicle says that Chakihya is now called Santo Tomás, which is Chichicastenango.
 
 @A 1490 | disaster | Iximche
 A great cold kills the maize at Iximche, and famine follows
 “At that time there occurred a great famine, brought about by great cold, which had destroyed the harvests in the
     month Uchum, and the harvests were lost through this cold.”
-% without a date, some years before the Revolt of 1493
+%~ without a date, some years before the Revolt of 1493
 ~ The year is a guess. A fugitive took the news to the K'iche', who made ready to attack.
 
 @A 1491 | battle | Iximche
@@ -190,7 +191,7 @@ The K'iche' host is routed before Iximche, and its two kings are taken with thei
 “The Quiches were routed in all directions, not one fought, they were put to flight and delivered over to death, and
     no one could count their slain. A great number of them were taken prisoners, together with the kings Tepepul and
     Iztayul, who delivered up their god.”
-% on a day 10 Tzy, without a year
+%~ on a day 10 Tzy, without a year
 ~ The year is a guess: the battle came after the famine and before the Revolt of 1493. The god was the image of
     Tohohil, which they had brought along.
 
@@ -198,7 +199,7 @@ The K'iche' host is routed before Iximche, and its two kings are taken with thei
 Ychal, king of the Akahals, is called to Iximche and slain as he enters the council
 “His face was sorrowful as he entered the city of Iximche, where they were consulting of his death. … At his arrival
     he was called to the council, but no sooner was he entered than he was slain, and his brave companions with him.”
-% on a day 10 Noh, without a year
+%~ on a day 10 Noh, without a year
 ~ The year is a guess, between the great battle and the Revolt of 1493. The Akahals, kin of the Kaqchikel, lived east
     of Iximche.
 
@@ -207,7 +208,7 @@ Caoke makes thirteen sorties in thirteen days before his stronghold of Paraxtuny
 “But Caoke was brave, and, far from yielding, thirteen times he descended from his town and for thirteen days
     endeavored to save his life. Finally the town of Paraxtunya having been assaulted, it was captured by our
     ancestors Oxlahuh tzy and Cablahuh Tihax”
-% without a date
+%~ without a date
 ~ The year is a guess, shortly before the Revolt of 1493. Where Paraxtunya lay we do not know; its chief was an ally
     of the Tz'utujil of Lake Atitlán.
 

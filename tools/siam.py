@@ -130,7 +130,8 @@ def main():
     write(records(ps, SCANS, PLACES, dated, TOLD, CITED, HEADS, scan), IDS, SOURCE, 'siam.json')
 
 
-# @SOURCE date@era | type | place (~: only near); label; “passage”; % words for the date; = words of the scan; ~ note
+# @SOURCE date@era | type | place (~: only near); label; “passage”; % words for the date (%~: the year is a likely one);
+# = words of the scan; ~ note
 PICKS = '''
 @C 1547 | war | Tavoy
 Siam seizes Tavoy while the Burmese king is away in Arakan, and is driven out again
@@ -138,7 +139,7 @@ Siam seizes Tavoy while the Burmese king is away in Arakan, and is driven out ag
     with 200 elephants, 1,000 horse, and 60,000 men to capture Tavoy. On the arrival of the Siamese troops, the
     Governor showed only a shadow of resistance and then fled to Ye. … The expedition was quite successful, the
     Burmese following the Siamese forces well into Siamese territory.”
-% about 1547
+%~ about 1547
 ~ Mintara Shweti is King Tabinshwehti. The war of Burma and Siam that began here went on, with pauses, for three
     centuries.
 
@@ -1335,7 +1336,7 @@ A prince's wife sends her father at Ava a blood-stained cloth, and it comes to w
 “the lady's forehead collided with the edge of the couch, drawing blood. She took the incident to heart, carefully
     packed and sealed the cloth with which she wiped away the blood and sent it to her father at Ava, together with a
     letter.”
-% about 1583
+%~ about 1583
 ~ Her husband, the crown prince of Burma, preferred another wife. Her father, the king of Ava, rose against King
     Nanda.
 
@@ -1471,7 +1472,7 @@ To escape his servant's knife the king of Prome leaps from his barge and drowns
 “An attempt to assassinate the King of Prome was made by one of his personal attendants, while he was about to start
     for Ava, and in trying to get away from his assassins, he jumped from his royal barge into the river and was
     drowned.”
-% about 1597
+%~ about 1597
 
 @W 1605@966 | death | ~Mueang Hang
 Naresuan of Siam falls ill and dies on the march against Ava
@@ -1490,7 +1491,7 @@ A Portuguese captain holds Arakan's crown prince until the king addresses him as
 De Brito strips the Buddhas of Lower Burma, melts them down and sells the gold leaf
 “He removed the precious stones with which the images were adorned, melted down the gold and the silver, and beat them
     into leaves which he sold to traders calling at the ports.”
-% in the years about 1607
+%~ in the years about 1607
 
 @W 1612@974 | war | Toungoo
 De Brito's Portuguese plunder and burn Toungoo and carry off its king
@@ -1538,7 +1539,7 @@ Threatened with being fried alive, a prince murders his father, the king of Burm
 Anyone wronged may strike the bell at the palace gate of Pegu, and the king will hear
 “A handsome bell was cast and hung at the palace gate, on which was an inscription in the Burmese and Talaing
     languages, exhorting complainants to strike the bell and the king would hear their cry.”
-% in the years about 1620
+%~ in the years about 1620
 = A handsome bell was cast and hung at the palace gate
 = exhorting complainants to strike the bell and the king would hear their cry
 ~ The king was Anaukpetlun; the book gives no year.
@@ -1610,7 +1611,7 @@ Chiang Mai rises against Burma's taxes, kills the governor and elects a king of 
 Bribed officers, to be punished with molten silver down the throat, take poison
 “he sent a small force to punish the offenders, by pouring molten silver down their throats. The officers became aware
     of their fate, and they committed suicide by taking poison.”
-% about 1728
+%~ about 1728
 ~ They had won Chiang Mai back for Burma and left it again for money.
 
 @W 1731@1093 | battle | ~Chiang Mai
@@ -1626,7 +1627,7 @@ A Siamese doctor makes a sandbank rise by magic and saves the river bank of Ava
     employment of cabalistic squares and ‘mantras,’ a Siamese doctor caused a sandbank to appear opposite the place
     where the bank of the river was being encroached upon, and thereby diverted the current, and prevented further
     erosion.”
-% about 1730
+%~ about 1730
 ~ The chronicle gives no year; it stands between 1727 and 1733.
 
 @W 1739@1101 | revolt | Pegu

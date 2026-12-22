@@ -276,11 +276,12 @@ def picks(text):
         if not m or not quote.startswith('“') or not quote.endswith('”'):
             raise SystemExit(f'badly written pick: {head} / {quote[:60]}')
         o = {'src': m[1], 'date': m[2], 't': m[3], 'near': bool(m[4]), 'place': m[5], 'label': label, 'q': quote,
-             'when': '', 'find': [], 'note': []}
+             'when': '', 'about': False, 'find': [], 'note': []}
         for x in rest:
             k = {'%': 'when', '=': 'find', '~': 'note'}[x[0]]
             if k == 'when':
-                o[k] = x[2:]
+                o['about'] = x[1] == '~'     # (%~: the source gives no year, and ours is only a likely one)
+                o[k] = x[2:].strip()
             else:
                 o[k].append(x[2:])
         if o['src'] in ENGLISH and not o['find']:
@@ -339,6 +340,8 @@ def records(ps, scans, places, date, told, cited, heads=HEADS, scan=scan):
                  srcn=cited[key].format(p=p), ds='public domain', d=text, lo=lon, la=lat)
         if near or o['near']:
             r['ap'] = 1
+        if o['about']:
+            r['ya'] = 1
         r['mc'] = mc
         recs.append((r, min(g[2] for g in got)))
     if faults:
@@ -384,7 +387,8 @@ def main():
     write(records(ps, SCANS, PLACES, dated, TOLD, CITED), IDS, SOURCE, 'ethiopia.json')
 
 
-# @source date | type | place (~: only near); label; “passage”; % words for the date; = words of the scan; ~ note
+# @source date | type | place (~: only near); label; “passage”; % words for the date (%~: the year is a likely one);
+# = words of the scan; ~ note
 PICKS = '''
 @B 1406 teqemt 9 | death | Daga
 Emperor Dawit I is killed by the kick of a horse
@@ -408,7 +412,7 @@ Emperor Yeshaq makes war on the Beta Israel of Wagara and builds churches there
 “This prince went to Wagara, on campaign against Reta-Ashur, of the [Beta Israel] of Maraba; he dismissed twenty-four
     judges because they had risen against him during that campaign. In his time many churches were built in the
     provinces of Dambya and Wagara. At Kossoge is the one he called Yeshaq-Dabr.”
-% in the reign of Yeshaq
+%~ in the reign of Yeshaq
 = en expédition contre Réta-Achour des Falachâs de Marabâ
 = est celle qu'il appela Yëshaq-Dabr
 ~ The chronicle gives no year: the entry is put at the end of the reign (1414–1429). The Beta Israel are the Jews of
@@ -419,7 +423,7 @@ A European paints Mary and Christ for the emperor, and the people are angry
 “He had the image of Mary and that of Jesus Christ painted by a Frank; the people of Ethiopia were angered by it. The
     picture stayed at Atronsa-Maryam until the third year of the reign of Tewoflos, when the [Oromo] came and
     destroyed the paintings”
-% in the reign of Baeda Maryam
+%~ in the reign of Baeda Maryam
 = Il fit peindre l'image de Marie et celle de Jésus-Christ par un Franc
 = jusqu'à la troisième année du règne du prince Téouoflos
 ~ The chronicle gives no year: the entry is put at the end of the reign (1468–1478). Bruce's annals call the painter
@@ -685,7 +689,7 @@ Azaj Gera and Azaj Raguel give Ethiopian church music its written notes
 “In the time of Galawdewos there appeared the Azaj Gera and the Azaj Raguel, priests learned in music. They began to
     bring in the use of notes in church song, and they taught the priests of Tadbaba-Maryam, which this prince had had
     built.”
-% in the reign of Galawdewos
+%~ in the reign of Galawdewos
 = apparurent Azâj Géra et Azâj Râgouèl, prêtres instruits dans la musique
 = l'usage de la notation dans le chant ecclésiastique
 ~ The chronicle gives no year: the entry is put at the end of the reign (1540–1559).
@@ -1860,7 +1864,7 @@ Goldsmiths who fled from Smyrna line a room of the palace with ivory and Venetia
 “The skirting, which in our country is generally of wood, was finished with ivory four feet from the ground. Over this
     were three rows of mirrors from Venice, all joined together, and fixed in frames of copper, or cornices gilt with
     gold.”
-% in the years of peace before the war of 1744 with Sennar
+%~ in the years of peace before the war of 1744 with Sennar
 ~ The ceiling, a mosaic of painted cane, was the work of the Beta Israel, the Jews of Ethiopia. Bruce saw the last of
     the mirrors broken in 1771.
 
@@ -1868,7 +1872,7 @@ Goldsmiths who fled from Smyrna line a room of the palace with ivory and Venetia
 A satire on a roll of parchment mocks "The Expeditions of Iyasu the Little"
 “These expeditions, though enumerated in a large sheet of parchment, were confined to a very few miles; from Gondar to
     Kahha, from Kahha to Koscam, from Koscam to Azazo, from Azazo to Gondar”
-% before the war of 1744 with Sennar
+%~ before the war of 1744 with Sennar
 ~ Bruce says that the mockery stung Iyasu II into marching on Sennar, where he lost an army. Kahha, Koscam and Azazo
     were his country houses.
 
@@ -1916,7 +1920,7 @@ Maryam Barya, governor of Begemder, destroys the Oromo of the emperor's uncle at
 “The moment the king's troops turned their backs, the trumpets from Mariam Barea's army forbade the pursuit; while the
     rest of the Begemder horse, who knew the intention of their general, surrounded the Edjow, and cut them to pieces,
     though valiantly fighting to the last man.”
-% in the last years of Iyoas I
+%~ in the last years of Iyoas I
 ~ Bruce gives no year; the entry is put in 1768, before Mikael Sehul came to Gondar. Hearing that the emperor's uncle
     was dead, Maryam Barya cried that Mikael and all the army of Tigray would march against him.
 
@@ -1924,7 +1928,7 @@ Maryam Barya, governor of Begemder, destroys the Oromo of the emperor's uncle at
 Ras Mikael Sehul marches on Gondar with 26,000 men and cuts off its water
 “He took post at every entrance into the town, and every place commanding those entrances, as if he intended to
     besiege it. … All Gondar passed an anxious night, fearing a general massacre in the morning”
-% in the last years of Iyoas I
+%~ in the last years of Iyoas I
 ~ Emperor Iyoas I had called him in as ras, the head of the government. Bruce gives no year; the entry is put in 1768.
 
 @J =1768 | politics | Gondar
@@ -1932,7 +1936,7 @@ Ras Mikael leaves bread, water and gold in Gondar's market for days, and nobody 
 “Ras Michael, at his rising from council, ordered a loaf of bread, a brulhe of water, and an ounce of gold, all
     articles portable enough, to be exposed in the market-place, upon the head of a drum, without any apparent
     watching.”
-% in the last years of Iyoas I
+%~ in the last years of Iyoas I
 ~ Water was short, and there was famine in the town. Mikael had hanged more than sixty of his own plundering soldiers
     on the day he came. Bruce gives no year; the entry is put in 1768.
 
@@ -2142,7 +2146,7 @@ King João II secretly sends two men to find Prester John and the land of cinnam
 In Cairo two Jews find the king's lost spy, who sends word that ships can reach India
 “he had been in the cities of Cananor, Calicut, and Goa, all on the coast, and to this they could navigate by their
     coast and the seas of Guinea, coming to make the coast of Sofala”
-% about 1490
+%~ about 1490
 ~ Pêro da Covilhã had come back from India, and heard that his companion was dead. The shoemaker Josef of Lamego took
     his report to Portugal; whether it arrived is not known. Covilhã went on to Hormuz, Mecca, Medina and Sinai, and
     then to Ethiopia, which he was never allowed to leave.
@@ -2269,7 +2273,7 @@ With loud weeping the bones of Emperor Na'od are carried into the church his son
 Locusts turn the sun yellow over Debarwa; a Portuguese priest reads them an excommunication
 “they spread over a width of eight leagues … it called upon and invoked the birds of the air and the animals of the
     earth, and the stones and tempests to disperse and break and devour their bodies.”
-% in about 1523, when he had been three years in the country
+%~ in about 1523, when he had been three years in the country
 = for they spread over a width of eight leagues, according to what we learned later
 = invoked the birds of the air and the animals of the earth, and the stones and tempests to disperse and break and
     devour their bodies
@@ -2289,7 +2293,7 @@ For years the head of Mahfuz, who raided Ethiopia every Lent, is danced round th
 “every Saturday and Sunday and days of observance, the common people and boys and girls made great festivity with it,
     and at this day it is about the Court, and it seems to me that it will be there for ever, so enamoured are they of
     it.”
-% as he saw it in the years 1520 to 1526
+%~ as he saw it in the years 1520 to 1526
 ~ Mahfuz of Adal came during the great fast, when people were too weak to fight. He did so for some twenty-five years,
     until a monk killed him in single combat about 1517.
 
@@ -2334,7 +2338,7 @@ Lebna Dengel marches to Muslim Hadiya to put its king back on the throne
 A monk who was born a Muslim becomes abbot of Debre Libanos, the first of all monasteries
 “when he was in his sect he heard a revelation, which said to him: You are not following the path; go to the Abima
     Marcos, who is head of the priests of Ethiopia, and he will teach you another path.”
-% at some time between 1520 and 1526
+%~ at some time between 1520 and 1526
 ~ Álvares calls him Jacob, and says that he learned Portuguese and wrote out the Creed in Latin. He is probably
     Enbaqom, a merchant from Yemen, whom Ethiopia honours as a scholar.
 
@@ -2352,7 +2356,7 @@ The greatest lord of Ethiopia, his own chain in his hand, asks a foreign priest 
 Robbers fall on 336 monks and nuns walking to Jerusalem; only fifteen are left
 “they took all the pilgrims, and killed the old men, and made captives of the young ones, and sold them; and of 348
     friars there did not escape more than fifteen. These did the pilgrimage”
-% in one of the years from 1521 to 1525
+%~ in one of the years from 1521 to 1525
 ~ They had set out from Debarwa soon after Epiphany, with three tent churches on camels, and were attacked past
     Suakin. After this no caravan of pilgrims went from Ethiopia. The number is given once as 336 and once as 348.
 
@@ -2361,7 +2365,7 @@ A monk and two hundred guards are flogged for a letter from the captive princes
 “They flogged this friar every two days, and they also flogged these men, distributing them in two parties. … The
     wretched friar said that it was sixteen years since he had come out of the mountain, and that they had then given
     him that letter”
-% at some time between 1520 and 1526
+%~ at some time between 1520 and 1526
 ~ One guard died under it, and it went on for two weeks. The princes were shut up on Amba Geshen, and no word from
     them might reach the court.
 
@@ -2433,7 +2437,7 @@ The royal chronicles, burnt with the palace, are gathered again from monasteries
 “we have collected it with pains and care from all the monasteries and islands and the houses of the Azaj … Dajazmach
     Goshu, Chief of the Captains, collected all the books of the Kings which perished when the Royal Palace was burnt
     through the anger of Ras Mika'el”
-% without a date, some time in the 1770s
+%~ without a date, some time in the 1770s
 
 @W 1769 miyazya 7 | religion | ~Waldebba
 Emperor Takla Haymanot II leaves his throne to live as a hermit
@@ -2544,7 +2548,7 @@ Takla Giyorgis loses the battle of Afarwanat, and with it his throne
 @W =1787 | war | ~Begemder
 The lord of Tigray joins the emperor's army with cannon that nobody there understands
 “terrible cannon that it would be hard to describe. For there was no man who understood it”
-% about 1787
+%~ about 1787
 ~ Walda Gabriel was the son of Ras Mikael. “The craft of foreigners brought weapons of war”, says the chronicle.
 
 @W 1780 miyazya 18 | battle | ~Begemder
@@ -2788,13 +2792,13 @@ A hundred pieces of gold are given to fetch a new bishop from Egypt
 Told to send his wife, Zawede of Gojam weeps, and his enemies go home
 “Send me your wife, Princess Denqenash, daughter of Ras Khaylu … So saying his eyes shed tears like water in the rain.
     Through that shedding of tears all his enemies were dispersed.”
-% about 1806
+%~ about 1806
 ~ Later Gugsa took 300 dinars of gold for her, and kept both the gold and the princess.
 
 @W =1807 | violence | ~Gojam
 Gugsa lays waste the land of the Gafat
 “Dajazmach Gugsa surrounded the land of Gafat and devastated it, and all the men of Gafat perished.”
-% about 1807
+%~ about 1807
 ~ The Gafat, by the bend of the Blue Nile, had a language of their own, which has since died out.
 
 @W 1801 yakatit 20 | battle | ~Gondar
@@ -2845,7 +2849,7 @@ Starving on the march home, soldiers sell their horses for bread or a bowl of mi
 @W =1832 | religion | ~Wollo
 Lightning strikes among the guests of a Muslim lord who feasts in a church
 “While they were there eating and drinking, a thunderbolt fell and terrified them, even as it had terrified Paul.”
-% about 1832
+%~ about 1832
 ~ Amade of Wollo had burnt churches, the chronicle says, and turned others into mosques.
 
 @W 1824 magabit 10 | politics | Gondar
@@ -2858,26 +2862,26 @@ An emperor who rides to war like a king of old is driven from the throne
 A pretender blows a horn, “I am the King whose name is Theodore”, and loses his head
 “I am the King whose name is Theodore … killed him with blows of his sabre, cut off his head and stuck it on a tree in
     Adababay.”
-% about 1833
+%~ about 1833
 ~ An old prophecy promised a king Theodore who would bring peace to the world. In 1855 another man took the name,
     Tewodros II.
 
 @W =1837 | battle | Metemma
 Kenfu of Dambya kills the garrison that Egypt has put into Metemma
 “The numbers of the Turks were 400. He gave battle to them and he slaughtered them and the inhabitants of Matemma.”
-% about 1837
+%~ about 1837
 ~ The Franks, says the chronicle, then warned Muhammad Ali of Egypt: “If the Christians are molested, we shall no
     longer be friends with you.”
 
 @W =1839 | death | ~Dambya
 Kenfu of Dambya, who beat the Egyptians, dies, and nobody grieves
 “When he died none of his followers showed any grief, although they divided amongst them his riches.”
-% about 1839
+%~ about 1839
 
 @W =1840 | economy | Gondar
 A warlord buys up the harvest and lets no grain into Gondar
 “he bought up the crops and forbad the introduction of cereals into the city.”
-% about 1840
+%~ about 1840
 ~ Berru of Gojam did it because the clergy had not paid him. They complained to Ras Ali, who sent him home.
 
 @W 1832 nahase 24 | disaster | Gondar
