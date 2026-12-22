@@ -193,22 +193,21 @@ def running_head(line, heads):
     return len(a) < 45 and any(difflib.SequenceMatcher(None, a, h, autojunk=False).ratio() > 0.6 for h in heads)
 
 
-def scan(item, name, spans, heads=HEADS):
-    """One scan: the letters of its pages in a row, and where each page begins [(offset, printed page, leaf)]."""
+def leaves(item, name, spans):
+    """The pages of a scan that lie within the stretches: (printed page, leaf, its part of the page file)."""
     raw = fetch(f'https://archive.org/download/{item}/{name}', cache_key=f'archive.org|{item}|{name}', ext='.xml',
                 min_gap=12.0)
     if isinstance(raw, bytes):
         raw = raw.decode('utf-8', 'replace')
-    found = []
     for leaf, page in enumerate(raw.split('<OBJECT ')[1:]):
         no = next((leaf - shift for a, b, shift in spans if a <= leaf - shift <= b), None)
-        if no is None:
-            continue
-        lines = [' '.join(re.findall(r'<WORD[^>]*>(.*?)</WORD>', x, re.S))
-                 for x in re.findall(r'<LINE[^>]*>(.*?)</LINE>', page, re.S)]
-        if lines and running_head(lines[0], heads):
-            lines = lines[1:]
-        found.append((no, leaf, letters(''.join(lines))))
+        if no is not None:
+            yield no, leaf, page
+
+
+def indexed(item, found):
+    """The letters of the pages in a row, where each page begins [(offset, printed page, leaf)], and where every four
+    letters stand.  Taken: [(printed page, leaf, letters)]."""
     text, marks = '', []
     for no, leaf, t in sorted(found):
         marks.append((len(text), no, leaf))
@@ -217,6 +216,18 @@ def scan(item, name, spans, heads=HEADS):
     for i in range(len(text) - 3):
         grams[text[i:i + 4]].append(i)
     return item, text, marks, grams
+
+
+def scan(item, name, spans, heads=HEADS):
+    """One scan of a book with one column."""
+    found = []
+    for no, leaf, page in leaves(item, name, spans):
+        lines = [' '.join(re.findall(r'<WORD[^>]*>(.*?)</WORD>', x, re.S))
+                 for x in re.findall(r'<LINE[^>]*>(.*?)</LINE>', page, re.S)]
+        if lines and running_head(lines[0], heads):
+            lines = lines[1:]
+        found.append((no, leaf, letters(''.join(lines))))
+    return indexed(item, found)
 
 
 def find(words, s, near=None):
@@ -290,7 +301,7 @@ def weekdays(ps):
                 log(o['date'], WEEK[j % 7], '| said:', *said)
 
 
-def records(ps, scans, places, date, told, cited, heads=HEADS):
+def records(ps, scans, places, date, told, cited, heads=HEADS, scan=scan):
     """The records of the picks, each with the likeness of its worst passage.  Stops when a passage is not found."""
     read, faults, recs = {}, [], []
     for o in ps:
