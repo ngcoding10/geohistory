@@ -18582,18 +18582,6 @@
    "w": "Corc mac Luigthig"
   },
   {
-   "i": "tp1ub19605460",
-   "l": "Birth of Dhruvadevi",
-   "y": 380,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q19605460",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "queen of the Gupta emperor Chandragupta II (r. c. 380 – c. 415 CE)",
-   "w": "Dhruvadevi"
-  },
-  {
    "i": "tp1ub2363585",
    "l": "Birth of Koryun",
    "y": 380,
@@ -19301,18 +19289,6 @@
    "w": "Yujiulü Hulü"
   },
   {
-   "i": "tp1ub1410648",
-   "l": "Birth of Eustathius",
-   "y": 415,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1410648",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "consul of the Roman Empire (415-422)",
-   "w": "Eustathius (consul)"
-  },
-  {
    "i": "tp1ud485621",
    "l": "Death of Silseong of Silla",
    "y": 417,
@@ -19431,18 +19407,6 @@
    "ds": "CC0",
    "d": "ruler of Gaya",
    "w": "Jwaji of Geumgwan Gaya"
-  },
-  {
-   "i": "tp1ud1410648",
-   "l": "Death of Eustathius",
-   "y": 422,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1410648",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "consul of the Roman Empire (415-422)",
-   "w": "Eustathius (consul)"
   },
   {
    "i": "tp1ud3372687",
@@ -25318,18 +25282,6 @@
    "src": "https://www.wikidata.org/wiki/Q2417172",
    "srcn": "Wikidata",
    "ds": "CC0"
-  },
-  {
-   "i": "tp1ub3537058",
-   "l": "Birth of Narasimhavarman I",
-   "y": 630,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3537058",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Tamil king of the Pallava dynasty who ruled South India from 630–668 CE",
-   "w": "Narasimhavarman I"
   },
   {
    "i": "tp1ub928323",
@@ -42132,7 +42084,7 @@
    "src": "https://www.wikidata.org/wiki/Q777372",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "empress of Emperor Jingzong of Liao dynasty (r. 982-1009); CDBD ID=43666",
+   "d": "empress of Emperor Jingzong of Liao dynasty (r. 982-1009)",
    "w": "Xiao Yanyan"
   },
   {
@@ -46471,7 +46423,7 @@
    "ds": "CC0",
    "m": 12,
    "dd": 23,
-   "d": "empress of Emperor Jingzong of Liao dynasty (r. 982-1009); CDBD ID=43666",
+   "d": "empress of Emperor Jingzong of Liao dynasty (r. 982-1009)",
    "w": "Xiao Yanyan"
   },
   {
@@ -52028,18 +51980,6 @@
    "w": "Simon I of Lorraine"
   },
   {
-   "i": "tp1ub3116086",
-   "l": "Birth of Margareta Hasbjörnsdatter",
-   "y": 1076,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3116086",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Queen of Denmark from 1076 to 1080",
-   "w": "Margareta Hasbjörnsdatter"
-  },
-  {
    "i": "tp1ud872037",
    "l": "Death of Marquard IV of Eppenstein",
    "y": 1076,
@@ -52488,18 +52428,6 @@
    "ds": "CC0",
    "d": "French noble",
    "w": "Herbert IV of Vermandois"
-  },
-  {
-   "i": "tp1ud3116086",
-   "l": "Death of Margareta Hasbjörnsdatter",
-   "y": 1080,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3116086",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Queen of Denmark from 1076 to 1080",
-   "w": "Margareta Hasbjörnsdatter"
   },
   {
    "i": "tp1ud451920",
@@ -69156,18 +69084,6 @@
    "w": "Frik"
   },
   {
-   "i": "tp1ub3276821",
-   "l": "Birth of Maghan",
-   "y": 1234,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3276821",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Mansa of Mali",
-   "w": "Maghan I"
-  },
-  {
    "i": "tp1ub335076",
    "l": "Birth of Abu-Ishaq Ibrahim",
    "y": 1234,
@@ -74480,18 +74396,6 @@
    "dd": 10,
    "d": "Co-ruler of Brandenburg",
    "w": "John II of Brandenburg-Stendal"
-  },
-  {
-   "i": "tp1ub1341135",
-   "l": "Birth of Duwa",
-   "y": 1282,
-   "t": "birth",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q1341135",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Khan of the Chagatai Khanate from 1282 to 1307",
-   "w": "Duwa"
   },
   {
    "i": "tp1ub1371283",
@@ -86561,18 +86465,6 @@
    "w": "Mutahharten"
   },
   {
-   "i": "tp1ub2336306",
-   "l": "Birth of Virupaksha Raya",
-   "y": 1404,
-   "t": "birth",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q2336306",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Indian emperor",
-   "w": "Virupaksha Raya"
-  },
-  {
    "i": "tp1ub2836713",
    "l": "Birth of Alice de la Pole",
    "y": 1404,
@@ -89963,7 +89855,7 @@
    "src": "https://www.wikidata.org/wiki/Q3160832",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "Mukam Nokha, Bikaner, RAJASTHAN, India",
+   "d": "Founder of the Bishnoi Panth",
    "w": "Guru Jambheshwar"
   },
   {
@@ -91151,7 +91043,7 @@
   },
   {
    "i": "tp1ub16574021",
-   "l": "Birth of Mahmud Szach",
+   "l": "Birth of Mahmood Shah Bahmani II",
    "y": 1470,
    "t": "birth",
    "s": 2,
@@ -94342,7 +94234,7 @@
   },
   {
    "i": "tp1ud16574021",
-   "l": "Death of Mahmud Szach",
+   "l": "Death of Mahmood Shah Bahmani II",
    "y": 1518,
    "t": "death",
    "s": 2,
@@ -95885,7 +95777,7 @@
    "src": "https://www.wikidata.org/wiki/Q3160832",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "Mukam Nokha, Bikaner, RAJASTHAN, India",
+   "d": "Founder of the Bishnoi Panth",
    "w": "Guru Jambheshwar"
   },
   {

@@ -914,7 +914,7 @@
   },
   {
    "i": "tp1pd25453555",
-   "l": "Death of Juwaynī, ʻAbd Allāh ibn Yūsuf",
+   "l": "Death of Abu Muhammad al-Juwayni",
    "y": 1047,
    "t": "death",
    "s": 2,
@@ -3298,22 +3298,6 @@
    "loc": "Aleppo"
   },
   {
-   "i": "tp1pb36210",
-   "l": "Birth of King Somesvara III",
-   "y": 1126,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q36210",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 77.52,
-   "la": 17.92,
-   "d": "King of the Western Chalukya Empire and Sanskrit author and Emperor-author who composed a vast Sanskrit encyclopedia on arts, cuisine, and medicine",
-   "mc": "IN",
-   "w": "Someshvara III",
-   "loc": "Bidar district"
-  },
-  {
    "i": "tp1pd486553",
    "l": "Death of Yi Cha-gyŏm",
    "y": 1126,
@@ -3705,7 +3689,7 @@
   },
   {
    "i": "tp1pd36210",
-   "l": "Death of King Somesvara III",
+   "l": "Death of Someshvara III",
    "y": 1138,
    "t": "death",
    "s": 2,
@@ -10605,7 +10589,7 @@
   },
   {
    "i": "tp1pb4666226",
-   "l": "Birth of Syed Muneer Hasan Ashraf",
+   "l": "Birth of Abdur-Razzaq Nurul-Ain",
    "y": 1287,
    "t": "birth",
    "s": 1,
@@ -11013,22 +10997,6 @@
    "ap": 1
   },
   {
-   "i": "tp1pb44711059",
-   "l": "Birth of Manindra Nath Nayak",
-   "y": 1297,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q44711059",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 88.367,
-   "la": 22.867,
-   "d": "Indian Independence activist",
-   "mc": "IN",
-   "w": "Manindra Nath Nayak",
-   "loc": "Chandannagar"
-  },
-  {
    "i": "tp1pd131133751",
    "l": "Death of Adam Sufi",
    "y": 1297,
@@ -11375,22 +11343,6 @@
    "la": 37.166,
    "mc": "TR",
    "loc": "Skevra"
-  },
-  {
-   "i": "tp1pb17089863",
-   "l": "Birth of Shihabuddeen Ahmed Koya Shaliyathi",
-   "y": 1302,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q17089863",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.3,
-   "la": 10.0,
-   "d": "Indian scholar",
-   "mc": "IN",
-   "w": "Shihabuddeen Ahmed Koya",
-   "loc": "Kerala"
   },
   {
    "i": "tp1pb3066387",
@@ -14212,23 +14164,6 @@
    "loc": "Nanjing"
   },
   {
-   "i": "tp1pb5958881",
-   "l": "Birth of Rouzbeh Bemani",
-   "y": 1357,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5958881",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 51.39,
-   "la": 35.689,
-   "m": 9,
-   "dd": 7,
-   "d": "Persian songwriter",
-   "mc": "IR",
-   "loc": "Tehran"
-  },
-  {
    "i": "tp1pb6537286",
    "l": "Birth of Ibn Farḥūn",
    "y": 1358,
@@ -14425,7 +14360,7 @@
   },
   {
    "i": "tp1pb6728564",
-   "l": "Birth of Chu Jen",
+   "l": "Birth of Hu Yan",
    "y": 1361,
    "t": "birth",
    "s": 1,
@@ -20434,7 +20369,7 @@
   },
   {
    "i": "tp1pd2917752",
-   "l": "Death of siu",
+   "l": "Death of Hunzahúa",
    "y": 1470,
    "t": "death",
    "s": 2,
@@ -22390,23 +22325,6 @@
    "loc": "Halkalı"
   },
   {
-   "i": "tp1pb4119124",
-   "l": "Birth of Ibn Hamza al-Maghribi",
-   "y": 1500,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q4119124",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 3.059,
-   "la": 36.776,
-   "ya": 1,
-   "d": "Muslim mathematician",
-   "mc": "DZ",
-   "w": "Ibn Hamza al-Maghribi",
-   "loc": "Algiers"
-  },
-  {
    "i": "tp1pb5269911",
    "l": "Birth of Dhurjati",
    "y": 1500,
@@ -22904,7 +22822,7 @@
   },
   {
    "i": "tp1pb29349118",
-   "l": "Birth of Parikhan Khanum (1506–1540)",
+   "l": "Birth of Pari Khan Khanum",
    "y": 1506,
    "t": "birth",
    "s": 1,
@@ -22913,7 +22831,7 @@
    "ds": "CC0",
    "lo": 46.296,
    "la": 38.074,
-   "d": "safavid princess (1506–1540]",
+   "d": "Safavid princess (1506–1540)",
    "mc": "IR",
    "w": "Pari Khan Khanum (1506–1540)",
    "loc": "Tabriz"
@@ -26566,7 +26484,7 @@
   },
   {
    "i": "tp1pd29349118",
-   "l": "Death of Parikhan Khanum (1506–1540)",
+   "l": "Death of Pari Khan Khanum",
    "y": 1540,
    "t": "death",
    "s": 1,
@@ -26575,7 +26493,7 @@
    "ds": "CC0",
    "lo": 47.171,
    "la": 41.192,
-   "d": "safavid princess (1506–1540]",
+   "d": "Safavid princess (1506–1540)",
    "mc": "AZ",
    "w": "Pari Khan Khanum (1506–1540)",
    "loc": "Shaki"
@@ -28748,7 +28666,7 @@
   },
   {
    "i": "tp1pd10296396",
-   "l": "Death of Sü Chaj",
+   "l": "Death of Xu Hai",
    "y": 1556,
    "t": "death",
    "s": 2,
@@ -29942,7 +29860,7 @@
    "d": "Iranian poet",
    "mc": "IR",
    "w": "Ohadi Balyani",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pb7452301",
@@ -32482,7 +32400,7 @@
   },
   {
    "i": "tp1pb8254555",
-   "l": "Birth of Hyo Motosada",
+   "l": "Birth of Empress Xiaoyuanzhen",
    "y": 1580,
    "t": "birth",
    "s": 2,
@@ -32561,7 +32479,7 @@
   },
   {
    "i": "tp1pb30644956",
-   "l": "Birth of Shrinivash vanzara (Kingofshrinivash) Founder OF SHRINIVAS ORGANISORS PRIVATE LIMITED & bhadaj BJP corporater",
+   "l": "Birth of Bhai Lakhi Rai Banjara",
    "y": 1580,
    "t": "birth",
    "s": 1,
@@ -32572,7 +32490,7 @@
    "la": 30.07,
    "m": 7,
    "dd": 4,
-   "d": "Founder OF SHRINIVAS ORGANISORS PRIVATE LIMITED Bhadaj Ahmedabad BJP corporater",
+   "d": "Banjara merchant",
    "mc": "PK",
    "w": "Bhai Lakhi Rai Banjara",
    "loc": "Muzaffargarh"

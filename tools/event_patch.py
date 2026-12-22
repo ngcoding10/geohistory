@@ -77,11 +77,17 @@ TL = os.path.join(DATA, 'timelines')
 def added_records():
     """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order."""
     d = os.path.join(TOOLS, 'curated', 'added')
-    out = []
+    out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.endswith('.json'):
-            out += read_json(os.path.join(d, f))['events']
-    return drop_twins(out)
+            recs = read_json(os.path.join(d, f))['events']
+            out += recs
+            files += [f] * len(recs)
+    # one left out by hand must not push its twin out
+    cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    left_out = {o['q'] for o in cur if o.get('drop')}
+    keep = [n for n, e in enumerate(out) if e['i'] not in left_out]
+    return drop_twins(drop_article_twins([out[n] for n in keep], [files[n] for n in keep]))
 
 
 def person_key(label):
@@ -90,6 +96,50 @@ def person_key(label):
     t = re.sub(r'\([^)]*\)', ' ', t)
     t = ''.join(c for c in unicodedata.normalize('NFKD', t) if not unicodedata.combining(c)).lower()
     return ' '.join(sorted(re.findall(r'[a-z0-9]+', t)))
+
+
+STARTS = re.compile(r'\b(?:founded|established|settled|incorporated|chartered|formed|created|built|begun|completed|'
+                    r'consecrated|dedicated|opened|rebuilt|first (?:mentioned|recorded))\b')
+ENDS = re.compile(r'\b(?:abandoned|demolished|destroyed|dissolved|abolished|disestablished|suppressed|closed)\b')
+
+
+def told(e):
+    """What a record tells of its article's subject: its birth or death, its start, its end, or the event itself."""
+    if e.get('t') in ('birth', 'death'):
+        return e['t']
+    return 'start' if STARTS.search(e['l']) else 'end' if ENDS.search(e['l']) else 'event'
+
+
+def drop_article_twins(recs, files):
+    """Added records without those that a Wikidata item (wd_*.json) and the infobox of the item's own Wikipedia
+    article (people*.json, dump_places*.json) both tell: Marsigli and Marsili, the "Dargah of Zafar Khan Gazi" and
+    the "Zafar Khan Ghazi Mosque and Dargah". The article tells that they are one, whatever each calls it. A person is
+    born and dies once, whatever years the two give; anything else is told twice when the years are at most one apart.
+    The record with the fuller date stays. Of two alike it is, for anything but a person, the one with an end year,
+    with topics or exactly placed; else the one of the earlier file. It takes over who took part in a battle and the
+    war it belongs to. files: the file of each record."""
+    def worse(n):
+        r = recs[n]
+        more = () if r['t'] in ('birth', 'death') else (not r.get('y2'), not r.get('g'), bool(r.get('ap')))
+        return (not r.get('dd'), not r.get('m'), *more, n)
+    groups = defaultdict(lambda: {'item': [], 'box': []})
+    for n, e in enumerate(recs):
+        side = 'item' if files[n].startswith('wd_') else \
+            'box' if files[n].startswith(('people', 'dump_places')) else None
+        art = side and (e.get('w') or (e.get('srcn') if side == 'box' else None))
+        if art:
+            groups[(art.replace('_', ' '), told(e))][side].append(n)
+    gone = set()
+    for (_, what), g in groups.items():
+        once = what in ('birth', 'death')
+        for a in g['item']:
+            for b in g['box']:
+                if a in gone or b in gone or not (once or abs(recs[a]['y'] - recs[b]['y']) <= 1):
+                    continue
+                stays, goes = sorted((a, b), key=worse)
+                gone.add(goes)
+                recs[stays] = {**{k: recs[goes][k] for k in ('pa', 'po') if recs[goes].get(k)}, **recs[stays]}
+    return [e for n, e in enumerate(recs) if n not in gone]
 
 
 def drop_twins(recs):
@@ -585,7 +635,7 @@ def main(check=False):
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
     # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in
     # music" and like articles, tools/topic_years.py): one not in the data yet goes in, with the state on the map at
-    # its point in its year; one already in keeps what it has (correct it with an override)
+    # its point in its year and the modern country there at the recognised border
     added = []
     for e0 in added_records():
         if e0['i'] in by_id or e0['i'] in dropped:
@@ -593,6 +643,8 @@ def main(check=False):
         if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
             continue
         e = dict(e0)
+        if e.get('mc') and e.get('lo') is not None:
+            e['mc'] = modern_today(e['mc'], e['lo'], e['la'])
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:
@@ -605,39 +657,53 @@ def main(check=False):
         meta_pairs.append((None, copy.deepcopy(e)))
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
-    # one added earlier takes the place and the text its file now gives (tools/topic_years.py reads its article
-    # better as it improves)
+    # one added earlier takes what its file now gives (tools/topic_years.py reads its article better as it improves):
+    # its name, date, place, text and rank, and who took part; but what an override sets stays
     added_ids = {e['i'] for e in added}
+    by_hand = defaultdict(set)
+    for o in overrides:
+        by_hand[o['q']] |= set(o['set'])
     for e0 in added_records():
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        new = copy.deepcopy(cur)
-        for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi'):
-            if e0.get(k) is None:
+        now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now['l'] = tidy_label(e0['l'])
+        if now['mc'] and now['lo'] is not None:
+            now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
+        if e0.get('d'):
+            now['d'] = tidy_desc(e0['d'])
+        if e0.get('s') is not None:
+            now['s'] = e0['s']
+        new = dict(cur)
+        for k, v in now.items():
+            if k in by_hand.get(e0['i'], ()):
+                continue
+            if v is None:
                 new.pop(k, None)
             else:
-                new[k] = e0[k]
-        # and its text, as the script now reads it (tidied as every description is)
-        if e0.get('d') and tidy_desc(e0['d']) != cur.get('d'):
-            new['d'] = tidy_desc(e0['d'])
-        if e0.get('s') is not None:
-            new['s'] = e0['s']      # and its rank
-        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd', 's')):
+                new[k] = v
+        if new == cur:
             continue
-        for k in ('p', 'pw', 'c', 'ci'):
-            new.pop(k, None)
-        if new.get('lo') is not None:
-            t = territory(new['lo'], new['la'], new['y'])
-            if t:
-                new['p'], new['pw'] = t['n'], t['p']
-            st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
-            if st:
-                new['c'], new['ci'] = st
+        if any(new.get(k) != cur.get(k) for k in ('y', 'm', 'dd', 'lo', 'la')):
+            for k in ('p', 'pw', 'c', 'ci'):
+                new.pop(k, None)
+            if new.get('lo') is not None:
+                t = territory(new['lo'], new['la'], new['y'])
+                if t:
+                    new['p'], new['pw'] = t['n'], t['p']
+                st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
+                if st:
+                    new['c'], new['ci'] = st
         before = copy.deepcopy(cur)
         replace(cur, new)
         changed.append((first.pop(cur['i'], before), cur))
         meta_pairs.append((before, copy.deepcopy(cur)))
+        if before['l'] != cur['l']:
+            log.append(f'{cur["i"]}: name {before["l"]!r} -> {cur["l"]!r}')
+        if any(before.get(k) != cur.get(k) for k in ('y', 'm', 'dd')):
+            log.append(f'{cur["i"]} {cur["l"]}: date now {[cur.get(k) for k in ("y", "m", "dd")]}, was '
+                       f'{[before.get(k) for k in ("y", "m", "dd")]}')
         if before.get('d') != cur.get('d'):
             log.append(f'{cur["i"]} {cur["l"]}: text now {cur["d"]!r}')
         if before.get('lo') != cur.get('lo') or before.get('loc') != cur.get('loc'):

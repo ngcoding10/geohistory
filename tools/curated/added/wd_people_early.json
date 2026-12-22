@@ -664,7 +664,7 @@
    "ds": "CC0",
    "lo": 114.346,
    "la": 36.096,
-   "d": "last king of Chinese Shang dynasty (r. 1075 BBCE-1046 BCE)",
+   "d": "last king of Chinese Shang dynasty (r. 1075 BCE-1046 BCE)",
    "mc": "CN",
    "w": "Di Xin",
    "loc": "Anyang"
@@ -696,7 +696,7 @@
    "ds": "CC0",
    "lo": 114.319,
    "la": 36.123,
-   "d": "last king of Chinese Shang dynasty (r. 1075 BBCE-1046 BCE)",
+   "d": "last king of Chinese Shang dynasty (r. 1075 BCE-1046 BCE)",
    "mc": "CN",
    "w": "Di Xin",
    "loc": "Yinxu"
@@ -56936,7 +56936,7 @@
    "ds": "CC0",
    "lo": 108.858,
    "la": 34.308,
-   "d": "Chinese writer, wife of Li Shimin; 女﹐又名長孙皇后﹐長安人(今陝西西安)。相關材料: 著有 女則十篇。新唐書藝文志﹐舊唐書皇后傳﹐蘭閨寶錄﹐古今女史﹐名媛彙詩﹐名媛詩歸有著錄。",
+   "d": "Chinese writer, wife of Li Shimin",
    "mc": "CN",
    "w": "Empress Zhangsun",
    "loc": "Chang'an"
@@ -57186,22 +57186,6 @@
    "mc": "TR",
    "w": "Theodosius (son of Maurice)",
    "loc": "Chalcedon"
-  },
-  {
-   "i": "tp1pb191610",
-   "l": "Birth of Heshana Khan",
-   "y": 603,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q191610",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 75.267,
-   "la": 42.8,
-   "d": "Gotruk ruler",
-   "mc": "KG",
-   "w": "Heshana Qaghan",
-   "loc": "Suyab"
   },
   {
    "i": "tp1pb2426845",
@@ -57906,22 +57890,6 @@
    "mc": "TN",
    "w": "Heraclius the Elder",
    "loc": "Carthage"
-  },
-  {
-   "i": "tp1pd191610",
-   "l": "Death of Heshana Khan",
-   "y": 610,
-   "t": "death",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q191610",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 108.858,
-   "la": 34.308,
-   "d": "Gotruk ruler",
-   "mc": "CN",
-   "w": "Heshana Qaghan",
-   "loc": "Chang'an"
   },
   {
    "i": "tp1pd3441223",
@@ -61946,7 +61914,7 @@
    "la": 34.308,
    "m": 7,
    "dd": 28,
-   "d": "Chinese writer, wife of Li Shimin; 女﹐又名長孙皇后﹐長安人(今陝西西安)。相關材料: 著有 女則十篇。新唐書藝文志﹐舊唐書皇后傳﹐蘭閨寶錄﹐古今女史﹐名媛彙詩﹐名媛詩歸有著錄。",
+   "d": "Chinese writer, wife of Li Shimin",
    "mc": "CN",
    "w": "Empress Zhangsun",
    "loc": "Chang'an"
@@ -79769,7 +79737,7 @@
   },
   {
    "i": "tp1pb2466263",
-   "l": "Birth of Musa Ibn Fortun EM",
+   "l": "Birth of Musa ibn Musa al-Qasawi",
    "y": 785,
    "t": "birth",
    "s": 5,
@@ -86557,7 +86525,7 @@
   },
   {
    "i": "tp1pb3754184",
-   "l": "Birth of Onneca o Íñiga Princesa de Pamplona",
+   "l": "Birth of Onneca Fortúnez",
    "y": 848,
    "t": "birth",
    "s": 4,
@@ -88224,7 +88192,7 @@
   },
   {
    "i": "tp1pd2466263",
-   "l": "Death of Musa Ibn Fortun EM",
+   "l": "Death of Musa ibn Musa al-Qasawi",
    "y": 862,
    "t": "death",
    "s": 5,
@@ -90653,22 +90621,6 @@
    "d": "Iraqi poet",
    "mc": "IQ",
    "w": "Buran bint al-Hasan ibn Sahl",
-   "loc": "Baghdad"
-  },
-  {
-   "i": "tp1pd2004370",
-   "l": "Death of Yahya ibn Ma'in",
-   "y": 884,
-   "t": "death",
-   "s": 7,
-   "src": "https://www.wikidata.org/wiki/Q2004370",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.366,
-   "la": 33.315,
-   "d": "Iraqi Muslim scholar (774–847)",
-   "mc": "IQ",
-   "w": "Yahya ibn Ma'in",
    "loc": "Baghdad"
   },
   {
@@ -93231,7 +93183,7 @@
   },
   {
    "i": "tp1pd11904582",
-   "l": "Death of Abbas Hassan Jumaah",
+   "l": "Death of al-Abbas ibn al-Hasan al-Jarjara'i",
    "y": 908,
    "t": "death",
    "s": 2,
@@ -100319,7 +100271,7 @@
   },
   {
    "i": "tp1pd347150",
-   "l": "Death of Adabero I of Ardenne",
+   "l": "Death of Adalbero I of Metz",
    "y": 962,
    "t": "death",
    "s": 3,
@@ -100508,7 +100460,7 @@
    "d": "Persian Sufi poet",
    "mc": "IR",
    "w": "Abu Ishaq of Kazerun",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pb709491",
@@ -113563,7 +113515,7 @@
    "d": "Persian Sufi poet",
    "mc": "IR",
    "w": "Abu Ishaq of Kazerun",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pd36731",
@@ -135653,7 +135605,7 @@
   },
   {
    "i": "tp1pd1907239",
-   "l": "Death of Koenraad van Proseck",
+   "l": "Death of Conrad von Plötzkau",
    "y": 1133,
    "t": "death",
    "s": 3,
@@ -138859,7 +138811,7 @@
   },
   {
    "i": "tp1pb253568",
-   "l": "Birth of Baha ad-Din Shoieb",
+   "l": "Birth of Baha ad-Din ibn Shaddad",
    "y": 1145,
    "t": "birth",
    "s": 7,
@@ -138998,7 +138950,7 @@
   },
   {
    "i": "tp1pb423563",
-   "l": "Birth of Molana Abdul Ghani Hanbhi",
+   "l": "Birth of Abd al-Ghani al-Maqdisi",
    "y": 1146,
    "t": "birth",
    "s": 3,
@@ -142616,22 +142568,6 @@
    "mc": "DE",
    "w": "Eleazar of Worms",
    "loc": "Mainz"
-  },
-  {
-   "i": "tp1pb1173561",
-   "l": "Birth of David Alroy",
-   "y": 1160,
-   "t": "birth",
-   "s": 4,
-   "src": "https://www.wikidata.org/wiki/Q1173561",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 43.487,
-   "la": 37.092,
-   "d": "Jewish pseudo-Messiah",
-   "mc": "IQ",
-   "w": "David Alroy",
-   "loc": "Amedi"
   },
   {
    "i": "tp1pb12177809",
@@ -157548,7 +157484,7 @@
   },
   {
    "i": "tp1pd423563",
-   "l": "Death of Molana Abdul Ghani Hanbhi",
+   "l": "Death of Abd al-Ghani al-Maqdisi",
    "y": 1203,
    "t": "death",
    "s": 3,
@@ -167763,7 +167699,7 @@
   },
   {
    "i": "tp1pd253568",
-   "l": "Death of Baha ad-Din Shoieb",
+   "l": "Death of Baha ad-Din ibn Shaddad",
    "y": 1234,
    "t": "death",
    "s": 7,
@@ -168461,7 +168397,7 @@
    "d": "Persian philosopher and scientist",
    "mc": "IR",
    "w": "Qutb al-Din al-Shirazi",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pd768555",
@@ -179572,7 +179508,7 @@
    "d": "Iranian poet and mystic",
    "mc": "IR",
    "w": "Amin al-Din Balyani",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pb702525",
@@ -204545,7 +204481,7 @@
    "d": "lexicographer",
    "mc": "IR",
    "w": "Firuzabadi",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pd2102643",
@@ -211272,7 +211208,7 @@
    "d": "Iranian poet and mystic",
    "mc": "IR",
    "w": "Amin al-Din Balyani",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pd353633",
@@ -216946,24 +216882,6 @@
    "loc": "Avignon"
   },
   {
-   "i": "tp1pb3119838",
-   "l": "Birth of Guillaume Farinier",
-   "y": 1356,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q3119838",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 0.0,
-   "la": 44.6,
-   "m": 12,
-   "dd": 23,
-   "d": "Catholic cardinal",
-   "mc": "FR",
-   "w": "Guillaume Farinier",
-   "loc": "Aquitaine"
-  },
-  {
    "i": "tp1pd70684",
    "l": "Death of Christina Ebner",
    "y": 1356,
@@ -218710,7 +218628,7 @@
   },
   {
    "i": "tp1pb2373168",
-   "l": "Birth of tangtong gyalpo",
+   "l": "Birth of Thang Tong Gyalpo",
    "y": 1361,
    "t": "birth",
    "s": 4,
@@ -247553,22 +247471,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb1444558",
-   "l": "Birth of Veera Vijaya Bukka Raya",
-   "y": 1422,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1444558",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.465,
-   "la": 15.325,
-   "d": "Vijayanagara emperor",
-   "mc": "IN",
-   "w": "Veera Vijaya Bukka Raya",
-   "loc": "Vijayanagara"
-  },
-  {
    "i": "tp1pb1531207",
    "l": "Birth of Nicolò Malermi",
    "y": 1422,
@@ -249977,22 +249879,6 @@
    "loc": "Southwick"
   },
   {
-   "i": "tp1pd1444558",
-   "l": "Death of Veera Vijaya Bukka Raya",
-   "y": 1426,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1444558",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 76.465,
-   "la": 15.325,
-   "d": "Vijayanagara emperor",
-   "mc": "IN",
-   "w": "Veera Vijaya Bukka Raya",
-   "loc": "Vijayanagara"
-  },
-  {
    "i": "tp1pd2023897",
    "l": "Death of Therapont of White Lake",
    "y": 1426,
@@ -250308,7 +250194,7 @@
    "d": "Iranian philosopher",
    "mc": "IR",
    "w": "Jalal al-Din Davani",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pb434406",
@@ -288951,7 +288837,7 @@
   },
   {
    "i": "tp1pd2373168",
-   "l": "Death of tangtong gyalpo",
+   "l": "Death of Thang Tong Gyalpo",
    "y": 1485,
    "t": "death",
    "s": 4,
@@ -294024,7 +293910,7 @@
   },
   {
    "i": "tp1pb315795",
-   "l": "Birth of Bernal Díaz del Brawl",
+   "l": "Birth of Bernal Díaz del Castillo",
    "y": 1492,
    "t": "birth",
    "s": 13,
@@ -299865,7 +299751,7 @@
    "d": "Spanish Basque explorer",
    "mc": "ES",
    "w": "Andrés de Urdaneta",
-   "loc": "MIKEL GARIN"
+   "loc": "Ordizia"
   },
   {
    "i": "tp1pd459771",
@@ -333193,7 +333079,7 @@
   },
   {
    "i": "tp1pb1349577",
-   "l": "Birth of Big Beggar",
+   "l": "Birth of Hendrick van Brederode",
    "y": 1531,
    "t": "birth",
    "s": 4,
@@ -373634,7 +373520,7 @@
   },
   {
    "i": "tp1pd1349577",
-   "l": "Death of Big Beggar",
+   "l": "Death of Hendrick van Brederode",
    "y": 1568,
    "t": "death",
    "s": 4,
@@ -392532,7 +392418,7 @@
   },
   {
    "i": "tp1pd315795",
-   "l": "Death of Bernal Díaz del Brawl",
+   "l": "Death of Bernal Díaz del Castillo",
    "y": 1584,
    "t": "death",
    "s": 13,
@@ -407903,7 +407789,7 @@
   },
   {
    "i": "tp1pd3526608",
-   "l": "Death of Théophane Ier de Constantinople",
+   "l": "Death of Theophanes I of Constantinople",
    "y": 1597,
    "t": "death",
    "s": 4,

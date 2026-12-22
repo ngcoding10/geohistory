@@ -3179,69 +3179,6 @@
    "loc": "Rome"
   },
   {
-   "i": "tp1pb113727534",
-   "l": "Birth of Daniela Zaiushkina",
-   "y": 3,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q113727534",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 30.524,
-   "la": 50.45,
-   "d": "Ukrainian singer",
-   "mc": "UA",
-   "w": "Danielle Zayushkina",
-   "loc": "Kyiv"
-  },
-  {
-   "i": "tp1pb12443344",
-   "l": "Birth of Shri Bhattanarayana",
-   "y": 8,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q12443344",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.92,
-   "la": 27.07,
-   "d": "Renowned dramatist who dramatized specific episodes from the Mahabharata epic",
-   "mc": "IN",
-   "w": "Bhaṭṭanārāyaṇa",
-   "loc": "Kannauj district"
-  },
-  {
-   "i": "tp1pb5361877",
-   "l": "Birth of Satoru Yuiga",
-   "y": 8,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5361877",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 139.643,
-   "la": 35.448,
-   "d": "Japanese mangaka and illustrator",
-   "mc": "JP",
-   "loc": "Kanagawa Prefecture"
-  },
-  {
-   "i": "tp1pd12443344",
-   "l": "Death of Shri Bhattanarayana",
-   "y": 9,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q12443344",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.92,
-   "la": 27.07,
-   "d": "Renowned dramatist who dramatized specific episodes from the Mahabharata epic",
-   "mc": "IN",
-   "w": "Bhaṭṭanārāyaṇa",
-   "loc": "Kannauj district"
-  },
-  {
    "i": "tp1pd1272053",
    "l": "Death of Crimthann Nia Náir",
    "y": 9,
@@ -3369,39 +3306,6 @@
    "d": "fiancée of Lucius Caesar",
    "mc": "IT",
    "loc": "Rome"
-  },
-  {
-   "i": "tp1pb24685671",
-   "l": "Birth of Guillermina Mekuy",
-   "y": 25,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q24685671",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.567,
-   "la": 1.45,
-   "m": 6,
-   "d": "Equatorial Guinean politician and writer",
-   "mc": "GQ",
-   "w": "Guillermina Mekuy",
-   "loc": "Evinayong"
-  },
-  {
-   "i": "tp1pb11462870",
-   "l": "Birth of Yuki Kodama",
-   "y": 26,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q11462870",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 129.715,
-   "la": 33.18,
-   "d": "Japanese mangaka",
-   "mc": "JP",
-   "w": "Yuki Kodama",
-   "loc": "Sasebo"
   },
   {
    "i": "tp1pd618583",
@@ -8073,7 +7977,7 @@
   },
   {
    "i": "tp1pd22079225",
-   "l": "Death of Trần Mẫn",
+   "l": "Death of Chen Min",
    "y": 307,
    "t": "death",
    "s": 1,
@@ -12205,7 +12109,7 @@
   },
   {
    "i": "tp1pb5098918",
-   "l": "Birth of Hầu Mạc Trần Sùng",
+   "l": "Birth of Houmochen Chong",
    "y": 514,
    "t": "birth",
    "s": 1,
@@ -13848,7 +13752,7 @@
   },
   {
    "i": "tp1pd4976521",
-   "l": "Death of Triệu Quý",
+   "l": "Death of Zhao Gui",
    "y": 557,
    "t": "death",
    "s": 1,
@@ -13979,7 +13883,7 @@
   },
   {
    "i": "tp1pd5098918",
-   "l": "Death of Hầu Mạc Trần Sùng",
+   "l": "Death of Houmochen Chong",
    "y": 563,
    "t": "death",
    "s": 1,
@@ -25743,22 +25647,6 @@
    "loc": "Baghdad"
   },
   {
-   "i": "tp1pb5671557",
-   "l": "Birth of Saeed Akef",
-   "y": 851,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q5671557",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 51.39,
-   "la": 35.689,
-   "d": "Iranian publisher",
-   "mc": "IR",
-   "w": "Saeed Akef",
-   "loc": "Tehran"
-  },
-  {
    "i": "tp1pd12243468",
    "l": "Death of Mus'ab al-Zubayri",
    "y": 851,
@@ -31323,7 +31211,7 @@
    "d": "Buyid Vizier from 1025/6 to 1041/2",
    "mc": "IR",
    "w": "Bahram ibn Mafinna",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp1pb3431374",

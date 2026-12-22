@@ -1,5 +1,5 @@
 {
- "_about": "Hand corrections to single Wikidata events: a date, label or description that is plainly a slip, or a well-known second date left out. Applied by tools/build_events.py, and to the built data by tools/event_patch.py. A field set to null is removed. Each has a source and a note that the app shows with the event; verified: true when the correct date or name was read in the source's text (for most, the Wikipedia text in data/writeups).",
+ "_about": "Hand corrections to single events, from Wikidata or the infobox of an article: a date, label or description that is plainly a slip, or a well-known second date left out. Applied by tools/build_events.py, and to the built data by tools/event_patch.py. A field set to null is removed. Each has a source and a note that the app shows with the event; verified: true when the correct date or name was read in the source's text (for most, the Wikipedia text in data/writeups).",
  "overrides": [
   {
    "q": "Q771451",
@@ -31514,6 +31514,2430 @@
    "note": "Named after Wikidata’s English label for this item, “Mamluk Sultanate”, which is also the title of English Wikipedia’s article on the Mamluk Sultanate of Egypt (1250–1517). Wikidata describes this item as the first dynasty in the Delhi Sultanate, and its Wikipedia article is “Mamluk dynasty (Delhi)”: named after that article.",
    "source": "https://www.wikidata.org/wiki/Q847420",
    "source2": "https://www.wikidata.org/wiki/Q282428",
+   "verified": true
+  },
+  {
+   "q": "tpp1510-b5e8a58846",
+   "set": {
+    "y": 1567
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1510, for the year of death; Wikidata gives 1567.",
+   "source": "https://www.wikidata.org/wiki/Q572386",
+   "source2": "https://en.wikipedia.org/wiki/Johann_von_der_Leyen",
+   "verified": true
+  },
+  {
+   "q": "tpp1511-243172812f",
+   "set": {
+    "y": 1535,
+    "m": 7,
+    "dd": 7
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1511, for the year of death; Wikidata gives 7 July 1535.",
+   "source": "https://www.wikidata.org/wiki/Q4951833",
+   "source2": "https://en.wikipedia.org/wiki/Divara_van_Haarlem",
+   "verified": true
+  },
+  {
+   "q": "tpp1517-0df790cea9",
+   "set": {
+    "y": 1572,
+    "m": 7,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1517, for the year of death; the article’s first line gives 4 July 1572.",
+   "source": "https://en.wikipedia.org/wiki/Hasan_Pasha_(son_of_Barbarossa)",
+   "source2": "https://www.wikidata.org/wiki/Q3128171",
+   "verified": true
+  },
+  {
+   "q": "tpp1538-bdf33a24ce",
+   "set": {
+    "y": 1570,
+    "m": 11,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1538, for the year of death; Wikidata gives 21 November 1570.",
+   "source": "https://www.wikidata.org/wiki/Q15698975",
+   "source2": "https://en.wikipedia.org/wiki/Ruxandra_Lăpușneanu",
+   "verified": true
+  },
+  {
+   "q": "tpp1540-c95a341799",
+   "set": {
+    "y": 1605,
+    "m": 8,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1540, for the year of death; Wikidata gives 3 August 1605.",
+   "source": "https://www.wikidata.org/wiki/Q7160055",
+   "source2": "https://en.wikipedia.org/wiki/Pedro_de_Zubiaur",
+   "verified": true
+  },
+  {
+   "q": "tpp1545-aee9239c69",
+   "set": {
+    "y": 1602,
+    "m": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1545, for the year of death; Wikidata gives August 1602.",
+   "source": "https://www.wikidata.org/wiki/Q3187820",
+   "source2": "https://en.wikipedia.org/wiki/Juan_del_Águila",
+   "verified": true
+  },
+  {
+   "q": "tpp1559-a17bbc9d66",
+   "set": {
+    "y": 1638,
+    "m": 5,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1559, for the year of death; Wikidata gives 17 May 1638.",
+   "source": "https://www.wikidata.org/wiki/Q966655",
+   "source2": "https://en.wikipedia.org/wiki/Domenico_Passignano",
+   "verified": true
+  },
+  {
+   "q": "tpp1567-f1d7fa68d0",
+   "set": {
+    "y": 1649,
+    "m": 3,
+    "dd": 9
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1567, for the year of death; Wikidata gives 9 March 1649.",
+   "source": "https://www.wikidata.org/wiki/Q3340840",
+   "source2": "https://en.wikipedia.org/wiki/Nicolas_Vauquelin_des_Yveteaux",
+   "verified": true
+  },
+  {
+   "q": "tpp1570-796ca68165",
+   "set": {
+    "y": 1623,
+    "m": 1,
+    "dd": 18
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1570, for the year of death; Wikidata gives 18 January 1623.",
+   "source": "https://www.wikidata.org/wiki/Q6367507",
+   "source2": "https://en.wikipedia.org/wiki/Kara_Davud_Pasha",
+   "verified": true
+  },
+  {
+   "q": "tpp1577-00e626c016",
+   "set": {
+    "y": 1616,
+    "m": 1,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1577, for the year of death; Wikidata gives 14 January 1616.",
+   "source": "https://www.wikidata.org/wiki/Q2418193",
+   "source2": "https://en.wikipedia.org/wiki/Theodor_Riphaen",
+   "verified": true
+  },
+  {
+   "q": "tpp1595-7cf284761c",
+   "set": {
+    "y": 1677,
+    "m": 10,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1595, for the year of death; Wikidata gives 11 October 1677.",
+   "source": "https://www.wikidata.org/wiki/Q336981",
+   "source2": "https://en.wikipedia.org/wiki/Cornelius_Vermuyden",
+   "verified": true
+  },
+  {
+   "q": "tpp1610-a1955d6b0a",
+   "set": {
+    "y": 1641,
+    "m": 2,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1610, for the year of death; Wikidata gives 15 February 1641.",
+   "source": "https://www.wikidata.org/wiki/Q4264509",
+   "source2": "https://en.wikipedia.org/wiki/Iskandar_Thani",
+   "verified": true
+  },
+  {
+   "q": "tpp1610-a7bf15565a",
+   "set": {
+    "y": 1677,
+    "m": 2,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1610, for the year of death; Wikidata gives 3 February 1677.",
+   "source": "https://www.wikidata.org/wiki/Q3027538",
+   "source2": "https://en.wikipedia.org/wiki/Sancho_Manuel_de_Vilhena",
+   "verified": true
+  },
+  {
+   "q": "tpp1612-fe8bb82273",
+   "set": {
+    "y": 1675
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1612, for the year of death; Wikidata gives 1675.",
+   "source": "https://www.wikidata.org/wiki/Q7676752",
+   "source2": "https://en.wikipedia.org/wiki/Taj_ul-Alam",
+   "verified": true
+  },
+  {
+   "q": "tpp1620-7cb04a7fac",
+   "set": {
+    "y": 1693,
+    "m": 9
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1620, for the year of death; the article’s first line gives September 1693.",
+   "source": "https://en.wikipedia.org/wiki/Lazar_Baranovych",
+   "source2": "https://www.wikidata.org/wiki/Q2073032",
+   "verified": true
+  },
+  {
+   "q": "tpp1644-0421f9ba66",
+   "set": {
+    "y": 1620
+   },
+   "note": "Our reading of the article’s infobox had 1644 as the year of death; the article’s first line gives 1620.",
+   "source": "https://en.wikipedia.org/wiki/David_de_Meyne",
+   "source2": "https://www.wikidata.org/wiki/Q112133331",
+   "verified": true
+  },
+  {
+   "q": "tpp1650-0981f013a3",
+   "set": {
+    "y": 1715,
+    "m": 3,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1650, for the year of death; Wikidata gives 21 March 1715.",
+   "source": "https://www.wikidata.org/wiki/Q106384",
+   "source2": "https://en.wikipedia.org/wiki/Jean_Baptist,_Comte_d'Arco",
+   "verified": true
+  },
+  {
+   "q": "tpp1659-e6160667cd",
+   "set": {
+    "y": 1727,
+    "m": 7,
+    "dd": 5
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1659, for the year of death; Wikidata gives 5 July 1727.",
+   "source": "https://www.wikidata.org/wiki/Q5339586",
+   "source2": "https://en.wikipedia.org/wiki/Edmund_Jenings_(governor)",
+   "verified": true
+  },
+  {
+   "q": "tpp1663-3d5c18f1c3",
+   "set": {
+    "y": 1726,
+    "m": 7,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1663, for the year of death; Wikidata gives 19 July 1726.",
+   "source": "https://www.wikidata.org/wiki/Q3509864",
+   "source2": "https://en.wikipedia.org/wiki/Giovanni_Stanetti",
+   "verified": true
+  },
+  {
+   "q": "tpp1679-98b532f28f",
+   "set": {
+    "y": 1698,
+    "m": 9,
+    "dd": 25
+   },
+   "note": "Our reading of the article’s infobox had 1679 as the year of death; the article’s first line gives 25 September 1698.",
+   "source": "https://en.wikipedia.org/wiki/Alfonso_de_Santa_Cruz",
+   "source2": "https://www.wikidata.org/wiki/Q23616720",
+   "verified": true
+  },
+  {
+   "q": "tpp1682-73124cf8fb",
+   "set": {
+    "y": 1716,
+    "m": 8,
+    "dd": 5
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1682, for the year of death; the article’s first line gives 5 August 1716.",
+   "source": "https://en.wikipedia.org/wiki/Silahdar_Damat_Ali_Pasha",
+   "source2": "https://www.wikidata.org/wiki/Q1189261",
+   "verified": true
+  },
+  {
+   "q": "tpp1684-ba2d6c5469",
+   "set": {
+    "y": 1678
+   },
+   "note": "Our reading of the article’s infobox had 1684 as the year of death; the article’s first line gives 1678.",
+   "source": "https://en.wikipedia.org/wiki/Pari_Bibi",
+   "source2": "https://www.wikidata.org/wiki/Q91829492",
+   "verified": true
+  },
+  {
+   "q": "tpp1692-0d3d52b683",
+   "set": {
+    "y": 1762,
+    "m": 9,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1692, for the year of death; Wikidata gives 14 September 1762.",
+   "source": "https://www.wikidata.org/wiki/Q6119544",
+   "source2": "https://en.wikipedia.org/wiki/Jacob_de_Castro_Sarmento",
+   "verified": true
+  },
+  {
+   "q": "tpp1694-7a197af793",
+   "set": {
+    "y": 1771,
+    "m": 5,
+    "dd": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1694, for the year of death; Wikidata gives 12 May 1771.",
+   "source": "https://www.wikidata.org/wiki/Q16285614",
+   "source2": "https://en.wikipedia.org/wiki/Brigitta_Sahlgren",
+   "verified": true
+  },
+  {
+   "q": "tpp1695-75d5802c1b",
+   "set": {
+    "y": 1763,
+    "m": 9,
+    "dd": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1695, for the year of death; Wikidata gives 8 September 1763.",
+   "source": "https://www.wikidata.org/wiki/Q9697203",
+   "source2": "https://en.wikipedia.org/wiki/Carlos_Mardel",
+   "verified": true
+  },
+  {
+   "q": "tpp1697-ac39fa6461",
+   "set": {
+    "y": 1775,
+    "m": 2,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1697, for the year of death; Wikidata gives 4 February 1775.",
+   "source": "https://www.wikidata.org/wiki/Q6256115",
+   "source2": "https://en.wikipedia.org/wiki/John_Ryder_(bishop)",
+   "verified": true
+  },
+  {
+   "q": "tpp1697-d05078df29",
+   "set": {
+    "y": 1781,
+    "m": 3,
+    "dd": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1697, for the year of death; Wikidata gives 1 March 1781.",
+   "source": "https://www.wikidata.org/wiki/Q923168",
+   "source2": "https://en.wikipedia.org/wiki/Jean-Baptiste_de_La_Curne_de_Sainte-Palaye",
+   "verified": true
+  },
+  {
+   "q": "tpp1702-4ebbd4abef",
+   "set": {
+    "y": 1765,
+    "m": 2,
+    "dd": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1702, for the year of death; Wikidata gives 8 February 1765.",
+   "source": "https://www.wikidata.org/wiki/Q3026884",
+   "source2": "https://en.wikipedia.org/wiki/Didier-François_d'Arclais_de_Montamy",
+   "verified": true
+  },
+  {
+   "q": "tpp1707-ae0a1e2c7a",
+   "set": {
+    "y": 1740,
+    "m": 12,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1707, for the year of death; the article’s first line gives 17 December 1740.",
+   "source": "https://en.wikipedia.org/wiki/Chimaji_Appa",
+   "source2": "https://www.wikidata.org/wiki/Q5099387",
+   "verified": true
+  },
+  {
+   "q": "tpp1708-7d7f188d44",
+   "set": {
+    "y": 1786,
+    "m": 1,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1708, for the year of death; Wikidata gives 27 January 1786.",
+   "source": "https://www.wikidata.org/wiki/Q5626164",
+   "source2": "https://en.wikipedia.org/wiki/Joachim_von_Düben_the_Younger",
+   "verified": true
+  },
+  {
+   "q": "tpp1709-83bddc960b",
+   "set": {
+    "y": 1766,
+    "m": 3,
+    "dd": 10
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1709, for the year of death; Wikidata gives 10 March 1766.",
+   "source": "https://www.wikidata.org/wiki/Q878886",
+   "source2": "https://en.wikipedia.org/wiki/Vasilije_Petrović",
+   "verified": true
+  },
+  {
+   "q": "tpp1717-00f215be9d",
+   "set": {
+    "y": 1790,
+    "m": 6,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1717, for the year of death; Wikidata gives 19 June 1790.",
+   "source": "https://www.wikidata.org/wiki/Q30527477",
+   "source2": "https://en.wikipedia.org/wiki/Saul_Lowenstam",
+   "verified": true
+  },
+  {
+   "q": "tpp1720-33b5cbd80c",
+   "set": {
+    "y": 1814,
+    "m": 1,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1720, for the year of death; Wikidata gives 17 January 1814.",
+   "source": "https://www.wikidata.org/wiki/Q15409996",
+   "source2": "https://en.wikipedia.org/wiki/Arsenije_Sečujac",
+   "verified": true
+  },
+  {
+   "q": "tpp1727-9df51a8045",
+   "set": {
+    "y": 1794,
+    "m": 3,
+    "dd": 13
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1727, for the year of death; Wikidata gives 13 March 1794.",
+   "source": "https://www.wikidata.org/wiki/Q2438029",
+   "source2": "https://en.wikipedia.org/wiki/Antonio_Ricardos",
+   "verified": true
+  },
+  {
+   "q": "tpp1727-d7972ba72b",
+   "set": {
+    "y": 1778,
+    "m": 8,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1727, for the year of death; Wikidata gives 19 August 1778.",
+   "source": "https://www.wikidata.org/wiki/Q4764187",
+   "source2": "https://en.wikipedia.org/wiki/Angus_McDonald_(Virginia_militiaman)",
+   "verified": true
+  },
+  {
+   "q": "tpp1729-a45cbc25ed",
+   "set": {
+    "y": 1802,
+    "m": 1,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1729, for the year of death; Wikidata gives 21 January 1802.",
+   "source": "https://www.wikidata.org/wiki/Q5992802",
+   "source2": "https://en.wikipedia.org/wiki/John_Moore_(Scottish_physician)",
+   "verified": true
+  },
+  {
+   "q": "tpp1732-96ed6ce3b4",
+   "set": {
+    "y": 1798,
+    "m": 9,
+    "dd": 26
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1732, for the year of death; Wikidata gives 26 September 1798.",
+   "source": "https://www.wikidata.org/wiki/Q6285819",
+   "source2": "https://en.wikipedia.org/wiki/Joseph_Nikolaus_de_Vins",
+   "verified": true
+  },
+  {
+   "q": "tpp1732-b77dfbe6c6",
+   "set": {
+    "y": 1806,
+    "m": 7,
+    "dd": 18
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1732, for the year of death; Wikidata gives 18 July 1806.",
+   "source": "https://www.wikidata.org/wiki/Q2500172",
+   "source2": "https://en.wikipedia.org/wiki/Ibrahim_Khalil_Khan",
+   "verified": true
+  },
+  {
+   "q": "tpp1735-fa0dbff727",
+   "set": {
+    "y": 1819,
+    "m": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1735, for the year of death; Wikidata gives November 1819.",
+   "source": "https://www.wikidata.org/wiki/Q104822644",
+   "source2": "https://en.wikipedia.org/wiki/Manuel_Pérez_(Lieutenant_Governor_of_Upper_Louisiana)",
+   "verified": true
+  },
+  {
+   "q": "tpp1736-0a6aa28dcb",
+   "set": {
+    "y": 1804,
+    "m": 7,
+    "dd": 5
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1736, for the year of death; Wikidata gives 5 July 1804.",
+   "source": "https://www.wikidata.org/wiki/Q3107319",
+   "source2": "https://en.wikipedia.org/wiki/Giovanni_Marchese_di_Provera",
+   "verified": true
+  },
+  {
+   "q": "tpp1737-b099b9bb2a",
+   "set": {
+    "y": 1817,
+    "m": 5,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1737, for the year of death; Wikidata gives 3 May 1817.",
+   "source": "https://www.wikidata.org/wiki/Q6787151",
+   "source2": "https://en.wikipedia.org/wiki/Mathias_Rukavina_von_Boynograd",
+   "verified": true
+  },
+  {
+   "q": "tpp1738-49f07894c6",
+   "set": {
+    "y": 1809,
+    "m": 5,
+    "dd": 10
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1738, for the year of death; Wikidata gives 10 May 1809.",
+   "source": "https://www.wikidata.org/wiki/Q85216",
+   "source2": "https://en.wikipedia.org/wiki/Peter_Karl_Ott_von_Bátorkéz",
+   "verified": true
+  },
+  {
+   "q": "tpp1740-e1159b6681",
+   "set": {
+    "y": 1812,
+    "m": 12,
+    "dd": 2
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1740, for the year of death; Wikidata gives 2 December 1812.",
+   "source": "https://www.wikidata.org/wiki/Q17423847",
+   "source2": "https://en.wikipedia.org/wiki/Bernardo_Bonavía_y_Zapata",
+   "verified": true
+  },
+  {
+   "q": "tpp1744-2857e4a6fc",
+   "set": {
+    "y": 1807,
+    "m": 2,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1744, for the year of death; Wikidata gives 11 February 1807.",
+   "source": "https://www.wikidata.org/wiki/Q10358962",
+   "source2": "https://en.wikipedia.org/wiki/Reinaldo_Oudinot",
+   "verified": true
+  },
+  {
+   "q": "tpp1745-120eba5ebd",
+   "set": {
+    "y": 1809,
+    "m": 9,
+    "dd": 30
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1745, for the year of death; Wikidata gives 30 September 1809.",
+   "source": "https://www.wikidata.org/wiki/Q4775749",
+   "source2": "https://en.wikipedia.org/wiki/Anton_Ferdinand_Mittrowsky",
+   "verified": true
+  },
+  {
+   "q": "tpp1746-1090f3675a",
+   "set": {
+    "y": 1814,
+    "m": 10
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1746, for the year of death; the article’s first line gives October 1814.",
+   "source": "https://en.wikipedia.org/wiki/Pedro_Vial",
+   "source2": "https://www.wikidata.org/wiki/Q7159993",
+   "verified": true
+  },
+  {
+   "q": "tpp1746-66f303a518",
+   "set": {
+    "y": 1817,
+    "m": 2,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1746, for the year of death; Wikidata gives 21 February 1817.",
+   "source": "https://www.wikidata.org/wiki/Q16230395",
+   "source2": "https://en.wikipedia.org/wiki/Karl_Friedrich_von_Lindenau",
+   "verified": true
+  },
+  {
+   "q": "tpp1748-85da18c76b",
+   "set": {
+    "y": 1803,
+    "m": 12,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1748, for the year of death; Wikidata gives 19 December 1803.",
+   "source": "https://www.wikidata.org/wiki/Q67021237",
+   "source2": "https://en.wikipedia.org/wiki/Adilşah_Kadın",
+   "verified": true
+  },
+  {
+   "q": "tpp1755-7b429bd52c",
+   "set": {
+    "y": 1809,
+    "m": 8,
+    "dd": 9
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1755, for the year of death; Wikidata gives 9 August 1809.",
+   "source": "https://www.wikidata.org/wiki/Q330962",
+   "source2": "https://en.wikipedia.org/wiki/Josef_Philipp_Vukassovich",
+   "verified": true
+  },
+  {
+   "q": "tpp1756-08e9663036",
+   "set": {
+    "y": 1818
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1756, for the year of death; Wikidata gives 1818.",
+   "source": "https://www.wikidata.org/wiki/Q132154180",
+   "source2": "https://en.wikipedia.org/wiki/Miguel_de_Lili",
+   "verified": true
+  },
+  {
+   "q": "tpp1756-639a61e721",
+   "set": {
+    "y": 1794
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1756, for the year of death; Wikidata gives 1794.",
+   "source": "https://www.wikidata.org/wiki/Q3292686",
+   "source2": "https://en.wikipedia.org/wiki/Marie_Marguerite_Françoise_Hébert",
+   "verified": true
+  },
+  {
+   "q": "tpp1759-feb056e631",
+   "set": {
+    "y": 1829,
+    "m": 7,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1759, for the year of death; Wikidata gives 15 July 1829.",
+   "source": "https://www.wikidata.org/wiki/Q7154620",
+   "source2": "https://en.wikipedia.org/wiki/Paul_von_Radivojevich",
+   "verified": true
+  },
+  {
+   "q": "tpp1761-84d43a8ce2",
+   "set": {
+    "y": 1805,
+    "m": 6,
+    "dd": 6
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1761, for the year of death; Wikidata gives 6 June 1805.",
+   "source": "https://www.wikidata.org/wiki/Q3762653",
+   "source2": "https://en.wikipedia.org/wiki/Giacomo_Albertolli",
+   "verified": true
+  },
+  {
+   "q": "tpp1762-2205555f50",
+   "set": {
+    "y": 1834,
+    "m": 11,
+    "dd": 28
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1762, for the year of death; Wikidata gives 28 November 1834.",
+   "source": "https://www.wikidata.org/wiki/Q4734264",
+   "source2": "https://en.wikipedia.org/wiki/Alois_von_Gavasini",
+   "verified": true
+  },
+  {
+   "q": "tpp1762-ed0e8c0721",
+   "set": {
+    "y": 1832,
+    "m": 8,
+    "dd": 26
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1762, for the year of death; Wikidata gives 26 August 1832.",
+   "source": "https://www.wikidata.org/wiki/Q3292302",
+   "source2": "https://en.wikipedia.org/wiki/Adam_Clarke",
+   "verified": true
+  },
+  {
+   "q": "tpp1763-d07d12c06d",
+   "set": {
+    "y": 1849,
+    "m": 11,
+    "dd": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1763, for the year of death; Wikidata gives 1 November 1849.",
+   "source": "https://www.wikidata.org/wiki/Q7527979",
+   "source2": "https://en.wikipedia.org/wiki/Ormsby_Vandeleur",
+   "verified": true
+  },
+  {
+   "q": "tpp1764-4d43505211",
+   "set": {
+    "y": 1849,
+    "m": 7,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1764, for the year of death; Wikidata gives 16 July 1849.",
+   "source": "https://www.wikidata.org/wiki/Q16147576",
+   "source2": "https://en.wikipedia.org/wiki/Sarah_Allen_(missionary)",
+   "verified": true
+  },
+  {
+   "q": "tpp1764-53d01b3dae",
+   "set": {
+    "y": 1813,
+    "m": 5,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1764, for the year of death; Wikidata gives 11 May 1813.",
+   "source": "https://www.wikidata.org/wiki/Q16825664",
+   "source2": "https://en.wikipedia.org/wiki/Hugh_Lyle_Carmichael",
+   "verified": true
+  },
+  {
+   "q": "tpp1766-55ac292d10",
+   "set": {
+    "y": 1805
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1766, for the year of death; Wikidata gives 1805.",
+   "source": "https://www.wikidata.org/wiki/Q4160033",
+   "source2": "https://en.wikipedia.org/wiki/Mammad_Hasan_agha_Javanshir",
+   "verified": true
+  },
+  {
+   "q": "tpp1768-0d248499ff",
+   "set": {
+    "y": 1848,
+    "m": 8,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1768, for the year of death; Wikidata gives 4 August 1848.",
+   "source": "https://www.wikidata.org/wiki/Q628475",
+   "source2": "https://en.wikipedia.org/wiki/José_María_Narváez",
+   "verified": true
+  },
+  {
+   "q": "tpp1768-7791261fc7",
+   "set": {
+    "y": 1833,
+    "m": 12,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1768, for the year of death; Wikidata gives 14 December 1833.",
+   "source": "https://www.wikidata.org/wiki/Q5216573",
+   "source2": "https://en.wikipedia.org/wiki/Daniel_Bissell_(general)",
+   "verified": true
+  },
+  {
+   "q": "tpp1775-99f878423f",
+   "drop": true,
+   "note": "Left out: our reading of the article’s infobox took the year of birth, 1775, for the year of death (Khanlar agha Javanshir), and Wikidata gives two years of death, 1832 and 1844.",
+   "source": "https://www.wikidata.org/wiki/Q16375964",
+   "verified": true
+  },
+  {
+   "q": "tpp1776-8f423e453f",
+   "set": {
+    "y": 1824,
+    "m": 3,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1776, for the year of death; Wikidata gives 24 March 1824.",
+   "source": "https://www.wikidata.org/wiki/Q4892758",
+   "source2": "https://en.wikipedia.org/wiki/Bernabé_Aráoz",
+   "verified": true
+  },
+  {
+   "q": "tpp1776-df0fb532a9",
+   "set": {
+    "y": 1823,
+    "m": 1,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1776, for the year of death; Wikidata gives 17 January 1823.",
+   "source": "https://www.wikidata.org/wiki/Q6249866",
+   "source2": "https://en.wikipedia.org/wiki/John_Mure",
+   "verified": true
+  },
+  {
+   "q": "tpp1780-4c27a4638a",
+   "set": {
+    "y": 1827,
+    "m": 8,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1780, for the year of death; Wikidata gives 27 August 1827.",
+   "source": "https://www.wikidata.org/wiki/Q2898972",
+   "source2": "https://en.wikipedia.org/wiki/Bernardo_de_Vera_y_Pintado",
+   "verified": true
+  },
+  {
+   "q": "tpp1780-ef8ad95351",
+   "set": {
+    "y": 1832,
+    "m": 12,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1780, for the year of death; Wikidata gives 22 December 1832.",
+   "source": "https://www.wikidata.org/wiki/Q6969471",
+   "source2": "https://en.wikipedia.org/wiki/Nathaniel_Allen",
+   "verified": true
+  },
+  {
+   "q": "tpp1781-34221b0944",
+   "set": {
+    "y": 1831,
+    "m": 2,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1781, for the year of death; Wikidata gives 4 February 1831.",
+   "source": "https://www.wikidata.org/wiki/Q8017600",
+   "source2": "https://en.wikipedia.org/wiki/William_Ritchie_(editor)",
+   "verified": true
+  },
+  {
+   "q": "tpp1781-f88c4e48d4",
+   "set": {
+    "y": 1901,
+    "m": 2,
+    "dd": 20
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1781, for the year of death; Wikidata gives 20 February 1901.",
+   "source": "https://www.wikidata.org/wiki/Q27963940",
+   "source2": "https://en.wikipedia.org/wiki/Taiwo_Olowo",
+   "verified": true
+  },
+  {
+   "q": "tpp1784-af25afb8be",
+   "set": {
+    "y": 1841,
+    "m": 12,
+    "dd": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1784, for the year of death; the article’s first line gives 12 December 1841.",
+   "source": "https://en.wikipedia.org/wiki/Zorawar_Singh_(Dogra_general)",
+   "source2": "https://www.wikidata.org/wiki/Q5532311",
+   "verified": true
+  },
+  {
+   "q": "tpp1786-1cfd3204f0",
+   "set": {
+    "y": 1844
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1786, for the year of death; Wikidata gives 1844.",
+   "source": "https://www.wikidata.org/wiki/Q28147470",
+   "source2": "https://en.wikipedia.org/wiki/Muhammad_Gasim_agha_Javanshir",
+   "verified": true
+  },
+  {
+   "q": "tpp1792-9e204a81b2",
+   "set": {
+    "y": 1847,
+    "m": 1,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1792, for the year of death; Wikidata gives 11 January 1847.",
+   "source": "https://www.wikidata.org/wiki/Q13362649",
+   "source2": "https://en.wikipedia.org/wiki/Amán_Rawson",
+   "verified": true
+  },
+  {
+   "q": "tpp1792-beaf9e810f",
+   "set": {
+    "y": 1854,
+    "m": 4,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1792, for the year of death; Wikidata gives 21 April 1854.",
+   "source": "https://www.wikidata.org/wiki/Q6238795",
+   "source2": "https://en.wikipedia.org/wiki/John_Henry_Dunn",
+   "verified": true
+  },
+  {
+   "q": "tpp1794-5884c17c3c",
+   "set": {
+    "y": 1832,
+    "m": 4,
+    "dd": 6
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1794, for the year of death; Wikidata gives 6 April 1832.",
+   "source": "https://www.wikidata.org/wiki/Q7270526",
+   "source2": "https://en.wikipedia.org/wiki/Queen_Tripurasundari_of_Nepal",
+   "verified": true
+  },
+  {
+   "q": "tpp1794-ebc28a2b6b",
+   "set": {
+    "y": 1836,
+    "m": 1,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1794, for the year of death; Wikidata gives 24 January 1836.",
+   "source": "https://www.wikidata.org/wiki/Q6165604",
+   "source2": "https://en.wikipedia.org/wiki/Javier_López_(general)",
+   "verified": true
+  },
+  {
+   "q": "tpp1795-c699c266e7",
+   "set": {
+    "y": 1846,
+    "m": 3,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1795, for the year of death; Wikidata gives 15 March 1846.",
+   "source": "https://www.wikidata.org/wiki/Q15970286",
+   "source2": "https://en.wikipedia.org/wiki/Charles-Caïus_Renoux",
+   "verified": true
+  },
+  {
+   "q": "tpp1798-2dd718f481",
+   "set": {
+    "y": 1839
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1798, for the year of death; Wikidata gives 1839.",
+   "source": "https://www.wikidata.org/wiki/Q8004501",
+   "source2": "https://en.wikipedia.org/wiki/William_Apess",
+   "verified": true
+  },
+  {
+   "q": "tpp1798-fcc492c3f1",
+   "set": {
+    "y": 1857,
+    "m": 11,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1798, for the year of death; Wikidata gives 24 November 1857.",
+   "source": "https://www.wikidata.org/wiki/Q133284425",
+   "source2": "https://en.wikipedia.org/wiki/William_Grigor",
+   "verified": true
+  },
+  {
+   "q": "tpp1801-97e7992ac5",
+   "set": {
+    "y": 1862,
+    "m": 1,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1801, for the year of death; Wikidata gives 24 January 1862.",
+   "source": "https://www.wikidata.org/wiki/Q6224683",
+   "source2": "https://en.wikipedia.org/wiki/John_C._Wright_(New_York_politician)",
+   "verified": true
+  },
+  {
+   "q": "tpp1804-03c104b6ca",
+   "set": {
+    "y": 1865,
+    "m": 1,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1804, for the year of death; Wikidata gives 4 January 1865.",
+   "source": "https://www.wikidata.org/wiki/Q1532411",
+   "source2": "https://en.wikipedia.org/wiki/Peter_A._Sarpy",
+   "verified": true
+  },
+  {
+   "q": "tpp1805-3578fbd139",
+   "set": {
+    "y": 1890,
+    "m": 7,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1805, for the year of death; Wikidata gives 22 July 1890.",
+   "source": "https://www.wikidata.org/wiki/Q23758962",
+   "source2": "https://en.wikipedia.org/wiki/Caterina_Canzi",
+   "verified": true
+  },
+  {
+   "q": "tpp1806-123436f58f",
+   "set": {
+    "y": 1873,
+    "m": 1,
+    "dd": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1806, for the year of death; Wikidata gives 1 January 1873.",
+   "source": "https://www.wikidata.org/wiki/Q29354596",
+   "source2": "https://en.wikipedia.org/wiki/William_C._Goodridge",
+   "verified": true
+  },
+  {
+   "q": "tpp1808-18540c34af",
+   "set": {
+    "y": 1892,
+    "m": 1,
+    "dd": 26
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1808, for the year of death; the article’s first line gives 26 January 1892.",
+   "source": "https://en.wikipedia.org/wiki/Wesley_Newcomb",
+   "source2": "https://www.wikidata.org/wiki/Q4019055",
+   "verified": true
+  },
+  {
+   "q": "tpp1808-46189a2579",
+   "set": {
+    "y": 1871
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1808, for the year of death; the article’s first line gives 1871.",
+   "source": "https://en.wikipedia.org/wiki/Vasily_Raev",
+   "source2": "https://www.wikidata.org/wiki/Q4388116",
+   "verified": true
+  },
+  {
+   "q": "tpp1812-e741241dc6",
+   "set": {
+    "y": 1853,
+    "m": 4,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1812, for the year of death; Wikidata gives 19 April 1853.",
+   "source": "https://www.wikidata.org/wiki/Q98970751",
+   "source2": "https://en.wikipedia.org/wiki/Florent_Cunier",
+   "verified": true
+  },
+  {
+   "q": "tpp1813-2a0d4bece3",
+   "set": {
+    "y": 1898
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1813, for the year of death; Wikidata gives 1898.",
+   "source": "https://www.wikidata.org/wiki/Q7290322",
+   "source2": "https://en.wikipedia.org/wiki/Ramtanu_Lahiri",
+   "verified": true
+  },
+  {
+   "q": "tpp1813-8097a75460",
+   "set": {
+    "y": 1864,
+    "m": 4,
+    "dd": 13
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1813, for the year of death; Wikidata gives 13 April 1864.",
+   "source": "https://www.wikidata.org/wiki/Q18674060",
+   "source2": "https://en.wikipedia.org/wiki/Katherine_Jane_Ellice",
+   "verified": true
+  },
+  {
+   "q": "tpp1817-a7745086ff",
+   "set": {
+    "y": 1889,
+    "m": 10,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1817, for the year of death; Wikidata gives 17 October 1889.",
+   "source": "https://www.wikidata.org/wiki/Q132456798",
+   "source2": "https://en.wikipedia.org/wiki/David_Honeyman",
+   "verified": true
+  },
+  {
+   "q": "tpp1818-4e6184cf39",
+   "set": {
+    "y": 1860,
+    "m": 7,
+    "dd": 31
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1818, for the year of death; Wikidata gives 31 July 1860.",
+   "source": "https://www.wikidata.org/wiki/Q18917378",
+   "source2": "https://en.wikipedia.org/wiki/Charlotte_Vandenhoff",
+   "verified": true
+  },
+  {
+   "q": "tpp1821-433a8bbafc",
+   "set": {
+    "y": 1902,
+    "m": 4,
+    "dd": 7
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1821, for the year of death; Wikidata gives 7 April 1902.",
+   "source": "https://www.wikidata.org/wiki/Q7686330",
+   "source2": "https://en.wikipedia.org/wiki/Tarleton_Perry_Crawford",
+   "verified": true
+  },
+  {
+   "q": "tpp1821-7e01e3c5d7",
+   "set": {
+    "y": 1906,
+    "m": 1,
+    "dd": 26
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1821, for the year of death; Wikidata gives 26 January 1906.",
+   "source": "https://www.wikidata.org/wiki/Q5940328",
+   "source2": "https://en.wikipedia.org/wiki/José_Gómez_de_Arteche",
+   "verified": true
+  },
+  {
+   "q": "tpp1822-0f5005194e",
+   "set": {
+    "y": 1872,
+    "m": 2,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1822, for the year of death; Wikidata gives 3 February 1872.",
+   "source": "https://www.wikidata.org/wiki/Q7929826",
+   "source2": "https://en.wikipedia.org/wiki/Viktor_Schauman",
+   "verified": true
+  },
+  {
+   "q": "tpp1823-68f8ae939f",
+   "set": {
+    "y": 1831
+   },
+   "note": "Our reading of the article’s infobox had 1823 as the year of death; the article’s first line gives 1831.",
+   "source": "https://en.wikipedia.org/wiki/Hiyya_Pontremoli",
+   "source2": "https://www.wikidata.org/wiki/Q74422878",
+   "verified": true
+  },
+  {
+   "q": "tpp1824-bd19ed7947",
+   "set": {
+    "y": 1842,
+    "m": 12,
+    "dd": 20
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1824, for the year of death; Wikidata gives 20 December 1842.",
+   "source": "https://www.wikidata.org/wiki/Q60191603",
+   "source2": "https://en.wikipedia.org/wiki/Zeynifelek_Hanım",
+   "verified": true
+  },
+  {
+   "q": "tpp1829-e5b5b5eede",
+   "set": {
+    "y": 1857,
+    "m": 5,
+    "dd": 23
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1829, for the year of death; Wikidata gives 23 May 1857.",
+   "source": "https://www.wikidata.org/wiki/Q5812615",
+   "source2": "https://en.wikipedia.org/wiki/Dolores_Veintimilla",
+   "verified": true
+  },
+  {
+   "q": "tpp1830-2cd7b5641d",
+   "set": {
+    "y": 1899,
+    "m": 1,
+    "dd": 28
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1830, for the year of death; Wikidata gives 28 January 1899.",
+   "source": "https://www.wikidata.org/wiki/Q7519558",
+   "source2": "https://en.wikipedia.org/wiki/Simon_Pokagon",
+   "verified": true
+  },
+  {
+   "q": "tpp1830-7072d48f1a",
+   "set": {
+    "y": 1863
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1830, for the year of death; Wikidata gives 1863.",
+   "source": "https://www.wikidata.org/wiki/Q138749701",
+   "source2": "https://en.wikipedia.org/wiki/Albert_Sereno_Hall",
+   "verified": true
+  },
+  {
+   "q": "tpp1830-f662d5782f",
+   "set": {
+    "y": 1907,
+    "m": 11,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1830, for the year of death; Wikidata gives 11 November 1907.",
+   "source": "https://www.wikidata.org/wiki/Q19241050",
+   "source2": "https://en.wikipedia.org/wiki/Jeshm_Afet_Hanim",
+   "verified": true
+  },
+  {
+   "q": "tpp1831-70f4e0ea33",
+   "set": {
+    "y": 1905,
+    "m": 3,
+    "dd": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1831, for the year of death; Wikidata gives 12 March 1905.",
+   "source": "https://www.wikidata.org/wiki/Q5019257",
+   "source2": "https://en.wikipedia.org/wiki/Caleb_Huse",
+   "verified": true
+  },
+  {
+   "q": "tpp1832-2c999f7c08",
+   "set": {
+    "y": 1842
+   },
+   "note": "Our reading of the article’s infobox had 1832 as the year of death; the article’s first line gives 1842.",
+   "source": "https://en.wikipedia.org/wiki/José_Presas_y_Marull",
+   "source2": "https://www.wikidata.org/wiki/Q5944704",
+   "verified": true
+  },
+  {
+   "q": "tpp1832-761ecbc990",
+   "set": {
+    "y": 1898,
+    "m": 9,
+    "dd": 10
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1832, for the year of death; Wikidata gives 10 September 1898.",
+   "source": "https://www.wikidata.org/wiki/Q6251723",
+   "source2": "https://en.wikipedia.org/wiki/John_P._Townsend",
+   "verified": true
+  },
+  {
+   "q": "tpp1833-75c974a513",
+   "set": {
+    "y": 1910,
+    "m": 4,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1833, for the year of death; Wikidata gives 22 April 1910.",
+   "source": "https://www.wikidata.org/wiki/Q50387964",
+   "source2": "https://en.wikipedia.org/wiki/Sophia_Goulden",
+   "verified": true
+  },
+  {
+   "q": "tpp1833-9af568c1e8",
+   "set": {
+    "y": 1889
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1833, for the year of death; the article’s first line gives 1889.",
+   "source": "https://en.wikipedia.org/wiki/William_A._Harn",
+   "source2": "https://www.wikidata.org/wiki/Q8003968",
+   "verified": true
+  },
+  {
+   "q": "tpp1833-a1c5ec8399",
+   "set": {
+    "y": 1900,
+    "m": 9,
+    "dd": 13
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1833, for the year of death; Wikidata gives 13 September 1900.",
+   "source": "https://www.wikidata.org/wiki/Q5257214",
+   "source2": "https://en.wikipedia.org/wiki/Denis_Dowling_Mulcahy",
+   "verified": true
+  },
+  {
+   "q": "tpp1835-3ee0888159",
+   "set": {
+    "y": 1892,
+    "m": 1,
+    "dd": 20
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1835, for the year of death; Wikidata gives 20 January 1892.",
+   "source": "https://www.wikidata.org/wiki/Q10323955",
+   "source2": "https://en.wikipedia.org/wiki/Manuel_António_de_Sousa",
+   "verified": true
+  },
+  {
+   "q": "tpp1835-737ef2abfa",
+   "set": {
+    "y": 1873,
+    "m": 1,
+    "dd": 10
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1835, for the year of death; Wikidata gives 10 January 1873.",
+   "source": "https://www.wikidata.org/wiki/Q5277439",
+   "source2": "https://en.wikipedia.org/wiki/Dimitar_Obshti",
+   "verified": true
+  },
+  {
+   "q": "tpp1835-e2526a97f3",
+   "set": {
+    "y": 1916,
+    "m": 7,
+    "dd": 5
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1835, for the year of death; the article’s first line gives 5 July 1916.",
+   "source": "https://en.wikipedia.org/wiki/Hristo_Makedonski",
+   "source2": "https://www.wikidata.org/wiki/Q511992",
+   "verified": true
+  },
+  {
+   "q": "tpp1836-3b9b470edc",
+   "set": {
+    "y": 1924
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1836, for the year of death; Wikidata gives 1924.",
+   "source": "https://www.wikidata.org/wiki/Q27177937",
+   "source2": "https://en.wikipedia.org/wiki/Thomas_Charles_Sorby",
+   "verified": true
+  },
+  {
+   "q": "tpp1837-74199ac51f",
+   "set": {
+    "y": 1887,
+    "m": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1837, for the year of death; Wikidata gives January 1887.",
+   "source": "https://www.wikidata.org/wiki/Q16524097",
+   "source2": "https://en.wikipedia.org/wiki/Eliza_Soutsou",
+   "verified": true
+  },
+  {
+   "q": "tpp1840-4eb6f1b02c",
+   "set": {
+    "y": 1905,
+    "m": 5,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1840, for the year of death; Wikidata gives 15 May 1905.",
+   "source": "https://www.wikidata.org/wiki/Q19702287",
+   "source2": "https://en.wikipedia.org/wiki/Seindon_Mibaya",
+   "verified": true
+  },
+  {
+   "q": "tpp1841-52f766d415",
+   "set": {
+    "y": 1904,
+    "m": 7
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1841, for the year of death; the article’s first line gives July 1904.",
+   "source": "https://en.wikipedia.org/wiki/Isaac_Jacob_Weissberg",
+   "source2": "https://www.wikidata.org/wiki/Q94282440",
+   "verified": true
+  },
+  {
+   "q": "tpp1841-fe1278a9b3",
+   "set": {
+    "y": 1865
+   },
+   "note": "Our reading of the article’s infobox had 1841 as the year of death; the article’s first line gives 1865.",
+   "source": "https://en.wikipedia.org/wiki/Pedro_de_Garmendia",
+   "source2": "https://www.wikidata.org/wiki/Q7160035",
+   "verified": true
+  },
+  {
+   "q": "tpp1842-9960c85c57",
+   "set": {
+    "y": 1914,
+    "m": 4,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1842, for the year of death; Wikidata gives 11 April 1914.",
+   "source": "https://www.wikidata.org/wiki/Q132467967",
+   "source2": "https://en.wikipedia.org/wiki/Thomas_J._Egan",
+   "verified": true
+  },
+  {
+   "q": "tpp1842-c74b569b61",
+   "set": {
+    "y": 1914,
+    "m": 5,
+    "dd": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1842, for the year of death; Wikidata gives 12 May 1914.",
+   "source": "https://www.wikidata.org/wiki/Q324207",
+   "source2": "https://en.wikipedia.org/wiki/Constantine_Sathas",
+   "verified": true
+  },
+  {
+   "q": "tpp1842-de58dd4aae",
+   "set": {
+    "y": 1865,
+    "m": 11,
+    "dd": 25
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1842, for the year of death; Wikidata gives 25 November 1865.",
+   "source": "https://www.wikidata.org/wiki/Q16065869",
+   "source2": "https://en.wikipedia.org/wiki/Julia_C._Collins",
+   "verified": true
+  },
+  {
+   "q": "tpp1843-1a53058e92",
+   "set": {
+    "y": 1906,
+    "m": 7,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1843, for the year of death; Wikidata gives 14 July 1906.",
+   "source": "https://www.wikidata.org/wiki/Q87013339",
+   "source2": "https://en.wikipedia.org/wiki/Sara_Lucy_Bagby",
+   "verified": true
+  },
+  {
+   "q": "tpp1843-f259bae5f9",
+   "set": {
+    "y": 1865,
+    "m": 7,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1843, for the year of death; Wikidata gives 16 July 1865.",
+   "source": "https://www.wikidata.org/wiki/Q110337439",
+   "source2": "https://en.wikipedia.org/wiki/Edward_J._Houghton",
+   "verified": true
+  },
+  {
+   "q": "tpp1843-fdb05a19e3",
+   "set": {
+    "y": 1905,
+    "m": 12,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1843, for the year of death; the article’s first line gives 3 December 1905.",
+   "source": "https://en.wikipedia.org/wiki/José_Cândido_da_Silveira_Avelar",
+   "source2": "https://www.wikidata.org/wiki/Q10309241",
+   "verified": true
+  },
+  {
+   "q": "tpp1845-6502244aac",
+   "set": {
+    "y": 1908,
+    "m": 12,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1845, for the year of death; Wikidata gives 17 December 1908.",
+   "source": "https://www.wikidata.org/wiki/Q5993021",
+   "source2": "https://en.wikipedia.org/wiki/Ignjat_Granitz",
+   "verified": true
+  },
+  {
+   "q": "tpp1845-ea9ced4e60",
+   "set": {
+    "y": 1810,
+    "m": 10,
+    "dd": 18
+   },
+   "note": "Our reading of the article’s infobox had 1845 as the year of death; the article’s first line gives 18 October 1810.",
+   "source": "https://en.wikipedia.org/wiki/Ali_Pasha_Vidajić",
+   "source2": "https://www.wikidata.org/wiki/Q135553343",
+   "verified": true
+  },
+  {
+   "q": "tpp1845-ebe2ae1cbf",
+   "set": {
+    "y": 1925,
+    "m": 1,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1845, for the year of death; Wikidata gives 4 January 1925.",
+   "source": "https://www.wikidata.org/wiki/Q602294",
+   "source2": "https://en.wikipedia.org/wiki/Nellie_Cashman",
+   "verified": true
+  },
+  {
+   "q": "tpp1846-1badf4e238",
+   "set": {
+    "y": 1910,
+    "m": 2,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1846, for the year of death; Wikidata gives 19 February 1910.",
+   "source": "https://www.wikidata.org/wiki/Q6988328",
+   "source2": "https://en.wikipedia.org/wiki/Neil_Burgess_(comedian)",
+   "verified": true
+  },
+  {
+   "q": "tpp1847-f51ea41edb",
+   "set": {
+    "y": 1916,
+    "m": 6,
+    "dd": 30
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1847, for the year of death; Wikidata gives 30 June 1916.",
+   "source": "https://www.wikidata.org/wiki/Q29353387",
+   "source2": "https://en.wikipedia.org/wiki/Eunice_Gibbs_Allyn",
+   "verified": true
+  },
+  {
+   "q": "tpp1848-a819dd9592",
+   "set": {
+    "y": 1906,
+    "m": 2,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1848, for the year of death; Wikidata gives 14 February 1906.",
+   "source": "https://www.wikidata.org/wiki/Q6950937",
+   "source2": "https://en.wikipedia.org/wiki/Mıgırdiç_Civanyan",
+   "verified": true
+  },
+  {
+   "q": "tpp1849-a2954ebd65",
+   "set": {
+    "y": 1925,
+    "m": 1,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1849, for the year of death; the article’s first line gives 16 January 1925.",
+   "source": "https://en.wikipedia.org/wiki/Gaetano_Meo",
+   "source2": "https://www.wikidata.org/wiki/Q5516699",
+   "verified": true
+  },
+  {
+   "q": "tpp1850-6056189984",
+   "set": {
+    "y": 1902,
+    "m": 4,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1850, for the year of death; the article’s first line gives 15 April 1902.",
+   "source": "https://en.wikipedia.org/wiki/Jinnahbhai_Poonja",
+   "source2": "https://www.wikidata.org/wiki/Q108840372",
+   "verified": true
+  },
+  {
+   "q": "tpp1850-713be023cb",
+   "set": {
+    "y": 1932,
+    "m": 11,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1850, for the year of death; Wikidata gives 19 November 1932.",
+   "source": "https://www.wikidata.org/wiki/Q16029359",
+   "source2": "https://en.wikipedia.org/wiki/Daniel_Ortúzar",
+   "verified": true
+  },
+  {
+   "q": "tpp1850-73441f6db7",
+   "set": {
+    "y": 1924
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1850, for the year of death; Wikidata gives 1924.",
+   "source": "https://www.wikidata.org/wiki/Q65037351",
+   "source2": "https://en.wikipedia.org/wiki/J._Mitchel_Galvin",
+   "verified": true
+  },
+  {
+   "q": "tpp1851-154bab8112",
+   "set": {
+    "y": 1903
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1851, for the year of death; Wikidata gives 1903.",
+   "source": "https://www.wikidata.org/wiki/Q66691276",
+   "source2": "https://en.wikipedia.org/wiki/Lucy_J._Sprague",
+   "verified": true
+  },
+  {
+   "q": "tpp1853-0e05d29340",
+   "set": {
+    "y": 1918,
+    "m": 6,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1853, for the year of death; Wikidata gives 11 June 1918.",
+   "source": "https://www.wikidata.org/wiki/Q5080723",
+   "source2": "https://en.wikipedia.org/wiki/Charles_Gray_(New_Zealand_politician)",
+   "verified": true
+  },
+  {
+   "q": "tpp1855-6fbffad6b4",
+   "set": {
+    "y": 1905,
+    "m": 4,
+    "dd": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1855, for the year of death; Wikidata gives 8 April 1905.",
+   "source": "https://www.wikidata.org/wiki/Q7422267",
+   "source2": "https://en.wikipedia.org/wiki/Sarah_E._Goode",
+   "verified": true
+  },
+  {
+   "q": "tpp1855-72eb159672",
+   "set": {
+    "y": 1900
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1855, for the year of death; Wikidata gives 1900.",
+   "source": "https://www.wikidata.org/wiki/Q4292224",
+   "source2": "https://en.wikipedia.org/wiki/Mehdigulu_Khan_Vafa",
+   "verified": true
+  },
+  {
+   "q": "tpp1855-c349449585",
+   "set": {
+    "y": 1942
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1855, for the year of death; Wikidata gives 1942.",
+   "source": "https://www.wikidata.org/wiki/Q12060178",
+   "source2": "https://en.wikipedia.org/wiki/Claude_Raguet_Hirst",
+   "verified": true
+  },
+  {
+   "q": "tpp1856-664a157bd4",
+   "set": {
+    "y": 1922,
+    "m": 3,
+    "dd": 6
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1856, for the year of death; Wikidata gives 6 March 1922.",
+   "source": "https://www.wikidata.org/wiki/Q16563273",
+   "source2": "https://en.wikipedia.org/wiki/Hermann_Mandl",
+   "verified": true
+  },
+  {
+   "q": "tpp1857-82f8ce3d89",
+   "set": {
+    "y": 1924,
+    "m": 1,
+    "dd": 30
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1857, for the year of death; Wikidata gives 30 January 1924.",
+   "source": "https://www.wikidata.org/wiki/Q19902534",
+   "source2": "https://en.wikipedia.org/wiki/Neshedil_Qadin",
+   "verified": true
+  },
+  {
+   "q": "tpp1858-cbd5779d44",
+   "set": {
+    "y": 1921,
+    "m": 6,
+    "dd": 28
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1858, for the year of death; Wikidata gives 28 June 1921.",
+   "source": "https://www.wikidata.org/wiki/Q106812010",
+   "source2": "https://en.wikipedia.org/wiki/J._J._Ware",
+   "verified": true
+  },
+  {
+   "q": "tpp1859-4af2843b90",
+   "set": {
+    "y": 1920,
+    "m": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1859, for the year of death; Wikidata gives April 1920.",
+   "source": "https://www.wikidata.org/wiki/Q436972",
+   "source2": "https://en.wikipedia.org/wiki/Tomasz_Bohdanowicz-Dworzecki",
+   "verified": true
+  },
+  {
+   "q": "tpp1860-25e17eff4c",
+   "set": {
+    "y": 1936,
+    "m": 4,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1860, for the year of death; Wikidata gives 24 April 1936.",
+   "source": "https://www.wikidata.org/wiki/Q96206073",
+   "source2": "https://en.wikipedia.org/wiki/Adelaide_Underhill",
+   "verified": true
+  },
+  {
+   "q": "tpp1860-3f52f6ffd9",
+   "set": {
+    "y": 1917,
+    "m": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1860, for the year of death; Wikidata gives December 1917.",
+   "source": "https://www.wikidata.org/wiki/Q5761580",
+   "source2": "https://en.wikipedia.org/wiki/Hildebrando_Fuentes",
+   "verified": true
+  },
+  {
+   "q": "tpp1860-f8547cbabb",
+   "set": {
+    "y": 1896,
+    "m": 6,
+    "dd": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1860, for the year of death; Wikidata gives 1 June 1896.",
+   "source": "https://www.wikidata.org/wiki/Q25539787",
+   "source2": "https://en.wikipedia.org/wiki/Princess_Meiktila",
+   "verified": true
+  },
+  {
+   "q": "tpp1862-ab2ab50fb8",
+   "set": {
+    "y": 1945,
+    "m": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1862, for the year of death; the article’s first line gives August 1945.",
+   "source": "https://en.wikipedia.org/wiki/Anna_Bustill_Smith",
+   "source2": "https://www.wikidata.org/wiki/Q66691272",
+   "verified": true
+  },
+  {
+   "q": "tpp1865-a1084ce2f0",
+   "set": {
+    "y": 1950,
+    "m": 2,
+    "dd": 25
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1865, for the year of death; Wikidata gives 25 February 1950.",
+   "source": "https://www.wikidata.org/wiki/Q21464067",
+   "source2": "https://en.wikipedia.org/wiki/Georgina_Moutray_Kyle",
+   "verified": true
+  },
+  {
+   "q": "tpp1866-06e3adc90e",
+   "set": {
+    "y": 1948,
+    "m": 7,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1866, for the year of death; Wikidata gives 11 July 1948.",
+   "source": "https://www.wikidata.org/wiki/Q114987326",
+   "source2": "https://en.wikipedia.org/wiki/Agnes_Adelaide_Donaldson",
+   "verified": true
+  },
+  {
+   "q": "tpp1866-c9d9c482be",
+   "set": {
+    "y": 1955,
+    "m": 3,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1866, for the year of death; Wikidata gives 16 March 1955.",
+   "source": "https://www.wikidata.org/wiki/Q11153932",
+   "source2": "https://en.wikipedia.org/wiki/Hovhannes_Hintliyan",
+   "verified": true
+  },
+  {
+   "q": "tpp1867-f092e5dd68",
+   "set": {
+    "y": 1933,
+    "m": 3,
+    "dd": 13
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1867, for the year of death; Wikidata gives 13 March 1933.",
+   "source": "https://www.wikidata.org/wiki/Q462620",
+   "source2": "https://en.wikipedia.org/wiki/Andon_Dimitrov",
+   "verified": true
+  },
+  {
+   "q": "tpp1872-e305a037fa",
+   "set": {
+    "y": 1955,
+    "m": 6,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1872, for the year of death; Wikidata gives 11 June 1955.",
+   "source": "https://www.wikidata.org/wiki/Q64683551",
+   "source2": "https://en.wikipedia.org/wiki/Russell_E._Hart",
+   "verified": true
+  },
+  {
+   "q": "tpp1875-22eead2315",
+   "set": {
+    "y": 1974,
+    "m": 9
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1875, for the year of death; Wikidata gives September 1974.",
+   "source": "https://www.wikidata.org/wiki/Q7810243",
+   "source2": "https://en.wikipedia.org/wiki/Minnie_Tittell_Brune",
+   "verified": true
+  },
+  {
+   "q": "tpp1876-5c422c325e",
+   "set": {
+    "y": 1940,
+    "m": 4,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1876, for the year of death; Wikidata gives 27 April 1940.",
+   "source": "https://www.wikidata.org/wiki/Q5494893",
+   "source2": "https://en.wikipedia.org/wiki/Fred_Cornish",
+   "verified": true
+  },
+  {
+   "q": "tpp1877-8c166e468c",
+   "set": {
+    "y": 1965,
+    "m": 11,
+    "dd": 3
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1877, for the year of death; Wikidata gives 3 November 1965.",
+   "source": "https://www.wikidata.org/wiki/Q106810281",
+   "source2": "https://en.wikipedia.org/wiki/Ruggero_Rovan",
+   "verified": true
+  },
+  {
+   "q": "tpp1879-af63515fd2",
+   "set": {
+    "y": 1961,
+    "m": 8,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1879, for the year of death; Wikidata gives 27 August 1961.",
+   "source": "https://www.wikidata.org/wiki/Q5433865",
+   "source2": "https://en.wikipedia.org/wiki/Fani_Badayuni",
+   "verified": true
+  },
+  {
+   "q": "tpp1879-d57e0697f2",
+   "set": {
+    "y": 1952,
+    "m": 10,
+    "dd": 31
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1879, for the year of death; Wikidata gives 31 October 1952.",
+   "source": "https://www.wikidata.org/wiki/Q339610",
+   "source2": "https://en.wikipedia.org/wiki/Chit_Hlaing",
+   "verified": true
+  },
+  {
+   "q": "tpp1879-f55aa15212",
+   "set": {
+    "y": 1948,
+    "m": 12,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1879, for the year of death; Wikidata gives 27 December 1948.",
+   "source": "https://www.wikidata.org/wiki/Q62589784",
+   "source2": "https://en.wikipedia.org/wiki/Shams-ud-Deen",
+   "verified": true
+  },
+  {
+   "q": "tpp1884-3ea0741c02",
+   "set": {
+    "y": 1964,
+    "m": 5,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1884, for the year of death; Wikidata gives 16 May 1964.",
+   "source": "https://www.wikidata.org/wiki/Q8008412",
+   "source2": "https://en.wikipedia.org/wiki/William_Edouard_Scott",
+   "verified": true
+  },
+  {
+   "q": "tpp1884-4e01dd3ec0",
+   "set": {
+    "y": 1961,
+    "m": 3,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1884, for the year of death; Wikidata gives 15 March 1961.",
+   "source": "https://www.wikidata.org/wiki/Q6940198",
+   "source2": "https://en.wikipedia.org/wiki/Musbah_bint_Nasser",
+   "verified": true
+  },
+  {
+   "q": "tpp1885-63809e4014",
+   "set": {
+    "y": 1960,
+    "m": 4,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1885, for the year of death; Wikidata gives 27 April 1960.",
+   "source": "https://www.wikidata.org/wiki/Q20738623",
+   "source2": "https://en.wikipedia.org/wiki/Cornelia_C._Coulter",
+   "verified": true
+  },
+  {
+   "q": "tpp1886-2c732f6f4e",
+   "set": {
+    "y": 1936
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1886, for the year of death; Wikidata gives 1936.",
+   "source": "https://www.wikidata.org/wiki/Q5070297",
+   "source2": "https://en.wikipedia.org/wiki/Chan_Chor_Khine",
+   "verified": true
+  },
+  {
+   "q": "tpp1887-96c5870ae5",
+   "set": {
+    "y": 1970,
+    "m": 2,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1887, for the year of death; Wikidata gives 14 February 1970.",
+   "source": "https://www.wikidata.org/wiki/Q7557127",
+   "source2": "https://en.wikipedia.org/wiki/Sulayman_Hayyim",
+   "verified": true
+  },
+  {
+   "q": "tpp1892-0751340425",
+   "set": {
+    "y": 1912,
+    "m": 11,
+    "dd": 13
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1892, for the year of death; Wikidata gives 13 November 1912.",
+   "source": "https://www.wikidata.org/wiki/Q5707138",
+   "source2": "https://en.wikipedia.org/wiki/Arturo_Borja",
+   "verified": true
+  },
+  {
+   "q": "tpp1892-da695255a8",
+   "set": {
+    "y": 1964,
+    "m": 4,
+    "dd": 28
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1892, for the year of death; Wikidata gives 28 April 1964.",
+   "source": "https://www.wikidata.org/wiki/Q16003749",
+   "source2": "https://en.wikipedia.org/wiki/Clifford_Sadlier",
+   "verified": true
+  },
+  {
+   "q": "tpp1893-0678c0d21c",
+   "set": {
+    "y": 1987,
+    "m": 6,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1893, for the year of death; Wikidata gives 22 June 1987.",
+   "source": "https://www.wikidata.org/wiki/Q6932755",
+   "source2": "https://en.wikipedia.org/wiki/Taqi_al-Din_al-Hilali",
+   "verified": true
+  },
+  {
+   "q": "tpp1893-2bf873f9a8",
+   "set": {
+    "y": 1960,
+    "m": 12,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1893, for the year of death; the article’s first line gives 14 December 1960.",
+   "source": "https://en.wikipedia.org/wiki/Gregory_Ratoff",
+   "source2": "https://www.wikidata.org/wiki/Q1361039",
+   "verified": true
+  },
+  {
+   "q": "tpp1893-f3f6fcc8cd",
+   "set": {
+    "y": 1967,
+    "m": 4,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1893, for the year of death; Wikidata gives 17 April 1967.",
+   "source": "https://www.wikidata.org/wiki/Q6094996",
+   "source2": "https://en.wikipedia.org/wiki/Ali_Fuat_Başgil",
+   "verified": true
+  },
+  {
+   "q": "tpp1897-adde0c4b1d",
+   "set": {
+    "y": 1950
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1897, for the year of death; the article’s first line gives 1950.",
+   "source": "https://en.wikipedia.org/wiki/Guillermo_Rivero",
+   "source2": "https://www.wikidata.org/wiki/Q5888884",
+   "verified": true
+  },
+  {
+   "q": "tpp1902-34cac35de8",
+   "set": {
+    "y": 1984
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1902, for the year of death; Wikidata gives 1984.",
+   "source": "https://www.wikidata.org/wiki/Q104623472",
+   "source2": "https://en.wikipedia.org/wiki/Fuad_Saba",
+   "verified": true
+  },
+  {
+   "q": "tpp1903-255272b7f5",
+   "set": {
+    "y": 2001,
+    "m": 1
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1903, for the year of death; the article’s first line gives January 2001.",
+   "source": "https://en.wikipedia.org/wiki/Burhan_Conkeroğlu",
+   "source2": "https://www.wikidata.org/wiki/Q16015110",
+   "verified": true
+  },
+  {
+   "q": "tpp1906-4238c793ae",
+   "set": {
+    "y": 2012,
+    "m": 1,
+    "dd": 6
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1906, for the year of death; Wikidata gives 6 January 2012.",
+   "source": "https://www.wikidata.org/wiki/Q7404492",
+   "source2": "https://en.wikipedia.org/wiki/Salih_Kuru",
+   "verified": true
+  },
+  {
+   "q": "tpp1906-5fc02d808b",
+   "set": {
+    "y": 1988,
+    "m": 1,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1906, for the year of death; Wikidata gives 21 January 1988.",
+   "source": "https://www.wikidata.org/wiki/Q6081444",
+   "source2": "https://en.wikipedia.org/wiki/Cemal_Reşit_Eyüpoğlu",
+   "verified": true
+  },
+  {
+   "q": "tpp1907-9922dea19f",
+   "set": {
+    "y": 1998,
+    "m": 3,
+    "dd": 18
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1907, for the year of death; Wikidata gives 18 March 1998.",
+   "source": "https://www.wikidata.org/wiki/Q131450065",
+   "source2": "https://en.wikipedia.org/wiki/Ata_Kakwi",
+   "verified": true
+  },
+  {
+   "q": "tpp1908-4c0b3ee938",
+   "set": {
+    "y": 1984
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1908, for the year of death; Wikidata gives 1984.",
+   "source": "https://www.wikidata.org/wiki/Q6671967",
+   "source2": "https://en.wikipedia.org/wiki/Muhammad_Nimr_al-Hawari",
+   "verified": true
+  },
+  {
+   "q": "tpp1908-7e39773bc5",
+   "set": {
+    "y": 1981,
+    "m": 4,
+    "dd": 17
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1908, for the year of death; Wikidata gives 17 April 1981.",
+   "source": "https://www.wikidata.org/wiki/Q19718293",
+   "source2": "https://en.wikipedia.org/wiki/May_May_Win",
+   "verified": true
+  },
+  {
+   "q": "tpp1908-ac7f13e681",
+   "set": {
+    "y": 1972,
+    "m": 7,
+    "dd": 4
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1908, for the year of death; Wikidata gives 4 July 1972.",
+   "source": "https://www.wikidata.org/wiki/Q54859900",
+   "source2": "https://en.wikipedia.org/wiki/Abdul_Wahid_Adamjee",
+   "verified": true
+  },
+  {
+   "q": "tpp1909-440482dbb8",
+   "set": {
+    "y": 1995,
+    "m": 11,
+    "dd": 8
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1909, for the year of death; Wikidata gives 8 November 1995.",
+   "source": "https://www.wikidata.org/wiki/Q6037049",
+   "source2": "https://en.wikipedia.org/wiki/Mükerrem_Sarol",
+   "verified": true
+  },
+  {
+   "q": "tpp1911-3261b75dab",
+   "set": {
+    "y": 1986,
+    "m": 9,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1911, for the year of death; the article’s first line gives 24 September 1986.",
+   "source": "https://en.wikipedia.org/wiki/Kamer_Sadık",
+   "source2": "https://www.wikidata.org/wiki/Q6081213",
+   "verified": true
+  },
+  {
+   "q": "tpp1911-4a4e2c4cdf",
+   "set": {
+    "y": 1991,
+    "m": 9
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1911, for the year of death; Wikidata gives September 1991.",
+   "source": "https://www.wikidata.org/wiki/Q124705621",
+   "source2": "https://en.wikipedia.org/wiki/Sinai_Hamada",
+   "verified": true
+  },
+  {
+   "q": "tpp1911-5dd16c5cf8",
+   "set": {
+    "y": 1982,
+    "m": 5,
+    "dd": 31
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1911, for the year of death; Wikidata gives 31 May 1982.",
+   "source": "https://www.wikidata.org/wiki/Q83194099",
+   "source2": "https://en.wikipedia.org/wiki/Nafis_Ahmad",
+   "verified": true
+  },
+  {
+   "q": "tpp1912-a3ec3bd54b",
+   "set": {
+    "y": 2003,
+    "m": 1,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1912, for the year of death; the article’s first line gives 15 January 2003.",
+   "source": "https://en.wikipedia.org/wiki/Sukantha_of_Kengtung",
+   "source2": "https://www.wikidata.org/wiki/Q13024836",
+   "verified": true
+  },
+  {
+   "q": "tpp1913-b060cada0a",
+   "set": {
+    "y": 1998,
+    "m": 2,
+    "dd": 14
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1913, for the year of death; Wikidata gives 14 February 1998.",
+   "source": "https://www.wikidata.org/wiki/Q16133074",
+   "source2": "https://en.wikipedia.org/wiki/Esther_Lurie",
+   "verified": true
+  },
+  {
+   "q": "tpp1916-50d10f817d",
+   "set": {
+    "y": 1996,
+    "m": 9,
+    "dd": 19
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1916, for the year of death; Wikidata gives 19 September 1996.",
+   "source": "https://www.wikidata.org/wiki/Q4918387",
+   "source2": "https://en.wikipedia.org/wiki/Bisoye_Tejuoso",
+   "verified": true
+  },
+  {
+   "q": "tpp1917-1909128f22",
+   "set": {
+    "y": 2006
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1917, for the year of death; Wikidata gives 2006.",
+   "source": "https://www.wikidata.org/wiki/Q6037852",
+   "source2": "https://en.wikipedia.org/wiki/Cahit_Talas",
+   "verified": true
+  },
+  {
+   "q": "tpp1920-97c10423d0",
+   "set": {
+    "y": 2011,
+    "m": 10,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1920, for the year of death; Wikidata gives 22 October 2011.",
+   "source": "https://www.wikidata.org/wiki/Q100276554",
+   "source2": "https://en.wikipedia.org/wiki/Lincoln_Lynch",
+   "verified": true
+  },
+  {
+   "q": "tpp1921-78d39cf712",
+   "set": {
+    "y": 2000
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1921, for the year of death; Wikidata gives 2000.",
+   "source": "https://www.wikidata.org/wiki/Q108535747",
+   "source2": "https://en.wikipedia.org/wiki/Burhan_Dajani",
+   "verified": true
+  },
+  {
+   "q": "tpp1924-6693b0c4db",
+   "set": {
+    "y": 1943,
+    "m": 9,
+    "dd": 29
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1924, for the year of death; Wikidata gives 29 September 1943.",
+   "source": "https://www.wikidata.org/wiki/Q8051533",
+   "source2": "https://en.wikipedia.org/wiki/Yelizaveta_Mironova",
+   "verified": true
+  },
+  {
+   "q": "tpp1924-f1061c6989",
+   "set": {
+    "y": 2005,
+    "m": 3,
+    "dd": 23
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1924, for the year of death; Wikidata gives 23 March 2005.",
+   "source": "https://www.wikidata.org/wiki/Q20737657",
+   "source2": "https://en.wikipedia.org/wiki/Chen_Yi-sein",
+   "verified": true
+  },
+  {
+   "q": "tpp1925-cbc4bdb9b4",
+   "set": {
+    "y": 2012,
+    "m": 12,
+    "dd": 27
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1925, for the year of death; Wikidata gives 27 December 2012.",
+   "source": "https://www.wikidata.org/wiki/Q6192862",
+   "source2": "https://en.wikipedia.org/wiki/Jill_Hellyer",
+   "verified": true
+  },
+  {
+   "q": "tpp1925-cec082f8a6",
+   "set": {
+    "y": 1998,
+    "m": 1,
+    "dd": 21
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1925, for the year of death; Wikidata gives 21 January 1998.",
+   "source": "https://www.wikidata.org/wiki/Q50354512",
+   "source2": "https://en.wikipedia.org/wiki/John_P._McGoff",
+   "verified": true
+  },
+  {
+   "q": "tpp1926-c0899c39ed",
+   "set": {
+    "y": 1999,
+    "m": 2,
+    "dd": 15
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1926, for the year of death; Wikidata gives 15 February 1999.",
+   "source": "https://www.wikidata.org/wiki/Q18207617",
+   "source2": "https://en.wikipedia.org/wiki/Robert_Halligan",
+   "verified": true
+  },
+  {
+   "q": "tpp1927-0a2af38600",
+   "set": {
+    "y": 1988,
+    "m": 11,
+    "dd": 30
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1927, for the year of death; Wikidata gives 30 November 1988.",
+   "source": "https://www.wikidata.org/wiki/Q308535",
+   "source2": "https://en.wikipedia.org/wiki/Abdul_Basit_'Abd_us-Samad",
+   "verified": true
+  },
+  {
+   "q": "tpp1928-8109b9f000",
+   "set": {
+    "y": 1991,
+    "m": 6,
+    "dd": 11
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1928, for the year of death; Wikidata gives 11 June 1991.",
+   "source": "https://www.wikidata.org/wiki/Q16012656",
+   "source2": "https://en.wikipedia.org/wiki/Maung_Thaw_Ka",
+   "verified": true
+  },
+  {
+   "q": "tpp1929-e786e75b16",
+   "set": {
+    "y": 2014
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1929, for the year of death; Wikidata gives 2014.",
+   "source": "https://www.wikidata.org/wiki/Q132160181",
+   "source2": "https://en.wikipedia.org/wiki/Oetit_Koswara",
+   "verified": true
+  },
+  {
+   "q": "tpp1930-2b31345dd6",
+   "set": {
+    "y": 1993,
+    "m": 4,
+    "dd": 2
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1930, for the year of death; Wikidata gives 2 April 1993.",
+   "source": "https://www.wikidata.org/wiki/Q2224651",
+   "source2": "https://en.wikipedia.org/wiki/Abdul_Rahim_Sarban",
+   "verified": true
+  },
+  {
+   "q": "tpp1935-b745c5160f",
+   "set": {
+    "y": 2019,
+    "m": 2,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1935, for the year of death; Wikidata gives 24 February 2019.",
+   "source": "https://www.wikidata.org/wiki/Q7328841",
+   "source2": "https://en.wikipedia.org/wiki/Richard_S._Wheeler",
+   "verified": true
+  },
+  {
+   "q": "tpp1936-27bd85a131",
+   "set": {
+    "y": 2000
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1936, for the year of death; Wikidata gives 2000.",
+   "source": "https://www.wikidata.org/wiki/Q13076283",
+   "source2": "https://en.wikipedia.org/wiki/Sandayar_Hla_Htut",
+   "verified": true
+  },
+  {
+   "q": "tpp1936-b08abb7ccc",
+   "set": {
+    "y": 1927
+   },
+   "note": "Our reading of the article’s infobox had 1936 as the year of death; the article’s first line gives 1927.",
+   "source": "https://en.wikipedia.org/wiki/Ali_Yusuf_Kenadid",
+   "source2": "https://www.wikidata.org/wiki/Q16851855",
+   "verified": true
+  },
+  {
+   "q": "tpp1941-140ff093f2",
+   "set": {
+    "y": 2024
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1941, for the year of death; Wikidata gives 2024.",
+   "source": "https://www.wikidata.org/wiki/Q126919667",
+   "source2": "https://en.wikipedia.org/wiki/Tribert_Rujugiro_Ayabatwa",
+   "verified": true
+  },
+  {
+   "q": "tpp1943-6726622266",
+   "set": {
+    "y": 1981
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1943, for the year of death; the article’s first line gives 1981.",
+   "source": "https://en.wikipedia.org/wiki/Próspero_Merino",
+   "source2": "https://www.wikidata.org/wiki/Q6089583",
+   "verified": true
+  },
+  {
+   "q": "tpp1952-2c4abba980",
+   "set": {
+    "y": 2016,
+    "m": 4,
+    "dd": 16
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1952, for the year of death; Wikidata gives 16 April 2016.",
+   "source": "https://www.wikidata.org/wiki/Q6932427",
+   "source2": "https://en.wikipedia.org/wiki/Muhammad_Ayyub",
+   "verified": true
+  },
+  {
+   "q": "tpp1952-4acf592989",
+   "set": {
+    "y": 2019
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1952, for the year of death; Wikidata gives 2019.",
+   "source": "https://www.wikidata.org/wiki/Q21459333",
+   "source2": "https://en.wikipedia.org/wiki/Micky_Donnelly",
+   "verified": true
+  },
+  {
+   "q": "tpp1953-874d23e840",
+   "set": {
+    "y": 2019,
+    "m": 11,
+    "dd": 20
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1953, for the year of death; Wikidata gives 20 November 2019.",
+   "source": "https://www.wikidata.org/wiki/Q16733080",
+   "source2": "https://en.wikipedia.org/wiki/Waheed_Muzhda",
+   "verified": true
+  },
+  {
+   "q": "tpp1962-ec9754385a",
+   "set": {
+    "y": 2011,
+    "m": 4,
+    "dd": 12
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1962, for the year of death; Wikidata gives 12 April 2011.",
+   "source": "https://www.wikidata.org/wiki/Q6370583",
+   "source2": "https://en.wikipedia.org/wiki/Karim_Fakhrawi",
+   "verified": true
+  },
+  {
+   "q": "tpp1971-7f8852c146",
+   "set": {
+    "y": 2019,
+    "m": 6,
+    "dd": 22
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1971, for the year of death; Wikidata gives 22 June 2019.",
+   "source": "https://www.wikidata.org/wiki/Q64809476",
+   "source2": "https://en.wikipedia.org/wiki/Ambachew_Mekonnen",
+   "verified": true
+  },
+  {
+   "q": "tpp1978-215847739f",
+   "set": {
+    "y": 2021,
+    "m": 3,
+    "dd": 24
+   },
+   "note": "Our reading of the article’s infobox took the year of birth, 1978, for the year of death; Wikidata gives 24 March 2021.",
+   "source": "https://www.wikidata.org/wiki/Q36757674",
+   "source2": "https://en.wikipedia.org/wiki/Mahmoud_al-Werfalli",
+   "verified": true
+  },
+  {
+   "q": "tpp1537-1850521c12",
+   "drop": true,
+   "note": "Left out: the infobox has 9 March 1537; the article’s first line gives 5 March 1484, as our other record does (Elisabeth of Bavaria, Electress of Saxony).",
+   "source": "https://en.wikipedia.org/wiki/Elisabeth_of_Bavaria,_Electress_of_Saxony",
+   "source2": "https://www.wikidata.org/wiki/Q68285",
+   "verified": true
+  },
+  {
+   "q": "tpp1574-8a7d7fde1b",
+   "drop": true,
+   "note": "Left out: the infobox has 1574 for the birth; the article’s first line gives 11 November 1554, as our other record does (Luis de la Puente).",
+   "source": "https://en.wikipedia.org/wiki/Luis_de_la_Puente",
+   "source2": "https://www.wikidata.org/wiki/Q1876563",
+   "verified": true
+  },
+  {
+   "q": "tpp1649-c34020a0b9",
+   "drop": true,
+   "note": "Left out: the infobox has 20 August 1649; the article’s first line gives 20 August 1639, as our other record does (Jacob Bidermann).",
+   "source": "https://en.wikipedia.org/wiki/Jacob_Bidermann",
+   "source2": "https://www.wikidata.org/wiki/Q71316",
+   "verified": true
+  },
+  {
+   "q": "tpp1588-1cc62da2db",
+   "drop": true,
+   "note": "Left out: the infobox has 1588 for the birth; the article’s first line gives 1598, as our other record does (Pieter Nuyts).",
+   "source": "https://en.wikipedia.org/wiki/Pieter_Nuyts",
+   "source2": "https://www.wikidata.org/wiki/Q709043",
+   "verified": true
+  },
+  {
+   "q": "tpp1741-06ea6ab028",
+   "drop": true,
+   "note": "Left out: the infobox has 30 November 1741 for the birth; the article’s first line gives 4 February 1745, as our other record does (Maeda Harunaga).",
+   "source": "https://en.wikipedia.org/wiki/Maeda_Harunaga",
+   "source2": "https://www.wikidata.org/wiki/Q6729094",
+   "verified": true
+  },
+  {
+   "q": "tpp1587-01c7f8150e",
+   "drop": true,
+   "note": "Left out: 28 September 1587 is the day he was made Bishop of Cartagena; he died in 1590, as our other record tells (Antonio de Hervias).",
+   "source": "https://en.wikipedia.org/wiki/Antonio_de_Hervias",
+   "source2": "https://www.wikidata.org/wiki/Q5698638",
+   "verified": true
+  },
+  {
+   "q": "tpp1639-180a2c9d78",
+   "drop": true,
+   "note": "Left out: the infobox has 19 September 1639; the article’s first line gives 19 September 1636, as our other record does (Franz von Dietrichstein).",
+   "source": "https://en.wikipedia.org/wiki/Franz_von_Dietrichstein",
+   "source2": "https://www.wikidata.org/wiki/Q697998",
+   "verified": true
+  },
+  {
+   "q": "tpp1751-b224036eda",
+   "set": {
+    "y": 1731
+   },
+   "note": "The article gives 6 April 1751, which is a slip: David Lloyd was chief justice of Pennsylvania from 1717 until his death, and Wikidata gives 1731.",
+   "source": "https://www.wikidata.org/wiki/Q5236703",
+   "source2": "https://en.wikipedia.org/wiki/David_Lloyd_(judge)",
+   "verified": false
+  },
+  {
+   "q": "tp1pd459921",
+   "set": {
+    "y": 1009
+   },
+   "note": "Wikidata had 958 for the death when it was read; the article’s first line gives 1009.",
+   "source": "https://en.wikipedia.org/wiki/Ibn_Yunus",
+   "source2": "https://www.wikidata.org/wiki/Q459921",
+   "verified": true
+  },
+  {
+   "q": "tp1ud15902499",
+   "set": {
+    "y": 739
+   },
+   "note": "Wikidata had 710 for the death when it was read, the year in which she went to Tibet to be married; the article’s first line gives 739.",
+   "source": "https://en.wikipedia.org/wiki/Princess_Jincheng",
+   "source2": "https://www.wikidata.org/wiki/Q15902499",
+   "verified": true
+  },
+  {
+   "q": "tp1pb3109745",
+   "set": {
+    "y": 1473
+   },
+   "note": "Wikidata had 1505 for the birth when it was read, the year in which he became Bishop of Lisieux; the article’s first line gives 1473.",
+   "source": "https://en.wikipedia.org/wiki/Jean_Le_Veneur",
+   "source2": "https://www.wikidata.org/wiki/Q3109745",
+   "verified": true
+  },
+  {
+   "q": "tp2pd3381071",
+   "set": {
+    "y": 1707,
+    "m": 6
+   },
+   "note": "Wikidata had 1700 for the death when it was read, two years before he became mayor of New York; the article’s first line gives about 3 June 1707.",
+   "source": "https://en.wikipedia.org/wiki/Phillip_French",
+   "source2": "https://www.wikidata.org/wiki/Q3381071",
    "verified": true
   }
  ]

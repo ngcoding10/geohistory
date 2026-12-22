@@ -46806,7 +46806,7 @@
   },
   {
    "i": "tp2b29882142",
-   "l": "Castle with Castle Chapel built",
+   "l": "Grynau Castle built",
    "y": 1652,
    "t": "founding",
    "s": 2,
@@ -50021,7 +50021,7 @@
   },
   {
    "i": "tp2b2241557",
-   "l": "Castle with chapel built",
+   "l": "Hilfikon Castle built",
    "y": 1656,
    "t": "founding",
    "s": 1,
@@ -70399,7 +70399,7 @@
   },
   {
    "i": "tp2b2814199",
-   "l": "Evangelic church built",
+   "l": "Wooden articular church of Leštiny built",
    "y": 1680,
    "t": "founding",
    "s": 4,
@@ -90872,7 +90872,7 @@
   },
   {
    "i": "tp2b97626473",
-   "l": "Facultad de Filosofía y Letras building founded",
+   "l": "Hospital del Cardenal Salazar founded",
    "y": 1704,
    "t": "founding",
    "s": 1,
@@ -91508,7 +91508,7 @@
    "lo": 51.658,
    "la": 29.621,
    "mc": "IR",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp2b6698235",
@@ -111298,7 +111298,7 @@
   },
   {
    "i": "tp2b1093634",
-   "l": "Villa monica alritmo established",
+   "l": "Itauguá established",
    "y": 1728,
    "t": "founding",
    "s": 2,
@@ -111311,7 +111311,7 @@
    "m": 6,
    "dd": 27,
    "mc": "PY",
-   "loc": "Villa monica alritmo",
+   "loc": "Itauguá",
    "w": "Itauguá"
   },
   {
@@ -119569,7 +119569,7 @@
   },
   {
    "i": "tp2b2969346",
-   "l": "Château with Outbuildings built",
+   "l": "Grandcour Castle built",
    "y": 1738,
    "t": "founding",
    "s": 1,
@@ -121280,7 +121280,7 @@
    "src": "https://www.wikidata.org/wiki/Q3078444",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "EXIM BANK OF INDIA. Wikidata gives 1740 as the date it was built.",
+   "d": "Fortress in Florianópolis, Brazil. Wikidata gives 1740 as the date it was built.",
    "lo": -48.518,
    "la": -27.432,
    "mc": "BR",
@@ -124920,21 +124920,6 @@
    "mc": "UY",
    "loc": "Las Piedras",
    "w": "Las Piedras, Uruguay"
-  },
-  {
-   "i": "tp2b654762",
-   "l": "Sotheby's founded",
-   "y": 1744,
-   "t": "founding",
-   "s": 14,
-   "src": "https://www.wikidata.org/wiki/Q654762",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "d": "Auction house. Wikidata gives 1744 as the date it was founded.",
-   "lo": -73.954,
-   "la": 40.766,
-   "mc": "US",
-   "w": "Sotheby's"
   },
   {
    "i": "tp2b6725827",
@@ -142232,7 +142217,7 @@
   },
   {
    "i": "tp2b749652",
-   "l": "Włodawa Synagogue#Włodawa Great Synagogue built",
+   "l": "Włodawa Great Synagogue built",
    "y": 1764,
    "t": "founding",
    "s": 4,
@@ -152857,7 +152842,7 @@
   },
   {
    "i": "tp2b775761",
-   "l": "Vereda El Campano, municipio de Pueblo Nuevo Cordoba established",
+   "l": "Santa Cruz de Lorica established",
    "y": 1776,
    "t": "founding",
    "s": 1,
@@ -152868,7 +152853,7 @@
    "lo": -75.814,
    "la": 9.239,
    "mc": "CO",
-   "loc": "Vereda El Campano, municipio de Pueblo Nuevo Cordoba",
+   "loc": "Santa Cruz de Lorica",
    "w": "Santa Cruz de Lorica"
   },
   {
@@ -153983,20 +153968,20 @@
   },
   {
    "i": "tp2b2280901",
-   "l": "Caucete founded",
+   "l": "Rojas founded",
    "y": 1777,
    "t": "founding",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q2280901",
    "srcn": "Wikidata",
    "ds": "CC0",
-   "d": "Town in the SanJuan Province, Argentina. Wikidata gives 20 December 1777 as the date it was founded.",
+   "d": "Town in the Buenos Aires Province, Argentina. Wikidata gives 20 December 1777 as the date it was founded.",
    "lo": -60.733,
    "la": -34.183,
    "m": 12,
    "dd": 20,
    "mc": "AR",
-   "loc": "Caucete",
+   "loc": "Rojas",
    "w": "Rojas, Buenos Aires"
   },
   {

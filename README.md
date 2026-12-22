@@ -1103,7 +1103,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,155 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (3,367 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2522,18 +2522,18 @@ neither say
   starts after the lord's death. Wikidata dates almost all of them to the year only (one to the day). The score is 1,
   2 for a lord on 10 Wikipedia editions or more (90) and 3 on 25 (Date Masamune, the Tokugawa lords of Kishū who
   became shoguns).
-- Ottoman court offices and the Peshwas, before 1800: `tools/wd_court_offices.py` asks Wikidata (CC0) for the terms
-  of the offices of an empire's court that the rulers pass (heads of state) and the offices passes (the church, the
+- Ottoman court offices and the Peshwas, before 1800: `tools/wd_court_offices.py` asks Wikidata (CC0) for the terms of
+  the offices of an empire's court that the rulers pass (heads of state) and the offices passes (the church, the
   cities and provinces) both miss, those with more than a handful of dated terms: the grand viziers of the Ottoman
-  Empire (under the general "grand vizier" item only for a subject of the Ottoman Empire), the Kapudan Pashas
-  (grand admirals), the Kizlar Aghas (chief black eunuchs of the harem, from 1574) and the Peshwas of the Marathas.
-  It writes `wd_court_offices.json` ('tp2o…', politics) at the seat of the court that year (the grand viziers at
-  Söğüt, Bursa from 1326, Edirne from 1365 and Constantinople from 1453; the admirals at Gallipoli and at
-  Constantinople from 1515; the Peshwas at Satara and at Pune from 1728): 229 records (115 grand viziers from 1320, 61
-  admirals, 52 chief eunuchs and 1 Peshwa). A grand vizier dismissed and recalled has a record for each term. 82
-  terms our events already tell (the person named in an event of the year or the next or last, other than a birth or
-  death: most Peshwas and the best-known grand viziers) are left out, and so are 3 that start after the holder's
-  death and 22 grand viziers of other states.
+  Empire (under the general "grand vizier" item only for a subject of the Ottoman Empire), the Kapudan Pashas (grand
+  admirals), the Kizlar Aghas (chief black eunuchs of the harem, from 1574) and the Peshwas of the Marathas. It writes
+  `wd_court_offices.json` ('tp2o…', politics) at the seat of the court that year (the grand viziers at Söğüt, Bursa
+  from 1326, Edirne from 1365 and Constantinople from 1453; the admirals at Gallipoli and at Constantinople from 1515;
+  the Peshwas at Satara and at Pune from 1728): 139 records (26 grand viziers, 61 admirals and 52 chief eunuchs). A
+  grand vizier dismissed and recalled has a record for each term. 173 terms our events already tell (the person named
+  in an event of the year or the next or last, other than a birth or death, or in the office that year among the
+  rulers: the Peshwas and most grand viziers) are left out, and so are 2 that start after the holder's death and 22
+  grand viziers of other states.
 - Cricket: `tools/open_cricket.py` reads Cricsheet's match files (Open Data Commons Attribution License) and
   writes `open_cricket.json` ('tp8…'): each Test and one-day international at its town with the result, and the
   Twenty20 internationals told by series and town.
@@ -2577,6 +2577,30 @@ neither say
   filed by the word that says what happened (a battle, a strike, a fire, a trial …), when we do not have them yet.
 - One person, one birth: `tools/event_patch.py` drops a birth or death that two of these files both give (the
   same name within a year), keeping the one with the fuller date.
+- One thing, one record: the passes that read Wikidata's items (`wd_*.json`) and those that read the infoboxes of
+  Wikipedia's articles (`people*.json`, `dump_places*.json`) were made apart, and once they were together about 5,800
+  things stood in the data twice, many of them under two names (Marsigli and Marsili; the "Dargah of Zafar Khan Gazi"
+  and the "Zafar Khan Ghazi Mosque and Dargah"). Since 22 December 2026 the article decides (`drop_article_twins` in
+  `tools/event_patch.py`): a record of an item and one from the infobox of the item's own article that tell the same
+  of it (its birth, death, start or end, or the event itself) are one, for a birth or death whatever the two years,
+  for all else when they are at most a year apart. The one with the fuller date stays; of two alike it is, for
+  anything but a person, the one with an end year, with topics or exactly placed, else the one of the earlier file. It
+  takes over who took part in a battle and the war it belongs to.
+- What a file mends reaches the data: for a record that the data already has, `tools/event_patch.py` takes the name,
+  date, place, text and rank from its file as it is now, except what a hand correction sets. Until 22 December 2026 it
+  took neither names nor dates, so some 1,850 names, most of them with a better town in brackets ("WZRC goes on the
+  air (New York City)", not Ridgefield Park), and the exact days of 1,556 births and deaths of mathematicians had
+  stayed behind in the files. It also corrected the modern country by the recognised border and then, in the same run,
+  put the file's country back: 177 events stood under the wrong one (Gibraltar under Spain, Ceuta and Melilla under
+  Morocco).
+- Spoiled names and impossible lives: Wikidata can be edited by anyone, and some names, towns and descriptions were
+  spoiled on the day we read it (a joke, an advertisement, a string of letters), and some lives are misdated there.
+  `tools/wd_names.py` holds what we found, and the passes that read Wikidata mend their records with it: 98 records
+  have their right name, town or description, and 61 are left out, 59 of them births and deaths in a year that cannot
+  be or is not the person's (eleven living manga artists born in AD 7 to 28; the first year of a reign given as a
+  birth), each checked against the person's article or what the item itself says. Found by odd signs in the names, by
+  professions too modern for the year, by lives too short or too long and by reigns outside a life; what none of these
+  show may still be there.
 - Dams: `tools/open_dams.py` reads the Global Dam Tracker (CC BY 4.0) and writes `open_dams.json` ('tp0…'): the
   completion of dams 60 m high or more (or 200 MW, or 1,000 million cubic metres); before 1900 of every dam of
   15 m; at most 25 a year.
@@ -2674,7 +2698,11 @@ the references left out) with the revision read, which is what
   (death) for is left out, and a year takes at most 1,500 (one from each town in turn, the towns with the fewest
   of our events in that decade first, the longest articles first in a town). Births and deaths stay off on the
   map until turned on, and are in the topic views. Output: `tools/curated/added/people.json` (ids 'tpp…'; past
-  30 MB `people_2.json`, …): 301,178 records from 273,367 articles.
+  30 MB `people_2.json`, …): 301,178 records from 273,367 articles. Until 22 December 2026 a death written
+  `{{death-date and age|21 February 1817|1746}}` was read in the second year, that of the birth. The 2,401 deaths of
+  the file that have no day and no birth of another year beside them were compared with Wikidata's, and those three
+  years apart or more read in the article's first lines: 205 were wrong. 200 are corrected by hand entries and five
+  had a right twin; differences of a year or two were not looked at.
 - Births and deaths were dated by the first date statement Wikidata returned for the person, deprecated ones
   included. Read against the first sentence of the person's Wikipedia article (the excerpt in `data/writeups/`;
   7,907 of the 11,641 excerpts give the dates there), 153 were in the wrong year and are corrected (the data had

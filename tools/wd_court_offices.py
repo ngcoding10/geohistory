@@ -12,10 +12,10 @@ Pashas, the grand admirals of the fleet, at Gallipoli and at the arsenal of Cons
 Aghas, the chief black eunuchs of the imperial harem (from 1574), at the palace of Topkapı; and the Peshwas, the chief
 ministers of the Maratha Empire, at Satara and at Pune from 1728. A person's second term in an office is told too
 (grand viziers were often dismissed and recalled), but not a second statement of the same term; a term our events
-tell already (the person named in an event of the year or the next or last, other than a birth or death) is left
-out, and so is a term that starts before the holder's birth or after their death by every date Wikidata has for
-them (tools/people_sanity.py). The score is 2 for a grand vizier or a Peshwa, 1 for the others (2 on 10 Wikipedia
-editions or more).
+tell already (the person named in an event of the year or the next or last, other than a birth or death, or in the
+office among the rulers of that year) is left out, and so is a term that starts before the holder's birth or after
+their death by every date Wikidata has for them (tools/people_sanity.py). The score is 2 for a grand vizier or a
+Peshwa, 1 for the others (2 on 10 Wikipedia editions or more).
 
 Usage: python3 tools/wd_court_offices.py [OUT.json] [--data DATA]
 """
@@ -82,8 +82,9 @@ def main():
             t['subject'] = True
     stats['terms with a start'] = len(terms)
     det = details({t['p'] for t in terms.values()} | {p for t in terms.values() for p in t['prev']}, 'court')
-    # our events of those years that name a person, other than births and deaths
-    named = collections.defaultdict(list)
+    # our events of those years that name a person, other than births and deaths, and the accessions of the rulers
+    # pass by the person's item (it has grand viziers too, named "Pasha" where the item's label here says "Paşa")
+    named, ruled = collections.defaultdict(list), collections.defaultdict(list)
     ev_dir = os.path.join(data, 'events')
     for f in os.listdir(ev_dir):
         m = re.match(r'(-?\d+)_(-?\d+)\.json$', f)
@@ -93,6 +94,9 @@ def main():
             if e['i'].startswith(PREFIX) or e['t'] in ('birth', 'death') or not (1300 <= e['y'] <= UNTIL):
                 continue
             named[e['y']].append(e['l'] + ' ' + (e.get('d') or '')[:200])
+            m = re.match(r'r(Q\d+)-', e['i'])
+            if m:
+                ruled[(m[1], e['y'])].append(e['l'].lower())
     cand = []
     for st, t in terms.items():
         title, what, score, seats, only_subjects = OFFICES[t['pos']]
@@ -122,7 +126,8 @@ def main():
             continue
         seen.add((t['p'], title, y))
         rx = re.compile(r'(^|\W)' + re.escape(name) + r'(\W|$)')
-        if any(rx.search(txt) for y0 in (y - 1, y, y + 1) for txt in named.get(y0, ())):
+        if any(rx.search(txt) for y0 in (y - 1, y, y + 1) for txt in named.get(y0, ())) or \
+                any(title.lower().replace('ottoman ', '') in txt for txt in ruled.get((t['p'], y), ())):
             stats['left out: our events tell it already'] += 1
             continue
         ords = sorted(o for o in t['ord'] if o.isdigit())

@@ -3538,21 +3538,6 @@
    "loc": "Seoul"
   },
   {
-   "i": "tp2pb97210649",
-   "l": "Birth of Kösem Sultan",
-   "y": 1606,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q97210649",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.96,
-   "la": 41.01,
-   "d": "daughter of Ahmed I and Kösem Sultan",
-   "mc": "TR",
-   "loc": "Istanbul"
-  },
-  {
    "i": "tp2pd1426644",
    "l": "Death of Martín Ignacio de Loyola",
    "y": 1606,
@@ -7408,21 +7393,6 @@
    "mc": "AR",
    "w": "Alonso de Escobar",
    "loc": "Buenos Aires"
-  },
-  {
-   "i": "tp2pd97210649",
-   "l": "Death of Kösem Sultan",
-   "y": 1612,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q97210649",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.96,
-   "la": 41.01,
-   "d": "daughter of Ahmed I and Kösem Sultan",
-   "mc": "TR",
-   "loc": "Istanbul"
   },
   {
    "i": "tp2pb483181",
@@ -55505,7 +55475,7 @@
   },
   {
    "i": "tp2pb5298431",
-   "l": "Birth of Uma Gonzalez",
+   "l": "Birth of Dorothy Good",
    "y": 1687,
    "t": "birth",
    "s": 2,
@@ -56455,24 +56425,6 @@
    "mc": "CO",
    "w": "Antonio Sanz Lozano",
    "loc": "Bogotá"
-  },
-  {
-   "i": "tp2pd3128811",
-   "l": "Death of Hayashi Gahō",
-   "y": 1688,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q3128811",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 139.692,
-   "la": 35.689,
-   "m": 6,
-   "dd": 1,
-   "d": "Japanese philosopher (1618–1688)",
-   "mc": "JP",
-   "w": "Hayashi Gahō",
-   "loc": "Tokyo"
   },
   {
    "i": "tp2pd933657",
@@ -64369,7 +64321,7 @@
   },
   {
    "i": "tp2pb540187",
-   "l": "Birth of Samuel Ier Hangerli",
+   "l": "Birth of Samuel of Constantinople",
    "y": 1700,
    "t": "birth",
    "s": 5,
@@ -98529,22 +98481,6 @@
    "ap": 1
   },
   {
-   "i": "tp2pb19569065",
-   "l": "Birth of Zaharya Efendi Mir Cemil",
-   "y": 1740,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q19569065",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 29.0,
-   "la": 41.0,
-   "d": "Ottoman Greek composer",
-   "mc": "TR",
-   "w": "Zaharya Efendi Mir Cemil",
-   "loc": "Ottoman Empire"
-  },
-  {
    "i": "tp2pb2077089",
    "l": "Birth of Philip Gemayel",
    "y": 1740,
@@ -99953,22 +99889,6 @@
    "loc": "Safed"
   },
   {
-   "i": "tp2pd5099387",
-   "l": "Death of Chimaji Appa",
-   "y": 1741,
-   "t": "death",
-   "s": 3,
-   "src": "https://www.wikidata.org/wiki/Q5099387",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 73.855,
-   "la": 18.521,
-   "d": "Indian mililtary commander",
-   "mc": "IN",
-   "w": "Chimaji Appa",
-   "loc": "Pune"
-  },
-  {
    "i": "tp2pd55353971",
    "l": "Death of Afarin Lahuri",
    "y": 1741,
@@ -100910,7 +100830,7 @@
    "ds": "CC0",
    "lo": -98.494,
    "la": 29.425,
-   "d": "JUAN LEAL-GORAZ (Correct Title) 1st Mayor of 1st Town in Spanish Texas (1731)",
+   "d": "First mayor of the first town in Spanish Texas (1731)",
    "mc": "US",
    "w": "Juan Leal",
    "loc": "San Antonio"
@@ -104517,21 +104437,6 @@
    "d": "South African politician",
    "mc": "ZA",
    "loc": "Piketberg"
-  },
-  {
-   "i": "tp2pb25467315",
-   "l": "Birth of Husein bin Abubakar Alaydrus",
-   "y": 1746,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q25467315",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 49.02,
-   "la": 15.982,
-   "d": "Indonesian islamic scholar",
-   "mc": "YE",
-   "loc": "Hadhramaut"
   },
   {
    "i": "tp2pb4131835",
@@ -112999,7 +112904,7 @@
    "ds": "CC0",
    "lo": 116.652,
    "la": 26.263,
-   "d": "YI BINGSHOU (1754 - 1815), Painter, calligrapher",
+   "d": "Chinese painter and calligrapher (1754–1815)",
    "mc": "CN",
    "loc": "Ninghua County"
   },
@@ -114159,7 +114064,7 @@
   },
   {
    "i": "tp2pd2833746",
-   "l": "Death of Alexandre II de Constantinople",
+   "l": "Death of Alexander II of Constantinople",
    "y": 1755,
    "t": "death",
    "s": 1,
@@ -114169,7 +114074,8 @@
    "lo": 44.292,
    "la": 40.173,
    "mc": "AM",
-   "loc": "Vagharshapat"
+   "loc": "Vagharshapat",
+   "d": "Catholicos of All Armenians"
   },
   {
    "i": "tp2pd4131495",
@@ -114905,22 +114811,6 @@
    "loc": "Medellín"
   },
   {
-   "i": "tp2pb2833746",
-   "l": "Birth of Alexandre II de Constantinople",
-   "y": 1755,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q2833746",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.96,
-   "la": 41.01,
-   "m": 11,
-   "dd": 11,
-   "mc": "TR",
-   "loc": "Istanbul"
-  },
-  {
    "i": "tp2pd10261734",
    "l": "Death of Cristóvão Pereira de Abreu",
    "y": 1755,
@@ -115477,24 +115367,6 @@
    "mc": "US",
    "w": "Henry Lee III",
    "loc": "Dumfries"
-  },
-  {
-   "i": "tp2pd7908989",
-   "l": "Death of Vakhtang, son of Heraclius II of Georgia",
-   "y": 1756,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q7908989",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 44.792,
-   "la": 41.722,
-   "m": 2,
-   "dd": 1,
-   "d": "Prince of Georgia, Duke of Aragvi",
-   "mc": "GE",
-   "w": "Vakhtang, Duke of Aragvi",
-   "loc": "Tbilisi"
   },
   {
    "i": "tp2pb6534835",
@@ -121539,7 +121411,7 @@
   },
   {
    "i": "tp2pb3751035",
-   "l": "Birth of Francisco Primo de Verdad y de a mentis",
+   "l": "Birth of Francisco Primo de Verdad y Ramos",
    "y": 1760,
    "t": "birth",
    "s": 2,
@@ -124313,7 +124185,7 @@
   },
   {
    "i": "tp2pb4742",
-   "l": "Birth of Pedro Caetano",
+   "l": "Birth of Manoel da Costa Ataíde",
    "y": 1762,
    "t": "birth",
    "s": 2,
@@ -128564,7 +128436,7 @@
    "la": 29.617,
    "d": "Iranian scientist and merchant",
    "mc": "IR",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp2pb5950018",
@@ -137238,7 +137110,7 @@
   },
   {
    "i": "tp2pb3158290",
-   "l": "Birth of Jacques Bins, comte de Jacqueline",
+   "l": "Birth of Jacques Bins, comte de Saint-Victor",
    "y": 1772,
    "t": "birth",
    "s": 2,
@@ -142473,7 +142345,7 @@
   },
   {
    "i": "tp2pd540187",
-   "l": "Death of Samuel Ier Hangerli",
+   "l": "Death of Samuel of Constantinople",
    "y": 1775,
    "t": "death",
    "s": 5,
@@ -150079,7 +149951,7 @@
   },
   {
    "i": "tp2pb6004205",
-   "l": "Birth of María Luisa Martínez de García Mendez",
+   "l": "Birth of María Luisa Martínez de García Rojas",
    "y": 1780,
    "t": "birth",
    "s": 1,
@@ -162923,7 +162795,7 @@
   },
   {
    "i": "tp2pd2821885",
-   "l": "Death of Abrame Ier de Jérusalem",
+   "l": "Death of Abraham II of Jerusalem",
    "y": 1787,
    "t": "death",
    "s": 3,
@@ -168262,7 +168134,7 @@
    "d": "Iranian journalist",
    "mc": "IR",
    "w": "Mirza Saleh Shirazi",
-   "loc": "Kazerun7kj"
+   "loc": "Kazerun"
   },
   {
    "i": "tp2pb18692189",
@@ -168973,22 +168845,6 @@
    "mc": "NG",
    "w": "Bawa Jan Gwarzo",
    "loc": "Alkalawa"
-  },
-  {
-   "i": "tp2pd18915161",
-   "l": "Death of Ahmad bin Na'aman Al Kaabi",
-   "y": 1790,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q18915161",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 39.3,
-   "la": -5.9,
-   "d": "Arab diplomat",
-   "mc": "TZ",
-   "w": "Ahmad bin Na'aman Al Kaabi",
-   "loc": "Zanzibar Islands"
   },
   {
    "i": "tp2pd20606218",
@@ -174384,22 +174240,6 @@
    "d": "Brazilian physician and poet",
    "mc": "CV",
    "loc": "Santiago"
-  },
-  {
-   "i": "tp2pd127868825",
-   "l": "Death of Francisco Agüero Velasco",
-   "y": 1793,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q127868825",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -77.919,
-   "la": 21.379,
-   "d": "Cuban revolutionary",
-   "mc": "CU",
-   "w": "Francisco Agüero Velasco",
-   "loc": "Camagüey"
   },
   {
    "i": "tp2pd20016331",

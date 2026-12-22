@@ -29,11 +29,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import TOOLS, log, sparql   # noqa: E402
 
 FILES = ['wd_people_early.json', 'wd_people_thin.json', 'wd_people_world.json', 'wd_people_far.json',
-         'wd_people_unplaced.json', 'wd_people_modern.json', 'wd_people_europe.json']
+         'wd_people_east.json', 'wd_people_unplaced.json', 'wd_people_modern.json', 'wd_people_europe.json']
 MODERN = re.compile(r'ice hockey|footballer|basketball|baseball|VTuber|Twitch|YouTube|streamer|\brapper|television|'
                     r'\bTV\b|\bfilm|voice act|Army Reserve|music producer|record producer|singer-songwriter|K-pop|'
                     r'racing driver|astronaut|cyclist|tennis|volleyball|handball|snooker|esports|influencer|'
-                    r'pornographic|stand-up|blogger|podcaster|\bDJ\b|music video|reality show', re.I)
+                    r'pornographic|stand-up|blogger|podcaster|\bDJ\b|music video|reality show|\bmanga|\banime|'
+                    r'cosplay|kickbox|taekwondo|\bORCID\b', re.I)
 # the people of today's states, and the year before which the name is no one's (50 years of grace)
 STATES = {'American': 1600, 'Canadian': 1600, 'Australian': 1780, 'Brazilian': 1500, 'Argentine': 1530,
           'Argentinian': 1530, 'Chilean': 1540, 'Colombian': 1500, 'Venezuelan': 1500, 'South Korean': 1945,

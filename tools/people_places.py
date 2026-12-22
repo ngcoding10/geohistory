@@ -73,6 +73,9 @@ def date_of(v):
     m = DATE_TPL.search(v)
     if m:
         a = [x.strip() for x in (m.group(1) or m.group(2) or '').split('|') if '=' not in x and x.strip()]
+        # {{death-date and age|21 February 1817|1746}}: the date is written out, and the number after it is the birth
+        if a and re.search(r'\d', a[0]) and not re.match(r'^\d+$', a[0]):
+            return P.date_in(a[0])
         a = [x for x in a if re.match(r'^\d+$', x)]
         if not a:
             return None

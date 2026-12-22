@@ -113,54 +113,6 @@
    "loc": "Canopus"
   },
   {
-   "i": "tp1pb107119334",
-   "l": "Birth of Samah Abu Bakr Ezzat",
-   "y": 3,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q107119334",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.236,
-   "la": 30.044,
-   "m": 1,
-   "d": "Egyptian children's author",
-   "mc": "EG",
-   "w": "Samah Abu Bakr Ezzat",
-   "loc": "Cairo"
-  },
-  {
-   "i": "tp1pb23857385",
-   "l": "Birth of Vicky Stavropoulou",
-   "y": 6,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q23857385",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.042,
-   "la": -26.204,
-   "m": 11,
-   "d": "Greek actress",
-   "mc": "ZA",
-   "loc": "Johannesburg"
-  },
-  {
-   "i": "tp1pb16315371",
-   "l": "Birth of Baddena",
-   "y": 13,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q16315371",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 79.5,
-   "la": 17.95,
-   "d": "Telugu poet",
-   "mc": "IN",
-   "loc": "Warangal district"
-  },
-  {
    "i": "tp1pb10787584",
    "l": "Birth of Lê Chân",
    "y": 20,
@@ -3753,21 +3705,6 @@
    "loc": "Cairo"
   },
   {
-   "i": "tp1pb28713217",
-   "l": "Birth of Baker's psychology",
-   "y": 1265,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q28713217",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 31.236,
-   "la": 30.044,
-   "d": "Egyptian psychologist",
-   "mc": "EG",
-   "loc": "Cairo"
-  },
-  {
    "i": "tp1pb20991924",
    "l": "Birth of Atula Dewi of Prome",
    "y": 1266,
@@ -4165,22 +4102,6 @@
    "mc": "EG",
    "w": "Tanhum of Jerusalem",
    "loc": "Cairo"
-  },
-  {
-   "i": "tp1pb56357828",
-   "l": "Birth of Muhammad Ibrahim Khan",
-   "y": 1294,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q56357828",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 66.472,
-   "la": 33.708,
-   "d": "leader of the armed of the Hazara people of Afghanistan in protest against taxes during Zahir Shah's rule",
-   "mc": "AF",
-   "w": "Muhammad Ibrahim Khan (Hazara leader)",
-   "loc": "Shahristan District"
   },
   {
    "i": "tp1pd17334869",
@@ -4733,24 +4654,6 @@
    "loc": "Mottama"
   },
   {
-   "i": "tp1pb4887361",
-   "l": "Birth of Benedicto Villablanca",
-   "y": 1321,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q4887361",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": -72.227,
-   "la": -39.278,
-   "m": 2,
-   "dd": 23,
-   "d": "boxer",
-   "mc": "CL",
-   "w": "Benedicto Villablanca",
-   "loc": "Villarrica"
-  },
-  {
    "i": "tp1pd6739393",
    "l": "Death of Makhdoom Kamaluddin Yahya Maneri",
    "y": 1323,
@@ -5275,22 +5178,6 @@
    "la": 30.913,
    "mc": "EG",
    "loc": "Busiris"
-  },
-  {
-   "i": "tp1pd56357828",
-   "l": "Death of Muhammad Ibrahim Khan",
-   "y": 1361,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q56357828",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 68.7,
-   "la": 35.95,
-   "d": "leader of the armed of the Hazara people of Afghanistan in protest against taxes during Zahir Shah's rule",
-   "mc": "AF",
-   "w": "Muhammad Ibrahim Khan (Hazara leader)",
-   "loc": "Pul-e Khomri"
   },
   {
    "i": "tp1pd3142696",
@@ -8196,21 +8083,6 @@
    "mc": "IN",
    "w": "Chandra Bharati",
    "loc": "Barpeta district"
-  },
-  {
-   "i": "tp1pb92065595",
-   "l": "Birth of Muhammad Jahangir",
-   "y": 1526,
-   "t": "birth",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q92065595",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 66.976,
-   "la": 39.655,
-   "d": "researcher (ORCID 0000-0001-7751-3531)",
-   "mc": "UZ",
-   "loc": "Samarkand"
   },
   {
    "i": "tp1pd25344532",
@@ -13265,7 +13137,7 @@
    "lo": -75.525,
    "la": 10.424,
    "m": 12,
-   "d": "Catholic bishop (d. 1954)",
+   "d": "Catholic bishop (d. 1594)",
    "mc": "CO",
    "w": "Pedro Duque de Rivera",
    "loc": "Cartagena"

@@ -38,6 +38,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import CACHE, TOOLS, log, qid, sparql   # noqa: E402
 from fetch_events import xsd                        # noqa: E402
+from wd_names import mend                           # noqa: E402
 
 RAW = os.path.join(CACHE, 'wd_early_raw.json')
 FROM, UNTIL = -10000, 1600
@@ -458,6 +459,7 @@ def main():
             recs.append(e)
             stats[f'{prop} {k}'] += 1
         recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
+        recs = mend(recs)
         doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_early.py reads it', 'events': recs}
         with open(os.path.join(TOOLS, 'curated', 'added', files[prop][0]), 'w', encoding='utf-8') as fh:
             fh.write(json.dumps(doc, ensure_ascii=False, indent=1) + '\n')
