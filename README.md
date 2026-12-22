@@ -2276,6 +2276,30 @@ neither say
   counties of Kaifeng eaten by mynas, and those of 949 that turned to butterflies or died in a night). None was
   already in our events. The labels and the seats are ours; everything is marked approximate, and the months are
   lunar.
+- The Complete Annals of Đại Việt, 968 to 1789: our events had 424 for Vietnam from 968 to 1599 and 183 from 1600 to
+  1789, and not one disaster among them. `tools/toanthu_viet.py` reads the basic annals (本紀, 968 to 1675) and the
+  continued annals (續編, 1676 to 1789) of the Complete Annals of Đại Việt (大越史記全書, by Ngô Sĩ Liên, 1479, carried on by
+  Phạm Công Trứ, 1665, and Lê Hy, 1697) from the text of Wikisource, which marks it as half proofread. A year is the
+  next with the sexagenary name its head gives; the ten times the name is a slip of the text (it would skip years) the
+  era's year is taken instead, and the one bracketed year that disagrees with its name (1675) gives way to it (1676).
+  The sentences are read for floods, drought, famine, epidemics, earthquakes, locusts, storms and rains that did harm
+  (and every typhoon), hail, great fires and landslides, without the speeches and memorials they quote. The 443
+  sentences this finds were read one by one: 47 are left out with the reason (a storm that sank a war fleet, soldiers'
+  hunger, an omen, a law, a disaster told again, a mountain or region we cannot place), and 24 are given the year,
+  kinds, places or label their words alone do not (a typhoon of 1775 told in 1776, a drought of 1466 told in 1467, a
+  famine of 1740 told in 1748, a landslide in Thanh Hóa and an earthquake in Nghệ An told in one sentence of 1767).
+  The sentences of a year that share a kind make one record for each group of places within 100 km (200 km for an
+  earthquake): 361 records ('tp1pv…', 978 to 1785, 255 of them before 1600), of droughts (103), floods (83), famines
+  (50), earthquakes (43), hail (18), locusts (13), rains (12), epidemics (11), storms (10), landslides (9) and fires
+  (9). Most entries name no place, and these are put at the court: Hoa Lư until 1009; Thăng Long (Hanoi), called Đông
+  Quan under the Ming (1407 to 1427) and Đông Kinh from 1428 to 1526; Tây Đô under the Hồ (1397 to 1406); and Vạn
+  Lại–Yên Trường in Thọ Xuân, the base of the restored Lê in Thanh Hóa (1546 to 1592). So 267 of the records are at
+  Hanoi: that is where the court heard of them, not always where they struck. In 1533 to 1545, when the Lê court was
+  in exile in Laos, the three that name no place (a storm of 1537, a drought and an earthquake of 1539) are left out.
+  The places named (Thanh Hóa, Nghệ An, Hải Dương, Sơn Tây, Sơn Nam, Kinh Bắc, the northern marches, Mount Tản Viên
+  and others) are put by hand at today's units of their old seats on Wikidata; the marches of Gia Hưng and Đà Giang,
+  whose seats we do not know, at Mộc Châu and Lai Châu. None was already in our events. The labels and the seats are
+  ours; everything is marked approximate, and the months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

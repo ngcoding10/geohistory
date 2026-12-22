@@ -423,6 +423,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   Wikisource marks it as half proofread): disasters of 910-958 in China, read by hand into `tools/wudai_wuxing.py`,
   with English labels as for the Song History, put at seats set by hand from today's units of China on Wikidata (CC0);
   its annals (卷四十二, 卷七十八) and gazetteer (卷一百五十) were read to check two readings and a seat.
+- **The Complete Annals of Đại Việt (大越史記全書)**, the basic annals (本紀, volumes 1-19 as Wikisource numbers them) and
+  the continued annals (續編, volumes 1-5), the text on Chinese Wikisource, https://zh.wikisource.org/wiki/大越史記全書
+  (public domain; read on 22 December 2026; Wikisource marks it as half proofread): disasters of 978-1785 in Vietnam,
+  with English labels made by `tools/toanthu_viet.py`, put at the court of the time or at seats set by hand from
+  today's units of Vietnam on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
