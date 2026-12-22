@@ -2253,6 +2253,29 @@ neither say
   hail and the rains); the locusts of 1182 in Qingdu, which a wind blew away the same night; 3 more are already in our
   events (NOAA's earthquakes of 1209 at Pingyang and of 1219 at Pingliang, and the flood of 1168 at Caozhou). The
   labels and the seats are ours; everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the Old History of the Five Dynasties, 907 to 960: from 905 to 959 our events
+  had no disaster in China but one fire in Hangzhou (941), between the New Tang History's last records and the Song
+  History's first. `tools/wudai_wuxing.py` reads the treatise of the Five Elements (五行志, 卷一百四十一) of the Old History of
+  the Five Dynasties (舊五代史, by Xue Juzheng and others, 974) from the punctuated text of Wikisource, which marks it as
+  half proofread. The treatise is short (about 3,500 characters, in six sections), and its disasters are read by hand:
+  the tool holds each one's date, kinds and places and the words it quotes, and stops if a quote is not in the text.
+  Two errors are corrected: 三年四月 for 二年四月 in 931 (the annals, 卷四十二, put the flood of Yunzhou that the treatise tells
+  next in 長興二年) and the 瀍 lost from 伊、洛、、澗 in 939. 38 disasters make 45 records ('tp1pw…', 910 to 958), as the places
+  of one disaster more than 150 km (400 km for an earthquake) from the first make a record of their own: floods (20,
+  among them the Yellow River's breaches at Boping in 939, at Huazhou in 941 and at Yuanwu in 944, the Luo's at
+  Luoyang in 925, 931 and 939 and the Han's at Xiangyang in 931 and 953), locusts (9: those of 942 put at the middles
+  of Shandong, Henan and Guanxi, and those of 948 in nine prefectures), earthquakes (8), fires (5), storms (2) and a
+  landslide with floods (Mount Chijia at Kuizhou, 932). The famine of 943 west of the passes, where the treatise says
+  seven or eight in ten died, is put at Chang'an and Huazhou, whose governors paid grain for the locusts. The seats
+  are set by hand: the Song History's for the prefectures that had not moved, Taiyuan at the ruins of Jinyang (the
+  city of the time, destroyed in 979), Huizhou at Shanfu (Shan county) as the history's gazetteer (卷一百五十) says, and 梁
+  read as Daliang (Kaifeng). Left out on purpose: the omens; the disasters told without a place (the floods of the
+  realm of 924, the rains of 925 and of 934, the epidemic of 953 told with the crows of Hebei, a flood of 946 told
+  with the reeds of Taiyuan); the lightning that struck the temple of Confucius in Bianzhou in 931 (not one of our
+  kinds); and the locusts that the treatise says went without harm (those of 907 eaten by birds, those of 948 in three
+  counties of Kaifeng eaten by mynas, and those of 949 that turned to butterflies or died in a night). None was
+  already in our events. The labels and the seats are ours; everything is marked approximate, and the months are
+  lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

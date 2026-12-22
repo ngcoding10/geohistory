@@ -418,6 +418,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   not mark it as proofread): disasters of 1124-1233 in north China under the Jin, with English labels made by
   `tools/jinshi_wuxing.py` as for the Song History, put at seats set by hand from today's units of China on Wikidata
   (CC0).
+- **The Old History of the Five Dynasties (舊五代史), the treatise of the Five Elements** (五行志 卷一百四十一), the punctuated
+  text on Chinese Wikisource, https://zh.wikisource.org/wiki/舊五代史_(維基文庫點校本) (public domain; read on 22 December 2026;
+  Wikisource marks it as half proofread): disasters of 910-958 in China, read by hand into `tools/wudai_wuxing.py`,
+  with English labels as for the Song History, put at seats set by hand from today's units of China on Wikidata (CC0);
+  its annals (卷四十二, 卷七十八) and gazetteer (卷一百五十) were read to check two readings and a seat.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
@@ -426,9 +431,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `tools/hanshu_wuxing.py`, `tools/houhanshu_wuxing.py`, `tools/jinshu_wuxing.py`, `tools/xintangshu_wuxing.py` and
   `tools/yuanshi_wuxing.py` those of the Book of Han, the Book of the Later Han, the Book of Jin, the New Tang History
   and the Yuan History) and reads the volumes of its treatise (and of the Book of the Later Han's) that Wikisource
-  gives in simplified characters; `tools/weishu_lingzheng.py`, `tools/songshu_wuxing.py`, `tools/qi_sui_wuxing.py`
-  and `tools/jinshi_wuxing.py` read the Book of Wei, the Book of Song, the Book of Southern Qi, the Book of Sui and the
-  History of Jin through the same traditional forms (恒 as 恆).
+  gives in simplified characters; `tools/weishu_lingzheng.py`, `tools/songshu_wuxing.py`, `tools/qi_sui_wuxing.py`,
+  `tools/jinshi_wuxing.py` and `tools/wudai_wuxing.py` read the Book of Wei, the Book of Song, the Book of Southern
+  Qi, the Book of Sui, the History of Jin and the Old History of the Five Dynasties through the same traditional forms
+  (恒 as 恆).
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
