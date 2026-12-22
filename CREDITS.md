@@ -459,6 +459,23 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/portugueseexpedi00whitrich: 344 events of Ethiopia and Eritrea of 1413-1840 (four of
   them in Portugal, Egypt, Sudan and France), chosen, put into English where they were not, and labelled by hand in
   `tools/ethiopia.py`; places set by hand and checked on Wikidata (CC0).
+- **Tarikh es-Sudan** (public domain): Abderrahman ben Abdallah ben Imran ben 'Amir es-Sa'di, Tarikh es-Soudan,
+  translated from the Arabic into French by O. Houdas (Publications de l'École des langues orientales vivantes, 4th
+  series, volume XIII, Paris 1900), as scanned by the Internet Archive (read on 22 December 2026),
+  https://archive.org/details/tarikhessoudanpa00sadauoft: 223 events of 1010-1656 in Songhay, Mali, Morocco and their
+  neighbours, chosen, put into English and labelled by hand in `tools/timbuktu.py`; places set by hand and checked on
+  Wikidata (CC0).
+- **Annals of Chimalpahin** (public domain): Annales de Domingo Francisco de San Anton Muñon Chimalpahin
+  Quauhtlehuanitzin, sixième et septième relations (1258-1612), published and translated from the Nahuatl into French
+  by Rémi Siméon (Bibliothèque linguistique américaine, volume XII, Paris 1889), as scanned by the Internet Archive
+  (read on 22 December 2026), https://archive.org/details/bibliothquelin12adamuoft: 199 events of 1261-1612 in Chalco,
+  Mexico and their neighbours, chosen, put into English and labelled by hand in `tools/mexico.py`; places set by hand
+  and checked on Wikidata (CC0).
+- **Annals of the Cakchiquels** (public domain): D. G. Brinton, The Annals of the Cakchiquels: the original text, with
+  a translation, notes and introduction (Library of Aboriginal American Literature, number VI, Philadelphia 1885), as
+  scanned by the Internet Archive (read on 22 December 2026), https://archive.org/details/annalsofcakchiqu00darich: 95
+  events of about 1450-1560 in Guatemala and Honduras, chosen and labelled by hand in `tools/cakchiquels.py`; places
+  set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

@@ -2391,6 +2391,64 @@ neither say
   names no place: such news is mostly put at Gondar, the capital, and in the years before it, when the court lived in
   tents, in Shewa. The chronicles speak for the court and its Church, and the Portuguese for themselves: the Oromo,
   the Beta Israel, the Muslims and the Catholics appear in the one, and the Muslims in the other, as enemies.
+- Timbuktu and Songhay, 1010 to 1656: between 13° west and 9° east, 9° and 25° north, our events had 100 in these
+  years, 8 of them eclipses. `tools/timbuktu.py` takes 223 records ('tp1tb…', 146 before 1600) from the Tarikh
+  es-Sudan, the history of his country that Abderrahman es-Sa'di of Timbuktu, imam at Jenne and later secretary to the
+  pashas, wrote in Arabic about 1650, in the French translation of O. Houdas (1900, public domain), scanned by the
+  Internet Archive. The entries are chosen by hand: the kings of Mali and Songhay and their wars, the scholars and
+  saints of Timbuktu, the Moroccan conquest of 1591 and the pashas and mutinies after it, plagues, famines, comets and
+  the floods of the Niger. They are quoted in our own English, and each quotation has been compared with the French.
+  The tool looks for the words of every entry on the scanned page, takes the page number from there, and stops when a
+  passage is not found. It turns the dates of the Hijra into ours by the tabular calendar (days before 15 October 1582
+  are Julian): 66 records have a day. A month began when the new moon was seen, so such a day may be one or two out;
+  of the 50 whose weekday the chronicle names, 29 fit as they are reckoned, 18 are one day off and 3 two, and there we
+  take the day that bears the name. The chronicle's own solar dates for the floods agree to a day or two, and the
+  eclipse it saw on a Tuesday was that of 2 July 1647, a Tuesday. For 1496 to 1530 the chronicle counts the years of
+  the century, from 901 of the Hijra, as a weekday shows; the translator counted from 900, so 14 records stand a year
+  later here than in his book. One of them is the fall of Askia Muhammad, on 15 August 1529 and not in 1528. Stories
+  without a date stand in a year that we took from their context, and say so. Labels, places and notes are ours, and
+  some of the notes and a few years (the founding of Masina about 1400, the fall of Jenne about 1473) come from
+  general knowledge, not from the chronicle. 100 records are marked approximate: the name stands for a province, the
+  town is on no map that we know, or the source names no place. The chronicle speaks for the scholars of Timbuktu. It
+  hates Sonni Ali, reveres Askia Muhammad and has little good to say of the pashas, and what it tells of the time
+  before 1500 is hearsay.
+- Chalco and Mexico, 1261 to 1612: between 101.5° and 95° west, 17° and 21.5° north, our events had 110 for the years
+  1250 to 1520. `tools/mexico.py` takes 199 records ('tp1mx…', 115 before the fall of Tenochtitlan, 194 before 1600)
+  from the sixth and seventh relations of Domingo Chimalpahin Quauhtlehuanitzin, who was born at Amecameca in 1579 and
+  wrote the history of his people in Nahuatl, in the French translation of Rémi Siméon (1889, public domain), scanned
+  by the Internet Archive. The entries are chosen by hand: the wanderings and kings of the Mexica and their
+  neighbours, the long war with Chalco, temples and sacrifices, famines, floods, epidemics, eclipses and comets, then
+  Cortés, friars, viceroys and taxes. They are quoted in our own English from the French, not from the Nahuatl, and
+  each quotation has been compared with the French. The tool looks for the words of every entry in the French column
+  of the scanned page, takes the page number from there, and stops when a passage is not found. The years are those of
+  the Mexican calendar, which the edition prints beside ours; that year did not begin with ours, so an event may
+  belong to the next January or February. 22 records have a day. Two of them are eclipses of the sun whose days we
+  reckoned (13 February 1477 and 8 August 1496); an eclipse that the book puts in 1478 could not be seen there and is
+  left out. The weekdays that the chronicle names fit the Julian calendar up to 1583 and the Gregorian one after it,
+  but for three, where the note says so. What is told of the time before about 1400 is half legend, and other sources
+  count the years of the first kings differently. Chimalpahin writes as a Christian, who calls the old gods devils,
+  and as a man of Chalco: 43 of the entries belong to Amecameca alone. Where his date differs from the usual one (the
+  death of Tenoch and that of friar Martín de Valencia, the apparition at Tepeyac, which he puts in 1556), his stands
+  and the note gives the other. Labels, places and notes are ours, and some of the notes come from general knowledge,
+  not from the book. 48 records are marked approximate.
+- Guatemala, about 1450 to 1560: between 92.3° and 90° west, 13.8° and 15.6° north, our events had 56 for the years
+  1400 to 1560, most of them foundings. `tools/cakchiquels.py` takes 95 records ('tp1kq…', 44 before the Spaniards
+  came in 1524) from the Annals of the Cakchiquels, which a lord of the Xahil family, a grandson of a king of Iximche,
+  wrote in Kaqchikel in the 16th century, in the English translation of D. G. Brinton (1885, public domain), scanned
+  by the Internet Archive. The entries are chosen by hand and quoted in Brinton's words: the wars with the K'iche' and
+  the Tz'utujil, the rising of 1493, plague, fire and locusts, the coming of Alvarado, the war in the forest, tribute
+  and gold washing, friars and judges. The tool looks for the words of every entry on the scanned page and stops when
+  a passage is not found. The chronicle counts years of 400 days from the rising and names the days by the Maya count
+  of 260; the tool turns the names into our dates by the usual correlation (584283). All 61 ends of years that the
+  chronicle names agree with it, and so do Monday 14 October 1555, St James's day and St Francis's day in 1557, a
+  Friday in 1552 and the flood of 10 September 1541, so that 53 records have a day. Older books stand two days
+  earlier: they have the Spaniards enter Iximche on 12 April 1524, we on 14 April. Where a name comes twice in the
+  chronicle's year and nothing decides, the record has only the year and the note gives both days. In places Brinton
+  misread the counts, which go by scores of days; the notes say so where the Kaqchikel text beside his shows it. What
+  happened before the rising of 1493 has no date in the chronicle; the years of those nine records are guesses. The
+  older part, on the wanderings from Tulan, is legend and left out. The chronicle speaks for one of the two ruling
+  houses of one people. Labels, places and notes are ours, and some of the notes come from general knowledge; 33
+  records are marked approximate.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

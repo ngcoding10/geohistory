@@ -39,7 +39,7 @@ from ethiopia import indexed, leaves, letters, month_name, picks, records, runni
 
 IDS = 'tp1mx'
 # item, page file, and the stretch searched: (first printed page, last, leaf - printed page)
-SCANS = {'C': [('annalesdedoming00simgoog', 'annalesdedoming00simgoog_djvu.xml', [(1, 314, 49)])]}
+SCANS = {'C': [('bibliothquelin12adamuoft', 'bibliothquelin12adamuoft_djvu.xml', [(1, 314, 51)])]}
 HEADS = ('relation', 'chimalpahin', 'septiemerelation', 'sixiemerelation')
 TOLD = {'C': 'Recorded in the annals of Chimalpahin of Chalco (French translation from Nahuatl by R. Siméon, 1889, '
              '{p}; English ours)'}
@@ -77,40 +77,28 @@ PLACES = {
 
 
 def columns(item, name, spans, heads):
-    """One scan of this book: the letters of the French column alone."""
+    """One scan of this book: the letters of the French column alone, which is the right one, without the notes."""
     found = []
     for no, leaf, page in leaves(item, name, spans):
-        lines = []   # (left edge, height on the page, right edge, [(left, right, word)])
+        lines = []   # (height on the page, [(left edge, right edge, word)])
         for x in re.findall(r'<LINE[^>]*>(.*?)</LINE>', page, re.S):
             ws = [([int(n) for n in c.split(',')[:4]], html.unescape(w))
                   for c, w in re.findall(r'<WORD[^>]*coords="([\d,]+)"[^>]*>(.*?)</WORD>', x, re.S)]
-            if ws:
-                lines.append((min(c[0] for c, _ in ws), min(c[3] for c, _ in ws), max(c[2] for c, _ in ws),
-                              [(c[0], c[2], w) for c, w in ws]))
-        if not lines:
-            found.append((no, leaf, ''))
-            continue
-        lines.sort(key=lambda a: a[1])
-        # the gap between the columns: the widest strip near the middle that the fewest words cross
-        over = {x: 0 for x in range(1200, 2200, 10)}
-        for *_, ws in lines:
-            for a, b, _ in ws:
-                for x in range(max(1200, a // 10 * 10), min(2200, b + 1), 10):
-                    over[x] += 1
-        fewest, strips = min(over.values()), []
-        for x in sorted(over):
-            if over[x] == fewest:
-                if strips and strips[-1][1] == x - 10:
-                    strips[-1][1] = x
-                else:
-                    strips.append([x, x])
-        g0, g1 = max(strips, key=lambda a: a[1] - a[0])
-        middle = (g0 + g1) / 2
-        # the notes begin with the first line that runs over the gap below the last line of the right column
-        last = max([h for a, h, b, _ in lines if a > middle and b - a > 250], default=0)
-        notes = min([h for a, h, b, ws in lines if a < g0 - 300 and b > g1 + 300 and len(ws) > 4 and h > last + 20
-                     and not re.search(r'xih|a[ñn]os', ' '.join(w for *_, w in ws))], default=10 ** 9)
-        french = [' '.join(w for a, _, w in ws if a > middle) for _, h, _, ws in lines if h < notes - 10]
+            if ws:   # the box of a word takes in the blank behind it, so its end is taken from its letters
+                lines.append((ws[0][0][3], [(c[0], min(c[2], c[0] + 20 * len(w.strip()) + 10), w) for c, w in ws]))
+        lines.sort()
+        # the strip between the columns and the first line of the notes: chosen together, so that as many lines as
+        # can be leave the strip free above that line and run over it below
+        best = (-len(lines) - 1, 0, 0)
+        for strip in range(800, 1330, 10):
+            over = [any(a < strip + 30 and b > strip for a, b, _ in ws) for _, ws in lines]
+            score = sum(1 if o else -1 for o in over)
+            for k in range(len(lines) + 1):
+                best = max(best, (score, strip, k))
+                if k < len(lines):
+                    score += -2 if over[k] else 2
+        _, strip, k = best
+        french = [' '.join(w for a, _, w in ws if a > strip) for _, ws in lines[:k]]
         french = [x for i, x in enumerate(french) if i > 2 or not running_head(x, heads)]
         found.append((no, leaf, letters(''.join(french))))
     return indexed(item, found)
