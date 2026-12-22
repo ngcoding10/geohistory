@@ -2104,6 +2104,54 @@ neither say
   can tell (146, most of them droughts, floods and hail of the capital told alone: 旱 28, 大水 17, 雨雹 11…). A province is
   a wide place (荊州 ran from the Han river to the south of Hunan): a record at its middle marks the province, not a
   town. The labels, the seats and the middles are ours; everything is marked approximate, and the months are lunar.
+- The treatise of the Five Elements of the Book of the Later Han, 25 to 220: our events had about 440 for China in
+  these years, most of them births and deaths, and 7 disasters (the earthquakes of 46, 128, 138, 143, 173 and 180, and
+  Guan Yu's flooding of Fan in 219). `tools/houhanshu_wuxing.py` reads the treatise of the Five Elements (五行志, 志十三–十七,
+  Wikisource's 卷103–107) of the Book of the Later Han (後漢書: the treatises are Sima Biao's, joined to Fan Ye's annals)
+  from the punctuated text of Wikisource as `tools/jinshu_wuxing.py` reads the Book of Jin's, without Liu Zhao's notes
+  (劉昭注), which quote other books. 152 records ('tp1d…') from 139 sentences, 26 to 197: earthquakes (50), the ground's
+  splitting or sinking and landslides (24), floods (17), locusts (13), storms (13), heavy rains that did harm (11),
+  hail (7), epidemics (5), fires (4), great cold (3), crop pests (3) and droughts (2). The places are the commanderies
+  and kingdoms of the treatise of the commanderies (郡國志, 志十九–二十三), at their seats, the first county it lists
+  (凡縣名先書者，郡所治也), set by hand from the historical atlases (about 100); a county named after its commandery (河東楊, 右扶風雍,
+  漢陽阿陽) at a town set by hand; a few towns and landmarks (偃師, 緱氏, the Luo, the Han river at Xiangyang); the provinces
+  and the Wei valley (三輔) at their middles; and the capital (Luoyang, Chang'an in 190–195). This treatise writes most
+  of its disasters at the capital or as a count of commanderies and kingdoms (郡國十八地震) or of provinces (七州蝗): unlike
+  the Book of Jin's tool, a count of any kind is put at the capital and says that it names no place. 36 records are
+  put at a commandery's seat, 18 at a county or town, 7 at the middle of a province, 3 at rivers, 2 at the middle of
+  the Wei valley, and 86 at the capital (33 that name it or a palace of it; 38 that only count, 郡國二十三地震, 九州蝗; 8 that
+  name it and count more, 京都、郡國四十二地震; 6 earthquakes told without a place; 1 of the commanderies at large, 郡國蝗). Each
+  record says where the map puts it and why. What our events already tell is left out (7: the earthquakes of Nanyang
+  in 46, Hanyang in 128, Jincheng and Longxi in 138, Liang province in 143–144 and Biaoshi in 180, one of 173 told
+  without a place, and the Han river's flood at Fan in 219). Left out on purpose: the omens that are not disasters and
+  the sentences that tell no harm (322, among them the many palace fires of Luoyang that tell none), the comments of
+  the treatise (304: 是時…, 京房《易傳》曰…), and the sentences with no place we can tell (53, most of them told alone: 旱 17,
+  雨雹 7, 大疫 7, 大水 6, 蝗 5…). One fire the treatise dates only 建武中 is dated 26 from what it tells (Peng Chong's summons),
+  and says so. The labels, the seats and the middles are ours; everything is marked approximate, and the months are
+  lunar.
+- The treatise of the Five Elements of the Book of Han, 206 BC to AD 23: our events had about 240 for China in these
+  years and 8 disasters (the earthquakes of 193, 186, 70, 47 and 26 BC, and the Yellow River's floods of 132, 39 and
+  29 BC). `tools/hanshu_wuxing.py` reads the treatise of the Five Elements (五行志, 卷二十七) of the Book of Han (漢書, by Ban
+  Gu) from the punctuated text of Wikisource as `tools/houhanshu_wuxing.py` reads the Book of the Later Han's, and
+  places it by the treatise of geography (地理志, 卷二十八), which Wikisource gives shortened to each commandery's census and
+  counties. 31 records ('tp1i…', 'tp1im…' before Christ) from 25 sentences, 185 BC to AD 2: floods (11), storms (4),
+  earthquakes (3), heavy snow and cold (3), landslides and mountains bursting with water (3), droughts (2), locusts
+  (2), hail (2) and a killing frost (1). Each part of the treatise tells first of the Spring and Autumn Annals, which
+  are left out (we have them from `tools/chunqiu.py`), and then of the Han, whose first emperors counted the years of
+  their reigns (文帝後三年: the third year of Emperor Wen's later count) before the eras (from 建元, 140 BC). Until 104 BC
+  the Han year began with the tenth month: a date in its tenth or eleventh month or in its winter is put in the year
+  before (文帝五年十月 is in 176 BC), and the record says so. 12 records are put at the seat of a commandery or kingdom (the
+  first county the treatise of geography lists), 4 at the capitals of the kingdoms of Qi and Chu (齊楚地), 5 at towns
+  (Shouchun, Pengcheng and Ji, the capitals of the kingdoms of Huainan, Chu and Yan; Lantian; Guangling, the capital
+  of Wu, set by hand), 1 at the Min mountains, 2 at the middles of the Wei valley and of the land east of the passes,
+  and 7 at the capital, Chang'an (4 of the whole realm, 天下旱; 2 earthquakes told without a place; 1 that names it and
+  counts more than 30 commanderies). What our events already tell is left out (4: the earthquakes of 193, 186, 70 and
+  26 BC). Left out on purpose: the comments of the treatise (741), the sentences that tell no disaster or no harm
+  (623, the many fires of palaces and temples among them), the Spring and Autumn's (35) and the sentences with no
+  place we can tell (30: 大旱 8, 蝗 5…). The floods of 161 BC are put at Lantian; Wikisource's text goes on
+  「燕，壞民室八千餘所，殺三百餘人」, with no word of water, and that clause is left out (other editions may read 漢水出, the Han river
+  came out; we could not check one). The labels and the seats are ours; everything is marked approximate, and the
+  months are lunar.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

@@ -387,14 +387,26 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://zh.wikisource.org/wiki/晉書_(維基文庫點校本) (public domain; read on 21 December 2026): disasters of 220-420
   in China, with English labels made by `tools/jinshu_wuxing.py` as for the Song History, and the commanderies and
   counties of the treatise of geography, put at seats set by hand or at today's units of China from Wikidata (CC0).
+- **The Book of the Later Han (後漢書), the treatise of the Five Elements and the treatise of the commanderies** (五行志
+  志十三–十七, 郡國志 志十九–二十三, Wikisource's 卷103–107 and 卷109–113), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本) (public domain; read on 21 and 22 December 2026): disasters of 25-220
+  in China, with English labels made by `tools/houhanshu_wuxing.py` as for the Song History, and the commanderies and
+  counties of the treatise of the commanderies, put at seats set by hand or at today's units of China from Wikidata
+  (CC0).
+- **The Book of Han (漢書), the treatise of the Five Elements and the treatise of geography** (五行志 卷二十七, 地理志 卷二十八), the
+  punctuated text on Chinese Wikisource, https://zh.wikisource.org/wiki/漢書_(維基文庫點校本) (public domain; read on 22
+  December 2026): disasters of 206 BC-AD 23 in China, with English labels made by `tools/hanshu_wuxing.py` as for the
+  Song History, and the commanderies and kingdoms of the treatise of geography, put at seats set by hand or at today's
+  units of China from Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
-  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and
-  the Veritable Records of the Joseon Dynasty; and the Mandarin readings (kMandarin) and traditional forms
+  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
+  Veritable Records of the Joseon Dynasty; and the Mandarin readings (kMandarin) and traditional forms
   (kTraditionalVariant), from which `tools/songshi_wuxing.py` gives the names of the Song History in pinyin (and
-  `tools/jinshu_wuxing.py`, `tools/xintangshu_wuxing.py` and `tools/yuanshi_wuxing.py` those of the Book of Jin, the
-  New Tang History and the Yuan History) and reads the volumes of its treatise that Wikisource gives in simplified
-  characters.
+  `tools/hanshu_wuxing.py`, `tools/houhanshu_wuxing.py`, `tools/jinshu_wuxing.py`, `tools/xintangshu_wuxing.py` and
+  `tools/yuanshi_wuxing.py` those of the Book of Han, the Book of the Later Han, the Book of Jin, the New Tang History
+  and the Yuan History) and reads the volumes of its treatise (and of the Book of the Later Han's) that Wikisource
+  gives in simplified characters.
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
