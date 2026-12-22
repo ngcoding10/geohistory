@@ -1,17 +1,27 @@
 # Going live: GeoHistory on its own domain, with Google AdSense
 
-The code is ready, but **read section 0 first**. Ads are off and nothing loads until a publisher ID is set. These are the steps that only
+The code is ready. Ads are off and nothing loads until a publisher ID is set. These are the steps that only
 the owner can do (buying the domain, the Google account), each followed by the one command that finishes it.
 
-## 0. Before you turn ads on: the 1886 to 2019 borders
-**Do not switch ads on until this is settled.** The state borders from 1886 to 2019 come from CShapes 2.0, whose licence is
-[CC BY-NC-SA 4.0](https://icr.ethz.ch/data/cshapes/): **non-commercial** use only (see `CREDITS.md`). A site run to earn
-ad money is hard to call non-commercial. Ways forward:
-- email the CShapes authors (address on the page above) and ask for permission to use it on a site with ads, or
-- draw those years from Cliopatria instead (CC BY 4.0, allows commercial use; already used here up to 1885), or
-- run GeoHistory without ads.
+## 0. Before you turn ads on: licences
+The borders of 1886 to 2019 used to come from a dataset for **non-commercial** use only. Since 22 December 2026 they are drawn for
+GeoHistory from Natural Earth (public domain) and Cliopatria (CC BY 4.0), which both allow a site with ads. Two rules stay:
+- keep the credits in the map's "Sources" window and in `CREDITS.md`: Cliopatria's licence and Wikipedia's require them;
+- before you add a new map or dataset, check its licence: "NC" or "non-commercial" means it cannot be on a site with ads.
 
 Also watch the size: GitHub Pages publishes at most 1 GB, and the published files were about 750 MB on 22 December 2026.
+
+## Google Search Console
+The site can be listed by Google as it is: every page is in the sitemap, has its own address, title and description, and none is
+blocked. Search Console makes that faster and shows which searches bring people. Only you can do this part, with your Google account:
+1. Open <https://search.google.com/search-console>, choose **URL prefix** and enter `https://ngcoding10.github.io/geohistory/` (with the `/` at the end), or the new
+   domain once you have one.
+2. Under **HTML tag**, copy the code and run `python3 tools/go_live.py --google-verify '<the tag>'`, push, wait a minute for the page to be published, and press **Verify**.
+3. Under **Sitemaps**, add `sitemap.xml`.
+4. Under **URL inspection**, paste the home page and press **Request indexing**. Listing takes from a few days to a few weeks, and
+   nobody can promise a position.
+What Google lists: the home page and the text pages (eras, regions, about). Single years and states inside the map are not pages of
+their own.
 
 ## 1. Domain (planned name: `atlasrewind`)
 1. Buy the domain from any registrar (e.g. Cloudflare, Porkbun, Namecheap).

@@ -22,9 +22,8 @@ characters, often in the middle of a word, goes back to the last whole word, wit
 After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
 longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
 its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was),
-or when it is filed under a unit that the map of its year draws as on a later day of that year (curated/
-cshapes_early.json, put into the maps by tools/cshapes_patch.py: Galicia is Poland's on the map of 1919, no longer
-Austria's).
+and every event from 1886 on with a point of its own takes the state that the dated maps (tools/dated_units.py) draw
+there in its year, so a change of that table reaches the events.
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
 its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
 build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
@@ -65,9 +64,10 @@ from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
 from ruler_titles import fix_terms, person_fixes  # noqa: E402
 
-# CShapes' names that data/modern_names.json spells otherwise, with the modern country they are part of
-CSHAPES_ISO = {'DR Congo': 'CD', 'Congo (Brazzaville)': 'CG', 'Bosnia-Herzegovina': 'BA', 'New Caledonia and Dependencies': 'NC',
-               'Reunion': 'FR', 'Guadeloupe': 'FR', 'Martinique': 'FR', 'French Guiana': 'FR'}
+# units of the dated maps that were renamed, for the events that name one without a point of their own
+RENAMED = {'Reunion': 'Réunion', 'New Caledonia and Dependencies': 'New Caledonia', 'Ethiopian Empire': 'Ethiopia',
+           'Herzegovina': 'Bosnia', 'Inini': 'French Guiana', 'Spanish West Africa': 'Spanish Sahara',
+           'East Aden Protectorate': 'Aden Protectorate', 'West Irian': 'Indonesia'}
 
 EV = os.path.join(DATA, 'events')
 WU = os.path.join(DATA, 'writeups')
@@ -192,6 +192,24 @@ def territory(lon, lat, y):
     if k is None:
         k = si[0].nearest(lon, lat, 0.6)
     return si[1][k] if k is not None else None
+
+
+def nearest_states(pols, pts, reach=0.6):
+    """territory() for many points of one map: for each, the number of the state that contains it (the first listed),
+    else of the one nearest within `reach` degrees, else None."""
+    import shapely
+    from shapely.geometry import shape
+    gs = [shapely.make_valid(shape(p['g'])) for p in pols]
+    tree, ps = shapely.STRtree(gs), shapely.points(pts)
+    out = [None] * len(pts)
+    for i, k in zip(*(a.tolist() for a in tree.query(ps, predicate='intersects'))):
+        if out[i] is None or k < out[i]:
+            out[i] = k
+    left = [i for i, k in enumerate(out) if k is None]
+    if left:
+        for j, k in zip(*(a.tolist() for a in tree.query_nearest(ps[left], max_distance=reach, all_matches=False))):
+            out[left[j]] = k
+    return out
 
 
 def replace(e, new):
@@ -401,70 +419,83 @@ def main(check=False):
     # (Dutch Brazil drawn out of New Netherland, the Comoros left out of French India): it takes the part drawn at
     # its point, or no state where none is drawn. Foundings and endings name their own state, drawn or not (one
     # under a split name that is not its own is placed again); a state set by hand wins.
-    # Events of the years after CShapes' last map (2020 to today) were placed on the sketch map of 2010, which no
-    # longer shows for those years (CShapes' map of 2019 does): one at its own point takes the state drawn there now
-    # when that state is in its modern country (mc), as build_events.py places it now. A point that falls in a third
-    # country (Wikidata's point for a border or a river) keeps its state, and a ruler the state of the office.
     placed_by_hand = {o['q'] for o in overrides if 'p' in o['set']}
     parts_rules = [r for r in read_json(os.path.join(TOOLS, 'curated', 'clio_parts.json'))['rows'] if r.get('parts')]
-    now_from = read_json(os.path.join(DATA, 'cshapes', 'index.json'))['to'] + 1
-    iso_of = {x: iso for n, iso, al in read_json(os.path.join(DATA, 'modern_names.json')) for x in [n] + al}
-    iso_of.update(CSHAPES_ISO)
+    def set_state(e, n, key):
+        """The state (p) and its colour key (pw) of an event, None for no state."""
+        if (e.get('p'), e.get('pw')) == (n, key):
+            return
+        before = copy.deepcopy(e)
+        first.setdefault(e['i'], before)
+        if n:
+            e['p'], e['pw'] = n, key
+        else:
+            e.pop('p', None)
+            e.pop('pw', None)
+        meta_pairs.append((before, copy.deepcopy(e)))
+        if before.get('p') != n:
+            replaced[(before.get('p'), n)] += 1
 
     def split_names(y):
         return {n for r in parts_rules if r['from'] <= y <= r['to'] for n in [r['name']] + [pt.get('as', r['name']) for pt in r['parts']]}
 
-    # the units a year's map draws as on a later day of that year (curated/cshapes_early.json): an event of that year
-    # under one of them takes the state drawn at its point now, as the full build places it on that map (a founding
-    # or an ending that names the unit as a word of its own label keeps it: "Austrian Littoral ends" does not)
-    early_names = {}
-    for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_early.json'))['rules']:
-        yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{r["year"]}.json'))
-        if 'early' in yd:
-            early_names[r['year']] = {row[1] for row in yd['rows'] if row[0] in yd['early']['ids']}
-    # the units the yearly maps draw with their outline of before a change that most states do not recognise
-    # (curated/cshapes_keep.json, put into the maps by tools/cshapes_patch.py: Gaza, the West Bank and the Golan
-    # Heights outside Israel after 1967, Crimea in Ukraine after 2014, East Timor outside Indonesia from 1976 to 1999,
-    # all hatched as occupied): an event of those years under one of them that lies in the land kept out takes the
-    # state drawn there, as the full build places it on those maps. Jerusalem waits: the maps draw the line of 1949
-    # through the city too coarsely to tell its west from its east
-    cs_index = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
-    kept_ids = {int(sid) for c in cs_index['chunks'] for sid, sh in read_json(os.path.join(DATA, 'cshapes', c['f'])).items()
-                if sh.get('kept')}
-    kept_names = {}
-    for y in range(cs_index['from'], cs_index['to'] + 1):
-        names_kept = {row[1] for row in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows'] if row[0] in kept_ids}
-        if names_kept:
-            kept_names[y] = names_kept
-    JERUSALEM = (35.16, 31.71, 35.27, 31.86)
+    # the dated maps (1886 to today): every event with a point of its own takes the state drawn there now, or none
+    # where none is drawn within 0.6 degrees, as build_events.py places it. Foundings and endings name their own
+    # state, a ruler the state of the office, and an event placed by its country ('mi') that country's state: these
+    # keep it while it is on the map of the year, under its present name (RENAMED)
+    dated_from = yearly.ranges()['dated'][0]
+    replaced = Counter()
+    drawn_in = {}
+
+    def drawn_names(y):
+        key = yearly.map_key(y)
+        if key not in drawn_in:
+            drawn_in[key] = {q['n']: q['p'] for q in reversed(yearly.year_doc(y))}
+        return drawn_in[key]
+
+    groups = defaultdict(list)
+    for e in by_id.values():
+        if e['y'] < dated_from or e['i'] in placed_by_hand:
+            continue
+        # Jerusalem from 1948 keeps the state it has: the maps draw the line of 1949 through the city too coarsely to
+        # tell its west from its east
+        in_jerusalem = e['y'] >= 1948 and 35.16 <= (e.get('lo') or 0) <= 35.27 and 31.71 <= e['la'] <= 31.86
+        named = e['i'][0] in 'rfx' or e.get('mi') or e.get('lo') is None or (in_jerusalem and e.get('p'))
+        if not named:
+            groups[yearly.map_key(e['y'])].append(e)
+        elif e.get('p'):
+            here = drawn_names(e['y'])
+            n = e['p'] if e['p'] in here else RENAMED.get(e['p'], e['p'])
+            if n in here:
+                set_state(e, n, here[n])
+            elif n != e['p'] and e['i'][0] not in 'fx':
+                set_state(e, n, e.get('pw'))
+            elif e.get('lo') is not None and e['i'][0] not in 'rfx':
+                groups[yearly.map_key(e['y'])].append(e)
+    for (_, y), evs_ in groups.items():
+        pols = yearly.year_doc(y)
+        for e, k in zip(evs_, nearest_states(pols, [(e['lo'], e['la']) for e in evs_])):
+            t = pols[k] if k is not None else {}
+            set_state(e, t.get('n'), t.get('p'))
+    if replaced:
+        log.append(f'states of {sum(replaced.values())} events looked up again on the dated maps; the most common changes: '
+                   + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in replaced.most_common(60)))
 
     for e in by_id.values():
-        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p'):
+        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p') or e['y'] >= dated_from:
             continue
         cut = e['p'] in split_names(e['y']) and not (e['i'][0] in 'fx' and e['p'] in e['l'])
-        early = (e['p'] in early_names.get(e['y'], ()) and e['i'][0] != 'r'   # (a ruler is filed under the state of the office)
-                 and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l'])))
-        kept = (e['p'] in kept_names.get(min(e['y'], cs_index['to']), ()) and e['y'] >= cs_index['from'] and e['i'][0] != 'r'
-                and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l']))
-                and not (JERUSALEM[0] <= e['lo'] <= JERUSALEM[2] and JERUSALEM[1] <= e['la'] <= JERUSALEM[3]))
-        if e['i'][0] in 'fx' and not cut and not early and not kept:
+        if e['i'][0] in 'fx' and not cut:
             continue
         si = snap(e['y'])
         if not si:
             continue
         drawn = {p['n'] for p in si[1]}
-        recent = e['y'] >= now_from and e['i'][0] != 'r' and not e.get('mi')
-        if e['p'] in drawn and not cut and not recent and not early and not kept and not any(p.get('o', 0) > 0 for p in si[1]):
+        if e['p'] in drawn and not cut and not any(p.get('o', 0) > 0 for p in si[1]):
             continue
         t = territory(e['lo'], e['la'], e['y'])
         if cut:
             if (t['n'] if t else None) == e['p'] or (t and not t.get('p')):
-                continue
-        elif early or kept:
-            if not t or t['n'] == e['p'] or not t.get('p'):
-                continue
-        elif recent and e['p'] in drawn:
-            if not t or t['n'] == e['p'] or not t.get('p') or iso_of.get(t['n']) != e.get('mc'):
                 continue
         elif not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
             continue
@@ -982,9 +1013,12 @@ def main(check=False):
         if e['s'] >= 8:     # as build_events.py lists them
             search['events'].append([e['l'], e['i'], e['y'], '', e['s']])
             s_changed = True
+    s_rows = defaultdict(list)
+    for r in search['events']:
+        s_rows[r[1]].append(r)
     for before, e in changed + synced:
-        for r in search['events']:
-            if r[1] == e['i'] and (r[0] != e['l'] or r[2] != e['y']):
+        for r in s_rows.get(e['i'], ()):
+            if r[0] != e['l'] or r[2] != e['y']:
                 r[0], r[2] = e['l'], e['y']
                 s_changed = True
                 if before is e:

@@ -369,7 +369,7 @@ const adSlot = (id) => `<div class="ad-slot" data-slot="${id}" aria-hidden="true
 
 function sourceNote(info) {
   if (info.src === 'clio') return 'Borders approximate (Cliopatria, Seshat).';
-  if (info.cs) return `Borders as recognised on 1 July ${info.snapYear} (CShapes 2.0).`;
+  if (info.cs) return `Borders as recognised on 1 July ${info.snapYear} (GeoHistory, drawn from Natural Earth and Cliopatria).`;
   return `Borders as of ${fy(info.snapYear)}, approximate (historical-basemaps).`;
 }
 

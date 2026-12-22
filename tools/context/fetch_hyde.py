@@ -24,7 +24,7 @@ from rangezip import RangeFile  # noqa: E402
 URL = 'https://archaeology.datastations.nl/api/access/datafile/5490328'   # HYDE3_2_1-baseline.zip
 DIR = os.path.join(CACHE, 'context', 'hyde')
 # HYDE time steps the maps need: 1000-year steps BC (the maps start in 3400 BC), 100-year steps to 1700,
-# 10-year steps to 2000, and 2010 and 2017 for the last CShapes years
+# 10-year steps to 2000, and 2010 and 2017 for the last years with a map of their own
 STEPS = [-4000, -3000, -2000, -1000, 0] + list(range(100, 1701, 100)) + list(range(1710, 2001, 10)) + [2010, 2017]
 
 

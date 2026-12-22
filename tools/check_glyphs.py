@@ -30,7 +30,7 @@ for feat in read_json(os.path.join(DATA, 'us', 'states.json'))['features']:
     for ch in feat['properties']['n']:
         need.setdefault(rng(ch), set()).add(ch)
 # names on the yearly maps and the names of empires
-for src in ('clio', 'cshapes'):
+for src in ('clio', 'dated'):
     d = os.path.join(DATA, src, 'years')
     for f in os.listdir(d):
         for r in read_json(os.path.join(d, f))['rows']:

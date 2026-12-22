@@ -573,9 +573,9 @@ def label_points(st):
         for sid, sh in read_json(os.path.join(DATA, 'clio', f)).items():
             clio[int(sid)] = (sh['a'], sh.get('l'))
     cs = {}
-    ix = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    ix = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for c in ix['chunks']:
-        for sid, sh in read_json(os.path.join(DATA, 'cshapes', c['f'])).items():
+        for sid, sh in read_json(os.path.join(DATA, 'dated', c['f'])).items():
             ring = max((pl[0] for pl in polys_of(decode_geom(sh['g']))), key=len)
             xs, ys = [p_[0] for p_ in ring], [p_[1] for p_ in ring]
             cs[int(sid)] = (sh['a'], (sum(xs) / len(xs), sum(ys) / len(ys)))
@@ -583,7 +583,7 @@ def label_points(st):
     out = {}
     for name, s in st['states'].items():
         mi, sids = s['maps'][-1][0], s['maps'][-1][1]
-        src = cs if maps[mi][2] == 'cshapes' else clio
+        src = cs if maps[mi][2] == 'dated' else clio
         best = max((src[i] for i in sids if i in src), key=lambda t: t[0], default=None)
         if best and best[1]:
             out[name] = best[1]

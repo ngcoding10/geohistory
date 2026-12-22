@@ -1,5 +1,5 @@
 {
- "about": "Dated occupations and wartime annexations that the recognised borders of CShapes do not show. 'rows' re-tint an existing outline: the territory called 'names' on the map of that year, or, when that territory is not on the map (the Baltic states after 1940), the CShapes outline named in 'shape' as it stood on the given date; these are whole countries, and where only a part was occupied the note says so. A row with 'ohm' is drawn from the outline of that boundary relation in OpenHistoricalMap (public domain, CC0): Manchukuo inside China ('within'). A row with 'cs_gain' is drawn from what a CShapes unit gained on a date, against its outline of the day before: Crimea, which CShapes gives to Russia from 18 March 2014 while tools/curated/cshapes_keep.json keeps Ukraine's recognised border on the map; its 'to' of 99991231 means it has not ended. 'areas' draw the occupied part of a country from Cliopatria (CC BY 4.0), which has one outline per calendar year of everything a power held: tools/build_occupations.py cuts the outline of 'clio' to each country in 'over' as CShapes draws it that year (and takes away the OpenHistoricalMap outline in 'minus_ohm'), between the dates given; 'covers' names rows whose own outline that part replaces. Cliopatria does not say which day of the year an outline stands for, and fronts moved within a year. Dates are the commonly cited ones from the Wikipedia article in 'source'. 'verified' is set by tools/build_occupations.py when the Wikidata item of that article has the same start and end years.",
+ "about": "Dated occupations and wartime annexations that the recognised borders of the maps do not show. 'rows' re-tint an existing outline: the territory called 'names' on the map of that year, or, when that territory is not on the map (the Baltic states after 1940), the outline of the dated maps named in 'shape' ('cs': its unit in tools/dated_units.py) as it stood on the given date; these are whole countries, and where only a part was occupied the note says so. A row with 'ohm' is drawn from the outline of that boundary relation in OpenHistoricalMap (public domain, CC0): Manchukuo inside China ('within'). A row with 'part' is drawn from one region of the dated maps (tools/curated/dated_parts.json: Crimea, the Golan Heights, Sinai), while the map keeps the recognised border; its 'to' of 99991231 means it has not ended. 'areas' draw the occupied part of a country from Cliopatria (CC BY 4.0), which has one outline per calendar year of everything a power held: tools/build_occupations.py cuts the outline of 'clio' to each country in 'over' as the map draws it that year (and takes away the OpenHistoricalMap outline in 'minus_ohm'), between the dates given; 'covers' names rows whose own outline that part replaces. Cliopatria does not say which day of the year an outline stands for, and fronts moved within a year. Dates are the commonly cited ones from the Wikipedia article in 'source'. 'verified' is set by tools/build_occupations.py when the Wikidata item of that article has the same start and end years.",
  "rows": [
   {
    "label": "Poland",
@@ -14,6 +14,20 @@
    "note": "Germany invaded on 1 September 1939 and the Soviet Union on 17 September; the Soviet Union held the east until the German attack of June 1941. The Red Army drove the German forces out between July 1944 and early 1945. Until June 1941 the German and the Soviet parts are hatched apart; after that the whole country is hatched, as the sources have no shape for the part Germany still held in 1944 and 1945.",
    "source": "https://en.wikipedia.org/wiki/Occupation_of_Poland_during_World_War_II",
    "verified": true
+  },
+  {
+   "label": "Danzig",
+   "names": [
+    "Danzig"
+   ],
+   "by": "Germany",
+   "key": "germany",
+   "from": 19390901,
+   "to": 19450330,
+   "kind": "Annexed",
+   "note": "Germany declared the Free City annexed on 1 September 1939, the day it invaded Poland. Soviet and Polish forces took the city on 30 March 1945.",
+   "source": "https://en.wikipedia.org/wiki/Free_City_of_Danzig",
+   "verified": false
   },
   {
    "label": "Czechoslovakia",
@@ -39,7 +53,7 @@
    "from": 19380312,
    "to": 19450427,
    "kind": "Annexed",
-   "note": "Annexed into Germany (the Anschluss) on 12 March 1938; a provisional Austrian government was set up on 27 April 1945. CShapes keeps the pre-war border.",
+   "note": "Annexed into Germany (the Anschluss) on 12 March 1938; a provisional Austrian government was set up on 27 April 1945.",
    "source": "https://en.wikipedia.org/wiki/Anschluss",
    "verified": false
   },
@@ -207,7 +221,7 @@
    "from": 19410905,
    "to": 19440922,
    "kind": "Occupied",
-   "note": "The Soviet Union had occupied and annexed Estonia in 1940; CShapes draws it inside the Soviet Union in these years, so its 1939 outline is used.",
+   "note": "The Soviet Union had occupied and annexed Estonia in 1940; the map draws it inside the Soviet Union in these years, so its 1939 outline is used.",
    "source": "https://en.wikipedia.org/wiki/German_occupation_of_Estonia_during_World_War_II",
    "verified": true,
    "shape": {
@@ -606,18 +620,15 @@
    "within": [
     "Ukraine"
    ],
-   "cs_gain": {
-    "cs": "Russia (Soviet Union)",
-    "date": 20140318
-   },
    "by": "Russia",
    "key": "russia",
    "from": 20140318,
    "to": 99991231,
    "kind": "Annexed",
-   "note": "Russia invaded and occupied the Crimean Peninsula of Ukraine in February and March 2014 and annexed it after a referendum held under occupation; CShapes dates the change 18 March 2014. Ukraine and most states do not recognise the annexation, so the map keeps Ukraine's border and hatches the peninsula, Sevastopol included.",
+   "note": "Russia invaded and occupied the Crimean Peninsula of Ukraine in February and March 2014 and annexed it after a referendum held under occupation. Ukraine and most states do not recognise the annexation, so the map keeps Ukraine's border and hatches the peninsula, Sevastopol included.",
    "source": "https://en.wikipedia.org/wiki/2014_Russian_annexation_of_Crimea",
-   "verified": false
+   "verified": false,
+   "part": "Crimea"
   },
   {
    "label": "West Bank",
@@ -629,7 +640,7 @@
    "from": 19670610,
    "to": 99991231,
    "kind": "Occupied",
-   "note": "Israel took the West Bank, East Jerusalem included, from Jordan in the Six-Day War of 1967; Jordan, which had annexed it in 1950 (recognised only by the United Kingdom and Pakistan), renounced its claim on 31 July 1988. Israel extended its law to East Jerusalem on 27 June 1967 and declared the whole city its capital in 1980, which the UN Security Council declared null and void; the international community regards East Jerusalem as occupied. Since the Israeli–PLO recognition of 1993 most Palestinian towns have been under the Palestinian Authority, with partial Israeli military control. Israel's Supreme Court has ruled that Israel holds the West Bank in belligerent occupation, while Israeli governments call it disputed territory; in 2024 the International Court of Justice found in an advisory opinion that the occupation is unlawful. CShapes dates the change 10 June 1967.",
+   "note": "Israel took the West Bank, East Jerusalem included, from Jordan in the Six-Day War of 1967; Jordan, which had annexed it in 1950 (recognised only by the United Kingdom and Pakistan), renounced its claim on 31 July 1988. Israel extended its law to East Jerusalem on 27 June 1967 and declared the whole city its capital in 1980, which the UN Security Council declared null and void; the international community regards East Jerusalem as occupied. Since the Israeli–PLO recognition of 1993 most Palestinian towns have been under the Palestinian Authority, with partial Israeli military control. Israel's Supreme Court has ruled that Israel holds the West Bank in belligerent occupation, while Israeli governments call it disputed territory; in 2024 the International Court of Justice found in an advisory opinion that the occupation is unlawful.",
    "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
    "verified": false
   },
@@ -643,7 +654,7 @@
    "from": 19670610,
    "to": 99991231,
    "kind": "Occupied",
-   "note": "Israel took the Gaza Strip from Egypt, which had administered it since 1948 without annexing it, in the Six-Day War of 1967; since 1993 it has been under the Palestinian Authority's jurisdiction. Israel removed its settlers and soldiers between 15 August and 12 September 2005 and declared its military occupation over, and its position is that it no longer occupies Gaza; the International Court of Justice, the UN General Assembly and the UN Security Council still regard Israel as the occupying power because of its blockade. Hamas has held the Strip since 2007. In the war that began in October 2023 Israeli forces took much of it again. CShapes dates the change 10 June 1967.",
+   "note": "Israel took the Gaza Strip from Egypt, which had administered it since 1948 without annexing it, in the Six-Day War of 1967; since 1993 it has been under the Palestinian Authority's jurisdiction. Israel removed its settlers and soldiers between 15 August and 12 September 2005 and declared its military occupation over, and its position is that it no longer occupies Gaza; the International Court of Justice, the UN General Assembly and the UN Security Council still regard Israel as the occupying power because of its blockade. Hamas has held the Strip since 2007. In the war that began in October 2023 Israeli forces took much of it again.",
    "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
    "verified": false
   },
@@ -653,24 +664,15 @@
    "within": [
     "Syria"
    ],
-   "cs_loss": {
-    "cs": "Syria",
-    "date": 19670610,
-    "box": [
-     35.5,
-     32.5,
-     36.1,
-     33.4
-    ]
-   },
    "by": "Israel",
    "key": "israel",
    "from": 19670610,
    "to": 99991231,
    "kind": "Occupied",
-   "note": "Israel took the Golan Heights from Syria in the Six-Day War of 1967; a ceasefire was signed on 11 June. The disengagement agreement of May 1974, after the Yom Kippur War, left almost all of the Heights under Israeli control, with a UN force between the two sides. On 14 December 1981 Israel extended its law and administration to the territory; the UN Security Council declared this null and void (Resolution 497), and only the United States recognises it. In December 2024, after the fall of the Assad government, Israel also took the UN buffer zone to the east. CShapes dates the change 10 June 1967.",
+   "note": "Israel took the Golan Heights from Syria in the Six-Day War of 1967; a ceasefire was signed on 11 June. The disengagement agreement of May 1974, after the Yom Kippur War, left almost all of the Heights under Israeli control, with a UN force between the two sides. On 14 December 1981 Israel extended its law and administration to the territory; the UN Security Council declared this null and void (Resolution 497), and only the United States recognises it. In December 2024, after the fall of the Assad government, Israel also took the UN buffer zone to the east.",
    "source": "https://en.wikipedia.org/wiki/Israeli-occupied_territories",
-   "verified": false
+   "verified": false,
+   "part": "Golan"
   },
   {
    "label": "Sinai Peninsula",
@@ -678,24 +680,15 @@
    "within": [
     "Egypt"
    ],
-   "cs_loss": {
-    "cs": "Egypt",
-    "date": 19670610,
-    "box": [
-     32.0,
-     27.5,
-     35.0,
-     31.5
-    ]
-   },
    "by": "Israel",
    "key": "israel",
    "from": 19670610,
    "to": 19820425,
    "kind": "Occupied",
-   "note": "Israel took the Sinai Peninsula from Egypt in the Six-Day War, which began on 5 June 1967; it had held it once before, from October 1956 to March 1957, in the Suez Crisis. Egypt fought the War of Attrition (1967–1970) and the Yom Kippur War of October 1973 to win it back, and ended the latter holding most of the east bank of the Suez Canal. In the peace treaty of 1979 Egypt recognised Israel and Israel agreed to return the whole peninsula; it withdrew in stages, the last on 25 April 1982, and kept only Taba, which it returned on 19 March 1989. CShapes dates the change 10 June 1967 and draws the peninsula in Egypt again from 26 May 1979.",
+   "note": "Israel took the Sinai Peninsula from Egypt in the Six-Day War, which began on 5 June 1967; it had held it once before, from October 1956 to March 1957, in the Suez Crisis. Egypt fought the War of Attrition (1967–1970) and the Yom Kippur War of October 1973 to win it back, and ended the latter holding most of the east bank of the Suez Canal. In the peace treaty of 1979 Egypt recognised Israel and Israel agreed to return the whole peninsula; it withdrew in stages, the last on 25 April 1982, and kept only Taba, which it returned on 19 March 1989.",
    "source": "https://en.wikipedia.org/wiki/Israeli_occupation_of_the_Sinai_Peninsula",
-   "verified": false
+   "verified": false,
+   "part": "Sinai"
   },
   {
    "label": "East Timor",
@@ -709,7 +702,7 @@
    "kind": "Occupied",
    "note": "Indonesian forces invaded East Timor on 7 December 1975, nine days after Fretilin declared the Democratic Republic of East Timor independent, and on 17 July 1976 Indonesia annexed it as its 27th province. The UN General Assembly and Security Council condemned the invasion and called for Indonesia's withdrawal; only Australia recognised the annexation, from 1978. After a vote held by the UN on 30 August 1999, in which 78.5% voted for independence, Indonesia withdrew its soldiers, and a UN transitional administration ran the territory from the end of October 1999 until independence on 20 May 2002.",
    "source": "https://en.wikipedia.org/wiki/Indonesian_occupation_of_East_Timor",
-   "verified": false
+   "verified": true
   },
   {
    "label": "Northern Cyprus",
@@ -726,6 +719,38 @@
    "note": "Turkey invaded Cyprus on 20 July 1974, five days after a coup against President Makarios ordered by the military junta in Greece; after peace talks broke down, Turkish forces enlarged their hold in August to about 36% of the island, and around 150,000 people were displaced from the north. The ceasefire line of August 1974 became the UN buffer zone (the Green Line). The Turkish Republic of Northern Cyprus, declared in 1983, is recognised only by Turkey; the international community regards its territory as Turkish-occupied territory of the Republic of Cyprus. The outline is Natural Earth's.",
    "source": "https://en.wikipedia.org/wiki/Turkish_invasion_of_Cyprus",
    "verified": false
+  },
+  {
+   "label": "Carpatho-Ukraine",
+   "names": [],
+   "within": [
+    "Czechoslovakia"
+   ],
+   "by": "Hungary",
+   "key": "hungary",
+   "from": 19390315,
+   "to": 19441028,
+   "kind": "Annexed",
+   "note": "Hungarian troops took Carpatho-Ukraine, the eastern end of Czechoslovakia, on 15 to 18 March 1939, as Germany occupied Bohemia and Moravia and Slovakia declared independence. The Red Army took it in October 1944, and Czechoslovakia ceded it to the Soviet Union on 29 June 1945. The south of the region, with Uzhhorod, had gone to Hungary in November 1938 under the First Vienna Award and is drawn in Hungary.",
+   "source": "https://en.wikipedia.org/wiki/Carpatho-Ukraine",
+   "verified": false,
+   "part": "Transcarpathia"
+  },
+  {
+   "label": "Northern Transylvania",
+   "names": [],
+   "within": [
+    "Romania"
+   ],
+   "by": "Hungary",
+   "key": "hungary",
+   "from": 19400830,
+   "to": 19441025,
+   "kind": "Annexed",
+   "note": "Germany and Italy gave Northern Transylvania to Hungary in the Second Vienna Award of 30 August 1940. The Allies did not recognise the award; Romanian and Soviet troops retook the land by 25 October 1944, and the Paris peace treaties of 1947 confirmed it as Romanian. The map keeps Romania's border and hatches the land.",
+   "source": "https://en.wikipedia.org/wiki/Second_Vienna_Award",
+   "verified": false,
+   "part": "Northern Transylvania"
   }
  ],
  "areas": [
@@ -837,7 +862,7 @@
      "from": 19150801,
      "to": 19181111,
      "source": "https://en.wikipedia.org/wiki/Eastern_Front_(World_War_I)",
-     "note": "In the Great Retreat of 1915 Russia lost Poland, Lithuania and Courland to Germany and Austria-Hungary; after the treaty of Brest-Litovsk (3 March 1918) German troops also occupied Ukraine, Belarus and the Baltic provinces until November 1918. The hatched area is what Cliopatria gives to Germany inside Russia, as CShapes draws it, in this calendar year."
+     "note": "In the Great Retreat of 1915 Russia lost Poland, Lithuania and Courland to Germany and Austria-Hungary; after the treaty of Brest-Litovsk (3 March 1918) German troops also occupied Ukraine, Belarus and the Baltic provinces until November 1918. The hatched area is what Cliopatria gives to Germany inside Russia in this calendar year."
     }
    ]
   },
@@ -960,7 +985,7 @@
      "label": "occupied Palestine, Syria, Mesopotamia and the Straits",
      "from": 19190101,
      "to": 19191231,
-     "note": "Britain held Palestine (OETA South) and Mesopotamia with Mosul, and shared the military administration of inland Syria (OETA East) with an Arab administration under Faisal until British forces withdrew on 26 November 1919. Allied troops had occupied Constantinople on 13 November 1918. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1919, the Straits included. From 1920 CShapes draws the mandates of Palestine, Transjordan, Iraq, Syria and Lebanon as their own territories.",
+     "note": "Britain held Palestine (OETA South) and Mesopotamia with Mosul, and shared the military administration of inland Syria (OETA East) with an Arab administration under Faisal until British forces withdrew on 26 November 1919. Allied troops had occupied Constantinople on 13 November 1918. The hatched area is what Cliopatria gives to the British Empire inside the Ottoman Empire in 1919, the Straits included. From 1920 the map draws the mandates of Palestine, Transjordan, Iraq, Syria and Lebanon as their own territories.",
      "source": "https://en.wikipedia.org/wiki/Occupied_Enemy_Territory_Administration"
     },
     {
@@ -1023,7 +1048,7 @@
      "from": 19200101,
      "to": 19211020,
      "min_km2": 5000,
-     "note": "French troops fought Turkish nationalist forces in Cilicia from late 1919; they left Maraş in February 1920 and Urfa in April but held Adana. By the Ankara Agreement of 20 October 1921 France agreed to leave most of Cilicia and kept its Syrian mandate, Alexandretta included. The hatched area is what Cliopatria gives to France inside the Ottoman Empire in this calendar year; CShapes draws Alexandretta and Antioch in the Ottoman Empire, later Turkey, from 1920.",
+     "note": "French troops fought Turkish nationalist forces in Cilicia from late 1919; they left Maraş in February 1920 and Urfa in April but held Adana. By the Ankara Agreement of 20 October 1921 France agreed to leave most of Cilicia and kept its Syrian mandate, Alexandretta included. The hatched area is what Cliopatria gives to France inside the Ottoman Empire in this calendar year. The map draws Alexandretta and Antioch in Syria from 1920.",
      "source": "https://en.wikipedia.org/wiki/Franco-Turkish_War"
     },
     {
