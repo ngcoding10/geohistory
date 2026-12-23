@@ -20,13 +20,19 @@ cited s J. Cook, A Voyage towards the South Pole (1777), {p}
 book t avoyagetowardsth15869gut 15869-8.txt text
 told t Told by Captain Cook in A Voyage towards the South Pole (1777, {p})
 cited t J. Cook, A Voyage towards the South Pole (1777), {p}
+book m ageneralhistorya14611gut 14611-8.txt text
+told m Told in Captain Cook's journal of his last voyage (Kerr's Voyages, vol. 15, {p})
+cited m R. Kerr, A General History and Collection of Voyages, vol. 15 (1815), {p}
+book n ageneralhistorya16471gut 16471-8.txt text
+told n Told in Captain Cook's journal of his last voyage (Kerr's Voyages, vol. 16, {p})
+cited n R. Kerr, A General History and Collection of Voyages, vol. 16 (1815), {p}
 place Plymouth = -4.142 50.366 GB
 place Funchal = -16.908 32.647 PT
 place Rio de Janeiro = -43.172 -22.903 BR
 place Bay of Good Success = -65.23 -54.8 AR
 place Vahitahi = -138.83 -18.77 PF
 place Akiaki = -139.21 -18.55 PF
-place ~Hao = -140.93 -18.24 PF
+place ~Hao = -140.883 -18.233 PF
 place Matavai Bay = -149.492 -17.497 PF
 place ~Tahiti = -149.43 -17.65 PF
 place Paea = -149.58 -17.69 PF
@@ -71,7 +77,7 @@ place ~Hope Islands = 145.45 -15.73 AU
 place Cooktown = 145.25 -15.463 AU
 place Lizard Island = 145.46 -14.665 AU
 place Cook's Passage = 145.57 -14.53 AU
-place ~Providential Channel = 143.58 -12.6 AU
+place ~Providential Channel = 143.82 -12.62 AU
 place ~Booby Island = 141.91 -10.6 AU
 place ~the Casuarina Coast = 138.3 -6.3 ID
 place Savu = 121.85 -10.49 ID
@@ -91,10 +97,10 @@ place ~the entrance of the Strait of Magellan = -68.75 -52.33 CL
 place Punta Arenas = -70.917 -53.163 CL
 place Puerto del Hambre = -70.93 -53.61 CL
 place ~Gregory Bay = -70.15 -52.65 CL
-place ~Cape Upright = -73.45 -53.13 CL
+place ~Cape Upright = -73.6 -53.07 CL
 place Port Egmont = -60.06 -51.35 FK
 place Alejandro Selkirk Island = -80.77 -33.76 CL
-place Tepoto = -141.4 -14.09 PF
+place Tepoto = -141.4 -14.133 PF
 place Napuka = -141.23 -14.17 PF
 place Takaroa = -144.97 -14.45 PF
 place Takapoto = -145.21 -14.63 PF
@@ -109,7 +115,7 @@ place ~the Bangka Strait = 106.0 -2.9 ID
 place ~the western end of the Strait of Magellan = -74.7 -52.7 CL
 place Cape Virgins = -68.35 -52.35 AR
 place ~Fortescue Bay = -72.0 -53.7 CL
-place ~Cape Froward = -72.3 -53.62 CL
+place ~Cape Quod = -72.55 -53.54 CL
 place Pinaki = -138.7 -19.39 PF
 place Nukutavake = -138.78 -19.28 PF
 place Mehetia = -148.07 -17.88 PF
@@ -141,7 +147,7 @@ place Bantaeng = 119.95 -5.55 ID
 place Ascension Island = -14.41 -7.92 SH
 place ~the Atlantic Ocean = -26.0 13.5 -
 place Portsmouth = -1.09 50.8 GB
-place ~First Narrows of the Strait of Magellan = -70.0 -52.55 CL
+place ~First Narrows of the Strait of Magellan = -69.6 -52.5 CL
 place Cape Pilar = -74.68 -52.72 CL
 place ~the Tuamotu Islands = -143.0 -17.6 PF
 place Hitiaa = -149.3 -17.605 PF
@@ -209,7 +215,7 @@ place ~the sea south-east of New Caledonia = 169.8 -23.4 -
 place ~Tory Channel = 174.28 -41.22 NZ
 place ~the South Pacific at 55 degrees south = -138.93 -55.1 -
 place ~Cape Deseado = -74.72 -52.75 CL
-place ~Christmas Sound = -70.0 -55.45 CL
+place ~Christmas Sound = -70.02 -55.36 CL
 place ~Cape Horn = -67.27 -55.98 CL
 place the New Year Islands = -64.14 -54.65 AR
 place New Year's Harbour = -64.1 -54.78 AR
@@ -229,6 +235,82 @@ place ~the Atlantic south-west of Cape Verde = -33.5 10.0 -
 place Horta = -28.626 38.533 PT
 place Grass Cove = 174.29 -41.17 NZ
 place ~Spithead = -1.1 50.75 GB
+place ~Long Reach on the Thames = 0.25 51.465 GB
+place London = -0.128 51.507 GB
+place ~Boa Vista = -22.8 16.2 CV
+place Table Bay = 18.43 -33.9 ZA
+place ~the sea south of Africa = 25.93 -39.23 -
+place ~Prince Edward Islands = 37.85 -46.77 ZA
+place Christmas Harbour on Kerguelen = 69.02 -48.68 TF
+place ~the sea east of Cape Palliser = 178.0 -41.3 -
+place ~Mangaia = -157.92 -21.92 CK
+place Atiu = -158.11 -19.99 CK
+place ~the sea off Atiu = -158.11 -19.99 CK
+place Takutea = -158.29 -19.81 CK
+place Palmerston Island = -163.16 -18.05 CK
+place Lifuka = -174.35 -19.80 TO
+place ~the sea off Lifuka = -174.35 -19.80 TO
+place ~Kotu = -174.80 -19.95 TO
+place Pangaimotu = -175.163 -21.126 TO
+place Mu'a = -175.118 -21.18 TO
+place ~the sea south of the Cook Islands = -161.6 -28.1 -
+place ~Tubuai = -149.48 -23.38 PF
+place Vaitepiha Bay = -149.161 -17.747 PF
+place ~the way from Paea to Pare = -149.61 -17.55 PF
+place Moorea = -149.85 -17.51 PF
+place ~the south coast of Moorea = -149.83 -17.58 PF
+place Bora Bora = -151.75 -16.50 PF
+place Christmas Island = -157.52 1.98 KI
+place ~the sea off Kauai = -159.45 21.87 US
+place Waimea on Kauai = -159.67 21.955 US
+place ~Kerguelen = 69.35 -49.35 TF
+place Niihau = -160.20 21.80 US
+place ~the sea off Oregon = -132.0 44.8 -
+place ~Cape Flattery = -124.73 48.385 US
+place Nootka Sound = -126.527 49.607 CA
+place Yuquot = -126.617 49.593 CA
+place ~the sea west of Vancouver Island = -129.0 49.0 -
+place ~Mount Edgecumbe = -135.76 57.05 US
+place ~the sea off Mount Fairweather = -137.8 58.3 US
+place Kayak Island = -144.45 59.87 US
+place ~Port Etches = -146.60 60.32 US
+place Snug Corner Cove = -146.66 60.73 US
+place ~Prince William Sound = -146.9 60.7 US
+place ~the mouth of Cook Inlet = -152.9 59.3 US
+place ~Turnagain Arm = -150.3 61.05 US
+place Point Possession = -150.39 61.035 US
+place ~the Forelands of Cook Inlet = -151.45 60.80 US
+place ~Mount Redoubt = -152.742 60.485 US
+place ~Cook Inlet = -152.0 60.2 US
+place ~the sea off the Alaska Peninsula = -158.6 55.9 US
+place ~the Shumagin Islands = -160.9 55.1 US
+place ~Shishaldin = -163.97 54.756 US
+place ~Sanak Island = -162.75 54.45 US
+place ~Sedanka Island = -166.05 53.80 US
+place English Bay on Unalaska = -166.25 53.93 US
+place ~Unalaska = -166.53 53.88 US
+place Cape Newenham = -162.17 58.65 US
+place ~Kuskokwim Bay = -162.5 59.5 US
+place ~the sea south of St. Lawrence Island = -168.0 62.6 -
+place Sledge Island = -166.21 64.49 US
+place Cape Prince of Wales = -168.09 65.64 US
+place ~Lavrentiya Bay = -170.9 65.62 RU
+place ~Bering Strait = -168.7 66.09 -
+place ~the edge of the ice off Icy Cape = -162.0 70.73 -
+place ~Icy Cape = -161.87 70.33 US
+place ~the drift ice off Cape Lisburne = -164.3 70.1 -
+place ~the pack ice of the Chukchi Sea = -177.0 69.35 -
+place ~Cape Shmidt = -179.45 68.92 RU
+place ~the sea off Mechigmen Bay = -171.6 65.3 RU
+place ~Cape Chukotsky = -173.13 64.26 RU
+place ~the west shore of Norton Sound = -162.7 64.50 US
+place Cape Denbigh = -161.5 64.38 US
+place ~the sea north of Unalaska = -167.5 54.1 -
+place ~the sea off Maui = -155.9 20.95 US
+place ~the sea off the north coast of Hawaii = -155.6 20.35 US
+place ~the sea off the east coast of Hawaii = -154.75 19.75 US
+place ~Ka Lae on Hawaii = -155.70 18.93 US
+place Kealakekua Bay = -155.93 19.477 US
 
 @k 1764-7-21 | invention | La Palma
 Not one fish follows Byron's ship: the Dolphin is one of the first ships with a bottom of copper
@@ -493,7 +575,7 @@ Wallis's men shoot at an animal like an ass with cloven hooves and miss: probabl
 "we saw an animal that resembled an ass, but it had a cloven hoof .. unknown to the naturalists of Europe"
 % on 24 January 1767 or soon after
 
-@k 1767-2-17 | disaster | Cape Froward
+@k 1767-2-17 | disaster | ~Cape Quod
 The current sweeps Wallis's ship along a cliff for three quarters of an hour, often half a ship's length away
 "we drove so close to the rock, that the oars of the boats were entangled in the weeds .. a state of suspense very
     little different from despair"
@@ -670,8 +752,8 @@ Purea sits crying in the bow of her canoe under Wallis's window: the English sai
 
 @k 1767-7-28 | discovery | Maiao
 Wallis passes the small island of Maiao: a storm has torn the tops off its palms
-"all of them had their heads blown away, probably in a hurricane"
-! than > them
+"We saw many cocoa-nut and other trees upon the shore .. probably in a hurricane"
+! all of than > all of them
 % on 28 July 1767
 
 @k 1767-7-31 | discovery | Manuae
@@ -1703,6 +1785,7 @@ A Tahitian chief gives Cook his own empty coconuts back, neatly tied in bundles
 "This morning a chief made me a visit, and presented me with a quantity of fruit .. that we did not at first perceive
     the cheat"
 ! cocoanuts > cocoa-nuts
+! thrown, over board > thrown over board
 
 @s 1773-8-27 | death | Pare
 Tutaha's old mother takes Cook by both hands and weeps: his friend is dead
@@ -2404,3 +2487,1079 @@ Cook stops at Horta in the Azores so that Wales can find the rate of the watch; 
 Cook lands at Portsmouth after three years and eighteen days; he has lost four men, only one of them by sickness
 "The next morning we anchored at Spithead; and the same day I landed at Portsmouth .. experienced by my people, was
     owing … Sour Krout, of which we had a large quantity .. highly antiscorbutic"
+
+@m 1776-6-10 | politics | ~Long Reach on the Thames
+King George III sends a bull, two cows with calves and some sheep to the Pacific in Cook's ship
+"With the benevolent view of conveying some permanent benefit .. when I should arrive at the Cape of Good Hope"
+
+@m 1776-6-24 | other | London
+Mai (Omai) leaves London with Cook to go home, near to tears until the talk turns to his own islands
+"Omai left London with a mixture of regret and satisfaction .. his eyes began to sparkle with joy"
+
+@m 1776-7-6 | war | Plymouth
+Leaving to explore America's far coast, Cook sees sixty-two transports with the last Hessian troops for the American
+    war
+"It could not but occur to us as a singular and affecting circumstance .. were forced into the Sound by a strong N.W.
+    wind"
+
+@m 1776-8-10 | disaster | ~Boa Vista
+Cook's ship comes close upon the breakers off Boa Vista in the night and only just clears them
+"At nine o'clock in the evening on the 10th, // we saw the island of Bonavista .. Our situation, for a few minutes,
+    was very alarming"
+
+@m 1776-10 | disaster | Table Bay
+A French ship from the Indies is lost in Table Bay, and people of the Cape plunder it
+"We found in the bay two French East India ships .. for not applying in time for a guard"
+% two or three days before 18 October 1776
+
+@m 1776-11-14 | other | Cape Town
+Dogs scatter Cook's sheep at Cape Town; he has to hire the town's worst rogues to get them back
+"During the night preceding the 14th, some dogs having got in amongst them .. and dispersing the rest. … However,
+    after much trouble and expence .. I recovered them all but the two ewes"
+
+@m 1776-12-6 | discovery | ~the sea south of Africa
+Red patches in the sea south of Africa: under Cook's microscope they are small animals like crayfish
+"On the 6th, in the evening, being then in the latitude of 39° 14' S. .. to be like a cray-fish, of a reddish hue"
+
+@m 1776-12-12 | discovery | ~Prince Edward Islands
+Cook sails between two bare islands south of Africa and names them after a son of the king, Prince Edward
+"On the 12th, at noon, we saw land extending .. is about five leagues … As they have no names in the French chart of
+    the southern hemisphere, which Captain Grozet communicated to me in 1775,// I shall distinguish the two we now saw
+    by calling them Prince Edward's Islands, after his majesty's fourth son"
+
+@m 1776-12-25 | discovery | Christmas Harbour on Kerguelen
+Penguins and seals crowd the beach where Cook lands on Christmas Day; the seals, without fear of men, are killed for
+    lamp oil
+"I found the shore, in a manner, covered with penguins and other birds, and seals .. to make oil for our lamps, and
+    other uses"
+
+@m 1776-12-27 | other | Christmas Harbour on Kerguelen
+Cook's men keep Christmas two days late on Kerguelen and find a bottle with a French parchment wired to a rock
+"The people having wrought hard the two preceding days .. as a day of rest, to celebrate Christmas. … In the evening,
+    one of them brought to me a quart bottle .. This bottle contained a piece of parchment"
+
+@m 1776-12-28 | politics | Christmas Harbour on Kerguelen
+Cook writes his ships' names on the back of the French parchment and puts it back in its bottle with a silver coin
+"As a memorial of our having been in this harbour .. from our having arrived in it on that festival"
+
+@m 1776-12-30 | discovery | ~Kerguelen
+Cook would call Kerguelen the Island of Desolation, but leaves its finder the honour of the name
+"The French discoverers, with some reason, imagined Cape St Louis // to be the projecting point .. is an island of no
+    great extent; // which, from its sterility .. of the honour of its bearing his name"
+! bearring > bearing
+
+@m 1777-1-28 | culture | Adventure Bay
+Eight men and a boy walk out of the woods to Cook's woodcutters in Tasmania: bread they throw away, birds they keep
+"In the afternoon, we were agreeably surprised, at the place where we were cutting wood .. and pointed at one end. …
+    They received every present we made to them .. without even tasting it. … But upon giving some birds to them ..
+    that they were fond of such food"
+! none of them, had > none of them had
+
+@m 1777-1-28 | other | Adventure Bay
+Mai fires his musket at a mark, and the Tasmanians run into the woods
+"Omai, to shew them how much superior our weapons were to theirs .. an axe and two knives that had been given to him"
+
+@m 1777-1-28 | economy | Adventure Bay
+Cook leaves a boar and a sow in the woods of Bruny Island
+"I ordered the two pigs, being a boar and sow, to be carried .. by the side of a fresh-water brook. … But as that race
+    of animals soon becomes wild .. great probability of their being preserved"
+
+@m 1777-1-29 | culture | Adventure Bay
+A joker with a crooked back entertains Cook's crew in Tasmania with gestures and speeches that nobody can understand
+"We had not been long landed, before about twenty of them .. being wholly unintelligible to us"
+
+@m 1777-1-29 | culture | Adventure Bay
+Homes in Tasmania: sheds of sticks and bark, and the hollow trunks of great trees
+"These were little sheds, or hovels .. most probably for this very purpose"
+
+@m 1777-1-30 | other | ~Adventure Bay
+A hot breath of wind off Tasmania: Cook's thermometer jumps at once from about 70 to near 90 degrees Fahrenheit
+"Another remarkable thing attended the coming on of this wind .. so that some on board did not perceive it"
+
+@m 1777-2-12 | other | Ship Cove
+Old friends in Queen Charlotte Sound do not dare to come aboard: they expect Cook's revenge for the men killed in 1773
+"We had not been long at anchor before several canoes .. in order to revenge the death of Captain Furneaux's people"
+! filled-with > filled with
+! There w as > There was
+
+@m 1777-2-16 | other | Grass Cove
+At Grass Cove Cook hears how ten Englishmen died there in 1773: it began with a quarrel over bread and fish
+"Whilst we were at this place, our curiosity prompted us to enquire .. as our interpreter for this purpose. … They
+    told us, that while our people were sitting at dinner .. and put them all to death. … All agree, also, that there
+    was no premeditated plan of bloodshed .. no mischief would have happened"
+
+@m 1777-2-23 | other | Ship Cove
+A mother in Queen Charlotte Sound parts from her son Te Weherua, who sails with Cook and will not come back
+"The afternoon before we left the cove, Tiratoutou, his mother, came on board .. and went away wholly unconcerned"
+
+@m 1777-2-24 | economy | Ship Cove
+Two chiefs of Queen Charlotte Sound get goats and pigs from Cook and promise not to kill them
+"While we were unmooring and getting under sail .. I put no great faith in this"
+
+@m 1777-2-25 | politics | Motuara
+Kahura, who led the killing at Grass Cove, sits in Cook's cabin; Mai cries “kill him”, and Cook lets him live
+"In one of these canoes was Kahoora, whom I have already mentioned as the leader of the party who cut off the crew of
+    the Adventure's boat. … he returned the next morning with his whole family .. and it would be very good"
+
+@m 1777-2-25 | culture | Motuara
+Kahura asks for his portrait and sits for it without fear in the cabin of the man who might take revenge
+"most of the natives we had met with since our arrival, as they knew I was fully acquainted with the history of the
+    massacre, expected I should avenge it with the death of Kahoora. … on seeing a portrait of one of his countrymen
+    hanging up in the cabin .. the extent of the confidence he put in me"
+
+@m 1777-2-28 | culture | ~the sea east of Cape Palliser
+Two young Māori on Cook's ship weep for their country in a song of their own
+"We had no sooner lost sight of the land .. from which they were to be separated for ever"
+% soon after 27 February 1777
+
+@m 1777-3-30 | culture | ~Mangaia
+A man of Mangaia stumbles over a goat on Cook's deck and asks what bird it is
+"they all left us, except our original visitor Mourooa .. accompanied me on board the ship. … As soon as he got out of
+    the cabin, he happened to stumble over one of the goats .. he leaped into the sea, and swam ashore"
+
+@m 1777-4 | discovery | Palmerston Island
+How a coral island grows: Cook finds rocks worn by the sea in the middle of the land
+"Another circumstance confirmed this doctrine of the increase of these islets .. were almost in the centre of the
+    land"
+
+@m 1777-4-2 | culture | ~the sea off Atiu
+The people of Atiu know only pigs, dogs and birds, so Cook's sheep and goats must be birds
+"Our visitors were conducted into the cabin, and to other parts of the ship. … They were afraid to come near the cows
+    and horses .. that they knew them to be birds. … But these people seemed to know nothing of the existence of any
+    other land-animals .. there is a considerable variety of species"
+
+@m 1777-4-3 | economy | ~the sea off Atiu
+The people of Atiu want nothing but a dog; Mai gives them his own, brought from England
+"Soon after day-break, we observed some canoes coming off to the ships .. that we offered in exchange. … However, to
+    gratify these people, Omai parted with a favourite dog .. they departed highly satisfied"
+
+@m 1777-4-3 | culture | Atiu
+Twenty young women in red feathers dance on Atiu and do not so much as look at the strangers
+"In a few minutes, the people were ordered to separate .. without paying the least attention to us"
+
+@m 1777-4-3 | other | Atiu
+Mai sees an oven heated on Atiu and fears to be eaten; the islanders ask whether that is a custom of the English
+"On coming up, we found Omai entertaining the same apprehensions .. whether that was a custom with us?"
+
+@m 1777-4-3 | other | Atiu
+Mai burns a little gunpowder on Atiu to show what the ships could do
+"In the centre of this amphitheatre, the inconsiderable quantity of gunpowder .. filled the whole assembly with
+    astonishment"
+
+@m 1777-4-3 | discovery | Atiu
+Mai meets three countrymen on Atiu, the last of twenty whom a storm carried there from Tahiti about twelve years
+    before
+"About twenty persons in number, of both sexes .. took them off their wreck, and brought them ashore. … It will serve
+    to explain, better than a thousand conjectures .. may have been first peopled"
+
+@m 1777-4-4 | economy | Takutea
+Cook's cattle live on chopped pandanus wood from the empty island of Takutea
+"we got for our cattle some grass, and a quantity of the leaves and branches of young cocoa-trees .. that we fed them
+    upon billet wood"
+
+@m 1777-4-6 | other | Manuae in the Cook Islands
+Men of Manuae cut away the Discovery's meat net with a shell and fish for the sailors' things with a hook on a stick
+"six or seven of the canoes, all double ones, soon came near us. … They also cut away, with a shell, a net with meat
+    .. belonging to one of our people that was towing, overboard"
+
+@m 1777-4-6 | other | ~Manuae in the Cook Islands
+Contrary winds cost Cook a whole year: too late for the Arctic, he turns west to save his cattle
+"Being thus disappointed at all the islands we had met with .. a year later than was originally intended"
+
+@m 1777-4-14 | discovery | Palmerston Island
+Cook looks down on the coral and the fishes of Palmerston Island
+"At one part of the reef, which looks into, or bounds, the lake .. the praises justly due to so enchanting a scene"
+
+@m 1777-4-16 | other | Palmerston Island
+On an empty atoll Mai catches and cooks the dinner for Cook's whole party
+"Omai, who was with me, caught, with a scoop net .. and good-humour that did him great credit"
+
+@m 1777-5-2 | other | Nomuka
+A chief of Nomuka has a house carried a quarter of a mile on men's shoulders to be near Cook's camp
+"Taipa, who was now become our fast friend .. close to the shed which our party occupied"
+
+@m 1777-5-3 | other | Nomuka
+The sap of a tree on Nomuka blisters the skin and hurts the eyes of Cook's woodcutters
+"But the trees here, which our people erroneously supposed to be manchineel .. and injured the eyes of our workmen"
+
+@m 1777-5-6 | politics | Nomuka
+Finau is shown to Cook as king of a hundred and fifty-three islands
+"On the 6th, we were visited by a great chief from Tongataboo .. as King of all the Friendly Isles. … Taipa officially
+    answered for him .. Feenou was the sovereign"
+
+@m 1777-5-9 | politics | Nomuka
+Clerke has thieves' heads shaved on Nomuka, which works better than the lash
+"upon them a flogging seemed to make no greater impression, than it would have done upon the main-mast. … Captain
+    Clerke, at last, hit upon a mode of treatment .. by keeping them at a distance"
+
+@m 1777-5-14 | religion | ~Tofua
+The smoking mountain of Tofua is a god to the people of Tonga
+"The Friendly Islanders have some superstitious notions about the volcano upon it .. nor have they any tradition that
+    it ever did"
+
+@m 1777-5-18 | culture | Lifuka
+Women box before three thousand people on Lifuka, with as much art as the men
+"But what struck us with most surprise, was, to see .. upon the successful combatants of the other sex. … All these
+    combats were exhibited in the midst of .. good humour on all sides"
+
+@m 1777-5-18 | economy | Lifuka
+Finau's present to Cook fills four boats, and nobody touches it while it lies on the beach
+"the chief told me, that the heaps of provisions on our right hand were a present to Omai .. I had visited in the
+    Pacific Ocean"
+
+@m 1777-5-20 | culture | Lifuka
+Cook's marines drill on Lifuka; a hundred and five Tongan dancers answer and win the day
+"Feenou had expressed a desire to see the marines .. of our military manoeuvres. … It was performed by men; and one
+    hundred and five persons bore their parts in it. … It was the opinion of every one of us .. the superiority they
+    had over us"
+
+@m 1777-5-20 | culture | Lifuka
+Rockets over Lifuka turn the scale for the English
+"In order to give them a more favourable opinion of English amusements .. and the scale was now turned in our favour"
+
+@m 1777-5-25 | culture | Lifuka
+Cook tries a Tongan razor, a shark's tooth on a stick, on his own face and finds it excellent
+"I found there another woman shaving a child's head .. to be an excellent _succedaneum_. … It was as common, while we
+    were here .. to be shaved by our barbers"
+
+@m 1777-5-26 | culture | ~the sea off Lifuka
+A stone fourteen feet high on Lifuka stands for a king whose time nobody knows
+"At the bottom of this mount stood a stone .. They called it _Tangata Arekee_, // and said that it had been set up ..
+    but how long since they could not tell"
+
+@m 1777-5-27 | politics | ~the sea off Lifuka
+The true king of Tonga, Paulaho, comes aboard: nobody may walk over his head
+"I invited Poulaho on board, as I understood he was very desirous to come. … I desired him to walk down into the
+    cabin. To this some of his attendants objected .. and walked down without any stipulation"
+
+@m 1777-5-28 | culture | ~the sea off Lifuka
+Paulaho gives Cook a bonnet of red feathers that no price could buy
+"Poulaho, the king, as I shall now call him, came on board betimes .. except myself, Captain Clerke, and Omai"
+
+@m 1777-6 | culture | Pangaimotu
+Men of Fiji on Tongatapu: respected warriors, and better craftsmen than their hosts
+"It appeared to me that the Feejee men whom we now saw .. a cast of superiority in the execution"
+
+@m 1777-6-1 | disaster | ~Kotu
+Cook's ship escapes a reef in Tonga at night only because the crew is already on deck
+"our ship, by a small shift of the wind, fetched farther to the windward than was expected. By this means she was very
+    near running full upon a low sandy isle .. and this alone saved us from destruction"
+% in the night after 31 May 1777
+
+@m 1777-6-17 | culture | Pangaimotu
+Ten thousand people gather on Tongatapu for a day of dances in honour of Cook
+"These dances, if they can properly be called so, lasted from eleven .. by mere curiosity. … Neither pencil nor pen
+    can describe .. with which they were performed"
+! aft this time > at this time
+
+@m 1777-6-17 | other | Pangaimotu
+At broad noon men of Tonga try to carry off the Discovery's anchor
+"All our care and attention did not prevent their plundering us, in every quarter .. and tackles were things they were
+    unacquainted with"
+
+@m 1777-6-18 | culture | Pangaimotu
+Rockets over Tongatapu: the king watches from behind everybody, for nobody may sit behind him
+"The platoon firing, which was executed tolerably well .. when they beheld our water-rockets. … The king sat behind
+    every body .. nobody sat immediately before him"
+
+@m 1777-6-19 | economy | Pangaimotu
+Cook gives the chiefs of Tonga cattle, horses and sheep, and asks them to kill none until there are many
+"To Poulaho, the king, I gave a young English bull and cow .. a horse and a mare. … I instructed Omai to tell them ..
+    from the men of _Britane_"
+
+@m 1777-6-20 | violence | Pangaimotu
+For a kid and two turkeys Cook puts the king of Tonga and his chiefs under guard
+"early next morning, one of our kids, and two turkey-cocks, were missing .. seemingly much at their ease"
+
+@m 1777-6-20 | culture | Pangaimotu
+A woman who has washed a dead chief may not touch food for five months: others feed her
+"In this walk we met with about half a dozen women .. she was not to handle any food for five months"
+
+@m 1777-6-21 | culture | Pangaimotu
+Two towers of yams thirty feet high, with pigs on top, are the king of Tonga's present to Cook
+"The space between the posts was afterward filled up with yams .. they tied by the legs, half-way up"
+
+@m 1777-6-21 | culture | Pangaimotu
+The king of Tonga may not eat before a woman of higher rank, and touches her feet
+"The king sat down with us, but he neither ate nor drank .. and then she retired"
+
+@m 1777-6-26 | culture | Mu'a
+The burying place of Tonga's kings: houses on mounds behind slabs of coral twelve feet long
+"walked out to take a view of a _fiatooka_, or burying-place .. by large flat stones // of hard coral rock .. and
+    above one in thickness"
+
+@m 1777-6-30 | culture | Mu'a
+A chief of Tonga is drummed to sleep: two women beat on him with their fists all night
+"we were a good deal disturbed, by a singular instance of luxury .. if they observe any appearance of his awaking"
+
+@m 1777-7-1 | violence | ~Tongatapu
+Two of Cook's officers find the man whom an English sentry shot; his friends expect them to feed him till he is well
+"On coming to the point, the natives mentioned something of one .. passed out obliquely backward. … they asked us to
+    send the wounded man some yams .. till he should get well"
+
+@m 1777-7-3 | culture | Pangaimotu
+The king of Tonga chooses a pewter plate: his people shall bow to it when he is away
+"The king, who was one of our company this day at dinner .. a wooden bowl in which he washed his hands"
+
+@m 1777-7-5 | discovery | Pangaimotu
+Clouds, a missing dark glass and a badly aimed telescope: Cook and Bligh miss the eclipse on Tongatapu
+"In the morning of the 5th, the day of the eclipse .. was only observed by the other three gentlemen"
+
+@m 1777-7-8 | religion | Mu'a
+Cook cuts holes in a fence to watch the great feast for the heir of Tonga
+"As we were not the only people who were excluded from being publicly present .. transacting on the other side"
+
+@m 1777-7-9 | religion | Mu'a
+Cook bares his shoulders to sit among the chiefs at the feast of the heir of Tonga
+"I was several times desired to leave the place .. no longer uneasy at my presence. … But it was necessary to sit with
+    down-cast looks, and demure as maids"
+
+@m 1777-7-13 | discovery | 'Eua
+From the top of 'Eua Cook imagines meadows full of English cattle
+"While I was surveying this delightful prospect .. to the general interests of humanity"
+
+@m 1777-7-13 | politics | 'Eua
+Mai is offered the chieftainship of 'Eua; Cook is against it
+"Omai, who was a great favourite with Feenou .. in his own native isle"
+
+@m 1777-7-14 | economy | 'Eua
+Turnips for Cook's dinner on 'Eua, from seeds he left there in 1773
+"The next morning, I planted a pine-apple .. I had left here during my last voyage"
+
+@n 1777-7-29 | disaster | ~the sea south of the Cook Islands
+A squall tears Cook's sails and carries away the Discovery's main topmast
+"we had a sudden and very heavy squall of wind from the N. .. that her main-top-mast had been lost"
+
+@n 1777-8-9 | discovery | ~Tubuai
+A conch sounds from a canoe off Tubuai, whose people call the ships to land; Cook sails on
+"some of our visitors in the canoes wore pearl shells hang about the neck .. but I never found it the messenger of
+    peace"
+
+@n 1777-8-12 | other | ~Vaitepiha Bay
+Mai is home on Tahiti: his brother-in-law hardly greets him until he sees the red feathers
+"a chief whom I had known before, named Ootee, and Omai's brother-in-law .. came on board. … there seemed to be a
+    perfect indifference on both sides .. but his property, they were in love with"
+
+@n 1777-8-13 | economy | Vaitepiha Bay
+Red feathers buy pigs on Tahiti, and their price falls to a fifth before night
+"At first, a quantity of feathers, not greater than what might be got from a tom-tit .. five hundred per cent. before
+    night"
+
+@n 1777-8-13 | other | Vaitepiha Bay
+Mai meets his sister, and his mother's sister weeps at his feet
+"Soon after we had anchored, Omai's sister came on board .. than to be described. … his attention was drawn to an old
+    woman .. with tears of joy"
+
+@n 1777-8-13 | other | Vaitepiha Bay
+Cook's sailors give up their grog for coconut milk to save it for the Arctic
+"I was desirous of prevailing upon my people to consent to be abridged .. spirits to mix with water. … For these very
+    substantial reasons, I submitted to them .. the healths of their female friends in England"
+
+@n 1777-8-23 | religion | Vaitepiha Bay
+A man possessed by a god foretells that Cook's ships will not reach Matavai today: one of the two does, the other
+    comes in the next morning
+"While we were with him, one of those enthusiastic persons whom they call _Eatooas_ .. The _Eatooa_ also foretold that
+    the ships would not get to Matavai that day. … where the Resolution anchored the same evening .. so that half of
+    the man's prophecy was fulfilled"
+
+@n 1777-8-24 | economy | Pare
+Peacocks, turkeys, geese and ducks go ashore on Tahiti, where a gander left by Wallis ten years before still lives
+"As soon as we had dined, a party of us accompanied Otoo to Oparre .. tied to a tree near Otoo's house"
+
+@n 1777-8-25 | economy | Matavai Bay
+Cook puts his bull, cows, horses and sheep ashore on Tahiti and is glad to be rid of them
+"The next day, I sent the three cows, that I had on board, to this bull .. is hardly to be conceived"
+! my self > myself
+
+@n 1777-8-25 | culture | Matavai Bay
+“Yes, Sir” and “si Señor”: two travelled men of the islands greet Cook at Matavai
+"We also found here the young man whom we called Oedidee .. as _si Sennor_ was by the other"
+
+@n 1777-8-26 | economy | ~Vaitepiha Bay
+The first grapes of Tahiti are sour, and the Spanish vine is trodden down; Mai saves some cuttings
+"I had brought from the Friendly Islands several shaddock trees .. he could easily make wine"
+
+@n 1777-8-27 | politics | Matavai Bay
+A false report of two Spanish ships makes Cook ready his guns at Tahiti
+"In the morning of the 27th, a man came from Oheitepeha .. he got out of one of the ships. … However, on farther
+    enquiry, we had reason to think .. none had been there since we left it"
+
+@n 1777-8-30 | politics | Matavai Bay
+The chiefs of Tahiti vote for war against Moorea; Cook refuses to help
+"At last, they became very noisy .. to assist their friends in Eimeo. … I was obliged to speak for myself .. to engage
+    in hostilities against them"
+
+@n 1777-9 | economy | Matavai Bay
+Tu of Tahiti makes six axes out of a spyglass that Cook had given him: he sells it to Captain Clerke
+"Amongst other things which, at different times, I had given to this chief, was a spying-glass .. that I might not be
+    told what he had done"
+% September 1777
+
+@n 1777-9 | economy | Matavai Bay
+Against thieves Tu of Tahiti orders a chest eight feet long, so that two people can sleep on it
+"Otoo left the most valuable things he had from me in my possession, till the day before we sailed .. are now
+    extremely desirous of chests. … I had one made for Otoo .. by way of guarding it in the night"
+% September 1777
+
+@n 1777-9-1 | religion | ~Paea
+Cook sees a man sacrificed on Tahiti for victory over Moorea
+"He who seemed to be the chief priest sat at a small distance .. the express intention of the sacrifice. … The corpse
+    was then carried up to the most conspicuous part of the _morai_ .. and covered it over with earth and stones"
+
+@n 1777-9-2 | religion | ~Paea
+The feather girdle of Tahiti's kings is sewn to the pennant that Wallis left flying in 1767
+"One of the bundles was now untied .. fringed with black feathers. … They had been first pasted or fixed upon some of
+    their own country cloth .. that he landed at Matavai"
+
+@n 1777-9-2 | other | ~the way from Paea to Pare
+Mai tells the chief who gave the victim that in England he would hang for it
+"In conveying our sentiments to Towha, on the subject of the late sacrifice .. from that of their master on this
+    subject"
+
+@n 1777-9-7 | culture | Matavai Bay
+A rocket flies off its table at Matavai and scatters the whole crowd
+"In the evening of the 7th, we played off some fireworks .. fled with precipitation"
+
+@n 1777-9-8 | culture | Matavai Bay
+Two girls of Tahiti bring Cook a present by wearing it: cloth wound around them until they can hardly stand
+"Otoo came and asked me if my belly was full .. as the poor girls could support"
+
+@n 1777-9-10 | culture | Pare
+Cook sees the body of a chief of Tahiti, whole and sweet after four months in the heat
+"On enquiry, I found it to be the remains of Tee .. during my last voyage. … We found the body not only entire in
+    every part .. and Tee had been dead above four months"
+
+@n 1777-9-14 | culture | Matavai Bay
+Cook and Clerke ride on horseback round the plain of Matavai; the crowd stares as if they were centaurs
+"Captain Clerke and I, mounted on horseback, took a ride round the plain of Matavai .. they had seen any body ride a
+    horse"
+
+@n 1777-9-21 | war | Matavai Bay
+Tu of Tahiti shows Cook how his navy fights: two war canoes charge each other in Matavai Bay, with Cook on one of them
+"When we had got sufficient sea-room, we faced, and advanced upon each other .. of endeavouring to save their lives by
+    swimming"
+
+@n 1777-9-22 | treaty | ~Moorea
+The war of Tahiti against Moorea ends in a truce, and Tu is blamed for sending no help
+"I had but just time to get into my boat, when news was brought, that Towha had concluded a treaty with Maheine .. to
+    submit to a disgraceful accommodation"
+
+@n 1777-9-22 | culture | Matavai Bay
+Twelve women of Tahiti cure Cook's rheumatism: they knead him from head to foot until his bones crack
+"I sent Mr King and Omai, and returned on board my ship .. and eight more women. … they told me, they intended passing
+    the night on board .. from the hip to the foot. … Then, as many of them as could get round me, began to squeeze me
+    with both hands .. they took their leave of me the following morning"
+
+@n 1777-9-28 | politics | Matavai Bay
+Tu of Tahiti wants to send the king of Britain a carved double canoe; Cook has no room for it
+"On the 28th, Otoo came on board, and informed me that be had got a canoe .. his majesty's acceptance. … I soon found
+    that it was a small _evaa_, about sixteen feet long .. if his present could have been accepted"
+! be had > he had
+
+@n 1777-9-29 | politics | Matavai Bay
+What Tu of Tahiti orders from the king of Britain: red feathers and the birds, axes, six muskets, and horses
+"It was strictly enjoined to me by Otoo, to request, in his name .. and by no means to forget horses"
+
+@n 1777-10 | other | Huahine
+Cockroaches overrun Cook's ship at Huahine: they eat the food, the stuffed birds and the ink of the labels
+"The number of cock-roaches that infested the ship, at this time, is incredible .. which prevented these devourers
+    getting between the leaves"
+
+@n 1777-10-1 | other | Moorea
+Cook lays ropes from his ship to the trees of Moorea, so that the rats may leave; few of them go
+"The ship being a good deal pestered with rats, I hauled her within thirty yards of the shore .. of the numerous tribe
+    that haunted us"
+
+@n 1777-10-2 | culture | Moorea
+Mahine, the chief of Moorea, hides his bald head from Cook: the English shave the heads of thieves
+"This chief who, with a few followers, has made himself, in a manner, independent of Otaheite .. lay under violent
+    suspicions of being _tetos_"
+~ teto: thief (tetos in Cook's spelling)
+
+@n 1777-10-2 | war | Moorea
+Cook rides along the shore of Moorea after a war of a few days: trees stripped, houses pulled down or burnt
+"In the evening, Omai and I mounted on horseback, and took a ride along the shore to the eastward. … Towha had
+    stationed his fleet in this harbour .. had been pulled down or burnt"
+
+@n 1777-10-9 | violence | ~the south coast of Moorea
+For a stolen goat Cook marches across Moorea with thirty-five men and burns houses and war canoes
+"I resolved to march a party of men cross the island .. three or four of his attendants. … The consequence was, that I
+    set fire to six or eight houses .. without any one attempting to oppose us"
+
+@n 1777-10-10 | violence | Moorea
+The goat comes back to Cook on Moorea; he regrets that he may have done the island more harm than its enemies
+"I found that the goat had been brought back, about half an hour before .. that they knew nothing of it. … Thus ended
+    this troublesome, and rather unfortunate business .. than they had suffered from Towha's expedition"
+
+@n 1777-10-13 | politics | Huahine
+The chiefs of Huahine give Mai a piece of land on the harbour, two hundred yards wide
+"Omai's establishment was then proposed to the assembled chiefs. … I now desired that they would not only assign the
+    particular spot .. a proportional part of the hill was included in the grant"
+
+@n 1777-10-13 | religion | Huahine
+Mai thanks the gods of Huahine for his safe return and names the king of Britain, Lord Sandwich and Cook in every
+    prayer
+"Omai, who stood at a little distance from this circle of great men, began with making his offering to the gods,
+    consisting of red feathers, cloth, &c. … In these prayers, he did not forget his friends in England .. _Tatee_, //
+    were mentioned in every one of them"
+
+@n 1777-10-23 | violence | Huahine
+A sextant is stolen on Huahine: Cook has the thief's head and beard shaved and both his ears cut off
+"The intercourse of trade and friendly offices was carried on between us and the natives .. a sextant unobserved. … we
+    could not find it till day-light the next morning, when it was brought back unhurt. … as to the thief, he
+    appearing to be a hardened scoundrel .. and then dismissed him"
+
+@n 1777-10-26 | economy | Huahine
+Mai sells his English pots and plates to Cook's sailors on Huahine: a plantain leaf makes as good a dish
+"Omai's house being nearly finished, many of his moveables were carried ashore on the 26th .. as convenient a goblet
+    as a blackjack. … he very wisely disposed of as many of these articles .. hatchets and other iron tools"
+
+@n 1777-10-30 | other | Huahine
+While the whole watch sleeps, a prisoner takes the key of his irons from its drawer and leaves Cook's ship at Huahine
+"Between midnight and four in the morning of the 30th, the Bolabola man, whom I had in confinement .. set himself at
+    liberty"
+! out' of > out of
+
+@n 1777-10-30 | founding | Huahine
+Cook's carpenters build Mai a house on Huahine of planks from Moorea's canoes, with few nails, lest the iron tempt
+    anybody
+"The house which we erected for him was twenty-four feet by eighteen .. to pull it down"
+% end of October 1777
+
+@n 1777-11-2 | other | Huahine
+Mai takes leave of Cook at Huahine and weeps all the way to the shore; Cook doubts that England has made him happier
+"On the 2d of November, at four in the afternoon, I took the advantage of a breeze .. and sailed out of the harbour. …
+    In this boat, Omai went ashore, after taking a very affectionate farewell of all the officers .. he was in before
+    his connection with us"
+
+@n 1777-11-2 | other | Huahine
+Koa, a Māori boy of nine or ten, wants to stay on Cook's ship; he is carried ashore on Huahine by force
+"If there had been the most distant probability of any ship being again sent to New Zealand .. much noticed on board"
+! diposed > disposed
+
+@n 1777-11-15 | other | ~Raiatea
+A marine who deserted on Raiatea is found sitting between two women, who plead for him in tears
+"I found Harrison, with the musket lying before him, sitting between two women .. and walked off. … The fellow had
+    nothing to say in his defence, but that the natives had enticed him away .. was not very severe"
+% about 15 November 1777
+
+@n 1777-11-26 | violence | Raiatea
+Cook locks up the daughter, the son and the son-in-law of Raiatea's chief until two deserters are brought back
+"Soon after day-break, the chief, his son, daughter, and son-in-law, came on board the Resolution .. confined them in
+    his cabin. … Many of them went under the Discovery's stern in canoes, to bewail their captivity .. many bloody
+    heads upon the occasion"
+~ the two men were brought back a few days later, and the prisoners went free
+
+@n 1777-11-26 | politics | Raiatea
+The people of Raiatea plan to seize Cook at his evening bath; a girl from Huahine betrays the plan
+"the design of seizing Captain Clerke had really been in agitation amongst the natives. … their first and great plan
+    of operations was to have laid hold of me .. not to go far from the ships. … This conspiracy, as it may be called,
+    was first discovered by a girl .. sending her back to Huaheine"
+
+@n 1777-12-8 | economy | Bora Bora
+Cook buys an anchor that Bougainville lost at Tahiti nine years before, to make trade goods of its iron
+"The chief, if not sole object I had in view by visiting that island .. sent by them as a present to that chief. … I
+    thought that M. de Bougainville's anchor would supply our want of this useful material .. to tempt Opoony to part
+    with it. … It had originally weighed seven hundred pounds .. every article of the present that I at first
+    intended"
+
+@n 1777-12-30 | discovery | Christmas Island
+Cook watches an eclipse of the Sun on Christmas Island until the heat of the sand drives him from his telescope
+"On the morning of the 30th, the day when the eclipse was to happen .. to attend the observation. … At these
+    observations I continued about three-quarters of an hour before the end .. by the reflection from the sand"
+
+@n 1777-12-30 | other | Christmas Island
+Two of Cook's sailors lose their way on Christmas Island, which has no water: one lives on the blood of turtles
+"the boats and turtling party, at the S.E. part of the island, all returned on board .. in the shallow water upon the
+    beach. … This poor fellow must have suffered far greater distress than the other straggler .. too squeamish to
+    drink turtle's blood"
+! be had recourse > he had recourse
+
+@n 1778-1 | politics | ~Waimea on Kauai
+A chief of Kauai visits Captain Clerke: his double canoe runs over the small ones in its way
+"after I had left the island, one of these great men made his appearance .. as when he came on board"
+~ On 23 or 24 January: Cook's ship had been driven off, and the Discovery lay alone before Waimea.
+
+@n 1778-1-1 | economy | Christmas Island
+Cook's ships carry about three hundred turtles away from Christmas Island
+"On the 1st of January, 1778, I sent boats to bring on board all our parties from the land .. perhaps as good as any
+    in the world"
+
+@n 1778-1-19 | discovery | ~the sea off Kauai
+The first canoes of Kauai come out to Cook's ships: their crews speak a language like that of Tahiti
+"we were in some doubt whether or no the land before us was inhabited .. no entreaties could prevail upon any of them
+    to come on board. … I tied some brass medals to a rope .. tied some small mackerel to the rope as an equivalent"
+
+@n 1778-1-20 | discovery | ~the sea off Kauai
+The first Hawaiians aboard Cook's ship ask whether beads are to be eaten and whether plates are made of wood
+"In the course of my several voyages I never before met with the natives of any place so much astonished .. nor been
+    acquainted with any of our commodities, except iron. … When we shewed them some beads, they asked first .. whether
+    they should spit upon the deck, and the like"
+
+@n 1778-1-20 | epidemic | ~the sea off Kauai
+Cook forbids his crews to go ashore on Kauai, to keep the venereal disease from the islands; he doubts that it will
+    help
+"The order not to permit the crews of the boats to go on shore was issued .. to other islands in these seas. … Whether
+    these regulations, dictated by humanity, had the desired effect or no, time only can discover. … I am much afraid
+    that this will always be the case .. to have a number of people on shore"
+
+@n 1778-1-20 | violence | ~Waimea on Kauai
+Lieutenant Williamson shoots a man of Kauai when the crowd takes hold of his boats; Cook hears of it only after
+    leaving the island
+"Mr Williamson came back, and reported that he had seen a large pond .. as if nothing of the kind had happened. … It
+    did not appear to Mr Williamson, that the natives had any design to kill .. any thing of their own"
+
+@n 1778-1-20 | discovery | Waimea on Kauai
+Cook lands at Waimea on Kauai, and several hundred people fall flat on their faces before him
+"I went ashore with three armed boats, and twelve marines, to examine the water, and to try the disposition of the
+    inhabitants .. I had brought with me from the ship for that purpose"
+
+@n 1778-1-21 | religion | Waimea on Kauai
+Cook visits a heiau at Waimea: a wicker tower twenty feet high, and the graves of men sacrificed at the funerals of
+    chiefs
+"As we ranged down the coast from the east, in the ships, we had observed at every village one or more elevated white
+    objects .. was the principal object of my walk. … The four sides were composed of small poles interwoven with
+    twigs and branches .. hollow or open within, from bottom to top. … telling us, so explicitly, that we could not
+    mistake his meaning .. one at the funeral of each chief"
+
+@n 1778-1-21 | economy | Waimea on Kauai
+The taro fields of Waimea: sunken beds full of water between raised paths
+"The greatest part of the ground was quite flat, with ditches full of water intersecting different parts .. the water
+    necessary to nourish the roots"
+
+@n 1778-1-21 | culture | Waimea on Kauai
+Feather cloaks and helmets of Kauai: red and yellow, as thick and rich as velvet, and the price is a musket
+"Amongst the articles which they brought to barter this day .. a scarlet cloak edged with gold lace. … they would not,
+    at first, part with one of them for any thing that we offered .. purchased for very large nails. … The cap is made
+    almost exactly like a helmet .. having notches to admit the ears"
+
+@n 1778-1-21 | economy | Waimea on Kauai
+Bird skins sold on Kauai without their feet show Cook how the fable of the footless bird of paradise began
+"We were at a loss to guess from whence they could get such a quantity of these beautiful feathers .. which they
+    reckon valuable. … The red-bird of our island was judged by Mr Anderson .. was also of a reddish colour"
+
+@n 1778-1-29 | discovery | Niihau
+The people of Niihau crouch down on Cook's deck, sing in their canoes, and ask leave to lay locks of their hair on the
+    deck
+"Six or seven canoes had come off to us, before we anchored .. for pieces of this precious metal. … Many of them came
+    readily on board, crouching down upon the deck .. who remained alongside in the canoes. … at times, all joining in
+    a song .. locks of their hair"
+
+@n 1778-1-30 | other | Niihau
+The surf keeps Lieutenant Gore and twenty men ashore on Niihau, while the islanders come and go in their canoes
+"I sent Mr Gore ashore again, with a guard of marines .. by our own boats, being stopped. … The officer and twenty
+    men, deterred by the danger of coming off, were left ashore all night. … The violence of the surf, which our own
+    boats could not act against .. in their canoes"
+
+@n 1778-2-1 | economy | Niihau
+Goats, English pigs, melons, pumpkins and onions go ashore on Niihau; two men carry the pigs round Cook a dozen times
+    while a chief prays
+"I went myself with the pinnace and launch up to the point .. I gave the goats, pigs, and seeds. … I walked a little
+    way up the country, attended by the man above-mentioned .. before the other had finished his oration"
+
+@n 1778-2-1 | religion | Niihau
+What the men left on Niihau have seen: a woman fed by another because of a taboo, a pig drowned in the surf, and tame
+    owls held in honour
+"Our people, who had been obliged to remain so long on shore .. which they had traversed. … They met with a positive
+    proof of the existence of the _taboo_ .. to pull out one of their teeth // for which odd custom .. the giving a
+    lock of their hair"
+
+@n 1778-2-2 | culture | ~Niihau
+Cook wonders how one nation came to settle the whole Pacific, from New Zealand to Hawaii and Easter Island
+"How shall we account for this nation's having spread itself .. the most extensive nation upon the earth"
+~ Written on leaving the islands, which he names after the Earl of Sandwich.
+
+@n 1778-3-2 | discovery | ~the sea off Oregon
+Small sea animals shine like gems off the coast of Oregon; Anderson puts some in a glass, and they light up the water
+"During a calm, on the morning of the 2d, some parts of the sea seemed covered with a kind of slime .. observed near
+    ships at sea in the night"
+
+@n 1778-3-22 | discovery | ~Cape Flattery
+Cook names Cape Flattery and writes that the Strait of Juan de Fuca never existed; a gale keeps him from its mouth
+"Between this island or rock, and the northern extreme of the land, there appeared to be a small opening .. _Cape
+    Flattery_. … It is in this very latitude where we now were .. that ever any such thing existed. … I stood off to
+    the southward till midnight .. I was glad to get an offing"
+
+@n 1778-3-29 | discovery | Nootka Sound
+Cook comes into Nootka Sound: men in canoes strew feathers, make speeches by turns, and one sings a soft and pretty
+    air
+"We no sooner drew near the inlet than we found the coast to be inhabited .. strewing handfuls of feathers towards us
+    // and some of his companions .. often repeated as the burden of the song"
+
+@n 1778-3-31 | economy | Nootka Sound
+At Nootka one man amuses the boat-keeper at one end of the boat while another pulls out the ironwork at the other
+"The fame of our arrival brought a great concourse of the natives to our ships .. no less than seventeen. … We soon
+    discovered, by this nearer intercourse .. was pulling out the iron-work at the other"
+
+@n 1778-4 | invention | Nootka Sound
+A musket ball goes through a hide armour of Nootka folded six times, and its owners learn what a gun can do
+"Nor were they even startled at the report of a musquet .. ignorance of the effect of fire-arms"
+
+@n 1778-4-4 | economy | Nootka Sound
+The people of Nootka arm themselves around Cook's cove, not against him but to keep other tribes from trading with the
+    ships
+"Our party on shore, who were employed in cutting wood, and filling water .. to engross us entirely to themselves"
+
+@n 1778-4-12 | disaster | Nootka Sound
+Cook's masts are rotten: at Nootka the head of the mizzen-mast drops off in the slings
+"We resumed our work in the afternoon, and the next day rigged the fore-mast .. some time to be completed. … On the
+    11th, notwithstanding the rainy weather .. it dropped off while in the slings"
+
+@n 1778-4-18 | economy | Nootka Sound
+Men of Nootka carry Cook's goods to distant tribes and come back with new furs; strangers may not come alongside
+"On the 18th, a party of strangers, in six or eight canoes .. always came to a good market"
+
+@n 1778-4-18 | economy | Nootka Sound
+Only metal buys at Nootka: coats lose their buttons, bureaus their fittings, and kettles and candlesticks go to wreck
+"Beads, and such other toys, of which I had still some left .. visited in the course of the voyage"
+
+@n 1778-4-20 | culture | Yuquot
+Cook is made welcome in the houses of Yuquot, where women weave bark and sardines dry in the smoke, rod above rod up
+    to the roof
+"I first went to the W. point, where I found a large village .. not a disagreeable article of food"
+
+@n 1778-4-20 | culture | Nootka Sound
+Two silver spoons, one of them worn on the neck, tell Cook at Nootka that Spaniards have been near
+"while I was absent, the ships had been visited by some strangers .. than the inhabitants of the Sound"
+~ Juan Pérez had lain off Nootka with the Santiago in August 1774.
+
+@n 1778-4-22 | culture | Nootka Sound
+Twelve or fourteen canoes from the south sing to Cook's ships for half an hour, beating time on the sides with their
+    paddles
+"about eight o'clock, we were visited by a number of strangers .. bartered what they had to dispose of"
+
+@n 1778-4-22 | economy | Yuquot
+Every blade of grass at Yuquot has its owner: Cook pays for his hay until his pockets are empty
+"When I was there before, I had observed, that plenty of grass grew near it .. as much as we chose to carry away. … At
+    first, they wanted our people to pay for the wood and water .. given us wood and water out of friendship"
+
+@n 1778-4-22 | culture | Yuquot
+The painter Webber buys a view of two carved figures at Yuquot with every button of his coat
+"Mr Webber was obliged to repeat his offerings pretty frequently .. I met with no farther obstruction"
+
+@n 1778-4-26 | economy | Nootka Sound
+A chief of Nootka gives Cook the beaver cloak he is wearing; Cook gives him a broadsword with a brass hilt
+"Our friends, the natives, attended us, till we were almost out of the Sound .. made him completely happy"
+
+@n 1778-4-27 | disaster | ~the sea west of Vancouver Island
+In a hurricane west of Vancouver Island water rushes into Cook's ship: it can be seen and heard from the bread-room
+"At half-past one in the afternoon, it blew a perfect hurricane .. gave us no small satisfaction"
+
+@n 1778-5-2 | discovery | ~Mount Edgecumbe
+Cook names Mount Edgecumbe near Sitka, white with snow above a wooded shore
+"Between eleven and twelve o'clock, we passed a group of small islands .. _Cape Edgcumbe_. … The land, except in some
+    places close to the sea .. were free from it, and covered with wood"
+
+@n 1778-5-3 | discovery | ~the sea off Mount Fairweather
+Mount Fairweather and Cross Sound get their names; snow lies from the summits down to the sea, and trees seem to grow
+    out of the water
+"At half-an-hour past four in the morning, on the 3d, Mount Edgcumbe bore .. so marked in our calendar. … These
+    mountains were wholly covered with snow .. as it were, out of the sea"
+
+@n 1778-5-11 | discovery | Kayak Island
+Cook leaves a bottle with two silver twopences under a tree on Kayak Island; a fox looks on without fear
+"Being not far from the island, I went in a boat, and landed upon it .. by the Reverend Dr Kaye // and, as a mark of
+    my esteem .. _Kaye's Island_. … At the place where we landed, a fox came from the verge of the wood .. any signs
+    of fear"
+~ Steller, the naturalist of Bering's ship, had landed on the same island in July 1741.
+
+@n 1778-5-12 | discovery | ~Port Etches
+At the mouth of Prince William Sound a man stands in his canoe for a quarter of an hour, naked, his arms out like a
+    cross
+"Mr Gore was sent in a boat, in hopes of shooting some eatable birds .. or of such like animals"
+
+@n 1778-5-14 | violence | Snug Corner Cove
+Men of Prince William Sound board the Discovery with drawn knives, find the crew's cutlasses longer, and leave as
+    calmly as they came
+"The man who came and carried all his countrymen from the Resolution to the other ship .. than their own"
+
+@n 1778-5-14 | disaster | Snug Corner Cove
+One of Cook's sailors follows the anchor to the bottom, caught by its rope, and frees himself under water; his leg is
+    broken
+"In heaving the anchor out of the boat, one of the seamen .. fractured in a dangerous manner"
+
+@n 1778-5-17 | culture | ~Prince William Sound
+“The man has two mouths”: people of Prince William Sound wear a row of shell teeth in a slit below the lip
+"the most uncommon and unsightly ornamental fashion, adopted by some of both sexes .. immediately under their own. …
+    And so fond are they, in general, of ornament .. a large brass button into it"
+
+@n 1778-5-17 | invention | ~Prince William Sound
+Raincoats of whale gut, drawn over the rim of the kayak, keep the paddlers of Prince William Sound dry
+"Their common dress (for men, women, and children are cloathed alike) .. only to the knees. … When it rains, they put
+    over this another frock .. apt to crack or break"
+
+@n 1778-5-17 | discovery | ~Prince William Sound
+Cook compares the boats and weapons of Prince William Sound with a book on Greenland: they are the same, part for part
+"I mentioned already, that in one of the large boats were twenty women .. to compose the outside. … The weapons, and
+    instruments for fishing and hunting, are the very same .. one that they have not"
+
+@n 1778-5-26 | discovery | ~the mouth of Cook Inlet
+Cook no longer believes in a passage by this inlet, and searches on “to satisfy other people”
+"we clearly saw, that what we had taken for islands were summits of mountains .. to confirm my own opinion"
+
+@n 1778-6-1 | discovery | ~Turnagain Arm
+Cook Inlet is no way to Hudson's Bay: Cook turns back at “River Turnagain”, and is content to have saved the
+    map-makers one more invented strait
+"The principal information gained by this tide's work .. _River Turnagain_. … It was a satisfaction to me, however, to
+    reflect .. Straits of de Fuca and de Fonte"
+
+@n 1778-6-1 | politics | Point Possession
+Lieutenant King takes Cook Inlet for King George with a flag and a buried bottle; the people leave when the surgeon
+    shoots the dog he has bought from them
+"I sent Mr King again, with two armed boats .. the date of our discovery. … as he approached the shore, about twenty
+    of the natives made their appearance .. in the bushes close behind them"
+
+@n 1778-6-2 | disaster | ~the Forelands of Cook Inlet
+Cook's ship runs on a bank in the middle of Cook Inlet; the flood lifts her off at five in the afternoon
+"At half-past ten, we weighed with the first of the ebb .. without receiving the least damage"
+
+@n 1778-6-3 | discovery | ~Mount Redoubt
+A volcano smokes white above Cook Inlet on the first clear afternoon
+"the mountains, for the first time since our entering the river, were clear of clouds .. a white smoke, but no fire"
+~ By the latitude given this is Mount Redoubt.
+
+@n 1778-6-5 | economy | ~Cook Inlet
+Sea-otter skins are the only furs of value on this coast, Cook writes, but it lies too far off for Great Britain
+"There is not the least doubt, that a very beneficial fur-trade might be carried on .. were those of the sea-otter"
+
+@n 1778-6-18 | discovery | ~the sea off the Alaska Peninsula
+A tufted puffin is shot off the Alaska Peninsula: black, with red bill and feet and two yellow crests like a ram's
+    horns
+"Having occasion to send a boat on board the Discovery .. The bill and feet are red"
+! hawk kind > awk kind
+
+@n 1778-6-19 | culture | ~the Shumagin Islands
+A man bows like a European under the Discovery's stern and hands up a little box: in it lies a letter in Russian,
+    which nobody aboard can read
+"some natives, in three or four canoes, who had been following the ship for some time .. a reference to the year 1776.
+    … Captain Clerke was, at first, of opinion .. to inform us of their situation"
+
+@n 1778-6-21 | discovery | ~Shishaldin
+A perfect cone on the coast of Alaska smokes from its very summit, with clouds like a girdle round its middle
+"The most south-westerly of these hills was discovered to have a _volcano_ .. a very picturesque appearance"
+~ By the place given this is Shishaldin on Unimak Island.
+
+@n 1778-6-21 | culture | ~Sanak Island
+A man in green cloth breeches paddles out to Cook from Sanak Island, takes off his cap, and drinks oil from a bladder
+"our people caught upwards of a hundred halibuts .. took a mouthful, and then fastened it again"
+! ship, be took > ship, he took
+
+@n 1778-6-26 | disaster | ~Sedanka Island
+Cook's ships run through the fog between two rocks he would not have dared to pass on a clear day
+"Day-light availed us little, for the weather was so thick .. I could not have chosen a better"
+
+@n 1778-6-28 | culture | English Bay on Unalaska
+A young Aleut falls out of his kayak beside Cook's ship, goes down into the cabin, and puts on dry English clothes as
+    easily as his own
+"several of the natives came off to us, each in a canoe .. with as much ease as I could have done"
+
+@n 1778-7-16 | discovery | Cape Newenham
+Lieutenant Williamson climbs Cape Newenham, leaves a bottle on the top, and sees neither tree nor shrub
+"I sent Lieutenant Williamson to this promontory .. it had but a barren appearance. … Mr Williamson returned; and
+    reported, that he had landed on the point .. very few of which were in flower"
+
+@n 1778-7-21 | discovery | ~Kuskokwim Bay
+Twenty-seven kayaks come to Cook's ships in Kuskokwim Bay; these people do not know tobacco and want only knives
+"twenty-seven men of the country, each in a canoe .. between them and our people. … They appeared to be wholly
+    unacquainted with people like us .. the only article they wished for"
+
+@n 1778-8-3 | death | ~the sea south of St. Lawrence Island
+William Anderson, Cook's surgeon and naturalist, dies of consumption in the Bering Sea; the land seen that hour gets
+    his name
+"Mr Anderson, my surgeon, who had been lingering under a consumption .. unworthy of this commendation. // Soon after
+    he had breathed .. I named it _Anderson's Island_"
+~ It is St. Lawrence Island, named by Bering fifty years before.
+
+@n 1778-8-5 | discovery | Sledge Island
+A sledge shod with bone lies on an empty shore near Nome, and Cook names Sledge Island after it
+"We found, a little way from the shore where we landed, a sledge .. the workmanship of the natives"
+
+@n 1778-8-9 | discovery | Cape Prince of Wales
+Cook reaches the western end of America and names it Cape Prince of Wales
+"This point of land, which I named _Cape Prince of Wales_ .. were seen at the same place"
+
+@n 1778-8-10 | discovery | ~Lavrentiya Bay
+Cook walks alone and empty-handed towards forty armed Chukchi; before long they give him a song and a dance
+"About thirty or forty men, each armed with a spontoon .. even though I had made no return. … On my laying my hand on
+    the shoulder of one of them .. they desired us to sit down"
+
+@n 1778-8-10 | culture | ~Lavrentiya Bay
+The winter house of the Chukchi is a vault of wood and whale ribs under the earth, entered through the roof
+"We found the village composed both of their summer and their winter habitations .. by a hole in the top of the roof
+    over that end"
+
+@n 1778-8-11 | discovery | ~Bering Strait
+Cook lies in the middle of Bering Strait with Asia on one side and America on the other, each seven leagues off
+"we soon began to think that it was, more probably, the country of the Tschutski .. explored by Beering in 1728. … The
+    latitude of the ship was .. each being seven leagues distant"
+
+@n 1778-8-17 | discovery | ~the edge of the ice off Icy Cape
+A field of ice as compact as a wall stops Cook beyond 70° north; walruses lie on it in great numbers
+"Some time before noon, we perceived a brightness in the northern horizon .. but far more upon the ice. … We were, at
+    this time, close to the edge of the ice .. we saw upon it pools of water"
+
+@n 1778-8-18 | disaster | ~Icy Cape
+The ice drives down on Cook's ships against the shore of Icy Cape; only one way out is left
+"The eastern extreme forms a point, which was much encumbered with ice .. _Icy Cape_. … Our situation was now more and
+    more critical .. tacked myself at the same time"
+
+@n 1778-8-19 | economy | ~the drift ice off Cape Lisburne
+The sailors look forward to beef from “sea-cows”, until a man who has been in Greenland tells them that they are
+    walruses; they eat them all the same
+"as we were in want of fresh provisions, the boats from each ship were sent to get some .. prefer them to our salt
+    meat"
+
+@n 1778-8-19 | culture | ~the drift ice off Cape Lisburne
+Walruses lie by the hundred on the ice with some always on the watch; their roaring warns Cook of the ice in fog
+"They lie, in herds of many hundreds, upon the ice .. in the utmost confusion. … The female will defend the young one
+    to the very last .. between her fore-fins"
+
+@n 1778-8-27 | discovery | ~the pack ice of the Chukchi Sea
+Cook rows to the edge of the ice and finds that waves, not the sun, destroy it, and that some must always remain
+"I went with the boats to examine the state of the ice .. as if it had been so many rocks. … I should suppose it
+    rather to have been the production of a great many winters. … It is the wind, or rather the waves raised by the
+    wind .. the surge of the sea. … But that there is always a remaining store .. none but closet-studying
+    philosophers will dispute"
+
+@n 1778-8-29 | discovery | ~Cape Shmidt
+Fog, snow and ice at “Cape North” in Siberia: Cook gives up the search for this year and means to come back next
+    summer
+"This point, which is steep and rocky, was named _Cape North_ .. stood off shore again. … The season was now so far
+    advanced .. the ensuing summer"
+
+@n 1778-9-3 | other | ~the sea off Mechigmen Bay
+A rock off Siberia turns out to be a dead whale, with the Chukchi who are towing it hiding behind it
+"in the direction of our course, we saw what was first taken for a rock .. without taking any notice of them"
+
+@n 1778-9-4 | discovery | ~Cape Chukotsky
+Cook does justice to Bering, who drew this coast of Siberia fifty years before better than could be expected
+"I take this to be the point which Beering calls the east point of Suchotski .. of the nation of Tschutski. … In
+    justice to the memory of Beering .. from the methods he had to go by"
+
+@n 1778-9-11 | other | Cape Denbigh
+A man in a kayak on Norton Sound brings two dried salmon for a knife and will give them to nobody but Cook
+"one man came off in a small canoe. I gave him a knife .. he could know that I was the captain"
+
+@n 1778-9-12 | culture | ~the west shore of Norton Sound
+A wife on Norton Sound has Lieutenant King breathe and spit on her blind husband's eyes
+"Captain King has communicated the following account of an interview with the same family .. sometimes to her child"
+! would give, her > would give her
+
+@n 1778-9-13 | economy | ~the west shore of Norton Sound
+Four knives made from an old iron hoop buy four hundred pounds of fish on Norton Sound; a few beads for the little
+    girl move the family to tears
+"a family of the natives came near to the place where we were taking off wood. … iron was their beloved article. For
+    four knives .. on this or the preceding day. … I gave the child, who was a girl, a few beads .. the girl herself"
+
+@n 1778-9-16 | culture | Cape Denbigh
+Nine kayaks draw up under the stern of Cook's ship and give it a song, a drum and a dance of the hands
+"nine men, each in his canoe, paid us a visit .. in the gestures that accompanied it"
+
+@n 1778-9-16 | discovery | Cape Denbigh
+Alaska is no island: King sees the two shores of Norton Sound join, and Cook gives the land back to America
+"Mr King returned from his expedition; and reported .. was easily traced. … Having now fully satisfied myself, that Mr
+    Stæhlin's map must be erroneous .. of leaving these northern regions"
+
+@n 1778-9-16 | politics | Cape Denbigh
+Cook will not lie idle for six or seven months in Kamchatka and chooses Hawaii for the winter
+"Petropaulowska, or the harbour of St Peter and St Paul, in Kamtschatka .. To them, therefore, I determined to
+    proceed"
+
+@n 1778-10-3 | economy | ~Unalaska
+In less than two days the free hand of Cook's sailors brings the price of tobacco at Unalaska down by more than a
+    thousand per cent
+"The natives, many of whom lived here, visited us at different times .. above a thousand per cent"
+
+@n 1778-10-3 | invention | ~Unalaska
+Laced into his kayak with gut, the Aleut paddles as fast as Cook's ship sails: seven miles an hour
+"The canoes made use of by the natives are the smallest we had any where seen upon the American coast. … Round this
+    hole is a rim or hoop of wood .. or into the canoe. … By this means the canoe is impelled at a great rate .. at
+    the rate of seven miles an hour"
+
+@n 1778-10-8 | economy | English Bay on Unalaska
+A loaf of rye with peppered salmon inside comes to Cook from unknown Russians, and he sends them rum, wine and porter
+"I received, by the hands of an Oonalashka man, named Derramoushk .. friends and allies of their nation"
+! made in, the form > made in the form
+~ The corporal, John Ledyard of Connecticut, printed his own account of the voyage at Hartford in 1783.
+
+@n 1778-10-10 | discovery | English Bay on Unalaska
+Three Russians come to Cook on Unalaska; one says that he sailed with Bering as a boy
+"Lediard returned with three Russian seamen, or furriers .. to understand each other. … One of these men said, that he
+    had been with Beering in his American voyage .. by these men to that of Beering"
+
+@n 1778-10-14 | politics | ~Unalaska
+Gerasim Izmailov, chief of the Russians here, comes to Cook with twenty or thirty kayaks; they talk by signs and
+    figures over salmon and berries
+"a Russian landed there, who, I found, was the principal person amongst his countrymen .. were a very great help"
+
+@n 1778-10-19 | discovery | English Bay on Unalaska
+Izmailov lets Cook copy his charts and strikes out a third of the islands between Kamchatka and Alaska: they do not
+    exist
+"Mr Ismyloff, after dining with Captain Clerke, left us with all his retinue .. which he allowed me to copy. … But the
+    islands that lie dispersed between 52° and 55° of latitude .. by their former visitors"
+
+@n 1778-10-21 | culture | English Bay on Unalaska
+Cook gives Izmailov a letter and a chart for the Admiralty, to go by Okhotsk and Petersburg, and an octant for himself
+"Mr Ismyloff remained with us till the 21st, in the evening .. at Petersburg the following winter. … I made him a
+    present of an Hadley's octant .. can be applied"
+
+@n 1778-10-21 | politics | ~Unalaska
+Some twenty Aleut boys, taken or bought from their parents, serve the Russian fur traders on Unalaska
+"After we became acquainted with these Russians, some of our gentlemen .. a hearty welcome. … Such of them as belonged
+    to the Russians were all males .. wild roots and berries"
+! light than, as children > light than as children
+
+@n 1778-10-21 | politics | ~Unalaska
+Cook never met a more peaceable people than the Aleuts of Unalaska, and suspects that the Russians made them so: no
+    weapon is to be seen
+"To all appearance, they are the most peaceable, inoffensive people .. bring the islanders into any order. … No such
+    thing as an offensive or even defensive weapon was seen .. they have disarmed them"
+
+@n 1778-10-21 | religion | ~Unalaska
+Everyone who passes a grave on Unalaska adds a stone to its heap
+"The people of Oonalashka bury their dead on the summits of hills .. of great antiquity"
+
+@n 1778-10-28 | disaster | ~the sea north of Unalaska
+A rope of the Discovery's mainsail gives way in a storm off Unalaska and kills a man
+"Captain Clerke came on board, and informed me of a melancholy accident .. and two or three more"
+
+@n 1778-11-30 | politics | ~the sea off Maui
+Kalaniʻōpuʻu, king of Hawaii, comes to Cook's ship off Maui; some of his men stay the night, their double canoe in tow
+"being off the N.E. end of the island, several canoes came off to the ships .. which we towed astern all night"
+
+@n 1778-12 | economy | ~the sea off the north coast of Hawaii
+Cook's crew will not even taste his beer of sugar cane; he stops their grog and drinks it with the officers
+"Having procured a quantity of sugar-cane .. injurious to their health. … Every innovation whatever on board a ship ..
+    stuff unfit for human beings"
+! crew-would > crew would
+
+@n 1778-12-2 | discovery | ~the sea off the north coast of Hawaii
+Snow in the tropics: Cook is surprised by the white summits of Hawaii
+"In the morning of the 2d, we were surprised to see the summits of the mountains .. to have lain there some time"
+
+@n 1778-12-4 | discovery | ~the sea off the north coast of Hawaii
+Cook and King time an eclipse of the moon off Hawaii to find their longitude
+"In the evening of the 4th, we observed an eclipse of the moon .. for this purpose as well as any other"
+
+@n 1778-12-19 | disaster | ~the sea off the east coast of Hawaii
+The swell carries Cook's ship by night to within half a league of the surf of Hawaii, and three sails split: he blames
+    the stores of the navy
+"at one o'clock, next morning, it fell calm .. though not half worn out. … It seems to be a very prevalent opinion,
+    amongst naval officers .. as to the quality of the stores"
+
+@n 1778-12-21 | economy | ~the sea off the east coast of Hawaii
+The people of Hawaii hand their goods up into Cook's ship first and bargain afterwards
+"It was very common for them to send up into the ship the several articles .. on shore again"
+
+@n 1779-1-6 | discovery | ~Ka Lae on Hawaii
+William Bligh, Cook's master, looks for water at the south point of Hawaii and finds only slag, ashes and rain in the
+    holes of the rock
+"I sent Mr Bligh, the master, in a boat to sound the coast .. at one in the afternoon she joined us"
+
+@n 1779-1-16 | discovery | ~Kealakekua Bay
+A thousand canoes come out to Cook's two ships off Hawaii, and not one man in them has a weapon
+"Canoes now began to arrive from all parts .. rather more surprised than frightened"
+
+@n 1779-1-17 | discovery | Kealakekua Bay
+Cook anchors in Kealakekua Bay among swimmers like shoals of fish; with this scene his own journal ends
+"The ships continued to be much crowded with natives .. throughout the extent of the Pacific Ocean"
