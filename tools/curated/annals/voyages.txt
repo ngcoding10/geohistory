@@ -26,6 +26,15 @@ cited m R. Kerr, A General History and Collection of Voyages, vol. 15 (1815), {p
 book n ageneralhistorya16471gut 16471-8.txt text
 told n Told in Captain Cook's journal of his last voyage (Kerr's Voyages, vol. 16, {p})
 cited n R. Kerr, A General History and Collection of Voyages, vol. 16 (1815), {p}
+book p ageneralhistorya16471gut 16471-8.txt text
+told p Told by Captain King in the account of Cook's last voyage (Kerr's Voyages, vol. 16, {p})
+cited p R. Kerr, A General History and Collection of Voyages, vol. 16 (1815), {p}
+book o ageneralhistorya15425gut 15425-8.txt text
+told o Told by Captain King in the account of Cook's last voyage (Kerr's Voyages, vol. 17, {p})
+cited o R. Kerr, A General History and Collection of Voyages, vol. 17 (1816), {p}
+book q ageneralhistorya16471gut 16471-8.txt text
+told q Told by David Samwell, surgeon of the Discovery (Kerr's Voyages, vol. 16, {p})
+cited q R. Kerr, A General History and Collection of Voyages, vol. 16 (1815), {p}
 place Plymouth = -4.142 50.366 GB
 place Funchal = -16.908 32.647 PT
 place Rio de Janeiro = -43.172 -22.903 BR
@@ -311,6 +320,15 @@ place ~the sea off the north coast of Hawaii = -155.6 20.35 US
 place ~the sea off the east coast of Hawaii = -154.75 19.75 US
 place ~Ka Lae on Hawaii = -155.70 18.93 US
 place Kealakekua Bay = -155.93 19.477 US
+place ~Kawaihae Bay = -155.90 20.03 US
+place ~the sea off north-western Hawaii = -156.08 20.02 US
+place ~the channel between Maui and Lanai = -156.78 20.75 US
+place Waimea Bay on Oahu = -158.064 21.640 US
+place Lehua = -160.10 22.02 US
+place ~Hōnaunau = -155.911 19.422 US
+place ~the woods above Kealakekua = -155.85 19.47 US
+place ~the forest below Mauna Loa = -155.78 19.47 US
+place ~Mauna Loa = -155.60 19.475 US
 
 @k 1764-7-21 | invention | La Palma
 Not one fish follows Byron's ship: the Dolphin is one of the first ships with a bottom of copper
@@ -3551,6 +3569,126 @@ The swell carries Cook's ship by night to within half a league of the surf of Ha
 The people of Hawaii hand their goods up into Cook's ship first and bargain afterwards
 "It was very common for them to send up into the ship the several articles .. on shore again"
 
+@o 1779 | other | Kealakekua Bay
+Lieutenant King counts the houses of Kealakekua and reckons from them 150,000 people on Hawaii and 400,000 on all the
+    islands
+"The bay of Karakakooa, in Owhyhee, is three miles in extent .. to contain one hundred and fifty thousand"
+
+@p 1779-1 | invention | Kealakekua Bay
+Cook has pork salted in the tropics, which was thought impossible; it is still sound in England at Christmas 1780
+"It has generally been thought impracticable to cure the flesh of animals by salting in tropical climates .. any
+    nation before Captain Cook. … I brought home with me some barrels of this pork .. perfectly sound and wholesome"
+
+@p 1779-1 | religion | Kealakekua Bay
+A priest with a wand stands in the bow of Cook's boat: the people stop paddling and lie down on their faces until he
+    has passed
+"whenever Captain Cook came on shore, he was attended by one of these priests .. till he had passed"
+
+@p 1779-1 | economy | Kealakekua Bay
+Cook's officers recognise a pig: the priest Koa begged it from them, and now a false chief makes them a present of it
+"As the chiefs, who brought us presents of hogs, were always sent back handsomely rewarded .. the dupes of the like
+    imposition"
+
+@o 1779-1 | politics | Kealakekua Bay
+A lesser chief dines with Cook; the chief Palea drags him from the table by the hair, and in the end the guest has to
+    sit on the floor
+"A chief of the lower order had behaved with great civility to the master of the ship .. filled his place at the
+    table"
+
+@o 1779-1 | politics | Kealakekua Bay
+Kamehameha, the king's nephew, finds the chief Palea on Cook's deck and turns him off the ship
+"when Terreeoboo first came on board the Resolution, Maiha-maiha, who attended him .. a man of the first consequence"
+
+@o 1779-1 | politics | Kealakekua Bay
+The English write down who is to follow the king of Hawaii: his son Kīwalaʻō, and after him the nephew Kamehameha
+"Teewarro has been lately married to his half-sister .. they could not tell who would succeed"
+
+@p 1779-1 | economy | Kealakekua Bay
+Swimmers at Kealakekua dive under Cook's ships and draw the nails out of the hull with a flint on a short stick
+"Some of their most expert swimmers were one day discovered under the ships .. by diving under the ship's bottom"
+
+@o 1779-1 | discovery | ~Mauna Loa
+Lieutenant King works out the height of Hawaii's volcanoes from their line of snow: at least 16,020 feet for Mauna Loa
+    and 18,400 for Mauna Kea
+"another snowy mountain, called Mouna Roa (or the extensive mountain) .. the south-east side. … According to the
+    tropical line of snow, as determined by Mr. Condamine .. at least 16,020 feet high. … The peaks of Mouna Kaah
+    appeared to be about half a mile high .. 18,400 feet"
+! southeast > south-east
+~ Both are lower: Mauna Loa is about 13,680 feet high, Mauna Kea about 13,800
+
+@o 1779-1 | culture | Kealakekua Bay
+Surfing in Kealakekua Bay: twenty or thirty people dive out through the breakers with long narrow boards and ride the
+    greatest wave back to the shore
+"The surf, which breaks on the coast round the bay .. they choose that time for this amusement. … Twenty or thirty of
+    the natives, taking each a long narrow board .. swimming out into the sea. … As soon as they have gained, by these
+    repeated efforts, the smooth water beyond the surf .. with amazing rapidity toward the shore. … The boldness and
+    address with which we saw them perform .. scarcely to be credited"
+
+@o 1779-1 | culture | Kealakekua Bay
+A canoe turns over in Hawaii: the child of four swims round it at its ease and plays until it is put right again
+"A canoe being overset, in which was a woman with her children .. till the canoe was put to rights again"
+
+@o 1779-1 | culture | Kealakekua Bay
+The women of Hawaii, who paint the cloth, take the pens out of the visitors' hands: a written page is striped cloth to
+    them
+"The business of painting belongs entirely to the women .. which theirs had not"
+
+@o 1779-1 | culture | Kealakekua Bay
+Men in masks of gourds, with green twigs for a plume and strips of cloth for a beard, come laughing round Cook's ships
+    in a canoe
+"a kind of mask, made of a large gourd .. with an air of masquerading"
+
+@o 1779-1 | economy | Kealakekua Bay
+Salt pans of clay on the shore of Kealakekua give white salt enough to fill all the empty casks of Cook's ship
+"Their salt-pans are made of earth, lined with clay .. in the Resolution only"
+
+@o 1779-1 | culture | Kealakekua Bay
+Hawaiians play on a board of 238 squares with black and white pebbles, and bet on races: one man loses three hatchets
+    that had cost him half of all he owned
+"the people of these islands are great gamblers. They have a game very much like our draughts .. from square to
+    square. … they frequently amuse themselves with racing matches between the boys and girls .. with half his
+    substance"
+
+@o 1779-1 | culture | Kealakekua Bay
+Only chiefs of Hawaii may drink ʻava: the king's son of twelve shows with pride the spot where his skin grows scaly
+    from it
+"The young son of Terreeoboo, who was about twelve years old, used to boast .. growing scaly"
+
+@o 1779-1 | politics | Kealakekua Bay
+The chief Kanaʻina asks Cook's people about England: its king, its houses, its wars, and who its god is
+"Our unfortunate friend, Kaneena, possessed a degree of judicious curiosity .. who was our God"
+
+@o 1779-1 | religion | ~Hōnaunau
+In a great house south of Kealakekua Cook's officers see the polished black figure of a man on fingers and toes, among
+    the gods of thirteen dead chiefs
+"In a bay to the southward of Karakakooa, a party of our gentlemen were conducted to a large house .. the remains of
+    their offerings"
+
+@o 1779-1 | religion | Kealakekua Bay
+Two tame ravens at Kealakekua are sacred: Lieutenant King may neither buy nor hurt them
+"both among the Society and Friendly Islanders, an adoration is paid to particular birds .. not to hurt or offend
+    them"
+~ The Hawaiian crow, the ʻalalā, died out in the wild in 2002
+
+@o 1779-1 | religion | Kealakekua Bay
+Whoever has touched a dead body in Hawaii may not feed himself: others put the food into his mouth
+"We also frequently saw several at their meals, who had the meat put into their mouths by others .. touched a dead
+    body"
+
+@o 1779-1 | death | Kealakekua Bay
+Two men and thirteen women mourn an old chief at Kealakekua, with a slow song and then with faster and faster
+    gestures; by morning his body is gone
+"Intelligence was brought me of the death of an old chief in a house near our observatories .. after the event
+    happened. … a large mat was spread upon the area, and two men and thirteen women came out of the house .. in three
+    equal rows. … The company just mentioned being seated on the mat, began to sing a melancholy tune .. keeping pace
+    with their motions. … the corpse was removed; nor could I learn in what manner it was disposed of"
+
+@o 1779-1 | death | Kealakekua Bay
+“Oh my father! Oh my husband!”: a family sings its lament over a poor man of Kealakekua; the next morning they point
+    to the sea
+"on hearing some mournful female cries issue from a miserable-looking hut .. with profound silence. … in the morning I
+    found the body was gone. On enquiring what they had done with it, they pointed toward the sea"
+
 @n 1779-1-6 | discovery | ~Ka Lae on Hawaii
 William Bligh, Cook's master, looks for water at the south point of Hawaii and finds only slag, ashes and rain in the
     holes of the rock
@@ -3563,3 +3701,255 @@ A thousand canoes come out to Cook's two ships off Hawaii, and not one man in th
 @n 1779-1-17 | discovery | Kealakekua Bay
 Cook anchors in Kealakekua Bay among swimmers like shoals of fish; with this scene his own journal ends
 "The ships continued to be much crowded with natives .. throughout the extent of the Pacific Ocean"
+
+@p 1779-1-17 | religion | Kealakekua Bay
+Cook hangs on a rotten scaffold in the temple of Hikiau, wrapped in red cloth, while two priests chant to him as the
+    Orono; then an old man chews his pork for him
+"Whilst Captain Cook was aloft in this awkward situation, swathed round with red cloth .. he and the captain descended
+    together. … We observed, that, after every response, their parts became gradually shorter .. by the word orono. …
+    Captain Cook, who was served by Koah, recollecting the putrid hog .. had chewed it for him"
+~ Orono is Lono, the god of the season of harvest and peace
+
+@p 1779-1-18 | religion | Kealakekua Bay
+Hawaiian priests set their wands round a field of sweet potatoes for Cook's observatory: from then on nobody climbs
+    the wall without leave
+"Pareea, who was always ready to shew both his power and his good-will .. by which it was enclosed. … No canoes ever
+    presumed to land near us; the natives sat on the wall .. obtained our permission"
+
+@p 1779-1-26 | politics | Kealakekua Bay
+Kalaniʻōpuʻu, king of Hawaii, comes in state with his gods of feathers and lays his own cloak round Cook's shoulders;
+    Cook gives him a linen shirt and his sword
+"the king, in a large canoe, attended by two others, set out from the village .. hogs and various sorts of vegetables.
+    … the king rose up, and in a very graceful manner threw over the captain's shoulders the cloak he himself wore ..
+    strongest pledge of friendship. … Captain Cook, in return for the feathered cloak, put a linen shirt on the king,
+    and girt his own hanger round him"
+~ The cloak and the helmet are in the Bishop Museum in Honolulu; they came back from a museum in New Zealand in 2016
+
+@p 1779-1-26 | politics | Kealakekua Bay
+Among the followers of the king of Hawaii stands his nephew Kamehameha, who will one day rule all the islands
+"I was surprised to see, in the person of this king, the same infirm and emaciated old man .. and his nephew
+    Maiha-Maiha"
+
+@o 1779-1-26 | culture | ~the woods above Kealakekua
+Cook's officers meet a hermit above Kealakekua: once a great chief and warrior, a hundred years old by their guess,
+    and he will take nothing from them
+"the natives pointed out to them the residence of a hermit .. upward of 100 years old"
+
+@p 1779-1-28 | culture | Kealakekua Bay
+Boxing at Kealakekua: a third man may step in and choose his opponent; Cook's sailors decline, remembering the blows
+    they got in Tonga
+"We found a vast concourse of people assembled on a level spot of ground .. bunches of feathers. … They came forward
+    slowly, lifting up their feet very high behind .. drawing their hands along the soles. … whilst any two are
+    preparing to fight, a third person may step in .. obliged to withdraw. … our people, though much pressed by the
+    natives, turned a deaf ear to their challenge .. at the Friendly Islands"
+
+@p 1779-1-28 | death | Kealakekua Bay
+Old William Watman, who had left Greenwich hospital to follow Cook, is buried in the temple of Hikiau; the priests
+    throw a pig, coconuts and plantains into the grave
+"This day died William Watman, a seaman of the gunner's crew .. command of the present expedition. … At the request of
+    the king of the island, he was buried on the morai .. continued till day-break"
+! with. Captain > with Captain
+~ A tablet at the temple calls it the first Christian service in Hawaii
+
+@o 1779-1-28 | discovery | ~the forest below Mauna Loa
+On the way to Mauna Loa Cook's officers have nothing to drink but rain water, red as wine, in the bottom of an
+    unfinished canoe
+"In passing through the woods they found many canoes half-finished .. obliged to walk about the greatest part of the
+    night"
+
+@o 1779-1-29 | discovery | ~the forest below Mauna Loa
+Cook's officers give up the climb to Mauna Loa: the lava breaks under their feet like potsherds, and the guides will
+    not go on
+"At eleven o'clock, they came to a ridge of burnt stones .. twelve or fourteen miles from them. … The deep chinks,
+    with which the ground was every where broken .. hollow under their feet. … They therefore at last agreed to return
+    to the ships .. which the place afforded"
+
+@o 1779-1-30 | discovery | ~the woods above Kealakekua
+Cook's officers find a lava tube above Kealakekua: forty fathoms long, open at both ends, the walls as if cut with a
+    chisel and glazed by fire
+"about four miles from the bay, they found a cave .. by the action of fire"
+
+@p 1779-2 | war | Waimea on Kauai
+A war about goats: two grandsons of the king of Oahu fight for the animals that Cook left on Niihau, and all six are
+    killed
+"The government of Atooi was in dispute between Toneoneo .. in which Toneoneo had been worsted. … the goats, which had
+    increased to the number of six .. were destroyed in the contest"
+
+@o 1779-2 | economy | Kealakekua Bay
+In four months off Hawaii Cook's crews eat about sixty great casks of fresh pork and salt as many more for the sea;
+    the island seems to have no fewer pigs
+"We were near four months, either cruising off the coast .. the abundance had any way decreased"
+
+@p 1779-2-2 | religion | Kealakekua Bay
+Cook asks for the fence of the temple of Hikiau as firewood and gets it for nothing; his sailors carry off the carved
+    gods too, and the old high priest wants only the one in the middle back
+"The ships being in great want of fuel, the captain desired me, on the 2d of February .. the whole semicircle. //
+    Though this was done in the presence of the natives .. into one of the priests houses"
+! in the removal. I thought > in the removal, I thought
+
+@p 1779-2-2 | culture | Kealakekua Bay
+The Hawaiians think that Cook's men come from a land where the food has run out; they pat the sailors' bellies and
+    tell them that it is time to go
+"Terreeoboo and his chiefs had for some days past been very inquisitive about the time of our departure. … they
+    imagined we came from some country where provisions had failed .. filling our bellies. … It was ridiculous enough
+    to see them stroking the sides, and patting the bellies of the sailors .. better able to supply their wants"
+
+@p 1779-2-3 | economy | Kealakekua Bay
+The people of Kealakekua bring their king a tribute of cloth, red and yellow feathers, iron and hogs; he hands most of
+    it on to Cook
+"we found the ground covered with parcels of cloth .. a large herd of hogs. … it was a gift, or tribute, from the
+    people of that district to the king .. presented to Captain Cook and myself"
+
+@p 1779-2-3 | politics | Kealakekua Bay
+The Hawaiians take Lieutenant King for Cook's son, ask that he may stay with them, and offer to hide him in the
+    mountains until the ships are gone
+"when the time of our departure was made known, I was strongly solicited to remain behind .. to settle the matter to
+    their satisfaction"
+
+@p 1779-2-6 | disaster | ~Kawaihae Bay
+Gale off Kawaihae: William Bligh pulls an old woman and two men out of the sea
+"In the afternoon, the weather became gloomy, and the gusts of wind .. in their hurry to shift for themselves"
+
+@p 1779-2-7 | disaster | ~the sea off north-western Hawaii
+Two men adrift since the morning before reach Cook's ship, a child of four tied into their canoe with only its head
+    above water; all three live
+"we saw a canoe, with two men paddling towards us .. perfectly recovered"
+
+@p 1779-2-8 | disaster | ~the sea off north-western Hawaii
+Cook's foremast gives way off Hawaii and sends him back to Kealakekua, where he will be killed six days later
+"On the 8th, at day-break, we found that the foremast had again given way .. or return to Karakakooa"
+
+@q 1779-2-10 | economy | Kealakekua Bay
+Kamehameha comes aboard the Discovery in a cloak of feathers and gives it for nine iron daggers
+"a chief of the first rank, and nearly related to Kariopoo, paid us a visit on board the Discovery .. slept on board
+    that night"
+
+@p 1779-2-11 | other | Kealakekua Bay
+Cook is back in Kealakekua Bay: no shouts, hardly a canoe; the king is away and has laid a taboo on the bay
+"Upon coming to anchor, we were surprised to find our reception very different .. stealing close along the shore. …
+    Terreeoboo was absent, and had left the bay under the taboo"
+
+@q 1779-2-13 | culture | Kealakekua Bay
+A Hawaiian chief asks Cook at table whether he is a warrior, and Cook shows him the scar across his right hand
+"An Indian chief asked Captain Cook at his table if he was a Tata Toa .. received in battle"
+! mean's > means
+
+@p 1779-2-13 | violence | Kealakekua Bay
+One of Cook's officers seizes the canoe of the friendly chief Palea, who is struck down with an oar; he drives off the
+    stone-throwers all the same and rubs noses with the English
+"this canoe belonged to Pareea, who, arriving at the same moment from on board the Discovery .. in token of
+    friendship"
+! had been, taken > had been taken
+
+@p 1779-2-14 | politics | Kealakekua Bay
+Cook comes to take the king of Hawaii to his ship because of a stolen boat; the old man is willing, but his wife begs
+    him in tears not to go
+"the boys returned, along with the natives, who had been sent in search of them .. forced him to sit down"
+
+@p 1779-2-14 | battle | Kealakekua Bay
+A Hawaiian comes back three times under fire at the temple of Hikiau for his fallen friend, carries him off at last
+    and drops dead
+"The bravery of one of these assailants well deserves to be particularly mentioned .. and expired"
+
+@p 1779-2-14 | battle | Kealakekua Bay
+Wounded himself, Lieutenant Phillips jumps out of the boat again to save a marine who can hardly swim
+"four of the marines, who attended Captain Cook, were killed by the islanders on the spot .. brought him safe off"
+! be caught > he caught
+
+@p 1779-2-15 | politics | Kealakekua Bay
+Charles Clerke takes over Cook's expedition; John Gore becomes captain of the Discovery
+"The command of the expedition having devolved on Captain Clerke .. to the vacant lieutenancy"
+
+@p 1779-2-15 | religion | Kealakekua Bay
+Two Hawaiians bring the English a part of Cook's body by night, in tears; when will the Orono come again, they ask,
+    and what will he do to them?
+"it being very dark, a canoe was heard paddling toward the ship .. belonging to Captain Cook. … One of them was the
+    person, whom I have before mentioned under the name of the Taboo man .. he had brought us a part of his body. … we
+    at last put the direct question, whether they had not eat some of it .. of a superior nature"
+
+@p 1779-2-16 | death | Kealakekua Bay
+Two boys swim out to the English ships with spears and sing a lament for Cook in the water for a quarter of an hour
+"two boys swam off from, the morai toward the ships .. we were never able to learn"
+! from, the morai > from the morai
+
+@p 1779-2-17 | violence | Kealakekua Bay
+Cook's men burn the village by the temple, and with it the houses of the priests who had fed them; Keliʻikea
+    reproaches them with their ingratitude
+"our people were hurried into acts of unnecessary cruelty and devastation. … orders had been given to burn only a few
+    straggling huts .. were all in flames. … our much-esteemed friend Kairekeea, who had fled on our first setting
+    fire to the village .. on board the Resolution. … He expostulated a little with us on our want of friendship ..
+    all set on fire by ourselves"
+
+@p 1779-2-17 | violence | Kealakekua Bay
+Shot at while he fetches water, a Hawaiian holds a cave against two of Cook's men until he dies of his wounds
+"The fate of one poor islander was much lamented by us all .. covered with wounds"
+~ He was a chief; his tomb was hung with red cloth
+
+@p 1779-2-20 | death | Kealakekua Bay
+With drums and a white flag, sugar cane and breadfruit, a procession brings back Cook's bones, wrapped in new cloth
+    and a cloak of feathers
+"we saw a great number of people descending the hill, which is over the beach .. covered with a spotted cloak of black
+    and white feathers. … We found in it both the hands of Captain Cook entire, which were well known from a
+    remarkable scar on one of them"
+
+@p 1779-2-21 | death | Kealakekua Bay
+Cook is buried in the sea at Kealakekua; a taboo keeps every canoe out of the bay
+"Nothing now remained but to perform the last offices .. to express them"
+
+@p 1779-2-22 | treaty | Kealakekua Bay
+“All remembrance of what had passed was buried with him”: the English and the chiefs of Kealakekua are reconciled, and
+    the ships sail
+"At length Eappo came off to us .. at our reconciliation. … The natives were collected on the shore in great numbers
+    .. affection and good-will"
+
+@p 1779-2-24 | other | ~the channel between Maui and Lanai
+The people of Maui have already heard of Cook's death; they question a woman who has hidden on board to travel to
+    Kauai
+"we were visited by several of the natives, who came off to sell provisions .. remarkably civil and submissive"
+
+@p 1779-2-27 | discovery | Waimea Bay on Oahu
+First Europeans on Oahu: Clerke, Gore and King land at Waimea and find mostly women; the men are at war on Molokai
+"the sight of a fine river, running through a deep valley, induced us to come to an anchor .. as soon as he heard of
+    our arrival. … The banks of this river .. uncommonly beautiful and picturesque"
+
+@p 1779-3 | discovery | Waimea on Kauai
+A man of Kauai brings an iron bolt found in driftwood: it comes from a great ship, but not from an English one
+"an Indian brought a piece of iron on board the Discovery .. from the pale colour // of the iron, and its not
+    corresponding .. since we were here in January 1778"
+! from, him > from him
+
+@o 1779-3 | economy | Waimea on Kauai
+Ditches, neat fences and raised roads: the fields of Kauai would do credit to any engineer in Europe
+"the inhabitants far surpass all the neighbouring islanders in the management of their plantations .. to any European
+    engineer"
+
+@p 1779-3-1 | epidemic | Waimea on Kauai
+A year after Cook's first visit people of Kauai have died of venereal disease; Lieutenant King admits that the ships
+    brought it
+"one of the men began to tell us, that we had left a disorder amongst their women .. the authors of this irreparable
+    mischief"
+
+@p 1779-3-1 | economy | Waimea on Kauai
+A hatchet for every cask of water, the people of Kauai demand; they trip up the sailors and run off with their hats
+    and Lieutenant King's sword
+"I found the natives equally inclined to mischief .. roll them down to the boats. … others were stealing the hats from
+    off the sailors' heads .. tripping up their heels. … One of them came up to me with a familiar air .. ran off with
+    it like lightning"
+
+@p 1779-3-1 | violence | Waimea on Kauai
+Three men argue on the beach of Kauai who shall have the honour of leaving last, until the stones fly
+"only Mr Anderson the gunner, a seaman of the boat's crew, and myself, remained on shore .. with clubs and spears"
+
+@p 1779-3-4 | culture | Waimea on Kauai
+Fish-hooks of human bone: chiefs of Kauai give Captain Clerke hooks made, they say, from the father of the king of
+    Hawaii, who fell in an attack on Oahu
+"the mother and sister of the young prince and his father-in-law .. upon the island of Woahoo"
+
+@p 1779-3-7 | politics | Waimea on Kauai
+Kāneoneo, beaten in the war on Kauai, comes almost alone on board while his enemies are there; the women throw
+    themselves down before him all the same
+"On the 7th, we were surprised with a visit from Toneoneo .. within the power of his enemies"
+
+@p 1779-3-12 | discovery | Lehua
+William Bligh finds the passage between Niihau and Lehua
+"Mr Bligh went afterward so far to the north as to satisfy himself .. conjectured to exist"
