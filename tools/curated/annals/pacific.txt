@@ -6,7 +6,7 @@ source J. Burney, A Chronological History of the Voyages and Discoveries in the 
     log (Hakluyt Society, 1908); B. G. Corney, The Quest and Occupation of Tahiti, vols. 1–2 (Hakluyt Society,
     1913–1915); all public domain, scanned by the Internet Archive, as tools/annals.py reads them with
     tools/curated/annals/pacific.txt
-margins a b c A d W D
+margins a b c A d W D e P R C V N K
 book a chronologicalhis001burn chronologicalhis001burn_djvu.xml 1-275+29,278-382+33,383-391+45
 head a History of discoveries
 head a In the south sea
@@ -131,6 +131,62 @@ told B Told by James Burney in his Chronological History of the Voyages and Disc
     (1816, {p})
 cited B Shelvocke in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 4
     (1816), {p}
+book e chronologicalhis05burn chronologicalhis05burn_djvu.xml 2-74+17,75-91+21,93-178+23
+head e The Carolinas islands
+head e Commodore George Anson
+head e Round the world
+head e Wreck of the Wager
+head e Don Antonio de Ulloa
+head e Voyage to Patagonia
+head e Le Hen Brignon
+head e Voyage of
+head e The Spanish ship Leon
+head e M. de Bougainville
+head e To the Malouines
+head e History of discoveries
+head e Malouines, or Falkland islands
+told e Told by James Burney in his Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817, {p})
+cited e J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5 (1817), {p}
+book P chronologicalhis05burn chronologicalhis05burn_djvu.xml 5-9+17
+head P The Carolinas islands
+told P Told by the Jesuit Paul Klein in a letter of 10 June 1697, in English in James Burney's Chronological History
+    of the Voyages and Discoveries in the South Sea, vol. 5 (1817, {p})
+cited P P. Klein in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5 (1817),
+    {p}
+book R chronologicalhis05burn chronologicalhis05burn_djvu.xml 12-16+17
+head R The Carolinas islands
+told R Told by the Spanish pilot José Somera, in English in James Burney's Chronological History of the Voyages and
+    Discoveries in the South Sea, vol. 5 (1817, {p})
+cited R J. Somera in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817), {p}
+book C chronologicalhis05burn chronologicalhis05burn_djvu.xml 18-25+17
+head C The Carolinas islands
+told C Told by the Jesuit Juan Antonio Cantova in a letter of 22 March 1722, in English in James Burney's
+    Chronological History of the Voyages and Discoveries in the South Sea, vol. 5 (1817, {p})
+cited C J. A. Cantova in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817), {p}
+book V chronologicalhis05burn chronologicalhis05burn_djvu.xml 26-28+17
+head V The Carolinas islands
+told V Told by Fernando Valdés Tamón, governor of the Philippines, in English in James Burney's Chronological History
+    of the Voyages and Discoveries in the South Sea, vol. 5 (1817, {p})
+cited V F. Valdés Tamón in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817), {p}
+book N chronologicalhis05burn chronologicalhis05burn_djvu.xml 49-51+17
+head N Commodore George Anson
+head N Round the world
+told N Told by Richard Walter, chaplain of the Centurion, in James Burney's Chronological History of the Voyages and
+    Discoveries in the South Sea, vol. 5 (1817, {p})
+cited N R. Walter in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817), {p}
+book K chronologicalhis05burn chronologicalhis05burn_djvu.xml 137-141+23,151-154+23
+head K Voyage of
+head K The Spanish ship Leon
+head K History of discoveries
+told K Told by the French seaman Duclos-Guyot, in English in James Burney's Chronological History of the Voyages and
+    Discoveries in the South Sea, vol. 5 (1817, {p})
+cited K Duclos-Guyot in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
+    (1817), {p}
 place Rota = 145.214 14.154 MP
 place Guam = 144.75 13.483 GU
 place Umatac = 144.662 13.298 GU
@@ -238,6 +294,43 @@ place Cotabato = 124.25 7.21 PH
 place Batan = 121.97 20.43 PH
 place Ivuhos = 121.8 20.32 PH
 place ~Cygnet Bay = 123.01 -16.53 AU
+place Faraulep = 144.55 8.6 FM
+place Guiuan = 125.733 11.033 PH
+place ~Lamotrek = 146.333 7.483 FM
+place Rome = 12.48 41.89 IT
+place Sonsorol = 132.221 5.326 PW
+place Palau = 134.55 7.467 PW
+place Marinduque = 121.967 13.4 PH
+place Mogmog = 139.71 10.085 FM
+place Falalop = 139.791 10.018 FM
+place ~East coast of Guam = 144.92 13.52 GU
+place ~Chuuk = 151.85 7.42 FM
+place ~Woleai = 143.9 7.367 FM
+place ~Pohnpei = 158.225 6.9 FM
+place Portsmouth = -1.09 50.8 GB
+place ~Bahía Anna Pink = -74.83 -45.83 CL
+place Coiba = -81.79 7.48 PA
+place Acapulco = -99.89 16.86 MX
+place Zihuatanejo = -101.552 17.643 MX
+place ~Sea east of the Marianas = 149.5 16.5 -
+place ~Sea off Macau = 114 21.6 -
+place Guangzhou = 113.26 23.11 CN
+place Wager Island = -75.05 -47.68 CL
+place ~Tres Montes = -75.428 -46.867 CL
+place ~Cape Virgenes = -68.354 -52.333 AR
+place ~Mar del Plata = -57.55 -38 AR
+place ~Castro = -73.764 -42.482 CL
+place ~Sea off the River Plate = -52.5 -36 -
+place Louisbourg = -59.97 45.92 CA
+place Puerto San Julián = -67.73 -49.307 AR
+place ~Le Maire Strait = -64.917 -54.833 AR
+place ~Tenerife = -16.25 28.47 ES
+place South Georgia = -36.65 -54.317 GS
+place Port Louis = -58.132 -51.533 FK
+place Port Egmont = -60.06 -51.35 FK
+place ~Caleta Falsa = -65.7 -54.65 AR
+place ~Primera Angostura = -69.6 -52.5 CL
+place Puerto del Hambre = -70.93 -53.62 CL
 
 @a 1526-9-4 | politics | ~Rota
 A deserter from Magellan's fleet comes out to Loaysa's ship in the Marianas and is pardoned
@@ -1910,3 +2003,508 @@ Roggeveen's men fire on the friendly people of Moa, off New Guinea, and cut down
 ! with a. ready > with a ready
 ! was 8OO (jocoa-nutsjsome > was 800 cocoa-nuts, some
 % between July and September 1722
+
+@e 1696 | discovery | Faraulep
+The pilot Juan Rodríguez comes upon Faraulep in the Carolines on a voyage that ends on the Santa Rosa bank off Guam
+"In 1696, a vessel under the direction of Juan Rodriguez, a pilot .. to be scarcely 45 [Spanish] leagues"
+! Mas wrecked > was wrecked
+! ofGuahan > of Guahan
+! Uth degree > 11th degree
+
+@P 1696-12-28 | other | Guiuan
+Two boats from the Carolines, seventy days adrift, come to Samar; a man of Guiuan swims out and pilots the frightened
+    strangers in
+"we arrived at the Town of Guivam in the Island Samal .. to a neighbouring Island … they wandered at the will of the
+    winds .. they came in sight of Guivam … he went into the water and swam off .. belonging to her remained
+    motionless … They landed on the day of the Holy Innocents, the 28th of December, 1696"
+! Islaids > Islands
+! ofGuivam > of Guivam
+! Wc found > We found
+! twentj-nine > twenty-nine
+
+@P 1696-12 | culture | Guiuan
+A woman cast ashore on Samar years before finds her kin among new castaways from the Carolines; they weep together
+"The people of Guivam likewise brought to them two women who had formerly been driven .. than they fell a weeping"
+
+@P 1697 | culture | ~Lamotrek
+Castaways on Samar name thirty-two islands of the Carolines, three of them left to the birds; their king holds his
+    court on Lamotrek
+"They reported that their country consisted of thirty-two Islands … Of these 32 Islands, they say three are inhabited
+    .. are very full of people … The most considerable in rank of all the Islands .. holds his court … The men have
+    their bodies painted with certain lines which form various figures"
+! Lamnrrec, It is there > Lamurrec. It is there
+% written in a letter of 10 June 1697
+
+@P 1697 | culture | Guiuan
+Castaways from the Carolines greet people by rubbing their hand or foot over their own faces, and offer to fetch their
+    countrymen
+"The woman who appeared of the most consideration, had rings and ornaments of tortoise shell … They manifest civility
+    and respect .. softly over their own face … They are so content to find here in abundance .. commerce with our
+    Islands"
+
+@e 1705-1 | religion | Rome
+Father Serrano shows Pope Clement XI a chart of the Carolines, made from stones that islanders had laid out on the
+    ground
+"One of them, P. Andre Serrano, made a chart .. to represent the different Islands … In January 1705, Serrano
+    presented his chart .. to their patronage"
+! jginds > Islands
+! the Mew ' ° natives > the natives
+! Xlth > XIth
+
+@R 1710-11-30 | discovery | Sonsorol
+People of Sonsorol come out to a Spanish ship crying "mapia", good people; others chant and beat time on their thighs
+"on November the 30th, we discovered land .. and embracing us … After mid-day, two other boats came to us .. who were
+    on the deck"
+! St. Andre.' > St. Andre.
+! on hoard > on board
+
+@R 1710-12-5 | religion | Sonsorol
+The Jesuits Duberron and Cortil land on Sonsorol to plant a cross; the current carries their ship away, and they are
+    never seen again
+"It was the 4th of December before .. and they persisted in their determination … After they departed from the ship ..
+    was carried to a distance"
+~ Fourteen others from the ship had landed with them; none of them was seen again.
+
+@R 1710-12-11 | violence | Palau
+Islanders in six boats try to rob the first Spanish ship at Palau, shoot arrows at her, and leap into the sea at her
+    volley
+"at 9 in the morning, we discovered Panloq .. paddled off as quick as they could"
+! seeinotheir > seeing their
+
+@e 1711-12-18 | disaster | ~Marinduque
+Father Serrano's ship, sent to look for the missionaries lost on Sonsorol, goes down near Marinduque; three men are
+    saved
+"In December 1711, P. Serrano departed from Manila .. intelligence of the misfortune to Manila"
+! Mari7iduque > Marinduque
+! Philippines, Many > Philippines. Many
+! cast off' or > cast off or
+! Spgjjjard > Spaniard
+
+@e 1712 | discovery | Mogmog
+Bernardo de Egui comes upon the atoll of Ulithi southwest of Guam; its king lives on the small island of Mogmog
+"In 1712, a Spanish ship commanded by Bernard de Egui .. of the meridian of Guahan … The whole groupe was estimated ..
+    named Momog or Mogmog"
+! circuit. Extracts of letters from P. Du Halde and P. Cazier. Lettres des Missions Etranens. Tom xi. and xvi. attc.
+    edit. circuit. > circuit.
+
+@e 1720 | violence | ~Palau
+Palauans invited on board a Spanish ship are seized, their canoe is fired on, and they are carried off to Manila
+"Pere Cazier, a Missionary in China, relates .. were carried to Manila"
+! 17£0 > 1720
+! That the inveigled > The inveigled
+%~ known from a letter of 5 November 1720
+
+@C 1721-6-19 | other | ~East coast of Guam
+Twenty-four people of the Carolines, blown off their way for twenty days, come ashore on Guam and hide under the palm
+    trees
+"On the 19th of June last year, a strange bark .. and this dissipated all terror"
+! 1 9th > 19th
+! on. the East > on the East
+! Gwaa/?. > Guahan.
+! teffor > terror
+
+@C 1721-6-21 | other | Umatac
+Two boats that lost each other in a storm both reach Guam; their people from the Carolines meet again with
+    indescribable joy
+"Two days after, another strange canoe, in which were four men .. suffered much from hunger and thirst"
+! on ike West > on the West
+! em bracings > embracings
+! UUe > Ulée
+
+@C 1721-10 | culture | Hagåtña
+Castaways from the Carolines beg with tears to take their hatchets and nails home; the governor of Guam means to keep
+    them till spring
+"When they had been four months at Guahan .. rendered them impatient to return … They incessantly besieged the
+    Governor .. rendered life insupportable … it being his design to detain them till the Spring"
+
+@C 1722-3-22 | culture | ~Chuuk
+Father Cantova writes of Chuuk, the greatest island of the Carolines, whose king Tahulucapit rules over a great number
+    of isles
+"The First Province, which is to the East, is called .. under his dominion a great number of Isles"
+! Giiahan > Guahan
+
+@C 1722-3-22 | culture | Mogmog
+Boats in the Carolines lower their sails when they come in sight of Mogmog, in token of respect for its chief
+"The Lord of these Isles resides at Mogmog .. submission to their Chief"
+
+@C 1722-3-22 | economy | ~Yap
+People of the Carolines tell that the sweet potatoes of Yap, called camotes, came to them from the Philippines
+"Yap, which is the principal Island, is more than 40 leagues .. came to them from the"
+! from the > from the Philippines
+
+@C 1722-3-22 | religion | ~Pohnpei
+Far in the east, people of the Carolines say, lies the great island of Falupet, whose people worship the shark
+"to the East of all the Islands I have named, there are a great number of others .. adoration to the Shark"
+~ Falupet is probably Pohnpei.
+
+@C 1722-3-22 | religion | ~Woleai
+Castaways from Woleai tell of a paradise and of souls that come back on the fourth day and stay unseen among their kin
+"They nevertheless acknowledge the existence of good and evil spirits .. in the midst of their kindred"
+! terrestial > terrestrial
+
+@C 1566-7-21 | revolt | Ujelang
+The pilot Lope Martín and his fellow mutineers of the San Jerónimo are left behind on an island east of the Marianas
+"Martin Lopez, Pilot of the first ship which went from New Spain .. barbarians to the East of the Marianas"
+! Thilippines > Philippines
+~ The island is taken to be Ujelang in the Marshall Islands, and the day 21 July 1566.
+
+@V 1731-3-2 | religion | Falalop
+The Jesuits Cantova and Walter begin a mission on Ulithi; Walter, sent for supplies, is blown off to the Philippines
+"The Fathers Cantova and Walter departed from Guahan .. to go to the Philippines"
+! Guahan '°' February > Guahan on February
+! on J g March following > on the 2d of March following
+
+@V 1731-6 | violence | Mogmog
+"You come to destroy our ancient usages": men of Mogmog kill Father Cantova with lances, then bury him with honour
+"P. Cantova, it seems, went with his interpreter .. only to their principal people"
+! lances They > lances. They
+! and E 2 'given given only > and given only
+% of about June 1731, a short time after Walter had left
+
+@V 1731-6 | battle | Falalop
+The soldiers of the mission on Falalop fire their small cannon and fight with sabres to the end; a chief saves one
+    young Filipino
+"They afterwards went to the Island Falalep .. adopted him for his son"
+! wxi-e > were
+% of about June 1731
+
+@V 1733-6 | other | Falalop
+Father Walter comes back to Ulithi after two years: the house is burnt and the cross gone; a captive tells of the
+    killing
+"embarked in her on the 31st of May 1733 .. no longer there … At length it was contrived to seize one .. with loud
+    cries … At length, he confessed .. and all his companions"
+! tly?5-%und > they found
+! barba- rians > barbarians
+
+@e o1740-8 | war | Portsmouth
+Old pensioned soldiers, some over seventy, are put on board Anson's ships at Portsmouth; not one of them comes home
+"So many of the worn-out defenders of their country .. of inability … not one of these aged warriors .. his native
+    land"
+! beingdeprived > being deprived
+! cou' signed > consigned
+
+@e o1741-4 | epidemic | ~Sea south of Cape Horn
+Scurvy opens wounds that had been healed for forty and fifty years: Anson's old soldiers off Cape Horn
+"in the month of April, the Centurion alone buried in the deep .. as if they had never been healed"
+
+@N o1741-6-10 | other | Robinson Crusoe Island
+The sick of the Centurion, half her crew dead, crawl up to the deck to feast their eyes on a waterfall of Juan
+    Fernández
+"On the 9th of June, at daybreak, we first descried .. half of our crew … we eyed a large cascade of transparent water
+    .. with the reviving prospect"
+
+@e o1741-7-23 | epidemic | Robinson Crusoe Island
+The Gloucester, two thirds of her crew dead of scurvy, drifts for a month in sight of Juan Fernández before she can
+    anchor
+"On the 21st, the Gloucester was seen to the Northward .. being under sail that is known"
+! quilting > quitting
+! same da', > same day,
+! Fort San Julian > Port San Julian
+
+@e 1741 | culture | Robinson Crusoe Island
+Anson's men catch goats with slit ears on Juan Fernández, thought to have been marked by Selkirk over thirty years
+    before
+"some goats were taken here whose ears had been slit .. above thirty years before"
+! and he conjectured > and he [the chaplain Walter] conjectured
+% of the summer of 1741
+
+@e 1741-7 | other | ~Bahía Anna Pink
+A family of canoe people, locked up on an English store ship in Patagonia, slip away by night in the ship's own boat
+"At the end of that time a small canoe came in .. to go in search of their own boats"
+! The' were taken > They were taken
+% of about the beginning of July 1741
+
+@e o1741-11-15 | war | Paita
+Anson's sailors take Paita before daylight, parade in the townspeople's finery, men's or women's, and set the town on
+    fire
+"They entered the Bay of Payta before daylight .. by two Spanish soldiers … In pillaging the houses .. they had been
+    intended … The Spaniards would not ransom .. separate from the houses"
+! cbnve3'ance > conveyance
+! 15 th > 15th
+
+@e o1741-12-5 | other | Coiba
+Anson's ships find turtles, monkeys and prodigious flights of macaws on the empty island of Coiba
+"On December the 5th, the Centurion and the other ships anchored .. in prodigious flights"
+! and guanoes: Walter. guanoes: herds > and guanoes: herds
+
+@e o1742-3 | war | Acapulco
+One strange boat seen off Acapulco, and the Manila galleon, which Anson is waiting for, stays in port for the year
+"As the time drew near that the galeon was expected .. was stopped for that year"
+
+@e o1742-4 | other | Zihuatanejo
+Anson's cook strays into the woods of Zihuatanejo, is caught, and in the end brings the first news of the squadron to
+    London
+"the Commodore's cook straggling into the woods .. having arrived in the South Sea"
+! City oi Mexico > City of Mexico
+
+@e o1742-8-15 | disaster | ~Sea east of the Marianas
+Anson's leaking ship Gloucester is set on fire at sea with goods worth thousands of pounds and forty casks of brandy
+"The Gloucester had long been leaky .. which they were unable to save"
+! 1 3th > 13th
+! Aveakened > weakened
+! and SmoUet has exactly described this kind of discipline and its effects in Captain Oakum's ship. and on > and on
+
+@e o1742-8-23 | other | Anatahan
+A boat of the Centurion lands on Anatahan, overgrown with cane, and brings a few coconuts to the sick
+"A boat was sent to the Island supposed to be Anatacan .. taken off in the boat"
+
+@e o1742-8-27 | war | Tinian
+Anson seizes a Spanish bark at Tinian, where thousands of white cattle run wild and are hunted to feed the garrison of
+    Guam
+"An Indian proa or canoe, in which were a Spaniard .. escaped into the woods … Cattle and hogs bred wild at Tinian ..
+    not at all shy … The cattle on Tinian were mostly white with black or brown ears"
+! Tinia?i > Tinian
+! Centurion s cutter > Centurion's cutter
+! 1 5 tons > 15 tons
+! jerk beef i. e. to > jerk beef (i. e. to
+! prisoners the remainder > prisoners; the remainder
+
+@e o1742-8-28 | epidemic | Tinian
+Twenty-one men of the Centurion die in the first two days at Tinian; a week of fruit and fresh meat heals the others
+"To the crew of the Centurion, Tinian was an earthly paradise .. some were quite recovered"
+
+@e o1742-9-21 | disaster | Tinian
+A storm drives the Centurion out to sea; the 112 men left on Tinian set to work to lengthen a small bark, to sail to
+    Macau
+"In the night, the cable of the best bower anchor parted .. in the whole to 112 men … To be prepared for such an event
+    .. the barrel of a musket"
+! 1 12 men > 112 men
+
+@e o1742-10-10 | other | Tinian
+Two days after the castaways of Tinian have sawn their bark in two, the Centurion comes back
+"On the 8th the prize bark was sawed asunder .. their ship in the offing"
+! projiosed > proposed
+
+@e 1742 | culture | Tinian
+Anson's men describe the ruins of Tinian: two rows of stone pillars thirteen feet high, each with half a globe on top
+"Tinian is said to have formerly contained 30,000 inhabitants .. and plaistered over"
+! specified. Tmian > Tinian
+! composerl > composed
+% of the autumn of 1742
+~ These are the latte stones, the pillars of old Chamorro houses.
+
+@e 1742 | economy | Rota
+Of all the Mariana Islands only Guam and Rota are still inhabited; 250 people on Rota grow rice for the garrison of
+    Guam
+"The Island Guahan is said to have contained at this time .. for the garrison at Guahan"
+% of the autumn of 1742
+
+@e o1742-11-6 | other | ~Sea off Macau
+The Centurion passes among some six thousand Chinese fishing boats; not a man will come on board; at a horn's sound
+    all make for the shore
+"November the 5th, they made the coast of China .. and made for the shore"
+! Chinaman Waiter, Book III, Chap. 6. Chinaman > Chinaman
+
+@e o1743-11-26 | disaster | Guangzhou
+Fire breaks out at a tailor's in Canton and takes whole streets and the Swedish factory; Anson and his boat's crew
+    help to stop it
+"a fire broke out at a tailor's house in the suburbs of Canton .. who came in person to the place"
+
+@e o1743-11-30 | politics | Guangzhou
+The viceroy at Canton receives Anson in state, with ten thousand soldiers in new clothes drawn up before the palace
+"On the 30th, the Commodore, attended by Captain Saumarez .. in order near him"
+
+@e o1741-5-16 | revolt | Wager Island
+Drunken sailors on the wreck of the Wager, cross that no boat comes for them, fire two cannon balls over their
+    captain's hut
+"On the 16th, the sea ran high. The boatswain and his companions .. to go and fetch all the people from the ship"
+
+@e 1741-6 | culture | Wager Island
+Three canoes of Patagonians bring sheep and mussels to the castaways of the Wager; their blanket with a hole they call
+    a "Punch"
+"They had been something more than a week in this situation .. they call a Punch"
+% of about the beginning of June 1741
+
+@e o1741-6-10 | violence | Wager Island
+Captain Cheap of the wrecked Wager shoots the midshipman Henry Cozens in the head
+"this unhappy young man, misapprehending something said .. one of the best natured men I ever knew"
+! at the same time, Captain Cheap! > at the same time, 'Captain Cheap!
+! head. The unfortunate Midshipman,' says Campbell, languished > head. 'The unfortunate Midshipman,' says Campbell,
+    'languished
+
+@e o1741-6-25 | culture | Wager Island
+Fifty canoe people come to live beside the castaways of the Wager; their women dive for sea urchins and stay down
+    astonishingly long
+"The 25th, about fifty native Americans, men women and children .. to be laid on the women"
+! vv'ere of low > were of low
+! in smoke.' They > in smoke. They
+
+@e o1741-6-30 | culture | Wager Island
+Canoe people of Patagonia keep watch beside a dead sailor of the Wager and follow his burial with close attention
+"On the 30th, one of the Wager's crew died .. they were very attentive"
+! hats off' during > hats off during
+
+@e 1741-9 | culture | Wager Island
+Patagonians send their dogs into a pond to drive the fish ashore; the castaways' net then does not catch a single one
+"In September, more of the American natives came .. did not catch one fish"
+
+@e o1741-12-12 | culture | ~Cape Virgenes
+Horsemen on the shore of Patagonia wave white cloths at the castaways of the Wager: the first Patagonians seen on
+    horseback
+"The next day at noon, being near Cape Virgenes .. what appeared like white handkerchiefs … These people were
+    Patagonians .. to make use of horses"
+! Avaving > waving
+! AverePatagonians > were Patagonians
+
+@e 1742-1 | other | ~Tres Montes
+Four marines of the Wager, left on a desolate shore because the boat is too small, give three cheers and cry "God
+    bless the King"
+"The loss of the yawl caused great distress .. no helping their misfortune"
+! This dismal affair concluded,' > 'This dismal affair concluded,'
+% of about January 1742
+
+@e 1742-1 | culture | ~Tres Montes
+The surgeon of the Wager creeps into a cave in Patagonia and finds the dead of an unknown people laid out on biers of
+    sticks
+"whilst they remained in Marine Bay, the Surgeon discovered a hollow .. upon another platform under the bier"
+! being Vol. V. Q. 'low. low. Having > being low. Having
+! considerable wa he > considerable way, he
+! Avhelher > whether
+% of January 1742
+
+@e o1742-1-14 | other | ~Mar del Plata
+Eight castaways of the Wager, sent ashore for water and food, watch the schooner sail away without them
+"fourteen of the crew jumped overboard and swam to the land .. carcass of the horse … leaving on shore eight of the
+    people … on the morning of the 15th the schooner was still in sight .. the greatest act of cruelty"
+! in the surf The rest > in the surf. The rest
+! oif shore > off shore
+
+@e 1743 | violence | ~Mar del Plata
+Castaways of the Wager, who hunt deer with tamed wild dogs, find four of their number killed; Indians on horseback
+    take the rest away
+"Isaac Morris has related the adventures of himself .. for each"
+! merc'. which > mercy, which
+! 1 5 dollars > 15 dollars
+%~ of about the beginning of 1743
+
+@e 1742-6 | culture | ~Castro
+Women of Chiloé come from far and near, each with a pot of fowl or mutton broth, to feed Captain Cheap of the Wager
+    and his men
+"they did not arrive at the Island Chiloe till the middle of June .. or other eatables"
+% of the middle of June 1742
+
+@e 1742 | culture | Robinson Crusoe Island
+The dogs that the Spaniards put on Juan Fernández to kill the goats have never been heard to bark; on board ship they
+    learn it again
+"the colony of dogs which had been landed on the .. as learning a thing quite new to them"
+! the Juan './ o Island > the Island
+%~ of about 1742
+
+@e o1745-10-17 | revolt | ~Sea off the River Plate
+Eleven or twelve captive Indians with their chief Orellana seize the quarter-deck of the Spanish warship Asia, and die
+    in the sea
+"among the men composing the crew of the Asia .. his followers jumped into the sea … eleven Spaniards were killed on
+    the spot, and 38 wounded"
+! conrsidered > considered
+! made to Campbell.,. / 'serve in the galhes > made to serve in the gallies
+! 1 7th of October 1743 > 17th of October 1745
+! into the sea.' > into the sea.
+
+@e 1745-8-13 | war | Louisbourg
+English ships under French colours lure the Délivrance and her treasure into Louisbourg; the scholar Antonio de Ulloa
+    is a prisoner
+"The Island of Cape Breton had been settled by the French .. treated with proper consideration"
+! Dehvrance > Delivrance
+! Vol. V. 3 any any ship > any ship
+! Hying > flying
+! bad so little > had so little
+
+@e 1746-2-28 | religion | Puerto San Julián
+Jesuits sent to win Patagonia for the faith find ostriches, guanacos and old graves at San Julián, but nobody to
+    convert
+"On the 9th of February, the Sant Antonio anchored .. no Infidels to convert"
+! Sail Julian > San Julian
+! Sa?t Julian > San Julian
+
+@e 1747-3-15 | other | ~Le Maire Strait
+Seals crowd round a becalmed French ship, the more eagerly the more the sailors whistle, and play antics all day long
+"On the 15th of that month, they made the Tierra del Fuego .. the whole of the day"
+
+@e 1753-12 | other | ~Tenerife
+The Spanish ship León puts in at Tenerife to get rid of sixty stowaways bound for the Indies
+"The Leon, a Spanish ship, sailed from Cadiz .. clear out at sea"
+! 14th, 75. > 14th, 1753.
+! forgoing > for going
+% of about the end of December 1753
+
+@K 1756-6-29 | discovery | South Georgia
+The Spanish ship León, driven east from Cape Horn, sees South Georgia: craggy mountains of frightful aspect, covered
+    with snow
+"At nine in the morning, we beheld a Continent of land .. if wood grew there … the land we discovered on the 29th of
+    June, and which we named the Isle de San Pedro"
+
+@e 1764-2-17 | founding | Port Louis
+French settlers land their live stock on the Falklands; the next morning the horses, cows and sheep are gone
+"On the 17th, ground was fixed upon for the buildings .. to a greater distance"
+! On the ] 7th > On the 17th
+! Vol. V. U ia in the evening > in the evening
+! v'ere > were
+
+@e 1764-2 | politics | Port Louis
+Bougainville limits the hunting on the Falklands after a few young men have killed eight or nine hundred seals at one
+    time
+"some of the young officers were so improvident .. the consumption of game"
+
+@e 1765 | economy | Port Louis
+The French colony on the Falklands eats 1,500 wild geese in a season; its corn has beautiful ears without any grain
+"You would not have known our Colony again .. six in number … Our kitchen garden has succeeded very well .. having no
+    grain within"
+
+@e 1765-1 | disaster | ~Caleta Falsa
+Shipwrecked Spaniards on Tierra del Fuego build a new ship; the people of the land carry the trees out of the woods
+    for them
+"a Spanish ship bound for Peru was wrecked .. in their new vessel back to Buenos Ayres"
+! Fucgo > Fuego
+! At/res > Ayres
+~ She was the Purísima Concepción, wrecked in January 1765; the people who helped were Haush.
+
+@e 1766-5-5 | culture | ~Primera Angostura
+Six Patagonian horsemen, each horse with its own dog, meet a French ship in the Strait of Magellan; the shortest is
+    nearly six feet tall
+"May the 5th, M. Duclos entered the Strait .. exceedingly fond of a pipe"
+! hirn > him
+! Narrozvs > Narrows
+! who' never > who never
+! to see' some > to see some
+! Enghsh > English
+
+@e 1766-5-30 | culture | Puerto del Hambre
+The band of the chief Pacha-chui warms itself at the French woodcutters' fire and throws on all the wood as fast as it
+    is cut
+"On the 30th of May, in Port Famine .. as fast as it came to hand"
+! found' other > found other
+
+@K 1766-6-12 | culture | Puerto del Hambre
+A band at Port Famine mourns a dead man: the men come out painted black, the women with bloody faces and necks
+"About four o'clock in the morning we heard some noise .. regret for the dead man"
+
+@K 1766-6-17 | other | Puerto del Hambre
+Two young Patagonians who are to sail with a French ship are in tears by evening, and the captain sends them home
+"The next day, the young Patagonian looked contented .. departed to their families"
+! lo come on board Vol. V. X 'and and stay with his coiDrade > to come on board and stay with his comrade
+! even 'o ''l tears > even to shed tears
+! Magalhanes... „,...„, -,, afterwards > afterwards
+! mtoruialion from them, 1 determined > information from them, I determined
+
+@e 1766-6-18 | battle | Puerto del Hambre
+Men of a band at Port Famine attack the hut of the French woodcutters by night: three of them are killed, three
+    Frenchmen badly hurt
+"At four in the afternoon they took leave, saying they were going to rest .. were badly wounded"
+! the next da', and > the next day, and
+
+@e 1767 | politics | Port Louis
+Colonel Catani, sent to govern the Falklands for Spain, would rather go back to Buenos Aires as a cabin boy
+"The ground is so boggy that after a shower of rain .. that of a cabin boy"
+! Governor oi Buenos > Governor of Buenos
+%~ of about 1767
+~ The first Spanish governor, from April 1767, was Felipe Ruiz Puente.
+
+@e 1769 | politics | Port Egmont
+A Spanish and an English ship meet off the Falklands and warn each other to leave the islands
+"in 1769, a small vessel from Bahia de la .. to depart from the Islands"
+
+@e 1774 | politics | Port Egmont
+The English garrison on the Falklands sees its store ship at last: she brings not bread but the order to give up the
+    settlement
+"a store ship had been some time expected .. return to England"
+% of the spring of 1774
