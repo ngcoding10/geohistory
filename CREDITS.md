@@ -509,6 +509,16 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/the-quest-and-occupation-of-tahiti-volume-1 and
   the-quest-and-occupation-of-tahiti-volume-2: 632 events of 1526-1777, chosen and labelled by hand in
   `tools/curated/annals/pacific.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The great voyages of 1764 to 1780** (public domain): Captain Cook's Journal during his First Voyage round the
+  World, edited by W. J. L. Wharton (London, 1893), https://archive.org/details/captaincooksjour08106gut; James
+  Cook, A Voyage towards the South Pole and round the World (2 volumes, London, 1777),
+  https://archive.org/details/avoyagetowardsth15777gut and avoyagetowardsth15869gut; Robert Kerr, A General History
+  and Collection of Voyages and Travels, volumes 12, 13, 15, 16 and 17 (Edinburgh, 1814-1816), with the voyages of
+  Byron, Wallis and Carteret, an abstract of Bougainville's and Cook's last voyage by Cook and James King,
+  https://archive.org/details/ageneralhistorya14423gut, ageneralhistorya14464gut, ageneralhistorya14611gut,
+  ageneralhistorya16471gut and ageneralhistorya15425gut; transcribed by Project Gutenberg, copies kept by the
+  Internet Archive (read on 23 December 2026): 788 events of 1648-1780, chosen and labelled by hand in
+  `tools/curated/annals/voyages.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
 - **The Guianas** (public domain): James Rodway and Thomas Watt, Chronological History of the Discovery and Settlement
   of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
   https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in

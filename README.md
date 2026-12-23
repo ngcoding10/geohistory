@@ -2493,6 +2493,28 @@ neither say
   entries tell of islanders shot, robbed or carried off. Which island an old ship saw is often uncertain; the places
   follow the editors of the books or later studies, a note says where they differ, and 185 records are marked
   approximate.
+- The great voyages, 1764 to 1780: Byron, Wallis, Carteret, Bougainville and Cook's three voyages. For the islands
+  of the South Sea, Australia, New Zealand, Hawaii, Alaska and Kamchatka the site had 57 events with a place in
+  these seventeen years (without the Pacific set above). `voyages.txt` takes 788 records ('tp1vg…') from the books
+  of the voyages themselves, all in the public domain and read as Project Gutenberg's clean copies that the Internet
+  Archive keeps: Cook's journal of the first voyage (edited by W. J. L. Wharton, 1893; 95 records), his Voyage
+  towards the South Pole (1777; 160), and for the others the reprints in Robert Kerr's General History and
+  Collection of Voyages (volumes 12, 13, 15, 16 and 17, 1814 to 1816): 108 of Byron, Wallis and Carteret, 22 from an
+  abstract of Bougainville, 403 of Cook's last voyage, 188 of them told by James King, who goes on with the story
+  from Hawaii. 136 stand in today's French Polynesia, 91 in Hawaii, 68 in Kamchatka and the Russian north, 62 in New
+  Zealand, 48 in Tonga, 42 in Alaska, 33 in Australia, 31 in Chile, 68 on the open sea. They were chosen for what
+  was seen and done and not only for landfalls: meals, tattoos, houses, canoes and prices, thefts and shootings,
+  ice, scurvy, tame birds, the first iron and the first pigs; thirteen go back to what King was told in Kamchatka of
+  the years 1648 to 1741. The words are those of the books, cut with "…" where something is left out; the labels,
+  today's names of places and people (Tu, Mai, Kalaniʻōpuʻu, the Itelmens) and the notes are ours. 701 have a day,
+  70 a month, three show "c.". Cook's first journal counts its days from noon to noon, so that an afternoon stands
+  under the next day's date; the record keeps the date of the journal. 276 are marked approximate, among them all
+  points at sea, which follow the ships' own bearings and reckoning. The places were set by hand and compared with
+  Wikidata (CC0), which has nothing for most capes and stretches of sea. Left out are what the site tells already,
+  the sexual trade between crews and islanders, except where Cook tries to keep disease ashore or King owns that it
+  had come with them, insults on the looks and habits of the people, and the details of the mutilated dead. As in
+  the item on the Pacific above, everything is told from the ships' decks; what those on the beach thought is only
+  guessed at in these books, and about whom the muskets hit there is often no more than a line.
 - The Guianas and Trinidad, 1530 to 1668: today's Guyana, Suriname and French Guiana and Trinidad had 25 events
   between Columbus and 1668. `guianas.txt` takes 148 records ('tp1wi…') from James Rodway and Thomas Watt's
   Chronological History of the Discovery and Settlement of Guiana (Georgetown, 1888, public domain), which strings

@@ -38311,19 +38311,10 @@
   },
   {
    "q": "tpcy1770-c25284a4",
-   "set": {
-    "lo": 145.6,
-    "la": -15.77,
-    "mc": "AU",
-    "loc": "Endeavour Reef",
-    "ap": 1,
-    "mi": null,
-    "m": 6,
-    "dd": 11
-   },
-   "note": "Stood in London; the ship struck Endeavour Reef shortly before midnight on 11 June 1770 (10 June by the ship’s reckoning from noon).",
-   "source": "https://en.wikipedia.org/wiki/Endeavour_Reef",
-   "verified": false
+   "drop": true,
+   "note": "Left out: the Endeavour on the Great Barrier Reef is told in Cook's own words where it happened, under June 1770; this line stood in London.",
+   "source": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook",
+   "verified": true
   },
   {
    "q": "yp1775-12c40e5b",
@@ -38355,15 +38346,8 @@
   },
   {
    "q": "tpcy1786-3109a703",
-   "set": {
-    "lo": -169.55,
-    "la": 56.583,
-    "mc": "US",
-    "loc": "St. George Island",
-    "ap": 1,
-    "mi": null
-   },
-   "note": "Stood at the middle of the United States.",
+   "drop": true,
+   "note": "Left out: told twice; the line that stands at St. George Island stays (yp1786-49c320ca).",
    "source": "https://en.wikipedia.org/wiki/St._George_Island_(Alaska)",
    "verified": true
   },
@@ -42377,6 +42361,193 @@
    },
    "note": "Stood in the middle of the Caspian Sea; the flotilla was founded at Astrakhan.",
    "source": "https://en.wikipedia.org/wiki/Caspian_Flotilla",
+   "verified": true
+  },
+  {
+   "q": "tpcy1768-3bf4affc",
+   "drop": true,
+   "note": "Left out: the departure of the Endeavour is told under the same day in Cook's own words.",
+   "source": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook",
+   "verified": true
+  },
+  {
+   "q": "tpcy1770-dca5da27",
+   "drop": true,
+   "note": "Left out: the taking of the east coast is told under 22 August 1770 at Possession Island; this line stood in the middle of Australia.",
+   "source": "https://en.wikipedia.org/wiki/Possession_Island_(Queensland)",
+   "verified": true
+  },
+  {
+   "q": "tpcy1772-a370aad7",
+   "drop": true,
+   "note": "Left out: told twice under the same day; the other line stays (tp1772-aa058959).",
+   "source": "https://en.wikipedia.org/wiki/Second_voyage_of_James_Cook",
+   "verified": true
+  },
+  {
+   "q": "yp1773-dbfa431f",
+   "drop": true,
+   "note": "Left out: told twice; the line with the month and the place stays (tpcy1773-cef19753).",
+   "source": "https://en.wikipedia.org/wiki/John_Harrison",
+   "verified": true
+  },
+  {
+   "q": "tpcy1778-99a66788",
+   "drop": true,
+   "note": "Left out: Cape Flattery is told in Cook's own words under 22 March 1778 at the cape; this line stood in the middle of Washington.",
+   "source": "https://en.wikipedia.org/wiki/Cape_Flattery_(Washington)",
+   "verified": true
+  },
+  {
+   "q": "yp1778-3b4bd6e4",
+   "drop": true,
+   "note": "Left out: Cook saw Maui on 26 November 1778 but did not land; told in another line (tpcy1778-3078e701).",
+   "source": "https://en.wikipedia.org/wiki/Third_voyage_of_James_Cook",
+   "verified": true
+  },
+  {
+   "q": "Q16542466",
+   "drop": true,
+   "note": "Left out: the bids for the Games of 2019 have got into the year 19.",
+   "source": "https://www.wikidata.org/wiki/Q16542466",
+   "verified": true
+  },
+  {
+   "q": "Q140928355",
+   "drop": true,
+   "note": "Left out: a typhoon of 2026 has got into the year 72.",
+   "source": "https://www.wikidata.org/wiki/Q140928355",
+   "verified": true
+  },
+  {
+   "q": "Q60767005",
+   "drop": true,
+   "note": "Left out: an Act of 2018 has got into the year 218.",
+   "source": "https://www.wikidata.org/wiki/Q60767005",
+   "verified": true
+  },
+  {
+   "q": "tpcy1532-0efc7381",
+   "drop": true,
+   "note": "Left out: the union of Brittany with France is told under 13 August 1532 at Nantes (Q3550076).",
+   "source": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France",
+   "verified": true
+  },
+  {
+   "q": "tpcy1532-c13189e7",
+   "drop": true,
+   "note": "Left out: the union of Brittany with France is told under 13 August 1532 at Nantes (Q3550076).",
+   "source": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France",
+   "verified": true
+  },
+  {
+   "q": "Q3550076",
+   "set": {
+    "y": 1532,
+    "m": 8,
+    "dd": 13,
+    "y2": null,
+    "ya": null,
+    "lo": -1.554,
+    "la": 47.217,
+    "mc": "FR",
+    "loc": "Nantes",
+    "d": "The Estates of Brittany ask for the union at Vannes, and Francis I signs the edict at Nantes: the duchy becomes a part of the Kingdom of France."
+   },
+   "note": "Moved from about 1480, the beginning of the long process, to the edict that ended it.",
+   "source": "https://en.wikipedia.org/wiki/Union_of_the_Duchy_of_Brittany_with_the_Crown_of_France",
+   "verified": true
+  },
+  {
+   "q": "Q12624662",
+   "set": {
+    "y": 1592,
+    "m": 6,
+    "dd": 25,
+    "lo": 126.96,
+    "la": 37.79,
+    "mc": "KR",
+    "loc": "Yangju",
+    "ap": 1,
+    "d": "The first Korean victory on land in the Japanese invasion of 1592, at the Haeyu Pass north of Seoul."
+   },
+   "note": "Moved from 1562, a slip in Wikidata: the battle belongs to the Japanese invasion of 1592.",
+   "source": "https://www.wikidata.org/wiki/Q12624662",
+   "verified": true
+  },
+  {
+   "q": "Q127301",
+   "set": {
+    "y": 874,
+    "lo": 43.886,
+    "la": 34.196,
+    "mc": "IQ",
+    "loc": "Samarra",
+    "ap": 1
+   },
+   "note": "Moved from 813, a slip in Wikidata: the twelfth imam is held to be hidden since the death of his father at Samarra in 874.",
+   "source": "https://en.wikipedia.org/wiki/Occultation_(Islam)",
+   "verified": true
+  },
+  {
+   "q": "Q6429210",
+   "set": {
+    "y": 1665,
+    "y2": 1709,
+    "ya": null,
+    "lo": 14.24,
+    "la": -6.267,
+    "mc": "AO",
+    "loc": "São Salvador",
+    "ap": 1
+   },
+   "note": "Moved from 1600, the century alone: the war began after the Battle of Mbwila in 1665.",
+   "source": "https://en.wikipedia.org/wiki/Kongo_Civil_War",
+   "verified": true
+  },
+  {
+   "q": "Q124353572",
+   "set": {
+    "y": 220,
+    "ya": 1,
+    "lo": 52.532,
+    "la": 28.852,
+    "mc": "IR",
+    "loc": "Gor",
+    "ap": 1
+   },
+   "note": "Wikidata has only the 3rd century; the campaigns came before Ardashir's victory over the last Parthian king in 224.",
+   "source": "https://en.wikipedia.org/wiki/Ardashir_I",
+   "verified": true
+  },
+  {
+   "q": "Q141302792",
+   "set": {
+    "y": 250,
+    "ya": 1
+   },
+   "note": "Wikidata has only the 3rd century; the siege is put in the middle of it.",
+   "source": "https://www.wikidata.org/wiki/Q141302792",
+   "verified": true
+  },
+  {
+   "q": "Q141302796",
+   "set": {
+    "y": 250,
+    "ya": 1
+   },
+   "note": "Wikidata has only the 3rd century; the campaign is put in the middle of it.",
+   "source": "https://www.wikidata.org/wiki/Q141302796",
+   "verified": true
+  },
+  {
+   "q": "Q141302852",
+   "set": {
+    "y": 250,
+    "ya": 1
+   },
+   "note": "Wikidata has only the 3rd century; the campaign is put in the middle of it.",
+   "source": "https://www.wikidata.org/wiki/Q141302852",
    "verified": true
   }
  ]

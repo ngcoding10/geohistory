@@ -5298,7 +5298,13 @@
   ["tpcy995-526d9767", -3.4, 41.61, "ES", "Langa de Duero", 1],
   ["tpcy997-3d8f2d53", 17.91, 47.1, "HU", "Veszprém", 0],
   ["tpcy999-8d461c45", 14.768, 40.68, "IT", "Salerno", 1],
-  ["tp2pd977096", -122.3, 36.3, null, "off Monterey", 1]
+  ["tp2pd977096", -122.3, 36.3, null, "off Monterey", 1],
+  ["tp1770-48b3642d", 142.397, -10.727, "AU", "Possession Island", 0],
+  ["tp1776-a44c21cb", -4.142, 50.366, "GB", "Plymouth", 0],
+  ["tp1777-e864e418", -157.92, -21.92, "CK", "Mangaia", 0],
+  ["tpcy1770-4851f80e", 167.9, -47.45, null, "the sea south of Stewart Island", 1],
+  ["tpcy1777-98bcde20", 179.5, -42.2, null, "the sea east of New Zealand", 1],
+  ["tpcy1779-4f97e650", -155.929, 19.476, "US", "Kealakekua Bay", 0]
  ],
  "stay": [
   "Q117844787", "Q12950531", "Q1353437", "Q16165567", "Q20312923", "Q20875410", "Q21187972", "Q21644425",

@@ -88,6 +88,7 @@ place Lizard Island = 145.46 -14.665 AU
 place Cook's Passage = 145.57 -14.53 AU
 place ~Providential Channel = 143.82 -12.62 AU
 place ~Booby Island = 141.91 -10.6 AU
+place Possession Island = 142.4 -10.73 AU
 place ~the Casuarina Coast = 138.3 -6.3 ID
 place Savu = 121.85 -10.49 ID
 place Jakarta = 106.81 -6.12 ID
@@ -295,7 +296,7 @@ place ~the sea off the Alaska Peninsula = -158.6 55.9 US
 place ~the Shumagin Islands = -160.9 55.1 US
 place ~Shishaldin = -163.97 54.756 US
 place ~Sanak Island = -162.75 54.45 US
-place ~Sedanka Island = -166.05 53.80 US
+place ~Sedanka Island = -166.17 53.785 US
 place English Bay on Unalaska = -166.25 53.93 US
 place ~Unalaska = -166.53 53.88 US
 place Cape Newenham = -162.17 58.65 US
@@ -1334,8 +1335,9 @@ A Tahitian snatches a sentry's musket and is shot dead; Cook tries to persuade t
     before he had got far from the Tent … we prevail'd on about 20 of them .. that we still would be friends with
     them"
 
-@e 1769-4-17 | death | Matavai Bay
-The Endeavour's landscape painter dies at Tahiti; he is buried at sea, for nobody knows the islanders' customs
+@e 1769-4-17 | other | Matavai Bay
+Cook has the dead painter Buchan buried at sea: nobody on board knows what the people of Tahiti think of a stranger's
+    grave
 "departed this life, Mr. Alex Buchan .. one that will be greatly missed in the Course of this Voyage … Mr. Banks
     thought it not so advisable to Inter the Body ashore .. committed to that Element with all the decency the
     Circumstance of the place would admit of"
@@ -1747,6 +1749,15 @@ The flood tide shoots the Endeavour through a gap in the reef; Cook is happy to 
     now felt at being safe at an Anchor within it"
 % in the entry for 17 August 1770
 
+@e 1770-8-22 | politics | Possession Island
+Armed people leave the beach of a small island; Cook climbs its hill, hoists his flag and takes the whole east coast
+    of Australia for George III
+"Before and after we Anchor'd we saw a Number of People upon this Island .. as much of the Island as served our
+    purpose. … I now once More hoisted English Colours, and in the Name of His Majesty King George the Third took
+    possession of the whole Eastern coast .. by the Name of New Wales, // together with all the Bays .. answer'd by
+    the like number from the Ship"
+% in the entry for 22 August 1770
+
 @e 1770-8-23 | culture | Booby Island
 Cook on the people of Australia as he leaves their coast: they are far happier than we Europeans
 "they may appear to some to be the most wretched People upon Earth .. a Tranquility which is not disturbed by the
@@ -1818,11 +1829,6 @@ A brig from London tells Cook near the Channel that bets have been laid at home 
 "We learnt from this Vessel that no account had been received in England from us .. Wagers were held that we were
     lost"
 % in the entry for 7 July 1771
-
-@e 1771-7-13 | discovery | Deal
-Cook steps ashore at Deal after almost three years round the world
-"At 3 o'clock in the P.M. anchor'd in the Downs, and soon after I landed in order to repair to London"
-% in the entry for 13 July 1771
 
 @s 1772-7-10 | invention | Plymouth
 Four longitude watches go to sea with Cook; one is Larcum Kendall's copy of Harrison's prize timekeeper

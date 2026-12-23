@@ -130,7 +130,8 @@ def picks_of(text):
                     raise SystemExit(f'badly written correction: {x}')
                 o['fix'].append((a, b))
             elif x[0] in '=~':
-                o[{'=': 'find', '~': 'note'}[x[0]]].append(x[2:])
+                x = x[0], x[2:] if x[0] == '=' else x[2].upper() + x[3:] + '.' * (x[-1] not in '.!?')
+                o[{'=': 'find', '~': 'note'}[x[0]]].append(x[1])
             else:
                 raise SystemExit(f'{o["date"]} {o["label"][:40]}: unknown line {x[:60]}')
         out.append(o)
