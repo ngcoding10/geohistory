@@ -42610,7 +42610,7 @@
     "d": "Klement of Ruszcza, fighting for Duke Bolesław of Kraków, defeats Konrad of Masovia."
    },
    "note": "Wikidata gives 1241; the article dates the battle to 25 May 1243.",
-   "source": "https://en.wikipedia.org/wiki/Battle_of_Suchod%C3%B3%C5%82",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Suchodo%C5%82",
    "verified": true
   },
   {
@@ -42674,6 +42674,45 @@
    },
    "note": "A piece of a longer line, which stood under 4 November 1618.",
    "source": "https://en.wikipedia.org/wiki/1618_in_Sweden",
+   "verified": true
+  },
+  {
+   "q": "yp1487-dc0b7175",
+   "set": {
+    "lo": -9.139,
+    "la": 38.714,
+    "mc": "PT",
+    "loc": "Lisbon"
+   },
+   "note": "The sentence tells of the departure from Lisbon and stood at the Cape of Good Hope, where the voyage led.",
+   "source": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+   "verified": true
+  },
+  {
+   "q": "yp1455-e3a6664f",
+   "set": {
+    "lo": -8.997,
+    "la": 37.023,
+    "mc": "PT",
+    "loc": "Cape St. Vincent",
+    "ap": 1,
+    "d": "Venetian explorer and slave trader Alvise Cadamosto and a crew commanded by Vicente Dias leave Portugal for Porto Santo on the first of two voyages down the coast of West Africa, which reaches the Gambia River before being forced to turn back by the crew.",
+    "l": "Venetian explorer and slave trader Alvise Cadamosto and a crew commanded by Vicente Dias leave Portugal…"
+   },
+   "note": "22 March 1455 is the day of the departure from Portugal; Porto Santo was reached on the 25th (Cadamosto's own account). The line stood at the Cape Verde Islands.",
+   "source": "https://en.wikipedia.org/wiki/Alvise_Cadamosto",
+   "verified": true
+  },
+  {
+   "q": "yp1507-b0e776a3",
+   "set": {
+    "lo": 56.453,
+    "la": 27.095,
+    "mc": "IR",
+    "loc": "Hormuz"
+   },
+   "note": "The conquest of the island of Hormuz stood in the middle of the Persian Gulf, near Qatar.",
+   "source": "https://en.wikipedia.org/wiki/Hormuz_Island",
    "verified": true
   }
  ]

@@ -57,7 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
-from place_fix import found, mend as mend_places  # noqa: E402
+from place_fix import found as found_places, mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -405,7 +405,7 @@ def compact_src(evs):
 def main(check=False):
     overrides = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     drops = [o for o in overrides if o.get('drop')]
-    placed = found(overrides)       # places read by tools/event_places.py: they go before the corrections by hand
+    placed = found_places(overrides)   # read by tools/event_places.py: they go before the corrections by hand
     overrides = [o for o in overrides if not o.get('drop')]
     index = read_json(os.path.join(EV, 'index.json'))
     blocks = {b['f']: read_json(os.path.join(EV, b['f'])) for b in index['blocks']}
