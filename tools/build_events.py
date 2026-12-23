@@ -22,6 +22,7 @@ from common import CACHE, DATA, TOOLS, fetch, sparql, qid, log, write_json, read
 from fetch_sources import NE
 from geo import PolyIndex, decode_geom
 from modern_patch import today as modern_today
+from place_fix import found
 import yearly
 import names as names_mod
 from classify import classify, military_strike, retype
@@ -1368,7 +1369,9 @@ def main():
     # event in time or space also moves its state on the map (p, pw) and its US state or colony (c, ci) to those
     # at its point on the new date, unless it sets them itself; one that moves the point sets mc too.
     # tools/event_patch.py applies the same rule to the built data.
-    for o in read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']:
+    # Before them, and without a note, the places tools/event_places.py has read for events that had none.
+    by_hand = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    for o in found(by_hand) + by_hand:
         if o.get('drop'):   # left out by hand: a date that cannot stand and has no better one
             if events.pop(o['q'], None) is not None:
                 stats['leftOutByHand'] += 1
@@ -1381,7 +1384,8 @@ def main():
             for k, v in fix.items():
                 if v is None:
                     del e[k]
-            e['on'] = o['note']
+            if o.get('note'):
+                e['on'] = o['note']
             if moved and e.get('lo') is not None:
                 if 'p' not in fix:
                     sy, si = snap_index(e['y'])
@@ -1402,7 +1406,7 @@ def main():
                     else:
                         e.pop('c', None)
                         e.pop('ci', None)
-            stats['handCorrections'] += 1
+            stats['handCorrections' if o.get('note') else 'placesFound'] += 1
 
     # ---------- parents by Wikidata id, not by name ----------
     # Several wars share a name ("Nine Years' War" 1593 and 1688, "Anglo-Spanish War" six times), and the

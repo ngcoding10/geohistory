@@ -16,13 +16,15 @@ puts them right in memory whenever tools/event_patch.py reads tools/curated/adde
     place_fix.json;
   - a record at one of the points listed there under 'groups' (the name, the wrong point, the region, the right
     point), whose text names no other region, goes to the right one: what was read of the group says it belongs there;
-  - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number.
+  - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number;
+  - a record without a place goes to the one tools/event_places.py has read in its article (event_places.json).
 
 A record that names its town with two regions stays, and so do those listed under 'stay' (read, and right where they
 stand, or no better placed by what a tool has read) and, but for 'one', the catalogues that give a point of their own
 (OWN).
 
     from place_fix import mend          mend(records, files) changes the records and returns what it moved
+    from place_fix import found         found(overrides): the places of event_places.json in the form of overrides
     python3 tools/place_fix.py [FILE]   says what it would move, and writes the list to FILE
 """
 import collections
@@ -106,8 +108,24 @@ def load():
         if os.path.exists(path):
             one.update({r[0]: r[1:] for r in read_json(path)['places'] if r[0] not in stay})
     one.update(hand)
-    _D.update(region=region, towns=towns, groups=groups, one=one, hand=hand, stay=stay, after=after)
+    none = {r[0]: r[1:] for r in event_places() if r[0] not in one and r[0] not in stay}
+    _D.update(region=region, towns=towns, groups=groups, one=one, none=none, hand=hand, stay=stay, after=after)
     return _D
+
+
+def event_places():
+    path = os.path.join(TOOLS, 'curated', 'event_places.json')
+    return read_json(path)['places'] if os.path.exists(path) else []
+
+
+def found(overrides):
+    """The places of event_places.json, for records of the main list and the year articles, in the form of overrides
+    but without a note: they are read by a tool, not corrected by hand. Not one whose place a hand correction sets,
+    or that is left out by hand."""
+    hand = {o['q'] for o in overrides if o.get('drop') or 'lo' in (o.get('set') or {})}
+    return [{'q': i, 'set': {'lo': lo, 'la': la, 'mc': mc, 'loc': loc, 'ap': 1 if near == 1 else None,
+                             'mi': 1 if near == 2 else None}}
+            for i, lo, la, mc, loc, near in event_places() if i not in hand]
 
 
 def named(town, text):
@@ -188,6 +206,9 @@ def mend(recs, files):
         if e['i'] in d['one']:
             if put(e, *d['one'][e['i']]):
                 moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
+        elif old[0] is None and e['i'] in d['none']:
+            put(e, *d['none'][e['i']])
+            moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
         elif old[:2] == (0, 0):
             for k in ('lo', 'la', 'mc', 'ap', 'mi'):
                 e.pop(k, None)

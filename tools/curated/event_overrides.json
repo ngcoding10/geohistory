@@ -41888,6 +41888,496 @@
    "note": "Had no place; Nicosia was the capital.",
    "source": "https://en.wikipedia.org/wiki/Venetian_Cyprus",
    "verified": true
+  },
+  {
+   "q": "yp1181-700ae9b7",
+   "set": {
+    "lo": -9.6,
+    "la": 38.3,
+    "mc": null,
+    "loc": "off Portugal",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Atlantic; the fleets fought off Portugal's coast, the text does not say where.",
+   "source": "https://en.wikipedia.org/wiki/1181",
+   "verified": true
+  },
+  {
+   "q": "yp-436-e1ed8d37",
+   "set": {
+    "lo": 23.84,
+    "la": 40.82,
+    "mc": "GR",
+    "loc": "Amphipolis",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; Amphipolis lies on the Strymon in Macedonia.",
+   "source": "https://en.wikipedia.org/wiki/Amphipolis",
+   "verified": true
+  },
+  {
+   "q": "yp-313-85c5291a",
+   "set": {
+    "lo": 28.58,
+    "la": 43.815,
+    "mc": "RO",
+    "loc": "Callatis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; Callatis, now Mangalia, led the revolt.",
+   "source": "https://en.wikipedia.org/wiki/Mangalia",
+   "verified": true
+  },
+  {
+   "q": "yp267-445ef4eb",
+   "set": {
+    "lo": 28.98,
+    "la": 41.01,
+    "mc": "TR",
+    "loc": "Byzantium",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; Byzantium is the first town they attacked.",
+   "source": "https://en.wikipedia.org/wiki/Heruli",
+   "verified": true
+  },
+  {
+   "q": "yp512-6f555bf5",
+   "set": {
+    "lo": 28.35,
+    "la": 41.28,
+    "mc": "TR",
+    "loc": "Anastasian Wall",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; the wall crosses Thrace west of Istanbul.",
+   "source": "https://en.wikipedia.org/wiki/Anastasian_Wall",
+   "verified": true
+  },
+  {
+   "q": "yp581-830e709e",
+   "set": {
+    "lo": 33.493,
+    "la": 44.612,
+    "mc": "UA",
+    "loc": "Chersonesus",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; Chersonesus is at Sevastopol.",
+   "source": "https://en.wikipedia.org/wiki/Chersonesus",
+   "verified": true
+  },
+  {
+   "q": "yp662-79719b08",
+   "set": {
+    "lo": 42.77,
+    "la": 42.65,
+    "mc": "GE",
+    "loc": "Tsageri",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; the fort of his exile is looked for near Tsageri.",
+   "source": "https://en.wikipedia.org/wiki/Maximus_the_Confessor",
+   "verified": true
+  },
+  {
+   "q": "yp941-294cacff",
+   "set": {
+    "lo": 31.2,
+    "la": 41.1,
+    "mc": "TR",
+    "loc": "Bithynia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; the fleet landed on the coast of Bithynia.",
+   "source": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_War_(941)",
+   "verified": true
+  },
+  {
+   "q": "yp1440-19766a55",
+   "set": {
+    "lo": 35.151,
+    "la": 42.027,
+    "mc": "TR",
+    "loc": "Sinop",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Black Sea; the text names the capital, Sinop.",
+   "source": "https://en.wikipedia.org/wiki/Candar_dynasty",
+   "verified": true
+  },
+  {
+   "q": "yp-283-a68e083b",
+   "set": {
+    "lo": 32.55,
+    "la": 29.97,
+    "mc": "EG",
+    "loc": "Suez",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Red Sea; the canal reached the sea near Suez.",
+   "source": "https://en.wikipedia.org/wiki/Canal_of_the_Pharaohs",
+   "verified": true
+  },
+  {
+   "q": "yp356-0ffb5869",
+   "set": {
+    "lo": 32.35,
+    "la": 28.92,
+    "mc": "EG",
+    "loc": "Monastery of Saint Anthony",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Red Sea; his hermitage was on the mountain above the monastery that has his name.",
+   "source": "https://en.wikipedia.org/wiki/Anthony_the_Great",
+   "verified": true
+  },
+  {
+   "q": "yp525-101226f4",
+   "set": {
+    "lo": 39.66,
+    "la": 15.26,
+    "mc": "ER",
+    "loc": "Adulis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Red Sea; Adulis was the port of Aksum.",
+   "source": "https://en.wikipedia.org/wiki/Kaleb_of_Axum",
+   "verified": true
+  },
+  {
+   "q": "yp1272-e41b61fd",
+   "set": {
+    "lo": 36.49,
+    "la": 22.33,
+    "mc": "EG",
+    "loc": "Aydhab",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Red Sea; Aydhab was on its western shore.",
+   "source": "https://en.wikipedia.org/wiki/Aydhab",
+   "verified": true
+  },
+  {
+   "q": "yp1608-052e51ad",
+   "set": {
+    "lo": 40.0,
+    "la": 75.1,
+    "mc": null,
+    "loc": "Barents Sea",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the North Pole; his journal has it at 75 degrees north, on the way to Novaya Zemlya.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Hudson",
+   "verified": true
+  },
+  {
+   "q": "yp-330-7e2330ec",
+   "set": {
+    "lo": 54.43,
+    "la": 36.84,
+    "mc": "IR",
+    "loc": "Zadracarta",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Caspian Sea; Zadracarta is taken for Gorgan or Sari.",
+   "source": "https://en.wikipedia.org/wiki/Zadracarta",
+   "verified": true
+  },
+  {
+   "q": "yp-209-d9a6f327",
+   "set": {
+    "lo": 54.04,
+    "la": 35.96,
+    "mc": "IR",
+    "loc": "Hecatompylos",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Caspian Sea; Hecatompylos lay near Damghan.",
+   "source": "https://en.wikipedia.org/wiki/Hecatompylos",
+   "verified": true
+  },
+  {
+   "q": "yp577-2d877896",
+   "set": {
+    "lo": 47.2,
+    "la": 40.4,
+    "mc": "AZ",
+    "loc": "Caucasian Albania",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Stood in the middle of the Caspian Sea; Caucasian Albania is the Azerbaijan of today.",
+   "source": "https://en.wikipedia.org/wiki/Caucasian_Albania",
+   "verified": true
+  },
+  {
+   "q": "yp1220-003f69f6",
+   "set": {
+    "lo": 53.0,
+    "la": 36.6,
+    "mc": "IR",
+    "loc": "Mazandaran",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Stood in the middle of the Caspian Sea; Mazandaran is on its southern coast.",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_II_of_Khwarazm",
+   "verified": true
+  },
+  {
+   "q": "yp-56-820d1f61",
+   "set": {
+    "lo": 2.26,
+    "la": 50.64,
+    "mc": "FR",
+    "loc": "Land of the Morini",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Sea; the Morini lived around Thérouanne and Boulogne.",
+   "source": "https://en.wikipedia.org/wiki/Morini",
+   "verified": true
+  },
+  {
+   "q": "yp1385-bd0df6a5",
+   "set": {
+    "lo": 3.386,
+    "la": 51.32,
+    "mc": "NL",
+    "loc": "Sluis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Sea; the text names the port of Sluis.",
+   "source": "https://en.wikipedia.org/wiki/Sluis",
+   "verified": true
+  },
+  {
+   "q": "yp-231-d3e19780",
+   "set": {
+    "lo": 18.7,
+    "la": 42.51,
+    "mc": "ME",
+    "loc": "Rhizon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Adriatic Sea; Rhizon, now Risan, was a seat of the Illyrian kings.",
+   "source": "https://en.wikipedia.org/wiki/Agron_of_Illyria",
+   "verified": true
+  },
+  {
+   "q": "yp-49-44527784",
+   "set": {
+    "lo": 5.35,
+    "la": 43.28,
+    "mc": "FR",
+    "loc": "Massilia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Adriatic Sea; Brutus won off Massilia, the Marseille of today.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Massilia",
+   "verified": true
+  },
+  {
+   "q": "yp1409-7a7c5953",
+   "set": {
+    "lo": 15.225,
+    "la": 44.115,
+    "mc": "HR",
+    "loc": "Zadar",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Adriatic Sea; Zadar was the chief town that Venice bought.",
+   "source": "https://en.wikipedia.org/wiki/Zadar",
+   "verified": true
+  },
+  {
+   "q": "yp1420-d18f6d26",
+   "set": {
+    "lo": 16.25,
+    "la": 43.517,
+    "mc": "HR",
+    "loc": "Trogir",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Adriatic Sea; Loredan took Trogir and Split that year.",
+   "source": "https://en.wikipedia.org/wiki/Pietro_Loredan_(admiral)",
+   "verified": true
+  },
+  {
+   "q": "yp1684-c9392c1f",
+   "set": {
+    "lo": -1.151,
+    "la": 46.16,
+    "mc": "FR",
+    "loc": "La Rochelle",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the Gulf of Mexico, where La Salle was going; he sailed from La Rochelle.",
+   "source": "https://en.wikipedia.org/wiki/Ren%C3%A9-Robert_Cavelier,_Sieur_de_La_Salle",
+   "verified": true
+  },
+  {
+   "q": "yp1577-01f68baa",
+   "set": {
+    "lo": 93.186,
+    "la": 20.597,
+    "mc": "MM",
+    "loc": "Mrauk U",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Bay of Bengal; the text names the capital, Mrauk U.",
+   "source": "https://en.wikipedia.org/wiki/Min_Phalaung",
+   "verified": true
+  },
+  {
+   "q": "yp1737-3a86bfbd",
+   "set": {
+    "lo": 88.2,
+    "la": 21.9,
+    "mc": "IN",
+    "loc": "Mouth of the Hooghly",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Bay of Bengal; the cyclone struck the mouth of the Hooghly below Calcutta.",
+   "source": "https://en.wikipedia.org/wiki/1737_Calcutta_cyclone",
+   "verified": true
+  },
+  {
+   "q": "yp1696-8b0958d2",
+   "set": {
+    "lo": -92.305,
+    "la": 57.003,
+    "mc": "CA",
+    "loc": "York Factory",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of Hudson Bay; York Factory is on its western shore.",
+   "source": "https://en.wikipedia.org/wiki/York_Factory",
+   "verified": true
+  },
+  {
+   "q": "yp1022-c8992ac8",
+   "set": {
+    "lo": 14.213,
+    "la": 41.106,
+    "mc": "IT",
+    "loc": "Capua",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Tyrrhenian Sea; the text names Capua.",
+   "source": "https://en.wikipedia.org/wiki/Pilgrim_(archbishop_of_Cologne)",
+   "verified": true
+  },
+  {
+   "q": "yp1241-d1f2978a",
+   "set": {
+    "lo": 10.3,
+    "la": 42.42,
+    "mc": "IT",
+    "loc": "Giglio",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Tyrrhenian Sea; the fleets met between Giglio and Montecristo.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Giglio_(1241)",
+   "verified": true
+  },
+  {
+   "q": "yp1668-e510fd74",
+   "set": {
+    "lo": -0.125,
+    "la": 51.499,
+    "mc": "GB",
+    "loc": "Westminster",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the place of the battle; the House of Commons sat at Westminster.",
+   "source": "https://en.wikipedia.org/wiki/Henry_Brouncker,_3rd_Viscount_Brouncker",
+   "verified": true
+  },
+  {
+   "q": "yp477-47f74e0b",
+   "set": {
+    "lo": -1.034,
+    "la": 34.905,
+    "mc": "DZ",
+    "loc": "Altava",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood off the coast; Altava, now Ouled Mimoun, was a seat of its kings.",
+   "source": "https://en.wikipedia.org/wiki/Mauro-Roman_Kingdom",
+   "verified": true
+  },
+  {
+   "q": "yp1280-2ac11e69",
+   "set": {
+    "lo": 174.0,
+    "la": -41.0,
+    "mc": "NZ",
+    "loc": "New Zealand",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Stood in the Coral Sea; the text is about New Zealand.",
+   "source": "https://en.wikipedia.org/wiki/M%C4%81ori_people",
+   "verified": true
+  },
+  {
+   "q": "tp2pd977096",
+   "set": {
+    "lo": -122.3,
+    "la": 36.3,
+    "mc": null,
+    "loc": "off Monterey",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the empty middle of the Pacific; he died at sea soon after leaving Monterey for San Blas.",
+   "source": "https://en.wikipedia.org/wiki/Juan_Jos%C3%A9_P%C3%A9rez_Hern%C3%A1ndez",
+   "verified": true
+  },
+  {
+   "q": "Q1359797",
+   "set": {
+    "lo": 48.04,
+    "la": 46.35,
+    "mc": "RU",
+    "loc": "Astrakhan",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Caspian Sea; the flotilla was founded at Astrakhan.",
+   "source": "https://en.wikipedia.org/wiki/Caspian_Flotilla",
+   "verified": true
   }
  ]
 }

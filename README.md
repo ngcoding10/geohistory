@@ -2733,14 +2733,17 @@ neither say
   island or village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a
   redirect. 1,099 lines found their place so (`tools/curated/timeline_places.json`, applied by
   `tools/place_fix.py`). All of them were read: 14 were wrong and stay where they stood, 88 got a better place by
-  hand (a book written in a language had been put at the language's point). 1,870 more were placed by hand from
+  hand (a book written in a language had been put at the language's point). 3,626 more were placed by hand from
   their text: those of Australia, of the countries of South and Southeast Asia and of Latin America, of Taiwan, New
   Mexico, Iceland, Estonia, Romania, Bulgaria, Albania, Kosovo, Malta, the Ottoman Empire, Yemen, Ethiopia, Tonga
-  and others stand at the town or battlefield they name, or at the capital of the king they tell of (marked
-  approximate where that is only likely). The points were compared with Wikidata. 4,808 lines before 1800 are still
-  at the middle of their country, because they name no place or because nobody has read them for it: above all those
-  of China, Belgium, Russia, Germany, Austria, Poland, Japan, Spain, Italy, Britain, France, Sweden and the Thirteen
-  Colonies; so are the lines after 1799.
+  and others, and the battles, sieges, treaties, landings, deaths and foundings in the lists of the countries of
+  Europe, of China, Japan, Canada and the United States stand at the town or battlefield they name, or at the
+  capital of the king they tell of (marked approximate where that is only likely). The points were compared with
+  Wikidata: of 1,161 places looked up in December 2026 it knows 947 by that name within 4 km, 26 were
+  moved to its point, and the rest are battlefields, seas and names it writes otherwise. About 3,600 lines before
+  1800 are still at the middle of their country, because they name no place, only a law, an office or a book, or
+  because their place has not been looked for yet: above all those of Britain, Ireland, Belgium, Sweden, France,
+  the Thirteen Colonies, China and Spain; so are the lines after 1799.
 - Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
   second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
   them their text back. The tools that read the timelines still cut such lines.
