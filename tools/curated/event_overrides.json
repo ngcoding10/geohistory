@@ -38059,6 +38059,925 @@
    "source": "https://en.wikipedia.org/wiki/Recapture_of_Angola",
    "source2": "https://archive.org/details/strangeadventure00battrich/page/n199",
    "verified": true
+  },
+  {
+   "q": "tpcy1574-056585f0",
+   "drop": true,
+   "note": "Left out: another record tells it at the islands (22 November 1574).",
+   "source": "https://en.wikipedia.org/wiki/Juan_Fernández_Islands",
+   "verified": true
+  },
+  {
+   "q": "tp1574-497275de",
+   "drop": true,
+   "note": "Left out: another record tells it at the islands (22 November 1574).",
+   "source": "https://en.wikipedia.org/wiki/Juan_Fernández_Islands",
+   "verified": true
+  },
+  {
+   "q": "yp1595-13b49330",
+   "set": {
+    "lo": -138.65,
+    "la": -10.48,
+    "mc": "PF",
+    "loc": "Fatu Hiva",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Nuku Hiva; the first island that Mendaña saw, on 21 July 1595, was Fatu Hiva, his Magdalena.",
+   "source": "https://en.wikipedia.org/wiki/Fatu_Hiva",
+   "verified": true
+  },
+  {
+   "q": "yp1595-9958ab21",
+   "set": {
+    "lo": 165.816,
+    "la": -10.733,
+    "mc": "SB",
+    "loc": "Graciosa Bay",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at New Caledonia; the colony was at Graciosa Bay on Nendö, in the Santa Cruz Islands.",
+   "source": "https://en.wikipedia.org/wiki/Nendö_Island",
+   "verified": true
+  },
+  {
+   "q": "yp1606-727a5433",
+   "set": {
+    "lo": -128.325,
+    "la": -24.375,
+    "mc": "PN",
+    "loc": "Henderson Island",
+    "ap": 1,
+    "mi": null,
+    "l": "Pedro Fernandes de Queirós sights Henderson Island, the first of the Pitcairn Islands known to Europeans",
+    "d": "Explorer Pedro Fernandes de Queirós of Portugal, with some 160 men on the ships San Pedro, San Pablo and Los Tres Reyes, sights Henderson Island and names it San Juan Bautista; he had passed Ducie Island three days before."
+   },
+   "note": "Stood at Pitcairn, which no European saw before 1767; the island of 29 January 1606 was Henderson.",
+   "source": "https://en.wikipedia.org/wiki/Henderson_Island_(Pitcairn_Islands)",
+   "verified": false
+  },
+  {
+   "q": "tp1606-723a5158",
+   "drop": true,
+   "note": "Left out: another record tells the discovery of Vanuatu under 1 May 1606.",
+   "source": "https://en.wikipedia.org/wiki/1606",
+   "verified": true
+  },
+  {
+   "q": "yp1606-32d9adaa",
+   "set": {
+    "lo": 166.85,
+    "la": -15.1,
+    "mc": "VU",
+    "loc": "Big Bay",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Vanuatu; the ships came to the great bay of Espiritu Santo.",
+   "source": "https://en.wikipedia.org/wiki/Espiritu_Santo",
+   "verified": false
+  },
+  {
+   "q": "tpcy1616-fd9dabdd",
+   "set": {
+    "lo": -173.75,
+    "la": -15.9,
+    "mc": "TO",
+    "loc": "Niuatoputapu",
+    "ap": 1,
+    "mi": null,
+    "m": 5
+   },
+   "note": "Stood at the middle of Tonga and under April; the ships lay at Tafahi and Niuatoputapu from 10 to 14 May 1616 (Burney, vol. 2, 1806).",
+   "source": "https://en.wikipedia.org/wiki/Niuatoputapu",
+   "verified": true
+  },
+  {
+   "q": "tp1642-ef71f4e7",
+   "drop": true,
+   "note": "Left out: another record tells it (13 December 1642).",
+   "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+   "verified": true
+  },
+  {
+   "q": "yp1642-06ed126a",
+   "set": {
+    "lo": 171.3,
+    "la": -42.1,
+    "mc": "NZ",
+    "loc": "Punakaiki",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Cook Strait; the land first seen was the west coast of the South Island, in about 42 degrees south.",
+   "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+   "verified": false
+  },
+  {
+   "q": "tpcy1643-000a3e52",
+   "drop": true,
+   "note": "Left out: other records tell Tasman’s days at Tongatapu and Nomuka one by one (January 1643).",
+   "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+   "verified": true
+  },
+  {
+   "q": "tp1643-6c400d0e",
+   "set": {
+    "lo": -175.2,
+    "la": -21.13,
+    "mc": "TO",
+    "loc": "Tongatapu",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Tonga; on 21 January 1643 Tasman anchored at Tongatapu.",
+   "source": "https://en.wikipedia.org/wiki/Abel_Tasman",
+   "verified": true
+  },
+  {
+   "q": "tpcy1704-b1fe6161",
+   "drop": true,
+   "note": "Left out: it stood in Scotland, and another record tells how Selkirk was left on Juan Fernández (autumn of 1704).",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Selkirk",
+   "verified": true
+  },
+  {
+   "q": "tpcy1709-cd8cb762",
+   "drop": true,
+   "note": "Left out: other records tell it at the island, with the day (2 February 1709 Old Style).",
+   "source": "https://en.wikipedia.org/wiki/Alexander_Selkirk",
+   "verified": true
+  },
+  {
+   "q": "tp1722-9a711a46",
+   "drop": true,
+   "note": "Left out: another record tells it (5 April 1722).",
+   "source": "https://en.wikipedia.org/wiki/Jacob_Roggeveen",
+   "verified": true
+  },
+  {
+   "q": "yp1722-37dfa2a7",
+   "set": {
+    "l": "Dutch admiral Jacob Roggeveen comes upon Easter Island on Easter Day"
+   },
+   "note": "The article has him land on 5 April; that was the day he saw the island, and he landed on the 10th (Corney 1908).",
+   "source": "https://en.wikipedia.org/wiki/Jacob_Roggeveen",
+   "verified": true
+  },
+  {
+   "q": "tpcy1741-c68118d7",
+   "drop": true,
+   "note": "Left out: another record tells it at the place, with the day (14 May 1741).",
+   "source": "https://en.wikipedia.org/wiki/HMS_Wager_(1739)",
+   "verified": true
+  },
+  {
+   "q": "tp1741-81afa315",
+   "set": {
+    "lo": -144.4,
+    "la": 59.92,
+    "mc": "US",
+    "loc": "Kayak Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Alaska; he landed on Kayak Island.",
+   "source": "https://en.wikipedia.org/wiki/Kayak_Island",
+   "verified": true
+  },
+  {
+   "q": "yp1741-601621f1",
+   "drop": true,
+   "note": "Left out: another record tells the death of Bering, on Bering Island (19 December 1741).",
+   "source": "https://en.wikipedia.org/wiki/Vitus_Bering",
+   "verified": true
+  },
+  {
+   "q": "yp1742-81de3467",
+   "set": {
+    "lo": 145.633,
+    "la": 15.0,
+    "mc": "MP",
+    "loc": "Tinian",
+    "ap": 1,
+    "mi": null,
+    "m": 9,
+    "dd": 7
+   },
+   "note": "Stood north of Anatahan and under the Old Style day, 27 August; that is 7 September.",
+   "source": "https://en.wikipedia.org/wiki/George_Anson,_1st_Baron_Anson",
+   "verified": true
+  },
+  {
+   "q": "yp1743-653951d9",
+   "set": {
+    "lo": 125.5,
+    "la": 12.6,
+    "mc": "PH",
+    "loc": "Cape Espiritu Santo",
+    "ap": 1,
+    "mi": null,
+    "m": 7,
+    "dd": 1,
+    "l": "George Anson takes the Manila galleon Nuestra Señora de Covadonga, with 1,313,843 pieces of eight on board",
+    "d": "Off Cape Espíritu Santo on Samar, after a fight of an hour and a half. The silver was brought to London in 32 wagons in 1744."
+   },
+   "note": "Stood at Manila, under 20 July, with a voyage back towards Mexico; the galleon was taken off Samar on 20 June 1743 Old Style, 1 July, and Anson went on to Canton and home.",
+   "source": "https://en.wikipedia.org/wiki/Nuestra_Señora_de_Covadonga",
+   "verified": false
+  },
+  {
+   "q": "tpcy1770-4851f80e",
+   "set": {
+    "lo": 168.0,
+    "la": -47.3,
+    "mc": "NZ",
+    "loc": "Stewart Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Scotland; the ship was sailing round the south of New Zealand that day.",
+   "source": "https://en.wikipedia.org/wiki/First_voyage_of_James_Cook",
+   "verified": false
+  },
+  {
+   "q": "yp1770-012cc9fa",
+   "drop": true,
+   "note": "Left out: another record tells it at the place (Capture of Port Egmont, 10 June 1770).",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Port_Egmont",
+   "verified": true
+  },
+  {
+   "q": "tpcy1770-c25284a4",
+   "set": {
+    "lo": 145.6,
+    "la": -15.77,
+    "mc": "AU",
+    "loc": "Endeavour Reef",
+    "ap": 1,
+    "mi": null,
+    "m": 6,
+    "dd": 11
+   },
+   "note": "Stood in London; the ship struck Endeavour Reef shortly before midnight on 11 June 1770 (10 June by the ship’s reckoning from noon).",
+   "source": "https://en.wikipedia.org/wiki/Endeavour_Reef",
+   "verified": false
+  },
+  {
+   "q": "yp1775-12c40e5b",
+   "set": {
+    "lo": 160.703,
+    "la": 6.217,
+    "mc": "FM",
+    "loc": "Pingelap",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the open sea at 160 degrees west; Pingelap lies in the Caroline Islands.",
+   "source": "https://en.wikipedia.org/wiki/Pingelap",
+   "verified": true
+  },
+  {
+   "q": "tpcy1777-98bcde20",
+   "set": {
+    "lo": 178.0,
+    "la": -41.8,
+    "loc": "Pacific Ocean",
+    "ap": 1,
+    "mi": null,
+    "mc": null
+   },
+   "note": "Stood in the middle of Wales; Cook’s ships had left Queen Charlotte Sound on 25 February.",
+   "source": "https://en.wikipedia.org/wiki/David_Samwell",
+   "verified": false
+  },
+  {
+   "q": "tpcy1786-3109a703",
+   "set": {
+    "lo": -169.55,
+    "la": 56.583,
+    "mc": "US",
+    "loc": "St. George Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the United States.",
+   "source": "https://en.wikipedia.org/wiki/St._George_Island_(Alaska)",
+   "verified": true
+  },
+  {
+   "q": "tpcy1787-33429192",
+   "drop": true,
+   "note": "Left out: another record tells it (23 December 1787).",
+   "source": "https://en.wikipedia.org/wiki/HMS_Bounty",
+   "verified": true
+  },
+  {
+   "q": "yp1787-2f58c216",
+   "set": {
+    "lo": -1.137,
+    "la": 50.751,
+    "mc": "GB",
+    "loc": "Spithead",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Tahiti, where the ship arrived ten months later; she sailed from Spithead.",
+   "source": "https://en.wikipedia.org/wiki/HMS_Bounty",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-174eac04",
+   "set": {
+    "lo": 147.33,
+    "la": -43.35,
+    "mc": "AU",
+    "loc": "Adventure Bay",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Tahiti.",
+   "source": "https://en.wikipedia.org/wiki/Adventure_Bay,_Tasmania",
+   "verified": true
+  },
+  {
+   "q": "yp1788-ebe086af",
+   "set": {
+    "lo": 151.19,
+    "la": -33.99,
+    "mc": "AU",
+    "loc": "Botany Bay",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Vanikoro, where the ships were wrecked later in the year.",
+   "source": "https://en.wikipedia.org/wiki/Botany_Bay",
+   "verified": true
+  },
+  {
+   "q": "tpcy1696-69da63b2",
+   "set": {
+    "lo": -70.716,
+    "la": 43.072,
+    "mc": "US",
+    "loc": "New Castle, New Hampshire",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the United States; the ship was built by Holland of New Castle, New Hampshire.",
+   "source": "https://en.wikipedia.org/wiki/HMS_Falkland_(1696)",
+   "verified": true
+  },
+  {
+   "q": "yp1710-ff5481f2",
+   "set": {
+    "lo": 132.221,
+    "la": 5.326,
+    "mc": "PW",
+    "loc": "Sonsorol",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood on Mindanao, where the storm drove the ship; the priests were left on Sonsorol, in the islands of Palau.",
+   "source": "https://en.wikipedia.org/wiki/Sonsorol",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-cdf9ba7c",
+   "drop": true,
+   "note": "Left out: another record tells the arrival of HMS Supply at Botany Bay (18 January 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-4c9875f9",
+   "drop": true,
+   "note": "Left out: it stood in London, and another record tells the arrival at Botany Bay (18 January 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-7cf62dff",
+   "drop": true,
+   "note": "Left out: another record tells it (19 January 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-e2a23f0d",
+   "drop": true,
+   "note": "Left out: another record tells it (La Pérouse at Botany Bay, 24 January 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-44a56f19",
+   "drop": true,
+   "note": "Left out: another record tells it (27 February 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-9f53ac50",
+   "drop": true,
+   "note": "Left out: another record tells it (Norfolk Island, 6 March 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-157285d0",
+   "drop": true,
+   "note": "Left out: another record tells it (Rushcutters Bay, 30 May 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-a850cd07",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (5 June 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1788-e601182b",
+   "drop": true,
+   "note": "Left out: another record tells it (19 November 1788).",
+   "source": "https://en.wikipedia.org/wiki/1788_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "tpcy1792-417ebc60",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (10 December 1792).",
+   "source": "https://en.wikipedia.org/wiki/1792_in_Australia",
+   "verified": true
+  },
+  {
+   "q": "yp1788-37a38e0c",
+   "drop": true,
+   "note": "Left out: La Pérouse lay in Botany Bay, not in Sydney Cove; another record tells it there (10 March 1788).",
+   "source": "https://en.wikipedia.org/wiki/Jean-François_de_Galaup,_comte_de_Lapérouse",
+   "verified": true
+  },
+  {
+   "q": "yp1788-e9b774df",
+   "set": {
+    "lo": 173.87,
+    "la": 0.4,
+    "mc": "KI",
+    "loc": "Abemama",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at Botany Bay, from which the ships came; the first islands they saw were Abemama, Kuria and Aranuka.",
+   "source": "https://en.wikipedia.org/wiki/Gilbert_Islands",
+   "verified": true
+  },
+  {
+   "q": "tpcy1564-368cecef",
+   "drop": true,
+   "note": "Left out: another record tells it at the fort.",
+   "source": "https://en.wikipedia.org/wiki/Fort_Caroline",
+   "verified": true
+  },
+  {
+   "q": "tpcy1585-2c4b4e66",
+   "set": {
+    "lo": -75.668,
+    "la": 35.878,
+    "mc": "US",
+    "loc": "Roanoke Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the United States.",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1585-8d765c6f",
+   "drop": true,
+   "note": "Left out: another record tells it (Roanoke Colony, 1585).",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1585-82eb32ef",
+   "drop": true,
+   "note": "Left out: it stood in the middle of England, and another record tells it (Roanoke Colony, 1585).",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1590-43b45e50",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (18 August 1590).",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1590-48404d6f",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (18 August 1590).",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1590-6ccddb1e",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (18 August 1590).",
+   "source": "https://en.wikipedia.org/wiki/Roanoke_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1637-05f83b24",
+   "drop": true,
+   "note": "Left out: another record tells the founding of New Haven (1638).",
+   "source": "https://en.wikipedia.org/wiki/New_Haven_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1637-3264e9e3",
+   "drop": true,
+   "note": "Left out: another record tells the founding of New Haven (1638).",
+   "source": "https://en.wikipedia.org/wiki/New_Haven_Colony",
+   "verified": true
+  },
+  {
+   "q": "tpcy1638-9e442f1f",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (Anne Hutchinson, 22 March 1638).",
+   "source": "https://en.wikipedia.org/wiki/Anne_Hutchinson",
+   "verified": true
+  },
+  {
+   "q": "tpcy1637-1bef16e3",
+   "set": {
+    "lo": -71.11,
+    "la": 42.373,
+    "mc": "US",
+    "loc": "Cambridge, Massachusetts",
+    "ap": 1,
+    "mi": null,
+    "l": "Anne Hutchinson is sentenced to be banished from the Massachusetts Bay Colony",
+    "d": "The General Court sat at Newtown, today Cambridge, in November 1637; she left for Rhode Island in the spring.",
+    "m": 11
+   },
+   "note": "Stood at the middle of the United States.",
+   "source": "https://en.wikipedia.org/wiki/Anne_Hutchinson",
+   "verified": true
+  },
+  {
+   "q": "tpcy1741-d404f373",
+   "drop": true,
+   "note": "Left out: other records tell both, the conspiracy at New York and the sermon at Enfield.",
+   "source": "https://en.wikipedia.org/wiki/New_York_Conspiracy_of_1741",
+   "verified": true
+  },
+  {
+   "q": "tpcy1741-eb61fb18",
+   "drop": true,
+   "note": "Left out: another record tells it at New York.",
+   "source": "https://en.wikipedia.org/wiki/New_York_Conspiracy_of_1741",
+   "verified": true
+  },
+  {
+   "q": "tpcy1735-74576fdc",
+   "set": {
+    "lo": -74.01,
+    "la": 40.707,
+    "mc": "US",
+    "loc": "New York",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the United States.",
+   "source": "https://en.wikipedia.org/wiki/John_Peter_Zenger",
+   "verified": true
+  },
+  {
+   "q": "tpw1169-18705a8eb3",
+   "drop": true,
+   "note": "Left out: a school of South Australia was not founded in 1169 (a slip in the article’s box).",
+   "source": "https://en.wikipedia.org/wiki/Tatachilla_Lutheran_College",
+   "verified": true
+  },
+  {
+   "q": "tp1b7755893",
+   "drop": true,
+   "note": "Left out: a school at Atlanta was not founded in 1234 (a placeholder in Wikidata).",
+   "source": "https://www.wikidata.org/wiki/Q7755893",
+   "verified": true
+  },
+  {
+   "q": "tpw1420-3b577be752",
+   "drop": true,
+   "note": "Left out: a town in Kansas was not founded in 1420 (a slip in the article’s box).",
+   "source": "https://en.wikipedia.org/wiki/Riley,_Kansas",
+   "verified": true
+  },
+  {
+   "q": "tpr01z1dtf94",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1529, cannot be right for a hospital at Montreal.",
+   "source": "https://ror.org/01z1dtf94",
+   "verified": true
+  },
+  {
+   "q": "tpr01rwvbt41",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1563, cannot be right for a company in Texas.",
+   "source": "https://ror.org/01rwvbt41",
+   "verified": true
+  },
+  {
+   "q": "tpr00ytr4473",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1565, cannot be right for a company at Montreal.",
+   "source": "https://ror.org/00ytr4473",
+   "verified": true
+  },
+  {
+   "q": "tpr00r4ss513",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1597, cannot be right for an organisation in North Carolina.",
+   "source": "https://ror.org/00r4ss513",
+   "verified": true
+  },
+  {
+   "q": "tpr04gpmm421",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1667, cannot be right for an organisation in Colorado.",
+   "source": "https://ror.org/04gpmm421",
+   "verified": true
+  },
+  {
+   "q": "tpr022pv2091",
+   "drop": true,
+   "note": "Left out: the registry’s year, 1634, cannot be right for a library in Wisconsin.",
+   "source": "https://ror.org/022pv2091",
+   "verified": true
+  },
+  {
+   "q": "tpr0135b1w07",
+   "drop": true,
+   "note": "Left out: 1469 is the year the order of the Alexian Brothers was recognised in Europe, not that of the hospitals in Illinois.",
+   "source": "https://ror.org/0135b1w07",
+   "verified": false
+  },
+  {
+   "q": "tpw1000-b8aaecba1b",
+   "drop": true,
+   "note": "Left out: a district of houses in Michigan was not built in 1000 (a slip in the article’s box).",
+   "source": "https://en.wikipedia.org/wiki/Saginaw_Central_City_Historic_Residential_District",
+   "verified": true
+  },
+  {
+   "q": "tpw1534-62375815a3",
+   "drop": true,
+   "note": "Left out: 1534 is the year Cartier passed the island; the town is of the 19th century.",
+   "source": "https://en.wikipedia.org/wiki/Alberton,_Prince_Edward_Island",
+   "verified": false
+  },
+  {
+   "q": "tp2b576110",
+   "drop": true,
+   "note": "Left out: Nauvoo was not founded in 1630; the town is of the 19th century.",
+   "source": "https://en.wikipedia.org/wiki/Nauvoo,_Illinois",
+   "verified": true
+  },
+  {
+   "q": "tpw1669-8a119f41f3",
+   "drop": true,
+   "note": "Left out: a town of South Australia was not founded in 1669 (a slip in the article’s box).",
+   "source": "https://en.wikipedia.org/wiki/Keith,_South_Australia",
+   "verified": true
+  },
+  {
+   "q": "tp2b5940592",
+   "drop": true,
+   "note": "Left out: a school at Melbourne was not founded in 1701 (a slip in Wikidata).",
+   "source": "https://www.wikidata.org/wiki/Q5940592",
+   "verified": true
+  },
+  {
+   "q": "tp2b1413807",
+   "drop": true,
+   "note": "Left out: the mission was founded in 1786, not in 1722.",
+   "source": "https://en.wikipedia.org/wiki/Mission_Santa_Barbara",
+   "verified": true
+  },
+  {
+   "q": "tpw1566-0c823fb9cc",
+   "drop": true,
+   "note": "Left out: an island is not built; the year is that of the first Spaniards there.",
+   "source": "https://en.wikipedia.org/wiki/St._Catherines_Island",
+   "verified": true
+  },
+  {
+   "q": "tpw1741-6bb5383fef",
+   "drop": true,
+   "note": "Left out: an island is not built; the year is that of Bering’s landing, which another record tells.",
+   "source": "https://en.wikipedia.org/wiki/Kayak_Island",
+   "verified": true
+  },
+  {
+   "q": "tpw1500-c05c6cdc43",
+   "drop": true,
+   "note": "Left out: a bay is not built.",
+   "source": "https://en.wikipedia.org/wiki/Kealakekua_Bay",
+   "verified": true
+  },
+  {
+   "q": "tpw1300-9f852add6b",
+   "drop": true,
+   "note": "Left out: a bay is not built.",
+   "source": "https://en.wikipedia.org/wiki/Hōlualoa_Bay",
+   "verified": true
+  },
+  {
+   "q": "tpr03ms5kn58",
+   "drop": true,
+   "note": "Left out: another record tells it, with the day (24 October 1632).",
+   "source": "https://en.wikipedia.org/wiki/Santa_Isabel_College_Manila",
+   "verified": true
+  },
+  {
+   "q": "tpcy1632-f28a21e0",
+   "drop": true,
+   "note": "Left out: another record tells it at Manila, with the day (24 October 1632).",
+   "source": "https://en.wikipedia.org/wiki/Santa_Isabel_College_Manila",
+   "verified": true
+  },
+  {
+   "q": "nQ7588553",
+   "set": {
+    "lo": 4.8,
+    "la": 45.58,
+    "mc": "FR",
+    "loc": "Chasse-sur-Rhône",
+    "ap": 1,
+    "mi": null,
+    "l": "Chapel of St. Martin de Seyssuel built, today the St. Joan of Arc Chapel in Milwaukee",
+    "d": "A small Gothic chapel at Chasse-sur-Rhône, south of Lyon, built in the 15th century. It was taken to Long Island in the 20th century, and since 1966 it has stood at Marquette University in Milwaukee, Wisconsin, as the St. Joan of Arc Chapel."
+   },
+   "note": "Stood in Milwaukee, where the chapel is today; it was built in France.",
+   "source": "https://en.wikipedia.org/wiki/St._Joan_of_Arc_Chapel",
+   "verified": true
+  },
+  {
+   "q": "tpw1133-a4f94b7585",
+   "set": {
+    "lo": -3.96,
+    "la": 41.49,
+    "mc": "ES",
+    "loc": "Sacramenia",
+    "ap": 1,
+    "mi": null,
+    "l": "Monastery of St. Bernard de Clairvaux built at Sacramenia"
+   },
+   "note": "Stood at North Miami Beach, where the cloister is today; it was built in Spain.",
+   "source": "https://en.wikipedia.org/wiki/St._Bernard_de_Clairvaux_Church",
+   "verified": true
+  },
+  {
+   "q": "nQ1775885",
+   "drop": true,
+   "note": "Left out: another record tells the building of the monastery at Sacramenia in Spain (1133).",
+   "source": "https://en.wikipedia.org/wiki/St._Bernard_de_Clairvaux_Church",
+   "verified": true
+  },
+  {
+   "q": "tpp1539-83f6e30fc8",
+   "set": {
+    "lo": -6.0,
+    "la": 37.39,
+    "mc": "ES",
+    "loc": "Seville",
+    "ap": 1,
+    "mi": null,
+    "d": "Spanish bibliophile and cosmographer, son of Christopher Columbus, died in Seville."
+   },
+   "note": "Stood at Genoa; he died at Seville, where his library was.",
+   "source": "https://en.wikipedia.org/wiki/Ferdinand_Columbus",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q1406718"
+  },
+  {
+   "q": "tpp1542-8f8d775177",
+   "set": {
+    "lo": -71.98,
+    "la": -13.52,
+    "mc": "PE",
+    "loc": "Cusco",
+    "ap": 1,
+    "mi": null,
+    "d": "Son of Spanish conquistador Diego de Almagro, executed in Cusco after the battle of Chupas."
+   },
+   "note": "Stood at Lima; he was beheaded at Cusco.",
+   "source": "https://en.wikipedia.org/wiki/Diego_de_Almagro_II",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q919763"
+  },
+  {
+   "q": "tpp1586-a7c02afcb7",
+   "set": {
+    "lo": 1.25,
+    "la": 41.12,
+    "mc": "ES",
+    "loc": "Tarragona",
+    "ap": 1,
+    "mi": null,
+    "d": "Spanish historian, jurist and cleric, archbishop of Tarragona, died in Tarragona."
+   },
+   "note": "Stood at Rome; he died at Tarragona, whose archbishop he was.",
+   "source": "https://en.wikipedia.org/wiki/Antonio_Agustín_y_Albanell",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q2535060"
+  },
+  {
+   "q": "tpp1546-3a004d871a",
+   "set": {
+    "lo": -69.79,
+    "la": 9.78,
+    "mc": "VE",
+    "loc": "El Tocuyo",
+    "ap": 1,
+    "mi": null,
+    "d": "16th-century Spanish conquistador and governor, executed in El Tocuyo, the town he had founded."
+   },
+   "note": "Stood at Coro; he was executed at El Tocuyo.",
+   "source": "https://en.wikipedia.org/wiki/Juan_de_Carvajal",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q6301220"
+  },
+  {
+   "q": "tpp1616-2aa1f4533d",
+   "set": {
+    "lo": 11.36,
+    "la": 49.39,
+    "mc": "DE",
+    "loc": "Altdorf bei Nürnberg",
+    "ap": 1,
+    "mi": null,
+    "d": "Italian legal scholar, professor at Altdorf near Nuremberg, died there."
+   },
+   "note": "Stood at London, where his brother Alberico lived; he died at Altdorf.",
+   "source": "https://en.wikipedia.org/wiki/Scipione_Gentili",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q835355"
+  },
+  {
+   "q": "tpp1826-98416a3757",
+   "set": {
+    "lo": 11.59,
+    "la": 50.93,
+    "mc": "DE",
+    "loc": "Jena",
+    "ap": 1,
+    "mi": null,
+    "d": "German theologian, professor at Altdorf and Jena, died in Jena."
+   },
+   "note": "Stood at Altdorf in Switzerland; he taught at Altdorf near Nuremberg and died at Jena.",
+   "source": "https://en.wikipedia.org/wiki/Johann_Philipp_Gabler",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q96495"
+  },
+  {
+   "q": "tpp1833-6a0710797f",
+   "set": {
+    "lo": 4.81,
+    "la": 43.95,
+    "mc": "FR",
+    "loc": "Avignon",
+    "ap": 1,
+    "mi": null,
+    "d": "Polish Romantic poet and messianist, a friend of Mickiewicz, died in Avignon."
+   },
+   "note": "Stood at Paris; he died at Avignon.",
+   "source": "https://en.wikipedia.org/wiki/Stefan_Florian_Garczyński",
+   "verified": true,
+   "source2": "https://www.wikidata.org/wiki/Q7606083"
+  },
+  {
+   "q": "tpp1841-edbebd98ec",
+   "set": {
+    "d": "Cuban revolutionary, born in Puerto Príncipe (today Camagüey)."
+   },
+   "note": "The article’s Puerto Príncipe is Camagüey in Cuba, not Port-au-Prince.",
+   "source": "https://en.wikipedia.org/wiki/Ignacio_Agramonte",
+   "verified": true
+  },
+  {
+   "q": "tpp1841-b06fb3aaae",
+   "set": {
+    "d": "Cuban revolutionary and politician, born in Puerto Príncipe (today Camagüey)."
+   },
+   "note": "The article’s Puerto Príncipe is Camagüey in Cuba, not Port-au-Prince.",
+   "source": "https://en.wikipedia.org/wiki/Eduardo_Agramonte_Piña",
+   "verified": true
   }
  ]
 }
