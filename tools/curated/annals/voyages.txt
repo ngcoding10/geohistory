@@ -17,6 +17,9 @@ cited l R. Kerr, A General History and Collection of Voyages, vol. 13 (1815), {p
 book s avoyagetowardsth15777gut 15777-8.txt text
 told s Told by Captain Cook in A Voyage towards the South Pole (1777, {p})
 cited s J. Cook, A Voyage towards the South Pole (1777), {p}
+book t avoyagetowardsth15869gut 15869-8.txt text
+told t Told by Captain Cook in A Voyage towards the South Pole (1777, {p})
+cited t J. Cook, A Voyage towards the South Pole (1777), {p}
 place Plymouth = -4.142 50.366 GB
 place Funchal = -16.908 32.647 PT
 place Rio de Janeiro = -43.172 -22.903 BR
@@ -181,6 +184,51 @@ place Puna Pau = -109.405 -27.137 CL
 place Fatu Huku = -138.92 -9.43 PF
 place Tahuata = -139.111 -9.938 PF
 place ~Apataki, Kaukura and Toau = -146.4 -15.7 PF
+place ~Blackhead Point = 176.85 -40.17 NZ
+place ~off Cape Palliser = 175.3 -42.0 -
+place ~the entrance of Wellington Harbour = 174.83 -41.37 NZ
+place Niue = -169.93 -19.03 NU
+place Nomuka = -174.8 -20.25 TO
+place ~Tofua = -175.07 -19.75 TO
+place Vatoa = -178.22 -19.83 FJ
+place Port Sandwich = 167.78 -16.43 VU
+place ~Epi = 168.25 -16.72 VU
+place ~Efate = 168.35 -17.5 VU
+place Erromango = 169.22 -18.74 VU
+place Yasur = 169.447 -19.532 VU
+place Port Resolution = 169.5 -19.525 VU
+place Big Bay = 167.0 -15.1 VU
+place ~the south-western end of Espiritu Santo = 166.75 -15.62 VU
+place Balade = 164.5 -20.3 NC
+place Balabio = 164.18 -20.1 NC
+place ~the south-eastern end of New Caledonia = 167.0 -22.2 NC
+place ~the Isle of Pines = 167.48 -22.61 NC
+place ~the reefs south of New Caledonia = 167.2 -22.75 NC
+place ~Améré = 167.1 -22.47 NC
+place ~the sea south-east of New Caledonia = 169.8 -23.4 -
+place ~Tory Channel = 174.28 -41.22 NZ
+place ~the South Pacific at 55 degrees south = -138.93 -55.1 -
+place ~Cape Deseado = -74.72 -52.75 CL
+place ~Christmas Sound = -70.0 -55.45 CL
+place ~Cape Horn = -67.27 -55.98 CL
+place the New Year Islands = -64.14 -54.65 AR
+place New Year's Harbour = -64.1 -54.78 AR
+place ~the Willis Islands = -38.25 -54.0 GS
+place Possession Bay = -37.1 -54.1 GS
+place Cape Disappointment = -36.1 -54.88 GS
+place ~Clerke Rocks = -34.7 -55.02 GS
+place ~Southern Thule = -27.3 -59.43 GS
+place ~the Candlemas Islands = -26.67 -57.08 GS
+place ~the Southern Ocean east of the South Sandwich Islands = -21.57 -58.25 -
+place ~the Southern Ocean east of Bouvet Island = 19.3 -54.4 -
+place ~the Southern Ocean south-east of the Cape = 23.37 -55.42 -
+place ~the sea south of the Cape = 22.63 -39.15 -
+place ~the sea off Cape Agulhas = 21.8 -35.2 -
+place ~Fernando de Noronha = -32.42 -3.84 BR
+place ~the Atlantic south-west of Cape Verde = -33.5 10.0 -
+place Horta = -28.626 38.533 PT
+place Grass Cove = 174.29 -41.17 NZ
+place ~Spithead = -1.1 50.75 GB
 
 @k 1764-7-21 | invention | La Palma
 Not one fish follows Byron's ship: the Dolphin is one of the first ships with a bottom of copper
@@ -1650,10 +1698,20 @@ A calm and a current carry Cook's two ships onto the reef of Tahiti; anchors, bo
     sea, after narrowly escaping being wrecked on the very island we but a few days before so ardently wished to be
     at"
 
+@s 1773-8-21 | economy | Tahiti's south-eastern end
+A Tahitian chief gives Cook his own empty coconuts back, neatly tied in bundles
+"This morning a chief made me a visit, and presented me with a quantity of fruit .. that we did not at first perceive
+    the cheat"
+! cocoanuts > cocoa-nuts
+
 @s 1773-8-27 | death | Pare
 Tutaha's old mother takes Cook by both hands and weeps: his friend is dead
 "I had no sooner landed than I was met by a venerable old lady, the mother of the late Toutaha .. had not Otoo come
     and taken me from her"
+
+@s 1773-8-27 | economy | Pare
+Captain Furneaux gives Tu of Tahiti a pair of goats
+"Captain Furneaux, who was with me, presented the king with two fine goats .. will no doubt multiply"
 
 @s 1773-8-29 | culture | Pare
 The king's sister dances and acts before Cook in a Tahitian play that speaks his name again and again
@@ -1734,6 +1792,36 @@ The greatest man of Tonga sits like a statue while Cook dresses him in a shirt, 
 "He received these things, or rather suffered them to be put upon him .. in which situation I left him to return on
     board"
 
+@s 1773-10-6 | culture | Tongatapu
+Cook's sailors snatch at every curiosity; Tongans mock them and offer sticks and stones
+"it was astonishing to see with what eagerness every one caught at every thing he saw .. sticks and stones to
+    exchange"
+% about 6 October 1773
+
+@s 1773-10-6 | violence | Tongatapu
+A Tongan takes books from the master's cabin, dives under the boat that hunts him, unships its rudder and gets away
+"This day, a man got into the master's cabin, through the outside scuttle .. by this means he got clear off"
+% about 6 October 1773
+
+@s 1773-10-22 | economy | Blackhead Point
+A Māori chief gets pigs, hens and seeds from Cook, but a spike-nail half as long as his arm pleases him more
+"To the principal of these two men I gave the pigs, fowls, seeds, and roots .. a spike-nail half the length of his
+    arm"
+
+@s 1773-10-30 | disaster | off Cape Palliser
+In the gales of Cook Strait the Adventure disappears at midnight; the two ships do not meet again on the voyage
+"She was seen until midnight, at which time she was two or three miles a-stern .. nor was she to be seen at day-light"
+
+@t 1773-11 | culture | Tolaga Bay
+A canoe in Tolaga Bay carries the preserved head of a woman, adorned with feathers: the relic of a relation
+"In one of their canoes we observed the head of a woman lying in state .. kept as the relic of some deceased relation"
+% between 9 and 12 November 1773
+
+@s 1773-11-2 | discovery | the entrance of Wellington Harbour
+Cook finds the entrance of Wellington Harbour, but ebb and wind are against him
+"we discovered on the east side of Cape Teerawhitte, a new inlet I had never observed before .. the bottom a fine
+    sand"
+
 @s 1773-11-12 | disaster | Queen Charlotte Sound
 More than four thousand pounds of Cook's ship's biscuit are thrown out as rotten before he sails for the ice
 "Fair weather on the 12th, enabled us to finish picking, airing, and baking our biscuit .. could only be eaten by
@@ -1752,9 +1840,26 @@ Māori accuse one of Cook's men of robbing their hut, and Cook has the man punis
     in the same manner"
 % on or just before 23 November 1773
 
+@t 1773-11-30 | other | Ship Cove
+Look underneath, says a tree stump in Ship Cove: Furneaux digs up a bottle with a letter from Cook, who has just left
+"on going ashore, we discerned the place where she had erected her tents .. in the entrance of the Straits to look for
+    us"
+
 @s 1773-12-15 | disaster | the Southern Ocean north-east of the Ross Sea
 Cook's ship nearly runs against an iceberg in the fog: then, he writes, nobody would have told of it
 "After clearing one danger we still had another to encounter .. determined me to get more to the north"
+
+@t 1773-12-17 | violence | Grass Cove
+Māori kill all ten men of a boat that the Adventure has sent to gather wild greens at Grass Cove
+"On the 17th of December, having refitted the ship .. as I intended to sail the next morning … the people in the
+    cutter were Mr Rowe, Mr Woodhouse .. being ten in all … It might probably happen from some quarrel which was
+    decided on the spot .. thinking themselves too secure"
+
+@t 1773-12-18 | violence | Grass Cove
+Lieutenant Burney finds what is left of the missing crew at Grass Cove; his men fire as long as they can see anyone
+"On opening the next bay, which was Grass Cove .. the place was thronged like a fair … as soon as we got close in, we
+    all fired .. through the bushes … On the beach were two bundles of celery, which had been gathered for loading the
+    cutter .. or thought of but with horror"
 
 @s 1773-12-20 | discovery | the Southern Ocean north of Marie Byrd Land
 Cook crosses the Antarctic Circle for the second time, with so much ice on the rigging that sails can hardly be moved
@@ -1772,6 +1877,7 @@ Cook reaches his farthest south, 71 degrees 10 minutes: ice without end and nine
     in the clouds … I, who had ambition not only to go farther than any one had been before, but as far as it was
     possible for man to go .. longitude 106° 54' W."
 ~ nobody had been so far south before, and it stayed the record until 1823
+! Ninetyseven > Ninety-seven
 
 @s 1774-2-26 | epidemic | the Pacific south-east of Easter Island
 Cook lies dangerously ill; the naturalist Forster's favourite dog is killed to make broth for him
@@ -1799,7 +1905,6 @@ On a height of Easter Island Cook's men find the quarry of the red stone cylinde
 @s 1774-4-6 | discovery | Fatu Huku
 Cook comes to the Marquesas, unseen by Europeans since 1595, and finds an island that Mendaña missed
 "By this time, we were well assured that these were the Marquesas .. and the fourth St Christina"
-! The first isle was > the first isle was
 % on 6 and 7 April 1774
 
 @s 1774-4-8 | violence | Tahuata
@@ -1875,3 +1980,427 @@ What is the name of your burying-place? the chief of Raiatea asks Cook at partin
 Hitihiti, who has seen the ice and Easter Island with Cook, goes home in tears with a letter of recommendation
 "I have not words to describe the anguish which appeared in this young man's breast when he went away .. and then sunk
     down into the canoe … he asked me to _Tatou_ some _Parou_ for him .. who might afterwards touch at the island"
+
+@t 1774-6-21 | violence | Niue
+A man of Niue throws his spear close over Cook's shoulder; Cook's musket misses fire, and he is glad of it afterwards
+"We had been there but a few minutes, before the natives, I cannot say how many, rushed down the chasm .. We did not
+    know that any were hurt"
+~ for this reception Cook called the island Savage Island
+
+@t 1774-6-21 | discovery | Niue
+Niue is all coral rock, high above the sea: was it raised by an earthquake, Cook asks, or has the sea gone down?
+"If these coral rocks were first formed in the sea by animals, how came they thrown up to such an height .. but the
+    cliffs which bound the shores, are of coral stone"
+
+@t 1774-6-27 | discovery | Nomuka
+Cook fills his casks on Nomuka at the pond where, he believes, Tasman took water (1643)
+"I asked for water, and was conducted to a pond of it that was brackish .. which I supposed to be the same that Tasman
+    watered at"
+
+@t 1774-6-28 | violence | Nomuka
+Cook asks for a stolen adze; the people of Nomuka misunderstand him and lay before him the man he has shot
+"He immediately sent away two men, as I thought, for it .. that he was only wounded in the hand and thigh … As soon as
+    the surgeon got ashore, he dressed the man's wounds .. gave it him to apply to the wound"
+
+@t 1774-6-28 | other | Nomuka
+Cook's great guns go off over a man who is bailing his canoe; he looks up once and goes on bailing
+"I now was informed of a circumstance which was observed on board .. when he paddled leisurely off"
+
+@t 1774-6-28 | invention | Nomuka
+Nobody is on board to wind it: the longitude watch of Cook's ship runs down at Nomuka
+"Both Mr Cooper and myself being on shore at noon .. and also had opportunities of taking some after"
+
+@t 1774-6-30 | culture | Tofua
+Cook sees how a great Tongan double canoe changes tack: the sail goes over and the stern becomes the bow
+"I had now an opportunity to verify a thing I was before in doubt about .. and the sheet in like manner"
+
+@t 1774-7-3 | discovery | Vatoa
+The people of Vatoa in Fiji flee into the wood, and Cook's master leaves medals, nails and a knife on the rocks
+"He left on the rocks some medals, nails, and a knife .. and occasioned that name to be given to the island"
+~ Cook called it Turtle Island
+
+@t 1774-7-14 | discovery | Spithead
+The Adventure anchors at Spithead, the first ship to have gone round the world from west to east
+"We were very little more than a month from Cape Palliser in New Zealand to Cape Horn .. with a great sea following …
+    on the 19th anchored in Table Bay … I remained refitting the ship and refreshing the people .. anchored at
+    Spithead"
+~ on board was Mai of Raiatea, the first Polynesian to see Britain
+
+@t 1774-7-22 | violence | Port Sandwich
+A man of Malakula bends his bow at Cook's boat-keeper; a countryman leaps out of the cabin window to hold him back
+"A fellow in a canoe having been refused admittance into one of our boats that lay alongside .. and on different parts
+    of the rigging, all leaped overboard"
+
+@t 1774-7-22 | politics | Port Sandwich
+Green branch for green branch: Cook goes alone to four or five hundred armed men on Malakula, and one takes him by the
+    hand
+"About nine o'clock, we put off in two boats, and landed in the face of four or five hundred people .. and led me up
+    to the crowd"
+
+@t 1774-7-22 | culture | Port Sandwich
+The people of Malakula give Cook back a buoy without a word, the only thing they ever took from him
+"The moment we landed, it was put into the boat, by a man who walked off again .. by any means whatever"
+
+@t 1774-7-23 | epidemic | Epi
+Two red fish from Malakula poison Cook's officers and even their hogs and dogs; it takes them up to ten days to
+    recover
+"The night before we came out of Port Sandwich, two reddish fish, about the size of large bream .. before all the
+    gentlemen recovered"
+
+@t 1774-7-25 | discovery | Efate
+Cook names a large island spotted with woods and lawns Sandwich Island after his patron the Earl of Sandwich: Efate
+"I named the one Montagu and the other Hinchinbrook .. my noble patron the Earl of Sandwich … Some were also seen on
+    Sandwich Island .. agreeably diversified over the whole surface"
+
+@t 1774-8 | culture | Port Resolution
+The astronomer Wales sees the spearmen of Tanna and no longer doubts a line of Homer
+"I must confess I have been often led to think the feats which Homer represents his heroes .. to any one passage in
+    that great poet on this account"
+% in August 1774
+
+@t 1774-8-4 | violence | Erromango
+Cook lands on Erromango with a green branch; when he goes, the people hold his boat fast, and shots, stones and arrows
+    fly
+"I stepped out of the boat without wetting a foot, in the face of a vast multitude, with only a green branch in my
+    hand … As we were putting off the boat, they laid hold of the gang-board .. others, at the same time, snatched the
+    oars out of the people's hands … The first discharge threw them into confusion .. but two of them afterwards
+    crawled into the bushes"
+~ Cook called the headland there Traitor's Head
+
+@t 1774-8-5 | discovery | Yasur
+The light that has led Cook through the night is a volcano: Yasur on Tanna throws up fire and smoke
+"We then found that the light we had seen in the night was occasioned by a volcano .. with a rumbling noise heard at a
+    great distance"
+
+@t 1774-8-6 | culture | Port Resolution
+Old Paowang of Tanna lets Cook throw his weapons overboard and is never seen with one again
+"I made him understand, by signs, that they were to lay aside their weapons .. with any thing like a weapon in his
+    hand … Our old friend stood his ground, though deserted by his two companions, and I rewarded his confidence with
+    a present"
+
+@t 1774-8-6 | disaster | Port Resolution
+Ashes from the volcano of Tanna fall on Cook's ship, so thick that everything is covered
+"During the night the volcano, which was about four miles to the west of us .. and was exceedingly troublesome to the
+    eyes"
+% in the night after 6 August 1774
+
+@t 1774-8-9 | culture | Port Resolution
+A young man of Tanna is shown over Cook's ship; nothing surprises him, and goats, dogs and cats are all pigs to him
+"Before dinner I shewed him every part of the ship .. calling them all hogs"
+
+@t 1774-8-9 | discovery | Port Resolution
+A sailor scalds his fingers on a stone in the water: so Cook's men find the hot springs of Tanna
+"one of the men employed in this work, had scalded his fingers in taking a stone up out of some water .. and rather
+    below high-water mark"
+
+@t 1774-8-14 | politics | Port Resolution
+The people of Tanna will not let Cook go to their volcano; he asks himself what they must think of armed strangers
+"It was impossible for them to know our real design .. as to pay them a friendly visit"
+
+@t 1774-8-16 | politics | Port Resolution
+Cook stops the axes at a tree on Tanna until its people have agreed: a dog and a piece of cloth settle it
+"Upon this I gave orders to desist .. With one voice they gave their consent"
+
+@t 1774-8-19 | violence | Port Resolution
+Without the least cause Cook's sentry shoots a man of Tanna dead; so soon, Cook writes, were those daring people
+    humbled
+"four or five of the natives stepped forward to see what we were about .. he was immediately lifted up by two others …
+    As soon as he arrived, I went with him to the man, whom, we found expiring .. himself in danger … What made this
+    incident the more unfortunate was .. So soon, were those daring people humbled"
+! man, whom, we > man, whom we
+! ordered them, back > ordered them back
+! centry > sentry
+! So soon, were > So soon were
+
+@t 1774-8-20 | culture | Port Resolution
+On his last morning on Tanna Cook hears for the first time what others have heard every day at dawn: a singing in the
+    woods
+"About day-break a noise was heard in the woods, nearly abreast of us .. when it was too late to learn the occasion of
+    it"
+
+@t 1774-8-25 | discovery | Big Bay
+Cook finds again the great bay of Espiritu Santo that Quirós discovered in 1606
+"Every thing conspired to make us believe this was the Bay of St Philip and St Jago, discovered by Quiros in 1606"
+
+@t 1774-8-26 | culture | Big Bay
+Men in three canoes on Espiritu Santo tell Cook the names of their lands and count to five or six as people do in
+    Tonga
+"They named the numerals as far as five or six in the language of Anamocka, and understood us .. in that language"
+
+@t 1774-8-31 | discovery | the south-western end of Espiritu Santo
+Cook has surveyed the whole chain of islands and calls it the New Hebrides: today's Vanuatu
+"Having now finished the survey of the whole archipelago, the season of the year made it necessary for me to return to
+    the south … we added to them several new ones which were not known before .. by the name of the New Hebrides"
+
+@t 1774-9 | culture | Balabio
+Cook's sailors draw a line in the sand to keep the crowd off; a man of Balabio with coconuts draws one round himself
+"In order not to be too much crowded, our people drew a line on the ground .. which was accordingly observed"
+% about 9 September 1774
+
+@t 1774-9-5 | politics | Balade
+Cook lands at Balade before a crowd that has only come to see him; the chief calls for silence and makes a speech
+"We landed on a sandy beach before a vast number of people .. men and things so new to them as we must be … Here we
+    found the same chief, who had been seen in one of the canoes in the morning .. on whose account they doubtless
+    were made"
+
+@t 1774-9-6 | discovery | Balade
+Cook and Wales watch an eclipse of the Sun on an islet off Balade; Wales measures it with a quadrant, a new method
+"About one p.m., the eclipse came on .. but were more fortunate in the end … Mr Wales measured the quantity eclipsed
+    by a Hadley's quadrant .. to the use of this most valuable instrument"
+
+@t 1774-9-6 | death | Balade
+Cook's butcher Simon Monk dies at Balade after a fall down the hatchway
+"About seven o'clock this evening, died Simon Monk .. the preceding night"
+
+@t 1774-9-8 | other | Balade
+Cook and the two Forsters only taste the liver of an unknown fish: they lose all feeling in their limbs, and a pig
+    dies
+"It was of a new species, something like a sun-fish, with a large long ugly head … only the liver and row were dressed
+    .. was found dead"
+% in the night after 7 September 1774
+~ the fish is thought to have been a puffer fish
+
+@t 1774-9-8 | economy | Balade
+Cook sends the chief of Balade a dog and a bitch: they may prove the Adam and Eve of their kind on New Caledonia
+"In return, I sent him, amongst other articles, a dog and a bitch .. the Adam and Eve of their species in that country
+    … It was some time before he would believe the dog and bitch were intended for him .. and sent them away
+    immediately"
+
+@t 1774-9-12 | economy | Balade
+Cook praises his two pigs before the elders of Balade, who had made signs to take them away, and gets six yams
+"I offered them to a grave old man .. made signs to take them into the boat again … To them I and my pigs being
+    introduced, with great courtesy they desired me to sit down .. then I took my leave and went on board"
+
+@t 1774-9-12 | politics | Balade
+Cook has the ship's name and the date cut into a great tree at Balade to show who discovered the country
+"In the afternoon I went on shore, and, on a large tree .. where this ceremony was necessary"
+
+@t 1774-9-23 | discovery | the south-eastern end of New Caledonia
+What are those pillars on the shore of New Caledonia? Trees, says Cook; basalt, say his learned men
+"We could not agree in our opinions of what they were .. like those which compose the Giant's Causeway in Ireland"
+
+@t 1774-9-27 | discovery | the Isle of Pines
+Cook calls an island off New Caledonia the Isle of Pines after the tall trees along its shore
+"The skirts of this island were covered with the elevations more than once mentioned .. which occasioned my giving
+    that name to the island"
+
+@t 1774-9-29 | other | the reefs south of New Caledonia
+Cook's ship passes a night among the reefs of New Caledonia and tacks away from breakers under her very bow
+"I rather chose to spend the night in making short boards over that space .. which we escaped by quickly tacking the
+    ship"
+% in the night after 28 September 1774
+
+@t 1774-9-29 | discovery | Améré
+They are trees after all: Cook lands on an islet to see them, and his carpenter gets wood for the masts
+"I was, however, determined not to leave it, till I knew what trees those were .. the southern part of this land … We
+    found the tall trees to be a kind of spruce pine, very proper for spars, of which we were in want … This was what
+    led some on board into the extravagant notion .. of finding such trees here"
+~ the tree is now called the Cook pine
+
+@t 1774-10-3 | discovery | the sea south-east of New Caledonia
+For the first time Cook must leave a coast he has discovered before he has explored it all; he calls it New Caledonia
+"Thus I was obliged, as it were by necessity, for the first time, to leave a coast I had discovered .. it is perhaps
+    the largest island in the South Pacific Ocean"
+
+@t 1774-10-19 | other | Ship Cove
+Trees cut down with saws and axes: Cook sees in Ship Cove that his lost consort has been there after him
+"In the afternoon, as Mr Wales was setting up his observatory, he discovered that several trees .. had been in this
+    cove after we had left it"
+
+@t 1774-10-24 | politics | Queen Charlotte Sound
+The people of Queen Charlotte Sound flee from Cook, then embrace him over and over; but they talk much about killing
+"The moment we landed, they knew us .. that we could gather nothing from it"
+
+@t 1774-10-26 | other | Queen Charlotte Sound
+Māori tell Cook's men of a ship lost in the strait and her people killed and eaten, but not by them
+"informed our people there, that a ship like ours had been lately lost in the strait .. till at last it was all
+    scattered abroad"
+~ in March 1775, off the Cape, Cook heard what was behind it: ten men of the Adventure had been killed at Grass Cove
+
+@t 1774-11-5 | discovery | Tory Channel
+Cook finds the second way out of Queen Charlotte Sound into Cook Strait: the Tory Channel
+"I was desirous of finding the termination of it .. from some discoveries I had made when first here … but gave us to
+    understand that there was one to the east, in the very place where I expected to find it … at last found it to
+    open into the strait by a channel about a mile wide, in which ran out a strong tide"
+~ the ferries between New Zealand's two main islands take it today
+
+@t 1774-11-6 | culture | Ship Cove
+Cook dresses the Māori Pedero in a suit of old clothes for a staff of honour; Pedero tells him of the Adventure's
+    visit
+"one of them, whose name was Pedero, (a man of some note,) made me a present of a staff of honour .. of which he was
+    not a little proud … they gave us to understand, in a manner which admitted of no doubt .. and had been gone ten
+    months"
+
+@t 1774-11-9 | culture | Queen Charlotte Sound
+A Māori woman sits on hot stones covered with green celery, to cure herself with the steam, as Cook supposes
+"one girl, I observed, was heating of stones .. thus making a kind of Dutch warming-pan … I rather suppose it was
+    intended to cure some disorder she might have on her .. might be a specific for"
+
+@t 1774-11-27 | discovery | the South Pacific at 55 degrees south
+Cook gives up all hope of finding more land in the Pacific and steers straight for the Strait of Magellan
+"I now gave up all hopes of finding any more land in this ocean .. round Cape Horn to the strait Le Maire"
+
+@t 1774-12-17 | discovery | Cape Deseado
+Cook has crossed the far southern Pacific in five weeks; he never made such a long passage with so little to tell
+"The land now before us could be no other than the west coast of Terra del Fuego .. where so few interesting
+    circumstances occurred … I have now done with the southern Pacific Ocean .. than has been done in this"
+
+@t 1774-12-22 | death | Christmas Sound
+One of Cook's marines is missing since midnight in Christmas Sound: he must have fallen overboard
+"I was now told of a melancholy accident which had befallen one of our marines .. and was drowned"
+
+@t 1774-12-24 | economy | Christmas Sound
+Seventy-six geese save Cook's crew from salt beef at Christmas: the birds are moulting and cannot fly
+"It happened to be the moulting season .. our Christmas cheer must have been salt beef and pork"
+
+@t 1774-12-25 | culture | Christmas Sound
+Roast goose, goose pie and Madeira off Tierra del Fuego: Cook calls the place Christmas Sound
+"Roast and boiled geese, goose-pye, etc. was a treat little known to us .. than we did … The festival, which we
+    celebrated at this place, occasioned my giving it the name of Christmas Sound"
+
+@t 1774-12-25 | culture | Christmas Sound
+Women and children of Tierra del Fuego huddle over a fire that burns in every bark canoe
+"The women and children, as before observed, remained in their canoes .. dry fuel that will kindle from a spark"
+
+@t 1774-12-26 | other | Christmas Sound
+Cook gives the people of Christmas Sound baize and old canvas: it distresses him to see them tremble on his deck
+"In the evening, when it was cold, the natives made us another visit .. old canvas to cover themselves"
+
+@t 1774-12-29 | discovery | Cape Horn
+Cook rounds Cape Horn; his watch gives its longitude almost exactly, but he halves the difference with an older value
+"At half past seven, we passed this famous cape, and entered the southern Atlantic ocean … is situated in the latitude
+    of 55° 58', and in the longitude of 68° 13' W. .. will be nearest the truth"
+~ the watch was right: the cape lies at 67 degrees 17 minutes west
+
+@t 1774-12-30 | other | Bay of Good Success
+Cook leaves a card with his ship's name on a tree in the Bay of Good Success for Captain Furneaux
+"I had inscribed our ship's name on a card .. in case he should be behind us and put in here"
+~ Furneaux had been back in England since July
+
+@t 1774-12-31 | economy | the New Year Islands
+Off Staten Island the shore sounds as if it were stocked with cows and calves: Cook's men land to kill sea lions
+"After dinner we hoisted out three boats, and landed with a large party of men; some to kill seals .. the male has to
+    that beast"
+
+@t 1775-1-1 | discovery | New Year's Harbour
+Cook's master finds New Year's Harbour on Staten Island, where gulls darken the air and almost suffocate him with dung
+"On the islands were sea-lions, etc. and such an innumerable quantity of gulls .. commonly called devil's dung … The
+    day on which this port was discovered occasioned my calling it New-Year's Harbour"
+
+@t 1775-1-14 | discovery | the Willis Islands
+Ice or land? Cook comes upon South Georgia, almost wholly covered with snow at the height of summer
+"At nine o'clock the next morning we saw an island of ice, as we then thought, but at noon were doubtful whether it
+    was ice or land … It was now no longer doubted that it was land .. wholly covered with snow"
+~ such a land had been seen by La Roche in 1675 and by the ship Lion in 1756, as Cook knew
+
+@t 1775-1-17 | politics | Possession Bay
+Cook lands at three places in Possession Bay and takes South Georgia for King George with a volley of small arms
+"I landed at three different places, displayed our colours .. under a discharge of small arms"
+
+@t 1775-1-17 | discovery | Possession Bay
+Not a shrub big enough to make a toothpick: Cook hears the ice cliffs of South Georgia break with a noise like cannon
+"The head of the bay, as well as two places on each side, was terminated by perpendicular ice-cliffs .. which sprung
+    from the rocks"
+
+@t 1775-1-17 | economy | Possession Bay
+Penguins of up to thirty-eight pounds, the largest Cook ever saw, come on board: at least the meat is not salt
+"Here were several flocks of penguins, the largest I ever saw .. to thirty-eight pounds … For my own part, I was now,
+    for the first time, heartily tired of salt meat of every kind .. was sufficient to make it go down"
+
+@t 1775-1-20 | discovery | Cape Disappointment
+At Cape Disappointment South Georgia proves to be no continent but an island
+"Soon after a point of the main, beyond this island, came in sight .. an island of seventy leagues in circuit … I must
+    confess the disappointment I now met with did not affect me much .. it would not be worth the discovery"
+
+@t 1775-1-23 | discovery | Clerke Rocks
+In a gap in the fog Cook sees the Clerke Rocks two or three miles off; the shags are his best pilots
+"At eleven o'clock, a short interval of clear weather gave us view of three or four rocky islets .. two or three miles
+    distant … The shags and soundings were our best pilots .. and saw no more shags … The rocks above-mentioned
+    obtained the name of Clerke's Rocks .. he being the first who saw them"
+
+@t 1775-1-31 | discovery | Southern Thule
+The fog lifts, and Cook sees the most southern land yet discovered: he calls it Southern Thule
+"the fog very fortunately clearing away a little, we discovered land ahead .. half a league from some breakers … I
+    called this land Southern Thule .. every where covered with snow"
+
+@t 1775-2-3 | discovery | the Candlemas Islands
+Cook finds two high islands covered with snow and names them after the day: the Candlemas Islands
+"At this time we saw the land we were looking for, and which proved to be two isles .. and were covered with snow"
+
+@t 1775-2-6 | discovery | the Southern Ocean east of the South Sandwich Islands
+No man will ever venture farther than I have done, Cook writes: the land near the South Pole will never be explored
+"I concluded that what we had seen, which I named Sandwich Land .. this vast southern ocean … The risque one runs in
+    exploring a coast, in these unknown and icy seas .. to lie buried in everlasting snow and ice"
+
+@t 1775-2-22 | discovery | the Southern Ocean east of Bouvet Island
+Cook looks for the land Bouvet saw in 1739 and finds nothing: it can only have been an island of ice
+"We had now run down thirteen degrees of longitude in the very latitude assigned for Bouvet's Land .. though it were
+    ever so small"
+~ the island exists: Bouvet had its longitude wrong, and it was found again in 1808
+
+@t 1775-2-23 | discovery | the Southern Ocean south-east of the Cape
+Cook has gone round the whole southern ocean and ends the long search for a great southern continent
+"I had now made the circuit of the southern ocean in a high latitude .. out of the reach of navigation … the southern
+    hemisphere sufficiently explored, and a final end put to the searching after a southern continent .. the
+    geographers of all ages"
+
+@t 1775-3 | culture | Cape Town
+Two explorers meet at the Cape: Crozet shows Cook his chart, and Cook cannot conceive how he missed Kerguelen's land
+"One of the French ships which were at anchor in the bay, was the Ajax Indiaman .. in March 1772 … In a very obliging
+    manner he communicated to me a chart .. both we and the Adventure missed it"
+% in March or April 1775
+
+@t 1775-3-16 | politics | the sea south of the Cape
+Cook collects and seals his officers' journals and forbids everyone on board to say where they have been
+"I now, in pursuance of my instructions, demanded of the officers and petty officers .. their lordships' permission so
+    to do"
+
+@t 1775-3-18 | other | the sea off Cape Agulhas
+Cook hears from English sailors on a Dutch ship that a boat's crew of the Adventure was killed in New Zealand
+"Our people were told by some English seamen on board this ship .. was now no longer a mystery"
+
+@t 1775-3-21 | other | Cape Town
+It is Wednesday on Cook's ship but Tuesday in Cape Town: he has sailed round the world eastward
+"The next morning, being with us Wednesday the 22d, but with the people here Tuesday the 21st, we anchored in Table
+    Bay … during this circumnavigation of the globe .. in the same space of time before"
+% on 21 March 1775, on the ship 22 March
+
+@t 1775-5 | invention | Jamestown
+Between the Cape and Saint Helena Cook's watch is only two miles wrong
+"By a series of observations made at the Cape town, and at James Fort in St Helena .. only two miles more than Mr
+    Kendall's watch made"
+% between 16 and 21 May 1775
+! 24° 12' 15' > 24° 12' 15″
+~ the watch was Larcum Kendall's copy of the sea watch of John Harrison
+
+@t 1775-5 | economy | Ascension Island
+A sloop of New York lies at Ascension: to catch turtles, says her master; to trade with the India ships, thinks Cook
+"While we lay in the road, a sloop of about seventy tons burthen came to an anchor by us .. the expectation of meeting
+    with some of the India ships"
+% between 28 and 31 May 1775
+
+@t 1775-5 | discovery | Ascension Island
+One may as easily walk over broken glass bottles: Cook finds Ascension covered with the stones of an old volcano
+"It shews a surface composed of barren hills and vallies .. which happened to some of our people"
+% between 28 and 31 May 1775
+
+@t 1775-6-9 | politics | Fernando de Noronha
+Every fort on Fernando de Noronha hoists the Portuguese colours when Cook sails by to find its longitude
+"There is a strong fort on the one next the main island .. about the island … At this time, on a gun being fired from
+    one of the forts .. I had no intention to anchor"
+
+@t 1775-6-21 | invention | the Atlantic south-west of Cape Verde
+Cook distils thirty-two gallons of fresh water from the sea in one day, but advises no man to trust wholly to it
+"On the 21st, I ordered the still to be fitted to the largest copper .. one bushel and a half of coals … Upon the
+    whole, this is an useful invention; but I would advise no man to trust wholly to it"
+
+@t 1775-7-14 | culture | Horta
+Cook stops at Horta in the Azores so that Wales can find the rate of the watch; only the churches have glass windows
+"As my sole design in stopping here was to give Mr Wales an opportunity to find the rate of the watch .. for the
+    purpose above mentioned … There is not a glass window in the place, except what are in the churches .. makes them
+    look like prisons"
+
+@t 1775-7-30 | other | Portsmouth
+Cook lands at Portsmouth after three years and eighteen days; he has lost four men, only one of them by sickness
+"The next morning we anchored at Spithead; and the same day I landed at Portsmouth .. experienced by my people, was
+    owing … Sour Krout, of which we had a large quantity .. highly antiscorbutic"
