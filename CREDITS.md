@@ -484,6 +484,17 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   Yazawindawgyi (8, 1911), https://archive.org/details/in.ernet.dli.2015.530665; all as scanned by the Internet
   Archive (read on 22 December 2026): 230 events of 1324-1754 in Siam, Burma, Laos and Cambodia, chosen and labelled
   by hand in `tools/siam.py`; places set by hand and checked on Wikidata (CC0).
+- **Crawfurd's chronological table** (public domain): John Crawfurd, History of the Indian Archipelago, volume 2
+  (Edinburgh 1820), pages 481-561, as scanned by the Internet Archive (read on 22 and 23 December 2026),
+  https://archive.org/details/b29350839_0002: 174 events of 1304-1785 in Indonesia, Malaysia, Brunei and the southern
+  Philippines, chosen and labelled by hand in `tools/curated/annals/indonesia.txt` (read by `tools/annals.py`);
+  places set by hand and checked on Wikidata (CC0).
+- **Battell and Ravenstein on Kongo and Angola** (public domain): The Strange Adventures of Andrew Battell of Leigh,
+  in Angola and the adjoining regions, edited, with notes and a concise history of Kongo and Angola, by E. G.
+  Ravenstein (Hakluyt Society, second series, VI, London 1901), as scanned by the Internet Archive (read on 22 and 23
+  December 2026), https://archive.org/details/strangeadventure00battrich: 169 events of 1482-1764, chosen and
+  labelled by hand in `tools/curated/annals/kongo.txt` (read by `tools/annals.py`); places set by hand and checked on
+  Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

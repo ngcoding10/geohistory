@@ -2445,6 +2445,39 @@ neither say
   in a line from elsewhere (the founding of Ayutthaya, its fall, the duel) are told again as the chronicles have them.
   Labels, places and notes are ours, and some of the notes come from general knowledge; 45 records are marked
   approximate.
+- Old books read for a thin region: `tools/annals.py NAME` turns a file of picks, `tools/curated/annals/NAME.txt`,
+  into `tools/curated/added/NAME.json`. The head of the file names the books, the leaves of their scans on the
+  Internet Archive, the running heads to leave out and the places with their points; a pick has the date, the type,
+  the place, a label of ours and the first and last words of a passage. The tool takes the passage from the scan as
+  it stands, joins broken words, leaps footnotes, mends broken figures ("163 1", "April nth") and stops when the
+  words are not on the page; everything else that the scan or the book has wrong is corrected in the file, pick by
+  pick, where it can be seen. Every text was then read through once, a few doubtful years were looked up on the
+  picture of the page, and every pick was held against the events that we had within a year and 150 km, so that
+  nothing is told twice without need. A date that the source gives only roughly shows "c.". Labels, places and notes
+  are ours. So far:
+- Indonesia and its neighbours, 1304 to 1785: for these years our events had 949 in today's Indonesia, Malaysia,
+  Brunei, Singapore and East Timor, more than half of them births, deaths, foundings and rulers. `indonesia.txt`
+  takes 174 records ('tp1ia…') from the chronological table that John Crawfurd, British resident at the court of
+  Yogyakarta, put at the end of the second volume of his History of the Indian Archipelago (1820, public domain): the
+  kings of Ternate and the clove trade, the Portuguese and Aceh before Malacca, Mataram and its wars, the Dutch in
+  Banda, Ambon and Makassar, the Chinese war of 1740 to 1743, the partition of Java. The table is short and dry, sees
+  the islands from the Dutch and British side, and is often a year or two out. Fourteen records stand in another year
+  than in the table, by modern accounts, and each says under which year Crawfurd has it; notes tell where others
+  differ. Accessions, governors and what we had already are left out, and so are entries that are plainly wrong
+  (Borobudur built in 1338, Malacca founded in 1252). Before 1500 the table rests on the tradition of Ternate and
+  Java.
+- Kongo and Angola, 1482 to 1764: today's Angola had 112 events for these years, most of them kings, governors and
+  foundings. `kongo.txt` takes 169 records ('tp1cg…') from E. G. Ravenstein's sketches of the history of Kongo and
+  Angola and from the book that they go with, The Strange Adventures of Andrew Battell of Leigh (Hakluyt Society,
+  1901, public domain); Battell was an English prisoner of the Portuguese in Angola from about 1590 to 1610, and six
+  of the records are in his own words. They tell of the first ships and the Christian kings of Kongo, the Jagas, the
+  conquest of Angola by war and by the trade in slaves, Queen Nzinga, the Dutch years, the Capuchins and the fall of
+  Kongo and Ndongo. Ravenstein worked from Portuguese and Italian sources, and nearly all of it is seen through their
+  eyes; his spelling of names is his own. Four years in the book are plainly slips (it prints 1496 for 1596, 1559 for
+  1599, 1682 for 1692 and, for the first copper coins, 1624 for 1694); those four records and three more, whose year
+  or day comes from later writers, say so. Battell gives hardly any years; those of his six records are worked out
+  from his story and show "c.". 70 records are marked approximate, most of them because a district is known but not
+  the village.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan

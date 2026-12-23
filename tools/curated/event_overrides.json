@@ -37996,6 +37996,69 @@
    "note": "Left out: Gia Long ruled until his death in February 1820, which another record tells.",
    "source": "https://en.wikipedia.org/wiki/Gia_Long",
    "verified": false
+  },
+  {
+   "q": "tpcy1743-b34a7c6a",
+   "drop": true,
+   "note": "Left out: the capital Kartasura fell on 30 June 1742, not in 1743, and the record stood at Jakarta; another record tells it.",
+   "source": "https://en.wikipedia.org/wiki/Java_War_(1741–1743)",
+   "verified": false
+  },
+  {
+   "q": "Q1752752",
+   "set": {
+    "lo": 14.65,
+    "la": -7.433,
+    "mc": "AO",
+    "loc": "Ambuíla",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no point; the battle was fought in Mbwila, today Ambuíla in the north of Angola.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Mbwila",
+   "verified": false
+  },
+  {
+   "q": "Q131626223",
+   "set": {
+    "lo": 14.65,
+    "la": -7.433,
+    "mc": "AO",
+    "loc": "Ambuíla",
+    "ap": 1
+   },
+   "note": "Had no point; Mbwila is today Ambuíla in the north of Angola.",
+   "source": "https://en.wikipedia.org/wiki/Mbwila_Rebellion_of_1691–1693",
+   "verified": false
+  },
+  {
+   "q": "Q4871456",
+   "set": {
+    "lo": 12.865,
+    "la": -7.229,
+    "mc": "AO",
+    "loc": "Mbridge River",
+    "ap": 1
+   },
+   "note": "Had no point; the Portuguese were destroyed in Soyo near the river Mbridge (Ravenstein 1901, p. 132), whose mouth the point marks.",
+   "source": "https://archive.org/details/strangeadventure00battrich/page/n157",
+   "verified": true
+  },
+  {
+   "q": "Q7302285",
+   "set": {
+    "lo": 13.234,
+    "la": -8.815,
+    "m": 8,
+    "dd": 15,
+    "mc": "AO",
+    "loc": "Luanda",
+    "ap": null
+   },
+   "note": "Stood at São Tomé, which was only cleared later, and under 12 July; the Portuguese stormed the Dutch fort of Luanda on 15 August 1648 (Ravenstein 1901, pp. 174–175).",
+   "source": "https://en.wikipedia.org/wiki/Recapture_of_Angola",
+   "source2": "https://archive.org/details/strangeadventure00battrich/page/n199",
+   "verified": true
   }
  ]
 }
