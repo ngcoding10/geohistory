@@ -42549,6 +42549,132 @@
    "note": "Wikidata has only the 3rd century; the campaign is put in the middle of it.",
    "source": "https://www.wikidata.org/wiki/Q141302852",
    "verified": true
+  },
+  {
+   "q": "tp1737-c8838d9d",
+   "drop": true,
+   "note": "Left out: the Kamchatka earthquake of 1737 is told under its own article (Q107461106).",
+   "source": "https://en.wikipedia.org/wiki/1737_Kamchatka_earthquake",
+   "verified": true
+  },
+  {
+   "q": "yp1737-dc2caf88",
+   "drop": true,
+   "note": "Left out: the Kamchatka earthquake of 1737 is told under its own article (Q107461106).",
+   "source": "https://en.wikipedia.org/wiki/1737_Kamchatka_earthquake",
+   "verified": true
+  },
+  {
+   "q": "Q107461106",
+   "set": {
+    "d": "An earthquake with an estimated magnitude of 9.3 strikes off the Pacific coast of the Kamchatka Peninsula."
+   },
+   "note": "The text of two doubles that were left out.",
+   "source": "https://en.wikipedia.org/wiki/1737_Kamchatka_earthquake",
+   "verified": true
+  },
+  {
+   "q": "yp520-b2408f97",
+   "drop": true,
+   "note": "Left out: inaugurations on 20 May (5/20) since 1948 have got into the year 520.",
+   "source": "https://en.wikipedia.org/wiki/520",
+   "verified": true
+  },
+  {
+   "q": "tpcy1754-56350980",
+   "drop": true,
+   "note": "Left out: fiction (the village of the musical Brigadoon).",
+   "source": "https://en.wikipedia.org/wiki/1754_in_Scotland",
+   "verified": true
+  },
+  {
+   "q": "tpcy1578-1c0ac5af",
+   "drop": true,
+   "note": "Left out: the Dutch Revolt did not end in 1578 but with the peace of 1648.",
+   "source": "https://en.wikipedia.org/wiki/Eighty_Years%27_War",
+   "verified": true
+  },
+  {
+   "q": "tpcy1768-6a0aa0b3",
+   "set": {
+    "y": 1766
+   },
+   "note": "The list gives 1768; the king married Caroline Matilda of Great Britain at Copenhagen on 8 November 1766.",
+   "source": "https://en.wikipedia.org/wiki/Caroline_Matilda_of_Great_Britain",
+   "verified": true
+  },
+  {
+   "q": "Q9173591",
+   "set": {
+    "y": 1243,
+    "d": "Klement of Ruszcza, fighting for Duke Bolesław of Kraków, defeats Konrad of Masovia."
+   },
+   "note": "Wikidata gives 1241; the article dates the battle to 25 May 1243.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Suchod%C3%B3%C5%82",
+   "verified": true
+  },
+  {
+   "q": "tpcy1090-c911ea88",
+   "set": {
+    "l": "Yusuf overthrew the king of Granada and sent him into exile",
+    "d": "Yusuf overthrew the king of Granada and sent him into exile.",
+    "lo": -3.598,
+    "la": 37.177,
+    "mc": "ES",
+    "loc": "Granada",
+    "mi": null
+   },
+   "note": "The list says Valencia; the king whom Yusuf ibn Tashfin deposed in 1090 was Abdallah of Granada.",
+   "source": "https://en.wikipedia.org/wiki/Abdallah_ibn_Buluggin",
+   "verified": true
+  },
+  {
+   "q": "tpcy994-47bc0f5f",
+   "drop": true,
+   "note": "Left out: a slip for 944, when Sayf al-Dawla took Aleppo; told there (tpc944-64305f11).",
+   "source": "https://en.wikipedia.org/wiki/Sayf_al-Dawla",
+   "verified": true
+  },
+  {
+   "q": "tpcy1644-3075465c",
+   "drop": true,
+   "note": "Left out: the Bishops' Wars were fought in 1639 and 1640, not in 1644.",
+   "source": "https://en.wikipedia.org/wiki/Bishops%27_Wars",
+   "verified": true
+  },
+  {
+   "q": "tpcy1684-a7bd867f",
+   "drop": true,
+   "note": "Left out: only the end of a line about a title.",
+   "source": "https://en.wikipedia.org/wiki/1684_in_Scotland",
+   "verified": true
+  },
+  {
+   "q": "tpcy1618-6e2682dd",
+   "drop": true,
+   "note": "Left out: only a piece of the line on the scandal of Sara Simonsdotter's brothel in Stockholm.",
+   "source": "https://en.wikipedia.org/wiki/1618_in_Sweden",
+   "verified": true
+  },
+  {
+   "q": "tpcy1618-b0919a74",
+   "drop": true,
+   "note": "Left out: only a piece of the line on the scandal of Sara Simonsdotter's brothel in Stockholm.",
+   "source": "https://en.wikipedia.org/wiki/1618_in_Sweden",
+   "verified": true
+  },
+  {
+   "q": "tpcy1618-78c006a4",
+   "set": {
+    "y": 1619,
+    "m": 5,
+    "dd": null,
+    "l": "Sara Simonsdotter is publicly whipped in Stockholm",
+    "d": "Sara Simonsdotter, whose brothel for the elite was raided in November 1618, is publicly whipped in Stockholm."
+   },
+   "note": "A piece of a longer line, which stood under 4 November 1618.",
+   "source": "https://en.wikipedia.org/wiki/1618_in_Sweden",
+   "verified": true
   }
  ]
 }

@@ -2756,7 +2756,7 @@ neither say
   redirect. 1,099 lines found their place so (`tools/curated/timeline_places.json`, applied by
   `tools/place_fix.py`). All of them were read: 14 were wrong and stay where they stood, 88 got a better place by
   hand (a book written in a language had been put at the language's point). The other lines before 1801 were read one
-  by one in December 2026, and about 6,300 more were placed by hand from their text (`tools/curated/place_fix.json`):
+  by one in December 2026, and about 6,400 more were placed by hand from their text (`tools/curated/place_fix.json`):
   at the town, abbey, castle or battlefield they name, at the capital of the ruler or the seat of the parliament,
   council or office they tell of (then marked approximate), at the place of its title for a peerage, or, for a
   county or a coast, at its middle (marked so). Which place is meant is our own reading. The points were compared
@@ -2765,6 +2765,22 @@ neither say
   and names it writes otherwise. About 300 lines before 1800 stay at the middle of their country, because they tell
   of the whole of it (its weather, a law, a census, a custom) or of a birth or a book without a place; so do the
   lines after 1800, which have not been read.
+- Early events that stood on no map: 23,556 events before 1801 had no place and appeared only in the lists of their
+  year: battles and treaties without a point in Wikidata, most lines of Wikipedia's year articles, births and deaths
+  whose place Wikidata does not name. `tools/event_places.py` puts 9,010 of them on the map
+  (`tools/curated/event_places.json`, applied by `tools/event_patch.py` and `tools/place_fix.py`). 7,504 were placed
+  by hand (`tools/curated/event_places_hand.txt`): every line of the year articles before 1801 was read in December
+  2026. 1,506 were placed by rules: the point or the place line in the infobox of the event's English article,
+  Wikidata's own statements of place (CC0), or the link that stands after "at", "near" or "Battle of" in the line or
+  in the first paragraphs. Every place the rules found was read, and the wrong ones (about a third of those from the
+  first paragraphs) are among those set by hand. Which place is meant is our own reading: an act of a ruler, a senate
+  or a court that names no place stands at the capital or the residence of that time, marked approximate (3,626
+  events in all), and what happened in a whole region at its middle, marked so (701). The points were compared with
+  Wikidata: of 1,464 of the places set by hand it knows 1,186 by that name within 4 km, and 16 of the others were
+  moved; the rest were compared together with those of the item before. 14,546 events before 1801 stay without a
+  place: 8,853 births and deaths, 2,897 lines of topic lists (first performances, books, discoveries), which have not
+  been read, 2,098 foundings and ends of states and beginnings of reigns, and comets, eclipses, ideas and lines too
+  vague to place.
 - Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
   second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
   them their text back. The tools that read the timelines still cut such lines.
@@ -2964,6 +2980,13 @@ the references left out) with the revision read, which is what
   ("Principality of Transylvania (1570–1711)") has it. Portuguese Angola dates from 1575, not 1655. The Kingdom of
   the Two Sicilies dates from 1816, not 1738. The Kingdom of Sardinia of 1324–1720 ended in 1720, not 1848 (the
   kingdom under Savoy is a record of its own).
+- Pieces of wiki markup: 1,872 events, nearly all from the lists and infoboxes of Wikipedia, carried in their name or
+  text what a cut or a table had left of the page's code: "| Gruffydd ap Llywelyn sacks Hereford", "in 2010 at
+  {{hlist|Chamán (Guadalajara, Mexico)|Ocean (Burbank)", "(1930{{ndash", "[[Help:IPA/Marathi", "<ref name=", a
+  comma before the full stop where a flag or a year had stood. `common.strip_markup` takes them out of every name
+  and text (`tidy_text` calls it): a link leaves its words, a list its entries with commas between them, a note
+  nothing. Inscriptions keep their double brackets, which are signs of the edition. Not mended: some 460 texts that
+  lost a flag or a year inside a sentence ("the 2012 African Cup of Nations in and").
 - `tools/audit.py` checks 1,402 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling
