@@ -11,8 +11,8 @@ The head of a file, up to its first pick, has lines of these kinds:
     book C ITEM PAGES.xml 481-561+12          a book: its letter, the scan, and its printed pages; the leaf of the
                                               scan is the printed page + 12 (several stretches with commas)
     also C ITEM PAGES.xml 481-561+10          another scan of it, asked where the first is too poor
-    book C ITEM FILE.txt text                 a clean text instead of a scan (Project Gutenberg's): it has no pages, and
-                                              its chapters and sections are cited
+    book C ITEM FILE.txt text                 a clean text instead of a scan (Project Gutenberg's): it has no
+                                              pages, and its chapters and sections are cited
     head C Chronological table                a running head, left out of the text (several lines for several heads;
                                               "head C *": any first line of a page that is all in capitals)
     margins C D                               books with notes in the margins of their pages, which are left out
@@ -21,6 +21,7 @@ The head of a file, up to its first pick, has lines of these kinds:
     roman C                                   the pages are numbered in Roman figures (an introduction)
     mend C arzz|ariz > arii                   whole words (a pattern) that the scan of a book reads wrongly everywhere
     under C                                   year entries: "under the year 1514" stands in the text by itself
+    marks C                                   the marks of the footnotes of a clean text, "[27]", are left out
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
 
@@ -30,8 +31,9 @@ A pick:
     Ninachetuen burns himself on a pyre       the label, ours
     "Ninachetuan, a Pagan .. the Portuguese"  the passage, taken from the scan from the first words to the last; "…"
                                               leaves something out, at the end too; "//" only leaps a footnote or
-                                              the like. Or in “ ”: a short retelling of ours,
-                                              printed as "here in our own words", without quotation marks
+                                              the like; one ".." in each stretch between them. Or in “ ”: a
+                                              short retelling of ours, printed as "here in our own words", without
+                                              quotation marks
     ! bums > burns                            what the scan reads wrongly, or an old name now felt as an insult
     = words of the book                       (for a passage in “ ”) the words that must stand on the page
     % words for the date                      (%~: the source gives no year, and ours is only a likely one)
@@ -78,7 +80,7 @@ def joined(block):
 
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
-         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'places': {},
+         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'places': {},
          'mends': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
@@ -93,7 +95,7 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins', 'roman'):
+        elif kind in ('under', 'margins', 'roman', 'marks'):
             h[kind].update(rest.split())
         elif kind == 'mend':
             wrong, _, right = rest[2:].partition(' > ')
@@ -191,14 +193,17 @@ def page_lines(page, heads, margins=False):
     return lines
 
 
-def chapters(item, name):
-    """The chapters of a clean text: [(its number in the text, its name, its lines)]."""
+def chapters(item, name, marks=False):
+    """The chapters of a clean text: [(its number in the text, its name, its lines)]; `marks`: leave out the marks of
+    its footnotes."""
     url = f'https://archive.org/download/{item}/{name}'
     b = fetch(url, cache_key=f'archive.org|{item}|{name}', ext='.txt', min_gap=6.0, timeout=180)
     try:
         text = b.decode('utf-8')
     except UnicodeDecodeError:
         text = b.decode('latin-1')
+    if marks:
+        text = re.sub(r'\[\d{1,3}\]', '', text)
     out, at = [(0, 'the beginning', [])], {}
     order = ('volume', 'book', 'chapter', 'section')
     for line in text.replace('\r\n', '\n').split('\n'):
@@ -216,11 +221,11 @@ def chapters(item, name):
     return out
 
 
-def scan(item, name, spans, heads, margins=False):
+def scan(item, name, spans, heads, margins=False, marks=False):
     """A scan: ethiopia.indexed() of its letters, its text, and the place in the text of each letter."""
     found, raw, at = [], [], []
     if spans is None:
-        pages = chapters(item, name)
+        pages = chapters(item, name, marks)
     else:
         pages = [(no, leaf, page_lines(page, heads, margins))
                  for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2])]
@@ -338,6 +343,8 @@ def passage(o, scans, after, mends=()):
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
     for seg in segs[:-1] if o['q'].endswith('…') and not o['own'] else segs:
         first, dots, last = seg.strip().partition(' .. ')
+        if ' .. ' in last:
+            raise LookupError(f'{o["date"]} {o["label"][:50]}: two gaps in one stretch: {seg[:80]}')
         best = None
         for s in scans:
             a = place_of(first, s, after)
@@ -399,7 +406,7 @@ def records(h, ps):
     for o in ps:
         key = o['book']
         if key not in read:
-            read[key] = [scan(*x, h['heads'][key], key in h['margins']) for x in h['books'][key]]
+            read[key] = [scan(*x, h['heads'][key], key in h['margins'], key in h['marks']) for x in h['books'][key]]
         try:
             text, at, start = passage(o, read[key], last[key], h['mends'][key])
         except LookupError as e:
