@@ -1,0 +1,2282 @@
+ids tp1sw
+source T. Southey, Chronological History of the West Indies (3 volumes, London, 1827); public domain, scanned by the
+    Internet Archive, as tools/annals.py reads it with tools/curated/annals/west_indies.txt
+book s chronologicalhis01soutuoft chronologicalhis01soutuoft_djvu.xml 2-332+13
+head s CHRONOLOGICAL HISTORY
+head s OF THE WEST INDIES
+told s Told by Captain T. Southey in his Chronological History of the West Indies (1827, vol. 1, {p})
+cited s T. Southey, Chronological History of the West Indies (1827), vol. 1, {p}
+book t chronologicalhis02sout chronologicalhis02sout_djvu.xml 1-552+11
+head t CHRONOLOGICAL HISTORY
+head t OF THE WEST INDIES
+told t Told by Captain T. Southey in his Chronological History of the West Indies (1827, vol. 2, {p})
+cited t T. Southey, Chronological History of the West Indies (1827), vol. 2, {p}
+book v chronologicalhis02soutuoft chronologicalhis02soutuoft_djvu.xml 1-552+7
+head v CHRONOLOGICAL HISTORY
+head v OF THE WEST INDIES
+told v Told by Captain T. Southey in his Chronological History of the West Indies (1827, vol. 2, {p})
+cited v T. Southey, Chronological History of the West Indies (1827), vol. 2, {p}
+book u chronologicalhis03soutuoft chronologicalhis03soutuoft_djvu.xml 1-122+7,123-616+15
+head u CHRONOLOGICAL HISTORY
+head u OF THE WEST INDIES
+told u Told by Captain T. Southey in his Chronological History of the West Indies (1827, vol. 3, {p})
+cited u T. Southey, Chronological History of the West Indies (1827), vol. 3, {p}
+place Bermuda = -64.678 32.381 BM
+place Saint Kitts = -62.765 17.33 KN
+place Old Road Town = -62.8 17.317 KN
+place Sandy Point = -62.848 17.359 KN
+place Basseterre = -62.727 17.298 KN
+place ~Capisterre, Saint Kitts = -62.79 17.4 KN
+place Cayon = -62.737 17.35 KN
+place Nevis = -62.58 17.15 KN
+place Charlestown = -62.622 17.138 KN
+place Montserrat = -62.19 16.74 MS
+place Antigua = -61.8 17.08 AG
+place Saint John's = -61.845 17.121 AG
+place English Harbour = -61.763 17.01 AG
+place Barbuda = -61.8 17.63 AG
+place Barbados = -59.55 13.17 BB
+place Bridgetown = -59.613 13.097 BB
+place Anguilla = -63.05 18.22 AI
+place Saint Martin = -63.06 18.07 MF
+place Saint Barthélemy = -62.83 17.9 BL
+place Sint Eustatius = -62.98 17.49 NL
+place Saint Croix = -64.75 17.73 VI
+place Saint Thomas = -64.93 18.343 VI
+place Tortola = -64.62 18.43 VG
+place ~Virgin Islands = -64.62 18.43 VG
+place ~Guadeloupe = -61.68 16.12 FR
+place Basse-Terre = -61.727 15.997 FR
+place Capesterre, Guadeloupe = -61.564 16.044 FR
+place Sainte-Rose = -61.698 16.332 FR
+place Marie-Galante = -61.27 15.93 FR
+place Les Saintes = -61.59 15.865 FR
+place ~Martinique = -61.02 14.65 FR
+place Saint-Pierre = -61.177 14.742 FR
+place Fort-de-France = -61.067 14.601 FR
+place ~Capesterre, Martinique = -60.96 14.75 FR
+place Dominica = -61.35 15.42 DM
+place Saint Lucia = -60.97 13.9 LC
+place Saint Vincent = -61.2 13.25 VC
+place Bequia = -61.225 13.01 VC
+place Grenada = -61.68 12.11 GD
+place Saint George's = -61.752 12.056 GD
+place Tobago = -60.67 11.25 TT
+place ~Trinidad = -61.3 10.4 TT
+place Margarita Island = -63.936 10.987 VE
+place Tortuga = -72.79 20.04 HT
+place Providencia = -81.38 13.35 CO
+place Curaçao = -68.934 12.106 CW
+place ~Cayman Islands = -81.25 19.32 KY
+place Paris = 2.352 48.857 FR
+place ~Cap Tiburon = -74.47 18.35 HT
+place Edinburgh = -3.19 55.95 GB
+place Las Aves = -67.4 11.97 VE
+place ~Bahama Islands = -76 24.3 BS
+place Trujillo = -70.435 9.367 VE
+place La Guaira = -66.932 10.601 VE
+place ~Arecibo = -66.72 18.47 PR
+place Nassau = -77.343 25.078 BS
+place Port Royal = -76.845 17.937 JM
+place Frigate Bay = -62.68 17.285 KN
+place ~Charles Fort, Saint Kitts = -62.846 17.353 KN
+place ~Vieques = -65.44 18.12 PR
+place ~La Désirade = -61.05 16.32 FR
+place ~La Blanquilla = -64.6 11.85 VE
+place Port-Margot = -72.433 19.75 HT
+place Castries = -60.99 14.01 LC
+place Codrington College = -59.477 13.181 BB
+place ~Saint John, Virgin Islands = -64.73 18.33 VI
+place Brimstone Hill = -62.837 17.347 KN
+place ~Eleuthera = -76.2 25.1 BS
+place ~Petit Cul-de-Sac, Guadeloupe = -61.57 16.2 FR
+place ~At sea north of the Virgin Islands = -65 21 -
+place Anegada = -64.33 18.73 VG
+place Aruba = -69.97 12.52 AW
+place ~Curaçao = -68.934 12.106 CW
+place ~Montserrat = -62.19 16.74 MS
+place ~Jamaica = -77.3 18.12 JM
+place Elliott Key = -80.19 25.45 US
+place Grand Turk = -71.14 21.47 TC
+place ~Petit Havre, Grenada = -61.755 12.0 GD
+place Cowes = -1.298 50.763 GB
+place Kingstown = -61.227 13.155 VC
+place Hogsty Reef = -73.83 21.67 BS
+place Roseau = -61.388 15.301 DM
+place Cachacrou = -61.371 15.215 DM
+place ~At sea east of Barbados = -56.8 12.9 -
+place ~Cape Cruz = -77.55 19.85 CU
+place Gros Islet = -60.953 14.081 LC
+place ~Puerto Cabello = -68.3 10.75 VE
+place ~Pointe Michel = -61.383 15.254 DM
+place Hackleton's Cliff = -59.525 13.202 BB
+place ~Rosalie, Dominica = -61.267 15.367 DM
+place Kingston = -76.793 17.971 JM
+place Liverpool = -2.992 53.407 GB
+place Belize City = -88.189 17.499 BZ
+place ~Byera = -61.118 13.257 VC
+place ~Havana = -82.41 23.11 CU
+place ~Saint Ann's Bay = -77.2 18.45 JM
+place Dorsetshire Hill = -61.216 13.166 VC
+place ~Mount Young = -61.12 13.28 VC
+place Baliceaux = -61.133 12.95 VC
+place Gustavia = -62.85 17.898 BL
+place La Asunción = -63.863 11.033 VE
+place Sunbury = -59.483 13.117 BB
+place ~Saint George Island, Florida = -84.87 29.66 US
+place ~Bocas del Dragón = -61.75 10.71 TT
+place Great Inagua = -73.3 21.08 BS
+place ~Santiago de Cuba = -75.829 20.022 CU
+place ~Laguna de Términos = -91.831 18.643 MX
+place ~Berbice = -57.55 5.95 GY
+place ~Clarendon, Jamaica = -77.28 18.0 JM
+place ~Dajabón River = -71.759 19.702 HT
+place Trinidad, Cuba = -79.984 21.802 CU
+place Cap-Haïtien = -72.2 19.75 HT
+place ~Cape Gracias a Dios = -83.13 15.006 NI
+place ~Westmoreland, Jamaica = -78.133 18.217 JM
+
+@s 1610 | other | Bermuda
+Three men stay behind alone to keep Bermuda for England; Governor Somers has died there fetching pork for Virginia
+“Sir George Somers returned to the Bermudas and died there, of a surfeit after eating pork. His ship went home,
+    leaving three men to keep possession of the islands. When the first settlers came in 1612 they found them, Edward
+    Chard, Christopher Carter and Edward Waters: they had built a boat and were on the point of sailing for Virginia.”
+= he died of a surfeit after eating pork
+= Edward Chard, Christopher Carter, and Edward Waters
+
+@s 1616 | economy | Bermuda
+Sugar cane, pines, plantains and figs reach Bermuda from the West Indies and are planted
+"The Edwin, a vessel from one of the West India Islands .. planted and cultivated with success"
+! papanes > papayas
+
+@s 1616 | other | Bermuda
+Five men flee Bermuda and its governor in a boat of three tons and cross the ocean to Ireland
+“Richard Sanders, a sailor, William Goodwin, a ship's carpenter, Thomas Harison, a joiner, James Barker, a gentleman,
+    and Henry Puet would face any hazard rather than stay under Governor Tucker. They built a small decked boat, as if
+    for him to fish in bad weather, and took her off by night. A French pirate robbed them on the way. In Ireland the
+    Earl of Thomond had the boat hung up as a monument: she had sailed more than 3,300 miles.”
+= had taken her off the night before
+= caused the boat to be hung up for a monument
+
+@s o1624-1-28 | founding | Old Road Town
+Thomas Warner lands on Saint Kitts with fifteen men: the first lasting English colony in the Caribbean
+“Mr. Ralph Merifield and others had fitted out Mr. Thomas Warner. They came to the island with fifteen men, among them
+    his son Edward, and found three Frenchmen there, who tried to set the Indians upon them. In the end all became
+    friends and lived a month with the Indians; then they built a fort and a house and planted fruits and tobacco.”
+= the 28th of January, with fifteen men
+= they then built a fort and a house, and planted fruits and tobacco
+~ Southey writes 1623: the English year then began in March, so that January still counted to the year before.
+
+@s o1624-9-19 | disaster | Saint Kitts
+A hurricane destroys the first tobacco crop of the English on Saint Kitts
+“By September they had a crop of tobacco, which was destroyed by a hurricane upon the 19th of that month.”
+= which was destroyed by a hurricane upon
+~ Southey has it under 1623; see the landing of 28 January.
+
+@s 1625 | battle | ~Cayman Islands
+A Spanish galleon attacks d'Esnambuc's small French ship at the Cayman Islands; he goes on to Saint Kitts
+“M. d'Esnambuc sailed from Dieppe in 1625 in a brigantine of four guns with forty picked men. At the Caymans a Spanish
+    galleon of 400 tons and thirty-five guns found him. After three hours she sheered off, leaving him disabled, with
+    eight or ten men killed and most of the others wounded. He reached Saint Kitts on the same day as Thomas Warner,
+    who was coming back from England with recruits.”
+= he was discovered by a Spanish galeon of 400 tons
+= leaving d'Enambuc disabled, with eight or ten of his men killed
+
+@s 1625 | founding | Saint Croix
+The English and the Dutch settle on Saint Croix together
+“The English and Dutch jointly took possession of Santa Cruz, which had been without people.”
+= was wholly unpeopled and deserted
+
+@s 1626-10-31 | founding | Paris
+Richelieu founds a company to settle Saint Kitts and puts in ten thousand livres of his own
+"A company of merchants were incorporated, under the title of The Company of the Islands of America .. ten thousand of
+    which were subscribed by Richelieu himself"
+
+@s 1627-5-8 | other | Sandy Point
+The first French colonists land on Saint Kitts: of seventy in one ship only sixteen are alive
+“D'Esnambuc and Du Rossey sailed from Brittany in three ships on the 24th of February, badly provisioned, and were
+    more than ten weeks on the way. Never had there been a voyage so full of misery. In the Cardinale only sixteen
+    were alive of the seventy that embarked. Captain Warner, who had come before them with 400 men in good health,
+    received them with great kindness, and the two commanders divided the island.”
+= never had there been a voyage so full of misery
+= only sixteen were alive out of
+~ In the scan the day is the 8th of May; the treaty of division was signed on the 13th.
+
+@s 1628 | founding | Nevis
+Sir Thomas Warner sends settlers from Saint Kitts over to Nevis
+“The English had so increased in numbers and wealth that Sir Thomas Warner sent a small colony over to Nevis.”
+= sent a small colony over to Nevis
+
+@s 1628 | disaster | Saint Kitts
+Thirty sick French colonists, left on the beach of Saint Kitts, are eaten by land crabs
+“Captain Volard's ship had sailed from France with 120 men. Thirty, when landed, were too ill to move and were left,
+    "inconsiderately" as Du Tertre says, upon the beach. The land crabs came down from the mountains and lay in high
+    heaps over the bodies; not a morsel of flesh was left on the bones.”
+= in such numbers
+= devoured by the land-crabs, which came down from the mountains
+
+@s 1628 | founding | Barbuda
+The English settle Barbuda and call it Dulcina, for its beauty; Caribs come over it by night
+“Mr. Littleton, a planter of Saint Kitts, had the island granted by the Earl of Carlisle and removed to it this year.
+    For its beautiful appearance they called it Dulcina. Caribs landed on it by night, and several times the English
+    gave it up.”
+= the island was subject to nocturnal descents from the
+= Mr. Littleton, a planter at St. Christopher's
+
+@s 1629 | other | Saint Martin
+The French driven from Saint Kitts by the Spaniards dig in the sand of Saint Martin for water
+“They had embarked without provisions and were soon down to one glass of water a day and biscuit of the weight of a
+    musket ball. After three weeks they made Saint Martin, instead of Antigua, and dug holes in the sand. Brackish as
+    the water was, some died at the pits from drinking too much. Du Rossey and his officers left them there and sailed
+    for France, where Richelieu put him in the Bastille.”
+= one glass of water and the weight of a musket-ball of biscuit per day
+= some of them died at the pits from drinking to excess
+
+@s 1629 | violence | Saint Kitts
+The last Caribs are gone from Saint Kitts; the dead king's small son is saved and brought up in England
+“All the Indians were driven out of the island. Tegramund, a little child, the king's son, was by great chance saved
+    and carefully carried to England by Mr. Merifield, who brought him up with his own children.”
+= all the Indians were driven out of the island
+= who brought him up with his own children
+~ So John Smith wrote in 1629; the massacre itself was in 1626.
+
+@s 1629-8 | battle | Saint Kitts
+A French squadron attacks ten English merchant ships at Saint Kitts and makes Warner give land back
+“M. de Cusac came with six ships of the line and 300 colonists and summoned Captain Warner to give up what the English
+    had taken since d'Esnambuc's departure. They asked for three days; he allowed a quarter of an hour, and fell upon
+    the ten merchant ships at anchor. They fought for three hours: four got away, three ran ashore, three were taken.
+    The French had their land back.”
+= he would only allow a quarter of an hour
+
+@s 1631 | violence | Barbados
+The new governor of Barbados has the old one shot for a petition
+“Captain Henry Hawley came to supersede Sir William Tufton, who then had some planters sign a petition against him.
+    Hawley construed it into an act of mutiny and had Tufton tried by a court martial and shot.”
+= this petition Hawley construed into an act of mutiny
+
+@s 1632 | politics | Saint Kitts
+Bonded Frenchmen of Saint Kitts are close to a rising: from now on nobody has to serve more than three years
+“They had served their time, and their masters still did not let them work for themselves. They were about to claim
+    their right by force when Governor d'Esnambuc set free all who had served three years, and ordered that nobody
+    should ever have to serve longer.”
+= were on the point of asserting their rights by force
+= no person should be obliged to serve more than three years
+
+@s 1635 | disaster | Sainte-Rose
+Famine in the new French colony on Guadeloupe: more than half of the 550 settlers die
+“In less than two months after landing D'Olive had to put them on short allowance, and when the flour failed entirely
+    more than half of them died. Turtle, first forbidden as unhealthy, was then allowed; many of the famished died of
+    eating too much of it. The survivors looked more like skeletons than living creatures.”
+= more than half of them died
+= appeared more like skeletons than living creatures
+
+@s 1635 | politics | Saint Kitts
+On Saint Kitts the French promise hundreds of slaves their freedom if they burn the English out
+“D'Esnambuc had asked back land that the English had occupied, and been refused. He sent five or six hundred Negroes
+    round by the mountains, under French officers, to set fire to the houses and put the English to the sword; the
+    Capuchins went before with a large crucifix. Then he met Sir Thomas Warner at the great fig tree on the border,
+    stuck his cane into the ground and swore that he would have the line from there. Warner yielded.”
+= he sent five or six hundred Negroes
+= with a large crucifix, animating
+~ Whether the slaves were ever freed Southey does not say.
+
+@s 1635-6-26 | religion | ~Martinique
+The French land on Martinique, raise a cross with the king's arms and sail on to Guadeloupe two days later
+“D'Olive and Du Plessis had sailed from Dieppe on the 25th of May with 550 men and four Dominican friars. They at
+    first thought of staying. The Dominicans planted the cross and sang the Vexilla regis; the commanders fastened the
+    arms of France, painted on a shield, to its foot; then the Te Deum was sung amid the ships' guns. On the 28th they
+    altered their resolution and went to Guadeloupe.”
+= at first thought of staying there
+= they altered their resolution, and went to Guadaloupe
+
+@s 1636 | war | ~Guadeloupe
+Governor d'Olive makes war on the Caribs of Guadeloupe: they leave for Dominica and come back to raid
+“A cotton bed had been taken from an empty house, and a pig and some fruit left for it, more than it was worth;
+    d'Olive used this as his excuse. The Caribs, who had brought the colony turtle, pigs and fruit, left the island,
+    joined their countrymen on Dominica and landed again and again, at times seven or eight hundred strong, destroying
+    everything.”
+= more than the bed was worth, D'Olive used as an excuse
+= landing occasionally seven or eight hundred strong, and destroying every thing
+
+@s 1636 | politics | Saint-Pierre
+Jacques Dyel du Parquet becomes governor of Martinique, an island so full of snakes that captains let no man land
+“D'Esnambuc sent his nephew to govern the island. So great was the dread of its snakes at the time that the captains
+    of the ships that touched there forbade their men to land.”
+= to govern Martinico
+= so great was the dread of the snakes
+
+@s 1636 | politics | Barbados
+Barbados makes slavery a matter for life by law; the island has 766 landholders
+"There were 766 landholders in Barbadoes this year .. sale of Negroes and Indians for life"
+! auUiorizing > authorizing
+
+@s 1639 | violence | ~Martinique
+Governor du Parquet puts a Carib chief said to be 120 years old in irons for two stolen slaves; he escapes and dies
+“The Caribs had fired at Du Parquet as he passed Dominica and had taken two slaves from a house on Martinique. He
+    seized Captain Kayerman, the chief of all the Caribs, till they were given up. Kayerman escaped to the woods,
+    where a snake bit him, and he died the next day. War was expected; but the Caribs, after some deliberation, gave
+    the two men back.”
+= the chief of all the Caribs, an old man 120 years of age
+= where he was bitten by a snake, and died the next day
+
+@s 1639 | politics | Bridgetown
+The new governor of Barbados sends the old one home to England as a prisoner
+"Sir Henry Hunks arrived at Barbadoes as governor .. for pretending he had secret instructions to resume the
+    government"
+
+@s 1639-2-17 | politics | ~Guadeloupe
+De Poincy, new governor-general of the French islands, visits D'Olive on Guadeloupe, who is blind and speaks too
+    freely
+“D'Olive took him for one of his suite and declared with an oath that, if he had his sight, he would keep the general
+    from taking possession of his island. De Poincy hid his anger, made himself known after a time and sailed for
+    Saint Kitts.”
+= mistook De Poincy for one of his suite
+= if he had his sight, he would prevent his general from taking possession
+
+@s 1639-5-26 | economy | Saint Kitts
+Too much tobacco: the French and English governors of Saint Kitts forbid planting it for eighteen months
+“The order was put up on the doors of all the churches of the island, by mutual consent of the two governors: so much
+    had been grown that the price in Europe was too low, and they feared it would not be worth the freight.”
+= the price in Europe was too low
+= Upon the 26th of May, an order to desist from the cultivation of tobacco
+
+@s 1639-11 | revolt | ~Capisterre, Saint Kitts
+More than sixty slaves flee into the mountains of Saint Kitts and build a fort; 500 men storm it and burn some alive
+“They took their wives and children with them. The fort stood on the highest part of the mountain, with a precipice on
+    one side and a single narrow path on the other. Some of the fugitives were burnt alive, others quartered. Their
+    leader got away and put to flight the six men sent after him; he was shot the next day.”
+= more than sixty Negroes
+= De Poincy sent 500 men to destroy them
+= some of these unfortunate wretches burnt alive
+
+@s 1640 | violence | Barbados
+Two hundred French youths, lured aboard near Saint-Malo, are sold on Barbados for 900 pounds of cotton each
+“Two brothers had entrapped them, some of good family, and sold them for five to seven years. Governor de Poincy of
+    Saint Kitts wrote to his Company that they ought to be bought back. The Company took no notice, and all the poor
+    children died.”
+= had entrapped by their artifices 200 young Frenchmen
+= at the rate of 900 pounds of cotton for each
+= and all the poor children died
+
+@s 1640-8 | battle | Saint Lucia
+Caribs of three islands destroy the English colony on Saint Lucia, in revenge for four men sold as slaves
+"The English had been about eighteen months peaceably settled upon St. Lucia .. a few of the English escaped to
+    Mountserrat"
+! treacherj' > treachery
+! Mountserrat > Montserrat
+
+@s 1640-8 | battle | Tortuga
+Le Vasseur takes Tortuga from the English with 150 men and builds his fort on a rock over a spring
+“De Poincy had made Le Vasseur, a Huguenot, governor of Tortuga and by a secret article allowed those of his faith who
+    went with him to keep it. He gathered fifty buccaneers at Port-Margot and landed in the last days of August; the
+    English under Willis left at once. On a mountain near the sea stands a rock thirty feet high, with a spring at its
+    foot. There he put his guns and store; an iron ladder, drawn up behind him, led to the top.”
+= at the foot of this rock issues a clear spring of sweet water
+= an iron ladder to mount the rest
+
+@s 1641 | treaty | ~Guadeloupe
+Caribs of Dominica bring fruit to Guadeloupe and make peace; Captain Baron leaves his son there as a hostage
+“Governor Aubert received Captain Amichon and his men, let those who had stayed with the boat eat in their turn, and
+    exchanged names with him, as their custom was between friends. Captain Baron, who came the next day, was asked for
+    a child as hostage. He answered that safety must be bought on equal terms: if they gave a child, the French should
+    do so too. His son Imalabouy stayed, and called Aubert father.”
+= took M. Aubert's name, and gave him his own
+= Imalabouy was content to stay
+%~
+
+@s 1641 | revolt | Saint Kitts
+Settlers of Saint Kitts rise against Governor de Poincy, who alone may buy the ships' cargoes
+“He forbade anyone to go on board the merchant ships, took all their cargoes himself and had seven agents sell them
+    on, with four per cent. for him. Some of the oldest settlers took arms under Clement Bugaud and demanded things
+    back as they had been in d'Esnambuc's time. M. Sabouilly, who called for several companies as if they were near,
+    frightened them so that they scattered; Bugaud escaped to the continent.”
+= seven commissaries to retail them
+= headed by Clement Bugaud
+
+@s 1641-9-17 | violence | Basseterre
+A captain of Saint Kitts who can neither read nor write is beheaded for forging an order of the king
+“Somebody pretended to find the paper, which cut down the power of Governor de Poincy, in old Maret's hammock. The
+    whole island knew that he had never learnt to write. The judge told the friars in tears that he was lost himself
+    if he did not condemn him. Friends made the guards drunk, and Maret got away to the English, but De Poincy came to
+    their border with 4,000 armed men, and they gave him up. He was beheaded with a bill-hook.”
+= never having learnt to read or write
+= with 4000 armed men, proceeded to the frontier
+= beheaded with a bill-hook
+
+@s 1642 | disaster | Saint Kitts
+A hurricane of twenty-four hours wrecks 23 laden ships at Saint Kitts, one of them Michiel de Ruyter's
+"During this year, there were three hurricanes .. for some time afterwards unproductive"
+
+@s 1643 | other | Bridgetown
+Fifty Portuguese of Maranhão are offered for sale at Barbados as slaves; the governor sets them free
+“The Dutch governor of Maranhão, enraged by the loss of his men in an ambush, had sent them to Barbados to be sold to
+    the English. The governor there had them brought on shore, as if he meant to bargain for them, and then set them
+    at liberty, after telling the agent what he thought of a man who offered white men and Christians for sale.”
+= to be sold as slaves to the English
+= and then set them at liberty
+
+@s 1643 | battle | Tortuga
+Le Vasseur's buccaneers beat six hundred Spanish soldiers off Tortuga
+“Six ships came to drive the French from the island. The guns of the fort sank one of the boats. The Spaniards then
+    landed two leagues farther on, but Le Vasseur had laid soldiers in ambush: a hundred were killed, and the rest
+    thought only of flight.”
+= to drive the French from the island of Tortuga
+= by whom 100 of the Spaniards were killed
+
+@s 1643 | other | Basse-Terre
+Girls of a Paris hospital are sent to Guadeloupe as wives for the settlers
+"soon afterwards there came out a cargo of young women .. provided for them by the governor"
+! oUier > other
+
+@s 1643 | violence | Tortuga
+Le Vasseur, lord of Tortuga, shuts people in an iron cage he calls his Hell and a dungeon he calls his Purgatory
+"The slightest faults were punished with excessive severity .. The dungeon in his fort he called his Purgatory"
+! consUmtly > constantly
+
+@s 1645 | battle | Saint Croix
+The Dutch and English governors of Saint Croix kill each other's: the Dutch and the French leave the island
+“The Dutch governor killed the English one in his own house. Both nations flew to arms, and the Dutch governor was
+    mortally wounded in the fight. His countrymen elected another and sent him to the English to make peace; they
+    seized and executed him for the murder. The 120 Frenchmen among the Dutch bargained with an English captain, who
+    landed them on Guadeloupe in July.”
+= in the same island
+= They seized and executed him for the murder of their own governor
+~ Southey has the last fight, by which the Dutch had to leave, under 1646.
+
+@s 1645 | other | Tortuga
+Le Vasseur, governor of Tortuga, keeps a captured silver Virgin and sends his superior a wooden copy
+“De Poincy had asked him for a silver statue of the Virgin Mary, taken by the freebooters from a Spanish ship: it was
+    more proper for a Catholic and a Knight of Malta than for a Protestant. Le Vasseur sent a wooden model of it.
+    Catholics, he wrote, were too spiritual to be attached to the material of their images; as for him, he found the
+    silver one so well made that he could not part with it.”
+= sent him a wooden model of it
+= could not part with such a piece of beautiful workmanship
+%~
+
+@s 1645-11-25 | politics | Basseterre
+The king's new governor-general is not allowed to land on Saint Kitts: De Poincy will not give up his post
+“M. de Thoisy had been named in his place. His captain of the guard, sent ahead with the royal orders, was met by a
+    boat and then stopped by M. Aubert at the head of his company. If he came as a servant of M. de Poincy he might
+    land in safety; coming from M. de Thoisy he had to go back. The general returned to Guadeloupe.”
+= determined not to receive the general
+= coming from M. de Thoisy they forced him
+
+@s 1646 | violence | Saint Kitts
+De Poincy hunts Du Parquet's followers through the woods of Saint Kitts with dogs; others drown on rafts
+"Several of their followers were hunted down in the woods by dogs and Negroes .. put to death by the Spaniards"
+
+@s 1646-1-18 | battle | Sandy Point
+Du Parquet of Martinique carries off De Poincy's two nephews from their beds at Sandy Point and is caught himself
+“He landed at six in the evening in a ship's boat; near 400 settlers joined him. They seized the nephews and sent them
+    to the ships at Nevis. Then De Poincy's men came: sixty were killed and the rest fled to the woods. After three
+    days without food or water Du Parquet asked the English for shelter. De Poincy surrounded their general's house
+    with all his cavalry, took him at table and kept him in prison for a year.”
+= they seized de Poincy's two nephews in their beds
+= and sent him to prison
+~ The year in prison is reckoned from Southey's dates: he was released in 1647 and left on the 16th of February.
+
+@s 1646-7 | violence | Saint-Pierre
+The rebels of Martinique, led by a Paris glover, are shot while they drink the king's health
+“On the 7th of July they plundered the Company's stores. Governor La Pierrière signed their articles and had wine
+    brought. With a full glass in one hand and his musketoon in the other, as if to fire it into the air, he shot
+    "General" Beaufort in the face. At this sign his friends each shot their man: thirteen fell at once, the rest were
+    hunted down. A boy of fifteen, who had carried a letter, was killed in his father's arms.”
+= who had been a glover at Paris
+= for having carried a letter for Beaufort
+
+@s 1646-12-31 | politics | ~Guadeloupe
+Governor-general de Thoisy flees Guadeloupe by night from the mutineers
+“He had learned that they meant to force him off the island. On the night of the 31st of December he embarked in a
+    Portuguese caravel he had bought and sailed for Martinique.”
+= on the night of the 31st of December, in a Portuguese
+
+@s 1647 | other | Basse-Terre
+Lightning burns the arms of the governor and of the Company on Guadeloupe and spares the king's: a sign, people say
+“Before Governor Houel's house stood a mast with the arms of the king, the Company and Houel. In a thunderstorm it was
+    struck; the arms of the Company and of Houel burned to ashes, while the royal arms remained unhurt.”
+= while the royal arms remained unhurt
+
+@s 1647 | epidemic | Barbados
+Yellow fever comes to Barbados and Saint Kitts: five to six thousand die
+“The living were hardly able to bury the dead. Ten men died for one woman. Provisions were scarce in all the islands,
+    and the bodies thrown into the marsh round the town poisoned the water.”
+= in the proportion often to one
+= throwing the dead bodies into the morass which surrounded the town
+~ Southey calls it only an epidemic disease; it is held to be the first yellow fever known in the Americas.
+
+@s 1647 | economy | Barbados
+The first tamarind trees are planted on Barbados, and a palm from the East Indies
+"Tamarind trees were first planted in Barbadoes .. the latter was brought from the East Indies"
+
+@s 1647-1 | politics | Saint-Pierre
+Martinique hands the king's governor-general to De Poincy in return for its own governor
+“De Poincy's 800 men arrived in five ships on the 13th of January. M. de Thoisy was at mass when he heard of it. The
+    officers had promised to defend him to the last, but took the offer: Thoisy for Du Parquet, whom De Poincy had
+    held for a year. He was put in prison on Saint Kitts and sent off to France with two shirts and a greatcoat to
+    sleep in.”
+= to give up M. de Thoisy, in return for their old governor
+= and sent 800 men, under the command of Vernade
+~ He landed at Saint-Malo on the 17th of May.
+
+@s 1648 | founding | Saint Barthélemy
+Fifty French settlers from Saint Kitts take possession of Saint Barthélemy
+“M. de Poincy sent a colony of fifty men under Jacques Gentes to take possession of Saint Barthélemy for the Company.”
+= to take possession of St. Bartholomew's for the West India Company
+
+@s 1648 | founding | Tortola
+Dutch buccaneers build a fort on Tortola
+“A party of Dutch buccaneers fixed themselves on Tortola and built a fort for their protection.”
+= A party of Dutch buccaneers fixed themselves at Tortola
+
+@s 1648 | epidemic | ~Guadeloupe
+Yellow fever reaches Guadeloupe with a ship: nearly a third of the people of the French islands die in 18 months
+“It began at Saint Kitts and was carried to Guadeloupe by a ship called the Boeuf, of La Rochelle.”
+= it began at St. Christopher's, and was carried to Guadaloupe by a vessel called the Boeuf
+
+@s 1648-1 | battle | ~Virgin Islands
+Spaniards from Puerto Rico wipe out a colony of French exiles on the Virgin Islands
+“De Poincy had sent 66 of his enemies there the year before. Three hundred men came against them, under the governor's
+    nephew. After a desperate resistance all were killed or taken but eighteen, who fled to the woods. With some iron
+    tools from the ashes the survivors made a canoe; a Spanish ship picked them up and brought them to Puerto Rico,
+    where the governor received them kindly.”
+= they succeeded in killing and taking the whole, except eighteen
+= and with some iron utensils made a canoe
+
+@s 1648-3 | treaty | Saint Martin
+The French and Dutch divide Saint Martin: the coast facing Anguilla for the French, the south for the Dutch
+“The Spaniards, tired of paying for their garrison, had destroyed the fort and cisterns and left. Four Frenchmen and
+    five Dutchmen hid in the woods till they were gone and brought both nations the news. The Dutch came first; then
+    De Poincy sent his nephew with 300 men. They agreed on nine articles: hunting, fishing, the salt lakes, rivers and
+    harbours were to be common to both, and both would defend the island against any enemy.”
+= the French were to have all
+= the subjects of both nations were to live in peace with each other
+~ The treaty is dated the 23rd of March 1648; it still holds.
+
+@s 1648-10-18 | founding | Les Saintes
+The French plant a cross on the Saints, off Guadeloupe; want of water soon drives them back
+“Governor Houel sent M. du Mé with thirty men to take possession. The Dominican Dupuis planted the cross on the 18th
+    of October; but they had to go back to Guadeloupe soon.”
+= the cross the 18th of October
+
+@s 1648-11-18 | founding | Marie-Galante
+Fifty French settlers from Guadeloupe land on Marie-Galante and plant cotton and tobacco
+"a colony of fifty men, under the command of M. Fort .. began to plant cotton and tobacco"
+
+@s 1649 | revolt | Barbados
+A slave tells his master of a plot on Barbados; eighteen of its leaders are put to death
+“The plan was to kill the masters and take the island. A slave of Mr. Hethersall's disclosed it. Cruel treatment was
+    one of the causes of their discontent.”
+= the plot was discovered by a slave of Mr. Hethersall's
+= eighteen of the ringleaders were put to death
+
+@s 1649-9-4 | economy | Paris
+The Company sells Guadeloupe and the islands round it to its own governor for 60,000 livres and yearly sugar
+“Governor Houel had his brother-in-law, M. de Boisseret, buy Guadeloupe, La Désirade, Marie-Galante and the Saints:
+    for 60,000 livres and six hundred pounds of sugar a year, for ever. Boisseret then would not give him more than
+    half of Guadeloupe, and the two families quarrelled over it till the king took the islands back in 1664.”
+= notaries at Paris, the 4th of September, 1649
+= would only allow
+
+@s 1650 | battle | Saint Croix
+The French take Saint Croix from the Spaniards with a threat, and burn its forests for months to make it healthy
+“The Dutch of Sint Eustatius had come first, landed without looking about them and were killed or driven into the
+    woods. De Poincy then sent 160 men in two ships. Vaugalan, with the men of one of them, marched to the fort and
+    threatened to give no quarter; the Spanish commander sent him a cow and some Madeira. Told that the fort would be
+    stormed in two hours, he surrendered. The settlers who followed set fire to the old trees that kept out the air,
+    and watched from their ships.”
+= the Spaniard replied by sending him a cow and some Madeira
+= it burnt for months
+
+@s 1650 | violence | Grenada
+About forty Caribs, hunted by the French of Grenada, throw themselves from a cliff into the sea
+“Du Parquet had claimed the island in return for some knives and hatchets, glass beads and two bottles of brandy for
+    the chief. His cousin Le Comte, whom he left as governor, killed every Carib who fell into his hands, women and
+    children too. Forty were massacred on the spot. About forty others ran to a precipice, laid their hands before
+    their eyes and leapt.”
+= and two bottles of brandy
+= cast themselves headlong into the sea
+
+@s 1650 | founding | Anguilla
+The English settle Anguilla, each planter for himself
+"it was filled with alligators and other noxious animals .. frequently plundered by marauders"
+
+@s 1650 | founding | Saint Lucia
+Forty Frenchmen settle on Saint Lucia under Rousselan, whose wife is a Carib
+“Since the Caribs destroyed the English settlement no European colony had been there. M. du Parquet sent M. Rousselan,
+    whom the Caribs loved. He built a fort with palisades round it, and his men tilled the ground about it.”
+= he had married a woman of their nation
+
+@s 1650-8-10 | battle | Saint Croix
+1,200 Spaniards land on Saint Croix by night, kill 120 of the English and drive the others from the island
+"the Spaniards landed 1200 men in the night, and so unexpectedly attacked them .. and the island laid waste"
+
+@s 1650-9-27 | economy | Paris
+Du Parquet buys Martinique, Saint Lucia and Grenada for 60,000 livres
+“The Company of the American islands, near ruin, sold them to the governor of Martinique, with the Grenadines.”
+= the contract was signed at Paris the 27th Sept. 1650
+
+@s o1651-10-16 | battle | Bridgetown
+Parliament's fleet comes to subdue royalist Barbados and takes every ship in Carlisle Bay
+“Sir George Ayscue had 2,000 soldiers on board. Till December he kept the island in constant alarm, hovering round it.
+    Then 850 men from Virginia joined him, and he landed at Speightstown, under the fire of a small fort; Colonel
+    Allen and sixty men fell.”
+= appeared off
+= captured all the vessels in Carlisle Bay
+
+@s 1652-7-12 | violence | Tortuga
+Le Vasseur, lord of Tortuga, is murdered by the two young men he had made his heirs
+“He had taken from one of them, Thibault, a woman he loved. Thibault and Martin shot at him as he went to look at a
+    store on the beach, and finished him with a dagger. When he saw who it was he cried, like Caesar: "Ah, Thibault!
+    is it you then that assassinate me?"”
+= is it you then that assassinate me
+= they resolved to assassinate Le Vasseur
+= Thibault dispatched him with several blows with a dagger
+
+@s 1653 | violence | Marie-Galante
+Caribs kill every settler of Marie-Galante, because other Frenchmen had plundered their village on Dominica
+“They came from a raid on Antigua and were well received on Marie-Galante. At home they found that deserters from
+    Martinique had plundered their village and abused their women. They could not get at Martinique, so they went back
+    to Marie-Galante as if to make a treaty, killed all the colonists with their clubs and burnt the houses.”
+= a party of deserters from Martinico
+= with their clubs killed all the colonists
+
+@s 1653 | other | Marie-Galante
+A dog guards his dead master on Marie-Galante until he is buried, and never again sleeps in the fort
+“From then on he hated the Caribs so much that he flew at every one he could reach, and when he was chained he bit the
+    ground they had walked on. He went round the fort and along the sea all night, and at the least thing he barked
+    loudly enough to wake the soundest sleeper.”
+= constamment aupres du corps
+= autour de la forteresse
+
+@s 1653 | violence | Dominica
+Frenchmen of Guadeloupe fall on the huts of the Caribs of Dominica and carry off forty women and children as slaves
+“It was the revenge for Marie-Galante. The 150 men had Caribs for guides who wanted to show that they had no part in
+    the massacre there.”
+= sent Captain Du Me, with 150 picked men
+= forty women and children carried away as slaves
+
+@s 1653 | battle | Marie-Galante
+Three hundred Caribs attack Marie-Galante again; sixteen soldiers from Guadeloupe save the new colony
+"Soon after this, 300 Caribs made another attack on Mariegalante .. the rest escaped to Dominica"
+
+@s 1653-3 | treaty | Paris
+Louis XIV gives four Caribbean islands to the Order of Malta, which owes each new king a crown of gold
+"The King of France made an absolute bequest .. by letters patent dated in March, 1653"
+
+@s 1654 | revolt | Grenada
+The colonists of Grenada fight over who shall be governor; the leader of the losers takes poison
+“Governor Le Comte was drowned on his way back from a hunt for Caribs. Several officers held that the post belonged to
+    them and not to the man Du Parquet sent, and both sides took up arms. Le Fort poisoned himself so as not to be
+    executed; his followers were banished.”
+= Le Comte was drowned
+= poisoned himself, to avoid being executed
+~ The book tells it under 1650; Le Comte was governor until 1654.
+
+@t 1655 | violence | Tortuga
+The Spanish garrison leaves Tortuga to help Santo Domingo and lays the island waste behind it
+"In compliance with his orders, the commander of the garrison .. laid the plantations waste"
+
+@t 1655 | economy | ~Capesterre, Martinique
+Caribs show Governor du Parquet a wild cacao tree on Martinique: the island's plantations come from it
+"The first cacao-tree which is mentioned as being .. the island was stocked with plants"
+
+@t 1655 | violence | Marie-Galante
+A French officer makes the Carib chief Baron drunk and puts him in irons; his favourite boy, who comes to look for
+    him, is killed
+“Baron was a friend of Governor Houel of Guadeloupe. Three of his family crossed from Dominica to ask after him and
+    were put to the sword. Baron went mad with rage and grief; he was promised the murderer's death, which was put off
+    again and again.”
+= invited by the commandant into the fort, and made very drunk
+= one of the three was Baron's youngest and favourite boy
+
+@t o1655-2-1 | war | Bridgetown
+Cromwell's fleet for the West Indies, thirty ships with 3,000 men, gathers at Barbados
+"On the 1st of February, the expedition under the command .. were collected at Barbadoes"
+! Perm > Penn
+~ It took Jamaica in May.
+
+@t 1656 | other | Grenada
+Every house on Grenada is a little fort: 300 French settlers live there in fear of the Caribs
+"The population of Grenada, this year .. resisting the incursions of the savages"
+
+@t 1656 | disaster | ~Guadeloupe
+A hurricane wrecks every ship in the roads of Guadeloupe and lays all the plantations waste
+"The island of Guadaloupe was desolated by a tremendous hurricane .. most of their crews drowned"
+
+@t 1656 | revolt | Capesterre, Guadeloupe
+Angolan slaves rise on Guadeloupe under two leaders who are to be kings of the island
+"A general insurrection took place among the Negroes at Capsterre .. continued their depredations"
+
+@t 1656 | violence | Saint Barthélemy
+Caribs kill sixteen settlers on Saint Barthélemy, then nearly all the men on Anguilla
+"The Caribs, at the instigation of an old savage .. kept the women and children for slaves"
+
+@t 1656 | violence | Saint Lucia
+Caribs show Governor Haquet of Saint Lucia turtles from a hill, throw him into the sea and shoot him
+“M. Haquet was enticed from his fort under pretence of a large quantity of turtle on a hill near by. He went with only
+    three followers, was seized and thrown from the hill into the sea. The fall stunned but did not hurt him; he was
+    on his way to the fort when an arrow wounded him mortally. His successor had been Madame du Parquet's footman; the
+    garrison despised him, stripped the fort and left in an English ship.”
+= under pretence of shewing him a large quantity of turtle
+= they mortally wounded him by an arrow, of which he died in three days
+
+@t 1656-11-18 | battle | ~Martinique
+Nine Carib boats attack a small ship on her way from Martinique; a meteor had passed over her masts
+"We sailed, then, from Martinico the 16th of November .. like pieces of timber floating on the water … When they were
+    about twenty paces from us, they made great cries .. chose his time so well // gun so a propos .. There were more
+    than twenty killed by this discharge … We also tried to save a young English lady .. the chest upset, and we never
+    saw her again"
+! mast-head > masthead
+! gun so a propos > and let off his gun so à propos
+~ The teller is Father Du Tertre, who was on board; the Caribs had the two English women as captives in their boat.
+
+@t 1657 | other | Saint Croix
+Two hundred settlers of Saint Croix, forbidden to trade with strangers, seize their new governor's ship and sail for
+    Brazil
+"M. de Poincy had forbidden the colony of Santa Cruz to trade with strangers .. embarked in her, and proceeded to
+    Brazil"
+
+@t 1657 | religion | ~Martinique
+A woman is burnt as a witch on Martinique: infants she touched fell ill, neighbours had caterpillars
+"There was a woman burnt at Martinico for witchcraft this year .. suffered any injury from these insects"
+
+@t 1657 | revolt | ~Guadeloupe
+All Guadeloupe takes up arms against a doubled tax; Governor Houel gives way, pardons everybody and then banishes a
+    hundred families
+"M. Houel, the governor of Guadaloupe, under the pretext .. for he afterwards banished upwards of one hundred heads of
+    families"
+
+@t 1657-10 | treaty | Saint-Pierre
+The Caribs of Martinique make peace with the French; Governor du Parquet is carried to the fort in his bed for it
+"In October, the Caribs at Martinico sent to make peace .. which they returned in the course of the day"
+
+@t 1658 | violence | Saint-Pierre
+Rebels of Martinique kill thirteen Caribs who had come to Saint-Pierre on a promise of peace
+"Soon afterwards, a party of eighteen Caribs .. killed thirteen of them"
+
+@t 1658 | war | ~Capesterre, Martinique
+Six hundred Frenchmen drive the last Caribs from the windward side of Martinique
+“Two hundred went by water, the others by land in two parties. The Caribs had dug holes in the paths, set poisoned
+    arrows in them and covered them with leaves; the French marched round them by night. The bravest Caribs made a
+    stand, to give the women and children time to reach their boats. The French set the huts on fire and massacred the
+    women and children without mercy. Some escaped to Saint Vincent and Dominica.”
+= Two hundred men were embarked in five vessels
+= in which they placed poisoned arrows
+= to allow time for the women and children to get off
+= set on fire, and massacred the women and children without mercy
+
+@t 1658 | revolt | Saint George's
+The settlers of Grenada put their greedy governor on trial and shoot him: nobody there can behead a nobleman
+"M. de Miromenil and Father Du Tertre made the agreement for the Count .. and he suffered, in that mode, with great
+    composure"
+%~ about 1658
+~ The Count de Cérillac had bought the island. The book prints the story under 1656, the year of the sale.
+
+@t 1658 | revolt | Saint-Pierre
+The colonists of Martinique lock up their governor's widow and have her Machiavelli burnt by the hangman
+“They said that her adviser was treating with the English and sent him off the island. When Madame du Parquet came
+    before their council one of them took off a mask, with the words that the mask was off now, and at this sign she
+    was seized. She had to sign away the government to be let out.”
+= saying the mask was now off
+= found a copy of Machiavel among her books
+
+@t 1658 | other | Saint Vincent
+English boys and girls live among the Caribs of Saint Vincent and no longer know their parents
+“They were carried off when they were very young. The Caribs are as mild with them as with their own children, and
+    they are known only by their fair skin and flaxen hair.”
+= English boys and girls, who, being carried
+= are generally black hair'd
+
+@t 1658-1-3 | death | Saint-Pierre
+Jacques Dyel du Parquet, lord and governor of Martinique, dies after a quarrel with his settlers over taxes
+"Upon the 3rd of January, at one in the morning, M. du Parquet .. a force to attack the Caribs"
+
+@t 1659-4 | founding | Saint Croix
+A new governor finds fifty men on Saint Croix able to bear arms and moves the colony to a healthier place
+"M. de Bois embarked from St. Christopher's in April .. and it began to flourish"
+~ Two hundred settlers had sailed away to Brazil in 1657.
+
+@t 1659-8-13 | treaty | ~Guadeloupe
+Guadeloupe is divided between its governor Houel and the nephews who landed to claim their mother's half
+“The nephews and the governor's own brother had come from France with a hundred soldiers and marched through the
+    island with colours flying and drums beating. The people told the governor that they had neither powder nor ball
+    to use against their lords. Nine arbitrators sat for seven weeks; Houel kept the title of governor.”
+= they had neither powder or ball to use against their lords
+= After seven weeks' consultation the island was divided between the claimants
+
+@t 1660 | violence | Saint Lucia
+D'Aigremont, governor of Saint Lucia, is stabbed by Caribs while hunting
+"D'Aigremont, the governor of St. Lucia, as he was hunting .. Madame du Parquet's brother"
+
+@t 1660 | other | ~Guadeloupe
+Nobody may marry in the French islands without the governor's leave, nor sail from them without his sealed permit
+"No person was permitted to marry in any of these islands .. depriv ed their subjects of the liberty of marrying … No
+    person could leave any of these islands .. forfeited every thing he left upon the island"
+
+@t 1660 | other | Basseterre
+The governor of Saint Kitts has sat in judgement once a week under a great fig tree; the parties must embrace at the
+    end
+"Once every week, when his health permitted .. and embraced each other"
+! Terre.1 M. > Terre. M.
+~ M. de Poincy, who died this year; he had governed since 1639.
+
+@t 1660 | violence | Basseterre
+A planter shoots the new governor of Saint Kitts in the thigh in a quarrel about the tax on sugar, and is quartered
+"Du Bisson afterwards, with about forty others, were openly opposing .. the ball which was intended for the body
+    passed through and through his thigh … He was condemned // to be hung and quartered: his quarters were exposed
+    upon trees, and his head upon a stake in the market-place"
+
+@t 1660-3-31 | treaty | ~Guadeloupe
+Fifteen Carib chiefs, the French and the English make peace: the Caribs are to keep Saint Vincent and Dominica
+"Upon the 31st of March, the treaty for a general peace .. which were their only places of retreat"
+
+@t 1661 | politics | Barbados
+Charles II makes thirteen men of Barbados baronets on one day; 400 ships serve the trade of the island
+"In the year 1661, King Charles the Second created on the same day thirteen baronets .. actually maintained 400 sail
+    of ships"
+
+@t 1661 | battle | ~Cap Tiburon
+Pierre le Grand, in a boat with 28 men, takes a great Spanish ship by boarding her at dusk
+"About this year, a native of Dieppe, commonly called Pierre le Grand .. With these he made the best of his way to
+    France"
+
+@t 1662 | war | Margarita Island
+The Dutch attack Margarita, burn the town and destroy the fort
+"The Dutch attacked the island of Margarita .. the fort built for its defence"
+
+@t 1663 | war | Antigua
+The French of Antigua must swear loyalty to England or go; Guadeloupe and Martinique send an attack that fails
+"Lord Willoughby sent Mr. Henry Willoughby to Antigua as governor .. which prevented its taking place"
+
+@t o1663-9-12 | politics | Bridgetown
+Barbados buys its freedom from the lords who owned it with a duty of four and a half per cent on all it exports
+“The planters' delegate had offered the king a share of their produce if he took the island into his own hands. The
+    people refused to ratify it, and the government would not give way: from now on they were free of every private
+    owner and safe in their land. Colonel Farmer, who led the opposition, was arrested for treason and sent to
+    England.”
+= Colonel Farmer, the leading man of that party, was arrested for treason
+= The act was finally passed upon the 12th of September, 1663
+
+@t 1664 | disaster | Basseterre
+Fire destroys all the stores of the Dutch merchants at Basseterre, with goods worth two million livres
+"All the stores of the Dutch merchants at Basse Terre, St. Christopher's .. were destroyed by fire"
+
+@t 1664 | epidemic | Saint Lucia
+In less than three months more than 600 of the new English settlers of Saint Lucia die
+"The English colonists at St. Lucie were attacked by sickness .. more than 600 men died"
+
+@t 1664 | religion | ~Guadeloupe
+A drunken priest is carried off to Guadeloupe and sold for three years; the Huguenots must pay for it
+"It was not long before M. Tracy had an opportunity .. to pay his passage back to France"
+! belonsrino to > belonging to
+
+@t 1664 | disaster | ~Guadeloupe
+A hurricane destroys the food of Guadeloupe, where no Dutch ship may trade any more
+"The total cessation of all trade with the Dutch .. An earthquake at St. Christopher's also did considerable damage"
+
+@t 1664-6 | war | Saint Lucia
+1,400 English and 600 Caribs land on Saint Lucia; the French garrison is fourteen men
+"The English, having purchased St. Lucia from the Caribs .. Mr. Cook was left governor of the island"
+! woman) 'and 600 > woman) and 600
+~ The Thomas Warner here is the son of a Carib woman and of the first English governor of Saint Kitts.
+
+@t 1664-6-2 | politics | Saint-Pierre
+The king's lieutenant-general for America lands on Martinique in state and takes his lodgings with a merchant
+"he landed in great state, with all his guards and officers .. but lodged at a merchant's in the town"
+
+@t 1664-6-23 | politics | Basse-Terre
+The king's general De Tracy lands at Guadeloupe and sends its quarrelling lords home to France
+"June the 23d, M. Tracy anchored at Guadaloupe .. some other minor alterations made in favour of the inhabitants"
+
+@t 1664-11-22 | politics | Saint George's
+De Tracy finds 150 of Grenada's 500 settlers alive and takes the government from its lord
+"Upon the 22d of November, M. de Tracy arrived at Grenada .. sufficiently wealthy to import labourers to cultivate it"
+
+@t 1665 | revolt | ~Martinique
+The ladies of Martinique must go to mass barefoot, and three leaders of the discontented are hanged
+"Other disturbances soon after took place at Martinico .. were seized and hung"
+
+@t 1665 | violence | Edinburgh
+Four young men are whipped through Edinburgh and shipped to Barbados for abusing a minister while he preached
+"Four young men were whipped though the streets of Edinburgh .. when preaching"
+! though > through
+
+@t 1665 | war | Sint Eustatius
+Buccaneers of Jamaica under Colonel Morgan take Sint Eustatius from the Dutch, with 500 slaves
+"The island of St. Eustatia also was taken from the Dutch .. the captors took 500 Negroes"
+~ The book puts it early in 1666, but Colonel Edward Morgan died on the expedition at the end of 1665.
+
+@t 1665-6-6 | politics | Tortuga
+Bertrand d'Ogeron takes over Tortuga for the West India Company, which has bought the island
+"upon the 6th of June M. d'Ogeron landed at Tortuga .. to prevent his making any opposition to their taking
+    possession"
+
+@t 1665-8-10 | economy | Paris
+The Order of Malta sells Saint Kitts, Saint Croix and Saint Barthélemy to the French West India Company
+"In order to make themselves masters of all the French islands .. under the direction of the Company's governors"
+
+@t 1665-12-13 | other | Basseterre
+How to take possession of an island: the Company's agent opens doors, smokes, eats and pulls up herbs on Saint Kitts
+"Upon the 13th of December, M. de Chambre .. God save the King and the Company"
+! described:—' Having > described: Having
+
+@t 1666 | war | Tobago
+Seven English adventurers fit out four ships and take Tobago from the Dutch
+"About this time, the island of Tobago was taken from the Dutch .. made prisoners of war"
+
+@t 1666 | war | Tortola
+English buccaneers land on Tortola and take it from the Dutch
+"A party of English buccaneers landed upon Tortola .. annexed to the Leeward Island government"
+
+@t 1666 | violence | Basse-Terre
+Thomas Warner, Carib governor of Dominica for the English, lies in irons at Guadeloupe; his jailer cannot sleep for
+    fear of him
+“The French had set some of his own countrymen on him: five Carib boats came back to Dominica to surprise him in his
+    hammock. He got away in an English privateer, but a French ship took her. The governor of Guadeloupe gave him his
+    best pair of irons and a heavy pair of handcuffs, and still did not sleep sound. He told those who struck him to
+    come to his own hut and do it there.”
+= hoping to surprise Warner in his hammock
+= he declared he did not sleep sound
+~ His father was the first English governor of Saint Kitts, his mother a Carib.
+
+@t 1666 | war | Tobago
+25 Frenchmen with two drums make the English garrison of Tobago believe an army has landed, and take the fort
+"The English had left a garrison of fifty men in the fort at Tobago .. where the French army were, who replied not
+    fifty yards off"
+
+@t 1666-1-6 | other | Saint Lucia
+The English burn their fort on Saint Lucia and leave: 89 of 1,500 have survived
+"Upon the 6th of January, Mr. Cook, the governor of St. Lucia .. the continual incursions of the Caribs"
+
+@t 1666-4 | battle | Cayon
+War on Saint Kitts: the French drive the English from Cayon and burn the cane; Governor de Sales is shot dead
+"The French, instead of waiting to be attacked .. carrying with them De Sales' body"
+~ The book has Tuesday, 22 April; the Tuesday was the 20th by the French calendar.
+
+@t 1666-4 | battle | Sandy Point
+1,400 English attack Sandy Point with 260 buccaneers in front; both their commanders fall, and Saint Kitts is lost
+"At half-past eight on Tuesday morning, the English, 1400 strong .. and destroyed every thing in it, suspecting that
+    he had betrayed them"
+! Morgan1 > Morgan
+
+@t 1666-5 | violence | Saint Kitts
+More than 8,000 English are driven off Saint Kitts; to Nevis go ten old men and seventy women and children
+"Between the 8th of May and the 8th of June, the French had forced off .. ten old men, and seventy women and children"
+
+@t 1666-5-2 | war | Providencia
+Mansvelt and his second man Henry Morgan take Providencia from the Spaniards with fifteen ships and 500 men
+"Mansvelt the buccaneer, with Henry Morgan as second in command .. he went to Tortuga, and there died"
+~ The book tells it under the year 1665 and calls the island St. Catharine's.
+
+@t 1666-7-13 | revolt | ~Martinique
+Want brings Martinique to open rebellion; captured officers lead the rebels into a trap
+"The wants of the inhabitants of Martinico produced discontent .. Several of the prisoners were afterwards executed"
+
+@t 1666-8-16 | war | Les Saintes
+English soldiers wrecked on the Saints by the hurricane surrender to the French, but tear up their colours first
+"The 16th of August, the English who had been shipwrecked in the Saints .. they tore them to pieces"
+
+@t 1666-11 | war | Antigua
+The French storm a house on Antigua and shoot Colonel Quest on his sofa as he begs for quarter
+"Their success in this incursion induced M. Lion .. defend every house that could make resistance"
+
+@t 1666-11-17 | war | Sint Eustatius
+The English give Sint Eustatius up to the Dutch and the French, who were about to storm the fort
+"The 17th of November, the island of St. Eustatia surrendered .. to carry them to Jamaica"
+
+@t 1666-12 | war | Antigua
+The French land on Antigua again, plunder every house and carry off 500 slaves
+"As soon as M. Clodore could assemble the inhabitants .. almost all the property upon the island destroyed"
+! consideration ot > consideration of
+! prisoners ot > prisoners of
+
+@t 1667-2 | war | Montserrat
+The French and the Caribs take Montserrat, where most of the garrison are Irish and unwilling to fight for England
+"The 29th January, M. de la Barre sailed from St. Christopher's with twenty-five sail .. unwilling to fight for the
+    English … Upon the sixth day, the governor, with 200 English .. took the oaths of allegiance to the French upon
+    the island"
+! ineffectuaPcannonade > ineffectual cannonade
+
+@t 1667-4-19 | battle | ~Petit Cul-de-Sac, Guadeloupe
+The English bring six Dutch ships out of a bay of Guadeloupe and plunder the houses on the shore
+"Upon the 19th of April, the English attacked the Dutch vessels .. plundered the houses within their reach"
+! 19th. of > 19th of
+
+@t 1667-6 | battle | ~Saint Kitts
+The English fail to land on Saint Kitts: 550 are caught under a cliff and wave their handkerchiefs on their bayonets
+“Three hundred men had landed at daybreak between two ravines, where only one man at a time could climb up. Colonel
+    Stapleton had his arm broken in saving the colours. For six hours the French rolled stones down on them and fired
+    from the top; then they gave themselves up, most of them wounded.”
+= up the side of one of these there was a path, which only one man could ascend at a time
+= surrendered to the number of 550, most of whom were wounded
+~ The fleet had left Nevis on 17 June with 8,000 men.
+
+@t 1667-9-1 | disaster | Saint Kitts
+A hurricane leaves not one house standing on Saint Kitts: "a place over which the fire has passed"
+"There has blown here the most violent hurricane ever known .. except succours arrive from without"
+~ From the governor's letter to Colbert.
+
+@t 1667-12 | politics | Basseterre
+Thomas Warner is set free on condition that he live as an Englishman and no longer as a Carib
+"After this, Lord Willoughby sent Colonel Stapleton to claim the release .. he must live for the future as an //
+    Englishman, and not as a Carib .. re-established Mr. Warner as governor of Dominica"
+
+@t 1668 | other | Tortuga
+Wild dogs eat the wild pigs of Tortuga; the governor has them poisoned by the hundred, and they grow no fewer
+"The wild dogs in the island of Tortuga had increased .. for the purpose of hunting down the Indians"
+
+@t 1668-2 | treaty | Dominica
+Lord Willoughby brings settlers back to Antigua and Montserrat and makes peace with the Caribs on his way
+"In the beginning of February, Lord Willoughby, with a great number of colonists .. left him as governor of Dominica"
+
+@t 1668-5 | politics | Basseterre
+The French governor of Saint Kitts will put every Englishman to the sword if they come to take back their half
+"After his departure, M. Laurent, expecting some attempt .. to force a compliance with the treaty"
+~ The treaty of Breda of 1667 had given the English their part back.
+
+@v 1673 | disaster | ~Arecibo
+D'Ogeron and 300 buccaneers are wrecked on Puerto Rico and held as prisoners; he escapes in a boat with three men
+“The French of Tortuga were on their way to take Curaçao from the Dutch. The Spaniards believed that they had come to
+    plunder, as they had done before. D'Ogeron stole an open boat after killing its two boatmen with a hatchet, and
+    reached Samaná more dead than alive. When he came back in October with a fleet to free his men, part of them were
+    put to death.”
+= was shipwrecked upon some shoals north of Puerto Rico
+= when they were half-way across to Samana
+
+@v 1673-3-15 | war | Curaçao
+The French land on Curaçao to conquer it, look at the fort and go back on board the same day
+"De Baas, after waiting five days for D'Ogeron .. reembarked without attempting any thing"
+! Curaoa > Curaçao
+
+@t 1674 | economy | Antigua
+Christopher Codrington comes from Barbados to Antigua and plants sugar; others follow him
+"Colonel Codrington removed from Barbadoes to Antigua .. began in the same line of cultivation"
+! Buccess > success
+
+@v 1674 | politics | ~Martinique
+On the French islands the child of a slave woman is now a slave for life; until now mulattoes were free at 24
+"All Mulattoes in the French islands were free at the age of twenty-four .. the maxim of the Roman law, "partus
+    sequitur ventrem""
+! Fiench > French
+~ The Latin means that the child goes with the mother.
+
+@v 1674 | violence | Dominica
+The son of Sir Thomas Warner has his own half-brother, a Carib chief of Dominica, killed at a feast with all his
+    people
+"Sir Thomas Warner's son went with an expedition to suppress the Caribs .. he was received in a friendly manner by //
+    his relative. In the middle of the repast, upon a signal given, the Caribs were attacked, and all massacred"
+! woman ': he > woman: he
+
+@v 1675 | economy | Fort-de-France
+Martinique is out of salt meat: the governor lets an English ship sell its beef, and risks his head for it
+"The inhabitants of Martinico being without salt provisions .. to preserve the life of such a number of the King's
+    good subjects"
+~ No foreign merchant ship was allowed to trade with the French islands.
+
+@v 1675 | other | Bequia
+A slave ship is wrecked at Bequia: with runaways from other islands they become the Black Caribs of Saint Vincent
+"A ship, with a cargo of Mocoe negroes, was wrecked upon Bequin .. came to a resolution to put // their male children
+    to death: upon which the blacks rose, and became masters of the island"
+! Bequin > Bequia
+~ Others tell of a wreck in 1635.
+
+@v 1675-1 | war | Marie-Galante
+A French captain drives the English off Marie-Galante and comes back with five feet of water in his hold
+"He sent the Marquis de Grancy to assist the colonists in Mariegalante .. with five feet water in his ship's hold"
+
+@v o1675-8-31 | disaster | Barbados
+A hurricane blows down 300 houses on Barbados and kills 200 people; for two years there is hardly any sugar
+"Upon the 10th of August, a hurricane at Barbadoes blew down 300 houses .. and 200 persons killed"
+~ The book tells of the storm twice, under 10 August 1674 and under August 1675; it was on 31 August 1675 by the
+    English calendar.
+
+@v 1676 | other | Barbados
+Governor Atkins counts 21,725 whites and 32,473 slaves on Barbados
+"The trade of Barbadoes employed 400 ships .. 32,473 Negroes"
+
+@v 1676 | violence | ~Trinidad
+Buccaneers under the Marquis de Maintenon sack Trinidad and carry off 100,000 pieces of eight
+"Most of them were sent to Europe a few at a time .. plundered of 100,000 pieces of eight"
+~ These were the men wrecked with D'Ogeron on Puerto Rico in 1673.
+
+@v o1676-4-21 | religion | Bridgetown
+Barbados forbids slaves to go to the meetings of the Quakers; an owner who takes them there loses them
+"Whereas of late many negroes have been suffered to remain at the meetings of the Quakers .. whereby the safety of the
+    island may be much hazarded"
+
+@v 1677 | revolt | Nassau
+The people of New Providence put their governor on board a ship and send him to Jamaica
+"Mr. Chillingworth arrived at Providence as governor .. in a tumultuous manner shipped off and sent to Jamaica"
+%~ about 1677
+~ The book prints it under 1672; Charles Chillingworth was governor in 1676 and 1677.
+
+@t 1678 | violence | Trujillo
+The buccaneer Grammont marches eighty leagues into Venezuela, plunders Trujillo and burns it
+"The buccaneer Francis Gramont, with a handful of men .. which the buccaneers pillaged, and then burnt"
+
+@t 1678 | war | ~Santiago de Cuba
+Eight hundred buccaneers creep up on Santiago de Cuba in two parties, meet in the dark and fight each other
+"M. Pouancy sent 800 buccaneers, under the command of Franquesnay .. those were lucky who escaped to their ships"
+! each otner > each other
+
+@t 1678-5-11 | disaster | Las Aves
+Admiral d'Estrées, on his way to take Curaçao, runs eighteen ships in one line on the reefs of Aves
+"Upon their passage to attack that island, eighteen sail .. The crews were saved, all but 300 men"
+
+@t 1680 | founding | ~Virgin Islands
+English planters of Anguilla take their families to the Virgin Islands and begin to till them
+"The toil and merit (Mr. Suckling says) of cultivating the Virgin Islands .. settled in the Virgin Islands"
+% about 1680
+
+@t 1680 | violence | La Guaira
+Grammont attacks La Guaira and carries off the governor and 150 men
+"Gramont, the buccaneer, attacked La Guira .. and 150 men prisoners"
+
+@t 1680 | war | ~Laguna de Términos
+The Spaniards drive the English woodcutters from the Laguna de Términos; three months later they are back
+"The Spaniards attacked and dislodged the English from their settlement .. with greater success than before"
+
+@t 1681 | disaster | Antigua
+A hurricane lays Antigua waste
+"The island of Antigua was desolated by a tremendous hurricane"
+
+@v 1681 | disaster | Antigua
+A great hurricane lays Antigua waste
+"The island of Antigua was desolated by a tremendous hurricane"
+
+@v o1681-1-1 | religion | Port Royal
+Port Royal opens its new church, paid for by Sir Henry Morgan and others; the sermon is on ‘Put off thy shoes’
+"Upon the 1st of January, 1681, divine service was performed .. liberal contribution the said church was erected"
+! by 4lose liberal > by whose liberal
+
+@t 1682-5-12 | economy | ~Martinique
+Jean Barbot brings 250 slaves from Guinea to Martinique and sells them for 7,000 pounds of brown sugar each
+"In October, 1681, M. Barbot sailed from Rochelle for Guinea .. All above forty-five years are valued by arbitrators"
+! the Indian Piece'—' by > the ‘Indian Piece’—by
+~ He wrote a well-known description of the coasts of Guinea.
+
+@t o1683-4-1 | violence | ~Bahama Islands
+Spaniards torture the crew of a Boston ship and leave them tied to mangroves on an empty island of the Bahamas
+"Upon the 1st of April, a Spanish half-galley captured a pink .. in this state they were left to perish"
+~ They freed themselves with a crooked stick, and reached Havana on rafts and in canoes.
+
+@t 1688 | violence | Anguilla
+A party of wild Irish lands on Anguilla and treats its people worse than any French pirates had done
+"A party of wild Irish landed upon Anguilla, and treated the // defenceless inhabitants more barbarously .. who had
+    attacked them before"
+
+@t o1688-8-8 | politics | Bridgetown
+A law of Barbados: death for a slave who steals the worth of twelve pence, no fine for a master who beats one to death
+"In Barbadoes, an act was passed, this year, for summarily punishing slaves .. of the value of twelve pence … And on
+    the 8th of August, a law was passed .. no person shall be liable to any fine for the same"
+! any quick or dead thing,' of > any ‘quick or dead thing’ of
+
+@t 1689 | epidemic | Nevis
+A dreadful mortality carries off half the people of Nevis, above all the men
+"A dreadful mortality swept away one half of the inhabitants of Nevis"
+
+@t 1689 | war | Sint Eustatius
+The French take Sint Eustatius from the Dutch almost without a fight
+"The French, under the command of the Count de Blenac, attacked St. Eustatia .. they carried the island without much
+    opposition"
+! the 'Dutch. Surv > the Dutch. Surv
+~ The book prints it under 1688.
+
+@t 1689 | war | ~Berbice
+The French land at Berbice and make the Dutch pay 20,000 florins
+"The French landed at Berbice, and levied a contribution .. upon the Dutch"
+
+@t o1689-7-29 | war | Saint Kitts
+The English fort on Saint Kitts surrenders to the French, and all the English are sent off to Nevis
+"In July, the French inhabitants of St. Christopher's, instigated by some Irish .. the English sent off the island to
+    Nevis"
+
+@t 1689-9 | other | Anguilla
+Three sloops bring the people of Anguilla away to Antigua, with their goods and stock
+"After a month's continuance in that island, Lieutenant General Codrington .. put on shore amongst them"
+
+@t 1689-12 | war | Marie-Galante
+Three hundred men of Antigua land on Marie-Galante and burn the town
+"While they were busied in St. Bartholomew's, Colonel Hewetson landed .. and burnt the town"
+! WThile > While
+
+@t o1689-12-20 | war | Saint Barthélemy
+Thornhill's men of Barbados and Nevis take Saint Barthélemy, burn its houses and carry off its 600 or 700 people
+"On Monday and Tuesday, the 23d and 24th, the English marched round the island .. and goods were carried to Nevis"
+
+@t 1690 | violence | ~Vieques
+Spaniards of Puerto Rico wipe out an English colony on Vieques before its first harvest
+"The English attempted to establish a settlement on Crab Island .. all the men were put to the sword"
+! trees 'had > trees had
+
+@t 1690 | politics | Barbados
+The men of Monmouth's rebellion who were sent to Barbados as bondsmen are set free by King William
+"In consequence of an order from King William for liberating the rebels .. an act was passed in the island for that
+    purpose"
+
+@t 1690 | revolt | ~Clarendon, Jamaica
+Three hundred slaves of one Jamaican estate seize the guns of the house; the next day the militia surrounds them
+"The first rebellion of importance in record in Jamaica .. several were hanged"
+
+@t o1690-1-20 | battle | Saint Martin
+The English land on one side of Saint Martin while ten sloops make a feint on the other; the French salt their wells
+"On the 19th of January, Major-General Thornhill sent ten sail .. to render the water unfit for drinking"
+
+@t o1690-1-23 | battle | Saint Martin
+The chief fort of the French on Saint Martin falls; the governor's horse stands saddled in a garden
+"the army marched against the chief fort, about two miles off .. to the mountains with the inhabitants"
+! having lied to > having fled to
+
+@t o1690-1-30 | battle | Saint Martin
+Three ships from Antigua save the English who are shut in on Saint Martin; three of them are caught asleep
+"On Thursday the 30th, Colonel Hewetson arrived from Antigua .. asleep in one of the breast-works"
+
+@t o1690-6-21 | battle | Frigate Bay
+550 Englishmen climb a steep hill on Saint Kitts by night, on hands and feet, and take the French from the side
+"Major-General Thornhill, with 550 men, was landed .. forced to use their hands as well as their feet"
+
+@t o1690-7-14 | war | ~Charles Fort, Saint Kitts
+The French give up their last fort on Saint Kitts and must leave the island; their slaves are shared out as plunder
+"On Monday the 14th of July, the fort was surrendered .. The Negroes were to be divided as plunder, the // others were
+    transported to Espariola .. who were allowed to go to Martinico"
+! Espariola > Española
+
+@t o1690-7-21 | war | Sint Eustatius
+The English land under a high cliff on Sint Eustatius and take the fort from sixty Frenchmen
+"Upon the 20th of July, Major-General Thornhill sailed with an expedition .. a high cliff, which they ascended … After
+    five days' siege, the enemy sent out a flag of truce .. no quarter would be granted them … In taking this island,
+    the English lost only eight men killed and wounded"
+
+@t 1691 | war | Basse-Terre
+The English batter the fort of Basse-Terre for 22 days and go away without their guns and some of their wounded
+"In the beginning of this year, the English, under General Codrington, took Mariegalante .. some of their wounded
+    behind"
+! layingwaste > laying waste
+
+@t 1691 | politics | Bermuda
+Bermuda forbids slaves to grow food or keep hens for themselves, even with their masters' leave
+"In Bermuda the slaves were prevented by law from cultivating .. this injustice was committed to prevent theft"
+
+@t o1692-2-21 | battle | ~La Désirade
+Seven English warships hold off sixteen French ones near La Désirade and bring their convoy through
+"Commodore Wren arrived at Barbadoes with eight ships .. though he had but seven men of war with him"
+~ The book prints it under 1691: the English year ended on 24 March.
+
+@t 1692-6 | disaster | ~Saint Ann's Bay
+Buccaneers on a raid in Jamaica jump into their boats when the great earthquake comes; fifty-three are swallowed up
+"In June, 290 buccaneers, under the command of Daviot .. and thus ended this expedition"
+! fiftythree > fifty-three
+
+@t 1693-4 | war | Saint-Pierre
+More than five thousand English attack Saint-Pierre on Martinique for days and sail away with great loss
+"Sir Francis Wheeler, with a strong squadron, and 4000 men .. was supposed to have occasioned the failure"
+
+@t 1693-4 | other | Saint-Pierre
+The French governor lets the beaten English sail: a thousand of them are not worth one settler of Martinique
+"Blenac, in answer to M. Gabaret, who requested permission .. the loss of even one of these brave inhabitants"
+
+@t 1694 | founding | ~Virgin Islands
+Englishmen of Anguilla move to the Virgin Islands with their families and choose their own council
+"About this time some Englishmen, with their families, removed from Anguilla .. nominated from among themselves"
+! deputy - governor > deputy-governor
+
+@t o1694-11-4 | economy | Bridgetown
+The slave ship Hannibal reaches Barbados: 320 of her slaves are dead, 372 are sold for about nineteen pounds each
+"The Hannibal, of London, Thomas Phillips, master, arrived at Barbadoes .. had buried fourteen of her crew, and 320
+    Negroes … No gold-finders can endure so much noisome slavery as they do who carry Negroes"
+
+@t 1695 | politics | Saint Croix
+France gives up Saint Croix: its people and their 623 slaves are shipped to Saint-Domingue, the houses are to be burnt
+"The French colonists of Santa Cruz, under the command of Le Sieur Galifet .. in proportion, and 623 Negroes"
+
+@t 1696 | violence | Nassau
+Nassau gets a fort, but the pirate Avery makes the people give him what provisions he wants all the same
+"Nicholas Trott, Esquire, who had succeeded Mr. Jones .. let him have what provisions he wanted"
+
+@t 1697 | other | Barbados
+A French fleet passes Barbados, whose forts do not have seven rounds of powder: the rest is said to be with the
+    pirates of Madagascar
+"Admiral de Pointis, commanding the French expedition to Carthagena .. seven rounds of powder"
+~ The book prints it under 1695; De Pointis sailed in 1697.
+
+@t 1700 | other | Grenada
+Grenada has 251 white people, 53 free people of colour and 525 slaves, three sugar plantations and 52 of indigo
+"The population of Grenada was estimated at 251 Whites .. 569 head of horned cattle, upon the island"
+! fiftytwo > fifty-two
+
+@t 1700 | other | ~Guadeloupe
+Guadeloupe has 3,825 white people, 325 Caribs and free people of colour and 6,725 slaves
+"The population of Guadaloupe consisted of 3825 Whites .. a small quantity of cocoa and cotton"
+
+@t 1700 | violence | Nevis
+A French squadron, asked to salute the English flag at Nevis, agrees and fires into the crowd that has come to watch
+“When the English heard that the French would salute, they took the shot out of all their guns to return it. Commodore
+    de Modène laid his ships close to the batteries and opened a heavy fire. Several people were killed and wounded
+    and a number of houses damaged. Father Labat calls it a brotherly correction.”
+= his squadron should all salute
+= the shot were taken out of all the guns in the batteries
+= to see the expected salute, several of them were killed
+
+@t 1701 | revolt | Nassau
+The people of the Bahamas put their governor in irons, send him away and choose another
+"Elias Hasket, Esquire, succeeded Mr. Webb in the government .. appointed Mr. Lightwood in his place"
+! WTebb > Webb
+~ The book prints it under 1700.
+
+@t o1702-7-15 | war | Saint Kitts
+The French governor of Saint Kitts has 245 men and two hours to think: he gives up his part of the island
+"July the 15th, the English appeared off St. Christopher's with a fleet of twenty sail .. upon the best terms that
+    could be obtained"
+
+@t 1703 | politics | ~Martinique
+The governor who gave up Saint Kitts loses his nobility for cowardice; the English catch him on the way to his appeal
+"The Compte de Gennes was tried at Martinico .. evidently disapproved of the sentence"
+! was fried at > was tried at
+! ol' cowardice > of cowardice
+! ami to be > and to be
+! French Kino-, who > French King, who
+
+@t 1704 | politics | Nassau
+The new governor of the Bahamas finds nobody left on New Providence, stays two or three months and goes away
+"The French and Spaniards, from Petite Goave, landed upon New Providence .. and then left the place uninhabited"
+~ The book prints it under 1708; the first of these raids was in 1703.
+
+@t o1706-3-24 | war | Nevis
+The French take Nevis, break the terms of its surrender and carry off three to four thousand slaves
+"After an unsuccessful resistance, they capitulated the next day, March 24th … The French broke the capitulation in
+    several respects .. The French carried off with them // between 3000 and 4000 slaves"
+
+@t 1707 | disaster | Nevis
+A dreadful hurricane nearly ruins the people of Nevis
+"The inhabitants of Nevis were nearly ruined by a dreadful hurricane"
+
+@t 1710 | religion | Codrington College
+Christopher Codrington leaves two plantations of Barbados for a college and for teaching slaves the Christian faith
+"Colonel Codrington devised, by his will, two plantations in Barbadoes .. particularly physic and surgery"
+! about a2000 > about £2000
+
+@t 1715 | disaster | Port-Margot
+All the cacao trees of Saint-Domingue die at once; most people think that Martinique had them destroyed
+"All the plantations of cacao-trees in St. Domingo were suddenly destroyed .. the quantity produced at St. Domingo
+    injured their sale"
+
+@t 1717 | violence | Saint Vincent
+Blackbeard burns a big merchant ship at Saint Vincent and, people say, beats off a British warship
+"The notorious Edward Tench, commonly called Blackbeard the Pirate .. after an action of several hours, beat her off"
+
+@t 1717 | politics | Barbados
+A law of Barbados: a slave who runs away for thirty days loses a foot
+"This year the legislature of Barbadoes enacted .. to have one of his feet cut off"
+
+@t 1717-1 | battle | Saint Croix
+A British warship shuts pirates in at Saint Croix; they set fire to their ship with twenty slaves on board
+"They had hauled their vessels into shoal water behind a small island .. are supposed to have perished in the woods"
+! Upon die 20th > Upon the 20th
+
+@t 1718 | founding | ~Saint John, Virgin Islands
+Danish colonists from Saint Thomas settle on Saint John
+"The Danes sent some colonists from St. Thomas to the island of St. John's"
+~ The book prints it under 1719.
+
+@t o1718-7-27 | politics | Nassau
+Woodes Rogers takes Nassau back from the pirates: Vane escapes behind a fire-ship, two hundred others give themselves
+    up
+"Captain Woods Rogers arrived at New Providence in July, to reduce the pirates .. voluntarily, the greatest part of
+    the inhabitants"
+! 27 th > 27th
+! appointed. six > appointed six
+
+@t 1719 | war | Saint Vincent
+The Black Caribs of Saint Vincent wear down a French force that burns their huts, and kill its commander
+"A French force from Martinico, under the command of Major Paulian .. made peace with both Indians and Negroes"
+
+@t 1719 | violence | ~Vieques
+Spaniards of Puerto Rico carry off all the English colonists of Vieques
+"The Spaniards at Puerto Rico sent an expedition to Crab Island .. about eighteen months before"
+
+@t 1719 | war | ~Dajabón River
+The governor of French Saint-Domingue declares war on the Spaniards: he marches into the border river and fires a
+    pistol
+"The Marquis de Chateau Morand, governor of St. Domingo .. and firing a pistol"
+%~ about the beginning of 1719
+~ The book has it under 1718; France declared war on Spain in January 1719.
+
+@t 1720-2-8 | politics | Trinidad, Cuba
+The mayor of Trinidad will not give up two English pirates: they have become Catholics, and so they are Spaniards now
+"Upon the 26th of January, Mr. Law, the governor of Jamaica .. to whom he had given protection … Upon the 8th of
+    February he received an answer .. any further intercourse with the shore … if Mr. Law commanded at sea, he
+    commanded on shore .. and so the negotiation ended"
+
+@t o1721-1-20 | politics | Bridgetown
+The king removes eight judges of Barbados for two arbitrary and cruel sentences
+"The 20th of January, 1721, his Majesty in council issued an order .. which were arbitrary and cruel"
+
+@t o1722-12-16 | founding | Castries
+The Duke of Montagu's colonists land on Saint Lucia, which the kings of England and of France both call their own
+"The next morning, Captain Uring weighed from Pigeon Island bay .. to command the entrance of the harbour"
+
+@t 1723 | violence | Curaçao
+Men forced to join the pirate Anstis kill him and bring his ship to Curaçao, where the pirates are hanged
+"Ansty escaped the Winchelsea, only to fall by the hands of his own crew. Some new hands who had been forced to //
+    join the pirates .. where the pirates were hung"
+
+@t 1723 | violence | ~La Blanquilla
+The pirate George Lowther is surprised while he repairs his ship on a desert island and found dead beside his pistol
+"Another party of pirates, under the command of George Lowther .. from which it was supposed he had destroyed himself"
+! where. most > where most
+
+@t 1723 | politics | Saint John's
+A law of Antigua: no free person has ever been tried for killing a slave; from now on it costs a fine
+"several cruel persons, to gratify their own humours .. have hitherto gone unpunished … nor is it known or practised
+    in any of the Caribbee islands .. is triable for his life … for wilfully killing a slave, the penalty shall not
+    exceed"
+! shall not exceed > shall not exceed £300
+
+@t 1723-1 | war | Castries
+Three thousand Frenchmen from Martinique make the Duke of Montagu's colonists leave Saint Lucia within seven days
+"The French, however, landed about 3000 men .. That the English should quit the island of St. Lucia within seven days"
+
+@t 1723-1 | politics | Saint Vincent
+An English envoy asks the Carib general of Saint Vincent for wood and water and does not say what he really wants
+"I found him sitting amidst a guard of about an hundred Indians .. He said he was informed we were come to force a
+    settlement"
+
+@t 1723-1 | politics | Saint Vincent
+The chief of the Black Caribs comes with 500 armed men, speaks excellent French and says that he trusts no European
+“Asked on board, he and the Carib general scorned rum and drank wine. They said that it was well the English had not
+    spoken of a settlement on shore. The Dutch had tried it and were glad to get away; the French, their friends, had
+    lately seen several killed. Europeans who had the power would make them slaves.”
+= the chief of the Negroes, was arrived with 500 Negroes
+= they declared they would trust no Europeans
+
+@t 1723-1 | economy | Cap-Haïtien
+The settlers of Saint-Domingue will not let the Company sell its slaves; a ship threatens to run itself ashore
+"The French inhabitants of St. Domingo still continued determined .. for each slave they had bought"
+! Le I)uc > Le Duc
+
+@t 1723-4 | violence | Tobago
+HMS Winchelsea surprises pirates at Tobago; they burn two of their ships and hide in the woods
+"In April, his Majesty's ship Winchelsea discovered three sail .. and made their escape to England"
+! brigantinej called > brigantine called
+
+@t 1724 | other | Bermuda
+Bermuda has 4,678 white people and 3,657 slaves
+"The population returns for the Bermudas, state it at 4678 Whites and 3657 slaves"
+
+@t 1724 | death | ~Martinique
+The pirate Edward Low, cast adrift by his own crew, is picked up, brought to Martinique and hanged
+"Edward Low, a notorious pirate, was put by his crew .. of cowardice they sent him adrift"
+~ How Low really ended is not certain; other accounts differ.
+
+@t o1724-7-14 | religion | Bridgetown
+A Catholic priest renounces the Church of Rome in public in Saint Michael's church at Bridgetown
+"July the 14th, M. Gilmar, a Romish priest, made a public recantation .. to a Protestant auditory"
+
+@t 1727 | founding | English Harbour
+Antigua thanks a navy captain for the wharf that he has built at English Harbour
+"The Assembly at Antigua returned their thanks to Captain Arthur Delgarno .. more safe and commodious for that
+    purpose"
+
+@t o1728-8-19 | disaster | Antigua
+A hurricane keeps the governor of the Leeward Islands on board his ship at Antigua for a whole day
+"August the 19th, Lord Londonderry, the governor of the Leeward Islands .. did considerable damage on shore"
+
+@t o1728-8-20 | violence | ~Curaçao
+A Spanish privateer takes a New York flour ship and sets her crew adrift; they reach Curaçao in the open boat
+"The Beaver, Captain Matthew Smith, from New York .. in an open boat, in which they got to Curacao"
+! Cura$ao > Curaçao
+
+@t o1728-9-10 | disaster | Nevis
+A ship that French pirates had just let go is thrown on Nevis Point by a whirlwind
+"The Campbell, Goodwin, of Bristol, from Barbadoes to St. Kitt's .. and wrecked in a tornado"
+
+@t o1728-10-14 | disaster | ~At sea north of the Virgin Islands
+Six men are saved after seventeen days on the bottom of their overturned sloop; they have lived on raw maize
+"October the 14th, Captain Miles, of the sloop Mary, from New London to Nevis .. which was part of the cargo"
+
+@t 1730 | politics | Bermuda
+A law of Bermuda: owners who kill their slave on purpose pay ten pounds
+"that if any person or persons whatsoever as aforesaid, shall maliciously .. the full sum of ten pounds current money"
+
+@t 1730-12-26 | politics | Saint Lucia
+The kings of France and England agree: their people must leave Saint Lucia, Saint Vincent and Dominica until it is
+    settled whose they are
+"The English have for some time past laid pretensions to the island of St. Lucia .. the said islands shall be
+    evacuated by both nations"
+! to which 1 have > to which I have
+~ The King of France to the governor of Martinique, 26 December 1730.
+
+@t 1731 | other | Nassau
+The Bahamas have 935 white people and 453 slaves
+"The number of inhabitants upon the Bahamas, according to the 'lists transmitted in,' were Whites, 935; slaves, 453"
+
+@t 1731 | disaster | Brimstone Hill
+Lightning blows up 150 barrels of gunpowder on Brimstone Hill
+"The magazine upon Brimstone Hill, St. Christopher's .. the same accident happened there by the same cause"
+
+@t 1731-3 | disaster | Antigua
+Water is so scarce on Antigua that a pail of it costs three shillings
+"Water was so scarce at Antigua in March .. was sold for three shillings"
+
+@t 1731-12 | other | ~Trinidad
+A storm drives a wine boat of Tenerife across the ocean to Trinidad: her six men have lived on wine alone
+"In December, a small vessel belonging to Teneriffe, with six men .. when they discovered Trinidad"
+
+@s 1732 | other | Dominica
+938 Caribs in 32 houses and 349 Frenchmen with 338 slaves live on Dominica
+“The French also counted 23 free mulattoes.”
+= The number of Caribs
+= 338 Negro-slaves
+~ The book prints these figures under 1632, a hundred years too early.
+
+@t 1732 | religion | Saint Thomas
+The Moravian Brethren send missionaries to the slaves of the Danish islands
+"The Moravian brethren, with 'an ardent desire .. to Jamaica, and to Antigua"
+~ The first two landed on Saint Thomas in December 1732; the missions to Jamaica and Antigua began in the 1750s.
+
+@t 1734-5 | disaster | Barbados
+No rain on Barbados: the earth is a dry crust and people starve
+"The island of Barbadoes suffered severely from want of rain .. several of the inhabitants perished from famine"
+! gaping.' > gaping.
+
+@t 1735 | other | Saint Vincent
+Saint Vincent has 6,000 Black Caribs, the children of a wrecked slave ship, at war with 4,000 other Caribs
+"By a return made to the government of Barbadoes .. who waged continual war against the Negroes"
+
+@t 1736 | revolt | Nassau
+The soldiers at Nassau mutiny; the governor is praised for his moderation
+"An independent company that had been sent to New Providence mutinied .. was praised for his moderation upon this
+    occasion"
+
+@t 1736 | founding | ~Eleuthera
+Sixty families settle on Eleuthera and build a small fort
+"about sixty families had settled themselves at .. the settlement was much improved"
+
+@t 1737 | disaster | Montserrat
+A hurricane throws down every windmill and house of Montserrat and sweeps people and cattle into the sea
+"A hurricane did great damage at St. Kitt's and Montserrat .. The sugar-canes were all destroyed"
+
+@t o1737-1-19 | disaster | Bridgetown
+Two survivors of the slave ship Mary reach Barbados in an open boat; they have eaten their companions
+"Upon the 19th of January, Simon M'Cone and Thomas Thompson landed .. fifteen of the crew on board … Hunger now
+    obliged them to kill one of their companions, and they agreed to begin with one of the Portuguese … A schooner,
+    commanded by .. where Thompson died a few days afterwards"
+
+@t 1738 | disaster | ~Martinique
+Fire destroys more than a hundred warehouses of sugar and coffee on Martinique
+"At Martinico, above 100 warehouses of sugar, coffee, and European merchandize .. above twelve millions of livres"
+! Martini co > Martinico
+
+@t 1738-3 | epidemic | Barbados
+Three thousand people on Barbados lie ill with smallpox; inoculation is practised with great success
+"In March, there were above 3000 persons in Barbadoes .. was practised there with great success"
+
+@t 1738-4 | violence | Montserrat
+A Spanish coastguard takes the English ship Success and sets her crew adrift
+"The Success, Captain Sims, from London to Virginia .. the ship was carried into Puerto Rico"
+~ The convention that Spain and England signed in January 1739 has an article of its own on this ship.
+
+@t 1742 | disaster | Anegada
+A ship of the Caracas company is wrecked on the reefs of Anegada: 150 men drown
+"In February, a Spanish squadron, consisting of the El Coro .. off Anegada, and 150 men were drowned"
+
+@t o1742-6-4 | battle | ~Bahama Islands
+The English catch Captain Fandiño, the man of Jenkins's ear, after four hours of fighting
+"On the 4th of June, Captain Frankland, of the Rose, fell in .. and three prizes in company // The guarda costa and
+    two of the prizes engaged the Rose .. who had tortured Captain Jenkins"
+! Fandino > Fandiño
+
+@t 1745 | economy | Aruba
+How the Dutch of Aruba and Curaçao smuggle: their ship makes signals of distress and is "repaired" in a Spanish port
+"The Dutch also made Aruba a depot for European goods, which the Spaniards smuggled to the Main … vessels from Holland
+    would bear away directly for a Spanish port .. are in imminent danger of sinking … The King's officers register
+    the packages as they enter the warehouse .. placed as they stood before"
+% about 1745
+
+@t o1745-10-31 | battle | Fort-de-France
+A British fleet falls on a French convoy off Fort Royal: about thirty ships are taken, sunk or burnt
+"Upon the 31st of October, ViceAdmiral Townshend attacked .. taken, sunk, burnt, or destroyed"
+
+@t 1746-11 | war | Saint Barthélemy
+Two privateers of Saint Kitts surprise Saint-Barthélemy and take four hundred settlers and three hundred slaves
+"In November, the Fitzroy and Knowles, two privateers from St. Christopher's .. were left to secure the island"
+
+@t 1748 | politics | Tobago
+A British captain finds 300 Frenchmen with two batteries on Tobago and tells them that the island is neutral
+"In the beginning of the year, Mr. Greenville, the governor of Barbadoes, sent Captain Tyrrel .. to drive them away"
+
+@t o1749-11-27 | treaty | Tobago
+The French promise to leave Tobago
+"After many delays and subterfuges, an agreement was signed at Martinico .. to evacuate the island of Tobago"
+
+@t 1752 | economy | ~Jamaica
+Jamaica has brought in 307,744 slaves within fifty years
+"Governor Trelawney reported, that 307,744 Negroes .. imported into Jamaica from 1702 to 1752"
+
+@t 1755 | economy | ~Guadeloupe
+Guadeloupe has 9,643 white people, 41,140 slaves and twelve million banana plants
+"The population of Guadaloupe consisted of 9643 Whites and 41,140 slaves .. and 2444 hogs"
+
+@t 1755-9 | politics | Saint Lucia
+The governor of Martinique occupies neutral Saint Lucia because the British have taken two French ships
+"In September, the governor of Martinico sent to the governor of Barbadoes to state .. that the island of St. Lucia //
+    should be taken and fortified in his master's name .. in the best manner he could"
+
+@t 1756 | other | Tortola
+The British Virgin Islands have 1,263 white people and 6,121 black people, and ask for courts of justice
+"The population of the Virgin Islands amounted, this year .. a civil governor and courts of justice"
+
+@u 1756 | violence | Barbados
+A master sells a slave woman off Barbados because she will not have him; she may not say goodbye to her child
+“Cambric Dracott, born a slave on Barbados about 1735, had lived some four years as the wife of a white smith when she
+    came to a new owner, a married man, who used 'every exertion that fraud and force could suggest' to seduce her.
+    When he failed, he had her put in irons for six weeks and sold her off the island. She begged to clasp her only
+    living child 'in a last embrace'; this was refused. Her husband she was allowed to see for about two minutes.
+    Some thirty years passed before she heard anything of her child: it was dead.”
+= notwithstanding he was a married man, he used every exertion that fraud and force could suggest, to seduce his slave
+= of clasping her only child (for at this time only one was living) in a last embrace
+%~ about 1756, as the book has it
+~ A Methodist missionary on Tortola wrote down what she told him.
+
+@t 1756-2-8 | disaster | Bridgetown
+Fire destroys 160 houses of Bridgetown
+"Sunday, February the 8th, a fire broke out at Barbadoes .. it could be extinguished"
+! befoie > before
+
+@t 1756-3-11 | battle | ~Martinique
+The French take the British warship Warwick off Martinique, two months before war is declared
+"His Majesty's ship Warwick, of sixty guns .. of thirty guns each"
+
+@t 1757 | other | Tobago
+A midshipman who looks for wild oranges on Tobago finds a French priest who has lived there alone for 21 years
+"In this year, Captain Thompson was a midshipman .. happier than he could be in any other"
+
+@t 1757 | epidemic | ~Guadeloupe
+A doctor looks for leprosy on Guadeloupe; the sick tell him that rats have eaten their toes
+"In consequence of a petition from the inhabitants of the island of Guadaloupe .. They became suspicious of each other
+    … M. Peyssonel found the infected persons most anxious to conceal it .. that they had once burnt themselves"
+
+@t 1758-2 | disaster | Bridgetown
+Another 120 houses of Bridgetown burn down
+"In February, at Bridgetown, Barbadoes, 120 houses .. destroyed by fire"
+
+@t 1758-11-3 | battle | ~Montserrat
+One English ship fights three French ones near Montserrat; her captain loses three fingers
+"The largest frigate being very troublesome, I gave him a few .. never returned into action again … An unlucky
+    broadside from the French .. blinded me for a little while … I called to my people to stand by .. returned upon
+    deck again"
+! lowerdeck > lower-deck
+~ Captain Tyrrell of the Buckingham, to his admiral, about the fight with the Florissant.
+
+@t 1759-1-1 | disaster | ~Martinique
+Slaves die of hunger on Martinique while the merchants keep the food dear
+"The different governors in the several quarters of Martinico sent a memorial .. to feed the sick and Negro children"
+
+@t 1760 | religion | Antigua
+The speaker of Antigua's assembly preaches to the slaves: the first Methodist society of the West Indies
+"Mr. Nathaniel Gilbert, a methodist, and Speaker of the House of Assembly .. society formed in the West Indies"
+
+@t 1760 | epidemic | Basseterre
+A fever kills nearly two hundred people at Basseterre on Saint Kitts between July and November
+"Between the 26th of July and the 10th of November .. St. Christopher's, of the fever"
+
+@t 1760-10-25 | disaster | Barbuda
+The British frigate Griffin is wrecked on Barbuda: fifty of her crew drown
+"His Majesty's ship Griffin, of twenty-eight guns, was wrecked .. fifty of her crew drowned"
+
+@t 1760-12 | violence | Basse-Terre
+A barber and an English sailor fight about a girl on the bridge of Basse-Terre; then 200 armed Englishmen march to the
+    prison
+"In the beginning of December, a barber, at Basse Terre .. were upon the point of hanging him … Upon this, at seven in
+    the evening, 200 Englishmen, armed .. bring the two prisoners to the fort"
+
+@t 1761 | revolt | Nevis
+A plan of the slaves of Nevis to rise is discovered
+"At Nevis, a conspiracy was discovered amongst the Negroes, for massacring all the Whites"
+
+@t 1761-3-31 | disaster | Barbados
+The sea of Barbados rises and falls for fourteen hours: Lisbon has had an earthquake again
+"Upon the 31st of March, at four P.M. the sea at Barbadoes began to flow .. the earthquake happened at Lisbon, in
+    1755"
+
+@t 1762-2-24 | war | Castries
+A British captain puts on a midshipman's coat to look at the French fort of Saint Lucia; then the governor gives up
+"On the 24th of February, the Honourable Captain Hervey, in the Dragon .. M. Longueville surrendered"
+
+@t 1762-3-4 | war | Grenada
+Grenada gives itself up to the British without a shot
+"While General Monckton was regulating the capitulation of Martinico .. granted to the people of Martinico"
+~ The book says February; other accounts give 4 March.
+
+@t 1763 | disaster | ~Martinique
+Ants overrun Martinique: birds dare not sit in the trees, and the sick must be guarded
+"Martinico was first infested by ants in the autumn of this year … the quadrupeds were hardly able to subsist ..
+    unable to assist themselves"
+~ In 1775 the island promised 50,000 pounds of its money to whoever could destroy them.
+
+@t 1763 | politics | ~La Désirade
+France makes La Désirade a place of exile for wild sons of good families
+"When young men of family shall be guilty of irregularities .. to the island of Desirade"
+
+@t 1763 | discovery | Dominica
+Scholars in London puzzle over a fly of Dominica that buries itself and grows into a little tree
+"The vegetable fly is found in the island of Dominica .. like the English caterpillar"
+~ Dr. Hill of London had the answer: a fungus that grows out of dead cicadas.
+
+@t 1764-3 | economy | Grenada
+Land for sale on Grenada, Dominica, Saint Vincent and Tobago: for a hundred acres a buyer must keep one white man and
+    two white women
+"Every purchaser is to keep one white man and two white women .. or forty pounds for every white man wanting"
+
+@t 1764-6-1 | war | Grand Turk
+The French seize the Turks Islands; the English minister gives them nine days to return them
+"The Right Hon. George Grenville sent for Count de Guerchy .. to the quiet possession of the British … I shall wait
+    nine days for your answer .. to assert the rightful claims of Britain … On the sixth day, the order for restoring
+    the island .. arrived in London"
+
+@t 1765 | culture | Bermuda
+People of Bermuda found a society for farming books, for work for everybody and for a pension for old workers
+"The principal inhabitants of the Bermudas formed a society .. to give a pension to every daily workman"
+! husbandly > husbandry
+
+@t 1765 | revolt | Basseterre
+The people of Saint Kitts burn all the stamped paper of the Stamp Act and cross over to Nevis to do the same
+"The inhabitants of St. Christopher's, instigated by the crews .. against the stamp act"
+
+@t 1766 | disaster | Grenada
+An earthquake throws down the hills of Grenada: nobody can ride round the island any more
+"At Grenada, an earthquake destroyed several sugar-works .. round the island on horseback"
+
+@t 1766 | other | ~Eleuthera
+Eleuthera, they say, has been deserted twice because it may not rain there for two or three years
+"At Cignateo (otherwise called Eleutheria), in the gulf of Bahama, it rains not .. for want of rain to plant it"
+
+@t 1766 | revolt | ~Westmoreland, Jamaica
+Thirty-three newly landed Africans rise on an estate in Jamaica and kill or wound nineteen white people in an hour
+"Upon a gentleman's estate in Westmorland, thirty-three Coromantins .. executed or transported"
+
+@t 1766-3 | discovery | Dominica
+An Indian burial vault with a gold-headed iron javelin is opened on Dominica
+“An old Indian tomb was dug up on Dominica at the end of March. In it lay an iron javelin with a head of gold and
+    ornaments of the same metal. The vault had several side chambers; people took it for the burial place of the
+    kings.”
+= ancient sepulchral Indian monument was
+
+@t 1766-5-13 | disaster | Bridgetown
+A fire that burns all night destroys 440 houses of Bridgetown
+"Upon the 13th of May, at half-past eleven at night, a fire broke out .. a great number of warehouses"
+
+@t 1766-8-13 | disaster | Saint-Pierre
+Hurricane and earthquake in one night at Saint-Pierre: the streets lie in ruins, wrecks and the dead cover the shore
+"At Martinico, upon the 13th of August, a dreadful hurricane began .. twice that number were wounded"
+
+@t 1766-9-13 | disaster | Montserrat
+Torrents from the mountains destroy half of the town of Montserrat in a storm of three days
+"On the 13th, 14th, and 15th of September, all the vessels at Montserrat .. by the torrents from the mountains"
+
+@t 1766-9-21 | disaster | Sint Eustatius
+A hurricane destroys the gardens and the sugar fields of Sint Eustatius
+"The provision-grounds and cane-plantations at St. Eustatia .. Several vessels were lost"
+
+@t 1766-10-31 | disaster | ~Cape Gracias a Dios
+A sloop on her way to Honduras is lost off Cape Gracias a Dios; the three who live have eaten their dead shipmates
+"The sloop Fanny, Henderson master, from Jamaica to Honduras .. by eating the dead bodies of their shipmates"
+! 3 1 st > 31st
+
+@t 1766-12-27 | disaster | Bridgetown
+A second great fire within the year nearly finishes Bridgetown
+"Upon the 27th of December, another fire nearly completed the ruin of Bridge Town .. in this part of the town"
+
+@t 1767 | revolt | Grenada
+Six to seven hundred runaway slaves hold the mountains of Grenada; the governor sends soldiers against them
+"At Grenada, between six and seven hundred Negroes, who had chiefly deserted .. kept the inhabitants // in great
+    alarm. General Melville sent a party of soldiers .. to endeavour to suppress them"
+
+@t 1768 | discovery | Tobago
+A skeleton with golden bracelets is dug up on a plantation of Tobago
+"At Tobago, a human skeleton was dug up on Somerville's // plantation, with gold bracelets on the arms .. was known to
+    Europeans"
+
+@t 1768 | disaster | Antigua
+A ship with convicts for Maryland is driven to Antigua: eleven have starved, the others have eaten their shoes
+"The snow Rodney, with convicts for Maryland .. to sustain life"
+
+@t 1768 | politics | Saint Vincent
+The settlers of Saint Vincent want the land of the Caribs, the best of the island; the government orders it to be sold
+"The English settlers at St. Vincent's represented to the lords of the treasury .. ordered the Caribs' lands to be
+    surveyed and sold"
+
+@t 1768-7-15 | disaster | Saint Croix
+In six hours a fire runs through ten estates and a thousand acres of sugar cane on Saint Croix
+"Upon the 15th of July, at Santa Cruz, a fire begun .. the wind blowing hard all the time"
+! at.250,000 > at £250,000
+
+@t 1769 | disaster | Elliott Key
+The sea rises so high over Florida's islands that a ship is left on dry land with her anchor in the boughs of a tree
+"a heavy gale of wind from the N.E. so greatly impeded the current .. in the boughs of a tree"
+~ The book prints the year 1759, but the snow Ledbury stranded in 1769.
+
+@t 1769-5 | revolt | Saint Vincent
+The Caribs shut in the soldiers who guard the land surveyors, destroy the huts and break up the new road
+"In May, the discontent of the Caribs, in St. Vincent's .. and the new roads broken up"
+! hail been > had been
+
+@t 1769-8-17 | disaster | Saint John's
+Fire destroys more than 260 houses of Saint John's on Antigua
+"The town of St. John's, in Antigua, was nearly destroyed by fire .. 260 houses were consumed"
+
+@t 1770 | politics | Saint Vincent
+Asked whose subjects they are, the Caribs of Saint Vincent answer: neither Britain's nor France's
+"In the beginning of this year, the commissioners at St. Vincent's proposed to the Carib chiefs .. the King of Great
+    Britain or of France"
+
+@t 1770 | disaster | ~Petit Havre, Grenada
+The sugar ant comes to Grenada on a smuggler's ship
+"The sugar ant, so called from its ruinous effects upon the sugar-cane .. from Martinico by some smuggling vessel"
+
+@t 1770-9-7 | economy | Cowes
+The first ship that sails from Tobago to Europe with the island's sugar arrives at Cowes
+"Upon the 7th of September, the Dolly, Peter Maddock .. This is the // first vessel that ever cleared out for Europe,
+    with produce from that island"
+
+@t 1771-12-27 | disaster | Saint George's
+The whole town of Saint George's on Grenada burns down in a few hours
+"Upon the 27th of December, a fire broke out in St. George's, Grenada .. chiefly constructed with timber"
+~ The book prints it under 1770, but itself speaks later of the fire of 1771.
+
+@t 1772 | culture | Kingstown
+A gold medal for the doctor who grows cinnamon, mango and nutmeg in the garden of Saint Vincent
+"Dr. George Young, who had the care of the botanical garden at St. Vincent's .. and many other curious plants"
+
+@t 1772-8-31 | disaster | Saint Croix
+The sea rises over Saint Croix in a hurricane: 460 houses fall at Christiansted, three are left at Frederiksted
+"At Santa Cruz, the sea rose seventy feet above its usual height .. some of them 100 yards on the land"
+~ Alexander Hamilton, then a young clerk on the island, wrote a famous letter about this storm.
+
+@t 1772-8-31 | disaster | Basseterre
+The hurricane stops at noon, turns round and blows down almost every house of Basseterre, Sandy Point and Old Road
+"At daylight upon the 31st of August, a heavy gale of wind .. a great number dangerously wounded"
+! sugarworks > sugar-works
+
+@t 1772-8-31 | disaster | Sint Eustatius
+The hurricane blows the Dutch church of Sint Eustatius into the sea
+"At St. Eustatia, 400 houses, on the higher grounds .. the Dutch church was blown into the sea"
+
+@t 1773 | other | Dominica
+Dominica has 3,350 white people, 750 free black people and 18,753 slaves, and needs 6,000 new slaves every year
+"The population of Dominica was returned at 3350 Whites .. 6000 Negroes were annually necessary"
+
+@t 1773 | death | Grenada
+A man from Bordeaux, 127 years old as they say, dies on Grenada
+"James Forthton, Esq. died at Grenada, aged 127: he was a native of Bourdeaux .. since the year 1694"
+! Forth ton > Forthton
+
+@t 1773-2-17 | treaty | Saint Vincent
+The Carib chiefs of Saint Vincent make peace with Britain and keep the north of the island
+"Upon the 17th of February, a treaty of peace was signed by General Dalrymple .. for themselves and the rest of the
+    Caribs of St. Vincent's"
+
+@t 1774 | violence | Tobago
+Seven slaves are put to death at one time on Tobago; one of them walks to the stake by himself
+"Mr. Jefferys saw seven slaves executed at one time at Tobago .. Their crimes were murder and destroying property"
+! JefFerys > Jefferys
+
+@t 1774-2-1 | politics | Tortola
+The assembly of the British Virgin Islands meets for the first time
+"On the 1st of February, the House of Representatives of the Virgin Islands met for the first time .. on all produce
+    exported"
+
+@t 1775 | disaster | Hogsty Reef
+The crew of a Jamaica ship lives for ten days on a bare rock on raw beef and pork from the wreck
+"The ship Port Morant, Raffles, from Jamaica to London, was lost .. and carried to New Providence"
+
+@t 1775-11-1 | disaster | Saint George's
+Saint George's on Grenada burns again; the fire begins in a carpenter's shop at three in the morning
+"The town of St. George, the capital of Grenada, was almost destroyed by fire .. about three o'clock in the morning …
+    The principal sufferers were the same persons who suffered most in the fire of 1771"
+
+@t 1776 | politics | Saint George's
+A white man is hanged on Grenada for the murder of a slave
+"Lord Macartney was appointed governor of Grenada, the Grenadines, and Tobago—and a white man was hanged there .. this
+    most extraordinary fact are not given"
+
+@t 1778 | politics | Roseau
+The French commander of Dominica forbids the English to meet or to burn a light after nine; at night they must carry a
+    candle or a lit pipe
+"This nobleman issued a proclamation, forbidding more than two English inhabitants .. shot or imprisoned, or sent off
+    the island"
+
+@t 1778-1 | politics | Tortola
+The first chief justice of the Virgin Islands finds no church, no court-house and two men who have sat in a cellar for
+    years without a trial
+"In January, George Suckling, Esq. arrived at Tortola .. without any hope of deliverance … There was no court-house
+    for the transaction of public business"
+! —' Life > —'Life
+
+@t 1778-3-7 | battle | ~At sea east of Barbados
+The American frigate Randolph blows up in a night battle; five of her 315 men are found on a raft five days later
+"Captain Vincent, in his Majesty's ship Yarmouth .. In less than half // an hour afterwards, the American vessel blew
+    up … On the Thursday following, five men were seen standing, as it were, upon the water .. which had engaged the
+    Yarmouth on the preceding Saturday … sucking out the rain water which fell upon it was their only sustenance"
+
+@t 1778-4-2 | religion | English Harbour
+A shipwright of the navy yard on Antigua works all day and preaches to the slaves at night
+"Mr. Baxter, a methodist preacher, arrived at Antigua on the 2d of April .. as a shipwright. On the // following
+    Sunday he preached to about 500 persons .. after their labours for the day were over"
+
+@t 1778-9-7 | war | Cachacrou
+Frenchmen of Dominica make the English guard drunk and fill the guns of Fort Cachacrou with sand; the French army
+    takes it without loss
+"Some of the French inhabitants, the preceding evening, had insinuated themselves .. dashed to pieces on the rocks"
+
+@t 1779 | war | Saint Vincent
+The Caribs of Saint Vincent hide French agents from the English in the women's rooms, where men may not enter
+"A M. Gelfrier gave information to the governor, that the Caribs harboured .. at too great a distance to be overtaken"
+
+@t 1779-5-28 | disaster | Antigua
+All the ponds of Antigua are dry and slaves die of thirst; the rain comes while the Methodists pray for it
+"In Antigua, every part of the surface of the ground became parched up .. by sending rain in abundance"
+
+@t 1780-10 | other | Grenada
+The hurricane does what a prize of 20,000 pounds could not: the sugar ants of Grenada are gone
+"The dreadful hurricane, which proved so calamitous to many .. before the violence of this tornado … Their numbers he
+    represented as being so immense .. filled up by the surrounding swarms … when wood had been reduced to charcoal ..
+    to extinguish the fire entirely"
+! many pf > many of
+! offered 20,000 > offered £20,000
+
+@t 1780-10-4 | disaster | ~Cape Cruz
+A hurricane throws HMS Phoenix on the reefs of Cuba; her crew lands, builds a redoubt and is saved a week later
+"October the 4th, His Majesty's ship Phoenix, Captain Sir Hyde Parker .. all that remained of the crew (240) were
+    embarked"
+
+@t 1780-10-10 | disaster | Bridgetown
+The great hurricane flattens Bridgetown: 4,326 people die on Barbados, and a heavy gun is moved 140 yards
+"The hurricane began at Barbadoes on the morning of the 10th of October .. a distance of 140 yards"
+! j£T,320,564 > £1,320,564
+
+@t 1780-10-10 | disaster | Sint Eustatius
+The storm takes the houses of Sint Eustatius from the north and south, and on the next day from the east and west
+"At St. Eustatia, on the 10th, at eleven A.M., the sky suddenly blackened all round .. were left standing"
+! homewardbound > homeward-bound
+
+@t 1780-10-11 | disaster | Castries
+The great hurricane leaves two houses standing in the town of Castries
+"At St. Lucia, only two houses were left standing in the town .. all the ships were driven to sea"
+
+@t 1780-10-11 | disaster | Kingstown
+The great hurricane blows down every building of Saint Vincent
+"Every building in St. Vincent's was blown down .. were entirely destroyed"
+
+@t 1780-10-12 | disaster | Fort-de-France
+The great hurricane blows down 1,400 houses of Fort Royal and buries the hospital with its sick; nine thousand people
+    die on Martinique
+"At Martinico, on the 12th, four ships foundered in Fort Royal Bay .. Upwards of 9000 persons were computed // to have
+    perished"
+
+@t 1781 | economy | Sint Eustatius
+Admiral Rodney sells the goods of Sint Eustatius: "one of the greatest auctions that ever was opened in the universe"
+"Except for warlike stores, St. Eustatia became one of the greatest auctions .. Never was a better market for buyers"
+! oiven > given
+
+@t 1781-3-17 | war | Saint Barthélemy
+Saint-Barthélemy, the harbour of the French privateers, gives itself up to a British sloop
+"Captain Lawrence Graeme, of his Majesty's sloop Sylph .. annoyed the British trade considerably"
+
+@t 1781-4-15 | disaster | Roseau
+Five hundred houses of Roseau burn down on Easter Sunday
+"Upon Easter Sunday, five hundred houses were burnt in Roseau .. property to the amount of £200,000 destroyed"
+
+@t 1781-5-10 | battle | Gros Islet
+The French land on Saint Lucia by night, but the guns of Pigeon Island drive their fleet away
+"In the mean time, upon the 10th of May, the Marquis de Bouille, with a body of troops .. contributed to the
+    preservation of the island … The fire from Pigeon Island obliged the fleet .. standing for Martinico"
+
+@t 1781-6-1 | war | Tobago
+The French burn two plantations of Tobago and then four more every four hours until the island gives up
+"he instantly ordered the adjoining plantations of Nutmeg Grove and Belmont .. either be surrendered or laid waste"
+
+@t 1781-6-1 | war | Tobago
+Mr. Orr of Tobago will not show the French the way, though they threaten him with death and his neighbour's fields
+    burn
+"At this time the enemy required Mr. Orr to show them the road .. the plantations of his neighbour were in flames"
+
+@t 1781-11-26 | war | Sint Eustatius
+French soldiers in red coats walk into the fort of Sint Eustatius with the fleeing guard; the governor is caught on
+    his morning ride
+"The Marquis de Bouille's troops wore a red uniform .. was made prisoner on horseback"
+
+@t 1782-1 | war | Brimstone Hill
+The settlers of Saint Kitts will not help to drag guns up Brimstone Hill; the French find them at its foot and use
+    them
+"The inhabitants of St. Christopher's were so much offended with Admiral Rodney .. used them to reduce the fortress"
+! Sand' Point > Sandy Point
+
+@t 1783 | other | Saint Vincent
+Saint Vincent goes back to the English: for months no Carib dares to come near an Englishman
+"When the Caribs in St. Vincent's found their fears were realised .. never ventured to come near an Englishman"
+
+@t 1783-2 | disaster | ~Puerto Cabello
+The French ship Bourgogne is wrecked west of Puerto Cabello; more than half of her crew drown
+"In January, the Marquis de Vaudreuil, with seventeen sail of the line .. more than half her crew perished"
+
+@t 1783-3-2 | battle | Grand Turk
+A captain who sailed with Cook takes a French ship off Grand Turk, which the French have just occupied
+"Upon the 2d of March, Captain James King, in his Majesty's ship Resistance .. leaving 350 men to garrison it"
+
+@t 1783-11-8 | religion | Saint John's
+The Methodists of Antigua, most of them black people, open their own chapel
+"The methodist chapel in Antigua was completed, and preached // in, for the first time, on the 8th of November.
+    Several hundred .. on Mr. Baxter and Mrs. Gilbert … Upwards of 1000 members, chiefly blacks, were soon in society"
+
+@t 1783-11-28 | politics | Saint Kitts
+A law of Saint Kitts punishes owners who cut off their slaves' ears: the first of its kind on a British island
+"Whereas some persons have of late been guilty of cutting off .. shall suffer twelvemonths' imprisonment … This is
+    said by Mr. Stephen to be the first law .. protection of slaves against their masters"
+! their ears;' be > their ears; be
+! forfeit 500 > forfeit £500
+
+@u 1784 | disaster | Hackleton's Cliff
+The ground of Crab Hole on Barbados slides hundreds of yards; people no longer know where things stood
+"Part of an estate called Crab Hole .. and brought with it // a long slip of the road .. many familiar objects had
+    stood before"
+! Hackle ton's > Hackleton's
+! ingulphed > engulfed
+
+@u 1784 | politics | Nassau
+A Bahamas law pays the owner of a slave who is put to death, unless his own cruelty drove the slave to the crime
+"An act of the Bahamas, this year, enacted .. and the necessity that led to his crime be inquired into afterwards"
+! suh slave > such slave
+! tJie > the
+! appear that the owner > appear 'that the owner
+! used him or her and > used him or her, and
+
+@u 1784 | politics | Antigua
+Slaves of Antigua who may lose their life get a jury, of six white men; until now the judges decided alone
+"By an act passed this year in Antigua, a jury of six white inhabitants .. by the marshal (sheriff) or his officers"
+
+@u 1784-1 | politics | ~Pointe Michel
+The French governor will not give Dominica back, and the English regiment digs itself in at Pointe Michel
+"In January, the island of Dominica was restored to the English .. whose flag he would defend to the last moment"
+
+@u 1784-7-30 | disaster | Kingston
+A hurricane sinks or strands all ships but four in the harbour of Kingston and shakes the workhouse down
+"Jamaica suffered from a hurricane. Upon the night of July the 30th .. Two severe shocks of an earthquake were felt"
+! wounded.. > wounded.
+
+@u 1785 | war | ~Rosalie, Dominica
+A carpenter leads soldiers by night up the steps that lead to Balla's camp; the runaways think they are surrounded
+"John Richardson, a carpenter, was employed to rebuild the works .. to abandon the place with precipitation … Balla
+    was taken, gibbetted alive .. either killed or taken"
+! next flay > next day
+! unexpectedlj > unexpectedly
+
+@u 1785-3-8 | politics | Basseterre
+A master on Saint Kitts is fined 50 pounds for cutting off an ear of his slave Clarissa
+"At St. Christopher's Mr. Jordan Burke was indicted .. currency for the offence … These two masters were convicted ..
+    indictable as a misdemeanour in England"
+! fined 50 currency > fined £50 currency
+! the one,100 currency, the other 50— > the one £100 currency, the other £50—
+
+@u 1786 | politics | Basseterre
+A merchant of Saint Kitts who tortured a six-year-old child pays a fine of forty shillings
+"A merchant of Basse Terre, St. Christopher's, a Mr. William Herbert .. a fine of forty shillings currency"
+
+@u 1786-1-27 | other | Liverpool
+Ten men of a Bermuda ship reach Liverpool, saved from a boat twelve feet long, with a wine-glass of water every twelve
+    hours
+"On the 27th of January, the brig Basil, Captain Raphael .. bound from Bermudas to // Turk's Island; which vessel had
+    foundered .. who brought them to England"
+
+@u 1786-9-2 | disaster | Bridgetown
+A hurricane leaves no ship in Carlisle Bay, and at its height a fiery light stands in the sky for forty minutes
+"On Saturday the 2d of September, an alarming hurricane .. in the ruins of their own houses"
+! utmostxx)nsternation > utmost consternation
+
+@u 1786-9-10 | disaster | ~Guadeloupe
+A hurricane destroys most of the plantations of Guadeloupe
+"Upon the 10th of September, Guadaloupe was swept by a hurricane .. wrecked three ships in the harbour"
+! 10 th > 10th
+
+@u 1786-10-20 | disaster | ~Jamaica
+A hurricane strips the trees of Jamaica as if they had burnt and dashes the water birds to death on the mangroves
+"Upon the 20th of October, it blew a hurricane at Jamaica .. against the trunks of the mangroves, and killed"
+
+@u 1787-1-9 | religion | Kingstown
+The first Methodist missionaries land on Saint Vincent and preach the same evening
+"The first Methodist missionaries landed in St. Vincent's on the 9th of January, 1787 .. The Negroes considered the
+    missionaries as men imported for them"
+
+@u 1787-8-29 | disaster | Roseau
+The third storm in one month: all ships at Dominica are lost, and the barracks of Morne Bruce are blown down
+"In August, Dominica was visited by three gales of wind .. several houses in the town shared the same fate"
+! Morn€ > Morne
+
+@u 1787-9-23 | disaster | Belize City
+Wind and sea leave no house standing on the Belize River; a hundred people die, and mahogany logs drift about
+"September the 23d, at Balize, between four and five A.M., a hurricane came on .. were totally lost"
+
+@u 1788-1-3 | other | Great Inagua
+Seventy-six Irish emigrants are found on Inagua: they were told that the empty island was well inhabited
+"January the 3d, Thomas Thompson, of the sloop Sally, saw a white flag .. in a most distressed situation"
+! twentythree > twenty-three
+
+@u 1788-12-11 | religion | ~Byera
+The son of the Carib chief Chatoyer walks 25 miles beside a missionary's horse to bring him to his people
+"On the 11th of December, Dr. Coke and Mr. Baxter the Methodist missionaries .. to instruct them"
+
+@u 1789 | disaster | Antigua
+No rain falls on Antigua for seven months; five thousand cattle die
+"There was not any rain fell in Antigua for seven months .. perished for want of water"
+
+@u 1789 | politics | Tobago
+An overseer of Tobago stabs a slave before many eyes and goes free: they are the eyes of slaves, who may not bear
+    witness
+"A slave, in Tobago, was stabbed by a White, manager of an estate .. as West India courts of law require, was
+    acquitted"
+
+@u 1789-8-16 | religion | Bridgetown
+The first Methodist chapel of Barbados is stoned; the judge says the crime was against God, so it is not his to punish
+"The first Methodist meeting-house was built in Barbadoes .. it therefore does not belong to me to punish"
+! affird > afford
+
+@u 1790 | economy | Barbados
+A planter of Barbados gives his slaves land, a court of their own and no more whippings, and earns three times as much
+"Mr. Joshua Steele of Barbadoes, in pursuance of his plans .. tripled the annual net clearance of the estate"
+
+@u 1791-2-2 | other | ~Saint Ann's Bay
+Captain Hood goes out in the storm himself to save three turtle fishers: he never gave an order he would not carry out
+"On the 2d of February, a turtler belonging to Montego Bay .. which I was not ready to undertake and execute myself"
+
+@u 1791-6-21 | disaster | ~Havana
+A day and a half of rain washes away the royal tobacco mills near Havana; three thousand people are said to have died
+"At day-break, the 21st of June, it began to rain near the Havana .. are said to have perished in the flood"
+
+@u 1792 | disaster | Saint George's
+Rum catches fire in the Carenage, and the richest third of Saint George's burns down
+"Some rum caught fire in the carenage at Grenada .. third of the town was destroyed"
+
+@u 1792-4-7 | disaster | Basseterre
+In the night before Easter a flood carries houses of Basseterre into the sea with the people in them
+"Ever since Palm Sunday, we have had at times smart showers of rain .. saw the Negro houses carried away, with their
+    inhabitants … In College-street, the torrent carried away .. dashed to pieces"
+! flying. showers > flying showers
+! Collegestreet > College-street
+
+@u 1793 | religion | Kingstown
+A preacher in jail on Saint Vincent goes on preaching through the bars of his window
+"The assembly at St. Vincent's passed an act, declaring .. on return from banishment, death … On the ensuing Thursday,
+    he was committed to jail .. upon his promising to quit the island"
+
+@u 1793-1 | economy | Kingstown
+Captain Bligh, back from Tahiti once more, leaves three hundred breadfruit plants on Saint Vincent
+"Three hundred bread fruit plants, in excellent order .. on her passage from St. Helena to St. Vincent's"
+
+@u 1793-4-15 | war | Tobago
+The English take Tobago from the French without much of a fight
+"The island of Tobago was captured by the English .. under the command of Major-General Cuyler"
+
+@u 1793-5 | epidemic | English Harbour
+A man sleeps in the blanket of a dead sailor: yellow fever goes from the ship to the dockyard and through Antigua
+"In May, his Majesty's ship Experiment arrived in English Harbour .. The contagion was carried to St. John's"
+! artilleryj and > artillery, and
+
+@u 1793-8 | disaster | Basseterre
+Thirty ships lie off Saint Kitts in the evening; after the hurricane of the night there is not one
+"In August, St. Christopher's was considerably damaged by a hurricane .. at different places along the coast"
+
+@u 1793-12 | economy | ~Jamaica
+Bligh's breadfruit trees on Jamaica have grown to eleven feet in less than a year
+"In January, his Majesty's ship Providence, Captain .. exceeded his most sanguine expectations"
+! Wilham > William
+! brig. Captain > brig, Captain
+! arid a > and a
+
+@u 1794-2-17 | war | Saint-Pierre
+The English march into Saint-Pierre while women and children look on from their doors; a looter is hanged at once
+"By ten o'clock Colonel Symes's detachment marched into the town .. at the gate of the Jesuits' college"
+
+@u 1795 | war | Dominica
+Six hundred French people of Dominica are sent to England after a landing from Guadeloupe fails
+"Victor Hugues sent another detachment of troops from Guadaloupe to Dominica .. sent to England"
+
+@u 1795-3-14 | battle | Dorsetshire Hill
+Soldiers and sailors storm Dorsetshire Hill at midnight; the Carib chief Chatoyer falls in single combat
+"On Saturday at midnight, Captain Skinner .. the fate of the hill was decided … Major Leith, of the militia, killed
+    him in single combat .. and this was found upon him"
+! midnight. Captain > midnight, Captain
+! (Captain Skinner > Captain Skinner
+! he Iqd > he led
+~ The book tells it under the year 1794.
+
+@u 1795-9-19 | war | ~Mount Young
+The English leave lamps burning in the huts of Mount Young and slip away from the Caribs in the night
+"From Ouia the Caribs sent to St. Lucia for reinforcements .. the troops marched out in the night"
+
+@u 1796 | economy | ~Trinidad
+Sugar cane from Tahiti goes from Trinidad to the plantations of the mainland; it is twice as thick as the old kind
+"The Otaheite sugar-cane was sent from Trinidad to the plantations of Terra Firma .. contains much more juice"
+! moi'e > more
+
+@u 1796-6-15 | war | Saint Vincent
+The Caribs offer peace: both sides have burnt the other's houses, so neither has cause to complain; the English refuse
+"The Caribs, reduced to their own resources, sent, on the 15th .. and they would be treated with humanity"
+
+@u 1796-6-19 | revolt | Grenada
+The rising on Grenada is over; its leader Fédon gets away, and nobody ever learns what became of him
+"Upon the 10th of June, the French in Grenada .. escaped into the woods … Upon the 20th of June, fifty persons .. as
+    traitors … A canoe was found at some distance from the island .. he had been drowned"
+
+@u 1796-10-18 | war | Baliceaux
+4,633 Caribs of Saint Vincent have been taken to the little island of Baliceaux; from there they are shipped to
+    Honduras
+"On the 18th of October Major-General Hunter wrote .. until their own crops should be ready"
+
+@u 1796-11-10 | violence | Charlestown
+A mob on Nevis sets the Methodist chapel on fire because the preachers are said to be friends of Wilberforce
+"Upon the 10th of November the mob at Nevis attacked the Methodist chapel .. and was effectually relieved"
+! 10 th > 10th
+
+@u 1796-11-26 | war | Anguilla
+Three hundred French soldiers burn the little town of Anguilla until one English frigate drives them off
+"Upon the 25th of November an express boat arrived at St. Kitt's .. stripped women of their clothes"
+
+@u 1797 | religion | Gustavia
+A preacher on Swedish Saint-Barthélemy builds a chapel, because the slaves can only come at night
+"In the latter end of 1797, David Nisbest, Esq. .. feet in length and twenty-six in breadth"
+
+@u 1798-4 | politics | Basseterre
+The Leeward Islands meet in one assembly for the first time in a century, to make a law for the keeping of slaves
+"The legislatures of the Leeward Islands were called on .. for the protection and preservation of slaves … every owner
+    or director of any slave or slaves .. under his or her direc // tion, for every omission .. shads, or mackarel"
+! direc tion > direction
+
+@u 1799 | economy | Sunbury
+One teak seed from India grows on Barbados; four years later the tree is twenty-five feet high
+"In May or June, 1799, Nathaniel Lucas, Esq. .. and at least five inches diameter"
+! luxuriandy > luxuriantly
+
+@u 1799 | religion | Tortola
+Slaves of Tortola have run away: from now on none may pray together without a preacher beside them
+"Several slaves revolted from their masters, some of whom were Methodists .. signifying their approbation"
+
+@u 1799-1 | war | La Asunción
+The Spaniards put a price on Englishmen: 100 dollars for a corporal, 20,000 for Governor Picton of Trinidad
+"One hundred dollars to the person or persons who can prove .. for a brigadier or major-general, 12,000 for a //
+    commander-in-chief .. pass over to the Spanish dominion"
+
+@u 1799-9-28 | disaster | ~Saint George Island, Florida
+The ship that brings the adventurer Bowles to the Creek Indians is lost; the crew sits on a sand island for 32 days
+"His Majesty's schooner Fox, Lieutenant James Wooldridge .. were all much exhausted"
+
+@u 1800-8-10 | disaster | ~Bocas del Dragón
+More than five hundred people of HMS Dromedary cling to a rock in the breakers for fifteen hours, and all are saved
+"His Majesty's ship Dromedary was wrecked at 10 P. M. .. by vessels sent to their // relief by Governor Keton"
+! Keton > Picton
+! Abacas (Bocas) > Bocas
+
+@u 1800-12 | religion | Bermuda
+A Methodist on Bermuda gets six months in jail for preaching and will not buy his freedom by leaving
+"the colonial legislature passed 'an act to prevent persons pretending .. from acting as preachers or schoolmasters …
+    Mr. Stephenson, the Methodist missionary, considered this law as unjust .. than I should ever have had without it"
+! fined.50 > fined £50

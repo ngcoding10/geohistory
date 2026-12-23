@@ -28,7 +28,8 @@ A pick:
     Ninachetuen burns himself on a pyre       the label, ours
     "Ninachetuan, a Pagan .. the Portuguese"  the passage, taken from the scan from the first words to the last; "…"
                                               leaves something out, at the end too; "//" only leaps a footnote or
-                                              the like. Or in “ ”: our own English of it
+                                              the like. Or in “ ”: a short retelling of ours,
+                                              printed as "here in our own words", without quotation marks
     ! bums > burns                            what the scan reads wrongly, or an old name now felt as an insult
     = words of the book                       (for a passage in “ ”) the words that must stand on the page
     % words for the date                      (%~: the source gives no year, and ours is only a likely one)
@@ -382,7 +383,8 @@ def records(h, ps):
         p0, p1 = min(a[0][1] for a in at), max(a[1][1] for a in at)
         shown = roman if key in h['roman'] else str
         p = f'p. {shown(p0)}' if p0 == p1 else f'pp. {shown(p0)}–{shown(p1)}'
-        told = ' '.join([h['told'][key].format(p=p) + (f', {when}' if when else '') + f': “{text}”'] + o['note'])
+        said = f'; here in our own words: {text}' if o['own'] else f': “{text}”'
+        told = ' '.join([h['told'][key].format(p=p) + (f', {when}' if when else '') + said] + o['note'])
         item, leaf = h['books'][key][0][0], at[0][0][2] if at[0][3] is read[key][0] else None
         if leaf is None:
             leaf = next(p0 + shift for a, b, shift in h['books'][key][0][2] if a <= p0 <= b)

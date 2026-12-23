@@ -2505,6 +2505,22 @@ neither say
   Dutch posts on the Pomeroon in 1580 and a colony of 2,000 in 1585 (later writers doubt them or put them in other
   years), and with them what the site tells already. The slaves and the Indians of these stories speak only through
   planters and captains.
+- The West Indies, 1610 to 1800: the islands from Puerto Rico's neighbours down to Grenada had 407 events for these
+  years, 275 of them births, deaths and foundings and most of the rest battles between the fleets. `west_indies.txt`
+  takes 393 records ('tp1sw…') from Captain Thomas Southey's Chronological History of the West Indies (3 volumes,
+  London, 1827, public domain), which puts together, year by year, what Du Tertre, Labat, Ligon, Long, Edwards and
+  the papers laid before Parliament tell. 296 stand on those islands, 28 on Haiti, Jamaica, Cuba and Puerto Rico, 24
+  in the Bahamas, Bermuda and the Turks Islands, 16 on Trinidad and Tobago, the others on the coasts around and in
+  Europe. They are about the first settlers and their hunger, the wars on the Caribs until the last of Saint Vincent
+  were shipped off in 1796, sugar and the slaves who died of it or rose, buccaneers, hurricanes, missionaries, and
+  islands that went from one crown to the other and back. 320 are in the words of the book; 73, where it is too long
+  or the scan too bad, are retold in our own words, and say so. 141 have a day (English days before 1752 are turned
+  into ours), six show "c.", 87 are marked approximate. Southey copies his sources without weighing them and often
+  has a story in the wrong year; about twenty records stand in another year than in the book, and each says so, but
+  others of that kind surely remain. Left out are what the site tells already, accessions and commissions, and what
+  we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
+  officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
+  a slave or a Carib is heard in these records, one of those wrote it down.
 - India, 1494 to 1800: 1,950 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
   public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
   Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,

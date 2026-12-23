@@ -38329,13 +38329,13 @@
    "q": "yp1775-12c40e5b",
    "set": {
     "lo": 160.703,
-    "la": 6.217,
+    "la": 6.218,
     "mc": "FM",
     "loc": "Pingelap",
-    "ap": 1,
+    "ap": null,
     "mi": null
    },
-   "note": "Stood in the open sea at 160 degrees west; Pingelap lies in the Caroline Islands.",
+   "note": "Stood in the middle of the Pacific Ocean; the text names the atoll.",
    "source": "https://en.wikipedia.org/wiki/Pingelap",
    "verified": true
   },
@@ -38381,10 +38381,10 @@
     "la": 50.751,
     "mc": "GB",
     "loc": "Spithead",
-    "ap": 1,
+    "ap": null,
     "mi": null
    },
-   "note": "Stood at Tahiti, where the ship arrived ten months later; she sailed from Spithead.",
+   "note": "Stood at Tahiti, where the ship was going; she sailed from Spithead.",
    "source": "https://en.wikipedia.org/wiki/HMS_Bounty",
    "verified": true
   },
@@ -41530,6 +41530,363 @@
    "drop": true,
    "note": "Left out: Vira Alakeshvara was taken to China in 1411, and is told there (tpcy1411-c7010d07).",
    "source": "https://en.wikipedia.org/w/index.php?title=Timeline_of_Sri_Lankan_history&oldid=1388638416",
+   "verified": true
+  },
+  {
+   "q": "Q186291",
+   "set": {
+    "lo": -59.55,
+    "la": 13.17,
+    "mc": "BB",
+    "loc": "Barbados",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Atlantic; the storm reached Barbados, its first island, on 10 October 1780.",
+   "source": "https://en.wikipedia.org/wiki/Great_Hurricane_of_1780",
+   "verified": true
+  },
+  {
+   "q": "Q749811",
+   "set": {
+    "lo": -175.07,
+    "la": -19.75,
+    "mc": "TO",
+    "loc": "near Tofua, Tonga",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the Bounty Islands south of New Zealand; the mutiny broke out about 30 nautical miles from Tofua.",
+   "source": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty",
+   "verified": true
+  },
+  {
+   "q": "yp1662-c0612e65",
+   "set": {
+    "lo": -75.829,
+    "la": 20.022,
+    "mc": "CU",
+    "loc": "Santiago de Cuba",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Had no place; the text names Santiago de Cuba.",
+   "source": "https://en.wikipedia.org/wiki/Christopher_Myngs",
+   "verified": true
+  },
+  {
+   "q": "yp1668-91d4f450",
+   "set": {
+    "lo": -77.918,
+    "la": 21.379,
+    "mc": "CU",
+    "loc": "Camagüey (Puerto del Príncipe)",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of Cuba; Puerto del Príncipe is the Camagüey of today.",
+   "source": "https://en.wikipedia.org/wiki/Camag%C3%BCey",
+   "verified": true
+  },
+  {
+   "q": "yp1695-5ea9117f",
+   "set": {
+    "lo": 72.83,
+    "la": 21.17,
+    "mc": "IN",
+    "loc": "off Surat",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; the ship was taken in the Arabian Sea on her way home to Surat.",
+   "source": "https://en.wikipedia.org/wiki/Ganj-i-Sawai",
+   "verified": true
+  },
+  {
+   "q": "yp1783-5c147c6f",
+   "set": {
+    "lo": -77.083,
+    "la": 26.467,
+    "mc": "BS",
+    "loc": "Great Abaco",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Had no place; the text names the island.",
+   "source": "https://en.wikipedia.org/wiki/Great_Abaco",
+   "verified": true
+  },
+  {
+   "q": "yp1513-58bdfe82",
+   "set": {
+    "lo": -78.1,
+    "la": 8.4,
+    "mc": "PA",
+    "loc": "Isthmus of Darién",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the Pacific Ocean; he saw it from a height on the Isthmus.",
+   "source": "https://en.wikipedia.org/wiki/Vasco_N%C3%BA%C3%B1ez_de_Balboa",
+   "verified": true
+  },
+  {
+   "q": "yp1532-01c176ff",
+   "set": {
+    "lo": -71.98,
+    "la": -13.6,
+    "mc": "PE",
+    "loc": "near Cusco",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of Peru; the battle was fought near Cusco.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Quipaip%C3%A1n",
+   "verified": true
+  },
+  {
+   "q": "Q1615489",
+   "set": {
+    "lo": -71.98,
+    "la": -13.6,
+    "mc": "PE",
+    "loc": "near Cusco",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; the battle was fought near Cusco.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Quipaip%C3%A1n",
+   "verified": true
+  },
+  {
+   "q": "yp1649-1ae42f0b",
+   "set": {
+    "lo": -61.752,
+    "la": 12.053,
+    "mc": "GD",
+    "loc": "Saint George's",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at Martinique, where they came from; they landed at Saint George's harbour.",
+   "source": "https://en.wikipedia.org/wiki/History_of_Grenada",
+   "verified": true
+  },
+  {
+   "q": "Q11794849",
+   "set": {
+    "lo": -62.837,
+    "la": 17.347,
+    "mc": "KN",
+    "loc": "Brimstone Hill",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood on Nevis; the fortress is on Saint Kitts.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Brimstone_Hill",
+   "verified": true
+  },
+  {
+   "q": "Q1431266",
+   "set": {
+    "lo": -62.727,
+    "la": 17.28,
+    "mc": "KN",
+    "loc": "off Basseterre",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood on Nevis; the fleets fought off Basseterre.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Saint_Kitts",
+   "verified": true
+  },
+  {
+   "q": "yp1648-08ca76a8",
+   "drop": true,
+   "note": "Left out: the treaty that divides Saint Martin is of 23 March 1648 and is told there (tp1sw, Southey).",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Concordia",
+   "verified": true
+  },
+  {
+   "q": "yp1651-4f6a0660",
+   "set": {
+    "lo": -62.765,
+    "la": 17.33,
+    "mc": "KN",
+    "loc": "Saint Kitts",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in Rome, the seat of the Order today; it bought Saint Kitts and three islands more.",
+   "source": "https://en.wikipedia.org/wiki/Hospitaller_colonization_of_the_Americas",
+   "verified": true
+  },
+  {
+   "q": "yp1198-04678b8b",
+   "set": {
+    "lo": -7.989,
+    "la": 31.63,
+    "mc": "MA",
+    "loc": "Marrakesh",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Atlantic; he died in Marrakesh.",
+   "source": "https://en.wikipedia.org/wiki/Averroes",
+   "verified": true
+  },
+  {
+   "q": "yp1249-ec0c8636",
+   "set": {
+    "lo": -1.258,
+    "la": 51.752,
+    "mc": "GB",
+    "loc": "Oxford",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Atlantic; Bacon is known at Oxford.",
+   "source": "https://en.wikipedia.org/wiki/Roger_Bacon",
+   "verified": true
+  },
+  {
+   "q": "yp827-5cf893dc",
+   "set": {
+    "lo": 18.0,
+    "la": 45.55,
+    "mc": "HR",
+    "loc": "Pannonia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the middle of the North Atlantic; the Bulgarians went up the Drava into Pannonia.",
+   "source": "https://en.wikipedia.org/wiki/Omurtag_of_Bulgaria",
+   "verified": true
+  },
+  {
+   "q": "yp1738-f751d7b5",
+   "set": {
+    "lo": -0.125,
+    "la": 51.499,
+    "mc": "GB",
+    "loc": "Westminster",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in the Caribbean Sea; he told his story in the House of Commons.",
+   "source": "https://en.wikipedia.org/wiki/Robert_Jenkins_(master_mariner)",
+   "verified": true
+  },
+  {
+   "q": "yp1800-9a56a494",
+   "set": {
+    "lo": 88.4,
+    "la": 20.7,
+    "mc": null,
+    "loc": "Bay of Bengal",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood in the southern Indian Ocean; the Kent was taken in the Bay of Bengal, off the Sandheads of the Hooghly.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Kent",
+   "verified": true
+  },
+  {
+   "q": "yp1513-9da35205",
+   "set": {
+    "lo": -77.45,
+    "la": 8.2,
+    "mc": "CO",
+    "loc": "Santa María la Antigua del Darién",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; Balboa wrote from his town on the Gulf of Urabá.",
+   "source": "https://en.wikipedia.org/wiki/Santa_Mar%C3%ADa_la_Antigua_del_Dari%C3%A9n",
+   "verified": true
+  },
+  {
+   "q": "yp1518-86114ab4",
+   "set": {
+    "lo": -0.88,
+    "la": 41.65,
+    "mc": "ES",
+    "loc": "Zaragoza",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; the king held court at Zaragoza from May 1518 to January 1519.",
+   "source": "https://en.wikipedia.org/wiki/Charles_V,_Holy_Roman_Emperor",
+   "verified": true
+  },
+  {
+   "q": "Q2356821",
+   "set": {
+    "lo": 47.537,
+    "la": 37.941,
+    "mc": "IR",
+    "loc": "Sarab",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Had no place; it was signed at Serav, the Sarab of today.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Serav",
+   "verified": true
+  },
+  {
+   "q": "Q3512730",
+   "set": {
+    "lo": 19.151,
+    "la": 42.433,
+    "mc": "ME",
+    "loc": "Krusi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; Krusi lies east of Podgorica.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Krusi",
+   "verified": true
+  },
+  {
+   "q": "Q2237751",
+   "set": {
+    "lo": 23.8,
+    "la": 44.32,
+    "mc": "RO",
+    "loc": "near Craiova",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; the field is looked for near Craiova, or on the Argeș.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Rovine",
+   "verified": true
+  },
+  {
+   "q": "Q111758784",
+   "set": {
+    "lo": 100.02,
+    "la": 14.63,
+    "mc": "TH",
+    "loc": "Don Chedi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place; Don Chedi in Suphan Buri keeps its memory.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Nong_Sarai",
+   "verified": true
+  },
+  {
+   "q": "fQ18639863",
+   "set": {
+    "lo": 33.36,
+    "la": 35.17,
+    "mc": "CY",
+    "loc": "Cyprus",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Had no place; Nicosia was the capital.",
+   "source": "https://en.wikipedia.org/wiki/Venetian_Cyprus",
    "verified": true
   }
  ]

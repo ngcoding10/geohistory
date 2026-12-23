@@ -3530,7 +3530,18 @@
   ["tpcy993-c61e3b46", 80.403, 8.335, "LK", "Anuradhapura", 1],
   ["tpcy997-99b6d407", 28.976, 41.012, "TR", "Constantinople", 0],
   ["tpcy997-eebe3dda", 105.906, 20.285, "VN", "Hoa Lư", 0],
-  ["tpcy999-3ecbeb24", 109.05, 13.93, "VN", "Vijaya (Đồ Bàn)", 0]
+  ["tpcy999-3ecbeb24", 109.05, 13.93, "VN", "Vijaya (Đồ Bàn)", 0],
+  ["tp2e4553150", -61.533, 16.241, "FR", "Pointe-à-Pitre", 0],
+  ["tpcy1662-9e792d97", -75.829, 20.022, "CU", "Santiago de Cuba", 0],
+  ["tpcy1670-f5d1cb7a", -72.2, 19.75, "HT", "Cap-Haïtien", 0],
+  ["tpcy1741-e9c9f344", -75.15, 19.925, "CU", "Guantánamo Bay", 0],
+  ["tpcy1780-1cbca8db", -8.564, 36.818, null, "off Cape St. Vincent", 0],
+  ["tpcy1780-a49db0c8", -59.55, 13.17, "BB", "Barbados", 1],
+  ["tpcy1787-33429192", -1.137, 50.751, "GB", "Spithead", 0],
+  ["tpcy1788-174eac04", 147.333, -43.36, "AU", "Adventure Bay", 0],
+  ["tpcy1795-4fd17676", -60.97, 13.9, "LC", "Saint Lucia", 2],
+  ["tpcy1795-f3752b55", -72.233, 19.533, "HT", "Dondon", 0],
+  ["tpcy1797-4cf2a1f3", -8.994, 37.025, "PT", "Cape St. Vincent", 0]
  ],
  "stay": [
   "Q117844787", "Q12950531", "Q1353437", "Q16165567", "Q20312923", "Q20875410", "Q21187972", "Q21644425",
