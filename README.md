@@ -2694,26 +2694,37 @@ neither say
   from our own events, or the first town of that name in a list, and where that point was wrong, every event of the
   town went with it: 767 of Indianapolis stood in Kentucky (a slip in the latitude of one battle), San Antonio's in
   Colombia, those of Gloucester in Massachusetts in New Jersey, Harvard and the MIT in Cambridge in England.
-  `tools/place_fix.py`, which `tools/event_patch.py` calls for every record of `tools/curated/added`, puts 4,441 of
+  `tools/place_fix.py`, which `tools/event_patch.py` calls for every record of `tools/curated/added`, puts 4,866 of
   them right by `tools/curated/place_fix.json`: where the text names the state or country of one of 112 towns that
-  others share their name with; 35 groups of events at one wrong point; and 828 single records, settled by the
-  place Wikidata gives the event's article or by hand. A record found at exactly 0°, 0° has no point. Found by
-  listing every town that our data has at two places, by the places in Wikidata of the articles, and by the states
-  and countries the texts name. Not found by it: a record at a namesake whose text names no state or country and
-  whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than four events
-  were not read. The passes themselves still take a town's point as they did.
-- Old timeline lines at the middle of their country: `tools/country_years.py` puts a line that names no town it knows
-  at the centre or the capital of the country, 7,764 of them before 1800. `tools/timeline_places.py` reads the line
-  again in the revision the record cites and takes the point of the article it links where the words before the link
-  say that it happened there ("at", "near", "Siege of", "captures", "founds"): the battle, abbey, castle, island or
-  village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a redirect. 1,099
-  lines found their place so (`tools/curated/timeline_places.json`, applied by `tools/place_fix.py`). All of them
-  were read: 14 were wrong and stay where they stood, 37 were set right by hand (a book written in a language had
-  been put at the language's point). 110 early lines of Australia were placed by hand from their text, and so were 436
-  before 1800 of India, Ceylon, Burma, Nepal, Assam and Kerala: at the town or battlefield they name, or at the
-  capital of the king they tell of (marked approximate where that is only likely). 4,200 lines link
-  no article with a point, and 1,263 link one that says nothing of the place (a person's title, a ship, where
-  somebody came from): these are still at the middle of their country, as are all the lines after 1799.
+  others share their name with (1,104); 35 groups of events at one wrong point (2,482); and 1,280 single records,
+  settled by the place Wikidata gives the event's article or by hand. 25 records found at exactly 0°, 0° have no
+  point. Found by listing every town that our data has at two places, by the places in Wikidata of the articles, and
+  by the states and countries the texts name. Not found by it: a record at a namesake whose text names no state or
+  country and whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than
+  four events were not read. The passes themselves still take a town's point as they did.
+- People at a namesake of their town: `tools/people_check.py` compares the births and deaths that come from the
+  infoboxes of Wikipedia with the person's place of birth or death in Wikidata (CC0), and where they lie 100 km or
+  more apart, with the article the infobox links. 286,211 agree with Wikidata and 6,750 more with the link; 911
+  stood at a namesake and go to the town that is meant (`tools/curated/people_fix.json`): people born at Epsom in
+  England stood in New Zealand, some of Laredo in Spain in Texas. 29 of the tool's finds were wrong, because the
+  infobox itself links the wrong town, and are held back; some 220 more people were set right by hand. Of 5,954
+  nothing is known to compare them with, and 814 more differ in a way the tool does not settle: these stay as they
+  are.
+- Old timeline lines at the middle of their country: `tools/country_years.py` puts a line that names no town it
+  knows at the centre or the capital of the country, 7,764 of them before 1800. `tools/timeline_places.py` reads the
+  line again in the revision the record cites and takes the point of the article it links where the words before the
+  link say that it happened there ("at", "near", "Siege of", "captures", "founds"): the battle, abbey, castle,
+  island or village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a
+  redirect. 1,099 lines found their place so (`tools/curated/timeline_places.json`, applied by
+  `tools/place_fix.py`). All of them were read: 14 were wrong and stay where they stood, 88 got a better place by
+  hand (a book written in a language had been put at the language's point). 1,870 more were placed by hand from
+  their text: those of Australia, of the countries of South and Southeast Asia and of Latin America, of Taiwan, New
+  Mexico, Iceland, Estonia, Romania, Bulgaria, Albania, Kosovo, Malta, the Ottoman Empire, Yemen, Ethiopia, Tonga
+  and others stand at the town or battlefield they name, or at the capital of the king they tell of (marked
+  approximate where that is only likely). The points were compared with Wikidata. 4,808 lines before 1800 are still
+  at the middle of their country, because they name no place or because nobody has read them for it: above all those
+  of China, Belgium, Russia, Germany, Austria, Poland, Japan, Spain, Italy, Britain, France, Sweden and the Thirteen
+  Colonies; so are the lines after 1799.
 - Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
   second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
   them their text back. The tools that read the timelines still cut such lines.
