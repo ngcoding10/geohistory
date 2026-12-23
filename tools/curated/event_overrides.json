@@ -22421,9 +22421,11 @@
   {
    "q": "Q2091661",
    "set": {
-    "mc": "BE"
+    "mc": "BE",
+    "lo": 3.283,
+    "la": 51.25
    },
-   "note": "Its modern country was given as the Netherlands: the item's point (51°20′N, 3°23′E) lies on the coast by the Dutch border at the scale of today's map. The battle was fought at Damme, the port of Bruges, the item's place, and the item's country is Belgium, so the modern country is Belgium.",
+   "note": "Wikidata's point (51°20′N, 3°23′E) lies on the coast by the Dutch border; the battle was fought at Damme, the port of Bruges.",
    "source": "https://www.wikidata.org/wiki/Q2091661",
    "verified": true
   },
@@ -42713,6 +42715,4924 @@
    },
    "note": "The conquest of the island of Hormuz stood in the middle of the Persian Gulf, near Qatar.",
    "source": "https://en.wikipedia.org/wiki/Hormuz_Island",
+   "verified": true
+  },
+  {
+   "q": "Q2426066",
+   "set": {
+    "lo": 33.437,
+    "la": 34.886,
+    "mc": "CY",
+    "loc": "Stavrovouni",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The monastery stands on a mountain of Cyprus; the line stood at Jerusalem, where Helena came from.",
+   "source": "https://www.wikidata.org/wiki/Q2426066",
+   "verified": true
+  },
+  {
+   "q": "Q232771",
+   "set": {
+    "lo": 112.936,
+    "la": 34.507,
+    "mc": "CN",
+    "loc": "Shaolin Monastery",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The monastery is on Mount Song in Henan; the line stood at Xi'an.",
+   "source": "https://www.wikidata.org/wiki/Q232771",
+   "verified": true
+  },
+  {
+   "q": "Q1246486",
+   "set": {
+    "lo": 36.6,
+    "la": 35.75,
+    "mc": "SY",
+    "loc": "Beth Zagba",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Gospels were finished at Beth Zagba in northern Syria, whose exact place is not known; the line stood at Jerusalem.",
+   "source": "https://www.wikidata.org/wiki/Q1246486",
+   "verified": true
+  },
+  {
+   "q": "Q208609",
+   "set": {
+    "lo": 30.426,
+    "la": 54.509,
+    "mc": "BY",
+    "loc": "Orsha",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line is that of Orsha; it stood at Minsk, which it names too.",
+   "source": "https://www.wikidata.org/wiki/Q208609",
+   "verified": true
+  },
+  {
+   "q": "Q38201135",
+   "set": {
+    "lo": 19.92,
+    "la": 39.62,
+    "mc": "GR",
+    "loc": "Corfu",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Agathocles took Corcyra (Corfu); the campaigns stood in the middle of the Balkans.",
+   "source": "https://www.wikidata.org/wiki/Q38201135",
+   "verified": true
+  },
+  {
+   "q": "Q137427129",
+   "set": {
+    "lo": 41.5,
+    "la": 38.75,
+    "mc": "TR",
+    "loc": "Taron (Muş)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The campaigns led into the Armenian lands round Taron and Lake Van; they stood north of the Caucasus.",
+   "source": "https://www.wikidata.org/wiki/Q137427129",
+   "verified": true
+  },
+  {
+   "q": "Q603549",
+   "set": {
+    "lo": 48.377,
+    "la": 34.188,
+    "mc": "IR",
+    "loc": "Nahavand",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata gives the battle a point in Iraq; Nahavand is in western Iran.",
+   "source": "https://www.wikidata.org/wiki/Q603549",
+   "verified": true
+  },
+  {
+   "q": "Q2756897",
+   "set": {
+    "lo": 36.483,
+    "la": 32.517,
+    "mc": "SY",
+    "loc": "Bosra",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's point is one degree too far south, in Jordan; Bosra is in Syria.",
+   "source": "https://www.wikidata.org/wiki/Q2756897",
+   "verified": true
+  },
+  {
+   "q": "Q4871095",
+   "set": {
+    "lo": 42.0,
+    "la": 27.0,
+    "mc": "SA",
+    "loc": "Ḥaʼil Province",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Wikidata's point is in Cairo; the battle of the Ridda wars was fought in northern Arabia, in the province of Ha'il.",
+   "source": "https://www.wikidata.org/wiki/Q4871095",
+   "verified": true
+  },
+  {
+   "q": "Q7509958",
+   "set": {
+    "lo": 69.006,
+    "la": 39.911,
+    "mc": "TJ",
+    "loc": "Istaravshan",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Cyropolis on the Syr Darya is looked for near Istaravshan (or Khujand) in Tajikistan; Wikidata's point is in northern Afghanistan.",
+   "source": "https://www.wikidata.org/wiki/Q7509958",
+   "verified": true
+  },
+  {
+   "q": "Q35794",
+   "set": {
+    "lo": 0.122,
+    "la": 52.206,
+    "mc": "GB",
+    "loc": "Cambridge",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The university was founded at Cambridge; the line stood at Oxford, where the scholars came from.",
+   "source": "https://www.wikidata.org/wiki/Q35794",
+   "verified": true
+  },
+  {
+   "q": "Q131479",
+   "set": {
+    "lo": 12.483,
+    "la": 41.893,
+    "mc": "IT",
+    "loc": "Rome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The bull was given at Rome; the line stood at Toulouse, where the order began.",
+   "source": "https://www.wikidata.org/wiki/Q131479",
+   "verified": true
+  },
+  {
+   "q": "Q48189",
+   "set": {
+    "lo": 35.084,
+    "la": 32.926,
+    "mc": "IL",
+    "loc": "Acre",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The order was founded at Acre; the line stood at Lübeck, the home of some of the founders.",
+   "source": "https://www.wikidata.org/wiki/Q48189",
+   "verified": true
+  },
+  {
+   "q": "Q3774960",
+   "set": {
+    "lo": 11.332,
+    "la": 43.319,
+    "mc": "IT",
+    "loc": "Siena",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The bank of the Bonsignori was at Siena; the line stood in Poland.",
+   "source": "https://www.wikidata.org/wiki/Q3774960",
+   "verified": true
+  },
+  {
+   "q": "Q5432166",
+   "set": {
+    "lo": 35.844,
+    "la": 34.436,
+    "mc": "LB",
+    "loc": "Tripoli",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It is Tripoli in Lebanon, the crusaders' city; Wikidata's point is Tripoli in Libya.",
+   "source": "https://www.wikidata.org/wiki/Q5432166",
+   "verified": true
+  },
+  {
+   "q": "Q11908791",
+   "set": {
+    "lo": 26.5,
+    "la": 42.7,
+    "mc": "BG",
+    "loc": "Haemus Mons",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought in the Balkan Mountains (Haemus); Wikidata's point is near Edirne.",
+   "source": "https://www.wikidata.org/wiki/Q11908791",
+   "verified": true
+  },
+  {
+   "q": "Q1456445",
+   "set": {
+    "lo": 13.508,
+    "la": 53.122,
+    "mc": "DE",
+    "loc": "Templin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty was signed at Templin in Brandenburg; the line stood in the middle of Denmark.",
+   "source": "https://www.wikidata.org/wiki/Q1456445",
+   "verified": true
+  },
+  {
+   "q": "Q4683736",
+   "set": {
+    "lo": -9.137,
+    "la": 38.711,
+    "mc": "PT",
+    "loc": "Lisbon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The office is Portugal's; the line stood at Genoa, where the admiral came from.",
+   "source": "https://www.wikidata.org/wiki/Q4683736",
+   "verified": true
+  },
+  {
+   "q": "Q28554166",
+   "set": {
+    "lo": 23.344,
+    "la": 37.98,
+    "mc": "GR",
+    "loc": "Megara",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought off Megara in Greece; Wikidata's point (57° east, 37° north) is in Iran.",
+   "source": "https://www.wikidata.org/wiki/Q28554166",
+   "verified": true
+  },
+  {
+   "q": "Q5327260",
+   "set": {
+    "lo": -0.104,
+    "la": 51.512,
+    "mc": "GB",
+    "loc": "Blackfriars, London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The synod met at Blackfriars in London; the line stood in the Strait of Dover, the seat of the earthquake.",
+   "source": "https://www.wikidata.org/wiki/Q5327260",
+   "verified": true
+  },
+  {
+   "q": "Q133696039",
+   "set": {
+    "lo": 102.249,
+    "la": 2.192,
+    "mc": "MY",
+    "loc": "Malacca",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The attacks were made on Malacca; they stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q133696039",
+   "verified": true
+  },
+  {
+   "q": "Q133828644",
+   "set": {
+    "lo": 102.249,
+    "la": 2.192,
+    "mc": "MY",
+    "loc": "Malacca",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The attack was made on Malacca; it stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q133828644",
+   "verified": true
+  },
+  {
+   "q": "Q60995",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The council met at Moscow; the line stood at Constantinople.",
+   "source": "https://www.wikidata.org/wiki/Q60995",
+   "verified": true
+  },
+  {
+   "q": "Q2518934",
+   "set": {
+    "lo": 14.867,
+    "la": 52.925,
+    "mc": "PL",
+    "loc": "Myślibórz (Soldin)",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty was signed at Soldin, today Myślibórz; the line stood in Pomerania.",
+   "source": "https://www.wikidata.org/wiki/Q2518934",
+   "verified": true
+  },
+  {
+   "q": "Q1728627",
+   "set": {
+    "lo": -3.718,
+    "la": 37.189,
+    "mc": "ES",
+    "loc": "Santa Fe",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The agreement was signed at Santa Fe before Granada; the line stood at Madrid.",
+   "source": "https://www.wikidata.org/wiki/Q1728627",
+   "verified": true
+  },
+  {
+   "q": "Q3511079",
+   "set": {
+    "lo": 18.924,
+    "la": 42.39,
+    "mc": "ME",
+    "loc": "Cetinje",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The book was printed in Montenegro, at Cetinje or nearby; the line stood in Ukraine.",
+   "source": "https://www.wikidata.org/wiki/Q3511079",
+   "verified": true
+  },
+  {
+   "q": "Q2298421",
+   "set": {
+    "lo": -3.599,
+    "la": 37.177,
+    "mc": "ES",
+    "loc": "Granada",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty is named after Granada, where it was signed; the line stood at Naples.",
+   "source": "https://www.wikidata.org/wiki/Q2298421",
+   "verified": true
+  },
+  {
+   "q": "Q844675",
+   "set": {
+    "lo": 12.454,
+    "la": 41.903,
+    "mc": "VA",
+    "loc": "Sistine Chapel",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The ceiling is in the Vatican; the line stood at Florence, Michelangelo's home.",
+   "source": "https://www.wikidata.org/wiki/Q844675",
+   "verified": true
+  },
+  {
+   "q": "Q939074",
+   "set": {
+    "lo": 2.349,
+    "la": 48.853,
+    "mc": "FR",
+    "loc": "Paris",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The first printed edition came out at Paris (Jodocus Badius, 1514); the line stood in Scania.",
+   "source": "https://www.wikidata.org/wiki/Q939074",
+   "verified": true
+  },
+  {
+   "q": "Q4887044",
+   "set": {
+    "lo": 72.814,
+    "la": 19.331,
+    "mc": "IN",
+    "loc": "Vasai (Bassein)",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It is Bassein near Bombay, today Vasai; the treaty stood at Bassein in Burma (Pathein).",
+   "source": "https://www.wikidata.org/wiki/Q4887044",
+   "verified": true
+  },
+  {
+   "q": "Q2518823",
+   "set": {
+    "lo": 72.814,
+    "la": 19.331,
+    "mc": "IN",
+    "loc": "Vasai (Bassein)",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It is Bassein near Bombay, today Vasai; the treaty stood at Bassein in Burma (Pathein).",
+   "source": "https://www.wikidata.org/wiki/Q2518823",
+   "verified": true
+  },
+  {
+   "q": "Q116214211",
+   "set": {
+    "lo": 104.02,
+    "la": 1.58,
+    "mc": "MY",
+    "loc": "Johor Lama",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Ugentana is Johor at the southern end of Malaya; the battle stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q116214211",
+   "verified": true
+  },
+  {
+   "q": "Q119883763",
+   "set": {
+    "lo": 100.133,
+    "la": 6.4,
+    "mc": "MY",
+    "loc": "Perlis River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Perlis River is in Malaysia; the country of today shown was Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q119883763",
+   "verified": true
+  },
+  {
+   "q": "Q1765656",
+   "set": {
+    "lo": -0.09,
+    "la": 51.513,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The company was chartered in London; the line stood at Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q1765656",
+   "verified": true
+  },
+  {
+   "q": "Q127868092",
+   "set": {
+    "lo": 104.0,
+    "la": 1.45,
+    "mc": "MY",
+    "loc": "Johor River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought off Johor; it stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q127868092",
+   "verified": true
+  },
+  {
+   "q": "Q24196256",
+   "set": {
+    "lo": -7.321,
+    "la": 54.997,
+    "mc": "GB",
+    "loc": "Derry",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It was Derry that was burnt; the line stood at Dublin.",
+   "source": "https://www.wikidata.org/wiki/Q24196256",
+   "verified": true
+  },
+  {
+   "q": "Q26262145",
+   "set": {
+    "lo": -6.154,
+    "la": 35.195,
+    "mc": "MA",
+    "loc": "Larache",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood in the middle of Morocco.",
+   "source": "https://www.wikidata.org/wiki/Q26262145",
+   "verified": true
+  },
+  {
+   "q": "Q120142816",
+   "set": {
+    "lo": 102.93,
+    "la": 1.85,
+    "mc": "MY",
+    "loc": "Batu Pahat (Formoso River)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Formoso is the river of Batu Pahat in Johor; the battle stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q120142816",
+   "verified": true
+  },
+  {
+   "q": "Q386111",
+   "set": {
+    "lo": -68.733,
+    "la": -56.483,
+    "mc": "CL",
+    "loc": "Diego Ramírez Islands",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood on Tierra del Fuego; the islands lie south-west of Cape Horn.",
+   "source": "https://www.wikidata.org/wiki/Q386111",
+   "verified": true
+  },
+  {
+   "q": "Q202988",
+   "set": {
+    "lo": 28.97,
+    "la": 41.01,
+    "mc": "TR",
+    "loc": "Istanbul",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The cymbal makers' workshop was at Constantinople; the line stood in the middle of Turkey.",
+   "source": "https://www.wikidata.org/wiki/Q202988",
+   "verified": true
+  },
+  {
+   "q": "Q2567256",
+   "set": {
+    "lo": 56.5,
+    "la": 26.6,
+    "mc": null,
+    "loc": "Strait of Hormuz",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought near the Strait of Hormuz; Wikidata's point is off Qatar.",
+   "source": "https://www.wikidata.org/wiki/Q2567256",
+   "verified": true
+  },
+  {
+   "q": "Q5035990",
+   "set": {
+    "lo": 12.878,
+    "la": 54.187,
+    "mc": "DE",
+    "loc": "Franzburg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The capitulation was signed at Franzburg in Western Pomerania; the line stood in eastern Pomerania.",
+   "source": "https://www.wikidata.org/wiki/Q5035990",
+   "verified": true
+  },
+  {
+   "q": "Q1778616",
+   "set": {
+    "lo": 2.091,
+    "la": 48.896,
+    "mc": "FR",
+    "loc": "Saint-Germain-en-Laye",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty was signed at Saint-Germain-en-Laye; the line stood in the middle of Quebec, which it returned to France.",
+   "source": "https://www.wikidata.org/wiki/Q1778616",
+   "verified": true
+  },
+  {
+   "q": "Q3954357",
+   "set": {
+    "lo": -0.126,
+    "la": 51.504,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The office was in London; the line stood in the middle of Ireland.",
+   "source": "https://www.wikidata.org/wiki/Q3954357",
+   "verified": true
+  },
+  {
+   "q": "Q2066538",
+   "set": {
+    "lo": -97.35,
+    "la": 41.39,
+    "mc": "US",
+    "loc": "near Columbus, Nebraska",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The expedition was ambushed near the forks of the Platte and the Loup in Nebraska; the line stood in New Mexico, where it set out.",
+   "source": "https://www.wikidata.org/wiki/Q2066538",
+   "verified": true
+  },
+  {
+   "q": "Q105715701",
+   "set": {
+    "lo": 139.367,
+    "la": 41.51,
+    "mc": "JP",
+    "loc": "Oshima",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The volcano that raised the wave is the island Oshima off south-western Hokkaido; the event stood in the middle of Hokkaido.",
+   "source": "https://www.wikidata.org/wiki/Q105715701",
+   "verified": true
+  },
+  {
+   "q": "Q17032364",
+   "set": {
+    "lo": -80.267,
+    "la": 36.133,
+    "mc": "US",
+    "loc": "Wachovia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The tract is round today's Winston-Salem in North Carolina; the line stood at Bethlehem in Pennsylvania, the Moravians' other settlement.",
+   "source": "https://www.wikidata.org/wiki/Q17032364",
+   "verified": true
+  },
+  {
+   "q": "Q4871427",
+   "set": {
+    "lo": 42.88,
+    "la": 42.346,
+    "mc": "GE",
+    "loc": "Khresili",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Khresili is in Imereti, Georgia; Wikidata's point is Kherson in Ukraine.",
+   "source": "https://www.wikidata.org/wiki/Q4871427",
+   "verified": true
+  },
+  {
+   "q": "Q507770",
+   "set": {
+    "lo": -80.83,
+    "la": 35.25,
+    "mc": "US",
+    "loc": "Mecklenburg County",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The county lies round Charlotte; the line stood in Tennessee.",
+   "source": "https://www.wikidata.org/wiki/Q507770",
+   "verified": true
+  },
+  {
+   "q": "Q126876",
+   "set": {
+    "lo": -73.637,
+    "la": 42.999,
+    "mc": "US",
+    "loc": "Saratoga",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Wikidata's point has lost its minus sign and is in Kazakhstan.",
+   "source": "https://www.wikidata.org/wiki/Q126876",
+   "verified": true
+  },
+  {
+   "q": "Q4871599",
+   "set": {
+    "lo": 19.486,
+    "la": 42.651,
+    "mc": "ME",
+    "loc": "Lopate",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It is Lopate in Montenegro, near the Morača mountains; Wikidata's point is a village of that name near Kumanovo.",
+   "source": "https://www.wikidata.org/wiki/Q4871599",
+   "verified": true
+  },
+  {
+   "q": "Q840006",
+   "set": {
+    "lo": 9.011,
+    "la": 47.851,
+    "mc": "DE",
+    "loc": "Stockach",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stockach is in Baden, north of Lake Constance; Wikidata's point is in Switzerland.",
+   "source": "https://www.wikidata.org/wiki/Q840006",
+   "verified": true
+  },
+  {
+   "q": "Q9219",
+   "set": {
+    "lo": -73.957,
+    "la": 41.392,
+    "mc": "US",
+    "loc": "West Point",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The academy is at West Point; the line stood at the engineers' headquarters in Washington.",
+   "source": "https://www.wikidata.org/wiki/Q9219",
+   "verified": true
+  },
+  {
+   "q": "Q918153",
+   "set": {
+    "lo": 20.231,
+    "la": -34.667,
+    "mc": "ZA",
+    "loc": "Waenhuiskrans (Arniston)",
+    "ap": null,
+    "mi": null,
+    "l": "Wreck of the Arniston"
+   },
+   "note": "The ship was wrecked in South Africa; the line stood at Colombo, where it came from.",
+   "source": "https://www.wikidata.org/wiki/Q918153",
+   "verified": true
+  },
+  {
+   "q": "Q2838431",
+   "set": {
+    "lo": -2.193,
+    "la": 36.722,
+    "mc": null,
+    "loc": "off Cape Gata",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Wikidata's point has lost its minus sign and is in Algeria; Cape Gata is in Spain.",
+   "source": "https://www.wikidata.org/wiki/Q2838431",
+   "verified": true
+  },
+  {
+   "q": "Q968126",
+   "set": {
+    "lo": -68.845,
+    "la": -32.84,
+    "mc": "AR",
+    "loc": "Mendoza",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The army set out from its camp near Mendoza; the line stood in the middle of Argentina.",
+   "source": "https://www.wikidata.org/wiki/Q968126",
+   "verified": true
+  },
+  {
+   "q": "Q1494",
+   "set": {
+    "lo": -89.65,
+    "la": 32.75,
+    "mc": "US",
+    "loc": "Mississippi",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The line stood at Waynesboro near the border of Alabama; it is about the whole state.",
+   "source": "https://www.wikidata.org/wiki/Q1494",
+   "verified": true
+  },
+  {
+   "q": "Q3401922",
+   "set": {
+    "lo": -77.402,
+    "la": 1.115,
+    "mc": "CO",
+    "loc": "near Yacuanquer",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The heights of Taindalá are south of Pasto in Colombia; the battle stood at the other end of the Guáitara River, in Ecuador.",
+   "source": "https://www.wikidata.org/wiki/Q3401922",
+   "verified": true
+  },
+  {
+   "q": "Q56302560",
+   "set": {
+    "lo": -77.402,
+    "la": 1.115,
+    "mc": "CO",
+    "loc": "near Yacuanquer",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The heights of Taindalá are south of Pasto in Colombia; the battle stood at the other end of the Guáitara River, in Ecuador.",
+   "source": "https://www.wikidata.org/wiki/Q56302560",
+   "verified": true
+  },
+  {
+   "q": "Q156722",
+   "set": {
+    "lo": 13.399,
+    "la": 52.519,
+    "mc": "DE",
+    "loc": "Altes Museum, Berlin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line is that of the Altes Museum; it stood at the British Museum in London, which it names too.",
+   "source": "https://www.wikidata.org/wiki/Q156722",
+   "verified": true
+  },
+  {
+   "q": "Q638530",
+   "set": {
+    "lo": -97.453,
+    "la": 29.502,
+    "mc": "US",
+    "loc": "Gonzales",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The war began with the fight at Gonzales on 2 October 1835; it stood in the middle of Texas.",
+   "source": "https://www.wikidata.org/wiki/Q638530",
+   "verified": true
+  },
+  {
+   "q": "Q812",
+   "set": {
+    "lo": -81.632,
+    "la": 28.133,
+    "mc": "US",
+    "loc": "Florida",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The line stood at the Capitol in Washington; it is about the whole state.",
+   "source": "https://www.wikidata.org/wiki/Q812",
+   "verified": true
+  },
+  {
+   "q": "Q14903417",
+   "set": {
+    "lo": 4.445,
+    "la": 50.411,
+    "mc": "BE",
+    "loc": "Charleroi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The first shop was at Charleroi in Belgium; the line stood in Poland.",
+   "source": "https://www.wikidata.org/wiki/Q14903417",
+   "verified": true
+  },
+  {
+   "q": "Q195384",
+   "set": {
+    "lo": 15.978,
+    "la": 45.813,
+    "mc": "HR",
+    "loc": "Zagreb",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "On 24 September 1868 the Croatian parliament at Zagreb passed the settlement; the line stood at Vienna.",
+   "source": "https://www.wikidata.org/wiki/Q195384",
+   "verified": true
+  },
+  {
+   "q": "Q738395",
+   "set": {
+    "lo": -92.3,
+    "la": 57.0,
+    "mc": "CA",
+    "loc": "York Factory, Rupert's Land",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Rupert's Land was the land round Hudson Bay, with York Factory as its chief post; the line stood at Toronto.",
+   "source": "https://www.wikidata.org/wiki/Q738395",
+   "verified": true
+  },
+  {
+   "q": "Q6494663",
+   "set": {
+    "lo": -118.724,
+    "la": 50.975,
+    "mc": "CA",
+    "loc": "Craigellachie",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The last spike was driven at Craigellachie in British Columbia; the line stood at Calgary.",
+   "source": "https://www.wikidata.org/wiki/Q6494663",
+   "verified": true
+  },
+  {
+   "q": "Q3161519",
+   "set": {
+    "lo": 152.019,
+    "la": -29.055,
+    "mc": "AU",
+    "loc": "Tenterfield",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The speech was given at Tenterfield; the line stood in the middle of New South Wales.",
+   "source": "https://www.wikidata.org/wiki/Q3161519",
+   "verified": true
+  },
+  {
+   "q": "Q1785947",
+   "set": {
+    "lo": 36.15,
+    "la": 12.967,
+    "mc": "SD",
+    "loc": "Gallabat",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Gallabat is in Sudan, on the border of Ethiopia, which was shown as its country of today.",
+   "source": "https://www.wikidata.org/wiki/Q1785947",
+   "verified": true
+  },
+  {
+   "q": "Q1567243",
+   "set": {
+    "lo": 38.763,
+    "la": 9.03,
+    "mc": "ET",
+    "loc": "Addis Ababa",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty was signed at Addis Ababa; it stood in Somaliland, whose border it drew.",
+   "source": "https://www.wikidata.org/wiki/Q1567243",
+   "verified": true
+  },
+  {
+   "q": "Q13652394",
+   "set": {
+    "lo": 122.95,
+    "la": 10.676,
+    "mc": "PH",
+    "loc": "Bacolod",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The revolt was on the island of Negros and Bacolod surrendered on 6 November; the line stood at Manila.",
+   "source": "https://www.wikidata.org/wiki/Q13652394",
+   "verified": true
+  },
+  {
+   "q": "Q632694",
+   "set": {
+    "lo": -93.265,
+    "la": 44.978,
+    "mc": "US",
+    "loc": "Minneapolis",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The company was founded at Minneapolis; the line stood in the middle of Minnesota.",
+   "source": "https://www.wikidata.org/wiki/Q632694",
+   "verified": true
+  },
+  {
+   "q": "Q592550",
+   "set": {
+    "lo": 88.907,
+    "la": 27.487,
+    "mc": "CN",
+    "loc": "Chumbi Valley",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "In December 1903 the expedition crossed the Jelep La into the Chumbi Valley; Wikidata's point is in the plain of Bengal.",
+   "source": "https://www.wikidata.org/wiki/Q592550",
+   "verified": true
+  },
+  {
+   "q": "Q511031",
+   "set": {
+    "lo": 9.259,
+    "la": 59.559,
+    "mc": "NO",
+    "loc": "Notodden",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The company's first works were at Notodden in Norway; the line stood in the middle of Sweden.",
+   "source": "https://www.wikidata.org/wiki/Q511031",
+   "verified": true
+  },
+  {
+   "q": "Q4466093",
+   "set": {
+    "lo": 69.47,
+    "la": 41.42,
+    "mc": "UZ",
+    "loc": "near Tashkent",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The sappers mutinied in the camp of Troitsky near Tashkent; the line stood in the Urals.",
+   "source": "https://www.wikidata.org/wiki/Q4466093",
+   "verified": true
+  },
+  {
+   "q": "Q667519",
+   "set": {
+    "lo": 24.61,
+    "la": 49.41,
+    "mc": "UA",
+    "loc": "Hnyla Lypa (Rohatyn)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Hnyla Lypa is a river of Galicia; the battle stood at Vienna.",
+   "source": "https://www.wikidata.org/wiki/Q667519",
+   "verified": true
+  },
+  {
+   "q": "Q25468166",
+   "set": {
+    "lo": 23.37,
+    "la": 45.17,
+    "mc": "RO",
+    "loc": "Jiu Valley",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought where the Jiu leaves the Carpathians; it stood at the river's mouth in Bulgaria.",
+   "source": "https://www.wikidata.org/wiki/Q25468166",
+   "verified": true
+  },
+  {
+   "q": "Q25468215",
+   "set": {
+    "lo": 23.37,
+    "la": 45.17,
+    "mc": "RO",
+    "loc": "Jiu Valley",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought where the Jiu leaves the Carpathians; it stood at the river's mouth in Bulgaria.",
+   "source": "https://www.wikidata.org/wiki/Q25468215",
+   "verified": true
+  },
+  {
+   "q": "Q4871364",
+   "set": {
+    "lo": 37.433,
+    "la": -3.5,
+    "mc": "TZ",
+    "loc": "Kahe",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Kahe is in Tanzania, south of Kilimanjaro; Wikidata's point is in Kenya.",
+   "source": "https://www.wikidata.org/wiki/Q4871364",
+   "verified": true
+  },
+  {
+   "q": "Q3056596",
+   "set": {
+    "lo": 30.316,
+    "la": 59.939,
+    "mc": "RU",
+    "loc": "Petrograd",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The congresses of 1917 met at Petrograd; the line stood in the middle of the Soviet Union.",
+   "source": "https://www.wikidata.org/wiki/Q3056596",
+   "verified": true
+  },
+  {
+   "q": "Q251395",
+   "set": {
+    "lo": 30.316,
+    "la": 59.939,
+    "mc": "RU",
+    "loc": "Petrograd",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The decree was given at Petrograd, the capital until March 1918; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q251395",
+   "verified": true
+  },
+  {
+   "q": "Q166073",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The league was founded at a congress in Moscow; the line stood in Kazakhstan.",
+   "source": "https://www.wikidata.org/wiki/Q166073",
+   "verified": true
+  },
+  {
+   "q": "Q2359357",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The decree was given at Moscow; the line stood in Kazakhstan.",
+   "source": "https://www.wikidata.org/wiki/Q2359357",
+   "verified": true
+  },
+  {
+   "q": "Q622751",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The government sat at Moscow; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q622751",
+   "verified": true
+  },
+  {
+   "q": "Q2001082",
+   "set": {
+    "lo": 33.083,
+    "la": 68.967,
+    "mc": "RU",
+    "loc": "Murmansk",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The first Allied troops landed at Murmansk in March 1918; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q2001082",
+   "verified": true
+  },
+  {
+   "q": "Q3443006",
+   "set": {
+    "lo": 19.264,
+    "la": 42.441,
+    "mc": "ME",
+    "loc": "Podgorica",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The assembly met at Podgorica; the line stood in the middle of Montenegro.",
+   "source": "https://www.wikidata.org/wiki/Q3443006",
+   "verified": true
+  },
+  {
+   "q": "Q174710",
+   "set": {
+    "lo": -118.244,
+    "la": 34.052,
+    "mc": "US",
+    "loc": "Los Angeles",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The line stood at Oakland, the university's seat.",
+   "source": "https://www.wikidata.org/wiki/Q174710",
+   "verified": true
+  },
+  {
+   "q": "Q464176",
+   "set": {
+    "lo": 2.352,
+    "la": 48.857,
+    "mc": "FR",
+    "loc": "Paris",
+    "ap": null,
+    "mi": null,
+    "l": "First caucus of the American Legion"
+   },
+   "note": "The meeting was held in Paris; the line stood at Indianapolis, the Legion's later seat.",
+   "source": "https://www.wikidata.org/wiki/Q464176",
+   "verified": true
+  },
+  {
+   "q": "Q935881",
+   "set": {
+    "lo": 43.096,
+    "la": 40.608,
+    "mc": "TR",
+    "loc": "Kars",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The treaty was signed at Kars; the line stood at Yerevan.",
+   "source": "https://www.wikidata.org/wiki/Q935881",
+   "verified": true
+  },
+  {
+   "q": "Q16640433",
+   "set": {
+    "lo": 15.6,
+    "la": 5.93,
+    "mc": "CF",
+    "loc": "near Bouar",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The rebellion began among the Gbaya near Bouar; it stood at Brazzaville, then the capital of French Equatorial Africa.",
+   "source": "https://www.wikidata.org/wiki/Q16640433",
+   "verified": true
+  },
+  {
+   "q": "Q1536533",
+   "set": {
+    "lo": -69.941,
+    "la": -4.215,
+    "mc": "CO",
+    "loc": "Leticia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Leticia is in Colombia, on the border of Brazil, which was shown as its country of today.",
+   "source": "https://www.wikidata.org/wiki/Q1536533",
+   "verified": true
+  },
+  {
+   "q": "Q12267501",
+   "set": {
+    "lo": -2.767,
+    "la": 43.367,
+    "mc": "ES",
+    "loc": "Sollube",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Mount Sollube is near Bermeo in the Basque Country; Wikidata's point is off Biarritz.",
+   "source": "https://www.wikidata.org/wiki/Q12267501",
+   "verified": true
+  },
+  {
+   "q": "Q1336295",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The order was given at Moscow (NKVD order no. 00485); it stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q1336295",
+   "verified": true
+  },
+  {
+   "q": "Q6954479",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The order was given at Moscow; it stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q6954479",
+   "verified": true
+  },
+  {
+   "q": "Q15264446",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The order was given at Moscow; it stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q15264446",
+   "verified": true
+  },
+  {
+   "q": "Q2889636",
+   "set": {
+    "lo": 7.5,
+    "la": 43.775,
+    "mc": "FR",
+    "loc": "Menton",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Menton is in France, on the border of Italy, which was shown as its country of today.",
+   "source": "https://www.wikidata.org/wiki/Q2889636",
+   "verified": true
+  },
+  {
+   "q": "Q4870839",
+   "set": {
+    "lo": 35.45,
+    "la": 33.733,
+    "mc": "LB",
+    "loc": "Damour",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Damour is in Lebanon, south of Beirut; Wikidata's point is in the middle of Iraq.",
+   "source": "https://www.wikidata.org/wiki/Q4870839",
+   "verified": true
+  },
+  {
+   "q": "Q2655890",
+   "set": {
+    "lo": 24.03,
+    "la": 49.84,
+    "mc": "UA",
+    "loc": "Lviv",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Among the largest massacres were those in the prisons of Lviv; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q2655890",
+   "verified": true
+  },
+  {
+   "q": "Q4830610",
+   "set": {
+    "lo": 23.69,
+    "la": 52.1,
+    "mc": "BY",
+    "loc": "border near Brest",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The air war began over the western border; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q4830610",
+   "verified": true
+  },
+  {
+   "q": "Q124486006",
+   "set": {
+    "lo": 23.69,
+    "la": 52.1,
+    "mc": "BY",
+    "loc": "border near Brest",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought over the western border; it stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q124486006",
+   "verified": true
+  },
+  {
+   "q": "Q2563605",
+   "set": {
+    "lo": 24.106,
+    "la": 56.949,
+    "mc": "LV",
+    "loc": "Riga",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The people were taken from the Baltic states and the other lands annexed in 1940; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q2563605",
+   "verified": true
+  },
+  {
+   "q": "Q7245544",
+   "set": {
+    "lo": 26.09,
+    "la": 52.12,
+    "mc": "BY",
+    "loc": "Pinsk",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The marshes are round Pinsk in Belarus; the line stood at Kyiv.",
+   "source": "https://www.wikidata.org/wiki/Q7245544",
+   "verified": true
+  },
+  {
+   "q": "Q926157",
+   "set": {
+    "lo": 37.467,
+    "la": 12.6,
+    "mc": "ET",
+    "loc": "Gondar",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The war began when the last Italian army gave up at Gondar on 27 November 1941; the line stood in Somaliland.",
+   "source": "https://www.wikidata.org/wiki/Q926157",
+   "verified": true
+  },
+  {
+   "q": "Q3658262",
+   "set": {
+    "lo": 44.5,
+    "la": 48.7,
+    "mc": "RU",
+    "loc": "towards Stalingrad",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The advance was aimed at Stalingrad; it stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q3658262",
+   "verified": true
+  },
+  {
+   "q": "Q141482",
+   "set": {
+    "lo": 2.036,
+    "la": 44.352,
+    "mc": "FR",
+    "loc": "Villefranche-de-Rouergue",
+    "ap": null,
+    "mi": null,
+    "l": "Villefranche-de-Rouergue mutiny"
+   },
+   "note": "The mutiny broke out at Villefranche-de-Rouergue in France; the line stood at Berlin.",
+   "source": "https://www.wikidata.org/wiki/Q141482",
+   "verified": true
+  },
+  {
+   "q": "Q4289519",
+   "set": {
+    "lo": 35.365,
+    "la": 46.849,
+    "mc": "UA",
+    "loc": "Melitopol",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The offensive took Melitopol; it stood at Kyiv.",
+   "source": "https://www.wikidata.org/wiki/Q4289519",
+   "verified": true
+  },
+  {
+   "q": "Q22115602",
+   "set": {
+    "lo": 178.983,
+    "la": 51.542,
+    "mc": "US",
+    "loc": "Amchitka",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood at another island, some 500 km further east.",
+   "source": "https://www.wikidata.org/wiki/Q22115602",
+   "verified": true
+  },
+  {
+   "q": "Q24074801",
+   "set": {
+    "lo": 4.833,
+    "la": 45.768,
+    "mc": "FR",
+    "loc": "Lyon",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The street is in Lyon; the line stood at Berlin.",
+   "source": "https://www.wikidata.org/wiki/Q24074801",
+   "verified": true
+  },
+  {
+   "q": "Q96217417",
+   "set": {
+    "lo": 19.1,
+    "la": 45.15,
+    "mc": "HR",
+    "loc": "Ivanci near Ilača",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The village lay south of Ilača in eastern Croatia; the massacre stood in Bosnia.",
+   "source": "https://www.wikidata.org/wiki/Q96217417",
+   "verified": true
+  },
+  {
+   "q": "Q22115500",
+   "set": {
+    "lo": 146.95,
+    "la": -7.05,
+    "mc": "PG",
+    "loc": "near Salamaua",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Bobdubi is a ridge west of Salamaua; Wikidata's point is in the middle of New Guinea.",
+   "source": "https://www.wikidata.org/wiki/Q22115500",
+   "verified": true
+  },
+  {
+   "q": "Q22115503",
+   "set": {
+    "lo": 147.03,
+    "la": -7.2,
+    "mc": "PG",
+    "loc": "near Salamaua",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Mubo lies south of Salamaua; Wikidata's point is in the middle of New Guinea.",
+   "source": "https://www.wikidata.org/wiki/Q22115503",
+   "verified": true
+  },
+  {
+   "q": "Q22115504",
+   "set": {
+    "lo": 147.05,
+    "la": -7.1,
+    "mc": "PG",
+    "loc": "near Salamaua",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The ridge is on the coast south of Salamaua; Wikidata's point is in the middle of New Guinea.",
+   "source": "https://www.wikidata.org/wiki/Q22115504",
+   "verified": true
+  },
+  {
+   "q": "Q8376",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Summer Games were to be held in London; the line stood at Cortina d'Ampezzo, which it names for the Winter Games.",
+   "source": "https://www.wikidata.org/wiki/Q8376",
+   "verified": true
+  },
+  {
+   "q": "Q4872297",
+   "set": {
+    "lo": 132.082,
+    "la": -0.503,
+    "mc": "ID",
+    "loc": "Sansapor",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Sansapor is on the north-western coast of New Guinea; the battle stood at Jayapura.",
+   "source": "https://www.wikidata.org/wiki/Q4872297",
+   "verified": true
+  },
+  {
+   "q": "Q708173",
+   "set": {
+    "lo": 28.217,
+    "la": 36.44,
+    "mc": "GR",
+    "loc": "Rhodes",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The campaign began on Rhodes; the point for the whole Dodecanese had Turkey as its country of today.",
+   "source": "https://www.wikidata.org/wiki/Q708173",
+   "verified": true
+  },
+  {
+   "q": "Q593024",
+   "set": {
+    "lo": 5.41,
+    "la": 36.19,
+    "mc": "DZ",
+    "loc": "Sétif",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's point is the middle of Algeria.",
+   "source": "https://www.wikidata.org/wiki/Q593024",
+   "verified": true
+  },
+  {
+   "q": "Q124425",
+   "set": {
+    "lo": -91.95,
+    "la": 38.85,
+    "mc": "US",
+    "loc": "Fulton, Missouri",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Churchill gave the speech at Fulton in Missouri; Wikidata's point is in the Bohemian Forest.",
+   "source": "https://www.wikidata.org/wiki/Q124425",
+   "verified": true
+  },
+  {
+   "q": "Q5870800",
+   "set": {
+    "lo": 4.95,
+    "la": 35.75,
+    "mc": "DZ",
+    "loc": "Hodna Mountains",
+    "ap": 1,
+    "mi": null,
+    "l": "Earthquake in the Hodna Mountains, Algeria"
+   },
+   "note": "The earthquake of 12 February 1946 was in the Hodna Mountains of Algeria, then a part of France.",
+   "source": "https://www.wikidata.org/wiki/Q5870800",
+   "verified": true
+  },
+  {
+   "q": "Q4870638",
+   "set": {
+    "lo": 106.26,
+    "la": 22.665,
+    "mc": "VN",
+    "loc": "Cao Bằng",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The battle stood at Hanoi.",
+   "source": "https://www.wikidata.org/wiki/Q4870638",
+   "verified": true
+  },
+  {
+   "q": "Q2354629",
+   "set": {
+    "lo": 101.07,
+    "la": 4.82,
+    "mc": "MY",
+    "loc": "Sungai Siput",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The first killings, on 16 June 1948, were near Sungai Siput in Perak; the war stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q2354629",
+   "verified": true
+  },
+  {
+   "q": "Q3564777",
+   "set": {
+    "lo": -75.165,
+    "la": 39.953,
+    "mc": "US",
+    "loc": "Philadelphia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The station is at Philadelphia; the line stood at New York.",
+   "source": "https://www.wikidata.org/wiki/Q3564777",
+   "verified": true
+  },
+  {
+   "q": "Q596232",
+   "set": {
+    "lo": -122.696,
+    "la": 45.601,
+    "mc": "US",
+    "loc": "Vanport",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Vanport lay on the Columbia north of Portland; the line stood at the river's mouth.",
+   "source": "https://www.wikidata.org/wiki/Q596232",
+   "verified": true
+  },
+  {
+   "q": "Q36678",
+   "set": {
+    "lo": 35.35,
+    "la": 32.0,
+    "mc": "PS",
+    "loc": "West Bank",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The line stood in the middle of Jordan.",
+   "source": "https://www.wikidata.org/wiki/Q36678",
+   "verified": true
+  },
+  {
+   "q": "Q3075408",
+   "set": {
+    "lo": -46.633,
+    "la": -23.55,
+    "mc": "BR",
+    "loc": "São Paulo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The first broadcast was at São Paulo; the line stood in Paraguay.",
+   "source": "https://www.wikidata.org/wiki/Q3075408",
+   "verified": true
+  },
+  {
+   "q": "Q4872904",
+   "set": {
+    "lo": 105.975,
+    "la": 20.25,
+    "mc": "VN",
+    "loc": "Ninh Bình",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The battle was fought along the Day River round Ninh Bình; it stood at Hanoi.",
+   "source": "https://www.wikidata.org/wiki/Q4872904",
+   "verified": true
+  },
+  {
+   "q": "Q4783165",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "loc": "Cairo",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The rivalry began with the Egyptian revolution of 1952; a point for the whole Arab world stood in Chad.",
+   "source": "https://www.wikidata.org/wiki/Q4783165",
+   "verified": true
+  },
+  {
+   "q": "Q2121694",
+   "set": {
+    "lo": -98.579,
+    "la": 39.828,
+    "mc": "US",
+    "loc": "United States",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The line stood on the Amazon in Brazil.",
+   "source": "https://www.wikidata.org/wiki/Q2121694",
+   "verified": true
+  },
+  {
+   "q": "Q626191",
+   "set": {
+    "lo": 73.828,
+    "la": 15.498,
+    "mc": "IN",
+    "loc": "Goa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Wikidata's point for Portuguese India is Malacca.",
+   "source": "https://www.wikidata.org/wiki/Q626191",
+   "verified": true
+  },
+  {
+   "q": "Q10884944",
+   "set": {
+    "lo": 81.32,
+    "la": 43.92,
+    "mc": "CN",
+    "loc": "Yining (Ili)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The people left Ili and Tacheng in Xinjiang; the line stood in Gansu.",
+   "source": "https://www.wikidata.org/wiki/Q10884944",
+   "verified": true
+  },
+  {
+   "q": "Q1361929",
+   "set": {
+    "lo": 106.827,
+    "la": -6.175,
+    "mc": "ID",
+    "loc": "Jakarta",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Indonesia's foreign minister announced the confrontation on 20 January 1963; it stood at a point for the whole Malay Peninsula, in Thailand.",
+   "source": "https://www.wikidata.org/wiki/Q1361929",
+   "verified": true
+  },
+  {
+   "q": "Q7097605",
+   "set": {
+    "lo": 108.167,
+    "la": 15.683,
+    "mc": "VN",
+    "loc": "Quế Sơn",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The operation was in the Quế Sơn valley; the line stood at Hanoi.",
+   "source": "https://www.wikidata.org/wiki/Q7097605",
+   "verified": true
+  },
+  {
+   "q": "Q7998164",
+   "set": {
+    "lo": -105.882,
+    "la": 39.693,
+    "mc": "US",
+    "loc": "near Loveland Pass, Colorado",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The aircraft crashed in Colorado; the line stood at Wichita.",
+   "source": "https://www.wikidata.org/wiki/Q7998164",
+   "verified": true
+  },
+  {
+   "q": "Q4575004",
+   "set": {
+    "lo": -80.133,
+    "la": 25.795,
+    "mc": "US",
+    "loc": "Miami Beach",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood at Saigon.",
+   "source": "https://www.wikidata.org/wiki/Q4575004",
+   "verified": true
+  },
+  {
+   "q": "Q321865",
+   "set": {
+    "lo": 3.059,
+    "la": 36.776,
+    "mc": "DZ",
+    "loc": "Algiers",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The agreement was made at Algiers; Wikidata's point is on the Shatt al-Arab.",
+   "source": "https://www.wikidata.org/wiki/Q321865",
+   "verified": true
+  },
+  {
+   "q": "Q1067781",
+   "set": {
+    "lo": -71.214,
+    "la": 46.809,
+    "mc": "CA",
+    "loc": "Quebec City",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The National Assembly of Quebec sits at Quebec City; the line stood at Paris.",
+   "source": "https://www.wikidata.org/wiki/Q1067781",
+   "verified": true
+  },
+  {
+   "q": "Q1809145",
+   "set": {
+    "lo": 151.21,
+    "la": -33.868,
+    "mc": "AU",
+    "loc": "Sydney",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The march was held in Sydney; the line stood at the Stonewall Inn in New York.",
+   "source": "https://www.wikidata.org/wiki/Q1809145",
+   "verified": true
+  },
+  {
+   "q": "Q65068993",
+   "set": {
+    "lo": 30.967,
+    "la": 2.783,
+    "mc": "UG",
+    "loc": "Bondo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's point has a minus sign too many and is in Tanzania.",
+   "source": "https://www.wikidata.org/wiki/Q65068993",
+   "verified": true
+  },
+  {
+   "q": "Q65066092",
+   "set": {
+    "lo": 32.246,
+    "la": 2.234,
+    "mc": "UG",
+    "loc": "Karuma Falls",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's point has a minus sign too many and is in Tanzania.",
+   "source": "https://www.wikidata.org/wiki/Q65066092",
+   "verified": true
+  },
+  {
+   "q": "Q5523367",
+   "set": {
+    "lo": 39.658,
+    "la": -0.457,
+    "mc": "KE",
+    "loc": "Garissa",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's point for the district is in Uganda.",
+   "source": "https://www.wikidata.org/wiki/Q5523367",
+   "verified": true
+  },
+  {
+   "q": "Q5756",
+   "set": {
+    "lo": -3.691,
+    "la": 40.425,
+    "mc": "ES",
+    "loc": "Madrid",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line is that of the Community of Madrid; it stood in the Balearic Islands, which it names too.",
+   "source": "https://www.wikidata.org/wiki/Q5756",
+   "verified": true
+  },
+  {
+   "q": "Q16057094",
+   "set": {
+    "lo": 78.996,
+    "la": 50.028,
+    "mc": "KZ",
+    "loc": "Semipalatinsk Test Site",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The test was in eastern Kazakhstan; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q16057094",
+   "verified": true
+  },
+  {
+   "q": "Q8033474",
+   "set": {
+    "lo": -73.979,
+    "la": 40.762,
+    "mc": "US",
+    "loc": "New York",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The meeting was held at the New York Hilton; the line stood near Washington.",
+   "source": "https://www.wikidata.org/wiki/Q8033474",
+   "verified": true
+  },
+  {
+   "q": "Q4585384",
+   "set": {
+    "lo": 121.019,
+    "la": 14.509,
+    "mc": "PH",
+    "loc": "Villamor Air Base, Manila",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The coup was tried in and round Manila; the line stood in the middle of the Philippines.",
+   "source": "https://www.wikidata.org/wiki/Q4585384",
+   "verified": true
+  },
+  {
+   "q": "Q347346",
+   "set": {
+    "lo": -77.009,
+    "la": 38.89,
+    "mc": "US",
+    "loc": "Washington, D.C.",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The Congress sits at Washington; the line stood in Kuwait.",
+   "source": "https://www.wikidata.org/wiki/Q347346",
+   "verified": true
+  },
+  {
+   "q": "Q1048744",
+   "set": {
+    "lo": 139.75,
+    "la": 35.68,
+    "mc": "JP",
+    "loc": "Tokyo",
+    "ap": 1,
+    "mi": null,
+    "l": "Gorbachev visits Japan"
+   },
+   "note": "The visit was to Japan; the line stood on the Kuril Islands, which it names too.",
+   "source": "https://www.wikidata.org/wiki/Q1048744",
+   "verified": true
+  },
+  {
+   "q": "Q5167679",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The Supreme Soviet voted the end of the union at Moscow; the line stood in the middle of Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q5167679",
+   "verified": true
+  },
+  {
+   "q": "Q4587616",
+   "set": {
+    "lo": -73.993,
+    "la": 40.751,
+    "mc": "US",
+    "loc": "Madison Square Garden, New York",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The convention was held at New York; the line stood in Arkansas.",
+   "source": "https://www.wikidata.org/wiki/Q4587616",
+   "verified": true
+  },
+  {
+   "q": "Q10681317",
+   "set": {
+    "lo": -77.037,
+    "la": 38.907,
+    "mc": "US",
+    "loc": "eastern United States",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "The storm struck the eastern United States; the line stood in the middle of Quebec.",
+   "source": "https://www.wikidata.org/wiki/Q10681317",
+   "verified": true
+  },
+  {
+   "q": "Q790455",
+   "set": {
+    "lo": -0.083,
+    "la": 51.514,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The bank was in London; the line stood at Tokyo.",
+   "source": "https://www.wikidata.org/wiki/Q790455",
+   "verified": true
+  },
+  {
+   "q": "Q6982062",
+   "set": {
+    "lo": 79.985,
+    "la": 9.715,
+    "mc": "LK",
+    "loc": "Navaly",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood in the middle of Sri Lanka.",
+   "source": "https://www.wikidata.org/wiki/Q6982062",
+   "verified": true
+  },
+  {
+   "q": "Q787216",
+   "set": {
+    "lo": -0.226,
+    "la": 51.51,
+    "mc": "GB",
+    "loc": "Television Centre, London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The channel was made in London; the line stood at Paris.",
+   "source": "https://www.wikidata.org/wiki/Q787216",
+   "verified": true
+  },
+  {
+   "q": "Q11679964",
+   "set": {
+    "lo": -3.703,
+    "la": 40.417,
+    "mc": "ES",
+    "loc": "Madrid",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The magistrate Garzón sat at Madrid; Pinochet was arrested in London on 16 October. The line stood in Chile.",
+   "source": "https://www.wikidata.org/wiki/Q11679964",
+   "verified": true
+  },
+  {
+   "q": "Q116265507",
+   "set": {
+    "lo": 136.05,
+    "la": -1.18,
+    "mc": "ID",
+    "loc": "Biak",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The massacre was on the island of Biak off New Guinea; Wikidata's point is in East Timor.",
+   "source": "https://www.wikidata.org/wiki/Q116265507",
+   "verified": true
+  },
+  {
+   "q": "Q24915129",
+   "set": {
+    "lo": 21.469,
+    "la": 42.464,
+    "mc": "XK",
+    "loc": "Gnjilane",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Gnjilane is in Kosovo; Wikidata's point is in Croatia.",
+   "source": "https://www.wikidata.org/wiki/Q24915129",
+   "verified": true
+  },
+  {
+   "q": "Q1184",
+   "set": {
+    "lo": 85.31,
+    "la": 23.344,
+    "mc": "IN",
+    "loc": "Ranchi",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Ranchi is the capital of the new state of Jharkhand; the line stood at Patna.",
+   "source": "https://www.wikidata.org/wiki/Q1184",
+   "verified": true
+  },
+  {
+   "q": "Q2534315",
+   "set": {
+    "lo": -1.791,
+    "la": 54.993,
+    "mc": "GB",
+    "loc": "Heddon-on-the-Wall",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The outbreak spread from a farm at Heddon-on-the-Wall in Northumberland; Wikidata's point is in the Netherlands.",
+   "source": "https://www.wikidata.org/wiki/Q2534315",
+   "verified": true
+  },
+  {
+   "q": "Q1195810",
+   "set": {
+    "lo": 43.148,
+    "la": 11.544,
+    "mc": "DJ",
+    "loc": "Djibouti",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The force has its base at Djibouti; it stood at a point for the whole Horn of Africa.",
+   "source": "https://www.wikidata.org/wiki/Q1195810",
+   "verified": true
+  },
+  {
+   "q": "Q3316780",
+   "set": {
+    "lo": -117.6,
+    "la": 32.6,
+    "mc": null,
+    "loc": "off San Diego",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Bush spoke on the aircraft carrier Abraham Lincoln off San Diego; the line stood in Iraq.",
+   "source": "https://www.wikidata.org/wiki/Q3316780",
+   "verified": true
+  },
+  {
+   "q": "Q117732205",
+   "set": {
+    "lo": -73.968,
+    "la": 40.749,
+    "mc": "US",
+    "loc": "United Nations, New York",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The speech was given at New York; the line stood at Baghdad.",
+   "source": "https://www.wikidata.org/wiki/Q117732205",
+   "verified": true
+  },
+  {
+   "q": "Q24957718",
+   "set": {
+    "lo": 37.616,
+    "la": 55.75,
+    "mc": "RU",
+    "loc": "Kremlin, Moscow",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood in Siberia.",
+   "source": "https://www.wikidata.org/wiki/Q24957718",
+   "verified": true
+  },
+  {
+   "q": "Q1348827",
+   "set": {
+    "lo": 139.905,
+    "la": 38.85,
+    "mc": "JP",
+    "loc": "Shōnai",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The line stood at Niigata, where the train was bound.",
+   "source": "https://www.wikidata.org/wiki/Q1348827",
+   "verified": true
+  },
+  {
+   "q": "Q1818072",
+   "set": {
+    "lo": 52.7,
+    "la": 5.2,
+    "mc": null,
+    "loc": "Indian Ocean off Eyl",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The ship was taken some 440 km off the Somali coast; it stood at a point for the whole Horn of Africa.",
+   "source": "https://www.wikidata.org/wiki/Q1818072",
+   "verified": true
+  },
+  {
+   "q": "Q33761",
+   "set": {
+    "lo": 9.485,
+    "la": 35.04,
+    "mc": "TN",
+    "loc": "Sidi Bouzid",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The protests began at Sidi Bouzid in Tunisia; a point for the whole Arab world stood in Chad.",
+   "source": "https://www.wikidata.org/wiki/Q33761",
+   "verified": true
+  },
+  {
+   "q": "Q259397",
+   "set": {
+    "lo": 4.38,
+    "la": 50.843,
+    "mc": "BE",
+    "loc": "Brussels",
+    "ap": 1,
+    "mi": null,
+    "l": "European Union agrees to a rescue loan for Ireland"
+   },
+   "note": "The ministers agreed at Brussels; the line stood near Frankfurt.",
+   "source": "https://www.wikidata.org/wiki/Q259397",
+   "verified": true
+  },
+  {
+   "q": "Q17512479",
+   "set": {
+    "lo": 31.236,
+    "la": 30.044,
+    "mc": "EG",
+    "loc": "Cairo",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "A point for the whole Arab world stood in Chad.",
+   "source": "https://www.wikidata.org/wiki/Q17512479",
+   "verified": true
+  },
+  {
+   "q": "Q15286369",
+   "set": {
+    "lo": 115.228,
+    "la": -8.803,
+    "mc": "ID",
+    "loc": "Nusa Dua, Bali",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The conference was held on Bali; the line stood at Geneva, the seat of the organization.",
+   "source": "https://www.wikidata.org/wiki/Q15286369",
+   "verified": true
+  },
+  {
+   "q": "Q61126993",
+   "set": {
+    "lo": 36.29,
+    "la": 33.51,
+    "mc": "SY",
+    "loc": "Damascus",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The first Israeli air strike, in January 2013, was near Damascus; a point for the whole Levant stood in Lebanon.",
+   "source": "https://www.wikidata.org/wiki/Q61126993",
+   "verified": true
+  },
+  {
+   "q": "Q21686043",
+   "set": {
+    "lo": -34.9,
+    "la": -8.05,
+    "mc": "BR",
+    "loc": "Recife",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The epidemic was first seen in north-eastern Brazil; Wikidata's point is in Mexico.",
+   "source": "https://www.wikidata.org/wiki/Q21686043",
+   "verified": true
+  },
+  {
+   "q": "Q65084224",
+   "set": {
+    "lo": 35.93,
+    "la": 31.95,
+    "mc": "JO",
+    "loc": "Amman",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The first protests of this wave, on 30 May 2018, were in Jordan; a point for the whole Arab world stood in Chad.",
+   "source": "https://www.wikidata.org/wiki/Q65084224",
+   "verified": true
+  },
+  {
+   "q": "Q65920364",
+   "set": {
+    "lo": 56.5,
+    "la": 26.6,
+    "mc": null,
+    "loc": "Strait of Hormuz",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The tension was in the Persian Gulf and the Strait of Hormuz; a point for western Asia stood in Kuwait.",
+   "source": "https://www.wikidata.org/wiki/Q65920364",
+   "verified": true
+  },
+  {
+   "q": "Q102119426",
+   "set": {
+    "lo": 149.13,
+    "la": -35.28,
+    "mc": "AU",
+    "loc": "Canberra",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The report was published at Canberra; the line stood in the middle of Australia.",
+   "source": "https://www.wikidata.org/wiki/Q102119426",
+   "verified": true
+  },
+  {
+   "q": "Q127110281",
+   "set": {
+    "lo": 29.68,
+    "la": 0.76,
+    "mc": "CD",
+    "loc": "Tingwe",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Wikidata's own point for the village.",
+   "source": "https://www.wikidata.org/wiki/Q127110281",
+   "verified": true
+  },
+  {
+   "q": "Q131303201",
+   "set": {
+    "lo": 70.1,
+    "la": 33.897,
+    "mc": "PK",
+    "loc": "Kurram District",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The attack was in the Kurram District; the line stood at Peshawar.",
+   "source": "https://www.wikidata.org/wiki/Q131303201",
+   "verified": true
+  },
+  {
+   "q": "Q118903210",
+   "set": {
+    "lo": 39.75,
+    "la": -3.05,
+    "mc": "KE",
+    "loc": "Shakahola Forest",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The forest is inland of Malindi; the line stood in the middle of Kenya.",
+   "source": "https://www.wikidata.org/wiki/Q118903210",
+   "verified": true
+  },
+  {
+   "q": "Q119662022",
+   "set": {
+    "lo": 75.6,
+    "la": 33.14,
+    "mc": "IN",
+    "loc": "Doda",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Doda is in Jammu; Wikidata's point is near Muzaffarabad in Pakistan.",
+   "source": "https://www.wikidata.org/wiki/Q119662022",
+   "verified": true
+  },
+  {
+   "q": "Q123033523",
+   "set": {
+    "lo": 34.46,
+    "la": 31.508,
+    "mc": "PS",
+    "loc": "Gaza City",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "A point for the whole Levant stood in Lebanon.",
+   "source": "https://www.wikidata.org/wiki/Q123033523",
+   "verified": true
+  },
+  {
+   "q": "yp1546-f03491fe",
+   "set": {
+    "lo": 128.18,
+    "la": -3.7,
+    "mc": "ID",
+    "loc": "Ambon Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca, for Portuguese India; its nearest known place is Ambon Island.",
+   "verified": true
+  },
+  {
+   "q": "yp1540-472b5edf",
+   "set": {
+    "lo": 73.912,
+    "la": 15.502,
+    "mc": "IN",
+    "loc": "Old Goa",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at Malacca, for Portuguese India; it belongs at Old Goa.",
+   "verified": true
+  },
+  {
+   "q": "yp1526-b1a84b67",
+   "set": {
+    "lo": 76.24,
+    "la": 9.966,
+    "mc": "IN",
+    "loc": "Kochi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca, for Portuguese India; its nearest known place is Kochi.",
+   "verified": true
+  },
+  {
+   "q": "rQ337066-1505",
+   "set": {
+    "lo": 75.355,
+    "la": 11.854,
+    "mc": "IN",
+    "loc": "Kannur",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca, for Portuguese India; its nearest known place is Kannur.",
+   "source": "https://www.wikidata.org/wiki/Q337066",
+   "verified": true
+  },
+  {
+   "q": "fQ323904",
+   "set": {
+    "lo": 76.24,
+    "la": 9.966,
+    "mc": "IN",
+    "loc": "Kochi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca; its nearest known place is Kochi.",
+   "source": "https://www.wikidata.org/wiki/Q323904",
+   "verified": true
+  },
+  {
+   "q": "xQ323904",
+   "set": {
+    "lo": 73.828,
+    "la": 15.498,
+    "mc": "IN",
+    "loc": "Panaji",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at Malacca; it belongs at Panaji.",
+   "source": "https://www.wikidata.org/wiki/Q323904",
+   "verified": true
+  },
+  {
+   "q": "fQ16767802",
+   "set": {
+    "lo": 80.67,
+    "la": 15.91,
+    "mc": "IN",
+    "loc": "Nizampatnam",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca; its nearest known place is Nizampatnam.",
+   "source": "https://www.wikidata.org/wiki/Q16767802",
+   "verified": true
+  },
+  {
+   "q": "xQ16767802",
+   "set": {
+    "lo": 80.317,
+    "la": 13.418,
+    "mc": "IN",
+    "loc": "Pulicat",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at Malacca; its nearest known place is Pulicat.",
+   "source": "https://www.wikidata.org/wiki/Q16767802",
+   "verified": true
+  },
+  {
+   "q": "yp2011-8815b85e",
+   "set": {
+    "lo": 10.23,
+    "la": 36.753,
+    "mc": "TN",
+    "loc": "Ben Arous",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Chad, for the Arab world; it belongs at Ben Arous.",
+   "verified": true
+  },
+  {
+   "q": "yp2021-589889ea",
+   "set": {
+    "lo": 55.47,
+    "la": 25.22,
+    "mc": "AE",
+    "loc": "Dubai",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Chad, for the Arab world; its nearest known place is Dubai.",
+   "verified": true
+  },
+  {
+   "q": "yp1555-918bf153",
+   "set": {
+    "lo": 42.126,
+    "la": 9.311,
+    "mc": "ET",
+    "loc": "Harar",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Somaliland, for the Horn of Africa; its nearest known place is Harar.",
+   "verified": true
+  },
+  {
+   "q": "yp1890-e020d8f9",
+   "set": {
+    "lo": 39.453,
+    "la": 15.61,
+    "mc": "ER",
+    "loc": "Massawa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Somaliland, for the Horn of Africa; its nearest known place is Massawa.",
+   "verified": true
+  },
+  {
+   "q": "Q126708875",
+   "set": {
+    "lo": 45.344,
+    "la": 2.04,
+    "mc": "SO",
+    "loc": "Mogadishu",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Somaliland, for the Horn of Africa; its nearest known place is Mogadishu.",
+   "source": "https://www.wikidata.org/wiki/Q126708875",
+   "verified": true
+  },
+  {
+   "q": "Q28221561",
+   "set": {
+    "lo": 44.77,
+    "la": 1.716,
+    "mc": "SO",
+    "loc": "Merca",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Somaliland, for the Horn of Africa; its nearest known place is Merca.",
+   "source": "https://www.wikidata.org/wiki/Q28221561",
+   "verified": true
+  },
+  {
+   "q": "Q135938473",
+   "set": {
+    "lo": 48.53,
+    "la": 5.35,
+    "mc": "SO",
+    "loc": "Hobyo",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Somaliland, for the Horn of Africa; its nearest known place is Hobyo.",
+   "source": "https://www.wikidata.org/wiki/Q135938473",
+   "verified": true
+  },
+  {
+   "q": "Q21288055",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kazakhstan, at a point for Soviet Russia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q21288055",
+   "verified": true
+  },
+  {
+   "q": "Q2062615",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kazakhstan, at a point for Soviet Russia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q2062615",
+   "verified": true
+  },
+  {
+   "q": "xQ2305208",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kazakhstan, at a point for Soviet Russia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q2305208",
+   "verified": true
+  },
+  {
+   "q": "fQ2305208",
+   "set": {
+    "lo": 30.316,
+    "la": 59.939,
+    "mc": "RU",
+    "loc": "Saint Petersburg",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kazakhstan, at a point for Soviet Russia; its nearest known place is Saint Petersburg.",
+   "source": "https://www.wikidata.org/wiki/Q2305208",
+   "verified": true
+  },
+  {
+   "q": "Q4041034",
+   "set": {
+    "lo": 30.316,
+    "la": 59.939,
+    "mc": "RU",
+    "loc": "Saint Petersburg",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Siberia, at a point for Soviet Russia; its nearest known place is Saint Petersburg.",
+   "source": "https://www.wikidata.org/wiki/Q4041034",
+   "verified": true
+  },
+  {
+   "q": "Q4379295",
+   "set": {
+    "lo": 73.368,
+    "la": 54.989,
+    "mc": "RU",
+    "loc": "Omsk",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Kazakhstan, at a point for Soviet Russia; it belongs at Omsk.",
+   "source": "https://www.wikidata.org/wiki/Q4379295",
+   "verified": true
+  },
+  {
+   "q": "yp1918-f2bcbe05",
+   "set": {
+    "lo": 25.28,
+    "la": 54.687,
+    "mc": "LT",
+    "loc": "Vilnius",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Siberia, at a point for Soviet Russia; its nearest known place is Vilnius.",
+   "verified": true
+  },
+  {
+   "q": "yp1920-928c8004",
+   "set": {
+    "lo": 13.389,
+    "la": 52.517,
+    "mc": "DE",
+    "loc": "Berlin",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Siberia, at a point for Soviet Russia; its nearest known place is Berlin.",
+   "verified": true
+  },
+  {
+   "q": "Q2181368",
+   "set": {
+    "lo": 4.543,
+    "la": 50.889,
+    "mc": "BE",
+    "loc": "Kortenberg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Poland, at a point for all of Europe; it belongs at Kortenberg.",
+   "source": "https://www.wikidata.org/wiki/Q2181368",
+   "verified": true
+  },
+  {
+   "q": "yp1486-0d5ea9a4",
+   "set": {
+    "lo": 11.507,
+    "la": 47.283,
+    "mc": "AT",
+    "loc": "Hall in Tirol",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Poland, at a point for all of Europe; it belongs at Hall in Tirol.",
+   "verified": true
+  },
+  {
+   "q": "yp1743-a3aca0d4",
+   "set": {
+    "lo": -100.35,
+    "la": 44.37,
+    "mc": "US",
+    "loc": "Fort Pierre, South Dakota",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Poland, at a point for all of Europe; its nearest known place is Fort Pierre, South Dakota.",
+   "verified": true
+  },
+  {
+   "q": "yp1970-f56ff1a3",
+   "set": {
+    "lo": 12.483,
+    "la": 41.893,
+    "mc": "IT",
+    "loc": "Rome",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Poland, at a point for all of Europe; its nearest known place is Rome.",
+   "verified": true
+  },
+  {
+   "q": "Q16932099",
+   "set": {
+    "lo": 102.249,
+    "la": 2.192,
+    "mc": "MY",
+    "loc": "Malacca",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point of the Malay Peninsula in Thailand; its nearest known place is Malacca.",
+   "source": "https://www.wikidata.org/wiki/Q16932099",
+   "verified": true
+  },
+  {
+   "q": "yp1662-7ff10986",
+   "set": {
+    "lo": 100.37,
+    "la": 6.12,
+    "mc": "MY",
+    "loc": "Kedah",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point of the Malay Peninsula in Thailand; its nearest known place is Kedah.",
+   "verified": true
+  },
+  {
+   "q": "yp1818-4fe64386",
+   "set": {
+    "lo": 102.26,
+    "la": -3.795,
+    "mc": "ID",
+    "loc": "Bengkulu",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point of the Malay Peninsula in Thailand; its nearest known place is Bengkulu.",
+   "verified": true
+  },
+  {
+   "q": "yp664-0890b1cf",
+   "set": {
+    "lo": 71.47,
+    "la": 30.2,
+    "mc": "PK",
+    "loc": "Multan",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Lebanon, at a point for the whole Levant; it belongs at Multan.",
+   "verified": true
+  },
+  {
+   "q": "yp716-f8c0ca03",
+   "set": {
+    "lo": 28.98,
+    "la": 41.01,
+    "mc": "TR",
+    "loc": "Constantinople",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Lebanon, at a point for the whole Levant; its nearest known place is Constantinople.",
+   "verified": true
+  },
+  {
+   "q": "yp884-f42d1863",
+   "set": {
+    "lo": 31.25,
+    "la": 30.03,
+    "mc": "EG",
+    "loc": "Fustat (Cairo)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Lebanon, at a point for the whole Levant; its nearest known place is Fustat (Cairo).",
+   "verified": true
+  },
+  {
+   "q": "Q2600326",
+   "set": {
+    "lo": 37.79,
+    "la": 37.01,
+    "mc": "TR",
+    "loc": "Nizip",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Lebanon, at a point for the whole Levant; its nearest known place is Nizip.",
+   "source": "https://www.wikidata.org/wiki/Q2600326",
+   "verified": true
+  },
+  {
+   "q": "yp1501-6550e43d",
+   "set": {
+    "lo": -55.0,
+    "la": 50.0,
+    "mc": "CA",
+    "loc": "Newfoundland",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; its nearest known place is Newfoundland.",
+   "verified": true
+  },
+  {
+   "q": "yp1578-e677ebd7",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; its nearest known place is London.",
+   "verified": true
+  },
+  {
+   "q": "Q7303107",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; its nearest known place is London.",
+   "source": "https://www.wikidata.org/wiki/Q7303107",
+   "verified": true
+  },
+  {
+   "q": "yp1603-782affe1",
+   "set": {
+    "lo": 2.7,
+    "la": 48.402,
+    "mc": "FR",
+    "loc": "Fontainebleau",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; it belongs at Fontainebleau.",
+   "verified": true
+  },
+  {
+   "q": "yp1679-84509b5c",
+   "set": {
+    "lo": -100.0,
+    "la": 44.4,
+    "mc": "US",
+    "loc": "South Dakota",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; its nearest known place is South Dakota.",
+   "verified": true
+  },
+  {
+   "q": "yp1727-9012ef03",
+   "set": {
+    "lo": -75.144,
+    "la": 39.95,
+    "mc": "US",
+    "loc": "Philadelphia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; its nearest known place is Philadelphia.",
+   "verified": true
+  },
+  {
+   "q": "Q812082",
+   "set": {
+    "lo": -71.11,
+    "la": 42.374,
+    "mc": "US",
+    "loc": "Cambridge, Massachusetts",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Montana, at a point for all of North America; it belongs at Cambridge, Massachusetts.",
+   "source": "https://www.wikidata.org/wiki/Q812082",
+   "verified": true
+  },
+  {
+   "q": "Q27628284",
+   "set": {
+    "lo": 36.106,
+    "la": 32.625,
+    "mc": "SY",
+    "loc": "Daraa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point in Jordan; its nearest known place is Daraa.",
+   "source": "https://www.wikidata.org/wiki/Q27628284",
+   "verified": true
+  },
+  {
+   "q": "Q18890120",
+   "set": {
+    "lo": 36.16,
+    "la": 32.83,
+    "mc": "SY",
+    "loc": "Al-Shaykh Maskin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point in Jordan; it belongs at Al-Shaykh Maskin.",
+   "source": "https://www.wikidata.org/wiki/Q18890120",
+   "verified": true
+  },
+  {
+   "q": "Q135319143",
+   "set": {
+    "lo": 36.57,
+    "la": 32.71,
+    "mc": "SY",
+    "loc": "Suwayda",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point in Jordan; its nearest known place is Suwayda.",
+   "source": "https://www.wikidata.org/wiki/Q135319143",
+   "verified": true
+  },
+  {
+   "q": "rQ151509-1921",
+   "set": {
+    "lo": 46.71,
+    "la": 24.63,
+    "mc": "SA",
+    "loc": "Riyadh",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Kuwait, at a point for all of West Asia; it belongs at Riyadh.",
+   "source": "https://www.wikidata.org/wiki/Q151509",
+   "verified": true
+  },
+  {
+   "q": "Q3651748",
+   "set": {
+    "lo": 44.01,
+    "la": 36.19,
+    "mc": "IQ",
+    "loc": "Erbil",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kuwait, at a point for all of West Asia; its nearest known place is Erbil.",
+   "source": "https://www.wikidata.org/wiki/Q3651748",
+   "verified": true
+  },
+  {
+   "q": "Q852236",
+   "set": {
+    "lo": 41.34,
+    "la": 37.42,
+    "mc": "TR",
+    "loc": "Tur Abdin",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood in Kuwait, at a point for all of West Asia; its nearest known place is Tur Abdin.",
+   "source": "https://www.wikidata.org/wiki/Q852236",
+   "verified": true
+  },
+  {
+   "q": "Q24897990",
+   "set": {
+    "lo": -71.21,
+    "la": 46.81,
+    "mc": "CA",
+    "loc": "Quebec City",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at the United States border; it belongs at Quebec City.",
+   "source": "https://www.wikidata.org/wiki/Q24897990",
+   "verified": true
+  },
+  {
+   "q": "Q4677272",
+   "set": {
+    "lo": -68.5,
+    "la": 48.6,
+    "mc": "CA",
+    "loc": "Lower Saint Lawrence River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at the United States border; its nearest known place is Lower Saint Lawrence River.",
+   "source": "https://www.wikidata.org/wiki/Q4677272",
+   "verified": true
+  },
+  {
+   "q": "Q4844238",
+   "set": {
+    "lo": 26.4,
+    "la": 41.75,
+    "mc": "TR",
+    "loc": "Edirne",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at the Greek border; its nearest known place is Edirne.",
+   "source": "https://www.wikidata.org/wiki/Q4844238",
+   "verified": true
+  },
+  {
+   "q": "Q3881908",
+   "set": {
+    "lo": 8.54,
+    "la": 45.79,
+    "mc": "IT",
+    "loc": "Meina",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at the Swiss border; its nearest known place is Meina.",
+   "source": "https://www.wikidata.org/wiki/Q3881908",
+   "verified": true
+  },
+  {
+   "q": "yp1541-09153dd3",
+   "set": {
+    "lo": 10.039,
+    "la": 47.692,
+    "mc": "DE",
+    "loc": "Isny im Allgäu",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood in Volhynia; it belongs at Isny im Allgäu.",
+   "verified": true
+  },
+  {
+   "q": "dQ57125",
+   "set": {
+    "lo": 14.842,
+    "la": 51.582,
+    "mc": "PL",
+    "loc": "Niwica",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at Bad Muskau; it belongs at Niwica.",
+   "source": "https://www.wikidata.org/wiki/Q57125",
+   "verified": true
+  },
+  {
+   "q": "yp1956-1c3c66f1",
+   "set": {
+    "lo": 30.316,
+    "la": 59.939,
+    "mc": "RU",
+    "loc": "Saint Petersburg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Saint Petersburg.",
+   "verified": true
+  },
+  {
+   "q": "rQ4328135-1924",
+   "set": {
+    "lo": 55.1,
+    "la": 51.77,
+    "mc": "RU",
+    "loc": "Orenburg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Orenburg.",
+   "source": "https://www.wikidata.org/wiki/Q4328135",
+   "verified": true
+  },
+  {
+   "q": "rQ4328135-1925",
+   "set": {
+    "lo": 55.1,
+    "la": 51.77,
+    "mc": "RU",
+    "loc": "Orenburg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Orenburg.",
+   "source": "https://www.wikidata.org/wiki/Q4328135",
+   "verified": true
+  },
+  {
+   "q": "yp1948-cbe79c79",
+   "set": {
+    "lo": 45.746,
+    "la": 48.569,
+    "mc": "RU",
+    "loc": "Kapustin Yar",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Kapustin Yar.",
+   "verified": true
+  },
+  {
+   "q": "yp1963-3a080806",
+   "set": {
+    "lo": 80.75,
+    "la": 53.27,
+    "mc": "RU",
+    "loc": "Bayevo, Altai Krai",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Bayevo, Altai Krai.",
+   "verified": true
+  },
+  {
+   "q": "rQ2512945-1924",
+   "set": {
+    "lo": 27.56,
+    "la": 53.9,
+    "mc": "BY",
+    "loc": "Minsk",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Minsk.",
+   "source": "https://www.wikidata.org/wiki/Q2512945",
+   "verified": true
+  },
+  {
+   "q": "rQ941748-1944",
+   "set": {
+    "lo": 31.0,
+    "la": 52.44,
+    "mc": "BY",
+    "loc": "Gomel",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Gomel.",
+   "source": "https://www.wikidata.org/wiki/Q941748",
+   "verified": true
+  },
+  {
+   "q": "yp1969-9d7b48c3",
+   "set": {
+    "lo": 33.19,
+    "la": 45.19,
+    "mc": "UA",
+    "loc": "Yevpatoria deep-space centre",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Yevpatoria deep-space centre.",
+   "verified": true
+  },
+  {
+   "q": "yp1971-4da4c20f",
+   "set": {
+    "lo": 33.19,
+    "la": 45.19,
+    "mc": "UA",
+    "loc": "Yevpatoria deep-space centre",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Yevpatoria deep-space centre.",
+   "verified": true
+  },
+  {
+   "q": "yp1970-96a08eac",
+   "set": {
+    "lo": 34.1,
+    "la": 44.95,
+    "mc": "UA",
+    "loc": "Shkolnoye near Simferopol",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Shkolnoye near Simferopol.",
+   "verified": true
+  },
+  {
+   "q": "yp1957-e5a0a0c6",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1958-422e4569",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1960-e6baa1ff",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1960-497aea88",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1966-492b2a12",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1970-b7493364",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1973-9535c68a",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "yp1977-4d00286e",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "verified": true
+  },
+  {
+   "q": "Q48604",
+   "set": {
+    "lo": 63.305,
+    "la": 45.92,
+    "mc": "KZ",
+    "loc": "Baikonur Cosmodrome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Baikonur Cosmodrome.",
+   "source": "https://www.wikidata.org/wiki/Q48604",
+   "verified": true
+  },
+  {
+   "q": "yp1969-0e65a3bb",
+   "set": {
+    "lo": -0.127,
+    "la": 51.503,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "yp1950-88f90ac3",
+   "set": {
+    "lo": -1.32,
+    "la": 51.575,
+    "mc": "GB",
+    "loc": "Harwell",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Harwell.",
+   "verified": true
+  },
+  {
+   "q": "yp1940-53878741",
+   "set": {
+    "lo": 13.389,
+    "la": 52.517,
+    "mc": "DE",
+    "loc": "Berlin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Berlin.",
+   "verified": true
+  },
+  {
+   "q": "yp1945-5abb80cb",
+   "set": {
+    "lo": 13.389,
+    "la": 52.517,
+    "mc": "DE",
+    "loc": "Berlin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Berlin.",
+   "verified": true
+  },
+  {
+   "q": "yp1986-11297c6a",
+   "set": {
+    "lo": 13.09,
+    "la": 52.4135,
+    "mc": "DE",
+    "loc": "Glienicke Bridge",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Glienicke Bridge.",
+   "verified": true
+  },
+  {
+   "q": "yp1938-648fbf1f",
+   "set": {
+    "lo": -77.037,
+    "la": 38.897,
+    "mc": "US",
+    "loc": "Washington, D.C.",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Washington, D.C.",
+   "verified": true
+  },
+  {
+   "q": "yp1947-14658815",
+   "set": {
+    "lo": -73.98,
+    "la": 40.75,
+    "mc": "US",
+    "loc": "New York City",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is New York City.",
+   "verified": true
+  },
+  {
+   "q": "yp1947-d1d72cab",
+   "set": {
+    "lo": -81.033,
+    "la": 34.0,
+    "mc": "US",
+    "loc": "Columbia, South Carolina",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Columbia, South Carolina.",
+   "verified": true
+  },
+  {
+   "q": "yp1934-0a1eb6ea",
+   "set": {
+    "lo": 6.14,
+    "la": 46.2,
+    "mc": "CH",
+    "loc": "Geneva",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Geneva.",
+   "verified": true
+  },
+  {
+   "q": "yp1969-97822162",
+   "set": {
+    "lo": 133.84,
+    "la": 46.486,
+    "mc": "CN",
+    "loc": "Zhenbao (Damansky) Island",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Zhenbao (Damansky) Island.",
+   "verified": true
+  },
+  {
+   "q": "Q19288",
+   "set": {
+    "lo": 19.04,
+    "la": 47.5,
+    "mc": "HU",
+    "loc": "Budapest",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Budapest.",
+   "source": "https://www.wikidata.org/wiki/Q19288",
+   "verified": true
+  },
+  {
+   "q": "yp1963-9dd1e75d",
+   "set": {
+    "lo": 18.07,
+    "la": 59.33,
+    "mc": "SE",
+    "loc": "Stockholm",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Stockholm.",
+   "verified": true
+  },
+  {
+   "q": "yp1952-01c2308f",
+   "set": {
+    "lo": 24.94,
+    "la": 60.17,
+    "mc": "FI",
+    "loc": "Helsinki",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Helsinki.",
+   "verified": true
+  },
+  {
+   "q": "yp1954-2a323e16",
+   "set": {
+    "lo": 24.94,
+    "la": 60.17,
+    "mc": "FI",
+    "loc": "Helsinki",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Helsinki.",
+   "verified": true
+  },
+  {
+   "q": "yp1985-60812446",
+   "set": {
+    "lo": 69.17,
+    "la": 34.53,
+    "mc": "AF",
+    "loc": "Kabul",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; it belongs at Kabul.",
+   "verified": true
+  },
+  {
+   "q": "Q27321",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q27321",
+   "verified": true
+  },
+  {
+   "q": "xQ15180",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "verified": true
+  },
+  {
+   "q": "Q85125",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q85125",
+   "verified": true
+  },
+  {
+   "q": "yp1970-a67a0cba",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "verified": true
+  },
+  {
+   "q": "yp1954-ce06fcfd",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "verified": true
+  },
+  {
+   "q": "yp1963-719d1963",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "verified": true
+  },
+  {
+   "q": "Q1344973",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q1344973",
+   "verified": true
+  },
+  {
+   "q": "fQ15180",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "source": "https://www.wikidata.org/wiki/Q15180",
+   "verified": true
+  },
+  {
+   "q": "yp1966-1027c0b0",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "verified": true
+  },
+  {
+   "q": "yp1967-27fc5680",
+   "set": {
+    "lo": 37.617,
+    "la": 55.751,
+    "mc": "RU",
+    "loc": "Moscow",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Soviet Union, in Siberia; its nearest known place is Moscow.",
+   "verified": true
+  },
+  {
+   "q": "Q5010928",
+   "set": {
+    "lo": 25.8,
+    "la": -32.77,
+    "mc": "ZA",
+    "loc": "Cookhouse",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cookhouse.",
+   "source": "https://www.wikidata.org/wiki/Q5010928",
+   "verified": true
+  },
+  {
+   "q": "Q20612501",
+   "set": {
+    "lo": 27.39,
+    "la": -32.88,
+    "mc": "ZA",
+    "loc": "King William's Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is King William's Town.",
+   "source": "https://www.wikidata.org/wiki/Q20612501",
+   "verified": true
+  },
+  {
+   "q": "yp1856-a0d32adb",
+   "set": {
+    "lo": 28.41,
+    "la": -32.655,
+    "mc": "ZA",
+    "loc": "Gxarha River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Gxarha River.",
+   "verified": true
+  },
+  {
+   "q": "yp1899-6c44bf89",
+   "set": {
+    "lo": 26.22,
+    "la": -29.12,
+    "mc": "ZA",
+    "loc": "Bloemfontein",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Bloemfontein.",
+   "verified": true
+  },
+  {
+   "q": "bQ244407",
+   "set": {
+    "lo": 25.82,
+    "la": -31.3,
+    "mc": "ZA",
+    "loc": "Bulhoek, Steynsburg",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Bulhoek, Steynsburg.",
+   "source": "https://www.wikidata.org/wiki/Q244407",
+   "verified": true
+  },
+  {
+   "q": "yp1872-9b31eb4c",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "verified": true
+  },
+  {
+   "q": "Q124338543",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "source": "https://www.wikidata.org/wiki/Q124338543",
+   "verified": true
+  },
+  {
+   "q": "xQ370736",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "source": "https://www.wikidata.org/wiki/Q370736",
+   "verified": true
+  },
+  {
+   "q": "Q124344653",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "source": "https://www.wikidata.org/wiki/Q124344653",
+   "verified": true
+  },
+  {
+   "q": "bQ346451",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "source": "https://www.wikidata.org/wiki/Q346451",
+   "verified": true
+  },
+  {
+   "q": "fQ370736",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "source": "https://www.wikidata.org/wiki/Q370736",
+   "verified": true
+  },
+  {
+   "q": "yp1895-f7d088df",
+   "set": {
+    "lo": 18.42,
+    "la": -33.92,
+    "mc": "ZA",
+    "loc": "Cape Town",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Colony, in the sea; its nearest known place is Cape Town.",
+   "verified": true
+  },
+  {
+   "q": "Q25535611",
+   "set": {
+    "lo": 26.8,
+    "la": 43.16,
+    "mc": "BG",
+    "loc": "Preslav",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Preslav.",
+   "source": "https://www.wikidata.org/wiki/Q25535611",
+   "verified": true
+  },
+  {
+   "q": "yp1077-bfcce813",
+   "set": {
+    "lo": 19.45,
+    "la": 41.31,
+    "mc": "AL",
+    "loc": "Durrës",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Durrës.",
+   "verified": true
+  },
+  {
+   "q": "Q196176",
+   "set": {
+    "lo": 25.65,
+    "la": 43.08,
+    "mc": "BG",
+    "loc": "Veliko Tarnovo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; it belongs at Veliko Tarnovo.",
+   "source": "https://www.wikidata.org/wiki/Q196176",
+   "verified": true
+  },
+  {
+   "q": "Q3623079",
+   "set": {
+    "lo": 27.44,
+    "la": 43.18,
+    "mc": "BG",
+    "loc": "Provadia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Provadia.",
+   "source": "https://www.wikidata.org/wiki/Q3623079",
+   "verified": true
+  },
+  {
+   "q": "Q698985",
+   "set": {
+    "lo": 26.67,
+    "la": 40.41,
+    "mc": "TR",
+    "loc": "Gallipoli",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Gallipoli.",
+   "source": "https://www.wikidata.org/wiki/Q698985",
+   "verified": true
+  },
+  {
+   "q": "Q12628185",
+   "set": {
+    "lo": 18.11,
+    "la": 42.64,
+    "mc": "HR",
+    "loc": "Dubrovnik",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Dubrovnik.",
+   "source": "https://www.wikidata.org/wiki/Q12628185",
+   "verified": true
+  },
+  {
+   "q": "Q130289001",
+   "set": {
+    "lo": 19.51,
+    "la": 42.07,
+    "mc": "AL",
+    "loc": "Shkodër",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Shkodër.",
+   "source": "https://www.wikidata.org/wiki/Q130289001",
+   "verified": true
+  },
+  {
+   "q": "Q137168312",
+   "set": {
+    "lo": 19.51,
+    "la": 42.07,
+    "mc": "AL",
+    "loc": "Shkodër",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Shkodër.",
+   "source": "https://www.wikidata.org/wiki/Q137168312",
+   "verified": true
+  },
+  {
+   "q": "Q2092429",
+   "set": {
+    "lo": 20.58,
+    "la": 44.33,
+    "mc": "RS",
+    "loc": "Orašac",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Orašac.",
+   "source": "https://www.wikidata.org/wiki/Q2092429",
+   "verified": true
+  },
+  {
+   "q": "Q3778687",
+   "set": {
+    "lo": 26.1,
+    "la": 44.43,
+    "mc": "RO",
+    "loc": "Bucharest",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Bucharest.",
+   "source": "https://www.wikidata.org/wiki/Q3778687",
+   "verified": true
+  },
+  {
+   "q": "Q740791",
+   "set": {
+    "lo": 23.04,
+    "la": 42.85,
+    "mc": "BG",
+    "loc": "Slivnitsa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; its nearest known place is Slivnitsa.",
+   "source": "https://www.wikidata.org/wiki/Q740791",
+   "verified": true
+  },
+  {
+   "q": "Q61081194",
+   "set": {
+    "lo": 23.57,
+    "la": 46.07,
+    "mc": "RO",
+    "loc": "Alba Iulia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Balkans; it belongs at Alba Iulia.",
+   "source": "https://www.wikidata.org/wiki/Q61081194",
+   "verified": true
+  },
+  {
+   "q": "fQ153963",
+   "set": {
+    "lo": 39.28,
+    "la": -6.82,
+    "mc": "TZ",
+    "loc": "Dar es Salaam",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Dar es Salaam.",
+   "source": "https://www.wikidata.org/wiki/Q153963",
+   "verified": true
+  },
+  {
+   "q": "xQ153963",
+   "set": {
+    "lo": 39.28,
+    "la": -6.82,
+    "mc": "TZ",
+    "loc": "Dar es Salaam",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Dar es Salaam.",
+   "source": "https://www.wikidata.org/wiki/Q153963",
+   "verified": true
+  },
+  {
+   "q": "Q480022",
+   "set": {
+    "lo": 39.28,
+    "la": -6.82,
+    "mc": "TZ",
+    "loc": "Dar es Salaam",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Dar es Salaam.",
+   "source": "https://www.wikidata.org/wiki/Q480022",
+   "verified": true
+  },
+  {
+   "q": "Q134690522",
+   "set": {
+    "lo": 35.7,
+    "la": -7.77,
+    "mc": "TZ",
+    "loc": "Iringa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Iringa.",
+   "source": "https://www.wikidata.org/wiki/Q134690522",
+   "verified": true
+  },
+  {
+   "q": "Q3938023",
+   "set": {
+    "lo": 35.7,
+    "la": -7.77,
+    "mc": "TZ",
+    "loc": "Iringa",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Iringa.",
+   "source": "https://www.wikidata.org/wiki/Q3938023",
+   "verified": true
+  },
+  {
+   "q": "Q705553",
+   "set": {
+    "lo": 38.9,
+    "la": -8.6,
+    "mc": "TZ",
+    "loc": "Kilwa hinterland",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of German East Africa, in Rwanda; its nearest known place is Kilwa hinterland.",
+   "source": "https://www.wikidata.org/wiki/Q705553",
+   "verified": true
+  },
+  {
+   "q": "Q88082727",
+   "set": {
+    "lo": 101.6,
+    "la": 3.1,
+    "mc": "MY",
+    "loc": "Klang Valley",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point south of the Klang Valley; it is put in the Klang Valley.",
+   "source": "https://www.wikidata.org/wiki/Q88082727",
+   "verified": true
+  },
+  {
+   "q": "Q2246615",
+   "set": {
+    "lo": -3.05,
+    "la": 53.35,
+    "mc": "GB",
+    "loc": "Wirral Peninsula",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at Burnley; it is put in the middle of the Wirral Peninsula.",
+   "source": "https://www.wikidata.org/wiki/Q2246615",
+   "verified": true
+  },
+  {
+   "q": "yp1101-9dbee18a",
+   "set": {
+    "lo": 126.555,
+    "la": 37.97,
+    "mc": "KP",
+    "loc": "Kaesong",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Kaesong.",
+   "verified": true
+  },
+  {
+   "q": "Q710673",
+   "set": {
+    "lo": 126.555,
+    "la": 37.97,
+    "mc": "KP",
+    "loc": "Kaesong",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Kaesong.",
+   "source": "https://www.wikidata.org/wiki/Q710673",
+   "verified": true
+  },
+  {
+   "q": "yp935-8eefc7fb",
+   "set": {
+    "lo": 126.555,
+    "la": 37.97,
+    "mc": "KP",
+    "loc": "Kaesong",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Kaesong.",
+   "verified": true
+  },
+  {
+   "q": "yp77-4540a854",
+   "set": {
+    "lo": 127.12,
+    "la": 37.52,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp214-005c1ef4",
+   "set": {
+    "lo": 127.12,
+    "la": 37.52,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp384-c8691093",
+   "set": {
+    "lo": 127.12,
+    "la": 37.52,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp385-7860f7ef",
+   "set": {
+    "lo": 127.12,
+    "la": 37.52,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp660-5e9d63c0",
+   "set": {
+    "lo": 126.91,
+    "la": 36.28,
+    "mc": "KR",
+    "loc": "Buyeo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Buyeo.",
+   "verified": true
+  },
+  {
+   "q": "yp674-505bcefa",
+   "set": {
+    "lo": 129.23,
+    "la": 35.84,
+    "mc": "KR",
+    "loc": "Gyeongju",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Gyeongju.",
+   "verified": true
+  },
+  {
+   "q": "yp889-d706d70a",
+   "set": {
+    "lo": 129.23,
+    "la": 35.84,
+    "mc": "KR",
+    "loc": "Gyeongju",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Gyeongju.",
+   "verified": true
+  },
+  {
+   "q": "yp-194-4e21ace1",
+   "set": {
+    "lo": 125.75,
+    "la": 39.03,
+    "mc": "KP",
+    "loc": "Pyongyang",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Pyongyang.",
+   "verified": true
+  },
+  {
+   "q": "yp204-fe99a25e",
+   "set": {
+    "lo": 125.77,
+    "la": 38.5,
+    "mc": "KP",
+    "loc": "Sariwon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Sariwon.",
+   "verified": true
+  },
+  {
+   "q": "yp346-a890b17c",
+   "set": {
+    "lo": 126.55,
+    "la": 43.85,
+    "mc": "CN",
+    "loc": "Jilin City",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Jilin City.",
+   "verified": true
+  },
+  {
+   "q": "yp367-891160ce",
+   "set": {
+    "lo": 135.8,
+    "la": 34.5,
+    "mc": "JP",
+    "loc": "Nara",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Nara.",
+   "verified": true
+  },
+  {
+   "q": "yp639-227d94a4",
+   "set": {
+    "lo": 111.8,
+    "la": 40.4,
+    "mc": "CN",
+    "loc": "Horinger County",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Horinger County.",
+   "verified": true
+  },
+  {
+   "q": "yp1241-9ceaab91",
+   "set": {
+    "lo": 120.16,
+    "la": 30.25,
+    "mc": "CN",
+    "loc": "Hangzhou",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Hangzhou.",
+   "verified": true
+  },
+  {
+   "q": "Q2887845",
+   "set": {
+    "lo": 125.6,
+    "la": 39.62,
+    "mc": "KP",
+    "loc": "Anju",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Anju.",
+   "source": "https://www.wikidata.org/wiki/Q2887845",
+   "verified": true
+  },
+  {
+   "q": "Q5644543",
+   "set": {
+    "lo": 127.53,
+    "la": 39.92,
+    "mc": "KP",
+    "loc": "Hamhung",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Hamhung.",
+   "source": "https://www.wikidata.org/wiki/Q5644543",
+   "verified": true
+  },
+  {
+   "q": "Q490348",
+   "set": {
+    "lo": 124.53,
+    "la": 40.2,
+    "mc": "KP",
+    "loc": "Uiju",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Uiju.",
+   "source": "https://www.wikidata.org/wiki/Q490348",
+   "verified": true
+  },
+  {
+   "q": "yp1398-51553b3c",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp1401-da3b7651",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "Q126951",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "source": "https://www.wikidata.org/wiki/Q126951",
+   "verified": true
+  },
+  {
+   "q": "yp1446-67627dd2",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp1471-f46427fc",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp1476-5e47ce08",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "yp1608-2a708c31",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "fQ484370",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "source": "https://www.wikidata.org/wiki/Q484370",
+   "verified": true
+  },
+  {
+   "q": "xQ484370",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "source": "https://www.wikidata.org/wiki/Q484370",
+   "verified": true
+  },
+  {
+   "q": "yp1945-aae4e3b6",
+   "set": {
+    "lo": 126.978,
+    "la": 37.57,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "Q7097647",
+   "set": {
+    "lo": 126.79,
+    "la": 37.86,
+    "mc": "KR",
+    "loc": "Munsan",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole of Korea; it belongs at Munsan.",
+   "source": "https://www.wikidata.org/wiki/Q7097647",
+   "verified": true
+  },
+  {
+   "q": "Q695203",
+   "set": {
+    "mc": "RU"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Russia.",
+   "source": "https://www.wikidata.org/wiki/Q695203",
+   "verified": true
+  },
+  {
+   "q": "Q3636629",
+   "set": {
+    "mc": "RU"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Russia.",
+   "source": "https://www.wikidata.org/wiki/Q3636629",
+   "verified": true
+  },
+  {
+   "q": "Q4159143",
+   "set": {
+    "mc": "RU"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Russia.",
+   "source": "https://www.wikidata.org/wiki/Q4159143",
+   "verified": true
+  },
+  {
+   "q": "Q5037010",
+   "set": {
+    "mc": "US"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in United States of America.",
+   "source": "https://www.wikidata.org/wiki/Q5037010",
+   "verified": true
+  },
+  {
+   "q": "Q2888557",
+   "set": {
+    "mc": "US"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in United States of America.",
+   "source": "https://www.wikidata.org/wiki/Q2888557",
+   "verified": true
+  },
+  {
+   "q": "Q4871688",
+   "set": {
+    "mc": "AR"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Argentina.",
+   "source": "https://www.wikidata.org/wiki/Q4871688",
+   "verified": true
+  },
+  {
+   "q": "Q117320430",
+   "set": {
+    "mc": "MX"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Mexico.",
+   "source": "https://www.wikidata.org/wiki/Q117320430",
+   "verified": true
+  },
+  {
+   "q": "Q494058",
+   "set": {
+    "mc": "KR"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in South Korea.",
+   "source": "https://www.wikidata.org/wiki/Q494058",
+   "verified": true
+  },
+  {
+   "q": "Q2293284",
+   "set": {
+    "mc": "ES"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Spain.",
+   "source": "https://www.wikidata.org/wiki/Q2293284",
+   "verified": true
+  },
+  {
+   "q": "Q139760413",
+   "set": {
+    "mc": "SD"
+   },
+   "note": "Its point lies on or near the border, which today's map draws coarsely; the place is in Sudan.",
+   "source": "https://www.wikidata.org/wiki/Q139760413",
+   "verified": true
+  },
+  {
+   "q": "Q207165",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q207165",
+   "verified": true
+  },
+  {
+   "q": "Q1343040",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q1343040",
+   "verified": true
+  },
+  {
+   "q": "Q2574010",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q2574010",
+   "verified": true
+  },
+  {
+   "q": "Q20036669",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q20036669",
+   "verified": true
+  },
+  {
+   "q": "Q4677281",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q4677281",
+   "verified": true
+  },
+  {
+   "q": "Q734934",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q734934",
+   "verified": true
+  },
+  {
+   "q": "Q2888498",
+   "set": {
+    "mc": null
+   },
+   "note": "It was fought at sea, in no country of today.",
+   "source": "https://www.wikidata.org/wiki/Q2888498",
+   "verified": true
+  },
+  {
+   "q": "Q839199",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "source": "https://www.wikidata.org/wiki/Q839199",
+   "verified": true
+  },
+  {
+   "q": "yp1924-75a82b77",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "yp1984-ccad77fd",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "tpcy1993-7c97d770",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "tpcy1995-5ec16399",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "tpcy1999-e3acea6e",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "yp2001-0f2146a4",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "tpcy2006-214dd2ea",
+   "set": {
+    "mc": "CN"
+   },
+   "note": "The summit is on the border of Nepal and China; this climb went up the northern side, in Tibet.",
+   "verified": true
+  },
+  {
+   "q": "Q526104",
+   "set": {
+    "lo": 18.987,
+    "la": 45.484,
+    "mc": "HR",
+    "loc": "Dalj"
+   },
+   "note": "Wikidata's point lies south-east of Dalj; the massacre was in the village.",
+   "source": "https://www.wikidata.org/wiki/Q526104",
+   "verified": true
+  },
+  {
+   "q": "Q59784227",
+   "set": {
+    "lo": 43.772,
+    "la": 42.054,
+    "mc": "GE",
+    "loc": "Mokhisi"
+   },
+   "note": "Wikidata's point is one degree too far north, in Russia; Mokhisi (Mokhe) is in south-western Georgia.",
+   "source": "https://www.wikidata.org/wiki/Q59784227",
+   "verified": true
+  },
+  {
+   "q": "Q96405658",
+   "set": {
+    "lo": 3.388,
+    "la": 50.606,
+    "mc": "BE",
+    "loc": "Tournai"
+   },
+   "note": "Wikidata's point lies in France, south-west of the town; Tournai is in Belgium.",
+   "source": "https://www.wikidata.org/wiki/Q96405658",
+   "verified": true
+  },
+  {
+   "q": "Q618292",
+   "set": {
+    "lo": 127.485,
+    "la": 49.977,
+    "mc": "CN",
+    "loc": "Aigun"
+   },
+   "note": "Wikidata's point lies north of the town, on the Russian side of the Amur; Aigun is in China.",
+   "source": "https://www.wikidata.org/wiki/Q618292",
+   "verified": true
+  },
+  {
+   "q": "Q4555806",
+   "set": {
+    "lo": 26.136,
+    "la": 38.368,
+    "mc": "GR",
+    "loc": "Chios"
+   },
+   "note": "Wikidata's point lies in the strait beside the Turkish coast; the earthquake destroyed the town of Chios.",
+   "source": "https://www.wikidata.org/wiki/Q4555806",
+   "verified": true
+  },
+  {
+   "q": "Q27145365",
+   "drop": true,
+   "note": "Left out: the two battles of Schooneveld of June 1673, which the map shows each on its own day, stood here once more under 1635.",
+   "source": "https://www.wikidata.org/wiki/Q27145365",
+   "verified": true
+  },
+  {
+   "q": "Q15096609",
+   "set": {
+    "y": 1813
+   },
+   "note": "The battle at Ravnje in Mačva belongs to the end of the First Serbian Uprising, in August 1813; the item says 1913.",
+   "source": "https://www.wikidata.org/wiki/Q15096609",
+   "verified": true
+  },
+  {
+   "q": "Q3394749",
+   "set": {
+    "lo": 70.987,
+    "la": 20.714,
+    "mc": "IN",
+    "loc": "Diu"
+   },
+   "note": "Wikidata's point lies in the sea south of the island; the siege was of the fortress of Diu.",
+   "source": "https://www.wikidata.org/wiki/Q3394749",
+   "verified": true
+  },
+  {
+   "q": "tp2q5629",
+   "set": {
+    "lo": 69.417,
+    "la": 35.959,
+    "mc": "AF",
+    "l": "Earthquake at Do Abi-Nahrin, Afghanistan",
+    "d": "An earthquake on 12 April 2002 at Do Abi-Nahrin, Afghanistan: moment magnitude 5.9, 10 km deep. The database records 50 deaths, 150 injured and 160 houses destroyed. It rates the damage as moderate (about $1 to 5 million)."
+   },
+   "note": "The database gives 39.959° north, in Tajikistan; Nahrin is in northern Afghanistan, near 35.959°.",
+   "source": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5629",
    "verified": true
   }
  ]

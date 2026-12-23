@@ -455,7 +455,10 @@ def main(check=False):
         before = copy.deepcopy(e)
         if e['i'] not in {x['i'] for _, x in changed}:
             first.setdefault(e['i'], before)
-        e['mc'] = mc
+        if mc:
+            e['mc'] = mc
+        else:                       # the point of a sea (curated/modern_towns.json)
+            e.pop('mc', None)
         meta_pairs.append((before, copy.deepcopy(e)))
         redrawn[(before.get('mc'), mc)] += 1
         log.append(f'{e["i"]} {e["l"]}: mc {before.get("mc")!r} -> {mc!r} ({why})')
@@ -692,6 +695,8 @@ def main(check=False):
         mc = modern_today(e.get('mc'), e.get('lo'), e.get('la'))
         if mc:
             e['mc'] = mc
+        else:
+            e.pop('mc', None)
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:

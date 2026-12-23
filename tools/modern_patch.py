@@ -15,8 +15,10 @@ there, which the nearest country placed in its neighbour, has its own country to
 The borders of the 1:50m map are coarse besides: Basel lies in its France, El Paso in its Mexico. The points near a
 border where our events stand, and the country each is in, are listed in tools/curated/modern_towns.json; an event
 within REACH of a listed point takes the country of the nearest one, if the coarse map gave it the one listed there.
-It leaves out small islands as well (Orkney, the Azores, Patmos), where an event had no country: the same file lists
-them by boxes, and a point that the coarse map gave none takes the country of its box, or of the land within SHORE.
+A row without that second country is the point of a sea (the English Channel): an event there is in no country.
+The map leaves out small islands as well (Orkney, the Azores, Patmos), where an event had no country: the same file
+lists them by boxes, and a point that the coarse map gave none takes the country of its box, or of the land within
+SHORE.
 
 apply(fc) redraws a FeatureCollection in place (tools/build_borders.py calls it before it writes the file).
 today(mc, lon, lat) is the modern country of an event that Natural Earth's own map gave 'mc', as the redrawn map
@@ -294,7 +296,8 @@ def towns():
 
 
 def near_border(mc, lon, lat):
-    """The country of a point near a border that the coarse map gave mc: that of the nearest listed point."""
+    """The country of a point near a border that the coarse map gave mc: that of the nearest listed point (None at the
+    point of a sea, whose row names no country)."""
     best = None
     for p in towns().get((math.floor(lon * 100), math.floor(lat * 100)), ()):
         d = math.hypot((lon - p[0]) * math.cos(math.radians(lat)), lat - p[1])
@@ -313,7 +316,8 @@ def today(mc, lon, lat):
     if lon is None:
         return mc
     if not mc:
-        return island(lon, lat)
+        mc = island(lon, lat)
+        return near_border(mc, lon, lat) if mc else None
     for r in rules():
         b = r['box']
         if mc != r['from'] or not (b[0] <= lon <= b[2] and b[1] <= lat <= b[3]):

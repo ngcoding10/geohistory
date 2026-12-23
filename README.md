@@ -856,11 +856,14 @@ neither say
   `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
   The outlines are coarse at the borders and leave out small islands besides: until 22 December 2026 Basel's events
   read "today France", El Paso's "today Mexico", those of the Vatican "today Italy", and Orkney's and the Azores'
-  had no country at all. `tools/curated/modern_towns.json` lists 943 points of our events near a border with the
-  country each is in (found by comparing the map with Natural Earth's finer one, 1:10m, and settled by Wikidata's
-  country of the place or by hand, as the finer map errs too), and 105 boxes around islands; about 2,090 events have
-  another country by it and about 1,260 have one at last. Macau has a rule of its own beside Gibraltar's. Events at
-  sea have none, nor have those on islands that several countries claim.
+  had no country at all. `tools/curated/modern_towns.json` lists 1,511 points of our events near a border with the
+  country each is in, and 105 boxes around islands. 943 of the points were found by comparing the map with Natural
+  Earth's finer one, 1:10m, and settled by Wikidata's country of the place or by hand, as the finer map errs too;
+  the other 568 by asking Wikidata for the items within 1.5 km of 15,140 points near a border, where their country
+  was not ours, and read one by one. About 2,970 events have another country by it, about 1,260 have one at last, and
+  some 590 at 31 points of a sea, which name no country (the English Channel, the Bay of Bengal), have none any more.
+  Macau has a rule of its own beside Gibraltar's. Events at sea have none, nor have those on islands that several
+  countries claim.
   The 1:50m map also leaves out Gibraltar, Ceuta, Melilla, the Peñón de Vélez de la Gomera and Alboran
   Island, so an event there was given the nearest country: until 8 December 2026 the 44 events at Gibraltar
   (the sieges, Operation Flavius, the referendum of 2002) read "today Spain" and the 39 at Ceuta,
@@ -1058,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,753 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (4,562 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2765,6 +2768,17 @@ neither say
   and names it writes otherwise. About 300 lines before 1800 stay at the middle of their country, because they tell
   of the whole of it (its weather, a law, a census, a custom) or of a birth or a book without a place; so do the
   lines after 1800, which have not been read.
+- Events at one point for a whole state or sea: in December 2026 the 42,056 events that came from Wikidata were
+  compared with the country, the place and the point their item gives now (CC0), and the points near a border with
+  the items around them (see the country of today, above). What differed was read, and with it every event at such a
+  point. 411 events of the Soviet Union stood at one point in Siberia ("One Day in the Life of Ivan Denisovich", the
+  launch of Sputnik 2), 117 of Korea at one in the North, 53 of the Cape Colony in the sea, 40 of Colorado Territory
+  on the plains; others at a namesake, or at the seat of an organization that met elsewhere. 981 were given a place by
+  hand, 639 in `tools/curated/place_fix.json` and 342 in `tools/curated/event_overrides.json`: the town, the field
+  or the sea their text or article names, else the capital, marked approximate. Which place is meant is our own
+  reading. Of the 539 places Wikidata knows 449 by that name within 6 km; the others are seas, regions, battlefields
+  and names it writes otherwise. Left where they stand: 74 events of the whole of the Balkans, 19 of the whole of
+  Korea, and 8 of the South China Sea at Manila.
 - Early events that stood on no map: 23,556 events before 1801 had no place and appeared only in the lists of their
   year: battles and treaties without a point in Wikidata, most lines of Wikipedia's year articles, births and deaths
   whose place Wikidata does not name. `tools/event_places.py` puts 9,010 of them on the map
