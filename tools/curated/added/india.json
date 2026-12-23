@@ -235,23 +235,6 @@
   },
   {
    "i": "tp1bi1498x1",
-   "l": "Vasco da Gama is received by the Zamorin of Calicut",
-   "y": 1498,
-   "m": 5,
-   "dd": 28,
-   "t": "discovery",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n15",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 4",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 4): “Vasco da Gama leaves Natal; March 2, reaches Mozambique; April 14, is hospitably received at Malindi; May 29, anchors at Kappatt, and on the 27th at Pantalayini Kollam, off Calicut; May 28, received in audience by the Zamorin, but harshly treated by the Moorish traders. Diogo Diaz and other Portuguese detained as prisoners in Calicut, for which Da Gama detains eighteen natives on board. The agent having been released, Da Gama sets sail (August 28) with six of the hostages still on board. He reached Lisbon in September 1499.”",
-   "lo": 75.78,
-   "la": 11.248,
-   "loc": "Kozhikode",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1498x2",
    "l": "Yusuf Adil Khan draws up a treaty to divide the kingdoms of the Deccan",
    "y": 1498,
    "t": "treaty",
@@ -266,7 +249,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1498x3",
+   "i": "tp1bi1498x2",
    "l": "The ruler of Khandesh is compelled by Gujarat to pay his arrears of tribute",
    "y": 1498,
    "t": "war",
@@ -282,7 +265,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1498x4",
+   "i": "tp1bi1498x3",
    "l": "Husain Shah of Bengal invades Assam as far as Kamrup",
    "y": 1498,
    "t": "war",
@@ -527,22 +510,6 @@
   },
   {
    "i": "tp1bi1502x5",
-   "l": "Da Gama plunders a pilgrim ship and puts the crew and pilgrims to death",
-   "y": 1502,
-   "t": "violence",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n17",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 6",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 6): “Da Gama loots a Moorish pilgrim vessel and puts the crew and pilgrims to death, defeats and burns the Calicut fleet; and, Dec. 28, sails for Europe.”",
-   "lo": 75.356,
-   "la": 11.869,
-   "loc": "Kannur",
-   "ap": 1,
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1502x6",
    "l": "A Muslim confederacy under Mahmud Shah Bahmani marches on Vijayanagara",
    "y": 1502,
    "t": "war",
@@ -557,7 +524,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1502x7",
+   "i": "tp1bi1502x6",
    "l": "Yusuf Adil Shah introduces the Shia faith at Bijapur",
    "y": 1502,
    "t": "religion",
@@ -572,7 +539,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1502x8",
+   "i": "tp1bi1502x7",
    "l": "Harivans, founder of the Radha Vallabhi sect, is born near Mathura",
    "y": 1502,
    "t": "birth",
@@ -788,21 +755,6 @@
   },
   {
    "i": "tp1bi1505x6",
-   "l": "Lope Suarez burns the town of Cranganore",
-   "y": 1505,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n19",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 8",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 8): “Lope Suarez burns the town of Cranganor.”",
-   "lo": 76.22,
-   "la": 10.22,
-   "loc": "Kodungallur",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1505x7",
    "l": "Sayyid Muhammad of Jaunpur, who claimed to be the Mahdi, dies",
    "y": 1505,
    "t": "religion",
@@ -1138,23 +1090,6 @@
   },
   {
    "i": "tp1bi1510x1",
-   "l": "Albuquerque and Coutinho attack Calicut; Coutinho is killed",
-   "y": 1510,
-   "m": 1,
-   "dd": 4,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n21",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 10",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 10): “Albuquerque and Coutinho arrive at Calicut, burn the Zamorin’s palace, and destroy the place; but the natives rallying, Coutinho is attacked in the palace and killed, with eighty men, and Albuquerque escapes with a wound. He then withdraws with the fleet to Cochin.”",
-   "lo": 75.78,
-   "la": 11.248,
-   "loc": "Kozhikode",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1510x2",
    "l": "Da’ud Khan of Khandesh dies; his successor is poisoned after two days",
    "y": 1510,
    "m": 8,
@@ -1172,7 +1107,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1510x3",
+   "i": "tp1bi1510x2",
    "l": "Krishna Deva Raya sends ambassadors to Goa",
    "y": 1510,
    "m": 12,
@@ -1188,7 +1123,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1510x4",
+   "i": "tp1bi1510x3",
    "l": "Sikandar Lodi acknowledges the independence of Gujarat",
    "y": 1510,
    "t": "politics",
@@ -1203,7 +1138,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1510x5",
+   "i": "tp1bi1510x4",
    "l": "The army of Berar is defeated at Ranuri by Burhan Nizam Shah",
    "y": 1510,
    "t": "battle",
@@ -1219,7 +1154,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1510x6",
+   "i": "tp1bi1510x5",
    "l": "Friar Luiz is sent to Vijayanagara to seek help against the Zamorin",
    "y": 1510,
    "t": "politics",
@@ -1659,23 +1594,6 @@
   },
   {
    "i": "tp1bi1516x1",
-   "l": "Lope Soarez leads an expedition to Aden, but fails to take it",
-   "y": 1516,
-   "m": 2,
-   "dd": 8,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n25",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 14",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 14): “Lope Soarez conducts an expedition to Aden, but fails to reduce it; returns to Goa in September, with a loss of 800 men.”",
-   "lo": 45.033,
-   "la": 12.8,
-   "loc": "Aden",
-   "mc": "YE"
-  },
-  {
-   "i": "tp1bi1516x2",
    "l": "A Portuguese expedition to China is driven by storms to Bengal",
    "y": 1516,
    "t": "economy",
@@ -1691,7 +1609,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1516x3",
+   "i": "tp1bi1516x2",
    "l": "Jorge de Brito’s tyranny at Malacca causes revolts, which are put down by force",
    "y": 1516,
    "t": "revolt",
@@ -1706,7 +1624,7 @@
    "mc": "MY"
   },
   {
-   "i": "tp1bi1516x4",
+   "i": "tp1bi1516x3",
    "l": "Sikandar Lodi fails to obtain the fortress of Ranthambore",
    "y": 1516,
    "t": "other",
@@ -1721,7 +1639,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1516x5",
+   "i": "tp1bi1516x4",
    "l": "Krishna Deva Raya makes peace and an alliance with the King of Orissa",
    "y": 1516,
    "t": "treaty",
@@ -1736,7 +1654,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1516x6",
+   "i": "tp1bi1516x5",
    "l": "Babur besieges Kandahar for the third time; Shah Beg agrees to surrender it",
    "y": 1516,
    "t": "battle",
@@ -1752,6 +1670,23 @@
   },
   {
    "i": "tp1bi1517x1",
+   "l": "Lope Soarez leads an expedition to Aden, but fails to take it",
+   "y": 1517,
+   "m": 2,
+   "dd": 8,
+   "t": "war",
+   "s": 1,
+   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n25",
+   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 14",
+   "ds": "public domain",
+   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 14): “Lope Soarez conducts an expedition to Aden, but fails to reduce it; returns to Goa in September, with a loss of 800 men.”",
+   "lo": 45.033,
+   "la": 12.8,
+   "loc": "Aden",
+   "mc": "YE"
+  },
+  {
+   "i": "tp1bi1517x2",
    "l": "Raja Mal attacks Idar and kills the governor",
    "y": 1517,
    "t": "battle",
@@ -1766,7 +1701,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1517x2",
+   "i": "tp1bi1517x3",
    "l": "Fernão de Alcáçova is sent to Goa as Surveyor of Revenues",
    "y": 1517,
    "t": "politics",
@@ -1781,7 +1716,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1517x3",
+   "i": "tp1bi1517x4",
    "l": "The Portuguese governor concludes a treaty with the Queen of Quilon (Kollam)",
    "y": 1517,
    "t": "treaty",
@@ -1796,7 +1731,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1517x4",
+   "i": "tp1bi1517x5",
    "l": "Death of Maulana ‘Abdullah of Delhi, author of Sharh Mizani-l-Mantiq",
    "y": 1517,
    "t": "death",
@@ -1846,23 +1781,6 @@
   },
   {
    "i": "tp1bi1518x3",
-   "l": "The Portuguese obtain tribute and a site for a fortress in Ceylon",
-   "y": 1518,
-   "m": 9,
-   "dd": 18,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n26",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 15",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 15): “Soarez makes an expedition to Ceylon, with soldiers and artizans. Sept. 18: He arrives at Point de Galle, obtains tribute and a site for a fortress, which when completed is put in charge of Joao de Sylveyra.”",
-   "lo": 80.216,
-   "la": 6.033,
-   "loc": "Galle",
-   "mc": "LK"
-  },
-  {
-   "i": "tp1bi1518x4",
    "l": "Mahmud Shah Bahmani dies; his son Ahmad succeeds under Amir Barid’s hand",
    "y": 1518,
    "m": 12,
@@ -1878,7 +1796,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1518x5",
+   "i": "tp1bi1518x4",
    "l": "Man Singh, Raja of Gwalior, dies; his son Vikramajit succeeds",
    "y": 1518,
    "t": "death",
@@ -1953,21 +1871,6 @@
    "la": 24.87,
    "loc": "Gaur",
    "mc": "IN"
-  },
-  {
-   "i": "tp1bi1519x5",
-   "l": "Andrea Correa concludes a treaty with the King of Pegu",
-   "y": 1519,
-   "t": "treaty",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n27",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 16",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 16): “Andrea Correa concludes a treaty with the King of Pegu, and reduces the Kings of Bintang and Pacem.”",
-   "lo": 96.498,
-   "la": 17.343,
-   "loc": "Bago",
-   "mc": "MM"
   },
   {
    "i": "tp1bi1520x1",
@@ -2856,23 +2759,6 @@
   },
   {
    "i": "tp1bi1531x1",
-   "l": "Nuno da Cunha takes the island of Shiyal Bet off Kathiawar",
-   "y": 1531,
-   "m": 2,
-   "dd": 7,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n33",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 22",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 22): “With a large armament Nuno da Cunha takes Syal or Syalbet, on the coast of Kathiawar, by the sword.”",
-   "lo": 71.52,
-   "la": 20.9,
-   "loc": "Shiyal Bet",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1531x2",
    "l": "The Portuguese drive the natives from Mangalore and Daman",
    "y": 1531,
    "m": 3,
@@ -2888,7 +2774,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x3",
+   "i": "tp1bi1531x2",
    "l": "Bahadur Shah of Gujarat conquers and garrisons the Bagar country",
    "y": 1531,
    "m": 10,
@@ -2905,7 +2791,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x4",
+   "i": "tp1bi1531x3",
    "l": "The fort of Revdanda at Chaul is begun",
    "y": 1531,
    "m": 10,
@@ -2921,7 +2807,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x5",
+   "i": "tp1bi1531x4",
    "l": "Achyuta Raya succeeds Krishna Deva Raya at Vijayanagara",
    "y": 1531,
    "t": "ruler",
@@ -2936,7 +2822,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x6",
+   "i": "tp1bi1531x5",
    "l": "Turks under Mustafa Rumi arrive in Gujarat and are settled at Diu",
    "y": 1531,
    "t": "politics",
@@ -2951,7 +2837,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x7",
+   "i": "tp1bi1531x6",
    "l": "Ayyakarai Vayyappa becomes Nayaka of Madurai",
    "y": 1531,
    "t": "ruler",
@@ -2966,7 +2852,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1531x8",
+   "i": "tp1bi1531x7",
    "l": "Ismail Adil Shah of Bijapur defeats Burhan Nizam Shah of Ahmadnagar on the frontier",
    "y": 1531,
    "t": "battle",
@@ -3360,23 +3246,6 @@
   },
   {
    "i": "tp1bi1537x1",
-   "l": "Bahadur Shah of Gujarat is drowned in a scuffle with the Portuguese at Diu",
-   "y": 1537,
-   "m": 2,
-   "dd": 14,
-   "t": "violence",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n36",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 25",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 25): “Bahadur Shah remonstrates against the encroachments of the Portuguese, and in the negotiations at Diu, at an interview on the admiral’s ship on Feb. 14: Ramazan 3, as he was leaving, a scuffle arises among the Gujarat followers and Portuguese, in which both Bahadur Shah and Manuel da Sousa are drowned. Nuno da Cunha obtains certificates from the chief men of Diu approving his action.”",
-   "lo": 70.984,
-   "la": 20.715,
-   "loc": "Diu",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1537x2",
    "l": "Miran Muhammad of Khandesh dies on his way to the throne of Gujarat",
    "y": 1537,
    "m": 4,
@@ -3394,7 +3263,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1537x3",
+   "i": "tp1bi1537x2",
    "l": "An inscription at Tenkasi names the third year of King Srivallabha Pandya",
    "y": 1537,
    "m": 11,
@@ -3411,7 +3280,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1537x4",
+   "i": "tp1bi1537x3",
    "l": "The Afghans take Hajipur; Mahmud Shah of Bengal flees to the Mughal camp",
    "y": 1537,
    "t": "battle",
@@ -3426,7 +3295,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1537x5",
+   "i": "tp1bi1537x4",
    "l": "Uday Singh II ascends the throne of Mewar",
    "y": 1537,
    "t": "ruler",
@@ -3441,7 +3310,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1537x6",
+   "i": "tp1bi1537x5",
    "l": "The Zamorin and the merchant Pate Marakkar raid the Portuguese",
    "y": 1537,
    "t": "war",
@@ -3456,7 +3325,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1537x7",
+   "i": "tp1bi1537x6",
    "l": "Goa is made a bishop’s see",
    "y": 1537,
    "t": "religion",
@@ -5510,21 +5379,6 @@
   },
   {
    "i": "tp1bi1566x4",
-   "l": "Three thousand Mughal horse threaten Daman, but withdraw",
-   "y": 1566,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n53",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 42",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 42): “Joao de Souza threatened at Daman by 3,000 Mughal horse; on the arrival of a relief force they abandon their camp and treasure.”",
-   "lo": 72.834,
-   "la": 20.417,
-   "loc": "Daman",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1566x5",
    "l": "The King of Cannanore sues for peace, which the Portuguese grant",
    "y": 1566,
    "t": "treaty",
@@ -5917,22 +5771,6 @@
   },
   {
    "i": "tp1bi1571x2",
-   "l": "The Portuguese defend Bassein and Daman against the Mughals",
-   "y": 1571,
-   "m": 12,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n56",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 45",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 45): “A Mughal force having seized Khambay, the Portuguese defend Bassein and Daman.”",
-   "lo": 72.834,
-   "la": 20.417,
-   "loc": "Daman",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1571x3",
    "l": "Chama Raja Wodeyar Bola succeeds Timma Raja as Raja of Mysore; till 1576",
    "y": 1571,
    "t": "ruler",
@@ -5947,7 +5785,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1571x4",
+   "i": "tp1bi1571x3",
    "l": "Khwaja Ali Shirazi puts 150 Portuguese who landed at Dabhol to death",
    "y": 1571,
    "t": "violence",
@@ -6093,22 +5931,6 @@
   },
   {
    "i": "tp1bi1573x3",
-   "l": "Jorge de Castro is beheaded for giving up the fort of Chaliyam",
-   "y": 1573,
-   "m": 9,
-   "t": "violence",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n57",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 46",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 46): “Pereira, ordered to Malacca to crush the Queen of Joparra’s army, refuses for want of adequate equipment and returns to Lisbon. Jorge de Castro, by command from Portugal, is tried for having delivered the Chaliyam fort to the Zamorin. He is found guilty and beheaded, while others equally guilty are rewarded. In 1574 a commission appointing him to another post arrives.”",
-   "lo": 73.912,
-   "la": 15.502,
-   "loc": "Old Goa",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1573x4",
    "l": "Periya Krishnappa of Madurai dies; his son Periya Virappa succeeds",
    "y": 1573,
    "t": "death",
@@ -6215,21 +6037,6 @@
    "la": 23.022,
    "loc": "Ahmedabad",
    "mc": "IN"
-  },
-  {
-   "i": "tp1bi1575x4",
-   "l": "The Portuguese surrender Ternate and lose their hold on the Moluccas",
-   "y": 1575,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n58",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 47",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 47): “The Portuguese lose hold of the Moluccas, owing to the maladministration of their commanders. Ternate is surrendered to a combination of native powers.”",
-   "lo": 127.367,
-   "la": 0.783,
-   "loc": "Ternate",
-   "mc": "ID"
   },
   {
    "i": "tp1bi1576x1",
@@ -7587,23 +7394,6 @@
   },
   {
    "i": "tp1bi1594x3",
-   "l": "The Portuguese defeat the Ahmadnagar army at Chaul and take the fort of Korlai",
-   "y": 1594,
-   "m": 9,
-   "dd": 4,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n68",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 57",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 57): “The Portuguese defeat the Ahmadnagar army at Chaul creek and obtain the fort of Korlai (‘Il Morro’ in Portuguese histories).”",
-   "lo": 72.91,
-   "la": 18.54,
-   "loc": "Korlai Fort",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1594x4",
    "l": "Akbar’s army conquers the Siwaliks; Jammu fort surrenders",
    "y": 1594,
    "m": 9,
@@ -7620,7 +7410,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1594x5",
+   "i": "tp1bi1594x4",
    "l": "An inscription at Patan lists the Jain high priests of the Brihat-Kharatara gachchha",
    "y": 1594,
    "m": 11,
@@ -7637,7 +7427,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1594x6",
+   "i": "tp1bi1594x5",
    "l": "Qulij Khan, a Persian, is appointed Governor of Kabul",
    "y": 1594,
    "t": "politics",
@@ -7652,7 +7442,7 @@
    "mc": "AF"
   },
   {
-   "i": "tp1bi1594x7",
+   "i": "tp1bi1594x6",
    "l": "Bahadur, son of Muzaffar III, stirs up rebellions in Gujarat, but is crushed",
    "y": 1594,
    "t": "revolt",
@@ -7667,7 +7457,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1594x8",
+   "i": "tp1bi1594x7",
    "l": "Shahji Bhonsle, father of Shivaji, is born",
    "y": 1594,
    "t": "birth",
@@ -7682,7 +7472,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1594x9",
+   "i": "tp1bi1594x8",
    "l": "A meeting at Amsterdam resolves to send a fleet to India",
    "y": 1594,
    "t": "economy",
@@ -8031,23 +7821,6 @@
   },
   {
    "i": "tp1bi1598x2",
-   "l": "The Zamorin and the Portuguese attack Kunhali Marakkar’s fortress in vain",
-   "y": 1598,
-   "m": 5,
-   "dd": 3,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n71",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 60",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 60): “The Zamorin joins the Portuguese in an attack on the Kunhali Marakkar pirate’s fortress on the Kotta or Putupattanam river mouth. A night attack is planned for May 3, but the attacking armies, failing to co-operate, are defeated in detail. A second attack also repulsed; Kunhali is attacked by land and sea.”",
-   "lo": 75.59,
-   "la": 11.6,
-   "loc": "Vadakara",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1598x3",
    "l": "Akbar leaves the Punjab for the Deccan to lead his army himself",
    "y": 1598,
    "t": "war",
@@ -8062,7 +7835,7 @@
    "mc": "PK"
   },
   {
-   "i": "tp1bi1598x4",
+   "i": "tp1bi1598x3",
    "l": "Archbishop Menezes of Goa sets out to bring the Church of Malabar to the Latin rite",
    "y": 1598,
    "t": "religion",
@@ -8078,7 +7851,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1598x5",
+   "i": "tp1bi1598x4",
    "l": "The Portuguese build strong forts for the conquest of Kandy",
    "y": 1598,
    "t": "founding",
@@ -8094,7 +7867,7 @@
    "mc": "LK"
   },
   {
-   "i": "tp1bi1598x6",
+   "i": "tp1bi1598x5",
    "l": "An English fleet blocks the Tagus; the India fleet cannot sail",
    "y": 1598,
    "t": "war",
@@ -8144,21 +7917,6 @@
   },
   {
    "i": "tp1bi1599x3",
-   "l": "Kunhali Marakkar surrenders to the Portuguese and is beheaded at Goa",
-   "y": 1599,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n71",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 60",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 60): “After further fighting the Kunhali Marakkar surrenders to the Portuguese, on condition that his life should be spared. He is conveyed to Goa and there beheaded. His fortress is demolished.”",
-   "lo": 75.59,
-   "la": 11.6,
-   "loc": "Vadakara",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1599x4",
    "l": "Akbar arrives at Burhanpur and sends a force against Ahmadnagar",
    "y": 1599,
    "t": "war",
@@ -8173,7 +7931,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1599x5",
+   "i": "tp1bi1599x4",
    "l": "The Mughals take the stronghold of Asirgarh",
    "y": 1599,
    "t": "battle",
@@ -8188,7 +7946,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1599x6",
+   "i": "tp1bi1599x5",
    "l": "Bengal revolts again and comes under Afghan control",
    "y": 1599,
    "t": "revolt",
@@ -8204,7 +7962,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1599x7",
+   "i": "tp1bi1599x6",
    "l": "John Mildenhall sets out on an embassy to Akbar",
    "y": 1599,
    "t": "economy",
@@ -8876,21 +8634,6 @@
    "la": 25.42,
    "loc": "Dewair",
    "mc": "IN"
-  },
-  {
-   "i": "tp1bi1608x5",
-   "l": "The Afghan Fath Khan is killed by Portuguese pirates at Sandwip",
-   "y": 1608,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n77",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 66",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 66): “Fath Khan Afghan is killed in an attempt to withstand the Portuguese pirates at Sandwip. Prome is retaken by Mahadhamma Raja, the Burmese king, after an investment of eight months.”",
-   "lo": 91.487,
-   "la": 22.492,
-   "loc": "Sandwip",
-   "mc": "BD"
   },
   {
    "i": "tp1bi1609x1",
@@ -9755,23 +9498,6 @@
   },
   {
    "i": "tp1bi1615x10",
-   "l": "A Portuguese expedition against Arakan fails and its leader is killed",
-   "y": 1615,
-   "m": 10,
-   "dd": 3,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n83",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 72",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 72): “A Portuguese expedition for the conquest of Arakan enters the Arakan river under Dom Francisco de Menezes. Oct. 15, the Raja, aided by some Dutch vessels, makes an indecisive attack. Nov., the pirate Gonzales of Sandwip joins him, and on Nov. 15 a contest takes place in which Menezes is killed, and the enterprise is then abandoned.”",
-   "lo": 93.19,
-   "la": 20.59,
-   "loc": "Mrauk U",
-   "mc": "MM"
-  },
-  {
-   "i": "tp1bi1615x11",
    "l": "Shah Jahan defeats Malik Ambar and the kings of Bijapur and Golconda",
    "y": 1615,
    "t": "battle",
@@ -9787,7 +9513,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x12",
+   "i": "tp1bi1615x11",
    "l": "Offices of Portuguese India are put up for sale",
    "y": 1615,
    "t": "economy",
@@ -9802,7 +9528,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x13",
+   "i": "tp1bi1615x12",
    "l": "The Surat factors attempt to open up trade with Persia",
    "y": 1615,
    "t": "economy",

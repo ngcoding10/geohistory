@@ -152,8 +152,13 @@ def strip_markup(t):
     s = re.sub(r'\s*\((?:\[\[|\{\{)(?:floruit|circa)(?=, (?:born|died) in)', '', s)
     # links: [[A|B]] is B, [[A]] is A
     s = re.sub(r'\s*\[\[#[^\[\]|]*\|?\[?[^\[\]]*\]*', '', s)
-    s = re.sub(r'\[\[[^\[\]|]*\|(\[[^\[\]]*\])\]\]', r'\1', s)
+    s = re.sub(r'\[\[[^\[\]|]*\|\s*([^\[\]|]*\[[^\[\]]*\][^\[\]]*?)\s*\]\]', r'\1', s)   # [[A|B[C] D]]
     s = re.sub(r'\[\[(?:[^\[\]|]*\|)*([^\[\]|]*)\]\]', r'\1', s)
+    s = re.sub(r'\[\[[^\[\]|]*\|([^\[\]|]*)\]([^\[\]]*)\]\]', r'\1\2', s)   # [[A|B] C]]
+    s = re.sub(r'\[\[[^\[\]|]*\|([^\[\]|]*)\](?=[\s,.;:])', r'\1', s)
+    if ']]' in s and '[[' not in s:   # the end of a caption, or of a link, whose beginning is gone
+        s = re.sub(r'^[^\]]*\]\]\s+(?=[A-Z])', '', s).replace(']]', '')
+    s = re.sub(r'^File:.*(?=The article )', '', s)
     s = re.sub(r'\[\[((?:(?!, and released in)[^\[\]|])*)\|?(?=\.?$)', r'\1', s)
     # templates
     s = re.sub(r'\{\{\s*(?:[ns]|en ?)dash\s*(?:\}\})?', '–', s, flags=re.I)

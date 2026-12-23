@@ -712,7 +712,7 @@ def main(check=False):
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
     # one added earlier takes what its file now gives (tools/topic_years.py reads its article better as it improves):
-    # its name, date, place, text and rank, and who took part; but what an override sets stays
+    # its name, type, date, place, text and rank, and who took part; but what an override sets stays
     added_ids = {e['i'] for e in added}
     by_hand = defaultdict(set)
     for o in placed + overrides:
@@ -721,7 +721,7 @@ def main(check=False):
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now = {k: e0.get(k) for k in ('t', 'y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
         now['l'] = tidy_label(e0['l'])
         now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
         if e0.get('d'):
@@ -754,6 +754,8 @@ def main(check=False):
         meta_pairs.append((before, copy.deepcopy(cur)))
         if before['l'] != cur['l']:
             log.append(f'{cur["i"]}: name {before["l"]!r} -> {cur["l"]!r}')
+        if before['t'] != cur['t']:
+            log.append(f'{cur["i"]} {cur["l"]}: t {before["t"]!r} -> {cur["t"]!r} (as its file gives it)')
         if any(before.get(k) != cur.get(k) for k in ('y', 'm', 'dd')):
             log.append(f'{cur["i"]} {cur["l"]}: date now {[cur.get(k) for k in ("y", "m", "dd")]}, was '
                        f'{[before.get(k) for k in ("y", "m", "dd")]}')

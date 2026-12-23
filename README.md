@@ -1061,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (4,562 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (4,565 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2518,6 +2518,30 @@ neither say
   had come with them, insults on the looks and habits of the people, and the details of the mutilated dead. As in
   the item on the Pacific above, everything is told from the ships' decks; what those on the beach thought is only
   guessed at in these books, and about whom the muskets hit there is often no more than a line.
+- The first European voyages to Africa, Arabia and India, 1419 to 1617. For the coast from Mozambique to Somalia, with
+  Madagascar, the site had 61 events with a place in these two centuries, for Arabia's shores from Yemen to Kuwait
+  110. `kerr.txt` takes 650 records ('tp1kv…') from two public-domain books, read as Project Gutenberg's clean copies
+  that the Internet Archive keeps. 73 are from the diary of a man of Vasco da Gama's fleet, with five from letters of
+  1499 and the notes, in E. G. Ravenstein's translation (Hakluyt Society, 1898). The rest are from volumes 2 and 6 of
+  Robert Kerr's General History and Collection of Voyages (1811 and 1812): 58 of Ambrogio Contarini, whom Venice sent
+  to Persia through Poland, Kaffa and Georgia in 1474 and who came home by Astrakhan and Moscow; 46 of Alvise
+  Cadamosto, a merchant on the Senegal and the Gambia in 1455 and 1456; 28 of a Venetian officer pressed into the
+  Ottoman fleet that sailed against Diu in 1538; 22 from João de Castro's log of the voyage to Suez in 1541; 22 from
+  smaller reports of Sierra Leone, São Tomé and Lisbon; and 396 as Portuguese historians tell it, 299 of them Manuel
+  de Faria e Sousa and 59 Fernão Lopes de Castanheda. 194 stand in India, 179 in Africa south of Morocco and Egypt, 70
+  in Arabia, Iran and Iraq, 40 on the open sea. They were chosen for what was seen, said and traded as much as for the
+  fighting: silent trade in salt, the price of a horse in slaves, a camel shown to envoys, a lock of a governor's
+  beard as a pledge. The words are those of the books, cut with "…" where something is left out; what stands in
+  brackets, the labels, today's names and the notes are ours. 198 have a day and 202 a month; 89, which the books give
+  without a year, show "c."; 220 are marked approximate. The historians wrote long after, and Kerr shortened them: the
+  siege of Diu of 1546 stands in the book under 1545. 32 such dates are corrected, from our own knowledge or
+  Wikipedia: 30 say so in a note, two show the right year in brackets. Contarini's whole journey is moved on by a
+  year, for Venice began the year in March. More of that kind surely remain. The places, too, were set by hand;
+  Wikidata (CC0) knows 167 of the 289 by the same name within 6 km, the others are capes, stretches of coast and sea,
+  lost ports and names it writes otherwise. Left out are what the site tells already, miracles and tall tales told as
+  fact, the worst of the cruelties, and the insults on peoples and faiths, of which these books are full. Everything
+  is told by those who came by sea with cannon, or by their admirers; that a town was burnt or its people carried off
+  is there told as a success.
 - The Guianas and Trinidad, 1530 to 1668: today's Guyana, Suriname and French Guiana and Trinidad had 25 events
   between Columbus and 1668. `guianas.txt` takes 148 records ('tp1wi…') from James Rodway and Thomas Watt's
   Chronological History of the Discovery and Settlement of Guiana (Georgetown, 1888, public domain), which strings
@@ -2546,25 +2570,25 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
-- India, 1494 to 1800: 1,950 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
+- India, 1494 to 1800: 1,933 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
   public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
   Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,
-  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,626 stand in India, 154 in the
-  countries around it, 170 where the Companies and their ships were at home, traded or passed. The scan misreads names
+  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,614 stand in India, 150 in the
+  countries around it, 169 where the Companies and their ships were at home, traded or passed. The scan misreads names
   and figures in most entries, so the 3,024 entries of the years to 1800 were read one by one, cut where one tells of
   two days or places, corrected, and given a type, a place and a label by hand: `tools/curated/india_chronology.txt`
   holds the result, with the words of the book, and `tools/india_chronology.py` makes the records of it
   (`--check` compares the words with the scan). What stands in brackets is ours, and so is the label, which has
-  today's names; the text has the names of 1913. About 1,250 entries, or parts of them, are left out: what the site
+  today's names; the text has the names of 1913. About 1,270 entries, or parts of them, are left out: what the site
   tells already (compared by time, place and names, those near each other read side by side), entries without a place,
   and about a hundred that are wrong or doubtful: the book has some events twice in different years, and a few in a
   year that other histories correct (the Sikh rising of 1709 and 1710 in 1708, the death of Murshid Quli Khan in 1725,
   the siege of Kumher in 1748, the fall of Dharwar in 1790). Such judgements, and the identification of about eighty
-  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 699
-  records have a day and 316 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
-  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 496
+  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 691
+  records have a day and 314 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
+  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 493
   places are by Wikidata (CC0) or were looked for there; some thirty forts and fields it does not have were set by
-  hand; 137 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
+  hand; 136 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
   governors above all, and the people of India mostly as those who fight, rebel or pay.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
@@ -2994,7 +3018,7 @@ the references left out) with the revision read, which is what
   ("Principality of Transylvania (1570–1711)") has it. Portuguese Angola dates from 1575, not 1655. The Kingdom of
   the Two Sicilies dates from 1816, not 1738. The Kingdom of Sardinia of 1324–1720 ended in 1720, not 1848 (the
   kingdom under Savoy is a record of its own).
-- Pieces of wiki markup: 1,872 events, nearly all from the lists and infoboxes of Wikipedia, carried in their name or
+- Pieces of wiki markup: about 1,890 events, nearly all from Wikipedia's lists and infoboxes, carried in their name or
   text what a cut or a table had left of the page's code: "| Gruffydd ap Llywelyn sacks Hereford", "in 2010 at
   {{hlist|Chamán (Guadalajara, Mexico)|Ocean (Burbank)", "(1930{{ndash", "[[Help:IPA/Marathi", "<ref name=", a
   comma before the full stop where a flag or a year had stood. `common.strip_markup` takes them out of every name

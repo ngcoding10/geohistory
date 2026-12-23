@@ -47634,6 +47634,37 @@
    "note": "The database gives 39.959° north, in Tajikistan; Nahrin is in northern Afghanistan, near 35.959°.",
    "source": "https://www.ngdc.noaa.gov/hazel/view/hazards/earthquake/event-more-info/5629",
    "verified": true
+  },
+  {
+   "q": "Q15231233",
+   "set": {
+    "l": "Battle of Tinzaouaten",
+    "loc": "Tinzaouaten",
+    "mc": "ML"
+   },
+   "note": "The day, the point and the article are those of the battle of Tinzaouaten, a town of Mali on the border with Algeria; the camp of Goumakoura in the Ségou region was attacked on 24 February 2012.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Tinzaouaten_(2012)",
+   "verified": true
+  },
+  {
+   "q": "tpc1581-bec6de88",
+   "set": {
+    "l": "City plundered by the Ottomans under Ali Beg before withdrawing (Muscat)",
+    "d": "City plundered by the Ottomans under Ali Beg before withdrawing."
+   },
+   "note": "The line names Piri Reis, who took Muscat in 1552 and was put to death soon after; the raid of 1581 was Ali Beg's.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Muscat_(1581)",
+   "verified": true
+  },
+  {
+   "q": "tpc1799-d682d1a9",
+   "set": {
+    "l": "Batería de Santa Clara, 1799 (Havana)",
+    "d": "Batería de Santa Clara, 1799."
+   },
+   "note": "A file name of the article's picture is taken out of the line.",
+   "source": "https://en.wikipedia.org/wiki/Timeline_of_Havana",
+   "verified": true
   }
  ]
 }

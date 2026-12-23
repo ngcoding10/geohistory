@@ -239,7 +239,6 @@
 @ Kondaveedu Fort | IN | 80.265 | 16.26 | 0
 @ Konkan | IN | 73.3 | 17.5 | 2
 @ Kora | IN | 80.36 | 26.12 | 0
-@ Korlai Fort | IN | 72.91 | 18.54 | 0
 @ Kota | IN | 75.83 | 25.18 | 0
 @ Kottarakkara | IN | 76.77 | 9 | 0
 @ Kotte | LK | 79.9 | 6.89 | 0
@@ -402,7 +401,6 @@
 @ Sambhal | IN | 78.571 | 28.585 | 0
 @ Sambhar | IN | 75.186 | 26.91 | 0
 @ Samthar | IN | 78.9 | 25.85 | 0
-@ Sandwip | BD | 91.487 | 22.492 | 0
 @ Sangameshwar | IN | 73.55 | 17.19 | 0
 @ Sanquelim | IN | 74.011 | 15.563 | 0
 @ Sarangpur | IN | 76.473 | 23.566 | 0
@@ -416,7 +414,6 @@
 @ Shamli | IN | 77.31 | 29.45 | 0
 @ Shikohabad | IN | 78.6 | 27.1 | 0
 @ Shivpuri | IN | 77.66 | 25.43 | 1
-@ Shiyal Bet | IN | 71.52 | 20.9 | 0
 @ Sialkot | PK | 74.533 | 32.5 | 0
 @ Sikandrabad | IN | 77.7 | 28.45 | 1
 @ Sindh | PK | 67.92 | 24.75 | 2
@@ -551,12 +548,6 @@ p. 4
 1498 war {Guwahati} Husain Shah of Bengal invades Assam as far as Kamrup
     Husain Shah of Bengal reduces Orissa and invades Assam as far as Kamrup. His son Danyal, left to complete the
     settlement of the country, is cut off from supplies, and, attacked by the Raja, perishes with his army
-1498.5.28 discovery {Kozhikode} Vasco da Gama is received by the Zamorin of Calicut
-    Vasco da Gama leaves Natal; March 2, reaches Mozambique; April 14, is hospitably received at Malindi; May 29,
-    anchors at Kappatt, and on the 27th at Pantalayini Kollam, off Calicut; May 28, received in audience by the
-    Zamorin, but harshly treated by the Moorish traders. Diogo Diaz and other Portuguese detained as prisoners in
-    Calicut, for which Da Gama detains eighteen natives on board. The agent having been released, Da Gama sets sail
-    (August 28) with six of the hostages still on board. He reached Lisbon in September 1499
 1499 religion {Lucknow} The Brahman Budhan is executed for holding Islam and Hinduism equally acceptable to God
     Budhan, a Brahman of Katain near Lucknow, asserts that ‘the religions of both Muslims and Hindus, if acted upon
     with sincerity, are equally acceptable to God.’ Challenged by the Muslim doctors, he refuses to apostatise, and is
@@ -592,9 +583,6 @@ p. 6
 1502.2.10 war {~Lisbon} Vasco da Gama leaves Portugal for India with a fleet of ten ships
     (According to Correa, March 25.) A fleet of ten ships under Vasco da Gama leaves Portugal. A settlement is
     arranged with the Kolattiri and Cochin, but the Zamorin remains hostile
-1502 violence {~Kannur} Da Gama plunders a pilgrim ship and puts the crew and pilgrims to death
-    Da Gama loots a Moorish pilgrim vessel and puts the crew and pilgrims to death, defeats and burns the Calicut
-    fleet; and, Dec. 28, sails for Europe
 1502 war {Hampi} A Muslim confederacy under Mahmud Shah Bahmani marches on Vijayanagara
     A Muhammadan confederacy, under Mahmud Shah Bahmani, marches towards Vijayanagar and forces the Hindus to pay
     tribute and surrender Raichur and Mudkal to Bijapur
@@ -639,8 +627,6 @@ p. 7
 p. 8
 1505.7.6 disaster {Agra} During the reign of Sikandar Shah Lodi, Agra is devastated by a terrible earthquake
     During the reign of Sikandar Shah Lodi, Agra is devastated by a terrible earthquake
-1505 war {Kodungallur} Lope Suarez burns the town of Cranganore
-    Lope Suarez burns the town of Cranganor
 1505.3.25 politics {~Lisbon} Francisco de Almeida leaves Portugal with twenty-two ships
     A fleet of twenty-two sail, under Dom Francisco de Almeida, leaves Portugal to consolidate the Indian and other
     Eastern conquests
@@ -708,10 +694,6 @@ p. 10
     Babur takes under his protection his cousin the historian, Haidar Mirza Doghlat, son of the Amir of Kashghar
 1509 religion {Hampi} Krishna Deva Raya gives a village to the Virupaksha temple at Hampi
     A Hampe inscription records that Krishna-deva gave the village of Singenayakanahalli to the temple of Virupaksha
-1510.1.4 battle {Kozhikode} Albuquerque and Coutinho attack Calicut; Coutinho is killed
-    Albuquerque and Coutinho arrive at Calicut, burn the Zamorin’s palace, and destroy the place; but the natives
-    rallying, Coutinho is attacked in the palace and killed, with eighty men, and Albuquerque escapes with a wound. He
-    then withdraws with the fleet to Cochin
 
 p. 11
 1510 politics {Agra} Sikandar Lodi acknowledges the independence of Gujarat
@@ -806,7 +788,8 @@ p. 14
     The Jews at Cranganor put to death many Muhammadans and lead to their own extirpation from the Malabar Coast
 1515.9.8 politics {Old Goa} Lopo Soares de Albergaria arrives at Goa as governor
     Dom Lope Soarez de Albergaria arrives at Goa as governor, appointed on account of slanders against Albuquerque
-1516.2.8 war {Aden} Lope Soarez leads an expedition to Aden, but fails to take it
+# (The book puts the next entry a year too early, at 1516.)
+1517.2.8 war {Aden} Lope Soarez leads an expedition to Aden, but fails to take it
     Lope Soarez conducts an expedition to Aden, but fails to reduce it; returns to Goa in September, with a loss of
     800 men
 1516 economy {Bengal} A Portuguese expedition to China is driven by storms to Bengal
@@ -839,9 +822,6 @@ p. 15
     Man Singh, Raja of Gwaliar, dies, and is succeeded by his son, Vikramajit
 1518.9.8 politics {Old Goa} Diogo Lopes de Sequeira arrives at Goa as governor
     Diogo Lopes de Sequeyra arrives at Goa as governor
-1518.9.18 war {Galle} The Portuguese obtain tribute and a site for a fortress in Ceylon
-    Soarez makes an expedition to Ceylon, with soldiers and artizans. Sept. 18: He arrives at Point de Galle, obtains
-    tribute and a site for a fortress, which when completed is put in charge of Joao de Sylveyra
 
 p. 16
 1518.12 death {Bidar} Mahmud Shah Bahmani dies; his son Ahmad succeeds under Amir Barid’s hand
@@ -856,8 +836,6 @@ p. 16
     Kuru Kuru Timmappa, Nayyaka of Madura; till 1524
 1519 death {Gaur} Ala-ud-din Husain Shah of Bengal dies; his son Nasrat Shah succeeds
     ‘Ala-ud-din Husain of Bengal dies, his son Nasir-ud-din Nasrat Shah succeeds; till 1532
-1519 treaty {Bago} Andrea Correa concludes a treaty with the King of Pegu
-    Andrea Correa concludes a treaty with the King of Pegu, and reduces the Kings of Bintang and Pacem
 1520 war {Sialkot} Babur marches on Hindustan; Sialkot submits and Sayyidpur is taken
     Babur marches a third time on Hindustan, attacking the Afghans on the route. Sialkot submits, Sayyidpur is taken,
     but hearing of an invasion from Qandahar on Kabul, Babar returns and lays siege to Qandahar
@@ -1014,8 +992,6 @@ p. 22
     Nuno da Cunha arrives in India as governor with orders to send Lope Vaz de Sampayo in custody to Europe
 1531 ruler {Hampi} Achyuta Raya succeeds Krishna Deva Raya at Vijayanagara
     Achyuta Raya succeeds Krishna Deva Raya at Vijayanagar
-1531.2.7 battle {Shiyal Bet} Nuno da Cunha takes the island of Shiyal Bet off Kathiawar
-    With a large armament Nuno da Cunha takes Syal or Syalbet, on the coast of Kathiawar, by the sword
 1531.3 battle {Mangaluru} The Portuguese drive the natives from Mangalore and Daman
     The Portuguese drive the natives from Mangalor and Daman. The commander of Chaul, defeated by a Gujarat force, is
     deprived of office. The Portuguese are driven by the natives from Ternate
@@ -1100,11 +1076,6 @@ p. 25
 1536.7 battle {Rachol} The Portuguese defeat the army of Bijapur, but give up their fortress
     The Portuguese defeat the army of Asad Khan, the Bijapur minister, but are besieged and accept the terms offered,
     viz., their lives to be spared on the demolition of the fortress
-1537.2.14 violence {Diu} Bahadur Shah of Gujarat is drowned in a scuffle with the Portuguese at Diu
-    Bahadur Shah remonstrates against the encroachments of the Portuguese, and in the negotiations at Diu, at an
-    interview on the admiral’s ship on Feb. 14: Ramazan 3, as he was leaving, a scuffle arises among the Gujarat
-    followers and Portuguese, in which both Bahadur Shah and Manuel da Sousa are drowned. Nuno da Cunha obtains
-    certificates from the chief men of Diu approving his action
 1537.4.24 death {Khandesh} Miran Muhammad of Khandesh dies on his way to the throne of Gujarat
     Miran Muhammad Khan Faruqi of Kandesh is called to the throne of Gujarat, but dies suddenly, Zi-1 qa’da 14: April
     24. The courtiers raise Bahadur’s nephew, Mahmud Shah, son of Latif Khan, to the throne of Gujarat. ‘Imad-ul-Mulk
@@ -1501,9 +1472,6 @@ p. 42
     Husain Shah Chak of Kashmir blinds his nephew and rival, Ahmad Khan. The ex-king, Ghazi Khan, dies
 1566.12.19 death {Khandesh} Miran Mubarak Khan of Khandesh dies; Muhammad Khan Faruqi II succeeds
     Miran Mubarak Khan of Kandesh dies, and Miran Muhammad Khan Faruqi II. succeeds
-1566 war {Daman} Three thousand Mughal horse threaten Daman, but withdraw
-    Joao de Souza threatened at Daman by 3,000 Mughal horse; on the arrival of a relief force they abandon their camp
-    and treasure
 1566 treaty {Kannur} The King of Cannanore sues for peace, which the Portuguese grant
     After incessant warfare and slaughter of Malabarese, the King of Cannanor sues for peace, which is granted by the
     Portuguese
@@ -1582,8 +1550,6 @@ p. 45
 1571 violence {Dabhol} Khwaja Ali Shirazi puts 150 Portuguese who landed at Dabhol to death
     The Portuguese attack Dabhol, but Khwaja ‘Ali Shirazi, having allowed them to land, put upwards of 150 of them to
     death
-1571.12 battle {Daman} The Portuguese defend Bassein and Daman against the Mughals
-    A Mughal force having seized Khambay, the Portuguese defend Bassein and Daman
 1572.9.1 ruler {Patan} Akbar receives the crown of Gujarat from Muzaffar Shah III at Patan
     Akbar marches to Patan, and on Rajab 14 formally receives the crown from Muzaffar III
 1572 ruler {Bikaner} Rai Singh succeeds Kalyan Singh at Bikaner
@@ -1607,11 +1573,6 @@ p. 46
     insurrection in eleven days, returning to Agra on Aug. 14: Jumada I. H. 981
 1573 death {Madurai} Periya Krishnappa of Madurai dies; his son Periya Virappa succeeds
     Periya Krishnappa of Madura dies, and his son, Periya Virappa, succeeds
-1573.9 violence {Old Goa} Jorge de Castro is beheaded for giving up the fort of Chaliyam
-    Pereira, ordered to Malacca to crush the Queen of Joparra’s army, refuses for want of adequate equipment and
-    returns to Lisbon. Jorge de Castro, by command from Portugal, is tried for having delivered the Chaliyam fort to
-    the Zamorin. He is found guilty and beheaded, while others equally guilty are rewarded. In 1574 a commission
-    appointing him to another post arrives
 1574 death {Bukkur} Mahmud Khan, ruler of Bukkur, dies; Akbar becomes master of Upper Sindh
     Akbar having reduced the province of Bhakkar exclusive of the fort, the ruler, Mahmud Khan, resolves at length to
     give it up to Akbar, but dies before the latter’s emissary, Giesu Khan, arrives. Akbar thus becomes master of
@@ -1632,9 +1593,6 @@ p. 47
 1575 economy {Ahmedabad} Raja Todar Mal makes a revenue settlement in Gujarat
     Raja Todar Mai sent to Gujarat by Akbar to make a revenue settlement. Wajih-ul-Mulk appointed first minister.
     Mirza Khan is second Mughal Viceroy in Gujarat, till 1577
-1575 battle {Ternate} The Portuguese surrender Ternate and lose their hold on the Moluccas
-    The Portuguese lose hold of the Moluccas, owing to the maladministration of their commanders. Ternate is
-    surrendered to a combination of native powers
 1576 death {Khandesh} Miran Muhammad Khan of Khandesh dies; his brother Raja Ali Khan succeeds
     Miran Muhammad Khan of Kandesh dies. His son being a minor, his brother, Raja ‘Ali, succeeds
 1576 founding {Fatehpur Sikri} The great mosque at Fatehpur Sikri is finished
@@ -1888,9 +1846,6 @@ p. 57
     galliots
 1594.8.1 battle {Kozhikode} Furtado captures three Calicut ships and defeats the Malabar fleet
     Furtado, in revenge, captures three Calicut ships, securing rich booty. He then defeats the entire Malabar fleet
-1594.9.4 battle {Korlai Fort} The Portuguese defeat the Ahmadnagar army at Chaul and take the fort of Korlai
-    The Portuguese defeat the Ahmadnagar army at Chaul creek and obtain the fort of Korlai (‘Il Morro’ in Portuguese
-    histories)
 1594.9.25 war {Jammu} Akbar’s army conquers the Siwaliks; Jammu fort surrenders
     Akbar sends Shaikh Farid Bashi-ul-Mulk with other Amirs to effect the conquest of Sawalik; Jammu fort is
     surrendered and the country is settled under Qazi Hasan. Qandahar is subjugated and the Mughal empire consolidated
@@ -1970,10 +1925,6 @@ p. 60
 1598 religion {~Kochi} Archbishop Menezes of Goa sets out to bring the Church of Malabar to the Latin rite
     Alexis de Menezes, Archbishop of Goa, visits Malabar, having been commissioned by Pope Clement VIII., in a Brief
     of 27th Jan. 1595, to bring the Church there into conformity with the Latin rite
-1598.5.3 battle {Vadakara} The Zamorin and the Portuguese attack Kunhali Marakkar’s fortress in vain
-    The Zamorin joins the Portuguese in an attack on the Kunhali Marakkar pirate’s fortress on the Kotta or
-    Putupattanam river mouth. A night attack is planned for May 3, but the attacking armies, failing to co-operate,
-    are defeated in detail. A second attack also repulsed; Kunhali is attacked by land and sea
 1598 founding {~Kandy} The Portuguese build strong forts for the conquest of Kandy
     Strong forts are erected by the Portuguese for the conquest of Kandy and Uva: an army of 20,000 is required for
     the reduction of Kandy
@@ -1981,9 +1932,6 @@ p. 60
     The Lisbon fleet is unable to sail this year, an English fleet blocking the Tagus
 1598.4.13 culture {Sadri} An inscription at Sadri names Maharana Amar Singh of Mewar
     An inscription at Sadadi of the reign of the Maharana Amarasimha of Mewar
-1599 battle {Vadakara} Kunhali Marakkar surrenders to the Portuguese and is beheaded at Goa
-    After further fighting the Kunhali Marakkar surrenders to the Portuguese, on condition that his life should be
-    spared. He is conveyed to Goa and there beheaded. His fortress is demolished
 1599.6.20 religion {Udayamperoor} The Synod of Diamper brings the Church of Malabar under Rome
     Menezes holds the Synod of Diamper or Udayamparur — for which he had just previously ordained a majority of the
     members and had prepared the Decrees to be passed to bring the native Christian Church into entire obedience to
@@ -2128,9 +2076,6 @@ p. 66
     Shah ‘Ala-ud-din Islam Khan, Governor of Bengal till H. 1022
 1608 battle {Dewair} Rana Amar Singh of Udaipur defeats the imperial army at Dewair
     Amara Rana of Udaypur defeats the imperial army at Dewir
-1608 battle {Sandwip} The Afghan Fath Khan is killed by Portuguese pirates at Sandwip
-    Fath Khan Afghan is killed in an attempt to withstand the Portuguese pirates at Sandwip. Prome is retaken by
-    Mahadhamma Raja, the Burmese king, after an investment of eight months.
 1608.9 war {Surat} The Portuguese threaten to burn Surat if the English are not sent away
     The Portuguese Northern fleet threatens to burn the city of Surat and shipping if the English are not sent away
 
@@ -2292,10 +2237,6 @@ p. 72
     at Ajmir on Dec. 23. He accompanies the emperor to Mandu and Gujarat
 1615.10 death {Ahmedabad} Aldworth, the English factor, dies at Ahmedabad
     Aldworth, the English factor, dies at Ahmadabad: Kerridge succeeds till 1623
-1615.10.3 battle {Mrauk U} A Portuguese expedition against Arakan fails and its leader is killed
-    A Portuguese expedition for the conquest of Arakan enters the Arakan river under Dom Francisco de Menezes. Oct.
-    15, the Raja, aided by some Dutch vessels, makes an indecisive attack. Nov., the pirate Gonzales of Sandwip joins
-    him, and on Nov. 15 a contest takes place in which Menezes is killed, and the enterprise is then abandoned
 1615 economy {Old Goa} Offices of Portuguese India are put up for sale
     The finances of Portuguese India being unsatisfactory, commands and high positions are put up for sale. This
     causes general dissatisfaction

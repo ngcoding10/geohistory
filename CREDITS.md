@@ -519,6 +519,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   ageneralhistorya16471gut and ageneralhistorya15425gut; transcribed by Project Gutenberg, copies kept by the
   Internet Archive (read on 23 December 2026): 788 events of 1648-1780, chosen and labelled by hand in
   `tools/curated/annals/voyages.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The first voyages to Africa, Arabia and India** (public domain): Robert Kerr, A General History and Collection of
+  Voyages and Travels, volumes 2 and 6 (Edinburgh, 1811 and 1812), with the travels of Ambrogio Contarini and Alvise
+  Cadamosto, extracts from Fernão Lopes de Castanheda, Manuel de Faria e Sousa's Portuguese Asia, the diary of a
+  Venetian officer in the Ottoman fleet and the log of João de Castro,
+  https://archive.org/details/ageneralhistorya10803gut and ageneralhistorya13225gut; A Journal of the First Voyage of
+  Vasco da Gama, 1497-1499, translated by E. G. Ravenstein (Hakluyt Society, 1898),
+  https://archive.org/details/ajournalofthefir46440gut; transcribed by Project Gutenberg, copies kept by the Internet
+  Archive (read on 23 December 2026): 650 events of 1419-1617, chosen and labelled by hand in
+  `tools/curated/annals/kerr.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
 - **The Guianas** (public domain): James Rodway and Thomas Watt, Chronological History of the Discovery and Settlement
   of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
   https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in
@@ -531,7 +540,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
 - **India** (public domain): James Burgess, The Chronology of Modern India for Four Hundred Years from the Close of
   the Fifteenth Century, A.D. 1494-1894 (Edinburgh: John Grant, 1913), as scanned by the Internet Archive (read on 23
-  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,950 events of 1492-1800, corrected and
+  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,933 events of 1492-1800, corrected and
   labelled by hand in `tools/curated/india_chronology.txt` (read by `tools/india_chronology.py`); places from Wikidata
   (CC0) or set by hand and checked there.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
