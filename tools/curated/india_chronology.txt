@@ -134,7 +134,6 @@
 @ Galle | LK | 80.216 | 6.033 | 0
 @ Galna | IN | 74.51 | 20.76 | 0
 @ Galway | IE | -9.05 | 53.27 | 1
-@ Gandevi | IN | 72.98 | 20.82 | 0
 @ Gandikota | IN | 78.28 | 14.81 | 0
 @ Gangaikondan | IN | 77.78 | 8.85 | 0
 @ Gangolli | IN | 74.67 | 13.65 | 0
@@ -164,7 +163,6 @@
 @ Hathwa | IN | 84.3 | 26.36 | 0
 @ Herat | AF | 62.203 | 34.342 | 0
 @ Hijli | IN | 87.87 | 21.8 | 0
-@ Hirado | JP | 129.554 | 33.368 | 0
 @ Honfleur | FR | 0.23 | 49.42 | 0
 @ Honnavar | IN | 74.444 | 14.28 | 0
 @ Hooghly | IN | 88.37 | 22.906 | 0
@@ -600,9 +598,6 @@ p. 6
 p. 7
 1503 politics {Agra} Sikandar Lodi transfers his capital from Delhi to Agra
     Sultan Sikandar II. transfers the capital of the Empire from Dehli to Agra
-1503 other {~Bago} Ludovico di Varthema travels to Tenasserim and finds Christians at Pegu
-    Ludovico di Varthema (Lewes Vertomannus) of Rome, travels from Palikat to Tenasserim, and mentions Armenian and
-    Nestorian Christians resident at Pegu
 1504.1.12 economy {Kochi} The Portuguese fleet sails from Cochin, leaving a factor and a priest
     The Portuguese fleet sails from Cochin, leaving a factor and a priest. Francisco de Albuquerque concludes a treaty
     with the Zamorin, broken by the seizure of a Calicut boat
@@ -1725,8 +1720,6 @@ p. 52
     Ibrahim ‘Adil Khan co-operates with the Portuguese for the reduction of the Nayyak of Sangames’war and his
     pirates. Rustam Khan and Dom Heirome de Mascarenhas constrain the Nayyak to sue for peace. His lands are given to
     another Nayyak
-1585.4.5 economy {Old Goa} Ralph Fitch and his companions escape from Goa and travel through India
-    Ralph Fitch and his companions escape from Goa and travel through India, reaching Fathpur Sikri on Sept. 28
 1585 founding {Ponnani} The Zamorin is bribed to grant the Portuguese a site for a fort at Ponnani
     Ruy Goncalves de Camara, uncle of the Viceroy, entrusted with an expedition to Ponnani to erect a fort. The
     Zamorin delays permission, but is bribed to grant a site
@@ -2098,15 +2091,9 @@ p. 67
     Muttu Virappa succeeds Krishnappa as ruler of Madura till 1623
 1609 founding {Banten} Captain Keeling establishes the English factory at Banten
     Captain Keelinge establishes the English factory at Bantam
-1609.4 politics {Agra} Captain Hawkins arrives at Agra as envoy to Jahangir
-    Capt. Hawkins arrives at Agra from Surat as envoy to Jahangir. He is opposed by the Portuguese Jesuits, but
-    speaking Turki he gains the favour of the emperor, who appoints him to the command of 400 horse. The Portuguese
-    and Muqarrab Khan of Surat, however, malign the English and their offers, and Hawkins leaves Agra, Nov. 1611
 1609.5 economy {London} James I grants a second charter to the East India Company
     A second Charter granted to the East India Company by James I., constituting them a corporate body for ever, but
     reserving to Government the power of dissolving them on three years’ notice
-1609.9.5 disaster {Gandevi} The English ship Ascension is wrecked at Gandevi
-    The English ship ‘Ascension’ wrecked at Gandavi, her crew arriving at Surat
 1609 founding {Pulicat} The Dutch build the fort Geldria at Pulicat
     The Dutch build a fort at Palikat, 24 miles north of Madras, which they name Geldria, their earliest settlement in
     Southern India
@@ -2156,11 +2143,6 @@ p. 69
     Malik ‘Ambar forces the imperial army under ‘Abdullah Khan to retreat
 1612.9.5 battle {~Surat} The Portuguese attack two English ships off Surat and capture two men
     The Portuguese attack two English ships off Surat and capture two men
-1612.9.30 battle {~Surat} Captain Best captures a large Gujarat ship
-    Captain Best captures a large Gujarat ship
-1612.10.21 treaty {Ahmedabad} A treaty of Captain Best with the Governor of Ahmedabad regulates English trade
-    Treaty signed by Capt. Best and Shaikh Sufi, Governor of Ahmadabad, regulating English trade with Gujarat, —
-    confirmed by Mahdi Ja’far, the Governor of Gujarat
 
 p. 70
 1612.12.24 politics {Old Goa} Jerónimo de Azevedo succeeds as Viceroy at Goa
@@ -2176,8 +2158,6 @@ p. 70
     Canning dies, probably poisoned by a Jesuit priest
 1613.6.22 economy {Surat} Thomas Kerridge leaves Surat to take Canning’s place
     Thomas Kerridge leaves Surat to take Canning’s place
-1613 economy {Hirado} The English establish a factory at Hirado in Japan
-    The English establish a factory at Firando in Japan
 1613 violence {Uran} The Portuguese garrison of Karanja puts the natives to the sword
     The Portuguese garrison at Karanja Fort, in revenge for the murder of their commander, put the natives to the
     sword. The town and district are ravaged by Sampayo e Cunha. Ruy Friere de Andrade drives off the native besiegers
@@ -2185,7 +2165,8 @@ p. 70
     India
 1613.11 economy {Surat} The factors Aldworth and Withington tour the markets of Gujarat
     The factors Aldworth and Withington start on a tour of the Gujarat markets. Dec. 15. They leave for Lauribandar on
-    the Indus, are imprisoned by Rajputs, and only reach Surat April 2, 1615
+    the Indus, are imprisoned by Rajputs, and only reach Surat April 2, 1615 [1614, by
+    Withington’s own account]
 
 p. 71
 1614 treaty {Udaipur} Rana Amar Singh of Udaipur submits to Prince Khurram
@@ -2206,9 +2187,6 @@ p. 71
 1614 culture {Vijayapura} Firishta writes his history of the Muslim dynasties of India
     The History of the Muhammadan dynasties by Muhammad Qasim Firishta is written and called Gulshan-i-Ibrahimi and
     also Nauras Nama
-1615.1.14 battle {Swally} The Portuguese attack four English ships off Surat and are driven off
-    The Portuguese with an augmented fleet attack the four English ships at Surat, and are again driven off. The Nawab
-    now refuses overtures from the Portuguese and on his departure receives Downton with respect
 1615.2.7 economy {Ajmer} The English Company’s agent Edwardes obtains a farman for trade from Jahangir
     Mr Edwardes, the English Company’s agent, presented to Jahangir. He obtains a general and perpetual farman for
     trade in the Mughal dominions
@@ -2218,9 +2196,6 @@ p. 71
     Golkonda
 
 p. 72
-1615.4 economy {Ahmedabad} The factor Withington reaches Ahmedabad after failing to get to the Indus
-    Withington arrives at Ahmadabad after a fruitless attempt to reach the Indus, where English ships, he heard, were
-    at anchor. Sir Robert Shirley’s ship had sailed for Sumatra two months before Withington set out to find her
 1615.6.7 treaty {~Old Goa} A treaty of the Portuguese with Jahangir aims to expel the English and Dutch
     A treaty concluded between the Portuguese and Jahangir, the main object being the expulsion of the English and
     Dutch. Spain and Portugal, hitherto separate as regards colonial commerce, unite against their rival
@@ -2252,10 +2227,6 @@ p. 73
 1616.2.28 violence {Swally} A court martial at Swally is the first recorded trial by the English in India
     A courtmartial held on board the ‘Charles’ in Swally Roads on Gregory Lellington for the murder of Henry Barton,
     gentleman — the earliest judicial proceeding on record of the English in India
-1616.3.8 treaty {Kozhikode} Captain Keeling makes a treaty with the Zamorin against the Portuguese
-    Capt. Keelinge having been invited to the Zamorin’s camp at Calicut, concludes a treaty with him against the
-    Portuguese to regain Cranganor. March 10, his ships sail, leaving ten factors who found the English settlement at
-    Calicut, but meet with ill-treatment from the natives
 1616 politics {Ajmer} Prince Khurram is declared heir and sent to the Deccan
     Prince Khurram (Shahjahan) declared heir apparent, and sent to the Dekhan to reconquer the territory alienated by
     Malik ‘Ambar
@@ -2576,9 +2547,6 @@ p. 85
 p. 86
 1631 economy {London} The London Company forms its third joint stock
     The third joint stock of the London Co. formed, amounting to £420,700
-1631.1.5 battle {Kalutara} Jorge de Almeida takes the forts of Kalutara and Matara in Ceylon
-    Dom Jorge de Almeida renews the campaign in Ceylon: and by a series of victories by sea and land becomes master of
-    the forts of Manieravare, Sufragam, Malvana, Kalutara, and Matara
 1631.2 politics {Hooghly} Shah Jahan orders the Portuguese settlement at Hooghly to be destroyed
     Shahjahan orders Qasim Yar Khan to destroy the Portuguese settlement at Hugli, because natives were forced to
     Catholicism

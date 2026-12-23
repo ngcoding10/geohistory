@@ -1061,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (4,565 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (4,568 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2542,6 +2542,29 @@ neither say
   fact, the worst of the cruelties, and the insults on peoples and faiths, of which these books are full. Everything
   is told by those who came by sea with cannon, or by their admirers; that a town was burnt or its people carried off
   is there told as a success.
+- Travellers to Africa, Arabia and the East, 1502 to 1712. `kerr79.txt` takes 1,366 more records ('tp1kw…') from
+  volumes 7, 8 and 9 of Kerr's collection (1812 and 1813), again in Project Gutenberg's clean copies. Volumes 2 and 6
+  have mostly historians; these have people who were there: Ludovico di Varthema of Rome at Mecca, Aden and Calicut
+  from 1503 (94 records), the Venetian merchant Cesare Federici in India and Pegu (62), Ralph Fitch and John Newbery,
+  who went from London by Aleppo and Hormuz to Goa (63), William Towerson on the coast of Guinea (46), William
+  Hawkins, William Finch, Sir Thomas Roe, Edward Terry and Thomas Coryat in the India of Jahangir (182), John Saris at
+  Banten and in Japan (114), Richard Cocks at Hirado (37), Peter Floris at Pattani (36), and other captains, merchants
+  and chaplains of the English company; 51 are Faria e Sousa's once more. 372 stand in India and the countries around
+  it, 235 in Southeast Asia, 216 in Africa and on its islands, 177 in Arabia, Persia and the Levant, 106 in Japan and
+  125 on the open sea. For these two centuries the site had 87 events with a place in today's Yemen, 32 in Madagascar,
+  two in Sierra Leone, one in the Comoros and none in Liberia. They tell what was eaten, paid, feared and believed: a
+  sale at Calicut without a word, by touching fingers under a cloth; hospitals for lame animals and birds at Cooch
+  Behar; coffee in a china dish on Socotra in 1608; an eclipse over Hirado; Jahangir, who doubts that there is a West
+  Indies until his guest says that he has been there. 704 have a day and 269 a month. The English kept the old
+  calendar and began the year on 25 March: their days are turned into ours (the text gives the old one), and January
+  to March stand in the year as we count it. 250, whose year had to be worked out, show "c."; 597 are marked
+  approximate. Some thirty dates that the book has wrong, or by the English year, are corrected and say so in a note;
+  the grounds are the calendar (Easter, weekdays, eclipses), the story itself or our own knowledge. More of them
+  surely remain. The places were set by hand; Wikidata (CC0) knows 267 of the 505 by the same name within 6 km. Left
+  out are what the site tells already, the insults on peoples and faiths, tales of sex, and torture and maiming in
+  their details; old words of contempt inside a passage are changed in brackets or for a plain word. All this is told
+  by people who had come to buy and who judged by the price and by their own faith; those they met speak only through
+  them.
 - The Guianas and Trinidad, 1530 to 1668: today's Guyana, Suriname and French Guiana and Trinidad had 25 events
   between Columbus and 1668. `guianas.txt` takes 148 records ('tp1wi…') from James Rodway and Thomas Watt's
   Chronological History of the Discovery and Settlement of Guiana (Georgetown, 1888, public domain), which strings
@@ -2570,25 +2593,25 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
-- India, 1494 to 1800: 1,933 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
+- India, 1494 to 1800: 1,922 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
   public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
   Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,
-  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,614 stand in India, 150 in the
-  countries around it, 169 where the Companies and their ships were at home, traded or passed. The scan misreads names
+  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,606 stand in India, 148 in the
+  countries around it, 168 where the Companies and their ships were at home, traded or passed. The scan misreads names
   and figures in most entries, so the 3,024 entries of the years to 1800 were read one by one, cut where one tells of
   two days or places, corrected, and given a type, a place and a label by hand: `tools/curated/india_chronology.txt`
   holds the result, with the words of the book, and `tools/india_chronology.py` makes the records of it
   (`--check` compares the words with the scan). What stands in brackets is ours, and so is the label, which has
-  today's names; the text has the names of 1913. About 1,270 entries, or parts of them, are left out: what the site
+  today's names; the text has the names of 1913. About 1,280 entries, or parts of them, are left out: what the site
   tells already (compared by time, place and names, those near each other read side by side), entries without a place,
   and about a hundred that are wrong or doubtful: the book has some events twice in different years, and a few in a
   year that other histories correct (the Sikh rising of 1709 and 1710 in 1708, the death of Murshid Quli Khan in 1725,
   the siege of Kumher in 1748, the fall of Dharwar in 1790). Such judgements, and the identification of about eighty
-  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 691
-  records have a day and 314 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
-  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 493
+  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 684
+  records have a day and 312 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
+  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 491
   places are by Wikidata (CC0) or were looked for there; some thirty forts and fields it does not have were set by
-  hand; 136 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
+  hand; 134 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
   governors above all, and the people of India mostly as those who fight, rebel or pay.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against

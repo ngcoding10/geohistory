@@ -47665,6 +47665,43 @@
    "note": "A file name of the article's picture is taken out of the line.",
    "source": "https://en.wikipedia.org/wiki/Timeline_of_Havana",
    "verified": true
+  },
+  {
+   "q": "yp1622-05489cf1",
+   "set": {
+    "lo": 40.734,
+    "la": -15.036,
+    "mc": "MZ",
+    "loc": "Mozambique Island",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The fight was off Mozambique Island, the Portuguese port on the way to India, not at Maputo in the far south.",
+   "source": "https://archive.org/stream/ageneralhistorya13287gut/13287-8.txt",
+   "verified": true
+  },
+  {
+   "q": "yp1616-526f8f55",
+   "set": {
+    "y": 1615,
+    "m": 9
+   },
+   "note": "Their own journal has them at Isfahan in September 1615: Steel on the 15th and Crowther on the 19th, in the English calendar of the time.",
+   "source": "https://archive.org/stream/ageneralhistorya13055gut/13055-8.txt",
+   "verified": true
+  },
+  {
+   "q": "Q132861199",
+   "set": {
+    "lo": 106.81,
+    "la": -6.13,
+    "mc": "ID",
+    "loc": "Jakarta",
+    "ap": 1
+   },
+   "note": "The war was fought for Jayakarta, the later Batavia and Jakarta; the record stood in the middle of Indonesia.",
+   "source": "https://en.wikipedia.org/wiki/Jayakarta_War",
+   "verified": true
   }
  ]
 }

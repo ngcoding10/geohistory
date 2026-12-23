@@ -528,6 +528,13 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/ajournalofthefir46440gut; transcribed by Project Gutenberg, copies kept by the Internet
   Archive (read on 23 December 2026): 650 events of 1419-1617, chosen and labelled by hand in
   `tools/curated/annals/kerr.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **Travellers to Africa, Arabia and the East** (public domain): Robert Kerr, A General History and Collection of
+  Voyages and Travels, volumes 7, 8 and 9 (Edinburgh, 1812 and 1813), with Ludovico di Varthema, Cesare Federici,
+  Ralph Fitch, Jan Huygen van Linschoten, the English voyages to Guinea and the first voyages of the English East
+  India Company, after Hakluyt, Purchas and Astley, https://archive.org/details/ageneralhistorya13287gut,
+  ageneralhistorya13366gut and ageneralhistorya13055gut; transcribed by Project Gutenberg, copies kept by the
+  Internet Archive (read on 23 December 2026): 1,366 events of 1502-1712, chosen and labelled by hand in
+  `tools/curated/annals/kerr79.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
 - **The Guianas** (public domain): James Rodway and Thomas Watt, Chronological History of the Discovery and Settlement
   of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
   https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in
@@ -540,7 +547,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
 - **India** (public domain): James Burgess, The Chronology of Modern India for Four Hundred Years from the Close of
   the Fifteenth Century, A.D. 1494-1894 (Edinburgh: John Grant, 1913), as scanned by the Internet Archive (read on 23
-  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,933 events of 1492-1800, corrected and
+  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,922 events of 1492-1800, corrected and
   labelled by hand in `tools/curated/india_chronology.txt` (read by `tools/india_chronology.py`); places from Wikidata
   (CC0) or set by hand and checked there.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026

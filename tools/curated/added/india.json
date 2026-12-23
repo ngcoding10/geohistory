@@ -569,22 +569,6 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1503x2",
-   "l": "Ludovico di Varthema travels to Tenasserim and finds Christians at Pegu",
-   "y": 1503,
-   "t": "other",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n18",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 7",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 7): “Ludovico di Varthema (Lewes Vertomannus) of Rome, travels from Palikat to Tenasserim, and mentions Armenian and Nestorian Christians resident at Pegu.”",
-   "lo": 96.498,
-   "la": 17.343,
-   "loc": "Bago",
-   "ap": 1,
-   "mc": "MM"
-  },
-  {
    "i": "tp1bi1504x1",
    "l": "The Portuguese fleet sails from Cochin, leaving a factor and a priest",
    "y": 1504,
@@ -6718,23 +6702,6 @@
   },
   {
    "i": "tp1bi1585x1",
-   "l": "Ralph Fitch and his companions escape from Goa and travel through India",
-   "y": 1585,
-   "m": 4,
-   "dd": 5,
-   "t": "economy",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n63",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 52",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 52): “Ralph Fitch and his companions escape from Goa and travel through India, reaching Fathpur Sikri on Sept. 28.”",
-   "lo": 73.912,
-   "la": 15.502,
-   "loc": "Old Goa",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1585x2",
    "l": "Akbar sends Mirza Aziz Koka with an army into the Deccan",
    "y": 1585,
    "t": "war",
@@ -6749,7 +6716,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1585x3",
+   "i": "tp1bi1585x2",
    "l": "Bijapur and the Portuguese reduce the Nayak of Sangameshwar and his pirates",
    "y": 1585,
    "t": "war",
@@ -6764,7 +6731,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1585x4",
+   "i": "tp1bi1585x3",
    "l": "The Zamorin is bribed to grant the Portuguese a site for a fort at Ponnani",
    "y": 1585,
    "t": "founding",
@@ -8653,22 +8620,6 @@
   },
   {
    "i": "tp1bi1609x2",
-   "l": "Captain Hawkins arrives at Agra as envoy to Jahangir",
-   "y": 1609,
-   "m": 4,
-   "t": "politics",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n78",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 67",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 67): “Capt. Hawkins arrives at Agra from Surat as envoy to Jahangir. He is opposed by the Portuguese Jesuits, but speaking Turki he gains the favour of the emperor, who appoints him to the command of 400 horse. The Portuguese and Muqarrab Khan of Surat, however, malign the English and their offers, and Hawkins leaves Agra, Nov. 1611.”",
-   "lo": 78.02,
-   "la": 27.18,
-   "loc": "Agra",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1609x3",
    "l": "James I grants a second charter to the East India Company",
    "y": 1609,
    "m": 5,
@@ -8684,7 +8635,7 @@
    "mc": "GB"
   },
   {
-   "i": "tp1bi1609x4",
+   "i": "tp1bi1609x3",
    "l": "Rui Lourenço de Távora succeeds as Viceroy at Goa",
    "y": 1609,
    "m": 9,
@@ -8700,24 +8651,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1609x5",
-   "l": "The English ship Ascension is wrecked at Gandevi",
-   "y": 1609,
-   "m": 9,
-   "dd": 5,
-   "t": "disaster",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n78",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 67",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 67): “The English ship ‘Ascension’ wrecked at Gandavi, her crew arriving at Surat.”",
-   "lo": 72.98,
-   "la": 20.82,
-   "loc": "Gandevi",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1609x6",
+   "i": "tp1bi1609x4",
    "l": "The Mughals lose heavily against Malik Ambar at Malkapur",
    "y": 1609,
    "t": "battle",
@@ -8732,7 +8666,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1609x7",
+   "i": "tp1bi1609x5",
    "l": "Malik Ambar invades Gujarat and plunders Surat and Baroda",
    "y": 1609,
    "t": "battle",
@@ -8747,7 +8681,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1609x8",
+   "i": "tp1bi1609x6",
    "l": "The brother of the King of Golconda rebels and is imprisoned",
    "y": 1609,
    "t": "revolt",
@@ -8762,7 +8696,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1609x9",
+   "i": "tp1bi1609x7",
    "l": "Muttu Virappa succeeds Krishnappa as ruler of Madurai",
    "y": 1609,
    "t": "ruler",
@@ -8777,7 +8711,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1609x10",
+   "i": "tp1bi1609x8",
    "l": "Captain Keeling establishes the English factory at Banten",
    "y": 1609,
    "t": "founding",
@@ -8792,7 +8726,7 @@
    "mc": "ID"
   },
   {
-   "i": "tp1bi1609x11",
+   "i": "tp1bi1609x9",
    "l": "The Dutch build the fort Geldria at Pulicat",
    "y": 1609,
    "t": "founding",
@@ -9031,41 +8965,6 @@
   },
   {
    "i": "tp1bi1612x3",
-   "l": "Captain Best captures a large Gujarat ship",
-   "y": 1612,
-   "m": 9,
-   "dd": 30,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n80",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 69",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 69): “Captain Best captures a large Gujarat ship.”",
-   "lo": 72.84,
-   "la": 21.205,
-   "loc": "Surat",
-   "ap": 1,
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1612x4",
-   "l": "A treaty of Captain Best with the Governor of Ahmedabad regulates English trade",
-   "y": 1612,
-   "m": 10,
-   "dd": 21,
-   "t": "treaty",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n80",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 69",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 69): “Treaty signed by Capt. Best and Shaikh Sufi, Governor of Ahmadabad, regulating English trade with Gujarat, — confirmed by Mahdi Ja’far, the Governor of Gujarat.”",
-   "lo": 72.58,
-   "la": 23.022,
-   "loc": "Ahmedabad",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1612x5",
    "l": "Jerónimo de Azevedo succeeds as Viceroy at Goa",
    "y": 1612,
    "m": 12,
@@ -9082,7 +8981,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1612x6",
+   "i": "tp1bi1612x4",
    "l": "The East India Company becomes a joint stock company",
    "y": 1612,
    "t": "economy",
@@ -9097,7 +8996,7 @@
    "mc": "GB"
   },
   {
-   "i": "tp1bi1612x7",
+   "i": "tp1bi1612x5",
    "l": "Rana Amar Singh of Udaipur is defeated by Mahabat Khan",
    "y": 1612,
    "t": "battle",
@@ -9112,7 +9011,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1612x8",
+   "i": "tp1bi1612x6",
    "l": "Malik Ambar forces the imperial army to retreat",
    "y": 1612,
    "t": "battle",
@@ -9128,7 +9027,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1612x9",
+   "i": "tp1bi1612x7",
    "l": "Ni’matullah completes the Tarikh-i-Khan Jahani, a history of the Afghans",
    "y": 1612,
    "t": "culture",
@@ -9219,7 +9118,7 @@
    "src": "https://archive.org/details/chronologyofmode00burguoft/page/n81",
    "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 70",
    "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 70): “The factors Aldworth and Withington start on a tour of the Gujarat markets. Dec. 15. They leave for Lauribandar on the Indus, are imprisoned by Rajputs, and only reach Surat April 2, 1615.”",
+   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 70): “The factors Aldworth and Withington start on a tour of the Gujarat markets. Dec. 15. They leave for Lauribandar on the Indus, are imprisoned by Rajputs, and only reach Surat April 2, 1615 [1614, by Withington’s own account].”",
    "lo": 72.84,
    "la": 21.205,
    "loc": "Surat",
@@ -9227,21 +9126,6 @@
   },
   {
    "i": "tp1bi1613x6",
-   "l": "The English establish a factory at Hirado in Japan",
-   "y": 1613,
-   "t": "economy",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n81",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 70",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 70): “The English establish a factory at Firando in Japan.”",
-   "lo": 129.554,
-   "la": 33.368,
-   "loc": "Hirado",
-   "mc": "JP"
-  },
-  {
-   "i": "tp1bi1613x7",
    "l": "The Portuguese garrison of Karanja puts the natives to the sword",
    "y": 1613,
    "t": "violence",
@@ -9349,23 +9233,6 @@
   },
   {
    "i": "tp1bi1615x1",
-   "l": "The Portuguese attack four English ships off Surat and are driven off",
-   "y": 1615,
-   "m": 1,
-   "dd": 14,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n82",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 71",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 71): “The Portuguese with an augmented fleet attack the four English ships at Surat, and are again driven off. The Nawab now refuses overtures from the Portuguese and on his departure receives Downton with respect.”",
-   "lo": 72.65,
-   "la": 21.08,
-   "loc": "Swally",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1615x2",
    "l": "The English Company’s agent Edwardes obtains a farman for trade from Jahangir",
    "y": 1615,
    "m": 2,
@@ -9382,23 +9249,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x3",
-   "l": "The factor Withington reaches Ahmedabad after failing to get to the Indus",
-   "y": 1615,
-   "m": 4,
-   "t": "economy",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n83",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 72",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 72): “Withington arrives at Ahmadabad after a fruitless attempt to reach the Indus, where English ships, he heard, were at anchor. Sir Robert Shirley’s ship had sailed for Sumatra two months before Withington set out to find her.”",
-   "lo": 72.58,
-   "la": 23.022,
-   "loc": "Ahmedabad",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1615x4",
+   "i": "tp1bi1615x2",
    "l": "A treaty of the Portuguese with Jahangir aims to expel the English and Dutch",
    "y": 1615,
    "m": 6,
@@ -9416,7 +9267,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x5",
+   "i": "tp1bi1615x3",
    "l": "Louis XIII grants letters patent to a French East India Company",
    "y": 1615,
    "m": 7,
@@ -9432,7 +9283,7 @@
    "mc": "FR"
   },
   {
-   "i": "tp1bi1615x6",
+   "i": "tp1bi1615x4",
    "l": "Prince Khurram appoints Zulfaqar Khan Governor of Surat",
    "y": 1615,
    "m": 8,
@@ -9448,7 +9299,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x7",
+   "i": "tp1bi1615x5",
    "l": "Zulfaqar Khan concludes a treaty with the Portuguese Governor of Daman",
    "y": 1615,
    "m": 9,
@@ -9464,7 +9315,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x8",
+   "i": "tp1bi1615x6",
    "l": "Sir Thomas Roe, ambassador of James I to Jahangir, arrives at Swally",
    "y": 1615,
    "m": 9,
@@ -9481,7 +9332,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x9",
+   "i": "tp1bi1615x7",
    "l": "Aldworth, the English factor, dies at Ahmedabad",
    "y": 1615,
    "m": 10,
@@ -9497,7 +9348,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x10",
+   "i": "tp1bi1615x8",
    "l": "Shah Jahan defeats Malik Ambar and the kings of Bijapur and Golconda",
    "y": 1615,
    "t": "battle",
@@ -9513,7 +9364,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x11",
+   "i": "tp1bi1615x9",
    "l": "Offices of Portuguese India are put up for sale",
    "y": 1615,
    "t": "economy",
@@ -9528,7 +9379,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1615x12",
+   "i": "tp1bi1615x10",
    "l": "The Surat factors attempt to open up trade with Persia",
    "y": 1615,
    "t": "economy",
@@ -9594,23 +9445,6 @@
   },
   {
    "i": "tp1bi1616x4",
-   "l": "Captain Keeling makes a treaty with the Zamorin against the Portuguese",
-   "y": 1616,
-   "m": 3,
-   "dd": 8,
-   "t": "treaty",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n84",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 73",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 73): “Capt. Keelinge having been invited to the Zamorin’s camp at Calicut, concludes a treaty with him against the Portuguese to regain Cranganor. March 10, his ships sail, leaving ten factors who found the English settlement at Calicut, but meet with ill-treatment from the natives.”",
-   "lo": 75.78,
-   "la": 11.248,
-   "loc": "Kozhikode",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1616x5",
    "l": "Sir Thomas Roe writes to the first known chaplain of the English at Surat",
    "y": 1616,
    "m": 4,
@@ -9627,7 +9461,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1616x6",
+   "i": "tp1bi1616x5",
    "l": "Prince Khurram is declared heir and sent to the Deccan",
    "y": 1616,
    "t": "politics",
@@ -9642,7 +9476,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1616x7",
+   "i": "tp1bi1616x6",
    "l": "The Portuguese march against the King of Kandy and burn all on the way",
    "y": 1616,
    "t": "war",
@@ -9658,7 +9492,7 @@
    "mc": "LK"
   },
   {
-   "i": "tp1bi1616x8",
+   "i": "tp1bi1616x7",
    "l": "Two French ships under Beaulieu and De Nets leave for the Indies",
    "y": 1616,
    "t": "economy",
@@ -9674,7 +9508,7 @@
    "mc": "FR"
   },
   {
-   "i": "tp1bi1616x9",
+   "i": "tp1bi1616x8",
    "l": "The Ma’asir-i-Rahimi, memoirs of the Khan Khanan, are completed",
    "y": 1616,
    "t": "culture",
@@ -11130,23 +10964,6 @@
   },
   {
    "i": "tp1bi1631x1",
-   "l": "Jorge de Almeida takes the forts of Kalutara and Matara in Ceylon",
-   "y": 1631,
-   "m": 1,
-   "dd": 5,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n97",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 86",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 86): “Dom Jorge de Almeida renews the campaign in Ceylon: and by a series of victories by sea and land becomes master of the forts of Manieravare, Sufragam, Malvana, Kalutara, and Matara.”",
-   "lo": 79.96,
-   "la": 6.587,
-   "loc": "Kalutara",
-   "mc": "LK"
-  },
-  {
-   "i": "tp1bi1631x2",
    "l": "Shah Jahan orders the Portuguese settlement at Hooghly to be destroyed",
    "y": 1631,
    "m": 2,
@@ -11162,7 +10979,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x3",
+   "i": "tp1bi1631x2",
    "l": "Khan Jahan Lodi and his followers are cut to pieces near Kalinjar",
    "y": 1631,
    "m": 2,
@@ -11180,7 +10997,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x4",
+   "i": "tp1bi1631x3",
    "l": "Murtaza Nizam Shah of Ahmadnagar is put to death by his minister Fath Khan",
    "y": 1631,
    "t": "violence",
@@ -11195,7 +11012,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x5",
+   "i": "tp1bi1631x4",
    "l": "Asaf Khan besieges Bijapur, but scarcity forces him to withdraw",
    "y": 1631,
    "t": "battle",
@@ -11210,7 +11027,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x6",
+   "i": "tp1bi1631x5",
    "l": "The Queen of Gersoppa gives the Portuguese the fort of Basrur",
    "y": 1631,
    "t": "politics",
@@ -11225,7 +11042,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x7",
+   "i": "tp1bi1631x6",
    "l": "Jesuits fortify Tuticorin and make war on Portuguese sea captains",
    "y": 1631,
    "t": "war",
@@ -11240,7 +11057,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1631x8",
+   "i": "tp1bi1631x7",
    "l": "The London Company forms its third joint stock",
    "y": 1631,
    "t": "economy",
