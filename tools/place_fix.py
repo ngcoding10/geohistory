@@ -8,7 +8,8 @@ of Indianapolis into Kentucky, and a town of the United States named with its st
 puts them right in memory whenever tools/event_patch.py reads tools/curated/added; the files stay as written:
 
   - a record listed under 'one' in tools/curated/place_fix.json goes to the place given there: these were read one
-    by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name;
+    by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name; so does
+    one listed in timeline_places.json or people_fix.json beside it, where a tool has read which place is meant;
   - a record whose label, text or article names its town with a state, a province or a country ("in Perth, Western
     Australia"), and which stands outside it and FAR or more from the town of that name there, goes to that town: the
     largest of the name in tools/curated/places_us.json and places_ne.json, or the one listed under 'towns' in
@@ -38,6 +39,7 @@ from us_place import us_state   # noqa: E402
 
 FAR = 100           # km: a transmitter or a suburb across the border stands nearer and is right
 OWN = ('open_ncei_', 'epica_', 'cfti_', 'edh_', 'reaches_', 'open_places_us', 'wd_')    # these have their own points
+FOUND = ('timeline_places.json', 'people_fix.json')     # written by tools/timeline_places.py and people_check.py
 STATES = {
     'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado',
     'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho',
@@ -96,8 +98,14 @@ def load():
     # not "New York City", "Missouri City", "Mississippi River", "Washington D.C."
     after = re.compile(r"(?:[A-Z][\w.’' -]+ (?:County|Parish|Township), )?(" + names +
                        r')(?![\w-])(?! D\.? ?C| City| River)')
-    one = {r[0]: r[1:] for r in fix['one']}
-    _D.update(region=region, towns=towns, groups=groups, one=one, stay=set(fix['stay']), after=after)
+    hand = {r[0]: r[1:] for r in fix['one']}
+    one = {}
+    for name in FOUND:                              # what the tools found, and then what was corrected by hand
+        path = os.path.join(cur, name)
+        if os.path.exists(path):
+            one.update({r[0]: r[1:] for r in read_json(path)['places']})
+    one.update(hand)
+    _D.update(region=region, towns=towns, groups=groups, one=one, hand=hand, stay=set(fix['stay']), after=after)
     return _D
 
 

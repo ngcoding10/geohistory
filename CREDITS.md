@@ -495,6 +495,24 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   December 2026), https://archive.org/details/strangeadventure00battrich: 169 events of 1482-1764, chosen and
   labelled by hand in `tools/curated/annals/kongo.txt` (read by `tools/annals.py`); places set by hand and checked on
   Wikidata (CC0).
+- **Voyages in the Pacific** (public domain), as scanned by the Internet Archive (read on 23 December 2026): James
+  Burney, A Chronological History of the Voyages and Discoveries in the South Sea or Pacific Ocean, 5 volumes (London
+  1803-1817), https://archive.org/details/chronologicalhis001burn, chronologicalhis02burn, chronologicalhis03burn,
+  chronologicalhis04burn and chronologicalhis05burn; Lord Amherst of Hackney and Basil Thomson, The Discovery of the
+  Solomon Islands by Alvaro de Mendaña in 1568, 2 volumes (Hakluyt Society, 1901),
+  https://archive.org/details/discoverysolomo01thomgoog and discoverysolomo00thomgoog; Sir Clements Markham, The
+  Voyages of Pedro Fernandez de Quiros, 1595 to 1606, volume 1 (Hakluyt Society, 1904),
+  https://archive.org/details/b31359395_0001; J. A. J. de Villiers, The East and West Indian Mirror (Hakluyt Society,
+  1906), https://archive.org/details/eastwestindianmi00spiluoft; B. G. Corney, The Voyage of Captain Don Felipe
+  González to Easter Island in 1770-1 (Hakluyt Society, 1908), https://archive.org/details/voyagecaptaindo00unkngoog,
+  and The Quest and Occupation of Tahiti by Emissaries of Spain, volumes 1 and 2 (Hakluyt Society, 1913-1915),
+  https://archive.org/details/the-quest-and-occupation-of-tahiti-volume-1 and
+  the-quest-and-occupation-of-tahiti-volume-2: 632 events of 1526-1777, chosen and labelled by hand in
+  `tools/curated/annals/pacific.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The Guianas** (public domain): James Rodway and Thomas Watt, Chronological History of the Discovery and Settlement
+  of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
+  https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in
+  `tools/curated/annals/guianas.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

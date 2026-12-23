@@ -2478,6 +2478,33 @@ neither say
   or day comes from later writers, say so. Battell gives hardly any years; those of his six records are worked out
   from his story and show "c.". 70 records are marked approximate, most of them because a district is known but not
   the village.
+- The Pacific, 1526 to 1777: the islands of Polynesia, Melanesia and Micronesia had 53 events for these 250 years.
+  `pacific.txt` takes 632 records ('tp1pa…') from six works in twelve volumes, all in the public domain: James
+  Burney's Chronological History of the Voyages and Discoveries in the South Sea (5 volumes, 1803 to 1817), and with
+  it the journals that he translates or quotes (Tasman, Dampier, Father Cantova on the Caroline Islands), gives about
+  half; the rest comes from the Hakluyt Society's editions of the discovery of the Solomon Islands (Amherst and
+  Thomson, 1901), the voyages of Quirós (Markham, volume 1, 1904), González at Easter Island and the Spaniards at
+  Tahiti (Corney, 1908 and 1913 to 1915) and the East and West Indian Mirror (de Villiers, 1906). 422 records stand on
+  the islands, 151 of them in today's French Polynesia, 79 in the Solomon Islands and 47 on Guam; the others follow
+  the ships along the coasts of Chile, Mexico, the Philippines and Indonesia and over the open sea. 443 have a day;
+  English days before 1752 are turned into ours, and the ships kept the day of the harbour they had come from, which
+  west of the date line can be one off. Everything is told from the decks of European ships: what the islanders
+  thought of it stands here only as the visitors heard it, in the words of their time ("natives", "Indians"), and many
+  entries tell of islanders shot, robbed or carried off. Which island an old ship saw is often uncertain; the places
+  follow the editors of the books or later studies, a note says where they differ, and 185 records are marked
+  approximate.
+- The Guianas and Trinidad, 1530 to 1668: today's Guyana, Suriname and French Guiana and Trinidad had 25 events
+  between Columbus and 1668. `guianas.txt` takes 148 records ('tp1wi…') from James Rodway and Thomas Watt's
+  Chronological History of the Discovery and Settlement of Guiana (Georgetown, 1888, public domain), which strings
+  together what the travellers and the colonial papers say: Ordás and Berrío on the Orinoco, Dudley, Raleigh and
+  Keymis in 1595 and 1596, the Dutch on the Essequibo, the French at Cayenne, the English in Suriname until they
+  gave it up in 1668. 80 records stand in the four countries, 33 on the Orinoco and the coast of Venezuela, the
+  others where the ships were sent out (London, Zeeland) and on Barbados. 55 have a day (English days are turned into
+  ours), 13 show "c.", and 86 are marked approximate: a river is known, the village not. The book quotes its sources
+  at length but does not always say which, and it is not always right: left out as doubtful are a Dutch raid of 1579,
+  Dutch posts on the Pomeroon in 1580 and a colony of 2,000 in 1585 (later writers doubt them or put them in other
+  years), and with them what the site tells already. The slaves and the Indians of these stories speak only through
+  planters and captains.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
