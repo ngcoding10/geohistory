@@ -3,7 +3,7 @@
 # "ID -": the event stays without a place. Which place is meant is our own reading of the line; an act of a ruler,
 # a senate or a court whose place the line does not name stands at the capital of the time, marked 1.
 
-# Events of the main list ("Battle of Rovine"): what the rules got wrong or could not find (2,168)
+# Events of the main list ("Battle of Rovine"): what the rules got wrong or could not find (2,169)
 Q3751621 A Coruña|ES|-8.396|43.371
 Q359314,Q690859,Q300720 Aachen|DE|6.084|50.775
 Q2430954,Q106856793 Aachen|DE|6.084|50.775|1
@@ -287,6 +287,7 @@ Q4831848,Q110876689 Chiang Mai|TH|98.987|18.788|1
 Q3565040 Chichibu|JP|139.1|36.05|1
 Q1074467,Q113468818 Chioggia|IT|12.28|45.22|1
 Q720936 Chojnice|PL|17.557|53.698|1
+Q1962178 Chukotka|RU|175|66.5|2
 Q8013083 Chun'an|CN|119.03|29.6|1
 Q21060247 Chungju|KR|127.93|36.97|1
 Q12085418,Q16628177 Chyhyryn|UA|32.66|49.08|1
@@ -1606,7 +1607,7 @@ yp-440-4f9bbe9d,yp-385-eb5e53b8 Abdera|GR|24.98|40.93|1
 yp974-2d3dff58 Aberffraw|GB|-4.46|53.19|1
 yp-220-40780742 Achaea|GR|22|38.1|2
 yp1120-f83f7392 Acheng|CN|126.97|45.49|1
-yp1506-8951aae0 Achiutla|MX|-97.49|17.31|1
+yp1506-8951aae0 Achiutla|MX|-97.507|17.344|1
 yp1190-dc84c673,yp1191-b5061b97,yp1191-36eac9c9,yp1205-d5916965,yp1272-45dff735 Acre|IL|35.08|32.93
 yp1246-d7499d8c,yp1247-a9968714 Acre|IL|35.08|32.93|1
 yp653-166c5c16 Ad Murum|GB|-1.77|54.99|1
@@ -1646,7 +1647,7 @@ yp1590-279a11a3,yp1601-b138dd13 Alexandria|EG|29.89|31.2|1
 yp1309-ce62c4bb,yp1311-7a22cb68 Algeciras|ES|-5.45|36.13
 yp1795-ef29e341 Algiers|DZ|3.06|36.78
 yp1541-c769841d,yp1568-85bae950,yp1620-a856872f Algiers|DZ|3.06|36.78|1
-yp1307-35ffbd34 Almaliq|CN|80.6|44.2|1
+yp1307-35ffbd34 Almaliq|CN|80.533|44.24|1
 yp1473-e14f87cf Alor Setar|MY|100.37|6.11|1
 yp1617-40d0b01f Alqosh|IQ|43.1|36.73|1
 yp1655-246953f6 Altdorf bei Nürnberg|DE|11.36|49.385
@@ -1709,7 +1710,7 @@ yp661-7fd8e1ff Asakura|JP|130.67|33.42|1
 yp1315-7ac6fdd8 Aschersleben|DE|11.46|51.75
 yp-90-48b68dbc Ascoli Piceno|IT|13.57|42.85|1
 yp1247-ffdfd229 Ashkelon|IL|34.55|31.67|1
-yp439-7d7e47a5 Ashtishat|TR|41.45|38.9|1
+yp439-7d7e47a5 Ashtishat|TR|41.451|38.972|1
 yp1212-c59b2a5f,yp1228-9393de26 Assisi|IT|12.62|43.07
 yp446-92561a25 Astorga|ES|-6.056|42.458|1
 yp1568-ea7fb96b Astrakhan|RU|48.03|46.35
@@ -1743,7 +1744,7 @@ yp1375-05def74b,yp1394-db1f1853 Avignon|FR|4.81|43.95
 yp1320-6bc7c767,yp1321-fc9c24d8,yp1345-70e6caff,yp1717-f50e7dc1 Avignon|FR|4.81|43.95|1
 yp1497-0f234eed Ayton|GB|-2.12|55.84
 yp1370-b0a501b6,yp1491-70e11cef,yp1569-ca8e613a,yp1656-a1b19246 Ayutthaya|TH|100.57|14.36
-yp1056-8c88be17 Azougui|MR|-13.1|20.52|1
+yp1056-8c88be17 Azougui|MR|-13.105|20.566|1
 yp1481-6ec49c83,yp1696-e3c98419 Azov|RU|39.42|47.11|1
 yp-323-3c2ced73,yp-323-fb89d2f0,yp-312-294e5846,yp-164-ac233e40 Babylon|IQ|44.42|32.54
 yp-311-dbde5c89,yp-307-0197a5ee,yp-87-0d01cacf Babylon|IQ|44.42|32.54|1
@@ -2087,7 +2088,7 @@ yp-374-1ef318e0 Daskyleion|TR|28.05|40.13|1
 yp1785-b89e5d0d Datchet|GB|-0.58|51.485|1
 yp448-fb997f0e Datong|CN|113.16|40.16|1
 yp1308-ed1062fe Daulatabad|IN|75.21|19.94
-yp-209-3d1a34bc Dazexiang|CN|117.1|33.55|1
+yp-209-3d1a34bc Dazexiang|CN|117.091|33.516|1
 yp1478-c244f2c8 Debre Berhan|ET|39.53|9.68|1
 yp1359-1984dfbc,yp1675-207ca1d1,yp1676-7087621f,yp1677-134f461a Delft|NL|4.36|52.01
 yp1290-fd35db73,yp1316-ccd75ee4,yp1316-14d9803a,yp1320-6b06a920,yp1341-f33aa9bd,yp1388-8176bbbd Delhi|IN|77.22|28.67
@@ -2108,7 +2109,7 @@ yp1509-688b7d17 Diu|IN|70.987|20.714|1
 yp1206-6d1ca2d4 Diyarbakır|TR|40.22|37.92
 yp1073-3bf0293a Diyarbakır|TR|40.22|37.92|1
 yp503-9a77b1b2 Dobruja|RO|28.3|44.5|2
-yp1593-6e6ab3d5 Don Chedi|TH|99.92|14.63|1
+yp1593-6e6ab3d5 Don Chedi|TH|100.025|14.633|1
 yp402-0dc288d3 Donglin Temple|CN|115.94|29.6
 yp635-cb79149e Dorchester on Thames|GB|-1.165|51.643
 yp643-b9daf24d,yp645-26d719d7 Dorchester on Thames|GB|-1.165|51.643|1
@@ -2381,7 +2382,7 @@ yp1017-4657e991 Iwashimizu|JP|135.7|34.88
 yp569-43f25b04 Jabiyah|SY|36|32.93|1
 yp1191-696014d2 Jaffa|IL|34.752|32.054
 yp1658-f3d3b992 Jaffna|LK|80.02|9.66
-yp1707-bf81da8e Jajau|IN|77.87|26.95|1
+yp1707-bf81da8e Jajau|IN|77.937|26.935|1
 yp1619-71a5a561,yp1636-1990b9e2,yp1735-e4d94810 Jakarta|ID|106.83|-6.17
 yp1607-a0b4d086,yp1607-53a7e9c2,yp1607-652ac3b3,yp1608-722a2159 Jamestown in Virginia|US|-76.778|37.209
 yp1608-a6d57cfe,yp1610-f1090c62,yp1610-5014897c,yp1676-c3857e39 Jamestown in Virginia|US|-76.778|37.209
@@ -2440,7 +2441,7 @@ yp1407-110d871e Kashan|IR|51.44|33.99
 yp1627-8efb2545 Kassel|DE|9.5|51.32
 yp1774-c32f13cd Katav-Ivanovsk|RU|58.2|54.75|1
 yp1778-0f75490e Kauai|US|-159.6|22.05|1
-yp1769-8f6b1409 Kaungton|MM|96.95|24.1|1
+yp1769-8f6b1409 Kaungton|MM|97.105|24.136|1
 yp302-244d80cc Kayseri|TR|35.49|38.72|1
 yp1437-05b001c4 Kazan|RU|49.11|55.79
 yp1678-87d2d123 Kediri|ID|112|-7.81
@@ -2892,7 +2893,7 @@ yp1780-662e1334 Nashville|US|-86.78|36.17
 yp1255-032b4c4e Nassau|DE|7.8|50.315
 yp-191-ec8f6dc4 Naupactus|GR|21.83|38.393|1
 yp357-f88aaf22 Navan Fort|GB|-6.697|54.348|1
-yp710-feb8a175 Nekor|MA|-3.9|35.1|1
+yp710-feb8a175 Nekor|MA|-3.808|35.09|1
 yp1321-ff8e04b3 Nerodimlje|XK|21.1|42.36
 yp1371-fcd5e433 Nerodimlje|XK|21.1|42.36|1
 yp1619-1c13d5d3 Neuburg an der Donau|DE|11.19|48.73|1
@@ -2952,9 +2953,9 @@ yp754-5ef19383 Nusaybin|TR|41.217|37.083
 yp484-c4f4a63a Nvarsak|IR|44.95|38.55|1
 yp1611-608cca87,yp1612-d8373d66 Nyköping|SE|17.02|58.76|1
 yp1692-31193a1f Nykøbing Falster|DK|11.87|54.77|1
-yp372-8cd27ca9 Nyssa|TR|34.07|38.9|1
+yp372-8cd27ca9 Nyssa|TR|33.959|38.954|1
 yp1367-23509235 Nájera|ES|-2.73|42.42|1
-yp507-9fb618ca Oberflacht|DE|8.73|48.06|1
+yp507-9fb618ca Oberflacht|DE|8.714|48.019|1
 yp1585-7f564e41 Ocracoke|US|-75.98|35.11|1
 yp1134-1f0e77d6 Offaly|IE|-7.2|53.2|2
 yp660-b97a13f1 Okushiri|JP|139.47|42.17|1
@@ -3048,7 +3049,7 @@ yp-48-5206c040 Pelusium|EG|32.545|31.041
 yp1654-1dbbd78d Pereiaslav|UA|31.45|50.07
 yp-302-5f434179,yp-263-77086efc,yp-241-39b2e0b1,yp-197-a4d442e9,yp-133-788f13c8 Pergamum|TR|27.184|39.132
 yp-235-63ee9d4a Pergamum|TR|27.184|39.132|1
-yp1345-4e542152 Peritheorion|GR|25.13|41.07|1
+yp1345-4e542152 Peritheorion|GR|25.093|41.103|1
 yp-465-23482845,yp-464-52258b09 Persepolis|IR|52.89|29.93|1
 yp1600-39cc531f Perth|GB|-3.43|56.4
 yp1606-bebb8c1d Perth|GB|-3.43|56.4|1
@@ -3090,7 +3091,7 @@ yp1609-bd39a5ae Plymouth|GB|-4.142|50.366|1
 yp1386-4f003a96,yp1595-b03655c1,yp1616-7586a718 Plymouth|GB|-4.14|50.37
 yp1634-b237e821 Plzeň|CZ|13.38|49.74
 yp1368-0b0b1ac6 Plüschow|DE|11.25|53.84
-yp1435-87adc301 Podriga|RO|26.66|47.95|1
+yp1435-87adc301 Podriga|RO|26.834|48.005|1
 yp569-f1195353,yp590-f7628b2b,yp1078-529659a6,yp1307-351fa809,yp1308-283c4788,yp1321-56e4d39b Poitiers|FR|0.34|46.58
 yp1569-05e95711 Poitiers|FR|0.34|46.58
 yp1184-c0539e3c Poitiers|FR|0.34|46.58|1
@@ -3129,7 +3130,7 @@ yp864-675f7c8e Pîtres|FR|1.22|49.32
 yp1424-c363ad04 Přibyslav|CZ|15.74|49.58|1
 yp1576-d5e2baa6,yp1576-4b1d0883,yp1577-7a19e0f3,yp1577-ec1a567b,yp1588-7d04e3dd Qazvin|IR|50|36.28
 yp-280-454fcae9,yp-275-523f6340 Qianzhong|CN|110.39|28.45|1
-yp-240-b285cd29 Qingdu|CN|114.96|38.71|1
+yp-240-b285cd29 Qingdu|CN|115.15|38.71|1
 yp634-c1079f81 Qinghai Lake|CN|100.2|36.9|2
 yp1420-968839b1 Qingzhou|CN|118.48|36.69|1
 yp1757-aa8ad4e8 Qonggyai|CN|91.68|29.02|1
@@ -3144,7 +3145,7 @@ yp1566-bb0df616 Radom|PL|21.15|51.42|1
 yp1667-989cddc2 Rajgad|IN|73.68|18.246|1
 yp970-161cc79c Ramla|IL|34.87|31.93|1
 yp1177-771ea359 Ramnes|NO|10.25|59.35|1
-yp219-f5f64fe2 Raphanea|SY|36.2|34.9|1
+yp219-f5f64fe2 Raphanea|SY|36.377|34.933|1
 yp803-1c01c2cd,yp804-e6f5339d Raqqa|SY|39.01|35.95|1
 yp1614-f719987c Rasht|IR|49.59|37.28
 yp417-3e8ba872,yp421-f7ad5bba,yp439-9f1e8b87,yp493-09d8a67e,yp493-34d9f84f,yp515-1135dd3b Ravenna|IT|12.2|44.42
@@ -3262,7 +3263,7 @@ yp1568-2cba5dc2 Roskilde|DK|12.08|55.64
 yp1690-21dd24d6 Rotterdam|NL|4.48|51.92|1
 yp1452-a70a84b7 Rouen|FR|1.1|49.44
 yp1014-95fa3477,yp1369-2c2610b0,yp1446-af6c0c80,yp1592-d7acc29e Rouen|FR|1.1|49.44|1
-yp1361-91a57f00 Rouvres-en-Plaine|FR|5.07|47.24
+yp1361-91a57f00 Rouvres-en-Plaine|FR|5.141|47.239
 yp1356-73f38ffc Roxburgh|GB|-2.46|55.597|1
 yp1649-21cd1d85 Rueil-Malmaison|FR|2.18|48.88
 yp1371-1ac2d3bf,yp1441-4b6e3abb Ruili|CN|97.85|24.01|1
@@ -3361,8 +3362,8 @@ yp901-acb4b16a,yp988-1bc48155 Shangjing|CN|119.39|43.96|1
 yp-288-2164084b Shangqiu|CN|115.65|34.43|1
 yp78-db61855d Shangyu|CN|120.87|30.03|1
 yp519-35b586b9 Shaoxing|CN|120.58|30|1
-yp219-cc3cb58b,yp277-198bc862,yp286-0b7bae71,yp293-a7ec7d38,yp294-46d2389d,yp321-b1e10e3a Shengle|CN|111.8|40.4|1
-yp338-f864d3ef Shengle|CN|111.8|40.4|1
+yp219-cc3cb58b,yp277-198bc862,yp286-0b7bae71,yp293-a7ec7d38,yp294-46d2389d,yp321-b1e10e3a Shengle|CN|111.774|40.476|1
+yp338-f864d3ef Shengle|CN|111.774|40.476|1
 yp700-9ee6f17f Sherborne|GB|-2.516|50.947|1
 yp1125-b73c27d9 Shimen in Hunan|CN|111.38|29.58|1
 yp1024-c7644dd5 Shiraz|IR|52.53|29.61
@@ -3382,7 +3383,7 @@ yp1670-920c317a Sicily|IT|14.2|37.5|2
 yp1250-5d6957f4,yp1286-c7449c3d,yp1287-2f9a5052,yp1289-3f74929a,yp1298-8a09f9ce Siena|IT|11.33|43.32
 yp1042-441982c6 Sijilmasa|MA|-4.28|31.28|1
 yp969-f627c4d9 Silistra|BG|27.27|44.11|1
-yp-216-7ba294be Silva Litana|IT|11.1|44.55|1
+yp-216-7ba294be Silva Litana|IT|11.092|44.409|1
 yp1743-c0e4cc72 Simbach am Inn|DE|13.02|48.27
 yp1254-fdf581a4 Singosari|ID|112.66|-7.88|1
 yp-120-9d5a6093 Sinope|TR|35.15|42.027|1
@@ -3399,7 +3400,7 @@ yp1786-1402b4bf,yp1786-caa4c9b5,yp1787-b58c9313,yp1800-4abd392b Slough|GB|-0.6|5
 yp1430-1e13f539 Sluis|NL|3.39|51.31
 yp1456-57eb8912,yp1458-9ec1e443,yp1459-6a9b757d Smederevo|RS|20.93|44.66
 yp1779-cc9bc1f5 Smethwick|GB|-1.97|52.5
-yp1512-829a0988 Sofala|MZ|34.75|-20.17|1
+yp1512-829a0988 Sofala|MZ|34.717|-20.15|1
 yp347-d0826b76 Sofia|BG|23.322|42.698
 yp317-6a6b2bf4 Sofia|BG|23.32|42.7|1
 yp1367-03c3a949 Soissons|FR|3.32|49.38
@@ -3425,7 +3426,7 @@ yp1693-83704539 St. Augustine|US|-81.31|29.89|1
 yp1649-b0d5948c St. Mary's City|US|-76.431|38.187
 yp1657-1bd14d25 St. Mary's City|US|-76.431|38.187|1
 yp68-b2e0a43b,yp69-3384682f Stanwick|GB|-1.72|54.5|1
-yp894-3cb6451f,yp896-b9893a91 Stari Ras|RS|20.47|43.12|1
+yp894-3cb6451f,yp896-b9893a91 Stari Ras|RS|20.416|43.128|1
 yp935-25918987 Stará Boleslav|CZ|14.68|50.197
 yp1318-538563f5 Stendal|DE|11.85|52.6|1
 yp1796-653fa034 Steventon|GB|-1.22|51.23
@@ -3458,7 +3459,7 @@ yp-305-5b71bda9 Sulmona|IT|13.93|42.05|1
 yp1598-642eb336 Suncheon|KR|127.49|34.95
 yp1664-c4794e25 Surat|IN|72.84|21.2
 yp1612-fe83053f Surat|IN|72.84|21.2|1
-yp375-cc01e48f,yp475-973df18d,yp550-13b0090c Sura|IQ|44.4|32|1
+yp375-cc01e48f,yp475-973df18d,yp550-13b0090c Sura|IQ|44.45|31.883|1
 yp519-79306ff3 Suruç|TR|38.427|36.977|1
 yp-425-612c143d Susa|IR|48.258|32.189|1
 yp900-c5fc18f7 Susteren|NL|5.86|51.06|1
@@ -3530,7 +3531,7 @@ yp1646-e1a96e27,yp1659-d734289b,yp1672-6dd269c3,yp1673-a895f869 The Hague|NL|4.3
 yp1616-ec2d2c60,yp1657-0da657e5,yp1665-85f603bc,yp1672-fdefcf4e The Hague|NL|4.31|52.08|1
 yp-356-ef69f50a,yp-312-87ed7198,yp-129-a8b2c0f1 the Hellespont|TR|26.4|40.2|2
 yp445-ccba3a2e,yp447-143c5d27,yp448-f600525a,yp449-df4aecd2 the Hungarian Plain|HU|20.3|46.8|2
-yp1223-99a6e83c the Kalka River|UA|37.4|47.4|1
+yp1223-99a6e83c the Kalka River|UA|37.496|47.251|1
 yp1780-65a5a794 the Kattegat off Læsø|-|11.3|57.1|1
 yp1683-187fbe99 the Konkan|IN|73.6|16.4|2
 yp372-e6d2b59b the land of the Goths|RO|26.9|46|2
@@ -3611,7 +3612,7 @@ yp934-097d672e Trondheim|NO|10.4|63.44|1
 yp1389-a6249cff Trowulan|ID|112.38|-7.56
 yp1269-c462f513,yp1420-d59d2e6c Troyes|FR|4.08|48.3
 yp1265-4339603f Tsushima|JP|129.33|34.4|1
-yp1786-0f28ca7d Tuckabatchee|US|-85.95|32.5|1
+yp1786-0f28ca7d Tuckabatchee|US|-85.894|32.497|1
 yp1780-53c4ccbb Tungasuca|PE|-71.48|-14.18|1
 yp1369-16c3251b Tunis|TN|10.18|36.8
 yp-307-d9ca5847,yp-307-e2db643e,yp1283-0e252a36 Tunis|TN|10.18|36.8|1
@@ -3733,8 +3734,8 @@ yp1070-5ab8f009,yp1449-cc163a33,yp1486-0ed41112 Winchester|GB|-1.31|51.06
 yp755-2c38934b,yp890-b8bb7c4a,yp1007-e7d3e833,yp1141-3c4295e3 Winchester|GB|-1.31|51.06|1
 yp1790-771990ce,yp1798-fdcf69ff Windsor in New South Wales|AU|150.81|-33.61|1
 yp1121-957f8369,yp1348-59401c61,yp1352-5def36ec,yp1369-d048a1f5,yp1374-57fe2e67,yp1506-c0075a7b Windsor|GB|-0.6|51.48
+yp1522-bde8d16f Windsor|GB|-0.6|51.48
 yp1549-f60aefc1,yp1788-75ed1b2d Windsor|GB|-0.6|51.48|1
-yp1522-bde8d16f Windsor|US|-72.64|41.85
 yp1450-d652e0a1 Wingfield|GB|1.26|52.34|1
 yp1315-33412c6e Wismar|DE|11.46|53.89|1
 yp1512-a7e49142,yp1512-a6d6a76e,yp1516-15a52f6a,yp1518-3f5ccf39,yp1520-254e8819 Wittenberg|DE|12.65|51.87
@@ -3792,7 +3793,7 @@ yp-222-2ca3a514 Zeugma|TR|37.87|37.06|1
 yp-121-5d49b7f9,yp1323-c988443a Zhangye|CN|100.45|38.93|1
 yp1647-225fdb56 Zhaoqing|CN|112.46|23.05
 yp1088-cf1bc87a Zhenjiang|CN|119.45|32.21
-yp-299-a6980aee Zhongshan|CN|114.2|38.3|1
+yp-299-a6980aee Zhongshan|CN|114.286|38.327|1
 yp986-26aaebea Zhuozhou|CN|115.97|39.48|1
 yp1576-3f922caa Zierikzee|NL|3.92|51.65
 yp1437-c119c8cb Znojmo|CZ|16.05|48.86

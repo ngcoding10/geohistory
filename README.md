@@ -2755,17 +2755,16 @@ neither say
   island or village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a
   redirect. 1,099 lines found their place so (`tools/curated/timeline_places.json`, applied by
   `tools/place_fix.py`). All of them were read: 14 were wrong and stay where they stood, 88 got a better place by
-  hand (a book written in a language had been put at the language's point). 3,626 more were placed by hand from
-  their text: those of Australia, of the countries of South and Southeast Asia and of Latin America, of Taiwan, New
-  Mexico, Iceland, Estonia, Romania, Bulgaria, Albania, Kosovo, Malta, the Ottoman Empire, Yemen, Ethiopia, Tonga
-  and others, and the battles, sieges, treaties, landings, deaths and foundings in the lists of the countries of
-  Europe, of China, Japan, Canada and the United States stand at the town or battlefield they name, or at the
-  capital of the king they tell of (marked approximate where that is only likely). The points were compared with
-  Wikidata: of 1,161 places looked up in December 2026 it knows 947 by that name within 4 km, 26 were
-  moved to its point, and the rest are battlefields, seas and names it writes otherwise. About 3,600 lines before
-  1800 are still at the middle of their country, because they name no place, only a law, an office or a book, or
-  because their place has not been looked for yet: above all those of Britain, Ireland, Belgium, Sweden, France,
-  the Thirteen Colonies, China and Spain; so are the lines after 1799.
+  hand (a book written in a language had been put at the language's point). The other lines before 1801 were read one
+  by one in December 2026, and about 6,300 more were placed by hand from their text (`tools/curated/place_fix.json`):
+  at the town, abbey, castle or battlefield they name, at the capital of the ruler or the seat of the parliament,
+  council or office they tell of (then marked approximate), at the place of its title for a peerage, or, for a
+  county or a coast, at its middle (marked so). Which place is meant is our own reading. The points were compared
+  with Wikidata: of 1,161 places looked up it knows 947 by that name within 4 km, and 26 were moved to its point; of
+  748 others (some of them places of the next item) it knows 503, and 33 were moved; the rest are battlefields, seas
+  and names it writes otherwise. About 300 lines before 1800 stay at the middle of their country, because they tell
+  of the whole of it (its weather, a law, a census, a custom) or of a birth or a book without a place; so do the
+  lines after 1800, which have not been read.
 - Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
   second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
   them their text back. The tools that read the timelines still cut such lines.
