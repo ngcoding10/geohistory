@@ -109,7 +109,8 @@ REGION = re.compile(r'\b(?:state|province|region|prefecture|governorate|oblast|k
                     r'strait|channel|peninsula|mountain range|mountains|river|watercourse|stream|lake|valley|'
                     r'desert|plain|'
                     r'plateau|forest|march|duchy|county|shire|landgraviate|principality|electorate|viceroyalty|'
-                    r'voivodeship|subcontinent|diocese|administrative division)\b', re.I)
+                    r'voivodeship|subcontinent|diocese|administrative division|principal area|island)s?\b', re.I)
+SPEECH = re.compile(r'\blanguage\b', re.I)        # Wikidata gives languages a point too
 
 
 def revision(e):
@@ -191,13 +192,14 @@ def points(titles):
             if r.get('k'):
                 kinds[r['t']].append(r['k'])
         for t, (lo, la) in at.items():
-            if lo or la:
+            if (lo or la) and not any(SPEECH.search(k) for k in kinds[t]):
                 out[t] = (lo, la, kind_of(kinds[t]), None, None, t)
 
     for i in range(0, len(titles), 200):
         ask(titles[i:i + 200])
     rest = [t for t in titles if t not in seen]
     log(f'  Wikidata has {len(seen)} of {len(titles)} articles; Wikipedia is asked for {len(rest)}')
+    led = {}
     for i in range(0, len(rest), 50):
         u = API + urllib.parse.urlencode(dict(action='query', prop='coordinates', titles='|'.join(rest[i:i + 50]),
                                               redirects=1, coprop='type|country|region|dim', colimit='500',
@@ -214,6 +216,16 @@ def points(titles):
             c = (page.get(s, {}).get('coordinates') or [None])[0]
             if c and (c['lat'] or c['lon']):
                 out[t] = (round(c['lon'], 3), round(c['lat'], 3), c.get('type'), c.get('country'), c.get('dim'), s)
+            if s != t and s in page:
+                led[t] = s
+    more = sorted(set(led.values()) - seen)         # what a redirect leads to: Wikidata says of what kind it is
+    for i in range(0, len(more), 200):
+        ask(more[i:i + 200])
+    for t, s in led.items():
+        if s in out:
+            out[t] = out[s]
+        elif s in seen and t in out and SPEECH.search(s):
+            del out[t]
     return out
 
 
@@ -303,7 +315,7 @@ def main():
             how['abroad, unsure'] += 1
             rep.append(('?', e, p, text))
             continue
-        wide = kind in ('adm1st', 'adm2nd', 'region') or (dim or 0) > 90000
+        wide = kind in ('adm1st', 'adm2nd', 'region') or float(dim or 0) > 90000
         name = re.sub(r' \([^()]*\)$', '', name)
         if km(p, (e['lo'], e['la'])) < 3:
             how['stands there already'] += 1

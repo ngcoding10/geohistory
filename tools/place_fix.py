@@ -19,7 +19,8 @@ puts them right in memory whenever tools/event_patch.py reads tools/curated/adde
   - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number.
 
 A record that names its town with two regions stays, and so do those listed under 'stay' (read, and right where they
-stand) and, but for 'one', the catalogues that give a point of their own (OWN).
+stand, or no better placed by what a tool has read) and, but for 'one', the catalogues that give a point of their own
+(OWN).
 
     from place_fix import mend          mend(records, files) changes the records and returns what it moved
     python3 tools/place_fix.py [FILE]   says what it would move, and writes the list to FILE
@@ -98,14 +99,14 @@ def load():
     # not "New York City", "Missouri City", "Mississippi River", "Washington D.C."
     after = re.compile(r"(?:[A-Z][\w.’' -]+ (?:County|Parish|Township), )?(" + names +
                        r')(?![\w-])(?! D\.? ?C| City| River)')
-    hand = {r[0]: r[1:] for r in fix['one']}
+    hand, stay = {r[0]: r[1:] for r in fix['one']}, set(fix['stay'])
     one = {}
     for name in FOUND:                              # what the tools found, and then what was corrected by hand
         path = os.path.join(cur, name)
         if os.path.exists(path):
-            one.update({r[0]: r[1:] for r in read_json(path)['places']})
+            one.update({r[0]: r[1:] for r in read_json(path)['places'] if r[0] not in stay})
     one.update(hand)
-    _D.update(region=region, towns=towns, groups=groups, one=one, hand=hand, stay=set(fix['stay']), after=after)
+    _D.update(region=region, towns=towns, groups=groups, one=one, hand=hand, stay=stay, after=after)
     return _D
 
 

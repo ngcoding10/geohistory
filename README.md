@@ -2682,6 +2682,19 @@ neither say
   and countries the texts name. Not found by it: a record at a namesake whose text names no state or country and
   whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than four events
   were not read. The passes themselves still take a town's point as they did.
+- Old timeline lines at the middle of their country: `tools/country_years.py` puts a line that names no town it knows
+  at the centre or the capital of the country, 7,764 of them before 1800. `tools/timeline_places.py` reads the line
+  again in the revision the record cites and takes the point of the article it links where the words before the link
+  say that it happened there ("at", "near", "Siege of", "captures", "founds"): the battle, abbey, castle, island or
+  village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a redirect. 1,099
+  lines found their place so (`tools/curated/timeline_places.json`, applied by `tools/place_fix.py`). All of them
+  were read: 14 were wrong and stay where they stood, 37 were set right by hand (a book written in a language had
+  been put at the language's point). 110 early lines of Australia were placed by hand from their text. 4,200 lines link
+  no article with a point, and 1,263 link one that says nothing of the place (a person's title, a ship, where
+  somebody came from): these are still at the middle of their country, as are all the lines after 1799.
+- Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
+  second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
+  them their text back. The tools that read the timelines still cut such lines.
 - Years that were none: the pass over the infoboxes took the first number of a date for the year, and some were
   something else: 304 events stood in a wrong year, nearly all of them before 1400, until 22 December 2026. 145
   stations of the metros of Tehran, Mashhad, Isfahan and Tabriz opened in "1378" to "1399", years of the Iranian
