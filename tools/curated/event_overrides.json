@@ -40044,13 +40044,10 @@
   },
   {
    "q": "tpc1779-9b07cb85",
-   "set": {
-    "l": "General Goddard took over the city during First Anglo–Maratha War and handed it over to Fatehsinh… (Ahmedabad)",
-    "d": "1779–1780: General Goddard took over the city during First Anglo–Maratha War and handed it over to Fatehsinh Gaekwad under treaty of Salbai."
-   },
-   "note": "The span of years of the article had been cut in two.",
+   "note": "Left out: Goddard took Ahmedabad in February 1780, as another event tells.",
    "source": "https://en.wikipedia.org/wiki/Timeline_of_Ahmedabad",
-   "verified": true
+   "verified": true,
+   "drop": true
   },
   {
    "q": "tpcy1780-4dd1edd9",
@@ -40884,6 +40881,627 @@
    },
    "note": "Stood in Mexico; the book was printed at Saint-Dié in Lorraine.",
    "source": "https://en.wikipedia.org/wiki/Cosmographiae_Introductio",
+   "verified": true
+  },
+  {
+   "q": "yp1523-5af723ee",
+   "set": {
+    "lo": 80.277,
+    "la": 13.034,
+    "mc": "IN",
+    "loc": "Mylapore",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1523",
+   "verified": true
+  },
+  {
+   "q": "yp1527-75cd51fb",
+   "set": {
+    "lo": 77.29,
+    "la": 26.9,
+    "mc": "IN",
+    "loc": "Bayana",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1527",
+   "verified": true
+  },
+  {
+   "q": "yp1698-6c06f91f",
+   "set": {
+    "lo": 76.2833,
+    "la": 9.9667,
+    "mc": "IN",
+    "loc": "Kochi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1698",
+   "verified": true
+  },
+  {
+   "q": "yp1698-bb0c65df",
+   "set": {
+    "lo": -0.1275,
+    "la": 51.5072,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1698",
+   "verified": true
+  },
+  {
+   "q": "yp1716-96c3e855",
+   "set": {
+    "lo": 77.23,
+    "la": 28.66,
+    "mc": "IN",
+    "loc": "Old Delhi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1716",
+   "verified": true
+  },
+  {
+   "q": "rQ332620-1801",
+   "set": {
+    "lo": 74.3436,
+    "la": 31.5497,
+    "mc": "PK",
+    "loc": "Lahore",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://www.wikidata.org/wiki/Q332620",
+   "verified": true
+  },
+  {
+   "q": "yp1550-1657bc27",
+   "set": {
+    "lo": 79.92,
+    "la": 6.955,
+    "mc": "LK",
+    "loc": "Kelaniya",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1550",
+   "verified": true
+  },
+  {
+   "q": "yp1589-6eb39ca2",
+   "set": {
+    "lo": 79.8606,
+    "la": 6.9267,
+    "mc": "LK",
+    "loc": "Colombo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1589",
+   "verified": true
+  },
+  {
+   "q": "yp1591-4f9bab0d",
+   "set": {
+    "lo": 80.01,
+    "la": 9.66,
+    "mc": "LK",
+    "loc": "Jaffna",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1591",
+   "verified": true
+  },
+  {
+   "q": "yp1602-8e0ec265",
+   "set": {
+    "lo": 81.84,
+    "la": 7.39,
+    "mc": "LK",
+    "loc": "Sainthamaruthu",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1602",
+   "verified": true
+  },
+  {
+   "q": "yp1619-3927b592",
+   "set": {
+    "lo": 80.01,
+    "la": 9.66,
+    "mc": "LK",
+    "loc": "Jaffna",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1619",
+   "verified": true
+  },
+  {
+   "q": "yp1650-d5078858",
+   "set": {
+    "lo": 80.22,
+    "la": 6.03,
+    "mc": "LK",
+    "loc": "Galle",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1650",
+   "verified": true
+  },
+  {
+   "q": "yp1707-5e8794e9",
+   "set": {
+    "lo": 80.64,
+    "la": 7.29,
+    "mc": "LK",
+    "loc": "Kandy",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1707",
+   "verified": true
+  },
+  {
+   "q": "yp1718-dce92e1d",
+   "set": {
+    "lo": 79.8606,
+    "la": 6.9267,
+    "mc": "LK",
+    "loc": "Colombo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1718",
+   "verified": true
+  },
+  {
+   "q": "yp1799-e3e7ff09",
+   "set": {
+    "lo": 79.8606,
+    "la": 6.9267,
+    "mc": "LK",
+    "loc": "Colombo",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1799",
+   "verified": true
+  },
+  {
+   "q": "yp1559-a764cebc",
+   "set": {
+    "lo": 84.63,
+    "la": 28.0,
+    "mc": "NP",
+    "loc": "Gorkha",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1559",
+   "verified": true
+  },
+  {
+   "q": "yp1768-c3b52d3f",
+   "set": {
+    "lo": 85.31,
+    "la": 27.7,
+    "mc": "NP",
+    "loc": "Kathmandu",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1768",
+   "verified": true
+  },
+  {
+   "q": "Q141518294",
+   "set": {
+    "lo": 95.66,
+    "la": 27.83,
+    "mc": "IN",
+    "loc": "Sadiya",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://www.wikidata.org/wiki/Q141518294",
+   "verified": true
+  },
+  {
+   "q": "yp1674-494b4278",
+   "set": {
+    "lo": 94.75,
+    "la": 26.94,
+    "mc": "IN",
+    "loc": "Garhgaon",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1674",
+   "verified": true
+  },
+  {
+   "q": "yp1503-0412bddf",
+   "set": {
+    "lo": 76.2833,
+    "la": 9.9667,
+    "mc": "IN",
+    "loc": "Kochi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1503",
+   "verified": true
+  },
+  {
+   "q": "Q1849379",
+   "set": {
+    "lo": 77.26,
+    "la": 8.17,
+    "mc": "IN",
+    "loc": "Colachel",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://www.wikidata.org/wiki/Q1849379",
+   "verified": true
+  },
+  {
+   "q": "yp1792-c7cc445c",
+   "set": {
+    "lo": 76.33,
+    "la": 10.3,
+    "mc": "IN",
+    "loc": "Chalakudy",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Stood at the middle of the country; the text names the place.",
+   "source": "https://en.wikipedia.org/wiki/1792",
+   "verified": true
+  },
+  {
+   "q": "yp1500-6b6a0632",
+   "set": {
+    "lo": 75.416,
+    "la": 22.335,
+    "mc": "IN",
+    "loc": "Mandu",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The Sultan of Malwa’s seat; stood in the middle of Madhya Pradesh.",
+   "source": "https://en.wikipedia.org/wiki/Malwa_Sultanate",
+   "verified": true
+  },
+  {
+   "q": "yp1702-4670ecfa",
+   "set": {
+    "lo": 106.61,
+    "la": 8.69,
+    "mc": "VN",
+    "loc": "Côn Sơn Island",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in England.",
+   "source": "https://en.wikipedia.org/wiki/C%C3%B4n_S%C6%A1n_Island",
+   "verified": true
+  },
+  {
+   "q": "rQ46798-1747",
+   "set": {
+    "lo": 65.716,
+    "la": 31.621,
+    "mc": "AF",
+    "loc": "Kandahar",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Chosen near Kandahar, his capital; stood at the middle of Afghanistan.",
+   "source": "https://en.wikipedia.org/wiki/Ahmad_Shah_Durrani",
+   "verified": true
+  },
+  {
+   "q": "Q793828",
+   "set": {
+    "lo": 75.468,
+    "la": 18.659,
+    "mc": "IN",
+    "loc": "Kharda",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Stood in Rajasthan.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kharda",
+   "verified": true
+  },
+  {
+   "q": "rQ7328-1524",
+   "set": {
+    "lo": 72.927,
+    "la": 18.546,
+    "mc": "IN",
+    "loc": "Chaul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "He landed at Chaul in September 1524 and took office there; stood in Malacca.",
+   "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+   "verified": true
+  },
+  {
+   "q": "yp1591-73d23750",
+   "set": {
+    "lo": -4.142,
+    "la": 50.371,
+    "mc": "GB",
+    "loc": "Plymouth",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Lancaster sailed from Plymouth; stood in Riau.",
+   "source": "https://en.wikipedia.org/wiki/James_Lancaster",
+   "verified": true
+  },
+  {
+   "q": "yp1580-67b704a7",
+   "set": {
+    "lo": 78.404,
+    "la": 17.383,
+    "mc": "IN",
+    "loc": "Golconda",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The Sultan’s seat; stood at the middle of Telangana.",
+   "source": "https://en.wikipedia.org/wiki/Golconda_Sultanate",
+   "verified": true
+  },
+  {
+   "q": "yp1658-5f5b7e1f",
+   "set": {
+    "lo": 75.675,
+    "la": 23.015,
+    "mc": "IN",
+    "loc": "Dharmat (Fatehabad)",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Dharmat, now Fatehabad near Ujjain; stood at the middle of Madhya Pradesh.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Dharmat",
+   "verified": true
+  },
+  {
+   "q": "yp1680-5270b772",
+   "set": {
+    "lo": 73.445,
+    "la": 18.235,
+    "mc": "IN",
+    "loc": "Raigad Fort",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Rajaram was enthroned at Raigad; stood at Panhala.",
+   "source": "https://en.wikipedia.org/wiki/Rajaram_I",
+   "verified": true
+  },
+  {
+   "q": "yp1720-191c11cd",
+   "set": {
+    "lo": 73.983,
+    "la": 17.683,
+    "mc": "IN",
+    "loc": "Satara",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Shahu’s court was at Satara; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Bajirao_I",
+   "verified": true
+  },
+  {
+   "q": "rQ2514706-1720",
+   "set": {
+    "lo": 73.983,
+    "la": 17.683,
+    "mc": "IN",
+    "loc": "Satara",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Shahu’s court was at Satara; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Bajirao_I",
+   "verified": true
+  },
+  {
+   "q": "dQ2514706",
+   "set": {
+    "lo": 75.878,
+    "la": 22.172,
+    "mc": "IN",
+    "loc": "Raverkhedi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "He died at Raverkhedi on the Narmada; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Bajirao_I",
+   "verified": true
+  },
+  {
+   "q": "Q7837229",
+   "set": {
+    "lo": 76.695,
+    "la": 12.418,
+    "mc": "IN",
+    "loc": "Srirangapatna",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Had no place.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Seringapatam",
+   "verified": true
+  },
+  {
+   "q": "Q4870321",
+   "set": {
+    "lo": 76.81,
+    "la": 12.42,
+    "mc": "IN",
+    "loc": "Arakere",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Had no place.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Arakere",
+   "verified": true
+  },
+  {
+   "q": "Q111795327",
+   "set": {
+    "lo": 73.855,
+    "la": 18.519,
+    "mc": "IN",
+    "loc": "Shaniwar Wada",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Had no place.",
+   "source": "https://en.wikipedia.org/wiki/Assassination_of_Narayan_Rao",
+   "verified": true
+  },
+  {
+   "q": "yp1539-e67dc82b",
+   "set": {
+    "lo": 75.017,
+    "la": 32.087,
+    "mc": "PK",
+    "loc": "Kartarpur",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Guru Nanak’s town on the Ravi; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Guru_Angad",
+   "verified": true
+  },
+  {
+   "q": "yp1581-c8daa496",
+   "set": {
+    "lo": 75.15,
+    "la": 31.367,
+    "mc": "IN",
+    "loc": "Goindwal Sahib",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Guru Ram Das died at Goindwal; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Guru_Arjan",
+   "verified": true
+  },
+  {
+   "q": "yp1765-b220fc3a",
+   "set": {
+    "lo": 88.27,
+    "la": 24.18,
+    "mc": "IN",
+    "loc": "Murshidabad",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The Nawab’s seat; had no place.",
+   "source": "https://en.wikipedia.org/wiki/Mir_Jafar",
+   "verified": true
+  },
+  {
+   "q": "tp1pd2879342",
+   "drop": true,
+   "note": "Left out: a wrong day and year of Wikidata; Bahadur Shah was killed at Diu in February 1537.",
+   "source": "https://en.wikipedia.org/wiki/Bahadur_Shah_of_Gujarat",
+   "verified": true
+  },
+  {
+   "q": "tp1pb1452340",
+   "drop": true,
+   "note": "Left out: 1542 is the year in which he became king.",
+   "source": "https://en.wikipedia.org/wiki/Sadasiva_Raya",
+   "verified": true
+  },
+  {
+   "q": "yp1763-3020b5e4",
+   "drop": true,
+   "note": "Left out: neither day nor place is right; the battle was fought at Udhwa Nala on 5 September, as another event tells.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Udhwa_Nala",
+   "verified": true
+  },
+  {
+   "q": "tpcy1721-c42cc8a4",
+   "drop": true,
+   "note": "Left out: the same as the massacre near Anjengo of April 1721; the timeline’s month is wrong.",
+   "source": "https://en.wikipedia.org/wiki/Attingal_Outbreak",
+   "verified": true
+  },
+  {
+   "q": "tp1800-af4fc930",
+   "drop": true,
+   "note": "Left out: the same line stands in another article.",
+   "source": "https://en.wikipedia.org/wiki/1800_in_literature",
+   "verified": true
+  },
+  {
+   "q": "Q4870440",
+   "drop": true,
+   "note": "Left out: another name of the Battle of Chinsurah.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Chinsurah",
+   "verified": true
+  },
+  {
+   "q": "Q605321",
+   "set": {
+    "m": 4,
+    "dd": 21
+   },
+   "note": "The day of the calendar then in use, as for all events before 15 October 1582; Wikidata’s 1 May is the Gregorian day.",
+   "source": "https://en.wikipedia.org/wiki/First_Battle_of_Panipat",
+   "verified": true
+  },
+  {
+   "q": "tpp1692-066c816a6a",
+   "set": {
+    "y": 1693
+   },
+   "note": "10 January 1692 of a year that began on 25 March: 1693 as we count.",
+   "source": "https://en.wikipedia.org/wiki/Job_Charnock",
    "verified": true
   }
  ]

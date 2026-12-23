@@ -513,6 +513,11 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
   https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in
   `tools/curated/annals/guianas.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **India** (public domain): James Burgess, The Chronology of Modern India for Four Hundred Years from the Close of
+  the Fifteenth Century, A.D. 1494-1894 (Edinburgh: John Grant, 1913), as scanned by the Internet Archive (read on 23
+  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,950 events of 1492-1800, corrected and
+  labelled by hand in `tools/curated/india_chronology.txt` (read by `tools/india_chronology.py`); places from Wikidata
+  (CC0) or set by hand and checked there.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

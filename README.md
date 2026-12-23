@@ -2505,6 +2505,26 @@ neither say
   Dutch posts on the Pomeroon in 1580 and a colony of 2,000 in 1585 (later writers doubt them or put them in other
   years), and with them what the site tells already. The slaves and the Indians of these stories speak only through
   planters and captains.
+- India, 1494 to 1800: 1,950 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
+  public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
+  Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,
+  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,626 stand in India, 154 in the
+  countries around it, 170 where the Companies and their ships were at home, traded or passed. The scan misreads names
+  and figures in most entries, so the 3,024 entries of the years to 1800 were read one by one, cut where one tells of
+  two days or places, corrected, and given a type, a place and a label by hand: `tools/curated/india_chronology.txt`
+  holds the result, with the words of the book, and `tools/india_chronology.py` makes the records of it
+  (`--check` compares the words with the scan). What stands in brackets is ours, and so is the label, which has
+  today's names; the text has the names of 1913. About 1,250 entries, or parts of them, are left out: what the site
+  tells already (compared by time, place and names, those near each other read side by side), entries without a place,
+  and about a hundred that are wrong or doubtful: the book has some events twice in different years, and a few in a
+  year that other histories correct (the Sikh rising of 1709 and 1710 in 1708, the death of Murshid Quli Khan in 1725,
+  the siege of Kumher in 1748, the fall of Dharwar in 1790). Such judgements, and the identification of about eighty
+  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 699
+  records have a day and 316 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
+  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 496
+  places are by Wikidata (CC0) or were looked for there; some thirty forts and fields it does not have were set by
+  hand; 137 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
+  governors above all, and the people of India mostly as those who fight, rebel or pay.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
@@ -2689,7 +2709,9 @@ neither say
   village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a redirect. 1,099
   lines found their place so (`tools/curated/timeline_places.json`, applied by `tools/place_fix.py`). All of them
   were read: 14 were wrong and stay where they stood, 37 were set right by hand (a book written in a language had
-  been put at the language's point). 110 early lines of Australia were placed by hand from their text. 4,200 lines link
+  been put at the language's point). 110 early lines of Australia were placed by hand from their text, and so were 436
+  before 1800 of India, Ceylon, Burma, Nepal, Assam and Kerala: at the town or battlefield they name, or at the
+  capital of the king they tell of (marked approximate where that is only likely). 4,200 lines link
   no article with a point, and 1,263 link one that says nothing of the place (a person's title, a ship, where
   somebody came from): these are still at the middle of their country, as are all the lines after 1799.
 - Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
