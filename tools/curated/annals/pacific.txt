@@ -2,10 +2,10 @@ ids tp1pa
 source J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea or Pacific Ocean, 5 vols.
     (London, 1803–1817); Lord Amherst of Hackney and B. Thomson, The Discovery of the Solomon Islands, 2 vols.
     (Hakluyt Society, 1901); Sir C. Markham, The Voyages of Pedro Fernandez de Quiros, vol. 1 (Hakluyt Society, 1904);
-    B. G. Corney, The Voyage of Captain Don Felipe González to Easter Island, with Mynheer Jacob Roggeveen's official
-    log (Hakluyt Society, 1908); B. G. Corney, The Quest and Occupation of Tahiti, vols. 1–2 (Hakluyt Society,
-    1913–1915); all public domain, scanned by the Internet Archive, as tools/annals.py reads them with
-    tools/curated/annals/pacific.txt
+    The East and West Indian Mirror, tr. J. A. J. de Villiers (Hakluyt Society, 1906); B. G. Corney, The Voyage of
+    Captain Don Felipe González to Easter Island, with Mynheer Jacob Roggeveen's official log (Hakluyt Society, 1908);
+    B. G. Corney, The Quest and Occupation of Tahiti, vols. 1–2 (Hakluyt Society, 1913–1915); all public domain,
+    scanned by the Internet Archive, as tools/annals.py reads them with tools/curated/annals/pacific.txt
 margins a b c A d W D e P R C V N K
 book a chronologicalhis001burn chronologicalhis001burn_djvu.xml 1-275+29,278-382+33,383-391+45
 head a History of discoveries
@@ -223,6 +223,41 @@ told I Told by B. G. Corney in the introduction to The Voyage of Captain Don Fel
 cited I B. G. Corney (ed.), The Voyage of Captain Don Felipe Gonzalez ... to Easter Island in 1770-1 (Hakluyt Society,
     1908), introduction, {p}
 roman I
+book H the-quest-and-occupation-of-tahiti-volume-1 TheQuestAndOccupationOfTahitiVolume1_Images_djvu.xml 4-286+93,
+    287-288+95, 289-290+97, 291-294+99, 295-302+101, 303-336+103, 337-342+105, 343-363+107
+head H *
+told H Told in the journals of the Spanish voyages of 1772 to 1776, translated by B. G. Corney in The Quest and
+    Occupation of Tahiti, vol. 1 (Hakluyt Society, 1913, {p})
+cited H B. G. Corney, The Quest and Occupation of Tahiti by Emissaries of Spain during the Years 1772-1776, vol. 1
+    (Hakluyt Society, 1913), {p}
+mend H arzz|ariz|avzz|aviz|arz|avi|azz|arzi|avz|avzi|avii|aréz > arii
+mend H avéz|av7z|arvzz|arvii|arviz|arti|avd|ard|arit|ari|arzé|avr|a7iz > arii
+mend H arizs|avrzzs|avzzs|aris|avis > ariis
+mend H Aguz/a|Aguzla|Aguwz/a|Agud/a|Agucz/a|Aygwzla|Agwz/a > Aguila
+book J the-quest-and-occupation-of-tahiti-volume-2 TheQuestAndOccupationOfTahitiVolume2_Images_djvu.xml 2-89+53,
+    93-120+55, 121-123+57, 125-270+59, 271-369+61, 371-520+63
+head J *
+told J Told in the journals of the Spanish voyages of 1772 to 1776, translated by B. G. Corney in The Quest and
+    Occupation of Tahiti, vol. 2 (Hakluyt Society, 1915, {p})
+cited J B. G. Corney, The Quest and Occupation of Tahiti by Emissaries of Spain during the Years 1772-1776, vol. 2
+    (Hakluyt Society, 1915), {p}
+mend J arzz|ariz|avzz|aviz|arz|avi|azz|arzi|avz|avzi|avii|aréz|avéz > arii
+mend J av7z|arvzz|arvii|arviz|avd|ard|arit|ari|arzé|avr|a7iz|a772|a@772|avd > arii
+mend J arizs|avrzzs|avzzs|aris|avis > ariis
+mend J Aguz/a|Aguzla|Aguwz/a|Agud/a|Agucz/a|Aygwzla|Agwz/a > Aguila
+mend J Okatutira|Ofatutira|Ovatutira|Ohatutzra|Hlatutira > Ohatutira
+mend J Fatuttra|Fatutirva|Fatut’ra > Fatutira
+mend J Ovayatea|Ovrayatea > Orayatea
+mend J Oviayatea|Orzayatea|Orviayatea|Ovdayatea|Orvzayatea|Ordayatea|Ovrzayatea|Oriayated > Oriayatea
+mend J Zayarapu|7ayarapu|TYayarapu|Zayavapu > Tayarapu
+mend J Zaiarapu|7azarapu|Zacarapu > Taiarapu
+mend J Zahua|Zahkua|Zakua|Zakwa|Zahwa|7ahua > Tahua
+mend J Zahuas|Zahkuas|Zakuas|Zakwas|Zahwas|7ahuas > Tahuas
+mend J ¢ahua|¢ahwa|fahua|¢fahua|éahua|zahua|¢akwa > tahua
+mend J ¢ahuas|¢ahwas|fahuas|¢fahuas|éahuas|zahuas|¢akwas|¢akuas > tahuas
+mend J Heya|Heyda|Heydéa|Heyéa|Eya > Heyba
+mend J heyda|“eyda|4eyba|4eyda > heyba
+mend J Heydas|Heyéas > Heybas
 place Rota = 145.214 14.154 MP
 place Guam = 144.75 13.483 GU
 place Umatac = 144.662 13.298 GU
@@ -444,6 +479,27 @@ place ~Bacan = 127.48 -0.63 ID
 place Easter Island = -109.35 -27.12 CL
 place ~Chandannagar = 88.37 22.87 IN
 place Chilca = -76.74 -12.52 PE
+place Tautira = -149.161 -17.747 PF
+place Aiurua = -149.122 -17.815 PF
+place Pueu = -149.227 -17.737 PF
+place Tiarei = -149.342 -17.544 PF
+place Hitiaa = -149.309 -17.608 PF
+place Papeete = -149.569 -17.54 PF
+place Punaauia = -149.609 -17.601 PF
+place Mataiea = -149.432 -17.772 PF
+place ~Arue = -149.53 -17.517 PF
+place Mehetia = -148.067 -17.877 PF
+place Raiatea = -151.44 -16.82 PF
+place Raivavae = -147.667 -23.867 PF
+place Tatakoto = -138.4 -17.333 PF
+place Tauere = -141.483 -17.367 PF
+place Haraiki = -143.45 -17.467 PF
+place Hikueru = -142.65 -17.583 PF
+place Anaa = -145.5 -17.383 PF
+place Amanu = -140.65 -17.717 PF
+place San Lorenzo de El Escorial = -4.148 40.589 ES
+place Papeari = -149.35 -17.75 PF
+place Maupihaa = -153.95 -16.817 PF
 
 @a 1526-9-4 | politics | ~Rota
 A deserter from Magellan's fleet comes out to Loaysa's ship in the Marianas and is pardoned
@@ -3742,3 +3798,779 @@ A Spanish pilot puts the people of Easter Island at nine hundred to a thousand a
 @G 1770-12-29 | politics | Ancud
 Boats from Chiloé find no English down the coast; only a lunatic or a castaway would go there, says their officer
 "On the 28th we received news that the piraguas .. a lunatic or a castaway"
+
+@H 1772-10-30 | discovery | Tauere
+People of Tauere beckon to the first European boat at their atoll, but the surf lets nobody land
+"Next day a big blaze was seen on the island .. on the reefs and beach … About twenty Indians were seen .. to invite
+    our people ashore"
+~ The captain, Domingo de Boenechea, named the atoll San Simón y Judas; in August 1773 Cook called it Resolution
+    Island.
+! long spears’ in > long spears in
+
+@H 1772-10-31 | discovery | Haraiki
+A Spanish frigate passes the atoll of Haraiki: bonfires, straw huts, a dozen people and two canoes on the lagoon
+"There is a lagoon in the middle, and we saw two canoes .. like those of San Simon y Judas"
+~ Boenechea named it San Quintín.
+
+@H 1772-11-3 | discovery | Anaa
+More than a hundred people of Anaa wave green boughs at a Spanish boat that finds no gap in the reef
+"He told me also that he had seen more than a hundred Indians .. plumes of black feathers … They kept following along
+    the beach .. show of merriment"
+~ Cook had sailed past in April 1769 and called the atoll Chain Island.
+! punctured! with > punctured with
+
+@H 1772-11-7 | culture | Mehetia
+Spaniards on Mehetia see fat pigs and a graveyard whose posts all bear a carved dog; nobody will go near it
+"T was received on landing by something like a hundred Indians .. women, and children … came across a pen with several
+    fine fat pigs .. would not approach this place"
+! T was > I was
+! this place? > this place
+
+@H 1772-11-7 | economy | Mehetia
+A Spanish ensign shows the people of Mehetia how to sow maize, wheat, pumpkins, melons and garlic
+"I showed them how to prepare the ground for planting seeds .. our men towards them"
+! sweetpotato > sweet potato
+! papaw > papaws
+
+@H 1772-11-8 | discovery | ~Tautira
+'Otaeti! Otaeti!' shouts a man of Mehetia who sails with the Spaniards: so they learn which high island lies ahead
+"On the 8th of the same November I sighted land ahead .. as it lay in view"
+! Otaeti/ Otaeti/ > Otaeti! Otaeti!
+
+@H 1772-11-12 | discovery | ~Tautira
+The first Spaniards land on Tahiti; a great crowd without weapons shows them wood and water
+"At half past one o'clock in the afternoon I landed .. without arms of any kind"
+
+@H 1772-11-14 | disaster | ~Tiarei
+The frigate Aguila strikes a sunken reef off Tahiti, loses planks and her tiller and slips off again
+"word was passed from forward that the bottom could be seen .. remaining afloat by the bows … she presently canted a
+    bit .. the tiller was smashed"
+~ The shoal is now the Artémise Bank, after a French frigate that struck there in her turn.
+! from 24 to 3 fathoms > from 2½ to 3 fathoms
+! clear of the ledge’. > clear of the ledge.
+! planking? were > planking were
+
+@H 1772-11-18 | other | Aiurua
+A Tahitian offers to bring the Spanish frigate into harbour, as he has done before with a ship like her
+"There came in her the cacique of that part .. taken in another one like her"
+! ‘Herc’ Titorea’, > ‘Heri’ Titorea,
+
+@H 1772-12-8 | culture | Aiurua
+Of all the flags the Spaniards show, the Tahitians know only the English: a shout when it goes up, silence when it
+    comes down
+"The moment we hoisted this ensign all the Indians .. silent … On the 8th and 9th of December two caciques came on
+    board .. which are suns"
+! paid no. attention > paid no attention
+! mayanas which are > mayanas, which are
+
+@H 1772-12 | discovery | Aiurua
+A Tahitian counts twenty islands on his fingers and shows how many days' sail away each one lies
+"This same Indian gave us to understand that there are twenty islands .. or mountainous"
+! Ozaczti > Otaciti
+
+@H 1772-12-5 | culture | Pueu
+A chief at Pueu asks for musket shots into the air; his people run and tumble over each other
+"After chatting for a long time by means of signs and gestures .. tumbled to the ground"
+
+@H 1772-12-7 | politics | ~Arue
+Tu, the highest chief of Tahiti, receives a Spanish officer among 500 people and trembles at the sight of a carbine
+"When I arrived at the beach .. carried me over dry-shod … where he received us sitting on the floor .. other Indians
+    standing … I noticed that the .. he became composed"
+~ Tu later became the first king of Tahiti, Pomare I.
+! the word tato > the word tayo
+! slipping it off, passed > slipping it off, I passed
+
+@H 1772-12-7 | culture | ~Arue
+A very old woman of Tahiti acts out for the Spaniards what muskets do, then begs an officer to stay and eat
+"At this juncture there arrived a very aged Indian dame .. or nonagenarian … she resorted to gestures .. slaying
+    people … this old dame pressed me cordially to stay .. something to eat"
+
+@H 1772-12-7 | war | Papeete
+The chief of Moorea calls his Tahitian enemies thieves and robbers, then keeps three lights burning all night
+"nothing more was needed to elicit from the Chief of Morea .. war existed between them … he passed the whole night
+    with some Indians in two double canoes .. until dawn"
+
+@H 1772-12-8 | economy | Punaauia
+A chief of Punaauia begs for iron: he takes four large nails and shows how he makes fish hooks of them
+"He begged me by signs for some hooks .. he had just shown me"
+
+@H 1772-12-9 | culture | Mataiea
+Two Tahitians come alongside a Spanish launch with big kites of bark cloth that have feather tails
+"Among the canoes which sailed in company with us on this day .. tail being of feathers"
+! being of feathers’ > being of feathers
+
+@H 1772-12-10 | discovery | Aiurua
+A Spanish launch has been right round Tahiti in six days and found no Europeans on the island
+"We arrived alongside at a quarter before six .. native inhabitants"
+! inhabitants.’ > inhabitants.
+
+@H 1772-12 | epidemic | Aiurua
+Sore throat and headache kill some Tahitians while the Spanish frigate lies in harbour; others move away for a change
+    of air
+"Some days before my departure from this harbour .. deaths from this sickness"
+
+@H 1772-12 | economy | Aiurua
+The Spaniards give the Tahitians goats, guinea pigs, pigeons and chick peas that are already sprouting
+"To some of these were given a pair of young nanny-goats .. delight"
+! fadlares' > pallares
+! a guarta > a cuarta
+
+@H 1772-12-20 | politics | Aiurua
+Four Tahitians sail with the Spaniards for Peru: two men, a youth and a boy of ten or twelve
+"We all agreed that arrangements should be made to take some four of them .. a boy of 10 or 12 years"
+~ Two of them died in Chile and Peru; the other two, Pautu and the boy Tetuanui, came home in November 1774.
+! 7ipztzpia > Tipitipia
+! Teztuanuz' > Teituanui
+
+@H 1772-12 | culture | Aiurua
+A Tahitian spear thrown at thirty paces hardly ever misses the stem of a plantain
+"The weapons they employ are slings, clubs, and spears .. they missed it"
+
+@H 1773-5-31 | culture | Callao
+Tahitians at Callao tell the Spaniards of 'Tepane', an English captain with a large nose
+"The elder of them, called Thomas .. a large nose"
+~ Tepane was Joseph Banks, who had been on Tahiti in 1769; the captain was Cook.
+! Pawutu > Pautu
+! Zepane > Tepane
+
+@H 1768-4 | culture | Hitiaa
+Frenchmen land on Tahiti at night with thick telescopes and watch the moon and the stars
+"at night-time a number of officers and men landed .. mounted on forked // sticks .. the moon and the stars"
+~ They were men of Bougainville's ships, with the astronomer Véron.
+
+@H 1768-4 | other | Hitiaa
+The Tahitians remember a very pretty woman on the French ship who never came ashore
+"the Commanding officer of these two frigates carried along with him a very pretty woman .. saw her on board"
+~ She was Jeanne Baret, who came with Bougainville dressed as a man and was found out on Tahiti.
+! on board’ > on board
+
+@H 1768 | economy | ~Hitiaa
+Men of Raiatea raise the anchor that the French lost at Tahiti and carry it home
+"After they had gone some natives went with large canoes .. musket which the people of Amar // took forcibly .. any
+    further harm"
+! Ovad/atea > Orallatea
+
+@H 1773-11-13 | politics | San Lorenzo de El Escorial
+A Spanish captain tells his government that Tahiti can be of use to no nation
+"I do not imagine that this .. illicit trade"
+
+# Father José Amich, priest of the Aguila, 1772 (pp. 65-89)
+
+@J 1772-11-7 | culture | Mehetia
+A cheerful man of Mehetia takes a fancy to the Spanish carpenter's mate and stays aboard the frigate of his own accord
+"One very cheery Indian, however, took a fancy .. own accord"
+
+@J 1772-12 | culture | Aiurua
+Most Tahitians play a flute with four holes, blown through one nostril while a finger shuts the other
+"Most of them can play on a sort of flute .. time to the measure"
+! close.the other > close the other
+! tongue’, in > tongue, in
+
+@J 1772-12 | culture | Aiurua
+Tahitian canoes hold without a single nail: planks shaped with black stone, sewn with palm cord, caulked with coconut
+    fibre
+"The tools with which they build their canoes .. skilled wright … These canoes have no nails whatever .. coco-nut
+    husks"
+
+@J 1772-12 | culture | Aiurua
+How Tahitians cook: a pit of hot stones, food wrapped in leaves, earth on top, and next day enough to eat for many
+    days
+"They make a big bonfire in a pit .. afterwards pack them // into small .. quite a many days … A round fruit six
+    inches in diameter .. insipid potato"
+! into small: frails > into small frails
+! Euru? serves > Euru serves
+! palm-leaf.. As > palm-leaf. As
+! anywhere’. Next > anywhere. Next
+
+# Tomás Gayangos, lieutenant of the Aguila, 1774-75 (pp. 107-199)
+
+@J 1774-10-30 | discovery | Tatakoto
+A Spanish frigate passes the atoll of Tatakoto; seven or eight people with long staves follow her along the beach
+"we stood on until we got within a moderate distance .. in their hands … being low and encircled by a reef ..
+    coco-nuts and plantains"
+~ Named San Narciso, after the saint of 29 October, when it was sighted.
+! long staves? in > long staves in
+
+@J 1774-11-1 | discovery | Hikueru
+Two atolls in one morning: the Spaniards sight Tekokoto, a clump of trees in the surf, and the larger, wooded Hikueru
+"at a quarter before noon the next day two islands were sighted .. W.N.W. from us … It consists of a small well wooded
+    hummock .. groves of trees"
+~ They named them Los Mártires and San Juan; Cook had passed Tekokoto in August 1773.
+! by the sea’. The > by the sea. The
+
+@J 1774-11-3 | violence | Anaa
+People of Anaa chant as if in prayer at the edge of the reef, then drive off a Spanish boat with stones from their
+    slings
+"more than a hundred or a hundred and fifty Indians came forward .. signs to us to land … they attacked us with a
+    volley of stones .. to secure our retreat"
+
+@J 1774-11-3 | religion | Anaa
+Spaniards see an old wooden cross standing at the edge of a wood on the atoll of Anaa
+"Just then we caught sight of a wooden cross .. a long time ago"
+~ Quirós's men had put up a cross on one of these atolls in February 1606, perhaps on Hao. The editor of the journal
+    (1915) doubts that its green wood could have lasted 168 years.
+
+@J 1774-11-3 | economy | Anaa
+Two knives left on the reef make peace at Anaa: coconuts, a pearl-shell necklace and a bow come back for them
+"one of them, coming upon the two knives .. cover their nakedness"
+
+@J 1774-11-13 | other | Mehetia
+People of Mehetia climb aboard a Spanish frigate as soon as they see Pautu of Tahiti, who is on his way home from Lima
+"several canoes with Indians in them came alongside .. surprised at seeing him … its inhabitants are a very fierce
+    people .. neighbouring islands"
+~ They spoke of the people of Anaa, and asked the captain to take home some Tahitians who were stranded on Mehetia.
+! without. any > without any
+
+@J 1774-11-15 | politics | Aiurua
+Before anybody lands on Tahiti a Spanish captain forbids his men to offend the islanders by word or deed
+"a proclamation was solemnly issued .. rigorous punishment"
+
+@J 1774-11-15 | culture | Aiurua
+Pautu is home from Lima after two years; his family weeps over him, then listens to him as if to an oracle
+"They landed in front of his house .. as if to an oracle"
+
+@J 1774-11-23 | other | ~Tautira
+A chief's mother comes out to a Spanish frigate in tears: people on shore believe that her son and her husband are
+    lost at sea
+"there came on board ina canoe manned by six Indians .. missing arii"
+! board ina canoe > board in a canoe
+
+@J 1774-11-28 | religion | Tautira
+A chief's mother gives Spanish missionaries land for their house, but asks them to keep ten varas away from the marae
+"meeting her on the beach as we were about to return .. that stands hard by"
+~ Her son was Vehiatua, the young chief of Taiarapu; ten varas are about eight metres.
+! oratory! that > oratory that
+! he put it to her > he [her son] put it to her
+
+@J 1774-11-28 | economy | Tautira
+Tahitians outwit the Spanish sailors: worn mats and patched bark cloth change hands as new
+"We found endless diversion this day .. mends and patches"
+
+@J 1774-11-28 | culture | Tautira
+A father at Tautira will not let go of his son, who is back from Lima, and stays on board for days to hear his stories
+"The father of the youngest of the Indians .. accorded him there"
+~ The boy, Tetuanui, had been ten to twelve years old when the Spaniards took him to Peru in 1772.
+! Indians? we > Indians we
+
+@J 1774-11-30 | culture | Tautira
+The young chief Vehiatua dines with the Spaniards, learns to use knife, fork and spoon and praises the wine
+"for the space of some days afterward, during which he learned .. commended it highly"
+
+@J 1774-12-1 | violence | Tautira
+A sailor whose shirt was stolen threatens Tahitians with a knife; the chiefs themselves beg the captain not to flog
+    him
+"one of the seamen of the launch, who, in consequence .. with muskets … the Comandante, who immediately ordered ..
+    gave way to them"
+
+@J 1774-12-4 | violence | Tautira
+A hundred canoes bring food for the visiting chief Tu; the men of Taiarapu fall on them with cudgels and take it all
+"At dawn this day more than a hundred canoes .. outside the reef … they told us that they had come from the district
+    .. for the ariz Otu … men had thereupon joined forces with those of Ohatutira .. stuff from them"
+~ By custom a visiting chief shared such food with his hosts; this time, the Spaniards were told with much laughter,
+    the bearers had wanted to keep it.
+! Opare' with > Opare with
+! large andsmall > large and small
+! disclosed.to view > disclosed to view
+! men had thereupon joined forces > The Taiarapu men had thereupon joined forces
+
+@J 1774-12-7 | religion | Tautira
+Tahitians watch the burial of a Spanish sailor: to shovel earth on the dead and stamp it down seems disrespectful to
+    them
+"The Indians found much matter for remark .. to the departed"
+! The -Indians > The Indians
+! feet],. was > feet], was
+
+@J 1774-12-11 | revolt | Tautira
+People of a gorge near Tautira refuse their tribute; the chief Vehiatua marches out, and his men sack and burn their
+    village
+"the Indians up the gully who had neglected .. up in arms against him … They were setting out for the gorge, armed ..
+    sticks or stones … He therefore withdrew his forces to the insurgents’ village .. lay waste the plantations"
+
+@J 1774-12-21 | religion | Tautira
+A Tahitian chief complains that Spanish sailors have cut grass and eaten fruit in a marae, and now the god is angry
+"represented to the Comandante that the seamen told off .. had eaten // of the fruits that grew there .. all his
+    people … gave orders that no more grass .. not interfered with"
+! an Jmarae > an Imarae
+! represented to the Comandante that > The arii of the District represented to the Comandante that
+! Teatua’, their > Teatua, their
+
+@J 1774-12 | epidemic | Tautira
+Fevers kill many Tahitians while a Spanish frigate lies in port; three or four chiefs are among the dead
+"they were just then afflicted with an epidemic .. our stay in port"
+~ The Spaniards blamed rain and bathing, the Tahitians the anger of a god; the editor of the journal (1915) thinks
+    that the ship had brought the sickness.
+
+@J 1774-12-22 | religion | Tautira
+A chief sleeps in the new mission house at Tautira, but has the bed turned: his feet must not point at the marae
+"When supper was over our people .. change the head // of the bed round .. quite restfully"
+! the #arae > the marae
+
+@J 1774-12-26 | violence | Tautira
+A sailor beats a Tahitian over three stolen shirts and is struck down with a stone; within half an hour the village is
+    empty
+"an Indian of the gully had stolen three shirts .. as good as dead … the Indians were so alarmed at this occurrence ..
+    by sea and by land"
+! less than:half > less than half
+
+@J 1774-12-28 | politics | ~Tautira
+The Spanish captain finds that his own sailor was to blame; the chief Vehiatua gives a hog and plantains on the peace
+"the facts of the encounter having now been sifted .. without any justification … all the people present showed great
+    satisfaction .. an offering of them"
+
+@J 1775-1-1 | religion | Tautira
+Spaniards raise a cross before their mission house on Tahiti and say mass; people climb into the trees to watch
+"The Cross was erected in front of the building .. Most Holy Cross … An infinite number of Indians collected .. lost
+    in wonderment"
+
+@J 1775-1-1 | other | Tautira
+Two Tahitians dive again and again to escape from Spanish boats; all they had wanted was some hoop iron
+"on going to search [that part of the ship] the quarry .. on our being asleep"
+~ The next day each got fifty lashes; the mother of the chief thought that too little and kicked one of them as well.
+
+@J 1775-1-5 | treaty | Tautira
+The chiefs Tu and Vehiatua promise to shield two missionaries and accept the King of Spain as king over Tahiti
+"the two principal Caciques .. need for … they acknowledged His Majesty as King .. to their liking"
+~ Wallis had claimed the island for Great Britain in 1767. Neither claim came to anything; the Spaniards left in
+    November 1775 and did not return.
+! Caciques,O Vehiatua > Caciques, O Vehiatua
+
+@J 1775-1-11 | discovery | Raiatea
+A Spanish boat maps the harbour of Raiatea, where people say that an English frigate has anchored three times
+"At eight we lowered the yawl into the water .. who was // instructed to hold intercourse .. three separate occasions
+    … The boat returned to the ship at five .. bottom are shown"
+~ The officer in the boat, Juan Ruiz de Apodaca, was later Viceroy of New Spain. The Spaniards called the island La
+    Princesa.
+! Apodaca‘, > Apodaca,
+! Barbarua!, > Barbarua,
+! the = yawl > the yawl
+
+@J 1775-1-27 | religion | Tautira
+Captain Boenechea is buried at the foot of the cross on Tahiti; the islanders find coffin and flagstones very seemly
+"the corpse was conveyed ashore, escorted .. seven guns … An innumerable concourse of Indians gathered .. took it for
+    very // seemly .. flagged over with stones"
+
+@J 1775-1-28 | other | Tautira
+So many Tahitians want to go to Lima that they hide in every corner of the Spanish ship; all but two are put ashore
+"An infinite number of Indians wanted to take ship .. all cleared out // of the ship excepting two of whom I had made
+    choice"
+
+@J 1775-1-28 | other | Tautira
+Tahitian chiefs bring back two Spanish deserters and take offence when they are offered a shirt each: it was their
+    duty
+"At ten the boat came off with the Caciques .. bounden duty"
+! accept them,. declaring > accept them, declaring
+
+@J 1775-2-6 | discovery | Raivavae
+First meeting at Raivavae: a man swims out to a Spanish boat, says 'fight', hears that they mean peace and dances for
+    joy
+"where about 400 or 500 Indians of all sexes and ages were grouped .. yelling with delight … They asked what we called
+    our country .. with much shouting"
+~ The Spaniards named the island Santa Rosa.
+! where about 400 or 500 Indians > Opposite a bit of a bay about 400 or 500 Indians
+! Espafia > España
+! means ‘fight’ Our > means ‘fight.’ Our
+
+@J 1775-1 | discovery | Tautira
+Puhoro, a sailing master of Tahiti, knows all the atolls to the east and has often cruised among them for pearls
+"The Chiefs of Tahiti state that all these [foregoing] islands are tributary .. in quest of pearls"
+! cazimbas' to > cazimbas to
+
+@J 1775-1 | economy | ~Maupihaa
+Canoes from Maupiti sail two days to the empty atoll of Maupihaa to catch large birds that do not fly
+"They say there are birds of large size there .. two days to reach it"
+~ So the Tahitians told the Spaniards. The editor of the journal (1915) takes the birds for boobies and noddies.
+! do not fly’; and > do not fly; and
+! fineflavoured > fine-flavoured
+
+@J 1775-1 | discovery | Tautira
+Tahitians tell the Spaniards of a far land with very high peaks where strangers are killed and eaten: perhaps New
+    Zealand
+"has excessively high mountain peaks .. eaten by the natives"
+! has excessively > [This land] has excessively
+
+# Extracts from the Padres' first diary, December 1774 and January 1775 (pp. 209-218)
+
+@J 1774-12-15 | culture | Tautira
+A fair child with red hair comes aboard from a Tahitian canoe; 'Here is a little Englishman!' shout the Spanish
+    sailors
+"On the 15th a canoe came off with two men .. with the English … Lieut. Gayangos went down and took the child .. quite
+    fearlessly"
+~ The editor of the diary (1915) thinks that it may have been an albino child.
+
+@J 1775-1-9 | religion | Tautira
+Pautu, baptised in Lima, comes back to the missionaries in a loincloth, burnt by the sun; all of them weep
+"We received him with open arms .. whereof to eat … Like a certain other prodigal son .. heat of the sun … We asked
+    him why he had run away .. through fear"
+~ Two days later he fetched the chest he had brought from Lima, gave it to his chief and left them for good.
+
+@J 1775-1-15 | culture | Tautira
+Five hundred Tahitians crowd round the missionaries' breakfast; Tu dines with them, but his mother may not eat among
+    men
+"More than five hundred Indians collected at the hospice .. to have our breakfast … The arii Otu, his brother Hinoy ..
+    sons or husbands"
+! his father’, dined > his father, dined
+! mother? was > mother was
+
+@J 1775-1-18 | politics | Tautira
+Asked to send a noisy crowd away, the highest chief of Tahiti picks up a stone and hands it to the missionaries to
+    throw
+"Otu was the only one of the Chiefs who remained .. the few we had … However much we asked him .. went away"
+
+@J 1775-1-18 | culture | Tautira
+On its way home from the dances a crowd mocks two Spanish missionaries: thieves, fools, old gaffers
+"At six in the evening, as they were returning .. which means ‘fools’ … others called us .. “old gaffers.” … Meanwhile
+    the women .. offered no retort"
+! screen-round > screen round
+
+@J 1775-1-20 | economy | Tautira
+The missionaries' runaway bull comes home to Tautira with a yelling crowd behind it
+"there came Maximo, who was bringing back the obstreperous bull .. number of Indians"
+
+@J 1775-1-20 | culture | Tautira
+The young chief Vehiatua leaves the missionaries' table, drinks ava in their doorway and has to be carried home
+"He got up from the table and set himself to eat plantains .. took him away"
+! ada plant > ava plant
+
+# José de Andía y Varela, captain of the storeship Júpiter, 1774-75 (pp. 224-318)
+
+@J 1774-11-1 | discovery | Amanu
+A Spanish merchant captain finds the atoll of Amanu: a green carpet, he writes, with rich fringes of silver
+"there came into view .. bore South from us … Feeling assured that this was a new discovery I // decided to give it
+    the name .. memory of the departed … the sea-shore is bordered .. silver, instead"
+~ Named Isla de las Ánimas, for the eve of All Souls. Bellingshausen, who came by in 1820, long passed for its
+    discoverer.
+! discovery! I > discovery I
+! Js/a de > Isla de
+
+@J 1774-11-2 | culture | Tauere
+Men of Tauere light two fires and march along the beach in file, long spears upright, like soldiers at drill
+"So soon as the natives saw us near at hand .. going to attempt … I noticed that the first batch .. officers of the //
+    company"
+! to bea signal > to be a signal
+
+@J 1774-11-11 | culture | Tautira
+A Tahitian of rank sees sparks fly from a sailor's flint, thinks of guns and tries to leap out of the boat
+"one Utay, an Indian of quality in the island .. held back … As soon as we jumped ashore .. good humour"
+
+@J 1774-11-15 | disaster | ~Aiurua
+A storeship drifts in a dead calm towards the reef of Tahiti by night; the breeze of a thunderstorm saves her
+"at half-past two on the following morning .. way from us … God was pleased to send us a terrific .. clear of the
+    land"
+~ Captain Cook had got into the same trouble at the same place on 16 August 1773.
+! of the land’. > of the land.
+
+@J 1774-12 | economy | Tautira
+Rats beyond number lay waste the seed beds of Tahiti; the missionaries' cats wreak a horrible slaughter among them
+"It is no less adapted for planting crops of every kind .. seed-beds at times … plenty of cats .. missionary Padres
+    brought"
+
+@J 1774-12 | culture | Tautira
+How Tahiti was peopled, as its people tell it: a canoe from Raiatea in a storm, and two men flown in by gods as great
+    birds
+"having embarked in a canoe and sailed .. necessary for human life … the pair afterwards had two daughters .. natives
+    of Oriayatea … were snatched up by their gods .. spouses for the // maidens"
+! having embarked > Some say that the first inhabitants, having embarked
+! Otahitii They > Otahiti. They
+! Oriayatea’ bound > Oriayatea bound
+! the pair > Others say that the pair
+! birds‘ and > birds and
+! near to it, they were > near to it, were
+
+@J 1774-12 | religion | Tautira
+Tahitian fishermen throw a morsel of their first fish back into the sea for the god of the fishery
+"Every person has several different gods .. back into the sea"
+
+@J 1774-12 | religion | Tautira
+At sunset everybody on Tahiti goes home: the Tupapau, a fiery serpent of the air, lays its ban by night
+"They regard this .. to their health … They suppose that it lays its ban by night .. find them abroad"
+! 7upapau > Tupapau
+! abroad?. > abroad.
+
+@J 1774-12 | politics | Tautira
+Tu, the highest chief of Tahiti, is 1.91 metres tall, is fed by another's hand and may enter no house, for it would
+    fall in
+"being fed by the hand of another person .. every one in it … measures seven feet .. in all his body"
+~ Seven Spanish feet less an inch and a half; Forster, who measured him on Cook's second voyage, had the same height.
+! being fed > such as being fed
+! measures seven feet > The arii Otu measures seven feet
+
+@J 1774-12-11 | war | Tautira
+Tu's brother Hinoi, about eighteen, runs into battle at Tautira in an old Spanish naval uniform
+"Let us not omit to pay a tribute to the figure .. running with agility"
+! Inoy’, a lad > Inoy, a lad
+
+@J 1774-12 | culture | Tautira
+Cudgel against Spanish sword: a sailor cannot get a single cut in against Titorea, the stepfather of a Tahitian chief
+"Their weapons are slings and cudgels .. Spanish sword"
+! dexterity, Weapons. especially > dexterity, especially
+
+@J 1774-12 | culture | Tautira
+Chiefs of Tahiti shoot arrows for sport, so high that they are lost to view; boys in the treetops call out where they
+    fall
+"out of more than fifty arrows that I saw shot .. lost to view in the air … they station a number of boys .. misses
+    the mark"
+
+@J 1774-12 | culture | Tautira
+Tahitian pilots divide the horizon into sixteen parts and steer by the star that rises or sets over each island
+"They have no mariner’s compass, but divide .. rises and sets … When the night is a clear one they steer by the stars
+    .. nations could achieve"
+! achieve’ > achieve
+
+@J 1775-1 | culture | ~Raiatea
+Two Tahitian passengers foretell the next day's wind, rain and sea every evening, and are never wrong
+"What took me most in two Indians .. about which they never // turned out to be wrong .. this accomplishment"
+! JI carried > I carried
+
+@J 1775-1 | culture | ~Tautira
+A Tahitian sings an English jig with clenched teeth, and the Spaniards know who has been there before them
+"my informant imitated with great perfection .. they were English"
+
+@J 1774-12-6 | disaster | Tautira
+A sailor waits under a palm that is being felled on Tahiti, eager to eat its sprout; the sprout itself strikes him
+    dead
+"A seaman belonging to the Frigate, a Galician by birth .. without perceiving his own death"
+
+@J 1774-12-12 | economy | Tautira
+Bulls, asses, pigs, sheep and goats go ashore from a Spanish storeship on Tahiti
+"The animals that arrived alive, and which I put ashore .. two goats besides"
+~ The ass died the next day, the missionaries wrote, and the Tahitians ate it.
+
+@J 1774-12-26 | politics | Tautira
+Pautu, back from Lima, warns the Tahitians that the Spaniards mean to enslave them, and throws off his Spanish clothes
+"When Tomas surmised this, forgetting the great benefits .. returned to his former garb"
+~ Tomás was the name he had been given at his baptism.
+! Conduct of Pautu. them, the > them, the
+! the arii? and > the arii and
+
+@J 1774-12 | economy | Tautira
+A chief's mother on Tahiti asks more for the pearls in her ears than anybody on two Spanish ships can pay
+"The natives are not unaware that pearls .. value most"
+! named Updo’, > named Upo,
+
+@J 1775-1 | culture | Tautira
+A Spanish captain sets up a sundial in the mission garden on Tahiti, so that the missionaries can keep their clock
+    right
+"By request of the Padres I fixed up an equinoctial .. grateful to me"
+
+@J 1775-2-6 | other | Raivavae
+Swimmers of Raivavae snatch two red caps from Spanish heads; another buys a knife for pearl shells, the first he has
+    seen
+"Two of them snatched off the coxswain’s .. red caps // and made off to the shore .. he had ever seen"
+! red caps? and > red caps and
+
+# The diary of the missionaries Jerónimo Clota and Narciso González, 1775 (pp. 319-349)
+
+@J 1775-3-11 | religion | Tautira
+A boy baptised in Lima says in tears that he will not live with the missionaries; his chief banishes him and his
+    father
+"We asked the latter if he were willing to live with us .. want to … A few days later we learned that the boy and his
+    father .. homeless"
+! the latter > the boy
+! by the avz7, > by the arii,
+
+@J 1775-3-19 | politics | Tautira
+A headman steals the missionaries' piglet and gives it to his chief as their present; the chief finds out and banishes
+    him
+"They stole a pigling from us but we had word of the thief .. called Tarioro … What he did do was to make a present of
+    it .. to him … The arii presently // learned that the aforesaid headman .. from the Okatutira district"
+
+@J 1775-2 | violence | Tautira
+A father-in-law and his daughter attack a headman of Tautira with a knife; he heals his deep wounds with river water
+    alone
+"He succeeded at last in catching him .. same intent … although badly wounded .. fled to our hospice … He // got
+    perfectly well, however .. water of the river"
+
+@J 1775-4-15 | disaster | Tautira
+The river of Tautira rises in the rain, splits into three and runs through the garden of the Spanish mission
+"It rained very hard in the afternoon .. garden of our Hospice"
+
+@J 1775-5-31 | violence | ~Aiurua
+On an islet sacred to the god a priest attacks a Spanish missionary with a big stone; a chief's servant saves him
+"Owing to the positive news we had that our arii .. visit him … It was at this island where Padre Narciso .. come
+    through it"
+! island? opposite > island opposite
+
+@J 1775-6-5 | other | Tautira
+The sick chief Vehiatua comes to the missionaries by night; they give him a warm drink, and he has a good sweat
+"arrived during the night, ill of a severe calenture .. good sweat"
+! arrived during > The arii arrived during
+! warm. draught > warm draught
+
+@J 1775-6-14 | culture | Tautira
+Three thousand Tahitians dance and shout for their chief's recovery, until two Spanish missionaries are filled with
+    dread
+"The number of people who gathered together .. inspire us with dread"
+
+@J 1775-6-17 | culture | Tautira
+Youths who have lain in a canoe shed for a whole month, eating and sleeping to grow fat, parade before their chief
+"In the morning there came a large number of youths .. custom they have … they eat and sleep as much as they can ..
+    high-spirited"
+! their arw WVehiatua > their arii Vehiatua
+
+@J 1775-6-17 | culture | Tautira
+Tahitian actors play a farce about a jealous wife; even the Spanish missionaries find the clown very amusing
+"they acted [on this occasion] a farce .. great cleverness"
+
+@J 1775-7-18 | culture | Tautira
+A Spanish marine comes back from a tour of Tahiti with a great bowl of black stone
+"The Interpreter arrived home with his party .. and other things"
+~ Cut from a single block, four-footed and 117 centimetres long; the editor of the diary found it again in a museum at
+    Madrid in 1912.
+! the arii? called > the arii called
+! bowl? made > bowl made
+
+@J 1775-7-23 | religion | Tautira
+Men and boys with young plantain trees on their shoulders file to the marae and cry to the god for their dying chief
+"We went out into the roadway and met a large number .. calling out as they went"
+
+@J 1775-7-25 | religion | Tautira
+A man possessed by the god explains the chief's sickness: a dead chief's soul has come for a stolen mat and two files
+"In the morning there came to visit the arii a person feigning .. eyes and mouth … declaring that the soul of the
+    deceased .. mat to himself"
+! Taytoa! (who > Taytoa (who
+! tahz > tahi
+
+@J 1775-7-27 | violence | Tautira
+A chief's man goes out at night to kill somebody as an offering for his sick master; the chosen youth wounds him
+    instead
+"He made answer that a young man .. killed by him himself"
+
+@J 1775-7-27 | violence | Tautira
+The missionaries on Tahiti have their muskets fired seventeen times to be feared; people plunge into the river and
+    dive
+"After we had eaten our midday meal the marine .. seventeen shots … Great was the fear that took hold of // them, for
+    those .. dived under water"
+
+@J 1775-7-28 | religion | Tautira
+A man is killed by night near Tautira as an offering for the sick chief and carried to the great marae in the west
+"In the morning they gave us positive news that a man .. are deposited"
+! us it’ had > us it had
+
+@J 1775-7-28 | culture | Tautira
+Women of Tahiti walk four abreast to the dying chief's door and wound their heads with shark's teeth
+"The women walked four and four abreast .. shark’s tooth … until their bodies had got well stained .. with blood"
+
+@J 1775-7-31 | politics | Tautira
+The dying chief is carried to the missionaries and asks them to stay; only if he ends the killings, they answer
+"At twelve, noon, the sick arii appeared at our hospice .. his spokesman … he did not wish us to go away to Lima ..
+    undoubtedly return // to Lima when the ship comes .. He made no reply"
+
+@J 1775-8-1 | religion | Tautira
+A father and his son of ten or twelve are killed in the district of Hitiaa as offerings for the sick chief of Taiarapu
+"see the bodies of two dead persons there .. visit the arii … a basket or frail made of palm leaves .. twelve years of
+    age"
+! see the bodies > We went to see the bodies
+! Ohztia > Ohitia
+
+@J 1775-8-6 | death | Tautira
+Vehiatua, the young chief of Taiarapu, dies at daybreak; he lies in state across two canoes, fanned with a sprig of
+    ginger
+"The corpse lay beneath an awning .. ginger plant … The throng of people sat in deep silence .. doleful weeping"
+
+@J 1775-8-6 | politics | Tautira
+The dead chief's mother sends her small son, his heir, to the missionaries' house so that nobody dares to attack it
+"she there and then sent her other son, who was now to // succeed as arii .. deterred by his presence … This little
+    lad arrived .. inside with us"
+! lad? arrived > lad arrived
+
+@J 1775-8-6 | culture | Tautira
+Men of Ahui run up armed, race three times round the dead chief and shout one word at the top of their voices
+"About midday the heathen from the district of Ahuy .. was lying … after having proceeded three times round it .. top
+    of their voices"
+~ The editor of the diary (1915) thinks that this may have been part of the mourning.
+! Ahuy? arrived > Ahuy arrived
+
+@J 1775-8-18 | religion | Papeari
+A man of Vaiari is killed as an offering, the fourth on Tahiti since the chief of Taiarapu fell ill
+"They took a man’s life in the district of Guayary .. false god Teatua … and that made four"
+! Guayary’, and > Guayary, and
+
+@J 1775-9-11 | politics | Tautira
+The missionaries on Tahiti make a Spanish flag of bark cloth and tie it to a palm above the harbour as a sign of life
+"climbed an ascent there is near-by the harbour .. token of our being alive"
+! climbed an ascent > Padre Narciso, the Interpreter and the little lad climbed an ascent
+! yellow and blue), This > yellow and blue). This
+
+@J 1775-10-16 | ruler | Tautira
+A boy of about nine is proclaimed chief of Taiarapu; at the feast of twelve half-raw hogs there are more blows than
+    meat
+"People arrived very early .. proclamation of the new avzz … The feast or banquet they had .. in the open … the
+    banquet came to a pause .. still half raw"
+! the bare. backs > the bare backs
+! Akhuy > Ahuy
+
+@J 1775-11-8 | treaty | Tautira
+Taiarapu and Ahui stand up for war and make peace over two roast hogs; the missionaries had spoken of the frigate's
+    cannon
+"At daybreak the heathen from Tayarapu arrived armed .. went away"
+
+# The third voyage of the Aguila, November 1775 (pp. 365-388, 470-473)
+
+@J 1775-11-2 | other | Tautira
+Tahitian canoes take a Spanish frigate in tow through the reef in a dead calm, until the paddlers are worn out
+"a great number of canoes came along .. abandoned their efforts"
+
+@J 1775-11-4 | religion | Tautira
+A ship brings food for another year, but the two missionaries on Tahiti have made up their minds to go home
+"we have definitely made up our minds to return .. in the Frigate … It was replied that the King had not so commanded
+    .. footing of apostles"
+
+@J 1775-11-10 | discovery | Tautira
+Men of Rangiroa, driven to Tahiti by the wind, describe their atoll: dogs for food, mats for clothes, pearls for
+    barter
+"There are plenty of pearls .. and other things … They relate only one visit of a ship like ours .. into the bush"
+! ours.to > ours to
+! one day.: When > one day. When
+
+@J 1775-11-12 | religion | Tautira
+Spain's mission on Tahiti ends after a year without a convert: the two missionaries sail for Peru with the frigate
+"on the next day, the 12th of November, in spite of .. course of the afternoon … no progress can be looked for ..
+    conversion be entertained"
+~ Cook found their house in good order in August 1777, with a bed, a table, a bench and some old hats in it.
+
+@J 1775-11-3 | religion | Tautira
+Three months after his death the chief Vehiatua lies in his marae; four men oil the body, keep off flies and set out
+    food
+"In the interior lay the body of Vehiatua .. partake of it"
+! in -his > in his
+! esteemed.. ‘These > esteemed. These
+
+@J 1775-11-3 | culture | Tautira
+Dancers in feathered robes and masks of pearl shell clack a sad measure for the dead chief of Taiarapu
+"Before going on board again they let us see a very doleful dance .. weird grimaces"
+! their arii?. They > their arii. They
+! head-dresses to.match > head-dresses to match
+! mother-of-pearl] shell > mother-of-pearl shell
+
+# Cook's officers at Tautira, August 1777 (pp. 474-483)
+
+@J 1777-8-13 | discovery | Tautira
+Cook finds an empty Spanish house on Tahiti, every plank numbered; people of Lima built it, the islanders say
+"we were given to understand that 2 Ships .. from Lima … the same Afternoon Capt. Cooke went on Shore .. Iron Work
+    very compleat … a large Crucifix Cross—on the cross piece .. they were Spaniards"
+! which [sc] was > which was
+! CAROLUS Ill > CAROLUS III
+! Zata no > Tata no
+
+@J 1777-8 | politics | Tautira
+The young chief's guardians tell Cook that this bay belongs to the Spaniards; he stays, and the boy changes names with
+    him
+"When Capt. Cook was introduced to the young King .. changed names with Capt. Cook"
+
+@J 1777-8 | other | Tautira
+A Tahitian who has been in Lima visits Cook's ships: he liked the Spaniards, but wonders that they had no red feathers
+"The man who had been at Lima was frequently on board .. as well as us"
+! Telative > relative
+
+@J 1777-8 | religion | Tautira
+The house of a dead chief on Tahiti falls to pieces: nobody may live in it or mend it, for all that was his is
+    forbidden
+"His house is at a little distance from the morai .. unlawful or forbid"
+! 7aa, as > raa, as
+! Zaboo at > Taboo at
+
+@J 1777-8-20 | politics | Tautira
+Cook has the King of Spain's cross taken down and the King of England's name and five years cut into its other side
+"The Spanish Cross before mentioned was taken on Board .. taken from"
+! taken B.M. on Board > taken on Board
+! opposite Eg. 2591. side > opposite side

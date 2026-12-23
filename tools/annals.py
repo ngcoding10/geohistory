@@ -17,6 +17,7 @@ The head of a file, up to its first pick, has lines of these kinds:
     told C Told in ... (1820, {p})            how the text of a record begins; {p} is the page
     cited C J. Crawfurd, ... (1820), {p}      the source's name
     roman C                                   the pages are numbered in Roman figures (an introduction)
+    mend C arzz|ariz > arii                   whole words (a pattern) that the scan of a book reads wrongly everywhere
     under C                                   year entries: "under the year 1514" stands in the text by itself
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
@@ -73,7 +74,8 @@ def joined(block):
 
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
-         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'places': {}}
+         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'places': {},
+         'mends': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
         if kind in ('ids', 'source'):
@@ -88,6 +90,9 @@ def head_of(text):
             h[kind][rest[0]] = rest[2:].strip()
         elif kind in ('under', 'margins', 'roman'):
             h[kind].update(rest.split())
+        elif kind == 'mend':
+            wrong, _, right = rest[2:].partition(' > ')
+            h['mends'][rest[0]].append((re.compile(rf'(?<![\w’\'])(?:{wrong})(?!\w)'), right.strip()))
         elif kind == 'place':
             name, _, at = rest.partition(' = ')
             lon, lat, *mc = at.split()
@@ -293,7 +298,7 @@ def closed(x):
     return x
 
 
-def passage(o, scans, after):
+def passage(o, scans, after, mends=()):
     """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on."""
     parts, places, start = [], [], None
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
@@ -334,6 +339,8 @@ def passage(o, scans, after):
     for joint, x in zip(joints, parts[1:] + ['']):
         text = (closed(text) + ' … ' if joint == '…' else text + ' ') + x
     text = text.strip()
+    for a, b in [] if o['own'] else mends:
+        text = a.sub(b, text)
     for a, b in o['fix']:
         if a not in text:
             raise LookupError(f'{o["date"]} {o["label"][:50]}: nothing to correct: {a} | in: {text}')
@@ -360,7 +367,7 @@ def records(h, ps):
         if key not in read:
             read[key] = [scan(*x, h['heads'][key], key in h['margins']) for x in h['books'][key]]
         try:
-            text, at, start = passage(o, read[key], last[key])
+            text, at, start = passage(o, read[key], last[key], h['mends'][key])
         except LookupError as e:
             faults.append(str(e))
             continue
