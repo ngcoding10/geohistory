@@ -12,6 +12,7 @@ The head of a file, up to its first pick, has lines of these kinds:
                                               scan is the printed page + 12 (several stretches with commas)
     also C ITEM PAGES.xml 481-561+10          another scan of it, asked where the first is too poor
     head C Chronological table                a running head, left out of the text (several lines for several heads)
+    margins C D                               books with notes in the margins of their pages, which are left out
     told C Told in ... (1820, {p})            how the text of a record begins; {p} is the page
     cited C J. Crawfurd, ... (1820), {p}      the source's name
     under C                                   year entries: "under the year 1514" stands in the text by itself
@@ -34,7 +35,8 @@ A date is a year (minus: BC), year-month or year-month-day; "o" before it: a day
 September 1752, turned into ours (Gregorian from 15 October 1582 on).  A line that begins with four spaces goes on
 from the one before.  The words must stand on the scanned pages, letters compared without accents, spaces and signs;
 the tool stops where they are not found, and the page found is the page cited.  --read prints each text as it will
-stand, with the words our texts do not know, for proof-reading.
+stand, with the words our texts do not know, for proof-reading.  NAME may also be the path of a file of picks that
+stands elsewhere (…/NAME.txt).
 """
 import collections
 import datetime
@@ -69,21 +71,21 @@ def joined(block):
 
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
-         'told': {}, 'cited': {}, 'under': set(), 'places': {}}
+         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'places': {}}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
         if kind in ('ids', 'source'):
             h[kind] = rest.strip()
         elif kind in ('book', 'also'):
-            key, item, name, spans = rest.split()
-            found = [re.fullmatch(r'(\d+)-(\d+)([+-]\d+)', s) for s in spans.split(',')]
+            key, item, name, *spans = rest.split()
+            found = [re.fullmatch(r'(\d+)-(\d+)([+-]\d+)', s) for s in ''.join(spans).split(',')]
             h['books'][key].append((item, name, [tuple(int(x) for x in m.groups()) for m in found]))
         elif kind == 'head':
             h['heads'][rest[0]].append(letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind == 'under':
-            h['under'].add(rest.strip())
+        elif kind in ('under', 'margins'):
+            h[kind].update(rest.split())
         elif kind == 'place':
             name, _, at = rest.partition(' = ')
             lon, lat, *mc = at.split()
@@ -138,10 +140,28 @@ def dated(code):
 
 
 # ---- the scans
-def page_lines(page, heads):
-    """The lines of a page without its running head, its number and the printer's marks."""
-    lines = [html.unescape(' '.join(re.findall(r'<WORD[^>]*>(.*?)</WORD>', x, re.S)))
+def column(lines):
+    """The lines of a page, [(left, right, word)], without the notes that stand in its margins: the text's own edges
+    are where the most lines have a word that begins, or ends, at the same place."""
+    wide = max((w[1] for x in lines for w in x), default=0)
+
+    def edge(side, at):
+        ends = [[w[side] for w in x if at(w[side])] for x in lines]
+        count = {k: sum(any(abs(v - k) <= 15 for v in x) for x in ends) for x in ends for k in x}
+        best = max(count, key=lambda k: (count[k], -k if side else k), default=None)
+        return best if best is not None and count[best] >= 0.35 * len(lines) else None
+
+    left, right = edge(0, lambda v: v < 0.45 * wide), edge(1, lambda v: v > 0.55 * wide)
+    return [[w for w in x if not (left is not None and w[0] < left - 25 and w[1] <= left + 25)
+             and not (right is not None and w[0] > right + 5)] for x in lines]
+
+
+def page_lines(page, heads, margins=False):
+    """The lines of a page without its running head, its number, the printer's marks and, if asked, the margins."""
+    lines = [[(int(a), int(b), html.unescape(w)) for a, b, w in
+              re.findall(r'<WORD coords="(\d+),\d+,(\d+),\d+[^>]*>(.*?)</WORD>', x, re.S)]
              for x in re.findall(r'<LINE[^>]*>(.*?)</LINE>', page, re.S)]
+    lines = [' '.join(w for _, _, w in x) for x in (column(lines) if margins else lines)]
     lines = [x for x in lines if x.strip()]
     for _ in range(3):
         if lines and (len(letters(lines[0])) < 3 or running_head(lines[0], heads)):
@@ -151,11 +171,19 @@ def page_lines(page, heads):
     return lines
 
 
-def scan(item, name, spans, heads):
+def scan(item, name, spans, heads, margins=False):
     """A scan: ethiopia.indexed() of its letters, its text, and the place in the text of each letter."""
     found, raw, at = [], [], []
-    for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2]):
-        text = '\n'.join(page_lines(page, heads)) + '\n'
+    pages = [(no, leaf, page_lines(page, heads, margins))
+             for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2])]
+    for (_, _, x), (_, _, y) in zip(pages, pages[1:]):
+        # (the first word of the next page, printed under the last line of this one)
+        a = re.sub(r'\d', '', letters(x[-1])) if x and len(x[-1].split()) < 4 else ''
+        b = re.sub(r'\d', '', letters(y[0]))[:len(a)] if y else ''
+        if len(a) > 1 and difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() > 0.7:
+            del x[-1]
+    for no, leaf, lines in pages:
+        text = '\n'.join(lines) + '\n'
         kept = ''
         for c in text:
             low = letters(c)
@@ -193,6 +221,29 @@ def place_of(words, s, after=0, until=None):
     return (1.0, i, i + len(a)) if i >= 0 else find(words, s[0])
 
 
+# whole words that the scans of old print take for others: "tlie" for the, "Avhich" and "M'hich" for which
+SLIPS = dict(x.split(':') for x in (
+    'tlie:the tiie:the tlic:the thc:the tliat:that tliis:this tliey:they thej:they thcy:they tlieir:their tliem:them '
+    'tlien:then tliere:there tliree:three tlirough:through witli:with wliich:which wlio:who wliom:whom liis:his '
+    'liim:him hiui:him liad:had liave:have otlier:other otliers:others anotlier:another sliip:ship sliips:ships '
+    'nortli:north soutli:south Nortli:North Soutli:South bj:by b3^:by').split())
+W_WORDS = set((
+    'was were with which who whom whose would where whence when while whilst whole white wind winds without within '
+    'water waters watered watering waves went west western westward weather well woman women wood woods wooden '
+    'wounded word words work works world war wars wish wished we whether what whatever way ways will want wanted '
+    'wore weak weapons wrecked wreck wait waited warm weeks week weighed wide wife wild willing wine winter wonder '
+    'worth wrote write written wholly walked').split())
+
+
+def slip(m):
+    w = SLIPS.get(m[0]) or SLIPS.get(m[0].lower(), '').capitalize()
+    if not w and m[0][:2] in ('Av', "M'", "V'") and m[0] not in ('Avar', 'Avars') and 'w' + m[0][2:] in W_WORDS:
+        w = 'w' + m[0][2:]
+    if not w and re.search('[a-z]Av(?:[a-z]|$)|^AV[a-z]', m[0]):                 # (tAvo, doAvn, AVest)
+        w = re.sub('^AV', 'W', re.sub('(?<=[a-z])Av', 'w', m[0]))
+    return w or m[0]
+
+
 def year(m):
     return re.sub('[iIl]', '1', re.sub('[Oo]', '0', m[0].replace(' ', '')))
 
@@ -209,6 +260,8 @@ def figures(x):
 
 def tidy(x):
     """A passage of the scan as running text."""
+    # (old print repeats the quotation mark at the beginning of every line)
+    x = re.sub(r"\n\s*['‘’\"“”*«»•♦]{1,2}\s+(?=\w)", '\n', x)
     x = re.sub(r'(\w)[-¬]\s*\n\s*(?=[a-zà-ÿ])', r'\1', x)
     x = re.sub(r'\s+', ' ', x)
     x = re.sub(r'[*^•■§|_~<>{}\\†‡®©]+', '', x)
@@ -218,7 +271,14 @@ def tidy(x):
     x = re.sub(r"(?<=\s)' ([^']{1,90}?) ?'(?=[\s,.;:!?)]|$)", r"'\1'", x)       # (' fleet ': the marks stand apart)
     x = re.sub(r"(?<=\s)' (?=\w)", "'", x)
     x = re.sub(r'(?<=[a-z,;:.)])- (?=[A-Za-z])', ' ', x)                         # (the number of a footnote)
+    x = re.sub(r"\b[A-Za-z][A-Za-z']*(?:3\^)?", slip, x)
     return figures(re.sub(r'\s+', ' ', x).strip())
+
+
+def closed(x):
+    """A passage that ends within a quotation of the book gets the mark that closes it."""
+    last = [m.end() for m in re.finditer(r"(?:^|(?<=[\s(—]))'(?!(?:tis|twas|em)\b)(?=\w)", x, re.I)][-1:]
+    return x + "'" if last and not re.search(r"'(?!\w)", x[last[0]:]) else x
 
 
 def passage(o, scans, after):
@@ -260,7 +320,7 @@ def passage(o, scans, after):
             start = i if start is None else start
     text = o['q'] if o['own'] else parts[0]
     for joint, x in zip(joints, parts[1:] + ['']):
-        text += (' … ' if joint == '…' else ' ') + x if not o['own'] else ''
+        text = (closed(text) + ' … ' if joint == '…' else text + ' ') + x
     text = text.strip()
     for a, b in o['fix']:
         if a not in text:
@@ -268,7 +328,7 @@ def passage(o, scans, after):
         text = text.replace(a, b)
     if not o['own']:
         cut = text.endswith('…')
-        text = text.rstrip(' ,;:…-—')
+        text = closed(text.rstrip(' ,;:…-—'))
         text = text[0].upper() + text[1:] + (' …' if cut else '' if re.search(r"[.!?]['’)]?$", text) else '.')
     return text, places, start
 
@@ -278,7 +338,7 @@ def records(h, ps):
     for o in ps:
         key = o['book']
         if key not in read:
-            read[key] = [scan(*x, h['heads'][key]) for x in h['books'][key]]
+            read[key] = [scan(*x, h['heads'][key], key in h['margins']) for x in h['books'][key]]
         try:
             text, at, start = passage(o, read[key], last[key])
         except LookupError as e:
@@ -319,8 +379,10 @@ def records(h, ps):
 
 def main():
     name = next(a for a in sys.argv[1:] if a[0] != '-')
-    with open(os.path.join(TOOLS, 'curated', 'annals', name + '.txt'), encoding='utf-8') as f:
+    path = name if name.endswith('.txt') else os.path.join(TOOLS, 'curated', 'annals', name + '.txt')
+    with open(path, encoding='utf-8') as f:
         text = f.read()
+    name = os.path.splitext(os.path.basename(path))[0]
     i = text.index('\n@') + 1
     h, ps = head_of(text[:i]), picks_of(text[i:])
     recs = records(h, ps)
