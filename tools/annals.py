@@ -11,7 +11,8 @@ The head of a file, up to its first pick, has lines of these kinds:
     book C ITEM PAGES.xml 481-561+12          a book: its letter, the scan, and its printed pages; the leaf of the
                                               scan is the printed page + 12 (several stretches with commas)
     also C ITEM PAGES.xml 481-561+10          another scan of it, asked where the first is too poor
-    head C Chronological table                a running head, left out of the text (several lines for several heads)
+    head C Chronological table                a running head, left out of the text (several lines for several heads;
+                                              "head C *": any first line of a page that is all in capitals)
     margins C D                               books with notes in the margins of their pages, which are left out
     told C Told in ... (1820, {p})            how the text of a record begins; {p} is the page
     cited C J. Crawfurd, ... (1820), {p}      the source's name
@@ -81,7 +82,7 @@ def head_of(text):
             found = [re.fullmatch(r'(\d+)-(\d+)([+-]\d+)', s) for s in ''.join(spans).split(',')]
             h['books'][key].append((item, name, [tuple(int(x) for x in m.groups()) for m in found]))
         elif kind == 'head':
-            h['heads'][rest[0]].append(letters(rest[2:]))
+            h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
         elif kind in ('under', 'margins'):
@@ -156,6 +157,11 @@ def column(lines):
              and not (right is not None and w[0] > right + 5)] for x in lines]
 
 
+def capitals(line):
+    a = re.findall(r'[^\W\d_]', line)
+    return len(a) > 3 and sum(c.isupper() for c in a) > 0.8 * len(a)
+
+
 def page_lines(page, heads, margins=False):
     """The lines of a page without its running head, its number, the printer's marks and, if asked, the margins."""
     lines = [[(int(a), int(b), html.unescape(w)) for a, b, w in
@@ -164,7 +170,8 @@ def page_lines(page, heads, margins=False):
     lines = [' '.join(w for _, _, w in x) for x in (column(lines) if margins else lines)]
     lines = [x for x in lines if x.strip()]
     for _ in range(3):
-        if lines and (len(letters(lines[0])) < 3 or running_head(lines[0], heads)):
+        if lines and (len(letters(lines[0])) < 3 or running_head(lines[0], heads)
+                      or '*' in heads and capitals(lines[0])):
             lines = lines[1:]
     while lines and (len(letters(lines[-1])) < 3 or re.fullmatch(r'(?i)\W*vol[. ]+\w{1,4}\W*(\w \w)?\W*', lines[-1])):
         lines = lines[:-1]
@@ -270,6 +277,7 @@ def tidy(x):
     x = re.sub(r'\s+([,.;:!?)’])', r'\1', x)
     x = re.sub(r"(?<=\s)' ([^']{1,90}?) ?'(?=[\s,.;:!?)]|$)", r"'\1'", x)       # (' fleet ': the marks stand apart)
     x = re.sub(r"(?<=\s)' (?=\w)", "'", x)
+    x = re.sub(r'(?<![^\s(—])‘ (?=\w)', '‘', x)
     x = re.sub(r'(?<=[a-z,;:.)])- (?=[A-Za-z])', ' ', x)                         # (the number of a footnote)
     x = re.sub(r"\b[A-Za-z][A-Za-z']*(?:3\^)?", slip, x)
     return figures(re.sub(r'\s+', ' ', x).strip())
@@ -277,8 +285,10 @@ def tidy(x):
 
 def closed(x):
     """A passage that ends within a quotation of the book gets the mark that closes it."""
-    last = [m.end() for m in re.finditer(r"(?:^|(?<=[\s(—]))'(?!(?:tis|twas|em)\b)(?=\w)", x, re.I)][-1:]
-    return x + "'" if last and not re.search(r"'(?!\w)", x[last[0]:]) else x
+    last = [m for m in re.finditer(r"(?:^|(?<=[\s(—]))(?:'(?!(?:tis|twas|em)\b)|‘)(?=\w)", x, re.I)][-1:]
+    if last and not re.search(r"['’](?!\w)", x[last[0].end():]):
+        x += "'" if last[0][0] == "'" else '’'
+    return x
 
 
 def passage(o, scans, after):

@@ -205,6 +205,11 @@ head T Narrative of Catoira
 told T Told by the purser Gómez Hernández Catoira (Amherst and Thomson, The Discovery of the Solomon Islands, Hakluyt
     Society, 1901, vol. 2, {p})
 cited T G. H. Catoira in Lord Amherst and B. Thomson, The Discovery of the Solomon Islands, vol. 2 (1901), {p}
+book Q b31359395_0001 b31359395_0001_djvu.xml 3-320+51
+head Q *
+told Q Told in the narrative of Pedro Fernández de Quirós (Voyages, translated by Clements Markham, Hakluyt Society,
+    1904, vol. 1, {p})
+cited Q The Voyages of Pedro Fernandez de Quiros, transl. C. Markham, vol. 1 (1904), {p}
 place Rota = 145.214 14.154 MP
 place Guam = 144.75 13.483 GU
 place Umatac = 144.662 13.298 GU
@@ -380,6 +385,48 @@ place ~Bahía Vizcaíno = -114.5 28 MX
 place ~Manzanillo = -104.35 19.1 MX
 place Huatulco = -96.13 15.755 MX
 place El Realejo = -87.17 12.54 NI
+place ~Santa = -78.614 -8.988 PE
+place Chérrepe = -79.69 -7.172 PE
+place Lima = -77.03 -12.046 PE
+place ~Fatu Hiva = -138.65 -10.48 PF
+place Tahuata = -139.111 -9.938 PF
+place Pukapuka = -165.85 -10.883 CK
+place Niulakita = 179.5 -10.75 TV
+place Tinakula = 165.8 -10.383 SB
+place ~Nendö = 165.95 -10.72 SB
+place Graciosa Bay = 165.816 -10.733 SB
+place ~Sea north of the Solomon Islands = 160 -0.5 -
+place ~Sea south of Pohnpei = 158.7 3.5 -
+place ~Cape Espíritu Santo = 125.189 12.535 PH
+place Camiguin = 124.717 9.167 PH
+place Cavite = 120.9 14.483 PH
+place Manila = 120.975 14.592 PH
+place ~Guadeloupe = -61.73 16 GP
+place ~Las Aves = -67.667 12 VE
+place Panama = -79.485 9.006 PA
+place Ducie Island = -124.785 -24.681 PN
+place Marutea Sud = -135.583 -21.5 PF
+place ~Actaeon Islands = -136.6 -21.33 PF
+place ~Hao = -140.883 -18.233 PF
+place Caroline Island = -150.213 -9.955 KI
+place Rakahanga = -161.083 -10.033 CK
+place ~Sea west of Tuvalu = 173 -10.4 -
+place Taumako = 167.179 -9.875 SB
+place Tikopia = 168.832 -12.296 SB
+place Mere Lava = 168.038 -14.464 VU
+place Gaua = 167.52 -14.265 VU
+place ~Big Bay = 166.93 -15.14 VU
+place Butaritari = 172.826 3.168 KI
+place ~North Pacific Ocean = -150 38 -
+place ~Channel Islands of California = -120.2 34 US
+place ~Magdalena Bay = -112.1 24.6 MX
+place ~Sea off Cabo San Lucas = -109 22.7 -
+place ~Islas Marías = -106.45 21.5 MX
+place Barra de Navidad = -104.68 19.205 MX
+place Mexico City = -99.133 19.433 MX
+place ~Orangerie Bay = 149.67 -10.42 PG
+place ~Triton Bay = 134.1 -3.8 ID
+place ~Bacan = 127.48 -0.63 ID
 
 @a 1526-9-4 | politics | ~Rota
 A deserter from Magellan's fleet comes out to Loaysa's ship in the Marianas and is pardoned
@@ -2992,3 +3039,559 @@ At El Realejo in Nicaragua nobody will lend money to mend Mendaña's worm-eaten 
 "We arrived at the said port on the 4th of April .. for the service of His Majesty"
 ! With,all > With all
 ! would MS, torn] or lend > would give or lend
+
+@Q 1595-4 | religion | ~Santa
+Mendaña's men seize a merchant ship at Santa in Peru; the fleet's vicar excommunicates the captain until he pays
+"After those on board had behaved like corsairs .. laden with merchandize and negroes … The Adelantado would not do
+    this .. the business was closed"
+% April 1595
+! they7 found > they found
+
+@Q 1595-5 | violence | Chérrepe
+Sailors who want a better ship bore seven holes into their own; the new one is taken, and her priest curses the voyage
+"There was at anchor in this port a new and strong ship .. bound to Panama … Those who intended evil felt the good
+    intention .. if they could not take the other … There was a priest on board .. never reach safety if she was
+    unloaded"
+% spring 1595
+~ She became the vice-admiral's ship, and was lost with all on board on 7 September 1595.
+! Pie came and went > He came and went
+
+@Q 1595-7-22 | culture | ~Fatu Hiva
+Seventy canoes meet Mendaña at Fatu Hiva; forty men come aboard, and soldiers bare their chests to show they are men
+"From a point under a peaked hill towards the eastern end .. four hundred natives, almost white, and of very graceful
+    shape … their faces and bodies in patterns of a blue colour, painted with fish and other patterns … On this about
+    forty came on board .. taller than our best men … They began to walk about the ship with great boldness .. and
+    were much pleased"
+
+@Q 1595-7-22 | violence | ~Fatu Hiva
+A gun clears the ship of its guests at Fatu Hiva; stones answer, and the old man who leads the canoes is shot dead
+"Some cut slices from our bacon and meat with knives made of cane .. swam to their canoes … Among them was one old man
+    .. looking in many directions … At last, the old man who made the menaces .. some were wounded … They seemed to be
+    asking us to come to their port .. leaving some cocoa-nuts"
+
+@Q 1595-7 | violence | Tahuata
+A soldier of Mendaña shoots a father who swims away with his child, so as not to lose his name as a good marksman
+"One, to save himself, jumped into the sea with a // child in his arms .. as a good marksman … The Chief Pilot asked
+    him .. of being a good shot?"
+% about 24 July 1595
+
+@Q 1595-7-28 | religion | Tahuata
+The first mass on the Marquesas: the islanders kneel, and a red-haired woman will not part with a lock of her hair
+"On the day after the arrival .. wishing to make her angry … The General, in the name of His Majesty .. in presence of
+    the natives"
+
+@Q 1595-7 | culture | Tahuata
+Spaniards and Marquesans sit in pairs as comrades and teach each other the names of sky, sea, sun, moon and stars
+"They were in conversation with their comrades, for each one had a comrade, whom they // sought out and sat with ..
+    calling each other friends and comrades"
+% end of July 1595
+
+@Q 1595-8 | violence | Tahuata
+Two canoes come with coconuts and are shot at; the bodies of three men are hung up where all their people can see them
+"On another day eleven natives came in two canoes .. the rest rowed away and fled … it was ordered that the bodies
+    should be taken on shore .. might know what the Spaniards could do … But it seemed to me .. unarmed natives in
+    canoes … At night the natives took the bodies away"
+% early August 1595
+
+@Q 1595-8 | culture | Tahuata
+A friend from Tahuata looks over Mendaña's ship, counts masts and sails, and would like to go along when it leaves
+"The native who was friendly to the Chaplain .. than is usual with a native … Such was the intelligence of this native
+    .. wanted to go with us"
+% early August 1595
+
+@Q 1595-8 | culture | Tahuata
+Breadfruit is described for the first time: a fruit the size of a boy's head, eaten in all sorts of ways on Tahuata
+"The trees which have been mentioned as being in the open space .. it is very green … All the rest is a mass of pulp
+    when ripe .. of much substance"
+% early August 1595
+
+@Q 1595-8-5 | other | Tahuata
+Mendaña leaves the Marquesas and three crosses; Quirós thinks two hundred islanders were killed in these two weeks
+"On the 5th of August he raised three crosses .. with the day and year … It may be held as certain that two hundred
+    natives were killed in these islands .. if the occasion permits"
+
+@Q 1595-8-20 | discovery | Pukapuka
+Mendaña passes Pukapuka in the Cook Islands, four low islets in one reef, and does not learn if anyone lives there
+"On Sunday, the 20th of August .. many palm and other trees … The General gave the name of 'San Bernardo' to these
+    islands .. believed to be a mistake"
+
+@Q 1595-8-29 | discovery | Niulakita
+Mendaña sees a small round island ringed by rocks and calls it the Lonely One: Niulakita in Tuvalu
+"On Tuesday, the 29th of August .. it was named 'Solitaria.' … They anchored in 10 fathoms .. full of great rocks"
+! io° 40' > 10° 40'
+
+@Q 1595-9 | other | ~Sea west of Tuvalu
+Mendaña's soldiers lose faith: the Isles of Solomon have fled, or the sea has risen and covered them
+"There was little reason, and so life was passed .. those wonderful pearls he had talked about"
+% early September 1595
+
+@Q 1595-9-7 | disaster | Tinakula
+The Santa Isabel, second ship of Mendaña's fleet, vanishes in the night by the volcano Tinakula with 180 people
+"At 9 the Almiranta was seen .. covered the horizon in that direction … The galeot made many signals to the other
+    ships .. and wept continually"
+
+@Q 1595-9 | disaster | Tinakula
+The volcano Tinakula throws off its crown; ten leagues away the blast shakes Mendaña's ship at anchor
+"When the daylight appeared, they beheld a single pointed mountain .. like a sugar-loaf … There are some crevices ..
+    with much noise … a few days after we anchored at the island .. it moved the ship"
+% September 1595
+! being io leagues > being 10 leagues
+
+@Q 1595-9-8 | violence | ~Nendö
+Fifty canoes come out from Santa Cruz with Mendaña's ships in sight; a rain of arrows is answered with gunfire
+"Being near this island, there came out from it a large canoe with a sail .. our men, though doubtfully, calling in
+    return … When the Adelantado saw their colour .. nor did he understand them … finally, their resolution was formed
+    .. fled in great terror"
+! d his is such > this is such
+
+@Q 1595-9 | culture | Graciosa Bay
+The chief Malope and Mendaña exchange names; whoever calls him Malope is told that he is Mendaña now
+"Among them there came a man of fine presence .. pointed with carved bone … He said that his name was Malope .. he
+    said that was Malope … They taught // the natives to say 'friends,' .. they rejoiced and were astonished"
+% about 12 September 1595
+
+@Q 1595-9-22 | battle | Graciosa Bay
+Five hundred islanders attack the Spanish ships in Graciosa Bay from the beach and drag their anchor buoys ashore
+"When morning dawned, a troop of about five hundred natives .. in hostile fashion … They came so near that .. they
+    went on shore with them … The natives fought in very scattered formation .. defend their homes … leaving the trail
+    of their own blood where they went"
+
+@Q 1595-9 | founding | Graciosa Bay
+The first European settlement in the South Seas: soldiers fell trees at a stream in Graciosa Bay and build their huts
+"As the unmarried men were of the same opinion as the Camp Master .. very diverse leaves … The soldiers cut down the
+    trees with good will .. the small store they then had … The settlement was formed on the banks // of this stream
+    and of the sea"
+% end of September 1595
+
+@Q 1595-10 | religion | Graciosa Bay
+Islanders helping to build the Spanish colony on Santa Cruz carry a cross of two poles to their village in procession
+"It arrived at such a pitch that the Captain Don Lorenzo .. when they were pulled down … One day, when they came the
+    Vicar went out to them .. to their village in procession"
+% about the beginning of October 1595
+
+@Q 1595-10-7 | economy | Graciosa Bay
+Malope leads the starving colony's boat from village to village; over a hundred islanders carry food along the shore
+"Arriving on the beach, he found Malope .. many pigs and other food … Thus we went from village to village .. as we
+    could take … It was worth seeing when more than a hundred natives .. took his leave"
+~ The day before the killings of 8 October.
+
+@Q 1595-10-8 | violence | Graciosa Bay
+Mendaña has his own camp master, Pedro Merino Manrique, stabbed to death at breakfast; two more follow him
+"The General arrived at the camp when the Camp Master was having his breakfast .. Death to traitors!' … Upon this,
+    without any delay .. help him to die in peace … He appeared to be about sixty years of age .. that for no other
+    thing he was killed"
+~ Quirós gives the day in his report to Antonio de Morga (p. 155).
+! sword.. Those > sword. Those
+! Death to traitors > Death to traitors!
+
+@Q 1595-10-8 | violence | Graciosa Bay
+Soldiers murder the chief Malope, the best friend of the Spanish colony, in his own house, after he has fed them
+"He said that when the soldiers came to the house of Malope .. we had never done a better thing … He had kept the
+    country at peace .. his kindness had been very great"
+~ Quirós gives the day of these killings in his report to Antonio de Morga (p. 155).
+
+@Q 1595-10-9 | violence | Graciosa Bay
+To atone for Malope the Spaniards take a beheaded ensign's head to his mourning village and leave it at his door
+"Next morning, great cries of sorrow were heard .. the boat returned"
+
+@Q 1595-10-17 | politics | Graciosa Bay
+On the night of a total eclipse of the moon the dying Mendaña makes his wife Isabel Barreto governor of the colony
+"there was a total eclipse of the moon .. completely eclipsed … The Adelantado was so weak .. to be Captain-General"
+~ He died the next day, at one in the afternoon.
+
+@Q 1595-10-18 | culture | Graciosa Bay
+Mendaña is buried on Santa Cruz: eight carry the coffin, guns are held upside down, the drums are covered with cloth
+"In the afternoon, with as much pomp as the circumstances would admit .. expressed the like sentiments"
+
+@Q 1595-10 | politics | Graciosa Bay
+'Malope! Malope! why friends pu': the islanders ask the Spaniards why they shoot people they call their friends
+"They complained, saying by signs that if we were friends .. as a punishment for what had been done … These natives
+    appeared to me to be well ordered .. while they gave their property to // us"
+% late October 1595
+~ 'Pu' was their word for the gun.
+
+@Q 1595-11-2 | death | Graciosa Bay
+Lorenzo Barreto, captain-general of the colony on Santa Cruz, dies of an arrow wound; the dying vicar hears him
+"The camp was now in such a condition .. though in fifteen days the fever does not run its course … So he was put in
+    the boat, trembling .. as well as all others who wished to confess … That night Don Lorenzo was much worse .. the
+    Adelantado"
+
+@Q 1595-11-7 | disaster | Graciosa Bay
+The Spaniards give up their colony on Santa Cruz after two months; the smallest of their dogs swims after the ship
+"Our condition, as above related, had reached such a point .. destroyed the settlement … On Monday, the 7th of
+    November .. this promising enterprise … It was a noteworthy thing to see the dogs .. fortune favours the brave"
+! the yth of November > the 7th of November
+
+@Q 1595-11-18 | other | Graciosa Bay
+Isabel Barreto sails from Santa Cruz with three worn-out ships; 'thou corner of Hell', the survivors say to its huts
+"On the following day, the 18th of November .. in getting the boat in … In one month forty-seven persons died ..
+    overcome by their own feelings"
+
+@Q 1595-12 | disaster | ~Sea north of the Solomon Islands
+On Isabel Barreto's ship each has half a pound of flour and a cup of water a day; hardly a day without a burial
+"The ration that was served out .. nauseous and stinking … Scarcely a day passed without throwing one or two overboard
+    .. from between decks … All the prayers were for water .. like the rich man and Lazarus"
+% December 1595
+! quartillo 1 of water > quartillo of water
+
+@Q 1595-12-17 | disaster | ~Sea south of Pohnpei
+The frigate with Mendaña's coffin falls behind in the dark and is never seen again
+"With these troubles we went on steering the same course .. could not keep up with the Capitana … The people were very
+    sad .. on board … At last the frigate was lost sight of at night .. in the afternoon … it would be an ill deed to
+    abandon that vessel full of // friends on the high sea .. never more seen"
+! 30 30' N. > 3° 30' N.
+
+@Q 1595-12-25 | discovery | ~Pohnpei
+On Christmas Day Quirós brings the ship clear of the reef of Pohnpei; the islanders wave from the reef and in canoes
+"At dawn the ship stood in to where she was before night .. ready to swallow us up … A certain person made a prayer
+    and a promise .. it may be said by a miracle … Natives came in their canoes from the island under sail .. they
+    jumped on it, and made signs with their hands"
+! before night A sailor > before night. A sailor
+
+@Q 1596-1-3 | violence | ~Guam
+Canoes from Guam trade fish, rice and fruit for old iron; two islanders are shot over a piece of cask hoop
+"Many canoes came out from Guan under sail .. being very fond of it … They brought many cocoa nuts .. a piece of cask
+    hoop"
+
+@Q 1596-1-15 | other | ~Cape Espíritu Santo
+Isabel Barreto's ship reaches Samar; one of the men who guide her in had been carried off by Thomas Cavendish before
+"At this juncture three natives came to reconnoitre us in a canoe .. which we were then seeking … One of these natives
+    was an interpreter .. among these islands … During three days and nights the galley fire was never put out ..
+    eating day and night"
+~ Quirós gives the day in his report to Antonio de Morga (p. 156).
+
+@Q 1596-1 | politics | ~Cape Espíritu Santo
+Isabel Barreto has a soldier sentenced to the lash for going ashore for food; her old boatswain will not rig the yard
+"It happened that a married soldier went on shore .. the prisoner should be flogged … The Boatswain answered .. these
+    floggings … 'We have good security .. die of hunger!'"
+% end of January 1596
+
+@Q 1596-2-11 | other | Cavite
+Isabel Barreto's ship comes to Cavite with fifty dead on the way; Manila goes to see the 'Queen of Sheba'
+"This was on the 11th of February, 1596 .. since the ship left Santa Cruz … Presently the sailors and other persons
+    from the city came to see the ship .. arrived in safety"
+~ In his report to Antonio de Morga (p. 157) Quirós gives 10 February.
+! latitude 140 30' N. > latitude 14° 30' N.
+
+@Q 1596 | disaster | Camiguin
+Mendaña's small galley strays among the Philippines; its people land on Camiguin to kill and eat a dog
+"The galeot reached port at an island called Mindanao .. Company of Jesus"
+% early in 1596
+! in io°, > in 10°,
+
+@Q 1596 | culture | Manila
+Three elephants bow to the new governor of the Philippines; the largest lifts the beams of the fireworks on its tusks
+"While I was in the city there arrived the new Governor .. by the use of an iron hooked instrument … They were
+    performing in front of the Governor .. they put their knees on the // ground three times, the feet stretched out
+    behind, as they are unable to double up … as a conclusion, they took Don Fernando apart .. a thing worth seeing"
+% summer 1596
+~ The elephant Don Fernando was a present from the king of Cambodia.
+
+@Q 1596 | other | Manila
+Isabel Barreto, widow of Mendaña and governor of his fleet, marries the governor's cousin Fernando de Castro in Manila
+"When the festivities were over, our Governess married .. all that was necessary"
+
+@Q 1601-8-28 | politics | Rome
+The pilot Quirós, come to Rome as a pilgrim, tells Pope Clement VIII of the peoples of the South Sea
+"The Lord Duke then arranged for me an interview .. at the table of the poor … His Holiness heard me very attentively
+    .. begin the voyage"
+%~ most likely in 1601
+~ The book gives the day without the year: he reached Rome late in the jubilee year 1600 and left it in April 1602.
+
+@Q 1603-8-2 | violence | ~Guadeloupe
+The people of Guadeloupe attack the shore parties of the fleet for New Spain; more than sixty of them drown
+"on the next day, which was that of a Franciscan festival .. washing clothes … They were suddenly attacked by the
+    natives of that island, // who fell upon them .. Dominican friars"
+
+@Q 1603-8-9 | disaster | ~Las Aves
+Quirós is wrecked on the Aves islands off Venezuela; the ship's boat is sawn in two and made into a vessel for all
+"The frigate's voyage was so unlucky .. rocks … With the same boat what was possible of the ship's gear .. in the end
+    of August"
+
+@Q 1604-8-30 | disaster | Panama
+The upper floor of Panama's old wooden hospital gives way under a procession; sixty people fall and a priest dies
+"In the middle of these troubles, on Monday, the 30th of August .. hand cut open by a nail"
+
+@Q 1605-3-6 | other | Lima
+Quirós, with a royal order for a fleet and no money, finds no inn in Lima; a potter lets him sleep among his pots
+"Embarking again, God was served .. with no money … I hired horses from one I had known before, // and entered Lima by
+    night .. by what follows"
+
+@Q 1606-1-26 | discovery | Ducie Island
+Quirós sees the first island of his voyage, today's Ducie, and passes it in the night
+"On this day, at 11 o'clock, we discovered the first island .. we left it"
+! Luna-puestaPx It > Luna-puesta.’ It
+
+@Q 1606-2-3 | disaster | Marutea Sud
+Quirós's three ships ride out a night of thunderbolts off a reef in the Tuamotus: St Elmo's Island, today Marutea
+"Night came on, and, having gone a short distance .. fall of the masts … Our Father Commissary, with a cross in his
+    hands .. three times … When the long-wished-for daylight came .. surrounded by a reef"
+
+@Q 1606-2-5 | discovery | ~Actaeon Islands
+Quirós sees four low islands together, the Actaeon group of the Tuamotus, and calls them the Four Crowned Ones
+"Steering W.N.W., on the following day, we sighted an island .. Las cuarto coronadas"
+! latitude is 20o, > latitude is 20°,
+! Las cuarto coronadas > Las cuatro coronadas
+
+@Q 1606-2-8 | invention | ~Actaeon Islands
+Quirós distils fresh water from the sea on his ship, with a brick oven and a copper still, up to three jars a day
+"Presently he ordered a brick oven to be built .. altogether fifty jars … This was Ash Wednesday"
+
+@Q 1606-2-10 | culture | ~Hao
+Two of Quirós's sailors swim ashore at the first inhabited island; its people lay down their spears and kiss them
+"Those in the launch presently shouted .. as if they had been angels … two undressed and jumped into the water ..
+    kissed him on his // cheeks, which is a way .. in France … One of them was very white .. to give them to eat"
+~ Probably Hao in the Tuamotus; the editor of the book took it for Anaa.
+
+@Q 1606-2-11 | culture | ~Hao
+An old woman of the Tuamotus eats soup on Quirós's ship; on her finger is a gold ring with an emerald
+"it was an old woman, who appeared to be a // hundred years of age .. mother-of-pearl shell … He seated her on a box
+    .. to drink wine … There was a gold ring with an emerald .. she did not care for"
+~ The ring is one of the reasons why some have looked in these islands for the crew of the San Lesmes, a caravel
+    lost in 1526.
+
+@Q 1606-2-11 | violence | ~Hao
+Quirós's men carry off a chief of the Tuamotus, who braces his foot against the ship; Quirós sets him free in silk
+"The chief was stretched out at his whole length .. the boat some distance … The Captain went down into the boat ..
+    taken in his hand … He dressed him in a pair of breeches .. ordered the boat to go on shore … The chief, who had
+    left his garland of plumes .. clothed him"
+
+@Q 1606-2-22 | discovery | Caroline Island
+On uninhabited Caroline Island Quirós's thirsty men find no water, but fish so tame that they are killed with swords
+"They went on shore, searched for water, but could find none .. all the rest submerged … An old canoe .. marine
+    animals … There were a great quantity of sea birds .. attack the men"
+~ Quirós took it for the San Bernardo of 1595.
+
+@Q 1606-3-1 | culture | Rakahanga
+Canoes race out to Quirós from Rakahanga with song and dance; an old man in a red cloak threatens him with a lance
+"presently a fleet of ten small canoes .. to whom the rest replied … Many stood upright, and with arms and hands ..
+    before our ships … a very audacious old man came in one of their canoes .. a hat they had given him from the
+    launch … In a very loud voice he seemed to order us to surrender .. as many thrusts as he could"
+
+@Q 1606-3-2 | battle | Rakahanga
+Quirós's men land on Rakahanga to seize boys; the landing ends in a fight, and a man dies defending his house
+"On the beach there were a great number of natives .. holding palm leaves to shade him … contrived that an
+    ill-conditioned recruit .. opposed his entrance … The native faced our people .. did not deserve such a fate … One
+    of our men said of the dead .. from all reason"
+! natives, 4 0 ranged > natives, ranged
+
+@Q 1606-3-23 | culture | ~Sea west of Tuvalu
+On Holy Thursday the moon goes dark over Quirós's ships while the crews hold processions with candles on the decks
+"In the night of the following day, being Holy Thursday .. continual prayer … It seemed to begin at eight o'clock at
+    night .. two hours and a-half"
+~ 'A great and total eclipse of the sun', says the book. It was the moon: by calculation its total eclipse had its
+    middle at 10:20 Greenwich time on 24 March 1606.
+
+@Q 1606-3-25 | politics | ~Sea west of Tuvalu
+Quirós calls his pilots to council in the open sea and has the chief pilot, whom he suspects of mutiny, arrested
+"On the 25th of March, being Easter eve .. in order that the // people, who were little satisfied .. be appeased and
+    quieted … In fine, in the ship it was said that there was one .. as a prisoner"
+
+@Q 1606-4-9 | politics | Taumako
+Tumai, chief of Taumako in the Duff Islands, lays down his bow and meets Quirós's landing party alone in the water
+"while 150 of them took their arms .. except the first native … This man came near us .. in token of friendship …
+    Presently another native came and looked at us .. His name was Olan"
+! no less care: 1 owing > no less care, owing
+
+@Q 1606-4-10 | discovery | Taumako
+Chief Tumai counts sixty islands on his fingers for Quirós, and shows with circles how large and how far they are
+"having explained by these signs, he began counting on his fingers .. 'Manicolo.' … To explain which were small
+    islands .. sleep on the voyage … Next day the Captain went to the village .. all agreed"
+% about 10 April 1606
+
+@Q 1606-4-18 | violence | Taumako
+Quirós sails from Taumako with four men seized there, while their chief Tumai looks on; one leaps overboard at dawn
+"The Admiral sent Tumai in advance .. without showing any fear … Our people embarked with two natives in each ship ..
+    the 18th of April … when towards dawn one of the natives sprang into the sea .. about 3 leagues off"
+! the 1 8th of April > the 18th of April
+
+@Q 1606-4-22 | discovery | Tikopia
+Quirós's ships are the first from Europe at Tikopia; two of the captives of Taumako jump overboard and swim to it
+"When we were near the land, the other native .. would soon reach … Presently, on an extensive beach .. until we lost
+    sight of them … The resolute swimmer went on towards the island .. windward"
+% about 22 April 1606
+
+@Q 1606-4-25 | discovery | Mere Lava
+A sailor of Quirós sights Mere Lava in the Banks Islands before sunrise: a mountain like a sugar loaf without its top
+"Before sunrise on the following day, a sailor of the Capitana .. to come nearer … forms a round hill, abrupt near the
+    sea .. well made … it was named San Marcos .. Saint's day"
+! San Marcos,1 because > San Marcos, because
+
+@Q 1606-4-28 | violence | Gaua
+A man of Gaua, seized by Quirós, breaks his chain and leaps into the sea; found after four hours by his cries
+"With a jump got into the boat .. to him we were a small affair … He presently was undeceived, for he was seized .. no
+    coward … they were bringing a native prisoner, secured by a hatchway chain .. he jumped overboard … Going in
+    search at ten at night .. four hours"
+! was -struggling > was struggling
+
+@Q 1606-4-29 | culture | Gaua
+Quirós sends two captives back to Gaua in silk, with hats and a mirror; one runs off and returns with a pig as thanks
+"He then ordered the barber to shave off their beards .. looked with caution … The natives came, and, the fear being
+    passed .. received the two with great joy … when one of our men asked the mother for her baby .. offered to us"
+
+@Q 1606-5-5 | violence | ~Big Bay
+At Big Bay on Espiritu Santo a soldier of Quirós kills a man; drummer and soldiers show the chiefs the headless body
+"Then the natives drew a line on the ground .. to pass beyond it … A soldier who had lost patience .. who was the
+    drummer, cut off the head … It then hap- // pened that three native chiefs came .. a means of making peace … Then
+    from many directions they began shooting arrows and darts .. see peace turned into war"
+! hap pened > happened
+! on. board > on board
+
+@Q 1606-5-12 | culture | ~Big Bay
+Quirós makes all his men knights of an order of his own, the Holy Ghost, with a blue cross on every breast
+"The present subject to be announced to you, gentlemen .. as will be seen in them … I, the Captain Don Pedro Fernandez
+    .. are to be known … All this was listened to .. accepted with satisfaction"
+! de Ouiros > de Quiros
+
+@Q 1606-5-14 | politics | ~Big Bay
+At Whitsun Quirós kisses the ground of Espiritu Santo and takes possession of all lands as far as the South Pole
+"Presently the Captain came out and went down on his knees .. so desired by me!' … In these parts of the South, until
+    now unknown .. as far as the South Pole"
+~ The text of the possession 'in the name of the most Holy Trinity'.
+! where 1 am, > where I am,
+! VIIL, > VIII.,
+! so desired by me > so desired by me!
+
+@Q 1606-5-14 | founding | ~Big Bay
+Quirós founds the city of New Jerusalem on Espiritu Santo, with justices and a registrar of mines, but no houses
+"Having had his siesta, the Captain assembled .. as is usual in a city // that was the capital of a province … As soon
+    as the elections were completed .. the proceedings terminated"
+! city7 that > city that
+
+@Q 1606-5-14 | politics | ~Big Bay
+Two slaves on Quirós's ships are set free in honour of the day on which the cross is raised on Espiritu Santo
+"The Captain asked an officer named Alonso Alvarez de Castro .. drew up letters"
+
+@Q 1606-5-16 | economy | ~Big Bay
+Quirós sows maize, cotton, onions, melons and beans of Peru in a field on Espiritu Santo
+"The Captain, on the last day of Easter .. caught on the beach"
+~ 'Easter' stands for Whitsun here: the third day of Pentecost.
+! many' roots > many roots
+
+@Q 1606-5-17 | violence | ~Big Bay
+Quirós's soldiers carry off three small boys and twenty pigs on Espiritu Santo and fight their way back to the ships
+"Next day the Captain sent the Master of the Camp, with thirty soldiers .. shooting many arrows … Here was the hardest
+    fight .. great danger to our men … There was a certain person, who said in a loud voice .. the whole world
+    besides"
+! voice: Thirty pigs > voice: ‘Thirty pigs
+
+@Q 1606-5-25 | religion | ~Big Bay
+Corpus Christi on Espiritu Santo: arches of palm and flowers, a sword-dance by ship's boys, four masses in the woods
+"At the commencement there were three high triumphal arches .. strewn with flowers … There was a very picturesque
+    sword-dance .. a respected old sailor … When the Lord now came forth from the door .. three times"
+~ The narrative puts the preparations on 'the 20th of May' and the feast on the next day; Corpus Christi fell on
+    25 May in 1606.
+! aiches > arches
+
+@Q 1606-5 | disaster | ~Big Bay
+Everyone who eats of the fish caught in Big Bay falls ill; Quirós's ships turn back to their anchorage
+"It happened that they fished in a certain place .. feverish symptoms … they made sail on the following day, the 28th
+    of May .. confess and take care of the sick"
+% 27 to 29 May 1606
+~ Ciguatera, a poisoning from fish of the reefs; Cook's officers met with it on Malakula in 1774.
+! 28th of Maye In > 28th of May. In
+
+@Q 1606-5-31 | violence | ~Big Bay
+Two fathers wade into the sea for their stolen sons and offer pigs; Quirós keeps the boys and tells one to be silent
+"two natives waded into the water up to their breasts .. fathers of the boys … They said they would bring fowls, pigs,
+    and fruit .. return at noon … The fathers begged for their sons .. more pigs … Then the biggest boy, who was
+    afterwards named Pablo .. heathen parents and friends'"
+% about the end of May 1606
+! affliction, Teatali’; > affliction, ‘Teatali’;
+
+@b 1606-6-11 | disaster | ~Big Bay
+Quirós's ship is blown out of Big Bay by night and does not return; his captain Torres waits for it fifteen days
+"From within this bay, and from the most sheltered part of it .. it was not possible for us to find them … So I was
+    obliged to return to the bay .. 15 days"
+~ Quirós blames the wind and his pilots (Voyages, vol. 1, 1904, pp. 279-281); Torres thought of a mutiny.
+! witliin > within
+! gjieltered part of it. the > sheltered part of it, the
+! mid Tones... i i, night, > midnight,
+! the llth of June > the 11th of June
+! M-ent out > went out
+! eftorts > efforts
+! So J was obliged, to > So I was obliged to
+
+@Q 1606-7-8 | discovery | Butaritari
+On his way back to Mexico Quirós sights an atoll of the Gilbert Islands, today Butaritari
+"On that day we saw an island .. for fear of rocks"
+
+@b 1606-7 | discovery | ~Orangerie Bay
+Torres, unable to pass the east end of New Guinea, sails along its south coast and carries twenty people off
+"there we fell in with the beginning of New Guinea .. on the South side … Along the coast are many Islands .. take
+    possession for Your Majesty … We caught in all this land 20 persons .. better account to Your Majesty"
+% from July to September 1606
+! begimiing > beginning
+! Nezv > New
+! South side.' > South side.
+! chamiel > channel
+! ])ossession > possession
+! difierent > different
+! runs 'bN and > runs WbN and
+
+@b 1606-10 | war | ~Triton Bay
+On the coast of New Guinea Torres meets warriors who blow lime out of bamboo canes to blind their enemies
+"This land is peopled by blacks different from all the others .. they blind their enemies … In this land also we found
+    iron, China bells .. Malucas"
+% about October 1606
+
+@b 1607 | war | ~Bacan
+Torres, come out of the unknown sea, takes a rebel fort for the king of Bacan with 40 Spaniards and 400 islanders
+"We came to the Islands of Bachian .. to subdue one of the Ternate Islands … I made war, and in only four days ..
+    administered the usual oaths"
+% early in 1607
+! Mali(cas > Malucas
+! iMajesty's > Majesty's
+! I made wai-, > I made war,
+
+@b 1607-7-12 | politics | Manila
+Torres writes to the king from Manila: his voyage through the strait is done, but he gets no provisions for his crew
+"From hence I departed for the city of Manila .. to give account to Your Majesty"
+! Avljere they > where they
+! jiave > have
+
+@Q 1606-9-1 | disaster | ~North Pacific Ocean
+A seaquake makes Quirós's ship tremble in the middle of the North Pacific
+"On the 1st of September, at three o'clock in the afternoon .. new to me"
+~ The ship was near its highest latitude, 38° N; the longitude is not known.
+
+@Q 1606-9-23 | discovery | ~Channel Islands of California
+Quirós sights California at 34° N and takes it for the mainland; by night his ship lies between two islands
+"At last, on September 23rd, early in the morning .. much sorrow"
+! 34o N. > 34° N.
+! mainland, Rut they > mainland. But they
+
+@Q 1606-10 | religion | ~Magdalena Bay
+A young Aragonese of Quirós's crew vanishes by night on a raft, with seeds, beads and a sword, to live as a hermit
+"Being in 24° N., and two leagues from the shore, this lad was called and // searched for .. without being found … He
+    found that, on certain days, the lad had filled two pitchers .. taken his sword … It was also said that he had a
+    strong wish to remain .. live in solitude"
+% early October 1606
+! 240 N., > 24° N.,
+! orto live > or to live
+
+@Q 1606-10-11 | disaster | ~Sea off Cabo San Lucas
+In a storm off Cabo San Lucas the Moorish drummer throws himself into the sea, and the next wave throws him back
+"The waves filled the boat with water .. half full of water … Seeing this, the Moorish drummer said .. on board again
+    … The Captain, in great haste, ordered the two natives .. calling them Pedro and Pablo"
+
+@Q 1606-10 | culture | ~Islas Marías
+The boy Pablo from Espiritu Santo asks why the old friar sinks in the sea, if Christians go to heaven when they die
+"The native named Pablo was very attentive .. as he knew little about that, he remained doubtful"
+% mid-October 1606
+
+@Q 1606-10-21 | other | Barra de Navidad
+Quirós reaches Mexico at Barra de Navidad with an empty larder; a herdsman hears his guns and brings help
+"The ship was, therefore, secured with four cables on the 21st of October, 1606 … he ordered that three pieces should
+    be fired from the ship .. other people … two mounted men were seen to ride on to the beach .. he had come"
+! the 2 1st of > the 21st of
+! dismount, Our > dismount. Our
+
+@Q 1606-12-8 | religion | Acapulco
+The cross of orange wood that stood on Espiritu Santo is carried through Acapulco and nailed to the high altar
+"On the day of the Conception of the Mother of God, the // Captain, with the greatest solemnity .. by the soldiers"
+
+@Q 1607 | death | Mexico City
+Pedro of Taumako tells of his islands in Spanish in Mexico City; he and the boy Pablo die there soon after
+"Pedro, who was in Mexico, was now very conversant .. converse with the Devil … But in a short time he died, and so
+    did the other native, Pablo .. disposition"
