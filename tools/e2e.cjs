@@ -295,13 +295,17 @@ async function r31Run(page, from, to, kind) {
         return show0.call(this, id, doc, opts);
       };
     }
+    // (durScale does not stretch the US fade: main.js gives it 0.75 s at most, two frames of the software renderer,
+    // and now and then neither fell between the two colours: it is slowed down here)
+    const us0 = M.setUSDate;
+    if (kind === 'us') M.setUSDate = function (d, sel, o) { return us0.call(this, d, sel, o?.dur ? { ...o, dur: o.dur * 5 } : o); };
     const t = G.travel; t.full = true; t.durScale = 4;
     G.travelTo(to);
     const t0 = performance.now();
     await new Promise((r) => setTimeout(r, 300));
     while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
     await new Promise((r) => setTimeout(r, 1500));   // (the US fade and the occupations' ends may outlast the change)
-    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    M.show = show0; M.setUSDate = us0; m.off('render', onRender); t.durScale = 1;
     for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
     const luma = (c) => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
     return {
@@ -1103,6 +1107,18 @@ async function r32Run(page, from, to) {
     const n1570 = await mapNames();
     ok(plc.year === 1570 && plc.shown.includes(1569) && n1570.includes(PLC) && !n1570.includes(JAG),
       `1568 -> 1570 shows the change of 1569, in which Poland and Lithuania become the Polish–Lithuanian Commonwealth on the same border map (seen ${plc.seen.join(',')}, animated ${plc.shown.join(',')})`);
+    // a map that is still being put in when the years run (the opening one, on a slow device) must not come on over
+    // them: here the map of 1570, held back for 4 s
+    await page.evaluate(() => {
+      const g = window.__geo, m = g.map, stage = m.stage;
+      let n = 0;
+      m.stage = async (doc) => { const late = !n++, id = await stage.call(m, doc); if (late) await new Promise((r) => setTimeout(r, 4000)); return id; };
+      window.__late = m.setSnapshot(g.state.snapDoc, { fade: false }).then(() => { delete m.stage; window.__lateIn = true; });
+      g.travelTo(1567);
+    });
+    await page.waitForFunction(() => window.__lateIn && !window.__geo.travel.running, null, { timeout: 60000 });
+    const late = await page.evaluate(() => ({ year: window.__geo.state.year, right: window.__geo.map.shownDoc() === window.__geo.state.snapDoc }));
+    ok(late.year === 1567 && late.right, `a map still being put in when the years run does not come on over them (1570 -> 1567 rests on the map of ${late.year}: ${late.right})`);
     // at world zoom a large name moves aside from an event marker on its label point (it was fixed there, and hidden)
     await page.goto(BASE + '?y=1903&v=flat');
     await waitH1(page, 'The world in 1903');
@@ -1309,7 +1325,9 @@ async function r32Run(page, from, to) {
     const top45 = await page.evaluate(async () => {
       const M = window.__geo.map, t = window.__geo.travel, load0 = M._load;
       let data = null;
-      M._load = function (id, fs) { if (id === 'leave' && fs.length && !data) data = fs; return load0.call(this, id, fs); };
+      // (_run: the change's own land. The map's warm-up puts a line of its own in that source some seconds after the
+      // page opens, _warmUp in js/map.js; on a slow run it came just before the change and was taken for its land)
+      M._load = function (id, fs) { if (id === 'leave' && fs.length && this._run && !data) data = fs; return load0.call(this, id, fs); };
       t.full = true; t.durScale = 6;
       window.__geo.travelTo(1487);
       const t0 = performance.now();

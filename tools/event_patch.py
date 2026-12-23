@@ -57,6 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
+from place_fix import mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -75,13 +76,21 @@ TL = os.path.join(DATA, 'timelines')
 
 
 def added_records():
-    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order."""
+    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order, those at
+    a namesake of their town put where they belong (tools/place_fix.py)."""
     d = os.path.join(TOOLS, 'curated', 'added')
-    out = []
+    out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.endswith('.json'):
-            out += read_json(os.path.join(d, f))['events']
-    return drop_twins(out)
+            recs = read_json(os.path.join(d, f))['events']
+            out += recs
+            files += [f] * len(recs)
+    mend_places(out, files)
+    # one left out by hand must not push its twin out
+    cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    left_out = {o['q'] for o in cur if o.get('drop')}
+    keep = [n for n, e in enumerate(out) if e['i'] not in left_out]
+    return drop_twins(drop_article_twins([out[n] for n in keep], [files[n] for n in keep]))
 
 
 def person_key(label):
@@ -90,6 +99,50 @@ def person_key(label):
     t = re.sub(r'\([^)]*\)', ' ', t)
     t = ''.join(c for c in unicodedata.normalize('NFKD', t) if not unicodedata.combining(c)).lower()
     return ' '.join(sorted(re.findall(r'[a-z0-9]+', t)))
+
+
+STARTS = re.compile(r'\b(?:founded|established|settled|incorporated|chartered|formed|created|built|begun|completed|'
+                    r'consecrated|dedicated|opened|rebuilt|first (?:mentioned|recorded))\b')
+ENDS = re.compile(r'\b(?:abandoned|demolished|destroyed|dissolved|abolished|disestablished|suppressed|closed)\b')
+
+
+def told(e):
+    """What a record tells of its article's subject: its birth or death, its start, its end, or the event itself."""
+    if e.get('t') in ('birth', 'death'):
+        return e['t']
+    return 'start' if STARTS.search(e['l']) else 'end' if ENDS.search(e['l']) else 'event'
+
+
+def drop_article_twins(recs, files):
+    """Added records without those that a Wikidata item (wd_*.json) and the infobox of the item's own Wikipedia
+    article (people*.json, dump_places*.json) both tell: Marsigli and Marsili, the "Dargah of Zafar Khan Gazi" and
+    the "Zafar Khan Ghazi Mosque and Dargah". The article tells that they are one, whatever each calls it. A person is
+    born and dies once, whatever years the two give; anything else is told twice when the years are at most one apart.
+    The record with the fuller date stays. Of two alike it is, for anything but a person, the one with an end year,
+    with topics or exactly placed; else the one of the earlier file. It takes over who took part in a battle and the
+    war it belongs to. files: the file of each record."""
+    def worse(n):
+        r = recs[n]
+        more = () if r['t'] in ('birth', 'death') else (not r.get('y2'), not r.get('g'), bool(r.get('ap')))
+        return (not r.get('dd'), not r.get('m'), *more, n)
+    groups = defaultdict(lambda: {'item': [], 'box': []})
+    for n, e in enumerate(recs):
+        side = 'item' if files[n].startswith('wd_') else \
+            'box' if files[n].startswith(('people', 'dump_places')) else None
+        art = side and (e.get('w') or (e.get('srcn') if side == 'box' else None))
+        if art:
+            groups[(art.replace('_', ' '), told(e))][side].append(n)
+    gone = set()
+    for (_, what), g in groups.items():
+        once = what in ('birth', 'death')
+        for a in g['item']:
+            for b in g['box']:
+                if a in gone or b in gone or not (once or abs(recs[a]['y'] - recs[b]['y']) <= 1):
+                    continue
+                stays, goes = sorted((a, b), key=worse)
+                gone.add(goes)
+                recs[stays] = {**{k: recs[goes][k] for k in ('pa', 'po') if recs[goes].get(k)}, **recs[stays]}
+    return [e for n, e in enumerate(recs) if n not in gone]
 
 
 def drop_twins(recs):
@@ -402,14 +455,14 @@ def main(check=False):
             first.setdefault(e['i'], before)
         e['mc'] = mc
         meta_pairs.append((before, copy.deepcopy(e)))
-        redrawn[(before['mc'], mc)] += 1
-        log.append(f'{e["i"]} {e["l"]}: mc {before["mc"]!r} -> {mc!r} ({why})')
+        redrawn[(before.get('mc'), mc)] += 1
+        log.append(f'{e["i"]} {e["l"]}: mc {before.get("mc")!r} -> {mc!r} ({why})')
 
     for e in by_id.values():
-        if e['i'] in mc_by_hand or not e.get('mc') or e.get('lo') is None:
+        if e['i'] in mc_by_hand or e.get('lo') is None:
             continue
-        mc = modern_today(e['mc'], e['lo'], e['la'])
-        if mc != e['mc']:
+        mc = modern_today(e.get('mc'), e['lo'], e['la'])
+        if mc != e.get('mc'):
             set_mc(e, mc, "today's map at the recognised border")
     # the state at an event's point, after a change of the maps, as build_events.py places it: a point on a part
     # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
@@ -577,7 +630,8 @@ def main(check=False):
                 (r['to'], r['from']) for r in modern_rules()}:
             set_mc(e, par['mc'], f'the country of {par["i"]}, the war it is filed under')
     if redrawn:
-        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in sorted(redrawn.items())))
+        moves = sorted(redrawn.items(), key=lambda x: (str(x[0][0]), str(x[0][1])))      # some had no country
+        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in moves))
     changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []
@@ -616,14 +670,25 @@ def main(check=False):
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
     # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in
     # music" and like articles, tools/topic_years.py): one not in the data yet goes in, with the state on the map at
-    # its point in its year; one already in keeps what it has (correct it with an override)
+    # its point in its year and the modern country there at the recognised border, and with its corrections by hand
+    # (one that dedupe_events.py takes out comes in again here each time)
     added = []
+    fixes = defaultdict(list)
+    for o in overrides:
+        fixes[o['q']].append(o)
     for e0 in added_records():
         if e0['i'] in by_id or e0['i'] in dropped:
             continue
-        if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
+        on = {**e0, **{k: v for o in fixes.get(e0['i'], ()) for k, v in o['set'].items()}}
+        if (on['y'], on.get('m') or 0, on.get('dd') or 0) > (today.year, today.month, today.day):
             continue
         e = dict(e0)
+        e['l'] = tidy_label(e['l'])
+        if e.get('d'):
+            e['d'] = tidy_desc(e['d'])
+        mc = modern_today(e.get('mc'), e.get('lo'), e.get('la'))
+        if mc:
+            e['mc'] = mc
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:
@@ -631,44 +696,59 @@ def main(check=False):
             st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
             if st:
                 e['c'], e['ci'] = st
+        for o in fixes.get(e['i'], ()):
+            apply_override(e, o)
         by_id[e['i']] = e
         added.append(e)
         meta_pairs.append((None, copy.deepcopy(e)))
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
-    # one added earlier takes the place and the text its file now gives (tools/topic_years.py reads its article
-    # better as it improves)
+    # one added earlier takes what its file now gives (tools/topic_years.py reads its article better as it improves):
+    # its name, date, place, text and rank, and who took part; but what an override sets stays
     added_ids = {e['i'] for e in added}
+    by_hand = defaultdict(set)
+    for o in overrides:
+        by_hand[o['q']] |= set(o['set'])
     for e0 in added_records():
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        new = copy.deepcopy(cur)
-        for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi'):
-            if e0.get(k) is None:
+        now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now['l'] = tidy_label(e0['l'])
+        now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
+        if e0.get('d'):
+            now['d'] = tidy_desc(e0['d'])
+        if e0.get('s') is not None:
+            now['s'] = e0['s']
+        new = dict(cur)
+        for k, v in now.items():
+            if k in by_hand.get(e0['i'], ()):
+                continue
+            if v is None:
                 new.pop(k, None)
             else:
-                new[k] = e0[k]
-        # and its text, as the script now reads it (tidied as every description is)
-        if e0.get('d') and tidy_desc(e0['d']) != cur.get('d'):
-            new['d'] = tidy_desc(e0['d'])
-        if e0.get('s') is not None:
-            new['s'] = e0['s']      # and its rank
-        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd', 's')):
+                new[k] = v
+        if new == cur:
             continue
-        for k in ('p', 'pw', 'c', 'ci'):
-            new.pop(k, None)
-        if new.get('lo') is not None:
-            t = territory(new['lo'], new['la'], new['y'])
-            if t:
-                new['p'], new['pw'] = t['n'], t['p']
-            st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
-            if st:
-                new['c'], new['ci'] = st
+        if any(new.get(k) != cur.get(k) for k in ('y', 'm', 'dd', 'lo', 'la')):
+            for k in ('p', 'pw', 'c', 'ci'):
+                new.pop(k, None)
+            if new.get('lo') is not None:
+                t = territory(new['lo'], new['la'], new['y'])
+                if t:
+                    new['p'], new['pw'] = t['n'], t['p']
+                st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
+                if st:
+                    new['c'], new['ci'] = st
         before = copy.deepcopy(cur)
         replace(cur, new)
         changed.append((first.pop(cur['i'], before), cur))
         meta_pairs.append((before, copy.deepcopy(cur)))
+        if before['l'] != cur['l']:
+            log.append(f'{cur["i"]}: name {before["l"]!r} -> {cur["l"]!r}')
+        if any(before.get(k) != cur.get(k) for k in ('y', 'm', 'dd')):
+            log.append(f'{cur["i"]} {cur["l"]}: date now {[cur.get(k) for k in ("y", "m", "dd")]}, was '
+                       f'{[before.get(k) for k in ("y", "m", "dd")]}')
         if before.get('d') != cur.get('d'):
             log.append(f'{cur["i"]} {cur["l"]}: text now {cur["d"]!r}')
         if before.get('lo') != cur.get('lo') or before.get('loc') != cur.get('loc'):
@@ -679,7 +759,7 @@ def main(check=False):
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
     # events corrected earlier: their timeline rows and search entries are checked too (one patched by hand may still
     # show the old label or year there)
-    done = {e['i'] for _, e in changed}
+    done = {e['i'] for _, e in changed} | added_ids
     synced = [(e, e) for e in {o['q']: by_id[o['q']] for o in overrides if o['q'] in by_id}.values() if e['i'] not in done]
 
     # blocks: the same cut as before, or stop
