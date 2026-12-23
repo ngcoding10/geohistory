@@ -187,6 +187,24 @@ told K Told by the French seaman Duclos-Guyot, in English in James Burney's Chro
     Discoveries in the South Sea, vol. 5 (1817, {p})
 cited K Duclos-Guyot in J. Burney, A Chronological History of the Voyages and Discoveries in the South Sea, vol. 5
     (1817), {p}
+book S discoverysolomo01thomgoog discoverysolomo01thomgoog_djvu.xml 5-80+114
+head S Discovery of the Solomon Islands
+head S Narrative of Gallego
+told S Told by the chief pilot Hernán Gallego in his journal (Amherst and Thomson, The Discovery of the Solomon
+    Islands, Hakluyt Society, 1901, vol. 1, {p})
+cited S H. Gallego in Lord Amherst and B. Thomson, The Discovery of the Solomon Islands, vol. 1 (1901), {p}
+book L discoverysolomo01thomgoog discoverysolomo01thomgoog_djvu.xml 97-158+114
+head L Discovery of the Solomon Islands
+head L Narrative of Mendana
+told L Told by the commander Álvaro de Mendaña in a letter to the king (Amherst and Thomson, The Discovery of the
+    Solomon Islands, Hakluyt Society, 1901, vol. 1, {p})
+cited L Á. de Mendaña in Lord Amherst and B. Thomson, The Discovery of the Solomon Islands, vol. 1 (1901), {p}
+book T discoverysolomo00thomgoog discoverysolomo00thomgoog_djvu.xml 219-462-175
+head T Discovery of the Solomon Islands
+head T Narrative of Catoira
+told T Told by the purser Gómez Hernández Catoira (Amherst and Thomson, The Discovery of the Solomon Islands, Hakluyt
+    Society, 1901, vol. 2, {p})
+cited T G. H. Catoira in Lord Amherst and B. Thomson, The Discovery of the Solomon Islands, vol. 2 (1901), {p}
 place Rota = 145.214 14.154 MP
 place Guam = 144.75 13.483 GU
 place Umatac = 144.662 13.298 GU
@@ -331,6 +349,37 @@ place Port Egmont = -60.06 -51.35 FK
 place ~Caleta Falsa = -65.7 -54.65 AR
 place ~Primera Angostura = -69.6 -52.5 CL
 place Puerto del Hambre = -70.93 -53.62 CL
+place ~Nui = 177.15 -7.217 TV
+place ~Ontong Java = 159.367 -5.317 SB
+place ~Kia = 158.45 -7.55 SB
+place ~Estrella Bay = 159.15 -7.92 SB
+place ~Maringe Lagoon = 159.6 -8.1 SB
+place San Jorge = 159.583 -8.45 SB
+place Vatilau = 160.012 -8.894 SB
+place Nggela = 160.255 -9.083 SB
+place Savo = 159.817 -9.133 SB
+place ~Malaita = 161 -9 SB
+place ~Uhu = 161.07 -9.28 SB
+place ~Tadhimboko = 160.308 -9.418 SB
+place ~Nalimbiu = 160.156 -9.405 SB
+place ~Visale = 159.7 -9.25 SB
+place Point Cruz = 159.95 -9.433 SB
+place ~Lunga = 160.034 -9.435 SB
+place Aola = 160.488 -9.526 SB
+place Marau Sound = 160.843 -9.804 SB
+place Ulawa = 161.95 -9.767 SB
+place Ugi = 161.735 -10.255 SB
+place ~Makira = 161.6 -10.6 SB
+place Owaraha = 162.464 -10.828 SB
+place Owariki = 162.446 -10.892 SB
+place Namu = 168.174 7.983 MH
+place Wake = 166.633 19.3 US
+place ~Gilbert Islands = 173 1.5 KI
+place ~North Pacific = -175 31.5 -
+place ~Bahía Vizcaíno = -114.5 28 MX
+place ~Manzanillo = -104.35 19.1 MX
+place Huatulco = -96.13 15.755 MX
+place El Realejo = -87.17 12.54 NI
 
 @a 1526-9-4 | politics | ~Rota
 A deserter from Magellan's fleet comes out to Loaysa's ship in the Marianas and is pardoned
@@ -2508,3 +2557,438 @@ The English garrison on the Falklands sees its store ship at last: she brings no
     settlement
 "a store ship had been some time expected .. return to England"
 % of the spring of 1774
+
+@S 1568-1-15 | discovery | ~Nui
+Mendaña's ships meet their first islanders: canoes come out from Nui in Tuvalu at sunset, look at the ships and turn
+    back
+"A boy went up to the main-top, and discovered land .. we arrived about sunset … there came from the island seven
+    canoes full of people .. they were more or less white … We named it .. the Island of Jesus"
+~ Most scholars take the Isle of Jesus for Nui; the editors of the Hakluyt Society thought of Nukufetau.
+
+@S 1568-1-16 | other | ~Nui
+Mendaña's soldiers murmur when the first island is left behind; the pilot promises them more land than they can people
+"There was a murmuring amongst the Moldicrs .. I would give them more land // than they could people"
+! Moldicrs > soldiers
+! vtjyuKC > voyage
+! ttiul > and
+
+@S 1568-2-1 | discovery | ~Ontong Java
+On the eve of Candlemas Mendaña's ships come upon shoals without end north of Santa Isabel: the 'Shoals of the
+    Candelaria'
+"On Sunday, February ist .. about 9 o'clock in the // morning, we discovered a low line of shoals .. because we saw
+    them on Candlemas Eve"
+~ Ontong Java, or Roncador Reef to the south of it.
+! 1 5 leagues > 15 leagues
+
+@L 1568-2-8 | culture | ~Estrella Bay
+A man of Santa Isabel comes on board Mendaña's ship and repeats the Lord's Prayer and the Creed as well as the
+    Spaniards
+"As soon as the natives saw us there came out many small canoes .. swam to one of the canoes … They pronounced the
+    words that they heard us say in our tongue .. well as we ourselves did"
+! tabriqui tabriqui, and > tabriqui, tabriqui, and
+! tabriquiy tabriqui after > tabriqui, tabriqui, after
+! would not Then > would not. Then
+
+@S 1568-2-9 | discovery | ~Estrella Bay
+A star seen by daylight leads Mendaña's ships through the reef of Santa Isabel; the harbour is named the Bay of the
+    Star
+"at the passage through the reef there appeared to us a real star .. grew cheerful and full of hope … So we entered
+    with the star ahead and anchored .. Santa Ysabel de la Estrella"
+~ The star was most likely the planet Venus.
+
+@L 1568-2-9 | politics | ~Estrella Bay
+Mendaña has a great cross carried ashore on Santa Isabel, sings a hymn before it and takes the land for the king of
+    Spain
+"I ordered them to set up a large .. in the name of his Majesty"
+
+@L 1568-2-10 | culture | ~Estrella Bay
+The chief Bileban-Arra of Santa Isabel exchanges names with Mendaña, and says his new name over and over not to forget
+    it
+"there came on board a chief whom they call tabriqui .. half a league from the port … He differed from the Indians who
+    accompanied him .. looked to us like alabaster … This chief asked me by signs what my name was .. he kept on
+    repeating "Mendafta, Mendafia""
+! Mendana > Mendaña
+! Mendafta, Mendafia > Mendaña, Mendaña
+! a tabriqui and > a tabriqui, and
+
+@L 1568-2-11 | culture | ~Estrella Bay
+Pan pipes and conch shells against fife, trumpet and guitar: Spaniards and islanders play and dance for each other
+"Their musical instruments are a number of pipes of reed .. Then they danced, being very fond of this exercise"
+% about 11 February 1568
+! coflis? I > coflis. I
+
+@L 1568-2 | politics | ~Estrella Bay
+Bileban-Arra chases off his rivals' canoes, and warns Mendaña that the chief Meta and others are plotting to kill and
+    eat him
+"four or five of another faction came to see me .. those of Bileban-Arra … Our friend, Bileban-Arra, seeing their
+    attitude .. he approached, and when the others // saw him they turned and fled .. he was very merry over this … He
+    came after- wards to the ship .. he would help me"
+! theni > them
+
+@L 1568-2 | culture | ~Estrella Bay
+Salacay, father of the chief of Santa Isabel, has a white beard to his waist; the islanders send the guests off in
+    Spanish
+"The Master of the Camp and Captain Sarmiento took the tabriqui by the hand .. his name is Salacay … as the
+    conversation appeared to the Indians to last too long .. come to see me"
+! ''fuera I fuera! '(' away!') > 'fuera! fuera!' ('away!')
+
+@L 1568-2-16 | discovery | ~Estrella Bay
+Pedro Sarmiento marches up into Santa Isabel to see if it is an island; conch shells call out the people as they climb
+"They set out before daybreak upon the day aforesaid .. to wait until it was light … they came upon six huts standing
+    together, which were painted .. there was a temple there … It rained so heavily all night .. which they ate"
+
+@S 1568-3-4 | violence | ~Estrella Bay
+Pedro de Ortega marches inland on Santa Isabel and burns temples of snakes and toads; one of his wounded dies of
+    tetanus
+"the General sent the Master of the Camp, Pedro de Ortega .. he was a good soldier"
+! ptras sabandijas) > (otras sabandijas)
+
+@T 1568-3-12 | culture | ~Estrella Bay
+Trejo, a soldier's boy, spends a night as the guest of a chief of Santa Isabel: they feast him and ask him questions
+"a lad called Trejo, belonging to a soldier, put himself into a canoe .. to paddle … He was at Vyle's dwelling that
+    day and night .. a signal for him … He said that if he had been in his father's house .. asked him many things"
+% about 12 March 1568
+
+@S 1568-3-15 | violence | ~Estrella Bay
+A war party brings Mendaña a quarter of a boy with taro roots as a gift of food; he has it buried before their eyes
+"There now came to the port fourteen armed canoes .. at the entrance of the port"
+
+@L 1568-3-18 | violence | ~Estrella Bay
+Ortega's men fell a palm with two hundred coconuts, and seize four people of Santa Isabel, a son of the chief Meta
+    among them
+"The next day the Master of the Camp went with twenty-five soldiers, to see a large tree .. put into the boat … he did
+    them no further harm than to capture four of them .. to come to his aid"
+! ofif > off
+
+@L 1568-3-20 | culture | ~Estrella Bay
+The chief Bile visits Mendaña in state, and asks to be taken to see the God and the king of whom the strangers speak
+"after a little while he himself came, very fine .. cunningly covered his mouth with his hand … As we had told him
+    before that the Lord God was King of Heaven .. saying that he wished to visit him … Then I made Bile understand
+    that he and his Indians ought not to eat human flesh .. throwing it back again"
+! teeth,2 > teeth,
+! coral,' > coral,
+! naclonis which > naclonis, which
+! caibocOy which > caiboco, which
+
+@L 1568-4-4 | other | ~Estrella Bay
+The Spaniards launch a brigantine built of the timber of Santa Isabel, to explore the coasts among the reefs
+"They began to build the brigantine on the 1 3th February .. which was Lazarus Sunday"
+! 1 3th > 13th
+
+@L 1568-4-7 | culture | ~Estrella Bay
+A son of the chief Meta finds his brother alive, a prisoner on Mendaña's ship; both weep for joy
+"After the two Indians had gone to their own people, a fortnight elapsed .. they shed tears of joy"
+% about 7 April 1568
+
+@S 1568-4-9 | battle | ~Maringe Lagoon
+A bold man of Santa Isabel draws his bow on the Spanish brigantine and summons her to his chief; they shoot him down
+"there came out to us seventeen canoes, in which came a very daring Indian .. they all fled to the land"
+% about 9 April 1568
+
+@S 1568-4-11 | other | San Jorge
+In a black night the glow of the breaking sea shows Hernán Gallego the reefs; he steers the brigantine clear of them
+"And the night fell with much darkness and clouds .. we lay that night at our ease"
+
+@S 1568-4-11 | discovery | ~Malaita
+From Santa Isabel the pilot Hernán Gallego sights Malaita on Palm Sunday, and names it Isla de Ramos
+"While we were in this bay we saw to seaward a very large island .. east and west with this bay … To this Island of
+    Malayta we gave the name of" Isla de Ramos .. on Palm Sunday"
+! of' Isla de Ramos,' > of 'Isla de Ramos,'
+
+@L 1568-4-16 | politics | ~Estrella Bay
+On Good Friday Mendaña shows Bileban-Arra on a map how small his island is; the chief gives his allegiance to the king
+    of Spain
+"I repeated the same thing on this occasion, and showed him on the map .. no larger than that which I pointed out …
+    Then he gave his allegiance to His Majesty .. and to serve him"
+! paces which > paces, which
+
+@L 1568-4-17 | culture | ~Estrella Bay
+Bileban-Arra sends a turtle with as much meat as a sheep, watches the Spaniards forge iron and saw planks, and begs
+    for a plate
+"he brought me cocoa-nuts and vinahu^ and a very large turtle as much meat as on a sheep .. he was much amazed … He
+    begged me to give him a plate to eat from .. well pleased"
+
+@S 1568-4-16 | battle | Vatilau
+A war canoe of fifty paddles meets the Spanish brigantine at Vatilau, north of Nggela; two are shot in a quarrel over
+    food
+"there came out to us a canoe {canaluchd) of fifty oars .. nor moved against us … ordered the great canoes to tow the
+    brigantine .. leaving us their houses without defence … We gave it the name of Buena Vista .. appeared very
+    fertile"
+! canoe canaluchd) of > canoe (canalucha) of
+
+@S 1568-4-18 | discovery | Nggela
+On Easter Sunday Mendaña's pilots name the island Florida, today Nggela; seven hundred people gather against them
+"there came out to us more than twenty canoes with native warriors .. more than seven hundred Indians … we gave it the
+    name of .. La Florida"
+
+@S 1568-4-18 | discovery | Savo
+The Spaniards see the volcano of Savo smoking; five canoes come out with a fish, and promise pigs on shore
+"In the middle of this island there is a volcano .. from the top to the sea … From this island there came out to us
+    five canoes .. they would give us pigs"
+
+@S 1568-4-19 | discovery | ~Visale
+Mendaña's men reach the great island they name Guadalcanal, after Pedro de Ortega's home town; the first landing ends
+    in shots
+"Another day, which was the 19th of April, we came to the large island .. we killed two of them … To this island we
+    gave the name of Guadalcanal .. the river Ortega"
+
+@S 1568-4-21 | economy | San Jorge
+On San Jorge the people think little of their pearls, and offer the Spaniards great tusks to have a canoe back
+"In the Island of Veru, which has more than 300 huts .. but the Master of the Camp did not wish it"
+% about 21 April 1568
+
+@S 1568-4-28 | battle | ~Kia
+Thirty-four canoes in order of battle chase the Spanish brigantine along Santa Isabel, to win back three canoes she
+    has taken
+"there came out thirty-four canoes in order of battle .. they made off as quickly as possible"
+
+@S 1568-5-2 | disaster | ~Kia
+Ten Spaniards sent ahead in a canoe are wrecked on Santa Isabel, walk all night over the rocks, and find a cross of
+    their own
+"One Sunday, being anchored in a small uninhabited island .. determined there to await the brigantine"
+
+@L 1568-5 | culture | ~Estrella Bay
+How the men of Santa Isabel dress their hair, and redden their mouths with leaves and lime: Mendaña's account of betel
+"The men clip their hair in various ways .. curls like a turban … Their tongue and lips are very red .. mix it with
+    the said lime"
+% spring 1568
+
+@L 1568-5 | discovery | ~Estrella Bay
+Flying foxes more than three feet from wing to wing: Mendaña measures one on Santa Isabel, lest he be called a liar
+"In this island there are bats so large that .. of one wing to the other"
+% spring 1568
+! fleet I measured > fleet. I measured
+
+@L 1568-5-5 | violence | ~Estrella Bay
+Mendaña keeps two men of Santa Isabel, to show them to the king of Spain, and says that he will send them back
+"I ordered two to be detained, which was done .. and would then send them back"
+
+@S 1568-5-14 | politics | Point Cruz
+Mendaña sets up a cross on a hill where Honiara stands today, and takes Guadalcanal for the king; arrows fly as his
+    men turn back
+"the General and the greater part of the soldiers went on shore .. seeing that we were turning back, some of them //
+    began to shoot arrows .. they left us and fled"
+
+@T 1568-5-15 | culture | Point Cruz
+The people of Guadalcanal carry off the Spaniards' cross, then bring it back in the night and try to set it up again
+"late in the evening, we saw that the Indians had taken up the cross .. on their shoulders … he gave an account as to
+    how he found the cross .. much consolation to see … the pilots said that they had seen the Indians bringing the
+    cross .. they had left it"
+
+@T 1568-5-17 | culture | ~Lunga
+Mendaña gives a chief of Guadalcanal his handkerchief; the hills are full of terraced fields, each cleft with its
+    stream
+"he gave a handkerchief to the chief, as he had nothing else with him .. they thought a great deal of it … On our
+    return we saw many villages upon the hills .. a stream of water"
+
+@S 1568-5-19 | discovery | ~Lunga
+Miners of Mendaña's fleet march into Guadalcanal, say that there is gold, and come back with two hens and a cock
+"the same day the General sent Andres Nuftez // with thirty other soldiers .. there was gold in that land … From the
+    indication they gave .. a better land"
+! Nuftez > Nuñez
+
+@T 1568-5-20 | culture | Point Cruz
+Neighbours strip the palms of a dead chief of Guadalcanal; the Spaniards may pick what is left, but not the marked
+    trees
+"we saw that the natives were going down along the beach, laden with cocoanuts from some palm-trees .. already related
+    … he said that we might take what we liked from the palm-trees .. any of the marked ones"
+
+@S 1568-5-21 | culture | ~Nalimbiu
+A pig made of straw: people of Guadalcanal try to trick the Spaniards out of a canoe
+"Then the Indians brought a stake and a bundle of straw to look like a pig .. the trick that they wished to play us"
+
+@S 1568-5-22 | battle | ~Tadhimboko
+A thousand people of Guadalcanal swim out to drag the Spanish brigantine ashore by her anchor, and dig in on the beach
+"The Indians came out to us, swimming with their weapons and arrows .. put it into the brigantine"
+
+@S 1568-5-23 | other | Aola
+Three leagues of houses at Aola on Guadalcanal: three thousand people come out in peace and fill the water jars
+"anchored in a large place, where there were more than 3 leagues of dwellings .. brought them on board in their //
+    canoes. And they came .. to see us without weapons"
+
+@S 1568-5-24 | battle | Marau Sound
+An ambush at Marau Sound: two canoes show Gallego's men where there is water, and thirty more fall upon them there
+"We wanted water, and two canoes that came in our company .. without anybody in them … we took it with four Indians ..
+    and they went"
+
+@S 1568-5-26 | culture | ~Uhu
+Warriors of Malaita fight hand to hand with knobs the size of oranges, of a metal that looks like gold
+"We found in this island knobs of the size of oranges .. Most of them carry them"
+% about 26 May 1568
+~ The knobs were of iron pyrites.
+! pearlshell > pearl-shell
+
+@S 1568-5-27 | violence | Point Cruz
+Nine of Mendaña's men are killed at the watering place on Guadalcanal; one, a slave of the pilot, swims to an islet
+    and lives
+"on Ascension Day, the steward, four soldiers, and five negroes .. and he reached the islet"
+! treated us); going > treated us; going
+
+@S 1568-5-27 | violence | Point Cruz
+Why Guadalcanal went to war: the Spaniards had kept a chief's boy, and took by force the pig he offered for the child
+"The cause that moved the Indians to war .. this disaster occurred"
+
+@T 1568-5-28 | war | Point Cruz
+A dog scents an ambush of a thousand warriors in the reeds, and saves Sarmiento's men as they burn villages on
+    Guadalcanal
+"Pedro Sarmiento departed on the first punitive expedition .. on the plains … as they came on, they made an ambuscade
+    in a cane plantation .. as they could … scarcely had they gone a gun-shot distance .. along the beach"
+
+@T 1568-5-28 | culture | Ulawa
+All night long the people of Ulawa sing to the Spanish brigantine at anchor, the women of house after house taking up
+    the song
+"They anchored near the land, and when the natives saw them .. so new to them … when they reached the land, and had
+    told the news .. music all night long"
+! whei the > when the
+! mauribd > mauriba
+
+@T 1568-5-29 | culture | Ulawa
+The chief of Ulawa comes to the Spaniards in strings of beads and shell stars; the women bleach and dye their hair in
+    colours
+"at daybreak, there came out to them seven or eight canoes of Indians .. all were without arms … others who wore their
+    hair well arranged .. in this manner"
+
+@T 1568-5-29 | battle | Ulawa
+Peace breaks over a pig on Ulawa: the brigantine turns on her pursuers, and an old man fights on wounded with a broken
+    lance
+"Don Hernando ordered that no harm should be done to them .. made them all flee … One of those who fell was an old man
+    .. no more harm"
+! battlearray > battle-array
+! ladies damas) who > ladies who
+
+@S 1568-6-1 | battle | Ugi
+Ninety-three canoes meet the Spaniards near Ugi; a captive chief seizes a sword, and is ransomed for three pigs
+"there came out ninety-three canoes with warriors .. embraced him in token of peace"
+! skirmish guacanard), and > skirmish, and
+
+@S 1568-6-9 | violence | Point Cruz
+Three hundred warriors lie in wait for the carpenters of Mendaña's fleet; the canoe with the pig for bait is taken
+"the men of the Almiranta were making a maintopmast .. They brought a pig to deceive our men … The canoe was taken
+    with the pig .. the best foray that had been made"
+
+@T 1568-6-12 | war | ~Lunga
+Mendaña burns a village of two hundred houses on Guadalcanal, and marches on a road as straight as the Inca's, lined
+    with palms
+"the General determined to go thither in person .. come from thence … we saw a village, which consisted of more than
+    two hundred houses .. little harm could be done to them … we came upon a very straight and level road, which might
+    // be a little less wide .. in the cool"
+! 1 2th > 12th
+! league-anda-half > league-and-a-half
+
+@T 1568-6-18 | culture | Aola
+Mass for Corpus Christi on an islet off Aola; a thousand people sit down unarmed and fill the Spaniards' water jars
+"On the Friday following we landed with all the men .. we returned to the ships … the natives, numbering about a
+    thousand .. they were distrustful of them"
+
+@S 1568-7-1 | battle | ~Makira
+Priests of a village on Makira call on their spirits and throw sand and water into the air; the Spaniards fire, and
+    take the food
+"They held a meeting among themselves in a hollow .. and threw it up in the air. With loud cries and // roaring .. did
+    not dare to return to the village any more"
+! food oipanaes and flames > food of panaes and ñames
+! almonds almenoras) enough > almonds enough
+! We ilCtxuujlut began > We began
+
+@S 1568-7-10 | discovery | Owariki
+From the top of a palm on Santa Catalina a Spanish seaman looks out for more land to the south, and sees none
+"We wanted to disembark, but the natives threw stones at us .. there was not much land ahead"
+% about 10 July 1568
+
+@S 1568-7-13 | battle | Owaraha
+An ambush on Santa Ana: warriors painted in streaks, with boughs on their heads, wound five; the Spaniards burn the
+    village
+"The Indians were lying in ambush .. Our men then set fire to the village"
+! that I' remained > that I remained
+! Muftoz > Muñoz
+! in ambush: When > in ambush. When
+
+@S 1568-7-14 | violence | ~Makira
+The Spaniards upset a canoe that has come to look at them and take three men for interpreters; the fourth dies
+    fighting
+"there came a canoe to look at us, and see what sort of people we were .. one died in defending himself"
+% about 14 July 1568
+
+@S 1568-8-7 | politics | ~Makira
+Mendaña's council on Makira: the ships are worm-eaten and the food is gone; the pilots choose to sail home far to the
+    north
+"I said decidedly that it would not be well to send the brigantine for food .. storing water … I gave it as my opinion
+    that we should go in search of the north .. provisions"
+! Peru i.e.y by > Peru [i.e., by
+! southeast > south-east
+
+@S 1568-8-9 | violence | ~Makira
+The night before the Spaniards leave the Solomon Islands they break into a village and carry off a man, his wife and
+    little boy
+"in the middle of the night when we were all reposing .. so we returned to the ships"
+! Mufioz [Nufiez] to > Muñoz to
+
+@S 1568-9-4 | other | ~Gilbert Islands
+Palms tied in bundles and burnt logs drift past Mendaña's ships near the line: land is close, but they do not see it
+"We saw very many signs of land, for we found many palms, tied up in bundles .. brought from the // land"
+~ The ships were passing the Gilbert Islands, today in Kiribati.
+! chips rosuras which > chips, which
+
+@S 1568-9-17 | discovery | Namu
+Mendaña's men land on Namu in the Marshall Islands: the people have fled, and they find a Castilian cock and a chisel
+    made of a nail
+"In this island there are many houses and people .. ships had passed that way"
+~ The Spanish ship San Jerónimo had been in the Marshall Islands two years before.
+! brought The > brought. The
+
+@S 1568-10-2 | discovery | Wake
+Mendaña's ships, sick and short of water, come upon Wake Island, and find nothing on it but sea-birds, sand and bushes
+"we discovered a small island, low in the water .. covered with bushes"
+
+@S 1568-10-17 | disaster | ~North Pacific
+A hurricane throws Mendaña's flagship on her side in the North Pacific; they cut away the mast and sail on with a
+    blanket
+"with the wind south-east, we lay with our sails furled .. The sea carried away the stern cabin"
+! unplugged y desfondar el batel), when > unplugged, when
+! fore-stay -sail > fore-stay-sail
+! thev > they
+! blanket frecada and of a piece of a boneta and with that /w Ar' I > blanket and of a piece of a bonnet, and with
+    that I
+
+@S 1568-11 | disaster | ~North Pacific
+Half a quartern of stinking water a day: hunger blinds most of Mendaña's crew on the way home across the North Pacific
+"they only gave us for rations half a quartern of stinking water .. than I have mentioned"
+
+@S 1568-11 | other | ~North Pacific
+A soldier gambles away his ration of water on Mendaña's ship, and calls out all day from thirst like a madman
+"a soldier gambled with the allowance of water .. calling out all day from thirst"
+
+@S 1568-12-17 | other | ~Bahía Vizcaíno
+Four months out from the Solomon Islands, Mendaña's flagship sights Lower California, when many aboard despaired of
+    land
+"as I was standing at the side of the vessel, I saw the land .. two small islands"
+~ It was the eve of the feast of Our Lady of the O, which is kept in Spain on 18 December.
+
+@S 1568-12-26 | other | ~Bahía Vizcaíno
+Mendaña's sailors fetch water in Lower California on rafts of casks and reeds, for the storm has carried off their
+    boat
+"We went on a raft of casks to take water .. with much fish that we caught"
+% between 23 December 1568 and 4 January 1569
+
+@S 1569-1-25 | other | ~Manzanillo
+Mendaña's two ships, parted for three months, meet again at Santiago in Mexico; the Almiranta has one jar of water
+    left
+"on the day of San Vicente, we saw looming in the distance the Almirantay .. only one jar of water left"
+! Almirantay which > Almiranta, which
+
+@S 1569-3-2 | other | ~Manzanillo
+An eclipse of the moon as Mendaña's ships leave Santiago in Mexico at nine in the evening
+"At nine o^clock in the evening there was an eclipse of the moon .. the moon shone again"
+~ The journal has the 10th of March; the moon was eclipsed on the evening of 2 March.
+! oclock > o'clock
+
+@S 1569-3 | other | Huatulco
+The people of Huatulco in Mexico flee inland from Mendaña's ships: word has gone round that strangers from Scotland
+    are coming
+"wishing to have news of Peru, we made for the port of Guatulco .. strange Scottish people"
+
+@S 1569-4-4 | economy | El Realejo
+At El Realejo in Nicaragua nobody will lend money to mend Mendaña's worm-eaten ships; the pilot pays out of his own
+    purse
+"We arrived at the said port on the 4th of April .. for the service of His Majesty"
+! With,all > With all
+! would MS, torn] or lend > would give or lend
