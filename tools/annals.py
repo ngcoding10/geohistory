@@ -16,6 +16,7 @@ The head of a file, up to its first pick, has lines of these kinds:
     margins C D                               books with notes in the margins of their pages, which are left out
     told C Told in ... (1820, {p})            how the text of a record begins; {p} is the page
     cited C J. Crawfurd, ... (1820), {p}      the source's name
+    roman C                                   the pages are numbered in Roman figures (an introduction)
     under C                                   year entries: "under the year 1514" stands in the text by itself
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
@@ -72,7 +73,7 @@ def joined(block):
 
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
-         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'places': {}}
+         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'places': {}}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
         if kind in ('ids', 'source'):
@@ -85,7 +86,7 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins'):
+        elif kind in ('under', 'margins', 'roman'):
             h[kind].update(rest.split())
         elif kind == 'place':
             name, _, at = rest.partition(' = ')
@@ -158,7 +159,7 @@ def column(lines):
 
 
 def capitals(line):
-    a = re.findall(r'[^\W\d_]', line)
+    a = re.findall(r'[^\W\d_]', re.sub(r'\b[ivxlc]+\b', '', line))
     return len(a) > 3 and sum(c.isupper() for c in a) > 0.8 * len(a)
 
 
@@ -173,7 +174,8 @@ def page_lines(page, heads, margins=False):
         if lines and (len(letters(lines[0])) < 3 or running_head(lines[0], heads)
                       or '*' in heads and capitals(lines[0])):
             lines = lines[1:]
-    while lines and (len(letters(lines[-1])) < 3 or re.fullmatch(r'(?i)\W*vol[. ]+\w{1,4}\W*(\w \w)?\W*', lines[-1])):
+    while lines and (len(letters(lines[-1])) < 3 or lines[-1].startswith('Digitized')
+                     or re.fullmatch(r'(?i)\W*vol[. ]+\w{1,4}\W*(\w \w)?\W*', lines[-1])):
         lines = lines[:-1]
     return lines
 
@@ -343,6 +345,14 @@ def passage(o, scans, after):
     return text, places, start
 
 
+def roman(n):
+    out = ''
+    for v, x in zip((100, 90, 50, 40, 10, 9, 5, 4, 1), 'c xc l xl x ix v iv i'.split()):
+        while n >= v:
+            out, n = out + x, n - v
+    return out
+
+
 def records(h, ps):
     read, faults, recs, last = {}, [], [], collections.Counter()
     for o in ps:
@@ -363,7 +373,8 @@ def records(h, ps):
         y, m, d, words = dated(o['date'])
         when = o['when'] or words or (f'under the year {y}' if key in h['under'] else '')
         p0, p1 = min(a[0][1] for a in at), max(a[1][1] for a in at)
-        p = f'p. {p0}' if p0 == p1 else f'pp. {p0}–{p1}'
+        shown = roman if key in h['roman'] else str
+        p = f'p. {shown(p0)}' if p0 == p1 else f'pp. {shown(p0)}–{shown(p1)}'
         told = ' '.join([h['told'][key].format(p=p) + (f', {when}' if when else '') + f': “{text}”'] + o['note'])
         item, leaf = h['books'][key][0][0], at[0][0][2] if at[0][3] is read[key][0] else None
         if leaf is None:

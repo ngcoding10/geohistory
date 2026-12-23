@@ -210,6 +210,19 @@ head Q *
 told Q Told in the narrative of Pedro Fernández de Quirós (Voyages, translated by Clements Markham, Hakluyt Society,
     1904, vol. 1, {p})
 cited Q The Voyages of Pedro Fernandez de Quiros, transl. C. Markham, vol. 1 (1904), {p}
+book G voyagecaptaindo00unkngoog voyagecaptaindo00unkngoog_djvu.xml 4-14+86,15-48+88,49-128+90,132-176+92
+head G *
+told G Told in Jacob Roggeveen's log and the Spanish journals of 1770, translated in The Voyage of Captain Don Felipe
+    González to Easter Island (Hakluyt Society, 1908, {p})
+cited G The Voyage of Captain Don Felipe Gonzalez ... to Easter Island in 1770-1, preceded by an extract from Mynheer
+    Jacob Roggeveen's official log (ed. B. G. Corney, Hakluyt Society, 1908), {p}
+book I voyagecaptaindo00unkngoog voyagecaptaindo00unkngoog_djvu.xml 53-62+8
+head I *
+told I Told by B. G. Corney in the introduction to The Voyage of Captain Don Felipe González to Easter Island (Hakluyt
+    Society, 1908, {p})
+cited I B. G. Corney (ed.), The Voyage of Captain Don Felipe Gonzalez ... to Easter Island in 1770-1 (Hakluyt Society,
+    1908), introduction, {p}
+roman I
 place Rota = 145.214 14.154 MP
 place Guam = 144.75 13.483 GU
 place Umatac = 144.662 13.298 GU
@@ -387,6 +400,7 @@ place Huatulco = -96.13 15.755 MX
 place El Realejo = -87.17 12.54 NI
 place ~Santa = -78.614 -8.988 PE
 place Chérrepe = -79.69 -7.172 PE
+place Callao = -77.139 -12.052 PE
 place Lima = -77.03 -12.046 PE
 place ~Fatu Hiva = -138.65 -10.48 PF
 place Tahuata = -139.111 -9.938 PF
@@ -427,6 +441,9 @@ place Mexico City = -99.133 19.433 MX
 place ~Orangerie Bay = 149.67 -10.42 PG
 place ~Triton Bay = 134.1 -3.8 ID
 place ~Bacan = 127.48 -0.63 ID
+place Easter Island = -109.35 -27.12 CL
+place ~Chandannagar = 88.37 22.87 IN
+place Chilca = -76.74 -12.52 PE
 
 @a 1526-9-4 | politics | ~Rota
 A deserter from Magellan's fleet comes out to Loaysa's ship in the Marianas and is pardoned
@@ -3595,3 +3612,133 @@ The cross of orange wood that stood on Espiritu Santo is carried through Acapulc
 Pedro of Taumako tells of his islands in Spanish in Mexico City; he and the boy Pablo die there soon after
 "Pedro, who was in Mexico, was now very conversant .. converse with the Devil … But in a short time he died, and so
     did the other native, Pablo .. disposition"
+
+@G 1722-4-7 | culture | Easter Island
+An Easter Islander comes aboard Roggeveen's ship, feels the guns all over and looks behind the mirror for the other
+    man
+"During the forenoon Captain BOUMAN brought an Easter Islander on board .. to the Ship from the land … This hapless
+    creature seemed to be very glad to behold us .. the cause of the apparition … we started him off again in his
+    canoe .. special attraction for him"
+! beads 1 round > beads round
+
+@G 1722-4-9 | culture | Easter Island
+Easter Islanders swim out to the Dutch ships, snatch the seamen's caps and take a tablecloth through a cabin window
+"A great many canoes came off to the ships .. from the shore to the ships … There was also an Easter Islander who
+    climbed in .. with it there and then"
+! the spoil 1; for > the spoil; for
+
+@G 1722-4-10 | violence | Easter Island
+Roggeveen lands on Easter Island with 134 armed men; shots fall without an order, and ten or twelve islanders are dead
+"In the morning we proceeded with three boats and two shallops .. pistols, and cutlass … when, quite unexpectedly and
+    to our great astonishment .. besides the wounded … demanding, moreover, who had given the order to shoot, and what
+    had induced him to do so"
+! 'V is t?d, V is tyd t geeft vuur? [' It's time, it's time, fire! '] > ‘'t is tyd, 't is tyd, geeft vuur’ [It's time,
+    it's time, fire!]
+
+@G 1722-4-10 | economy | Easter Island
+After the shooting the Easter Islanders bring sixty fowls and thirty bunches of bananas; the Dutch pay in striped
+    linen
+"one who seemed to be in authority over the other headmen .. sugar-cane, fowls, yams … sixty in number, and thirty
+    bunches of bananas .. pleased and satisfied"
+! in a little, while they brought a great' abundance > in a little while they brought a great abundance
+
+@G 1722-4-10 | culture | Easter Island
+Roggeveen is the first to describe the great stone figures of Easter Island and the people who kneel before them
+"we noticed only that they kindle fire in front of certain remarkably tall stone .. raise and lower them … we could
+    not understand how it was possible that people who are destitute of heavy .. some of these statues were // a good
+    30 feet in height and broad in proportion"
+! stone.figures > stone figures
+
+@G 1722-4-12 | other | Easter Island
+Two of Roggeveen's ships lose their cables in a north-wester off Easter Island and barely escape the rocks
+"The working cable of The African Galley carried away about dawn .. inevitably have suffered shipwreck … But the wind
+    shifting with a rain squall .. made sail together"
+! Nor'- West > Nor'-West
+
+@I 1769-3-3 | economy | ~Chandannagar
+A French ship leaves the Hugli with Indian goods for a rich island in the South Sea; only Captain Surville knows it
+"It being essential that the real object of the expedition should be concealed .. reason for the equipment … M. de
+    Surville accordingly took command .. 3rd of March 1769"
+~ The island, 700 leagues west of Peru, was a rumour, born of the English discovery of Tahiti.
+
+@I 1770-4-8 | disaster | Chilca
+A sailor comes ashore in Peru with a bottle at his neck: letters for help from a French ship whose captain has drowned
+"On the morning of the 8th signals were made and guns fired .. from the shore … Suspended from his neck, the seaman
+    produced a bottle .. I learned that the vessel was named the San // Juan Batista, of French nationality … When,
+    however, they had landed the man who conveyed the letters .. within sight of the Alcaldes"
+~ The captain was Jean-François-Marie de Surville, who had looked for Easter Island in vain.
+
+@I 1770-4-10 | epidemic | Callao
+Surville's ship comes into Callao with half its crew dead of scurvy; not even a needle may go ashore, orders the
+    viceroy
+"the crew, exhausted by scurvy .. illness and debility … not even the value of a needle should be permitted .. those
+    on board of her … I directed that the sick be transferred to the village of Bellavista .. became convalescent"
+% after 10 April 1770
+! [regulares expatriados taking > [regulares expatriados], taking
+
+@G 1770-10-10 | politics | Callao
+Two Spanish warships leave Callao to find Easter Island before the English settle there
+"In my despatch n° 363, of the 10th of October 1770 .. might have established themselves"
+! October 1770, 1 acquainted > October 1770, I acquainted
+! October 1769 1, by > October 1769, by
+! S n Lorenzo > San Lorenzo
+! the 5 to Rosalia > the Santa Rosalia
+
+@G 1770-11-15 | discovery | Easter Island
+Two Spanish ships find Easter Island again: smoke rises, and eighteen people sit down on a ridge to watch them pass
+"At five o'clock in the morning we made sail .. we sighted land ahead … we observed a troop of people composed of
+    eighteen persons .. wearing plumes on their heads"
+
+@G 1770-11-16 | culture | Easter Island
+Three Easter Islanders swim out to the San Lorenzo, climb about its rigging like sailors and dance to the fife
+"While acting as a beacon as above stated .. all of which he accepted … When the ship came to an anchor these three
+    went off ashore again .. some until they saw our people eat some"
+! biscuit and. tobacco > biscuit and tobacco
+! like' sailormen > like sailormen
+
+@G 1770-11-16 | culture | Easter Island
+What looked like shrubs from the sea are statues: the Spaniards measure one of Easter Island's moai at 52 feet
+"We have ascertained that what we took for shrubs of a pyramidal form .. bones of their dead … On taking geometric
+    measurements of the tallest statue .. of the same measure … The sculptured statues are called Mody by the natives
+    .. examine them closely"
+! Mody > Moáy
+% about 16 November 1770
+~ In Castilian feet, with its crown; about 14.6 metres.
+
+@G 1770-11-17 | culture | Easter Island
+A pilot strings a bow for an Easter Islander, who has never seen one and puts it on his head as an ornament
+"they possess no arms, and although in some we observed sundry wounds .. ignorant of its use and effect"
+% about 17 November 1770
+! sharp edged 4 they > sharp edged they
+
+@G 1770-11-17 | culture | Easter Island
+Easter Islanders show a Spanish boat party the cave of their paints, a house of 27 paces and a garden of plantains
+"to which we gave the appellation of the Cave .. offering us fruits and hens … conducted us to see a long
+    dwelling-house .. a quarter of a league off … After having shown us this sumptuous edifice .. half that distance
+    in breadth"
+
+@G 1770-11-18 | culture | Easter Island
+More than four hundred Easter Islanders crowd the frigate Santa Rosalia; some must go so that others can come aboard
+"The natives continued to gather on board .. contain them on board"
+
+@G 1770-11-20 | politics | Easter Island
+Spain takes possession of Easter Island; islanders sign the document with characters of their own
+"On the crosses being planted on their respective hill- // tops .. in their own form of script … Then we cheered the
+    king seven times .. with 21 guns"
+~ The oldest trace of a script on the island, long before the rongorongo tablets became known in 1864.
+! hill tops > hilltops
+! D n Joseph > Don Joseph
+
+@G 1770-11-20 | religion | Easter Island
+Easter Islanders carry the three crosses of the Spaniards uphill and join in the litany: 'ora pro nobis'
+"A great number of the native inhabitants received them on landing .. ora pro nobis … At the moment of digging the
+    hole on the centre hill .. good and abundant"
+
+@G 1770-11 | culture | Easter Island
+A Spanish pilot puts the people of Easter Island at nine hundred to a thousand and sees hardly seventy women
+"The number of the inhabitants, including both sexes .. but few boys … They eat very little .. liquor of any kind"
+% November 1770
+
+@G 1770-12-29 | politics | Ancud
+Boats from Chiloé find no English down the coast; only a lunatic or a castaway would go there, says their officer
+"On the 28th we received news that the piraguas .. a lunatic or a castaway"
