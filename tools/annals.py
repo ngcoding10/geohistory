@@ -11,6 +11,8 @@ The head of a file, up to its first pick, has lines of these kinds:
     book C ITEM PAGES.xml 481-561+12          a book: its letter, the scan, and its printed pages; the leaf of the
                                               scan is the printed page + 12 (several stretches with commas)
     also C ITEM PAGES.xml 481-561+10          another scan of it, asked where the first is too poor
+    book C ITEM FILE.txt text                 a clean text instead of a scan (Project Gutenberg's): it has no pages, and
+                                              its chapters and sections are cited
     head C Chronological table                a running head, left out of the text (several lines for several heads;
                                               "head C *": any first line of a page that is all in capitals)
     margins C D                               books with notes in the margins of their pages, which are left out
@@ -52,6 +54,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from common import fetch  # noqa: E402
 from ethiopia import find, indexed, leaves, letters, log, running_head, write  # noqa: E402
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -84,7 +87,8 @@ def head_of(text):
         elif kind in ('book', 'also'):
             key, item, name, *spans = rest.split()
             found = [re.fullmatch(r'(\d+)-(\d+)([+-]\d+)', s) for s in ''.join(spans).split(',')]
-            h['books'][key].append((item, name, [tuple(int(x) for x in m.groups()) for m in found]))
+            h['books'][key].append((item, name, None if spans == ['text'] else
+                                    [tuple(int(x) for x in m.groups()) for m in found]))
         elif kind == 'head':
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
@@ -186,12 +190,40 @@ def page_lines(page, heads, margins=False):
     return lines
 
 
+def chapters(item, name):
+    """The chapters of a clean text: [(its number in the text, its name, its lines)]."""
+    url = f'https://archive.org/download/{item}/{name}'
+    b = fetch(url, cache_key=f'archive.org|{item}|{name}', ext='.txt', min_gap=6.0, timeout=180)
+    try:
+        text = b.decode('utf-8')
+    except UnicodeDecodeError:
+        text = b.decode('latin-1')
+    out, at = [(0, 'the beginning', [])], {}
+    order = ('volume', 'book', 'chapter', 'section')
+    for line in text.replace('\r\n', '\n').split('\n'):
+        m = re.match(r'\s*(VOLUME|BOOK|CHAPTER|CHAP|SECTION|SECT)\b\.? *([IVXLC]+|\d+)\b', line)
+        if m:
+            kind = {'CHAP': 'chapter', 'SECT': 'section'}.get(m[1], m[1].lower())
+            at = {k: v for k, v in at.items() if order.index(k) < order.index(kind)}
+            at[kind] = m[2]
+            out.append((len(out), ', '.join(f'{k} {at[k]}' for k in order if k in at), []))
+        elif re.match(r'\s*APPENDIX\b', line):
+            at = {}
+            out.append((len(out), 'appendix', []))
+        elif line.strip():
+            out[-1][2].append(line)
+    return out
+
+
 def scan(item, name, spans, heads, margins=False):
     """A scan: ethiopia.indexed() of its letters, its text, and the place in the text of each letter."""
     found, raw, at = [], [], []
-    pages = [(no, leaf, page_lines(page, heads, margins))
-             for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2])]
-    for (_, _, x), (_, _, y) in zip(pages, pages[1:]):
+    if spans is None:
+        pages = chapters(item, name)
+    else:
+        pages = [(no, leaf, page_lines(page, heads, margins))
+                 for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2])]
+    for (_, _, x), (_, _, y) in zip(pages, pages[1:]) if spans is not None else ():
         # (the first word of the next page, printed under the last line of this one)
         a = re.sub(r'\d', '', letters(x[-1])) if x and len(x[-1].split()) < 4 else ''
         b = re.sub(r'\d', '', letters(y[0]))[:len(a)] if y else ''
@@ -383,18 +415,24 @@ def records(h, ps):
         p0, p1 = min(a[0][1] for a in at), max(a[1][1] for a in at)
         shown = roman if key in h['roman'] else str
         p = f'p. {shown(p0)}' if p0 == p1 else f'pp. {shown(p0)}–{shown(p1)}'
+        if h['books'][key][0][2] is None:
+            p = at[0][0][2]
         said = f'; here in our own words: {text}' if o['own'] else f': “{text}”'
         told = ' '.join([h['told'][key].format(p=p) + (f', {when}' if when else '') + said] + o['note'])
         item, leaf = h['books'][key][0][0], at[0][0][2] if at[0][3] is read[key][0] else None
-        if leaf is None:
+        src = f'https://archive.org/details/{item}/page/n{leaf}'
+        if h['books'][key][0][2] is None:
+            src = f'https://archive.org/stream/{item}/{h["books"][key][0][1]}'
+        elif leaf is None:
             leaf = next(p0 + shift for a, b, shift in h['books'][key][0][2] if a <= p0 <= b)
+            src = f'https://archive.org/details/{item}/page/n{leaf}'
         r = {'y': y}
         if m and d:
             r.update(m=m, dd=d)
         elif m:
             r.update(m=m)
-        r.update(l=o['label'], t=o['t'], src=f'https://archive.org/details/{item}/page/n{leaf}',
-                 srcn=h['cited'][key].format(p=p), ds='public domain', d=told, lo=lon, la=lat)
+        r.update(l=o['label'], t=o['t'], src=src, srcn=h['cited'][key].format(p=p), ds='public domain', d=told,
+                 lo=lon, la=lat)
         if near or o['near']:
             r['ap'] = 1
         if o['about']:

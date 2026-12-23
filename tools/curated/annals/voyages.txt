@@ -1,0 +1,1877 @@
+ids tp1vg
+source Captain Cook's Journal during his First Voyage round the World, ed. W. J. L. Wharton (London, 1893); J. Cook, A
+    Voyage towards the South Pole and round the World (2 volumes, London, 1777); R. Kerr, A General History and
+    Collection of Voyages and Travels (Edinburgh, 1811-1816), volumes 12, 13, 15, 16 and 17, which reprint the voyages
+    of Byron, Wallis and Carteret (J. Hawkesworth, 1773) and Cook's last voyage (J. Cook and J. King, 1784) and give
+    an abstract of Bougainville's; all in the public domain, as copied by Project Gutenberg and kept by the Internet
+    Archive; read by tools/annals.py with tools/curated/annals/voyages.txt
+book e captaincooksjour08106gut 8106.txt text
+told e Told in Captain Cook's journal of his first voyage (ed. Wharton, 1893, {p})
+cited e Captain Cook's Journal during his First Voyage, ed. W. J. L. Wharton (1893), {p}
+book k ageneralhistorya14423gut 14423-8.txt text
+told k Told in the accounts of the voyages of George III's captains (Kerr's Voyages, vol. 12, {p})
+cited k R. Kerr, A General History and Collection of Voyages, vol. 12 (1814), {p}
+book l ageneralhistorya14464gut 14464-8.txt text
+told l Told in an abstract of Bougainville's voyage (Kerr's Voyages, vol. 13, {p})
+cited l R. Kerr, A General History and Collection of Voyages, vol. 13 (1815), {p}
+book s avoyagetowardsth15777gut 15777-8.txt text
+told s Told by Captain Cook in A Voyage towards the South Pole (1777, {p})
+cited s J. Cook, A Voyage towards the South Pole (1777), {p}
+place Plymouth = -4.142 50.366 GB
+place Funchal = -16.908 32.647 PT
+place Rio de Janeiro = -43.172 -22.903 BR
+place Bay of Good Success = -65.23 -54.8 AR
+place Vahitahi = -138.83 -18.77 PF
+place Akiaki = -139.21 -18.55 PF
+place ~Hao = -140.93 -18.24 PF
+place Matavai Bay = -149.492 -17.497 PF
+place ~Tahiti = -149.43 -17.65 PF
+place Paea = -149.58 -17.69 PF
+place Huahine = -151.02 -16.71 PF
+place Raiatea = -151.36 -16.83 PF
+place Rurutu = -151.34 -22.45 PF
+place ~the South Pacific = -147.1 -38.3 -
+place ~the open South Pacific = -147.4 -35.5 -
+place Poverty Bay = 178.01 -38.7 NZ
+place ~Cape Kidnappers = 177.12 -39.62 NZ
+place ~Cape Turnagain = 176.65 -40.49 NZ
+place Anaura Bay = 178.32 -38.24 NZ
+place Tolaga Bay = 178.32 -38.38 NZ
+place ~Cape Runaway = 177.98 -37.53 NZ
+place ~Moutohora Island = 176.97 -37.85 NZ
+place Mercury Bay = 175.74 -36.82 NZ
+place ~the Waihou River = 175.53 -37.27 NZ
+place Motuarohia Island = 174.165 -35.233 NZ
+place ~the Bay of Islands = 174.2 -35.22 NZ
+place ~the Three Kings Islands = 172.1 -34.17 NZ
+place Mount Taranaki = 174.064 -39.296 NZ
+place Ship Cove = 174.243 -41.094 NZ
+place Queen Charlotte Sound = 174.25 -41.1 NZ
+place Motuara = 174.27 -41.09 NZ
+place Arapaoa Island = 174.32 -41.2 NZ
+place ~the Brothers = 174.44 -41.1 NZ
+place ~Kaikoura = 173.75 -42.45 NZ
+place ~Banks Peninsula = 172.98 -43.75 NZ
+place ~South Cape = 167.54 -47.29 NZ
+place ~Dusky Sound = 166.55 -45.76 NZ
+place ~Admiralty Bay = 173.87 -40.9 NZ
+place ~Murramarang = 150.4 -35.55 AU
+place ~Woonona = 150.92 -34.35 AU
+place Botany Bay = 151.22 -34.0 AU
+place ~Sydney Heads = 151.29 -33.83 AU
+place ~Point Danger = 153.56 -28.17 AU
+place Bustard Bay = 151.89 -24.17 AU
+place Thirsty Sound = 150.03 -22.13 AU
+place ~the Whitsunday Passage = 148.87 -20.28 AU
+place ~Endeavour Reef = 145.58 -15.78 AU
+place ~Hope Islands = 145.45 -15.73 AU
+place Cooktown = 145.25 -15.463 AU
+place Lizard Island = 145.46 -14.665 AU
+place Cook's Passage = 145.57 -14.53 AU
+place ~Providential Channel = 143.58 -12.6 AU
+place ~Booby Island = 141.91 -10.6 AU
+place ~the Casuarina Coast = 138.3 -6.3 ID
+place Savu = 121.85 -10.49 ID
+place Jakarta = 106.81 -6.12 ID
+place Onrust Island = 106.735 -6.034 ID
+place ~the Indian Ocean south of Java = 103.4 -9.7 -
+place Cape Town = 18.424 -33.917 ZA
+place Jamestown = -5.72 -15.925 SH
+place ~the Bay of Biscay = -9.5 46.3 -
+place Deal = 1.402 51.223 GB
+place ~off Rio de Janeiro = -43.1 -23.4 -
+place ~La Palma = -17.7 28.6 ES
+place ~off the coast of Patagonia = -58.3 -42.6 -
+place Puerto Deseado = -65.9 -47.75 AR
+place ~the ocean east of Patagonia = -59.6 -46.8 -
+place ~the entrance of the Strait of Magellan = -68.75 -52.33 CL
+place Punta Arenas = -70.917 -53.163 CL
+place Puerto del Hambre = -70.93 -53.61 CL
+place ~Gregory Bay = -70.15 -52.65 CL
+place ~Cape Upright = -73.45 -53.13 CL
+place Port Egmont = -60.06 -51.35 FK
+place Alejandro Selkirk Island = -80.77 -33.76 CL
+place Tepoto = -141.4 -14.09 PF
+place Napuka = -141.23 -14.17 PF
+place Takaroa = -144.97 -14.45 PF
+place Takapoto = -145.21 -14.63 PF
+place Rangiroa = -147.6 -15.1 PF
+place Pukapuka = -165.85 -10.88 CK
+place Atafu = -172.5 -8.56 TK
+place Nikunau = 176.45 -1.35 KI
+place Tinian = 145.62 14.97 MP
+place Tioman Island = 104.17 2.79 MY
+place ~Pulau Taya = 104.92 -0.77 ID
+place ~the Bangka Strait = 106.0 -2.9 ID
+place ~the western end of the Strait of Magellan = -74.7 -52.7 CL
+place Cape Virgins = -68.35 -52.35 AR
+place ~Fortescue Bay = -72.0 -53.7 CL
+place ~Cape Froward = -72.3 -53.62 CL
+place Pinaki = -138.7 -19.39 PF
+place Nukutavake = -138.78 -19.28 PF
+place Mehetia = -148.07 -17.88 PF
+place Tahiti's south-eastern end = -149.13 -17.8 PF
+place Maiao = -150.63 -17.65 PF
+place Manuae = -154.65 -16.55 PF
+place Niuatoputapu = -173.77 -15.95 TO
+place Wallis Island = -176.2 -13.3 WF
+place ~the Marshall Islands = 167.4 11.2 MH
+place ~the Spratly Islands = 114.2 10.4 -
+place ~the south of the South China Sea = 105.6 -1.2 ID
+place ~the South Atlantic = -1.5 -17.0 -
+place Hastings = 0.573 50.855 GB
+place Robinson Crusoe Island = -78.83 -33.637 CL
+place Nukutepipi = -143.05 -20.7 PF
+place ~at sea near the Santa Cruz Islands = 171.2 -11.0 -
+place Nendö = 165.95 -10.7 SB
+place Ndai = 160.63 -7.9 SB
+place Carteret Islands = 155.4 -4.75 PG
+place ~Cape Saint George = 152.8 -4.8 PG
+place ~Saint George's Channel = 152.3 -4.3 PG
+place ~the western end of New Ireland = 150.9 -2.85 PG
+place ~the Admiralty Islands = 147.1 -2.45 PG
+place Mapia = 134.3 0.9 ID
+place ~the southern end of Mindanao = 125.45 5.6 PH
+place ~Makassar Strait = 118.3 -3.8 ID
+place Makassar = 119.41 -5.13 ID
+place Bantaeng = 119.95 -5.55 ID
+place Ascension Island = -14.41 -7.92 SH
+place ~the Atlantic Ocean = -26.0 13.5 -
+place Portsmouth = -1.09 50.8 GB
+place ~First Narrows of the Strait of Magellan = -70.0 -52.55 CL
+place Cape Pilar = -74.68 -52.72 CL
+place ~the Tuamotu Islands = -143.0 -17.6 PF
+place Hitiaa = -149.3 -17.605 PF
+place ~the Samoa Islands = -171.6 -13.9 WS
+place Pentecost Island = 168.18 -15.75 VU
+place Ambae = 167.83 -15.4 VU
+place ~Espiritu Santo = 167.1 -15.6 VU
+place Bougainville Reef = 147.11 -15.49 AU
+place ~Orangerie Bay = 149.7 -10.5 PG
+place ~the sea north of New Guinea = 143.5 -2.3 -
+place Kayeli = 127.1 -3.38 ID
+place Paris = 2.352 48.857 FR
+place La Rochelle = -1.152 46.16 FR
+place ~the Coral Sea = 148.5 -14.0 -
+place ~off Table Bay = 18.1 -33.85 -
+place ~the Southern Ocean south of Africa = 20.4 -50.7 -
+place ~the edge of the pack ice south of Africa = 21.6 -54.8 -
+place ~the Southern Ocean north of Queen Maud Land = 31.8 -61.2 -
+place ~the sea west of the Kerguelen Islands = 63.6 -49.9 -
+place ~the sea south-east of the Kerguelen Islands = 81.0 -57.2 -
+place ~the Southern Ocean north of Queen Mary Land = 92.5 -59.0 -
+place ~the Southern Ocean north of the Shackleton Ice Shelf = 95.0 -61.9 -
+place Adventure Bay = 147.34 -43.35 AU
+place Pickersgill Harbour = 166.58 -45.79 NZ
+place ~Cape Stephens = 173.9 -40.68 NZ
+place ~the South Pacific north of Pitcairn = -134.8 -26.8 -
+place Marutea Nord = -143.17 -17.0 PF
+place Pare = -149.53 -17.53 PF
+place ~Papara = -149.52 -17.77 PF
+place Manuae in the Cook Islands = -158.94 -19.26 CK
+place 'Eua = -174.95 -21.35 TO
+place Tongatapu = -175.33 -21.08 TO
+place ~the Southern Ocean north-east of the Ross Sea = -159.3 -66.0 -
+place ~the Southern Ocean north of Marie Byrd Land = -137.0 -66.8 -
+place ~the Amundsen Sea = -106.9 -71.17 -
+place ~the Pacific south-east of Easter Island = -101.5 -35.5 -
+place Hanga Roa = -109.433 -27.15 CL
+place ~the south coast of Easter Island = -109.36 -27.165 CL
+place Puna Pau = -109.405 -27.137 CL
+place Fatu Huku = -138.92 -9.43 PF
+place Tahuata = -139.111 -9.938 PF
+place ~Apataki, Kaukura and Toau = -146.4 -15.7 PF
+
+@k 1764-7-21 | invention | La Palma
+Not one fish follows Byron's ship: the Dolphin is one of the first ships with a bottom of copper
+"During the whole of our course from the Lizard, we observed that no fish followed the ship .. sheathed with copper"
+% on or before 21 July 1764, when the Dolphin passed the island of Palma
+
+@k 1764-10-16 | other | Rio de Janeiro
+Byron leaves Rio with fourteen sailors fewer: the Portuguese there make crews drunk and send them up country
+"the Portuguese here, carrying on a great trade, make it their business to attend every time a boat comes on shore ..
+    by this practice I lost five of my men, and the Tamar nine"
+% before the ships left Rio on 16 October 1764
+
+@k 1764-10-22 | discovery | off Rio de Janeiro
+Out at sea Byron tells his men that they are not going to India but to look for new lands, with double pay
+"I called all hands upon deck, and informed them, that I was not, as they imagined, bound immediately to the East
+    Indies .. if during the voyage they should behave to my satisfaction"
+% on Monday 22 October 1764
+
+@k 1764-11-12 | other | off the coast of Patagonia
+The whole crew of the Dolphin sees an island ahead and the surf on its beaches; an hour later it has melted away
+"as I was walking on the quarter-deck, all the people upon the forecastle called out at once .. running a long way to
+    the south-east … many of the people said that they saw the sea break upon the sandy beaches .. appeared to have
+    been a fog-bank"
+% on Monday 12 November 1764
+
+@k 1764-11-30 | other | Puerto Deseado
+Two of Byron's sailors find a puma lying at their well and throw stones at it; it does not even get up
+"The two men who first came up to the well found there a large tyger lying upon the ground .. he very leisurely rose
+    and walked away"
+~ the English called the puma a tiger
+% in the text under 30 November 1764
+
+@k 1764-12-11 | discovery | the ocean east of Patagonia
+After six days of searching Byron is certain: Pepys' Island, drawn on Halley's chart, does not exist
+"on the 11th at noon, being now certain that there could be no such island as is mentioned by Cowley .. at the first
+    convenient place I could find"
+% on 11 December 1764
+
+@k 1764-12-21 | discovery | the entrance of the Strait of Magellan
+Byron meets five hundred Patagonians on horseback; his report starts a quarrel in Europe about giants
+"one of them, who afterwards appeared to be a chief, came towards me .. it could not be much less than seven feet … I
+    could not but smile at the astonishment which I saw expressed in his countenance, upon perceiving himself, though
+    six feet two inches high, become at once a pigmy among giants"
+~ Wallis measured these people two years later: most of them stood between five feet ten and six feet
+% on the day after 20 December 1764
+
+@k 1764-12-21 | culture | the entrance of the Strait of Magellan
+Byron hands the end of a green ribbon along a row of Patagonians and cuts it between each two; not one pulls at it
+"I then took out a whole piece of green silk ribband .. tied about their heads"
+% on the day after 20 December 1764
+
+@k 1764-12-24 | discovery | Punta Arenas
+Byron walks over Sandy Point, where Punta Arenas stands today; the air makes his men hungry enough for three
+"for four or five miles the shore was exceedingly pleasant .. perfumed the air with their fragrance … The keen air of
+    this place made our people so voraciously hungry .. just taken with the seine as I came up"
+% on the day before Christmas 1764
+
+@k 1764-12-27 | economy | Puerto del Hambre
+At Port Famine Byron finds trees that four men cannot reach round, and thinks of masts for the British navy
+"On each side of this river there are the finest trees I ever saw .. four men, joining hand in hand, could not compass
+    them"
+% in the account of the stay at Port Famine from 27 December 1764 to 4 January 1765
+
+@k 1765-1 | other | Port Egmont
+Byron's crew meet the warrah, the fearless "wolf" of the Falklands; no one has seen one alive since 1876
+"four creatures of great fierceness, resembling wolves, ran up to their bellies in the water to attack the people in
+    his boat … When any of these creatures got sight of our people .. a greater resemblance to a fox"
+% between 15 and 27 January 1765
+
+@k 1765-1 | disaster | Port Egmont
+Byron's men burn the Falklands' grass for days to drive the wolves away
+"To get rid of these creatures, our people set fire to the grass .. running in great numbers to seek other quarters"
+% between 15 and 27 January 1765
+
+@k 1765-1-15 | discovery | Port Egmont
+Byron finds a harbour in the Falklands where the whole English navy could lie, and calls it Port Egmont
+"Soon after we entered an harbour of much greater extent .. one of the finest harbours in the world … The whole navy
+    of England might ride here in perfect security from all winds"
+~ the French had founded their settlement on the other main island a year before
+% on 15 January 1765
+
+@k 1765-1-23 | politics | Port Egmont
+Byron takes the Falklands for George III and leaves a vegetable garden behind for whoever comes next
+"the surgeon of the Tamar surrounded a piece of ground near the watering-place with a fence of turf .. hereafter come
+    to this place // Of this harbour, and all the neighbouring islands, I took possession for his majesty King George
+    the Third of Great Britain, by the name of Falkland's Islands"
+% before the ships left on 27 January 1765; the day is given as 23 January elsewhere
+
+@k 1765-2-19 | politics | Gregory Bay
+A strange ship follows Byron into the strait and both sides hide their flags: it is Bougainville, fetching wood
+"the ship continued to work up towards us, and various were our conjectures about her, for she shewed no colours,
+    neither did we … After my return to England, I learnt that this vessel was the Eagle, commanded by M. Bougainville
+    .. cut wood for the French settlement in the Falkland's Islands"
+% on the day after 18 February 1765
+
+@k 1765-4 | culture | Cape Upright
+A midshipman plays the violin for the people of the strait; they thank Byron by painting the fiddler's face red
+"one of the midshipmen played upon the violin, and some of my people danced .. smeared the fiddler's face all over
+    with it"
+% between 4 and 7 April 1765
+
+@k 1765-4-9 | discovery | the western end of the Strait of Magellan
+After seven weeks and two days of storms Byron leaves the Strait of Magellan without one sick man
+"not a single man being affected with the scurvy in the slightest degree .. quitted it on Tuesday the 9th of April"
+
+@k 1765-4-28 | other | Alejandro Selkirk Island
+Sharks swim into the surf after Byron's water party off Masafuera; one swallows a seal in one bite
+"the sea abounded with sharks of an enormous, size, which, when they saw a man in the water, would dart into the very
+    surf to seize him … One of them, which was upwards of twenty feet-long .. instantly devoured it at one mouthful"
+! enormous, size > enormous size
+% on 28 April 1765
+
+@k 1765-4-29 | other | Alejandro Selkirk Island
+A sailor would rather stay on Masafuera for life than swim to the boat; a midshipman ropes him and has him hauled in
+"the seaman, though he had a cork-jacket on, said he was sure he should be drowned .. at all events to remain upon the
+    island … having made a running knot in his rope, he dexterously contrived to throw it round his body .. dragged
+    through the surf into the boat"
+% on 29 April 1765
+
+@k 1765-6-7 | discovery | Tepoto
+Byron's men, dying of scurvy, stare at an island full of coconuts on which the ship cannot land them
+"the poor wretches who were able to crawl upon the deck, stood gazing at this little paradise .. the most powerful
+    antiscorbutic in the world"
+% on 7 June 1765
+
+@k 1765-6-8 | discovery | Napuka
+Reefs all round and men with long spears on the beach: Byron names the Islands of Disappointment
+"finding it impossible to procure at these islands any refreshment for our sick .. Islands of Disappointment"
+% on 8 June 1765
+
+@k 1765-6-10 | violence | Takaroa
+Byron's boats chase two canoes to the beach of Takaroa and fire; one man, shot three times, dies throwing a stone
+"Our boats followed them, and the Indians, dreading an invasion of their coast .. died in the action of throwing it
+    against his enemy"
+% on 10 June 1765
+
+@k 1765-6-11 | discovery | Takaroa
+In a hut on Takaroa Byron's men find the carved rudder of a Dutch boat, old and worm-eaten
+"Our people, in rummaging some of the huts, found the carved head of a rudder .. some small iron tools"
+! which—had > which had
+~ it came from Roggeveen's Africaansche Galey, wrecked on the next island, Takapoto, in 1722
+% on 11 June 1765
+
+@k 1765-6-11 | epidemic | Takaroa
+Boatloads of coconuts and scurvy-grass from Takaroa bring relief to Byron's crew, not one of whom is free of scurvy
+"We sent off several boat-loads of cocoa-nuts, and a great quantity of scurvy-grass .. wholly untouched by the scurvy"
+% on 11 June 1765
+
+@k 1765-6-12 | culture | Takapoto
+An old chief of Takapoto sings a speech to Byron's boats and throws them a green branch: peace
+"a stout old man, with a long white beard, that gave him a very venerable appearance … in one hand he held the green
+    branch of a tree .. by no means disagreeable … He then walked into the water, and threw our people the green
+    branch"
+% on 12 June 1765
+
+@k 1765-6-13 | discovery | Rangiroa
+Byron sails for hours along Rangiroa, one of the largest atolls on earth, and cannot stop
+"We found it about twenty leagues in length .. as we passed along"
+% on 13 June 1765
+
+@k 1765-6-21 | discovery | Pukapuka
+Byron sees Pukapuka, green and full of people, behind miles of surf, and calls it the Islands of Danger
+"The islands themselves had a more fertile and beautiful appearance than any we had seen before .. every advantage we
+    might procure"
+% on 21 June 1765
+
+@k 1765-6-21 | other | Pukapuka
+Alarm in the night after the reefs of Pukapuka: the breakers ahead of Byron's ships are the setting moon
+"having just gone down into my cabin, I heard a great noise above .. from behind a cloud in the horizon"
+% about nine in the evening of 21 June 1765
+
+@k 1765-6-24 | discovery | Atafu
+Two hundred coconuts from Atafu are a treasure to Byron's sick; the seabirds there do not know what a man is
+"brought off about two hundred cocoa-nuts, which, to persons in our circumstances, were an inestimable treasure ..
+    knocked down without leaving their nests"
+% on 24 June 1765
+
+@k 1765-7-3 | culture | Nikunau
+Sixty canoes from Nikunau ring Byron's ship; one man climbs aboard, sits down on the rail and laughs and laughs
+"one of them suddenly jumped out of his proa, swam to the ship .. a violent fit of laughter … Our seamen put on him a
+    jacket and trowsers, which produced great merriment … after having played a thousand antic tricks .. swam back
+    again to his proa"
+% on 3 July 1765
+
+@k 1765-7-31 | epidemic | Tinian
+Byron anchors at Tinian, where Anson lay in 1742; every one of his men has scurvy
+"As soon as the ship was secured, I went on shore, to fix upon a place where tents might be erected for the sick ..
+    many in the last stage of it"
+% on 31 July 1765
+
+@k 1765-7-31 | other | Tinian
+Byron looks for the lovely lawns of Tinian in Anson's book and finds reeds higher than his head
+"we found the country very different from the account, we had read of it .. cut us like whipcord"
+% on 31 July 1765
+
+@k 1765-9-30 | epidemic | Tinian
+Nine weeks on Tinian cost Byron his first two men, by fever: he calls it one of the unhealthiest spots in the world
+"neither of the ships had yet lost a single man since their sailing from England .. the season in which we were here"
+% during the stay from 31 July to 30 September 1765
+
+@k 1765-11-6 | economy | Tioman Island
+The people of Tioman laugh at Byron's knives and hatchets and want rupees; in the end they take his handkerchiefs
+"We had offered them knives, hatchets, bill-hooks .. though they would take only the best"
+% on the day after 5 November 1765
+
+@k 1765-11-15 | culture | Pulau Taya
+Byron hails a ship under the Dutch flag in the China Sea and finds no Dutchman aboard, only Malays who make tea
+"The officer was received on board with great civility .. behaved with great cheerfulness and hospitality"
+% on 15 November 1765
+
+@k 1765-11-19 | other | the Bangka Strait
+An English captain gives Byron's hungry crew half his livestock and will take nothing for it
+"We had now nothing to eat but the ship's provisions, which were become very bad .. nothing but our thanks in return"
+% on 19 November 1765
+
+@k 1765-11-29 | culture | Jakarta
+In Batavia it is the 29th, on Byron's ships only the 28th: sailing west for a year has cost them a day
+"The next day, which by our account was the 28th, but by the account of the Dutch at this place .. by having steered
+    westward a year"
+! place; was > place, was
+
+@k 1766-5-9 | discovery | Deal
+Byron lands at Deal after less than two years: no one has sailed round the world so fast before
+"On the 7th of May, at seven o'clock in the morning, we made the islands of Scilly .. set out for London"
+
+@k 1766-9-9 | other | Funchal
+Eight naked sailors of Carteret's ship swim ashore at Madeira with their money round their waists: they want one last
+    drink
+"nine of my best men had secretly set off from the ship to swim on shore .. and been taken on board, but that the rest
+    had ventured through … they thought it hard not to have an opportunity of spending their own money, and therefore
+    determined, as they said; once more to get a skinful of liquor, and then swim back to the ship"
+! said; once > said, once
+% in the night before 9 September 1766
+
+@k 1766-12-17 | discovery | Cape Virgins
+Wallis takes two measuring rods to the "giants" of Patagonia: most of them are under six feet tall
+"As I had two measuring rods with me, we went round and measured those that appeared to be tallest among them .. from
+    five feet ten to six feet"
+~ Byron had written of men of almost seven feet
+% on Wednesday 17 December 1766
+
+@k 1766-12-17 | culture | Cape Virgins
+Eight Patagonians visit Wallis's ship; the marines fire a volley and an old man throws himself down and stays down
+"When the first volley was fired, they were struck with astonishment and terror .. never recovered his spirits till
+    the firing was over"
+% on Wednesday 17 December 1766
+
+@k 1767-1 | other | Fortescue Bay
+A shilling and a note in a bottle on a mountain top: an English officer wanted to see the Pacific and could not
+"the master of the Swallow climbed one of the highest .. as long as the world endures"
+% between 23 and 28 January 1767
+
+@k 1767-1-17 | economy | Puerto del Hambre
+Wallis digs up thousands of young trees in the Strait of Magellan and ships them to the treeless Falklands
+"as I well knew there was no wood growing there, I caused some thousands of young trees to be carefully taken up ..
+    with orders to deliver them to the commanding officer at Port Egmont"
+% before the store-ship sailed on 17 January 1767
+
+@k 1767-1-24 | discovery | Fortescue Bay
+Wallis's men shoot at an animal like an ass with cloven hooves and miss: probably the huemul, the deer in Chile's coat
+    of arms
+"we saw an animal that resembled an ass, but it had a cloven hoof .. unknown to the naturalists of Europe"
+% on 24 January 1767 or soon after
+
+@k 1767-2-17 | disaster | Cape Froward
+The current sweeps Wallis's ship along a cliff for three quarters of an hour, often half a ship's length away
+"we drove so close to the rock, that the oars of the boats were entangled in the weeds .. a state of suspense very
+    little different from despair"
+% on 17 February 1767
+
+@k 1767-4-11 | discovery | the western end of the Strait of Magellan
+Wallis reaches the Pacific and loses his second ship: he and Carteret never meet again on the voyage
+"as a current set us strongly down upon the Isles of Direction .. Soon after we lost sight of the Swallow, and never
+    saw her afterwards"
+% on 11 April 1767
+
+@k 1767-5 | discovery | Alejandro Selkirk Island
+Carteret finds Más Afuera full of fur seals: kill thousands in a night, he writes, and nobody would miss them
+"The seals were so numerous, that I verily think if many thousands of them were killed in a night .. they were
+    continually running against us, making at the same time a most horrible noise"
+~ forty years later seal hunters had all but emptied the island
+% in May 1767
+
+@k 1767-5-10 | politics | Robinson Crusoe Island
+Carteret needs water and rest at Robinson Crusoe's island, but a Spanish fort with cannon stands on it now
+"As I did not know that the Spaniards had fortified this island, I was greatly surprised to see a considerable number
+    of men about the beach .. with Spanish colours flying on the top of it"
+% on 10 May 1767
+
+@k 1767-5-17 | other | Alejandro Selkirk Island
+Three naked sailors, cut off from their boat by the surf, live through a stormy night by lying on top of each other in
+    turns
+"three of the boat's crew had swam ashore with them for that purpose .. it was impossible for them to get back to the
+    boat … Necessity is said to be ingenious; and they contrived to procure .. each man alternately placing himself
+    between the other two"
+% in the night of 17 to 18 May 1767
+
+@k 1767-5-22 | other | Alejandro Selkirk Island
+Storm-driven petrels fly into the fire of Carteret's men on Más Afuera, seven hundred in a single night
+"These birds they got from the people on shore, who told them .. they got no less than seven hundred of them"
+% about 22 May 1767
+
+@k 1767-6-6 | discovery | Pinaki
+Land after eight weeks at sea: only those who have made such a voyage can imagine the joy aboard, writes Wallis
+"Jonathan Puller, a seaman, called out from the mast-head .. such a voyage as we had performed"
+% on 6 June 1767, the eve of Whitsunday
+
+@k 1767-6-8 | discovery | Nukutavake
+Wallis's boats come back to an atoll in the morning and see the whole people sail away in double canoes
+"the officer was greatly surprised to see seven large canoes, with two stout masts in each .. sailed away to the
+    westward"
+% on 8 June 1767
+
+@k 1767-6-10 | politics | Nukutavake
+Wallis takes an atoll for his king and leaves hatchets, nails and sixpences for its people, who have fled from him
+"When we sailed, we left a union jack flying upon the island .. an atonement for the disturbance we had given them"
+% on 10 June 1767
+
+@k 1767-6-18 | other | Mehetia
+A man of Mehetia dives for the anchor of Wallis's boat while his friends ashore pull on the rope
+"While this traffic was carrying on, a man came secretly round a rock .. the people on shore also let go the rope"
+% on 18 June 1767
+
+@k 1767-6-19 | discovery | Tahiti's south-eastern end
+The fog lifts and Wallis's ship lies among hundreds of canoes: the first Europeans have come to Tahiti
+"when it cleared away, we were much surprised, to find ourselves surrounded by some hundreds of canoes .. conferring
+    with each other"
+~ the ship had sighted the island the evening before
+% on the morning of 19 June 1767
+
+@k 1767-6-19 | culture | Tahiti's south-eastern end
+A goat butts a Tahitian on the deck of Wallis's ship; he and all the other visitors jump into the sea
+"one of our goats butted him upon the haunches .. followed his example with the utmost precipitation"
+% on 19 June 1767
+
+@k 1767-6-21 | violence | Tahiti
+Three big canoes ram Wallis's boat on the coast of Tahiti; the English fire and kill a man
+"three of the largest ran at the cutter, staved in her quarter .. one of the assailants was killed, and another much
+    wounded"
+% on 21 June 1767
+
+@k 1767-6-23 | disaster | Matavai Bay
+Wallis's ship beats on a coral reef for an hour with hundreds of canoes around her, waiting for the wreck
+"when we came near the boats, one of which was on each bow, the ship struck … we were surrounded by many hundred
+    canoes, full of men .. a breeze happily springing up from the shore, the ship's head swung off"
+~ a rock there is still called Dolphin Bank after the ship
+% on 23 June 1767
+
+@k 1767-6-24 | battle | Matavai Bay
+A palm branch goes up, and two thousand Tahitians in three hundred canoes stone Wallis's ship; her great guns answer
+"upon his throwing up the branch of a cocoa-nut tree, there was an universal shout .. on every side … When the great
+    guns began to fire, there were not less than three hundred canoes about the ship, having on board at least two
+    thousand men"
+% on 24 June 1767
+
+@k 1767-6-25 | politics | Matavai Bay
+An English officer turns a sod and takes Tahiti for George III; an old man dances round the flag when he is gone
+"Mr Furneaux stuck up a staff, upon which he hoisted a pendant, turned a turf .. in honour of whom he called it //
+    King George the Third's Island … the old man went up to the pendant, and danced round it a considerable time"
+% on 25 June 1767 by the book's count of days, in other accounts on the 26th
+
+@k 1767-6-26 | battle | Matavai Bay
+Wallis fires on the hill where Tahiti's women and children sit watching, and has fifty canoes cut to pieces
+"Upon this hill there were now several thousands who thought themselves in perfect security .. not one of them was to
+    be seen … more than fifty canoes, many of which were sixty feet long, and three broad, and lashed together, were
+    cut to pieces"
+! bill > hill
+% on 26 June 1767 by the book's count of days
+
+@k 1767-6-26 | treaty | Matavai Bay
+Tahitians lay hogs, cloth and dogs with their legs tied over their heads on the beach: they ask Wallis for peace
+"they brought down several more hogs, and some dogs, with their fore-legs tied over their heads … As we were at the
+    distance of about three cables' length, we could not then perfectly discover of what this peace-offering consisted
+    .. a nearer view of them"
+% on the afternoon of 26 June 1767 by the book's count of days
+
+@k 1767-7 | economy | Matavai Bay
+Wallis shows Tahitians gold, silver, copper and nails: they grab the nails and leave the gold lying
+"I laid down before them a Johannes, a guinea, a crown piece, a Spanish dollar .. but the silver and gold lay
+    neglected"
+% in early July 1767
+
+@k 1767-7 | economy | Matavai Bay
+Wallis's sailors pull the nails out of their own ship to pay the women of Tahiti; when no nails are left they cut
+    false ones from lead
+"The nails that we brought for traffic were not always in their reach .. a considerable rise at market … When no nails
+    were to be procured, they had stolen lead, and cut it up in the shape of nails"
+% in early July 1767
+
+@k 1767-7-11 | politics | Matavai Bay
+A tall woman walks about Wallis's ship as if it were hers: he calls Purea of Papara the queen of Tahiti
+"the gunner came on board with a tall woman, who seemed to be about five-and-forty years of age .. majestic deportment
+    … she behaved, all the while she was on board, with an easy freedom, that always distinguishes conscious
+    superiority and habitual command"
+! department > deportment
+~ she was the wife of the chief of Papara, not a queen of the whole island
+% on Saturday 11 July 1767
+
+@k 1767-7-12 | culture | Matavai Bay
+The ship's surgeon takes off his wig in a great house on Tahiti, and everybody freezes: he has come apart
+"our surgeon, who had walked till he was very warm, took off his wig .. screwed on to the trunk"
+% on 12 July 1767
+
+@k 1767-7-12 | discovery | Nukutepipi
+Carteret's boat lands on an atoll where nobody lives; the birds let themselves be picked up by hand
+"We were close in with the southermost, which proved to be a slip of land .. they suffered themselves to be taken by
+    hand"
+% on 12 July 1767
+
+@k 1767-7-14 | violence | Matavai Bay
+A widow of the attack on Wallis's ship weeps on the river bank, gives the English two hogs and takes nothing for them
+"perceived an old woman on the other side of the river, weeping bitterly … at length she made him understand that her
+    husband, and three of her sons, had been killed .. would accept nothing in return"
+! condition? They > condition. They
+% on 14 July 1767
+
+@k 1767-7-20 | other | Matavai Bay
+A sailor who stole nails from the ship must run the gauntlet; his shipmates, thieves too, hardly touch him
+"I ordered that he should be whipt with nettles .. by the hope of impunity, than deterred by the fear of punishment"
+% on 20 July 1767
+
+@k 1767-7-24 | economy | Matavai Bay
+Wallis sends the queen of Tahiti turkeys, geese and a cat about to have kittens, the first on the island
+"I also sent the queen two turkies, two geese, three Guinea hens, a cat big with kitten .. sixteen different sorts of
+    garden seeds"
+% on 24 July 1767
+
+@k 1767-7-25 | invention | Matavai Bay
+Wallis's officers time an eclipse of the sun on Tahiti; the "queen" looks through the telescope and steps back
+"erected a tent on a point of land, to observe an eclipse of the sun .. done with great accuracy … As soon as she saw
+    them, she started back with astonishment .. the objects which it discovered"
+% on 25 July 1767
+
+@k 1767-7-27 | culture | Matavai Bay
+Purea sits crying in the bow of her canoe under Wallis's window: the English sail away after five weeks
+"she came into the bow of her canoe, where she sat weeping with inconsolable sorrow … our Indian friends, and
+    particularly the queen, once more bade us farewell .. both my heart and my eyes"
+% on 27 July 1767
+
+@k 1767-7-28 | discovery | Maiao
+Wallis passes the small island of Maiao: a storm has torn the tops off its palms
+"all of them had their heads blown away, probably in a hurricane"
+! than > them
+% on 28 July 1767
+
+@k 1767-7-31 | discovery | Manuae
+Wallis names reefs west of Tahiti after the Scilly Islands: a ship can strike them before anyone sees land
+"They are a group of islands or shoals extremely dangerous .. without seeing land"
+% on 31 July 1767
+
+@k 1767-8-8 | invention | at sea near the Santa Cruz Islands
+Carteret's crew file nails into combs, pick an old rope to pieces and spin it into new lines for the log
+"we found our stock of log-lines nearly expended, though we had already converted all our fishing lines to the same
+    use … The armourer was set to work to file nails down to a smooth point .. as fine as our coarse implements would
+    admit"
+~ a ship measured her speed by how fast the log line ran out
+% about 8 August 1767
+
+@k 1767-8-12 | discovery | Nendö
+Carteret's leaking ship reaches Santa Cruz, where the Spaniards had tried to settle 172 years before
+"on the 12th, at break of day, we discovered land: The sudden transport of hope and joy which this inspired .. who
+    bears the cry of a reprieve at the place of execution"
+! bears > hears
+% on 12 August 1767
+
+@k 1767-8-13 | violence | Nendö
+Fed as guests in a house on Santa Cruz, Carteret's sailors fell a coconut palm: the islanders attack, and four of them
+    die
+"the master, who, with three of my best seamen, died some time afterwards of the wounds they had received ..
+    notwithstanding the displeasure which the Indians strongly expressed upon the occasion"
+~ Carteret does not count the islanders who were killed
+% on 13 August 1767
+
+@k 1767-8-14 | culture | Niuatoputapu
+Wallis's boat meets people on Niuatoputapu whose little fingers all lack the first joint
+"they were clothed in a kind of matting, and the first joint of their little fingers had been taken off"
+~ Tongans gave up a finger joint for a sick or a dead relative
+% on 14 August 1767
+
+@k 1767-8-14 | politics | Niuatoputapu
+Wallis's ship leaks and her rudder is loose: he gives up the search for the southern continent and turns for home
+"I considered that the watering here would be tedious .. the rudder shook the stern very much … I therefore determined
+    to make the best of my way to Tinian, Batavia, and so to Europe by the Cape of Good Hope"
+% on 14 August 1767
+
+@k 1767-8-16 | discovery | Wallis Island
+Men of Uvea try to haul Wallis's boat onto the reef; his officers give the island his name, and it has kept it
+"one of the Indians suddenly laid hold of her painter, and hauled her upon the rocks .. that was most active in the
+    mischief"
+% on 16 August 1767
+
+@k 1767-8-17 | culture | Nendö
+A town on Santa Cruz empties itself onto the beach: a great crowd dances in a ring as Carteret's ship sails past
+"near it is a town of great extent, which seemed to swarm like a bee-hive .. at the same time dancing, or running in a
+    ring"
+% on 17 August 1767
+
+@k 1767-8-20 | discovery | Ndai
+Carteret is among the Solomon Islands, lost to Europe since 1568, and does not know it; he buys coconuts for nails
+"On the 20th, we discovered a small, flat, low island, and got up with it in the evening … I gave it the name of
+    _Gower's Island_ .. in exchange for nails, and such trifles as we had"
+% on 20 August 1767
+
+@k 1767-8-24 | discovery | Carteret Islands
+Carteret comes upon nine low, wooded islets by night; the atoll now has his name
+"In the night of Monday the 24th, we fell in with nine islands … though they are low and flat, they are well covered
+    with wood, and abound with inhabitants"
+% in the night of 24 August 1767
+
+@k 1767-8-29 | epidemic | Cape Saint George
+Carteret's whole crew pulls together at the anchor off New Ireland and cannot lift it: scurvy has made them too weak
+"we now endeavoured to weigh anchor, but, with the united strength of our whole company, were not able .. it almost
+    immediately hooked again in foul ground"
+% about 29 August 1767
+
+@k 1767-9 | other | Cape Saint George
+Coconut water and palm hearts bring Carteret's sick back to health on New Ireland; for every heart a tree must fall
+"For each of these cabbages, however, we were forced to cut down a tree .. recovered our sick very fast"
+% early in September 1767
+
+@k 1767-9-3 | other | the Marshall Islands
+A canoe of the Marshall Islands comes up; Wallis shows Spanish colours, and she turns and is gone
+"saw in the N.E. an Indian proa, such as is described in the account of Lord Anson's voyage .. in a short time was out
+    of sight"
+% on Thursday 3 September 1767
+
+@k 1767-9-7 | politics | Cape Saint George
+Carteret nails a lead plate to a high tree and claims New Ireland; Bougainville's men find a broken piece of it in the
+    sand
+"I took possession of this country, with all its islands, bays, ports, and harbours .. and the time of her coming in
+    and sailing out of it"
+~ the French came there in July 1768
+% on 7 September 1767
+
+@k 1767-9-11 | discovery | Saint George's Channel
+Dampier's bay is a strait: Carteret sails through it and calls the land on its north side New Ireland
+"having now ascertained the supposed bay to be a strait, I called it _St George's Channel_ .. or _New Ireland_"
+% about 11 September 1767
+
+@k 1767-9-12 | culture | the western end of New Ireland
+Men of New Ireland come out in a canoe of ninety feet, hair and beards powdered white like fine people in Europe
+"One of them could not be less than ninety feet long .. paddled by three-and-thirty men … They had, however, adopted a
+    practice without which none of our belles and beaux are supposed to be completely drest … the fashion of wearing
+    powder, therefore, is probably of higher antiquity .. for they powder not only their heads but their beards too"
+% about 12 September 1767
+
+@k 1767-9-15 | battle | the Admiralty Islands
+Men of the Admiralty Islands throw spears at Carteret's ship and flee from her guns; in an empty canoe their dinner is
+    still boiling
+"as soon as they came within a cast of the ship, they poured in a shower of darts and lances .. all returned together
+    from whence they came … we observed that the people had a fire on board, with one of their pots on it, in which
+    they were boiling their provision"
+% about 15 September 1767
+
+@k 1767-9-25 | discovery | Mapia
+A man of Mapia draws his islands for Carteret in chalk on the deck and shows how deep the sea is with his outstretched
+    arms
+"The chart of these islands I drew from the Indian's description .. ascertained the depth of water by stretching-his
+    arms as a fathom"
+! stretching-his > stretching his
+% on 25 September 1767 or soon after
+
+@k 1767-9-25 | death | Mapia
+A man of the atoll of Mapia will not leave Carteret's ship; he sails with her as Joseph Freewill and dies on Celebes
+"one of them insisted upon going with us, and, notwithstanding all that I and his companions could say or do,
+    obstinately refused to go on shore … It was with great concern that I perceived this poor fellow, whom I called
+    Joseph Freewill .. and there died"
+% on 25 September 1767
+
+@k 1767-10-15 | epidemic | Tinian
+Wallis leaves Tinian with his sick healed and five hundred limes for each man
+"by the 15th of October, all the sick being recovered .. squeeze into his water as he should think fit"
+% on 15 October 1767, the day before the ship sailed
+
+@k 1767-11-3 | discovery | the Spratly Islands
+Wallis feels his way for two days among the reefs of the Spratly Islands and names four of the islets
+"This morning, at seven o'clock, we saw a ledge of breakers .. five miles // At noon, we hauled off the east end of
+    them, from which we were not distant more than a quarter of a mile"
+% on 3 November 1767
+
+@k 1767-11-4 | other | the southern end of Mindanao
+Carteret has no white flag: his lieutenant lands on Mindanao under a tablecloth and swaps neckcloths with the chief
+"I had no white flag on board, and therefore, as the best expedient in my power .. display one of my table-cloths … he
+    seemed to take particular notice of a silk handkerchief which the lieutenant had tied round his neck .. tied round
+    his own"
+% on 4 November 1767
+
+@k 1767-11-18 | other | the south of the South China Sea
+A flash of lightning shows Wallis a big ship right beside his own in the pitch-dark; they just miss each other
+"While one of these blasts was blowing with all its violence, and the darkness was so thick .. This was the first ship
+    we had seen since we parted with the Swallow"
+! cleared each, other > cleared each other
+% about two in the morning of 18 November 1767
+
+@k 1767-12-5 | other | Jakarta
+Forgotten for ten years: the last officers of HMS Falmouth live on her rotting wreck at Batavia and beg to go home
+"I received a petition from the warrant-officers of the Falmouth .. the cook a wounded cripple … they had never
+    received a single order from England since they had been left here .. ten years' pay due"
+% on Saturday 5 December 1767
+
+@l 1767-12-8 | politics | First Narrows of the Strait of Magellan
+Patagonians greet Bougainville with a white flag that the crew of a French ship left with them the year before
+"the Patagonians, who had kept up fires all night on the coast .. as a sign of friendship and alliance"
+% on 8 December 1767
+
+@k 1767-12-10 | battle | Makassar Strait
+A pirate attacks Carteret's ship at midnight; his sick and dying crew shoot so well that she sinks with all hands
+"we had the additional misfortune to be attacked by a pirate .. all the unhappy, wretches on board perished"
+! unhappy, wretches > unhappy wretches
+% on 10 December 1767
+
+@k 1767-12-16 | politics | Makassar
+The Dutch at Makassar forbid Carteret to land his dying men; he threatens to run his ship aground under their walls
+"if at last I should find myself unable to compel them to comply with requisitions .. a friend and ally to so dreadful
+    an extremity"
+! upon, them > upon them
+% on 16 December 1767
+
+@k 1767-12-17 | death | Makassar
+Carteret shows the Dutch at Makassar the body of a man who died that morning; now they give him a bay to wait out the
+    monsoon
+"I then recurred to my former declaration, and to enforce it, shewed them the corpse of a man who had died that
+    morning .. when we first came to an anchor upon their coast … I was welcome to go to a little bay not far distant,
+    where I should find effectual shelter from the bad monsoon, and might erect an hospital for my sick"
+% on 17 December 1767
+
+@k 1767-12-21 | culture | Bantaeng
+Carteret has lost eighteen hours by sailing west, the Dutch on Celebes have gained six by sailing east: he changes the
+    date
+"As soon as I arrived at this place, I altered our reckoning .. so that the difference was just a day"
+% about 21 December 1767
+
+@l 1768-1 | death | Fortescue Bay
+Sailors give a child on the Strait of Magellan some bits of glass; the child swallows them and dies
+"one of the children of these poor creatures swallowing some bits of glass .. losing his life in consequence"
+% in January 1768
+
+@l 1768-1-26 | discovery | Cape Pilar
+Bougainville is through the Strait of Magellan after fifty-two days; half of them he lay in one bay in the rain
+"about noon, they descried Cape Pillar, the termination of this perilous strait .. the half of which had been spent in
+    inactive but painful suffering at Port Gallant"
+% on 26 January 1768
+
+@k 1768-3-13 | culture | the South Atlantic
+Wallis has gone 360 degrees westward from London and crosses out a day: Sunday turns into Monday
+"On the 13th, having sailed westward 360 degrees from the meridian of London, we had lost a day .. Monday, March 14th"
+
+@l 1768-3-22 | discovery | Akiaki
+Bougainville's crew longs for coconuts and green wood, but no boat can land on Akiaki, and men with long pikes wave
+    them off
+"On approaching this, it was discovered to be surrounded with a very level sand .. with signs of threatening"
+~ he called the atoll the Isle of the Lancers
+% on 22 March 1768
+
+@l 1768-3-27 | discovery | the Tuamotu Islands
+Low atolls, reefs and no landing place: Bougainville names the Tuamotus the Dangerous Archipelago
+"the course was continued till the 27th, between several low and partly overflowed islands .. sufficiently indicates
+    the nature of the navigation around them"
+% on 27 March 1768
+
+@k 1768-3-29 | politics | Bantaeng
+A stranger's letter warns Carteret of a plot of the Dutch and the king of Bone against his ship; he never learns if it
+    was true
+"The letter acquainted me, that a design had been formed by the Dutch, in conjunction with the king of Bony, to cut us
+    off .. was then at Bonthain for that purpose"
+% on 29 March 1768
+
+@l 1768-4 | violence | Hitiaa
+Men of Bougainville's ships murder two Tahitians; nobody will say who did it or why
+"Two of them were murdered by some of the crew .. they were seemingly unnecessary"
+% in April 1768
+
+@l 1768-4-6 | culture | Hitiaa
+Bougainville's cook slips ashore on Tahiti: a crowd undresses him, looks him over and politely gives everything back
+"Immediately on landing, it seems, the natives surrounded him .. replacing whatever they had taken out of his pockets
+    … He afterwards said, his master might reprimand him as much as he pleased, but could never frighten him so much
+    as he had been frightened on shore"
+% on 6 April 1768 or soon after
+
+@l 1768-4-7 | politics | Hitiaa
+Do the strangers mean to stay for ever? Tahitians hold council about Bougainville's camp and grant him eighteen days
+"the natives held a council, the result of which was, that the chief came to Bougainville .. the council assented, and
+    a good understanding was immediately restored"
+% about 7 April 1768
+
+@l 1768-4-15 | disaster | Hitiaa
+Bougainville leaves Tahiti after nine days, short of six anchors: the reef has nearly had both his ships
+"the ships were for a considerable time in the greatest risque of being wrecked .. they lost no less than six anchors"
+% on 15 April 1768
+
+@l 1768-4-15 | other | Hitiaa
+Ahutoru of Tahiti takes leave of the girl he loves and sails with Bougainville to see France
+"Immediately on Bougainville's arrival at his native place, he expressed a determination to follow the strangers ..
+    tear himself on coming aboard the ship"
+% on 15 April 1768
+
+@l 1768-5-3 | discovery | the Samoa Islands
+Bougainville comes upon the islands of Samoa and calls them the Islands of the Navigators
+"In the first week of May, several islands were discovered .. the other the Archipelago of the Navigators"
+~ the name honours the canoes of the people
+% in the first week of May 1768
+
+@k 1768-5-19 | discovery | Hastings
+Wallis is home after 637 days with news of Tahiti; Cook, who is about to leave, will take his astronomers there
+"on the 19th, I landed at Hastings in Sussex .. since her weighing anchor in Plymouth Sound"
+% on 19 May 1768
+
+@l 1768-5-22 | discovery | Pentecost Island
+Bougainville sights an island on Whitsunday and calls it Pentecost: the first European in these islands since 1606
+"To the former, in honour of the day, was given the name of _Isle de la Pentecôte_, or Whitsun Isle"
+% on 22 May 1768
+
+@l 1768-5-23 | violence | Ambae
+Men of Ambae help Bougainville's sailors to carry wood to their boats, then send stones and arrows after them
+"found it busily employed as directed, the natives lending considerable assistance by conveying wood, &c. to the boats
+    … when the party put off in their boats, these people followed it .. twice fired on by the crew"
+% on 23 May 1768
+
+@l 1768-5-28 | discovery | Espiritu Santo
+The botanist's servant is a woman: in tears Jeanne Baret owns up to Bougainville; no woman has sailed round the world
+    before her
+"now, she came to Bougainville, her face covered with tears .. always behaved on board with the most scrupulous
+    modesty"
+% in late May 1768
+
+@l 1768-6 | other | the Coral Sea
+The salt meat has gone so bad that Bougainville's sailors would rather eat the rats, when they can catch them
+"He had only bread for two months, and pulse for forty days .. whenever they were fortunate enough to catch them"
+% in June 1768
+
+@l 1768-6-6 | discovery | Bougainville Reef
+Breakers in the open sea: Bougainville turns away from Australia's east coast two years before Cook finds it
+"A sand-bank and breakers were discovered on the 6th .. abandoning entirely his scheme of proceeding westward"
+% on 6 June 1768
+
+@k 1768-6-7 | politics | Jakarta
+Carteret writes that he 'hopes' for leave to mend his sinking ship; the council at Batavia is offended: merchants beg
+"the council had taken offence at my having used the word _hope_ .. as proper to express my meaning"
+% on 7 June 1768
+
+@l 1768-6-10 | discovery | Orangerie Bay
+Bougainville smells New Guinea before he sees it; then the wind holds his hungry ships in a bay without a way out
+"on the 10th at day-break, land was seen, bearing from E. to N.W., a delicious smell having previously intimated its
+    vicinity"
+% on 10 June 1768
+
+@l 1768-8 | culture | the sea north of New Guinea
+Bougainville's crews starve and still dance on deck in the evening, officers and men, until they have no strength left
+"The sufferings of the crew for want of proper and sufficient victuals, were now extreme .. as if in a time of the
+    greatest ease and plenty"
+% in August 1768
+
+@e 1768-8-26 | discovery | Plymouth
+The Endeavour leaves Plymouth for the South Sea: 94 people, food for 18 months and 22 guns on a former coal ship
+"got under Sail and put to Sea .. with good Store of Ammunition and Stores of all kinds"
+% at 2 in the afternoon, in the entry for 26 August 1768 (a ship's day ran from noon to noon)
+
+@l 1768-8-31 | economy | Kayeli
+Bougainville's starving crews reach a small Dutch post on Buru; after six days of fresh food they can sail again
+"the ships came to an anchor on the last day of August, in Cajeli Bay .. all things were ready for prosecuting the
+    voyage"
+% on 31 August 1768
+
+@e 1768-9-14 | death | Funchal
+Off Madeira the anchor of the Endeavour drags a man of her crew to the bottom, tangled in the buoy rope
+"In heaving the Anchor out of the Boat .. found his Body intangled in the Buoy rope"
+% in the entry for 14 September 1768
+
+@l 1768-10 | epidemic | Jakarta
+Ahutoru of Tahiti finds a name for Batavia with its fevers: enua mate, the land that kills
+"Aotourou's remembrance of the evils of Batavia was such .. "the land which kills.""
+% in October 1768
+
+@e 1768-11-14 | politics | Rio de Janeiro
+The viceroy at Rio does not believe that a ship has come to watch Venus: Banks may not even go and pick plants
+"he Certainly did not believe a word about our being bound .. nor permit Mr. Banks to go into the country to gather
+    plants, etc"
+% in the entry for 14 November 1768
+
+@l 1769 | culture | Paris
+Ahutoru of Tahiti finds his way through Paris alone, never pays too much and knows by heart on which days there is
+    opera
+"during the long time Aotourou was there, he gave no symptoms of weariness … his _hardly ever_ paying for things
+    beyond their real value .. to the amusements of which he shewed an excessive partiality"
+% in 1769
+
+@e 1769-1-16 | discovery | Bay of Good Success
+Thirty or forty people of Tierra del Fuego wait on the beach for the Endeavour; three come aboard without hesitation
+"They were so far from being afraid or surprised .. in the same form as it came from the Animal's back"
+% in the entry for 16 January 1769 (a ship's day, from noon to noon)
+
+@e 1769-1-17 | death | Bay of Good Success
+Two black servants of Joseph Banks freeze to death on a plant hunt in midsummer on Tierra del Fuego
+"Mr. Banks and his Party not returning this Evening .. had perished in the Night with Cold"
+% in the entry for 17 January 1769
+~ They were Thomas Richmond and George Dorlton.
+
+@k 1769-2-1 | culture | Ascension Island
+Ships leave letters in a bottle on empty Ascension; Carteret adds one and sails with eighteen turtles on deck
+"in the morning I found that they had thus secured no less than eighteen .. the date, and a few other particulars"
+% on 1 February 1769
+
+@k 1769-2-20 | other | the Atlantic Ocean
+Bougainville overtakes Carteret in the Atlantic: his officer asks about the voyage and hides that the French went
+    round the world too
+"this led me to tell him the general purport of our conversation .. they had been round the globe as well as we"
+% on 20 February 1769 by Carteret's book
+
+@k 1769-3-20 | other | Portsmouth
+The Swallow, given up for lost, is home after two years and seven months: Carteret's old ship has gone round the world
+"on the 20th, to our great joy, we anchored at Spithead .. from the Cape of Good Hope"
+% on 20 March 1769
+
+@e 1769-4-4 | discovery | Vahitahi
+Men with long clubs march along the beach of the atoll of Vahitahi beside Cook's ship as long as she is in sight
+"an Island of about 2 Leagues in Circuit and of an Oval form .. for which I named it Lagoon Island … We saw several of
+    the Inhabitants .. as tho' they meant to oppose our landing"
+% in the entry for 4 April 1769
+
+@e 1769-4-5 | discovery | Akiaki
+Cook passes a round, woody atoll and calls it Thrum Cap; it is Akiaki
+"saw land to the North-West .. This Island I called Thrum Cap // it lies in the Latitude .. Lagoon Island. We saw no
+    inhabitants, nor the appearance of any"
+! Thrum Cap it lies > Thrum Cap; it lies
+% in the entry for 5 April 1769
+
+@e 1769-4-6 | discovery | Hao
+A lake ringed by a strip of land like a wall and bent like a bow: Cook names the great atoll of Hao Bow Island
+"which proved to be an Island of about 12 or 15 Leagues in Compass .. for which reason I named it Bow Island"
+% in the entry for 6 April 1769
+
+@e 1769-4-13 | discovery | Matavai Bay
+Cook anchors at Tahiti with hardly a man sick: he got his crew to eat sauerkraut by having it served to the officers
+"The Sour Kroutt, the Men at first would not eat it .. it becomes the finest stuff in the world and the inventor an
+    honest fellow"
+% on 13 April 1769
+
+@e 1769-4-14 | culture | Tahiti
+Two scientists have their pockets picked on Tahiti; the chief throws whatever is at hand at the crowd until all is
+    found
+"Dr. Solander and Dr. Monkhouse had each of them their Pockets picked .. happy was he or she that could get first out
+    of his way"
+
+@e 1769-4-15 | violence | Matavai Bay
+A Tahitian snatches a sentry's musket and is shot dead; Cook tries to persuade twenty people that he is still a friend
+"one of them more daring than the rest pushed one of the Centinels down .. the Man who took the musket was shot Dead
+    before he had got far from the Tent … we prevail'd on about 20 of them .. that we still would be friends with
+    them"
+
+@e 1769-4-17 | death | Matavai Bay
+The Endeavour's landscape painter dies at Tahiti; he is buried at sea, for nobody knows the islanders' customs
+"departed this life, Mr. Alex Buchan .. one that will be greatly missed in the Course of this Voyage … Mr. Banks
+    thought it not so advisable to Inter the Body ashore .. committed to that Element with all the decency the
+    Circumstance of the place would admit of"
+
+@e 1769-4-18 | founding | Matavai Bay
+Cook builds a fort at Tahiti to watch Venus from; the islanders help and carry the stakes out of the wood
+"took as many people out of the Ship as could possibly be spared .. we cut no Tree down before we had first obtained
+    their Consent"
+
+@e 1769-5-2 | other | Matavai Bay
+The quadrant for the transit of Venus is gone from a guarded tent on Tahiti; Banks goes after it and has it back by
+    night
+"This morning, about 9 o'Clock, when Mr. Green and I went to set up the Quadrant, it was not to be found .. within 5
+    Yards of the door of the Tent, where it was put … I met Mr. Banks and Mr. Green about 4 miles from the Fort,
+    returning with the Quadrant"
+
+@e 1769-5-9 | economy | Matavai Bay
+Purea of Tahiti brings a broken axe from an earlier English ship to Cook's forge and has it mended
+"She introduced herself with a Small Pig .. Axes made of the old iron. I obliged her in the first, but excused myself
+    in the latter"
+% on 9 to 11 May 1769
+
+@e 1769-5-28 | other | ~Paea
+Cook lies wide awake as a chief's guest on Tahiti, and all the same his stockings are taken from under his head
+"notwithstanding all the care we took, before 12 o'clock .. yet I am certain that I was not a Sleep the whole time"
+
+@e 1769-6-3 | invention | Matavai Bay
+Transit of Venus on Tahiti: not a cloud all day, but a dusky shade round the planet blurs the moments of contact
+"Not a Cloud was to be seen the whole day .. we differ'd from one another in Observing the times of the Contact much
+    more than could be expected"
+
+@e 1769-6-4 | violence | Matavai Bay
+A sailor of Cook gets 24 lashes for a theft of nails, the money of Tahiti
+"Punished Archd. Wolf with 2 Dozen lashes for Theft .. a large quantity of Spike Nails"
+
+@e 1769-6-14 | violence | Matavai Bay
+For one stolen iron rake Cook seizes 22 canoes of Tahiti and threatens to burn them; he never means to do it
+"he watch'd an opportunity when the Centinel's back was turned, he hooked it .. put this in execution"
+
+@e 1769-6-21 | culture | Matavai Bay
+Everybody at the fort on Tahiti uncovers to the waist before a boy of seven: he is the heir to the rule over the
+    island
+"There came with him a Boy about 7 Years of Age .. this Oamo must be some extraordinary person … we was informed that
+    the Boy was Heir Apparent to the Sovereignty of the Island"
+
+@e 1769-6-29 | culture | ~Tahiti
+On his way round Tahiti Cook finds a man of basketwork seven and a half feet tall, covered with black and white
+    feathers
+"The next day we met with an Effigy or Figure of a Man made of Basket work .. 3 stood in front and one behind // Tupia
+    informs us that this is a representation of one of the Second rank of Eatuas or Gods, called Mauwi, who inhabited
+    the Earth upon the Creation of man"
+% on his tour of the island from 26 June to 1 July 1769
+
+@e 1769-7-9 | other | Matavai Bay
+Two marines of the Endeavour run away to the mountains of Tahiti: they have wives there and want to stay
+"The 2 Marines not returning this morning, I began to enquire after them .. they had got each of them a Wife and would
+    not return"
+% in the entry for 10 July 1769
+
+@e 1769-7-11 | politics | Matavai Bay
+Cook takes the chiefs of Tahiti hostage for two deserters, gets his men back and leaves the people in disgust
+"Thus we are likely to leave these people in disgust .. therefore were not the first Agressors"
+
+@e 1769-7-13 | discovery | Matavai Bay
+The priest Tupaia sails with Cook from Tahiti; he knows the islands of the South Sea better than anybody aboard
+"we resolved to bring away one whose name is Tupia, a Chief and a Priest .. to know more of the Geography of the
+    Islands situated in these Seas"
+
+@e 1769-7-16 | politics | Huahine
+The chief of Huahine comes aboard the Endeavour and changes names with Cook: from now on each is called by the other's
+"Some of the Natives came off to the Ship, but they were very shy .. we afterwards address'd each other accordingly"
+% in the entry for 16 July 1769 (a ship's day, from noon to noon)
+
+@e 1769-7-19 | culture | Huahine
+Cook gives the chief of Huahine a plate with his ship's name and the date; the chief promises never to part with it
+"To the Chief was given a small plate on which was Stamp'd .. more particularly the Plate, the Chief promised never to
+    part with"
+% in the entry for 19 July 1769
+
+@e 1769-7-21 | politics | Raiatea
+On Raiatea Cook hoists the English flag and takes possession of islands whose names he keeps
+"I then hoisted an English jack .. calling them by the same names as the natives do"
+% in the entry for 21 July 1769
+
+@e 1769-8-9 | discovery | ~Raiatea
+Cook gives six islands that lie close together a common name: the Society Islands
+"these three, with Huaheine, Tuibai, and Maurua, as they lay contigious to one another, I have named Society Isles"
+% on leaving Raiatea on 9 August 1769
+
+@e 1769-8-15 | violence | Rurutu
+First meeting at Rurutu: islanders climb into the Endeavour's boat, muskets go off, and a man is hurt in the head
+"The Natives were Arm'd, and Shewd no Signs either of fear or Friendship .. one Man was Slightly wounded in the head"
+% in the entry for 15 August 1769
+
+@e 1769-8-28 | death | ~the open South Pacific
+The boatswain gives his mate a bottle of rum out of good nature; the mate drinks it all at once and is dead by ten
+"At 10 departed this Life Jno. Rearden,// Boatswain's Mate .. found Speechless and past recovery"
+% in the entry for 28 August 1769
+
+@e 1769-8-30 | other | ~the South Pacific
+The great comet of 1769 stands over the Endeavour in the open South Pacific, its tail 42 degrees long
+"At 1 a.m. saw the Comet a little above the Horizon in the East .. Subtended an Angle of 42 degrees"
+% in the entry for 30 August 1769
+
+@e 1769-10-7 | discovery | ~Poverty Bay
+From the masthead of the Endeavour land is seen in the west: New Zealand, the first time since Tasman in 1642
+"Gentle breezes and settled weather. At 2 p.m. saw land // from the Masthead bearing West by North .. could but just
+    see it of the Deck at sunset"
+% in the entry for 7 October 1769 (a ship's day, from noon to noon)
+
+@e 1769-10-10 | violence | Poverty Bay
+Cook tries to catch a fishing canoe in Poverty Bay; two or three men are killed, and he does not excuse himself
+"I order'd a Musquet to be fir'd over their Heads .. and 3 jumped overboard … I am aware that most Humane men .. at
+    all justify me"
+% in the entry for 10 October 1769 (a ship's day, from noon to noon)
+~ He had wanted to take the men aboard and win them over with presents. The three survivors, all of them young, were
+    well treated and put ashore a day later.
+
+@e 1769-10-15 | violence | Cape Kidnappers
+Off Hawke's Bay Maori pull Tupaia's boy Taiata into a canoe and paddle off; Cook fires, and the boy jumps overboard
+"The Indian Boy Tiata, Tupia's Servant, being over the side .. giving this point of land the name of Cape Kidnapper"
+% in the entry for 15 October 1769
+
+@e 1769-10-17 | discovery | Cape Turnagain
+The land gets no better to the south, so the Endeavour turns round at a bluff which Cook calls Cape Turnagain
+"Seeing no likelyhood of meeting with a Harbour .. Tack'd and stood to the Northward … The Bluff head or high point of
+    land .. because here we returned"
+
+@e 1769-10-21 | economy | Anaura Bay
+Two old chiefs come aboard at Anaura Bay; linen from Cook pleases them, but his iron nails mean nothing to them
+"perceiving 2 old Men in the Canoes, who from their Garbe appear'd to be Chiefs .. in the same peaceable manner to us"
+% in the entry for 21 October 1769
+
+@e 1769-10-28 | culture | Tolaga Bay
+Wild celery against scurvy: every morning Cook has it boiled with soup and oatmeal for his crew's breakfast
+"some hands were employ'd picking of Sellery to take to Sea with us .. to be very wholesome and a great
+    Antiscorbutick"
+
+@e 1769-10-29 | discovery | Tolaga Bay
+The Endeavour leaves Tolaga Bay after a week of good trade; Cook praises neat gardens of sweet potatoes and fine woods
+"The soil of both the hills and Valleys is light and sandy .. fenced in with low paling which can only serve for
+    Ornament"
+
+@e 1769-10-31 | violence | Cape Runaway
+Five canoes with armed men come at the Endeavour; one cannonball over their heads, and Cape Runaway has its name
+"At 9, five Canoes came off to us, in one of which were upwards of 40 Men .. Cape Runaway"
+% in the entry for 31 October 1769
+
+@e 1769-11-2 | discovery | Moutohora Island
+A large double canoe comes out from Whale Island, the first that Cook sees in New Zealand
+"from whence a large double Canoe full of People came off to us .. until it was dark, then left us"
+% in the entry for 2 November 1769
+
+@e 1769-11-4 | politics | Mercury Bay
+Maori at Mercury Bay tell Cook politely in the evening that they will come and attack him in the morning
+"We were accompanied in here by several Canoes .. they would come and attack us in the morning"
+% in the entry for 4 November 1769
+~ They came, 130 or 140 people, stayed for three hours and traded a little.
+
+@e 1769-11-9 | violence | Mercury Bay
+A Maori is shot at Mercury Bay for keeping a piece of cloth; Cook finds the punishment too severe for the crime
+"one Man offer'd to Sale a Haahow .. without taking away their Lives"
+
+@e 1769-11-12 | culture | Mercury Bay
+Cook is shown round a Maori fort at Mercury Bay: two ditches, two rows of stakes and stages for throwing darts
+"This village is built upon a high Promontory .. a double ditch, a bank and 2 rows of Picketing … was erected by
+    strong Posts a stage 30 feet high .. a number of Darts lay upon it for that purpose"
+
+@e 1769-11-15 | politics | Mercury Bay
+On leaving Mercury Bay Cook cuts his ship's name into a tree, hoists the flag and takes possession
+"Before we left this bay we cut out upon one of the Trees .. in the Name of His Majesty"
+
+@e 1769-11-20 | discovery | the Waihou River
+Cook goes up a New Zealand river with the tide, measures a tree of 89 feet to its first branch and calls the river
+    Thames
+"we found a Tree that girted 19 feet 8 inches .. of the branches … we had named this river the Thames // on account of
+    its bearing some resemblance to that River in England"
+! England) > England
+% in the entries for 20 and 21 November 1769
+~ It is the Waihou River.
+
+@e 1769-11-30 | violence | Motuarohia Island
+Two or three hundred armed Maori surround Cook's landing party on an island in the Bay of Islands; small shot clears
+    the way
+"upon our Endeavouring to draw a line on the sand between us and them they set up the War dance .. one of the Chiefs
+    rallied them again"
+% in the entry for 30 November 1769
+
+@e 1769-12-6 | disaster | the Bay of Islands
+The Endeavour strikes a sunken rock on the way out of the Bay of Islands and gets clear without damage
+"when we thought ourselves out of all danger, the Ship struck upon a Sunken rock // and went immediately clear without
+    receiving any perceptible damage"
+% in the entry for 6 December 1769
+
+@e 1769-12-28 | disaster | the Three Kings Islands
+Midsummer off the northern tip of New Zealand: a storm like a hurricane drives the Endeavour before it for days
+"it began to blow very hard and increased in such a manner that by 8 o'Clock .. the Sea run prodidgious high"
+% in the entry for 28 December 1769
+
+@l 1770 | death | La Rochelle
+Ahutoru sails for home from La Rochelle; he dies of smallpox on the way and never sees Tahiti again
+"He embarked at Rochelle in 1770, on board the Brisson .. he never reached"
+% in 1770
+
+@e 1770-1-13 | discovery | Mount Taranaki
+At five in the morning a snowy peak stands above the clouds for a few minutes: Cook names it Mount Egmont
+"saw for a few Minutes the Top of the Peaked Mountain above the Clouds .. Everlasting Snow … I have named it Mount
+    Egmont in honour of the Earl of Egmont"
+~ It is Mount Taranaki.
+
+@e 1770-1-16 | discovery | Ship Cove
+Cook anchors at Ship Cove in Queen Charlotte Sound to clean and mend his ship; he will come back to it on every voyage
+"we anchor'd in a very Snug Cove … We found a fine Stream of Excellent Water, and as to wood the land is here one
+    intire forest"
+% in the entry for 16 January 1770
+
+@e 1770-1-17 | culture | Queen Charlotte Sound
+At Queen Charlotte Sound Cook is shown a fresh human bone from a meal on killed enemies, the strongest proof he has
+    met with
+"There was not one of us that had the least doubt .. a stronger proof than any we had yet met with … he, with great
+    fervency, took hold of his Fore Arm .. with his teeth and made Signs of Eating"
+% in the entry for 17 January 1770
+
+@e 1770-1-23 | discovery | Arapaoa Island
+From a hilltop on Queen Charlotte Sound Cook sees water from sea to sea: New Zealand is two islands
+"I was abundantly recompensed for the trouble I had in assending the Hill .. a Strait or passage from it into the
+    Western Sea"
+% in the entry for 23 January 1770
+
+@e 1770-1-31 | politics | Motuara
+Cook takes possession of Queen Charlotte Sound, drinks the queen's health and gives an old Maori the empty bottle
+"took formal possession of it and the Adjacent lands .. with which he was highly pleased"
+% in the entry for 31 January 1770
+
+@e 1770-2-7 | disaster | the Brothers
+In a calm the tide drives the Endeavour onto the Brothers in Cook Strait; an anchor in 75 fathoms holds her at last
+"we were Carried by the Rapidity of the Stream .. close upon one of the Islands,// where we narrowly escaped .. the
+    Ship to an Anchor in 75 fathoms Water, with 150 fathoms of Cable out"
+% in the entry for 7 February 1770
+
+@e 1770-2-9 | discovery | Cape Turnagain
+Cook is back at Cape Turnagain after four months: the north of New Zealand is an island, and his officers are
+    convinced
+"I then called the Officers upon deck .. they answer'd in the affirmative"
+% in the entry for 9 February 1770
+
+@e 1770-2-15 | discovery | Kaikoura
+Fifty-seven men in four double canoes look at the Endeavour off Kaikoura and will not come nearer than a stone's throw
+"4 Double Canoes, in which were 57 Men, came off to the Ship .. by all that Tupia could say to them"
+% in the entry for 15 February 1770
+
+@e 1770-2-17 | discovery | Banks Peninsula
+Cook sees low land on both sides of a mountain mass and maps it as Banks's Island; it is a peninsula
+"This Island,// which I have named after Mr. Banks … It is of a circular figure .. of a very broken, uneven Surface …
+    Last night we saw smoke up it, and this morning some people, and therefore must be inhabited"
+% in the entry for 17 February 1770
+
+@e 1770-3-10 | discovery | South Cape
+The Endeavour rounds South Cape, the end of New Zealand; the great southern continent is not joined to it
+"I began now to think that this was the Southermost land .. there is no land in that direction"
+% in the entry for 10 March 1770
+~ It is the south point of Stewart Island.
+
+@e 1770-3-14 | discovery | Dusky Sound
+Cook is too late in the day to enter a great fiord in the south-west of New Zealand and names it Dusky Bay
+"after standing in an hour, we found the distance too great to run before dark .. This bay I have named Dusky Bay"
+% in the entry for 14 March 1770
+
+@e 1770-3-27 | discovery | Admiralty Bay
+The Endeavour has sailed right round New Zealand; Cook takes on water in Admiralty Bay and thinks of the way home
+"As we have now Circumnavigated the whole of this Country, it is time for me to think of quitting it"
+
+@e 1770-4-22 | discovery | Murramarang
+Cook sees people on a beach of New South Wales, very dark, but cannot tell whether it is their skin or their clothes
+"were so near the Shore as to distinguish several people upon the Sea beach .. or the Cloathes they might have on I
+    know not"
+% in the entry for 22 April 1770
+
+@e 1770-4-28 | discovery | Woonona
+Cook's first try to land in Australia fails in the surf; four or five people watch the boat and go into the woods
+"Mr. Banks, Dr. Solander, Tupia, and myself put off in the Yawl .. the great Surf which beat everywhere upon the
+    shore"
+% in the entry for 28 April 1770
+
+@e 1770-4-29 | culture | Botany Bay
+Cook takes the spears from a village on Botany Bay and leaves glass beads; next morning they lie there untouched
+"in one of which were 4 or 5 Small Children, with whom we left some strings of beads, etc. A quantity of Darts lay
+    about the Hutts; these we took away with us … The String of Beads, etc., we had left with the Children last night
+    .. the Natives were afraid to take them away"
+% in the entry for 29 April 1770
+
+@e 1770-5-1 | death | Botany Bay
+A sailor of the Endeavour dies at Botany Bay, the first of Cook's men to be buried in Australia
+"Last night Forby Sutherland, Seaman, departed this Life .. the south point of this bay after his name"
+% in the entry for 1 May 1770
+
+@e 1770-5-3 | culture | ~Botany Bay
+Six canoes and six small fires, each with mussels on it: Cook tastes a meal its owners have left on Botany Bay
+"There were 6 Canoes and 6 small fires near the Shore .. and left them in return Strings of beads, etc"
+% in the entry for 3 May 1770
+
+@e 1770-5-6 | discovery | Sydney Heads
+Cook sails past the entrance of Sydney Harbour without a closer look and calls it Port Jackson
+"abreast of a Bay, wherein there appear'd to be safe Anchorage, which I called Port Jackson"
+% in the entry for 6 May 1770
+
+@e 1770-5-16 | discovery | Point Danger
+Breakers ahead in the evening: Cook names a point Danger and a peak inland Warning
+"we discover'd breakers ahead, and on our Larboard bow .. increased our Depth of Water to 44 fathoms … on their
+    account I have named it Mount Warning … The point off which these shoals lay I have named Point Danger"
+% in the entry for 16 May 1770
+
+@e 1770-5-23 | violence | Bustard Bay
+Cook's clerk gets drunk; in the night somebody cuts the clothes off his back and then a part of both his ears
+"some time in the Middle watch, a very extraordinary affair hapned to Mr. Orton .. as he lay a Sleep in his Bed … I
+    look upon such proceedings as highly dangerous .. the greatest insult that could be offer'd to my Authority in
+    this Ship"
+% in the entry for 23 May 1770
+
+@e 1770-5-30 | discovery | Thirsty Sound
+No fresh water in Thirsty Sound, and on its hill the compass needle goes wrong by thirty degrees
+"the Needle of which differ'd from its True position something very considerable .. in the space of about 14 feet …
+    This inlet, which I have named Thirsty Sound, by reason we could find no fresh Water"
+% in the entry for 30 May 1770
+
+@e 1770-6-4 | discovery | the Whitsunday Passage
+Cook sails on Whit Sunday between green islands and the coast of Queensland; the passage gets the day's name
+"indeed the whole passage is one Continued safe Harbour .. in a Bason … This passage I have named Whitsundays Passage
+    .. commemorates that Festival"
+% in the entry for 4 June 1770
+
+@e 1770-6-11 | disaster | Endeavour Reef
+On a clear moonlit night, a little before eleven, the Endeavour runs onto the Great Barrier Reef and sticks fast
+"before the Man at the Lead could heave another cast, the Ship Struck and stuck fast .. a reef of Coral Rocks … by
+    this time we had thrown overboard 40 or 50 Tuns weight"
+% in the entry for 11 June 1770 (a ship's day, from noon to noon)
+
+@e 1770-6-12 | disaster | Endeavour Reef
+Cook risks all and heaves his leaking ship off the reef after 23 hours; a wrong sounding frightens the men at the
+    pumps
+"This was an alarming and, I may say, terrible circumstance .. the Ship floated, and we hove her into Deep Water … A
+    mistake soon after hapned, which for the first time caused fear to approach upon every man in the Ship"
+% in the entry for 12 June 1770
+
+@e 1770-6-13 | invention | Hope Islands
+A sail with oakum, wool and sheep's dung is hauled under the Endeavour, and the hole in her bottom sucks it in
+"We Mix Oacham and Wool together .. Sheep dung or other filth … While the Sail is under the Ship the Oacham, etc., is
+    washed off, and part of it carried along with the water into the Leak, and in part stops up the hole"
+% in the entry for 13 June 1770
+
+@e 1770-6-22 | disaster | Cooktown
+On a beach in Queensland the Endeavour lies dry: a piece of the reef is stuck in the hole and has kept her afloat
+"A large peice of Coral rock was sticking in one Hole .. from forcing its way in in great Quantities"
+% in the entry for 22 June 1770
+
+@e 1770-6-24 | discovery | Cooktown
+Cook sees a kangaroo: he would have taken it for a wild dog if it did not jump like a hare
+"I saw myself this morning, a little way from the Ship, one of the Animals .. it jump'd like a Hare or Deer"
+% in the entry for 24 June 1770
+
+@e 1770-7-10 | culture | Cooktown
+Four men paddle up to Cook's ship in Queensland; Tupaia gets them to lay down their spears and sit with him
+"After this they went away, and brought over the other 2 .. but this they declined"
+% in the entry for 10 July 1770
+
+@e 1770-7-14 | discovery | Cooktown
+The first kangaroo is shot; Cook measures it and finds that it is like no animal of Europe
+"Mr. Gore, being in the Country, shott one of the Animals before spoke of .. clear of the entrails … the head, neck,
+    and Shoulders very Small .. any European animal I ever saw"
+% in the entry for 14 July 1770
+
+@e 1770-7-19 | violence | Cooktown
+Cook will not share his turtles: the people of the river set the grass round his camp on fire, and later make peace
+"Those that came on board were very desirous of having some of our Turtles .. anything else excepting Turtle;// soon
+    after this they all went ashore .. in an instant the whole place was in flames … after some little unintelligible
+    conversation had passed they laid down their darts .. reconcil'd everything"
+% in the entry for 19 July 1770
+
+@e 1770-8-4 | culture | Cooktown
+Cook leaves the Endeavour River and writes down a new word: kangaroo
+"Besides the Animals which I have before mentioned .. here are Wolves,// Possums, an Animal like a ratt .. The Kanguru
+    are in the greatest number, for we seldom went into the Country without seeing some"
+% in the entry for 4 August 1770
+
+@e 1770-8-12 | discovery | Lizard Island
+Cook climbs the hill of Lizard Island to find a way out and sees only surf on an endless reef; lizards are all that
+    live there
+"I immediately went upon the highest hill on the Island,// where, to my Mortification, I discover'd a Reef of Rocks ..
+    on which the sea broke very high … The only land Animals we saw here were Lizards"
+% in the entry for 12 August 1770
+
+@e 1770-8-14 | discovery | Cook's Passage
+Out through the reef at last: for 360 leagues the Endeavour has not sailed a mile without a man at the sounding lead
+"By this I was well assured we were got with out all the Shoals, which gave us no small joy .. a Circumstance that
+    perhaps never hapned to any ship before"
+% in the entry for 14 August 1770
+
+@e 1770-8-16 | disaster | Providential Channel
+In a dead calm the swell carries the Endeavour towards the reef; between her and destruction is the breadth of one
+    wave
+"The same sea that washed the side of the ship rose in a breaker .. not one man ceased to do his utmost, and that with
+    as much Calmness as if no danger had been near"
+% in the entry for 16 August 1770
+
+@e 1770-8-17 | disaster | Providential Channel
+The flood tide shoots the Endeavour through a gap in the reef; Cook is happy to be back where he was happy to leave
+"we soon entered the Opening, and was hurried thro' in a short time .. not more than a 1/4 of a Mile broad … It is but
+    a few days ago that I rejoiced at having got without the Reef; but that joy was nothing when Compared to what I
+    now felt at being safe at an Anchor within it"
+% in the entry for 17 August 1770
+
+@e 1770-8-23 | culture | Booby Island
+Cook on the people of Australia as he leaves their coast: they are far happier than we Europeans
+"they may appear to some to be the most wretched People upon Earth .. a Tranquility which is not disturbed by the
+    Inequality of Condition"
+% in his account of the coast, which follows the entry for 23 August 1770
+
+@e 1770-9-3 | violence | the Casuarina Coast
+Cook wants to set foot in New Guinea once; men with reeds that flash like muskets drive him back to his boat
+"we were attack'd by 3 or 4 Men, who came out of the woods a little before us .. but upon our firing upon them they
+    retir'd … the moment the first man we saw made his appearance he fir'd off one of these things .. nothing came
+    from them but smook"
+% in the entry for 3 September 1770
+
+@e 1770-9-18 | politics | Savu
+Cook thinks he has found an unknown island, but a Dutch flag goes up on it: Savu belongs to the Company already
+"at day light in the Morning the same Colours were hoisted on the beach abreast of the Ship .. what here was a Dutch
+    settlement"
+% in the entry for 18 September 1770
+
+@e 1770-9-20 | economy | Savu
+On Savu the king asks five guineas for a small buffalo; Cook finds out that the Dutch agent is behind it
+"In the morning I went on shore again, and was showed one small Buffaloe .. knowing it was not worth one fifth part of
+    the money … He deliver'd to me the King's order, or rather those of the Dutch Factor .. no longer than this day"
+% in the entry for 20 September 1770
+
+@e 1770-10-12 | invention | Jakarta
+Lightning splits the mast of a Dutch ship at Batavia; the Endeavour beside her is saved by her new lightning chain
+"we had much rain, with some very heavy Claps of Thunder .. This instance alone is sufficient to recommend these
+    Chains to all Ships whatever"
+% about 9 in the evening, in the entry for 12 October 1770
+
+@e 1770-11-14 | economy | Onrust Island
+The Dutch dockyard of Onrust has repaired the Endeavour; Cook knows no yard in the world that works with more
+    alertness
+"In justice to the Officers and Workmen of this Yard .. both in point of safety and despatch"
+% in the entry for 14 November 1770
+
+@e 1770-12-26 | epidemic | Jakarta
+The Endeavour leaves Batavia with seven dead and forty sick; the only man never ill is an old sailmaker, drunk every
+    day
+"The number of Sick on board at this time amounts to 40 or upwards .. Tupia and his Servant"
+% in the entry for 26 December 1770
+
+@e 1771-1-26 | epidemic | the Indian Ocean south of Java
+Cook's artist and the old sailmaker, whom nothing had hurt so far, die on the same day of the flux from Batavia
+"Departed this life Mr. Sydney Parkinson, Natural History Painter .. a man much advanced in years"
+% in the evening, in the entry for 27 January 1771 (a ship's day began at noon)
+
+@e 1771-3-20 | epidemic | Cape Town
+Cook at the Cape: other ships lose more men than he has, but the newspapers will only write about the Endeavour
+"In the P.M. Sail'd the Houghton Indiaman .. will very probable be mentioned in every News Paper"
+% in the entry for 20 March 1771
+
+@e 1771-5-1 | politics | Jamestown
+Cook sees a fleet at Saint Helena and believes that a war has begun while he was away; it is only the ships from India
+"At our first seeing the Fleet in this Road we took it for granted that it was a War; but in this we were soon
+    agreeably deceived"
+
+@e 1771-7-7 | other | the Bay of Biscay
+A brig from London tells Cook near the Channel that bets have been laid at home that he is lost
+"We learnt from this Vessel that no account had been received in England from us .. Wagers were held that we were
+    lost"
+% in the entry for 7 July 1771
+
+@e 1771-7-13 | discovery | Deal
+Cook steps ashore at Deal after almost three years round the world
+"At 3 o'clock in the P.M. anchor'd in the Downs, and soon after I landed in order to repair to London"
+% in the entry for 13 July 1771
+
+@s 1772-7-10 | invention | Plymouth
+Four longitude watches go to sea with Cook; one is Larcum Kendall's copy of Harrison's prize timekeeper
+"On the 10th of July the watches were set a-going in the presence of the two astronomers .. upon the same principle,
+    in every respect, as Mr Harrison's time-piece"
+
+@s 1772-10-29 | discovery | off Table Bay
+The sea off the Cape glows as if on fire; Cook has buckets drawn up and finds the water full of tiny living globes
+"Between eight and nine o'clock, the whole sea, within the compass of our sight .. all on fire … I therefore had some
+    buckets of water drawn up from alongside the ship .. though we could not perceive any life in them"
+% on the evening of 29 October 1772
+
+@s 1772-12-10 | discovery | the Southern Ocean south of Africa
+Cook's ships meet their first icebergs; in the snow they steer straight for one and see it less than a mile off
+"the haze increased so much with snow and sleet, that we did not see an island of ice .. Captain Furneaux at first
+    took this ice for land, and hauled off from it, until called back by signal"
+
+@s 1772-12-14 | discovery | the edge of the pack ice south of Africa
+A field of low ice without end stops Cook on his way to the south
+"we were stopped by an immense field of low ice; to which we could see no end, either to the east, west, or south"
+
+@s 1773-1-9 | discovery | the Southern Ocean north of Queen Maud Land
+In the middle of the sea Cook's men fish up broken ice and melt it into fifteen tons of good fresh water
+"There we brought-to; hoisted out three boats .. the water which the ice yielded, was perfectly sweet and well-
+    tasted"
+! welltasted > well-tasted
+
+@s 1773-2-8 | disaster | the sea west of the Kerguelen Islands
+Fog parts Cook's two ships: his guns get no answer from the Adventure
+"I continued to keep the wind on the larboard tack, and to fire a gun every hour till noon .. though we were at a loss
+    to tell how it had been effected"
+
+@s 1773-2-17 | discovery | the sea south-east of the Kerguelen Islands
+Cook's officer of the watch sees the southern lights; Cook has never heard of them being seen before
+"between midnight and three o'clock in the morning, lights were seen in the heavens .. diffused its light throughout
+    the whole atmosphere"
+! Aurora Australia been seen > Aurora Australis being seen
+
+@s 1773-2-21 | other | the Southern Ocean north of Queen Mary Land
+An iceberg half a mile round turns over while Cook's boats are gathering ice at its foot
+"Finding here a good quantity of loose ice, I ordered two boats out .. Its height, by this circumstance, was neither
+    increased nor diminished apparently"
+
+@s 1773-2-24 | discovery | the Southern Ocean north of the Shackleton Ice Shelf
+After a stormy night among unseen icebergs Cook gives up crossing the Antarctic Circle a second time that summer
+"We now tacked and spent the night, which was exceedingly stormy, thick, and hazy .. which in the night we had passed
+    without seeing … the whole exhibiting a view which at once filled the mind with admiration and horror, and can
+    only be described by the hand of an able painter"
+
+@s 1773-3 | battle | Tahiti
+The two kingdoms of Tahiti fight a battle; the regent Tutaha and many of Cook's old friends fall
+"These people informed us, that Toutaha, the regent of the greater peninsula of Otaheite, had been killed in a battle
+    .. at present, a peace subsisted between the two kingdoms"
+% about five months before August 1773
+
+@s 1773-3-11 | discovery | Adventure Bay
+Furneaux lies five days in Adventure Bay on Tasmania: he sees fires and empty huts, but none of the people
+"While we lay here, we saw several smokes and large fires .. and tinder made of bark … We found in one of their huts,
+    one of their spears .. an old empty barrel with the iron hoops on it"
+! gunflints > gun-flints
+
+@s 1773-3-26 | discovery | Dusky Sound
+Cook anchors in Dusky Sound after 117 days at sea without sight of land; only one man is very ill of scurvy
+"This was on Friday the 26th of March, at three in the afternoon .. without having once sight of land … we had only
+    one man on board that could be called very ill of this disease"
+
+@s 1773-3-27 | economy | Pickersgill Harbour
+Cook's men brew beer from the leaves of a tree at Dusky Sound, for want of vegetables
+"We also began to brew beer from the branches or leaves of a tree, which much resembles the American black- spruce ..
+    and supply the want of vegetables, which this place did not afford; and the event proved that I was not mistaken"
+! blackspruce > black-spruce
+~ the tree was the rimu; it is often called the first beer brewed in New Zealand
+% on 27 March 1773 or soon after
+
+@s 1773-4-6 | culture | Dusky Sound
+A Māori man stands on a rock with his club, afraid but not giving way; Cook lands alone and embraces him
+"The man could not help discovering great signs of fear when we approached the rock with our boat .. little understood
+    on either side, in which the youngest of the two women bore by far the greatest share"
+
+@s 1773-4-12 | culture | Dusky Sound
+Cook has bagpipes, fife and drum played to a Māori family; only the drum catches their attention
+"I now caused the bagpipes and fife to play, and the drum to beat .. the latter caused some little attention in them"
+
+@s 1773-4-12 | culture | Dusky Sound
+William Hodges draws a great waterfall in Dusky Sound and later paints it in oils
+"I took Mr Hodges to a large cascade, which falls from a high mountain on the south side of the bay .. a better
+    description of it than any I can give"
+
+@s 1773-4-19 | culture | Pickersgill Harbour
+A Māori chief strikes Cook's ship with a green branch and says a prayer before he sets foot on board
+"before the chief set his foot upon it to come into the ship .. practised by all the nations in the South Seas that I
+    have seen"
+
+@s 1773-4-20 | culture | Dusky Sound
+A man at the head of Dusky Sound gives Cook one end of a plant to hold, makes a long speech and puts his own coat on
+    him
+"It was some little time before I could prevail upon them to lay down their spears .. after which peace seemed firmly
+    established"
+
+@s 1773-4-24 | other | Dusky Sound
+Cook sets five geese free in a cove of Dusky Sound, to spread over all New Zealand
+"Having five geese left out of those we brought from the Cape of Good Hope .. fully answer my intention in leaving
+    them"
+
+@s 1773-5-11 | disaster | Queen Charlotte Sound
+Furneaux's crew feels two strong shocks of an earthquake in Queen Charlotte Sound
+"On the 11th of May, we felt two severe shocks of an earthquake, but received no kind of damage"
+
+@s 1773-5-17 | other | Cape Stephens
+Six waterspouts rise round Cook's ship; one passes within fifty yards of the stern
+"the wind at once flattened to a calm, the sky became suddenly obscured by dark dense clouds .. without our feeling
+    any of its effects"
+
+@s 1773-5-22 | economy | Queen Charlotte Sound
+Cook lands a ewe and a ram in New Zealand; two days later both lie dead
+"On the 22d in the morning, the ewe and ram .. were blasted in a moment"
+
+@s 1773-6-4 | culture | Motuara
+Strangers to Cook come to Queen Charlotte Sound and ask first for Tupaia, whose name is known all about
+"One of the first questions these strangers asked, was for Tupia .. a kind of lamentation … the name of Tupia was so
+    popular among them when the Endeavour was here .. as familiar to those who never saw him, as to those who did"
+
+@s 1773-7-29 | epidemic | the South Pacific north of Pitcairn
+Scurvy and dysentery on the Adventure: twenty of the best men are down, while Cook's own ship has three sick
+"Her cook was dead, and about twenty of her best men were down in the scurvy and flux .. only one of them attacked
+    with the scurvy … To introduce any new article of food among seamen .. requires both the example and authority of
+    a commander"
+% on 29 July 1773
+
+@s 1773-8-12 | discovery | Marutea Nord
+Daybreak shows Cook an atoll two miles ahead, just in time; inside its reef a canoe is under sail
+"At day-break the next morning, we discovered land right a-head .. in which was a canoe under sail"
+
+@s 1773-8-16 | disaster | Tahiti's south-eastern end
+A calm and a current carry Cook's two ships onto the reef of Tahiti; anchors, boats and a breath of wind save them
+"The horrors of shipwreck now stared us in the face .. every moment with shipwreck … Thus we were once more safe at
+    sea, after narrowly escaping being wrecked on the very island we but a few days before so ardently wished to be
+    at"
+
+@s 1773-8-27 | death | Pare
+Tutaha's old mother takes Cook by both hands and weeps: his friend is dead
+"I had no sooner landed than I was met by a venerable old lady, the mother of the late Toutaha .. had not Otoo come
+    and taken me from her"
+
+@s 1773-8-29 | culture | Pare
+The king's sister dances and acts before Cook in a Tahitian play that speaks his name again and again
+"we were entertained with a dramatic _heuva_, or _play_ .. as my name was frequently mentioned"
+
+@s 1773-9-1 | politics | Papara
+Purea, whom Wallis took for the queen of Tahiti, is found old, poor and without power
+"he went in the boat as far as Paparra, where he saw old Oberea .. you can have no hogs"
+~ Wallis had met her in 1767
+% on or just before 1 September 1773
+
+@s 1773-9-4 | culture | Huahine
+The chief Ori of Huahine sends Cook the pewter plate he was given in 1769, and embraces him in tears
+"the chief sent to me the inscription engraved on a small piece of pewter, which I left with him in July 1769 .. how
+    well he had taken care of the whole … fell upon my neck, and embraced me .. sufficiently bespoke the language of
+    his heart"
+
+@s 1773-9-6 | violence | Huahine
+Two men rob the botanist Sparrman of his clothes; the chief Ori steps into Cook's boat as a pledge while his people
+    weep
+"Mr Sparrman, having imprudently gone out alone botanizing, was set upon by two men .. but happily did him no harm …
+    He hastened into the boat, notwithstanding all they could do or say .. attempted to pull him out of the boat"
+
+@s 1773-9-7 | other | Huahine
+Mai (Omai) of Raiatea, driven from his land by men of Bora Bora, leaves for England with Furneaux
+"Before we quitted this island, Captain Furneaux agreed to receive on board his ship a young man named Omai .. of
+    which he had been dispossessed by the people of Bolabola"
+
+@s 1773-9-10 | culture | Raiatea
+In a play on Raiatea a thief is caught, beats off his guards and gets away with everything, to Cook's surprise
+"The only entertaining part in the drama, was a theft committed by a man and his accomplice .. in full expectation
+    that it would have ended very differently"
+
+@s 1773-9-14 | culture | Raiatea
+Pigs baked whole and laid on green leaves: Cook dines with the chief of Raiatea, and common people search the leaves
+    for crumbs
+"When we came to the chiefs house, we found the cloth laid .. both so hot as hardly to be touched … When we rose up,
+    many of the common people rushed in, to pick up the crumbs which had fallen, and for which they searched the
+    leaves very narrowly"
+
+@s 1773-9-17 | other | Raiatea
+Hitihiti of Bora Bora, seventeen or eighteen years old, sails with Cook to see the world
+"I thought proper to take on board one, who was about seventeen or eighteen years of age, named Oedidee .. chief of
+    that island"
+~ he went with Cook to New Zealand, the Antarctic ice and Easter Island and came home in 1774
+
+@s 1773-9-23 | discovery | Manuae in the Cook Islands
+Cook sights three wooded islets on one reef and calls them Hervey's Island: Manuae, in the islands now named after him
+"land was seen from the top-mast head, and at noon from the deck .. We saw no people, or signs of inhabitants; and had
+    reason to think there were none"
+
+@s 1773-10-2 | culture | 'Eua
+Unarmed crowds greet Cook on 'Eua in Tonga and throw whole bales of cloth into his boats, asking nothing back
+"Here we found an immense crowd of people, who welcomed us on shore with loud acclamations .. without either asking,
+    or waiting for any thing in return"
+
+@s 1773-10-2 | culture | 'Eua
+Bagpipes against singing: Cook has the pipes played on 'Eua, and three young women answer with a song
+"Having the bagpipes with us, I ordered them to be played .. nowise harsh or disagreeable"
+
+@s 1773-10-4 | culture | Tongatapu
+Ata of Tonga shows Cook a house of worship on a mound; Cook offers medals and nails, and Ata puts them in his own
+    pocket
+"we laid down upon the blue pebbles, some medals, nails, and several other things .. put them in his pocket"
+
+@s 1773-10-4 | culture | Tongatapu
+Not an inch of waste ground: Cook walks between the fenced gardens of Tongatapu as if in the richest plains of Europe
+"I thought I was transported into the most fertile plains in Europe .. no where appears in more splendour than at this
+    isle"
+
+@s 1773-10-4 | other | Tongatapu
+A thief on Tongatapu takes the astronomer Wales's shoes and stockings and leaves him barefoot on the sharp coral
+"he pulled off his shoes and stockings to walk through .. Attago soon found out the thief, recovered his shoes and
+    stockings, and set him at liberty"
+
+@s 1773-10-6 | politics | Tongatapu
+The greatest man of Tonga sits like a statue while Cook dresses him in a shirt, and does not say a word
+"He received these things, or rather suffered them to be put upon him .. in which situation I left him to return on
+    board"
+
+@s 1773-11-12 | disaster | Queen Charlotte Sound
+More than four thousand pounds of Cook's ship's biscuit are thrown out as rotten before he sails for the ice
+"Fair weather on the 12th, enabled us to finish picking, airing, and baking our biscuit .. could only be eaten by
+    people in our situation"
+
+@s 1773-11-23 | violence | Queen Charlotte Sound
+A Māori on Cook's deck eats the flesh of an enemy killed in war; Hitihiti of Bora Bora weeps and will not touch him
+    again
+"I ordered a piece of the flesh to be broiled and brought to the quarter-deck .. even touch the knife with which it
+    was done"
+~ until then Cook had only been told of the custom, and many in Europe did not believe it
+
+@s 1773-11-23 | politics | Queen Charlotte Sound
+Māori accuse one of Cook's men of robbing their hut, and Cook has the man punished before their eyes
+"The boatswain, with a party of men, being in the woods cutting broom .. a sufficient reason why we should treat them
+    in the same manner"
+% on or just before 23 November 1773
+
+@s 1773-12-15 | disaster | the Southern Ocean north-east of the Ross Sea
+Cook's ship nearly runs against an iceberg in the fog: then, he writes, nobody would have told of it
+"After clearing one danger we still had another to encounter .. determined me to get more to the north"
+
+@s 1773-12-20 | discovery | the Southern Ocean north of Marie Byrd Land
+Cook crosses the Antarctic Circle for the second time, with so much ice on the rigging that sails can hardly be moved
+"Our rigging, at this time, was so loaded with ice, that we had enough to do to get our topsails down .. continuing
+    our course to the S.E. till six o'clock the next morning"
+
+@s 1773-12-25 | culture | the Southern Ocean north of Marie Byrd Land
+Cook's crew spends Christmas in a calm, drifting among almost a hundred icebergs
+"Perceiving that it was likely to be calm, I got the ship into as clear a birth as I could .. from being dashed to
+    pieces"
+
+@s 1774-1-30 | discovery | the Amundsen Sea
+Cook reaches his farthest south, 71 degrees 10 minutes: ice without end and ninety-seven ice hills bar the way
+"On the 30th, at four o'clock in the morning, we perceived the clouds .. rising one above another till they were lost
+    in the clouds … I, who had ambition not only to go farther than any one had been before, but as far as it was
+    possible for man to go .. longitude 106° 54' W."
+~ nobody had been so far south before, and it stayed the record until 1823
+
+@s 1774-2-26 | epidemic | the Pacific south-east of Easter Island
+Cook lies dangerously ill; the naturalist Forster's favourite dog is killed to make broth for him
+"I was now taken ill of the bilious cholic, which was so violent as to confine me to my bed .. that necessity is
+    governed by no law"
+% in the last days of February 1774
+
+@s 1774-3-14 | discovery | Hanga Roa
+Cook lands on Easter Island among hundreds of unarmed people; one wears a European hat, another a red silk
+    handkerchief
+"We landed at the sandy beach, where some hundreds of the natives were assembled .. and pieces of cloth … Some signs
+    of it were seen among the people now about us .. and another a red silk handkerchief"
+~ a Spanish ship had been there in 1770
+
+@s 1774-3-15 | discovery | the south coast of Easter Island
+Cook's officers cross Easter Island behind a man with a white flag and find many of the great statues fallen
+"On the east side, near the sea, they met with three platforms of stone- work .. or in some measure defaced"
+! stonework > stone-work
+
+@s 1774-3-15 | discovery | Puna Pau
+On a height of Easter Island Cook's men find the quarry of the red stone cylinders that crown the statues
+"In a small hollow, on the highest part of the island, they met with several such cylinders .. to roll them down the
+    hill after they were formed"
+
+@s 1774-4-6 | discovery | Fatu Huku
+Cook comes to the Marquesas, unseen by Europeans since 1595, and finds an island that Mendaña missed
+"By this time, we were well assured that these were the Marquesas .. and the fourth St Christina"
+! The first isle was > the first isle was
+% on 6 and 7 April 1774
+
+@s 1774-4-8 | violence | Tahuata
+For an iron stanchion Cook's men shoot a man of Tahuata dead; his son sits beside him in the canoe
+"I had hardly got into the boat, before I was told they had stolen one of the iron stanchions .. to believe he was his
+    son"
+
+@s 1774-4-11 | economy | Tahuata
+Red feathers from Tonga ruin Cook's trade at Tahuata: overnight nobody wants nails for a pig any more
+"The nails and other things they were mad after but the evening before, they now despised .. a very large quantity of
+    red feathers he had got at Amsterdam"
+
+@s 1774-4-17 | discovery | Takaroa
+Armed men receive Cook's boats coldly on the atoll of Takaroa; a sailor gets a dog for a single plantain
+"The presents he made them were received with great coolness .. they had none of this fruit"
+
+@s 1774-4-19 | discovery | Apataki, Kaukura and Toau
+Cook finds four atolls in the Tuamotu Islands and names them after his friend Hugh Palliser
+"These four isles I called Palliser's Isles, in honour of my worthy friend Sir Hugh Palliser, at this time comptroller
+    of the navy"
+
+@s 1774-4-24 | economy | Matavai Bay
+Red parrot feathers from Tonga are jewels in Tahiti and buy Cook's crew all the food it needs
+"It hath been already mentioned, that when we were at the island of Amsterdam we had collected .. to have supplied the
+    ship with the necessary refreshments"
+% on 24 or 25 April 1774
+
+@s 1774-4-26 | war | Pare
+Cook sees 160 double war canoes and 170 smaller vessels drawn up on the shore of Tahiti against Moorea
+"When we got into our boat, we took our time to view this grand fleet .. such as we had never seen before in this sea,
+    and what no one would have expected"
+
+@s 1774-4-29 | politics | Matavai Bay
+A water-cask thief gets two dozen lashes at Cook's tents; then the admiral To'ofa speaks to the crowd for half an hour
+"I then ordered the crowd, which was very great, to be kept at a proper distance .. bespoke him a great orator"
+
+@s 1774-5-14 | culture | Pare
+Tu of Tahiti names a giant double canoe, 108 feet long and nearly ready to launch, Britannia
+"we went with Otoo to one of his dock-yards, where the two large _pahies_ or canoes were building .. and she was named
+    accordingly"
+
+@s 1774-5-14 | other | Matavai Bay
+A gunner's mate jumps overboard to stay on Tahiti; Cook has him fetched back and thinks him not so much to blame
+"Our treatment here was such as had induced one of our gunner's mates to form a plan .. in ease and plenty"
+~ he was John Marra, who printed his own account of the voyage in 1775
+
+@s 1774-5-17 | culture | Huahine
+A young woman who has run away with Cook's ship sees her own story acted on Huahine and can hardly keep from tears
+"In the evening, some of the gentlemen went to a dramatic entertainment .. which was not a very favourable one"
+
+@s 1774-5-21 | politics | Huahine
+At the chief's wish Cook marches into Huahine against a band of robbers, with 48 men and a growing crowd, and turns
+    back
+"I landed with forty-eight men, including officers, Mr Forster, and some other of the gentlemen .. the chief's party
+    increased like a snow-ball … For we were then about crossing a deep valley, bounded on each side by steep rocks ..
+    which he still persisted in"
+
+@s 1774-5-23 | politics | Huahine
+The old chief Ori of Huahine weeps when Cook leaves for good: let your sons come, we will treat them well
+"The good old chief was the last man who went out of the ship .. Oree is a good man, in the utmost sense of the word"
+
+@s 1774-5-30 | culture | Raiatea
+Cook watches from beginning to end how a pig is baked with hot stones in an earth oven on Raiatea
+"By this time the oven was sufficiently heated; what fire remained was taken away .. on which the hog was placed on
+    his belly … At the close of two hours and ten minutes, the oven was opened .. a taste and flavour superior to any
+    thing I ever met with of the kind"
+
+@s 1774-6-4 | culture | Raiatea
+What is the name of your burying-place? the chief of Raiatea asks Cook at parting; Stepney, he answers
+"Oree's last request was for me to return .. was echoed through an hundred mouths at once"
+
+@s 1774-6-4 | other | Raiatea
+Hitihiti, who has seen the ice and Easter Island with Cook, goes home in tears with a letter of recommendation
+"I have not words to describe the anguish which appeared in this young man's breast when he went away .. and then sunk
+    down into the canoe … he asked me to _Tatou_ some _Parou_ for him .. who might afterwards touch at the island"
