@@ -329,6 +329,157 @@ place ~Hōnaunau = -155.911 19.422 US
 place ~the woods above Kealakekua = -155.85 19.47 US
 place ~the forest below Mauna Loa = -155.78 19.47 US
 place ~Mauna Loa = -155.60 19.475 US
+place ~Kaʻula = -160.54 21.655 US
+place ~the North Pacific at 30 degrees north = 170.02 29.83 -
+place ~the North Pacific at 33 degrees north = 166.3 33.6 -
+place ~the North Pacific at 39 degrees north = 163.3 39.0 -
+place ~the North Pacific at 42 degrees north = 160.08 42.2 -
+place ~the sea off Avacha Bay = 159.2 52.6 -
+place Petropavlovsk = 158.65 53.02 RU
+place ~the Avacha River = 158.3 53.2 RU
+place ~Koryaki = 158.208 53.281 RU
+place Nachiki = 157.742 53.117 RU
+place Bolsheretsk = 156.551 52.909 RU
+place Gizhiga = 160.38 61.95 RU
+place Avachinsky = 158.833 53.255 RU
+place ~the drift ice north of Bering Strait = -171.5 68.02 -
+place ~the ice field near Icy Cape = -164.0 70.55 -
+place ~the ice field off the coast of Alaska = -167.0 69.57 -
+place ~the pack ice north of Chukotka = -173.0 69.13 -
+place ~the sea off northern Chukotka = -172.0 67.78 -
+place Cape Dezhnev = -169.65 66.08 RU
+place Ust-Yansk = 136.451 70.908 RU
+place ~Anadyrsk = 170.41 64.68 RU
+place ~the sea off Kamchatka = 160.7 53.1 -
+place ~Paratunka = 158.24 52.96 RU
+place ~Verkhnekamchatsk = 158.48 54.67 RU
+place Yakutsk = 129.73 62.03 RU
+place ~Paramushir = 155.7 50.36 RU
+place ~Nizhnekamchatsk = 162.02 56.23 RU
+place Tolbachik = 160.33 55.83 RU
+place ~Ushishir = 152.81 47.51 RU
+place Okhotsk = 143.24 59.36 RU
+place ~the sea east of Hokkaido = 148.28 40.97 -
+place ~the sea off northern Honshu = 142.3 40.1 JP
+place ~the sea off Fukushima = 141.15 37.5 JP
+place ~the sea off the Bōsō Peninsula = 141.0 35.3 JP
+place ~the sea off Cape Inubō = 141.1 35.7 JP
+place ~the Pacific east of Japan = 144.5 35.5 -
+place ~the Pacific south-east of Japan = 146.5 34.5 -
+place Iwo Jima = 141.32 24.78 JP
+place ~the sea north of the Batanes = 121.6 21.55 -
+place ~the Batanes = 121.95 20.45 PH
+place ~Pratas Island = 116.73 20.70 TW
+place ~the South China Sea south-east of Hong Kong = 114.9 21.95 -
+place ~the Lema Islands = 114.21 22.03 CN
+place Macau = 113.54 22.19 MO
+place Humen = 113.605 22.802 CN
+place Guangzhou = 113.26 23.11 CN
+place Versailles = 2.12 48.805 FR
+place Passy = 2.28 48.857 FR
+place Côn Sơn = 106.61 8.69 VN
+place ~the Sunda Strait = 105.8 -5.9 ID
+place Krakatoa = 105.423 -6.102 ID
+place Panaitan = 105.209 -6.591 ID
+place ~the Indian Ocean south-west of Java = 100.7 -13.2 -
+place Simon's Town = 18.436 -34.193 ZA
+place Stromness = -3.299 58.961 GB
+place ~the Nore = 0.8 51.45 GB
+place ~Cape Lopatka = 156.7 50.95 RU
+
+@o 1648 | discovery | ~the sea off Kamchatka
+Tradition has it that the merchant Fedot Alekseyev, parted from Dezhnev's boats by a storm, is the first Russian to
+    reach Kamchatka
+"The honour of the first discovery is given to Feodot Alexeieff .. mouth of the Anadir"
+
+@o 1699 | discovery | Verkhnekamchatsk
+Vladimir Atlasov crosses Kamchatka with about 120 men, levies furs as a tribute and builds a fort on the Kamchatka
+    River
+"Volodimir Atlassoff, a Cossack, stands for the first acknowledged discoverer of Kamtschatka // This person was sent,
+    in the year 1697 .. rare and valuable tributary furs"
+
+@o 1701 | violence | Yakutsk
+Sent back to Kamchatka as its commander, Vladimir Atlasov plunders a boat with Chinese goods on the way and is thrown
+    into prison at Yakutsk
+"Volodimir Atlassoff, a Cossack, stands for the first acknowledged discoverer of Kamtschatka … returned to Jakutzk in
+    1700, with an immense quantity .. he fell in with a bark on the river // Tunguska. laden with Chinese merchandize
+    .. thrown into prison"
+! Tunguska. laden > Tunguska, laden
+%~ about 1701
+
+@o 1703 | violence | Verkhnekamchatsk
+Potap Seryukov, who traded peacefully with the people of Kamchatka for years, is killed with all his men by Koryaks on
+    the way home
+"Potop Serioukoff, who had been left by Atlassoff, kept peaceable possession of the garrison of Verchnei ..
+    unfortunately all cut off"
+%~ about 1703
+
+@o 1707 | revolt | Verkhnekamchatsk
+Atlasov comes back to Kamchatka with orders to use no force; his cruelty turns the people against him and his own
+    Cossacks mutiny
+"In 1706, Atlassoff was reinstated in his command .. let loose upon the natives"
+% in 1706 and after
+~ Other accounts have him back in Kamchatka in 1707 and put the mutiny in December of that year.
+
+@o 1711 | discovery | Anadyrsk
+The Chukchi tell the Cossack Popov of a great country across the water, a day's journey by skin boat in summer or by
+    reindeer over the ice in winter: Alaska
+"The deposition of the Cossack Popoff, taken at the Anadirskoi ostrog; in the year 1711, seems to have been the next
+    authority on which Mr Muller has proceeded … Thus, in the depositions taken at Anadirsk, it is related, .. project
+    through their cheeks … Speaking of the land seen from the Tschukotskoi Noss, it is said, .. made in one day"
+! ostrog; in > ostrog in
+
+@o 1713 | discovery | Paramushir
+Russians reach the first two of the Kuril Islands, Shumshu and Paramushir
+"The northernmost, called Shoomska, is not more than three leagues from the Promontory Lopatka .. under their
+    dominion"
+~ Some date the first landing on the northernmost island to 1711.
+
+@o o1715-3-10 | discovery | Ust-Yansk
+Alexei Markov sets out over the frozen Arctic Ocean with nine men and dog sledges to look for an island; after seven
+    days he climbs the ridges of ice and sees no land
+"In the year 1714, a new expedition was prepared from Jakutzk .. without danger. … it was impossible to navigate the
+    sea, as it was continually frozen both in summer and winter .. obliged him to return"
+! Ustjanskoe > Ust-janskoe
+
+@o 1716 | discovery | Okhotsk
+Kozma Sokolov finds the way by sea from Okhotsk to Kamchatka; its people see that Russian soldiers can now come
+    quickly
+"the discovery of a passage from Okotzk to the Bolchoireka, which was first made by Cosmo Sokoloff .. very heart of
+    the country"
+% under the year 1715
+~ King has 1715; by other accounts the boat crossed in the summer of 1716.
+
+@o 1729 | violence | ~Cape Lopatka
+A Japanese ship from Satsuma is driven to Kamchatka after six months at sea; Cossacks rob and kill the crew. Only two
+    live, the boy Gonza and Soza, and teach Japanese in Saint Petersburg
+"The vessel … was from Satsma, a port in Japan, bound for another Japanese port .. masts and rudder. … After remaining
+    in this situation six months, they were driven on shore near the promontory Lopatka .. brought from the ship. …
+    They were all massacred but two .. learning the Japanese language"
+! Gowga > Gowga [Gonza]
+% in a note on the year 1730
+~ The ship was the Wakashio Maru; today her stranding is dated to 1729.
+
+@o 1731 | revolt | Nizhnekamchatsk
+The people of Kamchatka rise against the Russians as soon as the ships are out of sight; they take a fort, and it
+    blows up with them
+"the grand revolt of the Kamtschadales in 1731 … it is altogether surprising, that this conspiracy, which was so
+    general .. in agitation. … A large body ascended the river Kamtschatka .. reduced the whole to ashes. … The
+    Cossacks finding, on their landing .. together with most of those that were in it. … peace was established"
+~ King's Kamtschadales are the Itelmens of today.
+
+@o 1739 | disaster | Tolbachik
+Fire from the volcano Tolbachik burns the forests round it and ash falls thirty miles away; the traveller
+    Krasheninnikov has to turn back
+"In the beginning of the year 1739, there issued from it a whirlwind of flames .. prevented him from proceeding on his
+    journey"
+
+@o 1741 | epidemic | Petropavlovsk
+Vitus Bering shows the people of Avacha Bay how to cure scurvy with a brew of dwarf pine; forty years later nobody
+    drinks it any more
+"We were told by the old Toion at Saint Peter and Saint Paul, that Beering, during the time he lay in that harbour ..
+    no longer in use amongst them"
+%~ about 1741
 
 @k 1764-7-21 | invention | La Palma
 Not one fish follows Byron's ship: the Dolphin is one of the first ships with a bottom of copper
@@ -575,6 +726,11 @@ Eight Patagonians visit Wallis's ship; the marines fire a volley and an old man 
 "When the first volley was fired, they were struck with astonishment and terror .. never recovered his spirits till
     the firing was over"
 % on Wednesday 17 December 1766
+
+@o 1767 | epidemic | Paratunka
+Smallpox, brought by a soldier from Okhotsk, kills nearly twenty thousand people in Kamchatka and on the Kurils; of
+    360 people at Paratunka 36 are left
+"in the year 1767, the small-pox, brought by a soldier from Okotzk .. contained three hundred and sixty"
 
 @k 1767-1 | other | Fortescue Bay
 A shilling and a note in a bottle on a mountain top: an English officer wanted to see the Pacific and could not
@@ -1643,6 +1799,14 @@ Cook's artist and the old sailmaker, whom nothing had hurt so far, die on the sa
 Cook at the Cape: other ships lose more men than he has, but the newspapers will only write about the Endeavour
 "In the P.M. Sail'd the Houghton Indiaman .. will very probable be mentioned in every News Paper"
 % in the entry for 20 March 1771
+
+@o 1771-5 | revolt | Bolsheretsk
+Maurice Benyovszky, an exile, seizes a ship at Bolsheretsk and sails with the rebels past Japan to China; three of his
+    crew tell the story to Cook's men in 1779
+"an insurrection that had happened at Bolcheretsk, a few years before, in which the commander had lost his life. … an
+    exiled Polish officer, named Beniowski .. learnt the circumstances of the above story"
+% on a rising of the year 1771
+~ The rising broke out at the beginning of May 1771 and the ship sailed on the 23rd.
 
 @e 1771-5-1 | politics | Jamestown
 Cook sees a fleet at Saint Helena and believes that a war has begun while he was away; it is only the ships from India
@@ -2911,13 +3075,13 @@ The chiefs of Tahiti vote for war against Moorea; Cook refuses to help
 Tu of Tahiti makes six axes out of a spyglass that Cook had given him: he sells it to Captain Clerke
 "Amongst other things which, at different times, I had given to this chief, was a spying-glass .. that I might not be
     told what he had done"
-% September 1777
+% in September 1777
 
 @n 1777-9 | economy | Matavai Bay
 Against thieves Tu of Tahiti orders a chest eight feet long, so that two people can sleep on it
 "Otoo left the most valuable things he had from me in my possession, till the day before we sailed .. are now
     extremely desirous of chests. … I had one made for Otoo .. by way of guarding it in the night"
-% September 1777
+% in September 1777
 
 @n 1777-9-1 | religion | ~Paea
 Cook sees a man sacrificed on Tahiti for victory over Moorea
@@ -3042,7 +3206,7 @@ While the whole watch sleeps, a prisoner takes the key of his irons from its dra
 Cook's carpenters build Mai a house on Huahine of planks from Moorea's canoes, with few nails, lest the iron tempt
     anybody
 "The house which we erected for him was twenty-four feet by eighteen .. to pull it down"
-% end of October 1777
+% at the end of October 1777
 
 @n 1777-11-2 | other | Huahine
 Mai takes leave of Cook at Huahine and weeps all the way to the shore; Cook doubts that England has made him happier
@@ -3574,6 +3738,12 @@ Lieutenant King counts the houses of Kealakekua and reckons from them 150,000 pe
     islands
 "The bay of Karakakooa, in Owhyhee, is three miles in extent .. to contain one hundred and fifty thousand"
 
+@o 1779 | economy | Guangzhou
+The merchants of Canton owe British lenders nearly a million pounds; a warship comes to press for it, and then all
+    lending by foreigners is forbidden
+"Captain Panton, in the Seahorse, a ship of war of twenty-four guns .. subjects of the emperor"
+% a few weeks before the ships came to Macau on 1 December 1779
+
 @p 1779-1 | invention | Kealakekua Bay
 Cook has pork salted in the tropics, which was thought impossible; it is still sound in England at Christmas 1780
 "It has generally been thought impracticable to cure the flesh of animals by salting in tropical climates .. any
@@ -3950,6 +4120,627 @@ Kāneoneo, beaten in the war on Kauai, comes almost alone on board while his ene
     themselves down before him all the same
 "On the 7th, we were surprised with a visit from Toneoneo .. within the power of his enemies"
 
+@o 1779-3-10 | politics | Passy
+Benjamin Franklin, at war with England, asks all American captains to let Captain Cook pass and to help him, for the
+    good of mankind; nobody in Europe knows that Cook is dead
+"A ship having been fitted out from England before the commencement of this war .. may happen to stand in need of"
+
 @p 1779-3-12 | discovery | Lehua
 William Bligh finds the passage between Niihau and Lehua
 "Mr Bligh went afterward so far to the north as to satisfy himself .. conjectured to exist"
+
+@o 1779-3-15 | economy | Kaʻula
+Ten men in a canoe go bird-catching from Niihau to the islet of Kaʻula: feathers are wanted for cloaks
+"we were overtaken by a stout canoe, with ten men .. ornamental parts of their dress"
+
+@o 1779-3-19 | politics | ~Versailles
+France, at war with England, orders its captains to treat Cook as a friend, for his discoveries serve all nations
+"the letter which was issued, on the 19th of March, 1779, by Monsieur Sartine .. refrain from all hostilities"
+
+@o 1779-4-6 | other | the North Pacific at 30 degrees north
+Sailors have no foresight, sighs Lieutenant King: in the warmth of Hawaii they kicked their fur jackets about the
+    deck, and now they get them back from the officers
+"I am sure, that if our people had been left to their own discretion alone .. restored about this time to the owners"
+
+@o 1779-4-10 | discovery | the North Pacific at 33 degrees north
+Clerke's ships cross the track of the Manila galleons and look out for Rica de Plata, an island that stands on the
+    charts but not in the sea
+"on the 10th, having crossed the track of the Spanish galleons .. its longitude 166° E"
+
+@o 1779-4-13 | disaster | the North Pacific at 39 degrees north
+Water breaks into the Resolution between decks; half the crew must pump and bale till noon of the 15th, and gets its
+    full grog for it
+"we were greatly alarmed by a sudden inundation, that deluged the whole space between decks .. set every thing afloat.
+    … we were obliged to keep one half of the people constantly pumping and baling .. full allowance of grog"
+
+@o 1779-4-16 | discovery | the North Pacific at 42 degrees north
+Nothing but sea where the maps show the land of João da Gama: Clerke's ships search for a day and sail on
+"as we were now approaching the place where a great extent of land is said to have been seen by De Gama .. this
+    pretended discovery was made. … after standing off and on the whole of this day .. generally exploded"
+
+@o 1779-4-27 | invention | the sea off Avacha Bay
+The watch that has given Cook his longitudes for two voyages stops off Kamchatka; a sailor who learned the trade in
+    London opens it and finds a speck of dirt
+"the time-keeper we had on board the Resolution .. Captain Cook and mine. … suffer it to be inspected by a seaman on
+    board, who had served a regular apprenticeship .. since we had been out. … The watchmaker found no part of the
+    work broken .. principal cause of its stopping"
+
+@o 1779-4-28 | disaster | the sea off Avacha Bay
+Five days of sleet turn the Resolution into one mass of ice off Kamchatka; sailors are frostbitten
+"The wind continued blowing very strong from the N.E., with thick hazy weather and sleet, from the 24th to the 28th ..
+    laid up with bad colds"
+
+@o 1779-4-28 | discovery | Petropavlovsk
+Petropavlovsk, which Cook's officers had imagined as a strong town, is some thirty log-houses and huts; but the
+    kindness they meet there would do honour to any nation
+"We examined every corner of the bay with our glasses, in search of the town of St Peter and St Paul .. to be
+    Petropaulowska. … we met with feelings of humanity, joined to a greatness of mind .. any nation or climate"
+
+@o 1779-4-29 | politics | Petropavlovsk
+Two strange ships in the bay throw the garrison of Petropavlovsk into a panic; two cannon are pointed at the boats
+"It is very remarkable, that they had not seen the ship the preceding day .. all ready at hand"
+
+@o 1779-4-29 | other | Petropavlovsk
+Lieutenant King falls through the ice on the way to Petropavlovsk; wet and shivering, he then has to watch the thirty
+    soldiers show their drill
+"stepping on quickly over a suspicious spot .. get upon firm ice again. … The Russian party, consisting of about
+    thirty soldiers .. martial and good order. … Though I was all this time in my wet clothes, shivering with cold ..
+    most unseasonable delay"
+! decentlooking > decent-looking
+
+@o 1779-4-29 | culture | Petropavlovsk
+The sergeant of Petropavlovsk sends his guests back over the ice by dog sledge; even the two boat-hooks get a sledge
+    to themselves
+"I was obliged to have recourse again to the serjeant's benevolence .. impossible for us, with all our caution, to
+    have passed on foot"
+! been, impossible > been impossible
+
+@o 1779-5 | epidemic | Petropavlovsk
+Captain Clerke puts the scurvy-ridden garrison of Petropavlovsk in the care of his surgeons; sauerkraut and malt bring
+    the soldiers back to health
+"On our first arrival, we found the Russian hospital .. last stage of that disorder. … Captain Clerke put them all
+    under the care of our surgeons .. effects of the sweetwort"
+
+@o 1779-5 | culture | Petropavlovsk
+Down through the smoke hole on a notched pole: a winter house of Kamchatka has a door at the side, but only for women
+"The jourts, or winter-habitations, are constructed in the following manner .. lubbers hole"
+
+@o 1779-5 | economy | Petropavlovsk
+Cook's sailors sell their sea-otter skins from America for thirty roubles each and find nothing to spend the money on;
+    the roubles get kicked about the deck
+"Our sailors brought a great number of furs with them from the coast of America .. bought them for much less"
+
+@o 1779-5 | economy | Petropavlovsk
+The dogs of Kamchatka are turned loose at the end of May and come home by themselves with the first snow; Cook's
+    officers have needed 139 of them
+"Toward the end of May they are all turned loose .. back-bones of salmon. … The number of dogs must needs be very
+    great .. Karatchin and Natcheekin"
+! thirtynine > thirty-nine
+
+@o 1779-5-3 | economy | Bolsheretsk
+Dogs carry the news of Cook's ships across Kamchatka and the answer back again: 270 miles in little more than three
+    and a half days
+"Our dispatches were sent off in a sledge drawn by dogs .. two hundred and seventy miles"
+
+@o 1779-5-4 | politics | Petropavlovsk
+Two messengers from the governor of Kamchatka want hostages before they come on board: a Russian of Unalaska has
+    warned that the strangers are no better than pirates
+"One of these was a Russian merchant, from Bolcheretsk, named Fedositch .. hostages for their safety. … Ismyloff, in
+    his letter, having represented us as two small English packet boats .. better than pirates. … to so extraordinary
+    a pitch had their fears risen from their persuasion that we were French"
+
+@o 1779-5-7 | culture | the Avacha River
+A night in the snow, and out come the kettles: the Itelmens who take Cook's officers across Kamchatka will not go
+    without tea two or three times a day
+"We admired much the alertness and expedition with which the Kamtschadales erected our marquée .. two or three times a
+    day"
+~ King's Kamtschadales are the Itelmens of today.
+
+@o 1779-5-8 | economy | Koryaki
+A half-worn pewter spoon in a chief's hut in Kamchatka bears the word London; the travellers think of home
+"Whilst we were at dinner in this miserable hut .. tender remembrances it excited in us"
+! halfworn > half-worn
+
+@o 1779-5-8 | culture | Koryaki
+Dog sledges of Kamchatka: a good leader costs forty roubles, and a driver who loses his stick is lost
+"The dogs are usually five in number, yoked two and two, with a leader .. no unusual price. … if the driver should
+    happen to lose his stick .. buried in the snow"
+
+@o 1779-5-9 | discovery | Nachiki
+Lieutenant King measures the hot springs of Nachiki; the sick bathe there against rheumatism and scurvy
+"in the afternoon we went to visit a remarkable hot-spring, which is near this village .. two minutes in the same
+    place. … The bath, they told us, had wrought great cures in several disorders .. or blood heat"
+! hotspring > hot-spring
+
+@o 1779-5-12 | culture | Bolsheretsk
+In a mixture of European, Indian and Kamchatkan clothes Cook's officers do not dare to face the capital of Kamchatka;
+    they have even forgotten how to bow
+"Decent clothes had been for some time a scarce commodity amongst us .. Kamtschadale fashions. … as we saw a crowd
+    collected on the banks of the river .. our respects to him at his own house. … I observed my companions to be as
+    awkward as I felt myself .. totally unaccustomed to"
+
+@o 1779-5-12 | treaty | Gizhiga
+The unconquered Chukchi offer the Russian fort of Gizhiga friendship and tribute: they have taken the kind strangers
+    of last summer, Cook and his men, for Russians
+"From this fort Major Behm had received dispatches the day of our arrival at Bolcheretsk .. acceptable to both
+    nations"
+! From this fort > From this fort [Gizhiga]
+
+@o 1779-5-13 | politics | Bolsheretsk
+Major Behm, the governor of Kamchatka, gives Cook's ships what they need and will not hear of payment: it would go
+    against the character of his empress
+"We agreed to accept the liberality of these hospitable strangers .. accept of any bills"
+
+@o 1779-5-13 | discovery | Bolsheretsk
+Lieutenant King leaves his thermometer in Bolsheretsk; Captain Shmalev promises to write down the temperature for a
+    whole year
+"I left with Captain Shmaleff the thermometer I used on my journey .. being acquainted"
+
+@o 1779-5-14 | economy | Bolsheretsk
+Four bags of tobacco for sailors who have gone without for a year, with sugar, tea, butter and honey: the garrison of
+    Bolsheretsk gives away almost its whole stock
+"we applied privately to the merchant, Fedositsch, to purchase some tobacco for the sailors .. almost the whole stock
+    of the garrison"
+! weighing-upward > weighing upward
+
+@o 1779-5-14 | culture | Bolsheretsk
+The bear dance of Kamchatka: bowed, with bent knees, the dancers copy all the tricks of the animal
+"we dined this day with Captain Shmaleff, and in the afternoon, in order to vary our amusements .. Kamtschadale
+    dancing. … It is intended to represent the awkward and clumsy gestures of the bear .. variety of situations. … the
+    body was always bowed, and the knees bent .. attitudes of that animal"
+
+@o 1779-5-15 | culture | Bolsheretsk
+The children of Major Behm thank Lieutenant King for his small presents with a chief's robe worth more than 120
+    roubles and a sable muff
+"In return for the few trifles I had given to the children of Major Behm .. handsome sable muff"
+
+@o 1779-5-15 | culture | Bolsheretsk
+A ball at the end of the world: the women of Bolsheretsk come in rich silks, and the governor's wife unpacks a
+    European dress
+"All the women appeared very splendidly dressed after the Kamtschadale fashion .. dreary country in the world"
+! The Wives > The wives
+
+@o 1779-5-15 | economy | Petropavlovsk
+Herring by the cask, juice from birch trees and wild garlic for breakfast: the crews of Cook's ships recover at
+    Petropavlovsk
+"The Discovery's people surrounded at one time so great a quantity in their seine .. allowance of brandy"
+
+@o 1779-5-16 | culture | Bolsheretsk
+Soldiers and townspeople of Bolsheretsk bring Cook's officers to the boats with the song that is sung there when
+    friends part
+"All the soldiers and cossacks belonging to the garrison were drawn up on one hand .. taking leave of their friends. …
+    When we put off, the whole company gave us three cheers .. another cheer"
+
+@o 1779-5-16 | economy | Petropavlovsk
+A small bullock for the Sunday dinner of two ships' crews: the first fresh beef in nearly two and a half years. That
+    evening the carpenter's mate John Macintosh dies
+"a small bullock, which had been procured for the ship's company by the serjeant, was killed .. regretted by his
+    messmates"
+! seventytwo > seventy-two
+
+@o 1779-5-22 | politics | Petropavlovsk
+In thanks for the tobacco the sailors of both ships give up their grog for the garrison of Bolsheretsk, entirely of
+    their own accord
+"I must not pass over an instance of great generosity and gratitude in the sailors of both ships .. so extraordinary a
+    sacrifice"
+
+@o 1779-5-25 | politics | Petropavlovsk
+Major Behm sets out for St Petersburg with Cook's journal and the chart of all his discoveries; an express is to carry
+    the news ahead
+"Major Behm had resigned the command of Kamtschatka .. trust to his care. … determined to send by him the whole of the
+    journal of our late commander .. chart of all our discoveries. … a smaller packet should be sent by an express
+    from Okotsk .. Petersburg by December. … On the 25th he took his leave .. three cheers"
+! out in, a short > out in a short
+~ This packet brought the first news of Cook's death to London in January 1780.
+
+@o 1779-6 | economy | Petropavlovsk
+Two men of Kamchatka draw a salmon net for which Cook's ships need twelve; the sailors catch little until they are
+    shown how
+"The manner in which they draw their nets within the bay of Awatska is as follows .. than themselves"
+
+@o 1779-6-15 | disaster | Avachinsky
+The volcano Avachinsky erupts: ash an inch deep, stones and lightning come down on Cook's ships 25 miles away
+"Before day-light, on the 15th, we were surprised with a rumbling noise .. from the foot of the mountain"
+
+@o 1779-7-5 | discovery | Bering Strait
+America and Asia in one view: at ten at night the weather clears, and Clerke's crews see both capes and the islands
+    between them
+"At ten at night the weather becoming clear .. between them"
+
+@o 1779-7-10 | violence | the drift ice north of Bering Strait
+Hunted by Clerke's boats, the walruses take their young under their flippers; a mother whose cub is killed drives her
+    tusks through the bottom of a boat
+"The gentlemen who went on this party were witnesses of several remarkable instances of parental affection in those
+    animals .. through the bottom of it"
+
+@o 1779-7-19 | discovery | the ice field near Icy Cape
+Clerke's ships get no farther north than 70 degrees 33 minutes, fifteen miles short of Cook the year before
+"On the 19th, at one in the morning, the weather clearing up .. which we advanced last season"
+
+@o 1779-7-21 | discovery | the ice field off the coast of Alaska
+Clerke's crews take a last farewell of a passage home round the north: the ice is solid up to the coast of America.
+    The captain, too ill to write afterwards, puts down his reasons
+"a connected solid field of ice, rendering every effort .. health permitted him to write down. … It is now impossible
+    to proceed the least farther to the northward .. insurmountable barrier to every attempt we can possibly make. …
+    the sea is now so choaked with ice, that a passage, I fear, is totally out of the question"
+! N.E > N.E.
+
+@o 1779-7-23 | disaster | the pack ice north of Chukotka
+The Discovery is caught in the ice and thrown against it by the surf; the Resolution, out of sight, fires a gun every
+    half hour until she answers
+"The Discovery was less successful .. made fast with ice-hooks. … We kept firing a gun every half hour, in order to
+    prevent a separation .. forced a passage through it"
+
+@o 1779-7-27 | politics | the sea off northern Chukotka
+Clerke gives up the search for a passage home through the ice; the sailors are as glad as if they already saw Land's
+    End
+"finding a farther advance to the northward, as well as a nearer approach to either continent, obstructed by a sea
+    blocked up with ice .. in sight of the Land's-end"
+
+@o 1779-7-31 | discovery | Cape Dezhnev
+Cape Dezhnev is the easternmost point of Asia, Lieutenant King concludes from two summers of sailing and the old
+    Russian reports
+"Having now passed Beering's Strait, and taken our final leave of the N.E. coast of Asia .. quarter of the globe"
+
+@o 1779-8-22 | death | the sea off Kamchatka
+Captain Charles Clerke, Cook's companion on all three voyages, dies of consumption at sea: he led the ships into the
+    ice once more although it took away his last chance of recovery
+"On the 22d of August, 1779. at nine o'clock in the morning, departed this life Captain Charles Clerke .. whole
+    voyage. … though he knew, that by delaying his return to a warmer climate, he was giving up the only chance that
+    remained for his recovery"
+! 1779. at > 1779, at
+
+@o 1779-8-24 | death | Petropavlovsk
+The old sergeant of Petropavlovsk comes on board with berries for Captain Clerke; they show him the coffin
+"our old friend the serjeant, who was still the commander of the place, came on board with a present of berries ..
+    contained his body"
+
+@o 1779-8-25 | politics | Petropavlovsk
+John Gore takes over Cook's Resolution and James King the Discovery
+"Captain Gore made out the new commissions, in consequence of Captain Clerke's death .. vacant lieutenancy"
+
+@o 1779-8-26 | economy | Petropavlovsk
+A plank of the Discovery is rotten through; the only birch of the bay big enough to replace it is one that the sailors
+    themselves felled in spring
+"eight feet of a plank in the wale were found to be so exceedingly rotten .. brought on board the next morning"
+
+@o 1779-8-29 | death | Petropavlovsk
+Captain Clerke is buried under a tree at Petropavlovsk; both crews, the priest of Paratunka and the whole Russian
+    garrison follow him
+"In the afternoon of that day, we paid the last offices to Captain Clerke .. great respect and solemnity"
+
+@o 1779-9 | politics | Ushishir
+Russia's tribute reaches down the Kurils as far as Ushishir; every three years the priest of Paratunka visits the
+    islands and praises their people
+"The others, in order, are at present made tributary, down to Ooshesheer inclusive .. docility and quickness of
+    understanding"
+! The others, in order > The others [of the Kuriles], in order
+
+@o 1779-9 | economy | Petropavlovsk
+Lily bulbs or fish: when one harvest fails in Kamchatka, people say, the other is always good
+"It is a common observation amongst the Kamtschadales, that the bounty of Providence never fails them .. most of their
+    other dishes"
+~ The sarana is a lily, Fritillaria camschatcensis.
+
+@o 1779-9-10 | politics | Petropavlovsk
+Cook's visit has shown the Russian commanders in Siberia how defenceless Petropavlovsk is: a ship from Okhotsk with a
+    hundred people on board brings soldiers and cannon
+"the boats from both ships were sent to tow into the harbour a Russian galliot from Okotzk … There were fifty soldiers
+    in her, with their wives and children .. stores and provisions. … two pieces of small cannon were landed ..
+    altogether so welcome"
+
+@o 1779-9-15 | politics | Petropavlovsk
+The exile Ivashkin, once page to the Empress Elizabeth, meets Cook's officers: after thirty-one years in Kamchatka he
+    has forgotten his French and his German
+"the Hospodin Ivaskin, a new acquaintance, that was to be of our party … He is of a considerable family in Russia ..
+    reached his fifty-fourth year. … he had so totally forgotten both his German and French .. in either of these
+    languages. … He told us that for twenty years he had not tasted bread .. toil in the chase had furnished"
+
+@o 1779-9-18 | economy | Petropavlovsk
+No bear comes within shot, so the hunters spear salmon in the surf; the Itelmens now use iron points and do it worse
+    than the Aleuts with points of bone
+"though we saw several bears at a distance, we could never, with all our management, contrive to get within shot of
+    them. Our diversion was therefore changed to spearing of salmon .. than the latter"
+~ King's Kamtschadales are the Itelmens of today; his Americans here are the Aleuts of Unalaska.
+
+@o 1779-9-19 | other | Petropavlovsk
+A bear hunt without bears near Petropavlovsk: the old exile Ivashkin has run out of snuff and at every step pulls out
+    his huge empty box
+"Poor Ivaskin found himself exceedingly tired and overcome with fatigue .. huge empty box. … We congratulated
+    ourselves that we had not staid out another day .. over a good supper"
+
+@o 1779-9-20 | violence | Petropavlovsk
+An officer, jealous it seems of the strangers' favour, has the friendly sergeant of Petropavlovsk flogged; when
+    Captain Shmalev comes he puts the sergeant back in command
+"our friend the serjeant had undergone corporal punishment during our absence .. civility which we had shewn to the
+    former. … Before his departure, and without any interference of ours, he reinstated the serjeant in the command of
+    this place .. slightest foundation"
+! he reinstated > he [Shmaleff] reinstated
+
+@o 1779-9-25 | politics | Petropavlovsk
+Cook's officers may ask a favour of the governor of Kamchatka: an old soldier whose door was always open to the crews
+    is made corporal on the spot
+"Captain Shmaleff's great readiness to give us every possible proof of his desire to oblige us .. his great promotion"
+
+@o 1779-9-26 | religion | Paratunka
+Sunday service in the wooden church of Paratunka: Vitus Bering gave it two pictures of saints in robes of solid silver
+"The congregation consisted of his own family, three Kamtschadale men, and three boys .. with which the figures were
+    clothed"
+! consisted of his own family > consisted of his [the priest's] own family
+
+@o 1779-9-27 | culture | Paratunka
+Waiting for bears by moonlight in the long grass of a lake near Paratunka; the parish clerk is the best hunter
+"I set on foot another hunting party, and put myself under the direction of the clerk of the parish .. where we lay
+    hid"
+
+@o 1779-9-28 | culture | Paratunka
+The Itelmens say they have learned medicine and dancing from the bears
+"the Kamtschadales very thankfully acknowledge their obligations to the bears .. value themselves most upon"
+
+@o 1779-9-30 | death | Paratunka
+A painted shield for Captain Clerke is put up in the church of Paratunka and a board on the tree under which he lies
+"Captain Gore went to Paratounca, to put up in the church there an escutcheon, prepared by Mr Webber .. inscription
+    upon it to the same effect"
+
+@o 1779-10-3 | politics | Petropavlovsk
+Cook's ships keep the name-day of Catherine the Great with a salute, a pound of beef for every sailor and villager,
+    and the last of the spirits
+"The 3d was the name-day of the Empress .. so renowned and magnificent an empress"
+
+@o 1779-10-9 | other | Petropavlovsk
+A lame drummer of the marines hides with a woman of Kamchatka in the hour of sailing; his shipmates find him and the
+    ships put to sea
+"I was told that the drummer of the marines had left the boat .. persuading him to stay behind. … I therefore got the
+    serjeant to send parties of soldiers .. out of the bay"
+! wellknown > well-known
+
+@o 1779-10-13 | discovery | Paramushir
+Snow-covered Paramushir, with a high peak that seems to smoke: a gale drives Cook's ships past the Kuril Islands
+    before they can look closer
+"at day-break of the 13th, we saw the second of the Kurile Islands, (called by the Russians Paramousir,) .. twelve or
+    fourteen leagues distant. … in the afternoon, the gale increasing from the W., we were never able to approach it
+    nearer than we had done at noon"
+
+@o 1779-10-22 | other | the sea east of Hokkaido
+A tired little bird no bigger than a wren drops on the ship and dies: land cannot be far
+"another little wanderer from the land pitched on the ship .. like that of the linnet. … These birds plainly
+    indicating, that we could not be at any great distance from the land"
+
+@o 1779-10-26 | discovery | the sea off northern Honshu
+Japan in sight: Gore's crews see woods and hills, smoke over the villages and houses by the shore, and do not land
+"we had the pleasure of descrying high land to the westward, which proved to be Japan. … The country is of a moderate
+    height, consists of a double range of mountains .. cultivated situations"
+
+@o 1779-10-29 | other | the sea off Fukushima
+Everybody runs on deck to see a Japanese ship; Captain Gore lets her pass, for her six men are visibly afraid
+"we saw a vessel, close in with the land, standing along the shore to the northward .. to gaze at them. … perceiving,
+    by their manoeuvres, that they were much frightened, Captain Gore was not willing to augment their terrors .. six
+    in number. … She had but one mast .. equal distances from each other"
+
+@o 1779-11-1 | discovery | the sea off the Bōsō Peninsula
+A very high, lonely mountain with a round top rises far inland behind the coast of Japan, perhaps Mount Fuji
+"At this time we saw a number of Japanese vessels, close in with the land, several seemingly engaged in fishing, and
+    others standing along shore. We now discovered to the westward a remarkably high mountain .. broken by small
+    inlets"
+
+@o 1779-11-2 | discovery | the sea off Cape Inubō
+The ships steer south-west for eight hours and end up farther north-east than before: the great current off Japan runs
+    five miles an hour
+"we again tacked to the S.W., expecting to fall in with the coast to the southward, but were surprised, in the morning
+    at eight .. at least five miles an hour"
+~ The current is the Kuroshio.
+
+@o 1779-11-3 | politics | the Pacific east of Japan
+Blown 150 miles off the land, with rotten rigging and afraid of the harbours of Japan, Captain Gore gives up the
+    country and steers for China
+"In the morning of the 3d, we found ourselves, by our reckoning, upward of fifty leagues from the land .. prosecute
+    our voyage to China. … it would have been equally dangerous, in case of distress, to run into any of their
+    harbours .. constant and perpetual repairs"
+
+@o 1779-11-5 | discovery | the Pacific south-east of Japan
+Pumice floats on the open sea for days; some pieces are bare, others overgrown with barnacles, from eruptions long
+    past
+"On both days we passed great quantities of pumice-stone .. others quite bare"
+
+@o 1779-11-15 | discovery | Iwo Jima
+A bare hill in the ocean seems to steam, and the air smells of sulphur: Captain Gore names Sulphur Island, today's Iwo
+    Jima
+"This island is about five miles long, in a N.N.E., and S.S.W. direction .. Sulphur Island"
+
+@o 1779-11-25 | other | the sea north of the Batanes
+In a storm, in the darkest minute of an eclipse of the moon, a sailor of the Discovery falls overboard and catches a
+    rope that happens to hang in the water
+"During the night there was an eclipse of the moon .. slight bruise on his shoulder"
+~ By our reckoning the eclipse was seen here before dawn on 24 November; the book has the night to the 25th.
+
+@o 1779-11-27 | discovery | the Batanes
+Captain Gore cannot find the Batanes: the two captains with whom he once passed them put them three degrees apart, and
+    he looks too far west
+"As our situation in longitude was now to the west of the Bashee, according to Mr Dalrymple's map .. than Mr Byron. …
+    I now began to be a little apprehensive, lest, in searching for those islands .. pass to leeward of the Pratas"
+! passed these islands. The former > passed these islands; the former
+
+@o 1779-11-28 | disaster | Pratas Island
+At four in the morning breakers under the lee: the ships turn just in time before the reef of Pratas, where they see
+    what look like wrecks
+"At four in the morning of the 28th, we saw the Resolution, then half a mile ahead of us .. looked like wrecks"
+
+@o 1779-11-29 | disaster | the South China Sea south-east of Hong Kong
+Chinese fishermen hardly look up as Gore's ships go by; the sea is covered with the wreckage of other boats after the
+    storms
+"we passed several Chinese fishing-boats, who eyed us with great indifference .. late boisterous weather"
+! indifference; They > indifference. They
+
+@o 1779-11-30 | economy | the Lema Islands
+Four Chinese boats race for the pilot's money of thirty dollars; the second to arrive simply takes the wheel, and the
+    two share it
+"we saw an excellent race between four Chinese boats .. go shares in the money"
+
+@o 1779-11-30 | politics | the Lema Islands
+Before the ships reach China, all diaries of the voyage must be handed over; on the Discovery every scrap of paper is
+    given up
+"it now became necessary to demand of the officers and men their journals .. history of our voyage. … any papers which
+    they were desirous not to have sent to the Admiralty, should be sealed up in their presence .. restored back to
+    them. … every scrap of paper, containing any transactions relating to the voyage, were given up"
+
+@o 1779-12 | other | Humen
+Captain King goes up to Canton in a trader's ship; when the customs officer comes on board at the river forts he has
+    to hide in the cabin below
+"As we approached the Bocca Tygris, which is thirteen leagues from Macao .. retire into the cabin below"
+% between 11 and 18 December 1779
+
+@o 1779-12 | politics | Guangzhou
+A merchant of Canton brings good news: the officer of the pirate ship may have a passport in a few days. The officer
+    is sitting there already, and the old man shakes with fear
+"it was now about fifteen days since Captain Gore had written to the factory .. violence of his agitation"
+% soon after his arrival on 18 December 1779
+
+@o 1779-12 | economy | Guangzhou
+Twenty sea-otter skins of the dead captains: a merchant of Canton offers 300 dollars and Captain King asks 1,000; they
+    meet at 800
+"Having laid my goods before him, he examined them with great care .. received the eight hundred dollars"
+
+@o 1779-12 | economy | Guangzhou
+When the last ship of the season has sailed, the European merchants must leave Canton for Macau; their money stays
+    behind under Chinese seals, and nothing is ever lost
+"As soon as the last ship quits Wampû, they are all obliged to retire to Macao .. viceroy, and mandarins"
+
+@o 1779-12 | culture | Guangzhou
+A visit in Canton, and the art is to stay standing as long as possible; then come tea and preserved fruits
+"I was carried, by one of the English gentlemen, to visit a person of the first consequence in the place .. fresh
+    fruits"
+
+@o 1779-12 | culture | Macau
+In a garden of Macau they show the rock under which Luís de Camões is said to have written the Lusiads
+"I was shewn, in a garden belonging to an English gentleman at Macao .. interspersed islands"
+! lo sit > to sit
+% in December 1779 or January 1780
+
+@o 1779-12-2 | war | Macau
+After three years without news from Europe Captain King hears it all at once from an Englishman in Macau: Britain is
+    at war with America and France
+"the Portugueze officer, who attended me, asked me, if I did not mean to visit the English gentlemen at Macao .. one
+    of our countrymen. … the events of a public nature, which had happened since our departure .. without the power of
+    reflection. … the most poignant regret at finding ourselves cut off, at such a distance .. every moment deciding"
+
+@o 1779-12-18 | other | Guangzhou
+By sampan to Canton: a roof of bamboo, mats, chairs and tables, and tapers burning before a small idol in the stern;
+    the hire is one Spanish dollar
+"From Wampû, I immediately proceeded in a sampane, or Chinese boat, to Canton .. was a Spanish dollar"
+
+@o 1779-12-28 | economy | Macau
+Sea-otter skins that Cook's sailors got for trifles in America and used as blankets fetch up to 120 dollars each in
+    China; the crews want to turn back for more and come close to mutiny
+"During our absence, a brisk trade had been carrying on with the Chinese for the sea-otter skins .. two thousand
+    pounds sterling. … they were afterward preserved with little care, and frequently used for bed-clothes .. cruise
+    to the north. … The rage with which our seamen were possessed to return to Cook's river .. not far short of
+    mutiny"
+
+@o 1779-12-30 | culture | Macau
+Cook's ragged crews patch their last European clothes with skins, South Sea cloth and the brightest silks of China
+"The barter which had been carrying on with the Chinese for sea-otter skins, had produced a very whimsical change ..
+    cottons of China"
+! worn Out > worn out
+
+@o 1780-1-11 | other | Macau
+Two sailors of the Resolution make off with a boat and are never heard of again; their shipmates think that they dream
+    of a fortune in the fur islands
+"two seamen, belonging to the Resolution, found means to run off with a six-oared cutter .. returning to the fur
+    islands"
+
+@o 1780-1-12 | politics | Macau
+Cook's ships leave Macau with extra guns, but Captain Gore decides to attack nobody: France and America have promised
+    to let them pass
+"We were informed at Canton, that the public prints, which had arrived last from England .. strictest neutrality"
+
+@o 1780-1-22 | other | Côn Sơn
+A handful of dollars and a finger pointed at buffaloes and hens: Captain King and an old man of Côn Sơn understand
+    each other at once
+"I found, in one of the huts, an elderly man, who was in a great fright .. all our wants would be supplied"
+
+@o 1780-1-22 | culture | Côn Sơn
+Twenty raging buffaloes stand before Cook's armed men on Côn Sơn; a few little boys drive them off
+"a herd of buffaloes, to the number of twenty at least, came running toward us .. durst not approach them"
+
+@o 1780-1-22 | politics | Côn Sơn
+A mandarin on Côn Sơn waits for French ships with a letter from Pigneau de Behaine, the bishop at the court of
+    Cochinchina
+"a decent-looking personage introduced himself to Captain Gore with an ease and good breeding .. coast of Cochin
+    China. … This was a letter sealed, and directed 'To the captains of any European vessels that may touch at
+    Condore.' .. bishop who wrote the certificate"
+! had been, sent > had been sent
+
+@o 1780-1-23 | economy | Côn Sơn
+The buffaloes of Côn Sơn tear out their nose ropes and break trees on the way to the ships; after a day on board they
+    are the tamest of animals
+"The method of conducting them was, by passing ropes through their nostrils .. rage was soon appeased. … they had not
+    been twenty-four hours on board .. great favourites with the sailors"
+! which, became > which became
+
+@o 1780-1-28 | politics | Côn Sơn
+Captain Gore leaves the mandarin of Côn Sơn a letter of recommendation, and a telescope for the French bishop who had
+    sent him there
+"at taking leave of the Mandarin, Captain Gore, at his own request, gave him a letter of recommendation .. at Condore"
+
+@o 1780-2-6 | other | the Bangka Strait
+The sea washes the feet of the trees on the coast of Sumatra; every morning the crews of Cook's ships watch the fog
+    over it with dread
+"The country is covered with wood down to the water's edge, and the shores are so low .. rays of the sun"
+
+@o 1780-2-8 | death | the Sunda Strait
+Two weeks out of unhealthy Batavia, and still in the Sunda Strait, a Dutch East Indiaman has lost four men and has
+    four more dying
+"the large ship was a Dutch East Indiaman, bound for Europe .. recovery was despaired of"
+
+@o 1780-2-9 | other | the Sunda Strait
+A boat drifts away in the current of the Sunda Strait, and there is no rope left on the Discovery: the crew takes down
+    the rigging to reach it
+"I immediately dispatched Mr Williamson in the cutter .. she could fetch the buoy"
+
+@o 1780-2-10 | discovery | Krakatoa
+Krakatoa is a healthy green island with rice fields, turtles and a hot spring where people bathe
+"The island of Cracatoa is the southernmost of a group situated in the entrance of the Strait of Sunda .. on the S.
+    end, // which lies in the latitude .. three leagues. … A little to the southward there is a very hot spring, which
+    is used by the natives as a bath. … Cracatoa is esteemed very healthy .. plenty of small turtles"
+~ In August 1883 the island was destroyed by its volcano.
+
+@o 1780-2-17 | economy | Panaitan
+Monkeys for sale at Panaitan: most of Cook's sailors take one or two, to the annoyance of their captain
+"We were well supplied with small turtle, and fowls of a moderate size .. troublesome animals"
+
+@o 1780-2-19 | epidemic | Panaitan
+Cook's rules save his crews once more: fevers break out in the Sunda Strait, the sick are kept apart, and not one man
+    dies
+"From the time of our entering the Strait of Banca, we began to experience the powerful effects of this pestilential
+    climate .. introduced amongst us by Captain Cook"
+! life; A > life; a
+
+@o 1780-2-25 | disaster | the Indian Ocean south-west of Java
+A squall in the Indian Ocean tears almost every sail of the Discovery; the crew puts up the last ones it has
+"In the evening of the 25th, the wind changed suddenly to the southward .. cordage being all expended"
+
+@o 1780-4 | discovery | Cape Town
+Colonel Robert Gordon comes back to Cape Town from farther inland than any traveller before him
+"Colonel Gordon, the commander of the Dutch forces .. museum of the Prince of Orange"
+
+@o 1780-4-13 | other | Simon's Town
+At the Cape everybody has been told that only twenty-one men are left on Cook's two ships; Mr Brandt of Simon's Town,
+    the captain's old host, finds the crews healthy and mourns his friend
+"Mr Brandt, the governor of this place, came to visit us .. seven on board the Discovery"
+
+@o 1780-4-16 | culture | Cape Town
+Governor Plettenberg keeps a place free on his wall between two Dutch admirals: the portrait of Captain Cook is to
+    hang there
+"the next morning, we waited on Baron Plettenberg, the governor .. at any price"
+
+@o 1780-8-22 | other | Stromness
+Southerly winds drive Cook's ships past Ireland and round Scotland to Orkney; Captain King hurries to London with the
+    news
+"On the 12th of August, we made the western coast of Ireland .. the Board of Admiralty with our arrival"
+
+@o 1780-10-4 | discovery | the Nore
+The Resolution and the Discovery are home after four years, two months and twenty-two days; in all that time the ships
+    have not seen a sign of scurvy
+"on the 4th day of October the ships arrived safe at the Nore .. twenty-two days. … In the course of our voyage, the
+    Resolution lost but five men by sickness .. singular success. … there did not appear the slightest symptoms of the
+    scurvy, in either ship, during the whole voyage"
