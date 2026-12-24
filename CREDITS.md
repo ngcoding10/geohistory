@@ -552,6 +552,23 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/chronologicalhis02soutuoft and https://archive.org/details/chronologicalhis03soutuoft:
   393 events of 1610-1800, chosen and labelled by hand in `tools/curated/annals/west_indies.txt` (read by
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
+- **The River Plate** (public domain): The Conquest of the River Plate (1535-1555), I. Voyage of Ulrich Schmidt to the
+  Rivers La Plata and Paraguai, II. The Commentaries of Alvar Nuñez Cabeza de Vaca, translated with notes and an
+  introduction by Luis L. Dominguez (London: Hakluyt Society, 1891), transcribed by Project Gutenberg, copy kept by
+  the Internet Archive: https://archive.org/details/theconquestofthe48058gut (read on 24 December 2026): 211 events of
+  1535-1554, chosen and labelled by hand in `tools/curated/annals/riverplate.txt` (read by `tools/annals.py`); places
+  set by hand and checked on Wikidata (CC0).
+- **Oman, Zanzibar and the Gulf** (public domain): History of the Imâms and Seyyids of 'Omân, by Salîl-ibn-Razîk, from
+  A.D. 661-1856, translated from the Arabic and edited, with notes, appendices and an introduction, by George Percy
+  Badger (London: Hakluyt Society, 1871), https://archive.org/details/historyofimmss44ibnr; S. B. Miles, The Countries
+  and Tribes of the Persian Gulf, 2 volumes (London: Harrison and Sons, 1919),
+  https://archive.org/details/countriestribeso01mileuoft and https://archive.org/details/countriestribeso02mileuoft;
+  scans of the Internet Archive (read on 24 December 2026): 730 events of 630-1857, chosen and labelled by hand in
+  `tools/curated/annals/oman.txt` (read by `tools/annals.py`); some dates corrected after J. G. Lorimer, Gazetteer of
+  the Persian Gulf, 'Omān, and Central Arabia, volume 1 (Calcutta, 1915),
+  https://archive.org/details/in.ernet.dli.2015.206962, and Selections from the Records of the Bombay Government, New
+  Series, no. XXIV (Bombay, 1856), https://archive.org/details/india.history.resource.70440; places set by hand and
+  checked on Wikidata (CC0).
 - **Pilgrims and travellers to the East** (public domain): Early Travels in Palestine, edited by Thomas Wright
   (London, 1848), with the travels of Arculf, Willibald, Bernard, Sæwulf, Sigurd, Bertrandon de la Brocquière and
   Henry Maundrell, https://archive.org/details/earlytravelsinpa40131gut; Robert Kerr, A General History and Collection

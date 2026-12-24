@@ -1061,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (5,421 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (5,541 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2610,6 +2610,40 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
+- The River Plate, Paraguay and the coast of Brazil, 1535 to 1554. For 1500 to 1575 the site had some 90 events in
+  this whole region, nearly all of them foundings, births, deaths and governors. `riverplate.txt` takes 211 records
+  ('tp1pl…') from the men who were there, both in The Conquest of the River Plate, translated for the Hakluyt Society
+  by Luis L. Dominguez (1891; Project Gutenberg's clean copy, kept by the Internet Archive): 83 from Ulrich Schmidt of
+  Straubing, who came as a soldier with Pedro de Mendoza's fleet and went home after eighteen years; 122 from the
+  Commentaries of Álvar Núñez Cabeza de Vaca, written by his secretary Pero Hernández, on the march from the coast by
+  the Iguazu Falls to Asunción, his two years as governor and his voyage home in irons; and 6 from Hernando de
+  Ribera's sworn account of his march of 1543 and 1544. 79 stand in Paraguay, 70 in Brazil, 24 in Argentina, 16 in
+  Bolivia, 7 in Spain, 4 in Uruguay, 8 in four other countries and 3 at sea. 68 have a day and 125 a month; 151 show
+  "c.", and 132 are marked approximate, for most of the peoples they met left no town, and their villages stand at the
+  nearest place we know. Schmidt gives few years and gets several wrong (his fleet sails in 1534; it was 1535); the
+  years are those of the Commentaries and of today's accounts, and the record says where the book differs. The two
+  tell the quarrel over the governor's arrest from opposite sides, and the labels say whose word it is. Left out are
+  tales of cannibals, women and girls given away, torture, and abuse of whole peoples.
+- Oman, Zanzibar and the Gulf, 630 to 1857. Before 1800 the site had 54 events with a place in Oman that are not
+  births or deaths. `oman.txt` takes 730 records ('tp1om…') from two histories, scanned by the Internet Archive: 398
+  from the chronicle of the imams and sayyids by the Omani Salil ibn Razik, in George Percy Badger's translation with
+  his introduction and notes (Hakluyt Society, 1871), and 332 from The Countries and Tribes of the Persian Gulf by
+  Colonel S. B. Miles, long the British agent at Muscat (1919). They run from the coming of Islam through the first
+  imams, the Portuguese at Muscat, the Ya'ariba who drove them out and took Mombasa, the Persian war and Ahmad bin
+  Said, to Said bin Sultan, who ruled from Zanzibar and died in 1856. 522 stand in Oman, 44 in the Emirates, 42 in
+  Iran, 20 in Kenya, 14 in India, 12 each in Bahrain, Saudi Arabia and Tanzania, 11 in Iraq, 21 in 10 other countries
+  and 20 at sea; 82 are before 1000, 21 between 1000 and 1400, 41 between 1400 and 1600, 292 between 1600 and 1800,
+  and 294 later. 87 have a day and 151 a month; 305 show "c.", and 167 are marked approximate. Many years are not the
+  chronicle's own but Miles's or those of Badger's notes. The days of the Muslim calendar were worked out anew from
+  its tables and held against the weekday, because the printed books often give the year in which the Muslim year
+  began, and some days by the old calendar; dates of 1828 to 1850 were corrected after J. G. Lorimer's Gazetteer of
+  the Persian Gulf (1915) and the records of the Bombay Government (Selections, New Series, no. XXIV, 1856). Every
+  such change stands in a note. The most frequent towns have their name of today in the quoted text (Muscat, Nizwa,
+  Sohar); other Arabic names are as printed, without the apostrophe of the letter ayin. The places were set by hand;
+  Wikidata (CC0) knows 72 of 135 by the same name within 6 km, and the others are descriptions or names it lacks. The
+  chronicle was written for the house that ruled then, and Miles sees the Gulf as a British officer: the labels say
+  who tells a thing. Left out are what the site tells already, mutilations, cruelties in their details, dreams, gossip
+  of the harem and abuse of whole peoples and faiths.
 - Pilgrims, envoys and prisoners on the roads to the East, 680 to 1433, and a ride from Aleppo to Jerusalem in 1697.
   `pilgrims.txt` takes 525 records ('tp1pg…') from what they told themselves, in public-domain translations (Project
   Gutenberg's clean copies, kept by the Internet Archive). From Thomas Wright's Early Travels in Palestine (1848):
@@ -2900,7 +2934,20 @@ neither say
   748 others (some of them places of the next item) it knows 503, and 33 were moved; the rest are battlefields, seas
   and names it writes otherwise. About 300 lines before 1800 stay at the middle of their country, because they tell
   of the whole of it (its weather, a law, a census, a custom) or of a birth or a book without a place; so do the
-  lines after 1800, which have not been read.
+  lines after 1800, which have not been read but for some of the timelines of Kenya and Tanzania: 53 of these were put
+  at their town, or got its name, by hand correction.
+- Timelines with a span of years. "1598–1600 – The Damned Crew is at large" had been read as a line of 1598 with a
+  line of 1600 in it, and stood at 1600. In December 2026 the 66,594 records from Wikipedia's 663 "Timeline of …"
+  articles were compared with their lines in the articles: 410 stood at the last year of their span, and 222 at the
+  first without the last. `tools/curated/line_spans.json` lists them, and `tools/line_dates.py`, which
+  `tools/event_patch.py` calls for every record of `tools/curated/added`, puts them at the first year, with the last
+  as their end. The same tool reads the day or the month that 296 lines had kept in their text ("15 Dec – Battle of
+  Tricamarum", "17 August to 22 September – Siege of Bouillon Castle"), and takes away what others had kept of the
+  span or of an unknown day ("1041: Anushtakin …", "? – The White Tower of London is completed"). Seen beside them and
+  put right by hand: twelve lines of the "Timeline of Nepalese politics" that stood at the years of the Nepali
+  calendar (1873 for 1816), five of years BC that stood at years AD, and some 25 with a date in an unusual form.
+  `tools/city_timelines.py` and `tools/country_years.py` now read spans, years BC and the Nepalese table rightly
+  (`span_of()`); the files that they had made were not made again.
 - Events at one point for a whole state or sea: in December 2026 the 42,056 events that came from Wikidata were
   compared with the country, the place and the point their item gives now (CC0), and the points near a border with
   the items around them (see the country of today, above). What differed was read, and with it every event at such a

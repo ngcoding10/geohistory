@@ -35,6 +35,13 @@ import topics as TOP             # noqa: E402  the topic words
 POINTS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'city_points.json')
 
 YEAR_LINE = re.compile(r'^(?P<y>1\d{3}|20\d{2}|[5-9]\d{2})(?!s)(?:\s*\([^)]*\))?\s*(?:[–—:-]|—)\s*(?P<rest>.+)$')
+# a span of years: "1598–1600 – The Damned Crew …", "1773-81 A new bridge …"; not "1941 – 11 April: …"
+SPAN_LINE = re.compile(r'^(?P<y>1\d{3}|20\d{2}|[5-9]\d{2})(?:\s*(?:CE|AD))?(?P<dash>\s*[–—‒−-]\s*)'
+                       r'(?P<y2>\d{4}|\d{3}|\d{2})(?!\d)(?:\s*(?:C\.\s*)?(?:CE|AD)\b)?'
+                       r'(?P<end>\s*[–—:;,.-]\s+|\s+(?=[A-Z“"\'‘])|\s*$)(?P<rest>.*)$')
+DAY_FIRST = re.compile(r'(?:\d{1,2}\s+)?(?:%s)\b' % '|'.join(T.MONTHS), re.I)
+# "1000–800 BCE – Celtic tribes settle …" is no line of AD 1000
+BC_LINE = re.compile(r'^\d{1,4}\s*(?:[–—‒−-]\s*\d{1,4}\s*)?(?:BCE?\b|B\.\s?C\.)')
 YEAR_ONLY = re.compile(r'^(?P<y>1\d{3}|20\d{2}|[5-9]\d{2})(?:\s*\([^)]*\))?\s*[.:]?\s*$')
 # timelines of a city (or a borough of one) that no "Timelines of cities in …" category holds ("Timelines of
 # Brussels", "Timelines of New York City", "History of Surat")
@@ -102,6 +109,21 @@ def lines_of(raw):
                     yield dict(it, parent=None), m.group(1) + ' – ' + m.group(2)
             continue
         yield it, text
+
+
+def span_of(text):
+    """(first year, last year, text) of a line that begins with a span of years, or None. The last year may be told
+    short ("1773-81"): then the dash has no spaces, or a dash or colon parts the span from the text, so that
+    "1964 – 24 Hours …" and "1912 – 14 – 15 April – …" are no spans."""
+    m = SPAN_LINE.match(text)
+    if not m:
+        return None
+    y, short = int(m.group('y')), m.group('y2')
+    if len(short) == 2 and m.group('dash') != m.group('dash').strip() and \
+            (not m.group('end').strip() or DAY_FIRST.match(m.group('rest'))):
+        return None
+    y2 = int(m.group('y')[:-2] + short) if len(short) == 2 else int(short)
+    return (y, y2, m.group('rest')) if y < y2 <= min(y + 900, datetime.date.today().year) else None
 
 
 def city_point(city, G, points):
@@ -180,15 +202,20 @@ def main():
             heads = it['heads']
             if any(T.SKIP_SEC.search(v) for v in heads.values()):
                 continue
-            m = YEAR_LINE.match(text) or YEAR_SP.match(text)
-            if m:
+            if BC_LINE.match(text):
+                continue
+            m, y2, sp = YEAR_LINE.match(text) or YEAR_SP.match(text), None, span_of(text)
+            if sp:                      # it stands at the first year of its span, and y2 is the last
+                year, y2, body = sp
+            elif m:
                 year, body = int(m.group('y')), m.group('rest')
             elif it['parent']:
                 par = T.clean(it['parent'])
-                pm = YEAR_LINE.match(par) or YEAR_ONLY.match(par)
+                pm, sp = YEAR_LINE.match(par) or YEAR_ONLY.match(par), span_of(par)
                 if not pm:
                     continue
                 year, body = int(pm.group('y')), text
+                y2 = sp[1] if sp else None
             else:
                 continue
             if year > this_year or re.match(r'c\.\s', text):
@@ -199,8 +226,8 @@ def main():
                 body = dt[2]
             body = T.clean(body).strip(' –—-:;')
             m2 = re.match(r'^(1\d{3}|20\d{2}|[5-9]\d{2})\s*[–—-]\s+(.+)$', body)
-            if m2:                      # a nested line that carries its own year ("1362 – Boccaccio …")
-                year = int(m2.group(1))
+            if m2 and not m:            # a nested line that carries its own year ("1362 – Boccaccio …")
+                year, y2 = int(m2.group(1)), None
                 body = m2.group(2)
             if len(body) > 2 and body[0] in '"“' and body[-1] in '"”':
                 body = body[1:-1].strip()
@@ -228,6 +255,8 @@ def main():
             rid = 'tpc' + str(year) + '-' + hashlib.sha1((city + '|' + body).encode()).hexdigest()[:8]
             e = {'i': rid, 'l': label, 'y': year, 't': kind_of(body, gs), 's': 2, 'src': src, 'srcn': title,
                  'uv': 1, 'wx': 1, 'd': body, 'lo': pt[0], 'la': pt[1], 'mc': pt[2], 'ap': 1, 'loc': short}
+            if y2:
+                e['y2'] = y2
             if gs:
                 e['g'] = gs
             if mo:

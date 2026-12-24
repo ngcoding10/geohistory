@@ -57,6 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
+from line_dates import mend as mend_dates   # noqa: E402
 from place_fix import found as found_places, mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
@@ -77,7 +78,8 @@ TL = os.path.join(DATA, 'timelines')
 
 def added_records():
     """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order, those at
-    a namesake of their town put where they belong (tools/place_fix.py)."""
+    a namesake of their town put where they belong (tools/place_fix.py), those of timelines with their dates read in
+    full (tools/line_dates.py)."""
     d = os.path.join(TOOLS, 'curated', 'added')
     out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
@@ -86,6 +88,7 @@ def added_records():
             out += recs
             files += [f] * len(recs)
     mend_places(out, files)
+    mend_dates(out, files)
     # one left out by hand must not push its twin out
     cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     left_out = {o['q'] for o in cur if o.get('drop')}
