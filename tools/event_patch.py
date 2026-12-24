@@ -721,7 +721,8 @@ def main(check=False):
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        now = {k: e0.get(k) for k in ('t', 'y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now = {k: e0.get(k) for k in ('t', 'y', 'm', 'dd', 'y2', 'ya', 'dn', 'lo', 'la', 'mc', 'loc', 'ap', 'mi',
+                                      'pa', 'po')}
         now['l'] = tidy_label(e0['l'])
         now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
         if e0.get('d'):

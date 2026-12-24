@@ -298,7 +298,12 @@ def select(raw, have):
                 continue        # (a site "first used" after 1600 is a wreck or a battlefield: not a beginning)
             ds = []
             for val, prec, cal in v['dates']:
-                dt = (to_date_coarse if k == 'site' else to_date)(val, prec, cal)
+                dt = to_date(val, prec, cal)
+                if (dt and (0 if int(prec) >= 9 else 1 if int(prec) == 7 else 21) < dt[0] <= 21 and v['sl'] < 25
+                        and q not in REAL_YEAR):
+                    continue
+                if k == 'site' or dt and int(prec) < 8:     # known to the century: its middle, with a note
+                    dt = to_date_coarse(val, prec, cal)
                 if dt:
                     ds.append(dt + (None,) if len(dt) == 4 else dt)
             if not ds:
@@ -342,6 +347,10 @@ def select(raw, have):
 
 
 DATA_DIR = ['data']
+# A year from 1 to 21 on fewer than 25 editions is nearly always the number of a century that somebody typed as a
+# year (a monastery of the 15th century at AD 15, a museum of the 20th at AD 20), and is left out. These are years:
+# the Ubiermonument in Cologne, the bridge of Augustus at Rimini, the Roman theatre of Marseille
+REAL_YEAR = {'Q23005613', 'Q2063557', 'Q3527841'}
 
 
 def main():

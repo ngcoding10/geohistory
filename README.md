@@ -1061,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (4,911 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (5,421 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1590,7 +1590,7 @@ neither say
   today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first; but
   the cap of a year is the world's, and Europe's best-known items filled it (a temple in Japan on 2 or 3 editions
   lost its place to a church in Germany on 5), so outside Europe an item past the cap of the year is kept too, the
-  cap of its country still holding: 18,745 and 8,809 records (271 of them past the cap, 222 in East Asia, most of
+  cap of its country still holding: 18,741 and 8,809 records (271 of them past the cap, 222 in East Asia, most of
   them temples and castles of Japan in the 1500s). A building whose name many towns share (a church named for its saint, "Stadtkirche",
   "Kloster") gets its town in brackets: "Marienkirche (Lödla) first mentioned in writing". The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
@@ -2610,6 +2610,29 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
+- Pilgrims, envoys and prisoners on the roads to the East, 680 to 1433, and a ride from Aleppo to Jerusalem in 1697.
+  `pilgrims.txt` takes 525 records ('tp1pg…') from what they told themselves, in public-domain translations (Project
+  Gutenberg's clean copies, kept by the Internet Archive). From Thomas Wright's Early Travels in Palestine (1848):
+  Bishop Arculf, who saw Jerusalem, Alexandria and Constantinople about 680 (26); Willibald, later bishop of
+  Eichstätt, 723 to 729 (23); the monk Bernard about 867 (17); Saewulf in 1102 and 1103 (17); King Sigurd of Norway's
+  voyage of 1107 to 1111, from his saga (18); Bertrandon de la Brocquière, who rode home from Syria to Burgundy
+  through Anatolia, Constantinople and the Balkans in 1432 and 1433 (103); and Henry Maundrell, chaplain of the
+  English merchants at Aleppo, 1697 and 1699 (79). From the first volume of Kerr's Voyages (1811): Friar Odoric, who
+  saw India, Java and China between about 1318 and 1330 (49); Pegolotti's advice for merchants on the road to China
+  (4); the envoys whom Shah Rukh sent from Herat to Beijing, 1419 to 1422 (41); Pietro Querini, whom the sea threw up
+  on the Lofoten islands in 1432 (25); and Giosafat Barbaro at Tana on the Don (18). And Johann Schiltberger, who was
+  taken prisoner at Nicopolis in 1396 and served Sultan Bayezid, Timur and Timur's heirs until 1427 (J. Buchan Telfer,
+  1879; 105). 93 stand in Turkey, 65 in China, 80 in Israel and the Palestinian territories, 44 in Syria, 29 in
+  Lebanon, 26 in Russia, 180 in 36 other countries and 8 at sea. For 1690 to 1700 the site had six events with a place
+  in Syria, Lebanon, Israel and the Palestinian territories that are not births or deaths, and for 1400 to 1440 seven
+  between Gansu and Kashgar. 123 records have a day and 148 a month (Maundrell's English days are converted); 253 show
+  "c.", and 134 are marked approximate. The early years are worked out: Arculf's book names none, and Willibald's come
+  from the Easters and the reigns he tells of, two years later than the editor's. Where a traveller has events in a
+  wrong order (Schiltberger puts Timur's wars in Syria and India after the battle of Ankara) they stand at their right
+  year, and the record says so. The places were set by hand; Wikidata (CC0) knows 190 of 273 by the same name within 6
+  km. The labels say who tells a thing, not that it is true: lamps that angels light, a prophecy about a withered
+  tree. Left out are what the site tells already, lists of holy places, tales of wonders without a place, abuse of
+  whole peoples and faiths, and cruelties in their details.
 - Travellers through Asia, 399 to 1295. Between 1240 and 1300 today's Mongolia had 23 events with a place and
   Kazakhstan 6; between 395 and 415 Pakistan had one and Sri Lanka none. `travellers.txt` takes 808 records ('tp1mt…')
   from what the travellers themselves told, in public-domain translations (Project Gutenberg's clean copies, kept by
@@ -2889,6 +2912,27 @@ neither say
   reading. Of the 539 places Wikidata knows 449 by that name within 6 km; the others are seas, regions, battlefields
   and names it writes otherwise. Left where they stand: 74 events of the whole of the Balkans, 19 of the whole of
   Korea, and 8 of the South China Sea at Manila.
+- Centuries, other calendars and ages read as years. A monastery of the 15th century was founded in AD 15, a hospital
+  of 1984 opened in 1405, and many cultures began a hundred years too soon: Wikidata writes a date that it knows only
+  to the century as a round year; some of its editors type the number of the century as the year; and infoboxes give
+  Muslim, Iranian, Indian, Nepali and Burmese years, ages ("500 years old") and years "800BC", which the infobox pass
+  read as years of our era. In December 2026 the early dates were read through for this. An event that Wikidata knows
+  only by its century or millennium now stands in the middle of it, with "c." and a note ("Dated: 5th century BC"),
+  where it had stood at the round year (500 BC) or, before Christ, a century too early: 379 events of the base set by
+  override and 347 records of the Wikidata passes in their files, where 122 more, known to a decade BC, had come out
+  one year early. 53 more of the base set keep the round year, which is the usual one (Babylonia from 1900 BC) or
+  stands for a millennium, and take the note; 24 were left as they are. `century_note()` in `tools/build_events.py`
+  does this now for the build and for the early passes, and `tools/wd_early.py` leaves out a year from 1 to 21 on
+  fewer than 25 Wikipedia editions, which is nearly always the number of a century. Read one by one were all the exact
+  years before 500 of the passes on towns and buildings, the foundings of the Muslim world to 1450, the 264 entries of
+  the Research Organization Registry before 1600, and those of 5,596 infobox records before 1600 and 2,894 later ones
+  whose infobox has another calendar, an age, BC or no such year: 54 of these had a wrong year. 187 events have the
+  year that their article gives, or the middle of the dynasty it names; 70 are left out, 30 of them because the event
+  stands at its right year already, the others mostly because their article knows no year; and 27 that were found
+  beside them at a wrong place (the capture of Bari in Austria, a proconsul of Roman Africa in the Congo) stand at the
+  right one. A year of another calendar falls in two of ours, so a converted one shows "c." unless the article itself
+  gives the year or the day. Not looked at: registry entries after 1600 and births that the Library of Congress dates
+  after 1420.
 - Events at the point of a river: Wikidata gives a river one point, its source or its mouth, and an event whose only
   link was the river stood there: the Goths crossed the Danube in the Black Forest, Caesar fought on the Rhine high up
   in the Alps, and the Mongol victory on the Yangtze of 1275 was in Tibet. In December 2026 the 1,682 events at the
@@ -3080,13 +3124,13 @@ the references left out) with the revision read, which is what
   year early (Sumer, which Wikidata dates from 5500 BC, was founded in 5501 BC; the Minoan eruption of c. 1600 BC
   was dated 1601 BC), and the 159 ancient states founded or ended on such a date were shown without "c.": the
   build's test for a round century missed every year BC (fixed in `tools/build_events.py`). 285 events are moved
-  to the round year (279 by their start, 6 by their end only) and shown with "c." (Scythia founded c. 800 BC, the
-  Pyramid of Menkaure built c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
+  to the round year (279 by their start, 6 by their end only) and shown with "c." (the Pyramid of Menkaure built
+  c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
   exact (Roman consuls of 501 BC, the end of the Macedonian Empire at Ipsus in 301 BC) is left. Two cultures that
   end at the turn of the eras (Nok, Jastorf) were moved by that rule to "c. 0 BC", a year that does not exist; they
   end c. 1 BC. The century names
-  of archaeological cultures ("31st century BC") come from the same kind of date and were left as they are: the
-  built data cannot tell whether Wikidata meant that century or the one after it.
+  of archaeological cultures ("31st century BC") came from the same kind of date, one century too early; they are put
+  right, and events known only to the century have the middle of it, by the item on centuries, calendars and ages.
 - Events still to come. `tools/build_events.py` leaves out a record dated after the day it runs (an election to
   come is not history yet), but the event data had been built before it had that rule: 15 such records, the
   elections of 2027 to 2030, the 77th FIFA Congress of 2027 and a "Chinese invasion of Taiwan" dated 2030 and

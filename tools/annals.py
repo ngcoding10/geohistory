@@ -204,6 +204,18 @@ def page_lines(page, heads, margins=False):
     return lines
 
 
+FIRSTS = {w: n for n, w in enumerate((
+    'FIRST SECOND THIRD FOURTH FIFTH SIXTH SEVENTH EIGHTH NINTH TENTH ELEVENTH TWELFTH THIRTEENTH FOURTEENTH '
+    'FIFTEENTH SIXTEENTH SEVENTEENTH EIGHTEENTH NINETEENTH').split(), 1)}
+TENS = {w: n for n, w in enumerate('TWENTY THIRTY FORTY FIFTY SIXTY SEVENTY EIGHTY NINETY'.split(), 2)}
+
+
+def in_words(w):
+    """The number of a chapter that has it in words: "TWENTY-FIRST" is 21."""
+    tens, _, one = w.replace('IETH', 'Y').rpartition('-')
+    return str(10 * TENS.get(tens or one, 0) + FIRSTS.get(one, 0))
+
+
 def chapters(item, name, drops=()):
     """The chapters of a clean text: [(its number in the text, its name, its lines)]; `drops`: patterns of what is to
     be left out."""
@@ -213,16 +225,17 @@ def chapters(item, name, drops=()):
         text = b.decode('utf-8')
     except UnicodeDecodeError:
         text = b.decode('latin-1')
+    text = text.replace('\r\n', '\n')
     for x in drops:
         text = x.sub('', text)
     out, at = [(0, 'the beginning', [])], {}
     order = ('volume', 'book', 'chapter', 'section')
-    for line in text.replace('\r\n', '\n').split('\n'):
-        m = re.match(r'\s*(VOLUME|BOOK|CHAPTER|CHAP|SECTION|SECT)\b\.? *([IVXLC]+|\d+)\b', line)
+    for line in text.split('\n'):
+        m = re.match(r'\s*(VOLUME|BOOK|CHAPTER|CHAP|SECTION|SECT)\b\.? *(?:([IVXLC]+|\d+)|THE ([A-Z-]+))\b', line)
         if m:
             kind = {'CHAP': 'chapter', 'SECT': 'section'}.get(m[1], m[1].lower())
             at = {k: v for k, v in at.items() if order.index(k) < order.index(kind)}
-            at[kind] = m[2]
+            at[kind] = m[2] or in_words(m[3])
             out.append((len(out), ', '.join(f'{k} {at[k]}' for k in order if k in at), []))
         elif re.match(r'\s*APPENDIX\b', line):
             at = {}

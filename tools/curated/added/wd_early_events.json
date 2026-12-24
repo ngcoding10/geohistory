@@ -29,7 +29,7 @@
   {
    "i": "tp1e133456286",
    "l": "Scythian conquest of the Cimmerians",
-   "y": -701,
+   "y": -650,
    "t": "battle",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q133456286",
@@ -46,19 +46,19 @@
    "pa": [
     "Scythians",
     "Cimmerians"
-   ]
+   ],
+   "dn": "7th century BC"
   },
   {
    "i": "tp1e142571910",
    "l": "Sabaean invasion of Hadramawt",
-   "y": -701,
+   "y": -650,
    "t": "battle",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q142571910",
    "srcn": "Wikidata",
    "ds": "CC0",
    "ya": 1,
-   "y2": -401,
    "d": "Sabaean military and cultural expansion into Hadramawt",
    "w": "Sabaean invasion of Hadramawt",
    "loc": "Hadhramaut",
@@ -70,61 +70,20 @@
     "Kingdom of Hadhramaut",
     "Himyarite kingdom",
     "Sheba"
-   ]
-  },
-  {
-   "i": "tp1e21660669",
-   "l": "Sigean wars",
-   "y": -701,
-   "t": "war",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q21660669",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "y2": -601,
-   "loc": "Troad",
-   "ap": 1,
-   "lo": 26.499,
-   "la": 39.927,
-   "mc": "TR",
-   "pa": [
-    "Mytilene",
-    "Classical Athens"
-   ]
-  },
-  {
-   "i": "tp1e21660835",
-   "l": "Salaminian wars",
-   "y": -701,
-   "t": "war",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q21660835",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "ya": 1,
-   "y2": -601,
-   "loc": "Salamis Island",
-   "ap": 1,
-   "lo": 23.485,
-   "la": 37.938,
-   "mc": "GR",
-   "pa": [
-    "Megara",
-    "Classical Athens"
-   ]
+   ],
+   "y2": -350,
+   "dn": "7th century BC to 4th century BC"
   },
   {
    "i": "tp1e142694271",
    "l": "Scythian invasions of West Asia",
-   "y": -651,
+   "y": -650,
    "t": "battle",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q142694271",
    "srcn": "Wikidata",
    "ds": "CC0",
    "ya": 1,
-   "y2": -621,
    "d": "650s–620s BCE invasions",
    "w": "Scythian invasions of West Asia",
    "loc": "Palestine",
@@ -139,12 +98,57 @@
     "Neo-Assyrian Empire",
     "Cimmerians",
     "Scythians"
-   ]
+   ],
+   "y2": -620
+  },
+  {
+   "i": "tp1e21660669",
+   "l": "Sigean wars",
+   "y": -650,
+   "t": "war",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21660669",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "ya": 1,
+   "loc": "Troad",
+   "ap": 1,
+   "lo": 26.499,
+   "la": 39.927,
+   "mc": "TR",
+   "pa": [
+    "Mytilene",
+    "Classical Athens"
+   ],
+   "y2": -550,
+   "dn": "7th century BC to 6th century BC"
+  },
+  {
+   "i": "tp1e21660835",
+   "l": "Salaminian wars",
+   "y": -650,
+   "t": "war",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q21660835",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "ya": 1,
+   "loc": "Salamis Island",
+   "ap": 1,
+   "lo": 23.485,
+   "la": 37.938,
+   "mc": "GR",
+   "pa": [
+    "Megara",
+    "Classical Athens"
+   ],
+   "y2": -550,
+   "dn": "7th century BC to 6th century BC"
   },
   {
    "i": "tp1e21660882",
    "l": "Spartan–Tegean wars",
-   "y": -601,
+   "y": -550,
    "t": "war",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q21660882",
@@ -160,7 +164,8 @@
    "pa": [
     "Tegea",
     "Sparta"
-   ]
+   ],
+   "dn": "6th century BC"
   },
   {
    "i": "tp1e21661051",
@@ -422,20 +427,21 @@
   {
    "i": "tp1e3687156",
    "l": "Roman conquest of Cisalpine Gaul",
-   "y": -301,
+   "y": -250,
    "t": "battle",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q3687156",
    "srcn": "Wikidata",
    "ds": "CC0",
    "ya": 1,
-   "y2": -201,
    "loc": "Cisalpine Gaul",
    "ap": 1,
    "lo": 11.0,
    "la": 45.0,
    "mc": "IT",
-   "po": "Roman–Gallic Wars"
+   "po": "Roman–Gallic Wars",
+   "y2": -150,
+   "dn": "3rd century BC to 2nd century BC"
   },
   {
    "i": "tp1e136289083",
@@ -482,7 +488,7 @@
   {
    "i": "tp1e97200010",
    "l": "Carian expedition of Antigonus III Doson",
-   "y": -221,
+   "y": -220,
    "t": "battle",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q97200010",

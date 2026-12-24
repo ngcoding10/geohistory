@@ -69,11 +69,15 @@ def astro_year(y):
     return y + 1 if y < 0 else y
 
 
+def round_year(y, prec):
+    """The historical year of a Wikidata year. Wikidata's query service counts a year BC astronomically (44 BC
+    is -0043), but a date known only to the decade, the century or the millennium keeps its own number there:
+    -1600 with "century" is 1600 BC, and not 1601 BC."""
+    return y if y < 0 and prec < 9 else hist_year(y)
+
+
 def to_date(v, prec, cal):
-    """Wikidata RDF time (Gregorian-normalised) -> (hist_year, month, day, approx) or None.
-    A date BC known only to the decade, century or millennium comes out one year early here (Sumer, which
-    Wikidata dates from 5500 BC, comes out founded in 5501 BC; the Minoan eruption of c. 1600 BC in 1601 BC):
-    tools/curated/event_overrides.json moves the ones in the data to the round year."""
+    """Wikidata RDF time (Gregorian-normalised) -> (hist_year, month, day, approx) or None."""
     t = parse_time(v)
     if not t:
         return None
@@ -81,7 +85,7 @@ def to_date(v, prec, cal):
     prec = int(prec)
     if prec >= 11 and cal == JULIAN:
         y, m, d = julian_from_jdn(jdn_from_gregorian(y, m, d))
-    hy = hist_year(y)
+    hy = round_year(y, prec)
     if prec >= 11:
         return hy, m, d, 0
     if prec == 10:
@@ -96,15 +100,17 @@ def to_date(v, prec, cal):
 
 
 def century_note(astro, prec):
-    """Wikidata century/millennium precision -> (representative historical year, label)."""
+    """Wikidata century/millennium precision -> (representative historical year, label). A round number is the
+    last year of its century after Christ (200 is the 2nd century) and the first one before (200 BC is the
+    2nd century BC, as Wikidata itself shows it): the middle of the century stands for it. A year inside the
+    century (256 for "3rd century") says more than the middle and stays."""
     size = 100 if prec == 7 else 1000
     word = 'century' if prec == 7 else 'millennium'
-    n = (abs(astro) + size - 1) // size if astro > 0 else (abs(astro)) // size + 1
+    n = max(1, (abs(astro) + size - 1) // size)
     def ordinal(k):
         return f"{k}{'th' if 10 <= k % 100 <= 20 else {1: 'st', 2: 'nd', 3: 'rd'}.get(k % 10, 'th')}"
-    if astro > 0:
-        return (n - 1) * size + size // 2, f'{ordinal(n)} {word}'
-    return -((n - 1) * size + size // 2), f'{ordinal(n)} {word} BC'
+    y = abs(astro) if prec == 7 and abs(astro) % size not in (0, 1) else (n - 1) * size + size // 2
+    return (y, f'{ordinal(n)} {word}') if astro > 0 else (-y, f'{ordinal(n)} {word} BC')
 
 
 def to_date_coarse(v, prec, cal):
@@ -118,7 +124,7 @@ def to_date_coarse(v, prec, cal):
     if not t:
         return None
     if prec == 8:
-        return hist_year(t[0]), 0, 0, 1, None
+        return round_year(t[0], prec), 0, 0, 1, None
     if prec in (6, 7):
         y, note = century_note(t[0], prec)
         return y, 0, 0, 1, note

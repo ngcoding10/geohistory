@@ -552,6 +552,16 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/chronologicalhis02soutuoft and https://archive.org/details/chronologicalhis03soutuoft:
   393 events of 1610-1800, chosen and labelled by hand in `tools/curated/annals/west_indies.txt` (read by
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
+- **Pilgrims and travellers to the East** (public domain): Early Travels in Palestine, edited by Thomas Wright
+  (London, 1848), with the travels of Arculf, Willibald, Bernard, Sæwulf, Sigurd, Bertrandon de la Brocquière and
+  Henry Maundrell, https://archive.org/details/earlytravelsinpa40131gut; Robert Kerr, A General History and Collection
+  of Voyages and Travels, volume 1 (Edinburgh, 1811), with Odoric of Pordenone, Pegolotti, the embassy of Shah Rukh,
+  Pietro Querini and Giosafat Barbaro, https://archive.org/details/ageneralhistorya10600gut; The Bondage and Travels
+  of Johann Schiltberger, a Native of Bavaria, in Europe, Asia, and Africa, 1396-1427, translated by J. Buchan Telfer
+  with notes by P. Bruun (London: Hakluyt Society, 1879), https://archive.org/details/thebondageandtra52569gut;
+  transcribed by Project Gutenberg, copies kept by the Internet Archive (read on 24 December 2026): 525 events of
+  680-1699, chosen and labelled by hand in `tools/curated/annals/pilgrims.txt` (read by `tools/annals.py`); places set
+  by hand and checked on Wikidata (CC0).
 - **Travellers through Asia** (public domain): A Record of Buddhistic Kingdoms, being an account by the Chinese monk
   Fâ-Hien of his travels in India and Ceylon, translated by James Legge (Oxford, 1886),
   https://archive.org/details/arecordofbuddhis02124gut; Robert Kerr, A General History and Collection of Voyages and
