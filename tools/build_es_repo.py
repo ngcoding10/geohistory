@@ -1,0 +1,152 @@
+"""Write the Spanish site (its own repository, ngcoding10/geohistory-es) from this one.
+
+    python3 -s tools/build_es_repo.py OUT CACHE.db          (Spanish events)
+    python3 -s tools/build_es_repo.py OUT --english-events  (no data/ at all: every file from the English site)
+
+OUT is a clone of the Spanish repository; everything in it but .git is replaced. CACHE.db is the sqlite table
+t(en, es) of machine translations (English sentence -> Spanish) made with the OPUS-MT English-Spanish model.
+
+What goes there:
+- the map's code and look (js/, css/, vendor/, fonts/, assets/), copied as they are;
+- the Spanish pages of this site's es/ folder at the root (es/index.html -> index.html, es/pages -> pages);
+  links to the code point at the copy, links to English pages at the English site;
+- data/events/: the event files with their name (l), description (d) and short description (ds) in Spanish,
+  sentence by sentence from CACHE.db; a sentence not translated stays English;
+- nothing else of data/: the page reads the rest (borders, flags, rulers, ...) from the English site, named in
+  <meta name="gh-shared-data"> (js/data.js), so the two sites together stay under GitHub Pages' 1 GB limit.
+"""
+import json, os, posixpath, re, shutil, sqlite3, sys
+from urllib.parse import urljoin, urlsplit
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HOST = 'https://ngcoding10.github.io'
+EN, ES = '/geohistory/', '/geohistory-es/'
+CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
+CODE_FILES = ('manifest.webmanifest', 'analytics.js')
+TPL = [(re.compile(r'^Birth of (.+)$'), 'Nacimiento de {}'), (re.compile(r'^Death of (.+)$'), 'Muerte de {}')]
+SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"“(])')
+
+
+def where(url, src):
+    """The new address of a link found in es/<src>: relative inside the Spanish site, absolute to the English."""
+    if url.startswith(HOST + EN + 'es/'):
+        return HOST + ES + url[len(HOST + EN + 'es/'):]
+    if re.match(r'^(#|[a-z]+:|//|\?)', url) or not url:
+        return url
+    full = urlsplit(urljoin(HOST + EN + 'es/' + src, url))
+    path = full.path
+    tail = ('?' + full.query if full.query else '') + ('#' + full.fragment if full.fragment else '')
+    if path.startswith(EN + 'es/'):
+        rest = path[len(EN + 'es/'):]
+    elif path.startswith(EN) and (path[len(EN):].split('/')[0] in CODE or path[len(EN):] in CODE_FILES):
+        rest = path[len(EN):]
+    else:
+        return HOST + path + tail
+    if url.startswith('/'):
+        return ES + rest + tail
+    rel = posixpath.relpath(ES + rest, posixpath.dirname(ES + src))
+    if rest == '' or rest.endswith('/'):
+        rel = './' if rel == '.' else rel + '/'
+    return rel + tail
+
+
+def page(src, text):
+    text = text.replace(HOST + EN + 'es/', HOST + ES)
+    text = re.sub(r'\b(href|src|action)="([^"]*)"', lambda m: f'{m[1]}="{where(m[2], src)}"', text)
+    text = re.sub(r'<script type="importmap">.*?</script>', lambda m: re.sub(
+        r'"(\.{1,2}/[^"]*)"', lambda n: '"' + where(n[1], src) + '"', m[0]), text, flags=re.S)
+    return text
+
+
+def translator(db):
+    con = sqlite3.connect(db)
+    tr = dict(con.execute('select en, es from t'))
+    stats = {'done': 0, 'left': 0}
+
+    def es(text, label=False):
+        if not isinstance(text, str) or not re.search('[A-Za-z]{2}', text):
+            return text
+        if label:
+            for r, f in TPL:
+                m = r.match(text)
+                if m:
+                    stats['done'] += 1
+                    return f.format(m[1])
+        out = []
+        for s in SPLIT.split(text):
+            t = tr.get(s)
+            stats['done' if t else 'left'] += 1
+            out.append(t or s)
+        return ' '.join(out)
+    return es, stats
+
+
+def main(out, db):
+    if not os.path.isdir(os.path.join(out, '.git')):
+        sys.exit(f'{out} is not a clone')
+    for name in os.listdir(out):
+        if name != '.git':
+            p = os.path.join(out, name)
+            shutil.rmtree(p) if os.path.isdir(p) else os.remove(p)
+    for d in CODE:
+        shutil.copytree(os.path.join(ROOT, d), os.path.join(out, d))
+    for f in CODE_FILES:
+        shutil.copy(os.path.join(ROOT, f), out)
+    open(os.path.join(out, '.nojekyll'), 'w').close()
+    open(os.path.join(out, 'README.md'), 'w', encoding='utf-8').write(
+        '# GeoHistory en español\n\nLa versión en español de [GeoHistory](https://ngcoding10.github.io/geohistory/): '
+        'https://ngcoding10.github.io/geohistory-es/\n\nThis repository is generated: do not edit it by hand. It is '
+        'written by `tools/build_es_repo.py` in [ngcoding10/geohistory](https://github.com/ngcoding10/geohistory), '
+        'which explains what is here. The event texts in `data/events/` are machine-translated from English with the '
+        'OPUS-MT English-Spanish model (Helsinki-NLP, Apache-2.0); the rest of the data is read from the English site.\n')
+
+    es_dir = os.path.join(ROOT, 'es')
+    for dirpath, _, files in os.walk(es_dir):
+        for f in files:
+            src = os.path.relpath(os.path.join(dirpath, f), es_dir).replace(os.sep, '/')
+            dst = os.path.join(out, src)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            if not f.endswith('.html'):
+                shutil.copy(os.path.join(dirpath, f), dst)
+                continue
+            text = open(os.path.join(dirpath, f), encoding='utf-8').read()
+            if src == '404.html':
+                text = text.replace(EN + 'es/', ES)
+                text = text.replace("location.pathname.indexOf('/geohistory/') === 0 ? '/geohistory/' : '/'",
+                                    "location.pathname.indexOf('/geohistory-es/') === 0 ? '/geohistory-es/' : '/'")
+                text = text.replace("var es = base + 'es/';", "var es = base;")
+                text = text.replace("a.href = base + a.getAttribute('data-root');",
+                                    f"a.href = '{HOST}{EN}' + a.getAttribute('data-root');")
+                text = text.replace('href="/geohistory/"', f'href="{HOST}{EN}"')
+            else:
+                text = page(src, text)
+            if src == 'index.html':
+                text = text.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n  <meta name="gh-shared-data" content="{EN}data/" data-own="{"" if db is None else "events"}">', 1)
+                assert 'gh-shared-data' in text
+            open(dst, 'w', encoding='utf-8').write(text)
+
+    sm = [l.replace(HOST + EN + 'es/', HOST + ES) for l in open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8')
+          if not l.strip().startswith('<url>') or HOST + EN + 'es/' in l]
+    open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(''.join(sm))
+    open(os.path.join(out, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {HOST}{ES}sitemap.xml\n')
+
+    if db is None:
+        print('no data/: events in English from the English site')
+        return
+    es, stats = translator(db)
+    ev_in, ev_out = os.path.join(ROOT, 'data', 'events'), os.path.join(out, 'data', 'events')
+    os.makedirs(ev_out)
+    for f in sorted(os.listdir(ev_in)):
+        doc = json.load(open(os.path.join(ev_in, f), encoding='utf-8'))
+        if f != 'index.json':
+            for e in doc['events'] + doc.get('ongoing', []):
+                for k in ('l', 'd', 'ds'):
+                    if k in e:
+                        e[k] = es(e[k], label=(k == 'l'))
+        with open(os.path.join(ev_out, f), 'w', encoding='utf-8') as fh:
+            json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
+    print('sentences in Spanish', stats['done'], 'still English', stats['left'])
+
+
+if __name__ == '__main__':
+    main(sys.argv[1], None if sys.argv[2] == '--english-events' else sys.argv[2])
