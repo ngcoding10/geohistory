@@ -552,6 +552,18 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/chronologicalhis02soutuoft and https://archive.org/details/chronologicalhis03soutuoft:
   393 events of 1610-1800, chosen and labelled by hand in `tools/curated/annals/west_indies.txt` (read by
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
+- **Travellers through Asia** (public domain): A Record of Buddhistic Kingdoms, being an account by the Chinese monk
+  Fâ-Hien of his travels in India and Ceylon, translated by James Legge (Oxford, 1886),
+  https://archive.org/details/arecordofbuddhis02124gut; Robert Kerr, A General History and Collection of Voyages and
+  Travels, volume 1 (Edinburgh, 1811), with the Arab accounts after Eusebius Renaudot, John of Plano Carpini and
+  William of Rubruck after Richard Hakluyt, https://archive.org/details/ageneralhistorya10600gut; The Itinerary of
+  Benjamin of Tudela, translated by Marcus Nathan Adler (London, 1907),
+  https://archive.org/details/theitineraryofbe14981gut; The Book of Ser Marco Polo the Venetian, translated by Henry
+  Yule, third edition revised by Henri Cordier (2 volumes, London, 1903),
+  https://archive.org/details/thetravelsofmarc10636gut and thetravelsofmarc12410gut; transcribed by Project Gutenberg,
+  copies kept by the Internet Archive (read on 24 December 2026): 808 events of 350-1307, chosen and labelled by hand
+  in `tools/curated/annals/travellers.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata
+  (CC0).
 - **Babur's memoirs** (public domain): The Bābur-nāma in English (Memoirs of Bābur), translated from the original
   Turki text by Annette Susannah Beveridge (London, 1922), https://archive.org/details/thebburnmainengl44608gut;
   transcribed by Project Gutenberg, copy kept by the Internet Archive (read on 23 and 24 December 2026): 570 events of

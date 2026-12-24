@@ -9701,10 +9701,16 @@
   {
    "q": "dQ312978",
    "set": {
-    "ya": 1
+    "ya": 1,
+    "lo": 112.23,
+    "la": 30.32,
+    "mc": "CN",
+    "loc": "Jingzhou",
+    "ap": null,
+    "mi": null
    },
-   "note": "Approximate: Wikipedia gives c. 422.",
-   "source": "https://en.wikipedia.org/wiki/Faxian",
+   "note": "He died in the monastery of Sin at King-chow (Jingzhou), as the Chinese lives of monks say (Legge's introduction).",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
    "verified": true
   },
   {
@@ -47824,6 +47830,4381 @@
    "drop": true,
    "note": "Left out: a line with two broken dates; Babur’s death and the accession of his son Humayun have records of their own.",
    "source": "https://www.wikidata.org/wiki/Q797848",
+   "verified": true
+  },
+  {
+   "q": "yp1260-04d0a483",
+   "set": {
+    "lo": 116.185,
+    "la": 42.358,
+    "mc": "CN",
+    "loc": "Shangdu",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yangtze River, in Tibet; its nearest known place is Shangdu.",
+   "verified": true
+  },
+  {
+   "q": "yp1275-e9fab4f3",
+   "set": {
+    "lo": 117.811,
+    "la": 30.946,
+    "mc": "CN",
+    "loc": "Tongling",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yangtze River, in Tibet; its nearest known place is Tongling.",
+   "verified": true
+  },
+  {
+   "q": "Q112524",
+   "set": {
+    "lo": 115.804,
+    "la": 32.899,
+    "mc": "CN",
+    "loc": "Fuyang",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yangtze River, in Tibet; its nearest known place is Fuyang.",
+   "source": "https://www.wikidata.org/wiki/Q112524",
+   "verified": true
+  },
+  {
+   "q": "yp1949-3934eb25",
+   "set": {
+    "lo": 119.42,
+    "la": 32.186,
+    "mc": "CN",
+    "loc": "Zhenjiang",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yangtze River, in Tibet; its nearest known place is Zhenjiang.",
+   "verified": true
+  },
+  {
+   "q": "Q82549",
+   "set": {
+    "lo": 115.98,
+    "la": 29.73,
+    "mc": "CN",
+    "loc": "Jiujiang",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yangtze River, in Tibet; it belongs at Jiujiang.",
+   "source": "https://www.wikidata.org/wiki/Q82549",
+   "verified": true
+  },
+  {
+   "q": "yp-340-798fc13f",
+   "set": {
+    "lo": 28.984,
+    "la": 41.013,
+    "mc": "TR",
+    "loc": "Byzantium",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Byzantium.",
+   "verified": true
+  },
+  {
+   "q": "yp-339-6d812dbf",
+   "set": {
+    "lo": 28.8,
+    "la": 45.1,
+    "mc": "RO",
+    "loc": "Danube Delta",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is the delta.",
+   "verified": true
+  },
+  {
+   "q": "yp453-e59dd533",
+   "set": {
+    "lo": 28.976,
+    "la": 41.012,
+    "mc": "TR",
+    "loc": "Constantinople",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Constantinople.",
+   "verified": true
+  },
+  {
+   "q": "yp468-79481a1e",
+   "set": {
+    "lo": 28.976,
+    "la": 41.012,
+    "mc": "TR",
+    "loc": "Constantinople",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Constantinople.",
+   "verified": true
+  },
+  {
+   "q": "yp539-7c87f15c",
+   "set": {
+    "lo": 28.976,
+    "la": 41.012,
+    "mc": "TR",
+    "loc": "Constantinople",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Constantinople.",
+   "verified": true
+  },
+  {
+   "q": "yp617-e7a59788",
+   "set": {
+    "lo": 28.976,
+    "la": 41.012,
+    "mc": "TR",
+    "loc": "Constantinople",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Constantinople.",
+   "verified": true
+  },
+  {
+   "q": "Q933963",
+   "set": {
+    "lo": 16.861,
+    "la": 48.113,
+    "mc": "AT",
+    "loc": "Carnuntum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Carnuntum.",
+   "source": "https://www.wikidata.org/wiki/Q933963",
+   "verified": true
+  },
+  {
+   "q": "yp546-60ecbc27",
+   "set": {
+    "lo": 16.861,
+    "la": 48.113,
+    "mc": "AT",
+    "loc": "Carnuntum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Carnuntum.",
+   "verified": true
+  },
+  {
+   "q": "yp237-45da8515",
+   "set": {
+    "lo": 19.621,
+    "la": 44.9795,
+    "mc": "RS",
+    "loc": "Sirmium",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Sirmium.",
+   "verified": true
+  },
+  {
+   "q": "yp245-422d166c",
+   "set": {
+    "lo": 21.167,
+    "la": 44.716,
+    "mc": "RS",
+    "loc": "Viminacium",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Viminacium.",
+   "verified": true
+  },
+  {
+   "q": "yp257-4ca48606",
+   "set": {
+    "lo": 21.167,
+    "la": 44.716,
+    "mc": "RS",
+    "loc": "Viminacium",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Viminacium.",
+   "verified": true
+  },
+  {
+   "q": "yp246-f21260ea",
+   "set": {
+    "lo": 24.483,
+    "la": 43.7,
+    "mc": "BG",
+    "loc": "Oescus",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Oescus.",
+   "verified": true
+  },
+  {
+   "q": "yp447-0558739b",
+   "set": {
+    "lo": 24.483,
+    "la": 43.7,
+    "mc": "BG",
+    "loc": "Oescus",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Oescus.",
+   "verified": true
+  },
+  {
+   "q": "yp253-429d3bcd",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp382-bb5dcb4f",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp400-cd12b35c",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp412-04981467",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp604-826753d7",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp595-68c84a51",
+   "set": {
+    "lo": 25.394,
+    "la": 43.614,
+    "mc": "BG",
+    "loc": "Novae",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Novae.",
+   "verified": true
+  },
+  {
+   "q": "yp247-22388330",
+   "set": {
+    "lo": 27.259,
+    "la": 44.121,
+    "mc": "BG",
+    "loc": "Durostorum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Durostorum.",
+   "verified": true
+  },
+  {
+   "q": "yp304-08698a15",
+   "set": {
+    "lo": 27.259,
+    "la": 44.121,
+    "mc": "BG",
+    "loc": "Durostorum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Durostorum.",
+   "verified": true
+  },
+  {
+   "q": "yp394-472354f9",
+   "set": {
+    "lo": 27.259,
+    "la": 44.121,
+    "mc": "BG",
+    "loc": "Durostorum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Durostorum.",
+   "verified": true
+  },
+  {
+   "q": "yp528-ce9ed180",
+   "set": {
+    "lo": 27.259,
+    "la": 44.121,
+    "mc": "BG",
+    "loc": "Durostorum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Durostorum.",
+   "verified": true
+  },
+  {
+   "q": "yp593-9c9979fe",
+   "set": {
+    "lo": 27.259,
+    "la": 44.121,
+    "mc": "BG",
+    "loc": "Durostorum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Durostorum.",
+   "verified": true
+  },
+  {
+   "q": "yp1047-ea2aa078",
+   "set": {
+    "lo": 27.26,
+    "la": 44.119,
+    "mc": "BG",
+    "loc": "Silistra",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Silistra.",
+   "verified": true
+  },
+  {
+   "q": "yp1095-c796a172",
+   "set": {
+    "lo": 27.26,
+    "la": 44.119,
+    "mc": "BG",
+    "loc": "Silistra",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Silistra.",
+   "verified": true
+  },
+  {
+   "q": "yp282-d83aa3e8",
+   "set": {
+    "lo": 19.0383,
+    "la": 47.5408,
+    "mc": "HU",
+    "loc": "Aquincum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Aquincum.",
+   "verified": true
+  },
+  {
+   "q": "yp321-8be6c544",
+   "set": {
+    "lo": 22.67,
+    "la": 44.62,
+    "mc": "RO",
+    "loc": "Drobeta",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Drobeta.",
+   "verified": true
+  },
+  {
+   "q": "yp323-6b4f50c3",
+   "set": {
+    "lo": 24.459,
+    "la": 43.764,
+    "mc": "RO",
+    "loc": "Sucidava",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Sucidava.",
+   "verified": true
+  },
+  {
+   "q": "yp338-0c203f98",
+   "set": {
+    "lo": 24.459,
+    "la": 43.764,
+    "mc": "RO",
+    "loc": "Sucidava",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Sucidava.",
+   "verified": true
+  },
+  {
+   "q": "yp366-30341c03",
+   "set": {
+    "lo": 26.619,
+    "la": 44.039,
+    "mc": "BG",
+    "loc": "Transmarisca",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Transmarisca.",
+   "verified": true
+  },
+  {
+   "q": "yp369-dffdafa3",
+   "set": {
+    "lo": 28.46,
+    "la": 45.27,
+    "mc": "RO",
+    "loc": "Noviodunum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Noviodunum.",
+   "verified": true
+  },
+  {
+   "q": "yp386-773b6bac",
+   "set": {
+    "lo": 28.46,
+    "la": 45.27,
+    "mc": "RO",
+    "loc": "Noviodunum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Noviodunum.",
+   "verified": true
+  },
+  {
+   "q": "yp374-68f80d62",
+   "set": {
+    "lo": 18.1778,
+    "la": 47.7328,
+    "mc": "HU",
+    "loc": "Brigetio",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Brigetio.",
+   "verified": true
+  },
+  {
+   "q": "yp408-1fdef614",
+   "set": {
+    "lo": 22.522,
+    "la": 43.889,
+    "mc": "BG",
+    "loc": "Castra Martis",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Castra Martis.",
+   "verified": true
+  },
+  {
+   "q": "yp409-5824cdca",
+   "set": {
+    "lo": 12.2,
+    "la": 44.417,
+    "mc": "IT",
+    "loc": "Ravenna",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Ravenna.",
+   "verified": true
+  },
+  {
+   "q": "yp440-1c9a7190",
+   "set": {
+    "lo": 21.05,
+    "la": 44.71,
+    "mc": "RS",
+    "loc": "Margum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Margum.",
+   "verified": true
+  },
+  {
+   "q": "yp441-53c0e4db",
+   "set": {
+    "lo": 21.05,
+    "la": 44.71,
+    "mc": "RS",
+    "loc": "Margum",
+    "ap": 1,
+    "mi": null,
+    "l": "The Huns, led by Attila, attack Constantia, opposite Margum, one of the few remaining Roman forts on the…",
+    "d": "The Huns, led by Attila, attack Constantia, opposite Margum, one of the few remaining Roman forts on the northern bank of the Danube, and designated as a secure trading post."
+   },
+   "note": "Constantia, the fort where Romans and Huns traded, lay across the Danube from Margum in Serbia; the line had taken it for Constanţa on the Black Sea.",
+   "verified": true
+  },
+  {
+   "q": "yp449-00f8d3cd",
+   "set": {
+    "lo": 20.167,
+    "la": 46.25,
+    "mc": "HU",
+    "loc": "Szeged",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Szeged.",
+   "verified": true
+  },
+  {
+   "q": "yp488-4cb794b7",
+   "set": {
+    "lo": 15.578,
+    "la": 48.394,
+    "mc": "AT",
+    "loc": "Mautern an der Donau",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Mautern an der Donau.",
+   "verified": true
+  },
+  {
+   "q": "yp559-d90b9834",
+   "set": {
+    "lo": 28.46,
+    "la": 45.27,
+    "mc": "RO",
+    "loc": "Noviodunum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Noviodunum.",
+   "verified": true
+  },
+  {
+   "q": "yp587-bfafaf18",
+   "set": {
+    "lo": 20.457,
+    "la": 44.818,
+    "mc": "RS",
+    "loc": "Belgrade",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Belgrade.",
+   "verified": true
+  },
+  {
+   "q": "yp591-96ed5284",
+   "set": {
+    "lo": 27.641,
+    "la": 42.557,
+    "mc": "BG",
+    "loc": "Anchialus",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Anchialus.",
+   "verified": true
+  },
+  {
+   "q": "yp597-9570a5dd",
+   "set": {
+    "lo": 28.638,
+    "la": 44.173,
+    "mc": "RO",
+    "loc": "Tomis",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Tomis.",
+   "verified": true
+  },
+  {
+   "q": "yp756-12cd8303",
+   "set": {
+    "lo": 26.556,
+    "la": 41.677,
+    "mc": "TR",
+    "loc": "Adrianople",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Adrianople.",
+   "verified": true
+  },
+  {
+   "q": "yp802-eb471a9a",
+   "set": {
+    "lo": 27.125,
+    "la": 43.388,
+    "mc": "BG",
+    "loc": "Pliska",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; Pliska stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp864-91fea0c7",
+   "set": {
+    "lo": 16.978,
+    "la": 48.174,
+    "mc": "SK",
+    "loc": "Devín Castle",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Devín Castle.",
+   "verified": true
+  },
+  {
+   "q": "yp1059-26cd7035",
+   "set": {
+    "lo": 23.322,
+    "la": 42.698,
+    "mc": "BG",
+    "loc": "Sofia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Sofia.",
+   "verified": true
+  },
+  {
+   "q": "yp1239-6261fbc8",
+   "set": {
+    "lo": 19.7,
+    "la": 46.9,
+    "mc": "HU",
+    "loc": "Kecskemét",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Kecskemét.",
+   "verified": true
+  },
+  {
+   "q": "yp1444-044f022d",
+   "set": {
+    "lo": 22.396,
+    "la": 44.725,
+    "mc": "RO",
+    "loc": "Orșova",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; its nearest known place is Orșova.",
+   "verified": true
+  },
+  {
+   "q": "yp1686-b4f9ed20",
+   "set": {
+    "lo": 18.217,
+    "la": 46.083,
+    "mc": "HU",
+    "loc": "Pécs",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Danube, in the Black Forest; it belongs at Pécs.",
+   "verified": true
+  },
+  {
+   "q": "yp-55-ca1cb019",
+   "set": {
+    "lo": 5.404,
+    "la": 51.804,
+    "mc": "NL",
+    "loc": "Kessel",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Kessel.",
+   "verified": true
+  },
+  {
+   "q": "yp-55-e3e09b4e",
+   "set": {
+    "lo": 5.404,
+    "la": 51.804,
+    "mc": "NL",
+    "loc": "Kessel",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Meuse; it belongs at Kessel.",
+   "verified": true
+  },
+  {
+   "q": "yp-38-6c5e6f56",
+   "set": {
+    "lo": -0.58,
+    "la": 44.84,
+    "mc": "FR",
+    "loc": "Burdigala",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Burdigala.",
+   "verified": true
+  },
+  {
+   "q": "Q1094641",
+   "set": {
+    "lo": 6.958,
+    "la": 50.942,
+    "mc": "DE",
+    "loc": "Cologne",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Cologne.",
+   "source": "https://www.wikidata.org/wiki/Q1094641",
+   "verified": true
+  },
+  {
+   "q": "yp69-6ce73ed4",
+   "set": {
+    "lo": 5.122,
+    "la": 52.091,
+    "mc": "NL",
+    "loc": "Utrecht",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Utrecht.",
+   "verified": true
+  },
+  {
+   "q": "yp719-2b0566a8",
+   "set": {
+    "lo": 5.122,
+    "la": 52.091,
+    "mc": "NL",
+    "loc": "Utrecht",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Utrecht.",
+   "verified": true
+  },
+  {
+   "q": "Q9173669",
+   "set": {
+    "lo": 5.6,
+    "la": 51.87,
+    "mc": "NL",
+    "loc": "Betuwe",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Betuwe.",
+   "source": "https://www.wikidata.org/wiki/Q9173669",
+   "verified": true
+  },
+  {
+   "q": "yp73-e6743fa7",
+   "set": {
+    "lo": 8.617,
+    "la": 48.167,
+    "mc": "DE",
+    "loc": "Rottweil",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Rottweil.",
+   "verified": true
+  },
+  {
+   "q": "yp213-6f5790db",
+   "set": {
+    "lo": 8.2674,
+    "la": 49.9951,
+    "mc": "DE",
+    "loc": "Mogontiacum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Mogontiacum.",
+   "verified": true
+  },
+  {
+   "q": "yp254-7d80b2c5",
+   "set": {
+    "lo": 8.2674,
+    "la": 49.9951,
+    "mc": "DE",
+    "loc": "Mogontiacum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Mogontiacum.",
+   "verified": true
+  },
+  {
+   "q": "yp366-e6658cce",
+   "set": {
+    "lo": 8.2674,
+    "la": 49.9951,
+    "mc": "DE",
+    "loc": "Mogontiacum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Mogontiacum.",
+   "verified": true
+  },
+  {
+   "q": "Q133844693",
+   "set": {
+    "lo": 8.2674,
+    "la": 49.9951,
+    "mc": "DE",
+    "loc": "Mogontiacum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Mogontiacum.",
+   "source": "https://www.wikidata.org/wiki/Q133844693",
+   "verified": true
+  },
+  {
+   "q": "Q684915",
+   "set": {
+    "lo": 8.2674,
+    "la": 49.9951,
+    "mc": "DE",
+    "loc": "Mogontiacum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Mogontiacum.",
+   "source": "https://www.wikidata.org/wiki/Q684915",
+   "verified": true
+  },
+  {
+   "q": "yp280-2df50624",
+   "set": {
+    "lo": 6.958,
+    "la": 50.942,
+    "mc": "DE",
+    "loc": "Cologne",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Cologne.",
+   "verified": true
+  },
+  {
+   "q": "yp308-7d645d98",
+   "set": {
+    "lo": 6.958,
+    "la": 50.942,
+    "mc": "DE",
+    "loc": "Cologne",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Cologne.",
+   "verified": true
+  },
+  {
+   "q": "yp1374-92671882",
+   "set": {
+    "lo": 6.958,
+    "la": 50.942,
+    "mc": "DE",
+    "loc": "Cologne",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Cologne.",
+   "verified": true
+  },
+  {
+   "q": "yp1540-4b86916c",
+   "set": {
+    "lo": 6.958,
+    "la": 50.942,
+    "mc": "DE",
+    "loc": "Cologne",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Cologne.",
+   "verified": true
+  },
+  {
+   "q": "yp320-32b499f2",
+   "set": {
+    "lo": 6.639,
+    "la": 49.756,
+    "mc": "DE",
+    "loc": "Trier",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Trier.",
+   "verified": true
+  },
+  {
+   "q": "yp371-d8df0328",
+   "set": {
+    "lo": 6.639,
+    "la": 49.756,
+    "mc": "DE",
+    "loc": "Trier",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Trier.",
+   "verified": true
+  },
+  {
+   "q": "yp350-b1e9b698",
+   "set": {
+    "lo": 4.299,
+    "la": 46.951,
+    "mc": "FR",
+    "loc": "Autun",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Autun.",
+   "verified": true
+  },
+  {
+   "q": "yp354-1b011ad5",
+   "set": {
+    "lo": 7.752,
+    "la": 48.583,
+    "mc": "FR",
+    "loc": "Argentoratum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Argentoratum.",
+   "verified": true
+  },
+  {
+   "q": "yp352-d81c93b3",
+   "set": {
+    "lo": 7.752,
+    "la": 48.583,
+    "mc": "FR",
+    "loc": "Argentoratum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Moselle; its nearest known place is Argentoratum.",
+   "verified": true
+  },
+  {
+   "q": "yp405-b9ef9168",
+   "set": {
+    "lo": 11.3,
+    "la": 43.8,
+    "mc": "IT",
+    "loc": "Fiesole",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Fiesole.",
+   "verified": true
+  },
+  {
+   "q": "yp573-fe57c4f0",
+   "set": {
+    "lo": 4.029,
+    "la": 49.265,
+    "mc": "FR",
+    "loc": "Reims",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; Reims stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp730-5650af12",
+   "set": {
+    "lo": 9.213,
+    "la": 47.668,
+    "mc": "DE",
+    "loc": "Konstanz",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; Konstanz stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp840-0ab17f03",
+   "set": {
+    "lo": 8.056,
+    "la": 49.975,
+    "mc": "DE",
+    "loc": "Ingelheim am Rhein",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Ingelheim am Rhein.",
+   "verified": true
+  },
+  {
+   "q": "yp857-a0e95bb4",
+   "set": {
+    "lo": 6.454,
+    "la": 51.662,
+    "mc": "DE",
+    "loc": "Xanten",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; its nearest known place is Xanten.",
+   "verified": true
+  },
+  {
+   "q": "yp921-58d3ecd2",
+   "set": {
+    "lo": 7.1,
+    "la": 50.734,
+    "mc": "DE",
+    "loc": "Bonn",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Bonn.",
+   "verified": true
+  },
+  {
+   "q": "yp954-aa50bb81",
+   "set": {
+    "lo": 8.362,
+    "la": 49.63,
+    "mc": "DE",
+    "loc": "Worms",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Worms.",
+   "verified": true
+  },
+  {
+   "q": "yp1672-8c987ad8",
+   "set": {
+    "lo": 6.118,
+    "la": 51.862,
+    "mc": "NL",
+    "loc": "Lobith",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Lobith.",
+   "verified": true
+  },
+  {
+   "q": "Q504721",
+   "set": {
+    "lo": 1.614,
+    "la": 50.725,
+    "mc": "FR",
+    "loc": "Boulogne-sur-Mer",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rhine, in the Alps; it belongs at Boulogne-sur-Mer.",
+   "source": "https://www.wikidata.org/wiki/Q504721",
+   "verified": true
+  },
+  {
+   "q": "Q108312149",
+   "set": {
+    "lo": 38.015,
+    "la": 36.83,
+    "mc": "TR",
+    "loc": "Carchemish",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Carchemish.",
+   "source": "https://www.wikidata.org/wiki/Q108312149",
+   "verified": true
+  },
+  {
+   "q": "Q108805752",
+   "set": {
+    "lo": 38.015,
+    "la": 36.83,
+    "mc": "TR",
+    "loc": "Carchemish",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Carchemish.",
+   "source": "https://www.wikidata.org/wiki/Q108805752",
+   "verified": true
+  },
+  {
+   "q": "yp-332-e297fd27",
+   "set": {
+    "lo": 35.2,
+    "la": 33.267,
+    "mc": "LB",
+    "loc": "Tyre",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Tyre.",
+   "verified": true
+  },
+  {
+   "q": "yp-310-873a2750",
+   "set": {
+    "lo": 44.424,
+    "la": 32.523,
+    "mc": "IQ",
+    "loc": "Babylon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Babylon.",
+   "verified": true
+  },
+  {
+   "q": "yp-92-063fd366",
+   "set": {
+    "lo": 38.366,
+    "la": 38.423,
+    "mc": "TR",
+    "loc": "Melitene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Melitene.",
+   "verified": true
+  },
+  {
+   "q": "yp683-126ac0c3",
+   "set": {
+    "lo": 38.366,
+    "la": 38.423,
+    "mc": "TR",
+    "loc": "Melitene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Melitene.",
+   "verified": true
+  },
+  {
+   "q": "yp831-b20b3e68",
+   "set": {
+    "lo": 38.366,
+    "la": 38.423,
+    "mc": "TR",
+    "loc": "Melitene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Melitene.",
+   "verified": true
+  },
+  {
+   "q": "yp1069-42b458cf",
+   "set": {
+    "lo": 38.366,
+    "la": 38.423,
+    "mc": "TR",
+    "loc": "Melitene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Melitene.",
+   "verified": true
+  },
+  {
+   "q": "yp1070-bc4a0e44",
+   "set": {
+    "lo": 38.366,
+    "la": 38.423,
+    "mc": "TR",
+    "loc": "Melitene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Melitene.",
+   "verified": true
+  },
+  {
+   "q": "yp-40-4aa2e65c",
+   "set": {
+    "lo": 37.866,
+    "la": 37.059,
+    "mc": "TR",
+    "loc": "Zeugma",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Zeugma.",
+   "verified": true
+  },
+  {
+   "q": "yp337-b914a57a",
+   "set": {
+    "lo": 41.217,
+    "la": 37.067,
+    "mc": "TR",
+    "loc": "Nisibis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Nisibis.",
+   "verified": true
+  },
+  {
+   "q": "yp363-3f544059",
+   "set": {
+    "lo": 44.581,
+    "la": 33.094,
+    "mc": "IQ",
+    "loc": "Ctesiphon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Ctesiphon.",
+   "verified": true
+  },
+  {
+   "q": "yp540-f8bed5ce",
+   "set": {
+    "lo": 38.77,
+    "la": 35.9,
+    "mc": "SY",
+    "loc": "Sura",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Sura.",
+   "verified": true
+  },
+  {
+   "q": "yp582-df6de945",
+   "set": {
+    "lo": 39.755,
+    "la": 37.224,
+    "mc": "TR",
+    "loc": "Viranşehir",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; it belongs at Viranşehir.",
+   "verified": true
+  },
+  {
+   "q": "yp604-2adeb514",
+   "set": {
+    "lo": 40.933,
+    "la": 37.183,
+    "mc": "TR",
+    "loc": "Dara",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Dara.",
+   "verified": true
+  },
+  {
+   "q": "Q138798967",
+   "set": {
+    "lo": 44.39,
+    "la": 31.98,
+    "mc": "IQ",
+    "loc": "al-Hira",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is al-Hira.",
+   "source": "https://www.wikidata.org/wiki/Q138798967",
+   "verified": true
+  },
+  {
+   "q": "yp701-82cd1274",
+   "set": {
+    "lo": 41.276,
+    "la": 39.91,
+    "mc": "TR",
+    "loc": "Erzurum",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Erzurum.",
+   "verified": true
+  },
+  {
+   "q": "yp746-f32e5897",
+   "set": {
+    "lo": 40.735,
+    "la": 37.313,
+    "mc": "TR",
+    "loc": "Mardin",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Mardin.",
+   "verified": true
+  },
+  {
+   "q": "yp876-c6466da6",
+   "set": {
+    "lo": 45.05,
+    "la": 32.87,
+    "mc": "IQ",
+    "loc": "Dayr al-Aqul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Dayr al-Aqul.",
+   "verified": true
+  },
+  {
+   "q": "yp881-ba8fc8d9",
+   "set": {
+    "lo": 48.066,
+    "la": 30.436,
+    "mc": "IQ",
+    "loc": "al-Mukhtara",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is al-Mukhtara.",
+   "verified": true
+  },
+  {
+   "q": "yp1123-464ad000",
+   "set": {
+    "lo": 39.033,
+    "la": 38.029,
+    "mc": "TR",
+    "loc": "Gerger",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Gerger.",
+   "verified": true
+  },
+  {
+   "q": "yp1160-c10fb182",
+   "set": {
+    "lo": 36.945,
+    "la": 37.587,
+    "mc": "TR",
+    "loc": "Marash",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Marash.",
+   "verified": true
+  },
+  {
+   "q": "yp1281-2b95e69f",
+   "set": {
+    "lo": 37.16,
+    "la": 36.2,
+    "mc": "SY",
+    "loc": "Aleppo",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Aleppo.",
+   "verified": true
+  },
+  {
+   "q": "yp1299-6b964c81",
+   "set": {
+    "lo": 38.481,
+    "la": 35.898,
+    "mc": "SY",
+    "loc": "Qal'at Ja'bar",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Qal'at Ja'bar.",
+   "verified": true
+  },
+  {
+   "q": "yp1839-07b5a6a5",
+   "set": {
+    "lo": 37.977,
+    "la": 37.025,
+    "mc": "TR",
+    "loc": "Birecik",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Euphrates, at its mouth in Iraq; its nearest known place is Birecik.",
+   "verified": true
+  },
+  {
+   "q": "yp1541-912f28b7",
+   "set": {
+    "lo": -90.571,
+    "la": 34.2,
+    "mc": "US",
+    "loc": "Clarksdale, Mississippi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; its nearest known place is Clarksdale, Mississippi.",
+   "verified": true
+  },
+  {
+   "q": "yp1543-af66682a",
+   "set": {
+    "lo": -91.15,
+    "la": 33.9,
+    "mc": "US",
+    "loc": "Rosedale, Mississippi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; its nearest known place is Rosedale, Mississippi.",
+   "verified": true
+  },
+  {
+   "q": "yp1673-dda97d6a",
+   "set": {
+    "lo": -84.726,
+    "la": 45.866,
+    "mc": "US",
+    "loc": "St. Ignace, Michigan",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at St. Ignace, Michigan.",
+   "verified": true
+  },
+  {
+   "q": "yp1685-6171aaed",
+   "set": {
+    "lo": -96.21,
+    "la": 28.566,
+    "mc": "US",
+    "loc": "Matagorda Bay",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at Matagorda Bay.",
+   "verified": true
+  },
+  {
+   "q": "yp1699-691d1974",
+   "set": {
+    "lo": -88.797,
+    "la": 30.41,
+    "mc": "US",
+    "loc": "Ocean Springs, Mississippi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at Ocean Springs, Mississippi.",
+   "verified": true
+  },
+  {
+   "q": "Q495858",
+   "set": {
+    "lo": -88.703,
+    "la": 34.258,
+    "mc": "US",
+    "loc": "Tupelo, Mississippi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; its nearest known place is Tupelo, Mississippi.",
+   "source": "https://www.wikidata.org/wiki/Q495858",
+   "verified": true
+  },
+  {
+   "q": "yp1767-b4111f9b",
+   "set": {
+    "lo": -90.078,
+    "la": 29.976,
+    "mc": "US",
+    "loc": "New Orleans",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at New Orleans.",
+   "verified": true
+  },
+  {
+   "q": "Q7427639",
+   "set": {
+    "lo": -90.218,
+    "la": 29.962,
+    "mc": "US",
+    "loc": "River Ridge, Louisiana",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at River Ridge, Louisiana.",
+   "source": "https://www.wikidata.org/wiki/Q7427639",
+   "verified": true
+  },
+  {
+   "q": "yp1855-e7375579",
+   "set": {
+    "lo": -93.268,
+    "la": 44.963,
+    "mc": "US",
+    "loc": "Minneapolis",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at Minneapolis.",
+   "verified": true
+  },
+  {
+   "q": "yp1862-2e133e22",
+   "set": {
+    "lo": -91.179,
+    "la": 30.448,
+    "mc": "US",
+    "loc": "Baton Rouge, Louisiana",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; its nearest known place is Baton Rouge, Louisiana.",
+   "verified": true
+  },
+  {
+   "q": "yp1976-fd931a06",
+   "set": {
+    "lo": -90.369,
+    "la": 29.962,
+    "mc": "US",
+    "loc": "Destrehan, Louisiana",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mississippi River, at its mouth; it belongs at Destrehan, Louisiana.",
+   "verified": true
+  },
+  {
+   "q": "yp690-9295a4bc",
+   "set": {
+    "lo": 1.077,
+    "la": 51.278,
+    "mc": "GB",
+    "loc": "Canterbury",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; Canterbury stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp871-fb815791",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "yp1052-1016dfbb",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "yp1212-e3a41d72",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "Q1252830",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "source": "https://www.wikidata.org/wiki/Q1252830",
+   "verified": true
+  },
+  {
+   "q": "yp1684-0e5896b3",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "yp1726-f2b4b4df",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; it belongs at London.",
+   "verified": true
+  },
+  {
+   "q": "yp879-4103206b",
+   "set": {
+    "lo": 0.74,
+    "la": 52.41,
+    "mc": "GB",
+    "loc": "Thetford",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; Thetford stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp957-0ad7f451",
+   "set": {
+    "lo": -1.695,
+    "la": 52.634,
+    "mc": "GB",
+    "loc": "Tamworth",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole River Thames, at its source; Tamworth stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "Q136090356",
+   "set": {
+    "lo": 114.98,
+    "la": 35.7,
+    "mc": "CN",
+    "loc": "Puyang",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellow River, in Shandong; its nearest known place is Puyang.",
+   "source": "https://www.wikidata.org/wiki/Q136090356",
+   "verified": true
+  },
+  {
+   "q": "yp947-f46b8f6c",
+   "set": {
+    "lo": 114.345,
+    "la": 34.795,
+    "mc": "CN",
+    "loc": "Kaifeng",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellow River, in Shandong; it belongs at Kaifeng.",
+   "verified": true
+  },
+  {
+   "q": "yp1642-ad76e3ec",
+   "set": {
+    "lo": 114.345,
+    "la": 34.795,
+    "mc": "CN",
+    "loc": "Kaifeng",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellow River, in Shandong; it belongs at Kaifeng.",
+   "verified": true
+  },
+  {
+   "q": "yp1126-8f8a442f",
+   "set": {
+    "lo": 114.544,
+    "la": 35.672,
+    "mc": "CN",
+    "loc": "Xun County",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellow River, in Shandong; its nearest known place is Xun County.",
+   "verified": true
+  },
+  {
+   "q": "yp1853-8b73bd3b",
+   "set": {
+    "lo": 112.985,
+    "la": 34.751,
+    "mc": "CN",
+    "loc": "Gongyi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellow River, in Shandong; its nearest known place is Gongyi.",
+   "verified": true
+  },
+  {
+   "q": "yp1064-c7e92094",
+   "set": {
+    "lo": 51.434,
+    "la": 35.597,
+    "mc": "IR",
+    "loc": "Rayy",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole river Amu Darya; Rayy stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp1059-4ca9fce3",
+   "set": {
+    "lo": 62.193,
+    "la": 37.663,
+    "mc": "TM",
+    "loc": "Merv",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Kızılırmak River; Merv stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp-220-e4f24f78",
+   "set": {
+    "lo": -4.033,
+    "la": 39.867,
+    "mc": "ES",
+    "loc": "Toledo",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tagus, at its mouth; its nearest known place is Toledo.",
+   "verified": true
+  },
+  {
+   "q": "Q131543122",
+   "set": {
+    "lo": -5.678,
+    "la": 39.814,
+    "mc": "ES",
+    "loc": "Almaraz",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tagus, at its mouth; its nearest known place is Almaraz.",
+   "source": "https://www.wikidata.org/wiki/Q131543122",
+   "verified": true
+  },
+  {
+   "q": "yp1749-71d85d14",
+   "set": {
+    "lo": -80.0,
+    "la": 40.442,
+    "mc": "US",
+    "loc": "Pittsburgh",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Ohio River, at its mouth; its nearest known place is Pittsburgh.",
+   "verified": true
+  },
+  {
+   "q": "yp1749-f4d92e87",
+   "set": {
+    "lo": -80.0,
+    "la": 40.442,
+    "mc": "US",
+    "loc": "Pittsburgh",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Ohio River, at its mouth; its nearest known place is Pittsburgh.",
+   "verified": true
+  },
+  {
+   "q": "Q119932617",
+   "set": {
+    "lo": -80.668,
+    "la": 40.574,
+    "mc": "US",
+    "loc": "Yellow Creek, Ohio",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Ohio River, at its mouth; its nearest known place is Yellow Creek, Ohio.",
+   "source": "https://www.wikidata.org/wiki/Q119932617",
+   "verified": true
+  },
+  {
+   "q": "yp1898-681a19f9",
+   "set": {
+    "lo": -88.13,
+    "la": 37.7,
+    "mc": "US",
+    "loc": "Old Shawneetown, Illinois",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Ohio River, at its mouth; it belongs at Old Shawneetown, Illinois.",
+   "verified": true
+  },
+  {
+   "q": "yp645-8d873688",
+   "set": {
+    "lo": 122.78,
+    "la": 40.77,
+    "mc": "CN",
+    "loc": "Ansi",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yalu River; its nearest known place is Ansi.",
+   "verified": true
+  },
+  {
+   "q": "Q109458658",
+   "set": {
+    "lo": 124.643,
+    "la": 39.749,
+    "mc": "KP",
+    "loc": "Cholsan County",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yalu River; it belongs at Cholsan County.",
+   "source": "https://www.wikidata.org/wiki/Q109458658",
+   "verified": true
+  },
+  {
+   "q": "yp1618-cc630bcc",
+   "set": {
+    "lo": 37.217,
+    "la": 10.983,
+    "mc": "ET",
+    "loc": "Gish Abay",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Blue Nile, at Khartoum; it belongs at Gish Abay.",
+   "verified": true
+  },
+  {
+   "q": "yp1898-d2f0874c",
+   "set": {
+    "lo": 32.11,
+    "la": 9.887,
+    "mc": "SS",
+    "loc": "Fashoda",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Blue Nile, at Khartoum; it belongs at Fashoda.",
+   "verified": true
+  },
+  {
+   "q": "Q842380",
+   "set": {
+    "lo": 31.561,
+    "la": 6.213,
+    "mc": "SS",
+    "loc": "Bor",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Blue Nile, at Khartoum; its nearest known place is Bor.",
+   "source": "https://www.wikidata.org/wiki/Q842380",
+   "verified": true
+  },
+  {
+   "q": "yp1898-8c7880ed",
+   "set": {
+    "lo": 32.483,
+    "la": 15.65,
+    "mc": "SD",
+    "loc": "Omdurman",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river White Nile; it belongs at Omdurman.",
+   "verified": true
+  },
+  {
+   "q": "dQ39938",
+   "set": {
+    "lo": 31.117,
+    "la": 30.9,
+    "mc": "EG",
+    "loc": "Nile Delta",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Nile, at Khartoum; its nearest known place is the delta.",
+   "source": "https://www.wikidata.org/wiki/Q39938",
+   "verified": true
+  },
+  {
+   "q": "dQ171876",
+   "set": {
+    "lo": 30.873,
+    "la": 27.808,
+    "mc": "EG",
+    "loc": "Antinoöpolis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Nile, at Khartoum; its nearest known place is Antinoöpolis.",
+   "source": "https://www.wikidata.org/wiki/Q171876",
+   "verified": true
+  },
+  {
+   "q": "yp1219-81dbd35c",
+   "set": {
+    "lo": 31.817,
+    "la": 31.417,
+    "mc": "EG",
+    "loc": "Damietta",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Nile, at Khartoum; it belongs at Damietta.",
+   "verified": true
+  },
+  {
+   "q": "yp631-eabb63f1",
+   "set": {
+    "lo": 72.433,
+    "la": 34.017,
+    "mc": "PK",
+    "loc": "Hund",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Indus River, at its mouth; it belongs at Hund.",
+   "verified": true
+  },
+  {
+   "q": "Q136469148",
+   "set": {
+    "lo": 71.471,
+    "la": 30.198,
+    "mc": "PK",
+    "loc": "Multan",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Indus River, at its mouth; its nearest known place is Multan.",
+   "source": "https://www.wikidata.org/wiki/Q136469148",
+   "verified": true
+  },
+  {
+   "q": "yp874-61ed280f",
+   "set": {
+    "lo": -1.613,
+    "la": 54.978,
+    "mc": "GB",
+    "loc": "Newcastle upon Tyne",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; its nearest known place is Newcastle upon Tyne.",
+   "verified": true
+  },
+  {
+   "q": "yp1771-5bdc94e7",
+   "set": {
+    "lo": -1.613,
+    "la": 54.978,
+    "mc": "GB",
+    "loc": "Newcastle upon Tyne",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; it belongs at Newcastle upon Tyne.",
+   "verified": true
+  },
+  {
+   "q": "yp1095-9503afa1",
+   "set": {
+    "lo": -1.423,
+    "la": 55.017,
+    "mc": "GB",
+    "loc": "Tynemouth",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; its nearest known place is Tynemouth.",
+   "verified": true
+  },
+  {
+   "q": "yp1790-bbfda35e",
+   "set": {
+    "lo": -1.432,
+    "la": 54.999,
+    "mc": "GB",
+    "loc": "South Shields",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; it belongs at South Shields.",
+   "verified": true
+  },
+  {
+   "q": "yp1906-1ab98446",
+   "set": {
+    "lo": -1.534,
+    "la": 54.991,
+    "mc": "GB",
+    "loc": "Wallsend",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; it belongs at Wallsend.",
+   "verified": true
+  },
+  {
+   "q": "Q9542",
+   "set": {
+    "lo": -1.642,
+    "la": 54.967,
+    "mc": "GB",
+    "loc": "Elswick",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Tyne; it belongs at Elswick.",
+   "source": "https://www.wikidata.org/wiki/Q9542",
+   "verified": true
+  },
+  {
+   "q": "yp1610-6943f8a8",
+   "set": {
+    "lo": -4.142,
+    "la": 50.371,
+    "mc": "GB",
+    "loc": "Plymouth",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amazon, in Peru; the expedition set out from England, and its nearest known place is Plymouth.",
+   "verified": true
+  },
+  {
+   "q": "yp1638-387d12d8",
+   "set": {
+    "lo": -78.513,
+    "la": -0.22,
+    "mc": "EC",
+    "loc": "Quito",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amazon River, in Peru; it belongs at Quito.",
+   "verified": true
+  },
+  {
+   "q": "yp1690-8f5d0c3a",
+   "set": {
+    "lo": -59.65,
+    "la": -3.1,
+    "mc": "BR",
+    "loc": "Manaus",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amazon River, in Peru; its nearest known place is Manaus.",
+   "verified": true
+  },
+  {
+   "q": "yp1859-dbb5c373",
+   "set": {
+    "lo": -66.914,
+    "la": 10.506,
+    "mc": "VE",
+    "loc": "Caracas",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amazon River, in Peru; it belongs at Caracas.",
+   "verified": true
+  },
+  {
+   "q": "yp1925-787e876e",
+   "set": {
+    "lo": -54.58,
+    "la": -11.72,
+    "mc": "BR",
+    "loc": "Dead Horse Camp",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amazon River, in Peru; its nearest known place is Dead Horse Camp.",
+   "verified": true
+  },
+  {
+   "q": "yp604-7327b7b5",
+   "set": {
+    "lo": 2.162,
+    "la": 48.435,
+    "mc": "FR",
+    "loc": "Étampes",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Seine; its nearest known place is Étampes.",
+   "verified": true
+  },
+  {
+   "q": "yp841-ef1df03a",
+   "set": {
+    "lo": 1.103,
+    "la": 49.443,
+    "mc": "FR",
+    "loc": "Rouen",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Seine; it belongs at Rouen.",
+   "verified": true
+  },
+  {
+   "q": "yp852-d12c206d",
+   "set": {
+    "lo": 1.091,
+    "la": 49.342,
+    "mc": "FR",
+    "loc": "Oissel",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Seine; it belongs at Oissel.",
+   "verified": true
+  },
+  {
+   "q": "yp860-a95e225d",
+   "set": {
+    "lo": 1.154,
+    "la": 49.303,
+    "mc": "FR",
+    "loc": "Pont-de-l'Arche",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Seine; it belongs at Pont-de-l'Arche.",
+   "verified": true
+  },
+  {
+   "q": "yp1199-b2e26106",
+   "set": {
+    "lo": 1.463,
+    "la": 49.093,
+    "mc": "FR",
+    "loc": "Vernon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Seine; its nearest known place is Vernon.",
+   "verified": true
+  },
+  {
+   "q": "yp977-b04536cc",
+   "set": {
+    "lo": 2.352,
+    "la": 48.857,
+    "mc": "FR",
+    "loc": "Paris",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Aisne; it belongs at Paris.",
+   "verified": true
+  },
+  {
+   "q": "yp731-1a84e72c",
+   "set": {
+    "lo": 2.396,
+    "la": 47.084,
+    "mc": "FR",
+    "loc": "Bourges",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Loire; its nearest known place is Bourges.",
+   "verified": true
+  },
+  {
+   "q": "yp735-6a2ae0ac",
+   "set": {
+    "lo": 4.835,
+    "la": 45.767,
+    "mc": "FR",
+    "loc": "Lyon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Loire; its nearest known place is Lyon.",
+   "verified": true
+  },
+  {
+   "q": "yp844-7fe591c1",
+   "set": {
+    "lo": 1.443,
+    "la": 43.604,
+    "mc": "FR",
+    "loc": "Toulouse",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Garonne; it belongs at Toulouse.",
+   "verified": true
+  },
+  {
+   "q": "yp752-2821abeb",
+   "set": {
+    "lo": 4.36,
+    "la": 43.838,
+    "mc": "FR",
+    "loc": "Nîmes",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Rhône; it belongs at Nîmes.",
+   "verified": true
+  },
+  {
+   "q": "yp1366-1fa42ee7",
+   "set": {
+    "lo": 4.832,
+    "la": 46.307,
+    "mc": "FR",
+    "loc": "Mâcon",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Rhône; its nearest known place is Mâcon.",
+   "verified": true
+  },
+  {
+   "q": "yp1711-6a46d87d",
+   "set": {
+    "lo": 4.835,
+    "la": 45.767,
+    "mc": "FR",
+    "loc": "Lyon",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Rhône; it belongs at Lyon.",
+   "verified": true
+  },
+  {
+   "q": "yp1807-1e11b106",
+   "set": {
+    "lo": 4.854,
+    "la": 46.781,
+    "mc": "FR",
+    "loc": "Chalon-sur-Saône",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Saône; it belongs at Chalon-sur-Saône.",
+   "verified": true
+  },
+  {
+   "q": "Q125843671",
+   "set": {
+    "lo": 5.683,
+    "la": 50.867,
+    "mc": "NL",
+    "loc": "Maastricht",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Meuse; its nearest known place is Maastricht.",
+   "source": "https://www.wikidata.org/wiki/Q125843671",
+   "verified": true
+  },
+  {
+   "q": "yp650-e290ae31",
+   "set": {
+    "lo": 47.84,
+    "la": 46.02,
+    "mc": "RU",
+    "loc": "Itil",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Dnieper, at its mouth; its nearest known place is Itil.",
+   "verified": true
+  },
+  {
+   "q": "dQ189450",
+   "set": {
+    "lo": 35.1,
+    "la": 47.85,
+    "mc": "UA",
+    "loc": "Voznesenka",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Dnieper, at its mouth; its nearest known place is Voznesenka.",
+   "source": "https://www.wikidata.org/wiki/Q189450",
+   "verified": true
+  },
+  {
+   "q": "yp988-403b1d9c",
+   "set": {
+    "lo": 30.47,
+    "la": 50.62,
+    "mc": "UA",
+    "loc": "Mezhyhirya",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Dnieper, at its mouth; it belongs at Mezhyhirya.",
+   "verified": true
+  },
+  {
+   "q": "yp370-7270813f",
+   "set": {
+    "lo": 29.1,
+    "la": 47.23,
+    "mc": "MD",
+    "loc": "Dniester",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Dniester; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp372-1e867e93",
+   "set": {
+    "lo": 29.1,
+    "la": 47.23,
+    "mc": "MD",
+    "loc": "Dniester",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Dniester; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "Q650411",
+   "set": {
+    "lo": 27.794,
+    "la": 47.134,
+    "mc": "RO",
+    "loc": "Țuțora",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Prut; it belongs at Țuțora.",
+   "source": "https://www.wikidata.org/wiki/Q650411",
+   "verified": true
+  },
+  {
+   "q": "Q846708",
+   "set": {
+    "lo": 28.174,
+    "la": 46.621,
+    "mc": "RO",
+    "loc": "Stănilești",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Prut; it belongs at Stănilești.",
+   "source": "https://www.wikidata.org/wiki/Q846708",
+   "verified": true
+  },
+  {
+   "q": "Q313349",
+   "set": {
+    "lo": 28.174,
+    "la": 46.621,
+    "mc": "RO",
+    "loc": "Stănilești",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Prut; it belongs at Stănilești.",
+   "source": "https://www.wikidata.org/wiki/Q313349",
+   "verified": true
+  },
+  {
+   "q": "yp1121-676228c7",
+   "set": {
+    "lo": 35.542,
+    "la": 32.775,
+    "mc": "IL",
+    "loc": "Tiberias",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Jordan River; its nearest known place is Tiberias.",
+   "verified": true
+  },
+  {
+   "q": "yp1187-ec632534",
+   "set": {
+    "lo": 35.57,
+    "la": 32.7,
+    "mc": "IL",
+    "loc": "Sea of Galilee",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Jordan River; its nearest known place is Sea of Galilee.",
+   "verified": true
+  },
+  {
+   "q": "yp-241-5ab2b459",
+   "set": {
+    "lo": 36.15,
+    "la": 36.2,
+    "mc": "TR",
+    "loc": "Antioch",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Orontes River; its nearest known place is Antioch.",
+   "verified": true
+  },
+  {
+   "q": "yp1137-0643817f",
+   "set": {
+    "lo": 36.15,
+    "la": 36.2,
+    "mc": "TR",
+    "loc": "Antioch",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Orontes River; it belongs at Antioch.",
+   "verified": true
+  },
+  {
+   "q": "yp784-1fa97dac",
+   "set": {
+    "lo": 9.231,
+    "la": 52.921,
+    "mc": "DE",
+    "loc": "Verden",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Elbe, on the Czech border; its nearest known place is Verden.",
+   "verified": true
+  },
+  {
+   "q": "yp789-a399d07e",
+   "set": {
+    "lo": 11.617,
+    "la": 52.133,
+    "mc": "DE",
+    "loc": "Magdeburg",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Elbe, on the Czech border; its nearest known place is Magdeburg.",
+   "verified": true
+  },
+  {
+   "q": "yp983-ec85ee77",
+   "set": {
+    "lo": 12.074,
+    "la": 52.825,
+    "mc": "DE",
+    "loc": "Havelberg",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Elbe, on the Czech border; it belongs at Havelberg.",
+   "verified": true
+  },
+  {
+   "q": "yp986-b5ef31a7",
+   "set": {
+    "lo": 13.477,
+    "la": 51.164,
+    "mc": "DE",
+    "loc": "Meissen",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Elbe, on the Czech border; its nearest known place is Meissen.",
+   "verified": true
+  },
+  {
+   "q": "yp1945-10c3c683",
+   "set": {
+    "lo": 11.969,
+    "la": 52.541,
+    "mc": "DE",
+    "loc": "Tangermünde",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Elbe, on the Czech border; it belongs at Tangermünde.",
+   "verified": true
+  },
+  {
+   "q": "Q9377321",
+   "set": {
+    "lo": 16.08,
+    "la": 51.659,
+    "mc": "PL",
+    "loc": "Głogów",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Oder, in Moravia; it belongs at Głogów.",
+   "source": "https://www.wikidata.org/wiki/Q9377321",
+   "verified": true
+  },
+  {
+   "q": "Q1747706",
+   "set": {
+    "lo": 14.25,
+    "la": 52.7,
+    "mc": "DE",
+    "loc": "Oderbruch",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Oder, in Moravia; it belongs in the Oderbruch.",
+   "source": "https://www.wikidata.org/wiki/Q1747706",
+   "verified": true
+  },
+  {
+   "q": "Q113505163",
+   "set": {
+    "lo": 14.667,
+    "la": 52.588,
+    "mc": "PL",
+    "loc": "Kostrzyn nad Odrą",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Oder, in Moravia; its nearest known place is Kostrzyn nad Odrą.",
+   "source": "https://www.wikidata.org/wiki/Q113505163",
+   "verified": true
+  },
+  {
+   "q": "Q9172508",
+   "set": {
+    "lo": 21.75,
+    "la": 50.683,
+    "mc": "PL",
+    "loc": "Sandomierz",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Vistula; its nearest known place is Sandomierz.",
+   "source": "https://www.wikidata.org/wiki/Q9172508",
+   "verified": true
+  },
+  {
+   "q": "yp1708-365da35b",
+   "set": {
+    "lo": 19.05,
+    "la": 52.65,
+    "mc": "PL",
+    "loc": "Włocławek",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Vistula; it belongs at Włocławek.",
+   "verified": true
+  },
+  {
+   "q": "yp1622-de4f3238",
+   "set": {
+    "lo": 8.547,
+    "la": 50.099,
+    "mc": "DE",
+    "loc": "Höchst",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Main; it belongs at Höchst.",
+   "verified": true
+  },
+  {
+   "q": "Q4873035",
+   "set": {
+    "lo": 11.65,
+    "la": 51.25,
+    "mc": "DE",
+    "loc": "Burgscheidungen",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Unstrut; its nearest known place is Burgscheidungen.",
+   "source": "https://www.wikidata.org/wiki/Q4873035",
+   "verified": true
+  },
+  {
+   "q": "yp531-a80e9f98",
+   "set": {
+    "lo": 11.65,
+    "la": 51.25,
+    "mc": "DE",
+    "loc": "Burgscheidungen",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Unstrut; its nearest known place is Burgscheidungen.",
+   "verified": true
+  },
+  {
+   "q": "yp783-14b3e31b",
+   "set": {
+    "lo": 8.043,
+    "la": 52.279,
+    "mc": "DE",
+    "loc": "Osnabrück",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Hase; it belongs at Osnabrück.",
+   "verified": true
+  },
+  {
+   "q": "Q885019",
+   "set": {
+    "lo": 6.358,
+    "la": 50.922,
+    "mc": "DE",
+    "loc": "Jülich",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Rur; its nearest known place is Jülich.",
+   "source": "https://www.wikidata.org/wiki/Q885019",
+   "verified": true
+  },
+  {
+   "q": "yp865-28bd4e06",
+   "set": {
+    "lo": 12.083,
+    "la": 49.017,
+    "mc": "DE",
+    "loc": "Regensburg",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole river Inn; Regensburg stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp1895-2ee54449",
+   "set": {
+    "lo": 10.142,
+    "la": 54.373,
+    "mc": "DE",
+    "loc": "Kiel-Holtenau",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Kiel Canal; it belongs at Kiel-Holtenau.",
+   "verified": true
+  },
+  {
+   "q": "yp1914-1d53d2b0",
+   "set": {
+    "lo": 10.142,
+    "la": 54.373,
+    "mc": "DE",
+    "loc": "Kiel-Holtenau",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Kiel Canal; it belongs at Kiel-Holtenau.",
+   "verified": true
+  },
+  {
+   "q": "yp1527-16548fcd",
+   "set": {
+    "lo": 8.548,
+    "la": 47.382,
+    "mc": "CH",
+    "loc": "Zürich",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Limmat; it belongs at Zürich.",
+   "verified": true
+  },
+  {
+   "q": "yp1714-f6cb9db2",
+   "set": {
+    "lo": 7.65,
+    "la": 46.72,
+    "mc": "CH",
+    "loc": "Kander",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Kander; it belongs where the river was led into Lake Thun.",
+   "verified": true
+  },
+  {
+   "q": "yp439-9bdafaa5",
+   "set": {
+    "lo": 21.05,
+    "la": 44.71,
+    "mc": "RS",
+    "loc": "Margum",
+    "ap": null,
+    "mi": null,
+    "l": "Hun and Roman envoys meet at Margum (modern Serbia), an important market town where the Morava enters the…",
+    "d": "Hun and Roman envoys meet at Margum (modern Serbia), an important market town where the Morava enters the Danube."
+   },
+   "note": "Margum lay where the Morava enters the Danube, near today's Požarevac in Serbia; the line had put it on the Sava in Bosnia.",
+   "verified": true
+  },
+  {
+   "q": "yp568-48c05746",
+   "set": {
+    "lo": 19.621,
+    "la": 44.9795,
+    "mc": "RS",
+    "loc": "Sirmium",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Sava, in Slovenia; its nearest known place is Sirmium.",
+   "verified": true
+  },
+  {
+   "q": "yp1314-f59a0deb",
+   "set": {
+    "lo": 18.181,
+    "la": 43.989,
+    "mc": "BA",
+    "loc": "Visoko",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Sava, in Slovenia; Visoko stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp1848-6c2a713a",
+   "set": {
+    "lo": 16.338,
+    "la": 46.308,
+    "mc": "HR",
+    "loc": "Varaždin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Drava; it belongs at Varaždin.",
+   "verified": true
+  },
+  {
+   "q": "Q4873030",
+   "set": {
+    "lo": 18.211,
+    "la": 45.806,
+    "mc": "HU",
+    "loc": "Drávaszabolcs",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Drava; its nearest known place is Drávaszabolcs.",
+   "source": "https://www.wikidata.org/wiki/Q4873030",
+   "verified": true
+  },
+  {
+   "q": "yp1941-7a51971e",
+   "set": {
+    "lo": 20.156,
+    "la": 44.109,
+    "mc": "RS",
+    "loc": "Ravna Gora",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Drina; it belongs at Ravna Gora.",
+   "verified": true
+  },
+  {
+   "q": "yp1566-251cfd9a",
+   "set": {
+    "lo": 17.812,
+    "la": 43.349,
+    "mc": "BA",
+    "loc": "Mostar",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Neretva; it belongs at Mostar.",
+   "verified": true
+  },
+  {
+   "q": "yp444-42ca1e4a",
+   "set": {
+    "lo": 20.167,
+    "la": 46.25,
+    "mc": "HU",
+    "loc": "Szeged",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Tisza; its nearest known place is Szeged.",
+   "verified": true
+  },
+  {
+   "q": "Q9172515",
+   "set": {
+    "lo": 22.6,
+    "la": 40.7,
+    "mc": "GR",
+    "loc": "Axios",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Vardar; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q9172515",
+   "verified": true
+  },
+  {
+   "q": "Q9172535",
+   "set": {
+    "lo": 24.7,
+    "la": 41.0,
+    "mc": "GR",
+    "loc": "Nestos",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Nestos; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q9172535",
+   "verified": true
+  },
+  {
+   "q": "yp378-d69115f6",
+   "set": {
+    "lo": 26.479,
+    "la": 42.529,
+    "mc": "BG",
+    "loc": "Cabyle",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Tundzha; its nearest known place is Cabyle.",
+   "verified": true
+  },
+  {
+   "q": "Q16253772",
+   "set": {
+    "lo": 20.033,
+    "la": 40.283,
+    "mc": "AL",
+    "loc": "Tepelenë",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Vjosa; its nearest known place is Tepelenë.",
+   "source": "https://www.wikidata.org/wiki/Q16253772",
+   "verified": true
+  },
+  {
+   "q": "Q4872949",
+   "set": {
+    "lo": 28.55,
+    "la": 37.873,
+    "mc": "TR",
+    "loc": "Antioch on the Maeander",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Great Menderes River; its nearest known place is Antioch on the Maeander.",
+   "source": "https://www.wikidata.org/wiki/Q4872949",
+   "verified": true
+  },
+  {
+   "q": "yp1148-c72029fa",
+   "set": {
+    "lo": 28.55,
+    "la": 37.873,
+    "mc": "TR",
+    "loc": "Antioch on the Maeander",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Great Menderes River; its nearest known place is Antioch on the Maeander.",
+   "verified": true
+  },
+  {
+   "q": "Q1391966",
+   "set": {
+    "lo": 28.55,
+    "la": 37.873,
+    "mc": "TR",
+    "loc": "Antioch on the Maeander",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Great Menderes River; its nearest known place is Antioch on the Maeander.",
+   "source": "https://www.wikidata.org/wiki/Q1391966",
+   "verified": true
+  },
+  {
+   "q": "yp-391-d004e163",
+   "set": {
+    "lo": 11.95,
+    "la": 43.017,
+    "mc": "IT",
+    "loc": "Chiusi",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tiber, at its mouth; it belongs at Chiusi.",
+   "verified": true
+  },
+  {
+   "q": "yp222-97903824",
+   "set": {
+    "lo": 12.483,
+    "la": 41.893,
+    "mc": "IT",
+    "loc": "Rome",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tiber, at its mouth; it belongs at Rome.",
+   "verified": true
+  },
+  {
+   "q": "yp848-3466bf7f",
+   "set": {
+    "lo": 12.455,
+    "la": 41.902,
+    "mc": "VA",
+    "loc": "Leonine City",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tiber, at its mouth; it belongs at Leonine City.",
+   "verified": true
+  },
+  {
+   "q": "yp268-964f2e95",
+   "set": {
+    "lo": 9.19,
+    "la": 45.467,
+    "mc": "IT",
+    "loc": "Milan",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Po, at its source; its nearest known place is Milan.",
+   "verified": true
+  },
+  {
+   "q": "yp895-8c38a037",
+   "set": {
+    "lo": 9.7,
+    "la": 45.05,
+    "mc": "IT",
+    "loc": "Piacenza",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Po, at its source; its nearest known place is Piacenza.",
+   "verified": true
+  },
+  {
+   "q": "yp1796-84d7512d",
+   "set": {
+    "lo": 9.7,
+    "la": 45.05,
+    "mc": "IT",
+    "loc": "Piacenza",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Po, at its source; its nearest known place is Piacenza.",
+   "verified": true
+  },
+  {
+   "q": "yp1333-8d9e49ab",
+   "set": {
+    "lo": 11.254,
+    "la": 43.771,
+    "mc": "IT",
+    "loc": "Florence",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Arno; it belongs at Florence.",
+   "verified": true
+  },
+  {
+   "q": "yp-102-bbc222db",
+   "set": {
+    "lo": 11.05,
+    "la": 45.883,
+    "mc": "IT",
+    "loc": "Rovereto",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Adige; its nearest known place is Rovereto.",
+   "verified": true
+  },
+  {
+   "q": "yp1011-57f17e40",
+   "set": {
+    "lo": 14.759,
+    "la": 40.681,
+    "mc": "IT",
+    "loc": "Salerno",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Garigliano; it belongs at Salerno.",
+   "verified": true
+  },
+  {
+   "q": "yp1702-fd0c0f91",
+   "set": {
+    "lo": 15.0,
+    "la": 41.1,
+    "mc": "IT",
+    "loc": "Benevento",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Calore Irpino; its nearest known place is Benevento.",
+   "verified": true
+  },
+  {
+   "q": "yp844-907216bc",
+   "set": {
+    "lo": -5.995,
+    "la": 37.389,
+    "mc": "ES",
+    "loc": "Seville",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Guadalquivir; it belongs at Seville.",
+   "verified": true
+  },
+  {
+   "q": "yp1024-656ef2f2",
+   "set": {
+    "lo": -0.883,
+    "la": 41.65,
+    "mc": "ES",
+    "loc": "Zaragoza",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Ebro; its nearest known place is Zaragoza.",
+   "verified": true
+  },
+  {
+   "q": "yp77-ad850339",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole River Clyde; London stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp1879-ed9748f1",
+   "set": {
+    "lo": -4.5472,
+    "la": 55.9486,
+    "mc": "GB",
+    "loc": "Dumbarton",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Clyde; it belongs at Dumbarton.",
+   "verified": true
+  },
+  {
+   "q": "yp1913-ba9d8fe6",
+   "set": {
+    "lo": -4.401,
+    "la": 55.9,
+    "mc": "GB",
+    "loc": "Clydebank",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Clyde; it belongs at Clydebank.",
+   "verified": true
+  },
+  {
+   "q": "yp1659-96ffc4a1",
+   "set": {
+    "lo": -3.1,
+    "la": 53.3,
+    "mc": "GB",
+    "loc": "Dee Estuary",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Dee; it belongs off the estuary.",
+   "verified": true
+  },
+  {
+   "q": "yp895-f41744f3",
+   "set": {
+    "lo": -0.078,
+    "la": 51.795,
+    "mc": "GB",
+    "loc": "Hertford",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole River Lea; it belongs at Hertford.",
+   "verified": true
+  },
+  {
+   "q": "yp624-49a9c32e",
+   "set": {
+    "lo": 44.578,
+    "la": 40.004,
+    "mc": "AM",
+    "loc": "Dvin",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Aras River; it belongs at Dvin.",
+   "verified": true
+  },
+  {
+   "q": "Q133816962",
+   "set": {
+    "lo": 46.5,
+    "la": 43.7,
+    "mc": "RU",
+    "loc": "Terek",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Terek; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q133816962",
+   "verified": true
+  },
+  {
+   "q": "yp1223-051f4305",
+   "set": {
+    "lo": 45.5,
+    "la": 43.7,
+    "mc": "RU",
+    "loc": "Terek",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Terek; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp553-317ab257",
+   "set": {
+    "lo": 126.99,
+    "la": 37.56,
+    "mc": "KR",
+    "loc": "Seoul",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Han River; its nearest known place is Seoul.",
+   "verified": true
+  },
+  {
+   "q": "Q712464",
+   "set": {
+    "lo": 125.748,
+    "la": 39.017,
+    "mc": "KP",
+    "loc": "Pyongyang",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Taedong River; it belongs at Pyongyang.",
+   "source": "https://www.wikidata.org/wiki/Q712464",
+   "verified": true
+  },
+  {
+   "q": "Q9609179",
+   "set": {
+    "lo": 132.503,
+    "la": 47.65,
+    "mc": "CN",
+    "loc": "Tongjiang",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Songhua River; it belongs at Tongjiang.",
+   "source": "https://www.wikidata.org/wiki/Q9609179",
+   "verified": true
+  },
+  {
+   "q": "Q11370625",
+   "set": {
+    "lo": 128.3,
+    "la": 49.5,
+    "mc": "CN",
+    "loc": "Amur",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Amur River; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q11370625",
+   "verified": true
+  },
+  {
+   "q": "Q3268466",
+   "set": {
+    "lo": 123.17,
+    "la": 41.27,
+    "mc": "CN",
+    "loc": "Liaoyang",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Liao River; it belongs at Liaoyang.",
+   "source": "https://www.wikidata.org/wiki/Q3268466",
+   "verified": true
+  },
+  {
+   "q": "yp1387-f5072492",
+   "set": {
+    "lo": 124.3,
+    "la": 43.5,
+    "mc": "CN",
+    "loc": "Liao River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Liao River; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp761-57331fb3",
+   "set": {
+    "lo": 119.436,
+    "la": 32.391,
+    "mc": "CN",
+    "loc": "Yangzhou",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Huai River; its nearest known place is Yangzhou.",
+   "verified": true
+  },
+  {
+   "q": "yp548-bfa66a45",
+   "set": {
+    "lo": 105.2,
+    "la": 21.3,
+    "mc": "VN",
+    "loc": "Phú Thọ",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Red River; its nearest known place is Phú Thọ.",
+   "verified": true
+  },
+  {
+   "q": "Q23139015",
+   "set": {
+    "lo": 101.1,
+    "la": 19.9,
+    "mc": "LA",
+    "loc": "Mekong",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mekong River; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q23139015",
+   "verified": true
+  },
+  {
+   "q": "yp2011-840d64a5",
+   "set": {
+    "lo": 104.921,
+    "la": 11.57,
+    "mc": "KH",
+    "loc": "Phnom Penh",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mekong River; its nearest known place is Phnom Penh.",
+   "verified": true
+  },
+  {
+   "q": "yp1661-831def28",
+   "set": {
+    "lo": 95.977,
+    "la": 21.856,
+    "mc": "MM",
+    "loc": "Ava",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Chindwin River; it belongs at Ava.",
+   "verified": true
+  },
+  {
+   "q": "Q873549",
+   "set": {
+    "lo": 94.924,
+    "la": 24.889,
+    "mc": "MM",
+    "loc": "Homalin",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Chindwin River; its nearest known place is Homalin.",
+   "source": "https://www.wikidata.org/wiki/Q873549",
+   "verified": true
+  },
+  {
+   "q": "yp1327-63a6f99e",
+   "set": {
+    "lo": 95.962,
+    "la": 21.88,
+    "mc": "MM",
+    "loc": "Sagaing",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Irrawaddy River; it belongs at Sagaing.",
+   "verified": true
+  },
+  {
+   "q": "yp1021-1f68ccb0",
+   "set": {
+    "lo": 88.1,
+    "la": 24.2,
+    "mc": "IN",
+    "loc": "Ganges",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Ganges; it is put on the lower Ganges, in Bengal.",
+   "verified": true
+  },
+  {
+   "q": "Q3825721",
+   "set": {
+    "lo": -25.2,
+    "la": 36.9,
+    "mc": null,
+    "loc": "Azores",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Ganges; its nearest known place is Azores.",
+   "source": "https://www.wikidata.org/wiki/Q3825721",
+   "verified": true
+  },
+  {
+   "q": "yp-485-33752ac0",
+   "set": {
+    "lo": 52.89,
+    "la": 29.935,
+    "mc": "IR",
+    "loc": "Persepolis",
+    "ap": null,
+    "mi": 1
+   },
+   "note": "It stood at a point for the whole Beas River; Persepolis stands for the region.",
+   "verified": true
+  },
+  {
+   "q": "yp1728-2d6d007b",
+   "set": {
+    "lo": 75.12,
+    "la": 22.55,
+    "mc": "IN",
+    "loc": "Amjhera",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Narmada; its nearest known place is Amjhera.",
+   "verified": true
+  },
+  {
+   "q": "yp1341-78e804e0",
+   "set": {
+    "lo": 76.22,
+    "la": 10.22,
+    "mc": "IN",
+    "loc": "Kodungallur",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Periyar River; its nearest known place is Kodungallur.",
+   "verified": true
+  },
+  {
+   "q": "yp1531-5950635a",
+   "set": {
+    "lo": -0.05,
+    "la": 16.267,
+    "mc": "ML",
+    "loc": "Gao",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Niger River, at its source in Guinea; its nearest known place is Gao.",
+   "verified": true
+  },
+  {
+   "q": "Q383975",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB",
+    "loc": "London",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Niger River, at its source in Guinea; it belongs at London.",
+   "source": "https://www.wikidata.org/wiki/Q383975",
+   "verified": true
+  },
+  {
+   "q": "Q136108678",
+   "set": {
+    "lo": 33.58,
+    "la": -16.17,
+    "mc": "MZ",
+    "loc": "Tete",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Zambezi River, at its source; its nearest known place is Tete.",
+   "source": "https://www.wikidata.org/wiki/Q136108678",
+   "verified": true
+  },
+  {
+   "q": "yp1880-a81ea6ff",
+   "set": {
+    "lo": 15.897,
+    "la": -3.304,
+    "mc": "CG",
+    "loc": "Mbé",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Congo River; it belongs at Mbé.",
+   "verified": true
+  },
+  {
+   "q": "Q1674550",
+   "set": {
+    "lo": 15.3,
+    "la": -16.95,
+    "mc": "AO",
+    "loc": "Cunene",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cunene River; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q1674550",
+   "verified": true
+  },
+  {
+   "q": "yp1915-767a8957",
+   "set": {
+    "lo": 39.3,
+    "la": -7.85,
+    "mc": "TZ",
+    "loc": "Rufiji",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rufiji River; it belongs in its delta.",
+   "verified": true
+  },
+  {
+   "q": "yp1757-c192168b",
+   "set": {
+    "lo": -16.361,
+    "la": 13.318,
+    "mc": "GM",
+    "loc": "Kunta Kinteh Island",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Gambia River; it belongs at Kunta Kinteh Island.",
+   "verified": true
+  },
+  {
+   "q": "Q138545220",
+   "set": {
+    "lo": -2.34,
+    "la": 35.12,
+    "mc": "MA",
+    "loc": "Moulouya",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Moulouya River; it is put on the stretch where it happened, as near as known.",
+   "source": "https://www.wikidata.org/wiki/Q138545220",
+   "verified": true
+  },
+  {
+   "q": "Q86750701",
+   "set": {
+    "lo": 9.61,
+    "la": 36.65,
+    "mc": "TN",
+    "loc": "Medjez el-Bab",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Medjerda River; its nearest known place is Medjez el-Bab.",
+   "source": "https://www.wikidata.org/wiki/Q86750701",
+   "verified": true
+  },
+  {
+   "q": "Q4872003",
+   "set": {
+    "lo": -104.195,
+    "la": 34.402,
+    "mc": "US",
+    "loc": "Fort Sumner",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Pecos River; its nearest known place is Fort Sumner.",
+   "source": "https://www.wikidata.org/wiki/Q4872003",
+   "verified": true
+  },
+  {
+   "q": "yp1787-ac27ccdc",
+   "set": {
+    "lo": -77.806,
+    "la": 39.432,
+    "mc": "US",
+    "loc": "Shepherdstown, West Virginia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Potomac River; it belongs at Shepherdstown, West Virginia.",
+   "verified": true
+  },
+  {
+   "q": "Q689847",
+   "set": {
+    "lo": -77.476,
+    "la": 39.191,
+    "mc": "US",
+    "loc": "White's Ford",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Potomac River; it belongs at White's Ford.",
+   "source": "https://www.wikidata.org/wiki/Q689847",
+   "verified": true
+  },
+  {
+   "q": "yp1607-f7ecb63e",
+   "set": {
+    "lo": -77.437,
+    "la": 37.541,
+    "mc": "US",
+    "loc": "Richmond, Virginia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole James River; it belongs at Richmond, Virginia.",
+   "verified": true
+  },
+  {
+   "q": "yp1630-7eb4f2a0",
+   "set": {
+    "lo": -77.0,
+    "la": 37.3,
+    "mc": "US",
+    "loc": "James River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole James River; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp1731-cd2e9aee",
+   "set": {
+    "lo": -77.912,
+    "la": 34.223,
+    "mc": "US",
+    "loc": "Wilmington, North Carolina",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cape Fear River; its nearest known place is Wilmington, North Carolina.",
+   "verified": true
+  },
+  {
+   "q": "yp1666-5f1f3957",
+   "set": {
+    "lo": -74.4,
+    "la": 42.95,
+    "mc": "US",
+    "loc": "Mohawk Valley",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mohawk River; its nearest known place is the middle of the Mohawk valley.",
+   "verified": true
+  },
+  {
+   "q": "Q6893841",
+   "set": {
+    "lo": -74.4,
+    "la": 42.95,
+    "mc": "US",
+    "loc": "Mohawk Valley",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mohawk River; its nearest known place is the middle of the Mohawk valley.",
+   "source": "https://www.wikidata.org/wiki/Q6893841",
+   "verified": true
+  },
+  {
+   "q": "Q7163373",
+   "set": {
+    "lo": -75.878,
+    "la": 41.244,
+    "mc": "US",
+    "loc": "Wilkes-Barre, Pennsylvania",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Susquehanna River; its nearest known place is Wilkes-Barre, Pennsylvania.",
+   "source": "https://www.wikidata.org/wiki/Q7163373",
+   "verified": true
+  },
+  {
+   "q": "Q4870948",
+   "set": {
+    "lo": -83.388,
+    "la": 35.06,
+    "mc": "US",
+    "loc": "Otto, North Carolina",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tennessee River; its nearest known place is Otto, North Carolina.",
+   "source": "https://www.wikidata.org/wiki/Q4870948",
+   "verified": true
+  },
+  {
+   "q": "yp1863-6ff15d93",
+   "set": {
+    "lo": -91.345,
+    "la": 34.017,
+    "mc": "US",
+    "loc": "Arkansas Post",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Arkansas River; it belongs at Arkansas Post.",
+   "verified": true
+  },
+  {
+   "q": "yp1601-0182c6ef",
+   "set": {
+    "lo": -101.9,
+    "la": 35.6,
+    "mc": "US",
+    "loc": "Canadian River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Canadian River; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp1875-f805e281",
+   "set": {
+    "lo": -100.55,
+    "la": 44.74,
+    "mc": "US",
+    "loc": "Cheyenne River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Cheyenne River; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp1873-ac53c6fc",
+   "set": {
+    "lo": -105.84,
+    "la": 46.408,
+    "mc": "US",
+    "loc": "Miles City, Montana",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Tongue River; its nearest known place is Miles City, Montana.",
+   "verified": true
+  },
+  {
+   "q": "yp1899-90ea6213",
+   "set": {
+    "lo": -104.708,
+    "la": 47.108,
+    "mc": "US",
+    "loc": "Glendive, Montana",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Yellowstone River; it belongs at Glendive, Montana.",
+   "verified": true
+  },
+  {
+   "q": "yp1844-37ef9582",
+   "set": {
+    "lo": -90.245,
+    "la": 38.636,
+    "mc": "US",
+    "loc": "St. Louis",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Missouri River; its nearest known place is St. Louis.",
+   "verified": true
+  },
+  {
+   "q": "yp1889-6447c0f2",
+   "set": {
+    "lo": -122.607,
+    "la": 45.357,
+    "mc": "US",
+    "loc": "Oregon City, Oregon",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Willamette River; it belongs at Oregon City, Oregon.",
+   "verified": true
+  },
+  {
+   "q": "yp1764-bd8c4286",
+   "set": {
+    "lo": -72.3,
+    "la": 43.3,
+    "mc": "US",
+    "loc": "Connecticut River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Connecticut River; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp1701-32c29291",
+   "set": {
+    "lo": -83.047,
+    "la": 42.332,
+    "mc": "US",
+    "loc": "Detroit",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Detroit River; it belongs at the city of Detroit.",
+   "verified": true
+  },
+  {
+   "q": "yp1825-de57dda6",
+   "set": {
+    "lo": -78.878,
+    "la": 42.886,
+    "mc": "US",
+    "loc": "Buffalo, New York",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Erie Canal; it belongs at Buffalo, New York.",
+   "verified": true
+  },
+  {
+   "q": "Q54322448",
+   "set": {
+    "lo": -85.045,
+    "la": 30.443,
+    "mc": "US",
+    "loc": "Blountstown, Florida",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Apalachicola River; its nearest known place is Blountstown, Florida.",
+   "source": "https://www.wikidata.org/wiki/Q54322448",
+   "verified": true
+  },
+  {
+   "q": "yp1886-e6d3591f",
+   "set": {
+    "lo": -92.653,
+    "la": 45.402,
+    "mc": "US",
+    "loc": "Taylors Falls, Minnesota",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Saint Croix River; it belongs at Taylors Falls, Minnesota.",
+   "verified": true
+  },
+  {
+   "q": "yp1827-7f51b529",
+   "set": {
+    "lo": -106.489,
+    "la": 31.759,
+    "mc": "US",
+    "loc": "El Paso, Texas",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Rio Grande; it belongs at El Paso, Texas.",
+   "verified": true
+  },
+  {
+   "q": "yp1901-3936dfcd",
+   "set": {
+    "lo": -67.53,
+    "la": 46.297,
+    "mc": "CA",
+    "loc": "Hartland, New Brunswick",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Saint John River; it belongs at Hartland, New Brunswick.",
+   "verified": true
+  },
+  {
+   "q": "yp1826-e84c4eb2",
+   "set": {
+    "lo": -75.695,
+    "la": 45.425,
+    "mc": "CA",
+    "loc": "Ottawa",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Rideau Canal; it belongs at Ottawa.",
+   "verified": true
+  },
+  {
+   "q": "yp1789-0f892603",
+   "set": {
+    "lo": -135.022,
+    "la": 69.198,
+    "mc": "CA",
+    "loc": "Mackenzie Delta",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Mackenzie River; it belongs at the delta.",
+   "verified": true
+  },
+  {
+   "q": "yp1638-f1200064",
+   "set": {
+    "lo": -88.188,
+    "la": 17.499,
+    "mc": "BZ",
+    "loc": "Belize City",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Belize River; its nearest known place is Belize City.",
+   "verified": true
+  },
+  {
+   "q": "Q3636381",
+   "set": {
+    "lo": -92.65,
+    "la": 18.4,
+    "mc": "MX",
+    "loc": "Centla",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Grijalva River; it belongs at Centla.",
+   "source": "https://www.wikidata.org/wiki/Q3636381",
+   "verified": true
+  },
+  {
+   "q": "Q9173414",
+   "set": {
+    "lo": -98.19,
+    "la": 22.06,
+    "mc": "MX",
+    "loc": "Pánuco",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Pánuco River; it belongs at the town of Pánuco.",
+   "source": "https://www.wikidata.org/wiki/Q9173414",
+   "verified": true
+  },
+  {
+   "q": "Q2935406",
+   "set": {
+    "lo": -74.425,
+    "la": 9.239,
+    "mc": "CO",
+    "loc": "Mompox",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Magdalena River, at its source; its nearest known place is Mompox.",
+   "source": "https://www.wikidata.org/wiki/Q2935406",
+   "verified": true
+  },
+  {
+   "q": "Q117286052",
+   "set": {
+    "lo": -74.63,
+    "la": -1.57,
+    "mc": "PE",
+    "loc": "Angoteros",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Napo River; its nearest known place is Angoteros.",
+   "source": "https://www.wikidata.org/wiki/Q117286052",
+   "verified": true
+  },
+  {
+   "q": "Q138748572",
+   "set": {
+    "lo": -51.64,
+    "la": -1.405,
+    "mc": "BR",
+    "loc": "Gurupá",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Xingu River; its nearest known place is Gurupá.",
+   "source": "https://www.wikidata.org/wiki/Q138748572",
+   "verified": true
+  },
+  {
+   "q": "yp1604-e0aae8f2",
+   "set": {
+    "lo": -51.615,
+    "la": 4.236,
+    "mc": "GF",
+    "loc": "Oyapock",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole river Oyapock; it is put on the stretch where it happened, as near as known.",
+   "verified": true
+  },
+  {
+   "q": "yp1580-d53968c1",
+   "set": {
+    "lo": -58.382,
+    "la": -34.6,
+    "mc": "AR",
+    "loc": "Buenos Aires",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Paraná River; it belongs at Buenos Aires.",
+   "verified": true
+  },
+  {
+   "q": "yp1810-e52d06d7",
+   "set": {
+    "lo": -55.874,
+    "la": -27.347,
+    "mc": "PY",
+    "loc": "Encarnación",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Paraná River; its nearest known place is Encarnación.",
+   "verified": true
+  },
+  {
+   "q": "Q15048733",
+   "set": {
+    "lo": -58.502,
+    "la": -27.07,
+    "mc": "PY",
+    "loc": "Humaitá",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Paraguay River; its nearest known place is Humaitá.",
+   "source": "https://www.wikidata.org/wiki/Q15048733",
+   "verified": true
+  },
+  {
+   "q": "Q2606574",
+   "set": {
+    "lo": -67.533,
+    "la": -9.588,
+    "mc": "BR",
+    "loc": "Porto Acre",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Javary River; its nearest known place is Porto Acre.",
+   "source": "https://www.wikidata.org/wiki/Q2606574",
+   "verified": true
+  },
+  {
+   "q": "yp1520-53635571",
+   "set": {
+    "lo": -68.4,
+    "la": -50.1,
+    "mc": "AR",
+    "loc": "Santa Cruz River",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Santa Cruz River; it belongs at its mouth.",
+   "verified": true
+  },
+  {
+   "q": "yp399-1fef4331",
+   "set": {
+    "lo": 108.858,
+    "la": 34.308,
+    "mc": "CN",
+    "loc": "Chang'an",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "He set out from Chang'an, as his own account says (Legge's translation, chapter I); the line stood at Kapilavastu.",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
+   "verified": true
+  },
+  {
+   "q": "yp402-52c4121c",
+   "set": {
+    "lo": 72.36,
+    "la": 34.772,
+    "mc": "PK",
+    "loc": "Swat",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "By his own account he crossed the Indus and kept the summer retreat of 402 in Udyana, today's Swat.",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
+   "verified": true
+  },
+  {
+   "q": "yp406-f256b7bc",
+   "drop": true,
+   "note": "Left out: by his own account Faxian had crossed the Indus in 402, which has a line of its own, and in 406 he was at Pataliputra on the Ganges.",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
+   "verified": true
+  },
+  {
+   "q": "yp412-cb80d6da",
+   "set": {
+    "lo": 120.592,
+    "la": 36.192,
+    "mc": "CN",
+    "loc": "Mount Lao",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "His ship came to land near Mount Lao in Shandong, as his own account says; the line stood at the middle of China.",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
+   "verified": true
+  },
+  {
+   "q": "yp414-f5b18ca8",
+   "set": {
+    "lo": 118.779,
+    "la": 32.061,
+    "mc": "CN",
+    "loc": "Nanjing",
+    "ap": null,
+    "mi": null
+   },
+   "note": "He translated the books at the southern capital, today's Nanjing, as his own account says; the line stood at the middle of China.",
+   "source": "https://archive.org/stream/arecordofbuddhis02124gut/2124.txt",
+   "verified": true
+  },
+  {
+   "q": "yp872-80ff23d0",
+   "set": {
+    "lo": 47.81,
+    "la": 30.515,
+    "mc": "IQ",
+    "loc": "Basra",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The rebels held the marshes of lower Iraq round Basra; the line stood at Nairobi.",
+   "verified": true
+  },
+  {
+   "q": "yp878-9c796afa",
+   "set": {
+    "lo": 46.282,
+    "la": 32.189,
+    "mc": "IQ",
+    "loc": "Wasit",
+    "ap": null,
+    "mi": null
+   },
+   "note": "The text names Wasit in Iraq; the line stood at Nairobi.",
+   "verified": true
+  },
+  {
+   "q": "yp863-fa88b018",
+   "set": {
+    "lo": 45.013,
+    "la": 10.44,
+    "mc": "SOL",
+    "loc": "Berbera",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "His book tells of the coast of Bobali, thought to be Berbera; the line stood at Nairobi.",
+   "verified": true
+  },
+  {
+   "q": "yp1165-14c5618e",
+   "set": {
+    "lo": -1.607,
+    "la": 42.065,
+    "mc": "ES",
+    "loc": "Tudela",
+    "ap": null,
+    "mi": null
+   },
+   "note": "He journeyed first from his native town, Tudela, to Zaragoza, as he writes; the line stood at the middle of Spain.",
+   "source": "https://archive.org/stream/theitineraryofbe14981gut/14981-8.txt",
+   "verified": true
+  },
+  {
+   "q": "yp1262-526282bd",
+   "set": {
+    "lo": 48.289,
+    "la": 42.058,
+    "mc": "RU",
+    "loc": "Derbent",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The way of Berke's armies into the Caucasus led through Derbent; the line stood at the middle of the Golden Horde.",
+   "verified": true
+  },
+  {
+   "q": "yp405-1684594a",
+   "set": {
+    "lo": 120.0,
+    "la": 43.2,
+    "mc": "CN",
+    "loc": "Xar Moron River",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "The Khitan then lived on the upper Liao (Xar Moron); the line stood at the middle of China.",
+   "verified": true
+  },
+  {
+   "q": "tpcy2010-18154446",
+   "set": {
+    "lo": 17.033,
+    "la": 51.11,
+    "mc": "PL",
+    "loc": "Wrocław",
+    "ap": 1,
+    "mi": null,
+    "l": "The computer department of the Polish State Railways (PKP) switches off the last Odra 1305 computer still at…",
+    "d": "The computer department of the Polish State Railways (PKP) switches off the last Odra 1305 computer still at work in Poland."
+   },
+   "note": "The line had taken the name of the computer, Odra 1305, for the river Oder, and stood at its source; the Odra computers were built in Wrocław.",
+   "source": "https://en.wikipedia.org/wiki/Odra_(computer)",
+   "verified": true
+  },
+  {
+   "q": "yp1796-017592a5",
+   "set": {
+    "m": 7,
+    "dd": 21,
+    "lo": -6.267,
+    "la": 13.45,
+    "mc": "ML",
+    "loc": "Ségou",
+    "ap": null,
+    "mi": null
+   },
+   "note": "Park escaped from his captivity on 1 July 1796 and reached the Niger at Ségou on the 21st; the line had 21 June and stood at the source of the river in Guinea.",
+   "source": "https://en.wikipedia.org/wiki/Mungo_Park_(explorer)",
+   "verified": true
+  },
+  {
+   "q": "tp1789-9c069e18",
+   "drop": true,
+   "note": "Left out: the same line stands under its own year (yp1789-0f892603).",
+   "verified": true
+  },
+  {
+   "q": "Q16711548",
+   "set": {
+    "lo": 71.786,
+    "la": 40.386,
+    "mc": "UZ",
+    "loc": "Fergana",
+    "ap": null,
+    "mi": null
+   },
+   "note": "It stood at a point for the whole Fergana Valley; it belongs at the town.",
+   "source": "https://www.wikidata.org/wiki/Q16711548",
+   "verified": true
+  },
+  {
+   "q": "yp1255-67429c8b",
+   "set": {
+    "m": 6,
+    "dd": 16,
+    "lo": 33.365,
+    "la": 35.172,
+    "mc": "CY",
+    "loc": "Nicosia",
+    "ap": null,
+    "mi": null
+   },
+   "note": "By his own account he reached Nicosia on 16 June 1255; the line had May and stood at Constantinople.",
+   "source": "https://archive.org/stream/ageneralhistorya10600gut/10600-8.txt",
+   "verified": true
+  },
+  {
+   "q": "tpc1275-8cd132e6",
+   "set": {
+    "y": 1272,
+    "ya": 1
+   },
+   "note": "He reached the court of Kublai Khan in 1275, after three and a half years on the road; Persia lay at its beginning, about 1272.",
+   "source": "https://archive.org/stream/thetravelsofmarc10636gut/10636-8.txt",
+   "verified": true
+  },
+  {
+   "q": "tpcy1200-4c33377a",
+   "set": {
+    "y": 1166,
+    "ya": 1,
+    "lo": 22.431,
+    "la": 38.897,
+    "mc": "GR",
+    "loc": "Lamia",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "He writes of the Vlachs where his way led below their hills, near Lamia in Greece, about 1166; the line stood at his home town in 1200.",
+   "source": "https://archive.org/stream/theitineraryofbe14981gut/14981-8.txt",
    "verified": true
   }
  ]

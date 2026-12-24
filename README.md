@@ -1061,7 +1061,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (4,568 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (4,911 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -2610,6 +2610,31 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
+- Travellers through Asia, 399 to 1295. Between 1240 and 1300 today's Mongolia had 23 events with a place and
+  Kazakhstan 6; between 395 and 415 Pakistan had one and Sri Lanka none. `travellers.txt` takes 808 records ('tp1mt…')
+  from what the travellers themselves told, in public-domain translations (Project Gutenberg's clean copies, kept by
+  the Internet Archive): 84 from the monk Faxian, who walked from Chang'an to India for the books of his faith and
+  came home by sea (James Legge, 1886); 66 from the Arab account of India and China of the year 851 and what Abu Zaid
+  of Siraf added to it; 11 from Ottar, Wulfstan and others of the ninth century; 50 from Friar John of Plano Carpini
+  and 116 from Friar William of Rubruck, who went to the Mongols in 1246 and 1253; 4 from the Armenian prince Hethum
+  (all these in the first volume of Kerr's Voyages, 1811); 111 from Rabbi Benjamin of Tudela (M. N. Adler, 1907); and
+  366 from Marco Polo (Henry Yule and Henri Cordier, 1903). 260 stand in China, 74 in Mongolia, 70 in India, 47 in
+  Russia, 38 in Iran, 30 in Turkey, 26 in Ukraine, 22 in Iraq, 21 each in Sri Lanka and Kazakhstan, 189 in 42 other
+  countries and 10 at sea. They tell of paper money, coal, tea and porcelain, hunger on the steppe, the price of
+  pepper, a silver tree that pours wine at Karakorum, and the Jewish communities on the roads from Spain to Persia.
+  Dates are what the travellers care for least: 52 records have a day and 104 a month, and for 563, which show "c.",
+  the year is worked out from the order of the journey: Faxian's from the summer retreats he counts, Benjamin's
+  between 1165 and 1173 from the rulers he names, Polo's from the few years he gives (1271, 1275, 1292, 1295). Battles
+  and deaths that he puts in a wrong year stand in the one that Chinese and Persian histories give, and the record
+  says so. 408 are marked approximate. The places were set by hand; Wikidata (CC0) knows 210 of 342 by the same name
+  within 6 km, the others are steppes, camps, passes, seas and lost cities, and some of the old names can be read in
+  more than one way (Faxian's "K'eeh-ch'a", Polo's "Caugigu"). The travellers wrote down what they saw and also what
+  they were told, and some of it is legend: the label says who tells it, not that it is true, and whether Polo went
+  everywhere he describes has been doubted. Left out are what the site tells already, abuse of whole peoples and
+  faiths, tales of cannibals, dog-headed men and islands of women, marriage customs, the burning of widows, and
+  cruelties in their details. Eighteen events of other sources that were found beside these are corrected, one of them
+  left out: Faxian stood in the middle of China and Benjamin in the middle of Spain, and the revolt of the Zanj, which
+  was fought round Basra, at Nairobi.
 - Babur's memoirs: Central Asia, Afghanistan and north India, 1494 to 1530. Today's Afghanistan and the five countries
   north of it had 110 events with a place for these years. `babur.txt` takes 570 records ('tp1bn…') from Annette S.
   Beveridge's translation of the Babur-nama (London, 1922; public domain; Project Gutenberg's clean copy, kept by the
@@ -2864,6 +2889,16 @@ neither say
   reading. Of the 539 places Wikidata knows 449 by that name within 6 km; the others are seas, regions, battlefields
   and names it writes otherwise. Left where they stand: 74 events of the whole of the Balkans, 19 of the whole of
   Korea, and 8 of the South China Sea at Manila.
+- Events at the point of a river: Wikidata gives a river one point, its source or its mouth, and an event whose only
+  link was the river stood there: the Goths crossed the Danube in the Black Forest, Caesar fought on the Rhine high up
+  in the Alps, and the Mongol victory on the Yangtze of 1275 was in Tibet. In December 2026 the 1,682 events at the
+  points of 438 rivers and canals that have twelve Wikipedia articles or more were read one by one. Most are right, or
+  belong to a town at the same point (508 at Kuala Lumpur, 184 at Maastricht); 382 were given the town, the field or
+  the stretch of the river that their text names, else the nearest known place, marked approximate: 316 in
+  `tools/curated/event_overrides.json` and 66 in `tools/curated/place_fix.json`. Which place is meant is our own
+  reading; the coordinates were checked on Wikidata by name where it has the place. 13 bishops of Siret in Romania,
+  who stood on the river Seret in Ukraine, and 54 events of the town of Fergana, which stood in the middle of its
+  valley, went with them. Smaller rivers have not been looked at.
 - Early events that stood on no map: 23,556 events before 1801 had no place and appeared only in the lists of their
   year: battles and treaties without a point in Wikidata, most lines of Wikipedia's year articles, births and deaths
   whose place Wikidata does not name. `tools/event_places.py` puts 9,010 of them on the map

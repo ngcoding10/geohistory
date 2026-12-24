@@ -25,6 +25,7 @@ The head of a file, up to its first pick, has lines of these kinds:
     notes C                                   and the footnotes, "[Footnote 27: ...]", and the notes at the side
     leave C PATTERN                           whatever else of a clean text is to be left out (a pattern)
     plain C                                   its learned spellings are printed without accents and dots
+    small C                                   names that it prints in capitals ("SOLDAIA") get small letters
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
 
@@ -88,7 +89,7 @@ def joined(block):
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
          'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'notes': set(),
-         'plain': set(), 'places': {},
+         'plain': set(), 'small': set(), 'places': {},
          'mends': collections.defaultdict(list), 'leave': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
@@ -103,7 +104,7 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain'):
+        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain', 'small'):
             h[kind].update(rest.split())
         elif kind == 'leave':
             h[kind][rest[0]].append(re.compile(rest[2:]))
@@ -345,6 +346,12 @@ def plain(x):
     return unicodedata.normalize('NFC', x).replace('`', '')
 
 
+def small(x):
+    """Names in capitals in small letters: "the SEA OF CHIN" is the Sea of Chin (but not "Book IV.")."""
+    return re.sub(r"\b(?![MDCLXVI]+\b)[A-Z]{2,}\b",
+                  lambda m: m[0].lower() if m[0] in ('AND', 'IN', 'OF', 'THE') else m[0].capitalize(), x)
+
+
 def closed(x):
     """A passage that ends within a quotation of the book gets the mark that closes it."""
     last = [m for m in re.finditer(r"(?:^|(?<=[\s(—]))(?:'(?!(?:tis|twas|em)\b)|‘)(?=\w)", x, re.I)][-1:]
@@ -353,7 +360,7 @@ def closed(x):
     return x
 
 
-def passage(o, scans, after, mends=(), bare=False):
+def passage(o, scans, after, mends=(), spelt=()):
     """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on."""
     parts, places, start = [], [], None
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
@@ -395,7 +402,9 @@ def passage(o, scans, after, mends=(), bare=False):
     text = o['q'] if o['own'] else parts[0]
     for joint, x in zip(joints, parts[1:] + ['']):
         text = (closed(text) + ' … ' if joint == '…' else text + ' ') + x
-    text = plain(text.strip()) if bare else text.strip()
+    text = text.strip()
+    for change in spelt:
+        text = change(text)
     for a, b in [] if o['own'] else mends:
         text = a.sub(b, text)
     for a, b in o['fix']:
@@ -425,7 +434,8 @@ def records(h, ps):
             drops = [NOTES] * (key in h['notes']) + [MARKS] * (key in h['marks']) + h['leave'][key]
             read[key] = [scan(*x, h['heads'][key], key in h['margins'], drops) for x in h['books'][key]]
         try:
-            text, at, start = passage(o, read[key], last[key], h['mends'][key], key in h['plain'])
+            spelt = [plain] * (key in h['plain']) + [small] * (key in h['small'])
+            text, at, start = passage(o, read[key], last[key], h['mends'][key], spelt)
         except LookupError as e:
             faults.append(str(e))
             continue
