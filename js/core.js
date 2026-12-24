@@ -4,6 +4,7 @@
 // It gives an app: sign-in (Google, and email + password), the shared account (one username
 // per person across all apps), Firestore, Cloud Function calls, and App Check (bot protection).
 // The Firebase SDK is passed in, so the same file works with the npm package and with the CDN.
+import { tx } from './i18n.js';
 export const CORE_VERSION = '1.1.0';
 export const FIREBASE_SDK_VERSION = '13.4.0'; // every app pins exactly this version
 export const REGION = 'us-central1';
@@ -36,21 +37,21 @@ export function wantsEmulator(appName) {
 }
 
 const friendly = {
-  'auth/invalid-credential': 'Wrong email or password',
-  'auth/wrong-password': 'Wrong email or password',
-  'auth/user-not-found': 'Wrong email or password',
-  'auth/invalid-email': 'That email address does not look right',
-  'auth/email-already-in-use': 'There is already an account with that email. Sign in instead.',
-  'auth/weak-password': 'Use a password of at least 6 characters',
-  'auth/too-many-requests': 'Too many attempts. Wait a few minutes and try again.',
-  'auth/network-request-failed': 'You seem to be offline',
-  'auth/unauthorized-domain': 'This website address is not allowed to sign in yet',
-  'auth/requires-recent-login': 'For safety, sign out and back in, then try again',
-  'auth/account-exists-with-different-credential': 'That email already has an account. Sign in the way you did before.',
-  'auth/popup-blocked': 'Your browser blocked the sign-in window. Allow pop-ups for this site and try again.',
+  'auth/invalid-credential': tx('Wrong email or password'),
+  'auth/wrong-password': tx('Wrong email or password'),
+  'auth/user-not-found': tx('Wrong email or password'),
+  'auth/invalid-email': tx('That email address does not look right'),
+  'auth/email-already-in-use': tx('There is already an account with that email. Sign in instead.'),
+  'auth/weak-password': tx('Use a password of at least 6 characters'),
+  'auth/too-many-requests': tx('Too many attempts. Wait a few minutes and try again.'),
+  'auth/network-request-failed': tx('You seem to be offline'),
+  'auth/unauthorized-domain': tx('This website address is not allowed to sign in yet'),
+  'auth/requires-recent-login': tx('For safety, sign out and back in, then try again'),
+  'auth/account-exists-with-different-credential': tx('That email already has an account. Sign in the way you did before.'),
+  'auth/popup-blocked': tx('Your browser blocked the sign-in window. Allow pop-ups for this site and try again.'),
 };
 function authError(e) {
-  const err = new Error(friendly[e?.code] ?? e?.message ?? 'Sign-in failed');
+  const err = new Error(friendly[e?.code] ?? e?.message ?? tx('Sign-in failed'));
   err.code = e?.code ?? 'unknown';
   return err;
 }
@@ -66,7 +67,7 @@ function authError(e) {
  */
 export function createCore({ appName, sdk, config, appCheckSiteKey = null, emulator = false, offlineCache = true }) {
   const A = sdk.auth, F = sdk.firestore, FN = sdk.functions;
-  if (!config && !emulator) throw new Error('Firebase is not configured');
+  if (!config && !emulator) throw new Error(tx('Firebase is not configured'));
   const browser = typeof window !== 'undefined';
   const embedded = browser && (() => { try { return window.self !== window.top; } catch { return true; } })();
   // One Firebase app per page, shared session across the apps on the same site.
@@ -147,7 +148,7 @@ export function createCore({ appName, sdk, config, appCheckSiteKey = null, emula
 
     /** Local testing only: sign in to the Auth emulator as a made-up Google account. */
     async emulatorSignIn(email, name = email.split('@')[0]) {
-      if (!emulator) throw new Error('emulator only');
+      if (!emulator) throw new Error(tx('emulator only'));
       const token = JSON.stringify({ sub: `g-${email}`, email, email_verified: true, name });
       return toUser((await A.signInWithCredential(auth, A.GoogleAuthProvider.credential(token))).user);
     },
@@ -193,9 +194,9 @@ export function createCore({ appName, sdk, config, appCheckSiteKey = null, emula
        */
       async claim(rawName, { displayName, extra } = {}) {
         const uid = current?.uid ?? auth.currentUser?.uid;
-        if (!uid) throw new Error('Sign in first');
+        if (!uid) throw new Error(tx('Sign in first'));
         const name = normalizeUsername(rawName);
-        if (!validUsername(name)) throw new Error('Use 3–20 characters: lowercase letters, numbers, dots or underscores');
+        if (!validUsername(name)) throw new Error(tx('Use 3–20 characters: lowercase letters, numbers, dots or underscores'));
         const accRef = F.doc(db, 'accounts', uid);
         const acc = await F.getDoc(accRef);
         const old = acc.exists() ? acc.get('username') : null;
@@ -229,10 +230,10 @@ export function createCore({ appName, sdk, config, appCheckSiteKey = null, emula
       } catch (e) {
         const code = String(e?.code ?? '').replace(/^functions\//, '');
         const said = String(e?.message ?? '').replace(/\s*\[\d{3}\]$/, ''); // the SDK appends the HTTP status
-        const msg = code === 'unauthenticated' ? (said || 'Sign in first.')
-          : code === 'not-found' ? 'This feature is not switched on yet.'
-          : code === 'deadline-exceeded' ? 'That took too long. Try again.'
-          : (said && code !== 'internal' ? said : 'Something went wrong. Try again.');
+        const msg = code === 'unauthenticated' ? (said || tx('Sign in first.'))
+          : code === 'not-found' ? tx('This feature is not switched on yet.')
+          : code === 'deadline-exceeded' ? tx('That took too long. Try again.')
+          : (said && code !== 'internal' ? said : tx('Something went wrong. Try again.'));
         const err = new Error(msg); err.code = code || 'unknown';
         throw err;
       }

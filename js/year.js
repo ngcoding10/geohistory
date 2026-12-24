@@ -1,19 +1,24 @@
 // Years and dates. Years are historical: no year 0, -44 means 44 BC.
 
+import { tx, LANG } from './i18n.js';
+const ES = LANG === 'es';
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
-export const MONTH_NAMES = MONTHS.map((m) => m[0].toUpperCase() + m.slice(1));
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+export const MONTH_NAMES = ES ? MESES : MONTHS.map((m) => m[0].toUpperCase() + m.slice(1));
 
 export const MIN_YEAR = -123000;
 export const MAX_YEAR = new Date().getFullYear();
 
 export function formatYear(y) {
   if (y == null) return '';
+  if (ES) return y < 0 ? `${(-y).toLocaleString('es-ES')} a. C.` : String(y);
   return y < 0 ? `${(-y).toLocaleString('en-GB').replace(/,/g, ',')} BC` : String(y);
 }
 
 /** "4 July 1776", "July 1776", "1776", "44 BC" */
 export function formatDate(y, m, d) {
   const yy = formatYear(y);
+  if (ES) return m && d ? (yy ? `${d} de ${MESES[m - 1]} de ${yy}` : `${d} de ${MESES[m - 1]}`) : m ? (yy ? `${MESES[m - 1]} de ${yy}` : MESES[m - 1]) : yy;
   if (m && d) return `${d} ${MONTH_NAMES[m - 1]} ${yy}`;
   if (m) return `${MONTH_NAMES[m - 1]} ${yy}`;
   return yy;
@@ -37,7 +42,7 @@ function monthOf(word) {
   const w = word.toLowerCase().replace(/\.$/, '');
   if (w.length < 3) return 0;
   const i = MONTHS.findIndex((m) => m.startsWith(w));
-  return i + 1;
+  return i >= 0 ? i + 1 : MESES.findIndex((m) => m.startsWith(w)) + 1;
 }
 
 /**
@@ -47,7 +52,10 @@ function monthOf(word) {
  */
 export function parseYear(input) {
   let s = String(input || '').trim().toLowerCase().replace(/(\d),(\d{3})/g, '$1$2').replace(/\s+/g, ' ');
-  if (!s) return { error: 'Type a year, like 1776 or 44 BC.' };
+  // Spanish: 44 a. C., 4 de julio de 1776, 10.000 a. C., 1066 d. C.
+  s = s.replace(/(\d)\.(\d{3})\b/g, '$1$2').replace(/\ba\.?\s?(?:de\s)?c\.?(?:\s?e\.?)?$/, 'bc')
+    .replace(/\bd\.?\s?(?:de\s)?c\.?$/, 'ad').replace(/ de /g, ' ').replace(/\s+/g, ' ').trim();
+  if (!s) return { error: tx('Type a year, like 1776 or 44 BC.') };
   let era = 0; // -1 BC, +1 AD
   s = s.replace(/\b(b\.?\s?c\.?\s?e?\.?|bce)\s*$/, () => { era = -1; return ''; }).trim();
   s = s.replace(/^(a\.?\s?d\.?|ce)\s+/, () => { era = era || 1; return ''; }).trim();
@@ -58,24 +66,24 @@ export function parseYear(input) {
     year = +m[1]; month = +m[2]; day = +m[3];
   } else if ((m = s.match(/^(\d{1,2})(?:st|nd|rd|th)? (?:of )?([a-z.]+),? (-?\d{1,6})$/))) {
     day = +m[1]; month = monthOf(m[2]); year = +m[3];
-    if (!month) return { error: `"${m[2]}" is not a month I know.` };
+    if (!month) return { error: tx`"${m[2]}" is not a month I know.` };
   } else if ((m = s.match(/^([a-z.]+) (\d{1,2})(?:st|nd|rd|th)?,? (-?\d{1,6})$/))) {
     month = monthOf(m[1]); day = +m[2]; year = +m[3];
-    if (!month) return { error: `"${m[1]}" is not a month I know.` };
+    if (!month) return { error: tx`"${m[1]}" is not a month I know.` };
   } else if ((m = s.match(/^([a-z.]+),? (-?\d{1,6})$/))) {
     month = monthOf(m[1]); year = +m[2];
-    if (!month) return { error: 'Type a year, like 1776 or 44 BC.' };
+    if (!month) return { error: tx('Type a year, like 1776 or 44 BC.') };
   } else if ((m = s.match(/^(-?\d{1,6})$/))) {
     year = +m[1];
   } else {
-    return { error: 'Type a year, like 1776, 44 BC or 4 July 1776.' };
+    return { error: tx('Type a year, like 1776, 44 BC or 4 July 1776.') };
   }
   if (era === -1) year = -Math.abs(year);
-  if (year === 0) return { error: 'There is no year 0. Try 1 BC or AD 1.' };
-  if (month && (month < 1 || month > 12)) return { error: 'That month does not exist.' };
-  if (day && (day < 1 || day > 31)) return { error: 'That day does not exist.' };
-  if (year < MIN_YEAR) return { error: `The maps go back to ${formatYear(MIN_YEAR)}.` };
-  if (year > MAX_YEAR) return { error: `That is in the future. Try ${MAX_YEAR} or earlier.` };
+  if (year === 0) return { error: tx('There is no year 0. Try 1 BC or AD 1.') };
+  if (month && (month < 1 || month > 12)) return { error: tx('That month does not exist.') };
+  if (day && (day < 1 || day > 31)) return { error: tx('That day does not exist.') };
+  if (year < MIN_YEAR) return { error: tx`The maps go back to ${formatYear(MIN_YEAR)}.` };
+  if (year > MAX_YEAR) return { error: tx`That is in the future. Try ${MAX_YEAR} or earlier.` };
   const out = { year };
   if (month) out.month = month;
   if (day) out.day = day;
@@ -90,9 +98,9 @@ const STOPS = [
 export const SCALE_STOPS = STOPS;
 /** Eras drawn as bands under the timeline (rough conventional dates, for orientation only). */
 export const ERAS = [
-  { from: MIN_YEAR, to: -3300, label: 'Prehistory' }, { from: -3300, to: -1200, label: 'Bronze Age' },
-  { from: -1200, to: 500, label: 'Classical' }, { from: 500, to: 1500, label: 'Medieval' },
-  { from: 1500, to: 1800, label: 'Early modern' }, { from: 1800, to: MAX_YEAR, label: 'Modern' },
+  { from: MIN_YEAR, to: -3300, label: tx('Prehistory') }, { from: -3300, to: -1200, label: tx('Bronze Age') },
+  { from: -1200, to: 500, label: tx('Classical') }, { from: 500, to: 1500, label: tx('Medieval') },
+  { from: 1500, to: 1800, label: tx('Early modern') }, { from: 1800, to: MAX_YEAR, label: tx('Modern') },
 ];
 
 export function yearToFrac(y) {

@@ -1,6 +1,7 @@
 // Flags (tools/build_flags.py, data/flags/): the flag of each state in each year it is on the map, as a large
 // badge under the state's name and larger still in the click panel; and today's country's flag, small, after
 // the name (what that land is now). Badge images are loaded one by one for the states that show one.
+import { tx } from './i18n.js';
 import { getJSON, dataUrl } from './data.js';
 import { h } from './ui.js';
 import { formatYear } from './year.js';
@@ -57,7 +58,7 @@ export function nowFlag(iso, px = 18) {
   const r = NOW?.a?.[iso];
   if (!r || !nowImg) return null;
   const k = px / r[3];
-  return h('span.nowflag', { role: 'img', 'aria-label': `Flag of ${NOW.n[iso] || iso}`, title: `Today: ${NOW.n[iso] || iso}`,
+  return h('span.nowflag', { role: 'img', 'aria-label': tx`Flag of ${NOW.n[iso] || iso}`, title: tx`Today: ${NOW.n[iso] || iso}`,
     style: `width:${Math.round(r[2] * k)}px;height:${px}px;background-image:url("${dataUrl('flags/now.webp')}");background-size:${nowImg.naturalWidth * k}px auto;background-position:${-r[0] * k}px ${-r[1] * k}px` });
 }
 
@@ -174,28 +175,28 @@ export async function flagBlock(name, year, { label = null } = {}) {
   const box = h('div.flagbox');
   if (f) {
     const notes = [];
-    if (f.flags.includes('s')) notes.push('A royal banner or standard: the state had no national flag.');
-    if (f.flags.includes('u')) notes.push('Uncertain: not an official national flag, or the source gives no dates (dated from the file name).');
+    if (f.flags.includes('s')) notes.push(tx('A royal banner or standard: the state had no national flag.'));
+    if (f.flags.includes('u')) notes.push(tx('Uncertain: not an official national flag, or the source gives no dates (dated from the file name).'));
     box.append(
       h('img.flagbig', { src: dataUrl(`flags/w/${f.id}.webp`), alt: fileTitle(f.file), loading: 'lazy', decoding: 'async', width: 132, height: 85 }),
       h('div.flagtext', null,
         h('p.flagname', null, fileTitle(f.file)),
-        h('p.muted', null, `${label || name}, shown for ${formatYear(f.from)}${f.to !== f.from ? ` to ${formatYear(f.to)}` : ''}`),
+        h('p.muted', null, `${label || name}, shown for ${formatYear(f.from)}${f.to !== f.from ? tx` to ${formatYear(f.to)}` : ''}`),
         f.note ? h('p.note', null, f.note) : null,
         notes.length ? h('p.note.flagwarn', null, notes.join(' ')) : null,
-        /^redrawn/.test(f.lic) ? h('p.note.flagwarn', null, 'Redrawn from description: Wikimedia Commons would not serve this image, so it was drawn here from the published description of its design (a simple geometric flag).') : null,
-        h('p.note', null, h('a', { href: commonsUrl(f.file), target: '_blank', rel: 'noopener' }, /^redrawn/.test(f.lic) ? 'The original on Wikimedia Commons' : 'Wikimedia Commons'),
-          /^redrawn/.test(f.lic) ? ' · redrawn from description' : ` · ${f.lic}${f.by ? ', ' + f.by : ''}`,
-          /^Q\d+$/.test(f.item) ? [' · ', h('a', { href: `https://www.wikidata.org/wiki/${f.item}#P41`, target: '_blank', rel: 'noopener' }, 'Wikidata')] : ' · curated')));
+        /^redrawn/.test(f.lic) ? h('p.note.flagwarn', null, tx('Redrawn from description: Wikimedia Commons would not serve this image, so it was drawn here from the published description of its design (a simple geometric flag).')) : null,
+        h('p.note', null, h('a', { href: commonsUrl(f.file), target: '_blank', rel: 'noopener' }, /^redrawn/.test(f.lic) ? tx('The original on Wikimedia Commons') : tx('Wikimedia Commons')),
+          /^redrawn/.test(f.lic) ? tx(' · redrawn from description') : ` · ${f.lic}${f.by ? ', ' + f.by : ''}`,
+          /^Q\d+$/.test(f.item) ? [' · ', h('a', { href: `https://www.wikidata.org/wiki/${f.item}#P41`, target: '_blank', rel: 'noopener' }, tx('Wikidata'))] : tx(' · curated'))));
     return box;
   }
   const e = emblemFor(name);
   if (e) {
     box.append(h('img.flagbig.emblem', { src: dataUrl(`flags/w/${e.id}.webp`), alt: fileTitle(e.file), loading: 'lazy', decoding: 'async', width: 96, height: 96 }),
       h('div.flagtext', null,
-        h('p.flagname', null, h('span.unver', null, 'emblem, not a flag'), ' ', fileTitle(e.file)),
-        h('p.note', null, 'No flag is recorded for this state. This is the coat of arms Wikidata gives for it, undated.'),
-        h('p.note', null, h('a', { href: commonsUrl(e.file), target: '_blank', rel: 'noopener' }, 'Wikimedia Commons'), ` · ${e.lic}${e.by ? ', ' + e.by : ''}`)));
+        h('p.flagname', null, h('span.unver', null, tx('emblem, not a flag')), ' ', fileTitle(e.file)),
+        h('p.note', null, tx('No flag is recorded for this state. This is the coat of arms Wikidata gives for it, undated.')),
+        h('p.note', null, h('a', { href: commonsUrl(e.file), target: '_blank', rel: 'noopener' }, tx('Wikimedia Commons')), ` · ${e.lic}${e.by ? ', ' + e.by : ''}`)));
     return box;
   }
   return null;   // no flag recorded: nothing is shown

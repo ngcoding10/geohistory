@@ -1,6 +1,7 @@
 // Groups on the map: empires and their parts, and the regions that stateless peoples are merged into at
 // world zoom. Also the draw order ("slots") that hides the borders inside a group, and colour helpers.
 
+import { tx } from './i18n.js';
 import { runSync } from './steps.js';
 
 /** The membership of a map row in a year: {id, kind, flags, note, part} or null. */
@@ -29,25 +30,25 @@ export function listedParts(emp, id, year) {
 
 // Regions for the peoples and cultures of the sketch maps: [name, west, south, east, north], first match wins.
 const REGIONS = [
-  ['Arctic', -180, 62, -10, 90], ['Subarctic', -170, 50, -50, 62], ['Pacific coast and Plateau', -135, 30, -114, 50],
-  ['Great Plains', -114, 28, -93, 50], ['Eastern Woodlands', -93, 24, -50, 50], ['Mesoamerica and the Caribbean', -118, 7, -58, 30],
-  ['Andes', -82, -40, -67, 7], ['Brazilian highlands and coast', -52, -34, -34, -2], ['Amazonia and the Guianas', -70, -18, -44, 12],
-  ['Southern Cone', -76, -56, -50, -18],
-  ['Northern Europe', -25, 54, 45, 72], ['Western Europe', -12, 36, 8, 54], ['Central Europe', 8, 44, 25, 54],
-  ['Eastern Europe', 25, 44, 60, 75], ['Mediterranean', -10, 30, 37, 44],
-  ['Sahara', -18, 16, 36, 30], ['West Africa and the Sahel', -18, 3, 28, 16], ['Central Africa', 8, -12, 30, 5],
-  ['East Africa and the Horn', 28, -12, 52, 16], ['Madagascar', 42, -27, 51, -11], ['Southern Africa', 10, -36, 42, -12],
-  ['Arabia', 34, 12, 60, 32], ['Siberia', 58, 54, 180, 80], ['Central Asian steppe', 45, 40, 90, 54], ['Mongolian steppe', 88, 40, 125, 54],
-  ['Iran and Central Asia', 44, 24, 78, 40], ['Tibetan plateau', 78, 27, 103, 40], ['Indian subcontinent', 66, 5, 93, 35],
-  ['Mainland Southeast Asia', 92, 5, 110, 28], ['East Asia', 100, 20, 146, 54], ['Island Southeast Asia', 94, -11, 130, 20],
-  ['Australia', 112, -45, 155, -10], ['New Guinea and Melanesia', 130, -12, 180, 0], ['New Zealand', 165, -48, 180, -33],
-  ['Pacific islands', 155, -30, 180, 30], ['Pacific islands', -180, -50, -100, 30],
-  ['Africa', -20, -36, 52, 38], ['Europe', -25, 36, 60, 72], ['Asia', 25, 0, 180, 80], ['North America', -170, 7, -50, 84], ['South America', -82, -56, -34, 13],
-  ['Other regions', -180, -90, 180, 90],
+  [tx('Arctic'), -180, 62, -10, 90], [tx('Subarctic'), -170, 50, -50, 62], [tx('Pacific coast and Plateau'), -135, 30, -114, 50],
+  [tx('Great Plains'), -114, 28, -93, 50], [tx('Eastern Woodlands'), -93, 24, -50, 50], [tx('Mesoamerica and the Caribbean'), -118, 7, -58, 30],
+  [tx('Andes'), -82, -40, -67, 7], [tx('Brazilian highlands and coast'), -52, -34, -34, -2], [tx('Amazonia and the Guianas'), -70, -18, -44, 12],
+  [tx('Southern Cone'), -76, -56, -50, -18],
+  [tx('Northern Europe'), -25, 54, 45, 72], [tx('Western Europe'), -12, 36, 8, 54], [tx('Central Europe'), 8, 44, 25, 54],
+  [tx('Eastern Europe'), 25, 44, 60, 75], [tx('Mediterranean'), -10, 30, 37, 44],
+  [tx('Sahara'), -18, 16, 36, 30], [tx('West Africa and the Sahel'), -18, 3, 28, 16], [tx('Central Africa'), 8, -12, 30, 5],
+  [tx('East Africa and the Horn'), 28, -12, 52, 16], [tx('Madagascar'), 42, -27, 51, -11], [tx('Southern Africa'), 10, -36, 42, -12],
+  [tx('Arabia'), 34, 12, 60, 32], [tx('Siberia'), 58, 54, 180, 80], [tx('Central Asian steppe'), 45, 40, 90, 54], [tx('Mongolian steppe'), 88, 40, 125, 54],
+  [tx('Iran and Central Asia'), 44, 24, 78, 40], [tx('Tibetan plateau'), 78, 27, 103, 40], [tx('Indian subcontinent'), 66, 5, 93, 35],
+  [tx('Mainland Southeast Asia'), 92, 5, 110, 28], [tx('East Asia'), 100, 20, 146, 54], [tx('Island Southeast Asia'), 94, -11, 130, 20],
+  [tx('Australia'), 112, -45, 155, -10], [tx('New Guinea and Melanesia'), 130, -12, 180, 0], [tx('New Zealand'), 165, -48, 180, -33],
+  [tx('Pacific islands'), 155, -30, 180, 30], [tx('Pacific islands'), -180, -50, -100, 30],
+  [tx('Africa'), -20, -36, 52, 38], [tx('Europe'), -25, 36, 60, 72], [tx('Asia'), 25, 0, 180, 80], [tx('North America'), -170, 7, -50, 84], [tx('South America'), -82, -56, -34, 13],
+  [tx('Other regions'), -180, -90, 180, 90],
 ];
 export function regionOf(lon, lat) {
   for (const r of REGIONS) if (lon >= r[1] && lon <= r[3] && lat >= r[2] && lat <= r[4]) return r[0];
-  return 'Other regions';
+  return tx('Other regions');
 }
 
 // ---- colour helpers (sRGB <-> OKLCH) ----

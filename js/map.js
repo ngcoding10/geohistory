@@ -5,6 +5,7 @@
 // changed piece settles in calmly, sweeping out from its new owner); each state one solid colour, with its flag
 // of the time under its name and today's country's flag after it (js/flags.js; the older flag fill of
 // js/flagfill.js only with ?fill=flag); US states and colonies; occupation hatching; war markers; event markers.
+import { tx, LANG } from './i18n.js';
 import { typeColor, TYPES } from './types.js';
 import { tones, hexToLch, lchToHex } from './groups.js';
 import { makeAreaTest } from './geo.js';
@@ -196,13 +197,13 @@ const INNER_W = unlessSpeck((z) => Math.round(atZoom(INNER_W0, z) * 1000) / 1000
 const INNER_OP = ['interpolate', ['linear'], ['zoom'], Z_SPLIT - 0.5, 0, Z_SPLIT + 0.4, 0.7];
 
 const SEAS = [
-  ['Atlantic Ocean', -38, 30, 0], ['Atlantic Ocean', -18, -25, 0], ['Pacific Ocean', -150, 15, 0], ['Pacific Ocean', -125, -30, 0], ['Pacific Ocean', 165, 22, 0],
-  ['Indian Ocean', 78, -22, 0], ['Arctic Ocean', 0, 82, 0], ['Southern Ocean', 60, -62, 0], ['Southern Ocean', -120, -62, 0],
-  ['Mediterranean Sea', 18.5, 34.6, 2.6], ['Caribbean Sea', -75, 15, 2.6], ['Arabian Sea', 64, 15.5, 2.6], ['Bay of Bengal', 88.5, 14, 2.6],
-  ['South China Sea', 114.5, 13, 2.6], ['Gulf of Mexico', -91, 25, 3], ['Black Sea', 34.5, 43.3, 3], ['North Sea', 3, 56.3, 3.2], ['Baltic Sea', 19.5, 57.3, 3.6],
-  ['Caspian Sea', 50.7, 41.5, 3.4], ['Red Sea', 38.3, 20.3, 3.6], ['Persian Gulf', 51.7, 26.8, 4], ['Sea of Japan', 135, 40, 3.2], ['Bering Sea', -178, 58, 2.6],
-  ['Hudson Bay', -86, 60, 2.8], ['Tasman Sea', 161, -38, 2.8], ['Coral Sea', 155, -17, 3], ['Norwegian Sea', 2, 67, 2.8], ['Gulf of Guinea', 2, 1.5, 3],
-  ['Sea of Okhotsk', 149, 54, 2.8], ['East China Sea', 125, 29, 3.4], ['Labrador Sea', -54, 58, 3], ['Mozambique Channel', 41, -18, 3.4],
+  [tx('Atlantic Ocean'), -38, 30, 0], [tx('Atlantic Ocean'), -18, -25, 0], [tx('Pacific Ocean'), -150, 15, 0], [tx('Pacific Ocean'), -125, -30, 0], [tx('Pacific Ocean'), 165, 22, 0],
+  [tx('Indian Ocean'), 78, -22, 0], [tx('Arctic Ocean'), 0, 82, 0], [tx('Southern Ocean'), 60, -62, 0], [tx('Southern Ocean'), -120, -62, 0],
+  [tx('Mediterranean Sea'), 18.5, 34.6, 2.6], [tx('Caribbean Sea'), -75, 15, 2.6], [tx('Arabian Sea'), 64, 15.5, 2.6], [tx('Bay of Bengal'), 88.5, 14, 2.6],
+  [tx('South China Sea'), 114.5, 13, 2.6], [tx('Gulf of Mexico'), -91, 25, 3], [tx('Black Sea'), 34.5, 43.3, 3], [tx('North Sea'), 3, 56.3, 3.2], [tx('Baltic Sea'), 19.5, 57.3, 3.6],
+  [tx('Caspian Sea'), 50.7, 41.5, 3.4], [tx('Red Sea'), 38.3, 20.3, 3.6], [tx('Persian Gulf'), 51.7, 26.8, 4], [tx('Sea of Japan'), 135, 40, 3.2], [tx('Bering Sea'), -178, 58, 2.6],
+  [tx('Hudson Bay'), -86, 60, 2.8], [tx('Tasman Sea'), 161, -38, 2.8], [tx('Coral Sea'), 155, -17, 3], [tx('Norwegian Sea'), 2, 67, 2.8], [tx('Gulf of Guinea'), 2, 1.5, 3],
+  [tx('Sea of Okhotsk'), 149, 54, 2.8], [tx('East China Sea'), 125, 29, 3.4], [tx('Labrador Sea'), -54, 58, 3], [tx('Mozambique Channel'), 41, -18, 3.4],
 ];
 
 export class HistoryMap extends EventTarget {
@@ -223,6 +224,15 @@ export class HistoryMap extends EventTarget {
     this.dark = isDark();
     const glyphs = new URL('../fonts/{fontstack}/{range}.pbf', import.meta.url).href.replace(/%7B/g, '{').replace(/%7D/g, '}');
     this.map = new maplibregl.Map({
+      // MapLibre's own buttons and labels in Spanish on the Spanish pages
+      ...(LANG === 'es' ? { locale: { 'AttributionControl.ToggleAttribution': 'Mostrar u ocultar atribución', 'AttributionControl.MapFeedback': 'Comentarios sobre el mapa',
+        'FullscreenControl.Enter': 'Pantalla completa', 'FullscreenControl.Exit': 'Salir de pantalla completa', 'GeolocateControl.FindMyLocation': 'Mi ubicación',
+        'GeolocateControl.LocationNotAvailable': 'Ubicación no disponible', 'LogoControl.Title': 'Logo de MapLibre', 'Map.Title': 'Mapa',
+        'Marker.Title': 'Marcador', 'NavigationControl.ResetBearing': 'Orientar al norte', 'NavigationControl.ZoomIn': 'Acercar',
+        'NavigationControl.ZoomOut': 'Alejar', 'Popup.Close': 'Cerrar', 'ScaleControl.Feet': 'pies', 'ScaleControl.Meters': 'm', 'ScaleControl.Kilometers': 'km',
+        'GlobeControl.Enable': 'Ver como globo', 'GlobeControl.Disable': 'Ver como mapa plano', 'TerrainControl.Enable': 'Activar relieve',
+        'TerrainControl.Disable': 'Desactivar relieve', 'CooperativeGesturesHandler.WindowsHelpText': 'Usa Ctrl + rueda para hacer zoom',
+        'CooperativeGesturesHandler.MacHelpText': 'Usa ⌘ + rueda para hacer zoom', 'CooperativeGesturesHandler.MobileHelpText': 'Usa dos dedos para mover el mapa' } } : {}),
       container: this.el,
       style: {
         version: 8,
@@ -243,7 +253,7 @@ export class HistoryMap extends EventTarget {
     this.map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
     this.map.addControl(new maplibregl.AttributionControl({
       compact: true,
-      customAttribution: 'Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (GPL-3.0), <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, <a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener">Cliopatria</a> (CC BY 4.0), <a href="https://publications.newberry.org/ahcb/" target="_blank" rel="noopener">Newberry AHCB</a> · Events: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>',
+      customAttribution: tx('Borders: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (GPL-3.0), <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a>, <a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener">Cliopatria</a> (CC BY 4.0), <a href="https://publications.newberry.org/ahcb/" target="_blank" rel="noopener">Newberry AHCB</a> · Events: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a>'),
     }), 'bottom-left');
     // on a phone the sources' credits start folded behind their (i) button (MapLibre folds them on the first drag):
     // unfolded, their text was redrawn each time a source loaded, which counted as the page's largest paint
@@ -298,7 +308,7 @@ export class HistoryMap extends EventTarget {
     // ?fill=pattern starts with the fallback; ?fill=fail makes the canvas check fail (for tests).
     const q = new URLSearchParams(location.search);
     this.fillImpl = q.get('fill') === 'pattern' ? 'pattern' : 'canvas';
-    this.fillWhy = this.fillImpl === 'pattern' ? 'asked for in the address' : '';
+    this.fillWhy = this.fillImpl === 'pattern' ? tx('asked for in the address') : '';
     this._forceFail = q.get('fill') === 'fail';
     try {
       const gl = m.painter.context.gl;
@@ -500,8 +510,8 @@ export class HistoryMap extends EventTarget {
     const aa = ['coalesce', ['feature-state', 'a'], 0];
     for (const s of ARR) {
       m.addSource(s, { type: 'geojson', data: EMPTY, tolerance: 0.2 });
-      m.addLayer({ id: s + '-fill', type: 'fill', source: s, paint: { 'fill-color': ['get', 'c'], 'fill-opacity': ['*', 0.96, aa] } });
-      m.addLayer({ id: s + '-line', type: 'line', source: s, layout: { 'line-join': 'round' },
+      m.addLayer({ id: s + tx('-fill'), type: 'fill', source: s, paint: { 'fill-color': ['get', 'c'], 'fill-opacity': ['*', 0.96, aa] } });
+      m.addLayer({ id: s + tx('-line'), type: 'line', source: s, layout: { 'line-join': 'round' },
         paint: { 'line-color': this.dark ? '#0d131a' : '#ffffff', 'line-width': zoomIn(1, 6, 1.3, 2.2), 'line-opacity': aa } });
     }
 
@@ -1720,7 +1730,7 @@ export class HistoryMap extends EventTarget {
   /** The canvas path failed on this device: switch to the fallback for good (this page), free the canvases. */
   _flagFail(why) {
     if (this.fillImpl === 'pattern') return;
-    console.warn('flag fill: canvas path failed (' + why + '); using the pattern fill');
+    console.warn('flag fill: canvas path failed (' + why + tx('); using the pattern fill'));
     this.fillImpl = 'pattern';
     this.fillWhy = why;
     for (const sid of [...STACKS, 'X']) {

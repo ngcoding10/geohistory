@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="build" content="dc9b1c6edc">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
+  <title>GeoHistory · un mapa de la historia del mundo que recorres en el tiempo</title>
+  <meta name="description" content="Elige cualquier año desde el 3000 a. C. hasta hoy y mira quién gobernaba dónde, los mayores imperios y las guerras, tratados y revoluciones de ese año en un mapa interactivo.">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191d25" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://ngcoding10.github.io/geohistory/es/">
+  <link rel="alternate" hreflang="en" href="https://ngcoding10.github.io/geohistory/">
+  <link rel="alternate" hreflang="es" href="https://ngcoding10.github.io/geohistory/es/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GeoHistory">
+  <meta property="og:title" content="GeoHistory · el mundo en cualquier año">
+  <meta property="og:description" content="Escribe un año y el mapa cambia para mostrar los imperios, las fronteras y los eventos de esa época.">
+  <meta property="og:url" content="https://ngcoding10.github.io/geohistory/es/">
+  <meta property="og:image" content="https://ngcoding10.github.io/geohistory/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Un mapa histórico del mundo con imperios en colores vivos y una línea de tiempo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GeoHistory · el mundo en cualquier año">
+  <meta name="twitter:description" content="Escribe un año y el mapa cambia para mostrar los imperios, las fronteras y los eventos de esa época.">
+  <meta name="twitter:image" content="https://ngcoding10.github.io/geohistory/assets/share.png">
+  <!-- for search engines: what the site and the app are (schema.org structured data) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://ngcoding10.github.io/geohistory/#website",
+        "url": "https://ngcoding10.github.io/geohistory/es/",
+        "name": "GeoHistory",
+        "description": "Escribe un año y el mapa cambia para mostrar los imperios, las fronteras y los eventos de esa época.",
+        "inLanguage": "es"
+      },
+      {
+        "@type": "WebApplication",
+        "@id": "https://ngcoding10.github.io/geohistory/es/#app",
+        "url": "https://ngcoding10.github.io/geohistory/es/",
+        "name": "GeoHistory",
+        "description": "Elige cualquier año desde el 3000 a. C. hasta hoy y mira quién gobernaba dónde, los mayores imperios y las guerras, tratados y revoluciones de ese año en un mapa interactivo.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript and WebGL",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "image": "https://ngcoding10.github.io/geohistory/assets/share.png",
+        "inLanguage": "es",
+        "isPartOf": { "@id": "https://ngcoding10.github.io/geohistory/#website" }
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="preload" href="../fonts/web/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script type="importmap">
+{
+ "imports": {
+  "../js/admin.js": "../js/admin.js?v=b426e361ef",
+  "../js/advance.js": "../js/advance.js?v=d92a1e62cd",
+  "../js/cloud.js": "../js/cloud.js?v=5862be3b31",
+  "../js/config.js": "../js/config.js?v=eca19fa497",
+  "../js/context.js": "../js/context.js?v=cdc0cbb271",
+  "../js/core.js": "../js/core.js?v=04ac09dc30",
+  "../js/data-version.js": "../js/data-version.js?v=ddcbc1cf2b",
+  "../js/data.js": "../js/data.js?v=ae0cebdbe5",
+  "../js/es.js": "../js/es.js?v=404e06756c",
+  "../js/flagfill.js": "../js/flagfill.js?v=3098f090d7",
+  "../js/flags.js": "../js/flags.js?v=f8bdfec362",
+  "../js/fuzzy.js": "../js/fuzzy.js?v=1aa6d4655d",
+  "../js/geo.js": "../js/geo.js?v=c6de447041",
+  "../js/glyphw.js": "../js/glyphw.js?v=05f66dd7e0",
+  "../js/groups.js": "../js/groups.js?v=0faeafa52d",
+  "../js/i18n.js": "../js/i18n.js?v=a67daed459",
+  "../js/key.js": "../js/key.js?v=affd64eb53",
+  "../js/main.js": "../js/main.js?v=bc1ea90bb2",
+  "../js/map.js": "../js/map.js?v=cccc55c941",
+  "../js/outline.js": "../js/outline.js?v=1da4eef13b",
+  "../js/prepare.js": "../js/prepare.js?v=f271cd7e0b",
+  "../js/search.js": "../js/search.js?v=0315e98fff",
+  "../js/steps.js": "../js/steps.js?v=454daff16d",
+  "../js/store.js": "../js/store.js?v=7581abfcbe",
+  "../js/suggest.js": "../js/suggest.js?v=5eb4f69fb3",
+  "../js/travel.js": "../js/travel.js?v=715f76f55a",
+  "../js/types.js": "../js/types.js?v=1495267af9",
+  "../js/ui.js": "../js/ui.js?v=ac1c385330",
+  "../js/year.js": "../js/year.js?v=f0a2befe56"
+ }
+}
+  </script>
+  <link rel="modulepreload" href="../js/main.js?v=bc1ea90bb2">
+  <link rel="modulepreload" href="../js/map.js?v=cccc55c941">
+  <link rel="modulepreload" href="../js/data.js?v=ae0cebdbe5">
+  <link rel="modulepreload" href="../js/prepare.js?v=f271cd7e0b">
+  <link rel="modulepreload" href="../js/groups.js?v=0faeafa52d">
+  <link rel="modulepreload" href="../js/outline.js?v=1da4eef13b">
+  <link rel="modulepreload" href="../js/advance.js?v=d92a1e62cd">
+  <link rel="modulepreload" href="../js/flags.js?v=f8bdfec362">
+  <link rel="modulepreload" href="../js/ui.js?v=ac1c385330">
+  <link rel="modulepreload" href="../js/year.js?v=f0a2befe56">
+  <link rel="modulepreload" href="../js/travel.js?v=715f76f55a">
+  <link rel="modulepreload" href="../js/key.js?v=affd64eb53">
+  <link rel="modulepreload" href="../js/search.js?v=0315e98fff">
+  <link rel="modulepreload" href="../js/types.js?v=1495267af9">
+  <link rel="modulepreload" href="../js/store.js?v=7581abfcbe">
+  <link rel="modulepreload" href="../js/geo.js?v=c6de447041">
+  <link rel="modulepreload" href="../js/context.js?v=cdc0cbb271">
+  <link rel="modulepreload" href="../js/fuzzy.js?v=1aa6d4655d">
+  <link rel="modulepreload" href="../js/data-version.js?v=ddcbc1cf2b">
+  <link rel="modulepreload" href="../js/flagfill.js?v=3098f090d7">
+  <link rel="stylesheet" href="../vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
+  <link rel="stylesheet" href="../css/style.css?v=b614544226">
+</head>
+<body>
+  <a class="skip" href="#panel">Ir al panel del año</a>
+
+  <header class="top">
+    <a class="brand" href="./" aria-label="Inicio de GeoHistory">
+      <img src="../assets/icon.svg" alt="" width="28" height="28">
+      <span>GeoHistory</span>
+    </a>
+    <!-- phones: the page's heading while the panel, which has its own, is folded away (css/style.css) -->
+    <div class="sr folded-h1" role="heading" aria-level="1">GeoHistory: un mapa de la historia del mundo</div>
+    <div class="search" role="search">
+      <label for="q" class="sr">Busca lugares, imperios y eventos</label>
+      <input id="q" type="search" placeholder="Busca lugares, imperios, eventos" autocomplete="off" spellcheck="false"
+             role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+      <ul id="results" class="results" role="listbox" aria-label="Resultados de la búsqueda" hidden></ul>
+    </div>
+    <div class="tools">
+      <button id="projBtn" class="chip" type="button" title="Cambia entre un globo y un mapa plano">Plano</button>
+      <button id="modernBtn" class="chip" type="button" aria-pressed="false" title="Dibuja sobre el mapa las fronteras actuales de los países en líneas azules discontinuas">Fronteras actuales</button>
+      <a id="erasLink" class="chip" href="pages/index.html" title="Mapas de años famosos, región por región">Épocas</a>
+      <button id="sourcesBtn" class="chip" type="button" title="De dónde vienen los mapas y los eventos, y cuán precisos son">Fuentes</button>
+      <a id="langLink" class="chip lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div id="map" class="map" role="region" aria-label="Mapa del mundo en el año elegido"></div>
+    <div id="mapStatus" class="map-status" role="status" aria-live="polite">Cargando el mapa…</div>
+    <section id="key" class="key" aria-label="Leyenda del mapa"></section>
+    <div class="badges">
+      <button id="badge" class="badge" type="button" aria-expanded="false" aria-controls="badgeInfo" hidden>Fronteras a fecha de …</button>
+      <div id="badgeInfo" class="badge-info" hidden></div>
+    </div>
+  </main>
+
+  <aside id="panel" class="panel" aria-label="Detalles" tabindex="-1" data-size="collapsed">
+    <div id="sheetBar" class="sheet-bar">
+      <button id="sheetHandle" class="sheet-handle" type="button" aria-expanded="false" aria-controls="panelBody">
+        <span class="grip" aria-hidden="true"></span><span id="sheetTitle" class="sheet-title">GeoHistory</span><span id="sheetAct" class="sr">, mostrar el panel</span></button>
+      <button id="sheetChev" class="sheet-chev" type="button" aria-label="Mostrar más del panel" aria-controls="panelBody">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6.4 15.4 12 9.8l5.6 5.6 1.4-1.4-7-7-7 7z"/></svg></button>
+    </div>
+    <div id="panelBody" class="panel-body">
+      <!-- the page's heading in the HTML itself; the panel replaces it with its own (The world in 1776) -->
+      <h1 class="sr">GeoHistory: un mapa de la historia del mundo</h1>
+      <p class="muted">Cargando el año…</p>
+    </div>
+  </aside>
+
+  <footer class="timebar" aria-label="Controles de tiempo">
+    <div class="timebar-row">
+      <form id="yearForm" class="year-form" autocomplete="off">
+        <label for="year" class="sr">Ir a un año o una fecha</label>
+        <input id="year" class="year-input" type="text" inputmode="text" value="1776" aria-describedby="yearHint" title="Escribe un año o una fecha, como 1914, 44 a. C. o 4 de julio de 1776">
+        <button class="go" type="submit">Ir</button>
+      </form>
+      <div class="transport" role="group" aria-label="Moverse en el tiempo">
+        <button type="button" id="prevChange" class="tbtn" aria-label="Cambio anterior" title="Volver al último año en que cambiaron las fronteras (Mayús + flecha izquierda)">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 5h2.4v14H6zM19 5v14L9.5 12z"/></svg><span class="tl">Cambio anterior</span></button>
+        <button type="button" id="playBtn" class="play" aria-pressed="false" aria-label="Reproducir" title="Avanzar en el tiempo (Espacio)">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path class="ico-play" d="M7 5v14l12-7z"/><path class="ico-pause" d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        </button>
+        <button type="button" id="nextChange" class="tbtn" aria-label="Cambio siguiente" title="Ir al siguiente año en que cambian las fronteras (Mayús + flecha derecha)">
+          <span class="tl">Cambio siguiente</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15.6 5H18v14h-2.4zM5 5v14l9.5-7z"/></svg></button>
+        <label class="speed" title="Qué tan rápido pasan los años al reproducir">
+          <span class="speed-lbl">Velocidad</span>
+          <select id="speedSel" aria-label="Velocidad de reproducción">
+            <option value="2">Lenta · 2 años/s</option>
+            <option value="5">Normal · 5 años/s</option>
+            <option value="20">Rápida · 20 años/s</option>
+            <option value="60">Muy rápida · 60 años/s</option>
+          </select>
+        </label>
+      </div>
+      <p id="yearHint" class="year-hint" aria-live="polite"></p>
+    </div>
+    <div class="timeline" id="timeline">
+      <div id="eras" class="eras" aria-hidden="true"></div>
+      <div id="ticks" class="ticks" aria-hidden="true"></div>
+      <input id="slider" class="slider" type="range" min="0" max="4000" step="1" value="3200" aria-label="Línea de tiempo: arrastra para moverte por la historia">
+      <output id="thumbYear" class="thumb-year" aria-hidden="true"></output>
+    </div>
+  </footer>
+
+  <dialog id="sources" class="sheet" aria-labelledby="sourcesTitle">
+    <div class="sheet-inner">
+      <div class="sheet-head">
+        <h2 id="sourcesTitle">Fuentes y precisión</h2>
+        <button type="button" class="icon-btn" data-close aria-label="Cerrar">×</button>
+      </div>
+      <div id="sourcesBody" class="prose"></div>
+    </div>
+  </dialog>
+
+  <noscript><p class="noscript">GeoHistory necesita JavaScript y WebGL para dibujar el mapa.</p></noscript>
+  <script defer src="../vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
+  <script type="module" src="../js/main.js?v=bc1ea90bb2"></script>
+  <script defer src="../analytics.js"></script>
+</body>
+</html>
