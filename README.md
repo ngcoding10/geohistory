@@ -2610,11 +2610,32 @@ neither say
   we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
   officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
   a slave or a Carib is heard in these records, one of those wrote it down.
-- India, 1494 to 1800: 1,922 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
+- Babur's memoirs: Central Asia, Afghanistan and north India, 1494 to 1530. Today's Afghanistan and the five countries
+  north of it had 110 events with a place for these years. `babur.txt` takes 570 records ('tp1bn…') from Annette S.
+  Beveridge's translation of the Babur-nama (London, 1922; public domain; Project Gutenberg's clean copy, kept by the
+  Internet Archive). Babur became king of Fergana at eleven, won and lost Samarkand three times, took Kabul in 1504
+  and Delhi in 1526, and wrote it all down himself in Turki: 515 records are in his words, 55 are from the
+  translator's notes, which tell of the years whose pages are lost. 193 stand in today's Afghanistan, 153 in India,
+  113 in Uzbekistan, 58 in Pakistan, 29 in Tajikistan, 12 in Kyrgyzstan and 12 in five other countries. They tell of
+  melons, wine, verses, earthquakes, a thief in the garden and what a horse costs at Kabul as much as of the battles.
+  166 have a day and 221 a month. Where he names the weekday, the day is the one that fits it, for the translator
+  turned his Muslim dates by the tables, and hers are at times a day or two off (from December 1528 on nearly always
+  one); the records that differ from the book say so. 327, for which he gives no date, show "c.": among them all that
+  he writes of Fergana, Herat, Kabul and Hindustan as countries, which stands at a year when he knew them. 222 are
+  marked approximate. The places were set by hand; Wikidata (CC0) knows 98 of the 166 by the same name within 6 km,
+  the others are valleys, passes, camps and ruined forts. Left out are what the site tells already, tortures and
+  towers of heads in their details, and abuse of whole peoples; that he found little to like in Hindustan is his
+  opinion and stands as such. The inscription that dates the mosque at Ayodhya to 1528 or 1529 is in an appendix of
+  the book; its age and the history of the place are disputed, and the record says so. He tells his defeats, his
+  hangovers and the massacre at Bajaur with the same calm; those whom he beat speak only through him. 13 lines of the
+  item below, which told the same in a few words, are out, and fourteen events of other sources are corrected by his
+  diary, two of them left out: four battles stood hundreds of kilometres from their field, and his first wedding seven
+  months too early.
+- India, 1494 to 1800: 1,909 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
   public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
   Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,
-  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,606 stand in India, 148 in the
-  countries around it, 168 where the Companies and their ships were at home, traded or passed. The scan misreads names
+  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,601 stand in India, 142 in the
+  countries around it, 166 where the Companies and their ships were at home, traded or passed. The scan misreads names
   and figures in most entries, so the 3,024 entries of the years to 1800 were read one by one, cut where one tells of
   two days or places, corrected, and given a type, a place and a label by hand: `tools/curated/india_chronology.txt`
   holds the result, with the words of the book, and `tools/india_chronology.py` makes the records of it

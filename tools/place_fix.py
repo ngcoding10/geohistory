@@ -222,6 +222,8 @@ def mend(recs, files):
 
 
 def main(argv):
+    if argv and os.path.abspath(argv[0]).startswith(os.path.join(TOOLS, 'curated') + os.sep):
+        raise SystemExit(f'the list would be written over {argv[0]}: name another file')
     recs, files = [], []
     for f in sorted(glob.glob(os.path.join(TOOLS, 'curated', 'added', '*.json'))):
         rows = read_json(f)['events']

@@ -111,22 +111,6 @@
   },
   {
    "i": "tp1bi1495x1",
-   "l": "Babur besieges the rebel Ibrahim Saru in the fort of Isfara",
-   "y": 1495,
-   "m": 6,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n14",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 3",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 3): “Babur besieges the rebel Ibrahim Saru at the fort of Asfera in Farghana, and receives his submission.”",
-   "lo": 70.63,
-   "la": 40.12,
-   "loc": "Isfara",
-   "mc": "TJ"
-  },
-  {
-   "i": "tp1bi1495x2",
    "l": "Ahmad Nizam Shah founds the city of Ahmadnagar as his capital",
    "y": 1495,
    "t": "founding",
@@ -672,23 +656,6 @@
   },
   {
    "i": "tp1bi1505x2",
-   "l": "Qutlugh Nigar Khanum, the mother of Babur, dies",
-   "y": 1505,
-   "m": 6,
-   "dd": 4,
-   "t": "death",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n18",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 7",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 7): “Qutlugh Nigar Khanum, Babur’s mother, a descendant of Changez Khan, and who accompanied him on most of his wars, dies.”",
-   "lo": 69.166,
-   "la": 34.533,
-   "loc": "Kabul",
-   "mc": "AF"
-  },
-  {
-   "i": "tp1bi1505x3",
    "l": "During the reign of Sikandar Shah Lodi, Agra is devastated by a terrible earthquake",
    "y": 1505,
    "m": 7,
@@ -705,7 +672,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1505x4",
+   "i": "tp1bi1505x3",
    "l": "Almeida arrives at Cochin, the new seat of the Portuguese government",
    "y": 1505,
    "m": 10,
@@ -722,7 +689,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1505x5",
+   "i": "tp1bi1505x4",
    "l": "Fath Khan of Kashmir is driven out, but returns with an army and recovers the throne",
    "y": 1505,
    "t": "war",
@@ -738,7 +705,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1505x6",
+   "i": "tp1bi1505x5",
    "l": "Sayyid Muhammad of Jaunpur, who claimed to be the Mahdi, dies",
    "y": 1505,
    "t": "religion",
@@ -866,37 +833,6 @@
   },
   {
    "i": "tp1bi1507x2",
-   "l": "Babur defeats the army of Kandahar",
-   "y": 1507,
-   "m": 9,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n20",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 9",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 9): “Babur marches against Hindustan, drives off booty from the Afghans, and returns to Kabul. Asked to become King of Qandahar, he is treated treacherously, but defeats the Qandahar force at Khattak.”",
-   "lo": 65.716,
-   "la": 31.621,
-   "loc": "Kandahar",
-   "mc": "AF"
-  },
-  {
-   "i": "tp1bi1507x3",
-   "l": "Muhammad Husain Mirza is proclaimed king at Kabul in Babur’s absence",
-   "y": 1507,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n20",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 9",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 9): “In Babur’s absence Muhammad Husain Mirza is proclaimed King of Kabul. Babar on his return attacks and captures the Mirza.”",
-   "lo": 69.166,
-   "la": 34.533,
-   "loc": "Kabul",
-   "mc": "AF"
-  },
-  {
-   "i": "tp1bi1507x4",
    "l": "Sikandar Lodi takes Narwar after a year’s siege",
    "y": 1507,
    "t": "battle",
@@ -911,7 +847,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1507x5",
+   "i": "tp1bi1507x3",
    "l": "Fath Khan is again expelled from Kashmir by Muhammad",
    "y": 1507,
    "t": "ruler",
@@ -927,7 +863,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1507x6",
+   "i": "tp1bi1507x4",
    "l": "Ahmad Nizam Shah backs Alam Khan’s claim to Khandesh, but gives way to Gujarat",
    "y": 1507,
    "t": "politics",
@@ -1188,21 +1124,6 @@
   },
   {
    "i": "tp1bi1511x3",
-   "l": "Babur, having lost Samarkand, turns his attention to India",
-   "y": 1511,
-   "t": "other",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n22",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 11",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 11): “Babar turns his attention to India, having lost Samarqand.”",
-   "lo": 66.96,
-   "la": 39.65,
-   "loc": "Samarkand",
-   "mc": "UZ"
-  },
-  {
-   "i": "tp1bi1511x4",
    "l": "The Persian Khusru Turk is given Belgaum and the title Asad Khan",
    "y": 1511,
    "t": "politics",
@@ -1217,7 +1138,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1511x5",
+   "i": "tp1bi1511x4",
    "l": "Bijapur besieges Goa all winter; help from Cochin saves the town",
    "y": 1511,
    "t": "battle",
@@ -1796,23 +1717,6 @@
   },
   {
    "i": "tp1bi1519x1",
-   "l": "Babur overruns the Punjab and returns to Kabul",
-   "y": 1519,
-   "m": 1,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n27",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 16",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 16): “Babar takes possession of the countries on the further side of the Indus. Overrunning the Panjab, he chastises the Gakkhars and returns to Kabul.”",
-   "lo": 74.34,
-   "la": 31.55,
-   "loc": "Punjab",
-   "mi": 1,
-   "mc": "PK"
-  },
-  {
-   "i": "tp1bi1519x2",
    "l": "Ambassadors from Persia arrive at the Bijapur court",
    "y": 1519,
    "t": "politics",
@@ -1827,7 +1731,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1519x3",
+   "i": "tp1bi1519x2",
    "l": "Kuru Kuru Timmappa becomes Nayaka of Madurai",
    "y": 1519,
    "t": "ruler",
@@ -1842,7 +1746,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1519x4",
+   "i": "tp1bi1519x3",
    "l": "Ala-ud-din Husain Shah of Bengal dies; his son Nasrat Shah succeeds",
    "y": 1519,
    "t": "death",
@@ -2358,41 +2262,6 @@
   },
   {
    "i": "tp1bi1525x3",
-   "l": "Babur sets out on the conquest of Hindustan",
-   "y": 1525,
-   "m": 11,
-   "dd": 17,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n30",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 19",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 19): “Babur enters on the conquest of Hindustan by way of Sindh.”",
-   "lo": 69.166,
-   "la": 34.533,
-   "loc": "Kabul",
-   "ap": 1,
-   "mc": "AF"
-  },
-  {
-   "i": "tp1bi1525x4",
-   "l": "Babur reaches Sialkot",
-   "y": 1525,
-   "m": 12,
-   "dd": 29,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n30",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 19",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 19): “Rabi’ I. 14, he reaches Sialkot.”",
-   "lo": 74.533,
-   "la": 32.5,
-   "loc": "Sialkot",
-   "mc": "PK"
-  },
-  {
-   "i": "tp1bi1525x5",
    "l": "Wali Allah Shah Bahmani is poisoned by his minister Amir Barid",
    "y": 1525,
    "t": "death",
@@ -2408,40 +2277,6 @@
   },
   {
    "i": "tp1bi1526x1",
-   "l": "Babur blockades and captures the fort of Malot",
-   "y": 1526,
-   "m": 1,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n30",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 19",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 19): “Babur blockades and captures the fort of Malwat (Malot).”",
-   "lo": 75.91,
-   "la": 31.53,
-   "loc": "Hoshiarpur",
-   "ap": 1,
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1526x2",
-   "l": "Babur enters Agra and takes up his residence in the palace",
-   "y": 1526,
-   "m": 5,
-   "dd": 10,
-   "t": "war",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n31",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 20",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 20): “Babur enters Agra and takes up his residence in the palace.”",
-   "lo": 78.02,
-   "la": 27.18,
-   "loc": "Agra",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1526x3",
    "l": "Bahadur Shah becomes King of Gujarat",
    "y": 1526,
    "m": 8,
@@ -2458,7 +2293,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1526x4",
+   "i": "tp1bi1526x2",
    "l": "Husain Arghun of Thatta takes Multan for Babur after a siege of fifteen months",
    "y": 1526,
    "t": "battle",
@@ -2473,7 +2308,7 @@
    "mc": "PK"
   },
   {
-   "i": "tp1bi1526x5",
+   "i": "tp1bi1526x3",
    "l": "Chinnappa becomes Nayaka of Madurai",
    "y": 1526,
    "t": "ruler",
@@ -2488,7 +2323,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1526x6",
+   "i": "tp1bi1526x4",
    "l": "Jaitsi of Bikaner succeeds his father Lunkaran",
    "y": 1526,
    "t": "ruler",
@@ -2583,39 +2418,6 @@
   },
   {
    "i": "tp1bi1528x1",
-   "l": "Babur receives the submission of the fort of Ranthambore",
-   "y": 1528,
-   "m": 9,
-   "t": "politics",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n32",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 21",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 21): “Babar receives the submission of Ranthambor fort from Bikramajit, Rana Sangram’s son.”",
-   "lo": 76.455,
-   "la": 26.02,
-   "loc": "Ranthambore Fort",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1528x2",
-   "l": "Babur receives the historian Khondamir",
-   "y": 1528,
-   "m": 9,
-   "dd": 19,
-   "t": "culture",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n32",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 21",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 21): “Babur receives the historian Khondamir, who henceforth accompanies the Emperor on his journeys.”",
-   "lo": 78.02,
-   "la": 27.18,
-   "loc": "Agra",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1528x3",
    "l": "Lope Vaz de Sampaio takes Porakad",
    "y": 1528,
    "m": 10,
@@ -2632,7 +2434,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1528x4",
+   "i": "tp1bi1528x2",
    "l": "A Portuguese expedition bound for Sunda is driven on the coast of Bengal and enslaved",
    "y": 1528,
    "t": "economy",
@@ -2648,7 +2450,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1528x5",
+   "i": "tp1bi1528x3",
    "l": "The Portuguese capture 73 out of 80 Gujarat ships off Bandra",
    "y": 1528,
    "t": "battle",
@@ -2664,23 +2466,6 @@
   },
   {
    "i": "tp1bi1529x1",
-   "l": "The Afghans take Lucknow from Babur’s army",
-   "y": 1529,
-   "m": 5,
-   "dd": 22,
-   "t": "battle",
-   "s": 1,
-   "src": "https://archive.org/details/chronologyofmode00burguoft/page/n32",
-   "srcn": "J. Burgess, The Chronology of Modern India (1913), p. 21",
-   "ds": "public domain",
-   "d": "Told by James Burgess in his Chronology of Modern India (1913, p. 21): “The Afghans take Lucknow from Babur’s army. June 25, Babur returns to Agra.”",
-   "lo": 80.947,
-   "la": 26.847,
-   "loc": "Lucknow",
-   "mc": "IN"
-  },
-  {
-   "i": "tp1bi1529x2",
    "l": "Nuno da Cunha arrives in India as governor",
    "y": 1529,
    "m": 11,
@@ -2696,7 +2481,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1529x3",
+   "i": "tp1bi1529x2",
    "l": "Ismail Adil Shah attacks and captures Amir Barid of Bidar",
    "y": 1529,
    "t": "battle",
@@ -2711,7 +2496,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1529x4",
+   "i": "tp1bi1529x3",
    "l": "Bahadur Shah of Gujarat destroys Ahmadnagar",
    "y": 1529,
    "t": "battle",
@@ -2726,7 +2511,7 @@
    "mc": "IN"
   },
   {
-   "i": "tp1bi1529x5",
+   "i": "tp1bi1529x4",
    "l": "Darya Imad Shah succeeds his father in Berar",
    "y": 1529,
    "t": "ruler",

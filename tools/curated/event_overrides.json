@@ -47702,6 +47702,129 @@
    "note": "The war was fought for Jayakarta, the later Batavia and Jakarta; the record stood in the middle of Indonesia.",
    "source": "https://en.wikipedia.org/wiki/Jayakarta_War",
    "verified": true
+  },
+  {
+   "q": "Q4872313",
+   "set": {
+    "lo": 66.95,
+    "la": 39.72,
+    "mc": "UZ",
+    "loc": "near Samarkand",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Babur marched out of Samarkand and fought here a few days later on the Kohik, the Zarafshan of today; the record stood in the middle of Uzbekistan.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "Q4870236",
+   "set": {
+    "lo": 71.45,
+    "la": 40.888,
+    "mc": "UZ",
+    "loc": "Akhsikent",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Akhsi, near which the khans were beaten, is the ruined town of Akhsikent by the Syr Darya; the record stood in the middle of Uzbekistan.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "Q4870206",
+   "set": {
+    "lo": 69.35,
+    "la": 38.39,
+    "mc": "TJ",
+    "loc": "the Vakhsh",
+    "ap": 1,
+    "mi": null
+   },
+   "note": "Babur waited at the Stone Bridge over the Vakhsh and fought in the hills behind it, on the way to Hisar, in the Tajikistan of today; the Ab Dara of Panjshir in Afghanistan is another valley.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "Q4870391",
+   "set": {
+    "dd": 7
+   },
+   "note": "By Babur’s diary the fort was stormed, and its people killed, on a Friday, which was 7 January 1519; the day before the shooting had begun.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "tpcy1528-6a203da3",
+   "set": {
+    "dd": 29
+   },
+   "note": "Babur’s diary has the storm of Chanderi on Wednesday the 7th of the first Jumada, 29 January 1528.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "Q20312954",
+   "set": {
+    "dd": 29
+   },
+   "note": "The day is that of Babur’s diary: Wednesday the 7th of the first Jumada, 29 January 1528.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "tpcy1527-7ff9d165",
+   "set": {
+    "dd": 16
+   },
+   "note": "Babur’s letter of victory gives the day as a Saturday, which was 16 March 1527.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "tp1pd5678200",
+   "set": {
+    "dd": 16
+   },
+   "note": "He fell in the battle of Khanwa, which was fought on Saturday 16 March 1527.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "tp1w797848x4699149",
+   "set": {
+    "y": 1500,
+    "m": 3
+   },
+   "note": "Babur writes that he married in the month of Sha‘ban of the year 905, which is March 1500; the eighth month of the Muslim year had been taken for August 1499.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "yp1529-be8bd774",
+   "set": {
+    "l": "In India, the Mughal Emperor Babur departs from the capital at Agra to fight the Afghans who gather in the east",
+    "d": "In India, the Mughal Emperor Babur departs from the capital at Agra toward Ghazipur to fight the rebel Afghans who have gathered in the east round Mahmud Lodi, a son of the sultan Sikandar.",
+    "dd": 21,
+    "t": "war"
+   },
+   "note": "Corrected after Babur’s diary: the march began on Thursday 21 January 1529 and went against the Afghans, not against the Rajputs, whom he had beaten in 1527 and 1528.",
+   "source": "https://archive.org/stream/thebburnmainengl44608gut/44608-0.txt",
+   "verified": true
+  },
+  {
+   "q": "tp4d500212753",
+   "drop": true,
+   "note": "Left out: Babur’s death at Agra on 26 December 1530 has a record of its own (dQ797848).",
+   "source": "https://www.wikidata.org/wiki/Q797848",
+   "verified": true
+  },
+  {
+   "q": "tpcy1530-c2cafa46",
+   "drop": true,
+   "note": "Left out: a line with two broken dates; Babur’s death and the accession of his son Humayun have records of their own.",
+   "source": "https://www.wikidata.org/wiki/Q797848",
+   "verified": true
   }
  ]
 }

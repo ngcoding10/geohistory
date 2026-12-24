@@ -167,7 +167,6 @@
 @ Honnavar | IN | 74.444 | 14.28 | 0
 @ Hooghly | IN | 88.37 | 22.906 | 0
 @ Hormuz Island | IR | 56.46 | 27.067 | 0
-@ Hoshiarpur | IN | 75.91 | 31.53 | 1
 @ Hosur | IN | 77.82 | 12.72 | 0
 @ Hyderabad | IN | 78.475 | 17.362 | 0
 @ Hyderabad, Sindh | PK | 68.37 | 25.38 | 0
@@ -179,7 +178,6 @@
 @ Inwa | MM | 95.98 | 21.86 | 0
 @ Ipuh | ID | 101.5 | -3 | 1
 @ Isfahan | IR | 51.675 | 32.653 | 0
-@ Isfara | TJ | 70.63 | 40.12 | 0
 @ Jaffna | LK | 80.017 | 9.665 | 0
 @ Jagatsinghpur | IN | 86.167 | 20.267 | 1
 @ Jagdalpur | IN | 82.02 | 19.08 | 1
@@ -356,7 +354,6 @@
 @ Prayagraj | IN | 81.85 | 25.45 | 0
 @ Pulicat | IN | 80.317 | 13.417 | 0
 @ Pune | IN | 73.855 | 18.521 | 0
-@ Punjab | PK | 74.34 | 31.55 | 2
 @ Purakkad | IN | 76.35 | 9.35 | 0
 @ Purandar Fort | IN | 73.983 | 18.283 | 0
 @ Pyay | MM | 95.216 | 18.82 | 0
@@ -394,7 +391,6 @@
 @ Salcete | IN | 73.97 | 15.28 | 2
 @ Salher | IN | 73.94 | 20.72 | 0
 @ Salsette | IN | 72.87 | 19.2 | 2
-@ Samarkand | UZ | 66.96 | 39.65 | 0
 @ Sambalpur | IN | 83.97 | 21.47 | 0
 @ Sambhal | IN | 78.571 | 28.585 | 0
 @ Sambhar | IN | 75.186 | 26.91 | 0
@@ -515,8 +511,6 @@ p. 3
 1494 battle {Jaunpur} Husain Shah Sharqi fails to recover Jaunpur from Sikandar Lodi and flees to Bengal
     Husain Shah Sharqi in attempting to recover his kingdom from Sikandar Lodi is defeated, and seeks refuge at the
     court of ‘Ala-ud-din Purbi of Bengal
-1495.6 battle {Isfara} Babur besieges the rebel Ibrahim Saru in the fort of Isfara
-    Babur besieges the rebel Ibrahim Saru at the fort of Asfera in Farghana, and receives his submission
 1495 founding {Ahilyanagar} Ahmad Nizam Shah founds the city of Ahmadnagar as his capital
     Ahmad Nizam Shah Bahri, first of the Nizam Shahi dynasty of the Dekhan (1490), founds the city of Ahmadnagar as
     his capital, which was completed in two years
@@ -612,9 +606,6 @@ p. 7
 1504.8.25 culture {~Penukonda} Imadi Nrisimha of Penukonda grants a village to a Brahman at a lunar eclipse
     Sanskrit inscription at Devulapalli records that Imadi Nrisimha ruling at Penugonda, son of Nrisimharaya, granted
     the village to a Brahman on the occasion of a lunar eclipse
-1505.6.4 death {Kabul} Qutlugh Nigar Khanum, the mother of Babur, dies
-    Qutlugh Nigar Khanum, Babur’s mother, a descendant of Changez Khan, and who accompanied him on most of his wars,
-    dies
 1505 war {Kashmir} Fath Khan of Kashmir is driven out, but returns with an army and recovers the throne
     Fath Khan of Kashmir is defeated and driven from his capital by the ex-King, Muhammad, but returns with an army
     and recovers the throne
@@ -651,17 +642,11 @@ p. 8
     Hanumangarh or Bhatner, reduced by Sikandar
 
 p. 9
-1507 battle {Kabul} Muhammad Husain Mirza is proclaimed king at Kabul in Babur’s absence
-    In Babur’s absence Muhammad Husain Mirza is proclaimed King of Kabul. Babar on his return attacks and captures the
-    Mirza
 1507.5.28 battle {Mandrael} Sikandar Lodi takes the fort of Awantgarh
     Sikandar reduces Awantgarh or Ontgir fort, and leaves for Agra
 1507 battle {Narwar} Sikandar Lodi takes Narwar after a year’s siege
     Narwar besieged by Sikandar Lodi, aided by Jalal Khan, Governor of Kalpi, and taken after a year’s siege; mosques
     and a college built
-1507.9 battle {Kandahar} Babur defeats the army of Kandahar
-    Babur marches against Hindustan, drives off booty from the Afghans, and returns to Kabul. Asked to become King of
-    Qandahar, he is treated treacherously, but defeats the Qandahar force at Khattak
 1507 ruler {Kashmir} Fath Khan is again expelled from Kashmir by Muhammad
     Fath Khan is expelled a second time by Muhammad from Kashmir
 1507 politics {Khandesh} Ahmad Nizam Shah backs Alam Khan’s claim to Khandesh, but gives way to Gujarat
@@ -707,8 +692,6 @@ p. 11
 1511.4.30 violence {Vijayapura} Kamal Khan plots against Ismail Adil Shah of Bijapur and is assassinated
     Kamal Khan plots against Isma’il ‘Adil Shah. The Queen-mother discovers the plot and secures his assassination,
     and defeats an attack on the palace at Bijapur
-1511 other {Samarkand} Babur, having lost Samarkand, turns his attention to India
-    Babar turns his attention to India, having lost Samarqand
 1511.5.2 death {Mandu} Nasir-ud-din Khalji of Malwa dies; Mahmud Shah II succeeds
     Nasir-ud-din Khalji dies, and Mahmud Shah II., third son, ascends the throne of Malwa. His eldest son heads a
     revolt induced by his father’s scandalous conduct, but being defeated, fled to Dehli. Mahmud ruled under various
@@ -822,9 +805,6 @@ p. 16
 1518.12 death {Bidar} Mahmud Shah Bahmani dies; his son Ahmad succeeds under Amir Barid’s hand
     Mahmud Shah II. Bahmani of Kulbarga dies. His son, Ahmad II., succeeds as a mere pensioner of Amir Barid, and
     reigns two or three years
-1519.1 war {Punjab} Babur overruns the Punjab and returns to Kabul
-    Babar takes possession of the countries on the further side of the Indus. Overrunning the Panjab, he chastises the
-    Gakkhars and returns to Kabul
 1519 politics {Vijayapura} Ambassadors from Persia arrive at the Bijapur court
     Ambassadors from Persia arrive at the Bijapur court
 1519 ruler {Madurai} Kuru Kuru Timmappa becomes Nayaka of Madurai
@@ -926,19 +906,11 @@ p. 19
     ships at Calicut, and destroys the native settlements and shipping at Dharmapattam and Mahe
 1525.3.21 culture {Old Delhi} Inscription of Ibrahim Lodi on the pillar of Delhi
     Dehli Siwalik pillar inscription of the reign of Ibrahim Lodi
-1525.11.17 war {~Kabul} Babur sets out on the conquest of Hindustan
-    Babur enters on the conquest of Hindustan by way of Sindh
-1525.12.29 war {Sialkot} Babur reaches Sialkot
-    Rabi’ I. 14, he reaches Sialkot.
-1526.1 battle {Hoshiarpur} Babur blockades and captures the fort of Malot
-    Babur blockades and captures the fort of Malwat (Malot).
 
 p. 20
 1526.8.22 ruler {Ahmedabad} Bahadur Shah becomes King of Gujarat
     Mahmud II. of Gujarat in turn is deposed, and succeeded on Aug. 22, Zi-l qa’da 14, by his elder brother, Bahadur
     Shah. (Firishta gives different dates.)
-1526.5.10 war {Agra} Babur enters Agra and takes up his residence in the palace
-    Babur enters Agra and takes up his residence in the palace
 1526 battle {Multan} Husain Arghun of Thatta takes Multan for Babur after a siege of fifteen months
     Multan is taken, after a fifteen months’ siege, by Husain Arghun of Thatta, acting for Babur, and becomes a
     dependency of Dehli
@@ -962,17 +934,11 @@ p. 21
 1528 economy {Bengal} A Portuguese expedition bound for Sunda is driven on the coast of Bengal and enslaved
     A Portuguese expedition, bound for Sanda, is driven on the Bengal coast, the leader and crew being captured and
     enslaved
-1528.9 politics {Ranthambore Fort} Babur receives the submission of the fort of Ranthambore
-    Babar receives the submission of Ranthambor fort from Bikramajit, Rana Sangram’s son
-1528.9.19 culture {Agra} Babur receives the historian Khondamir
-    Babur receives the historian Khondamir, who henceforth accompanies the Emperor on his journeys
 1528.10.15 battle {Purakkad} Lope Vaz de Sampaio takes Porakad
     Lope Vaz de Sampayo takes Porca (Purakkat), defended by the natives
 1528 battle {Bandra} The Portuguese capture 73 out of 80 Gujarat ships off Bandra
     The Portuguese side with Nizam-ul-Mulk against Bahadur Shah. Chaul is strengthened and the Gujarat fleet pursued,
     and in an action off Bandra 73 out of 80 Gujarat ships are captured
-1529.5.22 battle {Lucknow} The Afghans take Lucknow from Babur’s army
-    The Afghans take Lucknow from Babur’s army. June 25, Babur returns to Agra
 1529 battle {Bidar} Ismail Adil Shah attacks and captures Amir Barid of Bidar
     Isma’il ‘Adil Shah attacks and captures Amir Barid, minister of Bidar, but afterwards restores him to his country.
     Mudkal and Raichur capitulate after a three months’ siege

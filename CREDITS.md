@@ -552,9 +552,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/chronologicalhis02soutuoft and https://archive.org/details/chronologicalhis03soutuoft:
   393 events of 1610-1800, chosen and labelled by hand in `tools/curated/annals/west_indies.txt` (read by
   `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
+- **Babur's memoirs** (public domain): The Bābur-nāma in English (Memoirs of Bābur), translated from the original
+  Turki text by Annette Susannah Beveridge (London, 1922), https://archive.org/details/thebburnmainengl44608gut;
+  transcribed by Project Gutenberg, copy kept by the Internet Archive (read on 23 and 24 December 2026): 570 events of
+  1429-1646, 515 of them from the memoirs and 55 from the translator's notes and appendices, chosen and labelled by
+  hand in `tools/curated/annals/babur.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata
+  (CC0).
 - **India** (public domain): James Burgess, The Chronology of Modern India for Four Hundred Years from the Close of
   the Fifteenth Century, A.D. 1494-1894 (Edinburgh: John Grant, 1913), as scanned by the Internet Archive (read on 23
-  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,922 events of 1492-1800, corrected and
+  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,909 events of 1492-1800, corrected and
   labelled by hand in `tools/curated/india_chronology.txt` (read by `tools/india_chronology.py`); places from Wikidata
   (CC0) or set by hand and checked there.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
