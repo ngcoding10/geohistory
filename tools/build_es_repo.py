@@ -61,10 +61,32 @@ def page(src, text):
     return text
 
 
+# A machine translation is used only if it passes these checks; otherwise the sentence stays English. They catch the
+# model's known faults: empty output or ⁇ (characters it cannot read, such as Chinese or Japanese names), a phrase
+# repeated over and over, output far longer than the sentence, numbers added, dropped or changed (years, scores),
+# and a name in letters outside Latin dropped or garbled (Đồng Hới, Quảng Bình).
+REP = re.compile(r'(\b\w+(?:\s+\w+){0,3}|[^\w\s])(?:[\s,;.-]*\1){3,}', re.I)
+NUM = re.compile(r'\d+(?:[.,]\d{3})*(?:[.,]\d+)?')
+
+
+def nums(s):
+    return sorted(re.sub(r'[.,]', '', n) for n in NUM.findall(s))
+
+
+def good(en, es):
+    if not es or not es.strip() or '⁇' in es or len(es) > 2 * len(en) + 20:
+        return False
+    if REP.search(es) and not REP.search(en):
+        return False
+    if nums(en) != nums(es):
+        return False
+    return all(w in es for w in re.findall(r'\w+', en) if any(c.isalpha() and ord(c) > 0x17F for c in w))
+
+
 def translator(db):
     con = sqlite3.connect(db)
     tr = dict(con.execute('select en, es from t'))
-    stats = {'done': 0, 'left': 0}
+    stats = {'done': 0, 'left': 0, 'refused': 0}
 
     def es(text, label=False):
         if not isinstance(text, str) or not re.search('[A-Za-z]{2}', text):
@@ -78,6 +100,11 @@ def translator(db):
         out = []
         for s in SPLIT.split(text):
             t = tr.get(s)
+            if t and '–' in s:
+                t = re.sub(r'(?<=\d)-(?=\d)', '–', t)   # the model writes ranges 1857-1858; keep the dash of the original
+            if t and not good(s, t):
+                t = None
+                stats['refused'] += 1
             stats['done' if t else 'left'] += 1
             out.append(t or s)
         return ' '.join(out)
@@ -174,7 +201,7 @@ def main(out, db):
                     r[fld] = es(r[fld])
         with open(os.path.join(out, 'data', f), 'w', encoding='utf-8') as fh:
             json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
-    print('sentences in Spanish', stats['done'], 'still English', stats['left'])
+    print('sentences in Spanish', stats['done'], 'still English', stats['left'], 'of them refused by the checks', stats['refused'])
 
 
 if __name__ == '__main__':

@@ -716,7 +716,8 @@ by the ES / EN link at the top of every page. It is written from this repository
   `mapnotes.json` and `occupations.json`, with their texts machine-translated: event names and descriptions,
   write-up paragraphs, the century and decade texts and the notes, sentence by sentence, with the OPUS-MT
   English-Spanish model (Helsinki-NLP, Apache-2.0) run on the CPU through CTranslate2. A sentence not in the cache
-  stays English. Everything else (borders, flags, rulers, ...) it reads from this site: its page names
+  stays English, as does one that fails the checks in build_es_repo.py (empty, repeating, numbers changed, a name
+  in non-Latin letters lost: about 1 sentence in 80). Everything else (borders, flags, rulers, ...) it reads from this site: its page names
   `/geohistory/data/` in `<meta name="gh-shared-data">` and lists its own files in `data-own` (`js/data.js`), so the
   two sites together stay under GitHub Pages' 1 GB limit.
 - What stays in English: the names of states, rulers, people and places (on the map and in the panel), the
