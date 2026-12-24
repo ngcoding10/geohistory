@@ -22,6 +22,9 @@ The head of a file, up to its first pick, has lines of these kinds:
     mend C arzz|ariz > arii                   whole words (a pattern) that the scan of a book reads wrongly everywhere
     under C                                   year entries: "under the year 1514" stands in the text by itself
     marks C                                   the marks of the footnotes of a clean text, "[27]", are left out
+    notes C                                   and the footnotes, "[Footnote 27: ...]", and the notes at the side
+    leave C PATTERN                           whatever else of a clean text is to be left out (a pattern)
+    plain C                                   its learned spellings are printed without accents and dots
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
 
@@ -54,6 +57,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import fetch  # noqa: E402
@@ -62,6 +66,9 @@ from ethiopia import find, indexed, leaves, letters, log, running_head, write  #
 TOOLS = os.path.dirname(os.path.abspath(__file__))
 MONTHS = ('January February March April May June July August September October November December').split()
 MONTH = '(?:' + '|'.join(MONTHS) + ')'
+# what a clean text has besides its own words: footnotes, notes at the side, and the marks "[27]", "[N75a]", "[AD]"
+NOTES = re.compile(r'\[(?:Footnote |Sidenote:)(?:[^\[\]]|\[[^\[\]]*\])*\]')
+MARKS = re.compile(r'\[(?:N?\d{1,3}[A-Za-z]?|[A-Z]{1,2})\]')
 TYPES = ('founding birth culture other death disaster politics invention battle religion violence ruler economy '
          'epidemic state war revolt treaty discovery').split()
 
@@ -80,8 +87,9 @@ def joined(block):
 
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
-         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'places': {},
-         'mends': collections.defaultdict(list)}
+         'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'notes': set(),
+         'plain': set(), 'places': {},
+         'mends': collections.defaultdict(list), 'leave': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
         if kind in ('ids', 'source'):
@@ -95,8 +103,10 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins', 'roman', 'marks'):
+        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain'):
             h[kind].update(rest.split())
+        elif kind == 'leave':
+            h[kind][rest[0]].append(re.compile(rest[2:]))
         elif kind == 'mend':
             wrong, _, right = rest[2:].partition(' > ')
             h['mends'][rest[0]].append((re.compile(rf'(?<![\w’\'])(?:{wrong})(?!\w)'), right.strip()))
@@ -193,17 +203,17 @@ def page_lines(page, heads, margins=False):
     return lines
 
 
-def chapters(item, name, marks=False):
-    """The chapters of a clean text: [(its number in the text, its name, its lines)]; `marks`: leave out the marks of
-    its footnotes."""
+def chapters(item, name, drops=()):
+    """The chapters of a clean text: [(its number in the text, its name, its lines)]; `drops`: patterns of what is to
+    be left out."""
     url = f'https://archive.org/download/{item}/{name}'
     b = fetch(url, cache_key=f'archive.org|{item}|{name}', ext='.txt', min_gap=6.0, timeout=180)
     try:
         text = b.decode('utf-8')
     except UnicodeDecodeError:
         text = b.decode('latin-1')
-    if marks:
-        text = re.sub(r'\[\d{1,3}\]', '', text)
+    for x in drops:
+        text = x.sub('', text)
     out, at = [(0, 'the beginning', [])], {}
     order = ('volume', 'book', 'chapter', 'section')
     for line in text.replace('\r\n', '\n').split('\n'):
@@ -221,11 +231,11 @@ def chapters(item, name, marks=False):
     return out
 
 
-def scan(item, name, spans, heads, margins=False, marks=False):
+def scan(item, name, spans, heads, margins=False, drops=()):
     """A scan: ethiopia.indexed() of its letters, its text, and the place in the text of each letter."""
     found, raw, at = [], [], []
     if spans is None:
-        pages = chapters(item, name, marks)
+        pages = chapters(item, name, drops)
     else:
         pages = [(no, leaf, page_lines(page, heads, margins))
                  for no, leaf, page in sorted(leaves(item, name, spans), key=lambda x: x[:2])]
@@ -329,6 +339,12 @@ def tidy(x):
     return figures(re.sub(r'\s+', ' ', x).strip())
 
 
+def plain(x):
+    """Learned spellings in plain letters: "`Umar Shaikh Mīrzā" is Umar Shaikh Mirza."""
+    x = ''.join(c for c in unicodedata.normalize('NFD', x) if not unicodedata.combining(c))
+    return unicodedata.normalize('NFC', x).replace('`', '')
+
+
 def closed(x):
     """A passage that ends within a quotation of the book gets the mark that closes it."""
     last = [m for m in re.finditer(r"(?:^|(?<=[\s(—]))(?:'(?!(?:tis|twas|em)\b)|‘)(?=\w)", x, re.I)][-1:]
@@ -337,7 +353,7 @@ def closed(x):
     return x
 
 
-def passage(o, scans, after, mends=()):
+def passage(o, scans, after, mends=(), bare=False):
     """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on."""
     parts, places, start = [], [], None
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
@@ -379,7 +395,7 @@ def passage(o, scans, after, mends=()):
     text = o['q'] if o['own'] else parts[0]
     for joint, x in zip(joints, parts[1:] + ['']):
         text = (closed(text) + ' … ' if joint == '…' else text + ' ') + x
-    text = text.strip()
+    text = plain(text.strip()) if bare else text.strip()
     for a, b in [] if o['own'] else mends:
         text = a.sub(b, text)
     for a, b in o['fix']:
@@ -406,9 +422,10 @@ def records(h, ps):
     for o in ps:
         key = o['book']
         if key not in read:
-            read[key] = [scan(*x, h['heads'][key], key in h['margins'], key in h['marks']) for x in h['books'][key]]
+            drops = [NOTES] * (key in h['notes']) + [MARKS] * (key in h['marks']) + h['leave'][key]
+            read[key] = [scan(*x, h['heads'][key], key in h['margins'], drops) for x in h['books'][key]]
         try:
-            text, at, start = passage(o, read[key], last[key], h['mends'][key])
+            text, at, start = passage(o, read[key], last[key], h['mends'][key], key in h['plain'])
         except LookupError as e:
             faults.append(str(e))
             continue

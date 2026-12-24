@@ -124,10 +124,7 @@ place ~the coast east of Monrovia = -10.55 6.18 LR
 place Lisbon = -9.139 38.713 PT
 place Lagos = -8.673 37.102 PT
 place ~Madeira = -16.95 32.75 PT
-place ~the coast south of Cape Bojador = -15.1 24.9 MA
-place ~the Bay of Horses = -15.6 24.1 MA
 place Dakhla = -15.94 23.7 MA
-place ~the Bay of Cintra = -16.25 22.95 MA
 place Belém = -9.21 38.695 PT
 place ~off the Río de Oro = -16.6 23.4 -
 place ~between Sal and Santiago = -23.2 15.8 -
@@ -379,83 +376,6 @@ Prince Henry has sugar cane and people who know how to boil it brought from Sici
 "he had to procure sugar canes, and persons experienced in their cultivation .. introduced by the Arabs"
 ! he had to procure > [The prince] had to procure
 %~ about 1425
-
-@h 1433 | politics | Sagres
-Gil Eanes comes back from the Canaries with people he has seized; Prince Henry receives him coldly, and he swears to
-    pass Cape Bojador or die
-"About the year 1433, one Gilianez, a native of Lagos .. so much at heart"
-! one Gilianez > one Gilianez [Gil Eanes]
-%~ about 1433
-
-@h 1435 | discovery | ~the coast south of Cape Bojador
-Beyond Cape Bojador the seamen find an empty plain, footprints in the sand and so many gurnards that they name the bay
-    after them
-"On landing to take a view of the country, and in search of inhabitants, they found the former to consist .. taken by
-    the seamen"
-! On landing > [Ninety miles beyond the cape,] on landing
-
-@h 1435 | battle | ~the Bay of Horses
-Two boys of about 16, sent into the desert on horses to look for people, attack nineteen men with spears against their
-    orders and flee back to the shore by morning
-"Two horses were landed, and two youths named Hector Homen and Diego Lopez d'Almaida .. Bay of Horses"
-
-@h 1435 | economy | ~Dakhla
-Some 5,000 seals sleep on an island in the bay of the Rio de Oro, and a net of twisted bark lies on the shore; of
-    people there is no trace
-"they killed a number of sea wolves or seals, the skins of which they took on board .. asleep on the shore. … a
-    fishing net was found constructed of twine .. no natives were met with"
-
-@h 1441 | violence | ~Dakhla
-The first people carried off to Portugal from the desert coast: a man following his camel and a woman who has fallen
-    behind her party
-"having advanced about ten miles into the interior, discovered a native following a camel .. strayed from the party"
-! having advanced > [Antão Gonçalves,] having advanced
-! astonished Moor > astonished man
-
-@h 1442 | economy | Dakhla
-Two prisoners of rank are ransomed for ten Africans and a little gold dust, the first that the Portuguese see on this
-    coast; they name the bay Rio de Oro
-"above an hundred natives appeared on the coast, and entered into treaty for the ransom .. tropic of Cancer"
-! ten negroes, natives > ten [enslaved] people, natives
-
-@h 1443 | discovery | Arguin
-The Portuguese take the canoes of Arguin for great birds: the people sit astride of them and paddle with their feet
-"The small canoes which were used by the natives of this coast were at first mistaken .. urge them along"
-
-@h 1444 | economy | Lagos
-Citizens of Lagos form a company for the coast of Africa and send out six caravels; they bring back a hundred and
-    fifty captives
-"several of the inhabitants of Lagos petitioned Don Henry, in 1444, to be erected into a trading company .. at their
-    own expence. … A squadron of six caravels was fitted out under the command of Lançerot .. returned to Lagos"
-! Garças > Garças [the herons]
-! captivated an > captured an
-
-@h 1445 | battle | ~the Bay of Cintra
-His interpreter escapes by night, and Gonçalo de Sintra goes after him in a boat; the tide leaves it dry, and two
-    hundred men surround him at daybreak
-"The Moor got leave to go on shore, under pretence of visiting some relations .. swimming to the ship"
-
-@h 1446 | culture | ~Dakhla
-João Fernandes stays alone among the Sanhaja to learn about the desert: they take his clothes, give him a rough rug,
-    and feed him on seeds, milk, dried lizards and locusts
-"he was stripped of all his clothes, and even deprived of all the provisions .. flocks and herds"
-! like the Tartars, they > like the Tatars, they
-
-@h 1447 | politics | ~Dakhla
-João Fernandes is fetched home from the desert; a Sanhaja lord, his friend, has given him a guard to watch for the
-    ships
-"they went to the Rio del Ouro in search of their countryman, Juan Fernandez .. slaves in a body. … A short time
-    before he rejoined his countrymen, Fernandez acquired .. for his protection"
-
-@h 1447 | disaster | Lagos
-Nuno Tristão's caravel comes home from Africa with four men, who have drifted two months on the Atlantic; poisoned
-    arrows have killed all the others
-"Nuno Tristan and all the wounded men died speedily .. steer their course"
-
-@h 1447 | battle | ~the coast of Guinea
-Poisoned arrows hit Álvaro Fernandes and several of his men on a river far to the south, but theriac, the cure-all of
-    the apothecaries, brings them through
-"One of the almadias stood out from the rest, and attacked his boat with great bravery .. recovered from their wounds"
 
 @m 1454 | economy | Sagres
 Sugar from Madeira and talk of gains of 700 to 1,000 per cent: Prince Henry's people board a Venetian galley, and the

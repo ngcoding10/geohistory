@@ -526,8 +526,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/ageneralhistorya10803gut and ageneralhistorya13225gut; A Journal of the First Voyage of
   Vasco da Gama, 1497-1499, translated by E. G. Ravenstein (Hakluyt Society, 1898),
   https://archive.org/details/ajournalofthefir46440gut; transcribed by Project Gutenberg, copies kept by the Internet
-  Archive (read on 23 December 2026): 650 events of 1419-1617, chosen and labelled by hand in
+  Archive (read on 23 December 2026): 637 events of 1419-1617, chosen and labelled by hand in
   `tools/curated/annals/kerr.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The Portuguese in West Africa** (public domain): Gomes Eanes de Azurara (Zurara), The Chronicle of the Discovery
+  and Conquest of Guinea, translated by Charles Raymond Beazley and Edgar Prestage (Hakluyt Society, 2 volumes,
+  London, 1896 and 1899), https://archive.org/details/thechronicleofth35738gut and thechronicleofth35764gut;
+  transcribed by Project Gutenberg, copies kept by the Internet Archive (read on 23 December 2026): 192 events, 160 of
+  them from the chronicle (1415-1453) and 32 from the editors' introduction and notes (1291-1721), chosen and labelled
+  by hand in `tools/curated/annals/azurara.txt` (read by `tools/annals.py`); places set by hand and checked on
+  Wikidata (CC0).
 - **Travellers to Africa, Arabia and the East** (public domain): Robert Kerr, A General History and Collection of
   Voyages and Travels, volumes 7, 8 and 9 (Edinburgh, 1812 and 1813), with Ludovico di Varthema, Cesare Federici,
   Ralph Fitch, Jan Huygen van Linschoten, the English voyages to Guinea and the first voyages of the English East

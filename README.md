@@ -2520,28 +2520,45 @@ neither say
   guessed at in these books, and about whom the muskets hit there is often no more than a line.
 - The first European voyages to Africa, Arabia and India, 1419 to 1617. For the coast from Mozambique to Somalia, with
   Madagascar, the site had 61 events with a place in these two centuries, for Arabia's shores from Yemen to Kuwait
-  110. `kerr.txt` takes 650 records ('tp1kv…') from two public-domain books, read as Project Gutenberg's clean copies
+  110. `kerr.txt` takes 637 records ('tp1kv…') from two public-domain books, read as Project Gutenberg's clean copies
   that the Internet Archive keeps. 73 are from the diary of a man of Vasco da Gama's fleet, with five from letters of
   1499 and the notes, in E. G. Ravenstein's translation (Hakluyt Society, 1898). The rest are from volumes 2 and 6 of
   Robert Kerr's General History and Collection of Voyages (1811 and 1812): 58 of Ambrogio Contarini, whom Venice sent
   to Persia through Poland, Kaffa and Georgia in 1474 and who came home by Astrakhan and Moscow; 46 of Alvise
   Cadamosto, a merchant on the Senegal and the Gambia in 1455 and 1456; 28 of a Venetian officer pressed into the
   Ottoman fleet that sailed against Diu in 1538; 22 from João de Castro's log of the voyage to Suez in 1541; 22 from
-  smaller reports of Sierra Leone, São Tomé and Lisbon; and 396 as Portuguese historians tell it, 299 of them Manuel
-  de Faria e Sousa and 59 Fernão Lopes de Castanheda. 194 stand in India, 179 in Africa south of Morocco and Egypt, 70
+  smaller reports of Sierra Leone, São Tomé and Lisbon; and 383 as Portuguese historians tell it, 299 of them Manuel
+  de Faria e Sousa and 59 Fernão Lopes de Castanheda. 194 stand in India, 177 in Africa south of Morocco and Egypt, 70
   in Arabia, Iran and Iraq, 40 on the open sea. They were chosen for what was seen, said and traded as much as for the
   fighting: silent trade in salt, the price of a horse in slaves, a camel shown to envoys, a lock of a governor's
   beard as a pledge. The words are those of the books, cut with "…" where something is left out; what stands in
-  brackets, the labels, today's names and the notes are ours. 198 have a day and 202 a month; 89, which the books give
-  without a year, show "c."; 220 are marked approximate. The historians wrote long after, and Kerr shortened them: the
+  brackets, the labels, today's names and the notes are ours. 198 have a day and 202 a month; 88, which the books give
+  without a year, show "c."; 212 are marked approximate. The historians wrote long after, and Kerr shortened them: the
   siege of Diu of 1546 stands in the book under 1545. 32 such dates are corrected, from our own knowledge or
   Wikipedia: 30 say so in a note, two show the right year in brackets. Contarini's whole journey is moved on by a
   year, for Venice began the year in March. More of that kind surely remain. The places, too, were set by hand;
-  Wikidata (CC0) knows 167 of the 289 by the same name within 6 km, the others are capes, stretches of coast and sea,
+  Wikidata (CC0) knows 167 of the 286 by the same name within 6 km, the others are capes, stretches of coast and sea,
   lost ports and names it writes otherwise. Left out are what the site tells already, miracles and tall tales told as
   fact, the worst of the cruelties, and the insults on peoples and faiths, of which these books are full. Everything
   is told by those who came by sea with cannon, or by their admirers; that a town was burnt or its people carried off
   is there told as a success.
+- The Portuguese on the coast of West Africa, 1415 to 1453. From Cape Bojador to Guinea-Bissau the site had 49 events
+  with a place before 1461, without those of the item above. `azurara.txt` takes 192 records ('tp1az…') from Gomes
+  Eanes de Zurara's Chronicle of the Discovery and Conquest of Guinea in the translation of C. R. Beazley and Edgar
+  Prestage (Hakluyt Society, 1896 and 1899; public domain; Project Gutenberg's clean copies, kept by the Internet
+  Archive). Zurara finished it in Lisbon in 1453 and had spoken with some of the men himself. 160 records are his; 26
+  come from Beazley's introduction (the lost galleys of the Vivaldi, 1291; the first voyages to the Canaries, 1341 to
+  1389; the charters for Madeira and the Azores) and six from the notes. 57 stand in today's Mauritania, 32 in
+  Western Sahara, 22 in Senegal, 38 in Portugal with Madeira and the Azores, 22 in the Canaries. They take the place
+  of 13 records of the item above, which told the same at second hand. Zurara seldom names a year: 98 records show
+  "c.", most of them of 1444 to 1446, set by the order of his chapters; 22 have a day. 117 are marked approximate, for
+  many of his capes and islands can only be guessed at; the names of today (Tidra, Nair and Arguin for his Tider, Naar
+  and Gete), the labels and what stands in brackets are ours. He wrote to praise Prince Henry, and most of what he
+  praises is the hunting of people: by his own count 927 were carried to Portugal by 1448. He also tells how they were
+  shared out at Lagos on 8 August 1444, mothers torn from their children, and that it made him weep. The records keep
+  both, in his words. Left out are his remarks on people's looks and faith and hearsay on marriage customs. That the
+  captives are "Moors" or "Guineas" is his way of speaking; where the translation has an old word for Africans that
+  is an insult today, the text has another in brackets.
 - Travellers to Africa, Arabia and the East, 1502 to 1712. `kerr79.txt` takes 1,366 more records ('tp1kw…') from
   volumes 7, 8 and 9 of Kerr's collection (1812 and 1813), again in Project Gutenberg's clean copies. Volumes 2 and 6
   have mostly historians; these have people who were there: Ludovico di Varthema of Rome at Mecca, Aden and Calicut
