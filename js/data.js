@@ -6,11 +6,11 @@ import { DATA_VERSION } from './data-version.js';
 const memo = new Map();
 const base = new URL('../data/', import.meta.url);
 // The Spanish site (its own repository) keeps only its translated files under data/ and reads the rest from the
-// English site: its page names that folder in <meta name="gh-shared-data">, and its data-own the folders it has itself.
+// English site: its page names that folder in <meta name="gh-shared-data">, and its data-own the files and folders it has itself.
 const sharedMeta = typeof document !== 'undefined' && document.querySelector('meta[name="gh-shared-data"]');
 const shared = sharedMeta ? new URL(sharedMeta.content, location.href) : base;
 const ownDirs = sharedMeta ? (sharedMeta.dataset.own || '').split(/\s+/).filter(Boolean) : null;
-const own = (path) => !ownDirs || ownDirs.some((d) => path.startsWith(d + '/'));
+const own = (path) => !ownDirs || ownDirs.some((d) => path === d || path.startsWith(d + '/'));
 
 export function dataUrl(path) {
   return new URL(path, own(path) ? base : shared).href + '?v=' + DATA_VERSION;

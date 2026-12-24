@@ -12,10 +12,12 @@ What goes there:
   links to the code point at the copy, links to English pages at the English site;
 - data/events/: the event files with their name (l), description (d) and short description (ds) in Spanish,
   sentence by sentence from CACHE.db; a sentence not translated stays English;
+- data/writeups/ (paragraphs p and dis), centuries.json and decades.json (text), mapnotes.json and
+  occupations.json (note, ds), translated the same way;
 - nothing else of data/: the page reads the rest (borders, flags, rulers, ...) from the English site, named in
   <meta name="gh-shared-data"> (js/data.js), so the two sites together stay under GitHub Pages' 1 GB limit.
 """
-import json, os, posixpath, re, shutil, sqlite3, sys
+import gzip, json, os, posixpath, re, shutil, sqlite3, sys
 from urllib.parse import urljoin, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -24,6 +26,7 @@ EN, ES = '/geohistory/', '/geohistory-es/'
 CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
 CODE_FILES = ('manifest.webmanifest', 'analytics.js')
 TPL = [(re.compile(r'^Birth of (.+)$'), 'Nacimiento de {}'), (re.compile(r'^Death of (.+)$'), 'Muerte de {}')]
+OWN = ('events', 'writeups', 'centuries.json', 'decades.json', 'mapnotes.json', 'occupations.json')
 SPLIT = re.compile(r'(?<=[.!?])\s+(?=[A-Z"“(])')
 
 
@@ -121,7 +124,7 @@ def main(out, db):
             else:
                 text = page(src, text)
             if src == 'index.html':
-                text = text.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n  <meta name="gh-shared-data" content="{EN}data/" data-own="{"" if db is None else "events"}">', 1)
+                text = text.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n  <meta name="gh-shared-data" content="{EN}data/" data-own="{"" if db is None else " ".join(OWN)}">', 1)
                 assert 'gh-shared-data' in text
             open(dst, 'w', encoding='utf-8').write(text)
 
@@ -144,6 +147,29 @@ def main(out, db):
                     if k in e:
                         e[k] = es(e[k], label=(k == 'l'))
         with open(os.path.join(ev_out, f), 'w', encoding='utf-8') as fh:
+            json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
+    wu_in, wu_out = os.path.join(ROOT, 'data', 'writeups'), os.path.join(out, 'data', 'writeups')
+    os.makedirs(wu_out)
+    for f in sorted(os.listdir(wu_in)):
+        if not f.endswith('.json.gz'):
+            shutil.copy(os.path.join(wu_in, f), wu_out)
+            continue
+        doc = json.loads(gzip.decompress(open(os.path.join(wu_in, f), 'rb').read()))
+        for w in doc.values():
+            if w.get('p'):
+                w['p'] = [es(t) for t in w['p']]
+            if w.get('dis'):
+                w['dis'] = es(w['dis'])
+        with open(os.path.join(wu_out, f), 'wb') as fh:
+            fh.write(gzip.compress(json.dumps(doc, ensure_ascii=False, separators=(',', ':')).encode(), mtime=0))
+    for f, k, fields in (('centuries.json', 'centuries', ('text',)), ('decades.json', 'decades', ('text',)),
+                         ('mapnotes.json', 'notes', ('note',)), ('occupations.json', 'rows', ('note', 'ds'))):
+        doc = json.load(open(os.path.join(ROOT, 'data', f), encoding='utf-8'))
+        for r in doc[k]:
+            for fld in fields:
+                if isinstance(r.get(fld), str):
+                    r[fld] = es(r[fld])
+        with open(os.path.join(out, 'data', f), 'w', encoding='utf-8') as fh:
             json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
     print('sentences in Spanish', stats['done'], 'still English', stats['left'])
 
