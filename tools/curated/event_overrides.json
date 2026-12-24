@@ -20310,10 +20310,17 @@
   {
    "q": "Q4167569",
    "set": {
-    "t": "battle"
+    "t": "battle",
+    "m": 7,
+    "dd": 4,
+    "lo": -89.916,
+    "la": 37.921,
+    "loc": "Kaskaskia",
+    "mi": null,
+    "mc": "US"
    },
-   "note": "George Rogers Clark takes Kaskaskia (its sentence in the year article, as stored with the event): battles and sieges, not other events.",
-   "source": "https://en.wikipedia.org/wiki/1778",
+   "note": "It stood at the middle of the Midwest and without its day; Clark took Kaskaskia on the night of 4 July 1778. (It counts with the battles and sieges.)",
+   "source": "https://en.wikipedia.org/wiki/Illinois_campaign",
    "verified": true
   },
   {
@@ -20416,9 +20423,14 @@
   {
    "q": "Q64688675",
    "set": {
-    "dd": 16
+    "dd": 16,
+    "lo": 13.419,
+    "la": 11.652,
+    "loc": "Konduga",
+    "ap": null,
+    "mc": "NG"
    },
-   "note": "The bombers struck on the evening of 16 June 2019 (the lead of its Wikipedia article, as stored with the event); it had 17 June.",
+   "note": "It stood at the middle of Borno; it belongs at Konduga. (The bombers struck on the evening of 16 June 2019; it had 17 June.)",
    "source": "https://en.wikipedia.org/wiki/2019_Konduga_bombings",
    "verified": true
   },
@@ -22288,9 +22300,15 @@
   {
    "q": "Q8244028",
    "set": {
-    "d": "1818 battle in the Portuguese conquest of the Banda Oriental"
+    "d": "1818 battle in the Portuguese conquest of the Banda Oriental",
+    "lo": -56.977,
+    "la": -32.352,
+    "mc": "UY",
+    "cn": [
+     "Uruguay"
+    ]
    },
-   "note": "Its description said 1819 and its date is 28 October 1818; the article dates the battle 28 October 1818 (rev 1383441524), so the date stays and the description gives 1818.",
+   "note": "It stood at Arroyo Grande in California; the battle was fought at the Arroyo Grande in Uruguay. (Its description said 1819; the article dates it 28 October 1818.)",
    "source": "https://en.wikipedia.org/wiki/Battle_of_Arroyo_Grande_(1818)",
    "verified": true
   },
@@ -38136,9 +38154,14 @@
    "q": "Q116030585",
    "set": {
     "m": 10,
-    "dd": 27
+    "dd": 27,
+    "t": "disaster",
+    "lo": -118.098,
+    "la": 34.189,
+    "loc": "Altadena",
+    "mc": "US"
    },
-   "note": "Wikidata gives only the year; the article dates the fire 27 October to 1 November 1993.",
+   "note": "It stood on the coast of Orange County; the Kinneloa Fire, which it links to, burnt at Altadena. (Wikidata gives only the year; the article dates the fire 27 October to 1 November 1993.)",
    "source": "https://en.wikipedia.org/wiki/Kinneloa_Fire",
    "verified": true
   },
@@ -59208,6 +59231,1670 @@
     "l": "Winter Island was used to protect the East Coast of the United States, from New York City to the USA… (Salem)",
     "d": "Winter Island was used to protect the East Coast of the United States, from New York City to the USA Canada border."
    },
+   "verified": true
+  },
+  {
+   "q": "Q5532020",
+   "set": {
+    "lo": 55.948,
+    "la": 25.785,
+    "loc": "Ras al-Khaimah",
+    "ap": null,
+    "mc": "AE"
+   },
+   "note": "It stood at Abu Dhabi; the treaty was signed at Ras al-Khaimah.",
+   "source": "https://en.wikipedia.org/wiki/General_Maritime_Treaty_of_1820",
+   "verified": true
+  },
+  {
+   "q": "Q106726803",
+   "set": {
+    "lo": 55.388,
+    "la": 25.358,
+    "mc": "AE",
+    "loc": "Sharjah",
+    "ap": 1
+   },
+   "note": "It had no place. The English Resident sailed along the coast, and the sheikhs signed between 4 and 9 May 1853; Sharjah, the chief town, stands for the coast.",
+   "source": "https://archive.org/details/in.ernet.dli.2015.206962",
+   "verified": true
+  },
+  {
+   "q": "yp1834-0a09ba21",
+   "set": {
+    "lo": 46.715,
+    "la": 24.638,
+    "mc": "SA",
+    "loc": "Riyadh"
+   },
+   "note": "It had no place; it belongs at Riyadh.",
+   "source": "https://en.wikipedia.org/wiki/Turki_bin_Abdullah_Al_Saud_(1755–1834)",
+   "verified": true
+  },
+  {
+   "q": "yp1818-e8b48c86",
+   "set": {
+    "lo": 46.576,
+    "la": 24.733,
+    "mc": "SA",
+    "loc": "Diriyah",
+    "mi": null
+   },
+   "note": "It stood at Istanbul; Abdullah bin Saud gave himself up at Diriyah, his capital.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Diriyah",
+   "verified": true
+  },
+  {
+   "q": "Q133271511",
+   "set": {
+    "lo": 39.826,
+    "la": 21.422,
+    "loc": "Mecca",
+    "ap": null,
+    "mc": "SA"
+   },
+   "note": "It stood at a point for the whole province; it belongs at Mecca.",
+   "verified": true
+  },
+  {
+   "q": "Q120398471",
+   "set": {
+    "lo": 40.62,
+    "la": 21.18,
+    "loc": "near Taif",
+    "mc": "SA"
+   },
+   "note": "It stood at a point for the whole province of Mecca; the battle was fought in the hills between Taif and Kulakh.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Byssel",
+   "verified": true
+  },
+  {
+   "q": "Q124296290",
+   "set": {
+    "lo": 41.54,
+    "la": 25.24,
+    "loc": "Mawiyah",
+    "mc": "SA"
+   },
+   "note": "It stood at a point for the whole of Arabia; Mawiyah lies some hundred kilometres north-east of al-Hinakiyah, on the road to Ar Rass.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Mawiyya_(1817)",
+   "verified": true
+  },
+  {
+   "q": "yp1839-5a059df1",
+   "set": {
+    "y": 1837,
+    "lo": 46.715,
+    "la": 24.638,
+    "loc": "Riyadh",
+    "ap": null,
+    "mc": "SA"
+   },
+   "note": "It stood at Dammam in 1839; Khalid beat his cousin and took Riyadh in 1837, and Faisal was sent to Cairo at the end of 1838.",
+   "source": "https://archive.org/details/india.history.resource.70440",
+   "verified": true
+  },
+  {
+   "q": "tpp1755-0b0310fc26",
+   "set": {
+    "lo": 46.576,
+    "la": 24.733,
+    "mc": "SA",
+    "loc": "Diriyah"
+   },
+   "note": "It stood at Istanbul for the Ottoman Empire; his family ruled at Diriyah.",
+   "source": "https://en.wikipedia.org/wiki/Turki_bin_Abdullah_Al_Saud_(1755–1834)",
+   "verified": true
+  },
+  {
+   "q": "Q432427",
+   "set": {
+    "d": "The Bábís, followers of a new faith, hold out for seven months against the army of the Shah at the shrine of Shaykh Tabarsi in Mazandaran, until the prince in command takes the last of them by a broken promise.",
+    "lo": 52.813,
+    "la": 36.438,
+    "loc": "Shaykh Tabarsi",
+    "ap": null,
+    "mc": "IR",
+    "cn": null
+   },
+   "note": "It stood near Shiraz; the shrine lies in Mazandaran, by the Caspian Sea.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Fort_Tabarsi",
+   "verified": true
+  },
+  {
+   "q": "tpcy1837-cfeac66b",
+   "set": {
+    "lo": 44.022,
+    "la": 13.579,
+    "loc": "Taiz",
+    "mi": null,
+    "mc": "YE"
+   },
+   "note": "It stood at the middle of Yemen; it belongs at Taiz.",
+   "verified": true
+  },
+  {
+   "q": "tpcy1849-2e6af967",
+   "set": {
+    "lo": 44.2,
+    "la": 15.35,
+    "loc": "Sanaa",
+    "mi": null,
+    "mc": "YE"
+   },
+   "note": "It stood at the middle of Yemen; it belongs at Sanaa.",
+   "verified": true
+  },
+  {
+   "q": "tpr058tx1a56",
+   "set": {
+    "y": 2005,
+    "d": "Heriot-Watt University Dubai, a campus of the Scottish university of 1821, opens as the first foreign university in Dubai's International Academic City.",
+    "lo": 55.408,
+    "la": 25.113,
+    "ap": null,
+    "mc": "AE"
+   },
+   "note": "The registry has the year of the mother university in Edinburgh, 1821.",
+   "source": "https://en.wikipedia.org/wiki/Heriot-Watt_University_Dubai",
+   "verified": true
+  },
+  {
+   "q": "fQ146862",
+   "set": {
+    "y": 1824,
+    "d": "1824–1891 state in Arabia",
+    "lo": 46.715,
+    "la": 24.638,
+    "loc": "Riyadh",
+    "ap": null,
+    "mc": "SA"
+   },
+   "note": "It stood in 1818, the year in which the first Saudi state fell; the second begins with the taking of Riyadh in 1824.",
+   "source": "https://en.wikipedia.org/wiki/Emirate_of_Nejd",
+   "verified": true
+  },
+  {
+   "q": "Q134330727",
+   "set": {
+    "lo": 54.397,
+    "la": 24.451,
+    "mc": "AE"
+   },
+   "note": "It stood 26 km from the town; it belongs at Abu Dhabi.",
+   "source": "https://en.wikipedia.org/wiki/1922_Dhabyani_coup_d'état",
+   "verified": true
+  },
+  {
+   "q": "Q134299821",
+   "set": {
+    "lo": 54.397,
+    "la": 24.451,
+    "mc": "AE"
+   },
+   "note": "It stood 26 km from the town; it belongs at Abu Dhabi.",
+   "source": "https://en.wikipedia.org/wiki/1926_Dhabyani_coup_d'état",
+   "verified": true
+  },
+  {
+   "q": "Q134272981",
+   "set": {
+    "lo": 54.397,
+    "la": 24.451,
+    "mc": "AE"
+   },
+   "note": "It stood 26 km from the town; it belongs at Abu Dhabi.",
+   "source": "https://en.wikipedia.org/wiki/1928_Dhabyani_coup_d'état",
+   "verified": true
+  },
+  {
+   "q": "Q11949547",
+   "set": {
+    "lo": 2.895,
+    "la": 42.697,
+    "mc": "FR"
+   },
+   "note": "It stood 19 km north of the town; it belongs at Perpignan.",
+   "source": "https://www.wikidata.org/wiki/Q11949547",
+   "verified": true
+  },
+  {
+   "q": "Q7510304",
+   "set": {
+    "lo": 2.895,
+    "la": 42.697,
+    "mc": "FR"
+   },
+   "note": "It stood 19 km north of the town; it belongs at Perpignan.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Perpignan_(1542)",
+   "verified": true
+  },
+  {
+   "q": "Q26236680",
+   "set": {
+    "lo": 67.017,
+    "la": 30.196,
+    "mc": "PK"
+   },
+   "note": "It stood 18 km north of the city; it belongs at Quetta.",
+   "source": "https://en.wikipedia.org/wiki/August_2016_Quetta_attacks",
+   "verified": true
+  },
+  {
+   "q": "Q27554442",
+   "set": {
+    "lo": 67.017,
+    "la": 30.196,
+    "mc": "PK"
+   },
+   "note": "It stood 18 km north of the city; it belongs at Quetta.",
+   "source": "https://en.wikipedia.org/wiki/2016_Quetta_police_training_college_attack",
+   "verified": true
+  },
+  {
+   "q": "Q28155630",
+   "set": {
+    "lo": 28.055,
+    "la": 45.434,
+    "mc": "RO"
+   },
+   "note": "It stood 18 km to the south, by Brăila; it belongs at Galați.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Galați",
+   "verified": true
+  },
+  {
+   "q": "Q837376",
+   "set": {
+    "lo": 125.323,
+    "la": 43.88,
+    "mc": "CN"
+   },
+   "note": "It stood 10 km outside the city; it belongs at Changchun.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Changchun",
+   "verified": true
+  },
+  {
+   "q": "Q3485860",
+   "set": {
+    "lo": 6.615,
+    "la": 36.365,
+    "mc": "DZ"
+   },
+   "note": "It stood 9 km south of the city; it belongs at Constantine.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Constantine",
+   "verified": true
+  },
+  {
+   "q": "Q39055229",
+   "set": {
+    "lo": 6.615,
+    "la": 36.365,
+    "mc": "DZ"
+   },
+   "note": "It stood 9 km south of the city; it belongs at Constantine.",
+   "source": "https://en.wikipedia.org/wiki/1934_Constantine_riots",
+   "verified": true
+  },
+  {
+   "q": "Q96373250",
+   "set": {
+    "lo": 122.595,
+    "la": -3.967,
+    "loc": "Kendari",
+    "mc": "ID"
+   },
+   "note": "It stood in the north of Sulawesi, 620 km away; Kendari is on the south-eastern arm of the island.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kendari",
+   "verified": true
+  },
+  {
+   "q": "Q1054334",
+   "set": {
+    "lo": 113.593,
+    "la": 24.801,
+    "mc": "CN"
+   },
+   "note": "It stood 43 km from the city; it belongs at Shaoguan.",
+   "source": "https://en.wikipedia.org/wiki/Shaoguan_Incident",
+   "verified": true
+  },
+  {
+   "q": "Q38977",
+   "set": {
+    "lo": 15.581,
+    "la": 49.608,
+    "mc": "CZ"
+   },
+   "note": "It stood 16 km north of the town, at Habry; the battle was fought for Německý Brod, Havlíčkův Brod of today.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Německý_Brod",
+   "verified": true
+  },
+  {
+   "q": "yp1118-8c703952",
+   "set": {
+    "lo": 106.225,
+    "la": 38.485,
+    "mc": "CN"
+   },
+   "note": "It stood 9 km from the town; it belongs at Yinchuan.",
+   "source": "https://en.wikipedia.org/wiki/Yinchuan",
+   "verified": true
+  },
+  {
+   "q": "Q6553663",
+   "set": {
+    "lo": 111.509,
+    "la": 36.081,
+    "mc": "CN"
+   },
+   "note": "It stood 200 km from the city; it belongs at Linfen.",
+   "source": "https://en.wikipedia.org/wiki/Linfen_Campaign",
+   "verified": true
+  },
+  {
+   "q": "Q2488483",
+   "set": {
+    "lo": -107.641,
+    "la": 31.831,
+    "mc": "US"
+   },
+   "note": "It stood 60 km east of the town; it belongs at Columbus, New Mexico.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Columbus_(1916)",
+   "verified": true
+  },
+  {
+   "q": "Q4570436",
+   "set": {
+    "lo": 81.266,
+    "la": 8.454,
+    "mc": "LK"
+   },
+   "note": "It stood at Trincomalee; the aid workers were killed in their office at Muttur, 13 km away on the other side of the bay.",
+   "source": "https://en.wikipedia.org/wiki/2006_Trincomalee_massacre_of_NGO_workers",
+   "verified": true
+  },
+  {
+   "q": "Q4870784",
+   "set": {
+    "dd": 10,
+    "lo": -6.207,
+    "la": 54.805,
+    "loc": "Connor",
+    "mc": "GB"
+   },
+   "note": "It stood 36 km to the south and without its day; the battle was fought on 10 September 1315, just north of the village of Connor.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Connor",
+   "verified": true
+  },
+  {
+   "q": "Q19882267",
+   "set": {
+    "lo": 77.439,
+    "la": 29.619,
+    "ap": null,
+    "mc": "IN"
+   },
+   "note": "It stood 33 km away; it belongs at Jalalabad in the Muzaffarnagar country.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Jalalabad_(1710)",
+   "verified": true
+  },
+  {
+   "q": "Q667890",
+   "set": {
+    "lo": 24.032,
+    "la": 49.842,
+    "mc": "UA"
+   },
+   "note": "It stood 37 km south of the city; it belongs at Lviv.",
+   "source": "https://en.wikipedia.org/wiki/Lviv_pogroms_(1941)",
+   "verified": true
+  },
+  {
+   "q": "Q113596584",
+   "set": {
+    "lo": 98.392,
+    "la": 3.17,
+    "loc": "Mount Sinabung",
+    "mc": "ID"
+   },
+   "note": "It stood at the middle of Sumatra; it belongs at Mount Sinabung, in the north of the island.",
+   "source": "https://www.wikidata.org/wiki/Q113596584",
+   "verified": true
+  },
+  {
+   "q": "Q546233",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "mc": "GB"
+   },
+   "note": "It stood east of London: its longitude had lost the minus sign.",
+   "source": "https://en.wikipedia.org/wiki/Great_Stink",
+   "verified": true
+  },
+  {
+   "q": "Q965477",
+   "set": {
+    "lo": 20.993,
+    "la": 52.243,
+    "mc": "PL"
+   },
+   "note": "It stood 29 km from the city; it belongs at the Warsaw Ghetto.",
+   "source": "https://en.wikipedia.org/wiki/Grossaktion_Warsaw",
+   "verified": true
+  },
+  {
+   "q": "Q4872776",
+   "set": {
+    "lo": 34.303,
+    "la": 31.344,
+    "mc": "PS"
+   },
+   "note": "It stood 14 km away, in the desert; it belongs at Khan Yunis.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Yaunis_Khan",
+   "verified": true
+  },
+  {
+   "q": "Q4871391",
+   "set": {
+    "lo": 75.5,
+    "la": 31.44,
+    "mc": "IN"
+   },
+   "note": "It stood at Jalandhar; the battle was fought at Kartarpur, 15 km to the north-west.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kartarpur",
+   "verified": true
+  },
+  {
+   "q": "Q2745716",
+   "set": {
+    "lo": -46.634,
+    "la": -23.55,
+    "ap": null,
+    "mc": "BR"
+   },
+   "note": "It stood at the middle of the state; the revolt broke out in the city of São Paulo.",
+   "source": "https://en.wikipedia.org/wiki/São_Paulo_Revolt_of_1924",
+   "verified": true
+  },
+  {
+   "q": "Q116843958",
+   "set": {
+    "lo": -45.405,
+    "la": -23.804,
+    "loc": "São Sebastião",
+    "mc": "BR"
+   },
+   "note": "It stood at the middle of the state; 64 of the 65 dead were in São Sebastião on the coast.",
+   "source": "https://en.wikipedia.org/wiki/2023_São_Paulo_floods_and_landslides",
+   "verified": true
+  },
+  {
+   "q": "Q20107791",
+   "set": {
+    "lo": 14.25,
+    "la": 41.086,
+    "mc": "IT"
+   },
+   "note": "It stood at the Capua of today; the ancient town lay 4 km to the south-east, at Santa Maria Capua Vetere.",
+   "source": "https://www.wikidata.org/wiki/Q20107791",
+   "verified": true
+  },
+  {
+   "q": "Q938980",
+   "set": {
+    "lo": 17.603,
+    "la": 47.622,
+    "mc": "HU"
+   },
+   "note": "It stood at Győr; the battle was fought at Ménfő, 7 km to the south.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Ménfő",
+   "verified": true
+  },
+  {
+   "q": "Q648993",
+   "set": {
+    "lo": 28.217,
+    "la": 36.433,
+    "mc": "GR"
+   },
+   "note": "It stood at the middle of the island; the siege was that of the city of Rhodes.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(305–304_BC)",
+   "verified": true
+  },
+  {
+   "q": "Q3625517",
+   "set": {
+    "lo": 28.217,
+    "la": 36.433,
+    "mc": "GR"
+   },
+   "note": "It stood at the middle of the island; the siege was that of the city of Rhodes.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(88_BC)",
+   "verified": true
+  },
+  {
+   "q": "Q48790246",
+   "set": {
+    "lo": 28.217,
+    "la": 36.433,
+    "mc": "GR"
+   },
+   "note": "It stood at the middle of the island; the siege was that of the city of Rhodes.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1444)",
+   "verified": true
+  },
+  {
+   "q": "Q701067",
+   "set": {
+    "lo": 28.217,
+    "la": 36.433,
+    "mc": "GR"
+   },
+   "note": "It stood at the middle of the island; the siege was that of the city of Rhodes.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1480)",
+   "verified": true
+  },
+  {
+   "q": "Q767935",
+   "set": {
+    "lo": 28.217,
+    "la": 36.433,
+    "mc": "GR"
+   },
+   "note": "It stood at the middle of the island; the siege was that of the city of Rhodes.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Rhodes_(1522)",
+   "verified": true
+  },
+  {
+   "q": "Q815171",
+   "set": {
+    "la": 49.611,
+    "lo": 6.13,
+    "mc": "LU"
+   },
+   "note": "It stood at the middle of the country; the siege was that of the city of Luxembourg.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Luxembourg_(1684)",
+   "verified": true
+  },
+  {
+   "q": "Q660521",
+   "set": {
+    "la": 49.611,
+    "ap": null,
+    "lo": 6.13,
+    "mc": "LU"
+   },
+   "note": "It stood at the middle of the country; the agreement was signed in the city of Luxembourg.",
+   "source": "https://en.wikipedia.org/wiki/Reparations_Agreement_between_Israel_and_the_Federal_Republic_of_Germany",
+   "verified": true
+  },
+  {
+   "q": "Q8889",
+   "set": {
+    "la": 49.611,
+    "lo": 6.13,
+    "mc": "LU"
+   },
+   "note": "It stood at the middle of the country; its nearest known place is the city of Luxembourg.",
+   "source": "https://en.wikipedia.org/wiki/European_Parliament",
+   "verified": true
+  },
+  {
+   "q": "Q3270429",
+   "set": {
+    "lo": 115.024,
+    "la": 37.063,
+    "ap": 1,
+    "mc": "CN"
+   },
+   "note": "It stood at Xingtai; the battlefield lies 48 km to the east, by Pingxiang.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Julu",
+   "verified": true
+  },
+  {
+   "q": "Q4055393",
+   "set": {
+    "lo": 44.396,
+    "la": 40.147,
+    "mc": "AM"
+   },
+   "note": "It stood in Yerevan; the aeroplane crashed at take-off from Zvartnots Airport, 11 km to the west.",
+   "source": "https://en.wikipedia.org/wiki/Belavia_Flight_1834",
+   "verified": true
+  },
+  {
+   "q": "Q4871972",
+   "set": {
+    "lo": 19.351,
+    "la": 53.923,
+    "ap": 1,
+    "mi": null,
+    "mc": "PL"
+   },
+   "note": "It stood 19 km away; the battle was fought on the Dzierzgoń River, and the town of Dzierzgoń is the nearest known place.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Pagastin",
+   "verified": true
+  },
+  {
+   "q": "Q11688138",
+   "set": {
+    "lo": 19.351,
+    "la": 53.923,
+    "mc": "PL"
+   },
+   "note": "It stood 19 km away; the battle was fought on the Dzierzgoń River, and the town of Dzierzgoń is the nearest known place.",
+   "source": "https://www.wikidata.org/wiki/Q11688138",
+   "verified": true
+  },
+  {
+   "q": "Q137266485",
+   "set": {
+    "loc": "Cotonou"
+   },
+   "note": "It said Porto-Novo; the rebels took the television station and attacked the president's house in Cotonou, where it stands.",
+   "source": "https://en.wikipedia.org/wiki/2025_Beninese_coup_attempt",
+   "verified": true
+  },
+  {
+   "q": "yp1671-813b46ea",
+   "set": {
+    "t": "invention",
+    "lo": -1.103,
+    "la": 50.804,
+    "loc": "Portsmouth",
+    "ap": null,
+    "mc": "GB"
+   },
+   "note": "It stood at Solebay, where the ship, HMS Royal James, was burnt in 1672; she was built and launched at Portsmouth.",
+   "source": "https://en.wikipedia.org/wiki/HMS_Royal_James_(1671)",
+   "verified": true
+  },
+  {
+   "q": "yp1990-71722fb5",
+   "set": {
+    "lo": 72.878,
+    "la": 39.344,
+    "mc": "KG",
+    "loc": "Lenin Peak",
+    "ap": null
+   },
+   "note": "It stood at the earthquake's centre in Afghanistan; the climbers died on Lenin Peak, on the border of Kyrgyzstan and Tajikistan.",
+   "source": "https://en.wikipedia.org/wiki/Lenin_Peak",
+   "verified": true
+  },
+  {
+   "q": "yp1993-1407883b",
+   "set": {
+    "lo": 21.011,
+    "la": 52.23,
+    "mc": "PL",
+    "loc": "Warsaw"
+   },
+   "note": "It stood at Katyn in Russia; on this visit Yeltsin laid his wreath at the Katyn monument in Warsaw.",
+   "source": "https://carnegieendowment.org/india/posts/2010/04/can-russia-and-poland-forget-centuries-of-animosity-in-a-single-weekend",
+   "verified": true
+  },
+  {
+   "q": "Q2606331",
+   "set": {
+    "loc": "Cuddalore"
+   },
+   "note": "It said Pondicherry; the fleets fought off Cuddalore, where it stands.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Cuddalore_(1758)",
+   "verified": true
+  },
+  {
+   "q": "Q1649183",
+   "set": {
+    "loc": "Cuddalore"
+   },
+   "note": "It said Pondicherry; the fleets fought off Cuddalore, where it stands.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Cuddalore_(1783)",
+   "verified": true
+  },
+  {
+   "q": "Q2630469",
+   "set": {
+    "lo": -74.006,
+    "la": 40.713,
+    "loc": "New York City",
+    "mc": "US"
+   },
+   "note": "It stood at the middle of New York State; the campaign began with the fight for New York City.",
+   "source": "https://en.wikipedia.org/wiki/New_York_and_New_Jersey_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q15526664",
+   "set": {
+    "lo": -74.006,
+    "la": 40.713,
+    "loc": "New York City",
+    "mc": "US"
+   },
+   "note": "It stood at the middle of New York State; the cows stood in New York City.",
+   "source": "https://en.wikipedia.org/wiki/Swill_milk_scandal",
+   "verified": true
+  },
+  {
+   "q": "Q7309441",
+   "set": {
+    "lo": -74.006,
+    "la": 40.713,
+    "loc": "New York City",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of New York State; the General Assembly of the United Nations adopted the convention in New York City.",
+   "source": "https://en.wikipedia.org/wiki/Registration_Convention",
+   "verified": true
+  },
+  {
+   "q": "Q1548730",
+   "set": {
+    "lo": -77.037,
+    "la": 38.895,
+    "loc": "Washington, D.C.",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood in Washington State; the treaty was signed at Washington, D.C.",
+   "source": "https://www.wikidata.org/wiki/Q1548730",
+   "verified": true
+  },
+  {
+   "q": "Q957491",
+   "set": {
+    "dd": 29,
+    "loc": "Cádiz"
+   },
+   "note": "It said Lisbon and had 12 April, the day the fleet left Plymouth; Drake entered the Bay of Cádiz, where it stands, on 29 April (19 April in the English calendar).",
+   "source": "https://en.wikipedia.org/wiki/Singeing_the_King_of_Spain's_Beard",
+   "verified": true
+  },
+  {
+   "q": "Q1362188",
+   "set": {
+    "dd": 23,
+    "loc": "Talikota"
+   },
+   "note": "It said Hampi, but stands at Talikota; it had 26 January, and the article dates the battle to 23 January 1565.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "verified": true
+  },
+  {
+   "q": "Q701890",
+   "set": {
+    "loc": "Pungdo"
+   },
+   "note": "It said Asan; it stands at the island of Pungdo, off which the ships fought.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Pungdo",
+   "verified": true
+  },
+  {
+   "q": "Q20638909",
+   "set": {
+    "loc": "Valkenburg"
+   },
+   "note": "It said Valkenburg aan de Geul, a town in Limburg; it stands at the right Valkenburg, near Leiden.",
+   "source": "https://en.wikipedia.org/wiki/Capture_of_Valkenburg_(1574)",
+   "verified": true
+  },
+  {
+   "q": "Q21479779",
+   "set": {
+    "loc": "Paris"
+   },
+   "note": "It said Stade de France, but stands in the city at the Bataclan, where most of the victims died.",
+   "source": "https://en.wikipedia.org/wiki/November_2015_Paris_attacks",
+   "verified": true
+  },
+  {
+   "q": "Q28228234",
+   "set": {
+    "dd": 22,
+    "lo": -73.975,
+    "la": 40.683,
+    "loc": "Barclays Center, Brooklyn",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of New York State and a day early; the draft was held at Barclays Center in Brooklyn on 22 June 2017.",
+   "source": "https://en.wikipedia.org/wiki/2017_NBA_draft",
+   "verified": true
+  },
+  {
+   "q": "Q106284022",
+   "set": {
+    "lo": -73.975,
+    "la": 40.683,
+    "loc": "Barclays Center, Brooklyn",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of New York State; the draft was held at Barclays Center in Brooklyn.",
+   "source": "https://en.wikipedia.org/wiki/2021_NBA_draft",
+   "verified": true
+  },
+  {
+   "q": "Q2254436",
+   "set": {
+    "lo": 106.359,
+    "la": 29.495,
+    "loc": "Baishiyi Airport",
+    "ap": 1,
+    "mc": "CN"
+   },
+   "note": "It stood in the city of Chongqing; the aeroplane came down 5 km north-west of Baishiyi Airport, 21 km to the west.",
+   "source": "https://en.wikipedia.org/wiki/China_Southwest_Airlines_Flight_4146",
+   "verified": true
+  },
+  {
+   "q": "Q129124",
+   "set": {
+    "lo": 3.004,
+    "la": 43.185,
+    "mc": "FR",
+    "loc": "Narbonne"
+   },
+   "note": "It stood at the middle of Italy; Narbonne was the first town of Gaul that the Umayyads took, in 719 or 720.",
+   "source": "https://en.wikipedia.org/wiki/Umayyad_invasion_of_Gaul",
+   "verified": true
+  },
+  {
+   "q": "Q4262569",
+   "set": {
+    "lo": 39.683,
+    "la": 56.5,
+    "ap": 1,
+    "mc": "RU"
+   },
+   "note": "It stood at Lipetsk, 430 km away; the battlefield on the Lipitsa lies near Yuryev-Polsky.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Lipitsa",
+   "verified": true
+  },
+  {
+   "q": "Q1353773",
+   "set": {
+    "lo": 8.944,
+    "la": 36.611,
+    "loc": "Bou Salem",
+    "ap": 1,
+    "mc": "TN"
+   },
+   "note": "It stood at Utica on the coast; the Great Plains lie up the Medjerda, by the Bou Salem of today.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_the_Great_Plains",
+   "verified": true
+  },
+  {
+   "q": "Q598261",
+   "set": {
+    "lo": 9.96,
+    "la": 36.745,
+    "loc": "Tricamarum",
+    "ap": 1,
+    "mc": "TN"
+   },
+   "note": "It stood at Carthage; the battle was fought at Tricamarum, west of the city.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Tricamarum",
+   "verified": true
+  },
+  {
+   "q": "Q12757408",
+   "set": {
+    "lo": 19.533,
+    "la": 45.6,
+    "loc": "Kula",
+    "mi": null,
+    "mc": "RS"
+   },
+   "note": "It stood at a point for the whole of Serbia; the unit barricaded itself in its headquarters at Kula.",
+   "source": "https://en.wikipedia.org/wiki/2001_Special_Operations_Unit_mutiny_(Serbia)",
+   "verified": true
+  },
+  {
+   "q": "Q59576416",
+   "set": {
+    "lo": -66.898,
+    "la": 10.471,
+    "loc": "Caracas",
+    "mi": null,
+    "mc": "VE"
+   },
+   "note": "It stood at the middle of Venezuela; it belongs at Paseo Los Próceres in Caracas.",
+   "source": "https://en.wikipedia.org/wiki/Attempted_assassination_of_Rómulo_Betancourt",
+   "verified": true
+  },
+  {
+   "q": "Q5091143",
+   "set": {
+    "m": 8,
+    "dd": 14,
+    "lo": 80.8,
+    "la": 9.283,
+    "loc": "Mullaitivu",
+    "mc": "LK"
+   },
+   "note": "It stood at the middle of Sri Lanka and without its day; the bombs fell near Mullaitivu on 14 August 2006.",
+   "source": "https://en.wikipedia.org/wiki/Chencholai_bombing",
+   "verified": true
+  },
+  {
+   "q": "Q7660111",
+   "set": {
+    "lo": -60.224,
+    "la": 46.108,
+    "loc": "Sydney River",
+    "ap": null,
+    "mc": "CA"
+   },
+   "note": "It stood at a point for the whole of Nova Scotia; it belongs at Sydney River.",
+   "source": "https://en.wikipedia.org/wiki/Sydney_River_McDonald's_murders",
+   "verified": true
+  },
+  {
+   "q": "Q16064122",
+   "set": {
+    "lo": 113.119,
+    "la": 29.148,
+    "loc": "Rongjiawan",
+    "ap": null,
+    "mc": "CN"
+   },
+   "note": "It stood at the middle of Hunan; it belongs at Rongjiawan.",
+   "source": "https://en.wikipedia.org/wiki/Rongjiawan_train_disaster",
+   "verified": true
+  },
+  {
+   "q": "Q625762",
+   "set": {
+    "lo": -116.05,
+    "la": 37.117,
+    "loc": "Nevada Test Site",
+    "mi": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of Nevada; it belongs at the Nevada Test Site.",
+   "source": "https://en.wikipedia.org/wiki/Desert_Rock_exercises",
+   "verified": true
+  },
+  {
+   "q": "Q367105",
+   "set": {
+    "m": 7,
+    "dd": 3,
+    "lo": 10.397,
+    "la": 63.428,
+    "loc": "Trondheim",
+    "mi": null,
+    "mc": "NO"
+   },
+   "note": "It stood near Oslo and without its day; the paper first came out at Trondheim on 3 July 1767.",
+   "source": "https://en.wikipedia.org/wiki/Adresseavisen",
+   "verified": true
+  },
+  {
+   "q": "Q5592478",
+   "set": {
+    "m": 8,
+    "dd": 24,
+    "lo": 32.884,
+    "la": 24.022,
+    "loc": "Philae",
+    "mi": null,
+    "mc": "EG"
+   },
+   "note": "It stood at the middle of Egypt and without its day; the inscription was carved at Philae on 24 August 394.",
+   "source": "https://en.wikipedia.org/wiki/Graffito_of_Esmet-Akhom",
+   "verified": true
+  },
+  {
+   "q": "Q5176436",
+   "set": {
+    "lo": -0.128,
+    "la": 51.507,
+    "loc": "London",
+    "ap": null,
+    "mc": "GB"
+   },
+   "note": "It stood at Sherborne; the council met in London.",
+   "source": "https://en.wikipedia.org/wiki/Council_of_London_in_1075",
+   "verified": true
+  },
+  {
+   "q": "Q7896524",
+   "set": {
+    "lo": 4.891,
+    "la": 44.932,
+    "loc": "Valence",
+    "mi": null,
+    "mc": "FR"
+   },
+   "note": "It stood at the middle of France; it belongs at Valence.",
+   "source": "https://en.wikipedia.org/wiki/University_of_Valence",
+   "verified": true
+  },
+  {
+   "q": "Q52665",
+   "set": {
+    "lo": 18.069,
+    "la": 59.329,
+    "loc": "Stockholm",
+    "mi": null,
+    "mc": "SE"
+   },
+   "note": "It stood at a point for the whole of Sweden; the firm began as Elektriska Aktiebolaget in Stockholm.",
+   "source": "https://new.abb.com/about/history",
+   "verified": true
+  },
+  {
+   "q": "Q27958228",
+   "set": {
+    "lo": -4.039,
+    "la": 55.777,
+    "loc": "Hamilton",
+    "ap": null,
+    "mc": "GB"
+   },
+   "note": "It stood at the middle of Scotland; it belongs at Hamilton.",
+   "source": "https://en.wikipedia.org/wiki/Malt_tax_riots",
+   "verified": true
+  },
+  {
+   "q": "Q124707304",
+   "set": {
+    "lo": 20.929,
+    "la": 44.663,
+    "loc": "Smederevo",
+    "ap": 1,
+    "mc": "RS"
+   },
+   "note": "It stood at Cluj; the war began with the siege of Smederevo in 1437.",
+   "source": "https://en.wikipedia.org/wiki/Hungarian–Ottoman_War_(1437–1442)",
+   "verified": true
+  },
+  {
+   "q": "Q2672728",
+   "set": {
+    "m": 7,
+    "dd": 1,
+    "lo": -0.197,
+    "la": 5.556,
+    "loc": "Accra",
+    "mi": null,
+    "mc": "GH"
+   },
+   "note": "It stood at the middle of Ghana and without its day; it belongs at Accra, 1 July 1960.",
+   "source": "https://en.wikipedia.org/wiki/President_of_Ghana",
+   "verified": true
+  },
+  {
+   "q": "Q631328",
+   "set": {
+    "lo": 15.21,
+    "la": 49.889,
+    "loc": "Sion Castle",
+    "ap": null,
+    "mc": "CZ"
+   },
+   "note": "It stood 63 km away; it belongs at Sion Castle.",
+   "source": "https://en.wikipedia.org/wiki/Sion_Castle",
+   "verified": true
+  },
+  {
+   "q": "Q20642300",
+   "set": {
+    "t": "disaster",
+    "lo": -80.003,
+    "la": 9.324,
+    "loc": "Chagres",
+    "ap": null,
+    "mc": "PA"
+   },
+   "note": "It stood at a point for the whole of Panama; the ship sank at the mouth of the Chagres.",
+   "source": "https://en.wikipedia.org/wiki/Nuestra_Señora_de_Encarnación",
+   "verified": true
+  },
+  {
+   "q": "Q5314027",
+   "set": {
+    "dd": 3,
+    "lo": 173.284,
+    "la": -41.271,
+    "loc": "Nelson",
+    "mi": null,
+    "mc": "NZ"
+   },
+   "note": "It stood at the middle of New Zealand and a day early; the line at Nelson was opened on 3 February 1862.",
+   "source": "https://en.wikipedia.org/wiki/Dun_Mountain_Railway",
+   "verified": true
+  },
+  {
+   "q": "Q6783561",
+   "set": {
+    "lo": -99.232,
+    "la": 30.748,
+    "loc": "Mason",
+    "mi": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of Texas; it belongs at Mason.",
+   "source": "https://en.wikipedia.org/wiki/Mason_County_War",
+   "verified": true
+  },
+  {
+   "q": "Q7806767",
+   "set": {
+    "lo": -90.199,
+    "la": 38.626,
+    "loc": "St. Louis",
+    "mi": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of Missouri; the company was founded in St. Louis.",
+   "source": "https://en.wikipedia.org/wiki/Timken_Company",
+   "verified": true
+  },
+  {
+   "q": "Q874784",
+   "set": {
+    "m": 2,
+    "dd": 29,
+    "lo": 27.683,
+    "la": 49.078,
+    "mc": "UA",
+    "loc": "Bar",
+    "mi": null
+   },
+   "note": "It stood at Kraków and without its day; the nobles signed at the fortress of Bar in Podolia on 29 February 1768.",
+   "source": "https://en.wikipedia.org/wiki/Bar_Confederation",
+   "verified": true
+  },
+  {
+   "q": "Q7738879",
+   "set": {
+    "t": "battle",
+    "lo": -0.095,
+    "la": 51.303,
+    "loc": "RAF Kenley",
+    "mc": "GB"
+   },
+   "note": "It stood at the middle of Great Britain; the battle was fought over southern England, and RAF Kenley was one of its main targets.",
+   "source": "https://en.wikipedia.org/wiki/The_Hardest_Day",
+   "verified": true
+  },
+  {
+   "q": "Q1563731",
+   "set": {
+    "lo": 17.667,
+    "la": 44.225,
+    "loc": "Travnik",
+    "ap": null,
+    "mc": "BA"
+   },
+   "note": "It stood at a point for a whole state, 150 km away; it belongs at Travnik.",
+   "source": "https://www.wikidata.org/wiki/Q1563731",
+   "verified": true
+  },
+  {
+   "q": "Q572478",
+   "set": {
+    "lo": 24.708,
+    "la": 46.776,
+    "loc": "Reghin",
+    "ap": null,
+    "mc": "RO"
+   },
+   "note": "It stood at Cluj; it belongs at Reghin.",
+   "source": "https://en.wikipedia.org/wiki/Reghin",
+   "verified": true
+  },
+  {
+   "q": "Q2496110",
+   "set": {
+    "lo": -0.9,
+    "la": 52.233,
+    "loc": "Northampton",
+    "ap": null,
+    "mc": "GB"
+   },
+   "note": "It stood at Cambridge; it belongs at Northampton.",
+   "source": "https://en.wikipedia.org/wiki/University_of_Northampton_(13th_century)",
+   "verified": true
+  },
+  {
+   "q": "Q920609",
+   "set": {
+    "lo": -76.778,
+    "la": 37.209,
+    "loc": "Jamestown",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood at Richmond; the assembly met at Jamestown.",
+   "source": "https://en.wikipedia.org/wiki/House_of_Burgesses",
+   "verified": true
+  },
+  {
+   "q": "Q3778604",
+   "set": {
+    "lo": 9.086,
+    "la": 45.81,
+    "loc": "Como",
+    "mi": null,
+    "mc": "IT"
+   },
+   "note": "It stood at the middle of Lombardy; the war was fought for Como.",
+   "source": "https://en.wikipedia.org/wiki/War_of_Milan_against_Como",
+   "verified": true
+  },
+  {
+   "q": "Q1444930",
+   "set": {
+    "loc": "Philadelphia"
+   },
+   "note": "It said New Jersey, but stands at Philadelphia, which the British entered on 26 September 1777.",
+   "source": "https://en.wikipedia.org/wiki/Philadelphia_campaign",
+   "verified": true
+  },
+  {
+   "q": "Q157605",
+   "set": {
+    "lo": 24.106,
+    "la": 56.949,
+    "loc": "Riga",
+    "ap": 1,
+    "mi": null,
+    "mc": "LV"
+   },
+   "note": "It stood at the middle of Latvia; the order was founded by the bishop of Riga.",
+   "source": "https://en.wikipedia.org/wiki/Livonian_Brothers_of_the_Sword",
+   "verified": true
+  },
+  {
+   "q": "Q130377205",
+   "set": {
+    "lo": 29.676,
+    "la": 0.332,
+    "loc": "Bulongo",
+    "ap": null,
+    "mc": "CD"
+   },
+   "note": "It stood at Beni, 30 km away; it belongs at Bulongo.",
+   "source": "https://en.wikipedia.org/wiki/Bulongo_massacre",
+   "verified": true
+  },
+  {
+   "q": "Q98408957",
+   "set": {
+    "lo": -1.37,
+    "la": 10.51,
+    "mc": "GH",
+    "ap": null
+   },
+   "note": "It stood in Kenya; Kanjaga is in the north of Ghana.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Kanjaga",
+   "verified": true
+  },
+  {
+   "q": "Q1519697",
+   "set": {
+    "m": 2,
+    "dd": 23,
+    "lo": -58.914,
+    "la": -34.459,
+    "mc": "AR",
+    "ap": null
+   },
+   "note": "It stood at a Pilar in the Philippines and without its day; the treaty was signed at Pilar near Buenos Aires on 23 February 1820.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Pilar",
+   "verified": true
+  },
+  {
+   "q": "Q5722181",
+   "set": {
+    "lo": -99.295,
+    "la": 17.64,
+    "mc": "MX",
+    "ap": null
+   },
+   "note": "It stood at Almolonga in Guatemala; the battle was fought at Almolonga in Guerrero.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Almolonga",
+   "verified": true
+  },
+  {
+   "q": "Q745799",
+   "set": {
+    "lo": 44.366,
+    "la": 33.315,
+    "mc": "IQ",
+    "loc": "Baghdad"
+   },
+   "note": "It stood at Cairo; its beginning is seen in the Baghdad of Harun al-Rashid.",
+   "source": "https://en.wikipedia.org/wiki/Islamic_Golden_Age",
+   "verified": true
+  },
+  {
+   "q": "Q133907",
+   "set": {
+    "dd": 26,
+    "lo": -77.037,
+    "la": 38.895,
+    "mc": "US",
+    "loc": "Washington, D.C.",
+    "mi": null
+   },
+   "note": "It stood at Tokyo and without its day; Hull handed the note to the Japanese ambassador in Washington on 26 November 1941.",
+   "source": "https://en.wikipedia.org/wiki/Hull_note",
+   "verified": true
+  },
+  {
+   "q": "Q11350495",
+   "set": {
+    "lo": 139.692,
+    "la": 35.689,
+    "mc": "JP",
+    "loc": "Tokyo",
+    "mi": null
+   },
+   "note": "It stood at the middle of Korea; the firm was founded in Tokyo.",
+   "source": "https://en.wikipedia.org/wiki/Lotte_Holdings",
+   "verified": true
+  },
+  {
+   "q": "Q13168028",
+   "set": {
+    "lo": 75.291,
+    "la": 42.839,
+    "mc": "KG",
+    "loc": "Tokmok"
+   },
+   "note": "It stood at Taraz in Kazakhstan; the fight was in the Chüy valley, by the rivers Kyzyl-Suu and Shamsi near Tokmok (some accounts date it to 1770).",
+   "source": "https://cyclowiki.org/wiki/Жайылское_побоище",
+   "verified": true
+  },
+  {
+   "q": "Q120643853",
+   "set": {
+    "lo": 10.1,
+    "la": 35.683,
+    "mc": "TN",
+    "loc": "Kairouan",
+    "ap": null,
+    "cn": [
+     "Tunisia"
+    ]
+   },
+   "note": "It stood at a point of eastern Algeria; the riots began at Kairouan.",
+   "source": "https://en.wikipedia.org/wiki/1016_Ismaili_massacre_in_Ifriqiya",
+   "verified": true
+  },
+  {
+   "q": "Q699602",
+   "set": {
+    "lo": 24.017,
+    "la": 35.517,
+    "mc": "GR",
+    "loc": "Chania",
+    "ap": 1
+   },
+   "note": "It stood in Dalmatia, the lesser theatre of the war; it began with the landing at Chania in Crete.",
+   "source": "https://en.wikipedia.org/wiki/Cretan_War_(1645–1669)",
+   "verified": true
+  },
+  {
+   "q": "Q536360",
+   "set": {
+    "loc": "Tobago",
+    "cn": [
+     "Trinidad and Tobago"
+    ]
+   },
+   "note": "It said Saint Lucia, but stands at Tobago.",
+   "source": "https://en.wikipedia.org/wiki/Invasion_of_Tobago",
+   "verified": true
+  },
+  {
+   "q": "Q832273",
+   "set": {
+    "lo": 37.8,
+    "la": 14.717,
+    "loc": "Badme",
+    "mc": "ER"
+   },
+   "note": "It stood at a point for the whole of Eritrea; the war began over the village of Badme.",
+   "source": "https://en.wikipedia.org/wiki/Eritrean–Ethiopian_War",
+   "verified": true
+  },
+  {
+   "q": "Q18148539",
+   "set": {
+    "lo": -89.624,
+    "la": 17.222,
+    "mc": "GT",
+    "loc": "Tikal",
+    "ap": 1
+   },
+   "note": "It stood on the Yucatán Peninsula far to the north of both cities; its nearest known place is Tikal.",
+   "source": "https://en.wikipedia.org/wiki/Tikal–Calakmul_wars",
+   "verified": true
+  },
+  {
+   "q": "Q110425639",
+   "set": {
+    "loc": "Caucasus",
+    "mi": 1
+   },
+   "note": "It said Volga, but stands in the Caucasus.",
+   "source": "https://www.wikidata.org/wiki/Q110425639",
+   "verified": true
+  },
+  {
+   "q": "Q667123",
+   "set": {
+    "lo": 8.605,
+    "la": 46.995,
+    "loc": "Brunnen",
+    "ap": null,
+    "mc": "CH"
+   },
+   "note": "It stood at the middle of the canton of Uri; it belongs at Brunnen.",
+   "source": "https://en.wikipedia.org/wiki/Pact_of_Brunnen",
+   "verified": true
+  },
+  {
+   "q": "Q28196056",
+   "set": {
+    "t": "violence",
+    "lo": 35.463,
+    "la": 31.856,
+    "loc": "Jericho",
+    "ap": 1,
+    "mi": null,
+    "mc": "PS"
+   },
+   "note": "It stood at the middle of the West Bank; the bus was attacked on the road outside Jericho.",
+   "source": "https://en.wikipedia.org/wiki/Jericho_bus_firebombing",
+   "verified": true
+  },
+  {
+   "q": "Q6496310",
+   "set": {
+    "m": 5,
+    "dd": 15,
+    "lo": -3.8,
+    "la": 43.467,
+    "loc": "Santander",
+    "ap": null,
+    "mc": "ES"
+   },
+   "note": "It stood at a point for the whole of Cantabria and without its day; the bank was founded in Santander on 15 May 1857.",
+   "source": "https://en.wikipedia.org/wiki/Banco_Santander",
+   "verified": true
+  },
+  {
+   "q": "Q7252460",
+   "set": {
+    "lo": -71.413,
+    "la": 41.824,
+    "loc": "Providence",
+    "ap": null,
+    "mc": "US"
+   },
+   "note": "It stood at the middle of Rhode Island; it belongs at Providence.",
+   "source": "https://en.wikipedia.org/wiki/Providence_Plantations",
+   "verified": true
+  },
+  {
+   "q": "Q2145968",
+   "set": {
+    "lo": -68.935,
+    "la": 12.108,
+    "loc": "Willemstad",
+    "mi": null,
+    "mc": "CW"
+   },
+   "note": "It stood at the middle of the island; it belongs at Willemstad.",
+   "source": "https://en.wikipedia.org/wiki/1969_Curaçao_uprising",
+   "verified": true
+  },
+  {
+   "q": "Q702568",
+   "set": {
+    "lo": 120.573,
+    "la": 14.386,
+    "mc": "PH"
+   },
+   "note": "It stood on the mainland, 35 km away; it belongs at Corregidor.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Corregidor_(1945)",
+   "verified": true
+  },
+  {
+   "q": "Q713006",
+   "set": {
+    "lo": 120.573,
+    "la": 14.386,
+    "mc": "PH"
+   },
+   "note": "It stood on the mainland, 35 km away; it belongs at Corregidor.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Corregidor",
+   "verified": true
+  },
+  {
+   "q": "Q11794865",
+   "set": {
+    "lo": 35.741,
+    "la": 32.903,
+    "mc": "SY"
+   },
+   "note": "It stood 11 km away; it belongs at Gamla.",
+   "source": "https://www.wikidata.org/wiki/Q11794865",
+   "verified": true
+  },
+  {
+   "q": "Q851504",
+   "set": {
+    "lo": 0.169,
+    "la": 46.641,
+    "mc": "FR"
+   },
+   "note": "It stood at Poitiers; it belongs at Vouillé, 14 km to the north-west.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Vouillé",
+   "verified": true
+  },
+  {
+   "q": "Q23137890",
+   "set": {
+    "lo": 43.783,
+    "la": 33.35,
+    "mc": "IQ"
+   },
+   "note": "It stood at Ramadi; it belongs at Fallujah.",
+   "source": "https://en.wikipedia.org/wiki/Siege_of_Fallujah_(2016)",
+   "verified": true
+  },
+  {
+   "q": "Q2435881",
+   "set": {
+    "l": "Battle of Rimini",
+    "lo": 12.568,
+    "la": 44.059,
+    "ap": 1,
+    "mc": "IT"
+   },
+   "note": "It stood at Ravenna; the battle was fought near Rimini.",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Rimini_(432)",
+   "verified": true
+  },
+  {
+   "q": "Q620965",
+   "set": {
+    "lo": 2.216,
+    "la": 48.837,
+    "mc": "FR"
+   },
+   "note": "It stood in Paris; it belongs at the palace of Saint-Cloud, where the councils were driven out the next day.",
+   "source": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire",
+   "verified": true
+  },
+  {
+   "q": "Q1542222",
+   "set": {
+    "lo": 35.488,
+    "la": 33.821,
+    "ap": 1,
+    "mc": "LB"
+   },
+   "note": "It stood in the mountains, 26 km from the airport by which the American troops landed.",
+   "source": "https://en.wikipedia.org/wiki/1958_Lebanon_crisis",
+   "verified": true
+  },
+  {
+   "q": "Q656522",
+   "set": {
+    "lo": 82.267,
+    "la": 17.117,
+    "loc": "Pithapuram",
+    "ap": 1,
+    "mc": "IN"
+   },
+   "note": "It stood at Masulipatam, which the English besieged afterwards; the battlefield of Condore, or Chandurti, lies near Pithapuram, 160 km to the north-east.",
+   "source": "https://mansasedu.org/Pusapati_Peda_Vijayarama_Raju_I.html",
+   "verified": true
+  },
+  {
+   "q": "Q4622652",
+   "set": {
+    "lo": 33.364,
+    "la": 35.19,
+    "loc": "North Nicosia",
+    "mc": "CYN"
+   },
+   "note": "It stood south of the line that divides Nicosia; the rallies were held in the northern part of the city.",
+   "source": "https://en.wikipedia.org/wiki/2011_Turkish_Cypriot_protests",
+   "verified": true
+  },
+  {
+   "q": "Q21540349",
+   "set": {
+    "lo": 35.983,
+    "la": 35.781,
+    "mc": "SY",
+    "loc": "Turkmen Mountain",
+    "ap": 1
+   },
+   "note": "It stood 590 km away, where Syria, Turkey and Iraq meet; the aircraft fell near Turkmen Mountain in the north-west of Syria.",
+   "source": "https://en.wikipedia.org/wiki/2015_Russian_Sukhoi_Su-24_shootdown",
+   "verified": true
+  },
+  {
+   "q": "tp2k147200000000001",
+   "set": {
+    "l": "Earthquake at Palaeokastron on Lemnos, Greece",
+    "d": "An earthquake in 1472 at Palaeokastron on Lemnos, Greece: moment magnitude about 6.4 and intensity 8 at the epicentre (heavily damaging), as EPICA estimates them from its effects at 2 places."
+   },
+   "source": "https://www.emidius.eu/AHEAD/event/14720000_0000_001",
    "verified": true
   }
  ]

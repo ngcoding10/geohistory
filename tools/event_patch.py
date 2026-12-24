@@ -60,7 +60,7 @@ from modern_patch import rules as modern_rules, today as modern_today  # noqa: E
 from line_dates import mend as mend_dates   # noqa: E402
 from place_fix import found as found_places, mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
-from us_place import us_state  # noqa: E402
+from us_place import shore, us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
 from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
@@ -881,6 +881,21 @@ def main(check=False):
     if surprise:
         sys.exit(f'event_patch: the ongoing lists of {", ".join(surprise[:5])} differ from the build\'s rule; run the full build')
 
+    # an event of the USA just off a state's outline, which the maps draw a little inside the coast and the great
+    # rivers (New York at the tip of Manhattan, Charleston), takes the state whose shore it is
+    c_by_hand = {o['q'] for o in overrides if 'c' in o['set']}
+    ashore = Counter()
+    for d in blocks.values():
+        for e in d['events'] + d['ongoing']:
+            if e.get('mc') == 'US' and e.get('lo') is not None and not e.get('c') and e['i'] not in c_by_hand:
+                st = shore(e)
+                if st:
+                    e['c'], e['ci'] = st
+                    ashore[st[0]] += 1
+    if ashore:
+        log.append(f'the state whose shore they stand off, for {sum(ashore.values())} events of the USA: '
+                   + ', '.join(f'{n} {k}' for n, k in ashore.most_common()))
+
     # write-ups move with their event
     wi = read_json(os.path.join(WU, 'index.json'))
     gz = {}
@@ -1157,7 +1172,7 @@ def main(check=False):
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
     if not changed and not removed and not added and not resynced and not ruled_changed and not terms_fixed and not rulers_fixed and \
-            not meta_diff and not tidied and not renamed and \
+            not meta_diff and not tidied and not renamed and not ashore and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return

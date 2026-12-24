@@ -9,13 +9,20 @@ puts them right in memory whenever tools/event_patch.py reads tools/curated/adde
 
   - a record listed under 'one' in tools/curated/place_fix.json goes to the place given there: these were read one
     by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name; so does
-    one listed in timeline_places.json or people_fix.json beside it, where a tool has read which place is meant;
+    one listed in timeline_places.json or people_fix.json beside it, where a tool has read which place is meant. A
+    line whose town is no town but a word ("in March", "One Foot in the Grave", "Philippine television") is listed
+    there with an empty name and the middle of its list's country, or with no point at all;
   - a record whose label, text or article names its town with a state, a province or a country ("in Perth, Western
     Australia"), and which stands outside it and FAR or more from the town of that name there, goes to that town: the
     largest of the name in tools/curated/places_us.json and places_ne.json, or the one listed under 'towns' in
     place_fix.json;
   - a record at one of the points listed there under 'groups' (the name, the wrong point, the region, the right
-    point), whose text names no other region, goes to the right one: what was read of the group says it belongs there;
+    point), whose text names no other region, goes to the right one: what was read of the group says it belongs there,
+    or Wikidata has the town, or the quarter of the city, at that place (Dover and Abu Dhabi stood at sea, at the
+    point of a battle and of a crash, Harlem and Staten Island in Brooklyn, at the middle of New York City);
+  - a place called by its people's name, or by an odd form of its own, takes its usual one ('names' there): the Getty
+    list has both "Rome" and "Roman" as English names of the city, and 700 artists were "born in Roman" or "died in
+    Roman", others "in Gaunt" or "in Hague, The";
   - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number;
   - a record without a place goes to the one tools/event_places.py has read in its article (event_places.json).
 
@@ -108,8 +115,10 @@ def load():
         if os.path.exists(path):
             one.update({r[0]: r[1:] for r in read_json(path)['places'] if r[0] not in stay})
     one.update(hand)
+    names = {(old, iso): new for old, iso, new in fix['names']}
     none = {r[0]: r[1:] for r in event_places() if r[0] not in one and r[0] not in stay}
-    _D.update(region=region, towns=towns, groups=groups, one=one, none=none, hand=hand, stay=stay, after=after)
+    _D.update(region=region, towns=towns, groups=groups, names=names, one=one, none=none, hand=hand, stay=stay,
+              after=after)
     return _D
 
 
@@ -176,7 +185,8 @@ def right_place(e):
             inside = here == iso and (iso != 'US' or not part or
                                       (us_state(2000, 1, 1, *point) or (None,))[0] == part)
             if not inside or part and iso != 'US':  # a town of the name in another province of the same country
-                return (*there, iso)
+                g = d['groups'].get((e['loc'], *there))     # the gazetteer's own point may be one of the wrong ones
+                return (g[4], g[5], iso) if g else (*there, iso)
     g = d['groups'].get((e['loc'], e['lo'], e['la']))
     if g and (not regions or regions <= {d['region'][g[3]], (d['region'][g[3]][0], None)}):
         return g[4], g[5], d['region'][g[3]][0]
@@ -184,13 +194,21 @@ def right_place(e):
 
 
 def put(e, lo, la, mc, loc, near):
-    """Puts a record at the place set by hand, under its name if one is given; False if it stands there already."""
-    before = dict(e)
-    e['lo'], e['la'], e['mc'] = lo, la, mc
-    if loc and loc != e.get('loc'):
-        if e.get('loc'):
-            e['l'] = e['l'].replace(f"({e['loc']})", f'({loc})')
+    """Puts a record at the place set by hand, under its name if one is given; an empty name takes the old one away,
+    no point the whole place. False if it stands there already."""
+    before, old = dict(e), e.get('loc')
+    if lo is None:
+        for k in ('lo', 'la', 'mc'):
+            e.pop(k, None)
+    else:
+        e['lo'], e['la'], e['mc'] = lo, la, mc
+    if loc:
+        if old and loc != old:
+            e['l'] = e['l'].replace(f'({old})', f'({loc})')
         e['loc'] = loc
+    elif old and loc == '':
+        e['l'] = e['l'].replace(f' ({old})', '')
+        del e['loc']
     e.pop('mi', None)
     e.pop('ap', None)
     if near:
@@ -198,14 +216,27 @@ def put(e, lo, la, mc, loc, near):
     return e != before
 
 
+def rename(e):
+    """Calls a place by its usual name that has its people's or an odd one ("born in Roman"); True if it did."""
+    old = e.get('loc')
+    new = load()['names'].get((old, e.get('mc')))
+    if not new:
+        return False
+    e['loc'], e['l'] = new, e['l'].replace(f'({old})', f'({new})')
+    if e.get('d'):
+        e['d'] = re.sub(rf'\b(born|died) in {re.escape(old)}\b', rf'\1 in {new}', e['d'])
+    return True
+
+
 def mend(recs, files):
     """Puts the records right in place; returns [(record, its file, old point, new point)]."""
     d, moved = load(), []
     for e, f in zip(recs, files):
-        old = (e.get('lo'), e.get('la'), e.get('mc'))
+        old, n = (e.get('lo'), e.get('la'), e.get('mc')), len(moved)
+        renamed = rename(e)
         if e['i'] in d['one']:
             if put(e, *d['one'][e['i']]):
-                moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
+                moved.append((e, f, old, (e.get('lo'), e.get('la'), e.get('mc'))))
         elif old[0] is None and e['i'] in d['none']:
             put(e, *d['none'][e['i']])
             moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
@@ -218,6 +249,8 @@ def mend(recs, files):
             if p:
                 e['lo'], e['la'], e['mc'] = p
                 moved.append((e, f, old, p))
+        if renamed and len(moved) == n:
+            moved.append((e, f, old, old))
     return moved
 
 

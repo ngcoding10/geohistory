@@ -10071,6 +10071,21 @@
    "mc": "OM"
   },
   {
+   "i": "tp1om1833x5",
+   "l": "The ruler of Muscat and Zanzibar asks for the hand of Queen Ranavalona of Madagascar. She declines and offers him a young princess instead",
+   "y": 1833,
+   "t": "politics",
+   "s": 1,
+   "src": "https://archive.org/details/countriestribeso02mileuoft/page/n84",
+   "srcn": "S. B. Miles, The Countries and Tribes of the Persian Gulf, vol. 2 (London, 1919), p. 337",
+   "ds": "public domain",
+   "d": "Told by Colonel S. B. Miles, long the British agent at Muscat, in his history of the Persian Gulf (vol. 2, p. 337), about 1833: “His Highness sent an envoy in the frigate Piedmontese to Ranavolana Manjaka, Radama's widow and successor, to request her hand in marriage. His matrimonial proposals were slighted by the Queen, who does not appear to have treated the ambassadors with particular distinction; she offered him, however, a young princess as wife instead of herself.” Miles gives no year. Captain Hart, who was at Zanzibar in February 1834, writes that the envoy came back in December 1833.",
+   "lo": 47.525,
+   "la": -18.91,
+   "ya": 1,
+   "mc": "MG"
+  },
+  {
    "i": "tp1om1834x1",
    "l": "Hamud of Sohar has taken Rustaq too, and Muscat may be next while its ruler is away. The English Resident comes himself to warn him: go on, and you are an enemy of England",
    "y": 1834,
@@ -10101,21 +10116,6 @@
   },
   {
    "i": "tp1om1834x3",
-   "l": "The ruler of Muscat and Zanzibar asks for the hand of Queen Ranavalona of Madagascar. She declines and offers him a young princess instead",
-   "y": 1834,
-   "t": "politics",
-   "s": 1,
-   "src": "https://archive.org/details/countriestribeso02mileuoft/page/n84",
-   "srcn": "S. B. Miles, The Countries and Tribes of the Persian Gulf, vol. 2 (London, 1919), p. 337",
-   "ds": "public domain",
-   "d": "Told by Colonel S. B. Miles, long the British agent at Muscat, in his history of the Persian Gulf (vol. 2, p. 337), about 1834: “His Highness sent an envoy in the frigate Piedmontese to Ranavolana Manjaka, Radama's widow and successor, to request her hand in marriage. His matrimonial proposals were slighted by the Queen, who does not appear to have treated the ambassadors with particular distinction; she offered him, however, a young princess as wife instead of herself.”",
-   "lo": 47.525,
-   "la": -18.91,
-   "ya": 1,
-   "mc": "MG"
-  },
-  {
-   "i": "tp1om1834x4",
    "l": "The small town of Siyu on Pate Island has risen against Said bin Sultan. Mombasa helps it, and his army is beaten with immense loss",
    "y": 1834,
    "t": "battle",
@@ -10131,7 +10131,7 @@
    "mc": "KE"
   },
   {
-   "i": "tp1om1834x5",
+   "i": "tp1om1834x4",
    "l": "Two commanders before Rustaq run when they hear that Hamud, the lord of Sohar, is coming. The third goes out to meet him, is beaten and taken, and is pardoned",
    "y": 1834,
    "t": "battle",

@@ -11,6 +11,8 @@ The head of a file, up to its first pick, has lines of these kinds:
     book C ITEM PAGES.xml 481-561+12          a book: its letter, the scan, and its printed pages; the leaf of the
                                               scan is the printed page + 12 (several stretches with commas)
     also C ITEM PAGES.xml 481-561+10          another scan of it, asked where the first is too poor
+    both C                                    or both read word by word: of two readings the better one is taken
+                                              (fewer stray marks, words that the book has more often)
     book C ITEM FILE.txt text                 a clean text instead of a scan (Project Gutenberg's): it has no
                                               pages, and its chapters and sections are cited
     head C Chronological table                a running head, left out of the text (several lines for several heads;
@@ -20,6 +22,7 @@ The head of a file, up to its first pick, has lines of these kinds:
     cited C J. Crawfurd, ... (1820), {p}      the source's name
     roman C                                   the pages are numbered in Roman figures (an introduction)
     mend C arzz|ariz > arii                   whole words (a pattern) that the scan of a book reads wrongly everywhere
+                                              ("mend * ...", "head * ..." and "leave * ...": in all books of the file)
     under C                                   year entries: "under the year 1514" stands in the text by itself
     marks C                                   the marks of the footnotes of a clean text, "[27]", are left out
     notes C                                   and the footnotes, "[Footnote 27: ...]", and the notes at the side
@@ -98,7 +101,7 @@ def joined(block):
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
          'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'notes': set(),
-         'plain': set(), 'small': set(), 'arabic': set(), 'places': {},
+         'plain': set(), 'small': set(), 'arabic': set(), 'both': set(), 'places': {},
          'mends': collections.defaultdict(list), 'leave': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
@@ -113,7 +116,7 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain', 'small', 'arabic'):
+        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain', 'small', 'arabic', 'both'):
             h[kind].update(rest.split())
         elif kind == 'leave':
             h[kind][rest[0]].append(re.compile(rest[2:]))
@@ -127,6 +130,10 @@ def head_of(text):
                                                      mc[0] if mc and mc[0] != '-' else None)
         elif line[0] != '#':
             raise SystemExit(f'unknown line in the head: {line[:70]}')
+    for kind in ('heads', 'mends', 'leave'):
+        every = h[kind].pop('*', [])
+        for key in h['books']:
+            h[kind][key] = every + h[kind][key]
     return h
 
 
@@ -380,15 +387,73 @@ def arabic(x):
 
 
 def closed(x):
-    """A passage that ends within a quotation of the book gets the mark that closes it."""
+    """A passage that ends within a quotation of the book gets the mark that closes it; one that begins within it
+    loses that mark."""
     last = [m for m in re.finditer(r"(?:^|(?<=[\s(—]))(?:'(?!(?:tis|twas|em)\b)|‘)(?=\w)", x, re.I)][-1:]
     if last and not re.search(r"['’](?!\w)", x[last[0].end():]):
         x += "'" if last[0][0] == "'" else '’'
+    elif not last and not re.search(r"‘|(?:^|[\s(—\[])'", x):
+        x = re.sub(r"(?<=[.,;!?])['’]$", '', x)
     return x
 
 
-def passage(o, scans, after, mends=(), spelt=(), names=str):
-    """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on."""
+def printed(s, i, k, last):
+    """The letters i to k of a scan as they are printed, with the marks behind them; `last`: the last words asked."""
+    raw, at = s[1], s[2]
+    begin, end = at[i], at[k - 1] + 1
+    while begin and raw[begin - 1].isalnum():
+        begin -= 1
+    while end < len(raw) and raw[end].isalnum():          # (whole words, whatever the scan makes of them)
+        end += 1
+    if re.search(r'\d\W*$', last):                        # (a number at the end, which has no letters to look for)
+        m = re.match(r'[\s(,]*[\dIlOoi][\dIlOoiS ]{0,5}(?:,\d{3})*\b', raw[end:end + 20])
+        end += m.end() if m else 0
+    while end < len(raw) and raw[end] in '.,;!?)’”':
+        end += 1
+    return raw[begin:end]
+
+
+SMALL = set(('a an and as at by for from he his if in into it its of on or our that the their to we which who '
+             'with').split())
+
+
+def cost(w, then):
+    """How odd the marks of a word look: 0 for a word as it is printed; `then` is the word that follows."""
+    core = w.strip('.,;:!?()')
+    n = 3 * len(re.sub(r"[\w\s.,;:!?()'‘’&£—–-]", '', core)) + 2 * len(re.findall(r'[^\W\d_a-zA-Z]', w))
+    n += 2 * len(re.findall(r"(?<!\w)['‘’-]|['‘’-](?!\w)|(?<=\w)[‘!?;:](?=\w)|(?<=[a-z])[.,](?=\w)|(?<=\d)[a-z]",
+                            core))
+    n += len(re.findall(r'[.,;:!?]{2,}', w)) + (w[-1:] in '.!?' and then[:1].islower() and '.' not in core)
+    return n + (w[-1:] == ':') / 2 + (core.lower() in SMALL and w[-1:] in '.,;:!?' and w != core)
+
+
+def better(x, y, seen):
+    """Of two scans' readings of a passage one text: word by word the one with the usual marks, and, where the letters
+    differ, the one whose words the book has more often (`seen`); what only one of them has stays if it is words."""
+    x, y = x.split(' '), y.split(' ')
+    key, out = [[letters(w) for w in t] for t in (x, y)], []
+
+    def worth(t):
+        """How well a book knows the rarest word of a reading; figures within a word and broken words are no words."""
+        return min((0 if re.search(r"[A-Za-z]\d|\d[A-Za-z](?<!\ds)(?<!\dt)(?<!\dn)(?<!\dr)|-['‘’]?$", w)
+                    or len(letters(w)) == 1 and w.strip('.,;:!?()') not in 'aAIO' else seen[letters(w)]
+                    for w in t if letters(w)), default=0)
+
+    for op, a, b, c, d in difflib.SequenceMatcher(None, *key, autojunk=False).get_opcodes():
+        p, q = x[a:b], y[c:d]
+        if op == 'equal':
+            out += [v if cost(v, (y[c + n + 1:c + n + 2] or [''])[0]) < cost(w, (x[a + n + 1:a + n + 2] or [''])[0])
+                    else w for n, (w, v) in enumerate(zip(p, q))]
+        elif p and q:
+            out += q if worth(q) > worth(p) else p
+        elif worth(p or q) > 4 and not re.fullmatch(r'ad\d{3,4}', ''.join(letters(w) for w in p or q)):
+            out += p or q                                 # (but no date from the margin)
+    return ' '.join(out)
+
+
+def passage(o, scans, after, mends=(), spelt=(), names=str, seen=None):
+    """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on.  `seen`: how often
+    the book has a word, if its two scans are to be read together."""
     parts, places, start = [], [], None
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
     for seg in segs[:-1] if o['q'].endswith('…') and not o['own'] else segs:
@@ -409,18 +474,14 @@ def passage(o, scans, after, mends=(), spelt=(), names=str):
         r, i, k, s = best
         if r < 0.76:
             raise LookupError(f'{o["date"]} {o["label"][:50]}: not found ({r:.2f}): {seg[:80]}')
-        raw, at = s[1], s[2]
-        begin, end = at[i], at[k - 1] + 1
-        while begin and raw[begin - 1].isalnum():
-            begin -= 1
-        while end < len(raw) and raw[end].isalnum():      # (whole words, whatever the scan makes of them)
-            end += 1
-        if re.search(r'\d\W*$', last or first):           # (a number at the end, which has no letters to look for)
-            m = re.match(r'[\s(,]*[\dIlOoi][\dIlOoiS ]{0,5}(?:,\d{3})*\b', raw[end:end + 20])
-            end += m.end() if m else 0
-        while end < len(raw) and raw[end] in '.,;!?)’”':
-            end += 1
-        parts.append(tidy(names(raw[begin:end])))
+        text = tidy(names(printed(s, i, k, last or first)))
+        for t in scans if seen else ():
+            if t is not s:
+                a = place_of(first, t, 0)
+                b = place_of(last, t, a[2], min(len(t[0][1]), a[2] + 2600)) if dots else a
+                if min(a[0], b[0]) > 0.85:
+                    text = better(text, tidy(names(printed(t, a[1], b[2], last or first))), seen)
+        parts.append(text)
         marks = s[0][2]
         places.append(([m for m in marks if m[0] <= i][-1], [m for m in marks if m[0] < max(k, i + 1)][-1], r, s))
         if s is scans[0]:
@@ -454,7 +515,10 @@ def roman(n):
 
 
 def records(h, ps):
-    read, faults, recs, last = {}, [], [], collections.Counter()
+    read, faults, recs, last, seen = {}, [], [], collections.Counter(), collections.Counter()
+    for key in h['both']:
+        read[key] = [scan(*x, h['heads'][key], key in h['margins']) for x in h['books'][key]]
+        seen.update(letters(w) for s in read[key] for w in tidy(s[1]).split(' '))
     for o in ps:
         key = o['book']
         if key not in read:
@@ -463,7 +527,7 @@ def records(h, ps):
         try:
             spelt = [plain] * (key in h['plain']) + [small] * (key in h['small'])
             text, at, start = passage(o, read[key], last[key], h['mends'][key], spelt,
-                                      arabic if key in h['arabic'] else str)
+                                      arabic if key in h['arabic'] else str, seen if key in h['both'] else None)
         except LookupError as e:
             faults.append(str(e))
             continue

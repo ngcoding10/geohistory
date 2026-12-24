@@ -16,9 +16,9 @@ The borders of the 1:50m map are coarse besides: Basel lies in its France, El Pa
 border where our events stand, and the country each is in, are listed in tools/curated/modern_towns.json; an event
 within REACH of a listed point takes the country of the nearest one, if the coarse map gave it the one listed there.
 A row without that second country is the point of a sea (the English Channel): an event there is in no country.
-The map leaves out small islands as well (Orkney, the Azores, Patmos), where an event had no country: the same file
-lists them by boxes, and a point that the coarse map gave none takes the country of its box, or of the land within
-SHORE.
+The map leaves out small islands as well (Orkney, the Azores, Patmos), where an event had no country, or that of the
+nearest coast: the same file lists them by boxes, and a point takes the country of its box; one outside the boxes that
+the coarse map gave no country takes that of the land within SHORE.
 
 apply(fc) redraws a FeatureCollection in place (tools/build_borders.py calls it before it writes the file).
 today(mc, lon, lat) is the modern country of an event that Natural Earth's own map gave 'mc', as the redrawn map
@@ -267,19 +267,32 @@ def apply(fc):
 _fc = None
 REACH = 0.005                       # degrees: about 500 metres, so that a town's other points find the listed one
 SHORE = 0.1                         # degrees: about 11 km, for a point off the coast or on an islet
-_towns = _islands = _land = None
+_towns = _boxes = _land = None
+
+
+def boxed(lon, lat):
+    """The country of the small island a point stands on (the boxes of tools/curated/modern_towns.json), or None."""
+    global _boxes
+    if _boxes is None:
+        _boxes = {}                 # by the cells of a degree they reach into
+        for b in read_json(os.path.join(TOOLS, 'curated', 'modern_towns.json'))['islands']:
+            for i in range(math.floor(b[0]), math.floor(b[2]) + 1):
+                for j in range(math.floor(b[1]), math.floor(b[3]) + 1):
+                    _boxes.setdefault((i, j), []).append(b)
+    for b in _boxes.get((math.floor(lon), math.floor(lat)), ()):
+        if b[0] <= lon <= b[2] and b[1] <= lat <= b[3]:
+            return b[4]
+    return None
 
 
 def island(lon, lat):
     """The country of a point that the coarse map gave none: that of the small island it stands on, else of the land
     within SHORE; None at sea."""
-    global _islands, _land
+    global _land
+    if boxed(lon, lat):
+        return boxed(lon, lat)
     if _land is None:
-        _islands = read_json(os.path.join(TOOLS, 'curated', 'modern_towns.json'))['islands']
         _land = PolyIndex([(f['properties']['iso'], f['geometry']) for f in read_json(MODERN)['features']])
-    for b in _islands:
-        if b[0] <= lon <= b[2] and b[1] <= lat <= b[3]:
-            return b[4]
     return _land.nearest(lon, lat, SHORE)
 
 
@@ -311,13 +324,15 @@ def today(mc, lon, lat):
     within a rule's box, a point of 'from' that the redrawn map has in 'to', or nearer to 'to' than to what is left of
     'from' (a point off the coast, within 0.8 degrees as tools/build_events.py looks), is in 'to'; within the box of
     an 'area' rule, a point of 'from' is in 'to'. Else the towns near a border (near_border). A point without a
-    country may be on an island the map leaves out (island)."""
+    country may be on an island the map leaves out (island), and one on such an island may have been given the country
+    of the nearest coast (Bornholm that of Sweden, Mayotte that of the Comoros): its box says better (boxed)."""
     global _fc
     if lon is None:
         return mc
     if not mc:
         mc = island(lon, lat)
         return near_border(mc, lon, lat) if mc else None
+    mc = boxed(lon, lat) or mc
     for r in rules():
         b = r['box']
         if mc != r['from'] or not (b[0] <= lon <= b[2] and b[1] <= lat <= b[3]):

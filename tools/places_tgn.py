@@ -18,6 +18,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from open_data import Modern                    # noqa: E402
 
 
+# what the Getty also has as English names of a place: what its people or their school are called ("born in Roman")
+PEOPLES = {'Afghan', 'African', 'Algerian', 'Athenian', 'Bolognese', 'Catalan', 'Congolese', 'Estonian',
+           'Florentine', 'Mantuan', 'Modenese', 'Neapolitan', 'Paduan', 'Perugian', 'Pisan', 'Roman', 'Sienese',
+           'Slovene', 'Theban', 'Torinese', 'Triestan', 'Tyrian', 'Venetian', 'Veronese', 'Viennese'}
+
+
 def rows(d, n):
     for r in json.load(open(os.path.join(d, f'sq_{n}.raw'), encoding='utf-8'))['results']['bindings']:
         yield {k: v['value'] for k, v in r.items()}
@@ -40,7 +46,8 @@ def main():
         if not iso:
             continue
         names = list(collections.OrderedDict.fromkeys(
-            re.sub(r'\s*\([^)]*\)$', '', n) for n in [r['name']] + sorted(eng.get(r['pl'], []))))
+            re.sub(r'\s*\([^)]*\)$', '', n)
+            for n in [r['name']] + sorted(eng.get(r['pl'], [])) if n not in PEOPLES))
         recs.append([names, iso, round(lo, 4), round(la, 4)])
     recs.sort(key=lambda a: (a[1], a[0][0], a[2]))
     seen, uniq = set(), []

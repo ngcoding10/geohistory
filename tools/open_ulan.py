@@ -35,6 +35,7 @@ import unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from open_data import Modern                    # noqa: E402
 from open_more import key                       # noqa: E402
+from places_tgn import PEOPLES                  # noqa: E402
 
 MIN_REFS, YEAR_CAP = 6, 40
 SRCN = 'Getty Union List of Artist Names'
@@ -100,9 +101,10 @@ def main():
         eng[r['pl']].append((int(m.group(1)) if m else 0, r['name']))
 
     def english(pl, nm, lo, la):
-        names = [n for _, n in sorted(eng.get(pl, ()), reverse=True)]
+        names = [n for _, n in sorted(eng.get(pl, ()), reverse=True) if n not in PEOPLES]
         if names:
-            return re.sub(r'\s*\([^)]*\)$', '', nm if nm in names else names[0])
+            nm = re.sub(r'\s*\([^)]*\)$', '', nm if nm in names else names[0])
+            return re.sub(r'^(.+), (The|La|Le|Les)$', r'\2 \1', nm)       # "Hague, The"
         nm = re.sub(r'\s*\([^)]*\)$', '', nm)
         k = key(nm)
         for dx in (-1, 0, 1):
