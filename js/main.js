@@ -1,4 +1,5 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
+import { tx, LANG } from './i18n.js';
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
 import { prepareDoc, prepareDocAsync, setFlagColors, setRanks, setColorPlan, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
@@ -67,7 +68,7 @@ let eraIndex = null;
 async function eraPagesFor(y) {
   eraIndex ||= fetch('pages/pages.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
   const idx = await eraIndex;
-  return Object.entries(idx).filter(([, m]) => m.y === y).map(([slug, m]) => [slug, String(m.title).replace(/ in [^ ]+( BC)?$/, '')]);
+  return Object.entries(idx).filter(([, m]) => m.y === y).map(([slug, m]) => [slug, String(m.title).replace(/ (?:in|en) [^ ]+( BC| a\. C\.)?$/, '')]);
 }
 
 /** Once today's countries are known (they load after the page): the flag of today after each part of an empire
@@ -97,7 +98,7 @@ function thenFlag(name) {
 function nowTag(pk, name) {
   const iso = modernOf(pk), mn = iso && nowName(iso);
   if (!mn || state.year >= 2010 || !nowChip(iso, name, name, state.year)) return null;
-  return h('span.lg-now', { title: `Most of this land is in ${mn} today` }, '→', nowFlag(iso, 12), mn);
+  return h('span.lg-now', { title: tx`Most of this land is in ${mn} today` }, '→', nowFlag(iso, 12), mn);
 }
 function pcolor(key) {
   return state.snapDoc?.powerColor?.get(key) || vividColor(key || '', powers[key]?.color);
@@ -106,7 +107,7 @@ function pcolor(key) {
 // ---------------------------------------------------------------- start
 init().catch((err) => {
   console.error(err);
-  showStatus('GeoHistory could not finish loading. Reload the page to try again.', true);
+  showStatus(tx('GeoHistory could not finish loading. Reload the page to try again.'), true);
 });
 
 async function init() {
@@ -132,7 +133,7 @@ async function init() {
   updateSlider();
 
   map = new HistoryMap($('#map'));
-  if (window.innerWidth < 600) $('#q').placeholder = 'Search';
+  if (window.innerWidth < 600) $('#q').placeholder = tx('Search');
   // ?at=lon,lat,zoom opens the map on that view (the era and region pages link to it)
   const at = (p.get('at') || '').split(',').map(Number);
   const view = at.length === 3 && at.every(Number.isFinite) ? { center: [at[0], Math.max(-80, Math.min(80, at[1]))], zoom: Math.max(0, Math.min(8, at[2])) } : { zoom: startZoom() };
@@ -160,7 +161,7 @@ async function init() {
     applyPadding();
   }).catch((err) => {
     console.warn('map failed', err);
-    showStatus('This browser cannot draw the map (it needs WebGL). You can still read each year in the panel.', true);
+    showStatus(tx('This browser cannot draw the map (it needs WebGL). You can still read each year in the panel.'), true);
   });
 
   const [, , pw, em, oc, fc, rk, cp] = await Promise.all([loadBordersIndex(), loadEventsIndex(), loadPowers(), loadEmpires(), loadOccupations(),
@@ -242,7 +243,7 @@ async function goToYear(year, { month = 0, day = 0, keepSel = true, fromSlider =
         if (mapOk) { occDur = map.snapshotYear != null ? 1400 * (map.durScale || 1) : 0; map.setSnapshot(doc); }
       } catch (e) {
         console.warn(e);
-        showStatus('The borders for this year did not load. Check your connection and try again.', true);
+        showStatus(tx('The borders for this year did not load. Check your connection and try again.'), true);
       }
     } else {
       state.snapDoc = null;
@@ -306,10 +307,10 @@ function remapUS() {
 // ---- the colonies before 1783 (Newberry county files) ----
 const COL_COLORS = ['#d79c86', '#94b4cc', '#a9c08f', '#e3cf86', '#c7a8c9', '#86bdb8', '#e5b893', '#a9a7d6',
   '#dba8a8', '#c4cd8c', '#9fc6ad', '#d9b77e', '#b996b0', '#9cb0d2', '#cf9a9a'];
-const COLONY_NAMES = { CT: 'Connecticut Colony', DE: 'Delaware Colony', GA: 'Province of Georgia', MD: 'Province of Maryland',
-  MA: 'Province of Massachusetts Bay', NH: 'Province of New Hampshire', NJ: 'Province of New Jersey', NY: 'Province of New York',
-  NC: 'Province of North Carolina', PA: 'Province of Pennsylvania', RI: 'Colony of Rhode Island', SC: 'Province of South Carolina',
-  VA: 'Colony of Virginia', ME: 'Province of Massachusetts Bay', VT: 'Vermont (disputed)' };
+const COLONY_NAMES = { CT: tx('Connecticut Colony'), DE: tx('Delaware Colony'), GA: tx('Province of Georgia'), MD: tx('Province of Maryland'),
+  MA: tx('Province of Massachusetts Bay'), NH: tx('Province of New Hampshire'), NJ: tx('Province of New Jersey'), NY: tx('Province of New York'),
+  NC: tx('Province of North Carolina'), PA: tx('Province of Pennsylvania'), RI: tx('Colony of Rhode Island'), SC: tx('Province of South Carolina'),
+  VA: tx('Colony of Virginia'), ME: tx('Province of Massachusetts Bay'), VT: tx('Vermont (disputed)') };
 let colFC = null;
 // counties in what are now other states belonged to these colonies (Maine to Massachusetts; the counties of
 // today's West Virginia and Kentucky to Virginia; the Washington District, today's Tennessee, to North Carolina)
@@ -318,7 +319,7 @@ const colParent = (st) => COL_PARENT[st] || st;
 const colDate = () => state.year * 10000 + (state.month || 12) * 100 + (state.day || (state.month ? 28 : 31));
 function colonyName(st, date) {
   const states = colFC?.states || {};
-  if (date >= 17760704) return st === 'ME' ? 'Massachusetts' : st === 'VT' ? 'Vermont' : `${states[st] || st} (state)`;
+  if (date >= 17760704) return st === 'ME' ? tx('Massachusetts') : st === 'VT' ? tx('Vermont') : `${states[st] || st} (state)`;
   return COLONY_NAMES[st] || states[st] || st;
 }
 function colonyUnits(st, date) {
@@ -386,7 +387,7 @@ async function updateUS({ dur = 0 } = {}) {
       const d = usDateInt();
       const seceded = d <= CSA_END ? Object.keys(SECEDED).filter((id) => SECEDED[id] <= d) : [];
       map.setUSFill(y <= US_FILL_UNTIL ? pcolor('usa') : null,
-        { seceded, csaColor: pcolor('confederate states of america') });
+        { seceded, csaColor: pcolor(tx('confederate states of america')) });
     }
   } catch (e) { console.warn(e); }
 }
@@ -403,66 +404,66 @@ function updateBadge() {
   els.badgeInfo.hidden = true;
   els.badge.setAttribute('aria-expanded', 'false');
   if (!s) {
-    els.badge.textContent = 'No border map this early';
+    els.badge.textContent = tx('No border map this early');
     els.badge.classList.remove('exact');
     return;
   }
   const exact = s.y === state.year || s.src === 'clio';
-  els.badge.textContent = s.src === 'clio' ? `Borders in ${formatYear(state.year)} (approximate)` : s.cs ? `Borders on 1 July ${s.y}` : `Borders as of ${formatYear(s.y)}`;
+  els.badge.textContent = s.src === 'clio' ? tx`Borders in ${formatYear(state.year)} (approximate)` : s.cs ? tx`Borders on 1 July ${s.y}` : tx`Borders as of ${formatYear(s.y)}`;
   els.badge.classList.toggle('exact', exact);
   // a note that concerns the whole map this year (wartime occupation and the like) is flagged on the badge
   const yy = state.year;
-  worldNotes(yy).then((ns) => { if (ns.length && state.year === yy && !els.badge.textContent.includes('see note')) els.badge.textContent += ' · see note'; });
+  worldNotes(yy).then((ns) => { if (ns.length && state.year === yy && !els.badge.textContent.includes(tx('see note'))) els.badge.textContent += tx(' · see note'); });
 }
 
 function usNote() {
   const y = state.year;
   if (y < 1607 || y > 2000) return null;
   return h('p', null, y < 1783
-    ? 'In North America the colonies are drawn from their organized counties on this date (exact dates, Newberry Library).'
+    ? tx('In North America the colonies are drawn from their organized counties on this date (exact dates, Newberry Library).')
     : y <= US_FILL_UNTIL
-      ? 'Inside the United States the map shows states (full colour), organized territories (lighter) and unorganized territory (lightest) with their borders on this date (Newberry Library atlas). Click one for its history.'
-        + (y >= 1860 && y <= 1865 ? ' The states that had seceded are drawn in the colour of the Confederacy, from the day each seceded until May 1865.' : '')
-      : 'Dashed lines in the United States show state borders on this date.');
+      ? tx('Inside the United States the map shows states (full colour), organized territories (lighter) and unorganized territory (lightest) with their borders on this date (Newberry Library atlas). Click one for its history.')
+        + (y >= 1860 && y <= 1865 ? tx(' The states that had seceded are drawn in the colour of the Confederacy, from the day each seceded until May 1865.') : '')
+      : tx('Dashed lines in the United States show state borders on this date.'));
 }
 
 function badgeText() {
   const s = state.snap;
-  if (!s) return [h('p', null, `The border maps start in ${formatYear(MIN_YEAR)}.`)];
+  if (!s) return [h('p', null, tx`The border maps start in ${formatYear(MIN_YEAR)}.`)];
   const next = nextSnapshotAfter(s.y);
   const out = [];
   for (const nt of (mapNotesDoc?.notes || [])) {
-    if (nt.world && state.year >= nt.from && state.year <= nt.to) out.push(h('p', null, h('b', null, 'Note. '), nt.note));
+    if (nt.world && state.year >= nt.from && state.year <= nt.to) out.push(h('p', null, h('b', null, tx('Note. ')), nt.note));
   }
   if (s.src === 'clio') {
-    out.push(h('p', null, `From ${formatYear(clioRange()[0])} to ${clioRange()[1]} the map uses Cliopatria (Seshat Global History Databank), which gives each state a shape for a range of years. You see the shapes it lists for ${formatYear(state.year)}${s.y !== state.year ? ` (nothing changes in its data between ${formatYear(s.y)} and ${formatYear(state.year)})` : ''}. They are approximate: the source redraws a state only every few years (every few decades in antiquity), and border dates can be a few years off. Borders before about 1500 are rough: many places had no fixed borders.`));
-    out.push(h('p', null, 'Cliopatria only draws states. Peoples and regions without a state are filled in from the nearest earlier world sketch map (historical-basemaps); click one to see which map it comes from.'));
+    out.push(h('p', null, tx`From ${formatYear(clioRange()[0])} to ${clioRange()[1]} the map uses Cliopatria (Seshat Global History Databank), which gives each state a shape for a range of years. You see the shapes it lists for ${formatYear(state.year)}${s.y !== state.year ? tx` (nothing changes in its data between ${formatYear(s.y)} and ${formatYear(state.year)})` : ''}. They are approximate: the source redraws a state only every few years (every few decades in antiquity), and border dates can be a few years off. Borders before about 1500 are rough: many places had no fixed borders.`));
+    out.push(h('p', null, tx('Cliopatria only draws states. Peoples and regions without a state are filled in from the nearest earlier world sketch map (historical-basemaps); click one to see which map it comes from.')));
     if (usNote()) out.push(usNote());
-    out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, 'Sources and accuracy')));
+    out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, tx('Sources and accuracy'))));
     return out;
   }
   if (s.cs) {
-    out.push(h('p', null, `From ${datedRange()[0]} to ${datedRange()[1]} the map follows a dated table written for GeoHistory: who held which land, and from which day. You see the borders as they stood on 1 July ${s.y}.`
-      + (state.year > datedRange()[1] ? ' The table ends there, so later years show that map: changes since then are not drawn.' : '')));
-    out.push(h('p', null, 'The outlines come from Natural Earth (coasts, today\'s borders and provinces) and, for borders that no longer exist, from Cliopatria, which can be some kilometres off. In Africa before about 1911 a colony covers only the land its ruler held at the time.'));
+    out.push(h('p', null, tx`From ${datedRange()[0]} to ${datedRange()[1]} the map follows a dated table written for GeoHistory: who held which land, and from which day. You see the borders as they stood on 1 July ${s.y}.`
+      + (state.year > datedRange()[1] ? tx(' The table ends there, so later years show that map: changes since then are not drawn.') : '')));
+    out.push(h('p', null, tx('The outlines come from Natural Earth (coasts, today\'s borders and provinces) and, for borders that no longer exist, from Cliopatria, which can be some kilometres off. In Africa before about 1911 a colony covers only the land its ruler held at the time.')));
     if (usNote()) out.push(usNote());
-    out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, 'Sources and accuracy')));
+    out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, tx('Sources and accuracy'))));
     return out;
   }
-  if (s.y === state.year) out.push(h('p', null, `This is one of the years with its own border map.`));
-  else out.push(h('p', null, `There is no border map for ${formatYear(state.year)}. You are seeing the nearest earlier one, from ${formatYear(s.y)}.`));
-  out.push(h('p', null, next ? `The next border map is ${formatYear(next.y)}.` : 'This is the latest border map.'));
+  if (s.y === state.year) out.push(h('p', null, tx`This is one of the years with its own border map.`));
+  else out.push(h('p', null, tx`There is no border map for ${formatYear(state.year)}. You are seeing the nearest earlier one, from ${formatYear(s.y)}.`));
+  out.push(h('p', null, next ? tx`The next border map is ${formatYear(next.y)}.` : tx('This is the latest border map.')));
   out.push(h('p', null, s.y < 1500
-    ? 'Borders this early are rough sketches. Many regions had no fixed borders at all.'
-    : 'Borders are simplified for speed and may be off by a few kilometres or more.'));
+    ? tx('Borders this early are rough sketches. Many regions had no fixed borders at all.')
+    : tx('Borders are simplified for speed and may be off by a few kilometres or more.')));
   if (state.year >= 1607 && state.year <= 2000) {
     out.push(h('p', null, state.year < 1783
-      ? 'In North America the colonies are drawn from their organized counties on this date (exact dates, Newberry Library).'
+      ? tx('In North America the colonies are drawn from their organized counties on this date (exact dates, Newberry Library).')
       : state.year <= US_FILL_UNTIL
-        ? 'Inside the United States the map shows states (full colour), organized territories (lighter) and unorganized territory (lightest) with their borders on this date (Newberry Library atlas). Click one for its history.'
-        : 'Dashed lines in the United States show state borders on this date.'));
+        ? tx('Inside the United States the map shows states (full colour), organized territories (lighter) and unorganized territory (lightest) with their borders on this date (Newberry Library atlas). Click one for its history.')
+        : tx('Dashed lines in the United States show state borders on this date.')));
   }
-  out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, 'Sources and accuracy')));
+  out.push(h('p', null, h('button.more', { type: 'button', onclick: openSources }, tx('Sources and accuracy'))));
   return out;
 }
 
@@ -492,13 +493,13 @@ function setTopic(k) {
 function topicBar() {
   const b = (k, label, icon) => h('button', { type: 'button', 'aria-pressed': (state.topic || null) === k ? 'true' : 'false',
     onclick: () => setTopic(k ?? state.topic) }, icon ? h('span.ti', { 'aria-hidden': 'true' }, icon) : null, label);
-  return h('div.topic-bar', { role: 'group', 'aria-label': 'Show only one topic' },
-    h('span.topic-h', null, 'Show only'), b(null, 'Everything'),
+  return h('div.topic-bar', { role: 'group', 'aria-label': tx('Show only one topic') },
+    h('span.topic-h', null, tx('Show only')), b(null, tx('Everything')),
     Object.entries(TOPICS).map(([k, t]) => b(k, t.label, t.icon)));
 }
 
 /** With a topic on and nothing about it this year: the nearest years that have some. */
-async function topicNearby(y, label = 'Nearest years with some: ') {
+async function topicNearby(y, label = tx('Nearest years with some: ')) {
   const idx = await loadTopics();
   const ys = (idx[state.topic]?.years || []).filter(([x]) => x !== y)
     .sort((a, b) => Math.abs(a[0] - y) - Math.abs(b[0] - y)).slice(0, 6).sort((a, b) => a[0] - b[0]);
@@ -534,10 +535,10 @@ function suggestBox(ctx) {
   const slot = h('div.sg-slot');
   return h('details.suggest', { ontoggle: (ev) => {
     if (!ev.target.open || slot.firstChild) return;
-    slot.append(h('p.note', null, 'Loading the form…'));
+    slot.append(h('p.note', null, tx('Loading the form…')));
     import('./suggest.js').then((m) => m.mountSuggest(slot, ctx))
-      .catch(() => slot.replaceChildren(h('p.empty', null, 'The form did not load. Check your connection, close this and try again.')));
-  } }, h('summary', null, 'Suggest something we missed'), slot);
+      .catch(() => slot.replaceChildren(h('p.empty', null, tx('The form did not load. Check your connection, close this and try again.'))));
+  } }, h('summary', null, tx('Suggest something we missed')), slot);
 }
 
 // The owner's way in to admin.html: with the map on the year 2008, search "lavafoundry" and press Enter. This is
@@ -553,7 +554,7 @@ function watchDoor(input) {
   }, true);
 }
 function yearH1(y) {
-  return h('h1', null, h('span.the', null, 'The'), ` world in ${formatYear(y)}`);
+  return h('h1', null, h('span.the', null, tx('The')), tx` world in ${formatYear(y)}`);
 }
 
 /** The opening of the year panel: the year's own headline (the curated defining event of a famous year, else its
@@ -561,7 +562,7 @@ function yearH1(y) {
  *  A year with no event of its own says so; the overview below is never passed off as the year. */
 function yearHead(y, ranked) {
   const own = ranked.filter((e) => e.y === y);
-  if (!own.length) return h('p.lead.yearhead.none', null, `No major recorded events for ${formatYear(y)} in this dataset.`);
+  if (!own.length) return h('p.lead.yearhead.none', null, tx`No major recorded events for ${formatYear(y)} in this dataset.`);
   const minor = (e) => e.t === 'birth' || e.t === 'death' || e.t === 'culture' || !!e.ya;   // (ya: an approximate date)
   const top = own.find((e) => e.hl && (!state.month || isToday(e))) || own.find((e) => !minor(e) && (!state.month || isToday(e)))
     || own.find((e) => !minor(e)) || own[0];
@@ -570,7 +571,7 @@ function yearHead(y, ranked) {
   return h('div.yearhead', null,
     h('p.lead.century', null, h('button.link.yh-top', { type: 'button', onclick: open(top), 'data-y': top.y }, top.l), ' ', h('span.yh-date', null, eventDate(top)),
       top.d && !['ruler', 'birth', 'death'].includes(top.t) ? h('span.yh-d', null, stop(cap(top.d))) : null),
-    rest.length ? h('p.lead.yh-also-h', null, `Also in ${formatYear(y)}`) : null,
+    rest.length ? h('p.lead.yh-also-h', null, tx`Also in ${formatYear(y)}`) : null,
     rest.length ? h('ul.yh-also', null, rest.map((e) => h('li', null, h('button.link', { type: 'button', onclick: open(e) }, e.l),
       e.m ? h('span.yh-date', null, ' ' + formatDate(null, e.m, e.dd).trim()) : null))) : null);
 }
@@ -578,7 +579,7 @@ function yearHead(y, ranked) {
 async function renderYear() {
   const token = state.token;
   const y = state.year;
-  setBody(h('p.kicker', null, 'Year'), yearH1(y), skeleton());
+  setBody(h('p.kicker', null, tx('Year')), yearH1(y), skeleton());
   let data;
   try {
     data = await eventsBetween(y, y);
@@ -586,8 +587,8 @@ async function renderYear() {
     console.warn(e);
     if (token !== state.token) return;
     setBody(yearH1(y),
-      h('p.empty', null, 'The events for this year did not load.'),
-      h('button.more', { type: 'button', onclick: () => render() }, 'Try again'));
+      h('p.empty', null, tx('The events for this year did not load.')),
+      h('button.more', { type: 'button', onclick: () => render() }, tx('Try again')));
     return;
   }
   if (token !== state.token || state.view !== 'year' || state.sel) return;
@@ -596,26 +597,26 @@ async function renderYear() {
   await updateWar(y, data);
   if (token !== state.token || state.view !== 'year' || state.sel) return;
   if (mapOk) map.setEvents(shown.filter((e) => !state.warIds.has(e.i)));
-  const nodes = [h('p.kicker', null, 'Year'), yearH1(y)];
-  if (state.month) nodes.push(h('p.lead', null, `Highlighting ${dayLabel(state.month, state.day)}.`));
-  nodes.push(h('p.note', null, `${all.length} ${all.length === 1 ? 'event' : 'events'} recorded · `,
-    state.snap ? (state.snap.src === 'clio' ? `map borders in ${formatYear(state.year)}, approximate` : state.snap.cs ? `map borders on 1 July ${state.snap.y}` : `map borders as of ${formatYear(state.snap.y)}`) : 'no border map this early'));
+  const nodes = [h('p.kicker', null, tx('Year')), yearH1(y)];
+  if (state.month) nodes.push(h('p.lead', null, tx`Highlighting ${dayLabel(state.month, state.day)}.`));
+  nodes.push(h('p.note', null, `${all.length} ${all.length === 1 ? tx('event') : tx('events')} recorded · `,
+    state.snap ? (state.snap.src === 'clio' ? tx`map borders in ${formatYear(state.year)}, approximate` : state.snap.cs ? tx`map borders on 1 July ${state.snap.y}` : tx`map borders as of ${formatYear(state.snap.y)}`) : tx('no border map this early')));
 
   nodes.push(topicBar());
   // first what happened in this very year; the decade or century overview only after it, under its own heading
   nodes.push(yearHead(y, shown.length ? shown : rank(all)));
   const cen = await getJSON('centuries.json').then((d) => d.centuries.find((c) => c.from <= y && c.to >= y)).catch(() => null);
   const dec = y >= 1500 ? await getJSON('decades.json').then((d) => d.decades.find((c) => c.from <= y && c.to >= y)).catch(() => null) : null;
-  if (dec) nodes.push(h('h2.context', null, `Context: the ${dec.from}s`), h('p.lead.century', null, dec.text, h('span.unver', { title: dec.verified
-    ? 'Written for GeoHistory; every event it names is dated to this decade by Wikidata' : 'Written for GeoHistory; not every statement could be confirmed in Wikidata' },
-  dec.verified ? 'curated' : 'curated, unverified')));
-  else if (cen) nodes.push(h('h2.context', null, `Context: ${cen.from >= 100 ? `the ${cen.from}s` : cen.to < 0 ? `${-cen.from} to ${-cen.to} BC` : `AD ${cen.from} to ${cen.to}`}`),
-    h('p.lead.century', null, cen.text, h('span.unver', { title: 'Curated summary, not checked against a dataset' }, 'curated')));
+  if (dec) nodes.push(h('h2.context', null, tx`Context: the ${dec.from}s`), h('p.lead.century', null, dec.text, h('span.unver', { title: dec.verified
+    ? tx('Written for GeoHistory; every event it names is dated to this decade by Wikidata') : tx('Written for GeoHistory; not every statement could be confirmed in Wikidata') },
+  dec.verified ? 'curated' : tx('curated, unverified'))));
+  else if (cen) nodes.push(h('h2.context', null, tx`Context: ${cen.from >= 100 ? tx`the ${cen.from}s` : cen.to < 0 ? tx`${-cen.from} to ${-cen.to} BC` : tx`AD ${cen.from} to ${cen.to}`}`),
+    h('p.lead.century', null, cen.text, h('span.unver', { title: tx('Curated summary, not checked against a dataset') }, tx('curated'))));
   // the era and region pages of this very year, if there are any (pages/pages.json, tools/build_pages.cjs)
   const eras = await eraPagesFor(y);
-  if (eras.length) nodes.push(h('p.note.era-links', null, `${formatYear(y)} region by region: `, eras.map(([slug, label], i) => [i ? ' · ' : '', h('a', { href: `pages/${slug}.html` }, label)])));
+  if (eras.length) nodes.push(h('p.note.era-links', null, tx`${formatYear(y)} region by region: `, eras.map(([slug, label], i) => [i ? ' · ' : '', h('a', { href: `pages/${slug}.html` }, label)])));
   for (const nt of await worldNotes(y)) {
-    nodes.push(h('p.note.worldnote', null, h('span.unver', { title: 'A known limit of the border source, written for GeoHistory' }, 'map note'), ' ', nt.note, ' ',
+    nodes.push(h('p.note.worldnote', null, h('span.unver', { title: tx('A known limit of the border source, written for GeoHistory') }, tx('map note')), ' ', nt.note, ' ',
       sourceLinks(nt.source, nt.sources)));
   }
   const occ = occupiedNow();
@@ -627,72 +628,72 @@ async function renderYear() {
     for (const o of occ) { if (o.quiet || parted.has(o.label)) continue; if (!by.has(o.by)) by.set(o.by, []); by.get(o.by).push(o); }
     const onMap = (o) => state.snapDoc?.polities.find((p) => o.n.includes(p.n) || (o.in || []).includes(p.n));
     const occCol = occColors(occ);   // the colours of the lines on the map (occFeatures)
-    nodes.push(h('div.note.worldnote', null, h('span.unver', { title: 'From GeoHistory\'s dated list of occupations; drawn hatched on the map' }, 'occupied'), ' ',
+    nodes.push(h('div.note.worldnote', null, h('span.unver', { title: tx('From GeoHistory\'s dated list of occupations; drawn hatched on the map') }, tx('occupied')), ' ',
       [...by.entries()].map(([who, lst], i) => {
         // one swatch for an occupier, or one for each of its rows when their lines are not all of one colour
         const cs = lst.map((o) => hatchColor(occCol.get(o), isDark()));
         const one = cs.every((c) => c === cs[0]);
-        const sw = (c, o) => h('span.hatchsw', { style: `--hc:${c}`, title: `Lines of this colour on the map: ${o.kind === 'Annexed' ? 'annexed' : 'occupied or controlled'} by ${who}` });
-        return [i ? '; ' : '', one ? sw(cs[0], lst[0]) : null, h('b', null, `by ${who}: `), lst.map((o, j) => [j ? ', ' : '', one ? null : sw(cs[j], o),
+        const sw = (c, o) => h('span.hatchsw', { style: `--hc:${c}`, title: tx`Lines of this colour on the map: ${o.kind === 'Annexed' ? tx('annexed') : tx('occupied or controlled')} by ${who}` });
+        return [i ? '; ' : '', one ? sw(cs[0], lst[0]) : null, h('b', null, tx`by ${who}: `), lst.map((o, j) => [j ? ', ' : '', one ? null : sw(cs[j], o),
           onMap(o) ? h('button.link', { type: 'button', onclick: () => selectPolityByName(onMap(o).n, { fly: true }) }, o.label) : o.label])];
       }),
-      '. On the map each keeps its own colour, made faint, under lines in the occupier\'s colour; the borders are still the recognised ones.'));
+      tx('. On the map each keeps its own colour, made faint, under lines in the occupier\'s colour; the borders are still the recognised ones.')));
   }
   const strip = await changeStrip(y);
   if (token !== state.token || state.view !== 'year' || state.sel) return;
   if (strip) nodes.push(strip);
-  nodes.push(h('h2', null, state.topic ? `${TOPICS[state.topic].label} in ${formatYear(y)}` : 'Events'));
+  nodes.push(h('h2', null, state.topic ? tx`${TOPICS[state.topic].label} in ${formatYear(y)}` : tx('Events')));
   if (state.topic) {
     if (shown.length) nodes.push(eventList(shown, listOpts(), 20));
     else {
-      nodes.push(h('p.empty', null, `Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded for ${formatYear(y)}.`));
+      nodes.push(h('p.empty', null, tx`Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded for ${formatYear(y)}.`));
       const near = await topicNearby(y);
       if (token !== state.token || state.view !== 'year' || state.sel) return;
       if (near) nodes.push(...near);
     }
-    nodes.push(h('p.note', null, 'Topics are read from each event\'s own name and description; births and deaths are included here.'));
+    nodes.push(h('p.note', null, tx('Topics are read from each event\'s own name and description; births and deaths are included here.')));
   } else if (all.length) {
     const hidden = TYPE_KEYS.filter((k) => state.disabled.has(k) && counts(all)[k]).length;
     const box = h('details.filter-box', { open: state.filtersOpen ? '' : null, ontoggle: (ev) => { state.filtersOpen = ev.target.open; } },
-      h('summary', null, hidden ? `Event types (${hidden} hidden)` : 'Event types'),
+      h('summary', null, hidden ? tx`Event types (${hidden} hidden)` : tx('Event types')),
       filterChips(counts(all), state.disabled, toggleType));
     nodes.push(box);
     if (shown.length) nodes.push(eventList(shown, listOpts(), 12));
-    else nodes.push(h('p.empty', null, 'Every event type is switched off. Turn one back on above.'));
+    else nodes.push(h('p.empty', null, tx('Every event type is switched off. Turn one back on above.')));
   } else {
     const near = nearestYearsWithEvents(y, 4).filter((x) => x !== y);
-    nodes.push(h('p.empty', null, `No events recorded for ${formatYear(y)} yet.`));
-    if (near.length) nodes.push(h('p.note', null, 'Nearby years with events: '),
+    nodes.push(h('p.empty', null, tx`No events recorded for ${formatYear(y)} yet.`));
+    if (near.length) nodes.push(h('p.note', null, tx('Nearby years with events: ')),
       h('ul.pill-list', null, near.map((ny) => h('li', null, h('button', { type: 'button', onclick: () => goToYear(ny) }, formatYear(ny))))));
   }
   const ongoing = rank(filtered(data.ongoing)).slice(0, 8);
   if (ongoing.length) {
-    nodes.push(h('h2', null, 'Still under way'));
+    nodes.push(h('h2', null, tx('Still under way')));
     nodes.push(eventList(ongoing, { ...listOpts(), isToday: () => false }, 6));
   }
 
   const doc = state.snapDoc;
   if (doc) {
-    nodes.push(h('h2', null, `Largest territories on the ${formatYear(doc.year)} map`));
+    nodes.push(h('h2', null, tx`Largest territories on the ${formatYear(doc.year)} map`));
     const ul = h('ul.legend');
     for (const p of doc.largest.slice(0, 10)) {
       const col = tones(pcolor(p.p), p.name, isDark()).fill;
       const name = p.name;
       ul.append(h('li', null, h('button', { type: 'button', onclick: () => selectPower(p.p) },
         h('span.sw', { style: `background:${col}`, 'aria-hidden': 'true' }),
-        h('span.lg-name', null, thenFlag(name), h('span', null, name, p.n > 1 ? h('span.muted', null, ` (${p.n} areas)`) : null), nowTag(p.p, name)),
+        h('span.lg-name', null, thenFlag(name), h('span', null, name, p.n > 1 ? h('span.muted', null, tx` (${p.n} areas)`) : null), nowTag(p.p, name)),
         h('span.a', null, fmtArea(p.a)))));
     }
-    nodes.push(ul, h('p.note', null, 'Areas are rough, measured from the simplified map. Some entries are peoples or cultures rather than states.'));
+    nodes.push(ul, h('p.note', null, tx('Areas are rough, measured from the simplified map. Some entries are peoples or cultures rather than states.')));
     if (doc.changes) {
       const ch = doc.changes;
-      nodes.push(h('h2', null, `Changes since the ${formatYear(ch.since)} map`));
-      nodes.push(h('p.changes', null, h('b', null, `${ch.nAppeared}`), ' names appear and ', h('b', null, `${ch.nGone}`), ' disappear. Largest:'));
-      if (ch.appeared.length) nodes.push(h('h3', null, 'New on the map'), pills(ch.appeared, (n) => selectPolityByName(n, { fly: true })));
-      if (ch.gone.length) nodes.push(h('h3', null, 'Gone from the map'), pills(ch.gone, (n) => selectGone(n, ch.since)));
+      nodes.push(h('h2', null, tx`Changes since the ${formatYear(ch.since)} map`));
+      nodes.push(h('p.changes', null, h('b', null, `${ch.nAppeared}`), tx(' names appear and '), h('b', null, `${ch.nGone}`), tx(' disappear. Largest:')));
+      if (ch.appeared.length) nodes.push(h('h3', null, tx('New on the map')), pills(ch.appeared, (n) => selectPolityByName(n, { fly: true })));
+      if (ch.gone.length) nodes.push(h('h3', null, tx('Gone from the map')), pills(ch.gone, (n) => selectGone(n, ch.since)));
     }
   }
-  nodes.push(suggestBox({ year: y, dateLabel: state.month ? formatDate(y, state.month, state.day) : formatYear(y), about: `The world in ${formatYear(y)}`, subject: null }));
+  nodes.push(suggestBox({ year: y, dateLabel: state.month ? formatDate(y, state.month, state.day) : formatYear(y), about: tx`The world in ${formatYear(y)}`, subject: null }));
   setBody(nodes);
 }
 
@@ -1029,7 +1030,7 @@ async function renderSelection() {
   } catch (e) {
     console.warn(e);
     if (token !== state.token) return;
-    setBody(head, h('p.empty', null, 'The events did not load.'), h('button.more', { type: 'button', onclick: () => render() }, 'Try again'));
+    setBody(head, h('p.empty', null, tx('The events did not load.')), h('button.more', { type: 'button', onclick: () => render() }, tx('Try again')));
     return;
   }
   if (token !== state.token || state.sel !== s || state.view !== 'sel') return;
@@ -1057,53 +1058,53 @@ async function renderSelection() {
       if (prev) { prev[1] = Math.min(prev[1], a); if (prev[2] != null) prev[2] = b == null ? prev[2] : Math.max(prev[2], b); } else seenNow.set(key, [...r]);
     }
     const now = [...seenNow.values()].sort((p, q) => rankOf(p[3]) - rankOf(q[3]) || p[1] - q[1]);
-    nodes.push(h('h2', null, `In office in ${formatYear(y)}`));
+    nodes.push(h('h2', null, tx`In office in ${formatYear(y)}`));
     // flags: c = from GeoHistory's curated list and confirmed by Wikidata, u = curated and not confirmed,
     // a = approximate dates, i = the end year is the start of the next holder of the office
     const span = (a, b, f = '') => `${f.includes('a') ? 'c. ' : ''}${formatYear(a)}${b != null && b !== a ? '–' + (f.includes('i') ? 'c. ' : '') + formatYear(b) : ''}`;
-    const tag = (f = '') => (f.includes('u') ? h('span.unver', { title: 'Written for GeoHistory; Wikidata does not confirm both years' }, 'curated, unverified')
-      : f.includes('c') ? h('span.unver', { title: 'Written for GeoHistory; both years match Wikidata' }, 'curated') : null);
+    const tag = (f = '') => (f.includes('u') ? h('span.unver', { title: tx('Written for GeoHistory; Wikidata does not confirm both years') }, tx('curated, unverified'))
+      : f.includes('c') ? h('span.unver', { title: tx('Written for GeoHistory; both years match Wikidata') }, tx('curated')) : null);
     if (now.length) nodes.push(h('ul.changes-list', null, now.slice(0, 8).map(([n, a, b, t, , f]) =>
       h('li', null, h('b', null, n), `, ${t} (${span(a, b, f)})`, tag(f)))));
-    else nodes.push(h('p.empty', null, 'No head of state or government is recorded for this year.'));
-    const all = h('details.ruled-hist', null, h('summary', null, `All ${tl.rulers.length} recorded terms (${tl.rulersOf})`),
+    else nodes.push(h('p.empty', null, tx('No head of state or government is recorded for this year.')));
+    const all = h('details.ruled-hist', null, h('summary', null, tx`All ${tl.rulers.length} recorded terms (${tl.rulersOf})`),
       h('ol', null, tl.rulers.map(([n, a, b, t, , f]) => h('li', null, `${span(a, b, f)}: ${n}, ${t}`, tag(f)))),
-      tl.rulers.some((r) => (r[5] || '').includes('i')) ? h('p.note', null, 'An end year marked "c." is not recorded on Wikidata: it is the year the next holder of the same office began.') : null);
+      tl.rulers.some((r) => (r[5] || '').includes('i')) ? h('p.note', null, tx('An end year marked "c." is not recorded on Wikidata: it is the year the next holder of the same office began.')) : null);
     nodes.push(all);
   }
   nodes.push(topicBar());
-  nodes.push(h('h2', null, state.topic ? `${TOPICS[state.topic].label} in ${formatYear(y)}` : `In ${formatYear(y)}`));
+  nodes.push(h('h2', null, state.topic ? tx`${TOPICS[state.topic].label} in ${formatYear(y)}` : tx`In ${formatYear(y)}`));
   if (thisYear.length) nodes.push(eventList(thisYear, listOpts(), 15));
   else if (state.topic) {
     // the state's own year list counts every kind of event, so with a topic on use the topic's years instead
-    nodes.push(h('p.empty', null, `Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded here for ${formatYear(y)}.`));
-    const nearT = await topicNearby(y, 'Nearest years with some anywhere in the world: ');
+    nodes.push(h('p.empty', null, tx`Nothing about ${TOPICS[state.topic].label.toLowerCase()} is recorded here for ${formatYear(y)}.`));
+    const nearT = await topicNearby(y, tx('Nearest years with some anywhere in the world: '));
     if (token !== state.token || state.sel !== s) return;
     if (nearT) nodes.push(...nearT);
   } else {
-    nodes.push(h('p.empty', null, `No events recorded here for ${formatYear(y)}.`));
+    nodes.push(h('p.empty', null, tx`No events recorded here for ${formatYear(y)}.`));
     const ys = (tl?.years || []).filter((x) => x !== y)
       .sort((a, b) => Math.abs(a - y) - Math.abs(b - y)).slice(0, 4).sort((a, b) => a - b);
-    if (ys.length) nodes.push(h('p.note', null, 'Nearest years with entries here: '),
+    if (ys.length) nodes.push(h('p.note', null, tx('Nearest years with entries here: ')),
       h('ul.pill-list', null, ys.map((ny) => h('li', null, h('button', { type: 'button', onclick: () => goToYear(ny) }, formatYear(ny))))));
   }
-  nodes.push(h('h2', null, 'Nearby years'));
+  nodes.push(h('h2', null, tx('Nearby years')));
   const byYear = new Map();
   for (const e of near) { if (!byYear.has(e.y)) byYear.set(e.y, []); byYear.get(e.y).push(e); }
   const years = [...byYear.keys()].sort((a, b) => a - b);
-  if (!years.length) nodes.push(h('p.empty', null, `Nothing recorded here between ${formatYear(y0)} and ${formatYear(y1)}.`));
+  if (!years.length) nodes.push(h('p.empty', null, tx`Nothing recorded here between ${formatYear(y0)} and ${formatYear(y1)}.`));
   for (const yy of years) {
     nodes.push(h('div.year-group', null, h('span', null, formatYear(yy)),
-      h('button', { type: 'button', onclick: () => goToYear(yy) }, `Go to ${formatYear(yy)}`)));
+      h('button', { type: 'button', onclick: () => goToYear(yy) }, tx`Go to ${formatYear(yy)}`)));
     nodes.push(eventList(rank(byYear.get(yy)), { ...listOpts(), isToday: () => false }, 4));
   }
   const ongoing = filtered(data.ongoing.filter(inSelection)).slice(0, 5);
-  if (ongoing.length) nodes.push(h('h2', null, 'Still under way'), eventList(ongoing, { ...listOpts(), isToday: () => false }, 5));
+  if (ongoing.length) nodes.push(h('h2', null, tx('Still under way')), eventList(ongoing, { ...listOpts(), isToday: () => false }, 5));
   const chg = (await loadChanges()).filter((c) => Math.abs(c.y - y) <= 30 && s.test && s.test(c.lon, c.lat));
   if (token !== state.token || state.sel !== s) return;
   if (chg.length) {
-    nodes.push(h('h2', null, 'Border changes here'),
-      h('p.note', null, state.snap && !state.snap.cs ? `The map shows ${formatYear(state.snap.y)} borders; these dated changes happened within 30 years of ${formatYear(y)}.` : `Within 30 years of ${formatYear(y)}.`),
+    nodes.push(h('h2', null, tx('Border changes here')),
+      h('p.note', null, state.snap && !state.snap.cs ? tx`The map shows ${formatYear(state.snap.y)} borders; these dated changes happened within 30 years of ${formatYear(y)}.` : tx`Within 30 years of ${formatYear(y)}.`),
       h('ul.changes-list', null, chg.map(changeRow)));
   }
   nodes.push(suggestBox({ year: y, dateLabel: state.month ? formatDate(y, state.month, state.day) : formatYear(y), about: s.name, subject: subjectOf(s) }));
@@ -1119,20 +1120,20 @@ async function renderSelection() {
 function thenNow(name, flagName, iso, split = null, seat = false) {
   const f = flagName ? flagFor(flagName, state.year) : null;
   const then = h('div.tn', null,
-    f ? h('img.tn-flag', { src: dataUrl(`flags/w/${f.id}.webp`), alt: `Flag of ${flagName} in ${formatYear(state.year)}`, decoding: 'async', width: 47, height: 30 }) : null,   // no flag recorded: none shown
-    h('span.tn-text', null, h('span.tn-lbl', null, `In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
+    f ? h('img.tn-flag', { src: dataUrl(`flags/w/${f.id}.webp`), alt: tx`Flag of ${flagName} in ${formatYear(state.year)}`, decoding: 'async', width: 47, height: 30 }) : null,   // no flag recorded: none shown
+    h('span.tn-text', null, h('span.tn-lbl', null, tx`In ${formatYear(state.year)}`), h('span.tn-name', null, name)));
   const mn = iso && isoName(iso);
   const many = !mn && split ? split.filter((i) => isoName(i)) : [];
   if (state.year < 2010 && many.length) {
-    const names = many.map((i, j) => [j ? (j === many.length - 1 ? ' and ' : ', ') : '',
-      h('button.link', { type: 'button', title: `Show ${isoName(i)}`, onclick: () => selectModern(i, { fly: true }) }, isoName(i))]);
+    const names = many.map((i, j) => [j ? (j === many.length - 1 ? tx(' and ') : ', ') : '',
+      h('button.link', { type: 'button', title: tx`Show ${isoName(i)}`, onclick: () => selectModern(i, { fly: true }) }, isoName(i))]);
     return h('div.thennow', null, then, h('span.tn-arrow', { 'aria-hidden': 'true' }, '→'),
-      h('div.tn', null, h('span.tn-text', null, h('span.tn-lbl', null, 'Today, largely in'), h('span.tn-name', null, names))));
+      h('div.tn', null, h('span.tn-text', null, h('span.tn-lbl', null, tx('Today, largely in')), h('span.tn-name', null, names))));
   }
   if (!mn || state.year >= 2010) return h('div.thennow.solo', null, then);
-  const now = h('button.tn', { type: 'button', title: seat ? `Ruled from what is today ${mn}. Show ${mn}.` : `Most of this land is in ${mn} today. Show ${mn}.`, onclick: () => selectModern(iso, { fly: true }) },
+  const now = h('button.tn', { type: 'button', title: seat ? tx`Ruled from what is today ${mn}. Show ${mn}.` : tx`Most of this land is in ${mn} today. Show ${mn}.`, onclick: () => selectModern(iso, { fly: true }) },
     nowFlag(iso, 30),
-    h('span.tn-text', null, h('span.tn-lbl', null, seat ? 'Ruled from today\'s' : 'Today, mostly'), h('span.tn-name', null, mn)));
+    h('span.tn-text', null, h('span.tn-lbl', null, seat ? tx('Ruled from today\'s') : tx('Today, mostly')), h('span.tn-name', null, mn)));
   return h('div.thennow', null, then, h('span.tn-arrow', { 'aria-hidden': 'true' }, '→'), now);
 }
 
@@ -1157,67 +1158,67 @@ async function nowOfLand(s, p) {
 
 async function selectionHeader(s) {
   const box = h('div');
-  box.append(h('button.back', { type: 'button', onclick: clearSelection }, `← The world in ${formatYear(state.year)}`));
+  box.append(h('button.back', { type: 'button', onclick: clearSelection }, tx`← The world in ${formatYear(state.year)}`));
   if (s.kind === 'polity') {
     const p = s.p;
-    box.append(h('p.kicker', null, 'Territory'), h('h1', null, s.name));
+    box.append(h('p.kicker', null, tx('Territory')), h('h1', null, s.name));
     if (!s.missing && (!p.under || p.s)) box.append(thenNow(s.name, s.name, ...(await nowOfLand(s, p))));
     box.append(historyLine(s.name));
     if (s.missing) {
-      box.append(h('p.lead', null, `${s.name} is not on the ${state.snap ? formatYear(state.snap.y) : ''} map. Events below are inside its last outline.`));
+      box.append(h('p.lead', null, tx`${s.name} is not on the ${state.snap ? formatYear(state.snap.y) : ''} map. Events below are inside its last outline.`));
       return box;
     }
     const facts = h('dl.facts');
     const mem = p.mem && empires.empires[p.mem.id] ? p.mem : null;
     if (mem) {
       const top = p.e && p.e !== mem.id ? p.e : mem.id;
-      facts.append(h('dt', null, 'Part of'), h('dd', null,
+      facts.append(h('dt', null, tx('Part of')), h('dd', null,
         h('button.link', { type: 'button', onclick: () => selectEmpire(top, { fly: true }) }, empireName(empires, top, state.year)),
-        top !== mem.id ? ` (through ${empireName(empires, mem.id, state.year)})` : '', ` · ${mem.kind}`, memTag(mem.flags)));
-      if (mem.flags.includes('n')) box.append(h('p.note', null, 'Listed with this power but not merged into it on the map.'));
+        top !== mem.id ? tx` (through ${empireName(empires, mem.id, state.year)})` : '', ` · ${mem.kind}`, memTag(mem.flags)));
+      if (mem.flags.includes('n')) box.append(h('p.note', null, tx('Listed with this power but not merged into it on the map.')));
       if (mem.note) box.append(h('p.note', null, mem.note));
       if (p.s && p.s !== p.n && !/^(United Kingdom|France|Spain|Portugal|Netherlands|Japan|Italy|Belgium|Denmark|United States|German Empire|Russian Empire|Australia|South Africa)$/.test(p.s) && p.s !== empireName(empires, mem.id, state.year))
-        facts.append(h('dt', null, 'Ruled by'), h('dd', null, p.s));
+        facts.append(h('dt', null, tx('Ruled by')), h('dd', null, p.s));
     } else if (p.core && p.e) {
       const en = empireName(empires, p.e, state.year);
-      facts.append(h('dt', null, 'Status'), h('dd', null, en === p.n ? 'Sovereign power; ' : 'Ruling state of ',
-        h('button.link', { type: 'button', onclick: () => selectEmpire(p.e, { fly: true }) }, en === p.n ? 'see its parts' : en)));
+      facts.append(h('dt', null, tx('Status')), h('dd', null, en === p.n ? 'Sovereign power; ' : tx('Ruling state of '),
+        h('button.link', { type: 'button', onclick: () => selectEmpire(p.e, { fly: true }) }, en === p.n ? tx('see its parts') : en)));
     } else if (p.s && p.s !== p.n) {
       // a unit of the dated maps in its own colour whose text is its status, not a ruler (Kashmir 'Disputed between
       // India and Pakistan', the West Bank 'Occupied by Israel': tools/dated_units.py)
       const own = p.dated && p.p === p.n.trim().toLowerCase().replace(/\s+/g, ' ');
-      facts.append(h('dt', null, own ? 'Status' : 'Ruled by'), h('dd', null, p.s));
+      facts.append(h('dt', null, own ? tx('Status') : tx('Ruled by')), h('dd', null, p.s));
     }
-    else facts.append(h('dt', null, 'Status'), h('dd', null, p.under ? 'A people, culture or region without a state on this map' : 'Independent or self-ruling on this map'));
-    facts.append(h('dt', null, 'Area'), h('dd', null, `about ${fmtArea(p.a)}`));
+    else facts.append(h('dt', null, tx('Status')), h('dd', null, p.under ? tx('A people, culture or region without a state on this map') : tx('Independent or self-ruling on this map')));
+    facts.append(h('dt', null, tx('Area')), h('dd', null, tx`about ${fmtArea(p.a)}`));
     if (p.dated) {
       const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
       const [d0, d1] = p.dated, since = d0 > 18000101, open = d1 >= 20191231;   // the table starts before 1886 and ends in 2019
-      facts.append(h('dt', null, 'Map'), h('dd', null, (since && open ? `Drawn with these borders since ${f(d0)}` : since ? `Drawn with these borders from ${f(d0)} to ${f(d1)}`
-        : open ? 'Drawn with these borders on every map since 1886' : `Drawn with these borders until ${f(d1)}`)
-        + (p.ap ? ' (approximate: along a line from Cliopatria, which gives one shape for a range of years)' : '')));
-    } else if (p.ohm) facts.append(h('dt', null, 'Map'), h('dd', null, `Not in Cliopatria for this year: outline from OpenHistoricalMap (public domain), drawn for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} `,
-      h('a', { href: `https://www.openhistoricalmap.org/relation/${p.ohm}`, target: '_blank', rel: 'noopener' }, 'relation ' + p.ohm), ' (approximate)'));
-    else if (p.src && p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria's outline of ${formatYear(p.src[0])} to ${formatYear(p.src[1])}, drawn again for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])}, when Cliopatria leaves this land out or merges it into a larger state (approximate)`));
-    else if (p.clio) facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria gives this shape for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} (approximate)`));
+      facts.append(h('dt', null, tx('Map')), h('dd', null, (since && open ? tx`Drawn with these borders since ${f(d0)}` : since ? tx`Drawn with these borders from ${f(d0)} to ${f(d1)}`
+        : open ? tx('Drawn with these borders on every map since 1886') : tx`Drawn with these borders until ${f(d1)}`)
+        + (p.ap ? tx(' (approximate: along a line from Cliopatria, which gives one shape for a range of years)') : '')));
+    } else if (p.ohm) facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Not in Cliopatria for this year: outline from OpenHistoricalMap (public domain), drawn for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} `,
+      h('a', { href: `https://www.openhistoricalmap.org/relation/${p.ohm}`, target: '_blank', rel: 'noopener' }, 'relation ' + p.ohm), tx(' (approximate)')));
+    else if (p.src && p.clio) facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Cliopatria's outline of ${formatYear(p.src[0])} to ${formatYear(p.src[1])}, drawn again for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])}, when Cliopatria leaves this land out or merges it into a larger state (approximate)`));
+    else if (p.clio) facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Cliopatria gives this shape for ${formatYear(p.clio[0])} to ${formatYear(p.clio[1])} (approximate)`));
     else if (p.fill) {
       // land no row of the dated table covers (tools/build_dated_fill.py): a Cliopatria outline
       const f = p.fill;
-      facts.append(h('dt', null, 'Map'), h('dd', null, `Cliopatria's outline of ${f.n} for ${formatYear(f.y[0])}${f.y[1] > f.y[0] ? ` to ${formatYear(f.y[1])}` : ''}, drawn where no colony had reached (approximate)`));
+      facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Cliopatria's outline of ${f.n} for ${formatYear(f.y[0])}${f.y[1] > f.y[0] ? tx` to ${formatYear(f.y[1])}` : ''}, drawn where no colony had reached (approximate)`));
     }
-    else if (p.under) facts.append(h('dt', null, 'Map'), h('dd', null, `Not a state in ${state.snapDoc?.src === 'dated' ? 'the dated maps' : 'Cliopatria'}: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
-    else facts.append(h('dt', null, 'Map'), h('dd', null, `Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? ', approximate' : ''}`));
+    else if (p.under) facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Not a state in ${state.snapDoc?.src === 'dated' ? tx('the dated maps') : tx('Cliopatria')}: outline from the ${formatYear(p.under)} world sketch map (approximate, may be out of date)`));
+    else facts.append(h('dt', null, tx('Map')), h('dd', null, tx`Borders as of ${formatYear(state.snap.y)}${p.pr === 1 ? tx(', approximate') : ''}`));
     box.append(facts);
-    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
+    if (!p.under || p.s) { const fb = await flagBlock(s.name, state.year); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, tx`Flag in ${formatYear(state.year)}`), fb); }
     for (const o of occupiedNow(s.name)) box.append(occupationNote(o));
     box.append(await successionBlock(s.name), todayBlock(s));
     try {
       const mn = await getJSON('mapnotes.json');
       const aka = mn.aliases[s.name];
-      if (aka) facts.append(h('dt', null, 'Also called'), h('dd', null, aka.join(', ')));
+      if (aka) facts.append(h('dt', null, tx('Also called')), h('dd', null, aka.join(', ')));
       for (const nt of mn.notes) {
         if (!(nt.names || []).includes(s.name) || state.year < nt.from || state.year > nt.to) continue;
-        box.append(h('p.note', null, h('span.unver', { title: 'A known problem of the border source, written for GeoHistory' }, 'map note'), ' ', nt.note, ' ',
+        box.append(h('p.note', null, h('span.unver', { title: tx('A known problem of the border source, written for GeoHistory') }, tx('map note')), ' ', nt.note, ' ',
           sourceLinks(nt.source, nt.sources)));
       }
     } catch { /* optional */ }
@@ -1231,8 +1232,8 @@ async function selectionHeader(s) {
       // (only for the years it is about: after its end a name can stand for another regime, as Brazil after 1889)
       if (pd && (pd.from == null || pd.from - 10 <= state.year) && (pd.to == null || pd.to + 3 >= state.year)) {
         box.insertBefore(h('p.about', null, pd.text, h('span.unver', { title: pd.verified
-          ? 'Written for GeoHistory; the years in it match Wikidata' : 'Written for GeoHistory; not every year in it could be confirmed in Wikidata' },
-        pd.verified ? 'curated' : 'curated, unverified')), facts);
+          ? tx('Written for GeoHistory; the years in it match Wikidata') : tx('Written for GeoHistory; not every year in it could be confirmed in Wikidata') },
+        pd.verified ? 'curated' : tx('curated, unverified'))), facts);
       }
     } catch { /* optional */ }
     try {
@@ -1256,14 +1257,14 @@ async function selectionHeader(s) {
           else if (info.d) box.insertBefore(h('p.lead', null, cap(info.d)), facts);
           const from = era ? era.from : (info.mod ?? info.from);
           const to = era ? era.to : info.to;
-          if (from != null || to != null) facts.append(h('dt', null, 'Existed'), h('dd', null, `${from != null ? formatYear(from) : '?'} to ${to != null ? formatYear(to) : 'today'}`));
-          if (!era && info.cap?.length) facts.append(h('dt', null, 'Capital'), h('dd', null, info.cap.join(', ')));
+          if (from != null || to != null) facts.append(h('dt', null, tx('Existed')), h('dd', null, tx`${from != null ? formatYear(from) : '?'} to ${to != null ? formatYear(to) : tx('today')}`));
+          if (!era && info.cap?.length) facts.append(h('dt', null, tx('Capital')), h('dd', null, info.cap.join(', ')));
         } else if (before) {
-          box.insertBefore(h('p.note', null, `Today's state of this name dates from ${formatYear(info.mod)}. On this map the name marks the land or an earlier realm.`), facts);
+          box.insertBefore(h('p.note', null, tx`Today's state of this name dates from ${formatYear(info.mod)}. On this map the name marks the land or an earlier realm.`), facts);
         }
         const links = h('p.note');
-        if (shown.w) links.append(h('a.ext', { href: wikiUrl(shown.w), target: '_blank', rel: 'noopener' }, 'Wikipedia'), '  ');
-        links.append(h('a.ext', { href: wikidataUrl(shown.q), target: '_blank', rel: 'noopener' }, 'Wikidata'));
+        if (shown.w) links.append(h('a.ext', { href: wikiUrl(shown.w), target: '_blank', rel: 'noopener' }, tx('Wikipedia')), '  ');
+        links.append(h('a.ext', { href: wikidataUrl(shown.q), target: '_blank', rel: 'noopener' }, tx('Wikidata')));
         box.append(links);
       }
       const rulerInfo = p.s && p.s !== p.n ? entities[p.s] : null;
@@ -1274,67 +1275,67 @@ async function selectionHeader(s) {
   if (s.kind === 'empire') {
     const e = empires.empires[s.id] || { n: s.name };
     const doc = state.snapDoc;
-    box.append(h('p.kicker', null, state.year >= 1700 && !/Empire|Monarchy|Realm/.test(s.name) ? 'State and its territories' : 'Empire and its parts'), h('h1', null, s.name));
+    box.append(h('p.kicker', null, state.year >= 1700 && !/Empire|Monarchy|Realm/.test(s.name) ? tx('State and its territories') : tx('Empire and its parts')), h('h1', null, s.name));
     const listed = listedParts(empires, s.id, state.year);
     if (s.missing && !listed.length) {
-      box.append(h('p.lead', null, `No parts of ${s.name} are recorded for ${formatYear(state.year)}.`));
+      box.append(h('p.lead', null, tx`No parts of ${s.name} are recorded for ${formatYear(state.year)}.`));
       return box;
     }
     const drawn = (s.members || []).map((k) => ({ k, p: doc.polities[k] })).sort((a, b) => (b.p.core ? 1 : 0) - (a.p.core ? 1 : 0) || b.p.a - a.p.a);
     const facts = h('dl.facts');
-    if (s.area) facts.append(h('dt', null, 'Area'), h('dd', null, `about ${fmtArea(s.area)} drawn on the map`));
-    facts.append(h('dt', null, 'Parts'), h('dd', null, `${drawn.length} drawn${listed.length ? `, ${listed.length} more listed` : ''} in ${formatYear(state.year)}`));
+    if (s.area) facts.append(h('dt', null, tx('Area')), h('dd', null, tx`about ${fmtArea(s.area)} drawn on the map`));
+    facts.append(h('dt', null, tx('Parts')), h('dd', null, tx`${drawn.length} drawn${listed.length ? tx`, ${listed.length} more listed` : ''} in ${formatYear(state.year)}`));
     box.append(facts);
     const coreP = drawn.find(({ p }) => p.core)?.p;
     const coreName = coreP?.n || (e.core || [])[0];
     const grp = doc?.groups?.[(coreP || drawn[0]?.p)?.g];
     if (grp?.pk) box.insertBefore(thenNow(s.name, coreName, grp.iso ?? modernOf(grp.pk), null, true), facts);
-    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, `Flag in ${formatYear(state.year)}`), fb); }
-    box.append(h('p.note', null, 'At world zoom the parts are drawn as one power. Zoom in to see each part, or choose one below.'));
+    if (coreName) { const fb = await flagBlock(coreName, state.year, { label: coreName }); if (fb) box.append(fb.querySelector('.emblem') ? '' : h('h2', null, tx`Flag in ${formatYear(state.year)}`), fb); }
+    box.append(h('p.note', null, tx('At world zoom the parts are drawn as one power. Zoom in to see each part, or choose one below.')));
     if (drawn.length) {
-      box.append(h('h2', null, `Parts on the map in ${formatYear(state.year)}`));
+      box.append(h('h2', null, tx`Parts on the map in ${formatYear(state.year)}`));
       box.append(h('ul.parts', null, drawn.map(({ k, p }) => h('li', null,
         h('button.link', { type: 'button', onclick: () => selectPolityByIndex(k, { fly: true }) }, p.n),
-        h('span.muted', null, p.core ? ' · ruling state' : p.mem ? ` · ${p.mem.kind}${p.via ? `, through ${empireName(empires, p.via, state.year)}` : ''}` : ''),
+        h('span.muted', null, p.core ? tx(' · ruling state') : p.mem ? ` · ${p.mem.kind}${p.via ? `, through ${empireName(empires, p.via, state.year)}` : ''}` : ''),
         p.mem ? memTag(p.mem.flags) : null))));
     }
     if (listed.length) {
-      box.append(h('h2', null, 'Parts without a shape of their own'),
-        h('p.note', null, 'The border sources draw these inside the empire, so they are listed but cannot be shown apart.'));
-      box.append(h('ul.parts', null, listed.map((u) => h('li', null, h('b', null, u.n), h('span.muted', null, ` · ${u.kind} · ${formatYear(u.from)} to ${formatYear(u.to)}`), memTag(u.flags),
-        u.w ? [' ', h('a.ext', { href: wikiUrl(u.w), target: '_blank', rel: 'noopener' }, 'Wikipedia')] : null))));
+      box.append(h('h2', null, tx('Parts without a shape of their own')),
+        h('p.note', null, tx('The border sources draw these inside the empire, so they are listed but cannot be shown apart.')));
+      box.append(h('ul.parts', null, listed.map((u) => h('li', null, h('b', null, u.n), h('span.muted', null, tx` · ${u.kind} · ${formatYear(u.from)} to ${formatYear(u.to)}`), memTag(u.flags),
+        u.w ? [' ', h('a.ext', { href: wikiUrl(u.w), target: '_blank', rel: 'noopener' }, tx('Wikipedia'))] : null))));
       const notes = [...new Set(listed.map((u) => u.note).filter(Boolean))];
       for (const nt of notes) box.append(h('p.note', null, nt));
     }
     const core = drawn.find((d) => d.p.core)?.p.n || (e.core || [])[0];
     if (core) box.append(await successionBlock(core, `${core}: `));
-    if (e.w) box.append(h('p.note', null, h('a.ext', { href: wikiUrl(e.w), target: '_blank', rel: 'noopener' }, 'Wikipedia')));
+    if (e.w) box.append(h('p.note', null, h('a.ext', { href: wikiUrl(e.w), target: '_blank', rel: 'noopener' }, tx('Wikipedia'))));
     return box;
   }
   if (s.kind === 'colony') {
-    box.append(h('p.kicker', null, colDate() >= 17760704 ? 'State' : 'British colony'), h('h1', null, s.name));
-    box.append(h('dl.facts', null, h('dt', null, 'On the map'), h('dd', null, `${s.n} organized counties or parishes on ${formatDate(state.year, state.month || 12, state.day || 31)}`)));
-    box.append(h('p.note', null, 'Colonies are drawn as their organized counties, with the exact dates in the Newberry Library\'s Atlas of Historical County Boundaries. Land not yet organized into counties, and colonial charter claims to the west, are not shown.'));
+    box.append(h('p.kicker', null, colDate() >= 17760704 ? tx('State') : tx('British colony')), h('h1', null, s.name));
+    box.append(h('dl.facts', null, h('dt', null, tx('On the map')), h('dd', null, tx`${s.n} organized counties or parishes on ${formatDate(state.year, state.month || 12, state.day || 31)}`)));
+    box.append(h('p.note', null, tx('Colonies are drawn as their organized counties, with the exact dates in the Newberry Library\'s Atlas of Historical County Boundaries. Land not yet organized into counties, and colonial charter claims to the west, are not shown.')));
     return box;
   }
   if (s.kind === 'us') {
     const pr = s.props;
     if (s.missing) {
-      box.append(h('p.kicker', null, 'US state or colony'), h('h1', null, s.name),
-        h('p.lead', null, `No borders for ${s.name} on this date. Events below are inside its last outline.`));
+      box.append(h('p.kicker', null, tx('US state or colony')), h('h1', null, s.name),
+        h('p.lead', null, tx`No borders for ${s.name} on this date. Events below are inside its last outline.`));
       return box;
     }
-    const t = pr.t === 'Colony' ? 'British colony' : pr.t === 'Other' ? 'Self-declared republic' : pr.t;
+    const t = pr.t === 'Colony' ? tx('British colony') : pr.t === 'Other' ? tx('Self-declared republic') : pr.t;
     box.append(h('p.kicker', null, t), h('h1', null, s.name));
     const from = String(pr.s), to = String(pr.e);
     const f = (x) => formatDate(+x.slice(0, 4), +x.slice(4, 6), +x.slice(6, 8));
-    box.append(h('dl.facts', null, h('dt', null, 'These borders'), h('dd', null, `${f(from)} to ${to.startsWith('2000') ? 'today' : f(to)}`)));
-    if (pr.approx) box.append(h('p.note', null, 'Approximate: drawn from the 1783 state borders. Colonial borders and western land claims were different and often disputed.'));
-    if (pr.ch) box.append(h('p.lead', null, pr.ch), h('p.note', null, 'Text: Newberry Library, Atlas of Historical County Boundaries.'));
+    box.append(h('dl.facts', null, h('dt', null, tx('These borders')), h('dd', null, tx`${f(from)} to ${to.startsWith('2000') ? tx('today') : f(to)}`)));
+    if (pr.approx) box.append(h('p.note', null, tx('Approximate: drawn from the 1783 state borders. Colonial borders and western land claims were different and often disputed.')));
+    if (pr.ch) box.append(h('p.lead', null, pr.ch), h('p.note', null, tx('Text: Newberry Library, Atlas of Historical County Boundaries.')));
     return box;
   }
-  box.append(h('p.kicker', null, "Today's country"), h('h1', null, s.name),
-    h('p.lead', null, `Events that happened on the land that is ${s.name} today, whoever ruled it at the time.`));
+  box.append(h('p.kicker', null, tx("Today's country")), h('h1', null, s.name),
+    h('p.lead', null, tx`Events that happened on the land that is ${s.name} today, whoever ruled it at the time.`));
   box.append(thenBlock(s));
   return box;
 }
@@ -1345,10 +1346,10 @@ const stop = (t) => (/[.!?…]["'”’)\]]*$/.test(t) ? t : t + '.');
 
 /** The small tag after a membership: where it comes from and whether Wikidata confirms it. */
 function memTag(flags = '') {
-  const src = flags.includes('c') ? 'Cliopatria' : flags.includes('x') ? 'curated' : flags.includes('d') ? 'curated list of colonial rulers' : 'sketch map';
+  const src = flags.includes('c') ? tx('Cliopatria') : flags.includes('x') ? 'curated' : flags.includes('d') ? tx('curated list of colonial rulers') : tx('sketch map');
   return flags.includes('v')
-    ? h('span.unver', { title: `Source: ${src}. Wikidata names this power as its country or parent.` }, 'verified')
-    : h('span.unver', { title: `Source: ${src}. Not confirmed by Wikidata.` }, flags.includes('c') ? 'Cliopatria' : 'unverified');
+    ? h('span.unver', { title: tx`Source: ${src}. Wikidata names this power as its country or parent.` }, tx('verified'))
+    : h('span.unver', { title: tx`Source: ${src}. Not confirmed by Wikidata.` }, flags.includes('c') ? tx('Cliopatria') : 'unverified');
 }
 
 // ---- before and after: what a state replaced and what replaced it (data/succession.json)
@@ -1363,23 +1364,23 @@ async function successionBlock(name, prefix = '') {
     const [label, mapYear, flags, mapName, w, wdFrom, wdTo] = e;
     const fromMap = flags.includes('m'), fromWd = flags.includes('w');
     const years = wdFrom != null || wdTo != null
-      ? `${wdFrom != null ? formatYear(wdFrom) : '?'} to ${wdTo != null ? formatYear(wdTo) : 'today'}`
-      : mapYear != null ? (side === 'b' ? `on the map until ${formatYear(mapYear)}` : `on the map from ${formatYear(mapYear)}`) : '';
+      ? tx`${wdFrom != null ? formatYear(wdFrom) : '?'} to ${wdTo != null ? formatYear(wdTo) : tx('today')}`
+      : mapYear != null ? (side === 'b' ? tx`on the map until ${formatYear(mapYear)}` : tx`on the map from ${formatYear(mapYear)}`) : '';
     const jump = fromMap ? mapYear : side === 'b' ? (wdTo != null ? wdTo - 1 : wdFrom) : (wdFrom != null ? wdFrom + 1 : wdTo);
     // a state that came out of another and went back into it (a rival government, an occupation): said so
     const back = side === 'a' && fromMap && (rec.b || []).some((x) => x[0] === label && x[2].includes('m'));
-    const what = flags.includes('u') ? 'peoples, from the sketch map' : flags.includes('r') ? 'the same land on the other map source'
-      : flags.includes('s') ? 'broke away; the earlier state went on' : back ? 'the land went back to the state it came from' : null;
-    const src = fromWd && fromMap ? 'Wikidata and the maps' : fromWd ? 'Wikidata' : 'the maps';
+    const what = flags.includes('u') ? tx('peoples, from the sketch map') : flags.includes('r') ? tx('the same land on the other map source')
+      : flags.includes('s') ? tx('broke away; the earlier state went on') : back ? tx('the land went back to the state it came from') : null;
+    const src = fromWd && fromMap ? tx('Wikidata and the maps') : fromWd ? tx('Wikidata') : tx('the maps');
     return h('li', null,
       mapName ? h('button.link' + (flags.includes('u') ? '.people' : ''), { type: 'button', onclick: () => jumpTo(mapName, jump) }, label) : h('b', null, label),
       years ? h('span.muted', null, ` · ${years}`) : null, what ? h('span.muted', null, ` · ${what}`) : null,
-      h('span.unver', { title: fromWd ? 'Wikidata: replaces / replaced by, follows / followed by' : 'Who held this land on the map just before or just after' }, src),
-      !mapName && w ? [' ', h('a.ext', { href: wikiUrl(w), target: '_blank', rel: 'noopener' }, 'Wikipedia')] : null);
+      h('span.unver', { title: fromWd ? tx('Wikidata: replaces / replaced by, follows / followed by') : tx('Who held this land on the map just before or just after') }, src),
+      !mapName && w ? [' ', h('a.ext', { href: wikiUrl(w), target: '_blank', rel: 'noopener' }, tx('Wikipedia'))] : null);
   };
   if (rec.b?.length) box.append(h('h2', null, `${prefix}Before`), h('ul.parts', null, rec.b.map((e) => row(e, 'b'))));
   if (rec.a?.length) box.append(h('h2', null, `${prefix}After`), h('ul.parts', null, rec.a.map((e) => row(e, 'a'))));
-  if (rec.b?.length || rec.a?.length) box.append(h('p.note', null, 'One step back and one step forward only. Click a name to jump to it on the map.'));
+  if (rec.b?.length || rec.a?.length) box.append(h('p.note', null, tx('One step back and one step forward only. Click a name to jump to it on the map.')));
   return box;
 }
 
@@ -1439,10 +1440,10 @@ function todayBlock(s) {
   landShares(s).then((sh) => {
     const list = sh.filter((x) => x.f >= 0.03);
     if (!list.length) return;
-    box.append(h('b', null, 'Today this is: '));
+    box.append(h('b', null, tx('Today this is: ')));
     list.slice(0, 10).forEach((m, i) => box.append(i ? ', ' : '', h('button.link', { type: 'button', onclick: () => selectModern(m.iso, { fly: true }) }, m.n)));
-    if (list.length > 10) box.append(` and ${list.length - 10} more`);
-    box.append(h('span.muted', null, ' (by overlap with today\'s borders, approximate)'));
+    if (list.length > 10) box.append(tx` and ${list.length - 10} more`);
+    box.append(h('span.muted', null, tx(' (by overlap with today\'s borders, approximate)')));
   }).catch(() => {});
   return box;
 }
@@ -1461,10 +1462,10 @@ function thenBlock(s) {
     if (hit) c.set(hit.k, (c.get(hit.k) || 0) + 1);
   }
   const list = [...c.entries()].sort((a, b) => b[1] - a[1]).filter(([, v]) => v / pts.length >= 0.04);
-  if (!list.length) { box.append(`No state or people is drawn here on the ${formatYear(state.year)} map.`); return box; }
-  box.append(h('b', null, `In ${formatYear(state.year)} this was: `));
+  if (!list.length) { box.append(tx`No state or people is drawn here on the ${formatYear(state.year)} map.`); return box; }
+  box.append(h('b', null, tx`In ${formatYear(state.year)} this was: `));
   list.slice(0, 8).forEach(([k], i) => box.append(i ? ', ' : '', h('button.link' + (doc.polities[k].under ? '.people' : ''), { type: 'button', onclick: () => selectPolityByIndex(k, { fly: true }) }, doc.polities[k].n)));
-  box.append(h('span.muted', null, ' (by overlap with the map of that year, approximate)'));
+  box.append(h('span.muted', null, tx(' (by overlap with the map of that year, approximate)')));
   return box;
 }
 
@@ -1541,14 +1542,14 @@ const wikiTitleOf = (u) => { try { return decodeURIComponent((String(u).split('/
 const sourceLinks = (src, more) => {
   const all = [src, ...(more || [])].filter(Boolean);
   const link = (u, t) => h('a', { href: u, target: '_blank', rel: 'noopener' }, t);
-  return all.length > 1 ? ['Sources: ', all.map((u, i) => [i ? ', ' : '', link(u, wikiTitleOf(u) || 'Source')])] : link(all[0], 'Source');
+  return all.length > 1 ? [tx('Sources: '), all.map((u, i) => [i ? ', ' : '', link(u, wikiTitleOf(u) || tx('Source'))])] : link(all[0], tx('Source'));
 };
 function occupationNote(o) {
   const f = (d) => formatDate(Math.floor(d / 10000), Math.floor(d / 100) % 100, d % 100);
   const what = o.kind === 'Annexed' ? 'annexation' : 'occupation';
-  const when = o.to >= OCC_OPEN ? ` since ${f(o.from)}. ` : ` from ${f(o.from)} to ${f(o.to)}. `;
-  return h('p.note.occ', null, h('span.unver', { title: o.ds ? `The outline is Cliopatria's for ${o.oy ? o.oy : 'this calendar year'}, cut to the country; the dates are from GeoHistory's list` : 'From GeoHistory\'s dated list of occupations' }, o.ds ? 'occupied part, ' + o.ds : o.v ? what : what + ', unverified'), ' ',
-    h('b', null, o.ds ? `${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? `${o.kind || 'Occupied'} by ${o.by}` : `${o.label}: ${(o.kind || 'Occupied').toLowerCase()} by ${o.by}`), o.ds ? `, outline of ${o.oy || Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
+  const when = o.to >= OCC_OPEN ? tx` since ${f(o.from)}. ` : tx` from ${f(o.from)} to ${f(o.to)}. `;
+  return h('p.note.occ', null, h('span.unver', { title: o.ds ? tx`The outline is Cliopatria's for ${o.oy ? o.oy : tx('this calendar year')}, cut to the country; the dates are from GeoHistory's list` : tx('From GeoHistory\'s dated list of occupations') }, o.ds ? tx('occupied part, ') + o.ds : o.v ? what : what + ', unverified'), ' ',
+    h('b', null, o.ds ? tx`${o.label[0].toUpperCase()}${o.label.slice(1)}: held by ${o.by}` : o.n.length ? tx`${o.kind || tx('Occupied')} by ${o.by}` : tx`${o.label}: ${(o.kind || tx('Occupied')).toLowerCase()} by ${o.by}`), o.ds ? tx`, outline of ${o.oy || Math.floor(o.from / 10000)}. ` : when, o.note || '', ' ',
     // a part whose note also draws on a second article: both linked, each by its title
     sourceLinks(o.src, o.src2 ? [o.src2] : null));
 }
@@ -1614,8 +1615,8 @@ const loadChanges = () => (changesP = changesP || getJSON('changes.json').then((
 
 function changeRow(c) {
   return h('li', null, h('span.ch-date', null, formatDate(c.y, c.m, c.d)), ' ', c.text,
-    c.verified ? null : h('span.unver', { title: c.check || 'Not confirmed by Wikidata' }, 'unverified'), ' ',
-    h('a.ext', { href: c.source, target: '_blank', rel: 'noopener' }, 'source'));
+    c.verified ? null : h('span.unver', { title: c.check || tx('Not confirmed by Wikidata') }, tx('unverified')), ' ',
+    h('a.ext', { href: c.source, target: '_blank', rel: 'noopener' }, tx('source')));
 }
 
 /** "What changed this year": dated border changes (curated before 1886, the dated maps after) and map changes. */
@@ -1626,18 +1627,18 @@ async function changeStrip(y) {
   for (const c of curated) items.push(changeRow(c));
   if (doc?.cs && doc.changes && doc.year === y) {
     const ch = doc.changes;
-    for (const n of ch.appeared) items.push(h('li', null, h('b', null, n), ' appears on the map'));
-    for (const n of ch.gone) items.push(h('li', null, h('b', null, n), ' leaves the map'));
+    for (const n of ch.appeared) items.push(h('li', null, h('b', null, n), tx(' appears on the map')));
+    for (const n of ch.gone) items.push(h('li', null, h('b', null, n), tx(' leaves the map')));
     for (const r of ch.ruler || []) items.push(h('li', null, r));
   }
   if (!items.length) return null;
-  return h('section.strip', { 'aria-label': 'What changed this year' }, h('h2', null, 'What changed this year'), h('ul.changes-list', null, items));
+  return h('section.strip', { 'aria-label': tx('What changed this year') }, h('h2', null, tx('What changed this year')), h('ul.changes-list', null, items));
 }
 
 async function loadTimeline(s) {
   try {
     const idx = await getJSON('tl/index.json');   // data/tl/: rulers and years only (tools/slim_timelines.py)
-    let key = s.kind === 'modern' ? 'iso:' + s.iso : s.name;
+    let key = s.kind === 'modern' ? tx('iso:') + s.iso : s.name;
     if (s.kind === 'empire') {
       // an empire's rulers are those of its ruling state
       const doc = state.snapDoc;
@@ -1651,19 +1652,19 @@ async function loadTimeline(s) {
 
 /** "Who held it over time": runs of maps with the same ruler, loaded on demand. */
 function historyLine(name) {
-  const box = h('details.ruled-hist', null, h('summary', null, 'Who held it over time'));
+  const box = h('details.ruled-hist', null, h('summary', null, tx('Who held it over time')));
   box.addEventListener('toggle', async () => {
     if (!box.open || box.dataset.done) return;
     box.dataset.done = '1';
     let d;
-    try { d = await getJSON('history/ruledby.json'); } catch { box.append(h('p.empty', null, 'This did not load.')); return; }
+    try { d = await getJSON('history/ruledby.json'); } catch { box.append(h('p.empty', null, tx('This did not load.'))); return; }
     const runs = d[name] || [];
-    if (!runs.length) { box.append(h('p.empty', null, 'Nothing recorded.')); return; }
+    if (!runs.length) { box.append(h('p.empty', null, tx('Nothing recorded.'))); return; }
     box.append(h('ol', null, runs.map(([a, b, r, src]) => {
-      const span = a === b ? (src === 'm' ? `${formatYear(a)} map` : `${a}`) : (src === 'm' ? `maps of ${formatYear(a)} to ${formatYear(b)}` : `${a} to ${b}`);
-      return h('li', null, `${span}: `, r ? `ruled by ${r}` : 'self-ruling');
+      const span = a === b ? (src === 'm' ? `${formatYear(a)} map` : `${a}`) : (src === 'm' ? tx`maps of ${formatYear(a)} to ${formatYear(b)}` : tx`${a} to ${b}`);
+      return h('li', null, `${span}: `, r ? tx`ruled by ${r}` : 'self-ruling');
     })));
-    box.append(h('p.note', null, 'From the border maps only: a run means the same ruler on every map in that span, not that nothing changed between maps.'));
+    box.append(h('p.note', null, tx('From the border maps only: a run means the same ruler on every map in that span, not that nothing changed between maps.')));
   });
   return box;
 }
@@ -1703,45 +1704,45 @@ async function renderEvent() {
   const e = await findEvent(state.eventId);
   if (!e) { state.view = state.sel ? 'sel' : 'year'; return render(); }
   const t = TYPES[e.t] || TYPES.other;
-  const back = state.sel ? `← ${state.sel.name}` : `← The world in ${formatYear(state.year)}`;
+  const back = state.sel ? `← ${state.sel.name}` : tx`← The world in ${formatYear(state.year)}`;
   const nodes = [h('button.back', { type: 'button', onclick: closeEvent }, back),
     h('p.kicker', null, t.one), h('h1', null, e.l), h('p.lead', null, eventDate(e))];
   if (e.d) nodes.push(h('p', null, cap(e.d)));
   const facts = h('dl.facts');
   const place = placeLine(e, modernNames);
-  if (place) facts.append(h('dt', null, 'Where'), h('dd', null, place));
-  if (e.pa?.length) facts.append(h('dt', null, 'Took part'), h('dd', null, e.pa.join(', '), h('span.muted', null, ' (as listed by Wikidata, which does not record who fought on which side)')));
-  if (e.po) facts.append(h('dt', null, 'Part of'), h('dd', null, e.po));
-  if (e.al?.length) facts.append(h('dt', null, 'Also called'), h('dd', null, e.al.join(', ')));
-  if (e.dn) facts.append(h('dt', null, 'Dated'), h('dd', null, `${e.dn} (approximate)`));
-  if (e.lo == null) facts.append(h('dt', null, 'On the map'), h('dd', null, e.mi ? 'No location recorded; listed under the country of the event it belongs to' : 'No location recorded'));
-  else if (e.mi) facts.append(h('dt', null, 'On the map'), h('dd', null, 'Placed at the centre or capital of a country or region it names (the exact place is not recorded)'));
-  else if (e.ap) facts.append(h('dt', null, 'On the map'), h('dd', null, 'Placed at the nearest known location'));
+  if (place) facts.append(h('dt', null, tx('Where')), h('dd', null, place));
+  if (e.pa?.length) facts.append(h('dt', null, tx('Took part')), h('dd', null, e.pa.join(', '), h('span.muted', null, tx(' (as listed by Wikidata, which does not record who fought on which side)'))));
+  if (e.po) facts.append(h('dt', null, tx('Part of')), h('dd', null, e.po));
+  if (e.al?.length) facts.append(h('dt', null, tx('Also called')), h('dd', null, e.al.join(', ')));
+  if (e.dn) facts.append(h('dt', null, tx('Dated')), h('dd', null, `${e.dn} (approximate)`));
+  if (e.lo == null) facts.append(h('dt', null, tx('On the map')), h('dd', null, e.mi ? tx('No location recorded; listed under the country of the event it belongs to') : tx('No location recorded')));
+  else if (e.mi) facts.append(h('dt', null, tx('On the map')), h('dd', null, tx('Placed at the centre or capital of a country or region it names (the exact place is not recorded)')));
+  else if (e.ap) facts.append(h('dt', null, tx('On the map')), h('dd', null, tx('Placed at the nearest known location')));
   nodes.push(facts);
   const links = h('p.note');
-  if (e.w) links.append(h('a.ext', { href: wikiUrl(e.w), target: '_blank', rel: 'noopener' }, 'Read on Wikipedia'), '  ');
+  if (e.w) links.append(h('a.ext', { href: wikiUrl(e.w), target: '_blank', rel: 'noopener' }, tx('Read on Wikipedia')), '  ');
   // a year-article sentence that was filed under an article it is not about keeps that article's id, but none of its
   // dates, link or text (tools/curated/event_overrides.json): no Wikidata link for it
-  if (/^Q\d+$/.test(e.i) && !(e.wx && e.uv)) links.append(h('a.ext', { href: wikidataUrl(e.i), target: '_blank', rel: 'noopener' }, 'Wikidata'));
+  if (/^Q\d+$/.test(e.i) && !(e.wx && e.uv)) links.append(h('a.ext', { href: wikidataUrl(e.i), target: '_blank', rel: 'noopener' }, tx('Wikidata')));
   nodes.push(links);
-  if (e.vt) nodes.push(h('p', null, e.vt, ' ', h('span.unver', { title: 'Written for GeoHistory from the source linked; checked against Wikidata where it has the date' }, 'AI-written'), ' ',
-    h('a.ext', { href: e.vs, target: '_blank', rel: 'noopener' }, 'Source')), e.vn ? h('p.note', null, e.vn) : null);
-  if (e.iv) nodes.push(h('p.note', null, stop(`On the map: ${e.iv}`)));
+  if (e.vt) nodes.push(h('p', null, e.vt, ' ', h('span.unver', { title: tx('Written for GeoHistory from the source linked; checked against Wikidata where it has the date') }, tx('AI-written')), ' ',
+    h('a.ext', { href: e.vs, target: '_blank', rel: 'noopener' }, tx('Source'))), e.vn ? h('p.note', null, e.vn) : null);
+  if (e.iv) nodes.push(h('p.note', null, stop(tx`On the map: ${e.iv}`)));
   const wuSlot = h('div.wu-slot');
   nodes.push(wuSlot);
   const blk = (await loadEventsIndex().catch(() => null))?.blocks?.find((b) => b.a <= e.y && e.y < b.b);
   writeupFor(e, blk?.f).then((w) => { if (state.eventId === e.i) wuSlot.replaceWith(writeupBlock(w)); }).catch(() => wuSlot.remove());
-  if (e.src && e.ds) nodes.push(h('p.note', null, 'From the open dataset ', h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn || 'source'), ` (${e.ds}).`));
-  else if (e.src) nodes.push(h('p.note', null, e.wx ? 'Text from ' : 'Listed in ', h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn ? `Wikipedia's article "${e.srcn}"` : "Wikipedia's article for this year"),
-    e.wx ? ' (Wikipedia contributors, CC BY-SA 4.0), shortened to one sentence' : '',
-    e.uv ? '. Its date could not be confirmed in Wikidata (unverified).' : e.wx && !/^Q\d+$/.test(e.i) ? '.' : ', and its date matches Wikidata.'));
-  if (e.on) nodes.push(h('p.note', null, h('span.unver', null, 'corrected by hand'), ' ', e.on));
-  if (e.dq) nodes.push(h('p.note', null, h('span.unver', null, 'doubtful date'), ' Wikidata dates this outside the war it is filed under. One of the two is wrong, so treat the date as unverified.'));
-  if (e.cur === 1) nodes.push(h('p.note', null, 'From GeoHistory\'s hand-checked list of American Revolution events. Day and place are checked against the linked article.'));
-  if (e.cur === 2) nodes.push(h('p.note', null, h('span.unver', null, e.uv ? 'curated, unverified' : 'curated'), e.uv
-    ? ' Written for GeoHistory from general knowledge. Its date could not be confirmed in Wikidata.'
-    : ' Written for GeoHistory; its year matches the Wikidata item of the linked article.'));
-  if (e.lo != null) nodes.push(h('p', null, h('button.more', { type: 'button', onclick: () => mapOk && map.flyTo(e.lo, e.la, 6) }, 'Show on map')));
+  if (e.src && e.ds) nodes.push(h('p.note', null, tx('From the open dataset '), h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn || 'source'), ` (${e.ds}).`));
+  else if (e.src) nodes.push(h('p.note', null, e.wx ? tx('Text from ') : tx('Listed in '), h('a', { href: srcUrl(e), target: '_blank', rel: 'noopener' }, e.srcn ? tx`Wikipedia's article "${e.srcn}"` : tx("Wikipedia's article for this year")),
+    e.wx ? tx(' (Wikipedia contributors, CC BY-SA 4.0), shortened to one sentence') : '',
+    e.uv ? tx('. Its date could not be confirmed in Wikidata (unverified).') : e.wx && !/^Q\d+$/.test(e.i) ? '.' : tx(', and its date matches Wikidata.')));
+  if (e.on) nodes.push(h('p.note', null, h('span.unver', null, tx('corrected by hand')), ' ', e.on));
+  if (e.dq) nodes.push(h('p.note', null, h('span.unver', null, tx('doubtful date')), tx(' Wikidata dates this outside the war it is filed under. One of the two is wrong, so treat the date as unverified.')));
+  if (e.cur === 1) nodes.push(h('p.note', null, tx('From GeoHistory\'s hand-checked list of American Revolution events. Day and place are checked against the linked article.')));
+  if (e.cur === 2) nodes.push(h('p.note', null, h('span.unver', null, e.uv ? tx('curated, unverified') : 'curated'), e.uv
+    ? tx(' Written for GeoHistory from general knowledge. Its date could not be confirmed in Wikidata.')
+    : tx(' Written for GeoHistory; its year matches the Wikidata item of the linked article.')));
+  if (e.lo != null) nodes.push(h('p', null, h('button.more', { type: 'button', onclick: () => mapOk && map.flyTo(e.lo, e.la, 6) }, tx('Show on map'))));
   nodes.push(suggestBox({ year: e.y, dateLabel: formatDate(e.y, e.m, e.dd), about: e.l, subject: { kind: 'event', id: e.i, name: e.l } }));
   setBody(nodes);
   els.body.scrollTop = 0;
@@ -1792,7 +1793,7 @@ let bubbleT = null;
 function showBubble(y) {
   const f = els.slider.value / SL;
   els.thumbYear.textContent = formatYear(y);
-  els.thumbYear.style.left = `calc(${(f * 100).toFixed(3)}% + ${(8 - 16 * f).toFixed(1)}px)`;
+  els.thumbYear.style.left = tx`calc(${(f * 100).toFixed(3)}% + ${(8 - 16 * f).toFixed(1)}px)`;
   els.thumbYear.classList.add('on');
   clearTimeout(bubbleT);
   bubbleT = setTimeout(() => els.thumbYear.classList.remove('on'), 900);
@@ -1807,7 +1808,7 @@ function drawTicks() {
   const px = (y) => yearToFrac(y) * W;
   const ticks = [];
   const labels = new Map();
-  const lab = (y) => (y < 0 ? `${(-y).toLocaleString('en-GB')} BC` : y < 1000 ? `AD ${y}` : String(y));
+  const lab = (y) => (y < 0 ? `${(-y).toLocaleString(LANG === 'es' ? 'es-ES' : 'en-GB')} ${LANG === 'es' ? 'a. C.' : 'BC'}` : y < 1000 ? (LANG === 'es' ? `${y} d. C.` : `AD ${y}`) : String(y));
   // walk the range in pieces of the scale, so each piece can have its own interval
   const pieces = [[MIN_YEAR, -10000], [-10000, -3000], [-3000, -500], [-500, 500], [500, 1000], [1000, 1500], [1500, 1800], [1800, 1900], [1900, MAX_YEAR]];
   for (const [y0, y1] of pieces) {
@@ -1844,7 +1845,7 @@ function drawTicks() {
   }
   els.eras.replaceChildren(...ERAS.map((e) => {
     const l = px(Math.max(MIN_YEAR, e.from)), r = px(Math.min(MAX_YEAR, e.to));
-    return h('span', { style: `left:${l.toFixed(1)}px;width:${(r - l).toFixed(1)}px`, title: `${e.label}: ${formatYear(e.from)} to ${e.to >= MAX_YEAR ? 'today' : formatYear(e.to)} (rough dates)` },
+    return h('span', { style: `left:${l.toFixed(1)}px;width:${(r - l).toFixed(1)}px`, title: tx`${e.label}: ${formatYear(e.from)} to ${e.to >= MAX_YEAR ? tx('today') : formatYear(e.to)} (rough dates)` },
       r - l > e.label.length * 6.5 + 10 ? e.label : '');
   }));
 }
@@ -1859,7 +1860,7 @@ async function changeYearFrom(y, dir) {
     if (!sn) return 'none';
     if (sn.src === 'dated') {
       const yr = await getJSON(`dated/years/${sn.y}.json`);
-      return 'cs:' + yr.rows.map((r) => r[0]).join(',');
+      return tx('cs:') + yr.rows.map((r) => r[0]).join(',');
     }
     return sn.src + ':' + sn.y;
   };
@@ -1886,7 +1887,7 @@ function memberChangeYears() {
 async function jumpChange(dir) {
   const base = travel?.mode === 'to' ? travel.target : state.year;
   const y = await changeYearFrom(base, dir).catch(() => null);
-  if (y == null) { setHint(dir > 0 ? 'No later border change on record.' : 'No earlier border change on record.'); return; }
+  if (y == null) { setHint(dir > 0 ? tx('No later border change on record.') : tx('No earlier border change on record.')); return; }
   playUI(false);
   travelTo(y);
 }
@@ -1951,7 +1952,7 @@ function setupTravel() {
       const { doc, sig } = await preparedFor(snap, y, prevDoc?._lbl || state.snapDoc?._lbl);
       return { snap, doc, sig };
     },
-    keyNow: () => `${state.snapDoc?.key ?? state.snap?.y}#${state.snap ? state.sig : 'none'}`,
+    keyNow: () => `${state.snapDoc?.key ?? state.snap?.y}#${state.snap ? state.sig : tx('none')}`,
     yearNow: () => state.year,
     onStep: (y, st) => {
       state.year = y; state.month = 0; state.day = 0;
@@ -2036,7 +2037,7 @@ function step(n) {
 
 function playUI(on) {
   els.play.setAttribute('aria-pressed', on ? 'true' : 'false');
-  els.play.setAttribute('aria-label', on ? 'Pause' : 'Play');
+  els.play.setAttribute('aria-label', on ? tx('Pause') : tx('Play'));
 }
 
 function startPlay() {
@@ -2104,9 +2105,9 @@ function showDiag() {
   const build = document.querySelector('meta[name="build"]')?.content || 'dev';
   const tick = () => {
     const d = mapOk ? map.fillDiag() : null;
-    box.textContent = d ? [`build ${build} · data ${DATA_VERSION}`, `fill ${d.mode} via ${d.impl}${d.why ? ' (' + d.why + ')' : ''} · shown ${d.on ? 'yes' : 'no'}`,
+    box.textContent = d ? [tx`build ${build} · data ${DATA_VERSION}`, tx`fill ${d.mode} via ${d.impl}${d.why ? ' (' + d.why + ')' : ''} · shown ${d.on ? tx('yes') : tx('no')}`,
       `GPU ${d.renderer}`, `max texture ${d.maxTex} · canvas cap ${d.cap} · dpr ${d.dpr}`, `${d.canvases} canvases, ${d.canvasMB} MB: ${d.sizes}`, `check ${d.check || '-'}`].join('\n')
-      : `build ${build} · no WebGL map`;
+      : tx`build ${build} · no WebGL map`;
   };
   tick();
   setInterval(tick, 1500);
@@ -2123,7 +2124,7 @@ function setupPanel() {
   const SHEET = ['collapsed', 'half', 'full'];
   const bar = $('#sheetBar'), chev = $('#sheetChev'), title = $('#sheetTitle');
   // narrow screens: the play speeds in short (the select then fits the one row of controls)
-  if (window.innerWidth < 600) for (const o of els.speed.options) o.textContent = `${o.value} yrs/s`;
+  if (window.innerWidth < 600) for (const o of els.speed.options) o.textContent = tx`${o.value} yrs/s`;
   const saved = getPref('sheet', 'collapsed');
   setSheet(saved === 'half' || saved === 'full' ? 'half' : 'collapsed');
   // the one-line title: the panel's own heading
@@ -2244,9 +2245,9 @@ function setSheet(size, byUser = false) {
   els.handle.setAttribute('aria-expanded', size === 'collapsed' ? 'false' : 'true');
   // (the accessible name is the title shown on the handle and this hidden text)
   const act = $('#sheetAct');
-  if (act) act.textContent = size === 'collapsed' ? ', show the panel' : ', hide the panel';
+  if (act) act.textContent = size === 'collapsed' ? tx(', show the panel') : tx(', hide the panel');
   const chev = $('#sheetChev');
-  chev.setAttribute('aria-label', { collapsed: 'Show more of the panel', half: 'Show the whole panel', full: 'Hide the panel' }[size]);
+  chev.setAttribute('aria-label', { collapsed: tx('Show more of the panel'), half: tx('Show the whole panel'), full: tx('Hide the panel') }[size]);
   chev.dataset.dir = size === 'full' ? 'down' : 'up';
   if (byUser) setPref('sheet', size);
 }
@@ -2272,8 +2273,8 @@ function applyPadding() {
 
 function setupTools() {
   const setProjLabel = () => {
-    els.proj.textContent = state.projection === 'globe' ? 'Globe' : 'Flat';
-    els.proj.setAttribute('aria-label', state.projection === 'globe' ? 'Globe view. Switch to flat map' : 'Flat map. Switch to globe');
+    els.proj.textContent = state.projection === 'globe' ? tx('Globe') : tx('Flat');
+    els.proj.setAttribute('aria-label', state.projection === 'globe' ? tx('Globe view. Switch to flat map') : tx('Flat map. Switch to globe'));
   };
   setProjLabel();
   els.proj.addEventListener('click', () => {
@@ -2285,6 +2286,9 @@ function setupTools() {
   });
   els.modernBtn.addEventListener('click', () => toggleModern(!state.modern));
   els.sourcesBtn.addEventListener('click', openSources);
+  // the other language's map opens at the same year, place and filters
+  const langLink = $('#langLink');
+  langLink?.addEventListener('click', () => { langLink.href = langLink.getAttribute('href').split('?')[0] + location.search + location.hash; });
   els.sources.addEventListener('click', (e) => { if (e.target === els.sources || e.target.closest('[data-close]')) els.sources.close(); });
   els.badge.addEventListener('click', () => {
     const open = els.badgeInfo.hidden;
@@ -2311,7 +2315,7 @@ async function toggleModern(on) {
 async function openSources() {
   const body = els.sourcesBody;
   if (!body.dataset.filled) {
-    body.replaceChildren(h('p', null, 'Loading…'));
+    body.replaceChildren(h('p', null, tx('Loading…')));
     let meta = null, audit = null, wu = null;
     try { meta = await loadMeta(); } catch { /* still show the text */ }
     try { audit = await getJSON('audit.json'); } catch { /* optional */ }
@@ -2324,58 +2328,58 @@ async function openSources() {
 }
 
 function sourcesContent(meta, audit, wu) {
-  const n = (x) => (x == null ? '?' : Number(x).toLocaleString('en-GB'));
+  const n = (x) => (x == null ? '?' : Number(x).toLocaleString(LANG === 'es' ? 'es-ES' : 'en-GB'));
   const c = meta?.counts || {};
   const fs = flagStats(), early = fs?.coverage?.['-3400-1599'];
   return [
-    h('p', null, 'GeoHistory is a way to explore the past, not an authority on it. Please check anything important against a good history book or the linked articles.'),
-    h('h3', null, 'Borders'),
-    h('p', null, `From 1886 to 2019 the map follows a dated table written for GeoHistory (who held which land, and from which day), with outlines from Natural Earth and, for borders that no longer exist, from Cliopatria; later years show its last map, of 1 July 2019. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
-    h('p', null, 'Every state is cut to one coastline (Natural Earth, 1:10 million), drawn above the borders, so coasts are sharper than the border sources themselves; inland borders are as detailed as the sources, which generalise them to a few kilometres.'),
-    h('h3', null, 'Colours, lines and flags'),
-    h('p', null, 'Each state is one solid colour, taken from the flag of the country that holds most of its land today (the Russian Empire and the Soviet Union take the colours of Russia\'s flag); neighbours never share a colour. Every border is the same white line, whatever lies beyond it.'),
-    h('p', null, `The large flag under a name is the state's own flag in the year shown: the flag image Wikidata gives for it with its start and end dates, the image itself from Wikimedia Commons (each panel names its licence and author)${fs ? `. ${n(fs.states)} states have a dated flag (${n(fs.flags)} images)` : ''}${early ? `; before 1600 only ${n(early[0])} of the ${n(early[1])} states drawn have one, because most had no national flag` : ''}. A state with no recorded flag shows none. The small flag after a name is the country most of that land is in today (Natural Earth's countries; for a part of an empire, the country its own land is in).`),
-    h('h3', null, 'The arrows and the moving border'),
-    h('p', null, 'When a state takes land from another, the map draws an arrow from the taker\'s land and moves the border across the land taken, and from three years before the change it already shows the arrow and the first part of that land in the taker\'s colour. This is an animation between two border maps, to make the change easy to follow: it does not show where a front or a frontier actually stood in those years. On the map the land changes hands on the date of the border map that shows it: the day of the change from 1886 on, a year that can be a few years off for Cliopatria.'),
-    h('h3', null, 'Empires, occupations, before and after'),
-    h('p', null, `At world zoom an empire is drawn as one power and splits into its parts when you zoom in. A part belongs to an empire only in the years a source says so: the border sources themselves (Cliopatria's member-of field, the dated table) and a dated list written for GeoHistory${meta?.empires ? ` (${n(meta.empires.memberships)} memberships, ${n(meta.empires.verified)} confirmed by Wikidata)` : ''}. Parts that the sources do not draw (New Spain, the Soviet republics) are listed in the empire's panel, never drawn.`),
-    h('p', null, 'Wartime occupations are not in the border sources. An occupied country keeps its own colour, made faint, under diagonal lines in the occupier\'s colour (the year panel shows which colour is which occupier). The list of occupations is written for GeoHistory; most entries are whole countries, and each says so where only a part was occupied. Where only a part of a country was occupied (the Soviet Union, China, France in both world wars, Russia in 1915 to 1918) the part is Cliopatria\'s outline of what the occupier held in that calendar year, cut to the country; Manchukuo is OpenHistoricalMap\'s outline. Cliopatria has one outline per year and does not say which day it stands for, so a front line is approximate. Russia\'s annexation of Crimea in March 2014 is shown the same way: most states do not recognise it, so the map keeps Ukraine\'s border and hatches the peninsula in Russia\'s colour.'),
-    h('p', null, '"Before" and "After" in a territory panel go one step only: what Wikidata lists as replaced and replacing, and who held the same land on the map just before and just after. "Today this is" is measured by overlap with today\'s borders and is approximate.'),
-    h('h3', null, 'Events come from Wikidata'),
-    h('p', null, `${n(c.events)} events, most of them from Wikidata's free database, ranked by how many Wikipedia language editions cover them. Entries made from a city, a state or a person rather than from an event of their own ("X founded", "X becomes king") count for less, periods that run for decades count for less in their first year, and the curated landmark events of each period and the defining event of ${n(c.headlines || 0)} famous years are listed first. Dates, places and descriptions can be wrong or missing, and coverage is much thinner for Africa, Asia and the distant past than for Europe and North America. ${meta?.consistency?.handCorrections ? `${n(meta.consistency.handCorrections)} events whose date, name or place was plainly wrong (a battle of 1811 dated 2000, a 2022 offensive dated 2020) were corrected by hand, each from a cited source and marked "corrected by hand". ` : ''}${meta?.consistency?.leftOutByHand ? `${n(meta.consistency.leftOutByHand)} births and deaths of antiquity dated only by a round century year (a birth "in 300" of a king who died in 272) were left out. ` : ''}${n(c.placedInModernCountry || 0)} of them could be placed in one of today's countries.`),
-    h('p', null, `English Wikipedia's year articles add ${n(c.yearArticleEvents || 0)} more whose linked article Wikidata dates to the same year, and ${n(c.yearArticleUnverified || 0)} further entries that are shown as "unverified": complete sentences from the year's own article whose date nothing else confirms (sport and entertainment are left out). For both kinds the one-sentence description is Wikipedia's text, shortened, © Wikipedia contributors, CC BY-SA 4.0; each such event links to the year article it comes from. Archaeological cultures and periods are listed with approximate dates.`),
-    h('h3', null, 'State context and event write-ups'),
-    h('p', null, 'A click on a state adds, where known, its population (HYDE 3.2.1 grids summed over the map\'s own outline, and the Maddison Project 2023 where a state is close to one of today\'s countries; always shown as estimates with their range and source), its government, religion, parties and leaders (Wikidata, with dated hand entries), and the movements and discoveries of its time.'),
-    h('p', null, `An event opens with a write-up. ${wu?.t1 ? `${n(wu.t1)} are` : 'Some are'} written for GeoHistory from two or more fetched sources each: they are AI-written and marked so, list their sources and the points where the sources disagree, and in every batch a share of the claims is checked again against a source not used for writing. The others quote the opening of the event's English Wikipedia article (CC BY-SA 4.0, from the dump of 22 November 2026), and are marked "From Wikipedia".`),
-    h('h3', null, 'Spot checks of famous years'),
-    h('p', null, 'The maps of 1500, 1815, 1914 and 1945 were read against general histories. 1914 and 1945 show the recognised borders on 1 July, with Outer Mongolia in China until 1921. 1500 and 1815 come from Cliopatria and are right in outline, with known slips, each marked with a "map note" in the panel of the state concerned: the Kazakh Khanate drawn over Samarkand before 1502, the German Confederation drawn as one state over most of its members (Prussia among them), and one Republic of Haiti drawn over the whole west of Hispaniola from 1807 to 1820.'),
-    h('h3', null, 'Era and region pages'),
-    h('p', null, ['The pages under ', h('a', { href: 'pages/index.html' }, 'Eras and regions'), ' are made from the same data by a script (tools/build_pages.cjs): the map of that year and region, the largest states drawn there with their flags and descriptions, that year\'s events, and the summary of the decade or century. Nothing on them is written by hand for the page.']),
-    h('h3', null, 'Curated text'),
-    h('p', null, `Decade summaries from 1500, short descriptions of major states and ${n(c.curated)} events for major periods were written for GeoHistory. Each is checked against Wikidata by its year and tagged "curated", or "curated, unverified" when Wikidata has no matching date.`),
-    h('p', null, `Rulers come from Wikidata's "position held" statements. Where Wikidata files an office under something other than the state on the map (Roman emperors under "Ancient Rome", popes under the Catholic Church), a hand-made table attaches them to the map's territories (${n(c.rulerTermsAttached || 0)} terms). ${n(c.curatedRulerTerms || 0)} more terms for major states (the Chinese dynasties, the caliphates, the Tokugawa shoguns and others) were written for GeoHistory and are tagged "curated" when Wikidata confirms both years, otherwise "curated, unverified". An end year shown with "c." is the year the next holder took office.`),
-    h('h3', null, 'Accuracy check'),
-    h('p', null, audit ? `On ${audit.date} the data was checked against ${audit.facts} well-known facts (dates of events, reigns, who held a city in a given year): ${audit.passed} passed (${Math.round(audit.rate * 100)}%). Entries marked "unverified" or "curated" were written by hand or could not be confirmed in Wikidata.` : 'The accuracy check has not been run for this build.'),
-    h('h3', null, 'Sources'),
+    h('p', null, tx('GeoHistory is a way to explore the past, not an authority on it. Please check anything important against a good history book or the linked articles.')),
+    h('h3', null, tx('Borders')),
+    h('p', null, tx`From 1886 to 2019 the map follows a dated table written for GeoHistory (who held which land, and from which day), with outlines from Natural Earth and, for borders that no longer exist, from Cliopatria; later years show its last map, of 1 July 2019. From 3400 BC to 1885 it uses Cliopatria, which gives each state a shape for a range of years: every year has a map, but it is approximate (a state is redrawn every few years, in antiquity every few decades), and peoples without a state, and states Cliopatria does not have, are filled in from an older sketch map (historical-basemaps, ${n(c.snapshots)} world snapshots). Before 3400 BC only those snapshots exist, from ${formatYear(meta?.borders?.first ?? MIN_YEAR)} on: you see the nearest earlier one, and the badge on the map says which. Borders before about 1500 are rough sketches; many places had no fixed borders.`),
+    h('p', null, tx('Every state is cut to one coastline (Natural Earth, 1:10 million), drawn above the borders, so coasts are sharper than the border sources themselves; inland borders are as detailed as the sources, which generalise them to a few kilometres.')),
+    h('h3', null, tx('Colours, lines and flags')),
+    h('p', null, tx('Each state is one solid colour, taken from the flag of the country that holds most of its land today (the Russian Empire and the Soviet Union take the colours of Russia\'s flag); neighbours never share a colour. Every border is the same white line, whatever lies beyond it.')),
+    h('p', null, tx`The large flag under a name is the state's own flag in the year shown: the flag image Wikidata gives for it with its start and end dates, the image itself from Wikimedia Commons (each panel names its licence and author)${fs ? `. ${n(fs.states)} states have a dated flag (${n(fs.flags)} images)` : ''}${early ? `; before 1600 only ${n(early[0])} of the ${n(early[1])} states drawn have one, because most had no national flag` : ''}. A state with no recorded flag shows none. The small flag after a name is the country most of that land is in today (Natural Earth's countries; for a part of an empire, the country its own land is in).`),
+    h('h3', null, tx('The arrows and the moving border')),
+    h('p', null, tx('When a state takes land from another, the map draws an arrow from the taker\'s land and moves the border across the land taken, and from three years before the change it already shows the arrow and the first part of that land in the taker\'s colour. This is an animation between two border maps, to make the change easy to follow: it does not show where a front or a frontier actually stood in those years. On the map the land changes hands on the date of the border map that shows it: the day of the change from 1886 on, a year that can be a few years off for Cliopatria.')),
+    h('h3', null, tx('Empires, occupations, before and after')),
+    h('p', null, tx`At world zoom an empire is drawn as one power and splits into its parts when you zoom in. A part belongs to an empire only in the years a source says so: the border sources themselves (Cliopatria's member-of field, the dated table) and a dated list written for GeoHistory${meta?.empires ? tx` (${n(meta.empires.memberships)} memberships, ${n(meta.empires.verified)} confirmed by Wikidata)` : ''}. Parts that the sources do not draw (New Spain, the Soviet republics) are listed in the empire's panel, never drawn.`),
+    h('p', null, tx('Wartime occupations are not in the border sources. An occupied country keeps its own colour, made faint, under diagonal lines in the occupier\'s colour (the year panel shows which colour is which occupier). The list of occupations is written for GeoHistory; most entries are whole countries, and each says so where only a part was occupied. Where only a part of a country was occupied (the Soviet Union, China, France in both world wars, Russia in 1915 to 1918) the part is Cliopatria\'s outline of what the occupier held in that calendar year, cut to the country; Manchukuo is OpenHistoricalMap\'s outline. Cliopatria has one outline per year and does not say which day it stands for, so a front line is approximate. Russia\'s annexation of Crimea in March 2014 is shown the same way: most states do not recognise it, so the map keeps Ukraine\'s border and hatches the peninsula in Russia\'s colour.')),
+    h('p', null, tx('"Before" and "After" in a territory panel go one step only: what Wikidata lists as replaced and replacing, and who held the same land on the map just before and just after. "Today this is" is measured by overlap with today\'s borders and is approximate.')),
+    h('h3', null, tx('Events come from Wikidata')),
+    h('p', null, tx`${n(c.events)} events, most of them from Wikidata's free database, ranked by how many Wikipedia language editions cover them. Entries made from a city, a state or a person rather than from an event of their own ("X founded", "X becomes king") count for less, periods that run for decades count for less in their first year, and the curated landmark events of each period and the defining event of ${n(c.headlines || 0)} famous years are listed first. Dates, places and descriptions can be wrong or missing, and coverage is much thinner for Africa, Asia and the distant past than for Europe and North America. ${meta?.consistency?.handCorrections ? tx`${n(meta.consistency.handCorrections)} events whose date, name or place was plainly wrong (a battle of 1811 dated 2000, a 2022 offensive dated 2020) were corrected by hand, each from a cited source and marked "corrected by hand". ` : ''}${meta?.consistency?.leftOutByHand ? tx`${n(meta.consistency.leftOutByHand)} births and deaths of antiquity dated only by a round century year (a birth "in 300" of a king who died in 272) were left out. ` : ''}${n(c.placedInModernCountry || 0)} of them could be placed in one of today's countries.`),
+    h('p', null, tx`English Wikipedia's year articles add ${n(c.yearArticleEvents || 0)} more whose linked article Wikidata dates to the same year, and ${n(c.yearArticleUnverified || 0)} further entries that are shown as "unverified": complete sentences from the year's own article whose date nothing else confirms (sport and entertainment are left out). For both kinds the one-sentence description is Wikipedia's text, shortened, © Wikipedia contributors, CC BY-SA 4.0; each such event links to the year article it comes from. Archaeological cultures and periods are listed with approximate dates.`),
+    h('h3', null, tx('State context and event write-ups')),
+    h('p', null, tx('A click on a state adds, where known, its population (HYDE 3.2.1 grids summed over the map\'s own outline, and the Maddison Project 2023 where a state is close to one of today\'s countries; always shown as estimates with their range and source), its government, religion, parties and leaders (Wikidata, with dated hand entries), and the movements and discoveries of its time.')),
+    h('p', null, tx`An event opens with a write-up. ${wu?.t1 ? tx`${n(wu.t1)} are` : tx('Some are')} written for GeoHistory from two or more fetched sources each: they are AI-written and marked so, list their sources and the points where the sources disagree, and in every batch a share of the claims is checked again against a source not used for writing. The others quote the opening of the event's English Wikipedia article (CC BY-SA 4.0, from the dump of 22 November 2026), and are marked "From Wikipedia".`),
+    h('h3', null, tx('Spot checks of famous years')),
+    h('p', null, tx('The maps of 1500, 1815, 1914 and 1945 were read against general histories. 1914 and 1945 show the recognised borders on 1 July, with Outer Mongolia in China until 1921. 1500 and 1815 come from Cliopatria and are right in outline, with known slips, each marked with a "map note" in the panel of the state concerned: the Kazakh Khanate drawn over Samarkand before 1502, the German Confederation drawn as one state over most of its members (Prussia among them), and one Republic of Haiti drawn over the whole west of Hispaniola from 1807 to 1820.')),
+    h('h3', null, tx('Era and region pages')),
+    h('p', null, [tx('The pages under '), h('a', { href: 'pages/index.html' }, tx('Eras and regions')), tx(' are made from the same data by a script (tools/build_pages.cjs): the map of that year and region, the largest states drawn there with their flags and descriptions, that year\'s events, and the summary of the decade or century. Nothing on them is written by hand for the page.')]),
+    h('h3', null, tx('Curated text')),
+    h('p', null, tx`Decade summaries from 1500, short descriptions of major states and ${n(c.curated)} events for major periods were written for GeoHistory. Each is checked against Wikidata by its year and tagged "curated", or "curated, unverified" when Wikidata has no matching date.`),
+    h('p', null, tx`Rulers come from Wikidata's "position held" statements. Where Wikidata files an office under something other than the state on the map (Roman emperors under "Ancient Rome", popes under the Catholic Church), a hand-made table attaches them to the map's territories (${n(c.rulerTermsAttached || 0)} terms). ${n(c.curatedRulerTerms || 0)} more terms for major states (the Chinese dynasties, the caliphates, the Tokugawa shoguns and others) were written for GeoHistory and are tagged "curated" when Wikidata confirms both years, otherwise "curated, unverified". An end year shown with "c." is the year the next holder took office.`),
+    h('h3', null, tx('Accuracy check')),
+    h('p', null, audit ? tx`On ${audit.date} the data was checked against ${audit.facts} well-known facts (dates of events, reigns, who held a city in a given year): ${audit.passed} passed (${Math.round(audit.rate * 100)}%). Entries marked "unverified" or "curated" were written by hand or could not be confirmed in Wikidata.` : tx('The accuracy check has not been run for this build.')),
+    h('h3', null, tx('Sources')),
     h('ul', null,
-      h('li', null, h('a', { href: 'https://github.com/aourednik/historical-basemaps', target: '_blank', rel: 'noopener' }, 'historical-basemaps'), ' by André Ourednik and contributors: world borders by year (GPL-3.0).'),
-      h('li', null, h('a', { href: 'https://publications.newberry.org/ahcb/', target: '_blank', rel: 'noopener' }, 'Atlas of Historical County Boundaries'), ', Newberry Library: US state and territory borders since 1783.'),
-      h('li', null, h('a', { href: 'https://github.com/Seshat-Global-History-Databank/cliopatria', target: '_blank', rel: 'noopener' }, 'Cliopatria'), ' (Seshat Global History Databank): state shapes from 3400 BC to 1885, and later borders that no longer exist (CC BY 4.0; adapted: simplified, cut, and joined with Natural Earth\'s).'),
-      h('li', null, h('a', { href: 'https://www.naturalearthdata.com/', target: '_blank', rel: 'noopener' }, 'Natural Earth'), ': coastlines, today\'s countries and provinces, and with them most borders from 1886 on (public domain).'),
-      h('li', null, h('a', { href: 'https://www.wikidata.org/', target: '_blank', rel: 'noopener' }, 'Wikidata'), ': events and descriptions (CC0). Links go to Wikipedia.'),
-      h('li', null, h('a', { href: 'https://commons.wikimedia.org/', target: '_blank', rel: 'noopener' }, 'Wikimedia Commons'), ': the flag images (public domain or free licences; each flag\'s panel names its own).'),
-      h('li', null, h('a', { href: 'https://doi.org/10.17026/DANS-25G-GEZ3', target: '_blank', rel: 'noopener' }, 'HYDE 3.2.1'), ' (Klein Goldewijk et al., 2017): population grids, and the ', h('a', { href: 'https://doi.org/10.34894/INZBF2', target: '_blank', rel: 'noopener' }, 'Maddison Project Database 2023'), ' (CC BY 4.0): population by country.'),
-      h('li', null, h('a', { href: 'https://www.openhistoricalmap.org/', target: '_blank', rel: 'noopener' }, 'OpenHistoricalMap'), ' (CC0): a few dated outlines the other sources lack.'),
-      h('li', null, h('a', { href: 'https://en.wikipedia.org/wiki/List_of_years', target: '_blank', rel: 'noopener' }, 'English Wikipedia year articles'), ': one-sentence descriptions of events, © Wikipedia contributors, ', h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', target: '_blank', rel: 'noopener' }, 'CC BY-SA 4.0'), '. The sentences are shortened and stripped of links; the same licence applies to them here. Also the dated lines of its "Timeline of" city and country articles and "YEAR in COUNTRY" articles, and the dates its articles\' infoboxes give for places, groups, records and events, with each article\'s first sentence, and for people\'s births and deaths and where they were, with each article\'s short description, some read from the ', h('a', { href: 'https://dumps.wikimedia.org/enwiki/20261201/', target: '_blank', rel: 'noopener' }, 'dump of 1 December 2026'), ', each linking the revision it was read from.'),
-      h('li', null, 'Earlier history: earthquakes, tsunamis and volcanic eruptions since antiquity from the ', h('a', { href: 'https://www.ngdc.noaa.gov/hazard/hazards.shtml', target: '_blank', rel: 'noopener' }, 'NCEI/WDS Global Historical Hazards databases'), ' of NOAA (public domain), European earthquakes of 1000 to 1899 from ', h('a', { href: 'https://doi.org/10.13127/epica.1.1', target: '_blank', rel: 'noopener' }, 'EPICA'), ', the European PreInstrumental earthquake CAtalogue (Rovida and Antonucci, INGV, 2021; CC BY 4.0), earthquakes of antiquity and of the medieval Mediterranean from ', h('a', { href: 'https://doi.org/10.6092/ingv.it-cfti5', target: '_blank', rel: 'noopener' }, 'CFTI5Med'), ' (Guidoboni and others, INGV, 2018; CC BY 4.0), Roman inscriptions dated to a year from the ', h('a', { href: 'https://edh.ub.uni-heidelberg.de/', target: '_blank', rel: 'noopener' }, 'Epigraphic Database Heidelberg'), ' (CC BY-SA 4.0), witchcraft accusations in Scotland of 1563 to 1736 from the ', h('a', { href: 'https://witches.is.ed.ac.uk/', target: '_blank', rel: 'noopener' }, 'Survey of Scottish Witchcraft'), ' (Goodare, Martin, Miller and Yeoman, University of Edinburgh, 2003) as the University put it on Wikidata (CC0), famines, epidemics, locusts and great floods and droughts in China of 1368 to 1911 from the ', h('a', { href: 'https://www.ncei.noaa.gov/access/paleo-search/study/23410', target: '_blank', rel: 'noopener' }, 'REACHES Chinese Historical Climate Database'), ' (Wang and others, Scientific Data, 2018; kept by NOAA\'s World Data Service for Paleoclimatology), events of 722 to 481 BC from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B6%93', target: '_blank', rel: 'noopener' }, 'Spring and Autumn Annals'), ' (Chunqiu) as Wikisource gives its text (public domain), rulers and events of 841 to 207 BC from the year tables of the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7015', target: '_blank', rel: 'noopener' }, 'Shiji'), ' (likewise from Wikisource), events of AD 300 to 935 in Korea from the annals of the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98', target: '_blank', rel: 'noopener' }, 'Samguk sagi'), ' and of 918 to 1392 from the annals and the treatise of the Five Elements of the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2', target: '_blank', rel: 'noopener' }, 'Goryeo-sa'), ' (likewise, with the Korean readings of the ', h('a', { href: 'https://www.unicode.org/license.txt', target: '_blank', rel: 'noopener' }, 'Unicode Han Database'), '), disasters and events of 697 to 887 in Japan from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%85%AD%E5%9C%8B%E5%8F%B2', target: '_blank', rel: 'noopener' }, 'National Histories of Japan'), ' (likewise), disasters of 1392 to 1800 in Korea from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E6%9C%9D%E9%AE%AE%E7%8E%8B%E6%9C%9D%E5%AF%A6%E9%8C%84', target: '_blank', rel: 'noopener' }, 'Veritable Records of the Joseon Dynasty'), ' (likewise), disasters of 978 to 1785 in Vietnam from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8', target: '_blank', rel: 'noopener' }, 'Complete Annals of Đại Việt'), ' (likewise), events of 1558 to 1820 in central and southern Vietnam from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84', target: '_blank', rel: 'noopener' }, 'Đại Nam thực lục'), ' (likewise), events of 1259 to 1874 in the Ryukyu Islands from the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B', target: '_blank', rel: 'noopener' }, 'Kyūyō'), ' (likewise), events of 458 to 1541 in Ireland and western Scotland from the ', h('a', { href: 'https://archive.org/details/annalauladhannal01royauoft', target: '_blank', rel: 'noopener' }, 'Annals of Ulster'), ' (translated by W. M. Hennessy and B. Mac Carthy, 1887 to 1895, public domain), events of 1413 to 1840 in Ethiopia from the ', h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.317244', target: '_blank', rel: 'noopener' }, 'short chronicle of its kings'), ' (translated by R. Basset, 1881, public domain), the ', h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.533701', target: '_blank', rel: 'noopener' }, 'chronicle of Fasilides'), ' (translated by J. Perruchon, 1898, public domain), James Bruce’s ', h('a', { href: 'https://archive.org/details/b22012254_0004', target: '_blank', rel: 'noopener' }, 'Travels'), ' (1804, public domain), the ', h('a', { href: 'https://archive.org/details/royalchronicleof00welduoft', target: '_blank', rel: 'noopener' }, 'royal chronicle of 1769 to 1840'), ' (translated by H. Weld Blundell, 1922, public domain) and two Portuguese eyewitnesses, ', h('a', { href: 'https://archive.org/details/narrativeofportu00alvarich', target: '_blank', rel: 'noopener' }, 'Francisco Álvares'), ' (translated by Lord Stanley of Alderley, 1881, public domain) and ', h('a', { href: 'https://archive.org/details/portugueseexpedi00whitrich', target: '_blank', rel: 'noopener' }, 'Miguel de Castanhoso'), ' (translated by R. S. Whiteway, 1902, public domain), events of 1010 to 1656 at Timbuktu and in Songhay from the ', h('a', { href: 'https://archive.org/details/tarikhessoudanpa00sadauoft', target: '_blank', rel: 'noopener' }, 'Tarikh es-Sudan'), ' (translated by O. Houdas, 1900, public domain), events of 1261 to 1612 in Mexico from the ', h('a', { href: 'https://archive.org/details/bibliothquelin12adamuoft', target: '_blank', rel: 'noopener' }, 'annals of Chimalpahin'), ' (translated by R. Siméon, 1889, public domain), events of about 1450 to 1560 in Guatemala from the ', h('a', { href: 'https://archive.org/details/annalsofcakchiqu00darich', target: '_blank', rel: 'noopener' }, 'Annals of the Cakchiquels'), ' (translated by D. G. Brinton, 1885, public domain), events of 1015 to 1471 in Novgorod and its neighbours from the ', h('a', { href: 'https://archive.org/details/chronicleofnovgo00michrich', target: '_blank', rel: 'noopener' }, 'Chronicle of Novgorod'), ' (translated by R. Michell and N. Forbes, 1914, public domain), events of 1324 to 1754 in Siam and its neighbours from the ', h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.530664', target: '_blank', rel: 'noopener' }, 'annals of Ayutthaya'), ' (translated by O. Frankfurter, 1909) and the ', h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.530665', target: '_blank', rel: 'noopener' }, 'chronicle of the Burmese kings'), ' (retold by Nai Thien, 1908 and 1911, both public domain), disasters of 206 BC to AD 23, 25 to 220, 220 to 420, 420 to 479, 479 to 618, 618 to 907, 907 to 960, 960 to 1279, 1115 to 1234 and 1260 to 1368 in China from the treatises of the Five Elements of the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Han'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of the Later Han'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Jin'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Song'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%8D%97%E9%BD%8A%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Southern Qi'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Sui'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'New Tang History'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Old History of the Five Dynasties'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Song History'), ', the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'History of Jin'), ' and the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Yuan History'), ' (likewise, with the Mandarin readings of the Unicode Han Database), disasters of 409 to 549 in north China from the treatise of omens of the ', h('a', { href: 'https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, 'Book of Wei'), ' (likewise), and the ancient Olympic Games and the Roman consuls from English Wikipedia\'s ', h('a', { href: 'https://en.wikipedia.org/wiki/List_of_ancient_Olympic_victors', target: '_blank', rel: 'noopener' }, 'List of ancient Olympic victors'), ' and ', h('a', { href: 'https://en.wikipedia.org/wiki/List_of_Roman_consuls', target: '_blank', rel: 'noopener' }, 'List of Roman consuls'), ' (CC BY-SA 4.0); and plague outbreaks of 1347 to 1900 from Biraben\'s inventory as digitised by Büntgen et al. (2012) and repaired by ', h('a', { href: 'https://doi.org/10.5281/zenodo.24136717', target: '_blank', rel: 'noopener' }, 'Hotham (2026)'), ' (contains information from the Digitizing historical plague database, which is made available under the ', h('a', { href: 'https://opendatacommons.org/licenses/odbl/1-0/', target: '_blank', rel: 'noopener' }, 'Open Database License'), ').'),
-      h('li', null, 'Open datasets, each named in the panel of the events it gives: ', h('a', { href: 'https://musicbrainz.org/', target: '_blank', rel: 'noopener' }, 'MusicBrainz'), ' (venues, festivals, concerts, premieres, albums, and musicians\' births and deaths; CC0), international football results by ', h('a', { href: 'https://github.com/martj42/international_results', target: '_blank', rel: 'noopener' }, 'Mart Jürisoo'), ' (CC0 and public domain), the ', h('a', { href: 'https://earthquake.usgs.gov/', target: '_blank', rel: 'noopener' }, 'USGS earthquake catalog'), ' and the ', h('a', { href: 'https://www.usgs.gov/', target: '_blank', rel: 'noopener' }, 'Geographic Names Information System'), ' (U.S. Geological Survey, public domain), ', h('a', { href: 'https://planet4589.org/space/gcat/index.html', target: '_blank', rel: 'noopener' }, 'GCAT'), ' by Jonathan McDowell (space launches; CC BY 4.0), the ', h('a', { href: 'https://www.nobelprize.org/about/developer-zone-2/', target: '_blank', rel: 'noopener' }, 'Nobel Prize API'), ' (CC0), the ', h('a', { href: 'https://zenodo.org/records/25205091', target: '_blank', rel: 'noopener' }, 'Research Organization Registry'), ' (foundings of universities, institutes, hospitals, libraries and museums; CC0, with places from GeoNames, CC BY 4.0), ', h('a', { href: 'https://openalex.org/', target: '_blank', rel: 'noopener' }, 'OpenAlex'), ' (much-cited papers and books, CC0), ', h('a', { href: 'https://github.com/cestastanford/historical-us-city-populations', target: '_blank', rel: 'noopener' }, 'United States Historical City Populations'), ' (U.S. Census Bureau and Erik Steiner, Spatial History Project, Stanford University), the ', h('a', { href: 'https://museweb.dcs.bbk.ac.uk/data', target: '_blank', rel: 'noopener' }, 'Mapping Museums'), ' database of UK museums (Birkbeck, University of London; CC BY), the collection data of ', h('a', { href: 'https://github.com/tategallery/collection', target: '_blank', rel: 'noopener' }, 'Tate'), ' and the exhibition index of ', h('a', { href: 'https://github.com/MuseumofModernArt/exhibitions', target: '_blank', rel: 'noopener' }, 'The Museum of Modern Art'), ' (both CC0), and, from the ', h('a', { href: 'https://github.com/rfordatascience/tidytuesday', target: '_blank', rel: 'noopener' }, 'TidyTuesday'), ' repository (CC0), SIPRI\'s list of nuclear tests, the Meteoritical Society\'s meteorite falls and the tornado records of NOAA\'s Storm Prediction Center.'),
-      h('li', null, 'More open datasets: the ', h('a', { href: 'https://ucdp.uu.se/downloads/index.html', target: '_blank', rel: 'noopener' }, 'UCDP Georeferenced Event Dataset'), ' of the Uppsala Conflict Data Program (fighting and violence against civilians, 1989–2025; CC BY 4.0; Davies, Pettersson and Öberg, Journal of Peace Research, 2026; Sundberg and Melander, Journal of Peace Research, 2013), the ', h('a', { href: 'https://github.com/nyphilarchive/PerformanceHistory', target: '_blank', rel: 'noopener' }, 'New York Philharmonic Performance History'), ' (concerts away from New York; CC0), Sebastian Heath\'s ', h('a', { href: 'https://github.com/roman-amphitheaters/roman-amphitheaters', target: '_blank', rel: 'noopener' }, 'roman-amphitheaters'), ' (public domain), ', h('a', { href: 'https://doi.org/10.5281/zenodo.19913511', target: '_blank', rel: 'noopener' }, 'London West End Theatres'), ' by Aled Williams (CC BY 4.0), the ', h('a', { href: 'https://sabr.org/lahman-database/', target: '_blank', rel: 'noopener' }, 'Lahman Baseball Database'), ' (copyright SABR; CC BY-SA 3.0; club seasons and championship series), the San Francisco Film Commission\'s ', h('a', { href: 'https://data.sfgov.org/Culture-and-Recreation/Film-Locations-in-San-Francisco/yitu-d5am', target: '_blank', rel: 'noopener' }, 'Film Locations in San Francisco'), ' (public domain), the ', h('a', { href: 'https://footballcsv.github.io/', target: '_blank', rel: 'noopener' }, 'football.csv'), ' league files with the ', h('a', { href: 'https://github.com/openfootball/clubs', target: '_blank', rel: 'noopener' }, 'openfootball club list'), ' (public domain), and solar eclipses from NASA\'s ', h('a', { href: 'https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html', target: '_blank', rel: 'noopener' }, 'Five Millennium Catalog of Solar Eclipses'), ' (Eclipse Predictions by Fred Espenak (NASA\'s GSFC)), and storm landfalls from the U.S. National Hurricane Center\'s ', h('a', { href: 'https://www.nhc.noaa.gov/data/#hurdat', target: '_blank', rel: 'noopener' }, 'HURDAT2 best-track database'), ' (public domain), and international cricket matches from ', h('a', { href: 'https://cricsheet.org/', target: '_blank', rel: 'noopener' }, 'Cricsheet'), ' (Open Data Commons Attribution License 1.0), and large power stations from the ', h('a', { href: 'https://github.com/wri/global-power-plant-database', target: '_blank', rel: 'noopener' }, 'Global Power Plant Database'), ' of the World Resources Institute and its partners (CC BY 4.0), and mathematicians\' births and deaths from the ', h('a', { href: 'https://mathshistory.st-andrews.ac.uk/', target: '_blank', rel: 'noopener' }, 'MacTutor History of Mathematics Archive'), ' (J. J. O\'Connor and E. F. Robertson, University of St Andrews; CC BY-SA 4.0); artists\' births and deaths from ', h('a', { href: 'https://github.com/metmuseum/openaccess', target: '_blank', rel: 'noopener' }, 'The Metropolitan Museum of Art Open Access'), ' (CC0; also works dated to one year, at the city its records give) and the ', h('a', { href: 'https://data.getty.edu/vocabularies/docs/', target: '_blank', rel: 'noopener' }, 'Getty Union List of Artist Names'), ' (contains information from the Union List of Artist Names, which is made available under CC0); and births and deaths of actors, film and theatre people, writers and athletes from the ', h('a', { href: 'https://id.loc.gov/authorities/names.html', target: '_blank', rel: 'noopener' }, 'Library of Congress Name Authority File'), ' (public domain; also named meetings and foundings, and events from the ', h('a', { href: 'https://id.loc.gov/authorities/subjects.html', target: '_blank', rel: 'noopener' }, 'Library of Congress Subject Headings'), '); and the completion of large dams from the ', h('a', { href: 'https://zenodo.org/records/7616852', target: '_blank', rel: 'noopener' }, 'Global Dam Tracker'), ' (Zhang and Gu, Scientific Data, 2023; CC BY 4.0).'),
-      h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, 'MapLibre GL JS'), ' (BSD licence) draws the map; map labels and the interface use Inter, with Noto Sans (both SIL Open Font License).')),
-    h('p', null, 'Full credits and licences: ', h('a', { href: 'https://github.com/ngcoding10/geohistory/blob/main/CREDITS.md', target: '_blank', rel: 'noopener' }, 'CREDITS.md'),
-      '. Data built on ', meta?.built || '?', '.'),
-    h('p', null, h('a', { href: 'about.html' }, 'About'), ' · ', h('a', { href: 'contact.html' }, 'Contact'), ' · ',
-      h('a', { href: 'privacy.html' }, 'Privacy'), ' · ', h('a', { href: 'terms.html' }, 'Terms'), ' · ',
-      h('a', { href: 'https://github.com/ngcoding10/geohistory/issues', target: '_blank', rel: 'noopener' }, 'Report a mistake')),
+      h('li', null, h('a', { href: 'https://github.com/aourednik/historical-basemaps', target: '_blank', rel: 'noopener' }, tx('historical-basemaps')), tx(' by André Ourednik and contributors: world borders by year (GPL-3.0).')),
+      h('li', null, h('a', { href: 'https://publications.newberry.org/ahcb/', target: '_blank', rel: 'noopener' }, tx('Atlas of Historical County Boundaries')), tx(', Newberry Library: US state and territory borders since 1783.')),
+      h('li', null, h('a', { href: 'https://github.com/Seshat-Global-History-Databank/cliopatria', target: '_blank', rel: 'noopener' }, tx('Cliopatria')), tx(' (Seshat Global History Databank): state shapes from 3400 BC to 1885, and later borders that no longer exist (CC BY 4.0; adapted: simplified, cut, and joined with Natural Earth\'s).')),
+      h('li', null, h('a', { href: 'https://www.naturalearthdata.com/', target: '_blank', rel: 'noopener' }, tx('Natural Earth')), tx(': coastlines, today\'s countries and provinces, and with them most borders from 1886 on (public domain).')),
+      h('li', null, h('a', { href: 'https://www.wikidata.org/', target: '_blank', rel: 'noopener' }, tx('Wikidata')), tx(': events and descriptions (CC0). Links go to Wikipedia.')),
+      h('li', null, h('a', { href: 'https://commons.wikimedia.org/', target: '_blank', rel: 'noopener' }, tx('Wikimedia Commons')), tx(': the flag images (public domain or free licences; each flag\'s panel names its own).')),
+      h('li', null, h('a', { href: 'https://doi.org/10.17026/DANS-25G-GEZ3', target: '_blank', rel: 'noopener' }, tx('HYDE 3.2.1')), tx(' (Klein Goldewijk et al., 2017): population grids, and the '), h('a', { href: 'https://doi.org/10.34894/INZBF2', target: '_blank', rel: 'noopener' }, tx('Maddison Project Database 2023')), tx(' (CC BY 4.0): population by country.')),
+      h('li', null, h('a', { href: 'https://www.openhistoricalmap.org/', target: '_blank', rel: 'noopener' }, 'OpenHistoricalMap'), tx(' (CC0): a few dated outlines the other sources lack.')),
+      h('li', null, h('a', { href: 'https://en.wikipedia.org/wiki/List_of_years', target: '_blank', rel: 'noopener' }, tx('English Wikipedia year articles')), tx(': one-sentence descriptions of events, © Wikipedia contributors, '), h('a', { href: 'https://creativecommons.org/licenses/by-sa/4.0/', target: '_blank', rel: 'noopener' }, tx('CC BY-SA 4.0')), '. The sentences are shortened and stripped of links; the same licence applies to them here. Also the dated lines of its "Timeline of" city and country articles and "YEAR in COUNTRY" articles, and the dates its articles\' infoboxes give for places, groups, records and events, with each article\'s first sentence, and for people\'s births and deaths and where they were, with each article\'s short description, some read from the ', h('a', { href: 'https://dumps.wikimedia.org/enwiki/20261201/', target: '_blank', rel: 'noopener' }, tx('dump of 1 December 2026')), tx(', each linking the revision it was read from.')),
+      h('li', null, tx('Earlier history: earthquakes, tsunamis and volcanic eruptions since antiquity from the '), h('a', { href: 'https://www.ngdc.noaa.gov/hazard/hazards.shtml', target: '_blank', rel: 'noopener' }, tx('NCEI/WDS Global Historical Hazards databases')), tx(' of NOAA (public domain), European earthquakes of 1000 to 1899 from '), h('a', { href: 'https://doi.org/10.13127/epica.1.1', target: '_blank', rel: 'noopener' }, 'EPICA'), tx(', the European PreInstrumental earthquake CAtalogue (Rovida and Antonucci, INGV, 2021; CC BY 4.0), earthquakes of antiquity and of the medieval Mediterranean from '), h('a', { href: 'https://doi.org/10.6092/ingv.it-cfti5', target: '_blank', rel: 'noopener' }, tx('CFTI5Med')), tx(' (Guidoboni and others, INGV, 2018; CC BY 4.0), Roman inscriptions dated to a year from the '), h('a', { href: 'https://edh.ub.uni-heidelberg.de/', target: '_blank', rel: 'noopener' }, tx('Epigraphic Database Heidelberg')), tx(' (CC BY-SA 4.0), witchcraft accusations in Scotland of 1563 to 1736 from the '), h('a', { href: 'https://witches.is.ed.ac.uk/', target: '_blank', rel: 'noopener' }, tx('Survey of Scottish Witchcraft')), tx(' (Goodare, Martin, Miller and Yeoman, University of Edinburgh, 2003) as the University put it on Wikidata (CC0), famines, epidemics, locusts and great floods and droughts in China of 1368 to 1911 from the '), h('a', { href: 'https://www.ncei.noaa.gov/access/paleo-search/study/23410', target: '_blank', rel: 'noopener' }, tx('REACHES Chinese Historical Climate Database')), tx(' (Wang and others, Scientific Data, 2018; kept by NOAA\'s World Data Service for Paleoclimatology), events of 722 to 481 BC from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E6%98%A5%E7%A7%8B%E7%B6%93', target: '_blank', rel: 'noopener' }, tx('Spring and Autumn Annals')), tx(' (Chunqiu) as Wikisource gives its text (public domain), rulers and events of 841 to 207 BC from the year tables of the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)/%E5%8D%B7015', target: '_blank', rel: 'noopener' }, tx('Shiji')), tx(' (likewise from Wikisource), events of AD 300 to 935 in Korea from the annals of the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E4%B8%89%E5%9C%8B%E5%8F%B2%E8%A8%98', target: '_blank', rel: 'noopener' }, tx('Samguk sagi')), tx(' and of 918 to 1392 from the annals and the treatise of the Five Elements of the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E9%AB%98%E9%BA%97%E5%8F%B2', target: '_blank', rel: 'noopener' }, tx('Goryeo-sa')), tx(' (likewise, with the Korean readings of the '), h('a', { href: 'https://www.unicode.org/license.txt', target: '_blank', rel: 'noopener' }, tx('Unicode Han Database')), tx('), disasters and events of 697 to 887 in Japan from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%85%AD%E5%9C%8B%E5%8F%B2', target: '_blank', rel: 'noopener' }, tx('National Histories of Japan')), tx(' (likewise), disasters of 1392 to 1800 in Korea from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E6%9C%9D%E9%AE%AE%E7%8E%8B%E6%9C%9D%E5%AF%A6%E9%8C%84', target: '_blank', rel: 'noopener' }, tx('Veritable Records of the Joseon Dynasty')), tx(' (likewise), disasters of 978 to 1785 in Vietnam from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%A4%A7%E8%B6%8A%E5%8F%B2%E8%A8%98%E5%85%A8%E6%9B%B8', target: '_blank', rel: 'noopener' }, tx('Complete Annals of Đại Việt')), tx(' (likewise), events of 1558 to 1820 in central and southern Vietnam from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%A4%A7%E5%8D%97%E5%AF%94%E9%8C%84', target: '_blank', rel: 'noopener' }, tx('Đại Nam thực lục')), tx(' (likewise), events of 1259 to 1874 in the Ryukyu Islands from the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E7%90%83%E9%99%BD%E8%A8%98%E4%BA%8B', target: '_blank', rel: 'noopener' }, tx('Kyūyō')), tx(' (likewise), events of 458 to 1541 in Ireland and western Scotland from the '), h('a', { href: 'https://archive.org/details/annalauladhannal01royauoft', target: '_blank', rel: 'noopener' }, tx('Annals of Ulster')), tx(' (translated by W. M. Hennessy and B. Mac Carthy, 1887 to 1895, public domain), events of 1413 to 1840 in Ethiopia from the '), h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.317244', target: '_blank', rel: 'noopener' }, tx('short chronicle of its kings')), tx(' (translated by R. Basset, 1881, public domain), the '), h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.533701', target: '_blank', rel: 'noopener' }, tx('chronicle of Fasilides')), tx(' (translated by J. Perruchon, 1898, public domain), James Bruce’s '), h('a', { href: 'https://archive.org/details/b22012254_0004', target: '_blank', rel: 'noopener' }, tx('Travels')), tx(' (1804, public domain), the '), h('a', { href: 'https://archive.org/details/royalchronicleof00welduoft', target: '_blank', rel: 'noopener' }, tx('royal chronicle of 1769 to 1840')), tx(' (translated by H. Weld Blundell, 1922, public domain) and two Portuguese eyewitnesses, '), h('a', { href: 'https://archive.org/details/narrativeofportu00alvarich', target: '_blank', rel: 'noopener' }, tx('Francisco Álvares')), tx(' (translated by Lord Stanley of Alderley, 1881, public domain) and '), h('a', { href: 'https://archive.org/details/portugueseexpedi00whitrich', target: '_blank', rel: 'noopener' }, tx('Miguel de Castanhoso')), tx(' (translated by R. S. Whiteway, 1902, public domain), events of 1010 to 1656 at Timbuktu and in Songhay from the '), h('a', { href: 'https://archive.org/details/tarikhessoudanpa00sadauoft', target: '_blank', rel: 'noopener' }, tx('Tarikh es-Sudan')), tx(' (translated by O. Houdas, 1900, public domain), events of 1261 to 1612 in Mexico from the '), h('a', { href: 'https://archive.org/details/bibliothquelin12adamuoft', target: '_blank', rel: 'noopener' }, tx('annals of Chimalpahin')), tx(' (translated by R. Siméon, 1889, public domain), events of about 1450 to 1560 in Guatemala from the '), h('a', { href: 'https://archive.org/details/annalsofcakchiqu00darich', target: '_blank', rel: 'noopener' }, tx('Annals of the Cakchiquels')), tx(' (translated by D. G. Brinton, 1885, public domain), events of 1015 to 1471 in Novgorod and its neighbours from the '), h('a', { href: 'https://archive.org/details/chronicleofnovgo00michrich', target: '_blank', rel: 'noopener' }, tx('Chronicle of Novgorod')), tx(' (translated by R. Michell and N. Forbes, 1914, public domain), events of 1324 to 1754 in Siam and its neighbours from the '), h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.530664', target: '_blank', rel: 'noopener' }, tx('annals of Ayutthaya')), tx(' (translated by O. Frankfurter, 1909) and the '), h('a', { href: 'https://archive.org/details/in.ernet.dli.2015.530665', target: '_blank', rel: 'noopener' }, tx('chronicle of the Burmese kings')), tx(' (retold by Nai Thien, 1908 and 1911, both public domain), disasters of 206 BC to AD 23, 25 to 220, 220 to 420, 420 to 479, 479 to 618, 618 to 907, 907 to 960, 960 to 1279, 1115 to 1234 and 1260 to 1368 in China from the treatises of the Five Elements of the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Han')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%BE%8C%E6%BC%A2%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of the Later Han')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E6%99%89%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Jin')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Song')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%8D%97%E9%BD%8A%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Southern Qi')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Sui')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('New Tang History')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Old History of the Five Dynasties')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Song History')), tx(', the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('History of Jin')), tx(' and the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Yuan History')), tx(' (likewise, with the Mandarin readings of the Unicode Han Database), disasters of 409 to 549 in north China from the treatise of omens of the '), h('a', { href: 'https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8_(%E7%B6%AD%E5%9F%BA%E6%96%87%E5%BA%AB%E9%BB%9E%E6%A0%A1%E6%9C%AC)', target: '_blank', rel: 'noopener' }, tx('Book of Wei')), tx(' (likewise), and the ancient Olympic Games and the Roman consuls from English Wikipedia\'s '), h('a', { href: 'https://en.wikipedia.org/wiki/List_of_ancient_Olympic_victors', target: '_blank', rel: 'noopener' }, tx('List of ancient Olympic victors')), tx(' and '), h('a', { href: 'https://en.wikipedia.org/wiki/List_of_Roman_consuls', target: '_blank', rel: 'noopener' }, tx('List of Roman consuls')), tx(' (CC BY-SA 4.0); and plague outbreaks of 1347 to 1900 from Biraben\'s inventory as digitised by Büntgen et al. (2012) and repaired by '), h('a', { href: 'https://doi.org/10.5281/zenodo.24136717', target: '_blank', rel: 'noopener' }, tx('Hotham (2026)')), tx(' (contains information from the Digitizing historical plague database, which is made available under the '), h('a', { href: 'https://opendatacommons.org/licenses/odbl/1-0/', target: '_blank', rel: 'noopener' }, tx('Open Database License')), ').'),
+      h('li', null, tx('Open datasets, each named in the panel of the events it gives: '), h('a', { href: 'https://musicbrainz.org/', target: '_blank', rel: 'noopener' }, 'MusicBrainz'), tx(' (venues, festivals, concerts, premieres, albums, and musicians\' births and deaths; CC0), international football results by '), h('a', { href: 'https://github.com/martj42/international_results', target: '_blank', rel: 'noopener' }, tx('Mart Jürisoo')), tx(' (CC0 and public domain), the '), h('a', { href: 'https://earthquake.usgs.gov/', target: '_blank', rel: 'noopener' }, tx('USGS earthquake catalog')), tx(' and the '), h('a', { href: 'https://www.usgs.gov/', target: '_blank', rel: 'noopener' }, tx('Geographic Names Information System')), tx(' (U.S. Geological Survey, public domain), '), h('a', { href: 'https://planet4589.org/space/gcat/index.html', target: '_blank', rel: 'noopener' }, 'GCAT'), tx(' by Jonathan McDowell (space launches; CC BY 4.0), the '), h('a', { href: 'https://www.nobelprize.org/about/developer-zone-2/', target: '_blank', rel: 'noopener' }, tx('Nobel Prize API')), tx(' (CC0), the '), h('a', { href: 'https://zenodo.org/records/25205091', target: '_blank', rel: 'noopener' }, tx('Research Organization Registry')), tx(' (foundings of universities, institutes, hospitals, libraries and museums; CC0, with places from GeoNames, CC BY 4.0), '), h('a', { href: 'https://openalex.org/', target: '_blank', rel: 'noopener' }, 'OpenAlex'), tx(' (much-cited papers and books, CC0), '), h('a', { href: 'https://github.com/cestastanford/historical-us-city-populations', target: '_blank', rel: 'noopener' }, tx('United States Historical City Populations')), tx(' (U.S. Census Bureau and Erik Steiner, Spatial History Project, Stanford University), the '), h('a', { href: 'https://museweb.dcs.bbk.ac.uk/data', target: '_blank', rel: 'noopener' }, tx('Mapping Museums')), tx(' database of UK museums (Birkbeck, University of London; CC BY), the collection data of '), h('a', { href: 'https://github.com/tategallery/collection', target: '_blank', rel: 'noopener' }, tx('Tate')), tx(' and the exhibition index of '), h('a', { href: 'https://github.com/MuseumofModernArt/exhibitions', target: '_blank', rel: 'noopener' }, tx('The Museum of Modern Art')), tx(' (both CC0), and, from the '), h('a', { href: 'https://github.com/rfordatascience/tidytuesday', target: '_blank', rel: 'noopener' }, 'TidyTuesday'), tx(' repository (CC0), SIPRI\'s list of nuclear tests, the Meteoritical Society\'s meteorite falls and the tornado records of NOAA\'s Storm Prediction Center.')),
+      h('li', null, tx('More open datasets: the '), h('a', { href: 'https://ucdp.uu.se/downloads/index.html', target: '_blank', rel: 'noopener' }, tx('UCDP Georeferenced Event Dataset')), tx(' of the Uppsala Conflict Data Program (fighting and violence against civilians, 1989–2025; CC BY 4.0; Davies, Pettersson and Öberg, Journal of Peace Research, 2026; Sundberg and Melander, Journal of Peace Research, 2013), the '), h('a', { href: 'https://github.com/nyphilarchive/PerformanceHistory', target: '_blank', rel: 'noopener' }, tx('New York Philharmonic Performance History')), tx(' (concerts away from New York; CC0), Sebastian Heath\'s '), h('a', { href: 'https://github.com/roman-amphitheaters/roman-amphitheaters', target: '_blank', rel: 'noopener' }, tx('roman-amphitheaters')), tx(' (public domain), '), h('a', { href: 'https://doi.org/10.5281/zenodo.19913511', target: '_blank', rel: 'noopener' }, tx('London West End Theatres')), tx(' by Aled Williams (CC BY 4.0), the '), h('a', { href: 'https://sabr.org/lahman-database/', target: '_blank', rel: 'noopener' }, tx('Lahman Baseball Database')), tx(' (copyright SABR; CC BY-SA 3.0; club seasons and championship series), the San Francisco Film Commission\'s '), h('a', { href: 'https://data.sfgov.org/Culture-and-Recreation/Film-Locations-in-San-Francisco/yitu-d5am', target: '_blank', rel: 'noopener' }, tx('Film Locations in San Francisco')), tx(' (public domain), the '), h('a', { href: 'https://footballcsv.github.io/', target: '_blank', rel: 'noopener' }, 'football.csv'), tx(' league files with the '), h('a', { href: 'https://github.com/openfootball/clubs', target: '_blank', rel: 'noopener' }, tx('openfootball club list')), tx(' (public domain), and solar eclipses from NASA\'s '), h('a', { href: 'https://eclipse.gsfc.nasa.gov/SEcat5/SEcatalog.html', target: '_blank', rel: 'noopener' }, tx('Five Millennium Catalog of Solar Eclipses')), tx(' (Eclipse Predictions by Fred Espenak (NASA\'s GSFC)), and storm landfalls from the U.S. National Hurricane Center\'s '), h('a', { href: 'https://www.nhc.noaa.gov/data/#hurdat', target: '_blank', rel: 'noopener' }, tx('HURDAT2 best-track database')), tx(' (public domain), and international cricket matches from '), h('a', { href: 'https://cricsheet.org/', target: '_blank', rel: 'noopener' }, tx('Cricsheet')), tx(' (Open Data Commons Attribution License 1.0), and large power stations from the '), h('a', { href: 'https://github.com/wri/global-power-plant-database', target: '_blank', rel: 'noopener' }, tx('Global Power Plant Database')), tx(' of the World Resources Institute and its partners (CC BY 4.0), and mathematicians\' births and deaths from the '), h('a', { href: 'https://mathshistory.st-andrews.ac.uk/', target: '_blank', rel: 'noopener' }, tx('MacTutor History of Mathematics Archive')), tx(' (J. J. O\'Connor and E. F. Robertson, University of St Andrews; CC BY-SA 4.0); artists\' births and deaths from '), h('a', { href: 'https://github.com/metmuseum/openaccess', target: '_blank', rel: 'noopener' }, tx('The Metropolitan Museum of Art Open Access')), tx(' (CC0; also works dated to one year, at the city its records give) and the '), h('a', { href: 'https://data.getty.edu/vocabularies/docs/', target: '_blank', rel: 'noopener' }, tx('Getty Union List of Artist Names')), tx(' (contains information from the Union List of Artist Names, which is made available under CC0); and births and deaths of actors, film and theatre people, writers and athletes from the '), h('a', { href: 'https://id.loc.gov/authorities/names.html', target: '_blank', rel: 'noopener' }, tx('Library of Congress Name Authority File')), tx(' (public domain; also named meetings and foundings, and events from the '), h('a', { href: 'https://id.loc.gov/authorities/subjects.html', target: '_blank', rel: 'noopener' }, tx('Library of Congress Subject Headings')), tx('); and the completion of large dams from the '), h('a', { href: 'https://zenodo.org/records/7616852', target: '_blank', rel: 'noopener' }, tx('Global Dam Tracker')), tx(' (Zhang and Gu, Scientific Data, 2023; CC BY 4.0).')),
+      h('li', null, h('a', { href: 'https://maplibre.org/', target: '_blank', rel: 'noopener' }, tx('MapLibre GL JS')), ' (BSD licence) draws the map; map labels and the interface use Inter, with Noto Sans (both SIL Open Font License).')),
+    h('p', null, tx('Full credits and licences: '), h('a', { href: 'https://github.com/ngcoding10/geohistory/blob/main/CREDITS.md', target: '_blank', rel: 'noopener' }, 'CREDITS.md'),
+      tx('. Data built on '), meta?.built || '?', '.'),
+    h('p', null, h('a', { href: 'about.html' }, tx('About')), ' · ', h('a', { href: 'contact.html' }, tx('Contact')), ' · ',
+      h('a', { href: 'privacy.html' }, tx('Privacy')), ' · ', h('a', { href: 'terms.html' }, tx('Terms')), ' · ',
+      h('a', { href: 'https://github.com/ngcoding10/geohistory/issues', target: '_blank', rel: 'noopener' }, tx('Report a mistake'))),
   ];
 }
 

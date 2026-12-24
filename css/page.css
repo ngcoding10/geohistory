@@ -103,3 +103,6 @@ body.ads .ad-slot { display: block; min-height: 280px; margin: 32px 0; }
 @media (max-width: 460px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 /* phones: the header keeps what fits (Contact stays in the footer) */
 @media (max-width: 560px) { .top nav a[href$="contact.html"] { display: none; } }
+/* the language link (EN / ES) is short; on narrow phones every link gives up a little room so "Open the map" fits */
+.top nav a.lang { padding-left: 9px; padding-right: 9px; }
+@media (max-width: 430px) { .top nav { gap: 2px; } .top nav a { padding: 7px 8px; font-size: 13.5px; } .top nav a.lang { padding: 7px 6px; } }

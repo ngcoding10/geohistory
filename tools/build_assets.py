@@ -17,7 +17,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PAGES = ['index.html', '404.html', 'privacy.html', 'terms.html', 'about.html', 'contact.html', 'admin.html']
+PAGES = ['index.html', '404.html', 'privacy.html', 'terms.html', 'about.html', 'contact.html', 'admin.html',
+         'es/404.html', 'es/privacy.html', 'es/terms.html', 'es/about.html', 'es/contact.html']
 MODULE_PAGES = ('index.html', 'admin.html')   # pages whose ES modules are versioned by an import map
 
 
@@ -30,11 +31,11 @@ def stamp(text, modules):
     """index.html (or another page) with every local script/stylesheet URL versioned."""
     def ver(m):
         attr, url = m.group(1), m.group(2)
-        path = url.split('?')[0]
+        up, path = re.match(r'((?:\.\./)*)(.*)', url.split('?')[0]).groups()   # pages under es/ write ../css/…
         if not os.path.isfile(os.path.join(ROOT, path)):
             return m.group(0)
-        return f'{attr}="{path}?v={fhash(path)}"'
-    text = re.sub(r'\b(src|href)="((?:js|css|vendor)/[^"?]+\.(?:js|css)(?:\?v=[0-9a-f]*)?)"', ver, text)
+        return f'{attr}="{up}{path}?v={fhash(path)}"'
+    text = re.sub(r'\b(src|href)="((?:\.\./)*(?:js|css|vendor)/[^"?]+\.(?:js|css)(?:\?v=[0-9a-f]*)?)"', ver, text)
     if modules is not None:
         imap = json.dumps({'imports': {f'./{p}': f'./{p}?v={h}' for p, h in modules}}, indent=1)
         block = f'<script type="importmap">\n{imap}\n  </script>'
@@ -63,6 +64,10 @@ def main(check=False):
             if not check:
                 with open(p, 'w', encoding='utf-8') as f:
                     f.write(new)
+    if not check:   # the Spanish map page follows the English one (tools/build_es.py)
+        import build_es
+        if build_es.main():
+            stale.append('es/index.html')
     if check:
         print('asset versions up to date' if not stale else 'asset versions out of date in ' + ', '.join(stale) + ': run python3 tools/build_assets.py')
         return 1 if stale else 0

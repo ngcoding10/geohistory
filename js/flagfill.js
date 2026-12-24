@@ -10,6 +10,7 @@
 // flag over the piece's box) and handed to MapLibre as a canvas source, which it drapes over globe or plane
 // like any raster. The canvas covers the whole world at world zoom and the view (with a margin) when zoomed
 // in, at about screen resolution; it is redrawn when the view moves on.
+import { tx } from './i18n.js';
 import { getJSON, dataUrl } from './data.js';
 import { flagFor, loadFlags } from './flags.js';
 
@@ -323,7 +324,7 @@ function drawPiece(cx, pc, ext, img, r) {
 export function paint(canvas, doc, fills, imgs, ext, { which = null, alpha = null, plain = null, clear = true, probe = false } = {}) {
   if (canvas.width !== ext.W || canvas.height !== ext.H) { canvas.width = ext.W; canvas.height = ext.H; }
   const cx = canvas.getContext('2d');
-  if (!cx || canvas.width !== ext.W) throw new Error(`no 2D canvas of ${ext.W} x ${ext.H}`);
+  if (!cx || canvas.width !== ext.W) throw new Error(tx`no 2D canvas of ${ext.W} x ${ext.H}`);
   const boxes = probe ? [] : null;
   if (clear) cx.clearRect(0, 0, ext.W, ext.H);
   cx.imageSmoothingEnabled = true;

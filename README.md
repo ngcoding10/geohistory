@@ -695,6 +695,30 @@ and several such runs can go at once (with `--force` a year takes several minute
 are written when a run ends). The pages and
 their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
+## Spanish (es/)
+
+The whole site has a Spanish copy under `es/`, reached by the ES / EN link at the top of every page. It is the same
+code and the same data, not a second site: `es/index.html` loads `../js/main.js`, and the modules fetch `../data/`
+as for the English page, so the Spanish version adds only its pages (about 15 MB of era pages) and no data.
+
+- Every interface text in the modules is written `tx('…')` or ``tx`… ${x} …` `` (`js/i18n.js`). On a page with
+  `<html lang="es">` tx looks the English up in `js/es.js` (keys use `{0}`, `{1}` for the values) and gives the
+  Spanish; any text not there shows in English. The English page never loads `js/es.js`, and tx returns the
+  English as written, so it runs exactly as before. A new interface text needs `tx` and a line in `js/es.js`.
+- Dates, years and numbers follow the page: "4 de julio de 1776", "44 a. C.", "1.604.315" (`js/year.js`,
+  `js/ui.js`); the year box also reads Spanish dates. MapLibre's own buttons get Spanish labels (`js/map.js`).
+- `es/index.html` is made from `index.html` by `tools/build_es.py` (run by `tools/build_assets.py`), which swaps
+  the page's texts for Spanish ones and moves paths one folder up. Each pair it swaps must match `index.html`
+  exactly; one that no longer does is reported and stays English.
+- `es/about.html`, `privacy.html`, `terms.html`, `contact.html` and `404.html` are kept by hand next to the English
+  ones: a change to an English page needs the same change there. `tools/build_pages.cjs` writes the era pages in
+  both languages (`es/pages/`, same pictures).
+- What stays in English: everything that comes from the data — event names and descriptions, write-ups, the
+  names of states, rulers and places on the map and in the panel, decade and century summaries and the notes on
+  borders. Translating 1.6 million records is not possible by hand, and a machine translation could not be
+  checked. The interface around them, every label, heading, button, note of how the map is made and the Sources
+  and accuracy text, is Spanish.
+
 ## Page heads
 
 `index.html` and `about.html` describe the site for search engines in schema.org JSON-LD (a `WebSite` and a free

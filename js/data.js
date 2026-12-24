@@ -1,5 +1,6 @@
 // Data loading: small JSON files, fetched on demand and kept in memory. URLs carry the data version so
 // browsers can cache them until the data changes.
+import { tx } from './i18n.js';
 import { DATA_VERSION } from './data-version.js';
 
 const memo = new Map();
@@ -12,7 +13,7 @@ export function dataUrl(path) {
 export function getJSON(path) {
   if (!memo.has(path)) {
     const p = fetch(dataUrl(path)).then((r) => {
-      if (!r.ok) throw new Error(`Could not load ${path} (${r.status})`);
+      if (!r.ok) throw new Error(tx`Could not load ${path} (${r.status})`);
       return r.json();
     });
     p.catch(() => memo.delete(path));
@@ -181,7 +182,7 @@ export async function loadSnapshot(s) {
   // power key so that it can be coloured like the yearly maps
   const d = await getJSON('borders/' + s.f);
   const doc = { type: 'FeatureCollection', year: d.year, features: d.features.filter((f) => f.properties.k >= 0).map((f) => ({ type: 'Feature', geometry: f.geometry, properties: { k: f.properties.k, p: d.polities[f.properties.k].p, u: 1 } })),
-    polities: d.polities.map((p) => ({ ...p, under: d.year })), largest: d.largest, changes: d.changes, key: 'sketch:' + d.year };
+    polities: d.polities.map((p) => ({ ...p, under: d.year })), largest: d.largest, changes: d.changes, key: tx('sketch:') + d.year };
   return doc;
 }
 

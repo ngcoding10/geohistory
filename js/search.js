@@ -1,11 +1,12 @@
 // Search box: territories, ruling powers, today's countries, US states and colonies, and events.
 // Normal matching first (word starts and substrings); when that finds little, the shared typo-tolerant
 // index (fuzzy.js) fills in, so "ottomon", "prusia" and "constantinopel" still find something.
+import { tx } from './i18n.js';
 import { createFuzzyIndex, foldText } from './fuzzy.js';
 import { loadSearch } from './data.js';
 import { formatYear } from './year.js';
 
-const KIND = { p: 'Territory', m: "Today's country", u: 'US state or colony', e: 'Event', c: 'Place' };
+const KIND = { p: tx('Territory'), m: tx("Today's country"), u: tx('US state or colony'), e: tx('Event'), c: tx('Place') };
 
 export class Search {
   constructor(input, list, onChoose) {
@@ -51,8 +52,8 @@ export class Search {
     const fq = foldText(q);
     if (fq.length < 2) { this.close(); return; }
     if (!this.items) {
-      this.render([], 'Loading…');
-      try { await this.ensure(); } catch { this.render([], 'Search could not load. Check your connection.'); return; }
+      this.render([], tx('Loading…'));
+      try { await this.ensure(); } catch { this.render([], tx('Search could not load. Check your connection.')); return; }
       if (foldText(this.input.value) !== fq) return;
     }
     const words = fq.split(' ');
@@ -81,7 +82,7 @@ export class Search {
         if (out.length >= 12) break;
       }
     }
-    this.render(out, out.length ? '' : 'Nothing found. Try another spelling or a year.');
+    this.render(out, out.length ? '' : tx('Nothing found. Try another spelling or a year.'));
   }
 
   render(items, emptyText) {
