@@ -128,9 +128,12 @@ def main(out, db):
                 assert 'gh-shared-data' in text
             open(dst, 'w', encoding='utf-8').write(text)
 
-    sm = [l.replace(HOST + EN + 'es/', HOST + ES) for l in open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8')
-          if not l.strip().startswith('<url>') or HOST + EN + 'es/' in l]
-    open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(''.join(sm))
+    pages = json.load(open(os.path.join(es_dir, 'pages', 'pages.json'), encoding='utf-8'))
+    urls = [f'  <url><loc>{HOST}{ES}{f}</loc></url>' for f in ('', 'about.html', 'contact.html', 'privacy.html', 'terms.html')]
+    urls += [f'  <url><loc>{HOST}{ES}pages/index.html</loc></url>']
+    urls += [f'  <url><loc>{HOST}{ES}pages/{k}.html</loc><lastmod>{m["built"]}</lastmod></url>' for k, m in sorted(pages.items())]
+    open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + '\n'.join(urls) + '\n</urlset>\n')
     open(os.path.join(out, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nSitemap: {HOST}{ES}sitemap.xml\n')
 
     if db is None:

@@ -25,6 +25,8 @@ const IMG = path.join(OUT, 'img');
 const TMP = path.join(OUT, '.tmp-' + process.pid);   // one each: several years can be built at once (by year lists)
 // the site's address, from its one place (tools/site_url.py SITE_URL)
 const SITE = fs.readFileSync(path.join(ROOT, 'tools', 'site_url.py'), 'utf8').match(/^SITE_URL = '([^']+)'/m)[1];
+// the Spanish site, its own repository (tools/build_es_repo.py copies es/pages/ there)
+const ES_SITE = fs.readFileSync(path.join(ROOT, 'tools', 'site_url.py'), 'utf8').match(/^ES_SITE_URL = '([^']+)'/m)[1];
 const PORT = 8600 + Math.floor(Math.random() * 300);
 
 // Each region is an outline (lon, lat): its `in` rings less its `out` rings. Europe ends at the Urals, the Ural
@@ -72,7 +74,7 @@ const roundArea = (a, sep, dec) => (a >= 1e6 ? { m: (a / 1e6).toFixed(a >= 1e7 ?
 // further up from es/pages/.
 const EN = {
   code: 'en', dir: 'pages', url: `${SITE}pages/`, home: SITE, root: '../', img: 'img/',
-  other: { code: 'es', href: '../es/pages/', label: 'ES', title: 'Versión en español' },
+  other: { code: 'es', href: `${ES_SITE}pages/`, label: 'ES', title: 'Versión en español' },
   data: (html) => html, dataLang: '',
   regions: {
     world: { name: 'The world', in: 'the world', of: 'the world', place: 'World' },
@@ -129,8 +131,8 @@ const EN = {
   },
 };
 const ES = {
-  code: 'es', dir: 'es/pages', url: `${SITE}es/pages/`, home: `${SITE}es/`, root: '../../', img: '../../pages/img/',
-  other: { code: 'en', href: '../../pages/', label: 'EN', title: 'English version' },
+  code: 'es', dir: 'es/pages', url: `${ES_SITE}pages/`, home: ES_SITE, root: '../../', img: '../../pages/img/',
+  other: { code: 'en', href: `${SITE}pages/`, label: 'EN', title: 'English version' },
   data: (html) => `<span lang="en">${html}</span>`, dataLang: ' lang="en"',
   regions: {
     world: { name: 'El mundo', in: 'el mundo', of: 'del mundo', place: 'Mundo' },
@@ -632,12 +634,12 @@ ${rows}
 `;
 }
 
-// the pages of both languages (the English, then the Spanish), in place of those listed before; the other pages
-// of the site are kept as the sitemap lists them
+// the English pages, in place of those listed before (the Spanish ones are in the Spanish site's own sitemap,
+// tools/build_es_repo.py); the other pages of the site are kept as the sitemap lists them
 function sitemap(manifests) {
   const p = path.join(ROOT, 'sitemap.xml');
   let s = fs.readFileSync(p, 'utf8').replace(/\n  <url><loc>[^<]*\/pages\/[^<]*<\/loc>(?:<lastmod>[^<]*<\/lastmod>)?<\/url>/g, '');
-  const urls = LANGS.flatMap((L) => [`  <url><loc>${L.url}index.html</loc></url>`,
+  const urls = LANGS.filter((L) => L.code === 'en').flatMap((L) => [`  <url><loc>${L.url}index.html</loc></url>`,
     ...Object.entries(manifests[L.code]).sort().map(([slug, m]) => `  <url><loc>${L.url}${slug}.html</loc><lastmod>${m.built}</lastmod></url>`)]);
   s = s.replace('</urlset>', urls.join('\n') + '\n</urlset>');
   fs.writeFileSync(p, s);

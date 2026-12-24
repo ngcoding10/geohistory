@@ -2,6 +2,9 @@
 # (tools/, among them the added records in tools/curated/added/) are not part of the site, and are left out of
 # what Pages publishes so that it stays under its 1 GB limit. So is data/timelines/, the tools' rows of each
 # state's events: the site reads data/tl/, its rulers and years (tools/slim_timelines.py).
+# es/ is the source of the Spanish site, which is its own repository (tools/build_es_repo.py); an old address
+# under es/ reaches 404.html, which sends it to the same page there.
 exclude:
   - tools
+  - es
   - data/timelines
