@@ -713,7 +713,7 @@ by the ES / EN link at the top of every page. It is written from this repository
   its own copy and those to English pages at this site. An old address under /geohistory/es/ reaches `404.html`,
   which sends it to the same page there.
 - Data: the Spanish site has its own `data/events/` and `data/writeups/`, and `centuries.json`, `decades.json`,
-  `mapnotes.json` and `occupations.json`, with their texts machine-translated: event names and descriptions,
+  `mapnotes.json`, `occupations.json` and `changes.json`, with their texts machine-translated: event names and descriptions,
   write-up paragraphs, the century and decade texts and the notes, sentence by sentence, with the OPUS-MT
   English-Spanish model (Helsinki-NLP, Apache-2.0) run on the CPU through CTranslate2. A sentence not in the cache
   stays English, as does one that fails the checks in build_es_repo.py (empty, repeating, numbers changed, a name
