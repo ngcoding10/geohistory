@@ -379,6 +379,24 @@ def main():
     import people_places as PP
     PP.load_towns(data)
     REDIR.update(PP.REDIR)
+
+    def cat_town(cats):
+        """The town the article's categories put it in ("Schools in Pune", "Companies based in Kano"), when they
+        name one town only (a country, a US state, a district or a province named so is not a town)."""
+        found = {}
+        for c in cats:
+            m = re.match(r'^[A-Z][^()]*? (?:in|based in) ([^()]+?)(?: \([^)]*\))?$', c)
+            if not m:
+                continue
+            x = m.group(1).strip()
+            if not x or x[0].isdigit() or x in G[1] or x in G[3] or PP.ADMIN.search(x) or \
+                    re.search(r'\b(?:district|county|province|state|region|division|governorate|prefecture|'
+                              r'oblast|krai|area|metropolitan|island|valley|coast|world|century)\b', x, re.I):
+                continue
+            tw = PP.town('[[' + x + ']]', G)
+            if tw:
+                found.setdefault((round(tw[1]), round(tw[2])), tw)
+        return next(iter(found.values())) if len(found) == 1 else None
     mod = json.load(open(os.path.join(data, 'base', 'modern.json'), encoding='utf-8'))
     mod_index = PolyIndex([(f['properties']['iso'], f['geometry']) for f in mod['features']])
     # the other added records: an article they already tell in a year is not told again
@@ -588,6 +606,11 @@ def main():
                                     break
                     else:
                         tw = town_of(f, G)
+                if not tw and kind not in ('town',):
+                    # the town its categories name ("Sports venues in Kano")
+                    tw = cat_town(p.get('cats') or [])
+                    if tw:
+                        stats['placed by its categories'] += 1
                 if not tw:
                     stats['no place'] += 1
                     continue
