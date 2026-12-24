@@ -26,6 +26,8 @@ The head of a file, up to its first pick, has lines of these kinds:
     leave C PATTERN                           whatever else of a clean text is to be left out (a pattern)
     plain C                                   its learned spellings are printed without accents and dots
     small C                                   names that it prints in capitals ("SOLDAIA") get small letters
+    arabic C                                  Arabic names: joined over a line's end ("Benu- Julanda"), and without
+                                              the apostrophe of the letter ayin ("'Oman"), no quotation mark
     place Malacca = 102.25 2.2 MY             a place: its name in the picks, longitude, latitude, country of today;
                                               "~" before the name: only the nearest known point, or a region's middle
 
@@ -70,6 +72,13 @@ MONTH = '(?:' + '|'.join(MONTHS) + ')'
 # what a clean text has besides its own words: footnotes, notes at the side, and the marks "[27]", "[N75a]", "[AD]"
 NOTES = re.compile(r'\[(?:Footnote |Sidenote:)(?:[^\[\]]|\[[^\[\]]*\])*\]')
 MARKS = re.compile(r'\[(?:N?\d{1,3}[A-Za-z]?|[A-Z]{1,2})\]')
+# English words that may follow an opening quotation mark; before another word in A, E, I, O or U it is an ayin
+ENGLISH = '|'.join((
+    'Above Accept According Add Admit After Ah Alas All Allow Although Always Am Among An And Another '
+    'Answer Any Are Arise As Ask At Away Each Either Enough Enter Even Every Except Excuse If In Indeed '
+    'Inform Into Is It Its Of Oh On Once One Only Open Or Order Our Out Over Uncle Under Unless Until Up '
+    'Upon Use').split())
+AYIN = re.compile(rf"(?<![\w.,;:!?’'])['‘’`]\s?(?!(?:{ENGLISH})\b)(?=[AEIOU][A-Za-zâîû])")
 TYPES = ('founding birth culture other death disaster politics invention battle religion violence ruler economy '
          'epidemic state war revolt treaty discovery').split()
 
@@ -89,7 +98,7 @@ def joined(block):
 def head_of(text):
     h = {'ids': '', 'source': '', 'books': collections.defaultdict(list), 'heads': collections.defaultdict(list),
          'told': {}, 'cited': {}, 'under': set(), 'margins': set(), 'roman': set(), 'marks': set(), 'notes': set(),
-         'plain': set(), 'small': set(), 'places': {},
+         'plain': set(), 'small': set(), 'arabic': set(), 'places': {},
          'mends': collections.defaultdict(list), 'leave': collections.defaultdict(list)}
     for line in joined(text):
         kind, _, rest = line.partition(' ')
@@ -104,7 +113,7 @@ def head_of(text):
             h['heads'][rest[0]].append('*' if rest[2:].strip() == '*' else letters(rest[2:]))
         elif kind in ('told', 'cited'):
             h[kind][rest[0]] = rest[2:].strip()
-        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain', 'small'):
+        elif kind in ('under', 'margins', 'roman', 'marks', 'notes', 'plain', 'small', 'arabic'):
             h[kind].update(rest.split())
         elif kind == 'leave':
             h[kind][rest[0]].append(re.compile(rest[2:]))
@@ -199,7 +208,7 @@ def page_lines(page, heads, margins=False):
                       or '*' in heads and capitals(lines[0])):
             lines = lines[1:]
     while lines and (len(letters(lines[-1])) < 3 or lines[-1].startswith('Digitized')
-                     or re.fullmatch(r'(?i)\W*vol[. ]+\w{1,4}\W*(\w \w)?\W*', lines[-1])):
+                     or re.fullmatch(r'(?i)\W*vol[. ]+\w{1,4}\W*(\w{1,2}(\W+\w{1,2})?)?\W*', lines[-1])):
         lines = lines[:-1]
     return lines
 
@@ -365,6 +374,11 @@ def small(x):
                   lambda m: m[0].lower() if m[0] in ('AND', 'IN', 'OF', 'THE') else m[0].capitalize(), x)
 
 
+def arabic(x):
+    """Names of the scan: "Benu- Julanda" is one name, and the apostrophe of "'Oman" opens no quotation."""
+    return AYIN.sub('', re.sub(r"(?<=\w)-\s+(?=['‘’`]?\s?[A-Z])", '-', x)).replace('-T-', "-'l-")
+
+
 def closed(x):
     """A passage that ends within a quotation of the book gets the mark that closes it."""
     last = [m for m in re.finditer(r"(?:^|(?<=[\s(—]))(?:'(?!(?:tis|twas|em)\b)|‘)(?=\w)", x, re.I)][-1:]
@@ -373,7 +387,7 @@ def closed(x):
     return x
 
 
-def passage(o, scans, after, mends=(), spelt=()):
+def passage(o, scans, after, mends=(), spelt=(), names=str):
     """The text of a pick, its pages and likeness, and where it begins; looked for from `after` on."""
     parts, places, start = [], [], None
     segs, joints = (o['find'], []) if o['own'] else (re.split(r'…|//', o['q']), re.findall(r'…|//', o['q']))
@@ -406,7 +420,7 @@ def passage(o, scans, after, mends=(), spelt=()):
             end += m.end() if m else 0
         while end < len(raw) and raw[end] in '.,;!?)’”':
             end += 1
-        parts.append(tidy(raw[begin:end]))
+        parts.append(tidy(names(raw[begin:end])))
         marks = s[0][2]
         places.append(([m for m in marks if m[0] <= i][-1], [m for m in marks if m[0] < max(k, i + 1)][-1], r, s))
         if s is scans[0]:
@@ -448,7 +462,8 @@ def records(h, ps):
             read[key] = [scan(*x, h['heads'][key], key in h['margins'], drops) for x in h['books'][key]]
         try:
             spelt = [plain] * (key in h['plain']) + [small] * (key in h['small'])
-            text, at, start = passage(o, read[key], last[key], h['mends'][key], spelt)
+            text, at, start = passage(o, read[key], last[key], h['mends'][key], spelt,
+                                      arabic if key in h['arabic'] else str)
         except LookupError as e:
             faults.append(str(e))
             continue
