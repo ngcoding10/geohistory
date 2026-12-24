@@ -1,7 +1,7 @@
 """Before and after: what a state replaced and what replaced it (data/succession.json).
 
 Two kinds of evidence, both one step only (no chains):
-  m  the yearly maps (Cliopatria 3400 BC-1885, CShapes 1886-2019): who held the land of a state (its own
+  m  the yearly maps (Cliopatria 3400 BC-1885, data/dated 1886-2019): who held the land of a state (its own
      shape and the shapes of its parts) on the map before it is first drawn, and who holds it after it is
      last drawn (also around a return after REAL_GAP years or more). Land is compared on a grid of points,
      each weighted by the area it stands for. A holder that only the maps name is listed from 10% of the
@@ -22,7 +22,7 @@ Two kinds of evidence, both one step only (no chains):
 Entries: [label, map year or None, flags, map name or None, enwiki title or None, Wikidata inception,
 Wikidata dissolution]. The map year is the year of the hand-over on the maps ("m" entries). Flags: w, m,
 s (broke away; the earlier state continued), u (a people or region from the sketch maps), r (the same land
-on the other map source: Cliopatria ends in 1885 and CShapes begins in 1886, with other names).
+on the other map source: Cliopatria ends in 1885 and data/dated begins in 1886, with other names).
 """
 import os
 import re
@@ -158,9 +158,9 @@ def from_maps():
                 years_of[r[1]].extend(range(y, end + 1))
                 if r[3]:
                     ruler_years[r[3]].update(range(y, end + 1))
-    csi = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    csi = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for y in range(csi['from'], csi['to'] + 1):
-        for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']:
+        for r in read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']:
             years_of[r[1]].append(y)
             if r[3]:
                 ruler_years[r[3]].add(y)
@@ -304,7 +304,7 @@ def maps_cached():
     import hashlib
     import json
     hsh = hashlib.sha1()
-    for src in ('clio', 'cshapes'):
+    for src in ('clio', 'dated'):
         d = os.path.join(DATA, src, 'years')
         for f in sorted(os.listdir(d)):
             hsh.update(json.dumps(read_json(os.path.join(d, f))['rows']).encode())

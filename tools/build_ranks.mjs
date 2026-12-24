@@ -7,7 +7,7 @@
 //
 //   node tools/build_ranks.mjs
 //
-// Every year of the yearly maps (Cliopatria to 1885, CShapes from 1886, its last map until today) is grouped as the
+// Every year of the yearly maps (Cliopatria to 1885, data/dated from 1886, its last map until today) is grouped as the
 // map groups it (js/groups.js attachGroups, the same code), so empires count as they are drawn in each year.
 import fs from 'fs';
 import path from 'path';
@@ -65,7 +65,7 @@ function polities(src, y) {
 }
 
 const clioIdx = read('clio/index.json');
-const csIdx = read('cshapes/index.json');
+const dIdx = read('dated/index.json');
 const clioStored = (y) => { let best = null; for (const s of clioIdx.years) { if (s > y) break; best = s; } return best; };
 const peak = new Map();
 let n = 0;
@@ -82,8 +82,8 @@ const visit = (src, stored, year) => {
   n++;
 };
 for (let y = clioIdx.from; y <= clioIdx.to; y++) if (y !== 0) visit('clio', clioStored(y), y);
-for (let y = csIdx.from; y <= csIdx.to; y++) visit('cshapes', y, y);
-for (let y = csIdx.to + 1; y <= MAX_YEAR; y++) visit('cshapes', csIdx.to, y);
+for (let y = dIdx.from; y <= dIdx.to; y++) visit('dated', y, y);
+for (let y = dIdx.to + 1; y <= MAX_YEAR; y++) visit('dated', dIdx.to, y);
 
 // in thousands of km², powers that reach 1,000 km² (the others choose by their size in the year, which is less)
 const z = {};

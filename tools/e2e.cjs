@@ -7,11 +7,12 @@ const path = require('path');
 const fs = require('fs');
 
 const ROOT = path.join(__dirname, '..');
-const PORT = 8765 + Math.floor(Math.random() * 200);
+const PORT = 8765 + (process.pid % 1000);   // parts run side by side
 const BASE = `http://127.0.0.1:${PORT}/`;
 const SHOTS = path.join(__dirname, 'screens');
 let failures = 0;
-const ONLY = process.env.E2E_ONLY || '';   // 'phone': only the phone, sheet, fill fallback and asset checks; 'suggest': only the suggestion form and admin page
+const ONLY = process.env.E2E_ONLY || '';   // 'phone': only the phone, sheet, fill fallback and asset checks; 'suggest': only the suggestion form and admin page; 'desktop': the rest (the three can run side by side)
+const part = (n) => !ONLY || ONLY === 'desktop' || ONLY === 'desktop' + n;
 const crypto = require('crypto');
 const ok = (cond, msg) => { console.log((cond ? 'PASS ' : 'FAIL ') + msg); if (!cond) failures++; };
 
@@ -294,13 +295,17 @@ async function r31Run(page, from, to, kind) {
         return show0.call(this, id, doc, opts);
       };
     }
+    // (durScale does not stretch the US fade: main.js gives it 0.75 s at most, two frames of the software renderer,
+    // and now and then neither fell between the two colours: it is slowed down here)
+    const us0 = M.setUSDate;
+    if (kind === 'us') M.setUSDate = function (d, sel, o) { return us0.call(this, d, sel, o?.dur ? { ...o, dur: o.dur * 5 } : o); };
     const t = G.travel; t.full = true; t.durScale = 4;
     G.travelTo(to);
     const t0 = performance.now();
     await new Promise((r) => setTimeout(r, 300));
     while ((t.running || M._run) && performance.now() - t0 < 90000) await new Promise((r) => setTimeout(r, 50));
     await new Promise((r) => setTimeout(r, 1500));   // (the US fade and the occupations' ends may outlast the change)
-    M.show = show0; m.off('render', onRender); t.durScale = 1;
+    M.show = show0; M.setUSDate = us0; m.off('render', onRender); t.durScale = 1;
     for (const id of hid) m.setLayoutProperty(id, 'visibility', 'visible');
     const luma = (c) => 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2];
     return {
@@ -418,7 +423,7 @@ async function r32Run(page, from, to) {
     browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
 
     // ---------------- desktop ----------------
-    if (!ONLY) {   // E2E_ONLY=phone runs only the phone checks (round 12) below
+    if (part(1)) {   // the desktop checks are in five parts, each with a page of its own (E2E_ONLY=desktop3 runs only the third)
     const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
     await page.goto(BASE + '?y=1700');
     await waitH1(page, 'The world in 1700');
@@ -509,7 +514,7 @@ async function r32Run(page, from, to) {
     ok(/Cliopatria/.test(await page.locator('#badgeInfo').innerText()), 'the badge explains that the map is derived from Cliopatria and approximate');
     await page.click('#badge');
 
-    // dated CShapes borders, the change strip, colonies
+    // the dated borders, the change strip, colonies
     await typeYear(page, '1914');
     await waitH1(page, 'The world in 1914');
     ok(/^Borders on 1 July 1914/.test(await page.locator('#badge').innerText()), '1914 uses dated borders (badge "Borders on 1 July 1914")');
@@ -518,14 +523,14 @@ async function r32Run(page, from, to) {
     await page.waitForSelector('.strip', { timeout: 30000 }).catch(() => {});
     ok(/Poland/.test(await page.locator('#panelBody').innerText()), '1772 "What changed this year" names the partition of Poland');
 
-    // after CShapes ends (2019) its last map stands, not the older sketch map of 2010 (Zaire, no South Sudan)
+    // after the last dated map (2019) it stands, not the older sketch map of 2010 (Zaire, no South Sudan)
     await typeYear(page, '2024');
     await waitH1(page, 'The world in 2024');
     await page.waitForFunction(() => window.__geo?.state.year === 2024 && window.__geo.state.snapDoc?.polities.some((p) => p.n === 'South Sudan'), null, { timeout: 60000 }).catch(() => {});
     await page.waitForFunction(() => /Crimea/.test(document.querySelector('#panelBody').innerText), null, { timeout: 30000 }).catch(() => {});
     const m24 = await page.evaluate(() => ({ n: window.__geo.state.snapDoc.polities.map((p) => p.n), badge: document.querySelector('#badge').textContent, t: document.querySelector('#panelBody').innerText }));
     ok(/^Borders on 1 July 2019/.test(m24.badge) && m24.n.includes('DR Congo') && m24.n.includes('South Sudan') && !m24.n.includes('Zaire') && /by Russia: Crimea/.test(m24.t),
-      `2024 shows the last CShapes map (badge "${m24.badge}": DR Congo and South Sudan, no Zaire), and the year panel lists Crimea as annexed by Russia`);
+      `2024 shows the last dated map (badge "${m24.badge}": DR Congo and South Sudan, no Zaire), and the year panel lists Crimea as annexed by Russia`);
 
     // click a territory on the map
     await typeYear(page, '1776');
@@ -557,8 +562,9 @@ async function r32Run(page, from, to) {
       const r = await page.locator('#results').innerText();
       ok(/Prussia|Constantinople/.test(r), `fuzzy search "${q}" finds something (${r.split('\n')[0]})`);
     }
-    // states drawn only on the filled land of the CShapes years (tools/build_cs_fill.py, tools/map_patch.py), by an alias too
-    for (const [q, want] of [['mahdist sudan', /Mahdist State/], ['spitsbergen', /Svalbard/]]) {
+    // states drawn only on the filled land of the dated years (tools/build_dated_fill.py, tools/map_patch.py), by an alias too,
+    // and a small territory the maps have had since December 2026
+    for (const [q, want] of [['mahdist sudan', /Mahdist State/], ['free territory of trieste', /Free Territory of Trieste/], ['tannu tuva', /Tannu Tuva/]]) {
       await page.fill('#q', q);
       await page.waitForSelector('#results li[data-i]', { timeout: 30000 }).catch(() => {});
       const r = await page.locator('#results').innerText();
@@ -607,7 +613,7 @@ async function r32Run(page, from, to) {
     const qing = await page.locator('#panelBody').innerText();
     ok(/Kangxi Emperor/.test(qing) && /curated/i.test(qing), 'the Qing panel in 1700 names the Kangxi Emperor, tagged curated');
     ok(/Also called/i.test(qing) && /Manchu Empire/.test(qing), 'the Qing panel lists its aliases (Manchu Empire)');
-    ok(/Cliopatria gives this shape for/.test(qing) && !/undefined|\(CShapes\)/.test(qing), 'the Qing panel in 1700 says which years Cliopatria gives its shape for (not CShapes dates)');
+    ok(/Cliopatria gives this shape for/.test(qing) && !/undefined|Drawn with these borders/.test(qing), 'the Qing panel in 1700 says which years Cliopatria gives its shape for (not the dates of the yearly maps)');
     await page.goto(BASE + '?y=1680&c=' + encodeURIComponent('Kingdom of Scotland'));
     await waitH1(page, 'Kingdom of Scotland');
     const scot = await page.locator('#panelBody').innerText();
@@ -665,20 +671,22 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'Danish India');
     await page.waitForFunction(() => /map note/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
     ok(/Serampore/.test(await page.locator('#panelBody').innerText()), 'the Danish India panel in 1800 carries the map note about Serampore and Calcutta');
-    // China: the Hong Kong, Macau and leased-ports notes while each applies; the last links all six of its articles by title
-    const cnNotes = async (y) => {
-      await page.goto(BASE + `?y=${y}&c=China`);
-      await waitH1(page, 'China');
-      await page.waitForFunction(() => /CShapes draws Macau/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
+    // China: the leased-ports note while it applies, with all six of its articles by title; Hong Kong and Macau are drawn
+    // apart, each with its own note, until China took them back
+    const cnNotes = async (y, c = 'China') => {
+      await page.goto(BASE + `?y=${y}&c=${encodeURIComponent(c)}`);
+      await waitH1(page, c);
+      await page.waitForFunction(() => document.querySelector('#panelBody p.note'), null, { timeout: 15000 }).catch(() => {});
       return page.evaluate(() => [...document.querySelectorAll('#panelBody p.note')].map((e) => e.innerText).filter((t) => /^map note/.test(t)));
     };
-    const cn1900 = await cnNotes(1900), cn1998 = await cnNotes(1998);
+    const cn1900 = await cnNotes(1900), hk1900 = await cnNotes(1900, 'Hong Kong'), mo1998 = await cnNotes(1998, 'Macau');
     const ports = cn1900.find((t) => /Kiautschou Bay/.test(t)) || '';
-    ok(cn1900.some((t) => /draws Hong Kong/.test(t)) && cn1900.some((t) => /draws Macau/.test(t))
-      && /Sources: Kiautschou Bay Leased Territory, Siege of Tsingtao, British Weihaiwei, Guangzhouwan, Convention for the Lease of the Liaotung Peninsula, Treaty of Portsmouth$/.test(ports.trim()),
-    `the China panel in 1900 has the Hong Kong, Macau and leased-ports notes, the last with its six sources by title (${cn1900.length} notes; ${ports.slice(-120)})`);
-    ok(cn1998.some((t) => /draws Macau/.test(t)) && !cn1998.some((t) => /draws Hong Kong|Kiautschou/.test(t)),
-      `the China panel in 1998 keeps the Macau note and drops Hong Kong (handed over in 1997) and the leased ports (${cn1998.length} notes)`);
+    ok(/Sources: Kiautschou Bay Leased Territory, Siege of Tsingtao, British Weihaiwei, Guangzhouwan, Convention for the Lease of the Liaotung Peninsula, Treaty of Portsmouth$/.test(ports.trim()),
+      `the China panel in 1900 has the leased-ports note with its six sources by title (${cn1900.length} notes; ${ports.slice(-120)})`);
+    ok(hk1900.some((t) => /British colony from 1841/.test(t)) && mo1998.some((t) => /Portuguese rule/.test(t)),
+      `Hong Kong in 1900 and Macau in 1998 are territories of their own, each with its note (${hk1900.length}, ${mo1998.length})`);
+    const cn98 = await page.evaluate(async () => { const n = (y) => window.__geo.goToYear(y).then(() => 0); await n(1998); const d = window.__geo.state.snapDoc; return d.polities.map((p) => p.n).filter((x) => /Hong Kong|Macau/.test(x)); }).catch((e) => [String(e)]);
+    ok(!cn98.includes('Hong Kong') && cn98.includes('Macau'), `1998: Hong Kong is in China again, Macau not yet (${cn98.join(', ')})`);
     await page.click('#q');
     await page.fill('#q', 'Manchu Empire');
     await page.waitForSelector('#results li[data-i]', { timeout: 30000 });
@@ -751,6 +759,14 @@ async function r32Run(page, from, to) {
     ok(/^Byzantine Empire\s*Territory/.test(firstHit), `searching "bizantine empir" puts the territory first ("${firstHit.replace(/\n/g, ' ')}")`);
     await page.keyboard.press('Escape');
 
+    ok(errors.length === 0, `no console errors in desktop part 1${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(2)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    const polAt = async (y) => { await page.goto(BASE + '?y=' + y); await waitH1(page, 'The world in ' + (y < 0 ? (-y).toLocaleString('en-US') + ' BC' : y)); await page.waitForFunction((yy) => window.__geo?.state.year === yy && window.__geo.state.snapDoc && window.__geo.map?.ready, y, { timeout: 60000 }); await page.waitForTimeout(600); return page.evaluate(() => window.__geo.state.snapDoc.polities.map((p) => ({ n: p.n, s: p.s || '', u: !!p.under }))); };
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- empires and their parts ----------------
     await page.goto(BASE + '?y=1914&v=flat');
     await waitH1(page, 'The world in 1914');
@@ -765,7 +781,8 @@ async function r32Run(page, from, to) {
     ok(grp.india.g === grp.canada.g && grp.india.c === grp.canada.c && grp.india.s === grp.canada.s && grp.india.c !== grp.france.c,
       '1914: India and Canada share the empire colour and draw slot, France has another colour');
     await page.evaluate(() => window.__geo.map.map.jumpTo({ center: [60, 25], zoom: 1.6 }));
-    await page.waitForTimeout(4000);
+    await page.waitForFunction(() => window.__geo.map.map.queryRenderedFeatures({ layers: ['lbl-emp', 'lbl-emp-fb', 'lbl-emp-line'] }).some((f) => f.properties.n === 'British Empire'), null, { timeout: 40000 }).catch(() => {});
+    await page.waitForTimeout(1500);
     const lowZoom = await page.evaluate(() => {
       const m = window.__geo.map.map;
       const names = (ls) => m.queryRenderedFeatures({ layers: ls }).map((f) => f.properties.n);
@@ -897,7 +914,7 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'Poland');
     await page.waitForSelector('#panelBody .facts');
     ok((await page.locator('#panelBody .occ').count()) === 0, '1938: Poland is not marked occupied');
-    // Crimea: CShapes gives it to Russia from 18 March 2014; the map keeps the recognised border and hatches it
+    // Crimea: the map keeps the recognised border and hatches what Russia annexed on 18 March 2014
     await page.goto(BASE + '?y=2015&v=flat&c=Ukraine');
     await waitH1(page, 'Ukraine');
     await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
@@ -912,8 +929,8 @@ async function r32Run(page, from, to) {
     });
     ok(ua15.at === 'Ukraine' && /Crimea: annexed by Russia since 18 March 2014/.test(ua15.occ) && ua15.hatch,
       `2015: Simferopol is inside Ukraine on the map (${ua15.at}), Crimea is hatched in Russia's colour, and the Ukraine panel says "Crimea: annexed by Russia since 18 March 2014"`);
-    // round 41: the territories Israel took in 1967, East Timor from 1976 and northern Cyprus, which CShapes draws inside
-    // Israel and Indonesia (Cyprus whole): the map keeps the recognised borders and hatches them (tools/curated/cshapes_keep.json)
+    // round 41: the territories Israel took in 1967, East Timor from 1975 and northern Cyprus: the map keeps the recognised
+    // borders and hatches them (tools/dated_units.py, tools/curated/occupations.json)
     const at41 = async (url, h1) => {
       await page.goto(BASE + url);
       await waitH1(page, h1);
@@ -926,7 +943,7 @@ async function r32Run(page, from, to) {
         const at = Object.fromEntries(Object.entries(pts).map(([k, [x, y]]) => { const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry)); return [k, f ? doc.polities[f.properties.k].n : null]; }));
         return { at, by: [...new Set(window.__geo.map.map.querySourceFeatures('occ').map((ft) => ft.properties.by))],
           occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), facts: document.querySelector('#panelBody .facts')?.innerText || '' };
-      }, { ramallah: [35.2034, 31.9038], oldCity: [35.2354, 31.7781], westJm: [35.2053, 31.7767], gaza: [34.4668, 31.5017], arish: [33.80, 31.13], quneitra: [35.824, 33.125], dili: [125.57, -8.56], kupang: [123.6, -10.17], kyrenia: [33.32, 35.34] });
+      }, { ramallah: [35.2034, 31.9038], oldCity: [35.2354, 31.7781], westJm: [35.2053, 31.7767], gaza: [34.4668, 31.5017], arish: [33.80, 31.13], quneitra: [35.824, 33.125], dili: [125.57, -8.56], kupang: [123.6, -10.17], kyrenia: [33.32, 35.33] });
     };
     const wb75 = await at41('?y=1975&v=flat&c=West%20Bank', 'West Bank');
     ok(wb75.at.ramallah === 'West Bank' && wb75.at.oldCity === 'West Bank' && wb75.at.westJm === 'Israel' && wb75.at.gaza === 'Gaza' && wb75.at.arish === 'Egypt' && wb75.at.quneitra === 'Syria'
@@ -939,7 +956,7 @@ async function r32Run(page, from, to) {
     ok(cy90.at.kyrenia === 'Cyprus' && cy90.by.includes('Turkey') && /Northern Cyprus: occupied by Turkey since 20 July 1974/.test(cy90.occ),
       `1990: Kyrenia is inside Cyprus on the map (${cy90.at.kyrenia}), the north is hatched in Turkey's colour (${cy90.by.join(', ')}), and the Cyprus panel says "Northern Cyprus: occupied by Turkey since 20 July 1974"`);
     // round 42: the Greek-held west of Anatolia and eastern Thrace, 1920 to 1922 (Cliopatria's outline of Greece cut to
-    // CShapes' Ottoman Empire, which keeps them): hatched in Greece's colour over the Ottoman Empire; Ankara is not
+    // the map's Ottoman Empire, which keeps them): hatched in Greece's colour over the Ottoman Empire; Ankara is not
     await page.goto(BASE + '?y=1921&v=flat&c=Ottoman%20Empire');
     await waitH1(page, 'Ottoman Empire');
     await page.waitForSelector('#panelBody .occ', { timeout: 30000 }).catch(() => {});
@@ -1012,8 +1029,8 @@ async function r32Run(page, from, to) {
     const rh27 = await rhine(1927);
     ok(rh27.at.cologne === '' && rh27.at.aachen === 'Belgium' && rh27.at.kaisersl === 'France' && !rh27.ce['the United Kingdom'],
       `1927: after the British left in January 1926, Cologne is not hatched; Aachen is Belgian and Kaiserslautern French (${JSON.stringify(rh27.at)})`);
-    // 1919: CShapes moves Austria's lost lands on 10 September 1919 (Treaty of Saint-Germain); the map of 1919 draws
-    // the six units that change that day as on that day (tools/curated/cshapes_early.json)
+    // 1919: Austria-Hungary's lands are with the states that took them in October and November 1918, not in a large Austria
+    // or Hungary that no longer existed
     await page.goto(BASE + '?y=1919&v=flat&c=Austria');
     await waitH1(page, 'Austria');
     await page.waitForSelector('#panelBody .facts');
@@ -1022,12 +1039,12 @@ async function r32Run(page, from, to) {
       const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
       const inGeom = (x, y, g) => (g.type === 'Polygon' ? [g.coordinates] : g.coordinates).some((q) => inRing(x, y, q[0]) && !q.slice(1).some((h) => inRing(x, y, h)));
       const at = (x, y) => { const f = doc.features.find((ft) => ft.geometry && inGeom(x, y, ft.geometry)); return f ? doc.polities[f.properties.k].n : null; };
-      return { lviv: at(24.03, 49.84), ljubljana: at(14.51, 46.05), bolzano: at(11.35, 46.5), chernivtsi: at(25.94, 48.29), vienna: at(16.37, 48.21),
+      return { lviv: at(24.03, 49.84), ljubljana: at(14.51, 46.05), bolzano: at(11.35, 46.5), chernivtsi: at(25.94, 48.29), vienna: at(16.37, 48.21), cluj: at(23.6, 46.77), zagreb: at(15.98, 45.81), bratislava: at(17.11, 48.17),
         map: [...document.querySelectorAll('#panelBody .facts dt')].find((d) => d.textContent === 'Map')?.nextElementSibling?.innerText || '' };
     });
     ok(at19.lviv === 'Poland' && at19.ljubljana === 'Kingdom of Serbs, Croats and Slovenes' && at19.bolzano === 'Italy' && at19.chernivtsi === 'Romania' && at19.vienna === 'Austria'
-      && /Saint-Germain/.test(at19.map),
-      `1919: Lviv is in Poland (${at19.lviv}), Ljubljana in the Kingdom of Serbs, Croats and Slovenes (${at19.ljubljana}), Bolzano in Italy (${at19.bolzano}), Chernivtsi in Romania (${at19.chernivtsi}), Vienna in Austria (${at19.vienna}); the Austria panel names the Treaty of Saint-Germain ("${at19.map.slice(0, 90)}")`);
+      && at19.cluj === 'Romania' && at19.zagreb === 'Kingdom of Serbs, Croats and Slovenes' && at19.bratislava === 'Czechoslovakia',
+      `1919: Lviv is in Poland (${at19.lviv}), Ljubljana in the Kingdom of Serbs, Croats and Slovenes (${at19.ljubljana}), Bolzano in Italy (${at19.bolzano}), Chernivtsi in Romania (${at19.chernivtsi}), Vienna in Austria (${at19.vienna}), Cluj in Romania (${at19.cluj}), Zagreb in ${at19.zagreb}, Bratislava in ${at19.bratislava}`);
     const p117 = await polAt(117);
     ok(p117.some((p) => /Irish kingdoms/.test(p.n) && p.u) && p117.some((p) => /Germanic peoples/.test(p.n) && p.u), 'AD 117: Ireland and Germania are labelled as peoples (italic, from the sketch maps), not left blank');
     const p1770 = await polAt(1770);
@@ -1038,6 +1055,15 @@ async function r32Run(page, from, to) {
     await page.waitForFunction(() => /In office in 1935/i.test(document.querySelector('#panelBody').innerText), null, { timeout: 30000 });
     ok(/Stalin/.test(await page.locator('#panelBody').innerText()), '1935: Stalin is listed in office for the Soviet Union');
 
+    ok(errors.length === 0, `no console errors in desktop part 2${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(3)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    const PLC = 'Polish–Lithuanian Commonwealth', JAG = 'Poland and Lithuania (Jagiellon union)';
+    const mapNames = () => page.evaluate(() => window.__geo.map.map.querySourceFeatures('labels').filter((f) => f.properties.t === 'e').map((f) => f.properties.n));
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- time travel: the map runs through every stored map between two years ----------------
     await page.goto(BASE + '?y=1914&v=flat');
     await waitH1(page, 'The world in 1914');
@@ -1081,6 +1107,18 @@ async function r32Run(page, from, to) {
     const n1570 = await mapNames();
     ok(plc.year === 1570 && plc.shown.includes(1569) && n1570.includes(PLC) && !n1570.includes(JAG),
       `1568 -> 1570 shows the change of 1569, in which Poland and Lithuania become the Polish–Lithuanian Commonwealth on the same border map (seen ${plc.seen.join(',')}, animated ${plc.shown.join(',')})`);
+    // a map that is still being put in when the years run (the opening one, on a slow device) must not come on over
+    // them: here the map of 1570, held back for 4 s
+    await page.evaluate(() => {
+      const g = window.__geo, m = g.map, stage = m.stage;
+      let n = 0;
+      m.stage = async (doc) => { const late = !n++, id = await stage.call(m, doc); if (late) await new Promise((r) => setTimeout(r, 4000)); return id; };
+      window.__late = m.setSnapshot(g.state.snapDoc, { fade: false }).then(() => { delete m.stage; window.__lateIn = true; });
+      g.travelTo(1567);
+    });
+    await page.waitForFunction(() => window.__lateIn && !window.__geo.travel.running, null, { timeout: 60000 });
+    const late = await page.evaluate(() => ({ year: window.__geo.state.year, right: window.__geo.map.shownDoc() === window.__geo.state.snapDoc }));
+    ok(late.year === 1567 && late.right, `a map still being put in when the years run does not come on over them (1570 -> 1567 rests on the map of ${late.year}: ${late.right})`);
     // at world zoom a large name moves aside from an event marker on its label point (it was fixed there, and hidden)
     await page.goto(BASE + '?y=1903&v=flat');
     await waitH1(page, 'The world in 1903');
@@ -1153,7 +1191,13 @@ async function r32Run(page, from, to) {
     if (inStep.rest > 0) await waitH1(page, `The world in ${inStep.rest}`);
     ok(inStep.rest === inStep.y, `Pause pressed as the map of ${inStep.y} comes in rests on ${inStep.rest} (map ${inStep.snap}); it rested on the year before, whose map came back`);
 
-    {
+    ok(errors.length === 0, `no console errors in desktop part 3${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(4)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- round 8: only changed land animates; next/previous change; timeline ticks ----------------
     await page.goto(BASE + '?y=1990&v=flat');
     await waitH1(page, 'The world in 1990');
@@ -1163,27 +1207,32 @@ async function r32Run(page, from, to) {
     // a fixed spot in China (unchanged in 1991-1992) and the map's stack opacities, sampled through the change
     const spot = await page.evaluate(() => { const p = window.__geo.map.map.project([104, 33]); return [Math.round(p.x), Math.round(p.y)]; });
     const mbox = await page.locator("#map").boundingBox();
+    // the leaving land's lines, in every frame: in the leave source with the id of their land (w: the unseen line that
+    // the map draws once beforehand, so that the first real one does not stutter)
+    await page.evaluate(() => {
+      const m = window.__geo.map.map, seen = window.__leave = { land: 0, lines: 0, orphan: 0 };
+      window.__leaveOff = () => m.off('render', look);
+      const look = () => {
+        const fs = m.querySourceFeatures('leave').filter((f) => f.properties.w !== 1), land = new Set(fs.filter((f) => f.properties.ol !== 1).map((f) => f.id));
+        const ls = fs.filter((f) => f.properties.ol === 1);
+        if (ls.length > seen.lines) Object.assign(seen, { land: land.size, lines: ls.length, orphan: ls.filter((f) => !land.has(f.id)).length });
+      };
+      m.on('render', look);
+    });
     await page.evaluate(() => { const t = window.__geo.travel; t.full = true; t.durScale = 6; window.__mid = []; window.__geo.travelTo(1992); });
     const px = [];
     const opac = [];
     const fxSeen = { a: new Set(), e: new Set(), o: new Set() };
-    const leaveSeen = { land: 0, lines: 0, orphan: 0 };
     for (let i = 0; i < 8; i++) {
       const buf = await page.screenshot({ clip: { x: mbox.x + spot[0], y: mbox.y + spot[1], width: 2, height: 2 } });
       px.push(buf.toString('base64'));
       opac.push(await page.evaluate(() => { const M = window.__geo.map, m = M.map; return ['A', 'B', 'C'].map((s) => m.getPaintProperty('fill0' + s, 'fill-opacity')).join(','); }));
       const st = await page.evaluate(() => { const m = window.__geo.map.map; const out = []; for (let j = 0; j < 40; j++) { out.push(m.getFeatureState({ source: 'fx', id: j }), m.getFeatureState({ source: 'leave', id: j })); } return out; });
       for (const x of st) for (const k of ['a', 'e', 'o']) if (typeof x[k] === 'number') fxSeen[k].add(x[k]);
-      // the leaving land's lines: in the leave source with the id of their land
-      const lv = await page.evaluate(() => {
-        const fs = window.__geo.map.map.querySourceFeatures('leave'), land = new Set(fs.filter((f) => f.properties.ol !== 1).map((f) => f.id));
-        const ls = fs.filter((f) => f.properties.ol === 1);
-        return { land: land.size, lines: ls.length, orphan: ls.filter((f) => !land.has(f.id)).length };
-      });
-      if (lv.lines > leaveSeen.lines) Object.assign(leaveSeen, lv);
       await page.waitForTimeout(250);
     }
     await page.waitForFunction(() => !window.__geo.travel.running, null, { timeout: 120000 });
+    const leaveSeen = await page.evaluate(() => { window.__leaveOff(); return window.__leave; });
     const lc = await page.evaluate(() => ({ ...window.__geo.map.lastChange, n: window.__geo.state.snapDoc.features.length }));
     ok(new Set(px).size === 1, `while 1991 -> 1992 runs, unchanged land (China) never changes colour (${new Set(px).size} distinct samples in ${px.length})`);
     ok(opac.every((o) => o.split(',').every((v) => v === '0' || v === '1')), `stacks are only ever fully on or off, never cross-faded (${[...new Set(opac)].join(' | ')})`);
@@ -1276,7 +1325,9 @@ async function r32Run(page, from, to) {
     const top45 = await page.evaluate(async () => {
       const M = window.__geo.map, t = window.__geo.travel, load0 = M._load;
       let data = null;
-      M._load = function (id, fs) { if (id === 'leave' && fs.length && !data) data = fs; return load0.call(this, id, fs); };
+      // (_run: the change's own land. The map's warm-up puts a line of its own in that source some seconds after the
+      // page opens, _warmUp in js/map.js; on a slow run it came just before the change and was taken for its land)
+      M._load = function (id, fs) { if (id === 'leave' && fs.length && this._run && !data) data = fs; return load0.call(this, id, fs); };
       t.full = true; t.durScale = 6;
       window.__geo.travelTo(1487);
       const t0 = performance.now();
@@ -1357,7 +1408,7 @@ async function r32Run(page, from, to) {
     await page.waitForFunction(() => /held by the Soviet Union/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).catch(() => {});
     const pl39 = await page.evaluate(() => [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '));
     ok(/held by the Soviet Union, outline of 1940/.test(pl39), '1 October 1939: the Soviet part of Poland is drawn from Cliopatria\'s outline of 1940, and the panel names that year');
-    // round 37: CShapes draws the Ottoman Empire whole until the mandates of 1920; the parts that British, French
+    // round 37: the maps draw the Ottoman Empire whole until the mandates of 1920; the parts that British, French
     // and Russian forces held in and after the First World War are hatched (Cliopatria's outlines cut to it)
     await page.goto(BASE + '?y=1917&v=flat');
     await waitH1(page, 'The world in 1917');
@@ -1377,50 +1428,47 @@ async function r32Run(page, from, to) {
     await waitH1(page, 'Ottoman Empire');
     await page.waitForFunction(() => document.querySelectorAll('#panelBody .occ').length >= 2, null, { timeout: 30000 }).catch(() => {});
     const ot19 = await page.evaluate(() => ({ occ: [...document.querySelectorAll('#panelBody .occ')].map((e) => e.innerText).join(' | '), t: document.querySelector('#panelBody').innerText }));
-    ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && /King of the Hejaz/.test(ot19.t),
-      `1919: the Ottoman Empire panel lists the British and the French parts and has the note on the Hejaz (${ot19.occ.slice(0, 200)})`);
-    // round 38: the land CShapes leaves blank (inland Africa in 1886, Arabia until 1932, Greenland) is filled as the
-    // maps before 1886 are: states Cliopatria has (tools/curated/cs_fill.json) and the sketch maps' peoples and regions
+    ok(/Mesopotamia and the Straits: held by the United Kingdom, outline of 1919/.test(ot19.occ) && /Cilicia: held by France, outline of 1919/.test(ot19.occ) && !/King of the Hejaz/.test(ot19.t),
+      `1919: the Ottoman Empire panel lists the British and the French parts (${ot19.occ.slice(0, 200)})`);
+    await page.goto(BASE + '?y=1919&v=flat&c=Kingdom+of+Hejaz');
+    await waitH1(page, 'Kingdom of Hejaz');
+    const hj19 = await page.waitForFunction(() => /King of the Hejaz in June 1916/.test(document.querySelector('#panelBody')?.innerText || ''), null, { timeout: 30000 }).then(() => true, () => false);
+    ok(hj19, '1919: the Kingdom of Hejaz is drawn apart from the Ottoman Empire, with the note on its king');
+    // round 38: the land no state or colony had reached (inland Africa in 1886) is filled as the maps before 1886
+    // are: states Cliopatria has (tools/curated/dated_fill.json) and the sketch maps' peoples and regions
     await page.goto(BASE + '?y=1886&v=flat');
     await waitH1(page, 'The world in 1886');
-    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'cshapes', null, { timeout: 60000 }).catch(() => {});
-    const s86 = await page.evaluate(() => { const d = window.__geo.state.snapDoc; return { fill: d.polities.filter((p) => p.fill).map((p) => p.n), under: d.polities.filter((p) => p.under).map((p) => p.n) }; });
-    ok(['Sokoto Caliphate', 'Mahdist State', 'Emirate of Jabal Shammar', 'Greenland'].every((n) => s86.fill.includes(n)) && ['Buganda', 'Tuareg and other Saharan peoples'].every((n) => s86.under.includes(n)),
-      `1886: the states CShapes lacks are drawn from Cliopatria (${s86.fill.length}: ${s86.fill.slice(0, 6).join(', ')} …) and the sketch map's regions under them (${s86.under.length})`);
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'dated', null, { timeout: 60000 }).catch(() => {});
+    const s86 = await page.evaluate(() => { const d = window.__geo.state.snapDoc; return { all: d.polities.map((p) => p.n), fill: d.polities.filter((p) => p.fill).map((p) => p.n), under: d.polities.filter((p) => p.under).map((p) => p.n) }; });
+    ok(['Sokoto Caliphate', 'Mahdist State', 'Ashanti Empire'].every((n) => s86.fill.includes(n)) && ['Emirate of Jabal Shammar', 'Greenland'].every((n) => s86.all.includes(n) && !s86.fill.includes(n)) && ['Buganda', 'Tuareg and other Saharan peoples'].every((n) => s86.under.includes(n)),
+      `1886: states no colony had reached are drawn from Cliopatria (${s86.fill.length}: ${s86.fill.slice(0, 6).join(', ')} …) and the sketch map's regions under them (${s86.under.length})`);
     await page.goto(BASE + '?y=1890&v=flat&c=Mahdist+State');
     await waitH1(page, 'Mahdist State');
     const md90 = await page.evaluate(() => document.querySelector('#panelBody').innerText);
-    ok(/Not in CShapes: Cliopatria's outline of Mahdist State/.test(md90), `1890: the Mahdist State's panel says the outline is Cliopatria's, where CShapes has no state (${(md90.match(/Not in CShapes[^\n]*/) || [''])[0]})`);
-    // Ethiopia's land beyond CShapes' outline (Menelik's south, 1886-1896) is drawn as Ethiopia: one group, one colour
-    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.groups?.length, null, { timeout: 60000 }).catch(() => {});
-    const et90 = await page.evaluate(() => {
-      const d = window.__geo.state.snapDoc;
-      const e = d.polities.find((p) => p.n === 'Ethiopian Empire'), h = d.polities.find((p) => p.n === 'Ethiopia' && !p.fill);
-      return { same: !!e && !!h && e.g === h.g, c: [e?.color, h?.color], n: h ? d.groups?.[h.g]?.name : null };
-    });
-    ok(et90.same && et90.c[0] === et90.c[1] && et90.n === 'Ethiopia', `1890: Ethiopia's land beyond CShapes' outline is drawn in Ethiopia's group and colour (${et90.c.join(' ')}, ${et90.n})`);
-    // the months of 1904 between two CShapes dates (French West Africa ends on 7 April 1904, French Sudan and Niger begin
-    // on 1 January 1905): its own outline of the day before is drawn, not blank land under old sketch-map names
+    ok(/Cliopatria's outline of Mahdist State for .*drawn where no colony had reached/.test(md90), `1890: the Mahdist State's panel says the outline is Cliopatria's (${(md90.match(/Cliopatria's outline of[^\n]*/) || [''])[0]})`);
+    // no land is blank between two dates: West Africa in 1904 is the French colonies, in the French Empire's colour
     await page.goto(BASE + '?y=1904&v=flat');
     await waitH1(page, 'The world in 1904');
-    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'cshapes' && window.__geo.state.snapDoc.polities.some((p) => p.fill), null, { timeout: 60000 }).catch(() => {});
-    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.groups?.length, null, { timeout: 60000 }).catch(() => {});
+    await page.waitForFunction(() => window.__geo?.state?.snapDoc?.src === 'dated' && window.__geo.state.snapDoc.groups?.length, null, { timeout: 60000 }).catch(() => {});
     const fw04 = await page.evaluate(() => {
-      const d = window.__geo.state.snapDoc, f = d.polities.find((p) => p.n === 'French West Africa' && p.fill?.cs);
-      return { a: f?.a || 0, tk: d.polities.some((p) => p.n === 'Tukular Caliphate'), g: f ? d.groups?.[f.g]?.name : null };
+      const d = window.__geo.state.snapDoc, of = (n) => d.polities.find((p) => p.n === n), g = (n) => { const p = of(n); return p ? d.groups?.[p.g]?.name : null; };
+      return { niger: g('Niger'), senegal: g('Senegal'), guinea: g('French Guinea'), a: d.polities.filter((p) => d.groups?.[p.g]?.name === 'French Empire').reduce((t, p) => t + (p.a || 0), 0) };
     });
-    // with its ruler from the curated list it is a dependency of the French Empire, in its colour as in 1903 and 1905
-    ok(fw04.a > 2e6 && !fw04.tk && fw04.g === 'French Empire', `1904: French West Africa is drawn across CShapes' gap, in the French Empire (${Math.round(fw04.a / 1000)}k km², group ${fw04.g}; Tukular Caliphate gone: ${!fw04.tk})`);
+    ok(fw04.niger === 'French Empire' && fw04.senegal === 'French Empire' && fw04.guinea === 'French Empire' && fw04.a > 7e6, `1904: Niger, Senegal and French Guinea are in the French Empire (${Math.round(fw04.a / 1000)}k km² in all)`);
     await page.goto(BASE + '?y=1950&v=flat&c=Greenland');
     await waitH1(page, 'Greenland');
     const gl50 = await page.evaluate(() => document.querySelector('#panelBody').innerText);
-    ok(/Part of\s*Danish Realm/.test(gl50) && /Not in CShapes/.test(gl50), '1950: Greenland is on the map, part of the Danish Realm');
-    // Svalbard, which no source draws: today's outline, in Norway's group from 1926 (the Svalbard Treaty came into force in 1925)
-    const sv50 = await page.evaluate(() => {
-      const d = window.__geo.state.snapDoc, s = d.polities.find((p) => p.n === 'Svalbard' && p.fill?.ne), n = d.polities.find((p) => p.n === 'Norway' && !p.fill);
-      return { a: s?.a || 0, same: !!s && !!n && s.g === n.g };
+    ok(/Part of\s*Danish Realm/.test(gl50), '1950: Greenland is on the map, part of the Danish Realm');
+    // Svalbard: in Norway from 1926 (the Svalbard Treaty came into force on 14 August 1925), nobody's before
+    const sv = await page.evaluate(async () => {
+      const inRing = (x, y, r) => { let c = false; for (let i = 0, j = r.length - 1; i < r.length; j = i++) { const [xi, yi] = r[i], [xj, yj] = r[j]; if ((yi > y) !== (yj > y) && x < (xj - xi) * (y - yi) / (yj - yi) + xi) c = !c; } return c; };
+      const at = (x, y) => { const d = window.__geo.state.snapDoc; const f = d.features.find((ft) => ft.geometry && (ft.geometry.type === 'Polygon' ? [ft.geometry.coordinates] : ft.geometry.coordinates).some((q) => inRing(x, y, q[0]))); return f ? d.polities[f.properties.k].n : null; };
+      const out = { 1950: at(16, 78.6) };
+      await window.__geo.goToYear(1920); for (let i = 0; i < 100 && window.__geo.state.snapDoc?.fy !== 1920; i++) await new Promise((r) => setTimeout(r, 200));
+      out[1920] = at(16, 78.6);
+      return out;
     });
-    ok(sv50.a > 40000 && sv50.same, `1950: Svalbard is drawn in Norway's group (${Math.round(sv50.a / 1000)}k km²)`);
+    ok(sv[1950] === 'Norway' && sv[1920] === null, `Svalbard is drawn in Norway in 1950 (${sv[1950]}) and in no state in 1920 (${sv[1920]})`);
     // round 22: the powers choose their colours in the order of the largest each ever is (data/ranks.json), the same
     // in every year: by their size in the year shown, neighbours of about the same size took turns to choose first
     await page.goto(BASE + '?y=1840');
@@ -1516,6 +1564,13 @@ async function r32Run(page, from, to) {
     ok(tk.length >= 8 && tk.some((t) => / BC$/.test(t)) && tk.some((t) => /^AD /.test(t)) && tk.includes('1900'), `the timeline has labelled ticks (${tk.join(', ')})`);
     ok((await page.locator('[data-step]').count()) === 0 && (await page.locator('#speedSel option').count()) === 4, 'no +1/+10/+100 buttons; one speed control with 4 named speeds');
 
+    ok(errors.length === 0, `no console errors in desktop part 4${errors.length ? ': ' + errors.slice(0, 5).join(' | ') : ''}`);
+    await page.context().close();
+    }
+    if (part(5)) {
+    const { page, errors } = await newPage(browser, { width: 1280, height: 800 });
+    await page.goto(BASE + '?y=1914');
+    await waitH1(page, 'The world in 1914');
     // ---------------- round 8: war on the map and the key ----------------
     await page.goto(BASE + '?y=1916&v=flat');
     await waitH1(page, 'The world in 1916');
@@ -1573,7 +1628,6 @@ async function r32Run(page, from, to) {
     await page.click('#key .key-toggle');
     ok(await page.locator('#keyBody').isHidden(), 'the key collapses');
     await page.click('#key .key-toggle');
-    }
     // ---------------- flags: fills from today's country's flag, badges with the flag at the time ----------------
     const { page: fp, errors: fErr, ctx: fCtx } = await newPage(browser, { width: 1280, height: 800 });
     const atYear = async (y, view, fill = '') => {
@@ -1690,8 +1744,8 @@ async function r32Run(page, from, to) {
     };
     const otNow = await tnOf(() => window.__geo.selectPolityByName('Ottoman Empire', { fly: false }));
     const brNow = await tnOf(() => window.__geo.selectEmpire('britain', { fly: false }));
-    ok(/Today, largely in ?Turkey and Saudi Arabia/.test(otNow) && /Ruled from today's ?United Kingdom/.test(brNow),
-      `1914: the Ottoman Empire's land is today largely in Turkey and Saudi Arabia (not "mostly Turkey": ${otNow}); the British Empire is ruled from today's United Kingdom (${brNow})`);
+    ok(/Today, largely in ?Turkey, Saudi Arabia and Iraq/.test(otNow) && /Ruled from today's ?United Kingdom/.test(brNow),
+      `1914: the Ottoman Empire's land is today largely in Turkey, Saudi Arabia and Iraq (not "mostly Turkey": ${otNow}); the British Empire is ruled from today's United Kingdom (${brNow})`);
     ok(egMf === null && /Today, mostly\s*Democratic Republic of the Congo/.test(bcNow), `1914: Egypt under British occupation has no flag of today after its name (not the United Kingdom's: ${egMf}), and the Belgian Congo's panel says today mostly DR Congo, not Belgium (${bcNow})`);
 
     // ---------------- round 11: flag fill (today's successor's flag over the land), kept behind ?fill=flag ----------------
@@ -1986,7 +2040,7 @@ async function r32Run(page, from, to) {
       await sctx.close();
     }
 
-    if (ONLY !== 'suggest') {   // the phone checks (E2E_ONLY=phone runs only these)
+    if (!ONLY || ONLY === 'phone') {   // the phone checks (E2E_ONLY=phone runs only these)
     // ---------------- phones ----------------
     for (const vp of [{ width: 390, height: 844 }, { width: 360, height: 740 }]) {
       const p = await newPage(browser, vp);

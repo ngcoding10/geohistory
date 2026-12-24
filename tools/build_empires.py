@@ -2,7 +2,7 @@
 
 A membership says that a territory belonged to a sovereign power in a range of years. They come from
   1. the border sources themselves: a row of a yearly map that names a ruler (Cliopatria's member-of field;
-     CShapes dependencies, whose owner comes from tools/curated/dependency_owners.json or the sketch maps);
+     dependencies of 1886 to 2019, whose ruler tools/dated_units.py gives);
   2. tools/curated/empires.json: dated memberships written for GeoHistory (dominions, vassals, personal
      unions, and parts that have no shape of their own in the sources: these are listed, never drawn).
 Rows whose "ruler" text is a status, an occupation or a dispute are not memberships (occupations go to
@@ -21,7 +21,7 @@ from collections import defaultdict
 
 from common import DATA, TOOLS, CACHE, read_json, write_json, sparql, qid, log
 
-NOT_MEMBER = re.compile(r'^(Self-ruling|Disputed|Free city|not independent|Leopold II)|occupation|occupied|military administration', re.I)   # Leopold II: the Congo Free State was the king's own, not Belgium's
+NOT_MEMBER = re.compile(r'^(Self-ruling|Disputed|Free city|not independent|Leopold II|Autonomous|League of Nations|United Nations|Under Allied|United Kingdom and France)|occupation|occupied|military administration', re.I)   # Leopold II: the Congo Free State was the king's own, not Belgium's
 ZONE = re.compile(r'\bzone\b|zones\)', re.I)
 
 
@@ -109,9 +109,9 @@ def main():
                     continue
                 auto[(r[1], eid, 'c' if len(r) < 5 else 'm')].update(span)
                 auto_name.setdefault(eid, r[3])
-    csi = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    csi = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for y in range(csi['from'], csi['to'] + 1):
-        for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']:
+        for r in read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']:
             present[r[1]].add(y)
             if r[3] and not NOT_MEMBER.search(r[3]) and not ZONE.search(r[1]) and not ZONE.search(r[3]):
                 eid = ruler_to.get(r[3]) or r[2]

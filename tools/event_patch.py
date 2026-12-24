@@ -22,9 +22,8 @@ characters, often in the middle of a word, goes back to the last whole word, wit
 After a curated change of the yearly maps, an event takes the state now drawn at its point when its own is no
 longer drawn in its year, when a part drawn over a larger shape lies there (curated/clio_dates.json 'over'), or when
 its state is a name that curated/clio_parts.json splits or trims in its year (no state where a trimmed part was),
-or when it is filed under a unit that the map of its year draws as on a later day of that year (curated/
-cshapes_early.json, put into the maps by tools/cshapes_patch.py: Galicia is Poland's on the map of 1919, no longer
-Austria's).
+and every event from 1886 on with a point of its own takes the state that the dated maps (tools/dated_units.py) draw
+there in its year, so a change of that table reaches the events.
 An override with "drop" (and no "set") leaves its event out: the record goes from its event block, with its write-up,
 its timeline rows, its search entry and its counts. So does a record dated after the day the script runs, as
 build_events.py leaves those out (an election to come, a hypothetical war); one already under way stays.
@@ -58,6 +57,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
+from place_fix import mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -65,9 +65,10 @@ from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
 from ruler_titles import fix_terms, person_fixes  # noqa: E402
 
-# CShapes' names that data/modern_names.json spells otherwise, with the modern country they are part of
-CSHAPES_ISO = {'DR Congo': 'CD', 'Congo (Brazzaville)': 'CG', 'Bosnia-Herzegovina': 'BA', 'New Caledonia and Dependencies': 'NC',
-               'Reunion': 'FR', 'Guadeloupe': 'FR', 'Martinique': 'FR', 'French Guiana': 'FR'}
+# units of the dated maps that were renamed, for the events that name one without a point of their own
+RENAMED = {'Reunion': 'Réunion', 'New Caledonia and Dependencies': 'New Caledonia', 'Ethiopian Empire': 'Ethiopia',
+           'Herzegovina': 'Bosnia', 'Inini': 'French Guiana', 'Spanish West Africa': 'Spanish Sahara',
+           'East Aden Protectorate': 'Aden Protectorate', 'West Irian': 'Indonesia'}
 
 EV = os.path.join(DATA, 'events')
 WU = os.path.join(DATA, 'writeups')
@@ -75,13 +76,21 @@ TL = os.path.join(DATA, 'timelines')
 
 
 def added_records():
-    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order."""
+    """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order, those at
+    a namesake of their town put where they belong (tools/place_fix.py)."""
     d = os.path.join(TOOLS, 'curated', 'added')
-    out = []
+    out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.endswith('.json'):
-            out += read_json(os.path.join(d, f))['events']
-    return drop_twins(out)
+            recs = read_json(os.path.join(d, f))['events']
+            out += recs
+            files += [f] * len(recs)
+    mend_places(out, files)
+    # one left out by hand must not push its twin out
+    cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
+    left_out = {o['q'] for o in cur if o.get('drop')}
+    keep = [n for n, e in enumerate(out) if e['i'] not in left_out]
+    return drop_twins(drop_article_twins([out[n] for n in keep], [files[n] for n in keep]))
 
 
 def person_key(label):
@@ -90,6 +99,50 @@ def person_key(label):
     t = re.sub(r'\([^)]*\)', ' ', t)
     t = ''.join(c for c in unicodedata.normalize('NFKD', t) if not unicodedata.combining(c)).lower()
     return ' '.join(sorted(re.findall(r'[a-z0-9]+', t)))
+
+
+STARTS = re.compile(r'\b(?:founded|established|settled|incorporated|chartered|formed|created|built|begun|completed|'
+                    r'consecrated|dedicated|opened|rebuilt|first (?:mentioned|recorded))\b')
+ENDS = re.compile(r'\b(?:abandoned|demolished|destroyed|dissolved|abolished|disestablished|suppressed|closed)\b')
+
+
+def told(e):
+    """What a record tells of its article's subject: its birth or death, its start, its end, or the event itself."""
+    if e.get('t') in ('birth', 'death'):
+        return e['t']
+    return 'start' if STARTS.search(e['l']) else 'end' if ENDS.search(e['l']) else 'event'
+
+
+def drop_article_twins(recs, files):
+    """Added records without those that a Wikidata item (wd_*.json) and the infobox of the item's own Wikipedia
+    article (people*.json, dump_places*.json) both tell: Marsigli and Marsili, the "Dargah of Zafar Khan Gazi" and
+    the "Zafar Khan Ghazi Mosque and Dargah". The article tells that they are one, whatever each calls it. A person is
+    born and dies once, whatever years the two give; anything else is told twice when the years are at most one apart.
+    The record with the fuller date stays. Of two alike it is, for anything but a person, the one with an end year,
+    with topics or exactly placed; else the one of the earlier file. It takes over who took part in a battle and the
+    war it belongs to. files: the file of each record."""
+    def worse(n):
+        r = recs[n]
+        more = () if r['t'] in ('birth', 'death') else (not r.get('y2'), not r.get('g'), bool(r.get('ap')))
+        return (not r.get('dd'), not r.get('m'), *more, n)
+    groups = defaultdict(lambda: {'item': [], 'box': []})
+    for n, e in enumerate(recs):
+        side = 'item' if files[n].startswith('wd_') else \
+            'box' if files[n].startswith(('people', 'dump_places')) else None
+        art = side and (e.get('w') or (e.get('srcn') if side == 'box' else None))
+        if art:
+            groups[(art.replace('_', ' '), told(e))][side].append(n)
+    gone = set()
+    for (_, what), g in groups.items():
+        once = what in ('birth', 'death')
+        for a in g['item']:
+            for b in g['box']:
+                if a in gone or b in gone or not (once or abs(recs[a]['y'] - recs[b]['y']) <= 1):
+                    continue
+                stays, goes = sorted((a, b), key=worse)
+                gone.add(goes)
+                recs[stays] = {**{k: recs[goes][k] for k in ('pa', 'po') if recs[goes].get(k)}, **recs[stays]}
+    return [e for n, e in enumerate(recs) if n not in gone]
 
 
 def drop_twins(recs):
@@ -192,6 +245,24 @@ def territory(lon, lat, y):
     if k is None:
         k = si[0].nearest(lon, lat, 0.6)
     return si[1][k] if k is not None else None
+
+
+def nearest_states(pols, pts, reach=0.6):
+    """territory() for many points of one map: for each, the number of the state that contains it (the first listed),
+    else of the one nearest within `reach` degrees, else None."""
+    import shapely
+    from shapely.geometry import shape
+    gs = [shapely.make_valid(shape(p['g'])) for p in pols]
+    tree, ps = shapely.STRtree(gs), shapely.points(pts)
+    out = [None] * len(pts)
+    for i, k in zip(*(a.tolist() for a in tree.query(ps, predicate='intersects'))):
+        if out[i] is None or k < out[i]:
+            out[i] = k
+    left = [i for i, k in enumerate(out) if k is None]
+    if left:
+        for j, k in zip(*(a.tolist() for a in tree.query_nearest(ps[left], max_distance=reach, all_matches=False))):
+            out[left[j]] = k
+    return out
 
 
 def replace(e, new):
@@ -384,14 +455,14 @@ def main(check=False):
             first.setdefault(e['i'], before)
         e['mc'] = mc
         meta_pairs.append((before, copy.deepcopy(e)))
-        redrawn[(before['mc'], mc)] += 1
-        log.append(f'{e["i"]} {e["l"]}: mc {before["mc"]!r} -> {mc!r} ({why})')
+        redrawn[(before.get('mc'), mc)] += 1
+        log.append(f'{e["i"]} {e["l"]}: mc {before.get("mc")!r} -> {mc!r} ({why})')
 
     for e in by_id.values():
-        if e['i'] in mc_by_hand or not e.get('mc') or e.get('lo') is None:
+        if e['i'] in mc_by_hand or e.get('lo') is None:
             continue
-        mc = modern_today(e['mc'], e['lo'], e['la'])
-        if mc != e['mc']:
+        mc = modern_today(e.get('mc'), e['lo'], e['la'])
+        if mc != e.get('mc'):
             set_mc(e, mc, "today's map at the recognised border")
     # the state at an event's point, after a change of the maps, as build_events.py places it: a point on a part
     # that the map draws over a larger shape belongs to that part (yearly.year_doc lists those first: Scotland,
@@ -401,70 +472,83 @@ def main(check=False):
     # (Dutch Brazil drawn out of New Netherland, the Comoros left out of French India): it takes the part drawn at
     # its point, or no state where none is drawn. Foundings and endings name their own state, drawn or not (one
     # under a split name that is not its own is placed again); a state set by hand wins.
-    # Events of the years after CShapes' last map (2020 to today) were placed on the sketch map of 2010, which no
-    # longer shows for those years (CShapes' map of 2019 does): one at its own point takes the state drawn there now
-    # when that state is in its modern country (mc), as build_events.py places it now. A point that falls in a third
-    # country (Wikidata's point for a border or a river) keeps its state, and a ruler the state of the office.
     placed_by_hand = {o['q'] for o in overrides if 'p' in o['set']}
     parts_rules = [r for r in read_json(os.path.join(TOOLS, 'curated', 'clio_parts.json'))['rows'] if r.get('parts')]
-    now_from = read_json(os.path.join(DATA, 'cshapes', 'index.json'))['to'] + 1
-    iso_of = {x: iso for n, iso, al in read_json(os.path.join(DATA, 'modern_names.json')) for x in [n] + al}
-    iso_of.update(CSHAPES_ISO)
+    def set_state(e, n, key):
+        """The state (p) and its colour key (pw) of an event, None for no state."""
+        if (e.get('p'), e.get('pw')) == (n, key):
+            return
+        before = copy.deepcopy(e)
+        first.setdefault(e['i'], before)
+        if n:
+            e['p'], e['pw'] = n, key
+        else:
+            e.pop('p', None)
+            e.pop('pw', None)
+        meta_pairs.append((before, copy.deepcopy(e)))
+        if before.get('p') != n:
+            replaced[(before.get('p'), n)] += 1
 
     def split_names(y):
         return {n for r in parts_rules if r['from'] <= y <= r['to'] for n in [r['name']] + [pt.get('as', r['name']) for pt in r['parts']]}
 
-    # the units a year's map draws as on a later day of that year (curated/cshapes_early.json): an event of that year
-    # under one of them takes the state drawn at its point now, as the full build places it on that map (a founding
-    # or an ending that names the unit as a word of its own label keeps it: "Austrian Littoral ends" does not)
-    early_names = {}
-    for r in read_json(os.path.join(TOOLS, 'curated', 'cshapes_early.json'))['rules']:
-        yd = read_json(os.path.join(DATA, 'cshapes', 'years', f'{r["year"]}.json'))
-        if 'early' in yd:
-            early_names[r['year']] = {row[1] for row in yd['rows'] if row[0] in yd['early']['ids']}
-    # the units the yearly maps draw with their outline of before a change that most states do not recognise
-    # (curated/cshapes_keep.json, put into the maps by tools/cshapes_patch.py: Gaza, the West Bank and the Golan
-    # Heights outside Israel after 1967, Crimea in Ukraine after 2014, East Timor outside Indonesia from 1976 to 1999,
-    # all hatched as occupied): an event of those years under one of them that lies in the land kept out takes the
-    # state drawn there, as the full build places it on those maps. Jerusalem waits: the maps draw the line of 1949
-    # through the city too coarsely to tell its west from its east
-    cs_index = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
-    kept_ids = {int(sid) for c in cs_index['chunks'] for sid, sh in read_json(os.path.join(DATA, 'cshapes', c['f'])).items()
-                if sh.get('kept')}
-    kept_names = {}
-    for y in range(cs_index['from'], cs_index['to'] + 1):
-        names_kept = {row[1] for row in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows'] if row[0] in kept_ids}
-        if names_kept:
-            kept_names[y] = names_kept
-    JERUSALEM = (35.16, 31.71, 35.27, 31.86)
+    # the dated maps (1886 to today): every event with a point of its own takes the state drawn there now, or none
+    # where none is drawn within 0.6 degrees, as build_events.py places it. Foundings and endings name their own
+    # state, a ruler the state of the office, and an event placed by its country ('mi') that country's state: these
+    # keep it while it is on the map of the year, under its present name (RENAMED)
+    dated_from = yearly.ranges()['dated'][0]
+    replaced = Counter()
+    drawn_in = {}
+
+    def drawn_names(y):
+        key = yearly.map_key(y)
+        if key not in drawn_in:
+            drawn_in[key] = {q['n']: q['p'] for q in reversed(yearly.year_doc(y))}
+        return drawn_in[key]
+
+    groups = defaultdict(list)
+    for e in by_id.values():
+        if e['y'] < dated_from or e['i'] in placed_by_hand:
+            continue
+        # Jerusalem from 1948 keeps the state it has: the maps draw the line of 1949 through the city too coarsely to
+        # tell its west from its east
+        in_jerusalem = e['y'] >= 1948 and 35.16 <= (e.get('lo') or 0) <= 35.27 and 31.71 <= e['la'] <= 31.86
+        named = e['i'][0] in 'rfx' or e.get('mi') or e.get('lo') is None or (in_jerusalem and e.get('p'))
+        if not named:
+            groups[yearly.map_key(e['y'])].append(e)
+        elif e.get('p'):
+            here = drawn_names(e['y'])
+            n = e['p'] if e['p'] in here else RENAMED.get(e['p'], e['p'])
+            if n in here:
+                set_state(e, n, here[n])
+            elif n != e['p'] and e['i'][0] not in 'fx':
+                set_state(e, n, e.get('pw'))
+            elif e.get('lo') is not None and e['i'][0] not in 'rfx':
+                groups[yearly.map_key(e['y'])].append(e)
+    for (_, y), evs_ in groups.items():
+        pols = yearly.year_doc(y)
+        for e, k in zip(evs_, nearest_states(pols, [(e['lo'], e['la']) for e in evs_])):
+            t = pols[k] if k is not None else {}
+            set_state(e, t.get('n'), t.get('p'))
+    if replaced:
+        log.append(f'states of {sum(replaced.values())} events looked up again on the dated maps; the most common changes: '
+                   + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in replaced.most_common(60)))
 
     for e in by_id.values():
-        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p'):
+        if e['i'] in placed_by_hand or e.get('lo') is None or not e.get('p') or e['y'] >= dated_from:
             continue
         cut = e['p'] in split_names(e['y']) and not (e['i'][0] in 'fx' and e['p'] in e['l'])
-        early = (e['p'] in early_names.get(e['y'], ()) and e['i'][0] != 'r'   # (a ruler is filed under the state of the office)
-                 and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l'])))
-        kept = (e['p'] in kept_names.get(min(e['y'], cs_index['to']), ()) and e['y'] >= cs_index['from'] and e['i'][0] != 'r'
-                and not (e['i'][0] in 'fx' and re.search(r'\b' + re.escape(e['p']) + r'\b', e['l']))
-                and not (JERUSALEM[0] <= e['lo'] <= JERUSALEM[2] and JERUSALEM[1] <= e['la'] <= JERUSALEM[3]))
-        if e['i'][0] in 'fx' and not cut and not early and not kept:
+        if e['i'][0] in 'fx' and not cut:
             continue
         si = snap(e['y'])
         if not si:
             continue
         drawn = {p['n'] for p in si[1]}
-        recent = e['y'] >= now_from and e['i'][0] != 'r' and not e.get('mi')
-        if e['p'] in drawn and not cut and not recent and not early and not kept and not any(p.get('o', 0) > 0 for p in si[1]):
+        if e['p'] in drawn and not cut and not any(p.get('o', 0) > 0 for p in si[1]):
             continue
         t = territory(e['lo'], e['la'], e['y'])
         if cut:
             if (t['n'] if t else None) == e['p'] or (t and not t.get('p')):
-                continue
-        elif early or kept:
-            if not t or t['n'] == e['p'] or not t.get('p'):
-                continue
-        elif recent and e['p'] in drawn:
-            if not t or t['n'] == e['p'] or not t.get('p') or iso_of.get(t['n']) != e.get('mc'):
                 continue
         elif not t or t['n'] == e['p'] or not t.get('p') or (e['p'] in drawn and not t.get('o', 0) > 0):
             continue
@@ -546,7 +630,8 @@ def main(check=False):
                 (r['to'], r['from']) for r in modern_rules()}:
             set_mc(e, par['mc'], f'the country of {par["i"]}, the war it is filed under')
     if redrawn:
-        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in sorted(redrawn.items())))
+        moves = sorted(redrawn.items(), key=lambda x: (str(x[0][0]), str(x[0][1])))      # some had no country
+        log.append("today's map at the recognised border: " + ', '.join(f'{a} -> {b}: {n}' for (a, b), n in moves))
     changed += [(b, by_id[i]) for i, b in first.items()]
     # records left out by hand
     removed = []
@@ -585,14 +670,25 @@ def main(check=False):
     changed = [(b, e) for b, e in changed if e['i'] not in gone]
     # records added by hand (tools/curated/added/*.json: sentences from Wikipedia's "YEAR in sports", "YEAR in
     # music" and like articles, tools/topic_years.py): one not in the data yet goes in, with the state on the map at
-    # its point in its year; one already in keeps what it has (correct it with an override)
+    # its point in its year and the modern country there at the recognised border, and with its corrections by hand
+    # (one that dedupe_events.py takes out comes in again here each time)
     added = []
+    fixes = defaultdict(list)
+    for o in overrides:
+        fixes[o['q']].append(o)
     for e0 in added_records():
         if e0['i'] in by_id or e0['i'] in dropped:
             continue
-        if (e0['y'], e0.get('m') or 0, e0.get('dd') or 0) > (today.year, today.month, today.day):
+        on = {**e0, **{k: v for o in fixes.get(e0['i'], ()) for k, v in o['set'].items()}}
+        if (on['y'], on.get('m') or 0, on.get('dd') or 0) > (today.year, today.month, today.day):
             continue
         e = dict(e0)
+        e['l'] = tidy_label(e['l'])
+        if e.get('d'):
+            e['d'] = tidy_desc(e['d'])
+        mc = modern_today(e.get('mc'), e.get('lo'), e.get('la'))
+        if mc:
+            e['mc'] = mc
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:
@@ -600,44 +696,59 @@ def main(check=False):
             st = us_state(e['y'], e.get('m'), e.get('dd'), e['lo'], e['la'])
             if st:
                 e['c'], e['ci'] = st
+        for o in fixes.get(e['i'], ()):
+            apply_override(e, o)
         by_id[e['i']] = e
         added.append(e)
         meta_pairs.append((None, copy.deepcopy(e)))
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
-    # one added earlier takes the place and the text its file now gives (tools/topic_years.py reads its article
-    # better as it improves)
+    # one added earlier takes what its file now gives (tools/topic_years.py reads its article better as it improves):
+    # its name, date, place, text and rank, and who took part; but what an override sets stays
     added_ids = {e['i'] for e in added}
+    by_hand = defaultdict(set)
+    for o in overrides:
+        by_hand[o['q']] |= set(o['set'])
     for e0 in added_records():
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        new = copy.deepcopy(cur)
-        for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi'):
-            if e0.get(k) is None:
+        now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now['l'] = tidy_label(e0['l'])
+        now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
+        if e0.get('d'):
+            now['d'] = tidy_desc(e0['d'])
+        if e0.get('s') is not None:
+            now['s'] = e0['s']
+        new = dict(cur)
+        for k, v in now.items():
+            if k in by_hand.get(e0['i'], ()):
+                continue
+            if v is None:
                 new.pop(k, None)
             else:
-                new[k] = e0[k]
-        # and its text, as the script now reads it (tidied as every description is)
-        if e0.get('d') and tidy_desc(e0['d']) != cur.get('d'):
-            new['d'] = tidy_desc(e0['d'])
-        if e0.get('s') is not None:
-            new['s'] = e0['s']      # and its rank
-        if all(new.get(k) == cur.get(k) for k in ('lo', 'la', 'mc', 'loc', 'ap', 'mi', 'd', 's')):
+                new[k] = v
+        if new == cur:
             continue
-        for k in ('p', 'pw', 'c', 'ci'):
-            new.pop(k, None)
-        if new.get('lo') is not None:
-            t = territory(new['lo'], new['la'], new['y'])
-            if t:
-                new['p'], new['pw'] = t['n'], t['p']
-            st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
-            if st:
-                new['c'], new['ci'] = st
+        if any(new.get(k) != cur.get(k) for k in ('y', 'm', 'dd', 'lo', 'la')):
+            for k in ('p', 'pw', 'c', 'ci'):
+                new.pop(k, None)
+            if new.get('lo') is not None:
+                t = territory(new['lo'], new['la'], new['y'])
+                if t:
+                    new['p'], new['pw'] = t['n'], t['p']
+                st = us_state(new['y'], new.get('m'), new.get('dd'), new['lo'], new['la'])
+                if st:
+                    new['c'], new['ci'] = st
         before = copy.deepcopy(cur)
         replace(cur, new)
         changed.append((first.pop(cur['i'], before), cur))
         meta_pairs.append((before, copy.deepcopy(cur)))
+        if before['l'] != cur['l']:
+            log.append(f'{cur["i"]}: name {before["l"]!r} -> {cur["l"]!r}')
+        if any(before.get(k) != cur.get(k) for k in ('y', 'm', 'dd')):
+            log.append(f'{cur["i"]} {cur["l"]}: date now {[cur.get(k) for k in ("y", "m", "dd")]}, was '
+                       f'{[before.get(k) for k in ("y", "m", "dd")]}')
         if before.get('d') != cur.get('d'):
             log.append(f'{cur["i"]} {cur["l"]}: text now {cur["d"]!r}')
         if before.get('lo') != cur.get('lo') or before.get('loc') != cur.get('loc'):
@@ -648,7 +759,7 @@ def main(check=False):
         blocks[where[e['i']]]['events'] = [x for x in blocks[where[e['i']]]['events'] if x is not e]
     # events corrected earlier: their timeline rows and search entries are checked too (one patched by hand may still
     # show the old label or year there)
-    done = {e['i'] for _, e in changed}
+    done = {e['i'] for _, e in changed} | added_ids
     synced = [(e, e) for e in {o['q']: by_id[o['q']] for o in overrides if o['q'] in by_id}.values() if e['i'] not in done]
 
     # blocks: the same cut as before, or stop
@@ -982,9 +1093,12 @@ def main(check=False):
         if e['s'] >= 8:     # as build_events.py lists them
             search['events'].append([e['l'], e['i'], e['y'], '', e['s']])
             s_changed = True
+    s_rows = defaultdict(list)
+    for r in search['events']:
+        s_rows[r[1]].append(r)
     for before, e in changed + synced:
-        for r in search['events']:
-            if r[1] == e['i'] and (r[0] != e['l'] or r[2] != e['y']):
+        for r in s_rows.get(e['i'], ()):
+            if r[0] != e['l'] or r[2] != e['y']:
                 r[0], r[2] = e['l'], e['y']
                 s_changed = True
                 if before is e:
@@ -1108,6 +1222,8 @@ def main(check=False):
           + (f', {len(renamed)} name(s) tidied' if renamed else '')
           + (f', {len(resynced)} brought in line in timelines or search' if resynced else '') + '; '
           + (f'{len(wrote)} file(s) written' if not check else 'nothing written (--check)'))
+    if added and not check:
+        print('now run dedupe_events.py --write: a curated event it had left out as a double is added again here')
 
 
 if __name__ == '__main__':

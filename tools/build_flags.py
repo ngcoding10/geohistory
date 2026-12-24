@@ -11,7 +11,7 @@ Writes
   data/flags/b/<id>.png    the larger flag shown in the click panel (loaded on click)
 
 Rules (accuracy first: a state without a known flag gets none):
-  - a flag counts for a year when it is in force on 1 July of that year (the date CShapes maps stand for);
+  - a flag counts for a year when it is in force on 1 July of that year (the date the maps from 1886 stand for);
   - the item asked is, in order: a regime from tools/curated/flags.json, a Wikidata era of the map's item
     (data/entities.json 'eras', the shortest covering the year first), the map's item itself;
   - a statement without dates counts only inside its item's own years (and inside the years in the file name,
@@ -21,6 +21,8 @@ Rules (accuracy first: a state without a known flag gets none):
   - flags before 1600 are kept only when the curated file lists the state as checked (most pre-modern
     "flags" on Wikidata are modern drawings of arms or later reconstructions);
   - curated rows replace or drop whatever Wikidata gives for a state in a span of years, each with a source.
+--add asks only for the names of the maps from 1886 that have no flag yet, and leaves the rest as it is
+(--add --cached: with the images already fetched).
 Emblems (P94, coat of arms) are recorded only for states without any flag, and shown only in the panel,
 marked as an emblem.
 
@@ -38,7 +40,7 @@ import urllib.parse
 from collections import Counter, defaultdict
 
 import common
-from common import DATA, TOOLS, read_json, write_json, sparql, qid, fetch, log
+from common import DATA, TOOLS, read_json, write_json, sparql, qid, fetch, log, cache_path
 
 # Commons asks scripts to describe themselves; a descriptive generic User-Agent (no names or contact details)
 common.UA = 'historical-map-build/1.0 (non-commercial; flag images)'
@@ -85,7 +87,7 @@ def end_year(t):
 def map_states():
     """name -> {'years': set, 'keys': Counter, 'top': bool (drawn as a state of its own in some year)}"""
     st = defaultdict(lambda: {'years': set(), 'keys': Counter(), 'top': False})
-    for src in ('clio', 'cshapes'):
+    for src in ('clio', 'dated'):
         d = os.path.join(DATA, src, 'years')
         idx = read_json(os.path.join(DATA, src, 'index.json'))
         stored = sorted(int(f[:-5]) for f in os.listdir(d))
@@ -203,14 +205,17 @@ def lic_class(lic):
     return lic
 
 
+def original_url(file):
+    f = file.replace(' ', '_')
+    h = hashlib.md5(f.encode()).hexdigest()
+    return f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(f)}'
+
+
 def original(file):
     """The file as uploaded to Commons (cached). Originals are static files, which Wikimedia serves without the
     rate limits of its thumbnail renderer."""
-    f = file.replace(' ', '_')
-    h = hashlib.md5(f.encode()).hexdigest()
-    url = f'https://upload.wikimedia.org/wikipedia/commons/{h[0]}/{h[:2]}/{urllib.parse.quote(f)}'
+    url = original_url(file)
     fetch(url, ext='.orig', min_gap=1.0, tries=3, max_wait=30)
-    from common import cache_path
     return cache_path(url, '.orig')
 
 
@@ -354,8 +359,66 @@ def emblems(states, ent, claims, flagged):
     return out
 
 
+def add_missing(cur):
+    """--add: flags for the names on the maps from 1886 that data/flags/index.json has none for (after the maps
+    have gained names), by the same rules. Nothing already in the index is changed and no colours are rebuilt."""
+    ent = read_json(os.path.join(DATA, 'entities.json'))
+    ip = os.path.join(OUT, 'index.json')
+    idx = read_json(ip)
+    every = map_states()
+    states = {n: s for n, s in every.items() if n not in idx['s'] and max(s['years']) >= 1886}
+    for s in states.values():
+        s['years'] = {y for y in s['years'] if y >= 1886}
+    qs = set()
+    for n in states:
+        e = ent.get(n) or {}
+        qs.update([e['q']] if e.get('q') else [])
+        qs.update(er['q'] for er in e.get('eras', []))
+    flags = resolve(states, ent, fetch_claims(qs), cur)
+    files = {r[2] for runs in flags.values() for r in runs}
+    known = {v[0]: k for k, v in idx['f'].items()}
+    new = sorted(f for f in files if f not in known)
+    info = commons_info(new)
+    new = [f for f in new if info.get(f) and not info[f]['missing'] and lic_class(info[f]['lic']) != 'unknown']
+    if '--cached' not in sys.argv:
+        rasterize(new)
+    for f in new:
+        # only originals Commons has served: its thumbnail service refuses scripts, so a rerun asks again another day
+        src = cache_path(original_url(f), '.orig')
+        png = src[:-5] + f'.r{RASTER_W}.png' if f.lower().endswith('.svg') else src
+        if not os.path.exists(png):
+            log(f'  not served by Commons yet: {f}')
+            continue
+        im = image(f)
+        k, lic = fid(f), lic_class(info[f]['lic'])
+        big_of(im).save(os.path.join(OUT, 'b', k + '.png'), optimize=True)
+        idx['f'][k] = [f, lic] + ([info[f]['by']] if lic != 'PD' and info[f]['by'] else [])
+        known[f] = k
+    n = 0
+    for name, runs in flags.items():
+        rows = [[a, b, known[f], fl, item] for a, b, f, fl, item in runs if f in known]
+        if rows:
+            idx['s'][name] = rows
+            idx['e'].pop(name, None)
+            n += 1
+    idx['s'] = dict(sorted(idx['s'].items()))
+    used = {r[2] for rs in idx['s'].values() for r in rs}
+    st = idx['stats']
+    for era in st['coverage']:
+        m = re.match(r'(-?\d+)-(\d+)$', era)
+        a, b = int(m.group(1)), int(m.group(2))
+        top = [nm for nm, s in every.items() if s['top'] and any(a <= y <= b for y in s['years'])]
+        st['coverage'][era] = [sum(any(r[0] <= b and r[1] >= a for r in idx['s'].get(nm, [])) for nm in top), len(top)]
+    st.update(licences=dict(Counter(v[1] for v in idx['f'].values())), states=len(idx['s']), flags=len(used), emblems=len(idx['e']))
+    write_json(ip, idx)
+    log(f'flags: {n} states added, {len(new)} new images; {st}')
+
+
 def main():
     cur = read_json(CUR)
+    if '--add' in sys.argv:
+        add_missing(cur)
+        return
     if '--land' in sys.argv:
         # only what needs no fetching: the dependencies' countries of today ('d') and the hand-set power keys
         # ('modern' in the curated file, as the full build applies them); the rest of colors.json is kept
@@ -406,10 +469,10 @@ def power_countries():
     pi = PolyIndex([(f['properties']['iso'], f['geometry']) for f in modern['features']])
     acc = defaultdict(Counter)
     years = []
-    for src in ('clio', 'cshapes'):
+    for src in ('clio', 'dated'):
         idx = read_json(os.path.join(DATA, src, 'index.json'))
         ys = sorted(int(f[:-5]) for f in os.listdir(os.path.join(DATA, src, 'years')))
-        if src == 'cshapes':
+        if src == 'dated':
             ys = ys[::3]
         for i, y in enumerate(ys):
             years.append((y, (ys[i + 1] if i + 1 < len(ys) else idx['to'] + 1) - y))
@@ -468,7 +531,7 @@ def land_countries():
     acc = defaultdict(Counter)
     shares = {}       # (name, area, box) -> {ISO: share of that shape}: a shape is drawn for many years
     years = []
-    for src in ('clio', 'cshapes'):
+    for src in ('clio', 'dated'):
         idx = read_json(os.path.join(DATA, src, 'index.json'))
         ys = sorted(int(f[:-5]) for f in os.listdir(os.path.join(DATA, src, 'years')))
         for i, y in enumerate(ys):

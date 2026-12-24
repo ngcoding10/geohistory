@@ -25,7 +25,7 @@ from names import display
 from geo import simplify_geom, label_point, bbox_of, polygon_area_km2, polys_of, point_in_polys, PolyIndex, encode_geom, decode_geom
 from build_borders import power_key, PALETTE, CURATED
 
-FIRST, LAST = -3400, 1885   # Cliopatria's first polity is dated 3400 BC; CShapes takes over in 1886
+FIRST, LAST = -3400, 1885   # Cliopatria's first polity is dated 3400 BC; tools/build_dated.py takes over in 1886
 TARGET = 520_000            # aim for shape files of about this many bytes
 TOL = 0.012                 # degrees (about 1.3 km): Douglas-Peucker tolerance; coordinates keep 0.001 degrees
 # "Member of" values that are a label for a group of independent states, not a power ruling them

@@ -2,7 +2,7 @@
 
 For each territory name: runs of consecutive maps with the same ruler, as
 [first map year, last map year, ruler or "" when self-ruling, "m" (world snapshots), "q" (Cliopatria years)
-or "c" (CShapes years)].
+or "c" (the dated maps from 1886)].
 """
 import os
 from common import DATA, TOOLS, read_json, write_json, log
@@ -19,7 +19,7 @@ def main():
             lst.append([y, y, ruler, src])
 
     snaps = read_json(os.path.join(DATA, 'borders', 'index.json'))['snapshots']
-    cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    cs = read_json(os.path.join(DATA, 'dated', 'index.json'))
     clio = read_json(os.path.join(DATA, 'clio', 'index.json'))
     yearly = lambda y: cs['from'] <= y <= cs['to'] or clio['from'] <= y <= clio['to']
     seq = [('m', s['y']) for s in snaps if not yearly(s['y'])]
@@ -33,7 +33,7 @@ def main():
             for r in read_json(os.path.join(DATA, 'clio', 'years', f'{y}.json'))['rows']:
                 add(r[1], y, r[3] or '', 'm' if len(r) >= 5 else 'q')
         else:
-            for r in read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']:
+            for r in read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']:
                 add(r[1], y, r[3] or '', 'c')
     # notes on known source errors and the alias table, for the territory panel
     notes = read_json(os.path.join(TOOLS, 'curated', 'map_notes.json'))['notes']

@@ -342,6 +342,7 @@ function head({ title, desc, canonical, image, css, ld = null }) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
   <title>${esc(title)}</title>
   <meta name="description" content="${esc(desc)}">
   <link rel="canonical" href="${canonical}">
@@ -368,7 +369,7 @@ const adSlot = (id) => `<div class="ad-slot" data-slot="${id}" aria-hidden="true
 
 function sourceNote(info) {
   if (info.src === 'clio') return 'Borders approximate (Cliopatria, Seshat).';
-  if (info.cs) return `Borders as recognised on 1 July ${info.snapYear} (CShapes 2.0).`;
+  if (info.cs) return `Borders as recognised on 1 July ${info.snapYear} (GeoHistory, drawn from Natural Earth and Cliopatria).`;
   return `Borders as of ${fy(info.snapYear)}, approximate (historical-basemaps).`;
 }
 

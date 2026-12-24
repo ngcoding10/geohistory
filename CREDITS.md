@@ -55,21 +55,18 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   a polity is redrawn only every few years (every few decades in antiquity), so a border change can show
   some years late or early. Errors we know of are in `tools/curated/map_notes.json`.
 
-### State borders by date, 1886 to 2019: CShapes 2.0 (non-commercial licence)
-- **What:** borders of states and dependent territories with exact start and end dates.
-- **Source:** Schvitz, Rüegger, Girardin, Cederman, Weidmann and Gleditsch, *Mapping the International
-  System, 1886-2019: The CShapes 2.0 Dataset*, Journal of Conflict Resolution (2022).
-  https://icr.ethz.ch/data/cshapes/
-- **Licence:** Creative Commons Attribution-NonCommercial-ShareAlike 4.0 (CC BY-NC-SA 4.0). The derived
-  files in `data/cshapes/` are shared under the same licence.
-- **Changes we made:** geometry simplified (0.012 degrees) and stored as encoded strings, one map per year as of 1 July, display names for renamed states
-  (`tools/curated/cshapes_names.json`), rulers of dependencies from the world snapshots or from
-  `tools/curated/dependency_owners.json` (curated, marked unverified in the app) (`tools/build_cshapes.py`).
-
-### Independent states list: Gleditsch and Ward
-- **What:** start and end dates of independence for each state code, used to tell states from dependencies.
-- **Source:** Kristian S. Gleditsch and Michael D. Ward, *A revised list of independent states since the
-  Congress of Vienna* (1999), http://ksgleditsch.com/data/iisystem.dat (free academic data; cited here).
+### State borders by date, 1886 to 2019: drawn for GeoHistory from Natural Earth and Cliopatria
+- **What:** one map per year, as of 1 July, of the states and dependent territories.
+- **Who held which land, from which day, and under which name and ruler:** `tools/dated_units.py`, written for GeoHistory
+  from general history (independence days, the days treaties took effect or land changed hands).
+- **Outlines:** the provinces and countries of Natural Earth at 1:10m (admin-1 states and provinces, and disputed areas;
+  public domain) and, for borders that no longer exist, Cliopatria (CC BY 4.0, see above) and, for Czechoslovakia in the
+  winter of 1938 and Romania in 1940, OpenHistoricalMap (relations 2857482 and 2693256, CC0, `tools/curated/ohm_borders.json`).
+- **Changes we made:** the land is cut into 361 regions, joined into states by the table above and simplified together
+  (about 0.02 degrees), so that neighbours share one edge (`tools/build_dated.py`, files in `data/dated/`).
+- **Licence of the derived files:** CC BY 4.0, as they contain parts of Cliopatria.
+- Until 22 December 2026 these years were drawn from CShapes 2.0 (Schvitz and others, 2022), whose licence, CC BY-NC-SA 4.0,
+  does not allow commercial use. No file of it is used any more.
 
 ### Coastlines, lakes and today's countries: Natural Earth
 - **What:** the 1:10m ocean polygon (drawn above the territories, so every state meets the sea along the same
@@ -81,7 +78,7 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
 ### Outlines of occupied areas: Cliopatria's yearly outlines and OpenHistoricalMap
 - **Cliopatria** (see above, CC BY 4.0) also has, for the years of the two world wars, one outline per
   calendar year of everything a power held (German Empire 1915 to 1918, Nazi Germany 1940 to 1944, Empire of
-  Japan 1938 to 1945). `tools/build_occupations.py` cuts that outline to the country concerned as CShapes
+  Japan 1938 to 1945). `tools/build_occupations.py` cuts that outline to the country concerned as the map
   draws it on 1 July (France, the Soviet Union, Russia, China) and stores the part in `data/occupations/`
   (24 parts). **Changes we made:** the cut is done along horizontal lines 0.04 degrees apart, so the part
   follows both sources to about 4 km; parts under 15,000 km² (slivers where the two sources' borders differ)
@@ -115,7 +112,15 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
   dates and capitals for linked territories.
 - **Source:** Wikidata Query Service, https://query.wikidata.org/ (`tools/fetch_events.py`,
   `fetch_extra.py`, `fetch_rulers.py`, `fetch_famous.py`, `fetch_regions.py`, `fetch_places.py`,
-  `tools/link_wikidata.py`)
+  `tools/link_wikidata.py`; foundings, buildings, first written mentions and endings before 1600 by
+  `tools/wd_early.py`, births and deaths before 1600 by `tools/wd_people_early.py`, era names of Japan, China and
+  Korea by `tools/wd_eras.py`, events before 1600 on one or two Wikipedia editions by `tools/wd_early_events.py`,
+  bishops, abbots and city offices before 1600 by `tools/wd_offices.py`, marriages before 1600 by
+  `tools/wd_marriages.py`, coronations, fires, sieges and other significant events of places before 1600 by
+  `tools/wd_place_events.py`; the same for 1600 to 1800 with `--modern`, and with it births and deaths of 1600 to
+  1800 and church and city offices of 1600 to 1800 outside Europe by `tools/wd_people_early.py` and
+  `tools/wd_offices.py`, and births and deaths of 1600 to 1800 in Europe by `tools/wd_people_early.py --europe`;
+  the dates of the people checked by `tools/people_sanity.py`)
 - **Licence:** CC0 1.0 (public domain dedication). Links in the app go to the English Wikipedia articles.
 
 ### Flags: Wikidata and Wikimedia Commons
@@ -152,6 +157,14 @@ GeoHistory ships only processed files under `data/`. They are rebuilt by the scr
 - `tools/supplement_events.json`: 76 events from 1763 to 1789, written for GeoHistory and checked against
   the Wikipedia article linked from each entry. They add day, approximate place and colony where
   Wikidata lacks them. Same licence as the app code.
+
+### Wikipedia lists of antiquity (text under CC BY-SA 4.0)
+- English Wikipedia's "List of ancient Olympic victors" (`tools/ancient_olympics.py`: the Games of each Olympiad,
+  776 BC to AD 385) and "List of Roman consuls" (`tools/roman_consuls.py`: the consuls of each year, 509 BC to
+  AD 541), fetched as REST HTML with `tools/context/fetch_pages.py`. The names, events and cities in these records
+  come from the lists' tables, © Wikipedia contributors,
+  [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); every record names its article, whose history
+  lists the authors, and is marked unverified.
 
 ### Wikipedia year articles (text under CC BY-SA 4.0)
 - The "Events" sections of English Wikipedia's year articles ("1776", "44 BC") are read by
@@ -214,18 +227,17 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   from Wikidata). `aliases.json`: extra search names for 11 events.
 - `territory_changes.json`: 81 dated border changes before 1886 (70 match). `event_overrides.json`: 394 hand
   corrections to single Wikidata events (dates, names, places), each with a source and a note shown in the
-  app. `dependency_owners.json`: rulers of 1886-2019 dependencies (unverified). `cshapes_names.json`: era
-  names of renamed states. `centuries.json`: a short "state of the world" per century (narrative, unverified).
+  app. `centuries.json`: a short "state of the world" per century (narrative, unverified).
   Plus `tools/supplement_events.json` (American Revolution, hand-checked against the linked articles).
 
 ### Empires, occupations, before and after (written for GeoHistory, checked against Wikidata)
 - `tools/curated/empires.json`: the sovereign powers and 106 dated memberships (dominions, vassals, personal
   unions, and parts that no source draws), each with the Wikipedia article that supports it. Further memberships
-  are read from Cliopatria's member-of field and from the CShapes dependencies. `tools/build_empires.py` marks a
+  are read from Cliopatria's member-of field and from the rulers in `tools/dated_units.py`. `tools/build_empires.py` marks a
   membership verified when the Wikidata item of the part names an item of the empire as its country (P17), as
   what it is part of (P361), as its administrative parent (P131), owner (P127) or jurisdiction (P1001).
-- `tools/curated/occupations.json`: 39 dated occupations and wartime annexations of whole countries (17 with
-  both years confirmed by Wikidata; 38 re-tint an existing CShapes outline, Manchukuo is OpenHistoricalMap's),
+- `tools/curated/occupations.json`: 51 dated occupations and wartime annexations of whole countries (17 with
+  both years confirmed by Wikidata; the rest re-tint an outline of the map, Manchukuo is OpenHistoricalMap's),
   and three "areas" that give 24 occupied parts of countries from Cliopatria (see above). The dates are the
   commonly cited ones from the Wikipedia article in each row, and a row is verified when the Wikidata item of
   that article has the same start and end years.
@@ -287,6 +299,203 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **HURDAT2** best-track database of the U.S. National Hurricane Center
   (https://www.nhc.noaa.gov/data/hurdat/, public domain): landfalls of hurricanes and tropical storms from
   1851; `tools/open_hurricanes.py`.
+- **NCEI/WDS Global Historical Hazards databases**, NOAA National Centers for Environmental Information
+  (https://www.ngdc.noaa.gov/hazel/hazard-service/api/v1/, U.S. Government work, public domain): National
+  Geophysical Data Center / World Data Service (NGDC/WDS): NCEI/WDS Global Significant Earthquake Database
+  (doi:10.7289/V5TD9V7K), NCEI/WDS Global Historical Tsunami Database (doi:10.7289/V5PN93H7) and NCEI/WDS Global
+  Significant Volcanic Eruptions Database (doi:10.7289/V5JW8BSH), NOAA National Centers for Environmental
+  Information: earthquakes from 2150 BC, tsunamis and volcanic eruptions from 4360 BC; `tools/open_ncei.py`.
+- **EPICA**, European PreInstrumental earthquake CAtalogue, version 1.1: Rovida A., Antonucci A. (2021),
+  Istituto Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.13127/epica.1.1 (Creative Commons
+  Attribution 4.0); described in Rovida A., Antonucci A., Locati M. (2022), Earth System Science Data 14,
+  5213-5231, https://doi.org/10.5194/essd-14-5213-2022: damaging European earthquakes of 1000 to 1899;
+  `tools/epica_quakes.py`.
+- **CFTI5Med**, Catalogue of Strong Earthquakes in Italy (461 BC-1997) and Mediterranean Area (760 BC-1500):
+  Guidoboni E., Ferrari G., Mariotti D., Comastri A., Tarabusi G., Sgattoni G., Valensise G. (2018), Istituto
+  Nazionale di Geofisica e Vulcanologia (INGV), https://doi.org/10.6092/ingv.it-cfti5; its table of epicentres as
+  deposited at PANGAEA, https://doi.org/10.1594/PANGAEA.896750 (Creative Commons Attribution 4.0); described in
+  Guidoboni E. and others (2019), Scientific Data 6, 80, https://doi.org/10.1038/s41597-019-0091-9: earthquakes
+  before 1000 and those of 1000 to 1500 in North Africa and the Near East; `tools/cfti_quakes.py`.
+- **Epigraphic Database Heidelberg (EDH)**, https://edh.ub.uni-heidelberg.de: the inscriptions table of its open
+  data (https://edh.ub.uni-heidelberg.de/data/download, edh_data_text.csv, read on 21 December 2026), under
+  Creative Commons Attribution-ShareAlike 4.0 (https://creativecommons.org/licenses/by-sa/4.0/): Latin and Greek
+  inscriptions of the Roman Empire dated to a year; `tools/edh_inscriptions.py`. The records made from it
+  (`edh_inscriptions.json`) stay under CC BY-SA 4.0: each quotes the start of EDH's edited text and links the
+  inscription's page there.
+- **Survey of Scottish Witchcraft**: Julian Goodare, Lauren Martin, Joyce Miller and Louise Yeoman, The Survey of
+  Scottish Witchcraft, http://www.shca.ed.ac.uk/witches/ (archived January 2003; now https://witches.hca.ed.ac.uk/),
+  University of Edinburgh; its accused as the University of Edinburgh put them on Wikidata (CC0) in 2019 for its map
+  of Scotland's accused witches (https://witches.is.ed.ac.uk/): witchcraft accusations in Scotland, 1563-1736;
+  `tools/wd_witch_trials.py`.
+- **REACHES Chinese Historical Climate Database**: Pao K. Wang, Kuan-Hui Elaine Lin and others, "Construction of the
+  REACHES climate database based on historical documents of China", Scientific Data 5, 180288 (2018),
+  doi:10.1038/sdata.2018.288; the database at NOAA's World Data Service for Paleoclimatology,
+  https://www.ncei.noaa.gov/access/paleo-search/study/23410 (noaa-reaches-vol234.xlsx, read on 21 December 2026;
+  "Users may access and download these data free of charge; please cite the original references"), coded from Zhang
+  De'er (ed.), A Compendium of Chinese Meteorological Records of the Last 3,000 Years (2004; 2nd ed. 2013): famines,
+  epidemics, locusts, great floods and droughts in China, 1368-1911; `tools/reaches_china.py`, with today's county
+  names in English from Wikidata (CC0).
+- **Spring and Autumn Annals (Chunqiu, 春秋經)**, the text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/春秋經 (public domain; read on 21 December 2026): events of 722-481 BC in the
+  chronicle's own entries, with English labels made by `tools/chunqiu.py` from their formulas and names in pinyin
+  by pypinyin (https://github.com/mozillazg/python-pinyin, MIT License).
+- **Shiji (史記) of Sima Qian, the year tables** (卷十四 十二諸侯年表 and 卷十五 六國年表), Wikisource's punctuated edition,
+  https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷014 and https://zh.wikisource.org/wiki/史記_(維基文庫點校本)/卷015
+  (public domain; read on 21 December 2026): first years of rulers and events of 841-207 BC, with English labels made
+  by `tools/shiji_tables.py` from the formulas of the cells or translated by hand, names in pinyin by pypinyin.
+- **Samguk sagi (三國史記) of Kim Busik, the annals and the year tables** (本紀 卷三–二十八, 年表 卷二十九–三十一), the text
+  on Chinese Wikisource, https://zh.wikisource.org/wiki/三國史記 (public domain; read on 21 December 2026; 卷二十八 from
+  the proofread pages of the scan of the Oksan Seowon print, https://zh.wikisource.org/wiki/Page:三國史記(玉山書院本)_卷第二十八.pdf/1):
+  events of AD 300-935 in Korea, with English labels made by `tools/samguk_sagi.py` from the formulas of the entries
+  or translated by hand, Chinese places in pinyin by pypinyin.
+- **Goryeo-sa (高麗史), the annals, the biographies of U and Chang and the treatise of the Five Elements** (世家 卷一–四十六,
+  列傳 卷一百三十三–一百三十七, 五行志 卷五十三–五十五), the text on Chinese Wikisource, https://zh.wikisource.org/wiki/高麗史 (public domain;
+  read on 21 December 2026): events and disasters of 918-1392 in Korea, with English labels made by
+  `tools/goryeosa.py` and `tools/goryeosa_ohaeng.py` from the formulas of the sentences or translated by hand.
+- **The National Histories of Japan (六國史): Shoku Nihongi, Nihon Kōki, Shoku Nihon Kōki, Nihon Montoku Tennō Jitsuroku
+  and Nihon Sandai Jitsuroku**, the texts on Chinese Wikisource, https://zh.wikisource.org/wiki/六國史 (public domain;
+  read on 21 December 2026): disasters, epidemics and some events of 697-887 in Japan, with English labels made by
+  `tools/rikkokushi.py` from the formulas of the entries or translated by hand.
+- **The Veritable Records of the Joseon Dynasty (朝鮮王朝實錄)**, the records of Taejo to Jeongjo on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/朝鮮王朝實錄 (public domain; read on 21 December 2026): disasters of 1392-1800 in Korea,
+  with English labels made by `tools/joseon_sillok.py` from the formulas of the entries; the seats of the former
+  counties of Joseon and the places of today's cities, counties and townships of Korea from Wikidata (CC0).
+- **The Song History (宋史), the treatise of the Five Elements and the treatise of geography** (五行志 卷六十一–六十七,
+  地理志 卷八十五–九十), the punctuated text on Chinese Wikisource, https://zh.wikisource.org/wiki/宋史_(維基文庫點校本) (public
+  domain; read on 21 December 2026): disasters of 960-1279 in China, with English labels made by
+  `tools/songshi_wuxing.py` from the formulas of the sentences, and the counties of each prefecture from the treatise
+  of geography; the places of today's provinces, prefectures, cities, counties and districts of China, with their
+  names in English, from Wikidata (CC0).
+- **The New Tang History (新唐書), the treatise of the Five Elements and the treatise of geography** (五行志
+  卷三十四–三十六, 地理志 卷三十七–四十三上), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/新唐書_(維基文庫點校本) (public domain; read on 21 December 2026): disasters of 618-907 in
+  China, with English labels made by `tools/xintangshu_wuxing.py` as for the Song History, and the prefectures,
+  commanderies and counties of the treatise of geography, put at the Song History's seats or at today's units of
+  China from Wikidata (CC0).
+- **The Yuan History (元史), the treatise of the Five Elements and the treatise of geography** (五行志 卷五十–五十一,
+  地理志 卷五十八–六十三), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/元史_(維基文庫點校本) (public domain; read on 21 December 2026): disasters of 1260-1368
+  in China, with English labels made by `tools/yuanshi_wuxing.py` as for the Song History, and the routes,
+  prefectures and counties of the treatise of geography, put at the Song History's seats or at today's units of
+  China from Wikidata (CC0).
+- **The Book of Jin (晉書), the treatise of the Five Elements and the treatise of geography** (五行志 卷二十七–二十九,
+  地理志 卷十四–十五), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/晉書_(維基文庫點校本) (public domain; read on 21 December 2026): disasters of 220-420
+  in China, with English labels made by `tools/jinshu_wuxing.py` as for the Song History, and the commanderies and
+  counties of the treatise of geography, put at seats set by hand or at today's units of China from Wikidata (CC0).
+- **The Book of the Later Han (後漢書), the treatise of the Five Elements and the treatise of the commanderies** (五行志
+  志十三–十七, 郡國志 志十九–二十三, Wikisource's 卷103–107 and 卷109–113), the punctuated text on Chinese Wikisource,
+  https://zh.wikisource.org/wiki/後漢書_(維基文庫點校本) (public domain; read on 21 and 22 December 2026): disasters of 25-220
+  in China, with English labels made by `tools/houhanshu_wuxing.py` as for the Song History, and the commanderies and
+  counties of the treatise of the commanderies, put at seats set by hand or at today's units of China from Wikidata
+  (CC0).
+- **The Book of Han (漢書), the treatise of the Five Elements and the treatise of geography** (五行志 卷二十七, 地理志 卷二十八), the
+  punctuated text on Chinese Wikisource, https://zh.wikisource.org/wiki/漢書_(維基文庫點校本) (public domain; read on 22
+  December 2026): disasters of 206 BC-AD 23 in China, with English labels made by `tools/hanshu_wuxing.py` as for the
+  Song History, and the commanderies and kingdoms of the treatise of geography, put at seats set by hand or at today's
+  units of China from Wikidata (CC0).
+- **The Book of Wei (魏書), the treatise of omens and the treatise of geography** (靈徵志 卷一百一十二上, 地形志
+  卷一百六上中下), the punctuated text on Chinese Wikisource, https://zh.wikisource.org/wiki/魏書_(維基文庫點校本) (public
+  domain; read on 22 December 2026): disasters of 409-549 in north China, with English labels made by
+  `tools/weishu_lingzheng.py` as for the Song History, and the provinces, garrisons, commanderies and counties it
+  names, put at seats set by hand.
+- **The Book of Song (宋書), the treatise of the Five Elements** (五行志 卷三十至三十四), the punctuated text on Chinese
+  Wikisource, https://zh.wikisource.org/wiki/宋書_(維基文庫點校本) (public domain; read on 22 December 2026; Wikisource
+  marks these volumes as not yet proofread): disasters of 420-479 in south China, with English labels made by
+  `tools/songshu_wuxing.py` as for the Song History, put at seats set by hand.
+- **The Book of Southern Qi (南齊書) and the Book of Sui (隋書), the treatises of the Five Elements** (五行志, 南齊書 卷十九, 隋書
+  卷二十二、二十三), the punctuated texts on Chinese Wikisource, https://zh.wikisource.org/wiki/南齊書_(維基文庫點校本) and
+  https://zh.wikisource.org/wiki/隋書_(維基文庫點校本) (public domain; read on 22 December 2026; Wikisource marks the Book of
+  Sui's volumes as not yet proofread): disasters of 480-617 in China under the Southern Qi, the Liang, the Chen, the
+  Eastern Wei, the Northern Qi, the Northern Zhou and the Sui, with English labels made by `tools/qi_sui_wuxing.py` as
+  for the Song History, put at seats set by hand.
+- **The History of Jin (金史), the treatise of the Five Elements** (五行志 卷二十三), the punctuated text on Chinese
+  Wikisource, https://zh.wikisource.org/wiki/金史_(維基文庫點校本) (public domain; read on 22 December 2026; Wikisource does
+  not mark it as proofread): disasters of 1124-1233 in north China under the Jin, with English labels made by
+  `tools/jinshi_wuxing.py` as for the Song History, put at seats set by hand from today's units of China on Wikidata
+  (CC0).
+- **The Old History of the Five Dynasties (舊五代史), the treatise of the Five Elements** (五行志 卷一百四十一), the punctuated
+  text on Chinese Wikisource, https://zh.wikisource.org/wiki/舊五代史_(維基文庫點校本) (public domain; read on 22 December 2026;
+  Wikisource marks it as half proofread): disasters of 910-958 in China, read by hand into `tools/wudai_wuxing.py`,
+  with English labels as for the Song History, put at seats set by hand from today's units of China on Wikidata (CC0);
+  its annals (卷四十二, 卷七十八) and gazetteer (卷一百五十) were read to check two readings and a seat.
+- **The Complete Annals of Đại Việt (大越史記全書)**, the basic annals (本紀, volumes 1-19 as Wikisource numbers them) and
+  the continued annals (續編, volumes 1-5), the text on Chinese Wikisource, https://zh.wikisource.org/wiki/大越史記全書
+  (public domain; read on 22 December 2026; Wikisource marks it as half proofread): disasters of 978-1785 in Vietnam,
+  with English labels made by `tools/toanthu_viet.py`, put at the court of the time or at seats set by hand from
+  today's units of Vietnam on Wikidata (CC0).
+- **The Kyūyō (球陽記事)**, the chronicle of the Ryukyu kingdom (compiled from 1743, kept up to 1876), volumes 1-24, the
+  text on Chinese Wikisource, https://zh.wikisource.org/wiki/球陽記事 (public domain; read on 22 December 2026): 244
+  events of the Ryukyu Islands, Fuzhou and Amami of 1259-1874, chosen and labelled in English by hand in
+  `tools/kyuyo.py`; places from Wikidata (CC0) or set by hand.
+- **The Đại Nam thực lục (大南寔錄)**, the veritable records of the Nguyễn: the early annals (大南寔錄前編, volumes 1-12,
+  compiled in 1844) and the principal annals of the first reign (大南寔錄正編第一紀, volumes 1-60, compiled in 1848), the text
+  on Chinese Wikisource, https://zh.wikisource.org/wiki/大南寔錄 (public domain; read on 22 December 2026): 267 events of
+  central and southern Vietnam, Cambodia, Siam and Luzon of 1558-1820, chosen and labelled in English by hand in
+  `tools/dainam_thucluc.py`; places set by hand.
+- **The Annals of Ulster**, otherwise Annála Senait, edited with a translation and notes by William M. Hennessy
+  (volume 1, 431-1056, Dublin 1887) and B. Mac Carthy (volume 2, 1057-1378, 1893; volume 3, 1379-1541, 1895), printed
+  for Her Majesty's Stationery Office (public domain), as scanned and read by the Internet Archive,
+  https://archive.org/details/annalauladhannal01royauoft, https://archive.org/details/annalauladhannal02magu and
+  https://archive.org/details/annalauladhannal03royauoft (read on 22 December 2026): 1,932 events of Ireland, western
+  Scotland and Man of 458-1541, quoted from the translation, chosen and labelled by hand in `tools/ulster.py`; places
+  set by hand and checked on Wikidata (CC0).
+- **Royal chronicles of Ethiopia and two Portuguese eyewitnesses** (public domain), as scanned by the Internet Archive
+  (read on 22 December 2026): the short chronicle of the kings, translated into French by René Basset, "Études sur
+  l'histoire d'Éthiopie", Journal asiatique, 7th series, volume 18 (1881), pp. 93-183 and 285-389,
+  https://archive.org/details/in.ernet.dli.2015.317244 (compared with https://archive.org/details/in.gov.ignca.26211);
+  the chronicle of Fasilides, translated into French by Jules Perruchon, "Le règne de Fasiladas", Revue sémitique 6
+  (1898), pp. 84-92, https://archive.org/details/in.ernet.dli.2015.533701; James Bruce, Travels to Discover the Source
+  of the Nile, 2nd edition, volume 4 (Edinburgh 1804), https://archive.org/details/b22012254_0004; H. Weld Blundell,
+  The Royal Chronicle of Abyssinia, 1769-1840 (Cambridge 1922),
+  https://archive.org/details/royalchronicleof00welduoft; Francisco Álvares, Narrative of the Portuguese Embassy to
+  Abyssinia during the Years 1520-1527, translated by Lord Stanley of Alderley (Hakluyt Society, London 1881),
+  https://archive.org/details/narrativeofportu00alvarich; and R. S. Whiteway, The Portuguese Expedition to Abyssinia
+  in 1541-1543 as Narrated by Castanhoso (Hakluyt Society, London 1902),
+  https://archive.org/details/portugueseexpedi00whitrich: 344 events of Ethiopia and Eritrea of 1413-1840 (four of
+  them in Portugal, Egypt, Sudan and France), chosen, put into English where they were not, and labelled by hand in
+  `tools/ethiopia.py`; places set by hand and checked on Wikidata (CC0).
+- **Tarikh es-Sudan** (public domain): Abderrahman ben Abdallah ben Imran ben 'Amir es-Sa'di, Tarikh es-Soudan,
+  translated from the Arabic into French by O. Houdas (Publications de l'École des langues orientales vivantes, 4th
+  series, volume XIII, Paris 1900), as scanned by the Internet Archive (read on 22 December 2026),
+  https://archive.org/details/tarikhessoudanpa00sadauoft: 223 events of 1010-1656 in Songhay, Mali, Morocco and their
+  neighbours, chosen, put into English and labelled by hand in `tools/timbuktu.py`; places set by hand and checked on
+  Wikidata (CC0).
+- **Annals of Chimalpahin** (public domain): Annales de Domingo Francisco de San Anton Muñon Chimalpahin
+  Quauhtlehuanitzin, sixième et septième relations (1258-1612), published and translated from the Nahuatl into French
+  by Rémi Siméon (Bibliothèque linguistique américaine, volume XII, Paris 1889), as scanned by the Internet Archive
+  (read on 22 December 2026), https://archive.org/details/bibliothquelin12adamuoft: 199 events of 1261-1612 in Chalco,
+  Mexico and their neighbours, chosen, put into English and labelled by hand in `tools/mexico.py`; places set by hand
+  and checked on Wikidata (CC0).
+- **Annals of the Cakchiquels** (public domain): D. G. Brinton, The Annals of the Cakchiquels: the original text, with
+  a translation, notes and introduction (Library of Aboriginal American Literature, number VI, Philadelphia 1885), as
+  scanned by the Internet Archive (read on 22 December 2026), https://archive.org/details/annalsofcakchiqu00darich: 95
+  events of about 1450-1560 in Guatemala and Honduras, chosen and labelled by hand in `tools/cakchiquels.py`; places
+  set by hand and checked on Wikidata (CC0).
+- **The Chronicle of Novgorod** (public domain): The Chronicle of Novgorod 1016-1471, translated from the Russian by
+  Robert Michell and Nevill Forbes, with an introduction by C. Raymond Beazley and an account of the text by A. A.
+  Shakhmatov (Camden Third Series, volume XXV, London 1914), as scanned by the Internet Archive (read on 22 December
+  2026), https://archive.org/details/chronicleofnovgo00michrich: 313 events of 1015-1471 in Novgorod, Pskov and their
+  neighbours, chosen and labelled by hand in `tools/novgorod.py`; places set by hand and checked on Wikidata (CC0).
+- **Annals of Siam and Burma** (public domain): O. Frankfurter, Events in Ayuddhya from Chulasakaraj 686-966 (Journal
+  of the Siam Society 6, 1909), https://archive.org/details/in.ernet.dli.2015.530664; Nai Thien, Burmese Invasions of
+  Siam, translated from the Hmannan Yazawin Dawgyi (the same journal 5, 1908),
+  https://archive.org/details/in.ernet.dli.2015.530662, and Intercourse between Burma and Siam as recorded in Hmannan
+  Yazawindawgyi (8, 1911), https://archive.org/details/in.ernet.dli.2015.530665; all as scanned by the Internet
+  Archive (read on 22 December 2026): 230 events of 1324-1754 in Siam, Burma, Laos and Cambodia, chosen and labelled
+  by hand in `tools/siam.py`; places set by hand and checked on Wikidata (CC0).
+- **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
+  Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
+  the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the
+  Veritable Records of the Joseon Dynasty; and the Mandarin readings (kMandarin) and traditional forms
+  (kTraditionalVariant), from which `tools/songshi_wuxing.py` gives the names of the Song History in pinyin (and
+  `tools/hanshu_wuxing.py`, `tools/houhanshu_wuxing.py`, `tools/jinshu_wuxing.py`, `tools/xintangshu_wuxing.py` and
+  `tools/yuanshi_wuxing.py` those of the Book of Han, the Book of the Later Han, the Book of Jin, the New Tang History
+  and the Yuan History) and reads the volumes of its treatise (and of the Book of the Later Han's) that Wikisource
+  gives in simplified characters; `tools/weishu_lingzheng.py`, `tools/songshu_wuxing.py`, `tools/qi_sui_wuxing.py`,
+  `tools/jinshi_wuxing.py` and `tools/wudai_wuxing.py` read the Book of Wei, the Book of Song, the Book of Southern
+  Qi, the Book of Sui, the History of Jin and the Old History of the Five Dynasties through the same traditional forms
+  (恒 as 恆).
 - **Cricsheet** match files (https://cricsheet.org/downloads/, Open Data Commons Attribution License 1.0):
   Test matches, one-day internationals and Twenty20 internationals; `tools/open_cricket.py`.
 - **MacTutor History of Mathematics Archive**, J. J. O'Connor and E. F. Robertson, University of St Andrews
@@ -327,6 +536,15 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   nuclear explosions 1945-1998 (`tools/open_data.py`), the Meteoritical Society's meteorite landings as NASA
   publishes them, the tornado records of NOAA's Storm Prediction Center 1950-2022, and a table of world's
   fairs taken from Wikipedia's list of world expositions (CC BY-SA 4.0) (`tools/open_more.py`).
+- **Biraben's inventory of plague outbreaks**, 1347 to 1900: Jean-Noël Biraben, *Les hommes et la peste en
+  France et dans les pays européens et méditerranéens* (1975 to 1976), as digitised by Büntgen et al., *Digitizing
+  historical plague*, Clinical Infectious Diseases (2012), data by Ulf Büntgen and Christian Ginzler on EnviDat
+  (doi:10.16904/envidat.181, Open Database License with the Database Contents License), and as repaired by
+  Tristan Hotham, *The Plague Years* (Zenodo, 2026, https://doi.org/10.5281/zenodo.24136717, data tables under the
+  Open Database License 1.0): one record per outbreak episode in each town; `tools/biraben_plague.py`. Contains
+  information from the Digitizing historical plague database, which is made available under the Open Database
+  License (https://opendatacommons.org/licenses/odbl/1-0/). The records we derived from it
+  (`tools/curated/added/biraben_plague.json`, ids 'tpbp…' in `data/events/`) are shared under the same licence.
 - **Natural Earth** populated places (public domain) give the points of towns the datasets only name
   (`tools/places_ne.py`).
 
@@ -398,6 +616,7 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
 - **Wikipedia article summaries**: the API is heavily rate-limited from the build machine. Only single
   sentences from year articles are used (see above); the app links to Wikipedia for everything else.
 
-## Non-commercial licences: clear or replace before ads
-CShapes 2.0 is licensed CC BY-NC-SA 4.0. **Every NC-licensed source listed here must be cleared with its
-authors or replaced before ads are added to this site.**
+## Non-commercial licences
+No source with a non-commercial licence is used for the maps, the events or the texts. If one is ever added, **clear it with its authors or
+replace it before the site shows ads.** The licences that ask for something in return are Cliopatria (CC BY 4.0) and HYDE (credit), Wikipedia
+(CC BY-SA 4.0: credit and the same licence for the sentences) and historical-basemaps (GPL-3.0: its licence travels with `data/borders/`).

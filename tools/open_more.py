@@ -396,7 +396,7 @@ def tornadoes(src, modern, ours, places):
             d += f'. It killed {fat} and injured {inj}' if fat else f'. It injured {inj}'
         ln = num(r['len'])
         if ln:
-            d += f'. The track was {ln:g} miles ({ln * 1.609:.0f} km) long'
+            d += f'. The track was {ln:g} mile{"" if ln == 1 else "s"} ({ln * 1.609:.0f} km) long'
         d += ". From the records of NOAA's Storm Prediction Center."
         e = {'i': 'tpo' + r['date'].replace('-', '') + '-' + hashlib.sha1('|'.join(map(str, k)).encode()).hexdigest()[:6],
              'l': label, 'y': y, 'm': m, 'dd': dd, 't': 'disaster',

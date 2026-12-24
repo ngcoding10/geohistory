@@ -30,17 +30,6 @@
    "source": "https://en.wikipedia.org/wiki/Confederate_States_of_America"
   },
   {
-   "names": [
-    "Hungary",
-    "Kingdom of Serbs, Croats and Slovenes",
-    "Romania"
-   ],
-   "from": 1919,
-   "to": 1919,
-   "note": "CShapes keeps Hungary in its pre-war borders until the Treaty of Trianon of June 1920, which formalized its break-up. So the map of 1919 still draws in Hungary Croatia-Slavonia, Vojvodina, and Transylvania with Partium and parts of the Banat, Crișana and Maramureș, today in Croatia, Serbia and Romania. On the ground the monarchy had come apart in late 1918: on 29 October the South Slavs of both its halves proclaimed the State of Slovenes, Croats and Serbs, meaning to unite with Serbia and Montenegro.",
-   "source": "https://en.wikipedia.org/wiki/Dissolution_of_Austria-Hungary"
-  },
-  {
    "world": true,
    "names": [
     "Germany",
@@ -53,7 +42,7 @@
    ],
    "from": 1939,
    "to": 1945,
-   "note": "The borders are the ones internationally recognised on 1 July of each year (CShapes). Occupied countries keep their own colour, made faint, under diagonal lines in the occupier's colour; the year panel says which colour is which occupier. The list of occupations is written for GeoHistory. Where only a part of a country was occupied (Poland until June 1941, split between Germany and the Soviet Union; the Soviet Union, China, France until 1942) the part is Cliopatria's outline of what Germany, the Soviet Union or Japan held in that calendar year, cut to the country; Cliopatria has one outline per year and does not say which day it stands for, so the front line is approximate. Manchukuo is OpenHistoricalMap's outline. Countries annexed outright are drawn inside their annexer, as CShapes has them.",
+   "note": "The borders are the ones internationally recognised on 1 July of each year. Occupied countries keep their own colour, made faint, under diagonal lines in the occupier's colour; the year panel says which colour is which occupier. The list of occupations is written for GeoHistory. Where only a part of a country was occupied (Poland until June 1941, split between Germany and the Soviet Union; the Soviet Union, China, France until 1942) the part is Cliopatria's outline of what Germany, the Soviet Union or Japan held in that calendar year, cut to the country; Cliopatria has one outline per year and does not say which day it stands for, so the front line is approximate. Manchukuo is OpenHistoricalMap's outline. Countries annexed outright are drawn inside their annexer.",
    "source": "https://en.wikipedia.org/wiki/German-occupied_Europe"
   },
   {
@@ -85,25 +74,25 @@
    ],
    "from": 1932,
    "to": 1938,
-   "note": "CShapes draws Manchuria as part of China. From 1 March 1932 to August 1945 it was Manchukuo, a state set up and controlled by Japan that most countries did not recognise: it is shown by lines in Japan's colour over China's, from OpenHistoricalMap's outline.",
+   "note": "The map draws Manchuria as part of China. From 1 March 1932 to August 1945 it was Manchukuo, a state set up and controlled by Japan that most countries did not recognise: it is shown by lines in Japan's colour over China's, from OpenHistoricalMap's outline.",
    "source": "https://en.wikipedia.org/wiki/Manchukuo"
   },
   {
    "names": [
-    "China"
+    "Hong Kong"
    ],
    "from": 1886,
-   "to": 1997,
-   "note": "CShapes draws Hong Kong inside China. It was a British colony from 1841, when British forces took Hong Kong Island in the First Opium War; the Kowloon Peninsula was added in 1860, and the New Territories, leased for 99 years, in 1898. Japan occupied it from 1941 to 1945. The handover to the People's Republic of China took place at midnight on 1 July 1997.",
+   "to": 1996,
+   "note": "Hong Kong was a British colony from 1841, when British forces took Hong Kong Island in the First Opium War; the Kowloon Peninsula was added in 1860, and the New Territories, leased for 99 years, in 1898. Japan occupied it from 1941 to 1945. The handover to the People's Republic of China took place at midnight on 1 July 1997. The map draws the whole territory of 1898 from 1886 on.",
    "source": "https://en.wikipedia.org/wiki/Handover_of_Hong_Kong"
   },
   {
    "names": [
-    "China"
+    "Macau"
    ],
    "from": 1886,
    "to": 1999,
-   "note": "CShapes draws Macau inside China. Portuguese merchants settled there in 1557, during the Ming dynasty, and it was under Portuguese rule, in various degrees, until its handover to the People's Republic of China at midnight on 20 December 1999.",
+   "note": "Portuguese merchants settled in Macau in 1557, during the Ming dynasty, and it was under Portuguese rule, in various degrees, until its handover to the People's Republic of China at midnight on 20 December 1999.",
    "source": "https://en.wikipedia.org/wiki/Handover_of_Macau"
   },
   {
@@ -112,7 +101,7 @@
    ],
    "from": 1898,
    "to": 1945,
-   "note": "CShapes also draws inside China the ports that foreign powers held on lease from 1898: Kiautschou Bay, with Qingdao, German from 1898 to 1914 (Japan and the United Kingdom besieged Qingdao from 27 August to 7 November 1914); Weihaiwei, British from 1898 until 1930; Guangzhouwan, leased to France and governed from French Indochina, which Japan occupied in February 1943 and France gave up to the Republic of China after the surrender of Japan in 1945; and Port Arthur (Lüshun), leased to Russia by a convention of 27 March 1898: the Treaty of Portsmouth gave Russia's lease on the Liaodong Peninsula to Japan in 1905, as the Kwantung Leased Territory.",
+   "note": "The maps draw inside China the ports that foreign powers held on lease from 1898: Kiautschou Bay, with Qingdao, German from 1898 to 1914 (Japan and the United Kingdom besieged Qingdao from 27 August to 7 November 1914); Weihaiwei, British from 1898 until 1930; Guangzhouwan, leased to France and governed from French Indochina, which Japan occupied in February 1943 and France gave up to the Republic of China after the surrender of Japan in 1945; and Port Arthur (Lüshun), leased to Russia by a convention of 27 March 1898: the Treaty of Portsmouth gave Russia's lease on the Liaodong Peninsula to Japan in 1905, as the Kwantung Leased Territory.",
    "source": "https://en.wikipedia.org/wiki/Kiautschou_Bay_Leased_Territory",
    "sources": [
     "https://en.wikipedia.org/wiki/Siege_of_Tsingtao",
@@ -510,21 +499,12 @@
   },
   {
    "names": [
-    "Morocco"
+    "Western Sahara"
    ],
    "from": 1976,
    "to": 9999,
-   "note": "CShapes draws Western Sahara inside Morocco: its north from 1976, all of it from 1980 (the south is drawn inside Mauritania until 1979). The territory's status is disputed: the Polisario Front and its self-proclaimed Sahrawi Arab Democratic Republic, which fought Morocco from 1975 to 1991, still campaign for its full independence.",
+   "note": "Spain left its colony, Spanish Sahara, in February 1976, and Morocco and Mauritania moved in; Mauritania gave up the south in 1979 and Morocco took it. The territory's status is disputed: the Polisario Front and its self-proclaimed Sahrawi Arab Democratic Republic, which fought Morocco from 1975 to 1991, still campaign for its full independence. Morocco holds most of it, west of a sand wall built in the 1980s; the map does not draw that line.",
    "source": "https://en.wikipedia.org/wiki/Western_Sahara_conflict"
-  },
-  {
-   "names": [
-    "Mauritania"
-   ],
-   "from": 1976,
-   "to": 1979,
-   "note": "CShapes draws the south of Western Sahara inside Mauritania from 1976 to 1979: the area of Western Sahara under Mauritanian control between 1975 and 1979, known as Tiris al-Gharbiyya. From 1980 the map draws it inside Morocco.",
-   "source": "https://en.wikipedia.org/wiki/Tiris_al-Gharbiyya"
   },
   {
    "names": [
@@ -537,37 +517,6 @@
    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Ireland"
   },
   {
-   "names": [
-    "Italy",
-    "Kingdom of Serbs, Croats and Slovenes",
-    "Yugoslavia"
-   ],
-   "from": 1919,
-   "to": 1946,
-   "note": "CShapes draws Italy from 10 September 1919 with the eastern border it has today, so these maps put in the Kingdom of Serbs, Croats and Slovenes, later Yugoslavia, land that was Italian between the two world wars. Italian troops held Istria and Rijeka from the end of 1918, and the Treaty of Rapallo of 12 November 1920 gave Italy Istria with Pula and the land north of it to a line east of Idrija and Postojna, the city of Zadar (Zara) and the islands of Cres, Lošinj, Lastovo and Palagruža. Rijeka (Fiume), made a free state by the same treaty, was annexed by Italy in 1924 (Treaty of Rome).",
-   "source": "https://en.wikipedia.org/wiki/Treaty_of_Rapallo_(1920)"
-  },
-  {
-   "names": [
-    "Italy",
-    "Yugoslavia"
-   ],
-   "from": 1948,
-   "to": 1954,
-   "note": "CShapes draws Trieste in Italy and the north-west of Istria round Koper in Yugoslavia, as they were divided in 1954, so the maps of 1948 to 1954 leave out the Free Territory of Trieste. Set up by the peace treaty with Italy under the responsibility of the United Nations Security Council, it came into existence on 15 September 1947: Zone A, the port city of Trieste with a narrow coastal strip to the north-west, was administered by British and American forces, and Zone B, the north-western part of Istria, by the Yugoslav army. The London Memorandum of 5 October 1954 gave Zone A to Italy and Zone B to Yugoslavia; the Treaty of Osimo of 1975 made the border formal.",
-   "source": "https://en.wikipedia.org/wiki/Free_Territory_of_Trieste"
-  },
-  {
-   "names": [
-    "Greece",
-    "Italy"
-   ],
-   "from": 1914,
-   "to": 1946,
-   "note": "CShapes draws the Dodecanese (Rhodes, Kos and the islands near them) inside Greece from 1914, so the maps of 1914 to 1946 put in Greece islands that Italy held. Italy occupied them in 1912, during the Italo-Turkish War; Turkey renounced all claims to them in the Treaty of Lausanne of 1923, and Italy formally annexed them that year. They were under German occupation from 1943 and British administration from 1945, until the Treaty of Paris of 10 February 1947 ceded them to Greece.",
-   "source": "https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean"
-  },
-  {
    "world": true,
    "names": [
     "Ottoman Empire",
@@ -578,7 +527,7 @@
    ],
    "from": 1913,
    "to": 1913,
-   "note": "The map of 1 July 1913 leaves blank most of the land the Ottoman Empire had ceded in the Treaty of London of 30 May 1913: Macedonia, Epirus, Kosovo, western Thrace and the Aegean islands. The treaty ceded all Ottoman territory in Europe west of the Enos–Midia line to the Balkan League, and the Aegean islands except Imbros and Tenedos to Greece, but did not divide the land among the allies; Greece and Serbia held military occupation zones in Macedonia, and the Second Balkan War over it began on 16 June 1913. The Treaty of Bucharest of 10 August 1913 partitioned Macedonia among Serbia, Greece and Bulgaria; Greece also gained southern Epirus, and Bulgaria western Thrace with Alexandroupolis. Adrianople (Edirne), which the Ottomans retook in that war, stayed Ottoman under the Treaty of Constantinople of 30 September 1913, and the map already draws it in the Ottoman Empire. The Dodecanese, also blank, had been occupied by Italy in 1912.",
+   "note": "The map of 1 July 1913 already draws the land the Ottoman Empire had ceded in the Treaty of London of 30 May 1913 (Macedonia, Epirus, Kosovo, western Thrace and the Aegean islands) in the states that held it when peace was made. The treaty ceded all Ottoman territory in Europe west of the Enos–Midia line to the Balkan League, and the Aegean islands except Imbros and Tenedos to Greece, but did not divide the land among the allies; Greece and Serbia held military occupation zones in Macedonia, and the Second Balkan War over it began on 16 June 1913. The Treaty of Bucharest of 10 August 1913 partitioned Macedonia among Serbia, Greece and Bulgaria; Greece also gained southern Epirus, and Bulgaria western Thrace with Alexandroupolis. Adrianople (Edirne), which the Ottomans retook in that war, stayed Ottoman under the Treaty of Constantinople of 30 September 1913, and the map already draws it in the Ottoman Empire. The Dodecanese, which Italy had occupied in 1912, are drawn in Italy.",
    "source": "https://en.wikipedia.org/wiki/Balkan_Wars",
    "sources": [
     "https://en.wikipedia.org/wiki/Italian_Islands_of_the_Aegean"
@@ -586,74 +535,22 @@
   },
   {
    "names": [
-    "Russia",
-    "Romania"
-   ],
-   "from": 1918,
-   "to": 1920,
-   "note": "CShapes moves Bessarabia to Romania only on 28 October 1920, so the maps of 1918 to 1920 draw it in Russia. On the ground it had joined Romania in 1918: with the Romanian Army firmly in control of the region, its parliament, the Sfatul Țării, proclaimed the union on 9 April 1918, and its elected representatives ratified the union on 20 December 1919. The United Kingdom, France and Italy recognised the union in the Treaty of Paris of 1920.",
-   "source": "https://en.wikipedia.org/wiki/Union_of_Bessarabia_with_Romania"
-  },
-  {
-   "names": [
-    "Austria",
-    "Hungary"
+    "German Empire",
+    "Germany",
+    "Lithuania"
    ],
    "from": 1919,
-   "to": 1921,
-   "note": "The maps draw Burgenland, then called German West Hungary, inside Austria from 1919, as the treaties of Saint-Germain and Trianon assigned it. Hungary held it until late 1921: the handover was set for 28 August 1921, but on that day sharpshooters backed by Hungary kept the Austrian police and customs out (the Uprising in West Hungary). Under the Venice Protocol of October 1921 Hungary agreed to disarm them by 6 November in exchange for a plebiscite, and from 14 to 16 December Sopron (Ödenburg) and the villages round it voted to stay in Hungary; the rest of the territory went to Austria.",
-   "source": "https://en.wikipedia.org/wiki/Burgenland"
-  },
-  {
-   "names": [
-    "Lithuania",
-    "German Empire",
-    "Germany"
-   ],
-   "from": 1918,
    "to": 1922,
-   "note": "CShapes draws the Klaipėda Region (the Memel Territory), the part of East Prussia north of the Neman (Memel) River, inside Lithuania from 1918. It was German until the Treaty of Versailles took effect in January 1920; it was then put under the administration of the Entente's Conference of Ambassadors, with French troops sent to protect it, until Lithuania took it in the Klaipėda Revolt of January 1923.",
+   "note": "The maps draw the Klaipėda Region (the Memel Territory), the part of East Prussia north of the Neman (Memel) River, in Germany until Lithuania took it in the Klaipėda Revolt of January 1923. From January 1920, when the Treaty of Versailles took effect, it was under the administration of the Entente's Conference of Ambassadors, with French troops sent to protect it.",
    "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
   },
   {
    "names": [
-    "Lithuania",
-    "Germany"
-   ],
-   "from": 1939,
-   "to": 1939,
-   "note": "CShapes leaves the Klaipėda Region (the Memel Territory) inside Lithuania on the map of 1939. In the early hours of 23 March 1939, after an oral German ultimatum, Lithuania signed the Treaty of the Cession of the Memel Territory to Germany, which held it until 1945.",
-   "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
-  },
-  {
-   "names": [
-    "Germany",
-    "Soviet Union"
-   ],
-   "from": 1940,
-   "to": 1944,
-   "note": "The maps of 1940 to 1944 draw the Klaipėda Region (the Memel Territory) in the Soviet Union, with the rest of Lithuania. Lithuania had ceded it to Germany on 23 March 1939, after a German ultimatum, and it stayed German until 1945, when the Soviet Union incorporated it into the Lithuanian SSR.",
-   "source": "https://en.wikipedia.org/wiki/Klaip%C4%97da_Region"
-  },
-  {
-   "names": [
-    "Ottoman Empire",
-    "Turkey",
-    "Syria"
-   ],
-   "from": 1920,
-   "to": 1938,
-   "note": "These maps draw the Sanjak of Alexandretta, round İskenderun and Antakya (today's Hatay Province), inside the Ottoman Empire and, from 1923, Turkey. France had occupied it at the end of the First World War and it was part of the French Mandate of Syria: an autonomous sanjak from 1921 to 1923 as a result of the Franco-Turkish Treaty of Ankara, then attached to the State of Aleppo and, from 1925, to the State of Syria, with a special status; under a statute of November 1937 it was 'distinct but not separated' from Syria. It became the Hatay State on 2 September 1938 and joined Turkey in 1939.",
-   "source": "https://en.wikipedia.org/wiki/Hatay_State"
-  },
-  {
-   "names": [
-    "Ottoman Empire",
     "Kingdom of Hejaz"
    ],
    "from": 1916,
    "to": 1919,
-   "note": "CShapes has no Kingdom of Hejaz, so these maps draw the Hejaz coast inside the Ottoman Empire, and the Kingdom (Cliopatria's outline) only inland of it, where CShapes leaves the land blank. Hussein bin Ali, Sharif of Mecca, proclaimed the Arab Revolt and declared himself King of the Hejaz in June 1916; Britain, France and Russia recognised him as the lawful independent ruler of the Hejaz in a note handed to him on 10 December 1916. His forces, with the British, drove the Ottomans from most of the Hejaz, but Medina stayed in Ottoman hands throughout the war.",
+   "note": "These maps draw the Kingdom of Hejaz with Cliopatria's outline, one for each year. Hussein bin Ali, Sharif of Mecca, proclaimed the Arab Revolt and declared himself King of the Hejaz in June 1916; Britain, France and Russia recognised him as the lawful independent ruler of the Hejaz in a note handed to him on 10 December 1916. His forces, with the British, drove the Ottomans from most of the Hejaz, but Medina stayed in Ottoman hands throughout the war.",
    "source": "https://en.wikipedia.org/wiki/Kingdom_of_Hejaz"
   },
   {
@@ -685,29 +582,21 @@
   },
   {
    "names": [
-    "Greenland"
-   ],
-   "from": 1886,
-   "to": 1935,
-   "note": "Greenland stayed with Denmark when Norway was ceded to Sweden at the Treaty of Kiel in 1814, and was a Danish colony until 1953. Cliopatria draws only its coasts until 1935, so the inland ice is blank on these maps until then. Norway occupied part of the uninhabited east coast in 1931 and claimed it as Erik the Red's Land; two years later the Permanent Court of International Justice ruled for Denmark.",
-   "source": "https://en.wikipedia.org/wiki/History_of_Greenland"
-  },
-  {
-   "names": [
     "Provisional Government of Hawaii"
    ],
    "from": 1893,
    "to": 1894,
-   "note": "In 1893 the Committee of Public Safety, led by sugar planters and businessmen, overthrew Queen Liliʻuokalani of the Kingdom of Hawaiʻi after she rejected the Bayonet Constitution of 1887. The Provisional Government it set up ruled until the Republic of Hawaii was proclaimed on 4 July 1894; Cliopatria keeps the name Kingdom of Hawaiʻi until then.",
+   "note": "In 1893 the Committee of Public Safety, led by sugar planters and businessmen, overthrew Queen Liliʻuokalani of the Kingdom of Hawaiʻi after she rejected the Bayonet Constitution of 1887. The Provisional Government it set up ruled until the Republic of Hawaii was proclaimed on 4 July 1894.",
    "source": "https://en.wikipedia.org/wiki/Republic_of_Hawaii"
   },
   {
    "names": [
-    "Ottoman Empire"
+    "Ottoman Empire",
+    "Emirate of Asir"
    ],
    "from": 1917,
    "to": 1919,
-   "note": "Further south on the Red Sea coast, the Idrisid Emirate of Asir, with its capital at Sabya, had risen against the Ottomans from 1907 and was independent from 1916. CShapes draws most of its land inside the Ottoman Empire until 1919, so these maps show the emirate (Cliopatria's outline) only beyond that until 1919, and whole from 1920.",
+   "note": "Further south on the Red Sea coast, the Idrisid Emirate of Asir, with its capital at Sabya, had risen against the Ottomans from 1907 and was independent from 1916. Cliopatria draws it from 1917.",
    "source": "https://en.wikipedia.org/wiki/Idrisid_Emirate_of_Asir"
   },
   {
@@ -726,7 +615,7 @@
    ],
    "from": 1906,
    "to": 1925,
-   "note": "Svalbard (then called Spitsbergen) belonged to no state, and is blank on these maps. The Svalbard Treaty, signed in Paris on 9 February 1920, recognised Norway's sovereignty over the archipelago; it came into force on 14 August 1925, and the maps draw the islands in Norway from 1926, with today's outline (no source of these maps draws them).",
+   "note": "Svalbard (then called Spitsbergen) belonged to no state, and is blank on these maps. The Svalbard Treaty, signed in Paris on 9 February 1920, recognised Norway's sovereignty over the archipelago; it came into force on 14 August 1925, and the maps draw the islands in Norway from 1926.",
    "source": "https://en.wikipedia.org/wiki/Svalbard_Treaty"
   },
   {
@@ -759,21 +648,12 @@
   },
   {
    "names": [
-    "Germany"
-   ],
-   "from": 1920,
-   "to": 1934,
-   "note": "The maps of 1920 to 1934 draw the Saar, round Saarbrücken, in Germany. From 10 January 1920, when the Treaty of Versailles took effect, it was the Territory of the Saar Basin, governed for fifteen years by a five-member Governing Commission under a League of Nations mandate, with its coalfields ceded to France; it had its own flag, stamps and currency, the Saar franc. In a plebiscite on 13 January 1935, 90.8% voted to rejoin Germany, which reintegrated the territory on 1 March 1935.",
-   "source": "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
-  },
-  {
-   "names": [
     "Lithuania",
     "Poland"
    ],
    "from": 1919,
    "to": 1921,
-   "note": "The maps of 1919 and 1920 draw Vilnius (Polish: Wilno) and the land round it in Lithuania. Control of the city changed often in the Polish–Soviet War: the Red Army held it briefly in 1919 before the Polish Army pushed it out, and took it again in 1920; after its defeat in the Battle of Warsaw it handed the city to Lithuania, whose authorities entered it in late August 1920. On 9 October 1920 General Lucjan Żeligowski's division took Vilnius in a mutiny that Józef Piłsudski had secretly ordered, and on 12 October set up the Republic of Central Lithuania, an unrecognised Polish puppet state, which the map of 1921 draws in Poland. After a disputed election on 8 January 1922 its Sejm asked on 20 February to join Poland; the Polish Sejm accepted on 22 March, and the territory was incorporated on 18 April 1922.",
+   "note": "The maps of 1919 and 1920 draw Vilnius (Polish: Wilno) and the land round it in Russia, and from 1921 in Poland. Control of the city changed often in the Polish–Soviet War: the Red Army held it briefly in 1919 before the Polish Army pushed it out, and took it again in 1920; after its defeat in the Battle of Warsaw it handed the city to Lithuania, whose authorities entered it in late August 1920. On 9 October 1920 General Lucjan Żeligowski's division took Vilnius in a mutiny that Józef Piłsudski had secretly ordered, and on 12 October set up the Republic of Central Lithuania, an unrecognised Polish puppet state, which the map of 1921 draws in Poland. After a disputed election on 8 January 1922 its Sejm asked on 20 February to join Poland; the Polish Sejm accepted on 22 March, and the territory was incorporated on 18 April 1922.",
    "source": "https://en.wikipedia.org/wiki/Republic_of_Central_Lithuania"
   },
   {
@@ -786,6 +666,65 @@
    "to": 1947,
    "note": "The maps draw the princely states inside British India: inside the East India Company's land (Cochin from the map of 1792, Travancore from 1796, Hyderabad from 1799), then inside the British Raj, and on the maps of 1886 to 1947 inside one India. They were not governed by the British but by their own rulers, under indirect rule through subsidiary alliances and the paramountcy of the East India Company and later the British Crown; the rulers largely governed their own lands but could have no relations with states outside the Indian Empire. At the British withdrawal in 1947 there were 565 recognised princely states, covering 40% of the area of pre-independence India and 23% of its population; the largest, Hyderabad and Jammu and Kashmir, were each over 200,000 km². After 15 August 1947 most acceded to India or Pakistan, or were annexed, as Hyderabad was.",
    "source": "https://en.wikipedia.org/wiki/Princely_state"
+  },
+  {
+   "names": [
+    "Hungary"
+   ],
+   "from": 1919,
+   "to": 1921,
+   "note": "Hungary is drawn without the lands it had lost in late 1918 (Croatia-Slavonia, Vojvodina, Transylvania and Slovakia), though the Treaty of Trianon made that final only in June 1920. Burgenland, then called German West Hungary, stays in Hungary until it was handed to Austria in December 1921.",
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Trianon"
+  },
+  {
+   "names": [
+    "Free Territory of Trieste"
+   ],
+   "from": 1948,
+   "to": 1954,
+   "note": "Set up by the peace treaty with Italy under the responsibility of the United Nations Security Council, the Free Territory came into existence on 15 September 1947. Zone A, the port city of Trieste with a narrow coastal strip to the north-west, was administered by British and American forces, and Zone B, the north-western part of Istria, by the Yugoslav army. The London Memorandum of 5 October 1954 gave Zone A to Italy and Zone B to Yugoslavia; the Treaty of Osimo of 1975 made the border formal.",
+   "source": "https://en.wikipedia.org/wiki/Free_Territory_of_Trieste"
+  },
+  {
+   "names": [
+    "Territory of the Saar Basin",
+    "Saar Protectorate"
+   ],
+   "from": 1920,
+   "to": 1956,
+   "note": "The Saar is drawn with the outline of today's Saarland, which is somewhat larger than the territory was between the wars.",
+   "source": "https://en.wikipedia.org/wiki/Territory_of_the_Saar_Basin"
+  },
+  {
+   "names": [
+    "Bolivia",
+    "Paraguay"
+   ],
+   "from": 1886,
+   "to": 1938,
+   "note": "Bolivia and Paraguay both claimed the Chaco Boreal, the dry plain north of the Pilcomayo River. The maps draw its north-west, today's Boquerón department, in Bolivia and the rest in Paraguay; neither held all of it. After the Chaco War of 1932 to 1935 the peace treaty of 21 July 1938 gave Paraguay most of the disputed land.",
+   "source": "https://en.wikipedia.org/wiki/Chaco_War"
+  },
+  {
+   "names": [
+    "Ecuador",
+    "Peru"
+   ],
+   "from": 1886,
+   "to": 1941,
+   "note": "Ecuador and Peru disputed a large part of the upper Amazon. The maps draw the border where the Rio de Janeiro Protocol of January 1942 put it, after their war of 1941: Ecuador claimed much more land to the east and south, down to the Marañón River.",
+   "source": "https://en.wikipedia.org/wiki/Ecuadorian%E2%80%93Peruvian_territorial_dispute"
+  },
+  {
+   "names": [
+    "Czechoslovakia",
+    "Germany",
+    "Hungary"
+   ],
+   "from": 1939,
+   "to": 1944,
+   "note": "The Sudetenland, which the Munich Agreement gave to Germany in October 1938, is drawn in Germany, and the south of Slovakia, which the First Vienna Award gave to Hungary in November 1938, in Hungary. What was left of Czechoslovakia is drawn under its name and hatched: Germany occupied Bohemia and Moravia on 15 March 1939, and Slovakia became a state under German protection the day before.",
+   "source": "https://en.wikipedia.org/wiki/German_occupation_of_Czechoslovakia"
   }
  ]
 }

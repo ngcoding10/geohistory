@@ -1,5 +1,5 @@
-"""Yearly border maps: CShapes 2.0 for 1886-2019, Cliopatria for 3400 BC-1885 (stored at change years). One place to ask "which map
-covers this year, and what is on it" for event placement, the audit and the ruled-by history. Years after CShapes ends
+"""Yearly border maps: data/dated for 1886-2019 (tools/dated_units.py), Cliopatria for 3400 BC-1885 (stored at change years). One place to ask "which map
+covers this year, and what is on it" for event placement, the audit and the ruled-by history. Years after 2019
 show its last map (1 July 2019), as in the app (js/data.js snapshotFor): the newest sketch map, of 2010, is out of date
 there (Zaire, no South Sudan)."""
 import os
@@ -10,7 +10,7 @@ _R = {}
 
 def ranges():
     if not _R:
-        for src in ('cshapes', 'clio'):
+        for src in ('dated', 'clio'):
             p = os.path.join(DATA, src, 'index.json')
             if os.path.exists(p):
                 i = read_json(p)
@@ -19,8 +19,8 @@ def ranges():
 
 
 def _last(y):
-    """y, or the last CShapes year for a year after it."""
-    cs = ranges().get('cshapes')
+    """y, or the last dated year for a year after it."""
+    cs = ranges().get('dated')
     return cs[1] if cs and y > cs[1] else y
 
 
@@ -36,9 +36,9 @@ def year_doc(y):
     """[{n, p, s, a, g}] for a year with a yearly map, else None."""
     y = _last(y)
     src = source(y)
-    if src == 'cshapes':
-        import build_cshapes
-        return build_cshapes.year_doc(y)
+    if src == 'dated':
+        import build_dated
+        return build_dated.year_doc(y)
     if src == 'clio':
         import build_clio
         return build_clio.year_doc(y)

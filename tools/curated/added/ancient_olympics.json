@@ -1,0 +1,5116 @@
+{
+ "source": "Wikipedia (CC BY-SA 4.0): the article \"List of ancient Olympic victors\", as tools/ancient_olympics.py reads it",
+ "events": [
+  {
+   "i": "tp1o1",
+   "l": "Olympic Games: Koroibos of Elis wins the stadion",
+   "y": -776,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 1st Olympiad at Olympia, 776 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Koroibos of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o2",
+   "l": "Olympic Games: Antimachos of Dyspontium wins the stadion",
+   "y": -772,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 2nd Olympiad at Olympia, 772 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Antimachos of Dyspontium. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o3",
+   "l": "Olympic Games: Androklos of Messene wins the stadion",
+   "y": -768,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 3rd Olympiad at Olympia, 768 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Androklos of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o4",
+   "l": "Olympic Games: Polychares of Messene wins the stadion",
+   "y": -764,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 4th Olympiad at Olympia, 764 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Polychares of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o5",
+   "l": "Olympic Games: Aischines of Elis wins the stadion",
+   "y": -760,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 5th Olympiad at Olympia, 760 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aischines of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o6",
+   "l": "Olympic Games: Oebotas of Dyme wins the stadion",
+   "y": -756,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 6th Olympiad at Olympia, 756 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Oebotas of Dyme. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o7",
+   "l": "Olympic Games: Daikles of Messene wins the stadion",
+   "y": -752,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 7th Olympiad at Olympia, 752 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Daikles of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o8",
+   "l": "Olympic Games: Antikles of Messene wins the stadion",
+   "y": -748,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 8th Olympiad at Olympia, 748 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Antikles of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o9",
+   "l": "Olympic Games: Xenodokos (or Xenokles) of Messene wins the stadion",
+   "y": -744,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 9th Olympiad at Olympia, 744 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Xenodokos (or Xenokles) of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o10",
+   "l": "Olympic Games: Dotades of Messene wins the stadion",
+   "y": -740,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 10th Olympiad at Olympia, 740 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Dotades of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o11",
+   "l": "Olympic Games: Leochares of Messene wins the stadion",
+   "y": -736,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 11th Olympiad at Olympia, 736 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Leochares of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o12",
+   "l": "Olympic Games: Oxythemis of Coroneia wins the stadion",
+   "y": -732,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 12th Olympiad at Olympia, 732 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Oxythemis of Coroneia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o13",
+   "l": "Olympic Games: Diokles of Corinth wins the stadion",
+   "y": -728,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 13th Olympiad at Olympia, 728 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Diokles of Corinth. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o14",
+   "l": "Olympic Games: Desmon (or Dasmon) of Corinth wins the stadion",
+   "y": -724,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 14th Olympiad at Olympia, 724 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Desmon (or Dasmon) of Corinth; diaulos, Hypenos of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o15",
+   "l": "Olympic Games: Orsippos of Megara wins the stadion",
+   "y": -720,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 15th Olympiad at Olympia, 720 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Orsippos of Megara; dolichos, Akanthos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o16",
+   "l": "Olympic Games: Pythagoras of Sparta wins the stadion",
+   "y": -716,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 16th Olympiad at Olympia, 716 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pythagoras of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o17",
+   "l": "Olympic Games: Polos of Epidauros wins the stadion",
+   "y": -712,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 17th Olympiad at Olympia, 712 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Polos of Epidauros. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o18",
+   "l": "Olympic Games: Tellis of Sikyon wins the stadion",
+   "y": -708,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 18th Olympiad at Olympia, 708 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Tellis of Sikyon; pentathlon, Lampis of Sparta; wrestling, Eurybatos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o19",
+   "l": "Olympic Games: Menos of Megara wins the stadion",
+   "y": -704,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 19th Olympiad at Olympia, 704 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Menos of Megara. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o20",
+   "l": "Olympic Games: Atheradas of Sparta wins the stadion",
+   "y": -700,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 20th Olympiad at Olympia, 700 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Atheradas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o21",
+   "l": "Olympic Games: Pantakles of Athens wins the stadion",
+   "y": -696,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 21st Olympiad at Olympia, 696 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pantakles of Athens. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o22",
+   "l": "Olympic Games: Pantakles of Athens wins the stadion",
+   "y": -692,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 22nd Olympiad at Olympia, 692 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Pantakles of Athens; stadion, Pantakles of Athens. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o23",
+   "l": "Olympic Games: Ikaros (or Ikarios) of Aigeira wins the stadion",
+   "y": -688,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 23rd Olympiad at Olympia, 688 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Ikaros (or Ikarios) of Aigeira; boxing, Onomastos of Smyrna. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o24",
+   "l": "Olympic Games: Kleoptolemos of Sparta wins the stadion",
+   "y": -684,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 24th Olympiad at Olympia, 684 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, Phanas of Messene; boxing, Onomastos of Smyrna; stadion, Kleoptolemos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o25",
+   "l": "Olympic Games: Thalpis of Sparta wins the stadion",
+   "y": -680,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 25th Olympiad at Olympia, 680 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Thalpis of Sparta; tethrippon, Pagondas (or Pagon) of Thebes. Sources it names: Eusebius; Pausanias, 5.8.7.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o26",
+   "l": "Olympic Games: Kallisthenes of Sparta wins the stadion",
+   "y": -676,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 26th Olympiad at Olympia, 676 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Philombrotos of Sparta; stadion, Kallisthenes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o27",
+   "l": "Olympic Games: Eurybates (or Eurybotos or Eurybos) of Athens wins the stadion",
+   "y": -672,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 27th Olympiad at Olympia, 672 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eurybates (or Eurybotos or Eurybos) of Athens; boxing, Daippos of Crotone; teams' tethrippon, State Victory of Elis; pentathlon, Philombrotos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o28",
+   "l": "Olympic Games: Charmis of Sparta wins the stadion",
+   "y": -668,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 28th Olympiad at Olympia, 668 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Daippos of Crotone; pentathlon, Philombrotos of Sparta; stadion, Charmis of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o29",
+   "l": "Olympic Games: Chionis of Sparta wins the stadion",
+   "y": -664,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 29th Olympiad at Olympia, 664 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Chionis of Sparta; stadion, Chionis of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o30",
+   "l": "Olympic Games: Chionis of Sparta wins the stadion",
+   "y": -660,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 30th Olympiad at Olympia, 660 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Chionis of Sparta; stadion, Chionis of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o31",
+   "l": "Olympic Games: Chionis of Sparta wins the stadion",
+   "y": -656,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 31st Olympiad at Olympia, 656 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Chionis of Sparta; stadion, Chionis of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o32",
+   "l": "Olympic Games: Kratinos of Megara wins the stadion",
+   "y": -652,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 32nd Olympiad at Olympia, 652 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Komaios of Megara; stadion, Kratinos of Megara. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o33",
+   "l": "Olympic Games: Gylis (or Gygis) of Sparta wins the stadion",
+   "y": -648,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 33rd Olympiad at Olympia, 648 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, Krauxidas (or Kraxilas) of Krannon; tethrippon, Myron of Sikyon; stadion, Gylis (or Gygis) of Sparta; pankration, Lygdamis of Syracuse. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o34",
+   "l": "Olympic Games: Stomas of Athens wins the stadion",
+   "y": -644,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 34th Olympiad at Olympia, 644 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Stomas of Athens. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o35",
+   "l": "Olympic Games: Sphairos of Sparta wins the stadion",
+   "y": -640,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 35th Olympiad at Olympia, 640 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Kylon of Athens; stadion, Sphairos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o36",
+   "l": "Olympic Games: Arytamas of Sparta wins the stadion",
+   "y": -636,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 36th Olympiad at Olympia, 636 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Phrynon of Athens; stadion, Arytamas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o37",
+   "l": "Olympic Games: Eurykleidas of Sparta wins the stadion",
+   "y": -632,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 37th Olympiad at Olympia, 632 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' stadion, Polyneikes (or Polynikes) of Elis; boys' wrestling, Hipposthenes of Sparta; stadion, Eurykleidas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o38",
+   "l": "Olympic Games: Olyntheus of Sparta wins the stadion",
+   "y": -628,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 38th Olympiad at Olympia, 628 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' pentathlon, Deutelides of Sparta; stadion, Olyntheus of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o39",
+   "l": "Olympic Games: Rhipsolaus of Sparta wins the stadion",
+   "y": -624,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 39th Olympiad at Olympia, 624 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Rhipsolaus of Sparta; wrestling, Hipposthenes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o40",
+   "l": "Olympic Games: Olyntheus of Sparta wins the stadion",
+   "y": -620,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 40th Olympiad at Olympia, 620 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Olyntheus of Sparta; wrestling, Hipposthenes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o41",
+   "l": "Olympic Games: Kleondas (or Kleonidas) of Thebes wins the stadion",
+   "y": -616,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 41st Olympiad at Olympia, 616 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Hipposthenes of Sparta; boys' boxing, Philotas of Sybaris; boys' wrestling, Philytas of Sybaris; stadion, Kleondas (or Kleonidas) of Thebes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o42",
+   "l": "Olympic Games: Lycotas of Sparta wins the stadion",
+   "y": -612,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 42nd Olympiad at Olympia, 612 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Lycotas of Sparta; wrestling, Hipposthenes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o43",
+   "l": "Olympic Games: Kleon of Epidauros wins the stadion",
+   "y": -608,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 43rd Olympiad at Olympia, 608 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Kleon of Epidauros; wrestling, Hipposthenes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o44",
+   "l": "Olympic Games: Gelon of Sparta wins the stadion",
+   "y": -604,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 44th Olympiad at Olympia, 604 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Hetoimokles of Sparta; stadion, Gelon of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o45",
+   "l": "Olympic Games: Antikrates of Epidauros wins the stadion",
+   "y": -600,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 45th Olympiad at Olympia, 600 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, the family of the Oligaithidai of Corinth; event not known, the family of the Oligaithidai of Corinth; stadion, Antikrates of Epidauros; wrestling, Hetoimokles of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o46",
+   "l": "Olympic Games: Chrysamaxos of Sparta wins the stadion",
+   "y": -596,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 46th Olympiad at Olympia, 596 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' stadion, Polymestor of Miletos; stadion, Chrysamaxos of Sparta; wrestling, Hetoimokles of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o47",
+   "l": "Olympic Games: Eurycles of Sparta wins the stadion",
+   "y": -592,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 47th Olympiad at Olympia, 592 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Alkmaion of Athens; stadion, Eurycles of Sparta; wrestling, Hetoimokles of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o48",
+   "l": "Olympic Games: Glaukias (or Glykon) of Crotone wins the stadion",
+   "y": -588,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 48th Olympiad at Olympia, 588 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Glaukias (or Glykon) of Crotone; event not known, an unnamed victor of Larisa; boxing, Pythagoras of Samos; wrestling, Hetoimokles of Sparta; special event, Lenaios. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o49",
+   "l": "Olympic Games: Lykinos of Crotone wins the stadion",
+   "y": -584,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 49th Olympiad at Olympia, 584 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Lykinos of Crotone. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o50",
+   "l": "Olympic Games: Epitelidas of Sparta wins the stadion",
+   "y": -580,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 50th Olympiad at Olympia, 580 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Epitelidas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o51",
+   "l": "Olympic Games: Eratosthenes of Crotone wins the stadion",
+   "y": -576,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 51st Olympiad at Olympia, 576 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eratosthenes of Crotone. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o52",
+   "l": "Olympic Games: Agis of Elis wins the stadion",
+   "y": -572,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 52nd Olympiad at Olympia, 572 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Agis of Elis; boxing, Euanthes of Kyzikos; pankration, Arrichion of Phigaleia; wrestling, Nikasylos of Rhodes; tethrippon, Kleisthenes of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o53",
+   "l": "Olympic Games: Hagnon of Peparethos wins the stadion",
+   "y": -568,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 53rd Olympiad at Olympia, 568 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Tisandros of Naxos; stadion, Hagnon of Peparethos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o54",
+   "l": "Olympic Games: Hippostratos of Crotone wins the stadion",
+   "y": -564,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 54th Olympiad at Olympia, 564 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, Kallias of Athens; tethrippon, Kallias of Athens; stadion, Hippostratos of Crotone; boxing, Tisandros of Naxos; pankration, Arricion of Phigaleia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o55",
+   "l": "Olympic Games: Hippostratos of Crotone wins the stadion",
+   "y": -560,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 55th Olympiad at Olympia, 560 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Miltiades of Athens; horse race, Pheidolas of Corinth; stadion, Hippostratos of Crotone; boxing, Tisandros of Naxos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o56",
+   "l": "Olympic Games: Phaidros of Pharsalos wins the stadion",
+   "y": -556,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 56th Olympiad at Olympia, 556 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Tisandros of Naxos; stadion, Phaidros of Pharsalos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o57",
+   "l": "Olympic Games: Ladromos of Sparta wins the stadion",
+   "y": -552,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 57th Olympiad at Olympia, 552 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Ladromos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o58",
+   "l": "Olympic Games: Diognetos of Crotone wins the stadion",
+   "y": -548,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 58th Olympiad at Olympia, 548 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Diognetos of Crotone; tethrippon, Euagoras of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o59",
+   "l": "Olympic Games: Archilochos of Korkyra wins the stadion",
+   "y": -544,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 59th Olympiad at Olympia, 544 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Praxidamas of Aegina; stadion, Archilochos of Korkyra; tethrippon, Euagoras of Sparta. Sources it names: Pausanias, 6.18.7; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o60",
+   "l": "Olympic Games: Apellaeus of Elis wins the stadion",
+   "y": -540,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 60th Olympiad at Olympia, 540 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Leokreon of Chios; boys' wrestling, Milon of Crotone; stadion, Apellaeus of Elis; tethrippon, Euagoras of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o61",
+   "l": "Olympic Games: Agatharchos of Korkyra wins the stadion",
+   "y": -536,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 61st Olympiad at Olympia, 536 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Kimon of Athens; stadion, Agatharchos of Korkyra; pankration, Agatharchos of Opous. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o62",
+   "l": "Olympic Games: Eryxidas of Chalcis wins the stadion",
+   "y": -532,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 62nd Olympiad at Olympia, 532 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Peisistratos of Athens; stadion, Eryxidas of Chalcis; wrestling, Milon of Crotone; pankration, Eurymenes of Samos; event not known, Eurymenes of Samos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o63",
+   "l": "Olympic Games: Parmenides of Kamarina wins the stadion",
+   "y": -528,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 63rd Olympiad at Olympia, 528 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Kimon of Athens; wrestling, Milon of Crotone; stadion, Parmenides of Kamarina. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o64",
+   "l": "Olympic Games: Menandros of Thessaly wins the stadion",
+   "y": -524,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 64th Olympiad at Olympia, 524 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Milon of Crotone; stadion, Menandros of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o65",
+   "l": "Olympic Games: Anochos of Taranto wins the stadion",
+   "y": -520,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 65th Olympiad at Olympia, 520 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Philippos of Crotone; wrestling, Milon of Crotone; hoplitodromos, Damaretos (or Demaretos) of Heraia; boxing, Glaukos of Karystos; diaulos, Anochos of Taranto; stadion, Anochos of Taranto; tethrippon, an unnamed victor of Thebes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o66",
+   "l": "Olympic Games: Ischyros of Himera wins the stadion",
+   "y": -516,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 66th Olympiad at Olympia, 516 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Milon of Crotone; pankration, Timasitheus of Delphi; tethrippon, Kleosthenes of Epidamnos; hoplitodromos, Damaretos of Heraia; stadion, Ischyros of Himera. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o67",
+   "l": "Olympic Games: Phanas of Pellene wins the stadion",
+   "y": -512,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 67th Olympiad at Olympia, 512 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, Pheidolas of Corinth; wrestling, Milon of Crotone; pankration, Timasitheus of Delphi; diaulos, Phanas of Pellene; hoplitodromos, Phanas of Pellene; stadion, Phanas of Pellene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o68",
+   "l": "Olympic Games: Isomachus (or Ischomachus) of Crotone wins the stadion",
+   "y": -508,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 68th Olympiad at Olympia, 508 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, sons of Pheidolas of Corinth; stadion, Isomachus (or Ischomachus) of Crotone; tethrippon, Pantaros of Gela; hoplitodromos, Phrikias of Pelinna; wrestling, Kalliteles of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o69",
+   "l": "Olympic Games: Isomachus (or Ischomachus) of Crotone wins the stadion",
+   "y": -504,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 69th Olympiad at Olympia, 504 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Thessalos of Corinth; stadion, Isomachus (or Ischomachus) of Crotone; boys' stadion, Philon of Korkyra; hoplitodromos, Phrikias of Pelinna; tethrippon, Demaratus of Sparta; event not known, Titas. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o70",
+   "l": "Olympic Games: Nikeas of Opous wins the stadion",
+   "y": -500,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 70th Olympiad at Olympia, 500 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' stadion, Meneptolemos of Apollonia; tethrippon, Callias II of Athens; boxing, Philon of Korkyra; boys' boxing, Agametor of Mantineia; stadion, Nikeas of Opous; pentathlon, Akmatidas of Sparta; mule-cart race, Thersios of Thessaly. Sources it names: Eusebius; Pausanias, 5.9.1.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o71",
+   "l": "Olympic Games: Tisikrates of Crotone wins the stadion",
+   "y": -496,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 71st Olympiad at Olympia, 496 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, Empedokles of Agrigento; wrestling, Exainetos of Agrigento; tethrippon, Callias II of Athens; stadion, Tisikrates of Crotone; race for mares, Pataikos of Dyme; boxing, Philon of Korkyra; pankration, Hagias of Pharsalos. Sources it names: Eusebius; Pausanias, 5.9.1.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o72",
+   "l": "Olympic Games: Tisikrates of Crotone wins the stadion",
+   "y": -492,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 72nd Olympiad at Olympia, 492 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Hieronymos of Andros; boxing, Kleomedes of Astypalaia; tethrippon, Callias II of Athens; stadion, Tisikrates of Crotone; horse race, Krokon of Eretria; track event, Hippokleas of Pelinna. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o73",
+   "l": "Olympic Games: Astylos of Crotone wins the stadion",
+   "y": -488,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 73rd Olympiad at Olympia, 488 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Diognetos of Crete; diaulos, Astylos of Crotone; stadion, Astylos of Crotone; boys' boxing, Agiadas of Elis; tethrippon, Gelon of Gela; pentathlon, Euthykles of Locri; boys' stadion, Asopichus of Orchomenus; track event, Hippokleas of Pelinna. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o74",
+   "l": "Olympic Games: Astylos of Crotone wins the stadion",
+   "y": -484,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 74th Olympiad at Olympia, 484 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Astylos of Crotone; stadion, Astylos of Crotone; hoplitodromos, Mnaseas of Cyrene; pentathlon, Theopompos of Heraia; boxing, Euthymos of Locri; boys' boxing, Epikradios of Mantineia; pankration, Agias of Pharsalos; wrestling, Telemachos of Pharsalos; tethrippon, Polypeithes of Sparta; dolichos, Dromeus of Stymphalia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o75",
+   "l": "Olympic Games: Astylos of Syracuse wins the stadion",
+   "y": -480,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 75th Olympiad at Olympia, 480 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, [...]kon of Argos; horse race, State Victory of Argos; boys' stadion, Xenopithes of Chios; boys' boxing, [...]phanes of Heraia; pentathlon, Theopompos of Heraia; pankration, Dromeus of Mantineia; mule-cart race, Anaxilas of Region; dolichos, Dromeus of Stymphalia; diaulos, Astylos of Syracuse; hoplitodromos, Astylos of Syracuse; stadion, Astylos of Syracuse; boxing, Theagenes of Thasos; tethrippon, Daitondas and Arsilochos of Thebes. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o76",
+   "l": "Olympic Games: Skamandros (or Skamandrios) of Mytilene wins the stadion",
+   "y": -476,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 76th Olympiad at Olympia, 476 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Theognetos of Aegina; tethrippon, Theron of Agrigento; diaulos, Dandis of Argos; boys' boxing, Agesidamos of Locri; boxing, Euthymos of Locri; wrestling, an unnamed victor of Maroneia; stadion, Skamandros (or Skamandrios) of Mytilene; boys' stadion, an unnamed victor of Sparta; dolichos, an unnamed victor of Sparta; hoplitodromos, Zopyros of Syracuse; horse race, Hieron of Syracuse; pentathlon, an unnamed victor of Taranto; pankration, Theagenes of Thasos. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o77",
+   "l": "Olympic Games: Dandis of Argos wins the stadion",
+   "y": -472,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 77th Olympiad at Olympia, 472 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Dandis of Argos; tethrippon, State Victory of Argos; pankration, Callias of Athens; boys' stadion, [...]sandridas of Corinth; hoplitodromos, [...]gias of Epidamnos; diaulos, [...]ges of Epidauros; dolichos, Ergoteles of Himera; boxing, Euthymos of Locri; boys' boxing, Tellon of Mainalos; pentathlon, [...]amos of Miletos; wrestling, [...]menes of Samos; horse race, Hieron of Syracuse; boys' wrestling, [...]kratidas of Taranto. Sources it names: Eusebius; P. Oxy. 222.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o78",
+   "l": "Olympic Games: Parmenides of Poseidonia wins the stadion",
+   "y": -468,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 78th Olympiad at Olympia, 468 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Epitimadas of Argos; boys' stadion, Lykophron of Athens; hoplitodromos, [...]los of Athens; horse race, Leophron of Athens; boxing, Menalkes of Opous; wrestling, Epharmostos (or Eparmostos) of Opous; boys' wrestling, [...]emos of Parrhasia; diaulos, Parmenides of Poseidonia; stadion, Parmenides of Poseidonia; dolichos, [...]medes of Sparta; mule-cart race, Agesias of Syracuse; tethrippon, the city of Syracuse; pentathlon, [...]tion of Taranto; boys' boxing, [...]nes of Tiryns. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o79",
+   "l": "Olympic Games: Xenophon of Corinth wins the stadion",
+   "y": -464,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 79th Olympiad at Olympia, 464 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Pherias of Aegina; pentathlon, Xenophon of Corinth; stadion, Xenophon of Corinth; tethrippon, Kratisthenes of Cyrene; dolichos, Ergoteles of Himera; pankration, Ephotion (or Ephondion or Ephendion) of Mainalos; boys' boxing, Protolaos of Mantineia; boys' stadion, Pythagoras of Mantineia; boxing, Diagoras of Rhodes; horse race, Echekratidas of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o80",
+   "l": "Olympic Games: Torymbas (or Toryllas or Torymnas) of Thessaly wins the stadion",
+   "y": -460,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 80th Olympiad at Olympia, 460 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Alkmedon of Aegina; dolichos, Ladas of Argos; pankration, Timodemos of Athens; wrestling, Amesinas of Barke; tethrippon, Arkesilaos of Cyrene; event not known, Kordaphos of Lepreon; boys' boxing, Kyniskos of Mantineia; boys' stadion, Sostratos of Pellene; stadion, Torymbas (or Toryllas or Torymnas) of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o81",
+   "l": "Olympic Games: Polymnastos of Cyrene wins the stadion",
+   "y": -456,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 81st Olympiad at Olympia, 456 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Phrynichos of Athens; boys' stadion, Ikadion of Crete; hoplitodromos, Mnaseas of Cyrene; stadion, Polymnastos of Cyrene; mule-cart race, Psaumios of Kamarina; pankration, Timanthes of Kleonai; boys' boxing, Alkainetos of Lepreon; wrestling, Leontiskos of Messene in Sicily; horse race, Aigias of Na[----]; boxing, Anthropos; pentathlon, [...]nomos; tethrippon, Diactorides. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o82",
+   "l": "Olympic Games: Lykos of Larisa wins the stadion",
+   "y": -452,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 82nd Olympiad at Olympia, 452 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' stadion, Lachon of Chios; pentathlon, Pythokles of Elis; boxing, Ariston of Epidauros; horse race, Python of I[----]; tethrippon, Psaumios of Kamarina; stadion, Lykos of Larisa; wrestling, Leontiskos of Messene in Sicily; pankration, Damagetos of Rhodes; hoplitodromos, Lykos of Thessaly; boys' wrestling, Cleodoros; diaulos, Euboulos; dolichos, Hippobotos. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o83",
+   "l": "Olympic Games: Krison of Himera wins the stadion",
+   "y": -448,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 83rd Olympiad at Olympia, 448 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: hoplitodromos, Lyceinos of [----]; boys' boxing, Ariston of A[----]; boys' stadion, Lacharidas of A[----]; wrestling, Cheimon of Argos; dolichos, Aigedas of Crete; stadion, Krison of Himera; pentathlon, Keton of Locri; boxing, Akousilaos of Rhodes; diaulos, Eucleides of Rhodes; pankration, Damagetos of Rhodes; tethrippon, Arkesilaos of Sparta; boys' wrestling, Polynikos of Thespiai. Sources it names: P. Oxy. 222; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o84",
+   "l": "Olympic Games: Krison of Himera wins the stadion",
+   "y": -444,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 84th Olympiad at Olympia, 444 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Taurosthenes of Aegina; boys' boxing, Charmides of Elis; stadion, Krison of Himera; boxing, Alkainetos of Lepreon; tethrippon, Arkesilaos of Sparta; pentathlon, Iccus of Taranto. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o85",
+   "l": "Olympic Games: Krison of Himera wins the stadion",
+   "y": -440,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 85th Olympiad at Olympia, 440 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Gnathon of Dipaia; wrestling, Theopompos II of Heraia; stadion, Krison of Himera; tethrippon, Polycles of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o86",
+   "l": "Olympic Games: Theopompos of Thessaly wins the stadion",
+   "y": -436,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 86th Olympiad at Olympia, 436 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Philippos of Arkadia; tethrippon, Megakles of Athens; boys' wrestling, Pantarkes of Elis; wrestling, Theopompos II of Heraia; stadion, Theopompos of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o87",
+   "l": "Olympic Games: Sophron of Ambrakia wins the stadion",
+   "y": -432,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 87th Olympiad at Olympia, 432 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Sophron of Ambrakia; boys' wrestling, Lykinos of Elis; pankration, Dorieus of Rhodes; tethrippon, Lykinos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o88",
+   "l": "Olympic Games: Symmachos of Messene in Sicily wins the stadion",
+   "y": -428,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 88th Olympiad at Olympia, 428 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Symmachos of Messene in Sicily; pankration, Dorieus of Rhodes; tethrippon, Alexandros of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o89",
+   "l": "Olympic Games: Symmachos of Messene in Sicily wins the stadion",
+   "y": -424,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 89th Olympiad at Olympia, 424 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Hellanikos of Lepreon; boxing, Kleomachos of Magnesia on the Maeander; stadion, Symmachos of Messene in Sicily; pankration, Dorieus of Rhodes; tethrippon, Leon of Sparta; event not known, Lakrates of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o90",
+   "l": "Olympic Games: Hyperbios of Syracuse wins the stadion",
+   "y": -420,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 90th Olympiad at Olympia, 420 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, Aristeus of Argos; boys' wrestling, Amertas of Elis; horse race, Xenombrotos of Kos; boys' boxing, Theantos of Lepreon; pankration, Androsthenes of Mainalos; tethrippon, the city of Sparta; stadion, Hyperbios of Syracuse. Sources it names: Thucydides 5.50.4; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o91",
+   "l": "Olympic Games: Exainetos of Agrigento wins the stadion",
+   "y": -416,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 91st Olympiad at Olympia, 416 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Exainetos of Agrigento; tethrippon, Alkibiades of Athens; boys' wrestling, Nikostratos of Heraia; pankration, Androsthenes of Mainalos; event not known, Lakrates of Sparta. Sources it names: Eusebius; C. M. Bowra, \"Euripides' Epinician for Alcibiades\".",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o92",
+   "l": "Olympic Games: Exainetos of Agrigento wins the stadion",
+   "y": -412,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 92nd Olympiad at Olympia, 412 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Exainetos of Agrigento. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o93",
+   "l": "Olympic Games: Eubatas (or Eubatos or Eubotas) of Cyrene wins the stadion",
+   "y": -408,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 93rd Olympiad at Olympia, 408 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eubatas (or Eubatos or Eubotas) of Cyrene; synoris, Euagoras of Elis; tethrippon, Archelaus I of Macedon; pankration, Polydamas of Skotoussa. Sources it names: Eusebius; Solinus 9.16 (disputed as fictional).",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o94",
+   "l": "Olympic Games: Krokinas of Larissa wins the stadion",
+   "y": -404,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 94th Olympiad at Olympia, 404 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: synoris, Euagoras of Elis; wrestling, Symmachos of Elis; stadion, Krokinas of Larissa; tethrippon, Archelaus I of Macedon; pankration, Promachos of Pellene; boxing, Eukles of Rhodes; dolichos, Lasthenes of Thebes; boys' boxing, Peisir[rh]odos of Thourioi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o95",
+   "l": "Olympic Games: Minos of Athens wins the stadion",
+   "y": -400,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 95th Olympiad at Olympia, 400 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, an unnamed victor of Argos; stadion, Minos of Athens; horse race, Aisepos of Elis; tethrippon, Timon of Elis; boys' boxing, Xenodikos of Kos; pankration, Antiochos of Lepreon; boys' wrestling, Euthymenes of Mainalos; boxing, Demarchos of Parrhasia; wrestling, Baukis of Troizen. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o96",
+   "l": "Olympic Games: Eupolemos (or Eupolis) of Elis wins the stadion",
+   "y": -396,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 96th Olympiad at Olympia, 396 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' stadion, Epichares of Athens; wrestling, an unnamed victor of Corinth; dolichos, [...]onios of Crete; boys' wrestling, Archedamos of Elis; heralds contest, Krates of Elis; stadion, Eupolemos (or Eupolis) of Elis; trumpet contest, Timaios of Elis; diaulos, Krokinas of Larissa; boys' boxing, Bykelos of Sikyon; tethrippon, Kyniska of Sparta, a woman. Sources it names: P.Oxy.2381; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o97",
+   "l": "Olympic Games: an unnamed runner of Terina wins the stadion",
+   "y": -392,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 97th Olympiad at Olympia, 392 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Phormion of Halikarnassos; boys' stadion, Dikon of Kaulonia; wrestling, Euthymenes of Mainalos; boys' boxing, Neolaidas of Pheneus; tethrippon, Kyniska of Sparta, a woman; stadion, an unnamed victor of Terina.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o98",
+   "l": "Olympic Games: Sosippos of Athens wins the stadion",
+   "y": -388,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 98th Olympiad at Olympia, 388 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Sosippos of Athens; tethrippon, Annikeris of Cyrene; horse race, Kleogenes of Elis; wrestling, Aristodemos of Elis; boys' boxing, Antipatros of Miletos; boxing, Eupalos of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o99",
+   "l": "Olympic Games: Dikon of Syracuse wins the stadion",
+   "y": -384,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 99th Olympiad at Olympia, 384 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, Sotades of Crete; pentathlon, Hysmon of Elis; boys' stadion, Lykinos of Heraia; boys' boxing, Alketos of Kleitor; boxing, Damoxenidas of Mainalos; wrestling, Narykidas of Phigaleia; colts' tethrippon, Eurybatos of Sparta; diaulos or hoplitodromos, Dikon of Syracuse; stadion, Dikon of Syracuse; event not known, Dikon of Syracuse. Sources it names: Pausanias, 6.18.6; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o100",
+   "l": "Olympic Games: Dionysodoros of Taranto wins the stadion",
+   "y": -380,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 100th Olympiad at Olympia, 380 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Xenophon of Aigai; boys' pankration, Aurelios Eukarpides of Athens; boys' boxing, Hippos of Elis; boys' stadion, Deinolochos of Elis; dolichos, Sotades of Ephesos; boxing, an unnamed victor of Samos; stadion, Dionysodoros of Taranto. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o101",
+   "l": "Olympic Games: Damon of Thourioi wins the stadion",
+   "y": -376,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 101st Olympiad at Olympia, 376 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Stomios of Elis; pentathlon, Stomios of Elis; boys' boxing, Kritodamos of Kleitor; boxing, Labax of Lepreon; stadion, Damon of Thourioi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o102",
+   "l": "Olympic Games: Damon of Thourioi wins the stadion",
+   "y": -372,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 102nd Olympiad at Olympia, 372 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: foals' tethrippon, Troilos of Elis; synoris, Troilos of Elis; boys' boxing, Thersilochos of Korkyra; boys' wrestling, Xenokles of Mainalos; event not known, an unnamed victor of Methydria (named twice); stadion, Damon of Thourioi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o103",
+   "l": "Olympic Games: Pythostratos of Athens wins the stadion",
+   "y": -368,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 103rd Olympiad at Olympia, 368 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pythostratos of Athens; boxing, Aristion of Epidauros; boys' stadion, Damiskos of Messene; synoris, Euryleonis of Sparta; pankration, Xenarkes of Stratos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o104",
+   "l": "Olympic Games: Phokides of Athens wins the stadion",
+   "y": -364,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 104th Olympiad at Olympia, 364 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Phokides of Athens; tethrippon, Eubatas of Cyrene; heralds contest, Archias of Hyblaia; pankration, Sostratos of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o105",
+   "l": "Olympic Games: Poros of Cyrene wins the stadion",
+   "y": -360,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 105th Olympiad at Olympia, 360 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Philammon of Athens; stadion, Poros of Cyrene; tethrippon, Theochrestos I of Cyrene; heralds contest, Archias of Hyblaia; boys' stadion, Xenon of Lepreon; pankration, Sostratos of Sikyon; boys' wrestling, Agenor of Thebes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o106",
+   "l": "Olympic Games: Poros of Malia wins the stadion",
+   "y": -356,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 106th Olympiad at Olympia, 356 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, Pyrilampes of Ephesos; heralds contest, Archias of Hyblaia; horse race, Philip II of Macedon; stadion, Poros of Malia; wrestling, Chairon of Pellene; pankration, Sostratos of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o107",
+   "l": "Olympic Games: Smikrinas of Taranto wins the stadion",
+   "y": -352,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 107th Olympiad at Olympia, 352 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: synoris, Timokrates of Athens; boys' boxing, Athenaios of Ephesos; tethrippon, Philip II of Macedon; wrestling, Chairon of Pellene; boxing, Skaios of Samos; heralds contest, Phorystas of Tanagra; stadion, Smikrinas of Taranto; event not known, Dionysodoros or Dionysodorus of Thebes. Sources it names: Eusebius; Arrian.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o108",
+   "l": "Olympic Games: Polykles of Cyrene wins the stadion",
+   "y": -348,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 108th Olympiad at Olympia, 348 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Polykles of Cyrene; synoris, Philip II of Macedon; wrestling, Chairon of Pellene; boys' wrestling, Aischylos of Thespiai. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o109",
+   "l": "Olympic Games: Aristolochos of Athens wins the stadion",
+   "y": -344,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 109th Olympiad at Olympia, 344 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aristolochos of Athens; tethrippon, Arybbas of Epeiros; hoplitodromos, Kallikrates of Magnesia on the Maeander; boys' boxing, Damaretos of Messene; wrestling, Chairon of Pellene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o110",
+   "l": "Olympic Games: Antikles of Athens wins the stadion",
+   "y": -340,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 110th Olympiad at Olympia, 340 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' pankration, Aurelius of Athens; stadion, Antikles of Athens; event not known, Kalliades of Athens; boxing, Asamon of Elis; hoplitodromos, Kallikrates of Magnesia on the Maeander; boys' boxing, Telestas of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o111",
+   "l": "Olympic Games: Kleomantis of Kleitor wins the stadion",
+   "y": -336,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 111th Olympiad at Olympia, 336 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Dioxippos of Athens; stadion, Kleomantis of Kleitor; boxing, Mys of Taranto; boys' pankration, Heliodoros of Thespiai. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o112",
+   "l": "Olympic Games: Grylos of Chalcis wins the stadion",
+   "y": -332,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 112th Olympiad at Olympia, 332 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Kallipos of Athens; stadion, Grylos of Chalcis; boxing, Satyros of Elis; wrestling, Cheilon of Patrai; pankration, Heliodoros of Thespiai. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o113",
+   "l": "Olympic Games: Kliton of Macedonia wins the stadion",
+   "y": -328,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 113th Olympiad at Olympia, 328 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, Aegeus of Argos; equestrian event, Demades of Athens; boxing, Satyros of Elis; stadion, Kliton of Macedonia; trumpet contest, Herodoros of Megara; wrestling, Cheilon of Patrai. Sources it names: Eusebius; P.Oxy. 12.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o114",
+   "l": "Olympic Games: Mikinas of Rhodes wins the stadion",
+   "y": -324,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 114th Olympiad at Olympia, 324 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: hoplitodromos, Kriannios of Elis; trumpet contest, Herodoros of Megara; pankration, Astyanax of Miletos; stadion, Mikinas of Rhodes; boys' boxing, Douris of Samos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o115",
+   "l": "Olympic Games: Damasias of Amphipolis wins the stadion",
+   "y": -320,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 115th Olympiad at Olympia, 320 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Damasias of Amphipolis; boys' boxing, Pyttalos of Elis; boys' wrestling, Hermesianax of Kolophon; trumpet contest, Herodoros of Megara; pankration, Astyanax of Miletos; boys' pankration, Markianos of Sardis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o116",
+   "l": "Olympic Games: Sparta of Eusebius wins the stadion",
+   "y": -316,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 116th Olympiad at Olympia, 316 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Choirilos of Elis; trumpet contest, Herodoros of Megara; pankration, Astyanax of Miletos; stadion, Sparta of Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o117",
+   "l": "Olympic Games: Parmenion of Mytilene wins the stadion",
+   "y": -312,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 117th Olympiad at Olympia, 312 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Aristophon of Athens; pentathlon, Alexibios of Heraia; trumpet contest, Herodoros of Megara; stadion, Parmenion of Mytilene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o118",
+   "l": "Olympic Games: Apollonides of Tegea wins the stadion",
+   "y": -308,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 118th Olympiad at Olympia, 308 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Antenor of Athens or Miletos; boys' boxing, Theotimos of Elis; horse race, Nikagoras of Lindos; synoris, Nikagoras of Lindos; trumpet contest, Herodoros of Megara; wrestling, Seleadas of Sparta; stadion, Apollonides of Tegea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o119",
+   "l": "Olympic Games: Andromenes of Corinth wins the stadion",
+   "y": -304,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 119th Olympiad at Olympia, 304 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Andromenes of Corinth; boys' boxing, Kallon of Elis; diaulos, Nikandros of Elis; trumpet contest, Herodoros of Megara; boys' stadion, Sophios of Messene; pankration, Leontiskos of Messene; tethrippon, Lampos of Philippoi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o120",
+   "l": "Olympic Games: Pythagoras of Magnesia on the Maeander wins the stadion",
+   "y": -300,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 120th Olympiad at Olympia, 300 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Nikon of Anthedon; wrestling, Keras of Argos; tethrippon, Theochrestos II of Cyrene; boys' boxing, Hippomachos of Elis; boys' stadion, Timosthenes of Elis; diaulos, Nikandros of Elis; hoplitodromos, an unnamed victor of Magnesia on the Maeander; stadion, Pythagoras of Magnesia on the Maeander; heralds contest, Herodoros of Megara; trumpet contest, Herodoros of Megara; boxing, Archippos of Mytilene; event not known, Eublakes of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o121",
+   "l": "Olympic Games: Pythagoras of Magnesia on the Maeander wins the stadion",
+   "y": -296,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 121st Olympiad at Olympia, 296 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Apollonios of Alexandria; foals' tethrippon, Tlasimachos of Ambrakia; synoris, Tlasimachos of Ambrakia; pankration, Nikon of Anthedon; dolichos, Pasichoros of Boiotia; tethrippon, Archidamos of Elis; boys' boxing, Myrkeus of Kleitor; hoplitodromos, an unnamed victor of Magnesia on the Maeander; stadion, Pythagoras of Magnesia on the Maeander; pentathlon, Timachos of Mantineia; trumpet contest, Herodoros of Megara; boys' stadion, Antipatros of Miletos; boxing, Kallippos of Rhodes; wrestling, Amphiares of Sparta; horse race, Pandion of Thessaly; boys' wrestling, [So]siades of Tralles. Sources it names: Eusebius; Phlegon of Tralles.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o122",
+   "l": "Olympic Games: Antigonos of Macedonia wins the stadion",
+   "y": -292,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 122nd Olympiad at Olympia, 292 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Philippos of Arkadia; hoplitodromos, Eperastos of Elis; tethrippon, Telemachos of Elis; boys' stadion, Herodotos of Klazomenai; stadion, Antigonos of Macedonia; trumpet contest, Herodoros of Megara. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o123",
+   "l": "Olympic Games: Antigonos of Macedonia wins the stadion",
+   "y": -288,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 123rd Olympiad at Olympia, 288 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: aulos competition, Pythokles of Hermione; stadion, Antigonos of Macedonia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o124",
+   "l": "Olympic Games: Philomelos of Pharsalos wins the stadion",
+   "y": -284,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 124th Olympiad at Olympia, 284 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: tethrippon, Ptolemy II Philadelphus of Alexandria; stadion, Philomelos of Pharsalos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o125",
+   "l": "Olympic Games: Ladas of Aigion wins the stadion",
+   "y": -280,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 125th Olympiad at Olympia, 280 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Ladas of Aigion; pankration, Hippon of Cyrene; diaulos, Paraballon of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o126",
+   "l": "Olympic Games: Idaios of Cyrene wins the stadion",
+   "y": -276,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 126th Olympiad at Olympia, 276 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Idaios of Cyrene; pentathlon, an unnamed victor of Elis; foals' tethrippon, Attalos of Pergamon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o127",
+   "l": "Olympic Games: Perigenes of Alexandria wins the stadion",
+   "y": -272,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 127th Olympiad at Olympia, 272 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Kratinos of Aigeira; colts' tethrippon, Arsinoe II of Alexandria; stadion, Perigenes of Alexandria; synoris, Arsinoe II of Alexandria; tethrippon, Glaukon of Athens; wrestling, Nikarchos of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o128",
+   "l": "Olympic Games: Seleukos of Macedonia wins the stadion",
+   "y": -268,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 128th Olympiad at Olympia, 268 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Alexinikos of Elis; horse race, an unnamed victor of Krannon; foals' tethrippon, Bilistiche of Macedonia; stadion, Seleukos of Macedonia; synoris, an unnamed victor of Thessaly; tethrippon, Karteros of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o129",
+   "l": "Olympic Games: Philinus of Kos wins the stadion",
+   "y": -264,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 129th Olympiad at Olympia, 264 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Philinus of Kos; stadion, Philinus of Kos; colts' synoris, Bilistiche of Macedonia; synoris, Bilistiche of Macedonia. Sources it names: Eusebius; Eusebius and Pausanias, 5.8.11.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o130",
+   "l": "Olympic Games: Philinus of Kos wins the stadion",
+   "y": -260,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 130th Olympiad at Olympia, 260 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Philinus of Kos; stadion, Philinus of Kos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o131",
+   "l": "Olympic Games: Ammonios of Alexandria wins the stadion",
+   "y": -256,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 131st Olympiad at Olympia, 256 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Ammonios of Alexandria; boys' wrestling, Eikasios or Icasios of Kolophon; diaulos, Philinus of Kos; foals' race, Hippocrates of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o132",
+   "l": "Olympic Games: Xenophanes of Amphissa wins the stadion",
+   "y": -252,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 132nd Olympiad at Olympia, 252 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Xenophanes of Amphissa; pentathlon, an unnamed victor of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o133",
+   "l": "Olympic Games: Symilos of Neapolis wins the stadion",
+   "y": -248,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 133rd Olympiad at Olympia, 248 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Lastraditas of Elis; event not known, (…)s of Elis; event not known, Euryades of Elis; wrestling, (…)s of Elis; stadion, Symilos of Neapolis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o134",
+   "l": "Olympic Games: Alkidas of Sparta wins the stadion",
+   "y": -244,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 134th Olympiad at Olympia, 244 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, an unnamed victor of Epidauros; stadion, Alkidas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o135",
+   "l": "Olympic Games: Eraton of Aitolia wins the stadion",
+   "y": -240,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 135th Olympiad at Olympia, 240 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eraton of Aitolia; boxing, Kleoxenos of Alexandria; boys' wrestling, Euanoridas of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o136",
+   "l": "Olympic Games: Pythocles of Sikyon wins the stadion",
+   "y": -236,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 136th Olympiad at Olympia, 236 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pythocles of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o137",
+   "l": "Olympic Games: Menestheus of Barke wins the stadion",
+   "y": -232,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 137th Olympiad at Olympia, 232 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Menestheus of Barke; pentathlon, Gorgos of Messene; tethrippon, Aratos of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o138",
+   "l": "Olympic Games: Demetrios of Alexandria wins the stadion",
+   "y": -228,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 138th Olympiad at Olympia, 228 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Demetrios of Alexandria; horse race, Pantarkes of Elis; boys' stadion, Emaution of Thelphoussa. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o139",
+   "l": "Olympic Games: Iolaidas of Argos wins the stadion",
+   "y": -224,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 139th Olympiad at Olympia, 224 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Iolaidas of Argos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o140",
+   "l": "Olympic Games: Zopyros of Syracuse wins the stadion",
+   "y": -220,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 140th Olympiad at Olympia, 220 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Agesidamos of Messene; event not known, an unnamed victor of Nibis, Egypt; stadion, Zopyros of Syracuse. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o141",
+   "l": "Olympic Games: Dorotheos of Rhodes wins the stadion",
+   "y": -216,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 141st Olympiad at Olympia, 216 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: foals' race, Thrasonides of Elis; wrestling, Paianios of Elis; stadion, Dorotheos of Rhodes; pankration, Kleitomachos of Thebes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o142",
+   "l": "Olympic Games: Krates of Alexandria wins the stadion",
+   "y": -212,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 142nd Olympiad at Olympia, 212 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Krates of Alexandria; pankration, Kapros of Elis; wrestling, Kapros of Elis; boxing, Kleitomachos of Thebes; synoris, Akestorides of Troy; event not known, Akestorides of Troy. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o143",
+   "l": "Olympic Games: Herklaitos of Samos wins the stadion",
+   "y": -208,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 143rd Olympiad at Olympia, 208 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, an unnamed victor of Argos; stadion, Herklaitos of Samos; boys' stadion, Damatrios of Tegea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o144",
+   "l": "Olympic Games: Herakleides of Salamis in Cyprus wins the stadion",
+   "y": -204,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 144th Olympiad at Olympia, 204 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, an unnamed victor of Argos; boys' stadion, Sodamos of Assos; stadion, Herakleides of Salamis in Cyprus; wrestling, Damokrates of Tenedos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o145",
+   "l": "Olympic Games: Pyrrhias of Aitolia wins the stadion",
+   "y": -200,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 145th Olympiad at Olympia, 200 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pyrrhias of Aitolia; boys' pankration, Phaidimos of Alexandria Troas; diaulos, an unnamed victor of Argos; pentathlon, Timon of Elis; boys' boxing, Moschos of Kolophon; event not known, an unnamed victor of Messene; dolichos, Damatrios of Tegea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o146",
+   "l": "Olympic Games: Mikion of Boiotia wins the stadion",
+   "y": -196,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 146th Olympiad at Olympia, 196 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, an unnamed victor of Argos; stadion, Mikion of Boiotia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o147",
+   "l": "Olympic Games: Agemachos of Kyzikos wins the stadion",
+   "y": -192,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 147th Olympiad at Olympia, 192 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Agemachos of Kyzikos; wrestling, Kleitostratos of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o148",
+   "l": "Olympic Games: Arkesilaos of Megalopolis wins the stadion",
+   "y": -188,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 148th Olympiad at Olympia, 188 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Arkesilaos of Megalopolis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o149",
+   "l": "Olympic Games: Hippostratos of Seleucia Pieria wins the stadion",
+   "y": -184,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 149th Olympiad at Olympia, 184 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Epitherses of Erythrai; stadion, Hippostratos of Seleucia Pieria. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o150",
+   "l": "Olympic Games: Onesikritos of Salamis wins the stadion",
+   "y": -180,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 150th Olympiad at Olympia, 180 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Epitherses of Erythrai; stadion, Onesikritos of Salamis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o151",
+   "l": "Olympic Games: Thymilos of Aspendos wins the stadion",
+   "y": -176,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 151st Olympiad at Olympia, 176 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Thymilos of Aspendos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o152",
+   "l": "Olympic Games: Demokritos of Megara wins the stadion",
+   "y": -172,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 152nd Olympiad at Olympia, 172 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Agesistratos of Lindos; pankration, Hagesistratos of Lindos; stadion, Demokritos of Megara; boys' pankration, Diallos of Smyrna. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o153",
+   "l": "Olympic Games: Aristandros of Antissa wins the stadion",
+   "y": -168,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 153rd Olympiad at Olympia, 168 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aristandros of Antissa. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o154",
+   "l": "Olympic Games: Leonidas of Rhodes wins the stadion",
+   "y": -164,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 154th Olympiad at Olympia, 164 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Lysippos of Elis; diaulos, Leonidas of Rhodes; hoplitodromos, Leonidas of Rhodes; stadion, Leonidas of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o155",
+   "l": "Olympic Games: Leonidas of Rhodes wins the stadion",
+   "y": -160,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 155th Olympiad at Olympia, 160 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, D[...]gonos of Rhodes; diaulos, Leonidas of Rhodes; hoplitodromos, Leonidas of Rhodes; stadion, Leonidas of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o156",
+   "l": "Olympic Games: Leonidas of Rhodes wins the stadion",
+   "y": -156,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 156th Olympiad at Olympia, 156 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' pankration, Amyntas of Eresos; boxing, D[...]gonos of Rhodes; diaulos, Leonidas of Rhodes; hoplitodromos, Leonidas of Rhodes; pankration, Aristomenes of Rhodes; stadion, Leonidas of Rhodes; wrestling, Aristomenes of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o157",
+   "l": "Olympic Games: Leonidas of Rhodes wins the stadion",
+   "y": -152,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 157th Olympiad at Olympia, 152 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Leonidas of Rhodes; hoplitodromos, Leonidas of Rhodes; stadion, Leonidas of Rhodes; boys' stadion, Apollodoros of Samos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o158",
+   "l": "Olympic Games: Orthon of Syracuse wins the stadion",
+   "y": -148,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 158th Olympiad at Olympia, 148 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, an unnamed victor of Elis; stadion, Orthon of Syracuse. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o159",
+   "l": "Olympic Games: Alkemos of Kyzikos wins the stadion",
+   "y": -144,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 159th Olympiad at Olympia, 144 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Alkemos of Kyzikos; boxing, Xenothemis of Miletos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o160",
+   "l": "Olympic Games: Agnodorus of Kyzikos wins the stadion",
+   "y": -140,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 160th Olympiad at Olympia, 140 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Agnodorus of Kyzikos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o161",
+   "l": "Olympic Games: Antipatros of Epeiros wins the stadion",
+   "y": -136,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 161st Olympiad at Olympia, 136 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Antipatros of Epeiros. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o162",
+   "l": "Olympic Games: Damon of Delphi wins the stadion",
+   "y": -132,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 162nd Olympiad at Olympia, 132 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Menodoros Gnaeus of Athens; stadion, Damon of Delphi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o163",
+   "l": "Olympic Games: Timotheos of Tralles wins the stadion",
+   "y": -128,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 163rd Olympiad at Olympia, 128 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Timotheos of Tralles. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o164",
+   "l": "Olympic Games: Boiotos of Sikyon wins the stadion",
+   "y": -124,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 164th Olympiad at Olympia, 124 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Boiotos of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o165",
+   "l": "Olympic Games: Akousilaos of Cyrene wins the stadion",
+   "y": -120,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 165th Olympiad at Olympia, 120 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Akousilaos of Cyrene; boxing, Agesarchos of Tritia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o166",
+   "l": "Olympic Games: Chrysogonos of Bithynia (Nikaia) wins the stadion",
+   "y": -116,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 166th Olympiad at Olympia, 116 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Chrysogonos of Bithynia (Nikaia); boys' pankration, Publius Aelius Aristomachus of Magnesia on the Maeander. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o167",
+   "l": "Olympic Games: Chrysogonos of Bithynia (Nikaia) wins the stadion",
+   "y": -112,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 167th Olympiad at Olympia, 112 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Chrysogonos of Bithynia (Nikaia). Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o168",
+   "l": "Olympic Games: Nikomachos of Philadelphia wins the stadion",
+   "y": -108,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 168th Olympiad at Olympia, 108 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Nikomachos of Philadelphia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o169",
+   "l": "Olympic Games: Nikodamos of Sparta wins the stadion",
+   "y": -104,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 169th Olympiad at Olympia, 104 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Nikodamos of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o170",
+   "l": "Olympic Games: Simmias of Seleucia on the Tigris wins the stadion",
+   "y": -100,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 170th Olympiad at Olympia, 100 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Nikokles of Akrion in Laconia; dolichos, Nikokles of Akrion in Laconia; hoplitodromos, Nikokles of Akrion in Laconia; heralds contest, (…)obios of Delos; chariot racing, an unnamed victor of Elis; horse race, Strogien of Elis; stadion, Simmias of Seleucia on the Tigris. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o171",
+   "l": "Olympic Games: Parmeniskos of Korkyra wins the stadion",
+   "y": -96,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 171st Olympiad at Olympia, 96 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, Nikokles of Akrion in Laconia; dolichos, Nikokles of Akrion in Laconia; hoplitodromos, Nikokles of Akrion in Laconia; foals' synoris, Antigenes of Elis; event not known, Aristodamos of Elis; stadion, Parmeniskos of Korkyra. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o172",
+   "l": "Olympic Games: Eudamos of Kos wins the stadion",
+   "y": -92,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 172nd Olympiad at Olympia, 92 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eudamos of Kos; pankration, Protophanes of Magnesia on the Maeander; wrestling, Protophanes of Magnesia on the Maeander. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o173",
+   "l": "Olympic Games: Parmeniskos of Korkyra wins the stadion",
+   "y": -88,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 173rd Olympiad at Olympia, 88 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Parmeniskos of Korkyra. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o174",
+   "l": "Olympic Games: Demostratos of Larisa wins the stadion",
+   "y": -84,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 174th Olympiad at Olympia, 84 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: foals' tethrippon, Theodota of Elis; synoris, Philistos of Elis; synoris, Timareta of Elis; tethrippon, Praxagoras of Elis; stadion, Demostratos of Larisa. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o175",
+   "l": "Olympic Games: N/A^ of Eusebius wins the stadion",
+   "y": -80,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 175th Olympiad at Olympia, 80 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, N/A^ of Eusebius; boys' stadion, Epainetos of Argos.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o176",
+   "l": "Olympic Games: Dion of Kyparissia wins the stadion",
+   "y": -76,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 176th Olympiad at Olympia, 76 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: horse race, Lasthenes of Elis; tethrippon, an unnamed victor of Elis; event not known, Philonikos of Elis; stadion, Dion of Kyparissia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o177",
+   "l": "Olympic Games: Hekatomnos of Miletos wins the stadion",
+   "y": -72,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 177th Olympiad at Olympia, 72 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Atyanas of Adramyttion; wrestling, Isidoros of Alexandria; boys' stadion, Sosigenes of Asia Minor; boys' boxing, Soterichos of Elis; boys' pankration, Kalas of Elis; foals' race, Kallippos of Elis; foals' synoris, Kletias of Elis; foals' tethrippon, Hellanikos of Elis; horse race, Hegemon of Elis; synoris, Hellanikos of Elis; tethrippon, Aristolochos of Elis; pentathlon, Aristonymidas of Kos; boys' wrestling, Apollonias of Kyparissia; diaulos, Hekatomnos of Miletos; hoplitodromos, Hekatomnos of Miletos; stadion, Hekatomnos of Miletos; dolichos, Gaius of Rome; dolichos, Hypsikles of Sikyon; pankration, Sphodrias of Sikyon. Sources it names: Phlegon, apud Photius, Bibliotheca 97; Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o178",
+   "l": "Olympic Games: Diokles of Hypaipa wins the stadion",
+   "y": -68,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 178th Olympiad at Olympia, 68 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Straton (or Stratonikos) of Alexandria; wrestling, Straton (or Stratonikos) of Alexandria; stadion, Diokles of Hypaipa. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o179",
+   "l": "Olympic Games: Andreas of Sparta wins the stadion",
+   "y": -64,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 179th Olympiad at Olympia, 64 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Straton (or Stratonikos) of Alexandria; wrestling, Straton (or Stratonikos) of Alexandria; stadion, Andreas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o180",
+   "l": "Olympic Games: Andromachos of Ambrakia wins the stadion",
+   "y": -60,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 180th Olympiad at Olympia, 60 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Andromachos of Ambrakia; synoris, Menedemos of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o181",
+   "l": "Olympic Games: Lamachos of Tauromenion wins the stadion",
+   "y": -56,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 181st Olympiad at Olympia, 56 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: equestrian event for foals, Charopas of Elis; stadion, Lamachos of Tauromenion. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o182",
+   "l": "Olympic Games: Anthestion of Argos wins the stadion",
+   "y": -52,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 182nd Olympiad at Olympia, 52 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Marion of Alexandria; wrestling, Marion of Alexandria; stadion, Anthestion of Argos; equestrian event for foals, Agelochos of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o183",
+   "l": "Olympic Games: Theodoros of Messene wins the stadion",
+   "y": -48,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 183rd Olympiad at Olympia, 48 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, an unnamed victor of Elis; tethrippon or synoris for foals, [....]chos of Elis; event not known, an unnamed victor of Elis; stadion, Theodoros of Messene; wrestling, Leon of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o184",
+   "l": "Olympic Games: Theodoros of Messene wins the stadion",
+   "y": -44,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 184th Olympiad at Olympia, 44 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Theodoros of Messene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o185",
+   "l": "Olympic Games: Ariston of Thourioi wins the stadion",
+   "y": -40,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 185th Olympiad at Olympia, 40 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Thaliarchos of Elis; stadion, Ariston of Thourioi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o186",
+   "l": "Olympic Games: Skamandros of Alexandria Troas wins the stadion",
+   "y": -36,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 186th Olympiad at Olympia, 36 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Skamandros of Alexandria Troas; boxing, Thaliarchos of Elis; horse race, Lykomedes of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o187",
+   "l": "Olympic Games: Ariston of Thourioi wins the stadion",
+   "y": -32,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 187th Olympiad at Olympia, 32 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Ariston of Thourioi. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o188",
+   "l": "Olympic Games: Sopatros of Argos wins the stadion",
+   "y": -28,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 188th Olympiad at Olympia, 28 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Sopatros of Argos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o189",
+   "l": "Olympic Games: Asklepiades of Sidon wins the stadion",
+   "y": -24,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 189th Olympiad at Olympia, 24 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: trumpet contest, Demosthenes of Miletos; pankration, Philippos Glykon of Pergamon; stadion, Asklepiades of Sidon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o190",
+   "l": "Olympic Games: Auphidios of Patrai wins the stadion",
+   "y": -20,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 190th Olympiad at Olympia, 20 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: diaulos, an unnamed victor of Miletos; hoplitodromos, an unnamed victor of Miletos; trumpet contest, Demosthenes of Miletos; stadion, Auphidios of Patrai. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o191",
+   "l": "Olympic Games: Diodotos of Tyana wins the stadion",
+   "y": -16,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 191st Olympiad at Olympia, 16 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: trumpet contest, Demosthenes of Miletos; stadion, Diodotos of Tyana. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o192",
+   "l": "Olympic Games: Diophanes of Thessaly wins the stadion",
+   "y": -12,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 192nd Olympiad at Olympia, 12 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Polyktor of Elis; trumpet contest, Demosthenes of Miletos; wrestling, Sosander of Smyrna; stadion, Diophanes of Thessaly. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o193",
+   "l": "Olympic Games: Artemidoros of Thyateira wins the stadion",
+   "y": -8,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 193rd Olympiad at Olympia, 8 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Nikophon of Miletos; stadion, Artemidoros of Thyateira. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o194",
+   "l": "Olympic Games: Demaratos of Ephesos wins the stadion",
+   "y": -4,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 194th Olympiad at Olympia, 4 BC. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Demaratos of Ephesos; tethrippon, Tiberius Claudius Nero of Rome; boys' wrestling, Polyxenos of Zakynthos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o195",
+   "l": "Olympic Games: Demaratos of Ephesos wins the stadion",
+   "y": 1,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 195th Olympiad at Olympia, AD 1. Known victors, as Wikipedia's list of ancient Olympic victors gives them: comedy contest, Quintus Marcius Straton of Athens; equestrian event for foals, Archiadas of Elis; foals' synoris, Damithidas of Elis; stadion, Demaratos of Ephesos; synoris, Teleutias of Kamiros. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o196",
+   "l": "Olympic Games: Pammenes of Magnesia on the Maeander wins the stadion",
+   "y": 5,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 196th Olympiad at Olympia, AD 5. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Pammenes of Magnesia on the Maeander; event not known, Gnaeus Marcus of Rome. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o197",
+   "l": "Olympic Games: Asiatikos of Halikarnassos wins the stadion",
+   "y": 9,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 197th Olympiad at Olympia, AD 9. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Asiatikos of Halikarnassos; event not known, Gnaeus Marcus of Rome. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o198",
+   "l": "Olympic Games: Diophenes of Prousa wins the stadion",
+   "y": 13,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 198th Olympiad at Olympia, AD 13. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, an unnamed victor of Argos; stadion, Diophenes of Prousa; pankration, Aristeas of Stratonicea; wrestling, Aristeas of Stratonicea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o199",
+   "l": "Olympic Games: Aischines of Miletos wins the stadion",
+   "y": 17,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 199th Olympiad at Olympia, AD 17. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aischines of Miletos; tethrippon, Germanicus Julius Caesar of Rome. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o200",
+   "l": "Olympic Games: Polemon of Petra wins the stadion",
+   "y": 21,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 200th Olympiad at Olympia, AD 21. Known victors, as Wikipedia's list of ancient Olympic victors gives them: fouls' tethrippon, Kasia Mnasithea of Elis; stadion, Polemon of Petra. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o201",
+   "l": "Olympic Games: Damas (or Damasias) of Kydonia wins the stadion",
+   "y": 25,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 201st Olympiad at Olympia, AD 25. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Hermas of Antiochia; stadion, Damas (or Damasias) of Kydonia; boxing, Demokrates of Magnesia on the Maeander. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o202",
+   "l": "Olympic Games: Hermogenes of Pergamon wins the stadion",
+   "y": 29,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 202nd Olympiad at Olympia, AD 29. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Hermas of Antiochia; boxing, Demokrates of Magnesia on the Maeander; stadion, Hermogenes of Pergamon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o203",
+   "l": "Olympic Games: Apollonios of Epidauros wins the stadion",
+   "y": 33,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 203rd Olympiad at Olympia, AD 33. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Apollonios of Epidauros; pankration, Heras of Laodicea; boxing, Demokrates of Magnesia on the Maeander. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o204",
+   "l": "Olympic Games: Sarapion of Alexandria wins the stadion",
+   "y": 37,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 204th Olympiad at Olympia, AD 37. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Nikostratos of Aegeae; wrestling, Nikostratos of Aegeae; stadion, Sarapion of Alexandria; event not known, Apollonios of Epidauros; event not known, Hermogenes of Philadelphia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o205",
+   "l": "Olympic Games: Eubolidas of Laodicea wins the stadion",
+   "y": 41,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 205th Olympiad at Olympia, AD 41. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Apollonios of Epidauros; stadion, Eubolidas of Laodicea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o206",
+   "l": "Olympic Games: Valerius of Mytilene wins the stadion",
+   "y": 45,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 206th Olympiad at Olympia, AD 45. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Apollonios of Epidauros; stadion, Valerius of Mytilene. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o207",
+   "l": "Olympic Games: Athenodoros of Aigion wins the stadion",
+   "y": 49,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 207th Olympiad at Olympia, AD 49. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Athenodoros of Aigion; wrestling, Tiberius Claudius Patrobius of Antiochia; boys' pankration, Publius Cornelius Ariston of Ephesos; boxing, Melankomas of Karia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o208",
+   "l": "Olympic Games: Athenodoros of Aigion wins the stadion",
+   "y": 53,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 208th Olympiad at Olympia, AD 53. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Athenodoros of Aigion; wrestling, Tiberius Claudius Patrobius of Antiochia; equestrian event for foals, Kallippos Peisanos of Elis; horse race, Tiberius Claudius Aphrodisius of Elis; pankration, an unnamed victor of Stratonicea. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o209",
+   "l": "Olympic Games: Kallikles of Sidon wins the stadion",
+   "y": 57,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 209th Olympiad at Olympia, AD 57. Known victors, as Wikipedia's list of ancient Olympic victors gives them: wrestling, Tiberius Claudius Patrobius of Antiochia; event not known, Publius Pompeius Eutyches of Philadelphia; stadion, Kallikles of Sidon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o210",
+   "l": "Olympic Games: Athenodoros of Aigion wins the stadion",
+   "y": 61,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 210th Olympiad at Olympia, AD 61. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Athenodoros of Aigion; event not known, Publius Pompeius Eutyches of Philadelphia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o211",
+   "l": "Olympic Games: Tryphon of Philadelphia wins the stadion",
+   "y": 65,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 211th Olympiad at Olympia, AD 65. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Xenodamos of Antikyra; stadion, Tryphon of Philadelphia; chariot racing, Nero of Rome; chariot racing for foals, Nero of Rome; heralds contest, Nero of Rome; lyre-playing, Nero of Rome; race for ten-horse chariot, Nero of Rome; tragedy competition, Nero of Rome; event not known, Emperor Nero of Rome. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o212",
+   "l": "Olympic Games: Polites of Keramos wins the stadion",
+   "y": 69,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 212th Olympiad at Olympia, AD 69. Known victors, as Wikipedia's list of ancient Olympic victors gives them: trumpet contest, Diogenes of Ephesos; diaulos, Polites of Keramos; dolichos, Polites of Keramos; stadion, Polites of Keramos; pankration, Tiberius Claudius Artemidorus of Tralles. Sources it names: Eusebius; Pausanias.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o213",
+   "l": "Olympic Games: Rhodon of Kyme wins the stadion",
+   "y": 73,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 213th Olympiad at Olympia, AD 73. Known victors, as Wikipedia's list of ancient Olympic victors gives them: trumpet contest, Diogenes of Ephesos; stadion, Rhodon of Kyme. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o214",
+   "l": "Olympic Games: Straton of Alexandria wins the stadion",
+   "y": 77,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 214th Olympiad at Olympia, AD 77. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Straton of Alexandria; trumpet contest, Diogenes of Ephesos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o215",
+   "l": "Olympic Games: Hermogenes of Xanthos wins the stadion",
+   "y": 81,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 215th Olympiad at Olympia, AD 81. Known victors, as Wikipedia's list of ancient Olympic victors gives them: trumpet contest, Diogenes of Ephesos; pankration, Tiberius Claudius Rufus of Smyrna; event not known, Pratomelidas of Sparta; diaulos, Titus Flavius Hermogenes of Xanthos; hoplitodromos, Titus Flavius Hermogenes of Xanthos; stadion, Hermogenes of Xanthos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o216",
+   "l": "Olympic Games: Apollophanes of Tarsos wins the stadion",
+   "y": 85,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 216th Olympiad at Olympia, AD 85. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Titus Flavius Artemidoros of Adana; trumpet contest, Diogenes of Ephesos; dolichos, Titus Flavius Metrobius of Iasos; event not known, (Prato)melidas of Sparta; stadion, Apollophanes of Tarsos; diaulos, Titus Flavius Hermogenes of Xanthos; hoplitodromos, Titus Flavius Hermogenes of Xanthos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o217",
+   "l": "Olympic Games: Titus Flavius Hermogenes of Xanthos wins the stadion",
+   "y": 89,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 217th Olympiad at Olympia, AD 89. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Titus Flavius Artemidoros of Adana; boys' boxing, Sarapion of Alexandria; boys' pankration, Nikanor of Ephesos; heralds contest, Marcus Flavius Antoninus of Hierapolis; poetry contest, Serapo(doros) of Melos; event not known, Pankles of Tenos; diaulos, Titus Flavius Hermogenes of Xanthos; hoplitodromos, Titus Flavius Hermogenes of Xanthos; stadion, Titus Flavius Hermogenes of Xanthos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o218",
+   "l": "Olympic Games: Apollonis (or Heliodoros) of Alexandria wins the stadion",
+   "y": 93,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 218th Olympiad at Olympia, AD 93. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Herakleides of Alexandria; stadion, Apollonis (or Heliodoros) of Alexandria; event not known, Athenaios of Athens. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o219",
+   "l": "Olympic Games: Stephanos of Kappadokia wins the stadion",
+   "y": 97,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 219th Olympiad at Olympia, AD 97. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' wrestling, Marcus of Antiochia; stadion, Stephanos of Kappadokia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o220",
+   "l": "Olympic Games: Achilles of Alexandria wins the stadion",
+   "y": 101,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 220th Olympiad at Olympia, AD 101. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Titus Flavius Archibios of Alexandria; stadion, Achilles of Alexandria. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o221",
+   "l": "Olympic Games: Theonas of Alexandria wins the stadion",
+   "y": 105,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 221st Olympiad at Olympia, AD 105. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Titus Flavius Archibios of Alexandria; stadion, Theonas of Alexandria. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o222",
+   "l": "Olympic Games: Kallistos of Sidon wins the stadion",
+   "y": 109,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 222nd Olympiad at Olympia, AD 109. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Kallistos of Sidon; horse race, an unnamed victor. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o223",
+   "l": "Olympic Games: Eustolos of Sidon wins the stadion",
+   "y": 113,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 223rd Olympiad at Olympia, AD 113. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, an unnamed victor of Rhodes; stadion, Eustolos of Sidon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o224",
+   "l": "Olympic Games: Isarion of Alexandria wins the stadion",
+   "y": 117,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 224th Olympiad at Olympia, AD 117. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Isarion of Alexandria; boys' pankration, Publius Aelius Aristomachus of Magnesia on the Maeander; dolichos, an unnamed victor of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o225",
+   "l": "Olympic Games: Aristeas of Miletos wins the stadion",
+   "y": 121,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 225th Olympiad at Olympia, AD 121. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aristeas of Miletos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o226",
+   "l": "Olympic Games: Dionysios Sameumys of Alexandria wins the stadion",
+   "y": 125,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 226th Olympiad at Olympia, AD 125. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Dionysios Sameumys of Alexandria; boxing, Deidas of Arsinoe; hoplitodromos, Aristides of Elis; pankration, Marcus Ulpius Domesitcus of Ephesos; event not known, Moschos of Pergamon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o227",
+   "l": "Olympic Games: Dionysios Sameumys of Alexandria wins the stadion",
+   "y": 129,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 227th Olympiad at Olympia, AD 129. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Diephilos of Aigaiai; stadion, Dionysios Sameumys of Alexandria; chariot racing, Lucius Minicius Natalis Quadronius Verus of Barcina; pankration, Marcus Ulpius Domesitcus of Ephesos; tethrippon, Lucius Minucius Natalis of Rome. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o228",
+   "l": "Olympic Games: Loukas of Alexandria wins the stadion",
+   "y": 133,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 228th Olympiad at Olympia, AD 133. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Loukas of Alexandria; boys' stadion, Aelius Granianus of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o229",
+   "l": "Olympic Games: Epidaurus of Alexandria wins the stadion",
+   "y": 137,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 229th Olympiad at Olympia, AD 137. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Epidaurus of Alexandria; heralds contest, Publius Aelius Artemas of Laodicea; wrestling, Hermagoras of Magnesia ad Sipylum; diaulos, Aelius Granianus of Sikyon; pentathlon, Aelius Granianus of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o230",
+   "l": "Olympic Games: Didymos Klideus of Alexandria wins the stadion",
+   "y": 141,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 230th Olympiad at Olympia, AD 141. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Didymos Klideus of Alexandria; boxing, Marcus Tullius of Apamea Myrleia; pentathlon, Aelius Granianus of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o231",
+   "l": "Olympic Games: Kranaos (or Granianos) of Sikyon wins the stadion",
+   "y": 145,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 231st Olympiad at Olympia, AD 145. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Marcus Tullius of Apamea Myrleia; wrestling, Dionysios of Seleucia on the Tigris; stadion, Kranaos (or Granianos) of Sikyon. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o232",
+   "l": "Olympic Games: Attikos of Sardis wins the stadion",
+   "y": 149,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 232nd Olympiad at Olympia, AD 149. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Attikos of Sardis; pankration, Dionysios of Seleucia on the Tigris; wrestling, Dionysios of Seleucia on the Tigris. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o233",
+   "l": "Olympic Games: Demetrios of Chios wins the stadion",
+   "y": 153,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 233rd Olympiad at Olympia, AD 153. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Marcus Aurelius Demetrios of Alexandria; diaulos, Demetrios of Chios; stadion, Demetrios of Chios; foals' tethrippon, Kasia Mnasithea of Elis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o234",
+   "l": "Olympic Games: Heras of Chios wins the stadion",
+   "y": 157,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 234th Olympiad at Olympia, AD 157. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Heras of Chios. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o235",
+   "l": "Olympic Games: Mnasiboulos of Elateia wins the stadion",
+   "y": 161,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 235th Olympiad at Olympia, AD 161. Known victors, as Wikipedia's list of ancient Olympic victors gives them: hoplitodromos, Mnasiboulos of Elateia; stadion, Mnasiboulos of Elateia; lyre contest, Titus Antonius Eutykhianos of Pessinous. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o236",
+   "l": "Olympic Games: Aeithales of Alexandria wins the stadion",
+   "y": 165,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 236th Olympiad at Olympia, AD 165. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Aeithales of Alexandria; wrestling, Marcus Aerlius Chrysippos of Smyrna; heralds contest, Titus Aelius Aurelius Apollonius of Tarsos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o237",
+   "l": "Olympic Games: Eudaimon of Alexandria wins the stadion",
+   "y": 169,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 237th Olympiad at Olympia, AD 169. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Eudaimon of Alexandria; foot race, an unnamed victor of Philadelphia; event not known, an unnamed victor of Philadelphia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o238",
+   "l": "Olympic Games: Agathopous of Aegina wins the stadion",
+   "y": 173,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 238th Olympiad at Olympia, AD 173. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Agathopous of Aegina; boxing, Photion of Ephesos; horse race, (Tiberius Claudius?) Theopropos of Rhodes; wrestling, an unnamed victor of Rhodes; pankration, Marcus Aurelius Demostratos Damas of Sardis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o239",
+   "l": "Olympic Games: Agathopous of Aegina wins the stadion",
+   "y": 177,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 239th Olympiad at Olympia, AD 177. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Agathopous of Aegina; wrestling, Marcus Aurelius Hermagoras of Magnesia ad Sipylum; heralds contest, Gaius Julius Bassus of Miletos; pankration, Marcus Aurelius Demostratos Damas of Sardis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o240",
+   "l": "Olympic Games: Anoubin of Alexandria wins the stadion",
+   "y": 181,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 240th Olympiad at Olympia, AD 181. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Marcus Aurelius Asklepiades of Alexandria; stadion, Anoubin of Alexandria; hoplitodromos, K[...]ktabenos of Ephesos. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o241",
+   "l": "Olympic Games: Heron of Alexandria wins the stadion",
+   "y": 185,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 241st Olympiad at Olympia, AD 185. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Heron of Alexandria; hoplitodromos, K[...]ktabenos of Ephesos; event not known, Titus Aelius Aurelius Metrodorus of Philadelphia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o242",
+   "l": "Olympic Games: Magnos of Cyrene wins the stadion",
+   "y": 189,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 242nd Olympiad at Olympia, AD 189. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Magnos of Cyrene; event not known, Marcus Aurelius Philosebastus of Ephesos; event not known, Claudius Apollonius of Smyrna; event not known, Titus Julius Septimius Julianus of Smyrna. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o243",
+   "l": "Olympic Games: Isidoros of Alexandria wins the stadion",
+   "y": 193,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 243rd Olympiad at Olympia, AD 193. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Marcus Aurelius Asklepiades of Alexandria; stadion, Isidoros of Alexandria; wrestling, Marcus Aurelius Asklepiades of Alexandria; horse race, Theopropos of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o244",
+   "l": "Olympic Games: Isidoros of Alexandria wins the stadion",
+   "y": 197,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 244th Olympiad at Olympia, AD 197. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Isidoros of Alexandria; wrestling, Marcus Aurelius Asklepiades of Alexandria; boxing, an unnamed victor of Ephesos; pentathlon, Aurelius Metrodorus of Kyzikos; horse race, Theopropos of Rhodes. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o245",
+   "l": "Olympic Games: Alexandros of Alexandria wins the stadion",
+   "y": 201,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 245th Olympiad at Olympia, AD 201. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Alexandros of Alexandria; boxing, an unnamed victor of Ephesos; event not known, Marcus Aurelius Hierokles of Nysa. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o246",
+   "l": "Olympic Games: Epinikos of Kyzikos wins the stadion",
+   "y": 205,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 246th Olympiad at Olympia, AD 205. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Epinikos of Kyzikos; event not known, Marcus Aurelius Kleanor of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o247",
+   "l": "Olympic Games: Satornilos of Gortys wins the stadion",
+   "y": 209,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 247th Olympiad at Olympia, AD 209. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Satornilos of Gortys; wrestling, Gerenos of Naukratis; pankration, Gaius Perelius Aurelius Alexandrus of Thyateira. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o248",
+   "l": "Olympic Games: Heliodoros of Alexandria wins the stadion",
+   "y": 213,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 248th Olympiad at Olympia, AD 213. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Heliodoros of Alexandria; dolichos, an unnamed victor of Bithynia; pankration, Lucius Silicius Firmus Mandrogenes of Magnesia on the Maeander; wrestling, Aurelius Aelix of Phoenicia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o249",
+   "l": "Olympic Games: Heliodoros of Alexandria wins the stadion",
+   "y": 217,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 249th Olympiad at Olympia, AD 217. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Heliodoros of Alexandria; dolichos, an unnamed victor of Bithynia; trumpet contest, Publius Aelius Aurelius Serapion of Ephesos; pankration, Aurelius Aelix of Phoenicia; wrestling, Aurelius Aelix of Phoenicia. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o250",
+   "l": "Olympic Games: Publius Aelius Alkandridas of Sparta wins the stadion",
+   "y": 221,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 250th Olympiad at Olympia, AD 221. Known victors, as Wikipedia's list of ancient Olympic victors gives them: dolichos, an unnamed victor of Bithynia; pankration, Aurelius Phoibammon of Egypt; stadion, Publius Aelius Alkandridas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o251",
+   "l": "Olympic Games: Publius Aelius Alkandridas of Sparta wins the stadion",
+   "y": 225,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 251st Olympiad at Olympia, AD 225. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Aurelius Phoibammon of Hermopolis; event not known, Publius Aelius Granianus Fannius Artemidorus of Miletos; stadion, Publius Aelius Alkandridas of Sparta. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o252",
+   "l": "Olympic Games: Demetrios of Salamis wins the stadion",
+   "y": 229,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 252nd Olympiad at Olympia, AD 229. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Demetrios of Salamis; stadion, Demetrios of Salamis; event not known, Claudius Rufus of Salamis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o253",
+   "l": "Olympic Games: Demetrios of Salamis wins the stadion",
+   "y": 233,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 253rd Olympiad at Olympia, AD 233. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Demetrios of Salamis; stadion, Demetrios of Salamis; event not known, Claudius Rufus of Salamis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o254",
+   "l": "Olympic Games: Demetrios of Salamis wins the stadion",
+   "y": 237,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 254th Olympiad at Olympia, AD 237. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Demetrios of Salamis. Sources it names: Eusebius.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o255",
+   "l": "Olympic Games: the 255th Olympiad",
+   "y": 241,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 255th Olympiad at Olympia, AD 241. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Aurelius Germanus of Arsinoe; tethrippon, Titus Domitius Prometheus of Athens; pentathlon, Publius Asklepiades of Corinth. Sources it names: IvO 240/241.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o256",
+   "l": "Olympic Games: the 256th Olympiad",
+   "y": 245,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 256th Olympiad at Olympia, AD 245. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Tiberius Claudius Diodorus of Hermopolis; heralds contest, Valerius Eklektus of Sinope.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o257",
+   "l": "Olympic Games: the 257th Olympiad",
+   "y": 249,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 257th Olympiad at Olympia, AD 249. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, an unnamed victor of Athens; event not known, Marcus Aurelius Pius of Daldis.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o258",
+   "l": "Olympic Games: the 258th Olympiad",
+   "y": 253,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 258th Olympiad at Olympia, AD 253. Known victors, as Wikipedia's list of ancient Olympic victors gives them: heralds contest, Valerius Eklektus of Sinope.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o259",
+   "l": "Olympic Games: the 259th Olympiad",
+   "y": 257,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 259th Olympiad at Olympia, AD 257. Known victors, as Wikipedia's list of ancient Olympic victors gives them: heralds contest, Valerius Eklektus of Sinope.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o260",
+   "l": "Olympic Games: the 260th Olympiad",
+   "y": 261,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 260th Olympiad at Olympia, AD 261. Known victors, as Wikipedia's list of ancient Olympic victors gives them: heralds contest, Valerius Eklektus of Sinope.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o262",
+   "l": "Olympic Games: Dionysius of Alexandria wins the stadion",
+   "y": 269,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 262nd Olympiad at Olympia, AD 269. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Dionysius of Alexandria.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o263",
+   "l": "Olympic Games: Dionysius of Alexandria wins the stadion",
+   "y": 273,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 263rd Olympiad at Olympia, AD 273. Known victors, as Wikipedia's list of ancient Olympic victors gives them: stadion, Dionysius of Alexandria. Sources it names: Dexippos the Athenian, apud Panodoros.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o264",
+   "l": "Olympic Games: the 264th Olympiad",
+   "y": 277,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 264th Olympiad at Olympia, AD 277. Known victors, as Wikipedia's list of ancient Olympic victors gives them: event not known, Marcus Aurelius Pius of Daldis; event not known, Aurelius Sarapammon of Oxyrhynchos.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o278",
+   "l": "Olympic Games: the 278th Olympiad",
+   "y": 333,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 278th Olympiad at Olympia, AD 333. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Trias of Athens; diaulos, Stratonikos of Tenedos; boys' pankration, Heliodoros of Thespiai; dolichos, Kallon of Thespiai.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o280",
+   "l": "Olympic Games: the 280th Olympiad",
+   "y": 341,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 280th Olympiad at Olympia, AD 341. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' pankration, Aurelius of Athens.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o286",
+   "l": "Olympic Games: the 286th Olympiad",
+   "y": 365,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 286th Olympiad at Olympia, AD 365. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pentathlon, Pankratios of Athens.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o287",
+   "l": "Olympic Games: the 287th Olympiad",
+   "y": 369,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 287th Olympiad at Olympia, AD 369. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boxing, Varazdat of Armenia; event not known, Philoumenos of Philadelphia. Sources it names: Moses of Chorene's History of Armenia (3.40).",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o290",
+   "l": "Olympic Games: the 290th Olympiad",
+   "y": 381,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 290th Olympiad at Olympia, AD 381. Known victors, as Wikipedia's list of ancient Olympic victors gives them: pankration, Eukarpidês Zopyros of Athens.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  },
+  {
+   "i": "tp1o291",
+   "l": "Olympic Games: the 291st Olympiad",
+   "y": 385,
+   "t": "other",
+   "s": 2,
+   "src": "https://en.wikipedia.org/api/rest_v1/page/html/List_of_ancient_Olympic_victors",
+   "srcn": "List of ancient Olympic victors",
+   "uv": 1,
+   "wx": 1,
+   "d": "The 291st Olympiad at Olympia, AD 385. Known victors, as Wikipedia's list of ancient Olympic victors gives them: boys' boxing, Aurelios Zopyros of Athens.",
+   "lo": 21.63,
+   "la": 37.638,
+   "mc": "GR",
+   "loc": "Olympia",
+   "g": [
+    "sport"
+   ]
+  }
+ ]
+}

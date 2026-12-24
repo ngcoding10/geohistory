@@ -2,7 +2,7 @@
 // the map's own colours for the year shown. Open by default on wide screens, closed on phones.
 import { h } from './ui.js';
 import { tones } from './groups.js';
-import { hatchColor } from './map.js';
+import { hatchColor, underInk } from './map.js';
 import { TYPES } from './types.js';
 import { getPref, setPref } from './store.js';
 import { formatYear } from './year.js';
@@ -36,7 +36,7 @@ export function renderKey(el, { doc, year, dark, wars = [], warOn = true, onWar,
         'Small flag after a name = the country that land is today (the Soviet Union is followed by Russia\'s flag). Click the land for both, with dates.'),
       row(h('span.ksw.kemp', { style: `--p1:${p1};--p2:${p2};border-color:${empT.edge}` }),
         'An empire. Zoom in to see its parts.'),
-      row(h('span.ksw.kunder', { style: `background:${under}` }, h('i', null, 'Aa')),
+      row(h('span.ksw.kunder', { style: `background:${under};color:${underInk(dark)}` }, h('i', null, 'Aa')),
         'Pale, italic name: peoples, or rough borders.'),
       row(h('span.ksw.khatch', { style: `--hc:${hc}` }), 'Occupied (lines in the occupier\'s colour).'),
       row(h('span.karrow', { 'aria-hidden': 'true' }), 'Arrow: a state taking that land. It shows from three years before, with the edge of the land already in its colour.')),

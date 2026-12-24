@@ -64,7 +64,7 @@
   "snapshots": 54,
   "polityNames": 4251,
   "linkedToWikidata": 2123,
-  "events": 1427397,
+  "events": 1575419,
   "eventsFromWikidata": 103404,
   "stateChanges": 6941,
   "rulers": 16312,
@@ -76,17 +76,17 @@
   "curatedRulerTerms": 323,
   "rulerTermsAttached": 3483,
   "headlines": 26,
-  "birthsDeaths": 429031,
+  "birthsDeaths": 479665,
   "foundings": 3785,
   "curated": 575,
   "curatedAdded": 204,
   "curatedMerged": 371,
-  "withCoordinates": 1310437,
-  "coordinatesFromLocation": 990737,
+  "withCoordinates": 1450027,
+  "coordinatesFromLocation": 1008117,
   "usStateVersions": 220,
   "famousItems": 933,
   "cultures": 370,
-  "placedInModernCountry": 1334453,
+  "placedInModernCountry": 1474864,
   "yearlyMaps": 5420
  },
  "consistency": {
@@ -94,10 +94,10 @@
   "curatedRulerEvents": 66,
   "curatedRulerTerms": 323,
   "deathsMergedIntoTheKilling": 40,
-  "handCorrections": 2790,
+  "handCorrections": 3340,
   "headlines": 26,
   "labelsCompletedFromArticleTitle": 93,
-  "leftOutByHand": 365,
+  "leftOutByHand": 411,
   "outsideWar": 235,
   "outsideWar:detached (longer than its parent)": 2,
   "outsideWar:detached (the event name carries its year)": 52,
@@ -124,39 +124,39 @@
   "yearArticleUnverified": 27574
  },
  "eventsByType": {
-  "war": 5300,
-  "battle": 34683,
-  "revolt": 6373,
-  "violence": 17486,
-  "treaty": 2996,
-  "state": 7524,
-  "ruler": 17692,
-  "politics": 35265,
-  "economy": 11122,
-  "epidemic": 1851,
-  "disaster": 21516,
-  "discovery": 2301,
-  "religion": 22752,
-  "founding": 377552,
-  "culture": 209841,
-  "birth": 301567,
-  "death": 126994,
-  "other": 182196
+  "war": 6780,
+  "battle": 35839,
+  "revolt": 6526,
+  "violence": 19643,
+  "treaty": 3225,
+  "state": 7598,
+  "ruler": 18213,
+  "politics": 43548,
+  "economy": 11919,
+  "epidemic": 8844,
+  "disaster": 44942,
+  "discovery": 2274,
+  "religion": 33996,
+  "founding": 415039,
+  "culture": 210457,
+  "birth": 324453,
+  "death": 155212,
+  "other": 184328
  },
  "eventsByEra": {
-  "before 3000 BC": 205,
-  "3000 BC to 500 BC": 1926,
-  "500 BC to AD 500": 10026,
-  "500 to 1500": 37705,
-  "1500 to 1800": 101508,
-  "1800 to 1900": 266238,
-  "1900 to today": 1009789
+  "before 3000 BC": 228,
+  "3000 BC to 500 BC": 3654,
+  "500 BC to AD 500": 22208,
+  "500 to 1500": 103494,
+  "1500 to 1800": 163105,
+  "1800 to 1900": 270554,
+  "1900 to today": 1012038
  },
  "eventsByRegionEra": {
   "Antarctica": {
    "1700s": 4,
-   "1800s": 32,
-   "1900-today": 234,
+   "1800s": 31,
+   "1900-today": 237,
    "before 500 BC": 55,
    "500 BC-AD 500": 49,
    "500-1000": 19,
@@ -164,130 +164,130 @@
    "1500-1700": 12
   },
   "Central Asia": {
-   "before 500 BC": 28,
-   "500 BC-AD 500": 36,
-   "500-1000": 74,
-   "1000-1500": 147,
-   "1500-1700": 59,
-   "1700s": 42,
-   "1800s": 209,
-   "1900-today": 4221
+   "before 500 BC": 30,
+   "500 BC-AD 500": 39,
+   "500-1000": 79,
+   "1000-1500": 154,
+   "1500-1700": 90,
+   "1700s": 54,
+   "1800s": 214,
+   "1900-today": 4252
   },
   "East Asia": {
-   "before 500 BC": 100,
-   "500 BC-AD 500": 709,
-   "500-1000": 1191,
-   "1000-1500": 1248,
-   "1500-1700": 1488,
-   "1700s": 319,
-   "1800s": 3053,
-   "1900-today": 45980
+   "before 500 BC": 985,
+   "500 BC-AD 500": 2293,
+   "500-1000": 4686,
+   "1000-1500": 8286,
+   "1500-1700": 9736,
+   "1700s": 4121,
+   "1800s": 6501,
+   "1900-today": 46692
   },
   "Europe": {
-   "before 500 BC": 301,
-   "500 BC-AD 500": 3765,
-   "500-1000": 4278,
-   "1000-1500": 15076,
-   "1500-1700": 14966,
-   "1700s": 12878,
-   "1800s": 39483,
-   "1900-today": 218387
+   "before 500 BC": 472,
+   "500 BC-AD 500": 8239,
+   "500-1000": 6725,
+   "1000-1500": 41451,
+   "1500-1700": 33378,
+   "1700s": 18025,
+   "1800s": 39805,
+   "1900-today": 218248
   },
   "Latin America": {
-   "before 500 BC": 117,
-   "500 BC-AD 500": 122,
-   "500-1000": 179,
-   "1000-1500": 221,
-   "1500-1700": 2147,
-   "1700s": 1294,
-   "1800s": 5923,
-   "1900-today": 35116
+   "before 500 BC": 122,
+   "500 BC-AD 500": 123,
+   "500-1000": 182,
+   "1000-1500": 369,
+   "1500-1700": 3390,
+   "1700s": 2114,
+   "1800s": 6135,
+   "1900-today": 35394
   },
   "Middle East": {
-   "before 500 BC": 397,
-   "500 BC-AD 500": 1099,
-   "500-1000": 1258,
-   "1000-1500": 1966,
-   "1500-1700": 784,
-   "1700s": 423,
-   "1800s": 1446,
-   "1900-today": 25980
+   "before 500 BC": 469,
+   "500 BC-AD 500": 1550,
+   "500-1000": 1435,
+   "1000-1500": 2398,
+   "1500-1700": 1109,
+   "1700s": 650,
+   "1800s": 1526,
+   "1900-today": 26102
   },
   "North Africa": {
-   "before 500 BC": 173,
-   "500 BC-AD 500": 366,
-   "500-1000": 285,
-   "1000-1500": 554,
-   "1500-1700": 329,
-   "1700s": 171,
-   "1800s": 526,
-   "1900-today": 6880
+   "before 500 BC": 197,
+   "500 BC-AD 500": 911,
+   "500-1000": 361,
+   "1000-1500": 694,
+   "1500-1700": 560,
+   "1700s": 335,
+   "1800s": 568,
+   "1900-today": 6876
   },
   "North America": {
-   "before 500 BC": 109,
-   "500 BC-AD 500": 158,
-   "500-1000": 84,
-   "1000-1500": 132,
-   "1500-1700": 1996,
-   "1700s": 9005,
-   "1800s": 67747,
-   "1900-today": 230743
+   "before 500 BC": 114,
+   "500 BC-AD 500": 78,
+   "500-1000": 79,
+   "1000-1500": 137,
+   "1500-1700": 2281,
+   "1700s": 9559,
+   "1800s": 67575,
+   "1900-today": 231035
   },
   "Oceania": {
-   "before 500 BC": 40,
-   "500 BC-AD 500": 67,
-   "500-1000": 15,
-   "1000-1500": 26,
-   "1500-1700": 52,
-   "1700s": 262,
-   "1800s": 7262,
-   "1900-today": 28325
+   "before 500 BC": 45,
+   "500 BC-AD 500": 32,
+   "500-1000": 18,
+   "1000-1500": 27,
+   "1500-1700": 55,
+   "1700s": 276,
+   "1800s": 7341,
+   "1900-today": 29052
   },
   "Seven seas (open ocean)": {
    "1500-1700": 1,
    "1700s": 1,
    "1800s": 1,
-   "1900-today": 15
+   "1900-today": 16
   },
   "South Asia": {
-   "before 500 BC": 108,
-   "500 BC-AD 500": 327,
-   "500-1000": 461,
-   "1000-1500": 1381,
-   "1500-1700": 1487,
-   "1700s": 1101,
-   "1800s": 3391,
-   "1900-today": 31740
+   "before 500 BC": 116,
+   "500 BC-AD 500": 358,
+   "500-1000": 498,
+   "1000-1500": 1350,
+   "1500-1700": 1702,
+   "1700s": 1241,
+   "1800s": 3468,
+   "1900-today": 32176
   },
   "Southeast Asia": {
-   "before 500 BC": 26,
-   "500 BC-AD 500": 46,
-   "500-1000": 264,
-   "1000-1500": 757,
-   "1500-1700": 1027,
-   "1700s": 479,
-   "1800s": 1686,
-   "1900-today": 27433
+   "before 500 BC": 29,
+   "500 BC-AD 500": 50,
+   "500-1000": 273,
+   "1000-1500": 1016,
+   "1500-1700": 1604,
+   "1700s": 889,
+   "1800s": 1964,
+   "1900-today": 27798
   },
   "Sub-Saharan Africa": {
    "before 500 BC": 108,
    "500 BC-AD 500": 108,
    "500-1000": 82,
-   "1000-1500": 284,
-   "1500-1700": 403,
-   "1700s": 260,
-   "1800s": 2090,
-   "1900-today": 29409
+   "1000-1500": 317,
+   "1500-1700": 821,
+   "1700s": 464,
+   "1800s": 2134,
+   "1900-today": 29465
   },
   "unplaced": {
    "before 500 BC": 313,
-   "500 BC-AD 500": 1807,
-   "500-1000": 1130,
-   "1000-1500": 2936,
-   "1500-1700": 3609,
-   "1700s": 3236,
-   "1800s": 8798,
-   "1900-today": 70288
+   "500 BC-AD 500": 1803,
+   "500-1000": 1131,
+   "1000-1500": 2932,
+   "1500-1700": 3592,
+   "1700s": 3221,
+   "1800s": 8714,
+   "1900-today": 69603
   }
  },
  "yearRange": {
@@ -302,7 +302,7 @@
  },
  "gaps": [
   "Before 3400 BC borders are snapshots: only a handful of sketch maps, so most years show the nearest earlier map.",
-  "From 3400 BC to 1885 borders come from Cliopatria and are approximate (a state is redrawn every few years, in antiquity every few decades; territories it lacks come from the nearest earlier sketch map); from 1886 to 2019 from CShapes (dated), and the land it leaves blank (inland Africa until about 1898, the Arabian interior until 1932, Greenland) from Cliopatria and the sketch maps in the same way.",
+  "From 3400 BC to 1885 borders come from Cliopatria and are approximate (a state is redrawn every few years, in antiquity every few decades; territories it lacks come from the nearest earlier sketch map); from 1886 to 2019 they are drawn for GeoHistory, with dated changes, from the provinces of Natural Earth and the outlines of Cliopatria, and the land no state held yet (inland Africa until about 1908) from Cliopatria and the sketch maps in the same way.",
   "No border map after 2019: later years show the map of 1 July 2019 (changes since then are not drawn).",
   "US colony outlines for 1763-1783 reuse the 1783 state borders; the Newberry data starts in 1783.",
   "Event coverage follows Wikipedia: thin for Africa, Asia, the Americas before 1500 and the distant past.",
@@ -310,22 +310,22 @@
   "Rulers need a start date on Wikidata; many early and minor rulers have none and are missing."
  ],
  "empires": {
-  "memberships": 419,
-  "verified": 232,
-  "drawn": 348,
-  "listedOnly": 71,
+  "memberships": 473,
+  "verified": 283,
+  "drawn": 403,
+  "listedOnly": 70,
   "bySource": {
    "cliopatria": [
-    138,
+    142,
     94
    ],
    "curatedOwners": [
-    158,
-    58
+    211,
+    111
    ],
    "sketchMaps": [
-    12,
-    5
+    9,
+    3
    ],
    "curatedEmpires": [
     111,
@@ -335,8 +335,8 @@
   "empires": 35
  },
  "occupations": {
-  "rows": 64,
-  "verified": 17
+  "rows": 141,
+  "verified": 19
  },
  "regionOf": {
   "AD": "Europe",

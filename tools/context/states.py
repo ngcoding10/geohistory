@@ -1,6 +1,6 @@
 """Which states the context is written for, and where they are on the map in each year.
 
-Reads the yearly maps (Cliopatria 3400 BC-1885, stored at change years; CShapes 1886-2019) and lists every
+Reads the yearly maps (Cliopatria 3400 BC-1885, stored at change years; data/dated 1886-2019) and lists every
 state row (not the pale sketch-map peoples): its name (the app's identity, as in data/timelines/index.json),
 its power key, its shapes, and the years each map is shown. Adds the Wikidata items from data/entities.json
 (the state's own item and the earlier eras Wikidata gives under the same name).
@@ -28,10 +28,10 @@ def maps():
         nxt = ys[i + 1] - 1 if i + 1 < len(ys) else ci['to']
         rows = read_json(os.path.join(DATA, 'clio', 'years', f'{y}.json'))['rows']
         out.append((y, nxt, 'clio', y, [(r[0], r[1], r[2], r[3]) for r in rows if len(r) < 5]))
-    cs = read_json(os.path.join(DATA, 'cshapes', 'index.json'))
+    cs = read_json(os.path.join(DATA, 'dated', 'index.json'))
     for y in range(cs['from'], cs['to'] + 1):
-        rows = read_json(os.path.join(DATA, 'cshapes', 'years', f'{y}.json'))['rows']
-        out.append((y, y, 'cshapes', y, [(r[0], r[1], r[2], r[3]) for r in rows]))
+        rows = read_json(os.path.join(DATA, 'dated', 'years', f'{y}.json'))['rows']
+        out.append((y, y, 'dated', y, [(r[0], r[1], r[2], r[3]) for r in rows]))
     return out
 
 
