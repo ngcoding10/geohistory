@@ -243,15 +243,20 @@ def timeline_lines(raw, today):
         if any(T.SKIP_SEC.search(v) or SKIP.search(v.strip()) for v in heads.values()):
             continue
         text = T.clean(it['text'])
-        mm = C.YEAR_LINE.match(text)
-        if mm:
+        if C.BC_LINE.match(text):
+            continue
+        mm, y2, sp = C.YEAR_LINE.match(text), None, C.span_of(text)
+        if sp:                      # it stands at the first year of its span, and y2 is the last
+            year, y2, body = sp
+        elif mm:
             year, body = int(mm.group('y')), mm.group('rest')
         elif it['parent']:
             par = T.clean(it['parent'])
-            pm = C.YEAR_LINE.match(par) or C.YEAR_ONLY.match(par)
+            pm, sp = C.YEAR_LINE.match(par) or C.YEAR_ONLY.match(par), C.span_of(par)
             if not pm:
                 continue
             year, body = int(pm.group('y')), text
+            y2 = sp[1] if sp else None
         else:
             continue
         if year > today.year or re.match(r'c\.\s', text) or re.match(r'^\s*(?:BC|BCE|B\.C\.)\b', body):
@@ -262,8 +267,8 @@ def timeline_lines(raw, today):
             body = dt[2]
         body = T.clean(body).strip(' –—-:;')
         m2 = re.match(r'^(1\d{3}|20\d{2}|[5-9]\d{2})\s*[–—-]\s+(.+)$', body)
-        if m2:                      # a nested line that carries its own year
-            year, body = int(m2.group(1)), m2.group(2)
+        if m2 and not mm:           # a nested line that carries its own year
+            year, y2, body = int(m2.group(1)), None, m2.group(2)
             dt = T.date_of(body, None)
             mo, dd = (dt[0], dt[1]) if dt else (None, 0)
             if dt:
@@ -272,7 +277,7 @@ def timeline_lines(raw, today):
             continue
         if re.match(r'^\d{3,4}(?:s\b|\s*[:–—-]|\s+[A-Z])', body):
             continue                # a line that begins with another year ("1526: Magadh … come under …")
-        yield it, year, mo, dd, body
+        yield dict(it, y2=y2), year, mo, dd, body
 
 
 def main():
@@ -411,6 +416,9 @@ def main():
             rid = 'tpcy' + str(year) + '-' + hashlib.sha1((title + '|' + body).encode()).hexdigest()[:8]
             rec = {'i': rid, 'l': label, 'y': year, 't': C.kind_of(told, gs), 's': 2, 'src': src,
                    'srcn': title, 'uv': 1, 'wx': 1, 'd': told, 'lo': e['lo'], 'la': e['la'], 'mc': e['mc']}
+            # the second date column of a Nepalese table is the Nepali year, 56 or 57 ahead of ours
+            if it.get('y2') and not (iso == 'NP' and it['y2'] - year in (56, 57)):
+                rec['y2'] = it['y2']
             if mo:
                 rec['m'] = mo
             if mo and dd:

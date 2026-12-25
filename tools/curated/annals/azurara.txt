@@ -1,0 +1,1284 @@
+ids tp1az
+source Gomes Eanes de Zurara (Azurara), The Chronicle of the Discovery and Conquest of Guinea, translated by C. R.
+    Beazley and E. Prestage (Hakluyt Society, 2 vols, 1896 and 1899); public domain, as copied by Project Gutenberg
+    and kept by the Internet Archive; read by tools/annals.py with tools/curated/annals/azurara.txt
+marks A B I M N
+notes A B I M N
+book A thechronicleofth35738gut 35738-0.txt text
+told A Told by the Portuguese chronicler Zurara, who finished his book in 1453 (Chronicle of Guinea, {p})
+cited A G. E. de Azurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 1 (Hakluyt Society, 1896), {p}
+book B thechronicleofth35764gut 35764-0.txt text
+told B Told by the Portuguese chronicler Zurara, who finished his book in 1453 (Chronicle of Guinea, {p})
+cited B G. E. de Azurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 2 (Hakluyt Society, 1899), {p}
+book I thechronicleofth35764gut 35764-0.txt text
+told I Told by the historian C. R. Beazley in 1899 (introduction to Zurara's Chronicle of Guinea)
+cited I G. E. de Azurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 2 (Hakluyt Society, 1899),
+    introduction
+book M thechronicleofth35764gut 35764-0.txt text
+told M Told in a note to the English translation of Zurara's Chronicle of Guinea (1899)
+cited M G. E. de Azurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 2 (Hakluyt Society, 1899),
+    endnotes
+book N thechronicleofth35738gut 35738-0.txt text
+told N Told in a note to the English translation of Zurara's Chronicle of Guinea (1896)
+cited N G. E. de Azurara, The Chronicle of the Discovery and Conquest of Guinea, vol. 1 (Hakluyt Society, 1896),
+    endnotes
+place Ceuta = -5.316 35.889 ES
+place Sagres = -8.94 37.007 PT
+place Lagos = -8.673 37.102 PT
+place Lisbon = -9.139 38.713 PT
+place Sines = -8.87 37.955 PT
+place ~off the coast of Portugal = -9.6 38.0 -
+place Galway = -9.05 53.27 IE
+place ~Cape Bojador = -14.5 26.13 MA
+place ~the coast south of Cape Bojador = -14.75 25.6 MA
+place ~Garnet Bay = -15.0 24.8 MA
+place ~the bay of Dakhla = -15.8 23.85 MA
+place ~the mouth of the bay of Dakhla = -15.93 23.62 MA
+place ~the coast south of Dakhla = -16.1 23.1 MA
+place ~the Port of the Galley = -17.0 21.9 MA
+place ~the Sahara inland from Dakhla = -14.5 23.0 MA
+place Cape Branco = -17.04 20.78 MR
+place ~the Bay of Lévrier = -16.9 21.1 MR
+place Arguin = -16.45 20.6 MR
+place ~the islands south of Arguin = -16.42 20.5 MR
+place ~Nair Island = -16.4 19.88 MR
+place ~Tidra Island = -16.4 19.73 MR
+place ~Serenni Island = -16.347 19.679 MR
+place ~the coast behind Tidra = -16.2 19.6 MR
+place ~Cape Tafarit = -16.25 20.1 MR
+place ~the coast south of Cape Timiris = -16.15 18.7 MR
+place ~the coast north of the Senegal = -16.2 17.05 MR
+place ~the mouth of the Senegal = -16.52 15.95 SN
+place ~Cape Verde = -17.53 14.74 SN
+place Gorée = -17.399 14.667 SN
+place ~the Madeleine Islands = -17.47 14.655 SN
+place ~the coast south of Cape Verde = -17.09 14.53 SN
+place ~the coast of Guinea-Bissau = -16.0 12.0 GW
+place Massa = -9.64 30.0 MA
+place ~Mali = -8.4 11.4 ML
+place Madeira = -16.95 32.75 PT
+place Porto Santo = -16.335 33.06 PT
+place ~the Azores = -25.5 37.78 PT
+place ~the Canary Islands = -15.75 28.3 ES
+place La Gomera = -17.22 28.1 ES
+place La Palma = -17.86 28.68 ES
+place Gran Canaria = -15.6 27.96 ES
+place Tenerife = -16.6 28.27 ES
+place Lanzarote = -13.63 29.03 ES
+place Genoa = 8.93 44.41 IT
+place Palma de Mallorca = 2.65 39.57 ES
+place Avignon = 4.807 43.95 FR
+place São Miguel = -25.5 37.78 PT
+place Terceira = -27.22 38.72 PT
+place ~the Gambia River = -16.2 13.37 GM
+place Tunis = 10.17 36.8 TN
+place ~the Cape Verde Islands = -24.0 15.5 CV
+
+@I 1291-5 | discovery | Genoa
+Two galleys of Genoa under Ugolino Vivaldi sail out to find a way by sea to the ports of India, pass a place called
+    Gozora, and are never heard of again
+"In May, 1291, Tedisio Doria and Ugolino de Vivaldo .. nothing more certain has been heard of them"
+
+@I 1311 | culture | ~Genoa
+Pietro Vesconte of Genoa draws a sea chart of the Levant and the Black Sea: the oldest chart of its kind with a date
+"The earliest dated portolan is that of 1311, by Petrus Vesconte … Of 1311, which lacks the Western Mediterranean ..
+    of the Levant and Black Sea"
+~ the chart is placed here at the draughtsman's home town
+
+@I 1317 | politics | Lisbon
+King Denis makes the Genoese Emanuele Pessagno hereditary admiral of Portugal; he must always have twenty skilled
+    Genoese captains ready
+"As early as 1317, King Denis of Portugal secured the Genoese .. twenty Genoese captains experienced in navigation"
+
+@I 1339-8 | culture | Palma de Mallorca
+Angelino Dulcert draws his great sea chart on Majorca: Lanzarote stands on it under the cross of Genoa
+"Angelino Dulcert, a Catalan, composed in August 1339, in Majorca .. a portolan of great merit … Some of the Canaries
+    are marked in about their right position, with Lançarote showing the Cross of Genoa"
+
+@I 1341 | culture | ~Gran Canaria
+On one of the Canaries, perhaps Gran Canaria, the seamen of Lisbon find houses, gardens and a temple, and take its
+    stone idol home
+"The people had a chief, built houses, planted palms and fig trees .. which was brought back to Lisbon"
+! The people had a chief > The people [of the second island] had a chief
+
+@I 1341 | culture | ~Tenerife
+The seamen of Lisbon see a mountain in the Canaries, probably the Teide, that they take to be 30,000 feet high; a rock
+    on its top looks like a mast with a sail: surely witchcraft
+"On one island was a mountain, which they reckoned as 30,000 feet high .. a manifest proof of enchantment"
+
+@I 1341-7-1 | discovery | Lisbon
+Three Portuguese ships with a Genoese pilot sail for the Canaries; in November they are back with four captives, skins
+    of goats and seals, dye-wood and red earth
+"the expedition of 1341, which left Portugal for the Canaries .. red earth, etc"
+! four natives, many > four [islanders], many
+
+@I 1344-11-15 | politics | Avignon
+The pope makes Luis de la Cerda Prince of Fortune and gives him the Canary Islands, for a tribute of 400 gold florins
+    a year
+"Don Luis of Spain obtained a grant of the Canaries .. to be paid yearly to the Chair of St. Peter"
+
+@I 1345-2-12 | politics | Lisbon
+King Afonso IV reminds the pope that Portugal has already sent ships to the Canaries, and would send more but for its
+    wars
+"To this Affonso replied (February 12, 1345), reminding the Pope .. with Castille and with the Saracens"
+
+@I 1382-6-5 | other | Gran Canaria
+A storm drives Captain Francisco López from the coast of Spain to Gran Canaria; he and twelve others are well received
+    and live there for seven years
+"one Captain Francisco Lopez, while on his way from Seville to Galicia .. instructing many in the doctrines of
+    Christianity"
+! seven years among the natives > seven years among the [islanders]
+
+@I 1389 | violence | Gran Canaria
+After seven years among the people of Gran Canaria Captain López and his men are accused of writing ill of the
+    islands, and killed; their written testament is found in 1402
+"Suddenly Lopez and his men were accused of sending into Christian countries .. by the men of Jean de Béthencourt in
+    1402"
+%~ about 1389
+
+@A 1415-8-21 | battle | Ceuta
+Cut off with only four companions, Prince Henry of Portugal holds out for two hours behind a gate of Ceuta, and they
+    manage to shut it
+"in this space of time, the Prince, with four who accompanied him .. they shut that gate"
+! the Prince, with four > the Prince [Henry], with four
+
+@B 1420 | founding | ~Madeira
+The first settlers find Madeira full of running water, reap great crops and catch the birds with their hands
+"This second island they discovered to be good .. good things in the said island"
+%~ about 1420
+
+@B 1424 | war | Gran Canaria
+Prince Henry sends Fernando de Castro with 2,500 men and 120 horses against Gran Canaria, many islanders are baptised,
+    but the food runs short, and he leaves without conquering them
+"the Infant sent Don Fernando de Castro there with his fleet .. without conquering them altogether"
+
+@A 1430 | culture | ~Cape Bojador
+Why no ship passes Cape Bojador, by the talk of the seamen: beyond it there are no people, no water and no grass, only
+    shallows and currents from which nobody comes back
+"For, said the mariners, this much is clear .. will ever be able to return"
+%~ about 1430
+
+@I 1431 | culture | Lisbon
+Prince Henry gives the university of Lisbon new rooms for its teachers and students
+"in 1431 the Infant provided new quarters in the parish of St. Thomas .. for the teachers and students"
+
+@A 1433 | discovery | ~the Canary Islands
+After twelve years of failed voyages Gil Eanes too is afraid of Cape Bojador; he turns off to the Canaries and comes
+    home with some captives
+"at last, after twelve years, the Infant armed a .. returned to the Kingdom"
+
+@I 1433-9-26 | politics | ~Madeira
+King Duarte gives the islands of Madeira, Porto Santo and the Desertas to his brother Henry
+"In 1433 (September 26th), King Duarte, in a charter from Cintra .. bestowed on the Order of Christ"
+
+@A 1434 | discovery | ~Lagos
+"You cannot find a peril so great that the hope of reward will not be greater": with these words Prince Henry sends
+    Gil Eanes to Cape Bojador once more
+"in the next year the Infant made ready the same vessel .. a peril so great that the hope of reward will not be
+    greater … Go forth, then, and heed none of their words .. honour and profit"
+
+@A 1434 | discovery | ~the coast south of Cape Bojador
+Gil Eanes brings Prince Henry some plants from beyond Cape Bojador, the only token he could find in the empty land:
+    Roses of Saint Mary
+"he had ordered the boat to be put out and had gone in to the shore .. call Roses of Saint Mary"
+! he had ordered the boat to be put out > [Gil Eanes told that] he had ordered the boat to be put out
+
+@A 1435 | discovery | ~Garnet Bay
+Fifty leagues beyond Cape Bojador the Portuguese see no houses, but the footmarks of men and camels
+"the Infant caused a "barinel" to be made ready .. shewing footmarks of men and camels"
+
+@A 1436 | battle | ~the bay of Dakhla
+Two youths of no more than seventeen, alone in the desert, fight nineteen men with spears; one is wounded in the foot,
+    and at nightfall they turn back to the ship
+"not either of them more than seventeen years of age … they set out boldly and followed the course of the river .. but
+    only assegais … during the fight one of those youths was wounded in the foot .. they went back to their ship"
+! not either of them more than seventeen years of age), > [The two youths were] not either of them more than seventeen
+    years of age
+! they set out boldly > They set out boldly
+! during the fight one > During the fight one
+
+@A 1436 | economy | ~the mouth of the bay of Dakhla
+About five thousand seals lie on a bank at the mouth of the Rio de Oro; Baldaia's men fill their ship with the skins
+"because he saw on a bank at the entrance of the river .. a very great slaughter"
+! because he saw on a bank > Because [Baldaia] saw on a bank
+! sea-wolves, the which > sea-wolves [seals], the which
+
+@A 1436 | discovery | ~the Port of the Galley
+A rock that looks from afar like a galley gives a harbour of the desert coast its name; on the shore lie fishing nets
+    made of the bark of a tree
+"he came to a point, where stood a rock .. with all other cordage"
+! he came to a point > [Baldaia] came to a point
+
+@M 1439 | culture | Palma de Mallorca
+Gabriel de Vallseca of Majorca draws the Azores on his sea chart and writes beside them that a pilot of the king of
+    Portugal has found them
+"In the unpublished chart of Gabriel de Valsequa, made in Majorca in 1439 .. in the year 1432"
+
+@I 1439-7-2 | politics | ~the Azores
+Prince Henry gets leave to settle the seven islands of the Azores that are known so far
+"the colonisation of the Azores went forward, as is shown by the license of July 2, 1439 .. of the group, then known"
+
+@A 1441 | violence | ~the coast south of Dakhla
+The first captive from the desert coast: a naked man who walks behind his camel with two spears in his hand
+"they saw a naked man following a camel .. threw down his arms like a beaten thing"
+! they saw a naked man > [The Portuguese] saw a naked man
+
+@A 1441 | violence | ~the coast south of Dakhla
+Night attack on two camps in the desert, with the cry "Portugal!" and "Santiago!": the Portuguese kill four people and
+    carry off ten
+"when our men had come nigh to them .. what of men, women and boys"
+! come nigh to them, they > come nigh to [the two camps], they
+
+@A 1441 | culture | ~the coast south of Dakhla
+Antão Gonçalves does not want to be made a knight, but his companions insist; the harbour is called the Port of the
+    Cavalier after him
+"all met together, even as they were in the fight .. the first knight that was made in those parts"
+
+@A 1441 | war | ~the coast south of Dakhla
+About 150 men on foot and 35 on horses and camels come down to the sea; only three show themselves, the others lie in
+    ambush, and in the end they all come out and throw stones
+"at the end of two days there came to that place about 150 Moors .. on horses and camels … only three of them appeared
+    on the shore, and the rest lay in ambush … all came into sight on the shore, hurling stones and making gestures"
+! only three of them > Only three of them
+! all came into sight > All came into sight
+
+@A 1441 | other | ~the coast south of Dakhla
+Nuno Tristão has his caravel drawn up on the beach of the desert and cleaned between two tides, as if he were in the
+    harbour of Lisbon
+"after the departure of Antam Gonçalvez .. there was much marvel"
+! seeing that his caravel > [Nuno Tristão,] seeing that his caravel
+
+@A 1442 | other | ~off the coast of Portugal
+A German nobleman named Balthasar sails for Guinea and often says that he would like to see a storm; he gets one, and
+    they barely live through it
+"there happened to be there a gentleman of the Household of the Emperor of Germany .. attached himself to the
+    Household of the Infant … His name was Balthasar … he said many times that he much desired .. it was a marvel they
+    escaped destruction"
+! his fortune was no niggard in accomplishing > his fortune was [not sparing] in accomplishing
+! he said many times > He said many times
+! Household of the Infant > Household of the Infant [Henry]
+
+@A 1442 | politics | ~the bay of Dakhla
+Set free in fine clothes to fetch his ransom, the captive noble from the desert promises everything and is never seen
+    again
+"The Moor was very well clad in garments given him by the Infant .. all about his promises"
+
+@A 1442 | economy | ~the bay of Dakhla
+A man on a white camel opens the first trade: for two captive youths the Portuguese get ten Africans, a little gold
+    dust, a leather shield and ostrich eggs
+"on the eighth day there arrived a Moor seated on a white camel .. on the next day they would appear … Antam Gonçalvez
+    received for his two captives .. from various countries … he got also a little gold dust .. a number of ostrich
+    eggs"
+! ten blacks, male > ten [Africans], male
+! he got also > He got also
+
+@A 1442 | culture | Lagos
+Three dishes of ostrich eggs from the Sahara stand on Prince Henry's table one day, as fresh and good as hens' eggs
+"one day there were served up at the Infant's table .. of any other domestic fowls"
+! dishes of the same, as > dishes of [ostrich eggs], as
+
+@A 1443 | politics | Lisbon
+The regent Pedro gives his brother Henry the king's fifth of all that comes from Guinea, and forbids anyone to sail
+    there without Henry's leave
+"the Infant Don Pedro, who at that time ruled the Kingdom .. without his license and especial mandate"
+%~ about 1443
+
+@A 1443 | discovery | Arguin
+Off Arguin the Portuguese take 25 canoes for a flock of strange birds: the people in them sit with their legs in the
+    water and paddle with them
+"they passed the said Cape about twenty-five leagues .. three or four of the natives … when they saw them from a
+    distance, they thought they were birds that were moving so"
+! they passed the said Cape about > [Nuno Tristão's men] passed the said Cape [Branco] about
+! three or four of the natives > three or four of the [people]
+! when they saw them from > When they saw them from
+
+@A 1443 | violence | Arguin
+First raid on Arguin: Nuno Tristão's men take fourteen people out of their canoes, and then fifteen more on the island
+"when they had hauled fourteen captives into it .. captured fifteen other Moors"
+
+@A 1443 | discovery | ~the islands south of Arguin
+Royal herons without number breed on an island near Arguin, and the seamen live well on them: the Isle of Herons
+"very near this island they discovered another .. our men found great refreshment"
+
+@A 1443 | economy | Lagos
+Those who mocked Prince Henry's voyages change their tune when they see the houses of others full of slaves from
+    Africa
+"And so they were forced to turn their blame into public praise .. began to talk among themselves"
+
+@A 1444 | economy | Lagos
+Lançarote, the king's tax officer at Lagos, arms six caravels with his friends and asks Prince Henry for leave to sail
+    to Africa; each is to fly the banner of the Order of Christ
+"Lançarote prepared six armed caravels .. one of which each caravel was to hoist"
+
+@A 1444 | other | Arguin
+Gonçalo de Sintra's interpreter, a boy of the Azanegues of the desert, slips away at night and tells the people of
+    Arguin all he knows
+"Gonçallo de Sintra took with him an Azanegue boy as an interpreter … the boy, seeking for a suitable time and place
+    .. all that he knew about their enemies"
+! the boy, seeking > The boy, seeking
+%~ about the autumn of 1444
+
+@A 1444 | other | Arguin
+A man of Arguin comes aboard and says that he longs for his relations in Portugal; on the second night he is gone, so
+    softly that nobody notices: he was sent to find out the truth
+"to obtain certainty of the truth, one of them undertook to go .. go with them to Portugal … on the second night the
+    Moor took greater care to escape .. never perceived by our people"
+! to obtain certainty of the truth, one of them > To obtain certainty of the truth, one of [the people of Arguin]
+! on the second night the Moor > On the second night the Moor
+%~ about the autumn of 1444
+
+@A 1444 | battle | ~Nair Island
+Caught by the tide on an island, Gonçalo de Sintra and seven of his men are killed by two hundred people; the five
+    others get back to their ship
+"because the tide was now nearly at the full, and the creek had become large and deep … as in the fight they were very
+    unequally matched .. of the others there perished seven … The five survivors returned to their caravel"
+! because the tide was now > [They could not go back,] because the tide was now
+! as in the fight they > As in the fight they
+%~ about the autumn of 1444
+
+@A 1444 | economy | ~the bay of Dakhla
+Three caravels sent to make peace and trade at the Rio de Oro get a single slave; an old man of the desert comes along
+    to see Prince Henry and is sent home with presents
+"they were not able to accomplish aught or do business with them .. sent him back to his own country"
+! they were not able to accomplish > [The crews of three caravels] were not able to accomplish
+! of one negro > of one [African]
+%~ about the autumn of 1444
+
+@A 1444 | discovery | ~the bay of Dakhla
+The squire João Fernandes stays behind alone in the desert of his own free will, to see the country and bring Prince
+    Henry news of it
+"a squire who went with Antam Gonçalvez, called John Fernandez .. when he should chance to return"
+! a squire who went with > [There was] a squire who went with
+%~ about the autumn of 1444
+
+@A 1444 | discovery | ~the coast north of the Senegal
+Beyond the desert, green at last: Nuno Tristão comes to a land covered with palms and other trees, but has to turn
+    back to his ship before he can go ashore
+"they proceeded so far that they passed that land .. so with all the plains thereof … he was forced to return to his
+    ship and to make sail"
+! they proceeded so far > [Nuno Tristão and his men] proceeded so far
+! he was forced to return > He was forced to return
+%~ about the autumn of 1444
+
+@A 1444 | violence | ~the coast behind Tidra
+By night Nuno Tristão's men attack a village on the mainland behind Tidra and take 21 people
+"in the night following that in which the Moor was discovered .. more than twenty-one persons"
+%~ about the autumn of 1444
+
+@A 1444 | discovery | ~the coast north of the Senegal
+A fish, a phantom or a bird? The people of the coast near the Senegal puzzle over the first ship they have ever seen,
+    until four of them row out and find men in it
+"as the caravel was voyaging along that sea .. without anything else being added thereto … when the negroes saw that
+    those in the ship were men, they made haste to flee as best they could"
+! when the negroes saw > When the [people] saw
+%~ about the autumn of 1444
+
+@A 1444 | violence | ~the coast north of the Senegal
+Dinis Dias takes four people out of their canoes: the first captives whom the Portuguese seize in their own land south
+    of the desert
+"they met with other boats, whose crews .. relateth aught to the contrary"
+! they met with other boats > [Dinis Dias's men] met with other boats
+%~ about the autumn of 1444
+
+@B 1444 | culture | ~the Sahara inland from Dakhla
+Alone among the Azanegues, João Fernandes loses his biscuit, his corn and his clothes, gets a cloak like theirs and
+    goes with them
+"remaining there in the power of the relations of that Moor .. he went with them"
+! remaining there in the power > [João Fernandes,] remaining there in the power
+%~ about the autumn of 1444
+
+@I 1444-5-8 | discovery | São Miguel
+A runaway slave on the highest peak of Santa Maria sees another island far away; Gonçalo Velho finds it at the second
+    try: São Miguel
+"A runaway slave, having escaped to the highest peak in the Isle of St. Maria .. reached St. Michael on May 8, 1444"
+! St. Michael on May 8 > St. Michael on May 8, 1444
+
+@A 1444-6 | battle | ~Tidra Island
+Three hundred fighting men of Tidra attack the landing party and drive it back to its boats; no Portuguese is badly
+    hurt
+"the Moors were about 300 fighting men .. not one was wounded, to speak of"
+
+@A 1444-6 | violence | Cape Branco
+Fourteen fishermen of Cape Branco are taken after a skirmish, and the raiders eat the catch in their nets
+"after a little skirmish the Moors began to get the worst of it .. which they found in the nets that the Moors had
+    thrown out"
+
+@A 1444-6-10 | other | ~the islands south of Arguin
+On the eve of Corpus Christi the six caravels from Lagos reach the Isle of Herons and feast on the young birds
+"they arrived at the Isle of Herons, on the eve of Corpus Christi Day .. it was the breeding season"
+! they arrived at the Isle > [The six caravels from Lagos] arrived at the Isle
+~ the day is worked out from Easter, 12 April 1444
+
+@A 1444-6-11 | violence | ~Nair Island
+"St James! St George! Portugal!" The men of Lagos fall on a village and carry off 165 people; some drown, and mothers
+    hide their children under the seaweed
+"shouting out "St. James", "St. George", "Portugal", at once attacked them .. hoping they would thus escape notice …
+    they took captive of those Moors .. that perished and were killed"
+! shouting out > [The Portuguese,] shouting out
+! they took captive of > They took captive of
+~ the day is worked out from Easter, 12 April 1444
+
+@A 1444-6-12 | violence | ~Tidra Island
+Nine people of Tidra, on their way with ten or twelve asses laden with turtles, are seized; one gets away
+"they saw nine natives, male and female, marching along .. that were in the village"
+! they saw nine natives > [The Portuguese] saw nine [people]
+! the island of Tiger > the island of Tiger [Tidra]
+~ the day is worked out from Easter, 12 April 1444
+
+@A 1444-6-13 | violence | ~Tidra Island
+Twenty canoes with men, women and children are crossing to Tidra; the one small boat of the Portuguese among them
+    takes the fourteen smallest people, because more of these fit in
+"they who were in this boat saw some twenty canoes .. in each one four or five … they chose the smallest of them ..
+    were in all forty-eight"
+! passing over to Tiger > passing over to Tiger [Tidra]
+! they chose the smallest > They chose the smallest
+~ the day is worked out from Easter, 12 April 1444
+
+@A 1444-8 | religion | Lagos
+The caravels of Lagos come home with 235 captives; the best are given to the church, and one little boy will later be
+    a Franciscan friar
+"they took as an offering the best of those Moors .. the Moors of that capture were in number"
+! were in number > were in number 235
+
+@A 1444-8-8 | violence | Lagos
+The captives from Africa are brought out at Lagos to be shared: some weep, some cry to the Father of Nature, some
+    throw themselves flat on the ground, some sing laments of their country
+"some kept their heads low and their faces bathed in tears .. after the custom of their country"
+
+@A 1444-8-8 | violence | Lagos
+Mothers throw themselves on the ground over their children and take blows rather than let them go, as the captives of
+    Lagos are shared out
+"as often as they had placed them in one part the sons .. if only they might not be torn from them"
+
+@A 1444-8-8 | politics | Lagos
+Prince Henry looks on from his horse as the captives are shared out, gives his own forty-six away at once, and thinks
+    with pleasure of the souls that are saved
+"The Infant was there, mounted upon a powerful steed .. those souls that before were lost"
+
+@A 1445 | culture | Lagos
+What becomes of the young captives from Africa at Lagos: they are taught trades, and those who seem fit to manage
+    property are set free and married to women of the country
+"those whom they took while still young .. bound to act in a like manner"
+%~ about 1445
+
+@A 1445 | epidemic | Lagos
+Strange food and clothes make the captives from the Sahara ill at Lagos: their bellies swell; most get used to the
+    country, some die
+"as soon as they began to come to this land .. died, but as Christians"
+%~ about 1445
+
+@A 1445 | religion | Cape Branco
+The first captain to reach Cape Branco sets up a great wooden cross as a signal for the others; it stands there for
+    years
+"Diego Affonso, who first reached Cape Branco .. sailing in that part of the world"
+%~ about the spring of 1445
+
+@A 1445 | violence | Arguin
+Another raid on Arguin: a man and his daughter are taken first, then 25 people; one Lourenço Dias of Setúbal catches
+    seven of them by himself
+"they only found there one blackamoor and his daughter, whom they carried off … they took twenty-five of them. But
+    agile above all .. took seven of those natives prisoners"
+! they only found there one blackamoor > [The Portuguese] only found there one [black man]
+! seven of those natives > seven of those [people]
+! they took twenty-five > They took twenty-five
+%~ about the spring of 1445
+
+@A 1445 | discovery | ~Cape Tafarit
+The men in the boats take him for a Moor until he speaks: João Fernandes has lived alone in the desert for seven
+    months, on fish, camel's milk and brackish water
+"John Fernandez had now been seven months dwelling in that country … when he shouted towards where they were coming ..
+    they hastened towards him the quicker … he could eat nothing except fish .. without any delights"
+! when he shouted > When he shouted
+! he could eat nothing > He could eat nothing
+%~ about the spring of 1445
+
+@A 1445 | culture | ~Cape Tafarit
+The people of the desert weep when João Fernandes, who has lived among them for seven months, goes back to his ship
+"when he parted from the men .. wept with regretful thought"
+%~ about the spring of 1445
+
+@A 1445 | economy | ~Cape Tafarit
+Trade with Ahude Meymam, a lord of the desert: he gets a few things that please him, and gives nine slaves and a
+    little gold dust; the place is named Cape of the Ransom
+"there was hard by there a noble called Ahude Meymam .. brought a great number of that people there … he received some
+    things which pleased him most .. nine negroes and a little gold dust"
+! there was hard by there > [João Fernandes told them that] there was hard by there
+! some blacks whom > some [Africans] whom
+! he received some things > He received some things
+! the same nine negroes > the same nine [Africans]
+%~ about the spring of 1445
+
+@A 1445 | culture | ~Cape Tafarit
+While the lords of the desert bargain, their wives come down to the shore too, to see the ships
+"in speaking about their matters, many came boldly .. desired to see that novelty"
+%~ about the spring of 1445
+
+@A 1445 | culture | ~Cape Tafarit
+A squire of great age from Madeira has himself knighted on the coast of Africa: he wants an honourable title for his
+    tomb
+"one squire who dwelt in the isle of Madeira .. by the name of the Cape of the Ransom"
+%~ about the spring of 1445
+
+@A 1445 | violence | ~Cape Tafarit
+Raid on a camp with two hundred camels: the Portuguese kill about forty of the animals, and the people get away
+"those men of ours who were working the sails .. the others fled and escaped"
+%~ about the spring of 1445
+
+@A 1445 | battle | ~Tidra Island
+An ambush at Tidra: the men of the island wade into the sea after the boats, and only the crossbows keep them off
+"the Moors came out against them; and being near .. their desire of injuring our men"
+%~ about the spring of 1445
+
+@A 1445 | violence | Cape Branco
+At Cape Branco the Portuguese meet seventy or eighty people, men, women and children, and capture 55 of them
+"they saw Moors coming towards them, men and women .. as they reckoned … so they captured in all fifty-five"
+! they saw Moors coming > [The Portuguese] saw Moors coming
+! so they captured in all > So they captured in all
+%~ about the spring of 1445
+
+@A 1445 | economy | Lisbon
+So many people of Lisbon row out to see the captives from Africa that they nearly sink the caravels
+"as soon as they had lowered their sails, the officers .. by which they had to convey them"
+%~ about 1445
+
+@A 1445 | culture | Cape Branco
+A letter in the desert: at Cape Branco the captains find a written warning not to go to the village, because it is
+    empty
+"arriving there they agreed all together not to go to the village .. found it empty"
+! arriving there they agreed > Arriving there [the captains] agreed
+%~ about the summer of 1445
+
+@A 1445 | violence | Arguin
+A girl who comes for water is seized near Arguin, then a man; he shows by signs that there are only seven people in
+    the village, and all seven are taken
+"they saw a girl coming for water, who was quickly taken .. those seven were all captured"
+! they saw a girl > [The Portuguese] saw a girl
+%~ about the summer of 1445
+
+@A 1445 | violence | ~the coast behind Tidra
+Night attack on a village of the desert coast: people run out of their huts in terror; 53 are carried off that night
+"seeing themselves surrounded, began to run out of their huts .. killed at the first shock … the booty of that night
+    was fifty-three Moorish prisoners"
+! seeing themselves surrounded, began > [The people of the village,] seeing themselves surrounded, began
+! the booty of that > The booty of that
+%~ about the summer of 1445
+
+@A 1445 | violence | ~the coast behind Tidra
+The Portuguese leave a dying old man in peace; when they find nobody else, they go back and take him after all
+"here they only found one old Moor in the last infirmity .. was left him … seeing they could not find anything .. to
+    take him with them"
+! seeing they could not find > Seeing they could not find
+! here they only found > Here [the Portuguese] only found
+%~ about the summer of 1445
+
+@A 1445 | culture | ~the coast behind Tidra
+Night in the Sahara: there is no rain and no cloud, and the stars shine so brightly that men see each other a little
+    way off
+"in that country there is no rain as here in Portugal .. even though they be a little space apart"
+%~ about the summer of 1445
+
+@A 1445 | violence | ~the coast south of Cape Timiris
+Thirty-five leagues south of Tidra the Portuguese fall on a sleeping camp at night: three people are killed and seven
+    taken
+"they came where the Moors lay, and saw them so close .. three were killed and seven taken"
+! they came where the Moors > [The Portuguese] came where the Moors
+%~ about the summer of 1445
+
+@B 1445 | violence | ~the coast south of Cape Timiris
+Three leagues further on the raiders take ten people, men, women and children, who have not even the heart to flee
+"they arrived at a place about three leagues further on .. counting men, women, and children"
+! they arrived at a place > [The Portuguese] arrived at a place
+%~ about the summer of 1445
+
+@B 1445 | violence | ~the coast south of Cape Timiris
+A cape gets the name of St Anne, and beside a creek behind it 35 people are taken captive; others die
+"they fell in with a cape, to which they gave the name of St. Anne .. as though it were a river … in all there were
+    taken captive thirty-five, besides some that perished"
+! they fell in with a cape > [The Portuguese] fell in with a cape
+! in all there were taken > In all there were taken
+%~ about the summer of 1445
+
+@B 1445 | discovery | ~the coast north of the Senegal
+Off the green coast of Guinea armed men run down to the shore; rough seas and a storm keep the Portuguese from landing
+"they came near to the coast of Guinea .. forced to turn back without remedy"
+! they came near to > [The caravels] came near to
+%~ about the summer of 1445
+
+@B 1445 | battle | ~the coast north of the Senegal
+Black dots on a sand hill, says a man in the boat; they are the heads of fifty warriors who wait for the landing party
+"one of the men in the boats said to the captain .. with no other arms than lances"
+%~ about the summer of 1445
+
+@B 1445 | violence | ~the coast south of Cape Timiris
+Women run from their village with their children in their arms when they hear the cries of the raiders; twelve people
+    are taken that day
+"at their cries the women came out of the settlement .. through that plain … the booty on that day amounted to twelve
+    captives, what of men and women"
+! the booty on that day > The booty on that day
+%~ about the summer of 1445
+
+@B 1445 | economy | ~the islands south of Arguin
+On a sandy island off the desert the Portuguese find nets full of turtles, 150 of them
+"they saw an island which was further out than all the others .. one hundred and fifty in number"
+! they saw an island > [The Portuguese] saw an island
+%~ about the summer of 1445
+
+@B 1445 | battle | ~Tidra Island
+Three ambushes at Tidra: one of the boats runs aground, and the seven Portuguese in it are killed
+"the Moors having the same thought that our men had had .. their relations and friends … the remainder, seeking to
+    regain the ship's boat of Gonçallo Pacheco .. an end made of seven"
+! the remainder, seeking > The remainder, seeking
+%~ about the summer of 1445
+
+@B 1445 | economy | Lagos
+Twenty-six caravels are fitted out in Portugal in one year for the coast of Africa
+"in this year there were armed to go to that land .. each one as it best could"
+! that land of the Negroes > that land of the [Africans]
+
+@B 1445 | culture | ~the islands south of Arguin
+Great white birds with a beak as long as an arm nest on the Isle of Herons: a man's leg fits into the throat
+"we speak of some birds there, that are not in our land .. as far as the knee"
+%~ about September 1445
+~ the editors take the birds for hornbills; the description fits pelicans
+
+@B 1445 | battle | ~Tidra Island
+Under the banner of the Crusade the men of Lagos land on Tidra in battle order, kill eight people and take four
+"Lançarote, by agreement with all the other captains, took the Banner of the Crusade … our men, so arrayed, began to
+    move forward .. killing eight of them and taking four"
+! our men, so arrayed > Our men, so arrayed
+%~ about September 1445
+
+@B 1445 | other | ~Tidra Island
+Tired raiders ride back to their ships on the asses of the people of Tidra
+"the weariness of some of our men was so great .. returned to their ships"
+%~ about September 1445
+
+@B 1445 | culture | ~Tidra Island
+Sueiro da Costa, a soldier in half the wars of Europe, lets himself be made a knight at last, on the coast of Africa
+"there were some that asked that noble man .. beyond reproach … I marvel at his so long toiling .. until this
+    occasion"
+%~ about September 1445
+
+@B 1445 | battle | ~Tidra Island
+Behind their creek the people of Tidra dance and mock the Portuguese, until one man jumps into the water and swims,
+    and a youth after him; 57 people are taken
+"they were dancing and rejoicing .. scoffing at their approach … he plunged into the water and began to swim, and the
+    youth with him … they took fifty-seven of them"
+! they were dancing > [The people of Tidra] were dancing
+! he plunged into > [One of the Portuguese] plunged into
+! they took fifty-seven > They took fifty-seven
+%~ about September 1445
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+The storks and swallows of Portugal are found again: they spend the winter in the sands of the Sahara
+"to this land resort usually all the swallows .. for the sake of its warmth"
+%~ about 1445
+
+@B 1445 | culture | ~the coast south of Dakhla
+Strange fish of the desert coast: one with a mouth like a sword, three or four palms long, and a small one that clings
+    to the others and sucks them
+"there are some that have mouths three or four palms long .. while they are quite alive"
+! there are some that have > There are some [fish] that have
+%~ about 1445
+
+@B 1445 | discovery | ~the coast north of the Senegal
+A sweet smell comes off the green land to the ships near the two palm trees; to the men from the desert coast it is
+    like an orchard
+"some of those who were present said afterwards .. the sole end of their delight"
+%~ about the autumn of 1445
+
+@B 1445 | discovery | ~the mouth of the Senegal
+Two leagues from land the sea is the colour of mud; a man at the sounding lead puts his hand to his mouth and tastes
+    sweet water: the river Senegal, which they take for the Nile
+"they perceived before them, as it might be about two leagues .. as good as possible"
+! they perceived before them > [The seamen] perceived before them
+%~ about the autumn of 1445
+
+@B 1445 | violence | ~the mouth of the Senegal
+A boy and his sister are carried off from a hut on the Senegal; Prince Henry has the boy taught to read and write, but
+    he dies before he is grown
+"they saw come out of it a negro boy .. taught to read and write … he died without ever reaching man's estate"
+! they saw come out of it a negro boy, stark naked, with > [The Portuguese] saw come out of [a hut] a boy … with
+! he died without > He died without
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~the mouth of the Senegal
+One elephant feeds 2,500 people, they say on the Senegal, and the tusks are thrown away
+"the size of the elephants was so great .. but threw them away"
+! the size of the elephants > [They said that] the size of the elephants
+%~ about the autumn of 1445
+
+@B 1445 | violence | ~the mouth of the Senegal
+Small Estêvão Afonso hangs by the hair of a tall man who is cutting wood, and cannot be shaken off, until help comes
+"Stevam Affonso was of small frame and slender .. some mighty bull … seeing that his head was free .. began to flee"
+! seeing that his head was free > [The man,] seeing that his head was free
+%~ about the autumn of 1445
+
+@B 1445 | violence | ~the mouth of the Senegal
+A father on the Senegal finds his children gone from the hut, goes after the Portuguese and wounds one of them in the
+    face with his spear
+"he was already in his hut, with the intention of saving his children .. any glimpse of them … the Guinea rushing
+    boldly upon him, gave him forthwith a wound in the face with his assegai"
+! he was already in his hut > [The father] was already in his hut
+! the Guinea rushing > The [man] rushing
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~the Madeleine Islands
+On an island off Cape Verde the Portuguese find Prince Henry's arms and his motto carved on the trees: others have
+    been here before them
+"they found another island, in the which they saw fresh skins .. composed his motto"
+! they found another island > [The Portuguese] found another island
+%~ about the autumn of 1445
+
+@B 1445 | politics | ~Cape Verde
+Gomes Pires leaves a cake, a mirror and a sheet of paper with a cross on the beach near Cape Verde as signs of peace;
+    the people break them to pieces
+"Gomez Pirez sought to show that he desired .. for any of these things"
+! And the natives when > And the [people] when
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~Cape Verde
+The arrows of the people near Cape Verde are small, have no feathers and are very poisonous
+"the arrows are so made that they have no feathers .. very venomous"
+%~ about 1445
+
+@B 1445 | culture | ~the Madeleine Islands
+A tree on an island off Cape Verde measures 108 palms round the foot; its bark gives good cord, its nuts have large
+    seeds: the baobab
+"in that island in which the arms of the Infant were carved .. after the green faileth them"
+%~ about the autumn of 1445
+
+@B 1445 | economy | ~the bay of Dakhla
+At the Rio de Oro a slave is sold for five doubloons, and the people of the desert promise to bring more in a year,
+    and gold
+"they sold him a black for the price of five doubloons .. good reception … making an agreement with them that next
+    year .. gain much profit"
+! they sold him a black for > They sold [Gomes Pires] a [slave] for
+! find blacks in abundance > find [slaves] in abundance
+! making an agreement > Making an agreement
+%~ about the winter of 1445
+
+@B 1445 | violence | ~the coast behind Tidra
+The men of Lagos follow the fresh footprints of men, women and children inland; twelve people are taken alive
+"those on shore said that they had lighted on a track of men .. women and children … there remained alive no more than
+    twelve, whom they took back as their prisoners"
+! there remained alive > There remained alive
+%~ about the autumn of 1445
+
+@B 1445 | violence | ~Serenni Island
+The bray of an ass gives away the hiding place of the people who have fled from Tidra; 57 are taken
+"Lançarote heard an ass bray … he saw the Moors where they stood .. leave that place … of all the people there were
+    taken fifty-seven"
+! he saw the Moors > He saw the Moors
+! of all the people there > Of all the people there
+%~ about the autumn of 1445
+
+@B 1445 | discovery | ~the Bay of Lévrier
+Two caravels sail into the bay behind Cape Branco to its end, four leagues in, and take eight people there
+"following the course of this for four leagues, they arrived at the end of it … there they came upon some few Moors,
+    of whom they captured eight"
+! following the course of this for > Following the course of this [inlet] for
+! there they came upon > There they came upon
+%~ about the autumn of 1445
+
+@B 1445 | politics | ~Tidra Island
+A captive woman of Tidra jumps overboard and swims home; to get his own two men back, the captain has to give three
+    captives
+"the Mooress, of whom the Alcayde sought to make the ransom .. give them three Moors"
+%~ about the autumn of 1445
+
+@B 1445 | politics | La Gomera
+Two chiefs of La Gomera, Bruco and Piste, welcome the Portuguese: they have been guests in the house of Prince Henry,
+    who gave them clothes and ships home
+"immediately came there two chiefs of that island .. do him every service … Now Bruco was the name of one of these
+    chiefs, and the other's name was Piste"
+%~ about the autumn of 1445
+
+@B 1445 | violence | La Palma
+Raid on the shepherds of La Palma, who walk on the crags as if they had learnt it at the breast: seventeen people are
+    taken, among them a very tall woman said to be a queen
+"those shepherds entered with their flock into a valley .. to walk in those places … the booty of that day was
+    seventeen Canarians .. Queen of a part of that island"
+! the booty of that day > The booty of that day
+%~ about the autumn of 1445
+
+@B 1445 | culture | La Palma
+The people of La Palma throw stones that hardly ever miss, and twist and turn so that nobody can hit them
+"that was perilous enough, especially on account of the multitude of stones .. is he able to hit them"
+! that was perilous enough > [The fight] was perilous enough
+%~ about the autumn of 1445
+
+@B 1445 | violence | La Gomera
+João de Castilha lures 21 people of friendly La Gomera onto his ship and sails away; Prince Henry is angry, gives them
+    clothes and sends them home
+"they moved from that place and went to another port .. returned to their own land"
+! they moved from that place > [João de Castilha and the others] moved from that place
+%~ about the autumn of 1445
+
+@B 1445 | other | Arguin
+The boats are gone in the surf: twelve men swim for the ship, with little hope, and all twelve get through
+"suddenly appeared naked before Pallenço .. into the water … rough as the sea was there, all twelve of them gained the
+    shore"
+! suddenly appeared naked before Pallenço > [Twelve men] suddenly appeared naked before Pallenço [their captain]
+! rough as the sea > Rough as the sea
+%~ about the autumn of 1445
+
+@B 1445 | disaster | ~the coast north of the Senegal
+Old and leaking, the pinnace of a Lisbon man, Palenço, is broken up on the way to Guinea, and her people go on in the
+    caravels
+"so greatly were the said ships beaten about .. set forward on their voyage"
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~Cape Verde
+Among the cows near Cape Verde graze two strange beasts like oxen: buffaloes
+"he saw, among the cows, two strange animals .. in the nature of oxen"
+! he saw, among the cows > [Dinis Dias] saw, among the cows
+%~ about the autumn of 1445
+
+@B 1445 | battle | ~Cape Verde
+Fourteen Portuguese fight some forty warriors near Cape Verde; one man's shield sticks as full of arrows as the back
+    of a porcupine with quills
+"the fourteen went forward … in it there would be about forty Moors .. victory in their grasp … his shield was as full
+    of the enemy's weapons .. lifteth his quills"
+! in it there would be > In [the ambush] there would be
+! his shield was as full > [One man's] shield was as full
+%~ about the autumn of 1445
+
+@B 1445 | discovery | ~the mouth of the Senegal
+Two casks of water are filled at the Senegal, and one gets to Lisbon: did even Alexander drink water from so far away?
+"they went sailing over that great ocean sea .. water that had been brought him from so far"
+! they went sailing over > [The men of Madeira] went sailing over
+%~ about the autumn of 1445
+
+@B 1445 | culture | Gorée
+First guests on board: off Cape Verde five men come up to João Gonçalves Zarco's caravel, are given food and drink,
+    and leave with signs of great contentment
+"from the land there set out two boats, manned by ten Guineas .. signs of great contentment"
+%~ about the autumn of 1445
+
+@B 1445 | violence | ~Cape Verde
+Six canoes come out to attack the caravel off Cape Verde; the boat runs one down, and two men are caught, though they
+    dive like cormorants
+"there put off six boats with thirty-five or forty .. to make an attack … they dived like cormorants … with these two
+    captives they returned to the ship"
+! they dived like cormorants > They dived like cormorants
+! with these two captives > With these two captives
+%~ about the autumn of 1445
+
+@B 1445 | discovery | ~the coast south of Cape Verde
+Bare palm trunks without tops, standing like masts, give a cape south of Cape Verde its name: Cape of the Masts
+"they arrived at a Cape where there were many bare palm trees .. Cape of the Masts"
+! they arrived at a Cape > [The Portuguese] arrived at a Cape
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~the coast south of Cape Verde
+A hunter's decoy: one antelope is quite tame, and when the Portuguese see that people keep it, they will not kill it
+"among these animals that they found was one that looked like a hind .. they would not kill it"
+%~ about the autumn of 1445
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+Life of the desert herders, as João Fernandes saw it: with their cows, sheep, goats and camels they change their camp
+    almost every day, and stay eight days at the longest
+"All their principal study and toil is in guarding their flocks .. will be eight days"
+%~ about 1445
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+Milk for everything: for many months of the year the people of the desert, their horses and their dogs live on nothing
+    else
+"for many months of the year they and their horses and dogs .. the drinking of milk"
+%~ about 1445
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+Camel ride of João Fernandes to the lord Ahude Meymam: three days without water in the desert, then a good welcome and
+    milk
+"two horsemen passed by there who were journeying .. three days without drinking … the Moor received him right well ..
+    to wit, milk"
+! the Moor received him > [Ahude Meymam] received him
+%~ about the winter of 1444
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+The people of the desert find their way through the empty sand by the winds alone, as on the sea, and by the flight of
+    the birds
+"they know not the place where any people dwell .. which we have already mentioned"
+%~ about 1445
+
+@B 1445 | economy | ~the Sahara inland from Dakhla
+Traders cross the Sahara with kidnapped Africans and sell them beyond Tunis to the merchants of Christian lands for
+    bread and other goods
+"to their land come some Moors and they sell them .. for bread and some other things"
+! of those Negroes whom > of those [Africans] whom
+%~ about 1445
+
+@B 1445 | politics | ~Mali
+The Portuguese hear of the kingdom of Mali; the chronicler doubts that it is Muslim, for its people are sold as slaves
+    like all the others
+"it is said that in the land of the Negroes .. they would not sell them so"
+! the land of the Negroes there > the land of the [Africans] there
+! bring the Negroes from > bring [people] from
+%~ about 1445
+
+@B 1445 | culture | ~the Sahara inland from Dakhla
+Ostriches do hatch their eggs: the voyages to the Sahara put an end to an old belief of Spain
+"It was the opinion among many people in Spain .. hatch them like other birds"
+%~ about 1445
+
+@B 1445 | founding | ~the Azores
+Prince Henry sends the knight Gonçalo Velho to settle two other islands, a hundred and seventy leagues out in the
+    ocean: the Azores
+"in the year one thousand and four hundred and forty-five the Infant despatched a knight .. leagues to the north-west"
+~ other sources, the English editors note, let Gonçalo Velho find Santa Maria in 1432 and São Miguel in 1444
+
+@B 1445-8 | culture | Lagos
+Among the captains of Lagos sails an old soldier, Sueiro da Costa, who has fought in Aragon, in Italy and at Agincourt
+"there was there Sueiro da Costa, Alcayde of that city of Lagos .. a very valiant man of arms"
+
+@B 1445-8-10 | war | Lagos
+Fourteen caravels leave Lagos on one day for an attack on Tidra; if the wind parts them, they will wait for each other
+    at Cape Branco
+"It was on the tenth day of August .. await one another at Cape Branco"
+
+@I 1445-9-29 | founding | São Miguel
+The settlement of São Miguel begins, in spite of earthquakes; the many hawks there and on Santa Maria give the Azores
+    their name
+"The colonisation of this (even more than of other islands in the group) .. for the Archipelago"
+
+@B 1446 | discovery | Sagres
+Fifty-one caravels have sailed to Guinea, up to 450 leagues beyond Cape Bojador; Prince Henry has the coast put on the
+    chart as eyes have seen it, no longer by guesswork
+"up to this era of 1446 years .. voyaged to those parts … these caravels passed beyond the Cape four hundred and fifty
+    leagues … this which is now placed on the charts was a matter witnessed by the eye"
+! these caravels passed > These caravels passed
+! this which is now > This which is now
+
+@B 1446 | politics | Lisbon
+The regent Pedro grants Prince Henry that nobody may sail to the Canaries for war or trade without his leave, and a
+    fifth of all that is brought from there
+"he requested the Infant Don Pedro, his brother .. should be brought from there"
+! he requested the Infant > [Prince Henry] requested the Infant
+
+@B 1446 | violence | La Palma
+Álvaro and João Dornelas walk through La Palma at night without a guide until dogs bark; they carry off twenty people
+    and kill fifteen in the fight for them
+"they began to journey through the island without any guide .. they captured twenty … John Dornellas said to his
+    cousin that he should take the captives .. leaving fifteen of them dead in that valley"
+! they began to journey > [The two cousins and their men] began to journey
+%~ about 1446
+
+@B 1446 | battle | ~the coast of Guinea-Bissau
+Twelve boats with seventy or eighty bowmen meet Nuno Tristão in a river of Guinea: their poisoned arrows kill him and
+    nearly all his men
+"there appeared from the other side twelve boats .. four of them died in the boats … of the twenty-two men that left
+    the ship only two escaped … that poison was so artfully composed .. And there died that noble Knight Nuno Tristam"
+! Guineas, all Negroes, with > Guineas … with
+! that accursed ammunition of theirs all full > that … ammunition of theirs all full
+! of the twenty-two men > Of the twenty-two men
+! that poison was so > That poison was so
+
+@B 1446 | other | Sines
+Five boys bring Nuno Tristão's caravel home, one of them from Guinea: for two months they see no land, and the page
+    Aires Tinoco directs the course
+"these latter were not more than five in number, to wit, a sailor lad .. and two other boys, both quite young … for
+    two months together he directed the course of that ship .. called Sines"
+! these latter were not > [Those who worked the ship] were not
+! for two months together he directed > For two months together [Aires Tinoco] directed
+
+@B 1446 | violence | ~the coast south of Cape Verde
+Three men cannot get a strong woman of the coast to their boat; then one of them carries off her little son, and the
+    mother follows
+"they captured one of them, who would be as much as thirty years of age .. of about two … one of our men, seeing the
+    delay they were making .. who were bringing her"
+! they captured one of them > [The Portuguese] captured one of [the women]
+! one of our men, seeing > One of our men, seeing
+
+@B 1446 | other | ~the coast of Guinea-Bissau
+Álvaro Fernandes is hit in the leg by a poisoned arrow; he pulls it out, washes the wound with urine and olive oil,
+    puts on theriac, and lives
+"one of those Guineas made a shot at it .. passing away from life"
+
+@B 1446 | discovery | ~the coast of Guinea-Bissau
+A hundred and twenty men with shields and bows play and dance on a beach 110 leagues beyond Cape Verde: here the
+    caravel of Madeira, which has gone further than all others, turns back
+"they saw coming toward them full 120 Guineas .. leagues beyond Cape Verde … this caravel went further this year than
+    all the others .. from the Infant Don Henry"
+! they saw coming toward > [The Portuguese] saw coming toward
+! this caravel went > This caravel went
+
+@B 1446 | politics | La Gomera
+Nineteen people of La Gomera who were carried off the year before are brought home by Prince Henry's order
+"they arrived at the Island of Gomera, and here they landed the nineteen Canarians .. as you have heard further back"
+
+@B 1446 | disaster | ~the coast of Guinea-Bissau
+In a river sixty leagues beyond Cape Verde a caravel of the Bishop of the Algarve strikes a sandbank and is lost; the
+    crew is saved
+"that entry was not very profitable for the Bishop's caravel .. they cared to take from it"
+
+@B 1446 | economy | ~the coast of Guinea-Bissau
+Fields of rice and many cotton trees along a river sixty leagues beyond Cape Verde; to Estêvão Afonso the land looks
+    like marshes
+"they found much of the land sown .. seemed to him like marshes"
+! they found much of the land > [They said that] they found much of the land
+! And he said > And [Estêvão Afonso] said
+
+@B 1446 | battle | ~the coast of Guinea-Bissau
+In a thick grove the people of the river attack the Portuguese with spears and bows, and five men of the landing party
+    die on the spot
+"as they were entering into a very thick grove of trees .. three strangers"
+
+@B 1446 | violence | ~Cape Tafarit
+On the way home the caravels of Lagos follow a track of people at the Cape of the Ransom and take 48 of them
+"they went on shore and found the track of some Moors .. eight and forty of them"
+! they went on shore > [The Portuguese] went on shore
+
+@B 1446 | battle | La Palma
+With a crossbow taken from another man's hands Diogo Gonçalves kills seven islanders of La Palma, among them a king,
+    known by the palm in his hand
+"that bold and good esquire Diego Gonçalvez, forgetting not .. archers there … in a very brief space he killed seven
+    of those enemies .. pre-eminence among the others"
+! in a very brief space > In a very brief space
+
+@B 1446 | economy | ~the bay of Dakhla
+Trade by smoke: at the Rio de Oro Gomes Pires has fires lit on a height for days until the people of the desert come,
+    and offers cloth for slaves
+"Gomez Pirez bade them make a small smoky fire .. he would give them cloth"
+
+@B 1446 | war | ~the bay of Dakhla
+The merchants of the desert do not come; after 21 days of waiting at the Rio de Oro Gomes Pires declares his truce
+    with the people of the shore ended
+"when the one-and-twenty days were passed .. consider the security as ended"
+
+@B 1446 | violence | ~the bay of Dakhla
+Hungry and tired after a raid, the Portuguese meet two saddled camels and ride them in turn to their ships, where 79
+    captives are now on board
+"it pleased our Lord God to have a mind to their weakness .. nine-and-seventy souls"
+
+@B 1446 | economy | ~the bay of Dakhla
+The caravels are so full of captives that the salt is thrown into the sea to make room for them
+"inasmuch as their ships were not able to lodge so many Moors .. as in fact they did"
+
+@I 1446-11-1 | politics | Porto Santo
+Bartolomeu Perestrelo, who lives on goats and dragon's blood on Porto Santo, gets the captaincy of the island for
+    himself and his heirs for ever
+"receiving the captaincy of the island, he made some profit from breeding goats .. for himself and his descendants"
+! he made some profit > [Perestrelo] made some profit
+
+@B 1447 | economy | Massa
+At Massa in Morocco João Fernandes goes ashore and bargains: 51 African slaves for eighteen captive Moors
+"taking his sureties, he went amongst them .. eighteen Moors were given"
+
+@B 1447 | culture | Galway
+Prince Henry sends a lion to a man of his who lives at Galway in Ireland, where no such beast has ever been seen
+"there was brought to the Infant a lion .. been seen in that part"
+
+@B 1447 | battle | ~the bay of Dakhla
+Men on the shore of the Rio de Oro suddenly hurl their spears at the boat of Antão Gonçalves; one of the Portuguese
+    dies of his wounds at sea
+"the foemen clearly discovered the hidden guile that was in them .. whenas the ship was already at sea"
+
+@B 1447 | economy | ~the bay of Dakhla
+A caravel of Prince Henry's people brings much oil and many seal skins home from the Rio de Oro
+"there went another caravel of a servitor of the Infant .. skins of sea-calves"
+
+@B 1447 | politics | Lisbon
+A gentleman of the king of Denmark, Vallarte, comes to Portugal to see the world; Prince Henry sends him to the king
+    of Cape Verde, who is said to be a Christian
+"The fame of the affair having spread through the different parts of the world .. came to this realm … he came one day
+    and asked him .. land of the Negroes … all this because they assured him the said King was a Christian"
+! he came one day and asked him > He came one day and asked [Prince Henry]
+! the land of the Negroes > the land of the [Africans]
+! all this because > All this because
+
+@B 1448 | culture | Lanzarote
+Christians of the Canaries: sixty men on Lanzarote, eighty on Fuerteventura, twelve on El Hierro, with churches and
+    priests
+"in the island called Lançarote there dwelt sixty men .. having churches and priests"
+%~ about 1448
+
+@B 1448 | politics | Gran Canaria
+Gran Canaria has two kings and a duke, but some 190 chosen men rule the island; when one dies, the others choose a new
+    one
+"they have two men amongst them whom they call kings .. may always be full"
+%~ about 1448
+
+@B 1448 | culture | Gran Canaria
+The people of Gran Canaria despise gold and silver and value iron, which they work with stones into fish-hooks
+"They hold all gold and silver .. to fish with"
+%~ about 1448
+
+@B 1448 | culture | Gran Canaria
+Nobody on Gran Canaria wants to be a butcher: the women keep away from those who must do it, the men will not eat with
+    them, and a captive Christian is welcome for the work
+"The inhabitants of the island think it a great evil to kill flesh .. worse than lepers among us"
+%~ about 1448
+
+@B 1448 | culture | La Gomera
+On La Gomera the sister's sons inherit, not the sons; the people spend most of their time in dancing and singing
+"the sons do not inherit among them .. in dancing and singing"
+%~ about 1448
+
+@B 1448 | culture | Tenerife
+The bands of Tenerife always have two kings with them, one alive and one dead; when the living one dies, they throw
+    the old one into a pit and say: May he go to salvation
+"they number from eight to nine bands .. May he go to salvation"
+! they number from eight > [The people] number from eight
+! according to their bestial ordinance, or more rightly I will say, custom, they bear > according to their … custom,
+    they bear
+%~ about 1448
+
+@B 1448 | other | Tenerife
+Tenerife is also called Hell, for the chasm on its top from which fire comes out all the time; six thousand fighting
+    men live there
+"that of Teneriffe or Inferno, because it hath on the top a chasm .. six thousand fighting men"
+! that of Teneriffe > [The island] of Teneriffe
+%~ about 1448
+
+@B 1448 | culture | La Palma
+Five hundred men live on La Palma, which has never been conquered; they eat no fish, and never have
+"They have no fish, nor do the men of this island eat them … the number of inhabitants will be five hundred men ..
+    from the beginning of the world"
+! the number of inhabitants > The number of inhabitants
+%~ about 1448
+
+@B 1448 | economy | ~Madeira
+A hundred and fifty settlers live on Madeira, besides merchants, unmarried men and women and children born on the
+    island
+"it was peopled reasonably well .. cannot dispense with in that island"
+! it was peopled reasonably > [Madeira] was peopled reasonably
+%~ about 1448
+
+@B 1448 | culture | ~Cape Verde
+Welcome at Cape Verde: the lord Guitanye has a goat and a kid brought for Vallarte's men, flour with butter, bread,
+    corn, an elephant's tusk, milk and palm wine
+"he had a she-goat brought, and a kid .. and palm wine"
+! he had a she-goat > [Guitanye] had a she-goat
+%~ about the beginning of 1448
+
+@B 1448 | war | ~Cape Verde
+The great king Boor cannot come down to Cape Verde to see the Portuguese: he is far inland, at war with a lord who
+    does not obey him
+"you desire to see Boor, who is our great King .. willeth not to obey him"
+! you desire to see Boor > [They told Vallarte:] you desire to see Boor
+%~ about the beginning of 1448
+
+@B 1448 | economy | ~Cape Verde
+For help with an elephant, its skin, tusks and bones, Vallarte promises the lord Guitanye tents of linen in which
+    thirty men can live
+"one day they came to ask him that he would have an elephant killed .. without great toil … if you will put us in the
+    way to this .. carry it on his neck"
+! one day they came to ask him > One day [the Portuguese] came to ask [Guitanye]
+! if you will put us > [Vallarte said:] If you will put us
+%~ about the beginning of 1448
+
+@B 1448 | battle | ~Cape Verde
+A wave overturns Vallarte's boat on the beach at Cape Verde, and the people fall on the men in the surf; a single one
+    swims back to the ship
+"there came upon them a wave and overturned it altogether .. seated on the poop of the boat"
+! then the Negroes hastened > then the [people of the shore] hastened
+! there came upon them a wave > There came upon [Vallarte and his men] a wave
+%~ about the beginning of 1448
+
+@B 1448 | economy | ~Garnet Bay
+Fishermen of Lagos dry their catch on the desert coast; the people of the country drive them off and cut the fish to
+    pieces
+"they reached a place called the Cabo dos Ruyvos .. if they could have reached them"
+! they reached a place > [The fishermen of Lagos] reached a place
+
+@B 1448 | politics | Lanzarote
+Maciot de Béthencourt gives up Lanzarote to Prince Henry for a yearly rent, and Antão Gonçalves goes there as captain
+"contracted with that Monsieur Maciot .. took possession of the said Island in his name"
+! contracted with that > [Prince Henry] contracted with that
+
+@B 1448 | economy | Lagos
+The chronicler counts the people whom the Portuguese have carried from Guinea so far: nine hundred and twenty-seven
+"I counted these souls .. true path of salvation"
+
+@I 1448 | economy | Lisbon
+The voyages have cost Prince Henry more than he has: he owes his half-brother, the Duke of Braganza, 19,394 gold
+    crowns and has pledged his lands
+"In prosecuting his explorations, Prince Henry incurred heavy expenses .. pledged his lands and goods"
+
+@N 1448 | economy | Arguin
+Prince Henry begins to build a fort on the island of Arguin, where the Portuguese trade with the people of the desert
+"The Infant began to build a fort on Arguim in 1448 .. with the dwellers in the upland"
+
+@A 1450 | founding | Sagres
+Prince Henry's own town near Cape St Vincent is still no more than strong walls and a few houses, but the Genoese have
+    offered a great price for it
+"of the perfections of that town it is not possible to speak here at large .. yet work was going on in it continually
+    … when this city was begun, the Genoese offered a great price for it"
+! when this city was begun > When this city was begun
+%~ about 1450
+
+@B 1450 | other | ~Cape Verde
+Captives from Guinea tell Prince Henry of four Christians in a castle far inland: one has died, three live; some take
+    them for Vallarte's lost men
+"there came into the Infant's power some captives .. the tokens that the Negro gave"
+! who were natives of that part > who were [people] of that part
+! that the Negro gave > that the [African] gave
+%~ about 1450
+
+@I 1450-3-2 | founding | Terceira
+Prince Henry gives the island of Terceira to a Fleming, Jacques of Bruges, who is to settle it at his own cost
+"the Infant's charter of March 2, 1450, to Jacques de Bruges .. all the expenses of this colonisation"
+
+@I 1452-12 | economy | ~Madeira
+Contract between Prince Henry and Diogo de Teive for a sugar mill on Madeira, driven by water: a third of the sugar
+    goes to the prince
+"In December, 1452, a contract was made at Albufeira .. the third part of the produce to go to the Prince"
+
+@B 1453-2-18 | culture | Lisbon
+In the library that King Afonso has made in Lisbon the Chronicle of Guinea is finished
+"this work was finished in the Library .. books of the said Lord King"
+
+@I 1455-12-12 | other | ~the Gambia River
+Antoniotto Usodimare of Genoa writes to his creditors that he has spoken in Africa with the last descendant of the men
+    of the lost Vivaldi galleys
+"On December 12th, 1455, he wrote his creditors a letter .. the last surviving descendant of those Genoese"
+! he wrote his creditors > [Usodimare] wrote his creditors
+~ his letter puts the voyage of the Vivaldi brothers in 1281; it was in 1291
+
+@I 1458 | religion | ~the Gambia River
+Prince Henry sends a mission to the Gambia to teach the Christian faith
+"the Infant seems to have sent out, in 1458, a mission to convert the negroes of the Gambia .. named John Delgado"
+! convert the negroes of > convert the [people] of
+
+@I 1460 | economy | ~the Gambia River
+Near the Gambia Diogo Gomes meets two other ships, one of them trading in horses, and seizes a third that has come to
+    Cape Verde without leave
+"Near the Gambia he fell in with two ships .. informed by a "caravel from Gambia""
+! Near the Gambia he fell > Near the Gambia [Diogo Gomes] fell
+! horses with the negroes for native produce > horses with the [people] for native produce
+
+@I 1460-12-3 | politics | ~the Cape Verde Islands
+Three weeks after Prince Henry's death a royal decree lists the seventeen islands that his captains have found, among
+    them five of the Cape Verde Islands
+"a decree, dated December 3rd, 1460, issued just after the death of Prince Henry .. S. Christovão (probably
+    Bonavista)"
+
+@I 1469 | economy | Lisbon
+King Afonso V leases the trade of West Africa to Fernão Gomes of Lisbon for five years; he must explore 300 miles of
+    unknown coast every year
+"In 1469 King Affonso leased the West African trade to Fernam Gomez .. counted from Sierra Leone"
+
+@I 1535 | religion | Tunis
+When Emperor Charles V takes Tunis, he finds Christians there who have kept the faith of their forefathers through
+    centuries of Muslim rule
+"a certain number of Tunisians preserved their ancient religion .. on their steadfastness"
+
+@N 1638 | war | Arguin
+The Dutch take the Portuguese fort of Arguin off the coast of the Sahara
+"In 1638 this factory and fortress were taken by the Dutch"
+
+@N 1665 | war | Arguin
+The English take Arguin from the Dutch, who soon have it back
+"After passing, in 1665, from the Dutch to the English and afterwards back again"
+! After passing, in 1665, from the Dutch > In 1665 [Arguin passed] from the Dutch
+
+@N 1678 | war | Arguin
+The French take the island of Arguin from the Dutch
+"in 1678 from the Dutch to the French"
+! in 1678 from the Dutch > In 1678 [Arguin passed] from the Dutch
+
+@N 1721 | war | Arguin
+Arguin falls to the French once more, but the Dutch get it back; from 1724 it is French for good
+"in 1721 once more falling into French hands .. finally a French possession in 1724"
+! in 1721 once more falling into French > In 1721 [Arguin fell] once more into French

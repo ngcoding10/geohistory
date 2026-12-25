@@ -76,6 +76,87 @@
    "box": [113.528, 22.108, 113.6, 22.216],
    "why": "Macau, Portuguese from 1557 to 1999 and since then a special administrative region of China with a code of its own, is on Natural Earth's map at 1:50m, but so coarsely that events in the old town were placed in China. The box holds the peninsula up to the Border Gate, Taipa and Coloane, not the shore of Zhuhai to the west and north.",
    "source": "https://www.wikidata.org/wiki/Q14773"
+  },
+  {
+   "name": "Nicosia south of the Green Line",
+   "kind": "area",
+   "from": "CYN",
+   "to": "CY",
+   "box": [33.25, 35.08, 33.43, 35.1752],
+   "why": "The Green Line, the buffer zone of the United Nations since 1974, runs through the middle of Nicosia, and Natural Earth's map at 1:50m draws it so far south that the southern half of the city, the capital of the Republic of Cyprus, was placed in Northern Cyprus. The box ends in the north at the line in the old town (Ledra Street); the northern half keeps the country the map gives.",
+   "source": "https://www.wikidata.org/wiki/Q3856"
+  },
+  {
+   "name": "Malacca",
+   "kind": "area",
+   "from": "ID",
+   "to": "MY",
+   "box": [101.7, 2.15, 102.7, 2.6],
+   "why": "Natural Earth's map at 1:50m draws the coast of Malaysia behind the city of Malacca, so an event by its shore was given the nearest coast across the strait, Sumatra's. The box holds the coast of the state of Malacca, not the Indonesian island of Rupat to the south-west.",
+   "source": "https://www.wikidata.org/wiki/Q61089"
+  },
+  {
+   "name": "Tutong",
+   "kind": "area",
+   "from": "MY",
+   "to": "BN",
+   "box": [114.58, 4.72, 114.75, 4.9],
+   "why": "Tutong, on the coast of Brunei; Natural Earth's map at 1:50m draws Brunei smaller there, and the nearest country was Malaysia.",
+   "source": "https://www.wikidata.org/wiki/Q2299301"
+  },
+  {
+   "name": "The Curonian Spit north of the border",
+   "kind": "area",
+   "from": "RU",
+   "to": "LT",
+   "box": [20.93, 55.282, 21.22, 55.76],
+   "why": "The northern half of the Curonian Spit (Nida, Juodkrantė) belongs to Lithuania; Natural Earth's map at 1:50m draws only the southern half, which is Russia's.",
+   "source": "https://www.wikidata.org/wiki/Q5595"
+  },
+  {
+   "name": "The south-west coast of Vancouver Island",
+   "kind": "area",
+   "from": "US",
+   "to": "CA",
+   "box": [-124.4, 48.365, -123.65, 48.62],
+   "why": "The Canadian shore of the Strait of Juan de Fuca; Natural Earth's map at 1:50m draws it farther north, and the nearest coast was that of the United States.",
+   "source": "https://www.wikidata.org/wiki/Q170479"
+  },
+  {
+   "name": "Shenzhen, Shekou and Bao'an",
+   "kind": "area",
+   "from": "HK",
+   "to": "CN",
+   "box": [113.79, 22.47, 113.945, 22.68],
+   "why": "The west of Shenzhen (Shekou, Nanshan, Bao'an and its airport), on the shore of the Pearl River's mouth; Natural Earth's map at 1:50m draws the coast farther inland, and the nearest land was Hong Kong. The box ends in the bay between the two cities.",
+   "source": "https://www.wikidata.org/wiki/Q15174"
+  },
+  {
+   "name": "Shenzhen, Shatoujiao",
+   "kind": "area",
+   "from": "HK",
+   "to": "CN",
+   "box": [114.21, 22.5565, 114.25, 22.57],
+   "why": "Shatoujiao and Yantian, the part of Shenzhen on the bay north-east of Hong Kong; the border runs along Chung Ying Street, south of the box.",
+   "source": "https://www.wikidata.org/wiki/Q15174"
+  },
+  {
+   "name": "Zhuhai",
+   "kind": "area",
+   "from": "MO",
+   "to": "CN",
+   "box": [113.45, 22.217, 113.75, 22.5],
+   "why": "Zhuhai, the city north of Macau; the box begins at the Border Gate.",
+   "source": "https://www.wikidata.org/wiki/Q59095"
+  },
+  {
+   "name": "Hengqin",
+   "kind": "area",
+   "from": "MO",
+   "to": "CN",
+   "box": [113.45, 22.05, 113.54, 22.1075],
+   "why": "The south of the island of Hengqin, a part of Zhuhai west of Macau's Coloane.",
+   "source": "https://www.wikidata.org/wiki/Q59095"
   }
  ]
 }

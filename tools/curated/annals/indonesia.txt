@@ -1,0 +1,912 @@
+ids tp1ia
+source J. Crawfurd, History of the Indian Archipelago, vol. 2 (Edinburgh, 1820), public domain, scanned by the Internet Archive, as tools/annals.py reads it with tools/curated/annals/indonesia.txt
+book C b29350839_0002 b29350839_0002_djvu.xml 481-561+45
+head C Chronological table
+told C Told in the chronological table of J. Crawfurd's History of the Indian Archipelago (vol. 2, 1820, {p})
+cited C J. Crawfurd, History of the Indian Archipelago, vol. 2 (1820), {p}
+under C
+place Malacca = 102.249 2.196 MY
+place Johor Lama = 104.0 1.58 MY
+place Muar = 102.56 2.05 MY
+place Pahang = 103.417 3.5 MY
+place Patani = 101.25 6.87 TH
+place Perlis = 100.13 6.4 MY
+place Penang = 100.346 5.421 MY
+place Bintan = 104.45 0.95 ID
+place Aceh = 95.32 5.555 ID
+place Pasai = 97.201 5.134 ID
+place Ternate = 127.385 0.79 ID
+place Tidore = 127.44 0.68 ID
+place Jailolo = 127.47 1.06 ID
+place Banda Neira = 129.905 -4.523 ID
+place Ai = 129.77 -4.527 ID
+place Ambon = 128.18 -3.695 ID
+place Makassar = 119.405 -5.134 ID
+place Gowa = 119.451 -5.212 ID
+place Bone = 120.33 -4.54 ID
+place Wajo = 120.03 -4.13 ID
+place Soppeng = 119.89 -4.35 ID
+place Buton = 122.6 -5.47 ID
+place Bima = 118.727 -8.46 ID
+place Tambora = 117.75 -8.25 ID
+place Batavia = 106.81 -6.135 ID
+place Banten = 106.155 -6.035 ID
+place Japara = 110.668 -6.588 ID
+place Mataram = 110.395 -7.818 ID
+place Kartasura = 110.74 -7.553 ID
+place Surakarta = 110.828 -7.578 ID
+place Yogyakarta = 110.364 -7.805 ID
+place Semarang = 110.428 -6.968 ID
+place Lasem = 111.45 -6.69 ID
+place Pasuruan = 112.907 -7.645 ID
+place Mojokerto = 112.43 -7.47 ID
+place Surabaya = 112.738 -7.246 ID
+place Bangil = 112.783 -7.6 ID
+place Giri = 112.63 -7.17 ID
+place Sumenep = 113.86 -7.008 ID
+place Bangkalan = 112.74 -7.03 ID
+place Blambangan = 114.276 -8.254 ID
+place Ponorogo = 111.46 -7.868 ID
+place Pekalongan = 109.675 -6.89 ID
+place Kedu = 110.218 -7.496 ID
+place Bagelen = 110.011 -7.819 ID
+place Bengkulu = 102.253 -3.79 ID
+place Natal = 99.11 0.56 ID
+place Padang = 100.355 -0.957 ID
+place Deli = 98.67 3.78 ID
+place Manila = 120.976 14.591 PH
+place Jolo = 121.0 6.053 PH
+place Mindanao = 124.25 7.22 PH
+place Cavite = 120.9 14.483 PH
+place Sukuh = 111.131 -7.627 ID
+place Pidie = 95.95 5.383 ID
+place Brunei = 114.96 4.88 BN
+place Arosbaya = 112.839 -6.968 ID
+place Pajang = 110.782 -7.562 ID
+place Tuban = 112.05 -6.9 ID
+place Pati = 111.038 -6.756 ID
+place Gelgel = 115.411 -8.564 ID
+place Mandar = 119.022 -3.505 ID
+place Cingkuk = 100.559 -1.354 ID
+place Cape Town = 18.424 -33.925 ZA
+
+@C 1304 | economy | Ternate
+Malay and Javanese traders come to Ternate for cloves, and many of them settle there
+"Javanese and Malays visit the .. many of them settle there"
+%~ under the year 1304
+~ The dates before 1500 rest on the tradition of the kings of Ternate.
+
+@C 1322 | politics | Ternate
+The four kings of the Moluccas form a league
+"The confederation of the four kings of .. is formed"
+%~ under the year 1322
+~ They were the kings of Ternate, Tidore, Jailolo and Bacan; the date rests on the tradition of Ternate.
+
+@C 1350 | culture | Ternate
+An Arab teaches the king of Ternate the Arabic language and shipbuilding
+"An Arabian adventurer instructs .. art of shipbuilding"
+! kins of > king of
+%~ under the year 1350
+~ The date rests on the tradition of the kings of Ternate.
+
+@C 1439 | culture | Sukuh
+The Hindu temple of Sukuh is built on Mount Lawu, one of the last before Java turns to Islam
+"The Hindu temples at Sukuh .. in Java, are constructed"
+%~ under the year 1439
+
+@C 1495 | religion | Ternate
+King Zainal Abidin of Ternate becomes a Muslim, goes to Java to study at Giri, and is killed in a duel on the way home
+"Zainalabdin, king of Ternate, embraces the Mahomedan .. religion … king of Ternate visits Givi in Java .. at Bima in a duel"
+! religion, … king > religion … The king
+! Givi > Giri
+%~ under the year 1495
+
+@C 1512 | epidemic | Malacca
+Hunger and disease in newly conquered Malacca lead to a truce between Malays and Portuguese
+"A famine takes place at Malacca, attended by .. between the Malays and Portuguese"
+
+@C 1514 | culture | Malacca
+Ninachatu, the Hindu minister of Portuguese Malacca, burns himself on a pyre in public
+"Ninachetuan, a Pagan .. ingratitude of the Portuguese"
+! bums himself > burns himself
+~ He had helped the Portuguese prisoners before the conquest and was made head of the Hindus; now his office went to the Raja of Kampar.
+
+@C 1515 | violence | Malacca
+The Portuguese wrongly put their Malay chief minister at Malacca to death, and the people leave the city
+"The Raja of Campar in Sumatra, exercising .. eity is deserted"
+! eity > city
+%~ under the year 1514
+
+@C 1518 | war | Malacca
+Seventy Portuguese hold Malacca against the blockade of its former king
+"Mahomed, ex-king of Malacca, continues .. by seventy Portuguese"
+! ex -king > ex-king
+
+@C 1521 | battle | Pasai
+The Portuguese storm Pasai in Sumatra, kill its king and set up the heir who had asked their help
+"George Albuquerque, governor .. assistance of the Portuguese"
+! attacks Passe > attacks Passe [Pasai]
+! Pie restores > He restores
+! Plindustan > Hindustan
+
+@C 1523 | violence | Tidore
+The Portuguese governor pays a piece of fine cloth for each head of a man of Tidore; he soon gives out six hundred
+"He offers a reward of a piece of fine cloth .. for such services"
+! He offers > [De Britto] offers
+%~ under the year 1521; De Brito came to the Moluccas in 1522
+
+@C 1522 | war | Pidie
+The king of Aceh takes Pidie by a trick
+"Ibrahim, king of Achin, takes Pidir .. to his power"
+
+@C 1523 | war | Pasai
+The Portuguese garrison of Pasai panics and flees, and Aceh becomes master of northern Sumatra
+"The king of Achin makes .. dominion in Sumatra"
+~ Others date the flight to 1524.
+
+@C 1523 | battle | Muar
+The Malays beat the Portuguese on the Muar river, and the king of Pahang joins their side
+"The Portuguese are defeated .. wherever he finds them"
+
+@C 1523 | war | Malacca
+Malacca, cut off from supplies, starves, and the Malay admiral burns a Portuguese ship before the eyes of the garrison
+"Malacca, surrounded by enemies, is cut off .. presence of the garrison"
+
+@C 1524 | battle | Malacca
+The king of Bintan besieges Malacca, his army led by a Portuguese deserter; Martim Afonso de Sousa relieves the city
+"The king of Bintan invests Malacca .. relieves the city"
+! re lieves > relieves
+% under the year 1523
+
+@C 1524 | violence | Pahang
+The Portuguese burn the merchant ships at Pahang, kill six thousand people and carry off slaves
+"sails for Pahang, where he destroys all .. to every Portuguese sloe slaves"
+! sails for > [De Sousa] sails for
+! de Stroys > destroys
+! Java he kills > Java; he kills
+! pi isoners > prisoners
+! sloe slaves > six slaves
+% under the year 1523
+
+@C 1527 | violence | Tidore
+The Portuguese governor has the sick king of Tidore poisoned by the doctor whom the king had asked for
+"Don Garcio Henriques, the Portuguese governor .. latter when sick had requested"
+%~ under the year 1527
+
+@C 1527 | battle | Tidore
+A Portuguese governor breaks the peace, invades Tidore and burns the town
+"The Portuguese governor, under pretext .. to exterminate them"
+! Fidor > Tidore
+! non -fulfilment > non-fulfilment
+%~ under the year 1527
+
+@C 1527 | violence | Ternate
+The young king of Ternate, accused of sorcery, throws himself from a window of the Portuguese fort
+"The young king of Ternate .. more ignominious death"
+%~ under the year 1527
+~ He was Abu Hayat, a boy whom the Portuguese kept in their fort; others put his death in 1529.
+
+@C 1527 | violence | Ternate
+A dead pig sets off a feud: the governor of the Moluccas has the face of the chief of Ternate's Muslims smeared with lard
+"Menezes, on the bare .. their European oppressors"
+! or the bare > on the bare
+! toe Mahomedan > the Mahomedan
+! I he insulted > The insulted
+! ilairopean > European
+! Ternate, and. head > Ternate, and head
+%~ under the year 1527
+
+@C 1527 | violence | Ternate
+The governor of the Moluccas has the right hands of two chiefs cut off and sets two mastiffs on a third
+"Menezes seizes three chiefs of .. him for the purpose"
+! lernate > Ternate
+%~ under the year 1527
+
+@C 1528 | violence | Ternate
+The regent of Ternate is publicly executed, and almost everyone leaves the island
+"Menezes publicly executes the regent .. almost without exception"
+%~ under the year 1527
+
+@C 1529 | politics | Malacca
+The Portuguese uncover a plot with Aceh to take Malacca and execute the leaders
+"The governor of Malacca discovers .. the principal conspirators"
+
+@C 1530 | violence | Aceh
+An envoy from Malacca is attacked at Aceh and put to death with all his people
+"The king of Achin deceives the Portuguese .. death in cold blood"
+
+@C 1530 | economy | Brunei
+A Portuguese governor on his way to the Moluccas calls at Brunei and arranges trade with its king
+"Gonsalvo Pereira sails, as governor .. arrangements with the king"
+
+@C 1531 | violence | Ternate
+The new governor of the Moluccas, hated by his own countrymen for his reforms, is killed in a rising
+"The Portuguese, dissatisfied with the conduct .. which takes place"
+%~ under the year 1530
+
+@C 1535 | violence | Ternate
+A mother who will not let her child be made king of Ternate is thrown from a window of the Portuguese castle
+"dethrones the king of Ternate, and raises .. windows of the castle"
+! dethrones the > [The governor] dethrones the
+! in Ins room > in his room
+! son ot a > son of a
+! « The mother > The mother
+%~ under the year 1530
+~ The child, Hairun, became king about 1535.
+
+@C 1531 | war | Ternate
+The kings of the Moluccas and the Papuans league against the Portuguese and starve them in their fort
+"The kings of Gilolo, the Papuas .. to the last extremity"
+! prin - ces > princes
+%~ under the year 1531
+
+@C 1537 | politics | Tidore
+Governor Galvão offers the kings of Jailolo and Bacan single combat to save blood; Tidore makes peace
+"Antonio Galvan proposes to the kings .. peace is concluded"
+! Gi lolo > Gilolo
+
+@C 1537 | disaster | ~Ternate
+A ship that Cortés sent across the Pacific is wrecked in the Moluccas, and Galvão treats the survivors well
+"Ferdinand Cortez, the conqueror of Mexico .. generosity and humanity"
+%~ under the year 1537
+
+@C 1537 | battle | Ambon
+Merchants of Java, Banda, Celebes and Ambon arm to break into the spice trade and are beaten
+"The merchants of Java, Banda .. against it from Ternate"
+
+@C 1537 | religion | Ternate
+Galvão opens a school in Ternate for converts; missions reach Celebes and Mindanao
+"Galvan employs himself .. Celebes and Mindanao"
+! 5 ue stitutes > ; he institutes
+! Christianity ; > Christianity;
+
+@C 1537 | battle | Malacca
+Aceh besieges Malacca for the first time and is driven off by a sortie
+"The king of Achin besieges Malacca, and is .. sortie of the besiegers"
+! besiegers > besieged
+
+@C 1544 | politics | Ternate
+The Portuguese send another king of Ternate to Goa as a prisoner
+"George de Castro renews the scenes .. prisoner to Goa"
+%~ under the year 1544
+
+@C 1547-10-18 | battle | Malacca
+Aceh sends a great fleet with five hundred Turks against Malacca
+"king of Achin sends an army of one hundred thousand .. Turkish janissaries"
+! king of Achin sends > The king of Achin sends
+
+@C 1557 | revolt | Ternate
+The Portuguese governor puts King Hairun of Ternate in irons, and the whole island rises
+"Edward Deca, the Portuguese .. throughout the island"
+! Aeiro > Aeiro [Hairun]
+
+@C 1559 | politics | Ternate
+King Hairun of Ternate is freed and restored, and the Moluccas calm down
+"Aeiro, king of Ternate, is released .. throughout the Moluccas"
+! Aeiro > Aeiro [Hairun]
+
+@C 1569 | battle | Aceh
+A single Portuguese ship holds off the fleet of the king of Aceh
+"A single Portuguese man-of-war .. by the king in person"
+
+@C 1571 | battle | ~Malacca
+The Portuguese admiral Luís de Melo beats the fleet of Aceh near Malacca
+"The king of Achin sends a fleet to attack that .. with great loss"
+
+@C 1580 | politics | Makassar
+King Babullah of Ternate visits Makassar and recommends Islam
+"Bab Ullah, king of Ternate, visits .. to the inhabitants"
+
+@C 1580 | war | Buton
+King Babullah of Ternate conquers Buton
+"The island of Butung is subdued .. king of Ternafce"
+! 'Oilah > Ullah
+! Ternafce > Ternate
+
+@C 1588 | violence | Gowa
+King Tunijallo of Gowa is murdered
+"Tuni Jalluh, king of Macassar, is assassinated .. Tuni Paselu"
+%~ under the year 1588
+~ Later lists of the kings have 1590.
+
+@C 1588 | discovery | Blambangan
+Thomas Cavendish, sailing round the world, calls at the kingdom of Blambangan in eastern Java
+"Thomas Cavendish, in his .. from Bali"
+
+@C 1596 | violence | Arosbaya
+A prince of Madura and his family, coming to pay a visit, are killed by the men of the first Dutch fleet
+"The prince of Madura and his family are massacred .. Hautman's fleet"
+! Hautman' s > Hautman's
+
+@C 1601 | politics | Aceh
+The king of Aceh sends two ambassadors to Holland; one dies there, the other returns
+"The king of Achin sends two .. returns in safety"
+~ The dead envoy, Abdul Hamid, was buried in Middelburg.
+
+@C 1601 | economy | Mataram
+Tobacco comes to Java
+"The use of tobacco is introduced into Java"
+
+@C 1603 | politics | Cavite
+Envoys of the emperor of China come to see whether the port of Cavite is made of gold
+"The emperor of China sends an embassy to .. was formed of gold"
+! Ma„ nila > Manila
+! Cavito > Cavite
+
+@C 1605 | revolt | Mataram
+The prince of Mataram defeats his brother, the prince of Puger, and takes him prisoner
+"The Panambahan Krapyak, prince of Mataram .. taking him prisoner"
+
+@C 1605 | religion | Gowa
+The rulers of Gowa and Tallo accept Islam from a preacher from Minangkabau, and Celebes follows
+"Data ri Bandang, a native .. Macassar states"
+! Handling > Bandang
+! Maliomedan > Mahomedan
+
+@C 1606 | war | Bone
+Makassar forces the people of Bone and Wajo to become Muslims
+"The Macassars force .. the Mahomedan religion"
+! anil the > and the
+~ The wars of Islam lasted until 1611, when Bone gave way.
+
+@C 1606 | revolt | Manila
+The Japanese who live in the Philippines rise against the Spaniards twice
+"The Japanese residing in the Philippines revolt .. insurrection is suppressed … Another insurrection of the Japanese takes place in the Philippines"
+
+@C 1608 | revolt | Mataram
+The prince of Mataram puts down the revolt of his brother Jagaraga
+"The prince of Mataram in Java suppresses .. Jogorogo"
+
+@C 1613 | politics | Aceh
+The king of Aceh asks King James of England for an English wife and promises her son the pepper lands
+"The king of Achin writes .. pepper countries"
+~ He was Iskandar Muda.
+
+@C 1615-5-14 | battle | Ai
+The Dutch land on Ai in the Banda Islands and are driven out again
+"The Dutch commence hostilities with the Bandanese .. by the inhabitants"
+
+@C 1615 | war | Malacca
+King Iskandar Muda of Aceh sails against Malacca with a great fleet and is beaten off by the Portuguese
+"The king of Achin, with a numerous .. effecting a landing"
+! Aehin > Achin
+
+@C 1615 | battle | ~Mojokerto
+Sultan Agung defeats the allied princes of eastern Java
+"confederated chiefs of the eastern .. used on this occasion"
+! conf ederated chiefs > The confederated chiefs
+~ The battle, at Siwalan near Pajang, is usually dated January 1616.
+
+@C 1616 | war | Lasem
+Sultan Agung of Mataram takes Lasem
+"The sultan of Mataram conquers the district of Lassem"
+
+@C 1616 | war | Ai
+The Dutch take the island of Ai, one of the Banda Islands
+"The Dutch capture Pulo-ay, one of the Spice Islands"
+
+@C 1617 | war | Pasuruan
+A general of Mataram conquers Pasuruan and carries off the women
+"Martoloyo, the commander .. fall into his hands"
+
+@C 1617 | revolt | Pajang
+The chief of Pajang rises against Mataram and is defeated
+"The chief of Pajang revolts, and is defeated"
+
+@C 1618 | war | Tuban
+Sultan Agung of Mataram conquers Tuban and makes slaves of the women
+"The sultan of Mataram in Java conquers the district of Tuban .. female prisoners"
+~ Other accounts have 1619.
+
+@C 1618 | violence | Japara
+The Dutch plunder and burn Japara
+"The Dutch plunder and burn the town of Japara"
+
+@C 1619 | war | Batavia
+The Dutch at Jakarta agree to surrender, are saved by a quarrel among their enemies, and call their fort Batavia
+"Dutch enter into a capitulation to surrender .. Dutch fort at Jacatra"
+! Dutch enter > The Dutch enter
+
+@C 1619 | war | Bima
+Makassar makes the states of Bima, Tambora, Dompu and Sanggar on Sumbawa pay tribute
+"Tomamenanga ri Gaokana, king of Goa Macassar, lays .. under contribution"
+! I omamenanga > Tomamenanga
+
+@C 1621 | politics | Aceh
+The first French fleet in the Archipelago brings a letter and gifts from the king of France to Aceh
+"The French, under General Beaulieu .. to the king of Achin"
+! canying > carrying
+
+@C 1624 | economy | Makassar
+The king of Makassar subdues Buton and islands beyond, and strikes the first gold coin of Celebes
+"Tomamenanga ri Gaokana, king of Goa Macassar, sails .. coined in Celebes"
+! Bengal, the X ill la Isles > Bengal, the Xulla Isles
+
+@C 1625 | epidemic | Mataram
+An epidemic strikes Mataram in Java
+"Mataram, in Java, is afflicted .. epidemic disease"
+
+@C 1627 | politics | Batavia
+A Javanese plot to murder governor-general Coen fails
+"The Javanese enter into a conspiracy to assassinate .. which is defeated"
+! ( oen > Coen
+
+@C 1628 | revolt | Pati
+Sultan Agung puts down the great rebellion of his brother-in-law, the chief of Pati
+"The sultan of Mataram suppresses the great rebellion .. his bi other-inlaw"
+! bi other-inlaw > brother-in-law
+~ Other accounts have 1627.
+
+@C 1628-9-21 | battle | Batavia
+The Javanese try to storm the fort of Batavia
+"The Javanese make another attempt to carry the fort by assault"
+
+@C 1628-10-21 | battle | Batavia
+The Dutch, with Japanese and Chinese townsmen, destroy the Javanese camp before Batavia
+"The Dutch, assisted by the Japanese .. Javanese camp"
+
+@C 1628-11-27 | battle | Batavia
+The Javanese storm Batavia once more in vain and then give up the first siege
+"The Javanese, being strongly reinforced .. first siege of Batavia"
+
+@C 1629-9-21 | battle | Batavia
+A second Javanese army assaults Batavia and is driven back
+"The Javanese assault the fortress of Batavia .. with loss"
+
+@C 1629-10 | war | Batavia
+The Javanese raise the second siege of Batavia; hunger and sickness have destroyed half their army
+"The Javanese raise the siege of Batavia, and retreat .. thousand men"
+
+@C 1633 | politics | Gelgel
+The Dutch ask the king of Bali for help against Mataram, in vain
+"The Dutch governor-general sends a fruitless embassy .. against the sultan of Mataram"
+
+@C 1637 | politics | Ambon
+Governor-general Van Diemen goes to Ambon in person to end the revolt there
+"The revolt at Amboyna still .. in person"
+
+@C 1639 | war | Blambangan
+Sultan Agung conquers Blambangan, the last Hindu kingdom of Java
+"The sultan of Mataram achieves the conquest of Blambangan"
+
+@C 1640 | revolt | Bone
+The king of Bone forces a strict Islam on his people; they call in Makassar, which defeats him
+"Lamadarama, king of Boni, institutes .. and defeats him"
+! king ot Boni > king of Boni
+~ La Maddaremmeng also wanted all slaves who were not born in slavery to be freed.
+
+@C 1643 | war | Bone
+Makassar subdues Bone and takes its king and princes prisoner
+"The Macassars of Goa invade Boni .. is thus established"
+
+@C 1644 | epidemic | Mataram
+A second great epidemic strikes Mataram
+"Mataram is visited by a second great epidemic"
+
+@C 1647 | revolt | Blambangan
+Mataram puts down a revolt of Blambangan, which has help from Bali
+"The sultan of Mataram suppresses a revolt of the people .. people of Bali"
+
+@C 1649 | politics | Mataram
+The ruler of Mataram orders every man to marry two wives
+"The sultan of Mataram issues an order .. two wives"
+
+@C 1652-1-31 | treaty | Batavia
+The king of Ternate, carried to Batavia, signs away the clove trees of his kingdom
+"The king of Ternate is carried off .. in his dominions"
+~ From now on Dutch expeditions cut down the clove trees outside Ambon.
+
+@C 1652-8-28 | violence | Ambon
+The Dutch governor De Vlamingh executes more than twenty Moluccan nobles
+"Vlaming, the governor of Amboyna .. drowning others"
+
+@C 1653-2-6 | violence | ~Ambon
+The Dutch execute many captive nobles and princes of the Moluccas
+"Dutch execute a great many nobles and princes .. prisoners by them"
+! Dutch execute > The Dutch execute
+
+@C 1653-3-6 | battle | Ternate
+Dutch and Makassar ships fight off Ternate
+"The Dutch and people of Macassar fight a naval action at Ternate"
+
+@C 1653 | disaster | Mataram
+Great rains flood parts of Java that had never been under water
+"An extraordinary fall of rain .. are inundated"
+
+@C 1655 | violence | Mindanao
+Sultan Kudarat of Mindanao has two Jesuits and other envoys from Manila put to death
+"Corrolat, king of Mindanao .. from Manila"
+% under the year 1653; it was in 1655
+
+@C 1655 | battle | Ambon
+The Dutch defeat the Makassar force in the Moluccas and share out four hundred prisoners as slaves
+"The Dutch defeat the Macassars .. captors as slaves"
+
+@C 1655 | war | Buton
+Makassar conquers Buton and destroys the Dutch post there
+"The king of Goa Macassar conquers all Butung .. establishment there"
+
+@C 1656 | violence | Jailolo
+The Dutch secretly drown the captive king of Jailolo and twenty-five of his people
+"The king of Gilolo is taken .. among the people"
+
+@C 1660 | economy | Mataram
+Mataram replaces its tin coins with copper ones
+"A copper currency is substituted .. sultan of Mataram"
+
+@C 1660 | violence | Mataram
+The king of Mataram has the prince of Surabaya and forty of his family killed
+"The Pangeran of Surabaya, and forty .. order of the sultan"
+%~ under the year 1660
+~ He was Pangeran Pekik; others put his death in 1659.
+
+@C 1660 | battle | Makassar
+A Dutch fleet burns Portuguese ships at Makassar and takes the fort of Panakkukang
+"The Dutch send a force against Macassar .. Dutch and Macassars"
+
+@C 1661 | war | Soppeng
+Makassar conquers the kingdom of Soppeng in Celebes
+"The Macassars conquer .. in Celebes"
+
+@C 1663 | politics | Tidore
+The Spaniards leave the Moluccas for good
+"The Spaniards finally quit the Moluccas"
+~ Their garrisons on Ternate, Tidore and Siau were called home to defend Manila against Coxinga.
+
+@C 1665 | violence | Cingkuk
+The people of Pauh in Sumatra kill the Dutch officers and garrison of the island of Cingkuk
+"The inhabitants of Pao in Sumatra massacre .. island of Clungo"
+! gairison > garrison
+! Clungo > Chungo
+
+@C 1665 | war | Buton
+Makassar sends seven hundred ships against Buton, which ransoms itself with gold
+"The Macassars fit out .. hundred ounces"
+! lit out > fit out
+
+@C 1666 | battle | Buton
+Admiral Speelman destroys Makassar's army at Buton and leaves 5,000 prisoners on a desert island
+"The Dutch send a great force, under Admiral .. desert island"
+! Speehnan > Speelman
+~ The battle of Buton was in the first days of 1667.
+
+@C 1667 | war | ~Padang
+The Dutch win back the whole west coast of Sumatra
+"The Dutch reconquer the whole west coast of Sumatra, from Salebar to Barus"
+
+@C 1669 | revolt | Deli
+Deli in Sumatra throws off the rule of Aceh
+"The people of the kingdom of Dili .. to the Achinese"
+! Aehinese > Achinese
+
+@C 1672 | ruler | Bone
+Arung Palakka, who won Celebes for the Dutch, is elected king of Bone
+"Lamadarama, king of Boni, resigns .. elected in his room"
+
+@C 1674 | war | Mandar
+Arung Palakka and the Dutch subdue Mandar in Celebes
+"Raja Palaka, king of Boni, and the Dutch, reduce .. to subjection"
+! Pal aka > Palaka
+
+@C 1680-4-25 | battle | Giri
+The king of Mataram and the Dutch destroy Giri, whose holy lords had never bowed to him
+"The Susunan Mankgorat and the Dutch attack .. relations to death"
+! Gin, the > Giri, the
+! defeat him, and puts himself andhis > defeat him, and puts himself and his
+
+@C 1680 | founding | Kartasura
+Mataram gets a new capital, Kartasura
+"The Susunan changes the seat .. for the new capital"
+
+@C 1681 | revolt | ~Batavia
+The Dutch kill Nimrod, a runaway slave from Batavia who had long troubled Java with his band
+"The Dutch defeat and kill the rebel Nimrod .. peace of Java"
+
+@C 1681 | war | Ternate
+A new war in the Moluccas ends with the king of Ternate a prisoner of the Dutch
+"A new war breaks out in the Moluccas .. transportation to Batavia"
+
+@C 1683 | politics | Banten
+Banten gives the Dutch its pepper trade and expels the English and the Danes
+"The king of Bantam grants .. with his father"
+%~ under the year 1683
+~ The English had to leave in 1682, and the treaty with the Dutch is of 1684.
+
+@C 1683 | politics | Banten
+The scholar Yusuf of Makassar, who fought for the old sultan of Banten, is captured and banished
+"Shekh Yusuf, a Balinese slave .. Good Hope"
+~ He was no Balinese but a renowned scholar from Gowa. He was sent to Ceylon first and to the Cape in 1694.
+
+@C 1684 | revolt | ~Batavia
+The Balinese slave Surapati escapes from Batavia, begins his rebellion and finds shelter with the king of Mataram
+"The rebellion of Surapati commences by .. receives him favourably"
+%~ under the year 1683
+
+@C 1684 | revolt | Mataram
+A holy man, Kiai Agung Gring, raises a rebellion in Mataram
+"The impostor Kyayi Agung Gring .. in Mataram"
+
+@C 1684 | politics | Aceh
+Aceh refuses the English leave to build a trading post
+"The English send an embassy .. peremptorily refused"
+
+@C 1685-7-5 | founding | Bengkulu
+The English settle at Bencoolen in Sumatra
+"English establish their settleinent at Bencoolen in Sumatra"
+! English establish > The English establish
+! settleinent > settlement
+% on 25 June 1685 in the English calendar of the time
+
+@C 1686-2-8 | violence | Kartasura
+The Dutch envoy François Tack, sent to demand the rebel Surapati, is killed with his men at the court of Mataram
+"The Seur Tak is sent by the Dutch .. connivance of the Susunan"
+% under the year 1686; it was on 8 February
+
+@C 1687 | state | Pasuruan
+Surapati, once a slave in Batavia, sets up a realm of his own in eastern Java
+"Surapati retreats .. twenty one districts"
+
+@C 1689 | revolt | ~Batavia
+Jonker, an Ambonese captain in Dutch service, is driven to rebel by an insult and killed with 180 followers
+"Jonker, an Amboynese chief in the Dutch service .. his followers are executed"
+%~ under the year 1691
+~ Other accounts have 1689.
+
+@C 1696 | war | Blambangan
+Men of Blambangan ravage eastern Java as far as Kediri
+"The people of Blambangan in Java invade .. the inhabitants"
+
+@C 1699 | battle | Ponorogo
+Surapati fails to take Ponorogo
+"Surapati attempts the conquest .. but is defeated"
+
+@C 1699 | ruler | Aceh
+The last queen of Aceh is deposed after sixty years of rule by women
+"The queen of Achin is deposed .. in her room"
+
+@C 1701 | religion | Kartasura
+The king of Mataram sends envoys with gifts to Mecca
+"The Susunan of Java sends a mission, with gifts, to Mecca"
+
+@C 1702 | revolt | Aceh
+English traders and a threatened rising make the king of Aceh drop his duties on trade
+"The king of Achin having attempted .. repeal his decree"
+
+@C 1704 | war | Semarang
+Prince Puger flees to Semarang, and the Dutch proclaim him king of Mataram against his nephew
+"Pangeran Pugar escapes .. Susunan Pakubuwono"
+~ It began the First Javanese War of Succession.
+
+@C 1705 | battle | Kartasura
+The Dutch put Prince Puger on the throne of Mataram; he kills nobles with his own hand and strangles his own son
+"The Dutch defeat the army of the Susunan near Cartasura .. former a son of his own"
+! 'his own > his own
+
+@C 1705-10-5 | treaty | Kartasura
+The new king of Mataram cedes much of Java's north coast to the Dutch
+"De Wilde concludes a treaty .. to the Dutch"
+! Chenbon > Cheribon
+
+@C 1706-10-16 | battle | Bangil
+The Dutch storm Bangil; Surapati escapes with the wound that kills him
+"The Dutch attack the fort of Bangil .. three months thereafter"
+~ Other accounts say that he died in the fighting and that his death was kept secret.
+
+@C 1707 | violence | Pasuruan
+The Dutch beat Surapati's sons, dig up his body, burn it and scatter the ashes
+"The sons of Surapati are defeated .. scattered in the air"
+
+@C 1707 | violence | Sumenep
+The prince of Sumenep is stabbed to death by order of the Dutch for siding with Surapati
+"The prince of Sumanap Sudarma is poignarded .. rebellion of Surapati"
+
+@C 1708 | politics | Batavia
+King Amangkurat III surrenders on a promise of grace; the Dutch disown it and banish him to Ceylon
+"The ex-Susunan arrives at Batavia .. ended his days"
+! ex Susunan > ex-Susunan
+
+@C 1709 | revolt | Kartasura
+The rebel Mas Dana is captured and tortured to death by order of the king of Mataram
+"The impostor Mas Dono .. order of the Susunan"
+
+@C 1710 | war | Gowa
+Bone and the Dutch make war on Gowa, which shelters a prince of Bone
+"The Macassars of Goa having refused .. entire subjection"
+
+@C 1713 | culture | Bone
+The king of Bone, inconsolable for a dead concubine, wants to give up his throne and go to Mecca
+"The king of Boni is inconsolable .. dissuaded by his courtiers"
+
+@C 1713 | politics | Tambora
+The Dutch banish the king of Tambora on Sumbawa to the Cape of Good Hope
+"The Dutch banish the king of Tambora .. Good Hope"
+
+@C 1718 | battle | Surabaya
+The rebel chief of Surabaya defeats the Dutch and the army of Mataram
+"Joyo Puspito, chief of Surabaya, defeats .. fought near Surabaya"
+
+@C 1718 | violence | Surabaya
+The prince of Madura takes shelter on a Dutch frigate, a brawl breaks out, and he dies with its captain
+"The prince of Madura revolts .. lose their lives"
+
+@C 1719 | violence | Kartasura
+Nine rebel leaders are stabbed to death before the king of Mataram by his courtiers
+"The princes Blitar and Purboyo .. on the spot"
+
+@C 1719 | revolt | Bengkulu
+Sumatrans rise against the English at Bencoolen, and the garrison abandons the fort
+"The natives of Sumatra, irritated .. who return accordingly"
+! of’ the > of the
+~ Those who had driven them out soon feared the Dutch more and called them back.
+
+@C 1719 | violence | Japara
+Prince Arya Mataram, lured into the fort of Japara by a promise, is killed with his family
+"Aryo Mataram, uncle to the Susunan, is seized .. cold blood"
+%~ under the year 1721
+~ Dutch papers date his death to 1719.
+
+@C 1722 | epidemic | ~Surabaya
+Famine and disease sweep off the armies of both sides in the Javanese war
+"A famine and epidemic .. to the disorder"
+
+@C 1722-4-22 | violence | Batavia
+Pieter Erberveld and others, accused of a plot against the Dutch, are broken on the wheel at Batavia
+"The conspiracy of Erberfeld is discovered .. broken on the wheel"
+
+@C 1722 | politics | Batavia
+The Dutch East India Company seizes the ships of Roggeveen, who had come across the Pacific past Easter Island
+"The Dutch commodore Roggewein performing .. East India Company"
+
+@C 1723 | politics | Batavia
+The rebel Javanese princes give themselves up at Batavia and are banished, ending the war
+"The Javanese princes and chiefs .. parts of the island"
+! forty Tour > forty-four
+! ending th z first > ending the first
+% under the year 1722
+
+@C 1724 | ruler | Bone
+Bone elects Queen Batari Toja for the third time
+"The people of Boni in Celebes are dissatisfied .. the third time"
+! fixvourites > favourites
+! Arnug > Arung
+
+@C 1727 | war | Soppeng
+Queen Batari Toja of Bone defeats her brother, the king of Soppeng, and takes his throne
+"Batara Toja, queen of Boni, attacks .. queen of Sopeng"
+
+@C 1728 | politics | Bone
+The husband of Queen Batari Toja plots against her, is found out and flees
+"Arung Kayu, joint regent .. save his life"
+
+@C 1733 | politics | Kartasura
+The chief minister of Mataram, who stood in the way of the Dutch, is handed over to them and banished
+"Danurajo, first minister .. banished to Ceylon"
+
+@C 1734 | revolt | Gowa
+Karaeng Bontolangkasa and the sea rover Arung Singkang join forces to drive the Dutch from Celebes
+"Kraing Bontolangkas declares .. Dutch from Celebes"
+
+@C 1739 | battle | Makassar
+Bontolangkasa takes Gowa and attacks Fort Rotterdam, but the Dutch win and he dies of his wounds
+"Bontolangkas, joined by .. the last action"
+! I he Macassars > The Macassars
+
+@C 1740 | war | Wajo
+The Dutch and Bone march on Wajo and win twice, but do not subdue it
+"The Dutch and people of Boni sail .. final arrangement"
+
+@C 1741 | politics | Cape Town
+Valckenier, governor-general at the time of the massacre of the Chinese, is arrested at the Cape and sent back for trial
+"The Dutch governor-general proceeds for Europe .. associates in the government"
+%~ under the year 1741
+
+@C 1741 | battle | Kartasura
+The king of Mataram joins the Chinese rebels; the Dutch garrison of Kartasura is killed
+"The Susunan and the Chinese capture the Dutch .. by capitulation"
+! w ho > who
+
+@C 1741 | battle | Semarang
+The Dutch at Semarang beat off the great army of Javanese and Chinese that besieges them
+"The Susunan and the Chinese march .. the besiegers"
+! jnake > make
+
+@C 1742 | battle | Kartasura
+The Chinese rebels and their own king take Kartasura, the capital of Mataram
+"The Chinese, with the Susunan Kuning .. and take it"
+
+@C 1742 | battle | Kartasura
+The prince of Madura drives the Chinese and their king out of Kartasura
+"The Madurese retake Cartasura, and the Chinese .. with their Susunan"
+
+@C 1743 | politics | Surabaya
+The rebel king Sunan Kuning surrenders and is banished to Ceylon
+"The Chinese disperse .. banished to Ceylon"
+~ He was Raden Mas Garendi, a grandson of Amangkurat III, then about sixteen.
+
+@C 1745 | war | Bangkalan
+The Dutch make war on the prince of Madura and defeat him
+"The Dutch declare war against the prince of Madura .. which ensues"
+~ Cakraningrat IV of Madura was banished to the Cape.
+
+@C 1746 | revolt | Surakarta
+Prince Mangkubumi leaves the court by night and begins the revolt that will split Mataram in two
+"The Pangeran Mangkubumi, in consequence .. native empire"
+! nio'ht > night
+! reo 'bellion > rebellion
+
+@C 1749-12-11 | politics | Surakarta
+The dying king of Mataram signs his whole kingdom over to the Dutch
+"The Susunan Pakubuwono the Second, usually .. throne of Java to the Dutch"
+% under the year 1750; the deed is of 11 December 1749
+
+@C 1750 | battle | Kedu
+Mangkubumi defeats the Dutch and their Javanese allies at Tidar
+"The rebel prince Mangkubumi gives .. province of Kadu"
+
+@C 1751-6-13 | war | Jolo
+Spaniards from Manila attack Jolo; the people of Sulu beat them off and ravage the Philippines in revenge
+"Spaniards of Manila send a force against the island of Sooloo .. the Spanish provinces"
+! Spaniards of Manila send > The Spaniards of Manila send
+
+@C 1751 | battle | Bagelen
+Mangkubumi wins the greatest battle of the war at Jenar and plunders Pekalongan
+"The most considerable action of the war .. Batang, and Weleri"
+! Ba« tang > Batang
+! WalerL > Weleri.
+% under the year 1752; it was on 12 December 1751
+
+@C 1752 | disaster | ~Surakarta
+Volcanic ash darkens Java from seven in the morning until four in the afternoon; famine and disease follow
+"A volcanic eruption from some mountain .. afflict the island of Java"
+
+@C 1752 | founding | Natal
+The English settle at Natal on the west coast of Sumatra
+"English establish a settlement at Natal in Sumatra"
+! English establish > The English establish
+
+@C 1753 | battle | Ponorogo
+The rebel princes Mangkubumi and Mangkunegara fall out, and Mangkubumi loses a battle at Ponorogo
+"The rebel Javanese princes, Mangkubumi .. Mangkubumi is defeated"
+! light a battle > fight a battle
+
+@C 1753 | politics | ~Surakarta
+To win over the rebel Mangkunegara, the Dutch send him the body of his father, who had died in banishment in Ceylon
+"The Dutch make overtures to Mangkunagoro .. in banishment"
+
+@C 1755-1-1 | politics | Batavia
+Batavia gets a law against luxury with 123 articles
+"The governor-general of the Dutch Indies issues .. twenty-three articles"
+
+@C 1757 | battle | Yogyakarta
+Mangkunegara slips past his enemies and plunders the new capital of the sultan
+"Mangkunagoro, eluding the pursuit .. and plunders it"
+
+@C 1760 | war | Bengkulu
+A French squadron under d'Estaing destroys all the English settlements in western Sumatra
+"The French, under the Compte .. coast of Sumatra"
+! Compte > Comte
+
+@C 1763 | politics | Bengkulu
+The English settlements in Sumatra are rebuilt, and Bencoolen gets a government of its own
+"The English settlements on the west coast of Sumatra are .. independent presidency"
+
+@C 1763 | ruler | Aceh
+The maharaja drives the king of Aceh from the throne and takes it himself
+"Ala ed-din Mahomed Shah, king of Achin, is driven .. Juhan Shah"
+
+@C 1765 | ruler | Aceh
+The usurper of Aceh is killed, and the king he had driven out comes back
+"Beder ed-din Juhan Shah, king .. to the throne"
+
+@C 1776 | revolt | Gowa
+Sangkilang, who says he is the lost king of Gowa, raises a rebellion that lasts many years
+"An adventurer, called Sangkilang .. for 16 years"
+! in» surrection > insurrection
+
+@C 1778 | battle | Gowa
+Sangkilang's rebels take Gowa and its royal treasures
+"Sangkilang captures the town of Goa and the regalia"
+
+@C 1785 | death | ~Gowa
+The rebel Sangkilang dies a natural death; his war goes on for five more years
+"The adventurer Sangkilang dies a natural death"

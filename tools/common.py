@@ -4,6 +4,7 @@ Every network request goes through fetch(): sequential, generic User-Agent, back
 and caches the raw response under tools/cache/ so a rebuild does not hit the network again.
 """
 import hashlib
+import html
 import json
 import os
 import re
@@ -117,11 +118,94 @@ def read_json(path):
 DESC_MAX = 160   # characters of a description kept in the event data (tools/build_events.py)
 
 
+# wiki markup that a cut or a table left in a text (strip_markup)
+MARKUP = re.compile(r"\[\[|\]\]|\{\{|\}\}|\||<|&(?:[a-z]+|#\d+);|''|[,;]\s*\.(?=\s|$)|,\s?,")
+LISTS = r'\{\{\s*(?:hlist|flat ?list|plain ?list|ubl|unbulleted list|collapsible list|bulleted list)\s*\|?'
+TAGS = r'</?(?:br|i|b|u|sup|sub|small|big|em|strong|nowiki|span|div|center|cite|abbr|q)\b'
+NOTES = r'\{\{\s*(?:efn|refn|note ?tag|note|sfn|cite|better source needed)[^{}|]*\|'
+AFTER = r'(?=, and released in \d|\.? The article |\. (?:Died|Born) in |, (?:born|died) in | \([^()]*\)$|\.?$)'
+
+
+def cut_open(t, m):
+    """A text without the link or note that a cut left open at the match m: up to the words added behind it. "The
+    article gives it as recorded in DATE at PLACE" had its date and its place cut each by itself: a piece in the date
+    ends where the place begins."""
+    end = m.start() + re.search(AFTER, t[m.start():]).start()
+    said = re.search(r'gives it as recorded in (.*)', t[:m.start()])
+    if said and ' at ' not in f' {said.group(1)}':
+        at = t.rfind(' at ', m.start(), end)
+        end = at if at > 0 else end
+    return t[:m.start()].rstrip(' (') + t[end:]
+
+
+def strip_markup(t):
+    """A text without the wiki markup that a cut or a table left in it: links, list and note templates, comments,
+    references and tags, the bars of table cells, a comma before the last full stop. An inscription ("EDH HD…") keeps
+    its brackets, which are signs of its edition."""
+    if not MARKUP.search(t) or 'EDH HD' in t:
+        return t
+    s = re.sub(r'<!--.*?(?:-->|$)', '', html.unescape(t))
+    s = re.sub(r'<ref[^<>]*/>|<ref[^<>]*>.*?</ref>', '', s)
+    s = re.sub(r'\s*<r(?:ef?)?(?:\s+n(?:a(?:me?)?)?(?:\s*=\s*"?[^",\s<>]*"?)?)?(?=[\s,.]|$)', '', s)
+    s = re.sub(r'(?<=\w)\s*<br\s*/?>\s*(?=\w)', ', ', s)
+    s = re.sub(TAGS + r'(?:[^<>]*>|[^<>\s]*(?=\s))', '', s)
+    s = re.sub(r'\s*\((?:\[\[|\{\{)(?:floruit|circa)(?=, (?:born|died) in)', '', s)
+    # links: [[A|B]] is B, [[A]] is A
+    s = re.sub(r'\s*\[\[#[^\[\]|]*\|?\[?[^\[\]]*\]*', '', s)
+    s = re.sub(r'\[\[[^\[\]|]*\|\s*([^\[\]|]*\[[^\[\]]*\][^\[\]]*?)\s*\]\]', r'\1', s)   # [[A|B[C] D]]
+    s = re.sub(r'\[\[(?:[^\[\]|]*\|)*([^\[\]|]*)\]\]', r'\1', s)
+    s = re.sub(r'\[\[[^\[\]|]*\|([^\[\]|]*)\]([^\[\]]*)\]\]', r'\1\2', s)   # [[A|B] C]]
+    s = re.sub(r'\[\[[^\[\]|]*\|([^\[\]|]*)\](?=[\s,.;:])', r'\1', s)
+    if ']]' in s and '[[' not in s:   # the end of a caption, or of a link, whose beginning is gone
+        s = re.sub(r'^[^\]]*\]\]\s+(?=[A-Z])', '', s).replace(']]', '')
+    s = re.sub(r'^File:.*(?=The article )', '', s)
+    s = re.sub(r'\[\[((?:(?!, and released in)[^\[\]|])*)\|?(?=\.?$)', r'\1', s)
+    # templates
+    s = re.sub(r'\{\{\s*(?:[ns]|en ?)dash\s*(?:\}\})?', '–', s, flags=re.I)
+    s = re.sub(r'\{\{\s*(?:small|nowrap|nobr)\s*\|([^{}]*)(?:\}\})?', r'\1', s, flags=re.I)
+    s = re.sub(r'^[\s>]*\}\}\s*', '', s)
+    s = re.sub(r'^([^|{}]+)\|[^{}]*\}\}', r'\1', s)
+    s = re.sub(r'^[^{}]*\}\}\s+(?=[A-Z])', '', s)
+    s = re.sub(NOTES + r'[^{}]*\}\}', '', s, flags=re.I)
+    while re.search(NOTES, s, re.I):
+        s = cut_open(s, re.search(NOTES, s, re.I))
+    m = re.search(LISTS, s, re.I)
+    if m:
+        rest = re.sub(LISTS, '', s[m.end():], flags=re.I)
+        rest = re.sub(r'(?:(?<=^)|(?<=\|))\s*[a-z]+\s*=[^|{}]*\|', '', rest).lstrip(' |*')
+        if '}}' not in rest:   # the cut fell into the list: its last entry is a piece of one
+            rest = re.sub(r'\s*\|[^|]*?(?=, and released in|\.$)', '…', rest)
+        rest = re.sub(r'\s*\|?\s*\}\}?', '', rest)
+        s = s[:m.start()] + re.sub(r'\s*(?:\|[\s|]*| \* ?)', ', ', rest)
+    s = re.sub(r'\{\{[^{}|]*\|[^{}]*\}\}', '', s)
+    while True:
+        m = re.search(r'\{\{[^{}|]*\||\{\{\s*[A-Za-z]{0,14}(?=, and released in| at )|\[\[(?=[^\[\]]*$)', s)
+        if not m:
+            break
+        s = cut_open(s, m)
+    if '{{' in t:
+        s = s.replace('{{', '').replace('}}', '')
+    # the bars of table cells
+    s = re.sub(r'^\|+\s*(?:\d{3} – )?(?:[–-]\s+)?', '', s)
+    s = re.sub(r'(?:\s*–\s*\|)+\s*(?=\.?$|\([^()]*\)$)', ' ', s)
+    s = re.sub(r'–\s*\|\s*', '– ', s)
+    s = s.replace('(pronounced|', '(pronounced ').replace('(| ', '(')
+    s = re.sub(r'^([A-Z]\w+)[^|\[\](){}“"]{2,60}(?<!\s)\|(?=\1\b)', '', s)
+    s = re.sub(r"''+([^']+)''+", r'\1', s)
+    if s != t:   # what a piece cut away leaves behind: an open bracket, a loose "and"
+        s = re.sub(r'\s*\([^()]*(?=, and released in)', '', s)
+        s = s.replace(' as recorded in at ', ' as recorded at ')
+        s = re.sub(r'(?:,|\s+(?:and|at|in|with|by|the|for|of))+(?=, and released in)', '', s)
+        s = re.sub(r'\((\d{4}–(?:\d{4})?)(?=, (?:born|died) in)', r'(\1)', s)
+    s = re.sub(r',(?:\s?,)+', ',', s)
+    return re.sub(r'[,;]+\s*([.)])(?=[\s,.]|$)', r'\1', s)
+
+
 def tidy_text(t):
-    """A description's spacing and stops made regular: runs of spaces (and line breaks) made one; no space before a
-    comma, semicolon, colon, full stop, question or exclamation mark, or inside brackets; no stray underscore at the
-    start; a doubled full stop at the end (not an ellipsis) made one. Words are left as they are."""
-    t = re.sub(r'\s+', ' ', t).strip().lstrip('_').strip()
+    """A description's spacing and stops made regular: wiki markup left in it taken out (strip_markup); runs of spaces
+    (and line breaks) made one; no space before a comma, semicolon, colon, full stop, question or exclamation mark, or
+    inside brackets; no stray underscore at the start; a doubled full stop at the end (not an ellipsis) made one."""
+    t = re.sub(r'\s+', ' ', strip_markup(t)).strip().lstrip('_').strip()
     t = re.sub(r' +([,;:!?])(?= |$)', r'\1', t)
     t = re.sub(r' +\.(?= |$)', '.', t)
     t = re.sub(r'\( +', '(', t)

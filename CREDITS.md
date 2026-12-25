@@ -484,6 +484,124 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   Yazawindawgyi (8, 1911), https://archive.org/details/in.ernet.dli.2015.530665; all as scanned by the Internet
   Archive (read on 22 December 2026): 230 events of 1324-1754 in Siam, Burma, Laos and Cambodia, chosen and labelled
   by hand in `tools/siam.py`; places set by hand and checked on Wikidata (CC0).
+- **Crawfurd's chronological table** (public domain): John Crawfurd, History of the Indian Archipelago, volume 2
+  (Edinburgh 1820), pages 481-561, as scanned by the Internet Archive (read on 22 and 23 December 2026),
+  https://archive.org/details/b29350839_0002: 174 events of 1304-1785 in Indonesia, Malaysia, Brunei and the southern
+  Philippines, chosen and labelled by hand in `tools/curated/annals/indonesia.txt` (read by `tools/annals.py`);
+  places set by hand and checked on Wikidata (CC0).
+- **Battell and Ravenstein on Kongo and Angola** (public domain): The Strange Adventures of Andrew Battell of Leigh,
+  in Angola and the adjoining regions, edited, with notes and a concise history of Kongo and Angola, by E. G.
+  Ravenstein (Hakluyt Society, second series, VI, London 1901), as scanned by the Internet Archive (read on 22 and 23
+  December 2026), https://archive.org/details/strangeadventure00battrich: 169 events of 1482-1764, chosen and
+  labelled by hand in `tools/curated/annals/kongo.txt` (read by `tools/annals.py`); places set by hand and checked on
+  Wikidata (CC0).
+- **Voyages in the Pacific** (public domain), as scanned by the Internet Archive (read on 23 December 2026): James
+  Burney, A Chronological History of the Voyages and Discoveries in the South Sea or Pacific Ocean, 5 volumes (London
+  1803-1817), https://archive.org/details/chronologicalhis001burn, chronologicalhis02burn, chronologicalhis03burn,
+  chronologicalhis04burn and chronologicalhis05burn; Lord Amherst of Hackney and Basil Thomson, The Discovery of the
+  Solomon Islands by Alvaro de Mendaña in 1568, 2 volumes (Hakluyt Society, 1901),
+  https://archive.org/details/discoverysolomo01thomgoog and discoverysolomo00thomgoog; Sir Clements Markham, The
+  Voyages of Pedro Fernandez de Quiros, 1595 to 1606, volume 1 (Hakluyt Society, 1904),
+  https://archive.org/details/b31359395_0001; J. A. J. de Villiers, The East and West Indian Mirror (Hakluyt Society,
+  1906), https://archive.org/details/eastwestindianmi00spiluoft; B. G. Corney, The Voyage of Captain Don Felipe
+  González to Easter Island in 1770-1 (Hakluyt Society, 1908), https://archive.org/details/voyagecaptaindo00unkngoog,
+  and The Quest and Occupation of Tahiti by Emissaries of Spain, volumes 1 and 2 (Hakluyt Society, 1913-1915),
+  https://archive.org/details/the-quest-and-occupation-of-tahiti-volume-1 and
+  the-quest-and-occupation-of-tahiti-volume-2: 632 events of 1526-1777, chosen and labelled by hand in
+  `tools/curated/annals/pacific.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The great voyages of 1764 to 1780** (public domain): Captain Cook's Journal during his First Voyage round the
+  World, edited by W. J. L. Wharton (London, 1893), https://archive.org/details/captaincooksjour08106gut; James
+  Cook, A Voyage towards the South Pole and round the World (2 volumes, London, 1777),
+  https://archive.org/details/avoyagetowardsth15777gut and avoyagetowardsth15869gut; Robert Kerr, A General History
+  and Collection of Voyages and Travels, volumes 12, 13, 15, 16 and 17 (Edinburgh, 1814-1816), with the voyages of
+  Byron, Wallis and Carteret, an abstract of Bougainville's and Cook's last voyage by Cook and James King,
+  https://archive.org/details/ageneralhistorya14423gut, ageneralhistorya14464gut, ageneralhistorya14611gut,
+  ageneralhistorya16471gut and ageneralhistorya15425gut; transcribed by Project Gutenberg, copies kept by the
+  Internet Archive (read on 23 December 2026): 788 events of 1648-1780, chosen and labelled by hand in
+  `tools/curated/annals/voyages.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The first voyages to Africa, Arabia and India** (public domain): Robert Kerr, A General History and Collection of
+  Voyages and Travels, volumes 2 and 6 (Edinburgh, 1811 and 1812), with the travels of Ambrogio Contarini and Alvise
+  Cadamosto, extracts from Fernão Lopes de Castanheda, Manuel de Faria e Sousa's Portuguese Asia, the diary of a
+  Venetian officer in the Ottoman fleet and the log of João de Castro,
+  https://archive.org/details/ageneralhistorya10803gut and ageneralhistorya13225gut; A Journal of the First Voyage of
+  Vasco da Gama, 1497-1499, translated by E. G. Ravenstein (Hakluyt Society, 1898),
+  https://archive.org/details/ajournalofthefir46440gut; transcribed by Project Gutenberg, copies kept by the Internet
+  Archive (read on 23 December 2026): 637 events of 1419-1617, chosen and labelled by hand in
+  `tools/curated/annals/kerr.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The Portuguese in West Africa** (public domain): Gomes Eanes de Azurara (Zurara), The Chronicle of the Discovery
+  and Conquest of Guinea, translated by Charles Raymond Beazley and Edgar Prestage (Hakluyt Society, 2 volumes,
+  London, 1896 and 1899), https://archive.org/details/thechronicleofth35738gut and thechronicleofth35764gut;
+  transcribed by Project Gutenberg, copies kept by the Internet Archive (read on 23 December 2026): 192 events, 160 of
+  them from the chronicle (1415-1453) and 32 from the editors' introduction and notes (1291-1721), chosen and labelled
+  by hand in `tools/curated/annals/azurara.txt` (read by `tools/annals.py`); places set by hand and checked on
+  Wikidata (CC0).
+- **Travellers to Africa, Arabia and the East** (public domain): Robert Kerr, A General History and Collection of
+  Voyages and Travels, volumes 7, 8 and 9 (Edinburgh, 1812 and 1813), with Ludovico di Varthema, Cesare Federici,
+  Ralph Fitch, Jan Huygen van Linschoten, the English voyages to Guinea and the first voyages of the English East
+  India Company, after Hakluyt, Purchas and Astley, https://archive.org/details/ageneralhistorya13287gut,
+  ageneralhistorya13366gut and ageneralhistorya13055gut; transcribed by Project Gutenberg, copies kept by the
+  Internet Archive (read on 23 December 2026): 1,366 events of 1502-1712, chosen and labelled by hand in
+  `tools/curated/annals/kerr79.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The Guianas** (public domain): James Rodway and Thomas Watt, Chronological History of the Discovery and Settlement
+  of Guiana, 1493-1668 (Georgetown, 1888), as scanned by the Internet Archive (read on 23 December 2026),
+  https://archive.org/details/chronologicalhi00wattgoog: 148 events of 1530-1668, chosen and labelled by hand in
+  `tools/curated/annals/guianas.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata (CC0).
+- **The West Indies** (public domain): Captain Thomas Southey, Chronological History of the West Indies (3 volumes,
+  London: Longman, 1827), as scanned by the Internet Archive (read on 23 December 2026),
+  https://archive.org/details/chronologicalhis01soutuoft, https://archive.org/details/chronologicalhis02sout,
+  https://archive.org/details/chronologicalhis02soutuoft and https://archive.org/details/chronologicalhis03soutuoft:
+  393 events of 1610-1800, chosen and labelled by hand in `tools/curated/annals/west_indies.txt` (read by
+  `tools/annals.py`), 73 of them retold in our own words; places set by hand and checked on Wikidata (CC0).
+- **The River Plate** (public domain): The Conquest of the River Plate (1535-1555), I. Voyage of Ulrich Schmidt to the
+  Rivers La Plata and Paraguai, II. The Commentaries of Alvar Nuñez Cabeza de Vaca, translated with notes and an
+  introduction by Luis L. Dominguez (London: Hakluyt Society, 1891), transcribed by Project Gutenberg, copy kept by
+  the Internet Archive: https://archive.org/details/theconquestofthe48058gut (read on 24 December 2026): 211 events of
+  1535-1554, chosen and labelled by hand in `tools/curated/annals/riverplate.txt` (read by `tools/annals.py`); places
+  set by hand and checked on Wikidata (CC0).
+- **Oman, Zanzibar and the Gulf** (public domain): History of the Imâms and Seyyids of 'Omân, by Salîl-ibn-Razîk, from
+  A.D. 661-1856, translated from the Arabic and edited, with notes, appendices and an introduction, by George Percy
+  Badger (London: Hakluyt Society, 1871), https://archive.org/details/historyofimmss44ibnr; S. B. Miles, The Countries
+  and Tribes of the Persian Gulf, 2 volumes (London: Harrison and Sons, 1919),
+  https://archive.org/details/countriestribeso01mileuoft and https://archive.org/details/countriestribeso02mileuoft;
+  scans of the Internet Archive (read on 24 December 2026): 730 events of 630-1857, chosen and labelled by hand in
+  `tools/curated/annals/oman.txt` (read by `tools/annals.py`); some dates corrected after J. G. Lorimer, Gazetteer of
+  the Persian Gulf, 'Omān, and Central Arabia, volume 1 (Calcutta, 1915),
+  https://archive.org/details/in.ernet.dli.2015.206962, and Selections from the Records of the Bombay Government, New
+  Series, no. XXIV (Bombay, 1856), https://archive.org/details/india.history.resource.70440; places set by hand and
+  checked on Wikidata (CC0).
+- **Pilgrims and travellers to the East** (public domain): Early Travels in Palestine, edited by Thomas Wright
+  (London, 1848), with the travels of Arculf, Willibald, Bernard, Sæwulf, Sigurd, Bertrandon de la Brocquière and
+  Henry Maundrell, https://archive.org/details/earlytravelsinpa40131gut; Robert Kerr, A General History and Collection
+  of Voyages and Travels, volume 1 (Edinburgh, 1811), with Odoric of Pordenone, Pegolotti, the embassy of Shah Rukh,
+  Pietro Querini and Giosafat Barbaro, https://archive.org/details/ageneralhistorya10600gut; The Bondage and Travels
+  of Johann Schiltberger, a Native of Bavaria, in Europe, Asia, and Africa, 1396-1427, translated by J. Buchan Telfer
+  with notes by P. Bruun (London: Hakluyt Society, 1879), https://archive.org/details/thebondageandtra52569gut;
+  transcribed by Project Gutenberg, copies kept by the Internet Archive (read on 24 December 2026): 525 events of
+  680-1699, chosen and labelled by hand in `tools/curated/annals/pilgrims.txt` (read by `tools/annals.py`); places set
+  by hand and checked on Wikidata (CC0).
+- **Travellers through Asia** (public domain): A Record of Buddhistic Kingdoms, being an account by the Chinese monk
+  Fâ-Hien of his travels in India and Ceylon, translated by James Legge (Oxford, 1886),
+  https://archive.org/details/arecordofbuddhis02124gut; Robert Kerr, A General History and Collection of Voyages and
+  Travels, volume 1 (Edinburgh, 1811), with the Arab accounts after Eusebius Renaudot, John of Plano Carpini and
+  William of Rubruck after Richard Hakluyt, https://archive.org/details/ageneralhistorya10600gut; The Itinerary of
+  Benjamin of Tudela, translated by Marcus Nathan Adler (London, 1907),
+  https://archive.org/details/theitineraryofbe14981gut; The Book of Ser Marco Polo the Venetian, translated by Henry
+  Yule, third edition revised by Henri Cordier (2 volumes, London, 1903),
+  https://archive.org/details/thetravelsofmarc10636gut and thetravelsofmarc12410gut; transcribed by Project Gutenberg,
+  copies kept by the Internet Archive (read on 24 December 2026): 808 events of 350-1307, chosen and labelled by hand
+  in `tools/curated/annals/travellers.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata
+  (CC0).
+- **Babur's memoirs** (public domain): The Bābur-nāma in English (Memoirs of Bābur), translated from the original
+  Turki text by Annette Susannah Beveridge (London, 1922), https://archive.org/details/thebburnmainengl44608gut;
+  transcribed by Project Gutenberg, copy kept by the Internet Archive (read on 23 and 24 December 2026): 570 events of
+  1429-1646, 515 of them from the memoirs and 55 from the translator's notes and appendices, chosen and labelled by
+  hand in `tools/curated/annals/babur.txt` (read by `tools/annals.py`); places set by hand and checked on Wikidata
+  (CC0).
+- **India** (public domain): James Burgess, The Chronology of Modern India for Four Hundred Years from the Close of
+  the Fifteenth Century, A.D. 1494-1894 (Edinburgh: John Grant, 1913), as scanned by the Internet Archive (read on 23
+  December 2026), https://archive.org/details/chronologyofmode00burguoft: 1,909 events of 1492-1800, corrected and
+  labelled by hand in `tools/curated/india_chronology.txt` (read by `tools/india_chronology.py`); places from Wikidata
+  (CC0) or set by hand and checked there.
 - **Unicode Han Database (Unihan)**, https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip, Copyright © 1991-2026
   Unicode, Inc., under the Unicode License V3 (https://www.unicode.org/license.txt): the Korean readings (kHangul) of
   the characters, from which `tools/korean_rr.py` romanizes the Korean names of the Samguk sagi, the Goryeo-sa and the

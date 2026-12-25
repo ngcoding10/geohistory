@@ -8,19 +8,30 @@ of Indianapolis into Kentucky, and a town of the United States named with its st
 puts them right in memory whenever tools/event_patch.py reads tools/curated/added; the files stay as written:
 
   - a record listed under 'one' in tools/curated/place_fix.json goes to the place given there: these were read one
-    by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name;
+    by one, or Wikidata has the person's or the group's birth, death or founding at another town of the name; so does
+    one listed in timeline_places.json or people_fix.json beside it, where a tool has read which place is meant. A
+    line whose town is no town but a word ("in March", "One Foot in the Grave", "Philippine television") is listed
+    there with an empty name and the middle of its list's country, or with no point at all;
   - a record whose label, text or article names its town with a state, a province or a country ("in Perth, Western
     Australia"), and which stands outside it and FAR or more from the town of that name there, goes to that town: the
     largest of the name in tools/curated/places_us.json and places_ne.json, or the one listed under 'towns' in
     place_fix.json;
   - a record at one of the points listed there under 'groups' (the name, the wrong point, the region, the right
-    point), whose text names no other region, goes to the right one: what was read of the group says it belongs there;
-  - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number.
+    point), whose text names no other region, goes to the right one: what was read of the group says it belongs there,
+    or Wikidata has the town, or the quarter of the city, at that place (Dover and Abu Dhabi stood at sea, at the
+    point of a battle and of a crash, Harlem and Staten Island in Brooklyn, at the middle of New York City);
+  - a place called by its people's name, or by an odd form of its own, takes its usual one ('names' there): the Getty
+    list has both "Rome" and "Roman" as English names of the city, and 700 artists were "born in Roman" or "died in
+    Roman", others "in Gaunt" or "in Hague, The";
+  - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number;
+  - a record without a place goes to the one tools/event_places.py has read in its article (event_places.json).
 
 A record that names its town with two regions stays, and so do those listed under 'stay' (read, and right where they
-stand) and, but for 'one', the catalogues that give a point of their own (OWN).
+stand, or no better placed by what a tool has read) and, but for 'one', the catalogues that give a point of their own
+(OWN).
 
     from place_fix import mend          mend(records, files) changes the records and returns what it moved
+    from place_fix import found         found(overrides): the places of event_places.json in the form of overrides
     python3 tools/place_fix.py [FILE]   says what it would move, and writes the list to FILE
 """
 import collections
@@ -38,6 +49,7 @@ from us_place import us_state   # noqa: E402
 
 FAR = 100           # km: a transmitter or a suburb across the border stands nearer and is right
 OWN = ('open_ncei_', 'epica_', 'cfti_', 'edh_', 'reaches_', 'open_places_us', 'wd_')    # these have their own points
+FOUND = ('timeline_places.json', 'people_fix.json')     # written by tools/timeline_places.py and people_check.py
 STATES = {
     'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado',
     'CT': 'Connecticut', 'DE': 'Delaware', 'FL': 'Florida', 'GA': 'Georgia', 'HI': 'Hawaii', 'ID': 'Idaho',
@@ -96,9 +108,33 @@ def load():
     # not "New York City", "Missouri City", "Mississippi River", "Washington D.C."
     after = re.compile(r"(?:[A-Z][\w.’' -]+ (?:County|Parish|Township), )?(" + names +
                        r')(?![\w-])(?! D\.? ?C| City| River)')
-    one = {r[0]: r[1:] for r in fix['one']}
-    _D.update(region=region, towns=towns, groups=groups, one=one, stay=set(fix['stay']), after=after)
+    hand, stay = {r[0]: r[1:] for r in fix['one']}, set(fix['stay'])
+    one = {}
+    for name in FOUND:                              # what the tools found, and then what was corrected by hand
+        path = os.path.join(cur, name)
+        if os.path.exists(path):
+            one.update({r[0]: r[1:] for r in read_json(path)['places'] if r[0] not in stay})
+    one.update(hand)
+    names = {(old, iso): new for old, iso, new in fix['names']}
+    none = {r[0]: r[1:] for r in event_places() if r[0] not in one and r[0] not in stay}
+    _D.update(region=region, towns=towns, groups=groups, names=names, one=one, none=none, hand=hand, stay=stay,
+              after=after)
     return _D
+
+
+def event_places():
+    path = os.path.join(TOOLS, 'curated', 'event_places.json')
+    return read_json(path)['places'] if os.path.exists(path) else []
+
+
+def found(overrides):
+    """The places of event_places.json, for records of the main list and the year articles, in the form of overrides
+    but without a note: they are read by a tool, not corrected by hand. Not one whose place a hand correction sets,
+    or that is left out by hand."""
+    hand = {o['q'] for o in overrides if o.get('drop') or 'lo' in (o.get('set') or {})}
+    return [{'q': i, 'set': {'lo': lo, 'la': la, 'mc': mc, 'loc': loc, 'ap': 1 if near == 1 else None,
+                             'mi': 1 if near == 2 else None}}
+            for i, lo, la, mc, loc, near in event_places() if i not in hand]
 
 
 def named(town, text):
@@ -149,7 +185,8 @@ def right_place(e):
             inside = here == iso and (iso != 'US' or not part or
                                       (us_state(2000, 1, 1, *point) or (None,))[0] == part)
             if not inside or part and iso != 'US':  # a town of the name in another province of the same country
-                return (*there, iso)
+                g = d['groups'].get((e['loc'], *there))     # the gazetteer's own point may be one of the wrong ones
+                return (g[4], g[5], iso) if g else (*there, iso)
     g = d['groups'].get((e['loc'], e['lo'], e['la']))
     if g and (not regions or regions <= {d['region'][g[3]], (d['region'][g[3]][0], None)}):
         return g[4], g[5], d['region'][g[3]][0]
@@ -157,13 +194,21 @@ def right_place(e):
 
 
 def put(e, lo, la, mc, loc, near):
-    """Puts a record at the place set by hand, under its name if one is given; False if it stands there already."""
-    before = dict(e)
-    e['lo'], e['la'], e['mc'] = lo, la, mc
-    if loc and loc != e.get('loc'):
-        if e.get('loc'):
-            e['l'] = e['l'].replace(f"({e['loc']})", f'({loc})')
+    """Puts a record at the place set by hand, under its name if one is given; an empty name takes the old one away,
+    no point the whole place. False if it stands there already."""
+    before, old = dict(e), e.get('loc')
+    if lo is None:
+        for k in ('lo', 'la', 'mc'):
+            e.pop(k, None)
+    else:
+        e['lo'], e['la'], e['mc'] = lo, la, mc
+    if loc:
+        if old and loc != old:
+            e['l'] = e['l'].replace(f'({old})', f'({loc})')
         e['loc'] = loc
+    elif old and loc == '':
+        e['l'] = e['l'].replace(f' ({old})', '')
+        del e['loc']
     e.pop('mi', None)
     e.pop('ap', None)
     if near:
@@ -171,14 +216,30 @@ def put(e, lo, la, mc, loc, near):
     return e != before
 
 
+def rename(e):
+    """Calls a place by its usual name that has its people's or an odd one ("born in Roman"); True if it did."""
+    old = e.get('loc')
+    new = load()['names'].get((old, e.get('mc')))
+    if not new:
+        return False
+    e['loc'], e['l'] = new, e['l'].replace(f'({old})', f'({new})')
+    if e.get('d'):
+        e['d'] = re.sub(rf'\b(born|died) in {re.escape(old)}\b', rf'\1 in {new}', e['d'])
+    return True
+
+
 def mend(recs, files):
     """Puts the records right in place; returns [(record, its file, old point, new point)]."""
     d, moved = load(), []
     for e, f in zip(recs, files):
-        old = (e.get('lo'), e.get('la'), e.get('mc'))
+        old, n = (e.get('lo'), e.get('la'), e.get('mc')), len(moved)
+        renamed = rename(e)
         if e['i'] in d['one']:
             if put(e, *d['one'][e['i']]):
-                moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
+                moved.append((e, f, old, (e.get('lo'), e.get('la'), e.get('mc'))))
+        elif old[0] is None and e['i'] in d['none']:
+            put(e, *d['none'][e['i']])
+            moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
         elif old[:2] == (0, 0):
             for k in ('lo', 'la', 'mc', 'ap', 'mi'):
                 e.pop(k, None)
@@ -188,10 +249,14 @@ def mend(recs, files):
             if p:
                 e['lo'], e['la'], e['mc'] = p
                 moved.append((e, f, old, p))
+        if renamed and len(moved) == n:
+            moved.append((e, f, old, old))
     return moved
 
 
 def main(argv):
+    if argv and os.path.abspath(argv[0]).startswith(os.path.join(TOOLS, 'curated') + os.sep):
+        raise SystemExit(f'the list would be written over {argv[0]}: name another file')
     recs, files = [], []
     for f in sorted(glob.glob(os.path.join(TOOLS, 'curated', 'added', '*.json'))):
         rows = read_json(f)['events']

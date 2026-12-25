@@ -1,0 +1,915 @@
+ids tp1wi
+source J. Rodway and T. Watt, Chronological History of the Discovery and Settlement of Guiana, 1493–1668 (Georgetown,
+    1888); public domain, scanned by the Internet Archive, as tools/annals.py reads it with
+    tools/curated/annals/guianas.txt
+margins r
+book r chronologicalhi00wattgoog chronologicalhi00wattgoog_djvu.xml 6-227+21
+told r Told by J. Rodway and T. Watt in their Chronological History of the Discovery and Settlement of Guiana (1888,
+    {p})
+cited r J. Rodway and T. Watt, Chronological History of the Discovery and Settlement of Guiana, 1493–1668 (1888), {p}
+place ~Barima = -60.417 8.583 VE
+place ~Lower Orinoco = -61.5 8.75 VE
+place Caroní River = -62.719 8.345 VE
+place Caroní falls = -62.677 8.31 VE
+place Santo Tomé = -62.647 8.348 VE
+place Caño Mánamo = -62.367 9.899 VE
+place ~Orinoco Delta = -61 9 VE
+place Cumaná = -64.168 10.456 VE
+place ~Coast of Venezuela = -64.7 10.1 VE
+place Margarita Island = -63.936 10.987 VE
+place Cayenne = -52.335 4.937 GF
+place ~Cayenne = -52.335 4.937 GF
+place Trinidad = -61.417 10.656 TT
+place ~Trinidad = -61.3 10.4 TT
+place San José de Oruña = -61.417 10.656 TT
+place La Brea = -61.628 10.233 TT
+place Port of Spain = -61.517 10.667 TT
+place ~Moruka River = -58.782 7.669 GY
+place ~Araguari River = -49.95 1.25 BR
+place ~Oyapock River = -51.615 4.236 GF
+place Oyapock falls = -51.88 3.81 GF
+place ~Marowijne River = -53.968 5.746 SR
+place Corentyne falls = -57.75 4.6 GY
+place Saint Lucia = -60.954 13.728 LC
+place The Hague = 4.31 52.08 NL
+place Middelburg = 3.61 51.5 NL
+place Amsterdam = 4.9 52.373 NL
+place Vlissingen = 3.573 51.444 NL
+place London = -0.127 51.507 GB
+place Plymouth = -4.143 50.371 GB
+place ~Kaw River = -52.037 4.487 GF
+place Îles du Salut = -52.586 5.286 GF
+place Sinnamary = -52.96 5.377 GF
+place ~Counamama River = -53.246 5.519 GF
+place ~Xingu River = -51.95 -1.6 BR
+place Holetown = -59.638 13.187 BB
+place Fort Kyk-Over-Al = -58.683 6.383 GY
+place ~Suriname River = -55.171 5.925 SR
+place Macapá = -51.066 0.035 BR
+place ~Demerara River = -58.17 6.812 GY
+place ~Saramacca River = -55.883 5.85 SR
+place ~Santarém = -54.72 -2.43 BR
+place Bridgetown = -59.613 13.097 BB
+place Paris = 2.352 48.857 FR
+place ~At sea off Cayenne = -51.5 5.6 -
+place Torarica = -55.051 5.53 SR
+place ~Pomeroon River = -58.75 7.617 GY
+place ~Upper Suriname River = -55.07 4.9 SR
+place ~Approuague River = -51.961 4.684 GF
+place Fort Nassau = -57.662 5.753 GY
+place Rémire = -52.277 4.905 GF
+place Berg en Dal = -55.069 5.136 SR
+
+@r 1530 | battle | ~Barima
+The Caribs drive Pedro de Acosta and his 300 Spaniards out of their new settlement at the Barima
+"One Pedro de Acosta .. the houses they had built"
+! Oumana > Cumana
+
+@r 1531 | violence | ~Lower Orinoco
+Juan Cornejo runs aground on the Orinoco, and most of his men are killed on the bank by Caribs
+"John Coknejo sailed a short distance up the river .. killed and eaten"
+! John Coknejo > John Cornejo
+! reaphing > reaching
+
+@r 1531 | discovery | Caroní River
+Diego de Ordás sails up the Orinoco to the Caroní; his master gunner is set adrift after the powder blows up
+"Diego de Ordas, having been appointed .. not uncommon at that time"
+! Maetinez > Martinez
+! placed m a canoe > placed in a canoe
+
+@r 1531 | culture | Margarita Island
+A castaway of the Orinoco, thought to be dying, tells of a golden city and its gilded king: El Dorado in Guiana
+"a strange white man was brought to Margarita, by Indians, almost naked and wasted by sickness … Professing his
+    identity .. reached a great city … Here the stranger lived for seven months … Some authorities have it .. the
+    appearance of being gilded"
+! Maetinez > Martinez
+! rea5hed > reached
+! El Dorado' was > “El Dorado” was
+% some months after the voyage of 1531
+~ The tale was told by Raleigh in 1596; the authors themselves think it made up. The gilded man was first looked for
+    in
+    the highlands of today's Colombia.
+
+@r 1568 | founding | Cayenne
+Gaspar de Sotelle settles 126 Spanish families at Cayenne; the Caribs drive them out five years later
+"Gaspab db Sotelle, with 126 families from .. five years afterwards"
+! Gaspab db Sotelle > Gaspar de Sotelle
+~ From a "Description of Guiana" in the Sloane manuscripts, written a century later.
+
+@r 1580 | economy | ~Coast of Venezuela
+How foreign smugglers sell in Spain's American ports: a leak to repair, a petition and a handsome bribe
+"smugglers always had some Excuse .. no suspicion of illicit trade"
+! some Excuse > some excuse
+! pa for his repairs > pay for his repairs
+! eager to buy. on > eager to buy, on
+%~ of the years around 1580
+
+@r 1580 | epidemic | ~Coast of Venezuela
+Smallpox comes to Venezuela and leaves whole villages of the coast without a soul
+"Smallpox introduced into Venezuela .. entirely without inhabitants"
+
+@r 1581-6-10 | economy | ~The Hague
+The States General of Holland let merchants sail freely to the coast of Guiana
+"Resolutions were passed by .. to their discoveries"
+! by & 14 the > by the
+! no & 22 objection > no objection
+~ The Act by which the Netherlands left the King of Spain followed on 26 July.
+
+@r 1590 | discovery | ~Lower Orinoco
+Antonio de Berrío comes down the Orinoco from New Granada and loses most of his people and all his horses
+"After he entered that great and mighty river .. to fewer numbers … In this district he had several fights .. any of
+    the horses or cattle"
+! Beereo > Berreo
+~ The authors put this journey, told by Raleigh, in 1582–84; it was the third of Berrío's marches from New Granada,
+    begun in 1590.
+
+@r 1594 | violence | ~Caroní River
+The people of the chief Morequito kill nine of ten Spaniards who came to the Caroní to trade for gold
+"When therefore an expedition of ten men .. only one escaped to tell the news … The ten soldiers who formed the party
+    .. trading with the natives"
+! The ten. soldiers > The ten soldiers
+%~ of 1593 or 1594
+
+@r 1594 | death | Cumaná
+The chief Morequito is executed at Cumaná, though he offers three hundred pounds of gold for his life
+"he escaped to Cumana, expecting to be safe .. of gold as a ransom"
+! ViDBS > Vides
+! Beeeeo > Berreo
+%~ of 1593 or 1594
+
+@r 1593-4-23 | state | Santo Tomé
+Domingo de Vera takes Guiana for Spain on the Orinoco: he throws water on the ground and cuts grass with his sword
+"the master of the camp took a bowl of water .. AtUonio de Berreo"
+! AtUonio > Antonio
+! (M the trees, saying, / take > of the trees, saying, ‘I take
+! navM of the King Don Pktlip > name of the King Don Philip
+! de Berreo > de Berreo’
+
+@r 1593-4-27 | politics | ~Caroní River
+Domingo de Vera marches to a town of Guiana, and its chief lets him raise a great cross
+"the master of the camp entered by little and little .. whole camp to witness it"
+! Antonio db Berrbo had > Antonio de Berreo had
+! Antonio db Berrbo, who > Antonio de Berreo, who
+
+@r 1593-5-8 | economy | ~Caroní River
+The Spaniards in Guiana hear of mountain people whose shoulders stand higher than their heads and who sell hens
+"we went from thence, and marched about five leagues .. for every one two hens"
+! Ajlataco > Arataco
+
+@r 1593-5-8 | other | ~Caroní River
+A chief of Guiana brings the Spaniards a golden eagle of 27 pounds; their leader throws it down as if it were nothing
+"he brought us an eagle that weighed 27 pounds .. show not to regard it"
+
+@r 1593-5-11 | culture | ~Caroní River
+A great crowd in Guiana tells the Spaniards: come to fight and we fill the plains, come in peace and be our guests
+"The 11th day of May, we went about seven leagues .. all the riches that were"
+
+@r 1594 | violence | Trinidad
+Berrío lures eight sailors of Raleigh's Captain Whiddon ashore on Trinidad for a deer hunt; all are taken or killed
+"The Captain, however, having occasion to leave .. were all taken or killed"
+! deerhunting > deer-hunting
+! Berreo' s > Berreo's
+
+@r o1595-2-1 | other | ~Trinidad
+Robert Dudley lands on Trinidad; its people bring him fruit, hens and tobacco for knives and bells
+"The natives of Trinidad were very friendly .. bells, and glass buttons"
+
+@r 1595-2 | discovery | ~Orinoco Delta
+Dudley sends his ship's boat up the Orinoco to look for a gold mine
+"he managed to fit out his ship's boat .. returned to the ship"
+! Abmago > Armago
+! gavethemfour > gave them four
+
+@r 1595-2 | other | ~Orinoco Delta
+Dudley's boat crew comes back from the Orinoco almost dead of hunger and thirst
+"The men had come back in a very bad plight .. unable to procure drinking water"
+
+@r 1595-3 | discovery | La Brea
+Raleigh finds the Pitch Lake of Trinidad: enough, he says, to load all the ships of the world
+"found at a point called Tierra de Brea .. therewith loden from thence"
+
+@r 1595-4 | violence | ~San José de Oruña
+The people of Trinidad come to Raleigh by night and tell how Berrío chains their chiefs and burns them with bacon
+"every night there came some with most lamentable complaints .. bacon on their naked bodies"
+
+@r 1595-4 | battle | San José de Oruña
+Raleigh takes San José on Trinidad by break of day, carries off Governor Berrío and burns the town
+"taking a time of most advantage .. city of St. Joseph on fire"
+! Covp du guard > corps du guard
+~ Raleigh dates it in the first days of April, English style.
+
+@r 1595-4 | politics | ~Trinidad
+Raleigh shows Queen Elizabeth's picture to the chiefs of Trinidad, who are ready to worship it
+"he assembled the Indian chiefs of Trinidad .. ready to worship it"
+! honored' that > honored that
+
+@r 1595-5 | discovery | ~Caño Mánamo
+Raleigh's boats lose their way among the countless streams of the Orinoco delta
+"All the earth doth not yield .. length of the breach"
+! tarther > farther
+
+@r 1595-5 | violence | ~Caño Mánamo
+Raleigh's Indian pilot is hunted with dogs by his own people for bringing strangers, and swims to the boat
+"The pilot being quick and of a disposed body .. half dead with fear"
+! Feedinando > Ferdinando
+
+@r 1595-5 | discovery | ~Orinoco Delta
+Raleigh reaches the plains of the Orinoco, where the deer feed by the water as if used to a keeper's call
+"Proceeding on their way they came into a beautiful country .. to a keeper's call"
+! labour m the > labour in the
+
+@r 1595-5 | death | ~Caño Mánamo
+One of Raleigh's men goes for a swim in the Orinoco delta and is eaten by a caiman
+"One of his company, a negro .. devoured in their sight"
+! a negro > an African
+
+@r 1595-6 | politics | ~Caroní River
+The chief Topiawari, 110 years old, walks fourteen miles to bring Raleigh venison, fish and pineapples
+"a very old man aged 110 years .. the Princess of fruits"
+! rpots > roots
+
+@r 1595-6 | discovery | Caroní falls
+Raleigh sees the falls of the Caroní, each as high above the next as a church tower, in a shower of spray
+"there appeared some ten or twelve overfalls .. a great shower of rain"
+
+@r 1595-6 | discovery | Caroní falls
+Deer on every path, birds singing in every tree: Raleigh and his men above the falls of the Caroní
+"They never saw a more beautiful country .. silver by his complexion"
+
+@r 1595-6 | politics | ~Caroní River
+Raleigh leaves Francis Sparrey on the Orinoco to describe the country, and the boy Hugh Goodwin to learn the language
+"Leaving behind Francis Spareey .. to learn the language"
+! Spareey > Sparrey
+
+@r 1595 | violence | ~Moruka River
+Wareo, a captain on the Moruka, kills half of twenty Spaniards who come to take his best wife from him
+"another made a raid on a Carib village .. most of them sore hurt"
+! Waeeo > Wareo
+% of the end of the year
+
+@r o1596-3-14 | discovery | ~Araguari River
+Lawrence Keymis anchors north of the Amazon and begins to explore every river of Guiana as far as the Orinoco
+"anchored first a short distance up the river .. until he arrived at the Orinoco"
+! north-westerlv > north-westerly
+
+@r 1596-3 | politics | ~Kaw River
+A canoe on the Kaw keeps away from Keymis's ship until its people learn that he is English and sent by Raleigh
+"here they spied a canoe .. they were very much pleased … According to Wareo's account .. enemies the Arawacks"
+
+@r o1596-4-6 | politics | ~Orinoco Delta
+Twelve canoes of warriors join Keymis at the Orinoco, ready to go with the English against the Spaniards
+"On the 6th of April, he arrived in the Orinoco .. raid on the Spaniards"
+
+@r 1596-4 | culture | ~Orinoco Delta
+Chiefs of the Orinoco smoke with Keymis in their hammocks and keep a day's fast in honour of Queen Elizabeth
+"He sat talking with them in their hammocks .. their Patron and defender"
+
+@r 1596-4 | battle | ~Barima
+Indians fall on the Spaniards who have come to the Barima for cassava bread; not one of them gets away
+"having heard that some Spaniards were gone .. not one of them escaped"
+! dwellings. They also resolved > dwellings, … they also resolved
+
+@r 1596-4 | politics | Santo Tomé
+Keymis finds a Spanish village on the Orinoco at the mouth of the Caroní, on the way to the gold mine
+"sailing before the wind Keymis arrived .. passage to the Gold mine"
+! Topiawarie's > Topiawari's
+! the Spanards had > the Spaniards had
+! Carono > Caroni
+
+@r 1597-3 | discovery | ~Oyapock falls
+Leonard Berrie sails up the Oyapock to its falls and climbs one after the other without finding their head
+"the pinnace sailed eight leagues up the Oyapok .. another rising above it"
+
+@r 1597-3 | discovery | ~Marowijne River
+A town on the Marowijne, merry from a feast, leads Berrie's men from house to house to eat and drink
+"they proceeded up the Marowyne .. every house they came to"
+! Tney > They
+! sigiit > sight
+! house to. house > house to house
+
+@r 1597-4 | violence | ~Corentyne falls
+Berrie's men turn back at the falls of the Corentyne: Akawaio from above have just killed ten of their Carib friends
+"reached the falls of this river .. killed ten of the Caribs"
+! Oorentyne > Corentyne
+! friendstheCaribsandthe > friends the Caribs and the
+! thanamonth > than a month
+
+@r 1598 | economy | Santo Tomé
+Captain Cabeliau sails up the Orinoco to Santo Tomé and finds that trade pays better than the search for gold
+"A Dutch vessel, commanded by Captain Cabbliau .. as profitable as trading"
+! Cabb LiAU > Cabeliau
+! &n exploration > an exploration
+! Ealeigh's > Raleigh's
+! boats» > boats
+! conckision > conclusion
+
+@r 1599-11-23 | politics | Middelburg
+The burgomaster of Middelburg asks for sixteen soldiers on each of his ships that trade to Guiana
+"Adrian Henderioks ten Hoof, petitioned .. sixteen experienced soldiers"
+! Henderioks > Hendericks
+
+@r 1602-7-10 | economy | The Hague
+Six merchants of Zeeland are freed from the cost of convoys for their ships to Guiana
+"By a Grant of the States General of this date .. Hendrikszoon and others"
+! merchants. Van > merchants Van
+! Rheb > Rhee
+! DB Moor > de Moor
+
+@r o1604-7-2 | religion | ~Oyapock River
+Charles Leigh sends his ship home from the Oyapock; the people ask him for men to teach them to pray
+"On the 2nd of July Leigh sent his small vessel .. teach them to pray"
+
+@r 1604 | economy | ~Oyapock River
+The English settlers on the Oyapock trade in feathers, tobacco, parrots, monkeys, cotton and dyes
+"The settlers were able to carry on a trade .. medicinal roots and dyes"
+
+@r 1605 | epidemic | ~Oyapock River
+Dysentery and fever kill Charles Leigh, and his settlers leave the Oyapock to the regret of their neighbours
+"After a few months, dysentery and fever .. regret of their Indian friends"
+! Captain LmoH) who was on th. point > Captain Leigh, who was on the point
+
+@r 1605 | battle | Saint Lucia
+Caribs of Saint Lucia ambush the men of the Olive Blossom, who are looking for a mountain of gold; all but one die
+"Sir Olive Leigh, before he had any account of the progress .. treated with great humanity"
+! brothers' colony > brother's colony
+! thpy > they
+
+@r o1609-5-17 | politics | ~Oyapock River
+Robert Harcourt brings an English colony to the Oyapock, and with him a chief who had lived in England
+"arrived the 17th of May in the .. having served Sir John Gilbert in England many years"
+! Waltee Ealeigh > Walter Raleigh
+! Habcourt > Harcourt
+! GtILBeet > Gilbert
+
+@r 1609 | discovery | ~Oyapock River
+Harcourt's guide to the Golden Mountain of the Oyapock finds nothing, and the gold-seekers come close to mutiny
+"The great rains which confined them near a month .. running to such a length"
+! failefl > failed
+! wilfuUjr deceived then) > wilfully deceived them
+! himsejf > himself
+! the. spot > the spot
+! certainimages > certain images
+! Gruiana > Guiana
+
+@r 1609 | state | ~Oyapock River
+With twig and turf Harcourt takes a mountain at the Oyapock for King James; an Indian is to hold it for a tenth
+"He went also and took possession of the Mountain .. the limits of the same"
+! aiinotto > annotto
+
+@r 1609 | discovery | ~Araguari River
+Harcourt's brother goes fifty leagues up the Araguari in canoes, to people who had never seen a European
+"The attempt of the Captain's Brother, and .. return to Wyapoco"
+! Haevet > Harvey
+! toany > to any
+
+@r o1609-8-18 | politics | ~Oyapock River
+Harcourt must sail home from the Oyapock: his casks have burst and he lacks beer and water for the voyage
+"was obliged to return for England, purely for fear .. He departed on the 18th of August"
+! Harooijet > Harcourt
+! Haevey > Harvey
+! Gipfoed > Gifford
+! raen > men
+
+@r o1611-2-28 | politics | Port of Spain
+Sir Thomas Roe writes from Trinidad: the Spaniards are proud and needy, and better at tobacco than at colonies
+"In a letter of this date from Sir Thomas Rob .. erecting colonies or marching armies"
+! Rob > Roe
+! smoke,' > smoke,
+
+@r 1613 | state | Cayenne
+A hundred and sixty French families settle at Cayenne; many die of want when the Indians stop helping them
+"A settlement of 160 French families .. obliged to abandon the place"
+! th Indians > the Indians
+
+@r 1615 | state | Cayenne
+Two small ships from Zeeland land 280 colonists at Cayenne, who go home the same year for want of food and trade
+"Two small vessels from Zeeland landed 280 colonists .. the same year"
+
+@r 1617-3 | economy | ~Lower Orinoco
+Men whom Sir Thomas Roe left in Guiana come home with ingots of gold
+"men returned to England from Gruiana, in a Dutch vessel .. some ingots of gold"
+! men returned > Four or five of Sir Thomas Roe's men returned
+! some ingots of > some ingots of gold
+! Gruiana > Guiana
+
+@r o1617-5-3 | culture | Plymouth
+Raleigh's orders for his last voyage: who plays cards or dice shall scrub the deck, a coward shall carry the food
+"No man shall play at cards or dice .. carrier of victuals for the rest"
+
+@r o1617-5-3 | culture | Plymouth
+Raleigh warns his men for Guiana: eat only the fruits that birds eat, and swim only where the Indians swim
+"not to eat any fruits unknown .. rivers are full of alligators"
+
+@r 1617-11 | politics | Cayenne
+The chief Harry, who has almost forgotten his English, feeds the sick Raleigh with mullets, pineapples and armadillo
+"After he had stayed a day or two here, Harry came to him .. even armadillo"
+! ( who had almost forgotten his English') > (‘who had almost forgotten his English’)
+! country,' (bush hog > country’ (bush hog
+! labba,) > labba),
+
+@r o1617-12-10 | politics | Îles du Salut
+From the Triangle Islands Raleigh sends Keymis with five ships and 400 men to the Orinoco
+"he came to the' Triangle Islands .. pilots from the Surinam river"
+! the' Triangle Islands (lies du Salut) > the Triangle Islands (Îles du Salut)
+
+@r o1617-12-31 | other | La Brea
+Raleigh spends the last day of the year at the Pitch Lake of Trinidad
+"On the last day of the year he anchored .. stone pitch found there"
+
+@r o1618-1-19 | battle | Port of Spain
+Spaniards on the shore of Port of Spain answer Raleigh's boat with muskets and insults
+"Ealeigh sent one of his vessels .. opprobrious speeches"
+! Ealeigh > Raleigh
+
+@r o1618-1-29 | violence | ~La Brea
+One of Raleigh's men is shot while he boils pitch on Trinidad, and a boy disappears
+"On the 29th of this month one of his men was shot .. leaving their canoes and arms"
+
+@r o1618-1-2 | battle | Santo Tomé
+Raleigh's men take Santo Tomé on the Orinoco from 57 Spaniards; the governor and Raleigh's own son fall
+"The guard house was then taken and the Spaniards .. ruins for gold and silver"
+! anaidst the. ruins > amidst the ruins
+~ The day is given in other accounts. The attack broke King James's promise to Spain and cost Raleigh his head in
+    October.
+
+@r o1618-1-29 | battle | Santo Tomé
+The English leave Santo Tomé after 26 days with 150 quintals of tobacco and burn what is left of the town
+"After a stay of twenty-six days at St. Thome .. the church was destroyed"
+! inoludiog > including
+% by the count of days
+
+@r 1618-3 | death | ~Trinidad
+Raleigh blames Keymis for the ruin of the expedition, and Keymis kills himself
+"On arriving at Trinidad Keymis tried to .. long knife into his heart"
+! jus tify > justify
+! commaader > commander
+! mine.. > mine.
+! Kbymis > Keymis
+! t6ok > took
+
+@r o1620-4-30 | politics | Plymouth
+Roger North sails from Plymouth with 120 gentlemen to settle by the Amazon
+"Captain Eoger North, who had been concerned .. their own countrymen again"
+! Eoger > Roger
+! 12o > 120
+! natives ere > natives were
+! Hargourt's > Harcourt's
+! piBed them > joined them
+! to Bee some > to see some
+
+@r o1620-5-15 | politics | London
+King James orders Roger North back from the Amazon, and every ship that meets him to bring him home
+"issue a proclamation dated May 15 .. that may meet with them"
+! haying contrary > having contrary
+
+@r o1621-1-7 | politics | London
+Roger North comes home from the Amazon and is sent to the Tower; his goods are seized and come back spoilt
+"North was taken prisoner on his return .. want of care and attention"
+! coud not > could not
+! any lav so > any law so
+
+@r 1623 | economy | London
+North and some Irishmen bring 28,000 pounds of tobacco from Guiana
+"Captain North and some Irishmen imported .. Tobacco from Gruiana"
+! Gruiana > Guiana
+
+@r 1624 | state | Sinnamary
+Merchants of Rouen settle 26 people on the Sinnamary
+"The first French Colony in Guiana as stated .. in the River Sinamary"
+! Haetsinck > Hartsinck
+
+@r 1626 | state | ~Counamama River
+The French build a fort on the Counamama and send a warship to guard the colony and its trade
+"A French Colony was attempted in the River Conanama .. by every vessel"
+
+@r 1625 | battle | ~Xingu River
+The Portuguese destroy the Dutch and English settlements on the Xingu; of the men who escape few live long
+"a large number of Spaniards (probably Portuguese .. their Piwarrie feasts"
+! Tue Lieutenant, PiETEE Bbuyne > The Lieutenant, Pieter Bruyne
+! Oyapois: > Oyapok
+~ Told in 1627 by three survivors at the Oyapock. The raid is usually put in 1625.
+
+@r 1627-3-10 | politics | ~Oyapock River
+Captain van Ryen lands Dutch colonists at the Oyapock and finds a countryman who has almost forgotten his language
+"He arrived at his destination on the 10th of March .. his native language"
+! He arrived > Van Ryen arrived
+! Hendeioksz > Hendricksz
+
+@r 1627-6-12 | politics | Middelburg
+Rules for the Dutch in the Guianas: treat Indians justly, never rob them, no adultery with their wives
+"The Indians shall be treated justly and honestly .. adoltery with their wives"
+! adoltery > adultery
+
+@r 1627-9-24 | state | ~Vlissingen
+Abraham van Pere sails for Berbice with 40 men and 20 boys; he can get no women, probably for fear of cannibals
+"He took with him 40 men as Colonists .. given to Guiana by the Dutch"
+! He took > Abraham van Peere took
+% the day he left the English Channel
+
+@r 1627 | politics | Holetown
+Forty Arawaks come from the Essequibo to Barbados with their plants, to teach the English to farm there
+"persuaded a family of Arrawacoes .. all things necessary for life"
+! persuaded a family > The Dutch governor of the Essequibo persuaded a family
+! ISnglish > English
+! Indian com, > Indian corn,
+
+@r 1630 | violence | Holetown
+The Arawaks who taught Barbados to farm ask to go home as agreed, and are made slaves
+"instead of performing the agreement with the poor Indians .. one from another"
+! instead of performing > Instead of performing
+%~ of 1629 or 1630
+
+@r 1631 | politics | Fort Kyk-Over-Al
+An Arawak enslaved in Barbados gets home on a Dutch ship, and the Dutch on the Essequibo nearly lose their colony
+"one of them getting on board a Dutch ship .. the Arawacoes nation"
+! sjot passage > got passage
+! Captain Geom WBAGLB > Captain Gromweagle
+~ Dissekeeb is the Essequibo. Aert Groenewegen commanded there only later, by the Dutch records.
+
+@r 1629-11-30 | battle | Santo Tomé
+Admiral Pater's Dutch fleet comes up the Orinoco, and the people of Santo Tomé set fire to their town before him
+"A Dutch fleet, consisting of the // fitted out by the West India Company .. set on fire by the inhabitants"
+! consisting of the fitted > fitted
+
+@r 1630 | founding | ~Suriname River
+Captain Marshall and sixty English settle on the Suriname to plant tobacco
+"Captain Marshall with 60 English Colonists .. is now situated"
+! Tararico > Torarica
+
+@r 1632 | battle | Macapá
+The Portuguese destroy Fort Cumaú, which the English held at the mouth of the Amazon
+"an attempt of the English to settle at the .. conquest of the Amazons"
+! Amaaon > Amazon
+! (Frere?.) > (Frere?).
+! FELioiiNO > Feliciano
+! Amasson > Amazon
+! a vess from > a vessel from
+%~ of 1631 or 1632
+
+@r 1631 | violence | Cayenne
+French adventurers at Cayenne take part in the wars of their neighbours, and their colony is scattered
+"Some French adventurers who had no Commission .. dispersion of the Colony"
+
+@r 1634-9-14 | politics | ~Cayenne
+David de Vries lands thirty colonists at Cayenne to plant tobacco, cotton and annatto; sugar cane grows there already
+"On the 14th of September he landed .. all throve very well"
+! he landed > David Pietersz de Vries landed
+! anatlo > anatto
+! Pebvost > Prevost
+! The Port stood > The Fort stood
+! Jan de Moob > Jan de Moor
+! aWay > away
+
+@r 1634-10 | politics | ~Sinnamary
+De Vries finds a French captain and twelve men on the Sinnamary, who have gathered pepper there for three years
+"he proceeded along the Coast .. gatheriug Spanish pepper"
+! gatheriug > gathering
+! a Prench Captain > a French Captain
+! he proceeded > De Vries proceeded
+
+@r 1634-10 | politics | ~Suriname River
+De Vries finds Captain Marshall's sixty English on the Suriname, behind a palisade
+"Proceeding to the Surinam River he .. for its defence"
+! he. found > he found
+
+@r 1634-10 | politics | ~Demerara River
+De Vries finds nobody settled on the Demerara; the Dutch commander of the Essequibo comes to see him in a dugout
+"In this river there was no settlement .. in an Indian corial"
+! Van dee Gtoes > Van der Goes
+
+@r 1635 | revolt | ~Cayenne
+De Vries's settlers at Cayenne seize Spanish slave ships, kill the crews and flee to the English islands
+"The people being without a Commander .. vengeance of the Spaniards"
+%~ of 1635 or 1636
+
+@r 1639 | violence | ~Saramacca River
+A French colony of 370 people settles on the Saramacca, and lives in peace for three years before it is cut off
+"A French Colony of 370 persons .. by the Indians"
+! Saramaoca > Saramacca
+! Surinam Kivers > Surinam Rivers
+! cut ofi by > cut off by
+
+@r 1635 | violence | ~Santarém
+The Tapajó surprise the English who want to plant tobacco on their river, and keep the dead men's weapons
+"The bottom of this River is very good .. 'em all"
+! andkilFd > and kill'd
+! escap' d > escap'd
+! destroved > destroyed
+%~ some years before 1640
+~ From Cristóbal de Acuña's account of his voyage down the Amazon in 1639.
+
+@r 1640-12-20 | politics | Middelburg
+The Chamber of Zeeland finds fault with Jan van der Goes, who was sent to Guiana for gold: no fort, only expense
+"At a meeting of the Chamber of Zeeland at this date .. expense of an expedition"
+! have bew done > have been done
+! gone conill trary > gone contrary
+
+@r 1644 | politics | Cayenne
+Poncet de Brétigny rules Cayenne with gallows and a rack that he calls purgatory and hell
+"is said to have been an empty, passionate .. purgatory and hell"
+! is said > Charles Poncet de Brétigny is said
+~ Brétigny landed on 4 March 1644 with 300 or 400 men; the book puts it in the year before.
+
+@r 1644 | violence | Cayenne
+A settler of Cayenne who dreamt of Governor Brétigny's death is broken on the wheel for his dream
+"He was so very superstitious .. designed to kill him"
+! He was so > Brétigny was so
+! Bbetigny > Bretigny
+
+@r 1645 | battle | ~Cayenne
+Governor Brétigny fires on an Indian town that shelters his runaway settlers, and is killed with all his party
+"he went up the river to the Indian town .. eaten by the victors"
+! he went > Brétigny went
+! deliverthem > deliver them
+! Bbetigny > Bretigny
+
+@r 1644 | invention | Bridgetown
+A Dutchman from Brazil teaches Barbados to make good sugar: until then the canes were cut unripe
+"A Dutch refugee from Brazil .. from unripe canes"
+
+@r 1647 | violence | Bridgetown
+Yarico, who saved a shipwrecked Englishman on the coast of Guiana, is sold by him as a slave in Barbados
+"When a vessel from the main arrives .. to a Barbadian merchant"
+! Yaeico > Yarico
+~ Richard Ligon, who lived in Barbados from 1647 to 1650, told this of an Indian slave in the house where he stayed;
+    the version quoted here is Richard Steele's of 1711, who gave the man his name and much else.
+
+@r o1650-5-7 | politics | Bridgetown
+Lord Willoughby is welcomed as governor by the Royalists of Barbados, who banish their enemies
+"was heartily welcomed by the Royalists .. banished"
+! was heartily > Lord Willoughby was heartily
+! sopie of > some of
+! treated,, two > treated, two
+! clfpeks > cheeks
+
+@r 1650 | politics | ~Suriname River
+Forty men come home after five months on the Suriname: not one headache, and such stomachs as never before
+"It is commended by all that went .. thirty or forty miles"
+
+@r 1650 | politics | ~Suriname River
+Anthony Rowse founds the English colony on the Suriname: the name of Raleigh wins him a treaty with the Indians
+"By reviving the name of Raleigh, Rowse .. attack from the interior"
+
+@r 1652-5-18 | state | Paris
+Over 700 colonists for Cayenne leave Paris by boat; the Abbé de Marivault, their leader, drowns on the way to the sea
+"The new Company got together .. port of embarkation"
+! imder > under
+! De RoTViLLE > De Royville
+! Cuiana > Guiana
+! The Abbe de Tisle Marivault > The Abbé de l'Isle Marivault
+! when the Abbe was > when the Abbé was
+
+@r 1652-9-18 | violence | ~At sea off Cayenne
+The leader of the French colonists is stabbed at sea and thrown overboard
+"Being put on short allowance .. on the 18th of September"
+! with db Royvillb who > with De Royville, who
+! G-eneral > General
+
+@r 1652-9-29 | state | Cayenne
+The old settlers of Cayenne take a rival company's ships for their own supplies, and have to give up their fort
+"The vessels arrived at Cayenne, where the old settlers .. on the following day"
+! Vandan GEUB > Vandangeur
+
+@r 1652-12-21 | violence | Cayenne
+A plot at Cayenne: one of the lords of the company is beheaded, and three are left on an uninhabited island
+"Some of them formed a conspiracy .. passage to the Antilles"
+
+@r 1653 | battle | Cayenne
+The French starve in their fort at Cayenne, cut off by the Indians, and flee to Suriname in a rotten ship and canoes
+"Most of the outlying settlements having been burnt .. from thence to Barbados"
+! to tke shelter > to take shelter
+
+@r 1654 | violence | ~Sinnamary
+The Caribs drive the French from the Sinnamary, and the English in Suriname take them in
+"A few Frenchmen under .. kindly received by Rowse"
+! Bsaglionb and DoPLESSis > Braglione and Duplessis
+
+@r 1654 | politics | Torarica
+The English settlers of Suriname elect an assembly, which makes William Byam president for three years
+"The settlers in Surinam established .. term of three years"
+! Btam > Byam
+
+@r 1656 | state | Cayenne
+The Dutch find Cayenne empty and make it a thriving settlement
+"A party of Dutch, under .. a very thriving settlement"
+! Gueein Speangee > Guerin Spranger
+
+@r 1657-11-26 | economy | Middelburg
+Zeeland sets the price of slaves for Guiana: 160 guilders for a man or a woman; three small children count as one
+"By a resolution of the 26th of November .. sold with their mothers"
+! woman /160 > woman ƒ160
+
+@r 1658 | founding | ~Pomeroon River
+The Dutch build Fort Nova Zeelandia on the Pomeroon and lay out the town of Middelburg beside it
+"did their best to put the Essequebo .. was laid out"
+! did their best > Commander Groenewegel and Cornelis Goliat did their best
+! Kykover-al > Kyk-over-al
+! MiddeJburg > Middelburg
+
+@r 1659-9-12 | religion | Amsterdam
+The West India Company grants the Jews of Cayenne freedom of conscience, a synagogue and a school
+"It shall be permitted to the Jews .. without hindrance"
+! the dty of > the city of
+
+@r o1660-7-9 | politics | London
+Charles II grants Lord Willoughby all of Guiana; the rent is two white horses whenever a king lands there
+"a warrant was made out on this date .. land in the country"
+! Gruiana > Guiana
+! puccessors > successors
+
+@r 1661-1 | religion | ~Pomeroon River
+The Dutch minister of the Pomeroon colony is sent home for bad behaviour
+"A predicant (minister) named .. January 1661"
+
+@r 1661-1-6 | economy | Middelburg
+The first sugar from the Pomeroon colony is offered for sale in Middelburg
+"Sugar from Nova Zeelandia was first offered .. at Middelburg"
+
+@r 1661 | politics | London
+The antiquary Elias Ashmole is made secretary of Suriname, where he never goes
+"Elias Ashmole, so well known .. probably a sinecure"
+
+@r o1662-6-8 | religion | London
+Henry Adis asks King Charles to let six Quaker families go to Suriname, a banishment of their own choice
+"petitioners are, by the law of God .. in order to their passage"
+! petitioners are > The petitioners are
+
+@r o1662-8-18 | politics | London
+Robert Sanford complains to the King that Byam put him in irons, exiled and fined him for disputing his authority
+"He complained that Byam had seized .. heavy load of fines"
+! He complained > Lieutenant-Colonel Robert Sanford complained
+! Governors authority > Governor's authority
+
+@r o1663-6-2 | politics | London
+Suriname is granted to Lord Willoughby and Laurence Hyde, and is to be called Willoughby Land
+“By a patent of this day King Charles II gives Francis, Lord Willoughby, and Laurence Hyde the mainland of Guiana by
+    the rivers Coppename, Saramacca, Suriname and Marowijne, with its mines, forts, towns and fisheries, as one
+    province called Willoughby Land.”
+= called by the Name of Willoughby Land
+
+@r o1663-8-27 | culture | Torarica
+A letter from Suriname praises its generous people and the wonderful shapes and colours of its beasts and plants
+"The inhabitants were found to be very generous .. colour were wonderful"
+
+@r 1664-5-11 | battle | Cayenne
+A French fleet comes before Cayenne, and the Dutch give up the place for good terms
+"A fleet consisting of five vessels .. for advantageous terms"
+! having onboard > having on board
+! ion the 11th > on the 11th
+! GuBRiN Spbangbb who > Guerin Spranger, who
+! compelled td > compelled to
+! Cepereu > Ceperou
+
+@r 1664 | treaty | Cayenne
+Peace at Cayenne: the Indians leave the island to the French and are to hand back every runaway
+"It was finally agreed that the Indians .. feasts and dancing"
+! bound to five it > bound to give it
+
+@r 1664 | invention | Fort Kyk-Over-Al
+The first sugar mill driven by horses in Essequibo; before that, canes were crushed between two wooden rollers
+"The first sugar mill driven by horses .. two wooden rollers"
+! Bssequebo > Essequebo
+
+@r 1665-1 | epidemic | Torarica
+A contagious sickness spreads from Torarica over all Suriname and sweeps away many people
+"At this time the town of Tararica was ravaged .. weak and debilitated"
+
+@r 1665-1 | violence | Torarica
+John Allen strikes at Lord Willoughby with a cutlass during divine service in Suriname and cuts off two of his fingers
+"Allen enters the room with a ghastly .. could interpose … I waited on His Excellency, whom I found .. defended it"
+! better than 1 expected > better than I expected
+
+@r 1665-1 | death | Torarica
+Allen has killed himself after his attack on Lord Willoughby; his body is roasted, quartered and put up on poles
+"The Jury of Inquests found Allen .. places of the Colony"
+! merited ali > merited an
+! hangman, and negroes to > hangman, and slaves to
+
+@r 1665 | culture | ~Suriname River
+How the English of Suriname get Indians to work: never for wages, but for presents, an axe for three days
+"They were not allowed to think .. given for an axe"
+%~ of the 1660s
+
+@r 1665 | economy | ~Cayenne
+Indian prisoners of war are sold as slaves at Cayenne, until they cost as much as Africans
+"Being continually at war these Indians .. as expensive as negroes"
+! negroes > Africans
+%~ of the 1660s
+
+@r 1665 | culture | Torarica
+Torarica, the capital of Suriname: a hundred houses, a government house and a chapel
+"The metropolis of the Colony was the small town .. and a chapel"
+! Overfeurg and > Overburg and
+! parham House > Parham House
+%~ of the 1660s
+
+@r 1665 | death | ~Suriname River
+A huntsman of Suriname who always wished to meet a "tiger" is carried off by a jaguar in his hammock
+"A huntsman and a lusty fellow .. shoulders eaten off"
+! taks him > takes him
+%~ of the 1660s
+
+@r 1665 | violence | Torarica
+George Warren on the slaves of Suriname: sold like dogs, worked like horses, with a black skin for their only covering
+"they are sold like dogs .. black skins their covering"
+! greatfavour > great favour
+%~ of the 1660s
+
+@r 1665 | discovery | ~Upper Suriname River
+Two traders of Suriname tell of 22 and 27 years among the peoples of the interior
+"These traders were led by the Indians .. mountains of the interior"
+! Matteson, i reported > Matteson, is reported
+! trde > trade
+! Hkndrickson > Hendrickson
+%~ of the 1660s
+
+@r 1665-3 | battle | ~Approuague River
+The English of Suriname destroy the Dutch fort on the Approuague and take everything of value away
+"Byam commissioned Captain .. of value taken away"
+! Peteb Wrath > Peter Wrath
+! Suriuam > Surinam
+
+@r 1665-8 | battle | Sinnamary
+The English of Suriname sack the French colony at Sinnamary and bring its defenders home as prisoners
+"Captain William Cowell attacked .. as prisoners to Surinam"
+
+@r 1666-1 | battle | Fort Kyk-Over-Al
+Major John Scott of Barbados makes the Dutch forts of Pomeroon and Essequibo surrender
+"Early in this year Major John Scott .. compelled them to surrender"
+
+@r 1666 | battle | Fort Nassau
+An Arawak captain sits out an English attack on Fort Nassau in a sugar boiler, then boasts that he saved the fort
+"A certain Captain or Owl of the Arrawacks .. by his valour"
+! tooks refuge > took refuge
+! of the gans > of the guns
+
+@r 1666 | battle | Fort Kyk-Over-Al
+Commander Bergenaar of Berbice makes the English garrison of the Essequibo surrender
+"raised a few soldiers from his garrison .. expenses of the expedition"
+! raised a few > Commander Bergenaar raised a few
+! Company's negroes > Company's slaves
+! suflBcient > sufficient
+
+@r o1666-7-17 | death | Bridgetown
+The day before he sails to his death, Lord Willoughby makes his will: his executors are to have sugar to buy rings
+"His will was dated July 17th .. buy each other a ring"
+! His will was dated July 17th, th day > Lord Willoughby's will was dated July 17th, the day
+! Henby > Henry
+! tbirda of his ia&d& hi Surinam; to hid ezecutoM iOfiOO Ibs sugar apiece wb ere with > thirds of his lands in
+    Surinam; to his executors, 20,000 lbs. sugar apiece wherewith
+
+@r 1667-3-6 | treaty | Torarica
+Suriname surrenders to the Dutch, who ask 500,000 pounds of sugar and settle for not an ounce less than 100,000
+"The treaty was tedious, we not understanding .. an ounce of 100,000 lbs."
+! infidellityof > infidellity of
+
+@r 1667-10-22 | culture | The Hague
+A gold medal and chain for Commander Crijnssen, who took Suriname
+"In compliance with a resolution of the States General .. for their great services"
+! he was presented > Commander Crijnssen was presented
+! Lichtenbfrg > Lichtenberg
+
+@r o1667-9-13 | battle | Rémire
+The governor of Cayenne follows the English boats along the shore through mud and mangroves until his men are worn out
+"which proceeded along the coast for about three miles .. impetuous leader"
+! which proceeded > The English boats proceeded
+! De Lbzy > De Lezy
+
+@r o1667-9-15 | battle | Cayenne
+A Swiss sergeant wants to hold the fort of Cayenne; the others make him carry the white flag to the English
+"A Swiss Sergeant named Ferant .. prisoners of war"
+! Febant > Ferant
+! obtain a honourable > obtain an honourable
+
+@r o1667-9-17 | politics | Cayenne
+The English burn Cayenne; an Indian prince, John Vander Goose, offers to rule the island until they come back
+"While this destruction was going on the Admi // Prince famous in those parts .. until the English came back"
+! the Admi Prince > the Admiral was visited by an ‘Indian Prince
+! John Vander GOOSE > John Vander Goose
+! amity.' He > amity.’ He
+
+@r o1667-10-15 | politics | Torarica
+William Byam asks for his own trial in Suriname for having surrendered the fort, and is cleared with honour
+"A Court-Martial was held .. an honourable person"
+! Lieutenant-Greneral > Lieutenant-General
+
+@r 1668 | violence | ~Berg en Dal
+The English strip and burn their plantations in Suriname before they hand it over to the Dutch
+"To prevent the Dutch having any advantage .. buildings on their estates"
+! aod the > and the
+! Uolony > Colony
+
+@r 1668-5-1 | politics | ~Suriname River
+Suriname is handed back to the Dutch; governor and settlers may take their colours, arms and goods away
+"on the 1st of May it was agreed .. belonged to the fort"
+
+@r 1668-5 | politics | ~Suriname River
+Major Needham comes to Suriname from Barbados with 20 men; the Dutch take his sloop and send him to Zeeland
+"Major Needham arrived off the coast .. sent to Zeeland"
+! the exui of > the end of
+! CoDBiNGTON > Codrington
+
+@r 1668-8-1 | politics | ~Suriname River
+Crijnssen sends Major Bannister to Zeeland as a prisoner for asking that the English may leave Suriname
+"charged him with acting beyond his sphere .. as a prisoner to Zeeland"
+! charged him with > Crijnssen charged Major Bannister with

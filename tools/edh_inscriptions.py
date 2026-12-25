@@ -36,6 +36,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from epica_quakes import MONTH, country_names                    # noqa: E402
@@ -236,7 +237,58 @@ FLEETS = [(re.compile(r), n) for r, n in FLEETS]
 ENGLISH = {'Roma': 'Rome', 'Athenae': 'Athens', 'Carthago': 'Carthage', 'Antiochia': 'Antioch',
            'Hierosolyma': 'Jerusalem', 'Constantinopolis': 'Constantinople', 'Corinthus': 'Corinth',
            'Neapolis (Campania)': 'Naples'}
-GERMAN = {'Insel': 'island', 'Umgebung': '', 'Fluss': 'river'}
+# what EDH writes behind a name: an island, a valley, "used again there"
+GERMAN = {'Insel': 'island', 'insula': 'island', 'Umgebung': '', 'Fluss': 'river', 'Tal': 'valley',
+          'sekundär verwendet': ''}
+NEAR = re.compile(r',\s*(bei|inter|zwischen|(süd|nord)?(öst|west)lich( von)?|(süd|nord)lich( von)?)\s*\??$')
+BETWEEN = re.compile(r',\s*(inter|zwischen)\s*\??$')
+
+# Points of the database that are wrong (inscriptions of Thebes and Pella in Syria, of Ptolemais in the Aegean, a town
+# of Jaén in Galicia) or rounded into the sea: number of the inscription: longitude, latitude (Wikidata, CC0), and 1
+# where the stone was found near the town whose point this is.
+POINTS = {
+    1007: (-6.821, 34.007),        # Sala: Chellah by Rabat
+    1149: (-1.703, 38.512, 1),     # on the road from Cartagena to Chinchilla (the stone is at Albacete): Hellín
+    2412: (34.706, 40.12),         # Çomar, today Yeşilyurt, by Alaca
+    2432: (-3.468, 37.792),        # Albanchez de Mágina, once Albánchez de Úbeda
+    2974: (-5.775, 36.09),         # Baelo Claudia
+    4466: (13.848, 41.154),        # Sinuessa
+    12033: (-3.193, 43.331, 1),    # Las Muñecas by Castro Urdiales: Otañes, where the stone stands
+    18137: (20.951, 32.709),       # Ptolemais (Tolmeita)
+    18544: (32.57, 36.11),         # Charadrus
+    25362: (9.182, 36.726, 1),     # Vaga (Béja)
+    31207: (5.523, 34.637),        # Gemellae
+    31513: (5.706, 35.225, 1),     # Calceus Herculis (El Kantara)
+    31516: (5.706, 35.225),
+    37039: (28.489, 38.575),       # Maionia (Gökçeören)
+    39648: (6.639, 36.627),        # Celtianis: El-Meraba by Beni Oulbane
+    39649: (6.639, 36.627),
+    39653: (6.639, 36.627),
+    41268: (-3.315, 38.184),       # Navas de San Juan
+    41688: (6.639, 36.627),
+    41693: (6.639, 36.627),
+    43927: (28.064, 37.313),       # Stratonicea
+    44140: (30.837, 30.435),       # Terenouthis (Kom Abu Billo)
+    44141: (30.837, 30.435),
+    50026: (34.122, 44.428),       # Charax
+    51482: (35.922, 36.124),       # Seleucia Pieria
+    51511: (21.967, 32.9, 1),      # Apollonia (Marsa Susa)
+    52560: (27.256, 37.385),       # Didyma
+    55594: (-5.9, 34.999),         # Oppidum Novum (Ksar el-Kebir)
+    55630: (35.733, 31.267, 1),    # Rabba
+    55972: (35.617, 32.45),        # Pella
+    55973: (35.617, 32.45),
+    58325: (23.318, 38.321),       # Thebes
+    58337: (22.133, 37.4),         # Megalopolis
+    64195: (22.133, 37.4),
+}
+APAMEA = 47967, 52981, 53009, 53019, 53020, 53021, 53022, 53023, 53024, 53025
+POINTS.update((n, (36.4, 35.417)) for n in APAMEA)      # they stand at the Euphrates
+# ... and countries: Naissus in Bulgaria, Maionia in Greece, Mérida in Portugal, Jericho and Beirut in Syria
+LANDS = {31629: 'JO', 35937: 'RS', 37039: 'TR', 46546: 'ES', 48622: 'PS', 51851: 'LB'}
+# "Izra?": the point and the place where the stone is kept are Azraq; Apamea is not Hama, but lies in its province
+FOUND = {31629: 'Qasr el-Azraq'}
+FOUND.update((n, "Qal'at al-Madiq") for n in APAMEA)
 
 
 def cleaned(t):
@@ -310,46 +362,94 @@ def joined(names):
     return names[0] if len(names) == 1 else ', '.join(names[:-1]) + ' and ' + names[-1]
 
 
+def plain(s):
+    return ''.join(c for c in unicodedata.normalize('NFD', s.lower()) if not unicodedata.combining(c))
+
+
+def tidy(s):
+    """(the name without EDH's German words behind it, 'near' it?, uncertain?, 'brought from' it?, territory)."""
+    s, territory = s.strip().lstrip('`').replace('Ã¶', 'ö'), None
+    m = re.fullmatch(r'(.*?),\s*bei\s*\((Civitas [^()]*)\)', s)
+    if m:                                        # "Alta Ripa, bei (Civitas Nemetum)"
+        s, territory = m.group(1) + ', bei', m.group(2)
+    s = re.sub(r'^(.*?),\s*bei\s*(\([^()]*\))(\??)$', r'\1 \2, bei\3', s)      # "Gerze, bei (Kôm el Kharâba)?"
+    unsure = '?' in s
+    moved = bool(re.search(r',\s*aus\s*\??$', s))
+    s = re.sub(r',\s*aus\s*\??$', '', s)
+    near = bool(NEAR.search(s))
+    s = re.sub(r'\s*\?\s*', ' ', NEAR.sub('', s)).strip()
+    for de, en in GERMAN.items():
+        s = re.sub(r',\s*' + de + r'$', (' (' + en + ')') if en else '', s)
+    return s, near, unsure, moved, territory
+
+
+def today(modern):
+    """The modern name; "Roma, Ostia" is the city and then the place in it: Ostia, Roma."""
+    m, near, _, moved, _ = tidy(modern)
+    if ',' in m:
+        m = ', '.join(reversed([p.strip() for p in m.split(',')]))
+    return m, near or moved
+
+
+def pair(s):
+    """Two names of EDH's "A - B, inter" (a stone found on the road between them), or None."""
+    parts = s.split(' - ')
+    if len(parts) != 2 or not BETWEEN.search(s):
+        return None
+    return parts
+
+
 def place(antik, modern):
-    """(name for the label, 'near'?, the find spot in words for the description)."""
-    def tidy(s):
-        s = s.strip()
-        near = bool(re.search(r',\s*(bei|inter|zwischen)\??$', s))
-        s = re.sub(r',\s*(bei|inter|zwischen)\??$', '', s).strip()
-        unsure = '?' in s
-        s = re.sub(r'\s*\?\s*', ' ', s).strip()
-        for de, en in GERMAN.items():
-            s = re.sub(r',\s*' + de + r'$', (' (' + en + ')') if en else '', s)
-        return s, near, unsure
-    antik = (antik or '').split(' - ')[0].strip()
-    modern = (modern or '').split(' - ')[0].strip()
+    """(name of the place, the words 'at NAME' for the label, the find spot in words for the description)."""
+    antik, modern = (antik or '').strip(), (modern or '').strip()
+    road, now = pair(antik), pair(modern)
+    if road:
+        road = [ENGLISH.get(a, a) for a in (tidy(a)[0] for a in road)]
+        if road[0] == road[1]:                   # "Aquincum, bei - Aquincum, inter": near Aquincum
+            antik, road = antik.split(' - ')[0], None
+    if now:
+        now = [today(m)[0] for m in now]
+    antik, modern = antik.split(' - ')[0].strip(), modern.split(' - ')[0].strip()
+    m, m_near = today(modern) if modern else ('', False)
+    if road or (now and not antik) or (now and tidy(antik)[3]):
+        a, b = road or now
+        at = where = f'between {a} and {b}'
+        if road and now:
+            where += f" (between today's {now[0]} and {now[1]})"
+        elif road and m:
+            where += f', {"near" if m_near else "at"} {m}'
+        elif antik:
+            where += f', brought there from {tidy(antik)[0]}'
+        return m or a, at, where
     territory = None
     if re.fullmatch(r'\(.*\)', antik):
         territory, antik = antik[1:-1], ''
-    moved = bool(re.search(r',\s*aus$', antik))
-    a, a_near, a_unsure = tidy(re.sub(r',\s*aus$', '', antik)) if antik else ('', False, False)
-    m, m_near, _ = tidy(modern) if modern else ('', False, False)
-    if ',' in m:                               # "Roma, Ostia": the place, then the city
-        parts = [p.strip() for p in m.split(',')]
-        m = ', '.join(reversed(parts))
+    a, a_near, a_unsure, moved, inside = tidy(antik) if antik else ('', False, False, False, None)
+    territory = territory or inside
     a0, a = a, ENGLISH.get(a, a)
     use_a = a and not moved and not a_unsure
     name = a if use_a else (m or a)
     near = (a_near if use_a else m_near) if name else False
     if not name:
-        return None, False, None
+        return None, None, None
     words = name
-    if use_a and m and m.split(',')[0][:4].lower() not in (a[:4].lower(), a0[:4].lower()):
-        words += f' (today {m})'
+    if use_a and now:
+        words += f" (between today's {now[0]} and {now[1]})"
+    elif use_a and m and plain(m.split(',')[0][:4]) not in (plain(a[:4]), plain(a0[:4])):
+        words += f" (near today's {m})" if m_near and not near else f' (today {m})'
     if name == a and not use_a:
         words += ' (the place is uncertain)' if a_unsure else ' (where it was brought from)'
     elif moved and a:
-        words += f', brought there from {a}'
+        words += f', {"perhaps " if a_unsure else ""}brought there from {a}'
     elif a_unsure and a:
-        words += f', perhaps ancient {a}'
+        words += f', perhaps {"near " if a_near else ""}ancient {a}'
     if territory:
         words += f', in the territory of the {territory}'
-    return name, near, ('near ' if near else 'at ') + words
+    how = 'near ' if near else 'at '
+    if name.endswith(' (island)'):               # "Samothracia, insula"
+        name = name[:-9]
+        words, how = words.replace(' (island)', ''), 'on the island of '
+    return name, how + name, how + words
 
 
 def main():
@@ -387,12 +487,13 @@ def main():
             except ValueError:
                 stats['left out: no point'] += 1
                 continue
-            name, near, where = place(r['fo_antik'], r['fo_modern'])
+            hd = int(r['hd_nr'][2:])
+            name, at, where = place(r['fo_antik'], FOUND.get(hd, r['fo_modern']))
             if not name:
                 stats['left out: no place name'] += 1
                 continue
             text = cleaned(r['atext'])
-            at = ('near ' if near else 'at ') + name
+            lo, la = POINTS.get(hd, (lo, la))[:2]
             emp = emperors(text, y) if y <= 476 else []
             noun = (r['denkmaltyp'] or '').rstrip('?')
             label = what = None
@@ -495,7 +596,7 @@ def main():
                        (f'{MONTH[int(m) - 1]} ' if m.isdigit() and 1 <= int(m) <= 12 else '') + \
                        (str(y) if y > 0 else f'{-y} BC')
             iso = r['land'].strip().upper()
-            iso = {'RKS': 'XK'}.get(iso, iso)
+            iso = LANDS.get(hd) or {'RKS': 'XK'}.get(iso, iso)
             if not re.fullmatch(r'[A-Z]{2}', iso) or iso not in names:
                 iso = modern.near(lo, la)
             country = names.get(iso)
@@ -517,6 +618,8 @@ def main():
                         rec['dd'] = int(dd)
             if iso:
                 rec['mc'] = iso
+            if len(POINTS.get(hd, ())) == 3:
+                rec['ap'] = 1
             key = (label, y, rec.get('ya'), round(lo, 2), round(la, 2))
             groups.setdefault(key, []).append(rec)
             stats[f'kept: {kind}'] += 1

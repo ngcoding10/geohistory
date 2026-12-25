@@ -326,7 +326,8 @@ def main():
         raw['names'] = names
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
-    from build_events import good_label, narrow_locs, parse_point, pick_main, split_pairs, to_date
+    from build_events import (century_note, good_label, narrow_locs, parse_point, parse_time, pick_main, split_pairs,
+                              to_date)
     from classify import military_strike
     from open_data import Modern
     from wd_early import label_of
@@ -347,8 +348,13 @@ def main():
             continue
         label = label[0].upper() + label[1:]
         dates = collections.defaultdict(list)
+        century = {}
         for prop, val, prec, cal in split_pairs(r.get('dates'), 4):
             dt = to_date(val, prec, cal)
+            if dt and int(prec) == 7:       # known to the century: its middle, with a note
+                y, note = century_note(parse_time(val)[0], 7)
+                dt = (y, 0, 0, 1)
+                century[y] = note
             if dt:
                 dates[prop].append((int(prec), dt))
         main, more_ends = pick_main(dates)
@@ -397,6 +403,8 @@ def main():
         ends = [dt[0] for _, dt in dates['P582']] + more_ends
         if ends and max(ends) > y:
             e['y2'] = max(ends)
+        if approx and y in century:
+            e['dn'] = century[y] + (f' to {century[e["y2"]]}' if e.get('y2') in century else '')
         if r.get('desc'):
             e['d'] = short_desc(r['desc'])
         if r.get('enwiki'):

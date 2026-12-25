@@ -57,9 +57,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, write_json  # noqa: E402
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
-from place_fix import mend as mend_places  # noqa: E402
+from line_dates import mend as mend_dates   # noqa: E402
+from place_fix import found as found_places, mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
-from us_place import us_state  # noqa: E402
+from us_place import shore, us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
 from build_writeups import date_flag  # noqa: E402
 from classify import retype, rule_type  # noqa: E402
@@ -77,7 +78,8 @@ TL = os.path.join(DATA, 'timelines')
 
 def added_records():
     """The records of tools/curated/added/*.json ({"source": ..., "events": [record, ...]}), in file order, those at
-    a namesake of their town put where they belong (tools/place_fix.py)."""
+    a namesake of their town put where they belong (tools/place_fix.py), those of timelines with their dates read in
+    full (tools/line_dates.py)."""
     d = os.path.join(TOOLS, 'curated', 'added')
     out, files = [], []
     for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
@@ -86,6 +88,7 @@ def added_records():
             out += recs
             files += [f] * len(recs)
     mend_places(out, files)
+    mend_dates(out, files)
     # one left out by hand must not push its twin out
     cur = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     left_out = {o['q'] for o in cur if o.get('drop')}
@@ -284,7 +287,8 @@ def apply_override(e, o):
     for k, v in fix.items():
         if v is None:
             del e[k]
-    e['on'] = o['note']
+    if o.get('note'):       # none: a place read by tools/event_places.py
+        e['on'] = o['note']
     if not moved or e.get('lo') is None:
         return
     if 'p' not in fix:
@@ -404,6 +408,7 @@ def compact_src(evs):
 def main(check=False):
     overrides = read_json(os.path.join(TOOLS, 'curated', 'event_overrides.json'))['overrides']
     drops = [o for o in overrides if o.get('drop')]
+    placed = found_places(overrides)   # read by tools/event_places.py: they go before the corrections by hand
     overrides = [o for o in overrides if not o.get('drop')]
     index = read_json(os.path.join(EV, 'index.json'))
     blocks = {b['f']: read_json(os.path.join(EV, b['f'])) for b in index['blocks']}
@@ -446,14 +451,17 @@ def main(check=False):
     # map does not (curated/modern_fix.json, tools/modern_patch.py: Crimea in Ukraine, the Golan Heights in Syria),
     # as build_events.py places it now; one set by hand wins (an override that moves a point sets it). Before the
     # states below: an event after 2019 takes the state drawn at its point when it is in its modern country
-    mc_by_hand = {o['q'] for o in overrides if 'mc' in o['set']}
+    mc_by_hand = {o['q'] for o in placed + overrides if 'mc' in o['set']}
     redrawn = Counter()
 
     def set_mc(e, mc, why):
         before = copy.deepcopy(e)
         if e['i'] not in {x['i'] for _, x in changed}:
             first.setdefault(e['i'], before)
-        e['mc'] = mc
+        if mc:
+            e['mc'] = mc
+        else:                       # the point of a sea (curated/modern_towns.json)
+            e.pop('mc', None)
         meta_pairs.append((before, copy.deepcopy(e)))
         redrawn[(before.get('mc'), mc)] += 1
         log.append(f'{e["i"]} {e["l"]}: mc {before.get("mc")!r} -> {mc!r} ({why})')
@@ -582,10 +590,11 @@ def main(check=False):
     if tidied:
         log.append(f'descriptions tidied: {len(tidied)}, of which {len(cut_back)} cut in the middle of a word were taken '
                    'back to the last whole word')
-    for o in overrides:
+    for o in placed + overrides:
         e = by_id.get(o['q'])
         if e is None:
-            log.append(f'{o["q"]}: not in the data (left out by the build?)')
+            if o.get('note'):
+                log.append(f'{o["q"]}: not in the data (left out by the build?)')
             continue
         fix = o['set']
         if 'p' in fix and 'pw' not in fix:
@@ -674,7 +683,7 @@ def main(check=False):
     # (one that dedupe_events.py takes out comes in again here each time)
     added = []
     fixes = defaultdict(list)
-    for o in overrides:
+    for o in placed + overrides:
         fixes[o['q']].append(o)
     for e0 in added_records():
         if e0['i'] in by_id or e0['i'] in dropped:
@@ -689,6 +698,8 @@ def main(check=False):
         mc = modern_today(e.get('mc'), e.get('lo'), e.get('la'))
         if mc:
             e['mc'] = mc
+        else:
+            e.pop('mc', None)
         if e.get('lo') is not None and not e.get('p'):
             t = territory(e['lo'], e['la'], e['y'])
             if t:
@@ -704,16 +715,17 @@ def main(check=False):
     if added:
         log.append(f'{len(added)} record(s) added from tools/curated/added/')
     # one added earlier takes what its file now gives (tools/topic_years.py reads its article better as it improves):
-    # its name, date, place, text and rank, and who took part; but what an override sets stays
+    # its name, type, date, place, text and rank, and who took part; but what an override sets stays
     added_ids = {e['i'] for e in added}
     by_hand = defaultdict(set)
-    for o in overrides:
+    for o in placed + overrides:
         by_hand[o['q']] |= set(o['set'])
     for e0 in added_records():
         cur = by_id.get(e0['i'])
         if cur is None or e0['i'] in added_ids:
             continue
-        now = {k: e0.get(k) for k in ('y', 'm', 'dd', 'ya', 'lo', 'la', 'mc', 'loc', 'ap', 'mi', 'pa', 'po')}
+        now = {k: e0.get(k) for k in ('t', 'y', 'm', 'dd', 'y2', 'ya', 'dn', 'lo', 'la', 'mc', 'loc', 'ap', 'mi',
+                                      'pa', 'po')}
         now['l'] = tidy_label(e0['l'])
         now['mc'] = modern_today(now['mc'], now['lo'], now['la'])
         if e0.get('d'):
@@ -746,6 +758,8 @@ def main(check=False):
         meta_pairs.append((before, copy.deepcopy(cur)))
         if before['l'] != cur['l']:
             log.append(f'{cur["i"]}: name {before["l"]!r} -> {cur["l"]!r}')
+        if before['t'] != cur['t']:
+            log.append(f'{cur["i"]} {cur["l"]}: t {before["t"]!r} -> {cur["t"]!r} (as its file gives it)')
         if any(before.get(k) != cur.get(k) for k in ('y', 'm', 'dd')):
             log.append(f'{cur["i"]} {cur["l"]}: date now {[cur.get(k) for k in ("y", "m", "dd")]}, was '
                        f'{[before.get(k) for k in ("y", "m", "dd")]}')
@@ -866,6 +880,21 @@ def main(check=False):
         d['ongoing'] = [x if x['i'] in touched or x['i'] not in kept else kept[x['i']] for x in ong]
     if surprise:
         sys.exit(f'event_patch: the ongoing lists of {", ".join(surprise[:5])} differ from the build\'s rule; run the full build')
+
+    # an event of the USA just off a state's outline, which the maps draw a little inside the coast and the great
+    # rivers (New York at the tip of Manhattan, Charleston), takes the state whose shore it is
+    c_by_hand = {o['q'] for o in overrides if 'c' in o['set']}
+    ashore = Counter()
+    for d in blocks.values():
+        for e in d['events'] + d['ongoing']:
+            if e.get('mc') == 'US' and e.get('lo') is not None and not e.get('c') and e['i'] not in c_by_hand:
+                st = shore(e)
+                if st:
+                    e['c'], e['ci'] = st
+                    ashore[st[0]] += 1
+    if ashore:
+        log.append(f'the state whose shore they stand off, for {sum(ashore.values())} events of the USA: '
+                   + ', '.join(f'{n} {k}' for n, k in ashore.most_common()))
 
     # write-ups move with their event
     wi = read_json(os.path.join(WU, 'index.json'))
@@ -1143,7 +1172,7 @@ def main(check=False):
                  for k in meta for kk in (meta[k] if isinstance(meta[k], dict) else [None])
                  if (meta[k].get(kk) if kk is not None else meta[k]) != (meta0.get(k, {}).get(kk) if kk is not None else meta0.get(k))]
     if not changed and not removed and not added and not resynced and not ruled_changed and not terms_fixed and not rulers_fixed and \
-            not meta_diff and not tidied and not renamed and \
+            not meta_diff and not tidied and not renamed and not ashore and \
             {str(y): n for y, n in sorted(per_year.items())} == index['counts']:
         print('event_patch: every override is already in the data')
         return

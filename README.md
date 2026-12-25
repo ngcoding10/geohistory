@@ -885,11 +885,14 @@ neither say
   `tools/event_patch.py` for the data as built), and five events placed by a war in Crimea follow it.
   The outlines are coarse at the borders and leave out small islands besides: until 22 December 2026 Basel's events
   read "today France", El Paso's "today Mexico", those of the Vatican "today Italy", and Orkney's and the Azores'
-  had no country at all. `tools/curated/modern_towns.json` lists 943 points of our events near a border with the
-  country each is in (found by comparing the map with Natural Earth's finer one, 1:10m, and settled by Wikidata's
-  country of the place or by hand, as the finer map errs too), and 105 boxes around islands; about 2,090 events have
-  another country by it and about 1,260 have one at last. Macau has a rule of its own beside Gibraltar's. Events at
-  sea have none, nor have those on islands that several countries claim.
+  had no country at all. `tools/curated/modern_towns.json` lists 1,511 points of our events near a border with the
+  country each is in, and 105 boxes around islands. 943 of the points were found by comparing the map with Natural
+  Earth's finer one, 1:10m, and settled by Wikidata's country of the place or by hand, as the finer map errs too;
+  the other 568 by asking Wikidata for the items within 1.5 km of 15,140 points near a border, where their country
+  was not ours, and read one by one. About 2,970 events have another country by it, about 1,260 have one at last, and
+  some 590 at 31 points of a sea, which name no country (the English Channel, the Bay of Bengal), have none any more.
+  Macau has a rule of its own beside Gibraltar's. Events at sea have none, nor have those on islands that several
+  countries claim.
   The 1:50m map also leaves out Gibraltar, Ceuta, Melilla, the Peñón de Vélez de la Gomera and Alboran
   Island, so an event there was given the nearest country: until 8 December 2026 the 44 events at Gibraltar
   (the sieges, Operation Flavius, the referendum of 2002) read "today Spain" and the 39 at Ceuta,
@@ -1087,7 +1090,7 @@ neither say
   each checked against the items' pages; a tenth, a second "Holocaust" in 1933, is the Russian Wikipedia's
   article on the Nazi genocides and is named so.
   `tools/curated/event_overrides.json`
-  holds them with the other hand corrections (3,753 in all), each with its source, and the app shows each
+  holds them with the other hand corrections (5,541 in all), each with its source, and the app shows each
   with the event, marked "corrected by hand". `tools/event_patch.py` puts new corrections into the built
   data without the build's caches: a re-dated event moves to the event file of its new year with its
   write-up, its timeline rows and its search entry, and takes the state drawn at its place in the new
@@ -1616,7 +1619,7 @@ neither say
   today's countries, 6 of them towns) and 30 first mentions (8 in one country) are kept, the best known first; but
   the cap of a year is the world's, and Europe's best-known items filled it (a temple in Japan on 2 or 3 editions
   lost its place to a church in Germany on 5), so outside Europe an item past the cap of the year is kept too, the
-  cap of its country still holding: 18,745 and 8,809 records (271 of them past the cap, 222 in East Asia, most of
+  cap of its country still holding: 18,741 and 8,809 records (271 of them past the cap, 222 in East Asia, most of
   them temples and castles of Japan in the 1500s). A building whose name many towns share (a church named for its saint, "Stadtkirche",
   "Kloster") gets its town in brackets: "Marienkirche (Lödla) first mentioned in writing". The text is the item's English description and the date Wikidata gives. A building
   scores as the other foundings do (0.4 a Wikipedia edition); a settlement counts only its editions beyond 20, as
@@ -2474,6 +2477,291 @@ neither say
   in a line from elsewhere (the founding of Ayutthaya, its fall, the duel) are told again as the chronicles have them.
   Labels, places and notes are ours, and some of the notes come from general knowledge; 45 records are marked
   approximate.
+- Old books read for a thin region: `tools/annals.py NAME` turns a file of picks, `tools/curated/annals/NAME.txt`,
+  into `tools/curated/added/NAME.json`. The head of the file names the books, the leaves of their scans on the
+  Internet Archive, the running heads to leave out and the places with their points; a pick has the date, the type,
+  the place, a label of ours and the first and last words of a passage. The tool takes the passage from the scan as
+  it stands, joins broken words, leaps footnotes, mends broken figures ("163 1", "April nth") and stops when the
+  words are not on the page; everything else that the scan or the book has wrong is corrected in the file, pick by
+  pick, where it can be seen. Every text was then read through once, a few doubtful years were looked up on the
+  picture of the page, and every pick was held against the events that we had within a year and 150 km, so that
+  nothing is told twice without need. A date that the source gives only roughly shows "c.". Labels, places and notes
+  are ours. So far:
+- Indonesia and its neighbours, 1304 to 1785: for these years our events had 949 in today's Indonesia, Malaysia,
+  Brunei, Singapore and East Timor, more than half of them births, deaths, foundings and rulers. `indonesia.txt`
+  takes 174 records ('tp1ia…') from the chronological table that John Crawfurd, British resident at the court of
+  Yogyakarta, put at the end of the second volume of his History of the Indian Archipelago (1820, public domain): the
+  kings of Ternate and the clove trade, the Portuguese and Aceh before Malacca, Mataram and its wars, the Dutch in
+  Banda, Ambon and Makassar, the Chinese war of 1740 to 1743, the partition of Java. The table is short and dry, sees
+  the islands from the Dutch and British side, and is often a year or two out. Fourteen records stand in another year
+  than in the table, by modern accounts, and each says under which year Crawfurd has it; notes tell where others
+  differ. Accessions, governors and what we had already are left out, and so are entries that are plainly wrong
+  (Borobudur built in 1338, Malacca founded in 1252). Before 1500 the table rests on the tradition of Ternate and
+  Java.
+- Kongo and Angola, 1482 to 1764: today's Angola had 112 events for these years, most of them kings, governors and
+  foundings. `kongo.txt` takes 169 records ('tp1cg…') from E. G. Ravenstein's sketches of the history of Kongo and
+  Angola and from the book that they go with, The Strange Adventures of Andrew Battell of Leigh (Hakluyt Society,
+  1901, public domain); Battell was an English prisoner of the Portuguese in Angola from about 1590 to 1610, and six
+  of the records are in his own words. They tell of the first ships and the Christian kings of Kongo, the Jagas, the
+  conquest of Angola by war and by the trade in slaves, Queen Nzinga, the Dutch years, the Capuchins and the fall of
+  Kongo and Ndongo. Ravenstein worked from Portuguese and Italian sources, and nearly all of it is seen through their
+  eyes; his spelling of names is his own. Four years in the book are plainly slips (it prints 1496 for 1596, 1559 for
+  1599, 1682 for 1692 and, for the first copper coins, 1624 for 1694); those four records and three more, whose year
+  or day comes from later writers, say so. Battell gives hardly any years; those of his six records are worked out
+  from his story and show "c.". 70 records are marked approximate, most of them because a district is known but not
+  the village.
+- The Pacific, 1526 to 1777: the islands of Polynesia, Melanesia and Micronesia had 53 events for these 250 years.
+  `pacific.txt` takes 632 records ('tp1pa…') from six works in twelve volumes, all in the public domain: James
+  Burney's Chronological History of the Voyages and Discoveries in the South Sea (5 volumes, 1803 to 1817), and with
+  it the journals that he translates or quotes (Tasman, Dampier, Father Cantova on the Caroline Islands), gives about
+  half; the rest comes from the Hakluyt Society's editions of the discovery of the Solomon Islands (Amherst and
+  Thomson, 1901), the voyages of Quirós (Markham, volume 1, 1904), González at Easter Island and the Spaniards at
+  Tahiti (Corney, 1908 and 1913 to 1915) and the East and West Indian Mirror (de Villiers, 1906). 422 records stand on
+  the islands, 151 of them in today's French Polynesia, 79 in the Solomon Islands and 47 on Guam; the others follow
+  the ships along the coasts of Chile, Mexico, the Philippines and Indonesia and over the open sea. 443 have a day;
+  English days before 1752 are turned into ours, and the ships kept the day of the harbour they had come from, which
+  west of the date line can be one off. Everything is told from the decks of European ships: what the islanders
+  thought of it stands here only as the visitors heard it, in the words of their time ("natives", "Indians"), and many
+  entries tell of islanders shot, robbed or carried off. Which island an old ship saw is often uncertain; the places
+  follow the editors of the books or later studies, a note says where they differ, and 185 records are marked
+  approximate.
+- The great voyages, 1764 to 1780: Byron, Wallis, Carteret, Bougainville and Cook's three voyages. For the islands
+  of the South Sea, Australia, New Zealand, Hawaii, Alaska and Kamchatka the site had 57 events with a place in
+  these seventeen years (without the Pacific set above). `voyages.txt` takes 788 records ('tp1vg…') from the books
+  of the voyages themselves, all in the public domain and read as Project Gutenberg's clean copies that the Internet
+  Archive keeps: Cook's journal of the first voyage (edited by W. J. L. Wharton, 1893; 95 records), his Voyage
+  towards the South Pole (1777; 160), and for the others the reprints in Robert Kerr's General History and
+  Collection of Voyages (volumes 12, 13, 15, 16 and 17, 1814 to 1816): 108 of Byron, Wallis and Carteret, 22 from an
+  abstract of Bougainville, 403 of Cook's last voyage, 188 of them told by James King, who goes on with the story
+  from Hawaii. 136 stand in today's French Polynesia, 91 in Hawaii, 68 in Kamchatka and the Russian north, 62 in New
+  Zealand, 48 in Tonga, 42 in Alaska, 33 in Australia, 31 in Chile, 68 on the open sea. They were chosen for what
+  was seen and done and not only for landfalls: meals, tattoos, houses, canoes and prices, thefts and shootings,
+  ice, scurvy, tame birds, the first iron and the first pigs; thirteen go back to what King was told in Kamchatka of
+  the years 1648 to 1741. The words are those of the books, cut with "…" where something is left out; the labels,
+  today's names of places and people (Tu, Mai, Kalaniʻōpuʻu, the Itelmens) and the notes are ours. 701 have a day,
+  70 a month, three show "c.". Cook's first journal counts its days from noon to noon, so that an afternoon stands
+  under the next day's date; the record keeps the date of the journal. 276 are marked approximate, among them all
+  points at sea, which follow the ships' own bearings and reckoning. The places were set by hand and compared with
+  Wikidata (CC0), which has nothing for most capes and stretches of sea. Left out are what the site tells already,
+  the sexual trade between crews and islanders, except where Cook tries to keep disease ashore or King owns that it
+  had come with them, insults on the looks and habits of the people, and the details of the mutilated dead. As in
+  the item on the Pacific above, everything is told from the ships' decks; what those on the beach thought is only
+  guessed at in these books, and about whom the muskets hit there is often no more than a line.
+- The first European voyages to Africa, Arabia and India, 1419 to 1617. For the coast from Mozambique to Somalia, with
+  Madagascar, the site had 61 events with a place in these two centuries, for Arabia's shores from Yemen to Kuwait
+  110. `kerr.txt` takes 637 records ('tp1kv…') from two public-domain books, read as Project Gutenberg's clean copies
+  that the Internet Archive keeps. 73 are from the diary of a man of Vasco da Gama's fleet, with five from letters of
+  1499 and the notes, in E. G. Ravenstein's translation (Hakluyt Society, 1898). The rest are from volumes 2 and 6 of
+  Robert Kerr's General History and Collection of Voyages (1811 and 1812): 58 of Ambrogio Contarini, whom Venice sent
+  to Persia through Poland, Kaffa and Georgia in 1474 and who came home by Astrakhan and Moscow; 46 of Alvise
+  Cadamosto, a merchant on the Senegal and the Gambia in 1455 and 1456; 28 of a Venetian officer pressed into the
+  Ottoman fleet that sailed against Diu in 1538; 22 from João de Castro's log of the voyage to Suez in 1541; 22 from
+  smaller reports of Sierra Leone, São Tomé and Lisbon; and 383 as Portuguese historians tell it, 299 of them Manuel
+  de Faria e Sousa and 59 Fernão Lopes de Castanheda. 194 stand in India, 177 in Africa south of Morocco and Egypt, 70
+  in Arabia, Iran and Iraq, 40 on the open sea. They were chosen for what was seen, said and traded as much as for the
+  fighting: silent trade in salt, the price of a horse in slaves, a camel shown to envoys, a lock of a governor's
+  beard as a pledge. The words are those of the books, cut with "…" where something is left out; what stands in
+  brackets, the labels, today's names and the notes are ours. 198 have a day and 202 a month; 88, which the books give
+  without a year, show "c."; 212 are marked approximate. The historians wrote long after, and Kerr shortened them: the
+  siege of Diu of 1546 stands in the book under 1545. 32 such dates are corrected, from our own knowledge or
+  Wikipedia: 30 say so in a note, two show the right year in brackets. Contarini's whole journey is moved on by a
+  year, for Venice began the year in March. More of that kind surely remain. The places, too, were set by hand;
+  Wikidata (CC0) knows 167 of the 286 by the same name within 6 km, the others are capes, stretches of coast and sea,
+  lost ports and names it writes otherwise. Left out are what the site tells already, miracles and tall tales told as
+  fact, the worst of the cruelties, and the insults on peoples and faiths, of which these books are full. Everything
+  is told by those who came by sea with cannon, or by their admirers; that a town was burnt or its people carried off
+  is there told as a success.
+- The Portuguese on the coast of West Africa, 1415 to 1453. From Cape Bojador to Guinea-Bissau the site had 49 events
+  with a place before 1461, without those of the item above. `azurara.txt` takes 192 records ('tp1az…') from Gomes
+  Eanes de Zurara's Chronicle of the Discovery and Conquest of Guinea in the translation of C. R. Beazley and Edgar
+  Prestage (Hakluyt Society, 1896 and 1899; public domain; Project Gutenberg's clean copies, kept by the Internet
+  Archive). Zurara finished it in Lisbon in 1453 and had spoken with some of the men himself. 160 records are his; 26
+  come from Beazley's introduction (the lost galleys of the Vivaldi, 1291; the first voyages to the Canaries, 1341 to
+  1389; the charters for Madeira and the Azores) and six from the notes. 57 stand in today's Mauritania, 32 in
+  Western Sahara, 22 in Senegal, 38 in Portugal with Madeira and the Azores, 22 in the Canaries. They take the place
+  of 13 records of the item above, which told the same at second hand. Zurara seldom names a year: 98 records show
+  "c.", most of them of 1444 to 1446, set by the order of his chapters; 22 have a day. 117 are marked approximate, for
+  many of his capes and islands can only be guessed at; the names of today (Tidra, Nair and Arguin for his Tider, Naar
+  and Gete), the labels and what stands in brackets are ours. He wrote to praise Prince Henry, and most of what he
+  praises is the hunting of people: by his own count 927 were carried to Portugal by 1448. He also tells how they were
+  shared out at Lagos on 8 August 1444, mothers torn from their children, and that it made him weep. The records keep
+  both, in his words. Left out are his remarks on people's looks and faith and hearsay on marriage customs. That the
+  captives are "Moors" or "Guineas" is his way of speaking; where the translation has an old word for Africans that
+  is an insult today, the text has another in brackets.
+- Travellers to Africa, Arabia and the East, 1502 to 1712. `kerr79.txt` takes 1,366 more records ('tp1kw…') from
+  volumes 7, 8 and 9 of Kerr's collection (1812 and 1813), again in Project Gutenberg's clean copies. Volumes 2 and 6
+  have mostly historians; these have people who were there: Ludovico di Varthema of Rome at Mecca, Aden and Calicut
+  from 1503 (94 records), the Venetian merchant Cesare Federici in India and Pegu (62), Ralph Fitch and John Newbery,
+  who went from London by Aleppo and Hormuz to Goa (63), William Towerson on the coast of Guinea (46), William
+  Hawkins, William Finch, Sir Thomas Roe, Edward Terry and Thomas Coryat in the India of Jahangir (182), John Saris at
+  Banten and in Japan (114), Richard Cocks at Hirado (37), Peter Floris at Pattani (36), and other captains, merchants
+  and chaplains of the English company; 51 are Faria e Sousa's once more. 372 stand in India and the countries around
+  it, 235 in Southeast Asia, 216 in Africa and on its islands, 177 in Arabia, Persia and the Levant, 106 in Japan and
+  125 on the open sea. For these two centuries the site had 87 events with a place in today's Yemen, 32 in Madagascar,
+  two in Sierra Leone, one in the Comoros and none in Liberia. They tell what was eaten, paid, feared and believed: a
+  sale at Calicut without a word, by touching fingers under a cloth; hospitals for lame animals and birds at Cooch
+  Behar; coffee in a china dish on Socotra in 1608; an eclipse over Hirado; Jahangir, who doubts that there is a West
+  Indies until his guest says that he has been there. 704 have a day and 269 a month. The English kept the old
+  calendar and began the year on 25 March: their days are turned into ours (the text gives the old one), and January
+  to March stand in the year as we count it. 250, whose year had to be worked out, show "c."; 597 are marked
+  approximate. Some thirty dates that the book has wrong, or by the English year, are corrected and say so in a note;
+  the grounds are the calendar (Easter, weekdays, eclipses), the story itself or our own knowledge. More of them
+  surely remain. The places were set by hand; Wikidata (CC0) knows 267 of the 505 by the same name within 6 km. Left
+  out are what the site tells already, the insults on peoples and faiths, tales of sex, and torture and maiming in
+  their details; old words of contempt inside a passage are changed in brackets or for a plain word. All this is told
+  by people who had come to buy and who judged by the price and by their own faith; those they met speak only through
+  them.
+- The Guianas and Trinidad, 1530 to 1668: today's Guyana, Suriname and French Guiana and Trinidad had 25 events
+  between Columbus and 1668. `guianas.txt` takes 148 records ('tp1wi…') from James Rodway and Thomas Watt's
+  Chronological History of the Discovery and Settlement of Guiana (Georgetown, 1888, public domain), which strings
+  together what the travellers and the colonial papers say: Ordás and Berrío on the Orinoco, Dudley, Raleigh and
+  Keymis in 1595 and 1596, the Dutch on the Essequibo, the French at Cayenne, the English in Suriname until they
+  gave it up in 1668. 80 records stand in the four countries, 33 on the Orinoco and the coast of Venezuela, the
+  others where the ships were sent out (London, Zeeland) and on Barbados. 55 have a day (English days are turned into
+  ours), 13 show "c.", and 86 are marked approximate: a river is known, the village not. The book quotes its sources
+  at length but does not always say which, and it is not always right: left out as doubtful are a Dutch raid of 1579,
+  Dutch posts on the Pomeroon in 1580 and a colony of 2,000 in 1585 (later writers doubt them or put them in other
+  years), and with them what the site tells already. The slaves and the Indians of these stories speak only through
+  planters and captains.
+- The West Indies, 1610 to 1800: the islands from Puerto Rico's neighbours down to Grenada had 407 events for these
+  years, 275 of them births, deaths and foundings and most of the rest battles between the fleets. `west_indies.txt`
+  takes 393 records ('tp1sw…') from Captain Thomas Southey's Chronological History of the West Indies (3 volumes,
+  London, 1827, public domain), which puts together, year by year, what Du Tertre, Labat, Ligon, Long, Edwards and
+  the papers laid before Parliament tell. 296 stand on those islands, 28 on Haiti, Jamaica, Cuba and Puerto Rico, 24
+  in the Bahamas, Bermuda and the Turks Islands, 16 on Trinidad and Tobago, the others on the coasts around and in
+  Europe. They are about the first settlers and their hunger, the wars on the Caribs until the last of Saint Vincent
+  were shipped off in 1796, sugar and the slaves who died of it or rose, buccaneers, hurricanes, missionaries, and
+  islands that went from one crown to the other and back. 320 are in the words of the book; 73, where it is too long
+  or the scan too bad, are retold in our own words, and say so. 141 have a day (English days before 1752 are turned
+  into ours), six show "c.", 87 are marked approximate. Southey copies his sources without weighing them and often
+  has a story in the wrong year; about twenty records stand in another year than in the book, and each says so, but
+  others of that kind surely remain. Left out are what the site tells already, accessions and commissions, and what
+  we could not trust (the Dutch on Tobago in 1632 and 1642, a wreck of 1801 told under 1800). He was a naval
+  officer who wrote while slavery was still law, and his sources are governors, planters, priests and captains; when
+  a slave or a Carib is heard in these records, one of those wrote it down.
+- The River Plate, Paraguay and the coast of Brazil, 1535 to 1554. For 1500 to 1575 the site had some 90 events in
+  this whole region, nearly all of them foundings, births, deaths and governors. `riverplate.txt` takes 211 records
+  ('tp1pl…') from the men who were there, both in The Conquest of the River Plate, translated for the Hakluyt Society
+  by Luis L. Dominguez (1891; Project Gutenberg's clean copy, kept by the Internet Archive): 83 from Ulrich Schmidt of
+  Straubing, who came as a soldier with Pedro de Mendoza's fleet and went home after eighteen years; 122 from the
+  Commentaries of Álvar Núñez Cabeza de Vaca, written by his secretary Pero Hernández, on the march from the coast by
+  the Iguazu Falls to Asunción, his two years as governor and his voyage home in irons; and 6 from Hernando de
+  Ribera's sworn account of his march of 1543 and 1544. 79 stand in Paraguay, 70 in Brazil, 24 in Argentina, 16 in
+  Bolivia, 7 in Spain, 4 in Uruguay, 8 in four other countries and 3 at sea. 68 have a day and 125 a month; 151 show
+  "c.", and 132 are marked approximate, for most of the peoples they met left no town, and their villages stand at the
+  nearest place we know. Schmidt gives few years and gets several wrong (his fleet sails in 1534; it was 1535); the
+  years are those of the Commentaries and of today's accounts, and the record says where the book differs. The two
+  tell the quarrel over the governor's arrest from opposite sides, and the labels say whose word it is. Left out are
+  tales of cannibals, women and girls given away, torture, and abuse of whole peoples.
+- Oman, Zanzibar and the Gulf, 630 to 1857. Before 1800 the site had 54 events with a place in Oman that are not
+  births or deaths. `oman.txt` takes 730 records ('tp1om…') from two histories, scanned by the Internet Archive: 398
+  from the chronicle of the imams and sayyids by the Omani Salil ibn Razik, in George Percy Badger's translation with
+  his introduction and notes (Hakluyt Society, 1871), and 332 from The Countries and Tribes of the Persian Gulf by
+  Colonel S. B. Miles, long the British agent at Muscat (1919). They run from the coming of Islam through the first
+  imams, the Portuguese at Muscat, the Ya'ariba who drove them out and took Mombasa, the Persian war and Ahmad bin
+  Said, to Said bin Sultan, who ruled from Zanzibar and died in 1856. 522 stand in Oman, 44 in the Emirates, 42 in
+  Iran, 20 in Kenya, 14 in India, 12 each in Bahrain, Saudi Arabia and Tanzania, 11 in Iraq, 21 in 10 other countries
+  and 20 at sea; 82 are before 1000, 21 between 1000 and 1400, 41 between 1400 and 1600, 292 between 1600 and 1800,
+  and 294 later. 87 have a day and 151 a month; 305 show "c.", and 167 are marked approximate. Many years are not the
+  chronicle's own but Miles's or those of Badger's notes. The days of the Muslim calendar were worked out anew from
+  its tables and held against the weekday, because the printed books often give the year in which the Muslim year
+  began, and some days by the old calendar; dates of 1828 to 1850 were corrected after J. G. Lorimer's Gazetteer of
+  the Persian Gulf (1915) and the records of the Bombay Government (Selections, New Series, no. XXIV, 1856). Every
+  such change stands in a note. The most frequent towns have their name of today in the quoted text (Muscat, Nizwa,
+  Sohar); other Arabic names are as printed, without the apostrophe of the letter ayin. The places were set by hand;
+  Wikidata (CC0) knows 72 of 135 by the same name within 6 km, and the others are descriptions or names it lacks. The
+  chronicle was written for the house that ruled then, and Miles sees the Gulf as a British officer: the labels say
+  who tells a thing. Left out are what the site tells already, mutilations, cruelties in their details, dreams, gossip
+  of the harem and abuse of whole peoples and faiths.
+- Pilgrims, envoys and prisoners on the roads to the East, 680 to 1433, and a ride from Aleppo to Jerusalem in 1697.
+  `pilgrims.txt` takes 525 records ('tp1pg…') from what they told themselves, in public-domain translations (Project
+  Gutenberg's clean copies, kept by the Internet Archive). From Thomas Wright's Early Travels in Palestine (1848):
+  Bishop Arculf, who saw Jerusalem, Alexandria and Constantinople about 680 (26); Willibald, later bishop of
+  Eichstätt, 723 to 729 (23); the monk Bernard about 867 (17); Saewulf in 1102 and 1103 (17); King Sigurd of Norway's
+  voyage of 1107 to 1111, from his saga (18); Bertrandon de la Brocquière, who rode home from Syria to Burgundy
+  through Anatolia, Constantinople and the Balkans in 1432 and 1433 (103); and Henry Maundrell, chaplain of the
+  English merchants at Aleppo, 1697 and 1699 (79). From the first volume of Kerr's Voyages (1811): Friar Odoric, who
+  saw India, Java and China between about 1318 and 1330 (49); Pegolotti's advice for merchants on the road to China
+  (4); the envoys whom Shah Rukh sent from Herat to Beijing, 1419 to 1422 (41); Pietro Querini, whom the sea threw up
+  on the Lofoten islands in 1432 (25); and Giosafat Barbaro at Tana on the Don (18). And Johann Schiltberger, who was
+  taken prisoner at Nicopolis in 1396 and served Sultan Bayezid, Timur and Timur's heirs until 1427 (J. Buchan Telfer,
+  1879; 105). 93 stand in Turkey, 65 in China, 80 in Israel and the Palestinian territories, 44 in Syria, 29 in
+  Lebanon, 26 in Russia, 180 in 36 other countries and 8 at sea. For 1690 to 1700 the site had six events with a place
+  in Syria, Lebanon, Israel and the Palestinian territories that are not births or deaths, and for 1400 to 1440 seven
+  between Gansu and Kashgar. 123 records have a day and 148 a month (Maundrell's English days are converted); 253 show
+  "c.", and 134 are marked approximate. The early years are worked out: Arculf's book names none, and Willibald's come
+  from the Easters and the reigns he tells of, two years later than the editor's. Where a traveller has events in a
+  wrong order (Schiltberger puts Timur's wars in Syria and India after the battle of Ankara) they stand at their right
+  year, and the record says so. The places were set by hand; Wikidata (CC0) knows 190 of 273 by the same name within 6
+  km. The labels say who tells a thing, not that it is true: lamps that angels light, a prophecy about a withered
+  tree. Left out are what the site tells already, lists of holy places, tales of wonders without a place, abuse of
+  whole peoples and faiths, and cruelties in their details.
+- Travellers through Asia, 399 to 1295. Between 1240 and 1300 today's Mongolia had 23 events with a place and
+  Kazakhstan 6; between 395 and 415 Pakistan had one and Sri Lanka none. `travellers.txt` takes 808 records ('tp1mt…')
+  from what the travellers themselves told, in public-domain translations (Project Gutenberg's clean copies, kept by
+  the Internet Archive): 84 from the monk Faxian, who walked from Chang'an to India for the books of his faith and
+  came home by sea (James Legge, 1886); 66 from the Arab account of India and China of the year 851 and what Abu Zaid
+  of Siraf added to it; 11 from Ottar, Wulfstan and others of the ninth century; 50 from Friar John of Plano Carpini
+  and 116 from Friar William of Rubruck, who went to the Mongols in 1246 and 1253; 4 from the Armenian prince Hethum
+  (all these in the first volume of Kerr's Voyages, 1811); 111 from Rabbi Benjamin of Tudela (M. N. Adler, 1907); and
+  366 from Marco Polo (Henry Yule and Henri Cordier, 1903). 260 stand in China, 74 in Mongolia, 70 in India, 47 in
+  Russia, 38 in Iran, 30 in Turkey, 26 in Ukraine, 22 in Iraq, 21 each in Sri Lanka and Kazakhstan, 189 in 42 other
+  countries and 10 at sea. They tell of paper money, coal, tea and porcelain, hunger on the steppe, the price of
+  pepper, a silver tree that pours wine at Karakorum, and the Jewish communities on the roads from Spain to Persia.
+  Dates are what the travellers care for least: 52 records have a day and 104 a month, and for 563, which show "c.",
+  the year is worked out from the order of the journey: Faxian's from the summer retreats he counts, Benjamin's
+  between 1165 and 1173 from the rulers he names, Polo's from the few years he gives (1271, 1275, 1292, 1295). Battles
+  and deaths that he puts in a wrong year stand in the one that Chinese and Persian histories give, and the record
+  says so. 408 are marked approximate. The places were set by hand; Wikidata (CC0) knows 210 of 342 by the same name
+  within 6 km, the others are steppes, camps, passes, seas and lost cities, and some of the old names can be read in
+  more than one way (Faxian's "K'eeh-ch'a", Polo's "Caugigu"). The travellers wrote down what they saw and also what
+  they were told, and some of it is legend: the label says who tells it, not that it is true, and whether Polo went
+  everywhere he describes has been doubted. Left out are what the site tells already, abuse of whole peoples and
+  faiths, tales of cannibals, dog-headed men and islands of women, marriage customs, the burning of widows, and
+  cruelties in their details. Eighteen events of other sources that were found beside these are corrected, one of them
+  left out: Faxian stood in the middle of China and Benjamin in the middle of Spain, and the revolt of the Zanj, which
+  was fought round Basra, at Nairobi.
+- Babur's memoirs: Central Asia, Afghanistan and north India, 1494 to 1530. Today's Afghanistan and the five countries
+  north of it had 110 events with a place for these years. `babur.txt` takes 570 records ('tp1bn…') from Annette S.
+  Beveridge's translation of the Babur-nama (London, 1922; public domain; Project Gutenberg's clean copy, kept by the
+  Internet Archive). Babur became king of Fergana at eleven, won and lost Samarkand three times, took Kabul in 1504
+  and Delhi in 1526, and wrote it all down himself in Turki: 515 records are in his words, 55 are from the
+  translator's notes, which tell of the years whose pages are lost. 193 stand in today's Afghanistan, 153 in India,
+  113 in Uzbekistan, 58 in Pakistan, 29 in Tajikistan, 12 in Kyrgyzstan and 12 in five other countries. They tell of
+  melons, wine, verses, earthquakes, a thief in the garden and what a horse costs at Kabul as much as of the battles.
+  166 have a day and 221 a month. Where he names the weekday, the day is the one that fits it, for the translator
+  turned his Muslim dates by the tables, and hers are at times a day or two off (from December 1528 on nearly always
+  one); the records that differ from the book say so. 327, for which he gives no date, show "c.": among them all that
+  he writes of Fergana, Herat, Kabul and Hindustan as countries, which stands at a year when he knew them. 222 are
+  marked approximate. The places were set by hand; Wikidata (CC0) knows 98 of the 166 by the same name within 6 km,
+  the others are valleys, passes, camps and ruined forts. Left out are what the site tells already, tortures and
+  towers of heads in their details, and abuse of whole peoples; that he found little to like in Hindustan is his
+  opinion and stands as such. The inscription that dates the mosque at Ayodhya to 1528 or 1529 is in an appendix of
+  the book; its age and the history of the place are disputed, and the record says so. He tells his defeats, his
+  hangovers and the massacre at Bajaur with the same calm; those whom he beat speak only through him. 13 lines of the
+  item below, which told the same in a few words, are out, and fourteen events of other sources are corrected by his
+  diary, two of them left out: four battles stood hundreds of kilometres from their field, and his first wedding seven
+  months too early.
+- India, 1494 to 1800: 1,909 records ('tp1bi…') from James Burgess, The Chronology of Modern India (Edinburgh, 1913,
+  public domain), a list of dated entries of two or three lines: the wars of Delhi, the Deccan and Vijayanagara, the
+  Mughals and the Marathas, Portuguese Goa, the English, Dutch and French Companies with the days of their governors,
+  and the neighbours (Ceylon, Burma, Afghanistan, Bantam) as India met them. 1,601 stand in India, 142 in the
+  countries around it, 166 where the Companies and their ships were at home, traded or passed. The scan misreads names
+  and figures in most entries, so the 3,024 entries of the years to 1800 were read one by one, cut where one tells of
+  two days or places, corrected, and given a type, a place and a label by hand: `tools/curated/india_chronology.txt`
+  holds the result, with the words of the book, and `tools/india_chronology.py` makes the records of it
+  (`--check` compares the words with the scan). What stands in brackets is ours, and so is the label, which has
+  today's names; the text has the names of 1913. About 1,280 entries, or parts of them, are left out: what the site
+  tells already (compared by time, place and names, those near each other read side by side), entries without a place,
+  and about a hundred that are wrong or doubtful: the book has some events twice in different years, and a few in a
+  year that other histories correct (the Sikh rising of 1709 and 1710 in 1708, the death of Murshid Quli Khan in 1725,
+  the siege of Kumher in 1748, the fall of Dharwar in 1790). Such judgements, and the identification of about eighty
+  places the book spells in its own way or misplaces, rest on our knowledge and not on a source named here. 684
+  records have a day and 312 a month. The days are the book's: those it takes from Muslim dates are of our calendar;
+  those of the English before September 1752 are partly eleven days behind, and the book does not say which. The 491
+  places are by Wikidata (CC0) or were looked for there; some thirty forts and fields it does not have were set by
+  hand; 134 records are marked approximate and 108 stand for a region. It is a British scholar's list: battles and
+  governors above all, and the people of India mostly as those who fight, rebel or pay.
 - 1600 to 1800: after the passes before 1600, these were the thinnest years of our events (about 9,500 in each
   half-century, against 15,000 to 17,000 in the 1500s and far more after 1750; 600 foundings a half-century, against
   3,400 to 4,000), and three in four of their events were in Europe (China had 350 for the two centuries, Japan
@@ -2643,14 +2931,113 @@ neither say
   from our own events, or the first town of that name in a list, and where that point was wrong, every event of the
   town went with it: 767 of Indianapolis stood in Kentucky (a slip in the latitude of one battle), San Antonio's in
   Colombia, those of Gloucester in Massachusetts in New Jersey, Harvard and the MIT in Cambridge in England.
-  `tools/place_fix.py`, which `tools/event_patch.py` calls for every record of `tools/curated/added`, puts 4,441 of
+  `tools/place_fix.py`, which `tools/event_patch.py` calls for every record of `tools/curated/added`, puts 4,866 of
   them right by `tools/curated/place_fix.json`: where the text names the state or country of one of 112 towns that
-  others share their name with; 35 groups of events at one wrong point; and 828 single records, settled by the
-  place Wikidata gives the event's article or by hand. A record found at exactly 0°, 0° has no point. Found by
-  listing every town that our data has at two places, by the places in Wikidata of the articles, and by the states
-  and countries the texts name. Not found by it: a record at a namesake whose text names no state or country and
-  whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than four events
-  were not read. The passes themselves still take a town's point as they did.
+  others share their name with (1,104); 35 groups of events at one wrong point (2,482); and 1,280 single records,
+  settled by the place Wikidata gives the event's article or by hand. 25 records found at exactly 0°, 0° have no
+  point. Found by listing every town that our data has at two places, by the places in Wikidata of the articles, and
+  by the states and countries the texts name. Not found by it: a record at a namesake whose text names no state or
+  country and whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than
+  four events were not read. The passes themselves still take a town's point as they did.
+- People at a namesake of their town: `tools/people_check.py` compares the births and deaths that come from the
+  infoboxes of Wikipedia with the person's place of birth or death in Wikidata (CC0), and where they lie 100 km or
+  more apart, with the article the infobox links. 286,211 agree with Wikidata and 6,750 more with the link; 911
+  stood at a namesake and go to the town that is meant (`tools/curated/people_fix.json`): people born at Epsom in
+  England stood in New Zealand, some of Laredo in Spain in Texas. 29 of the tool's finds were wrong, because the
+  infobox itself links the wrong town, and are held back; some 220 more people were set right by hand. Of 5,954
+  nothing is known to compare them with, and 814 more differ in a way the tool does not settle: these stay as they
+  are.
+- Old timeline lines at the middle of their country: `tools/country_years.py` puts a line that names no town it
+  knows at the centre or the capital of the country, 7,764 of them before 1800. `tools/timeline_places.py` reads the
+  line again in the revision the record cites and takes the point of the article it links where the words before the
+  link say that it happened there ("at", "near", "Siege of", "captures", "founds"): the battle, abbey, castle,
+  island or village; the points are those of Wikidata (CC0), or of Wikipedia for a link that leads through a
+  redirect. 1,099 lines found their place so (`tools/curated/timeline_places.json`, applied by
+  `tools/place_fix.py`). All of them were read: 14 were wrong and stay where they stood, 88 got a better place by
+  hand (a book written in a language had been put at the language's point). The other lines before 1801 were read one
+  by one in December 2026, and about 6,400 more were placed by hand from their text (`tools/curated/place_fix.json`):
+  at the town, abbey, castle or battlefield they name, at the capital of the ruler or the seat of the parliament,
+  council or office they tell of (then marked approximate), at the place of its title for a peerage, or, for a
+  county or a coast, at its middle (marked so). Which place is meant is our own reading. The points were compared
+  with Wikidata: of 1,161 places looked up it knows 947 by that name within 4 km, and 26 were moved to its point; of
+  748 others (some of them places of the next item) it knows 503, and 33 were moved; the rest are battlefields, seas
+  and names it writes otherwise. About 300 lines before 1800 stay at the middle of their country, because they tell
+  of the whole of it (its weather, a law, a census, a custom) or of a birth or a book without a place; so do the
+  lines after 1800, which have not been read but for some of the timelines of Kenya and Tanzania: 53 of these were put
+  at their town, or got its name, by hand correction.
+- Timelines with a span of years. "1598–1600 – The Damned Crew is at large" had been read as a line of 1598 with a
+  line of 1600 in it, and stood at 1600. In December 2026 the 66,594 records from Wikipedia's 663 "Timeline of …"
+  articles were compared with their lines in the articles: 410 stood at the last year of their span, and 222 at the
+  first without the last. `tools/curated/line_spans.json` lists them, and `tools/line_dates.py`, which
+  `tools/event_patch.py` calls for every record of `tools/curated/added`, puts them at the first year, with the last
+  as their end. The same tool reads the day or the month that 296 lines had kept in their text ("15 Dec – Battle of
+  Tricamarum", "17 August to 22 September – Siege of Bouillon Castle"), and takes away what others had kept of the
+  span or of an unknown day ("1041: Anushtakin …", "? – The White Tower of London is completed"). Seen beside them and
+  put right by hand: twelve lines of the "Timeline of Nepalese politics" that stood at the years of the Nepali
+  calendar (1873 for 1816), five of years BC that stood at years AD, and some 25 with a date in an unusual form.
+  `tools/city_timelines.py` and `tools/country_years.py` now read spans, years BC and the Nepalese table rightly
+  (`span_of()`); the files that they had made were not made again.
+- Events at one point for a whole state or sea: in December 2026 the 42,056 events that came from Wikidata were
+  compared with the country, the place and the point their item gives now (CC0), and the points near a border with
+  the items around them (see the country of today, above). What differed was read, and with it every event at such a
+  point. 411 events of the Soviet Union stood at one point in Siberia ("One Day in the Life of Ivan Denisovich", the
+  launch of Sputnik 2), 117 of Korea at one in the North, 53 of the Cape Colony in the sea, 40 of Colorado Territory
+  on the plains; others at a namesake, or at the seat of an organization that met elsewhere. 981 were given a place by
+  hand, 639 in `tools/curated/place_fix.json` and 342 in `tools/curated/event_overrides.json`: the town, the field
+  or the sea their text or article names, else the capital, marked approximate. Which place is meant is our own
+  reading. Of the 539 places Wikidata knows 449 by that name within 6 km; the others are seas, regions, battlefields
+  and names it writes otherwise. Left where they stand: 74 events of the whole of the Balkans, 19 of the whole of
+  Korea, and 8 of the South China Sea at Manila.
+- Centuries, other calendars and ages read as years. A monastery of the 15th century was founded in AD 15, a hospital
+  of 1984 opened in 1405, and many cultures began a hundred years too soon: Wikidata writes a date that it knows only
+  to the century as a round year; some of its editors type the number of the century as the year; and infoboxes give
+  Muslim, Iranian, Indian, Nepali and Burmese years, ages ("500 years old") and years "800BC", which the infobox pass
+  read as years of our era. In December 2026 the early dates were read through for this. An event that Wikidata knows
+  only by its century or millennium now stands in the middle of it, with "c." and a note ("Dated: 5th century BC"),
+  where it had stood at the round year (500 BC) or, before Christ, a century too early: 379 events of the base set by
+  override and 347 records of the Wikidata passes in their files, where 122 more, known to a decade BC, had come out
+  one year early. 53 more of the base set keep the round year, which is the usual one (Babylonia from 1900 BC) or
+  stands for a millennium, and take the note; 24 were left as they are. `century_note()` in `tools/build_events.py`
+  does this now for the build and for the early passes, and `tools/wd_early.py` leaves out a year from 1 to 21 on
+  fewer than 25 Wikipedia editions, which is nearly always the number of a century. Read one by one were all the exact
+  years before 500 of the passes on towns and buildings, the foundings of the Muslim world to 1450, the 264 entries of
+  the Research Organization Registry before 1600, and those of 5,596 infobox records before 1600 and 2,894 later ones
+  whose infobox has another calendar, an age, BC or no such year: 54 of these had a wrong year. 187 events have the
+  year that their article gives, or the middle of the dynasty it names; 70 are left out, 30 of them because the event
+  stands at its right year already, the others mostly because their article knows no year; and 27 that were found
+  beside them at a wrong place (the capture of Bari in Austria, a proconsul of Roman Africa in the Congo) stand at the
+  right one. A year of another calendar falls in two of ours, so a converted one shows "c." unless the article itself
+  gives the year or the day. Not looked at: registry entries after 1600 and births that the Library of Congress dates
+  after 1420.
+- Events at the point of a river: Wikidata gives a river one point, its source or its mouth, and an event whose only
+  link was the river stood there: the Goths crossed the Danube in the Black Forest, Caesar fought on the Rhine high up
+  in the Alps, and the Mongol victory on the Yangtze of 1275 was in Tibet. In December 2026 the 1,682 events at the
+  points of 438 rivers and canals that have twelve Wikipedia articles or more were read one by one. Most are right, or
+  belong to a town at the same point (508 at Kuala Lumpur, 184 at Maastricht); 382 were given the town, the field or
+  the stretch of the river that their text names, else the nearest known place, marked approximate: 316 in
+  `tools/curated/event_overrides.json` and 66 in `tools/curated/place_fix.json`. Which place is meant is our own
+  reading; the coordinates were checked on Wikidata by name where it has the place. 13 bishops of Siret in Romania,
+  who stood on the river Seret in Ukraine, and 54 events of the town of Fergana, which stood in the middle of its
+  valley, went with them. Smaller rivers have not been looked at.
+- Early events that stood on no map: 23,556 events before 1801 had no place and appeared only in the lists of their
+  year: battles and treaties without a point in Wikidata, most lines of Wikipedia's year articles, births and deaths
+  whose place Wikidata does not name. `tools/event_places.py` puts 9,010 of them on the map
+  (`tools/curated/event_places.json`, applied by `tools/event_patch.py` and `tools/place_fix.py`). 7,504 were placed
+  by hand (`tools/curated/event_places_hand.txt`): every line of the year articles before 1801 was read in December
+  2026. 1,506 were placed by rules: the point or the place line in the infobox of the event's English article,
+  Wikidata's own statements of place (CC0), or the link that stands after "at", "near" or "Battle of" in the line or
+  in the first paragraphs. Every place the rules found was read, and the wrong ones (about a third of those from the
+  first paragraphs) are among those set by hand. Which place is meant is our own reading: an act of a ruler, a senate
+  or a court that names no place stands at the capital or the residence of that time, marked approximate (3,626
+  events in all), and what happened in a whole region at its middle, marked so (701). The points were compared with
+  Wikidata: of 1,464 of the places set by hand it knows 1,186 by that name within 4 km, and 16 of the others were
+  moved; the rest were compared together with those of the item before. 14,546 events before 1801 stay without a
+  place: 8,853 births and deaths, 2,897 lines of topic lists (first performances, books, discoveries), which have not
+  been read, 2,098 foundings and ends of states and beginnings of reigns, and comets, eclipses, ideas and lines too
+  vague to place.
+- Spans of years cut in two: 139 lines of the city and country timelines began with a span ("1642–1646: …"), and the
+  second year had gone into the text or the text had lost its beginning; `tools/curated/event_overrides.json` gives
+  them their text back. The tools that read the timelines still cut such lines.
 - Years that were none: the pass over the infoboxes took the first number of a date for the year, and some were
   something else: 304 events stood in a wrong year, nearly all of them before 1400, until 22 December 2026. 145
   stations of the metros of Tehran, Mashhad, Isfahan and Tabriz opened in "1378" to "1399", years of the Iranian
@@ -2814,13 +3201,13 @@ the references left out) with the revision read, which is what
   year early (Sumer, which Wikidata dates from 5500 BC, was founded in 5501 BC; the Minoan eruption of c. 1600 BC
   was dated 1601 BC), and the 159 ancient states founded or ended on such a date were shown without "c.": the
   build's test for a round century missed every year BC (fixed in `tools/build_events.py`). 285 events are moved
-  to the round year (279 by their start, 6 by their end only) and shown with "c." (Scythia founded c. 800 BC, the
-  Pyramid of Menkaure built c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
+  to the round year (279 by their start, 6 by their end only) and shown with "c." (the Pyramid of Menkaure built
+  c. 2510 BC, the Clovis culture c. 9050 to c. 8850 BC); a year of that form that is
   exact (Roman consuls of 501 BC, the end of the Macedonian Empire at Ipsus in 301 BC) is left. Two cultures that
   end at the turn of the eras (Nok, Jastorf) were moved by that rule to "c. 0 BC", a year that does not exist; they
   end c. 1 BC. The century names
-  of archaeological cultures ("31st century BC") come from the same kind of date and were left as they are: the
-  built data cannot tell whether Wikidata meant that century or the one after it.
+  of archaeological cultures ("31st century BC") came from the same kind of date, one century too early; they are put
+  right, and events known only to the century have the middle of it, by the item on centuries, calendars and ages.
 - Events still to come. `tools/build_events.py` leaves out a record dated after the day it runs (an election to
   come is not history yet), but the event data had been built before it had that rule: 15 such records, the
   elections of 2027 to 2030, the 77th FIFA Congress of 2027 and a "Chinese invasion of Taiwan" dated 2030 and
@@ -2848,6 +3235,13 @@ the references left out) with the revision read, which is what
   ("Principality of Transylvania (1570–1711)") has it. Portuguese Angola dates from 1575, not 1655. The Kingdom of
   the Two Sicilies dates from 1816, not 1738. The Kingdom of Sardinia of 1324–1720 ended in 1720, not 1848 (the
   kingdom under Savoy is a record of its own).
+- Pieces of wiki markup: about 1,890 events, nearly all from Wikipedia's lists and infoboxes, carried in their name or
+  text what a cut or a table had left of the page's code: "| Gruffydd ap Llywelyn sacks Hereford", "in 2010 at
+  {{hlist|Chamán (Guadalajara, Mexico)|Ocean (Burbank)", "(1930{{ndash", "[[Help:IPA/Marathi", "<ref name=", a
+  comma before the full stop where a flag or a year had stood. `common.strip_markup` takes them out of every name
+  and text (`tidy_text` calls it): a link leaves its words, a list its entries with commas between them, a note
+  nothing. Inscriptions keep their double brackets, which are signs of the edition. Not mended: some 460 texts that
+  lost a flag or a year inside a sentence ("the 2012 African Cup of Nations in and").
 - `tools/audit.py` checks 1,402 hand-written well-known facts (who held a city in a given year; dates of
   events and reigns; successions; empire memberships; occupations; who was in office; "top five of the year
   must include" checks; and, from round 9, 134 context facts: population ranges, forms of government, ruling

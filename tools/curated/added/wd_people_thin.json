@@ -129,7 +129,7 @@
   {
    "i": "tp1pd2427415",
    "l": "Death of Hiram III",
-   "y": -531,
+   "y": -530,
    "t": "death",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q2427415",
@@ -367,7 +367,7 @@
   {
    "i": "tp1pd11906465",
    "l": "Death of Ariphron",
-   "y": -486,
+   "y": -485,
    "t": "death",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q11906465",
@@ -495,7 +495,7 @@
   {
    "i": "tp1pd2062092",
    "l": "Death of Pantites",
-   "y": -471,
+   "y": -470,
    "t": "death",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q2062092",
@@ -527,7 +527,7 @@
   {
    "i": "tp1pb7071204",
    "l": "Birth of Nymphodorus of Abdera",
-   "y": -451,
+   "y": -450,
    "t": "birth",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q7071204",
@@ -760,23 +760,6 @@
    "loc": "Athens"
   },
   {
-   "i": "tp1pd6524971",
-   "l": "Death of Leon of Salamis",
-   "y": -401,
-   "t": "death",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q6524971",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 23.722,
-   "la": 37.972,
-   "ya": 1,
-   "d": "Greek philosopher",
-   "mc": "GR",
-   "w": "Leon of Salamis",
-   "loc": "Classical Athens"
-  },
-  {
    "i": "tp1pb19999331",
    "l": "Birth of Scythinus of Teos",
    "y": -400,
@@ -821,6 +804,23 @@
    "la": 38.718,
    "mc": "GR",
    "loc": "Lefkada"
+  },
+  {
+   "i": "tp1pd6524971",
+   "l": "Death of Leon of Salamis",
+   "y": -400,
+   "t": "death",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q6524971",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 23.722,
+   "la": 37.972,
+   "ya": 1,
+   "d": "Greek philosopher",
+   "mc": "GR",
+   "w": "Leon of Salamis",
+   "loc": "Classical Athens"
   },
   {
    "i": "tp1pd12875877",
@@ -998,22 +998,6 @@
    "loc": "Heraclea Pontica"
   },
   {
-   "i": "tp1pd3271431",
-   "l": "Death of Leon of Byzantium",
-   "y": -341,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q3271431",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 28.984,
-   "la": 41.013,
-   "ya": 1,
-   "d": "4th c. BCE politician and philosopher",
-   "mc": "TR",
-   "loc": "Byzantium"
-  },
-  {
    "i": "tp1pd1300086",
    "l": "Death of Phormio",
    "y": -340,
@@ -1027,6 +1011,22 @@
    "d": "ancient Greek businessman",
    "mc": "GR",
    "loc": "Classical Athens"
+  },
+  {
+   "i": "tp1pd3271431",
+   "l": "Death of Leon of Byzantium",
+   "y": -340,
+   "t": "death",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q3271431",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 28.984,
+   "la": 41.013,
+   "ya": 1,
+   "d": "4th c. BCE politician and philosopher",
+   "mc": "TR",
+   "loc": "Byzantium"
   },
   {
    "i": "tp1pd3844124",
@@ -1220,23 +1220,6 @@
    "loc": "Syracuse"
   },
   {
-   "i": "tp1pd11925523",
-   "l": "Death of Heracleides",
-   "y": -301,
-   "t": "death",
-   "s": 1,
-   "src": "https://www.wikidata.org/wiki/Q11925523",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 10.18,
-   "la": 36.801,
-   "ya": 1,
-   "d": "son of Agathocles of Syracuse",
-   "mc": "TN",
-   "w": "Heracleides (307 BC)",
-   "loc": "Tunis"
-  },
-  {
    "i": "tp1pb11906521",
    "l": "Birth of Aristodicus of Rhodes",
    "y": -300,
@@ -1282,6 +1265,23 @@
    "mc": "EG",
    "w": "Aeschylus of Alexandria",
    "loc": "Alexandria"
+  },
+  {
+   "i": "tp1pd11925523",
+   "l": "Death of Heracleides",
+   "y": -300,
+   "t": "death",
+   "s": 1,
+   "src": "https://www.wikidata.org/wiki/Q11925523",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 10.18,
+   "la": 36.801,
+   "ya": 1,
+   "d": "son of Agathocles of Syracuse",
+   "mc": "TN",
+   "w": "Heracleides (307 BC)",
+   "loc": "Tunis"
   },
   {
    "i": "tp1pb18353959",
@@ -1398,7 +1398,7 @@
   {
    "i": "tp1pb8249140",
    "l": "Birth of Guafu Qing",
-   "y": -256,
+   "y": -255,
    "t": "birth",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q8249140",
@@ -1569,23 +1569,6 @@
    "mi": 1
   },
   {
-   "i": "tp1pb7226248",
-   "l": "Birth of Polycratia of Argos",
-   "y": -221,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q7226248",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 22.721,
-   "la": 37.631,
-   "ya": 1,
-   "d": "wife of Aratus of Sicyon the Younger and Philip V of Macedon",
-   "mc": "GR",
-   "w": "Polycratia of Argos",
-   "loc": "Argos"
-  },
-  {
    "i": "tp1pb11033881",
    "l": "Birth of Publius Junius Brutus",
    "y": -220,
@@ -1599,6 +1582,23 @@
    "d": "tribune of the plebs 195 BC",
    "mc": "IT",
    "loc": "Rome"
+  },
+  {
+   "i": "tp1pb7226248",
+   "l": "Birth of Polycratia of Argos",
+   "y": -220,
+   "t": "birth",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q7226248",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 22.721,
+   "la": 37.631,
+   "ya": 1,
+   "d": "wife of Aratus of Sicyon the Younger and Philip V of Macedon",
+   "mc": "GR",
+   "w": "Polycratia of Argos",
+   "loc": "Argos"
   },
   {
    "i": "tp1pd66371856",
@@ -1747,7 +1747,7 @@
   {
    "i": "tp1pb11017974",
    "l": "Birth of Gaius Licinius Nerva",
-   "y": -206,
+   "y": -205,
    "t": "birth",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q11017974",
@@ -2034,7 +2034,7 @@
   {
    "i": "tp1pb3241423",
    "l": "Birth of Liu Rong",
-   "y": -166,
+   "y": -165,
    "t": "birth",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q3241423",
@@ -2051,7 +2051,7 @@
   {
    "i": "tp1pb3655476",
    "l": "Birth of Gaius Servilius Vatia",
-   "y": -166,
+   "y": -165,
    "t": "birth",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q3655476",
@@ -2278,7 +2278,7 @@
   {
    "i": "tp1pb1338934",
    "l": "Birth of Quintus Caecilius",
-   "y": -131,
+   "y": -130,
    "t": "birth",
    "s": 2,
    "src": "https://www.wikidata.org/wiki/Q1338934",
@@ -2488,23 +2488,6 @@
    "loc": "Trebula Suffenas"
   },
   {
-   "i": "tp1pb1496986",
-   "l": "Birth of Gnaeus Cornelius Lentulus Clodianus",
-   "y": -96,
-   "t": "birth",
-   "s": 2,
-   "src": "https://www.wikidata.org/wiki/Q1496986",
-   "srcn": "Wikidata",
-   "ds": "CC0",
-   "lo": 12.48,
-   "la": 41.89,
-   "ya": 1,
-   "d": "ancient Roman politician, praetor in 59 BCE",
-   "mc": "IT",
-   "loc": "Ancient Rome",
-   "mi": 1
-  },
-  {
    "i": "tp1pb2389098",
    "l": "Birth of Galeria Copiola",
    "y": -96,
@@ -2535,6 +2518,23 @@
    "d": "tribune of the plebs in 68 BC",
    "mc": "IT",
    "w": "Gaius Antius Restio",
+   "loc": "Ancient Rome",
+   "mi": 1
+  },
+  {
+   "i": "tp1pb1496986",
+   "l": "Birth of Gnaeus Cornelius Lentulus Clodianus",
+   "y": -95,
+   "t": "birth",
+   "s": 2,
+   "src": "https://www.wikidata.org/wiki/Q1496986",
+   "srcn": "Wikidata",
+   "ds": "CC0",
+   "lo": 12.48,
+   "la": 41.89,
+   "ya": 1,
+   "d": "ancient Roman politician, praetor in 59 BCE",
+   "mc": "IT",
    "loc": "Ancient Rome",
    "mi": 1
   },
@@ -2754,7 +2754,7 @@
   {
    "i": "tp1pb11923347",
    "l": "Birth of Fadia",
-   "y": -76,
+   "y": -75,
    "t": "birth",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q11923347",
@@ -3175,7 +3175,7 @@
   {
    "i": "tp1pb12291702",
    "l": "Birth of Publius Cornelius Lentulus",
-   "y": -11,
+   "y": -10,
    "t": "birth",
    "s": 1,
    "src": "https://www.wikidata.org/wiki/Q12291702",

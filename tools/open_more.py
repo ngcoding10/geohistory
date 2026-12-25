@@ -47,6 +47,7 @@ import unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import topic_years as T                           # noqa: E402  the gazetteer
 from open_data import Modern, date_text, write    # noqa: E402
+from places_tgn import PEOPLES                   # noqa: E402
 
 RAW = 'https://raw.githubusercontent.com/'
 TT = RAW + 'rfordatascience/tidytuesday/main/data/'
@@ -162,7 +163,7 @@ class Towns:
         p = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'curated', 'places_tgn.json')
         if os.path.exists(p):
             for names, cc, lo, la in json.load(open(p, encoding='utf-8'))['places']:
-                for n in {key(x) for x in names}:
+                for n in {key(x) for x in names if x not in PEOPLES}:      # "Italian, Sienese" is no birthplace
                     self.tgn[(n, cc)].append((lo, la))
 
     def point(self, city, iso):
