@@ -1,4 +1,4 @@
-"""Write the Spanish site (its own repository, ngcoding10/Geohistory-es) from this one.
+"""Write the Spanish site (its own repository, ngcoding10/geohistory-es) from this one.
 
     python3 -s tools/build_es_repo.py OUT CACHE.db          (Spanish events)
     python3 -s tools/build_es_repo.py OUT --english-events  (no data/ at all: every file from the English site)
@@ -22,7 +22,7 @@ from urllib.parse import urljoin, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = 'https://ngcoding10.github.io'
-EN, ES = '/geohistory/', '/Geohistory-es/'  # the repository is Geohistory-es: Pages paths are case-sensitive
+EN, ES = '/geohistory/', '/geohistory-es/'  # Pages paths are case-sensitive: the repository's name exactly
 CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
 CODE_FILES = ('manifest.webmanifest', 'analytics.js')
 TPL = [(re.compile(r'^Birth of (.+)$'), 'Nacimiento de {}'), (re.compile(r'^Death of (.+)$'), 'Muerte de {}')]
@@ -125,7 +125,7 @@ def main(out, db):
     open(os.path.join(out, '.nojekyll'), 'w').close()
     open(os.path.join(out, 'README.md'), 'w', encoding='utf-8').write(
         '# GeoHistory en español\n\nLa versión en español de [GeoHistory](https://ngcoding10.github.io/geohistory/): '
-        'https://ngcoding10.github.io/Geohistory-es/\n\nThis repository is generated: do not edit it by hand. It is '
+        'https://ngcoding10.github.io/geohistory-es/\n\nThis repository is generated: do not edit it by hand. It is '
         'written by `tools/build_es_repo.py` in [ngcoding10/geohistory](https://github.com/ngcoding10/geohistory), '
         'which explains what is here. The event texts in `data/events/` are machine-translated from English with the '
         'OPUS-MT English-Spanish model (Helsinki-NLP, Apache-2.0); the rest of the data is read from the English site.\n')

@@ -38,7 +38,7 @@ PAIRS = [
      'href="pages/index.html" title="Mapas de años famosos, región por región">Épocas<'),
     ('title="Where the maps and events come from, and how accurate they are">Sources<',
      'title="De dónde vienen los mapas y los eventos, y cuán precisos son">Fuentes<'),
-    ('<a id="langLink" class="chip lang" href="https://ngcoding10.github.io/Geohistory-es/" hreflang="es" lang="es" title="Versión en español">ES</a>',
+    ('<a id="langLink" class="chip lang" href="https://ngcoding10.github.io/geohistory-es/" hreflang="es" lang="es" title="Versión en español">ES</a>',
      '<a id="langLink" class="chip lang" href="../" hreflang="en" lang="en" title="English version">EN</a>'),
     ('aria-label="Map of the world in the chosen year"', 'aria-label="Mapa del mundo en el año elegido"'),
     ('>Loading the map…<', '>Cargando el mapa…<'),

@@ -697,7 +697,7 @@ their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
 
 ## Spanish (its own site)
 
-The Spanish site is https://ngcoding10.github.io/Geohistory-es/, the repository ngcoding10/Geohistory-es, reached
+The Spanish site is https://ngcoding10.github.io/geohistory-es/, the repository ngcoding10/geohistory-es, reached
 by the ES / EN link at the top of every page. It is written from this repository by
 `python3 -s tools/build_es_repo.py CLONE CACHE.db` and holds no hand-made files: change things here and run it again.
 

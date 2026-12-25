@@ -13,8 +13,8 @@ import re
 import sys
 
 SITE_URL = 'https://ngcoding10.github.io/geohistory/'   # must end with '/'
-# the Spanish site, its own repository (ngcoding10/Geohistory-es, written by tools/build_es_repo.py)
-ES_SITE_URL = 'https://ngcoding10.github.io/Geohistory-es/'
+# the Spanish site, its own repository (ngcoding10/geohistory-es, written by tools/build_es_repo.py)
+ES_SITE_URL = 'https://ngcoding10.github.io/geohistory-es/'
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILES = ['index.html', 'about.html', 'contact.html', 'privacy.html', 'terms.html', 'sitemap.xml', 'robots.txt']
