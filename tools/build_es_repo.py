@@ -56,6 +56,7 @@ def where(url, src):
 def page(src, text):
     text = text.replace(HOST + EN + 'es/', HOST + ES)
     text = re.sub(r'\b(href|src|action)="([^"]*)"', lambda m: f'{m[1]}="{where(m[2], src)}"', text)
+    text = re.sub(r"url\('([^']*)'\)", lambda m: f"url('{where(m[1], src)}')", text)   # inline styles (today's flags)
     text = re.sub(r'<script type="importmap">.*?</script>', lambda m: re.sub(
         r'"(\.{1,2}/[^"]*)"', lambda n: '"' + where(n[1], src) + '"', m[0]), text, flags=re.S)
     return text
