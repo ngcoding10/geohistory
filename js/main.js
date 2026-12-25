@@ -1776,6 +1776,32 @@ function showYearInput() {
   if (document.activeElement === els.year) return;
   els.year.value = state.month ? formatDate(state.year, state.month, state.day) : formatYear(state.year);
   els.year.removeAttribute('aria-invalid');
+  fitYear();
+}
+
+// The year box grows to hold a whole date ("4 July 1776", "27 de noviembre de 1095"), up to a share of the window,
+// and past that its text gets smaller; its width in the style sheet is the least it takes.
+let fitCtx = null, fitKey = '';
+function fitYear() {
+  const i = els.year, key = i.value + '|' + window.innerWidth;
+  if (key === fitKey) return;
+  fitKey = key;
+  i.style.width = ''; i.style.fontSize = '';
+  const cs = getComputedStyle(i), least = i.offsetWidth;
+  const pad = ['paddingLeft', 'paddingRight', 'borderLeftWidth', 'borderRightWidth'].reduce((n, k) => n + parseFloat(cs[k]), 0);
+  fitCtx ||= document.createElement('canvas').getContext('2d');
+  fitCtx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  // the room the row leaves it: the play buttons and the speed take what they need, the hint gives way
+  const row = i.closest('.timebar-row'), tr = row.querySelector('.transport'), go = i.form.querySelector('.go');
+  const gaps = parseFloat(getComputedStyle(row).columnGap) + parseFloat(getComputedStyle(i.form).columnGap);
+  const kids = [...tr.children].filter((c) => c.offsetWidth), trGap = parseFloat(getComputedStyle(tr).columnGap) || 0;
+  const trNeed = kids.reduce((n, c) => n + c.offsetWidth, 0) + trGap * Math.max(0, kids.length - 1);
+  const room = row.clientWidth - parseFloat(getComputedStyle(row).paddingLeft) - parseFloat(getComputedStyle(row).paddingRight) -
+    trNeed - go.offsetWidth - gaps - 2;
+  const text = fitCtx.measureText(i.value).width + 6, most = Math.max(least, Math.min(340, Math.floor(room)));
+  if (text + pad <= least) return;
+  i.style.width = Math.min(most, Math.ceil(text + pad)) + 'px';
+  if (text + pad > most) i.style.fontSize = Math.max(11, parseFloat(cs.fontSize) * (most - pad) / text).toFixed(1) + 'px';
 }
 
 function setHint(text, err = false) {
@@ -1904,13 +1930,15 @@ function setupTimebar() {
     els.year.blur();
     goToYear(r.year, { month: r.month || 0, day: r.day || 0 });
   });
-  els.year.addEventListener('input', () => { els.year.removeAttribute('aria-invalid'); setHint(''); });
+  els.year.addEventListener('input', () => { els.year.removeAttribute('aria-invalid'); setHint(''); fitYear(); });
+  addEventListener('resize', () => fitYear());
   els.prevCh.addEventListener('click', () => jumpChange(-1));
   els.nextCh.addEventListener('click', () => jumpChange(1));
   let pending = null;
   els.slider.addEventListener('input', () => {
     const y = fracToYear(els.slider.value / SL);
     els.year.value = formatYear(y);
+    fitYear();
     els.slider.setAttribute('aria-valuetext', formatYear(y));
     showBubble(y);
     // the map runs through the years towards the thumb (in fewer, larger steps when it is far behind)
