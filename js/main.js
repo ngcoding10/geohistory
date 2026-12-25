@@ -1,5 +1,5 @@
 // GeoHistory: choose a year, see the world's borders, powers and events at that time.
-import { tx, LANG } from './i18n.js';
+import { tx, LANG, num } from './i18n.js';
 import { HistoryMap, isDark, Z_SPLIT, hatchColor } from './map.js';
 import { prepareDoc, prepareDocAsync, setFlagColors, setRanks, setColorPlan, setModernAt, modernOf, nowChip, ruledFrom, landOf, landSplit, nowIsoOf } from './prepare.js';
 import { loadFlagColors, loadFlags, loadNow, addNowImages, ensureBadgeImages, nowFlag, nowName, badgeFeatures, flagBlock, flagFor, flagStats } from './flags.js';
@@ -599,7 +599,7 @@ async function renderYear() {
   if (mapOk) map.setEvents(shown.filter((e) => !state.warIds.has(e.i)));
   const nodes = [h('p.kicker', null, tx('Year')), yearH1(y)];
   if (state.month) nodes.push(h('p.lead', null, tx`Highlighting ${dayLabel(state.month, state.day)}.`));
-  nodes.push(h('p.note', null, `${all.length} ${all.length === 1 ? tx('event') : tx('events')} recorded · `,
+  nodes.push(h('p.note', null, (all.length === 1 ? tx('1 event recorded') : tx`${num(all.length)} events recorded`) + ' · ',
     state.snap ? (state.snap.src === 'clio' ? tx`map borders in ${formatYear(state.year)}, approximate` : state.snap.cs ? tx`map borders on 1 July ${state.snap.y}` : tx`map borders as of ${formatYear(state.snap.y)}`) : tx('no border map this early')));
 
   nodes.push(topicBar());
