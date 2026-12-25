@@ -24,7 +24,13 @@ puts them right in memory whenever tools/event_patch.py reads tools/curated/adde
     list has both "Rome" and "Roman" as English names of the city, and 700 artists were "born in Roman" or "died in
     Roman", others "in Gaunt" or "in Hague, The";
   - a record at 0 degrees north, 0 degrees east has no place: a gap in a table was read as a number;
-  - a record without a place goes to the one tools/event_places.py has read in its article (event_places.json).
+  - a record without a place goes to the one tools/event_places.py has read in its article (event_places.json);
+  - a record at the point of a whole region (a state, province, county, island, sea or former country: 'regions' of
+    tools/curated/region_places.json) goes to the town its text names there: first one named with the region ("Golden,
+    British Columbia", or a town of places_us.json with its state), then one listed as known alone ("based in
+    Sitges"), then a republic or part listed at its capital (marked as a region's middle). One that names no town
+    there is marked as standing at a region's middle ('mi'), unless it comes from a pass with points of its own
+    (OWNPT) and is not marked as near ('ap').
 
 A record that names its town with two regions stays, and so do those listed under 'stay' (read, and right where they
 stand, or no better placed by what a tool has read) and, but for 'one', the catalogues that give a point of their own
@@ -49,6 +55,13 @@ from us_place import us_state   # noqa: E402
 
 FAR = 100           # km: a transmitter or a suburb across the border stands nearer and is right
 OWN = ('open_ncei_', 'epica_', 'cfti_', 'edh_', 'reaches_', 'open_places_us', 'wd_')    # these have their own points
+OWNPT = ('wd_early_built', 'wd_modern_built', 'wd_early_ends', 'wd_modern_ends', 'wd_early_mentions',
+         'wd_early_events', 'wd_modern_events', 'country_years', 'open_ror')     # their points are their own...
+ALWAYS = ('open_ncei_quakes', 'cfti_quakes', 'open_museums_uk', 'open_music')     # ...and these, even marked as near
+NOTAFTER = ('Province|County|District|Governorate|Prefecture|Oblast|Region|State|Strait|Bay|River|Domain|Valley|'
+            'Mountains|Island|Township|Sea|Party|Movement|Accords|Agreement|Declaration')
+PUT = set()         # ids the region rule put at a town: no second look moves them
+MARKED = set()      # ids marked by the region rule: a hand override that moves one takes the mark away (event_patch)
 FOUND = ('timeline_places.json', 'people_fix.json')     # written by tools/timeline_places.py and people_check.py
 STATES = {
     'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado',
@@ -117,8 +130,13 @@ def load():
     one.update(hand)
     names = {(old, iso): new for old, iso, new in fix['names']}
     none = {r[0]: r[1:] for r in event_places() if r[0] not in one and r[0] not in stay}
+    reg = read_json(os.path.join(cur, 'region_places.json'))
+    rpoints = {(n, round(lo, 3), round(la, 3)) for n, lo, la in reg['regions']}
+    rtowns = collections.defaultdict(list)          # region: [(town, lon, lat, country, kind)]
+    for r, town, lo, la, iso, kind in reg['towns']:
+        rtowns[r].append((town, lo, la, iso, kind))
     _D.update(region=region, towns=towns, groups=groups, names=names, one=one, none=none, hand=hand, stay=stay,
-              after=after)
+              after=after, rpoints=rpoints, rtowns=rtowns)
     return _D
 
 
@@ -193,6 +211,47 @@ def right_place(e):
     return None
 
 
+def _re(x):
+    return r'(?<![\w-])' + re.escape(x) + r'(?![\w-])'
+
+
+def in_region(e):
+    """For a record at the point of a whole region: (lon, lat, country, town, flag) of the town its text names there,
+    False if it names none, None if the record does not stand at a region's point."""
+    d = load()
+    reg = e['loc']
+    if (reg, round(e['lo'], 3), round(e['la'], 3)) not in d['rpoints']:
+        return None
+    text = re.sub(r' \([^()]*\)$', '', e['l']) + ' | ' + (e.get('d') or '').split(' The article gives it')[0]
+    R = _re(reg)[len(r'(?<![\w-])'):]
+    found = []                                      # (step, position, town row)
+    for t in d['rtowns'].get(reg, ()):
+        T = _re(t[0])
+        m = re.search(T + ', ' + R, text)
+        if m:
+            found.append((0, m.start(), t))
+        elif t[4] == 1 or t[4] == 2:
+            m = (re.search(r'\b(?:based|located|founded|headquartered|situated|established|formed|built|held|opened|'
+                           r'from) (?:in|near|at) (?:the (?:city|town|village) of )?' + T, text) or
+                 re.search(r'\b(?:the (?:city|town|village) of|club from) ' + T, text) or
+                 re.search(r'\b(?:in|near|at) ' + T + r'(?! (?:' + NOTAFTER + r')\b)', text))
+            if m:
+                found.append((1 if t[4] == 1 else 2, m.start(), t))
+    if not found and reg in STATES.values():         # "Golden, Colorado": the towns of the state in places_us.json
+        for m in re.finditer(r"([A-Z][\w.'’-]*(?: [A-Z][\w.'’-]*){0,3}), " + R, text):
+            words = m.group(1).split(' ')
+            for k in range(len(words)):
+                rows = d['towns'].get((' '.join(words[k:]), 'US', reg))
+                if rows:
+                    _, lo, la = max(rows)
+                    found.append((0, m.start(), (' '.join(words[k:]), lo, la, 'US', 0)))
+                    break
+    if not found:
+        return False
+    step, _, (town, lo, la, iso, kind) = min(found, key=lambda x: (x[0], x[1]))
+    return lo, la, iso, town, 2 if kind == 2 else 1
+
+
 def put(e, lo, la, mc, loc, near):
     """Puts a record at the place set by hand, under its name if one is given; an empty name takes the old one away,
     no point the whole place. False if it stands there already."""
@@ -244,11 +303,26 @@ def mend(recs, files):
             for k in ('lo', 'la', 'mc', 'ap', 'mi'):
                 e.pop(k, None)
             moved.append((e, f, old, (None, None, None)))
-        elif e.get('loc') and old[0] is not None and not (e.get('mi') or f.startswith(OWN) or e['i'] in d['stay']):
+        elif e.get('loc') and old[0] is not None and not (e.get('mi') or f.startswith(OWN) or e['i'] in d['stay'] or
+                                                          e['i'] in PUT):
             p = right_place(e)
             if p:
                 e['lo'], e['la'], e['mc'] = p
                 moved.append((e, f, old, p))
+        if e.get('loc') and e.get('lo') is not None and not e.get('mi') and \
+                e['i'] not in d['stay'] and e['i'] not in d['one'] and \
+                not (f.startswith(ALWAYS) or f.startswith(OWNPT) and not e.get('ap')):
+            p = in_region(e)
+            if p:
+                put(e, *p)
+                PUT.add(e['i'])
+                if len(moved) > n:                  # put at the region's point by the rule above, now at its town
+                    moved.pop()
+                moved.append((e, f, old, (e['lo'], e['la'], e['mc'])))
+            elif p is False:
+                e.pop('ap', None)
+                e['mi'] = 1
+                MARKED.add(e['i'])
         if renamed and len(moved) == n:
             moved.append((e, f, old, old))
     return moved

@@ -1,5 +1,5 @@
 {
- "about": "Names of the data that are a whole state, province, county, island, sea or former country, and the point at which the gazetteers put them (\"regions\": name, longitude, latitude), and the towns, stadiums, bases and parks inside them that the records there name in their text (\"towns\": region, town, longitude, latitude, country, and 0 if the name counts only with the region beside it (\"Golden, British Columbia\"), 1 if also alone (\"based in Sitges\"), 2 if it is itself only a part of the region, at its capital). Made for tools/place_fix.py. The names and points were compared with Wikidata (CC0), the points with the outlines of Natural Earth (public domain); the list was read by eye. Status on 24 December 2026: no tool reads this file yet (see tools/wip/NOTES.md), and the points of the rows added by hand are not checked.",
+ "about": "Names of the data that are a whole state, province, county, island, sea or former country, and the point at which the gazetteers put them (\"regions\": name, longitude, latitude), and the towns, stadiums, bases and parks inside them that the records there name in their text (\"towns\": region, town, longitude, latitude, country, and 0 if the name counts only with the region beside it (\"Golden, British Columbia\"), 1 if also alone (\"based in Sitges\"), 2 if it is itself only a part of the region, at its capital). Made for tools/place_fix.py. The names and points were compared with Wikidata (CC0), the points with the outlines of Natural Earth (public domain); the list was read by eye. Read by tools/place_fix.py since 25 December 2026. The points of the rows added by hand are from memory and not checked one by one.",
  "regions": [
   ["Abbasid Caliphate", 44.366, 33.315],
   ["Aberdeenshire", -2.667, 57.167],
@@ -2118,7 +2118,6 @@
   ["Khyber Pakhtunkhwa", "Risalpur", 71.9989, 34.0049, "PK", 0],
   ["Khyber Pakhtunkhwa", "Sangota", 72.4142, 34.7953, "PK", 0],
   ["Kiev Governorate", "Kyiv", 30.5833, 50.5064, "UA", 0],
-  ["Kingdom of England", "English", -3.2207, 51.661, "GB", 1],
   ["Kingdom of Ireland", "Belfast", -5.93, 54.597, "GB", 1],
   ["Kingdom of Italy", "Subiaco", 13.119, 41.917, "IT", 1],
   ["Kingdom of Italy", "Umbria", 12.788, 42.536, "IT", 1],

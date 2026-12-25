@@ -2673,6 +2673,14 @@ neither say
   chronicle was written for the house that ruled then, and Miles sees the Gulf as a British officer: the labels say
   who tells a thing. Left out are what the site tells already, mutilations, cruelties in their details, dreams, gossip
   of the harem and abuse of whole peoples and faiths.
+- The Gulf coast, 1500 to 1853. `gulf.txt` takes 382 records ('tp1gu…') from the Selections from the Records of the
+  Bombay Government, New Series, no. XXIV (1856), the notes and reports of the British agents and surveyors on Oman,
+  Bahrain, Qatar, Kuwait, the coast of today's Emirates and the Persian shore, read in two scans of the Internet
+  Archive together (`tools/annals.py` takes the better reading of each word, and every passage was found word for word
+  in the scans). 116 stand in the Emirates, 74 in Iran, 50 in Saudi Arabia, 42 in Bahrain, 32 in Oman, 31 in Qatar, 9
+  in Kuwait and 22 elsewhere or at sea; 32 have a day and 150 a month, and 63 are marked approximate. The writers were
+  officers of the East India Company who fought and policed the coast they describe: the labels say who tells a
+  thing, and their word "pirates" is theirs.
 - Pilgrims, envoys and prisoners on the roads to the East, 680 to 1433, and a ride from Aleppo to Jerusalem in 1697.
   `pilgrims.txt` takes 525 records ('tp1pg…') from what they told themselves, in public-domain translations (Project
   Gutenberg's clean copies, kept by the Internet Archive). From Thomas Wright's Early Travels in Palestine (1848):
@@ -2939,6 +2947,23 @@ neither say
   by the states and countries the texts name. Not found by it: a record at a namesake whose text names no state or
   country and whose article has no place in Wikidata, unless it stood in one of the groups; groups of fewer than
   four events were not read. The passes themselves still take a town's point as they did.
+- Events at the point of a whole region: a pass that knows only the state, province, island or former country of an
+  event puts it at that region's point, and for some (New York, Washington, Yugoslavia) the gazetteer's point is the
+  middle of the state, far from the city the text names. `tools/curated/region_places.json` lists 1,019 such points
+  and 2,752 towns, bases and stadiums inside the regions that the records name, read by eye and compared with Wikidata
+  (CC0) and the outlines of Natural Earth (public domain). `tools/place_fix.py` puts a record that stands at one of
+  those points at the town its text names: first one named with the region ("Hamilton, Ontario", or a town of
+  `places_us.json` with its state), then one listed as known alone ("based in Sitges"), then a republic at its capital,
+  marked as a region's middle. About 6,500 records of `tools/curated/added` move so (1,075 from the middle of New York
+  State to New York City, 466 events of Washington, D.C. from Washington State); about 14,900 that name no town there
+  are marked as standing at a region's middle ('mi') instead of looking exact. The passes whose points are their own
+  are left alone unless they mark a record as near. A hand override that gives such a record a point of its own takes
+  the mark away. Some 290 more records found at a namesake were put right by hand in December 2026: 143 of Perth in
+  Western Australia that stood in Scotland, clubs of Paraná in Argentina that stood in Brazil, births and deaths of
+  Getty's list at Norwich, Syracuse or Munich in the wrong country; the new points were held against Natural Earth,
+  the Census list of towns, the Getty names or our own data.
+- US events just off the shore: an event that stands in the sea or a lake just outside a state's outline takes the
+  state whose shore it is (`tools/us_place.py`), not none.
 - People at a namesake of their town: `tools/people_check.py` compares the births and deaths that come from the
   infoboxes of Wikipedia with the person's place of birth or death in Wikidata (CC0), and where they lie 100 km or
   more apart, with the article the infobox links. 286,211 agree with Wikidata and 6,750 more with the link; 911

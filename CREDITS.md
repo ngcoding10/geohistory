@@ -569,6 +569,14 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   https://archive.org/details/in.ernet.dli.2015.206962, and Selections from the Records of the Bombay Government, New
   Series, no. XXIV (Bombay, 1856), https://archive.org/details/india.history.resource.70440; places set by hand and
   checked on Wikidata (CC0).
+- **The Gulf coast** (public domain): Selections from the Records of the Bombay Government, New Series, no. XXIV:
+  Historical and other Information, connected with the Province of Oman, Muskat, Bahrein, and other Places in the
+  Persian Gulf, compiled and edited by R. Hughes Thomas (Bombay, 1856), scans of the Internet Archive:
+  https://archive.org/details/india.history.resource.70440 and https://archive.org/details/in.ernet.dli.2015.35765
+  (read in December 2026): 382 events of 1500-1853, chosen and labelled by hand in `tools/curated/annals/gulf.txt`
+  (read by `tools/annals.py`); places set by hand.
+- **Regions and their towns**: `tools/curated/region_places.json`, compared with Wikidata (CC0) and the Natural Earth
+  1:10m states and provinces (public domain), https://www.naturalearthdata.com/.
 - **Pilgrims and travellers to the East** (public domain): Early Travels in Palestine, edited by Thomas Wright
   (London, 1848), with the travels of Arculf, Willibald, Bernard, Sæwulf, Sigurd, Bertrandon de la Brocquière and
   Henry Maundrell, https://archive.org/details/earlytravelsinpa40131gut; Robert Kerr, A General History and Collection

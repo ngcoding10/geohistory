@@ -3,6 +3,15 @@
 Early history (mainly before 1600) and corrections of misplaced or misdated events. This folder can go once the
 work below is done. Nothing in it is read by the site or by a tool.
 
+## 25 December 2026: merged and built
+
+Steps 1 to 4 below were done on branch claude/friendly-davinci-sn3wrs and released: 291 rows of the lists below went
+into `one` (all of "Settled by the articles", the namesakes inside the USA up to Peoria, R5 (a)-(c) except FilmFair,
+Payam-e-Mojahed, Daily Mail and General Trust, Komarpur, FlyQuest, Maconaquah and NY Dynamo, whose points could not be
+checked here); points held against places_ne/places_us/places_tgn or our own data, not Wikidata. The region rule is in
+`mend()` as `in_region()`; "Kingdom of England / English" was taken out of the table. What stays open below: the unread
+US namesakes, the hand rows of region_places.json, and the faults in others' data.
+
 ## Where the branch stands
 
 - Live on main: my batches up to build 46 (pull request 3, 23 December).

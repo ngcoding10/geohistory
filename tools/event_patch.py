@@ -58,7 +58,7 @@ from common import DATA, DESC_MAX, TOOLS, read_json, tidy_label, tidy_text, writ
 from geo import PolyIndex  # noqa: E402
 from modern_patch import rules as modern_rules, today as modern_today  # noqa: E402
 from line_dates import mend as mend_dates   # noqa: E402
-from place_fix import found as found_places, mend as mend_places  # noqa: E402
+from place_fix import MARKED as region_marked, found as found_places, mend as mend_places  # noqa: E402
 import yearly  # noqa: E402
 from us_place import shore, us_state  # noqa: E402
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'context'))
@@ -289,6 +289,8 @@ def apply_override(e, o):
             del e[k]
     if o.get('note'):       # none: a place read by tools/event_places.py
         e['on'] = o['note']
+    if e['i'] in region_marked and 'mi' not in fix and any(k in fix and fix[k] is not None for k in ('lo', 'la')):
+        e.pop('mi', None)   # marked at a region's middle by tools/place_fix.py, put at a point of its own by hand
     if not moved or e.get('lo') is None:
         return
     if 'p' not in fix:
