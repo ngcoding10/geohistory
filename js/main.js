@@ -1781,15 +1781,14 @@ function showYearInput() {
 
 // The year box grows to hold a whole date ("4 July 1776", "27 de noviembre de 1095"), up to a share of the window,
 // and past that its text gets smaller; its width in the style sheet is the least it takes.
-let fitCtx = null, fitKey = '';
-function fitYear() {
+function fitYear() {   // its state is kept on itself: init() calls it before a 'let' here would be set
   const i = els.year, key = i.value + '|' + window.innerWidth;
-  if (key === fitKey) return;
-  fitKey = key;
+  if (key === fitYear.key) return;
+  fitYear.key = key;
   i.style.width = ''; i.style.fontSize = '';
   const cs = getComputedStyle(i), least = i.offsetWidth;
   const pad = ['paddingLeft', 'paddingRight', 'borderLeftWidth', 'borderRightWidth'].reduce((n, k) => n + parseFloat(cs[k]), 0);
-  fitCtx ||= document.createElement('canvas').getContext('2d');
+  const fitCtx = (fitYear.ctx ||= document.createElement('canvas').getContext('2d'));
   fitCtx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
   // the room the row leaves it: the play buttons and the speed take what they need, the hint gives way
   const row = i.closest('.timebar-row'), tr = row.querySelector('.transport'), go = i.form.querySelector('.go');
