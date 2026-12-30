@@ -6,7 +6,7 @@ group: Turning points
 
 Germany and Italy feel old. As countries they are younger than the United States, Mexico and Greece. In 1850 you could travel from Hamburg to Munich, or from Turin to Naples, and cross one frontier after another. Twenty-one years later two new states had replaced nearly all of them.
 
-![Central Europe and Italy in 1852](unification-1852 | 1852. Dozens of states, large and very small.)
+![Central Europe and Italy in 1853](unification-1853 | 1853. Dozens of states, large and very small.)
 
 ## Where they started
 
@@ -46,10 +46,10 @@ The difference lies in how it was done. Italy abolished the states it took in, a
 The new borders did not match the languages. Millions of German speakers lived in Austria, and there were Poles, Danes and French speakers inside the new empire. Trento and Trieste, with many Italian speakers, stayed Austrian until after the First World War. A remark often attributed to the politician Massimo d'Azeglio says that Italy had been made and that Italians now had to be made. Something close to it is in his memoirs, published after his death, though historians argue about whether he wrote it that way. At the time of unification only a small minority of the population spoke standard Italian, and estimates run from about 2.5 to 10 per cent.
 
 ## A warning about the map
-Our source for these years draws the German Confederation as one state over most of its members, Prussia among them. It was a league and not a state. The map also keeps it a year too long, in 1867. And the map of 1850 still has a separate Hungary, whose revolt had been put down in 1849. That is why our first picture shows 1852.
+Our source for these years draws the German Confederation as one state over most of its members, Prussia among them. It was a league and not a state. The map also keeps it a year too long, in 1867. And from 1849 to 1852 the map has a separate Hungary, although its revolt had been put down in August 1849. That is why our first picture shows 1853.
 
 ## See it for yourself
-- [Open 1852](../?y=1852&v=flat&at=11.5,46.5,4.2), then type 1861, 1866 and 1871.
+- [Open 1853](../?y=1853&v=flat&at=11.5,46.5,4.2), then type 1861, 1866 and 1871.
 - Read [Europe in 1815](../pages/europe-1815.html) and [Europe in 1871](../pages/europe-1871.html) side by side.
 
 sources:
