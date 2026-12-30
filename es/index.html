@@ -2,10 +2,10 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="e1b2b8c659">
+  <meta name="build" content="7e876b8208">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
-  <title>GeoHistory · un mapa de la historia del mundo que recorres en el tiempo</title>
+  <title>GeoHistory: mapa interactivo de la historia del mundo, del 3000 a. C. a hoy</title>
   <meta name="description" content="Elige cualquier año desde el 3000 a. C. hasta hoy y mira quién gobernaba dónde, los mayores imperios y las guerras, tratados y revoluciones de ese año en un mapa interactivo.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#191d25" media="(prefers-color-scheme: dark)">
@@ -70,9 +70,9 @@
   "../js/config.js": "../js/config.js?v=eca19fa497",
   "../js/context.js": "../js/context.js?v=cdc0cbb271",
   "../js/core.js": "../js/core.js?v=04ac09dc30",
-  "../js/data-version.js": "../js/data-version.js?v=a01602aa6e",
+  "../js/data-version.js": "../js/data-version.js?v=0c6124dda1",
   "../js/data.js": "../js/data.js?v=843514ccaf",
-  "../js/es.js": "../js/es.js?v=3458f02e75",
+  "../js/es.js": "../js/es.js?v=795672f7da",
   "../js/flagfill.js": "../js/flagfill.js?v=3098f090d7",
   "../js/flags.js": "../js/flags.js?v=f8bdfec362",
   "../js/fuzzy.js": "../js/fuzzy.js?v=1aa6d4655d",
@@ -81,7 +81,7 @@
   "../js/groups.js": "../js/groups.js?v=0faeafa52d",
   "../js/i18n.js": "../js/i18n.js?v=a67daed459",
   "../js/key.js": "../js/key.js?v=affd64eb53",
-  "../js/main.js": "../js/main.js?v=17f8c9b330",
+  "../js/main.js": "../js/main.js?v=42c3eb0997",
   "../js/map.js": "../js/map.js?v=cccc55c941",
   "../js/outline.js": "../js/outline.js?v=1da4eef13b",
   "../js/prepare.js": "../js/prepare.js?v=f271cd7e0b",
@@ -96,7 +96,7 @@
  }
 }
   </script>
-  <link rel="modulepreload" href="../js/main.js?v=17f8c9b330">
+  <link rel="modulepreload" href="../js/main.js?v=42c3eb0997">
   <link rel="modulepreload" href="../js/map.js?v=cccc55c941">
   <link rel="modulepreload" href="../js/data.js?v=843514ccaf">
   <link rel="modulepreload" href="../js/prepare.js?v=f271cd7e0b">
@@ -114,10 +114,10 @@
   <link rel="modulepreload" href="../js/geo.js?v=c6de447041">
   <link rel="modulepreload" href="../js/context.js?v=cdc0cbb271">
   <link rel="modulepreload" href="../js/fuzzy.js?v=1aa6d4655d">
-  <link rel="modulepreload" href="../js/data-version.js?v=a01602aa6e">
+  <link rel="modulepreload" href="../js/data-version.js?v=0c6124dda1">
   <link rel="modulepreload" href="../js/flagfill.js?v=3098f090d7">
   <link rel="stylesheet" href="../vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
-  <link rel="stylesheet" href="../css/style.css?v=b614544226">
+  <link rel="stylesheet" href="../css/style.css?v=290e5718c6">
 </head>
 <body>
   <a class="skip" href="#panel">Ir al panel del año</a>
@@ -141,6 +141,19 @@
       <a id="erasLink" class="chip" href="pages/index.html" title="Mapas de años famosos, región por región">Épocas</a>
       <button id="sourcesBtn" class="chip" type="button" title="De dónde vienen los mapas y los eventos, y cuán precisos son">Fuentes</button>
       <a id="langLink" class="chip lang" href="../" hreflang="en" lang="en" title="English version">EN</a>
+      <!-- the menu of the whole site, on every screen size; it opens without any script -->
+      <details id="siteMenu" class="site-menu">
+        <summary class="chip">Menú</summary>
+        <nav aria-label="Sitio">
+          <a href="pages/index.html">Épocas y regiones</a>
+          <button type="button" id="menuSources">Fuentes y precisión</button>
+          <a href="about.html">Acerca de</a>
+          <a href="contact.html">Contacto</a>
+          <a href="privacy.html">Política de privacidad</a>
+          <a href="terms.html">Condiciones de uso</a>
+          <a id="menuLang" class="to-lang" href="../" hreflang="en" lang="en">English</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -165,6 +178,14 @@
       <!-- the page's heading in the HTML itself; the panel replaces it with its own (The world in 1776) -->
       <h1 class="sr">GeoHistory: un mapa de la historia del mundo</h1>
       <p class="muted">Cargando el año…</p>
+      <!-- what the site is: here for readers without the script; the script puts it at the end of the year panel -->
+      <section id="siteIntro" class="site-intro">
+        <h2>Sobre este mapa</h2>
+        <p>GeoHistory es un mapa gratuito de la historia del mundo. Escribe un año entre el 3000 a. C. y hoy y el mapa muestra quién gobernaba dónde, las mayores potencias y las guerras, los tratados y los descubrimientos de ese año. Haz clic en un país para ver sus gobernantes, qué hubo allí antes y después y a quién pertenece hoy esa tierra.</p>
+        <p>De 1886 a 2019 hay un mapa para cada año. Antes, las fronteras son aproximadas, y donde no consta ningún estado el mapa nombra a los pueblos que vivían allí.</p>
+        <p><a href="pages/index.html">Veinte años famosos, región por región</a></p>
+        <p class="site-links"><a href="about.html">Acerca de</a> · <a href="contact.html">Contacto</a> · <a href="privacy.html">Política de privacidad</a> · <a href="terms.html">Condiciones de uso</a></p>
+      </section>
     </div>
   </aside>
 
@@ -213,9 +234,9 @@
     </div>
   </dialog>
 
-  <noscript><p class="noscript">GeoHistory necesita JavaScript y WebGL para dibujar el mapa.</p></noscript>
+  <noscript><p class="noscript">GeoHistory necesita JavaScript y WebGL para dibujar el mapa. Las <a href="pages/index.html">páginas de épocas</a> funcionan sin ellos.</p></noscript>
   <script defer src="../vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
-  <script type="module" src="../js/main.js?v=17f8c9b330"></script>
+  <script type="module" src="../js/main.js?v=42c3eb0997"></script>
   <script defer src="../analytics.js"></script>
 </body>
 </html>

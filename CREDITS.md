@@ -707,6 +707,10 @@ Written from general knowledge, conservatively, and checked by `tools/build_cura
   `discoveries.json`: written from general knowledge; every entry names the English Wikipedia article it
   follows and is checked against Wikidata where Wikidata has the fact (`verified`).
 
+### Guides and comments on the era pages (written for GeoHistory, AI-written and said so on the pages)
+- `tools/curated/guides/*.md` (each lists its sources) and `tools/curated/era_notes/*.md`. Their maps are pictures of the
+  site's own map, so the credits of the borders above apply; each picture names them.
+
 ### Event write-ups
 - **Wikipedia excerpts:** the lead (and for the 33,000 most notable events, the opening of the background
   and aftermath sections) of each event's English Wikipedia article, quoted unchanged with a link and the

@@ -1886,8 +1886,8 @@ async function r32Run(page, from, to) {
       await waitH1(sp, 'The world in 1776');
       await waitEvents(sp);
       await sp.waitForSelector('#panelBody > details.suggest', { timeout: 60000 });
-      const last = await sp.evaluate(() => document.querySelector('#panelBody').lastElementChild?.matches('details.suggest:not([open])'));
-      ok(last && cloudish().length === 0, `the 1776 panel ends with a closed "Suggest something we missed" box, and the page has loaded no Firebase code (${cloudish().length} requests)`);
+      const last = await sp.evaluate(() => [...document.querySelectorAll('#panelBody > :not(#siteIntro)')].pop()?.matches('details.suggest:not([open])'));
+      ok(last && cloudish().length === 0, `the 1776 panel ends (before the text about the site) with a closed "Suggest something we missed" box, and the page has loaded no Firebase code (${cloudish().length} requests)`);
 
       // open it: the form, prefilled with the year, and only now the Firebase code
       await sp.click('#panelBody details.suggest > summary');
@@ -2040,6 +2040,62 @@ async function r32Run(page, from, to) {
       await sctx.close();
     }
 
+    if (!ONLY || ONLY === 'site') {   // the menu, the guides and the text pages, on a computer and a phone (E2E_ONLY=site runs only these)
+      const maps = fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').match(/<loc>[^<]*<\/loc>/g).map((x) => x.slice(5, -6).replace(/^https:\/\/[^/]+\/(geohistory\/)?/, ''));
+      const guides = maps.filter((x) => x.startsWith('guides/')), eraPages = maps.filter((x) => /^pages\/.*-\d+\.html$/.test(x));
+      ok(guides.length >= 13 && eraPages.length === 120 && maps.includes('sources.html'), `the sitemap lists ${guides.length - 1} guides with their index, ${eraPages.length} era pages and the sources page`);
+      // every page's own HTML: a title of its own, one h1, the menu, the footer, no ads, and links that lead somewhere
+      const all = [...new Set([...maps.filter(Boolean), '404.html'])], titles = new Map(), bad = [];
+      const exists = new Map(), there = (p) => { if (!exists.has(p)) exists.set(p, fs.existsSync(path.join(ROOT, p))); return exists.get(p); };
+      for (const f of all) {
+        const t = fs.readFileSync(path.join(ROOT, f), 'utf8');
+        const title = t.match(/<title>(.*?)<\/title>/)[1];
+        if (titles.has(title)) bad.push(`${f}: same title as ${titles.get(title)}`);
+        titles.set(title, f);
+        if ((t.match(/<h1[ >]/g) || []).length !== 1) bad.push(`${f}: h1`);
+        const nav = t.match(/<header class="top">.*?<\/header>/s)?.[0] || '', foot = t.match(/<footer>.*?<\/footer>/s)?.[0] || '';
+        for (const w of ['Guides', 'About', 'Contact', 'Open the map']) if (!nav.includes(`>${w}<`)) bad.push(`${f}: no ${w} in the menu`);
+        for (const w of ['Privacy policy', 'Terms of service', 'Sources and credits']) if (!foot.includes(`>${w}<`)) bad.push(`${f}: no ${w} in the footer`);
+        if (/adsbygoogle|<body class="ads"/.test(t)) bad.push(`${f}: ads`);
+        for (const [, u] of f === '404.html' ? [] : t.matchAll(/(?:href|src)="([^"]+)"/g)) {
+          if (/^(https?:|mailto:|data:|#)/.test(u)) continue;
+          const p = path.posix.join(path.posix.dirname(f), decodeURIComponent(u.split(/[?#]/)[0]));
+          if (!there(p)) bad.push(`${f}: ${u} leads nowhere`);
+        }
+      }
+      ok(!bad.length, `all ${all.length} text pages have a title of their own, one heading, the menu, the footer, no ads and no broken link (${bad.length} faults${bad.length ? ': ' + bad.slice(0, 6).join('; ') : ''})`);
+      const js = fs.readFileSync(path.join(ROOT, 'analytics.js'), 'utf8');
+      const off = /ADSENSE_CLIENT = ''/.test(js), says = fs.readFileSync(path.join(ROOT, 'privacy.html'), 'utf8').includes('There are no ads on GeoHistory at the moment');
+      ok(off === says, `the privacy policy says what is so: ads are ${off ? 'off' : 'on'}`);
+      for (const [name, viewport] of [['computer', { width: 1366, height: 820 }], ['phone', { width: 390, height: 780 }], ['small phone', { width: 320, height: 640 }]]) {
+        const { page: sp, errors: se, ctx: sc } = await newPage(browser, viewport);
+        const wide = [];
+        for (const f of ['about.html', 'contact.html', 'privacy.html', 'terms.html', 'sources.html', 'pages/index.html', 'pages/europe-1914.html', ...guides]) {
+          await sp.goto(BASE + f);
+          const o = await sp.evaluate(() => ({ over: document.documentElement.scrollWidth - innerWidth,
+            hidden: [...document.querySelectorAll('.top nav a')].filter((a) => { const r = a.getBoundingClientRect(); return !r.width || r.right > innerWidth + 1 || r.left < -1; }).length }));
+          if (o.over > 0 || o.hidden) wide.push(`${f} (${o.over} px over, ${o.hidden} menu links out of sight)`);
+        }
+        ok(!wide.length && !se.length, `${name}: the text pages fit the screen with the whole menu in sight (${[...wide, ...se].slice(0, 4).join('; ') || 'no errors'})`);
+        await sp.goto(BASE + '?y=1500');
+        await sp.waitForFunction(() => document.querySelector('#panelBody #siteIntro') && !document.querySelector('#panelBody .muted'), null, { timeout: 90000 }).catch(() => {});
+        await sp.click('#siteMenu > summary');
+        const m = await sp.evaluate(() => { const n = document.querySelector('#siteMenu nav').getBoundingClientRect(); return { inside: n.left >= 0 && n.right <= innerWidth && n.bottom <= innerHeight, over: document.documentElement.scrollWidth - innerWidth,
+          top: document.elementFromPoint(n.left + n.width / 2, n.top + 30)?.closest('#siteMenu') != null, links: [...document.querySelectorAll('#siteMenu nav a')].map((a) => a.textContent) }; });
+        ok(m.inside && m.top && m.over <= 0 && ['Guides', 'Eras and regions', 'About', 'Contact', 'Privacy policy', 'Terms of service'].every((x) => m.links.includes(x)), `${name}: the map's Menu opens over the map, inside the screen, with ${m.links.join(', ')}`);
+        await sp.keyboard.press('Escape');
+        ok(!(await sp.evaluate(() => document.querySelector('#siteMenu').open)), `${name}: Escape closes the menu`);
+        await sp.click('#siteMenu > summary'); await sp.click('#menuSources');
+        await sp.waitForFunction(() => document.querySelector('#sources').open, null, { timeout: 30000 }).catch(() => {});
+        ok(await sp.evaluate(() => document.querySelector('#sources').open && !document.querySelector('#siteMenu').open), `${name}: "How accurate is the map?" opens the sources window`);
+        await sp.click('#sources [data-close]');
+        const intro = await sp.evaluate(() => ({ last: document.querySelector('#panelBody').lastElementChild?.id, n: document.querySelectorAll('#siteIntro a').length }));
+        ok(intro.last === 'siteIntro' && intro.n >= 10, `${name}: the year panel ends with what the site is and ${intro.n} links`);
+        await sp.click('#siteMenu > summary'); await sp.click('#siteMenu nav a'); await sp.waitForURL(/guides\/index\.html/);
+        ok(!se.length, `${name}: the menu leads to the guides, no page errors (${se.slice(0, 2).join('; ')})`);
+        await sc.close();
+      }
+    }
     if (!ONLY || ONLY === 'phone') {   // the phone checks (E2E_ONLY=phone runs only these)
     // ---------------- phones ----------------
     for (const vp of [{ width: 390, height: 844 }, { width: 360, height: 740 }]) {

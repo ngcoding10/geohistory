@@ -687,13 +687,36 @@ in the region, with the flag they flew that year, the country of today of their 
 that holds half of it or more, else "today largely in" those that together hold half; a dependency by its own land:
 Egypt in 1914 is not the United Kingdom; an empire "ruled from today's" its seat), and the curated description (`data/polities.json`) or else Wikidata's; the year's events in
 the region (births, deaths and foundings only to fill up; wars under way); and the decade's or century's curated
-summary. Every page links into the live map (`?at=lon,lat,zoom` opens a view) and to the next and previous years,
+summary. Each English page also opens with a comment written for it (two paragraphs, AI-written and said so on the
+page) from `tools/curated/era_notes/*.md`; a page without one does not build. The index has a line for each year from the
+same files. The short event list leaves out what `skipped()` in the builder and `tools/curated/era_pages_skip.json` name:
+scores, births, city-timeline fragments, and states "founded" or "ended" in a round year before 1800, which in
+Wikidata nearly always means "in that century". Every page links into the live map (`?at=lon,lat,zoom` opens a view) and to the next and previous years,
 and names its sources. There is room for one or two ads per page (`<div class="ad-slot">`, shown only with
 `<body class="ads">`); no ad code is included. Pictures already made are kept unless `--force`; the text is always
 made again (all 120 in about two minutes). Years can be given (`node tools/build_pages.cjs --force 1914 1945`),
 and several such runs can go at once (with `--force` a year takes several minutes with software rendering; pages
 are written when a run ends). The pages and
 their pictures (120 pages, about 11 MB of WebP) are listed in `sitemap.xml`.
+
+## Guides, text pages and the menu
+
+`guides/` holds twelve articles and their index, made by `python3 tools/build_guides.py` from `tools/curated/guides/*.md`
+(the format is at the top of the script). They were drafted with an AI model from the sources each one lists and say so at
+the end; figures "on our map" were measured from `data/`. Their maps (`guides/img/`) are drawn by the site itself:
+`NODE_PATH=$(npm root -g) node tools/guide_maps.cjs`. The script also writes the one menu and footer of `about.html`,
+`contact.html`, `privacy.html`, `terms.html` and `sources.html`, adds the guides to `sitemap.xml`, and stops on a broken
+link. `tools/build_pages.cjs` and `404.html` carry the same menu: change all three together.
+
+The map page has its menu in the top bar (`#siteMenu`, on every screen size) and a short text about the site in its HTML
+(`#siteIntro`), which the script moves to the end of the year panel. `sources.html` repeats the list of the map's
+"Sources" window: change both when a source is added.
+
+`E2E_ONLY=site node tools/e2e.cjs` checks titles, menus, links and layout of all the text pages, on a computer and on phones.
+
+What about, privacy and terms say about ads lies between `<!--ADS:name-->` and `<!--/ADS-->`: "no ads" now, and the wording
+for a site with ads in `tools/curated/ads_on.json`, which `tools/go_live.py --adsense` puts in. The guides and the sources
+page are in English only.
 
 ## Spanish (its own site)
 

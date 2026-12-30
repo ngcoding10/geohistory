@@ -967,4 +967,18 @@ button.tn:hover { background: var(--accent-soft); }
 .map .warwrap.crowd { display: none; }
 a.chip { display: inline-flex; align-items: center; text-decoration: none; }
 .era-links a { font-weight: 600; }
-@media (max-width: 599px) { #erasLink { display: none; } }
+/* the site's menu, in the top bar on every screen; what does not fit beside it is in it */
+.site-menu { position: relative; }
+.site-menu > summary { display: inline-flex; align-items: center; list-style: none; cursor: pointer; user-select: none; }
+.site-menu > summary::-webkit-details-marker { display: none; }
+.site-menu[open] > summary { background: var(--accent-soft); color: var(--accent); }
+.site-menu nav { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 230px; padding: 8px; display: grid; background: var(--card); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 2px 6px rgba(16, 24, 40, .1), 0 18px 44px rgba(16, 24, 40, .2); max-height: calc(100vh - 90px); overflow: auto; }
+.site-menu nav a, .site-menu nav button { display: block; width: 100%; padding: 10px 14px; border: 0; border-radius: 10px; background: none; color: var(--ink); font: 600 15px/1.35 var(--sans); text-align: left; text-decoration: none; cursor: pointer; }
+.site-menu nav a:hover, .site-menu nav button:hover { background: var(--accent-soft); color: var(--accent); }
+.site-intro { margin-top: 30px; }
+.site-intro ul { margin: 0 0 12px; padding-left: 20px; } .site-intro li { margin: 5px 0; }
+.site-intro a { color: var(--accent); }
+.site-links { font-size: 14px; }
+@media (max-width: 1099px) { #erasLink, #guidesLink { display: none; } }
+@media (max-width: 599px) { #sourcesBtn, #langLink { display: none; } }
+@media (min-width: 600px) { #menuLang { display: none; } }

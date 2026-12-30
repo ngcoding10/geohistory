@@ -9,7 +9,9 @@ GeoHistory from Natural Earth (public domain) and Cliopatria (CC BY 4.0), which 
 - keep the credits in the map's "Sources" window and in `CREDITS.md`: Cliopatria's licence and Wikipedia's require them;
 - before you add a new map or dataset, check its licence: "NC" or "non-commercial" means it cannot be on a site with ads.
 
-Also watch the size: GitHub Pages publishes at most 1 GB, and the published files were about 750 MB on 22 December 2026.
+Also watch the size: GitHub Pages publishes at most 1 GB, and the published files were about 855 MB on 30 December 2026
+(750 MB on 22 December; the data rebuild of 25 December added most of the rest). The next large data build could pass the limit. To measure it:
+`git ls-files -z | grep -zvE '^(tools|es|data/timelines)/|^\.' | xargs -0 du -cb | grep total`.
 
 ## Google Search Console
 The site can be listed by Google as it is: every page is in the sitemap, has its own address, title and description, and none is
@@ -20,7 +22,7 @@ blocked. Search Console makes that faster and shows which searches bring people.
 3. Under **Sitemaps**, add `sitemap.xml`.
 4. Under **URL inspection**, paste the home page and press **Request indexing**. Listing takes from a few days to a few weeks, and
    nobody can promise a position.
-What Google lists: the home page and the text pages (eras, regions, about). Single years and states inside the map are not pages of
+What Google lists: the home page and the text pages (guides, eras and regions, about, sources). Single years and states inside the map are not pages of
 their own.
 
 ## 1. Domain (planned name: `atlasrewind`)
@@ -44,17 +46,27 @@ their own.
 6. Map preferences saved in the browser start fresh on the new address (nothing important is lost).
 
 ## 2. AdSense
+Before you apply, read the twelve guides and the comments on the era pages yourself. They were drafted with an AI model and checked by one,
+and no person has checked them. Correct what you would not sign: the texts are in `tools/curated/guides/` and `tools/curated/era_notes/`
+(then run `python3 tools/build_guides.py` and `node tools/build_pages.cjs`). It also helps to wait until Google has listed the new pages.
+
 1. Sign up at <https://adsense.google.com> with your Google account (name, address, payment and tax details).
    Apply with the site's **own domain**. On `ngcoding10.github.io` every project shares one address, so AdSense would review
    them all as one site, and `ads.txt` and `robots.txt` are only read at the root of that address, not in this folder.
    The account holder must be 18 or older (otherwise a parent or guardian signs up).
 2. Run `python3 tools/go_live.py --adsense ca-pub-XXXXXXXXXXXXXXXX` (the ID from AdSense → Account → Settings) and push.
-   It writes `ads.txt`, puts the ID in the ads loader and adds the verification tag AdSense looks for on the home page.
+   It writes `ads.txt`, puts the ID in the ads loader and adds the verification tag AdSense looks for on the home page. It also changes the
+   about, privacy and terms pages from "no ads today" to the wording for a site with ads (cookies, consent, how to opt out). Read them once before you push.
 3. In AdSense → Sites, add the domain and request review. Approval usually takes from a few days to a few weeks.
-4. In AdSense → Privacy & messaging, create the **European regulations** consent message (Google's own, free). The
-   privacy page already says one is shown to visitors from the EEA, the UK and Switzerland.
+4. In AdSense → Privacy & messaging, create the **European regulations** consent message (Google's own, free). Do this
+   before any ad is shown: from step 2 on, the privacy page says that visitors from the EEA, the UK and Switzerland see one.
    Create the **US state regulations** message there too: it gives visitors the opt-out link those laws ask for.
 5. After approval, either switch on **Auto ads** for the site (no more steps), or make Display ad units under
    Ads → By ad unit and put them in the ad spaces this site already has:
-   `python3 tools/go_live.py --slot default=1234567890` (one unit for every space), or one per space by name: `--slot era-top=… --slot era-bottom=… --slot index-top=…` (on the era pages).
+   `python3 tools/go_live.py --slot default=1234567890` (one unit for every space), or one per space by name: `--slot era-top=… --slot era-bottom=… --slot index-top=…` (on the era pages) and `--slot guide-top=… --slot guide-bottom=…` (on the guides).
    A space with no unit stays hidden, so there are never empty boxes.
+
+## 3. The Spanish site
+Its about, privacy and terms pages were corrected here (`es/`) on 30 December 2026, but the Spanish site is its own repository and shows the old
+text ("paid for by advertising") until it is written again with `tools/build_es_repo.py` (README, "Spanish"). Do that before you apply, and again
+after step 2.

@@ -576,6 +576,9 @@ function yearHead(y, ranked) {
       e.m ? h('span.yh-date', null, ' ' + formatDate(null, e.m, e.dd).trim()) : null))) : null);
 }
 
+// what the site is, its guides and its other pages: in the HTML itself (index.html), kept at the end of the year panel
+const siteIntro = $('#siteIntro');
+
 async function renderYear() {
   const token = state.token;
   const y = state.year;
@@ -694,6 +697,7 @@ async function renderYear() {
     }
   }
   nodes.push(suggestBox({ year: y, dateLabel: state.month ? formatDate(y, state.month, state.day) : formatYear(y), about: tx`The world in ${formatYear(y)}`, subject: null }));
+  if (siteIntro) nodes.push(siteIntro);
   setBody(nodes);
 }
 
@@ -2313,9 +2317,15 @@ function setupTools() {
   });
   els.modernBtn.addEventListener('click', () => toggleModern(!state.modern));
   els.sourcesBtn.addEventListener('click', openSources);
+  // the site's menu: it closes on a click outside it, on Escape and when one of its entries is used
+  const menu = $('#siteMenu');
+  $('#menuSources').addEventListener('click', () => { menu.open = false; openSources(); });
+  document.addEventListener('pointerdown', (e) => { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  menu.addEventListener('keydown', (e) => { if (e.key === 'Escape' && menu.open) { e.stopPropagation(); menu.open = false; menu.firstElementChild.focus(); } });
   // the other language's map opens at the same year, place and filters
-  const langLink = $('#langLink');
-  langLink?.addEventListener('click', () => { langLink.href = langLink.getAttribute('href').split('?')[0] + location.search + location.hash; });
+  for (const link of [$('#langLink'), $('#menuLang')]) {
+    link.addEventListener('click', () => { link.href = link.getAttribute('href').split('?')[0] + location.search + location.hash; });
+  }
   els.sources.addEventListener('click', (e) => { if (e.target === els.sources || e.target.closest('[data-close]')) els.sources.close(); });
   els.badge.addEventListener('click', () => {
     const open = els.badgeInfo.hidden;
@@ -2381,7 +2391,7 @@ function sourcesContent(meta, audit, wu) {
     h('h3', null, tx('Spot checks of famous years')),
     h('p', null, tx('The maps of 1500, 1815, 1914 and 1945 were read against general histories. 1914 and 1945 show the recognised borders on 1 July, with Outer Mongolia in China until 1921. 1500 and 1815 come from Cliopatria and are right in outline, with known slips, each marked with a "map note" in the panel of the state concerned: the Kazakh Khanate drawn over Samarkand before 1502, the German Confederation drawn as one state over most of its members (Prussia among them), and one Republic of Haiti drawn over the whole west of Hispaniola from 1807 to 1820.')),
     h('h3', null, tx('Era and region pages')),
-    h('p', null, [tx('The pages under '), h('a', { href: 'pages/index.html' }, tx('Eras and regions')), tx(' are made from the same data by a script (tools/build_pages.cjs): the map of that year and region, the largest states drawn there with their flags and descriptions, that year\'s events, and the summary of the decade or century. Nothing on them is written by hand for the page.')]),
+    h('p', null, [tx('The pages under '), h('a', { href: 'pages/index.html' }, tx('Eras and regions')), tx(' are made from the same data by a script (tools/build_pages.cjs): the map of that year and region, the largest states drawn there with their flags and descriptions, that year\'s events, and the summary of the decade or century. The English pages open with a comment written for each page with the help of an AI model.')]),
     h('h3', null, tx('Curated text')),
     h('p', null, tx`Decade summaries from 1500, short descriptions of major states and ${n(c.curated)} events for major periods were written for GeoHistory. Each is checked against Wikidata by its year and tagged "curated", or "curated, unverified" when Wikidata has no matching date.`),
     h('p', null, tx`Rulers come from Wikidata's "position held" statements. Where Wikidata files an office under something other than the state on the map (Roman emperors under "Ancient Rome", popes under the Catholic Church), a hand-made table attaches them to the map's territories (${n(c.rulerTermsAttached || 0)} terms). ${n(c.curatedRulerTerms || 0)} more terms for major states (the Chinese dynasties, the caliphates, the Tokugawa shoguns and others) were written for GeoHistory and are tagged "curated" when Wikidata confirms both years, otherwise "curated, unverified". An end year shown with "c." is the year the next holder took office.`),

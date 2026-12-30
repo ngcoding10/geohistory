@@ -1,10 +1,11 @@
 // Static, indexable pages of the map: one per region and year ("Europe in 1500"), each with a picture of the map,
-// a close-up of one state, and text put together from the site's own data only: the states drawn on the map in
+// a close-up of one state, and text put together from the site's own data: the states drawn on the map in
 // that region and year (with the flag they flew, from data/flags), the curated descriptions of data/polities.json
 // or else Wikidata's short descriptions (data/entities.json), that year's events in the region (data/events), and
-// the curated summary of the decade or century (data/decades.json, data/centuries.json). Nothing is written by
-// hand per page, and no figure is invented: areas are the map's own (rounded), and every list says where it comes
-// from. Each page is written in two languages from the same data (see LANGS below): English in pages/ and Spanish
+// the curated summary of the decade or century (data/decades.json, data/centuries.json). Each English page also has
+// a comment written for it (tools/curated/era_notes/*.md: "## <region>-<year> | headline" and paragraphs, and
+// "## year-<year>" with a line for the index page); a page with no comment does not build. No figure is invented:
+// areas are the map's own (rounded), and every list says where it comes from. Each page is written in two languages from the same data (see LANGS below): English in pages/ and Spanish
 // in es/pages/, each with its <region>-<year>.html, index.html and pages.json (read by js/main.js, which fetches
 // pages/pages.json next to the map: es/pages/pages.json on es/index.html), and the sitemap entries of both. The
 // pictures are drawn once, in pages/img/*.webp; the Spanish pages show the same ones. Only the pages' own text is
@@ -95,7 +96,7 @@ const EN = {
     politics: 'Politics', economy: 'Economy', epidemic: 'Epidemic', disaster: 'Disaster', discovery: 'Discovery', invention: 'Invention', religion: 'Religion',
     founding: 'Founding', culture: 'Culture', birth: 'Birth', death: 'Death', other: 'Event' },
   t: {
-    title: (name, y) => `${name} in ${y}`,
+    title: (name, y) => `${name} in ${y}`, headTitle: (t) => `${t}: map, powers and events · GeoHistory`,
     leadNone: (inR, y) => `No state on the map holds land in ${inR} in ${y}; the map shows the peoples and cultures of the region.`,
     withLand: (inR) => ` with land in ${inR}`,
     lead: (y, n, where, names, list) => `In ${y} the map shows ${n} state${n > 1 ? 's and empires' : ''}${where}. The largest ${names.length > 1 ? 'were' : 'was'} ${list(names)}.`,
@@ -107,7 +108,7 @@ const EN = {
     borders: { clio: 'Borders approximate (Cliopatria, Seshat).', cs: (y) => `Borders as recognised on 1 July ${y} (GeoHistory, drawn from Natural Earth and Cliopatria).`,
       hb: (y) => `Borders as of ${y}, approximate (historical-basemaps).` },
     curated: 'curated', curatedPartly: 'curated, not every year confirmed in Wikidata', curatedUnverified: 'curated, unverified',
-    site: 'Site', erasRegions: 'Eras and regions', about: 'About', contact: 'Contact', openMap: 'Open the map', theMap: 'The map', privacy: 'Privacy policy', terms: 'Terms of service',
+    site: 'Site', guides: 'Guides', sources: 'Sources and credits', erasRegions: 'Eras and regions', about: 'About', contact: 'Contact', openMap: 'Open the map', theMap: 'The map', privacy: 'Privacy policy', terms: 'Terms of service',
     breadcrumb: 'Breadcrumb', map: 'Map',
     openYear: (y) => `Open ${y} on the map`,
     mapAlt: (of, y, showing) => `Map of ${of} in ${y}${showing ? ', showing ' + showing : ''}`,
@@ -120,14 +121,15 @@ const EN = {
     closeText: (n, y, flag, today, what) => `On the map each state is one solid colour. ${flag ? `Under the name of ${n} is the flag it flew in ${y}` : `No flag is recorded for ${n} in ${y}, so none is shown`}${today ? `; after the name, the small flag of today's ${today}${what}` : ''}.`,
     ruledFromHere: ', where it was ruled from', mostLandNow: ', the country most of that land is in now',
     openState: (n, y) => `Open ${n} in ${y}`, openStateFor: ' for its rulers, what came before and after it, and its events.',
-    happened: (y) => `What happened in ${y}`, noEvent: (inR, y) => `No event in ${inR} is recorded for ${y} in the map's data.`, ongoing: 'Still under way',
+    happened: (y) => `What happened in ${y}`, noEvent: (inR, y) => `The map's data has no event in ${inR} with a firm date in ${y}.`, ongoing: 'Still under way',
     eventsNote: 'Events from Wikidata and Wikipedia, placed on the map by their recorded place, ranked by how widely they are covered.',
     wider: (ctx, fy) => (ctx.decade != null ? `The wider world, the ${ctx.decade}s` : `The wider world, ${fy(ctx.from)} to ${fy(ctx.to)}`),
     more: 'More years and regions',
-    pageNote: (y) => `This page is put together from the map's own data: the borders of the ${y} map, flags from Wikimedia Commons by way of Wikidata, descriptions written for GeoHistory (marked curated) or Wikidata's own, events from Wikidata and Wikipedia. Borders before 1886 are approximate.`,
-    whereFrom: 'Where the history comes from',
+    pageNote: (y) => `The comment on the map was written for this page with the help of an AI model. The lists come from the map's own data: the borders of the ${y} map, flags from Wikimedia Commons by way of Wikidata, descriptions written for GeoHistory (marked curated) or Wikidata's own, and events from Wikidata and Wikipedia. Borders before 1886 are approximate.`,
+    whereFrom: 'How these pages are made',
     indexDesc: 'The world, Europe, the Middle East, Africa, Asia and the Americas in famous years from AD 1 to 2000: maps of who ruled where, with the flags of the time and what happened that year.',
-    indexSub: (n) => `The map in ${n} famous years, region by region: who held which land, the flags they flew, and what happened that year. Every page links into the live map.`,
+    indexTitle: 'World history maps by year and region, AD 1 to 2000 · GeoHistory',
+    indexSub: (n) => `The map in ${n} famous years, region by region. Each page has a comment on what to look for, the main powers with their flags, and what happened that year.`,
   },
 };
 const ES = {
@@ -153,7 +155,7 @@ const ES = {
     politics: 'Política', economy: 'Economía', epidemic: 'Epidemia', disaster: 'Desastre', discovery: 'Descubrimiento', invention: 'Invento', religion: 'Religión',
     founding: 'Fundación', culture: 'Cultura', birth: 'Nacimiento', death: 'Muerte', other: 'Acontecimiento' },
   t: {
-    title: (name, y) => `${name} en ${y}`,
+    title: (name, y) => `${name} en ${y}`, headTitle: (t) => `${t} · GeoHistory`,
     leadNone: (inR, y) => `Ningún estado del mapa tiene tierras en ${inR} en ${y}; el mapa muestra los pueblos y culturas de la región.`,
     withLand: (inR) => ` con tierras en ${inR}`,
     lead: (y, n, where, names, list) => `En ${y} el mapa muestra ${n} ${n > 1 ? 'estados e imperios' : 'estado'}${where}. ${names.length > 1 ? 'Los mayores eran' : 'El mayor era'} ${list(names)}.`,
@@ -178,7 +180,7 @@ const ES = {
     closeText: (n, y, flag, today, what) => `En el mapa cada estado tiene un solo color. ${flag ? `Bajo el nombre de ${n} está la bandera que usaba en ${y}` : `No consta ninguna bandera de ${n} en ${y}, así que no se muestra ninguna`}${today ? `; tras el nombre, la pequeña bandera actual de ${today}${what}` : ''}.`,
     ruledFromHere: ', desde donde se gobernaba', mostLandNow: ', el país donde hoy está la mayor parte de ese territorio',
     openState: (n, y) => `Abrir ${n} en ${y}`, openStateFor: ' para ver sus gobernantes, lo que hubo antes y después y sus acontecimientos.',
-    happened: (y) => `Qué pasó en ${y}`, noEvent: (inR, y) => `Los datos del mapa no registran ningún acontecimiento en ${inR} en ${y}.`, ongoing: 'Todavía en curso',
+    happened: (y) => `Qué pasó en ${y}`, noEvent: (inR, y) => `Los datos del mapa no tienen ningún acontecimiento en ${inR} con fecha segura en ${y}.`, ongoing: 'Todavía en curso',
     eventsNote: 'Acontecimientos de Wikidata y Wikipedia, situados en el mapa según el lugar registrado y ordenados según cuánto se habla de ellos.',
     wider: (ctx, fy) => (ctx.decade != null ? `El mundo en la década de ${ctx.decade}` : `El mundo entre ${fy(ctx.from)} y ${fy(ctx.to)}`),
     more: 'Más años y regiones',
@@ -189,6 +191,30 @@ const ES = {
   },
 };
 const LANGS = [EN, ES];
+
+// ---- the comments written for the English pages: { 'europe-1648': { h, ps }, 'year-1648': { h: '', ps } }
+const NOTES = {};
+for (const f of fs.readdirSync(path.join(ROOT, 'tools/curated/era_notes')).filter((x) => x.endsWith('.md')).sort()) {
+  for (const sec of fs.readFileSync(path.join(ROOT, 'tools/curated/era_notes', f), 'utf8').split(/^## /m).slice(1)) {
+    const [top, ...rest] = sec.split('\n');
+    const [key, h = ''] = top.split(' | ').map((x) => x.trim());
+    if (NOTES[key]) throw new Error(`two comments for ${key}`);
+    NOTES[key] = { h, ps: rest.join('\n').split(/\n\s*\n/).map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean) };
+  }
+}
+const noteText = (t) => esc(t).replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>');
+// events of the data left out of the pages' short lists, with the reason (tools/curated/era_pages_skip.json)
+const SKIP = read('tools/curated/era_pages_skip.json');
+// Besides the ids listed there: scores, meteorites, births, deaths, weddings and buildings; the lines of Wikipedia's
+// city and country timelines (many are cut short); most air accidents; and the states "founded" or "ended" in a
+// round year before 1800, which in Wikidata nearly always stands for "in that century".
+function skipped(e) {
+  if (SKIP.keep.includes(e.i)) return false;
+  if (e.i in SKIP.drop) return true;
+  if (/^(Football:|Meteorite fall|Birth of|Death of|Marriage of)|solar eclipse/.test(e.l) || /^tpcy?\d/.test(e.i) || /\bFlight \d+/.test(e.l)) return true;
+  if (/\b(built|rebuilt|completed|founded|established|incorporated|first occupied|first used|abandoned)\b/.test(e.l) && /^(tp|n)/.test(e.i)) return true;
+  return /^[fxn]Q/.test(e.i) && (e.y === 1 || (e.y % 100 === 0 && e.y < 1800));
+}
 
 // ---- the site's data
 const POL = read('data/polities.json').polities;
@@ -498,8 +524,8 @@ ${LANGS.map((x) => `  <link rel="alternate" hreflang="${x.code}" href="${x.url}$
 </head>`;
 }
 // the map (../), about.html and the rest are the same links from pages/ and es/pages/: each language's own
-const topBar = (cur, L, file) => `<header class="top"><div class="in"><a class="logo" href="../"><img src="${L.root}assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="${L.t.site}"><a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>${L.t.erasRegions}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a class="lang" href="${L.other.href}${file}" hreflang="${L.other.code}" lang="${L.other.code}" title="${L.other.title}">${L.other.label}</a><a class="cta" href="../">${L.t.openMap}</a></nav></div></header>`;
-const footer = (L) => `<footer><a href="../">${L.t.theMap}</a><a href="index.html">${L.t.erasRegions}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a href="../privacy.html">${L.t.privacy}</a><a href="../terms.html">${L.t.terms}</a></footer>`;
+const topBar = (cur, L, file) => `<header class="top"><div class="in"><a class="logo" href="../"><img src="${L.root}assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="${L.t.site}">${L.t.guides ? `<a href="../guides/index.html">${L.t.guides}</a>` : ''}<a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>${L.t.erasRegions}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a class="lang" href="${L.other.href}${file}" hreflang="${L.other.code}" lang="${L.other.code}" title="${L.other.title}">${L.other.label}</a><a class="cta" href="../">${L.t.openMap}</a></nav></div></header>`;
+const footer = (L) => `<footer><a href="../">${L.t.theMap}</a>${L.t.guides ? `<a href="../guides/index.html">${L.t.guides}</a>` : ''}<a href="index.html">${L.t.erasRegions}</a>${L.t.sources ? `<a href="../sources.html">${L.t.sources}</a>` : ''}<a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a href="../privacy.html">${L.t.privacy}</a><a href="../terms.html">${L.t.terms}</a></footer>`;
 // room for an ad, shown only when ads are switched on (analytics.js fills it and adds body class "ads")
 const adSlot = (id) => `<div class="ad-slot" data-slot="${id}" aria-hidden="true"></div>`;
 
@@ -519,11 +545,13 @@ function pageHtml(slug, d, manifest, L) {
   const mapUrl = `../?y=${y}&v=flat&at=${r.view.join(',')}`;
   const st = info.states.slice(0, 8);
   const ev = eventsOf(y);
-  const inBox = (e) => e.lo != null && inShape(r.shape, e.lo, e.la);
+  const inBox = (e) => e.lo != null && !skipped(e) && inShape(r.shape, e.lo, e.la);
+  const nt = L.code === 'en' ? NOTES[slug] : null;
+  if (L.code === 'en' && !nt) throw new Error(`no comment for ${slug} in tools/curated/era_notes`);
   const minor = (e) => ['birth', 'death', 'founding', 'culture'].includes(e.t);
   const byS = (a, b) => (b.s || 0) - (a.s || 0);
   const here = ev.events.filter(inBox);
-  const evs = [...here.filter((e) => !minor(e)).sort(byS), ...here.filter(minor).sort(byS)].slice(0, 8);
+  const evs = [...here.filter((e) => !minor(e)).sort(byS), ...here.filter(minor).sort(byS).slice(0, 3)].slice(0, 8);
   const ong = ev.ongoing.filter(inBox).filter((e) => e.t === 'war').sort(byS).slice(0, 4);
   const ctx = context(y);
   const leadText = lead(d, L);
@@ -539,7 +567,7 @@ function pageHtml(slug, d, manifest, L) {
     </li>`;
   }).join('\n');
   const peoples = !st.length || st.length < 3 ? info.peoples.slice(0, 10).map((p) => esc(p.n)) : [];
-  const evList = (xs) => xs.map((e) => `<li><span class="when">${esc(L.fdate(e))}</span><span class="what">${L.data(`<b>${esc(e.l)}</b>${e.d ? ` · ${esc(e.d)}` : ''}`)} <span class="kind">${esc(L.types[e.t] || L.types.other)}</span> <a href="../?y=${e.y}&v=flat&e=${encodeURIComponent(e.i)}">${L.t.eventOnMap}</a></span></li>`).join('\n');
+  const evList = (xs) => xs.map((e) => `<li><span class="when">${esc(L.fdate(e))}</span><span class="what">${L.data(`<b>${esc(e.l)}</b>${SKIP.text[e.i] || e.d ? ` · ${esc(SKIP.text[e.i] || e.d)}` : ''}`)} <span class="kind">${esc(L.types[e.t] || L.types.other)}</span> <a href="../?y=${e.y}&v=flat&e=${encodeURIComponent(e.i)}">${L.t.eventOnMap}</a></span></li>`).join('\n');
   const top = info.states.find((s) => s.key === info.detail) || null;
   const others = (key, val) => Object.entries(manifest).filter(([, m]) => m[key] === val).sort((a, b) => (key === 'region' ? a[1].y - b[1].y : REGIONS.findIndex((x) => x.slug === a[1].region) - REGIONS.findIndex((x) => x.slug === b[1].region)));
   const sameRegion = others('region', r.slug);
@@ -560,7 +588,7 @@ function pageHtml(slug, d, manifest, L) {
       { '@type': 'ListItem', position: 3, name: title, item: canonical }] },
   ];
   const regionName = (m) => esc(L.regions[m.region].name);
-  return `${head({ title: `${title} · GeoHistory`, desc, canonical, image: `${SITE}pages/img/${slug}.webp`, css: hash('css/page.css'), ld, L, file })}
+  return `${head({ title: L.t.headTitle(title), desc, canonical, image: `${SITE}pages/img/${slug}.webp`, css: hash('css/page.css'), ld, L, file })}
 <body>
 ${topBar('page', L, file)}
 <main class="wrap era">
@@ -570,6 +598,7 @@ ${topBar('page', L, file)}
   <p class="actions"><a class="button" href="${mapUrl}">${esc(L.t.openYear(fy(y)))}</a>${prev ? `<a class="button ghost" href="${prev[0]}.html">← ${esc(fy(prev[1].y))}</a>` : ''}${next ? `<a class="button ghost" href="${next[0]}.html">${esc(fy(next[1].y))} →</a>` : ''}</p>
   <figure class="mapfig"><a href="${mapUrl}"><img src="${L.img}${slug}.webp" width="1200" height="750" alt="${esc(L.t.mapAlt(rg.of, fy(y), st.length ? L.list(st.slice(0, 5).map((s) => L.the(s.name))) : ''))}" fetchpriority="high"></a>
     <figcaption>${esc(sourceNote(info, L))} ${esc(L.t.clickMap(fy(y)))}</figcaption></figure>
+  ${nt ? `<section class="eranote"><h2>${esc(nt.h)}</h2>${nt.ps.map((p) => `<p>${noteText(p)}</p>`).join('')}</section>` : ''}
   ${adSlot('era-top')}
   ${st.length ? `<section>
     <h2>${L.t.powers}</h2>
@@ -616,9 +645,9 @@ function indexHtml(manifest, L) {
       if (!manifest[slug]) return '';
       return `<li><a class="tile" href="${slug}.html"><img src="${L.img}${slug}-thumb.webp" width="480" height="300" alt="" loading="lazy" decoding="async"><span>${esc(L.regions[r.slug].name)}</span></a></li>`;
     }).join('');
-    return `<section class="yr"><h2 id="y${y}">${esc(L.fy(y))}</h2><ul class="tiles">${cards}</ul></section>`;
+    return `<section class="yr"><h2 id="y${y}">${esc(L.fy(y))}</h2>${L.code === 'en' && NOTES['year-' + y] ? `<p class="blurb">${noteText(NOTES['year-' + y].ps[0])}</p>` : ''}<ul class="tiles">${cards}</ul></section>`;
   }).join('\n');
-  return `${head({ title: `${title} · GeoHistory`, desc: L.t.indexDesc, canonical: `${L.url}${file}`, image: `${SITE}assets/share.png`, css: hash('css/page.css'), L, file })}
+  return `${head({ title: L.t.indexTitle || `${title} · GeoHistory`, desc: L.t.indexDesc, canonical: `${L.url}${file}`, image: `${SITE}assets/share.png`, css: hash('css/page.css'), L, file })}
 <body>
 ${topBar('index', L, file)}
 <main class="wrap era">

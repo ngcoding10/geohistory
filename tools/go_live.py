@@ -13,7 +13,8 @@
            Sitemap line of robots.txt) in canonical links, Open Graph tags, the sitemap, robots.txt and the
            page builders in tools/, so a rebuild keeps the new address.
 --adsense  writes ads.txt, puts the publisher ID in the ads loader, and adds the
-           <meta name="google-adsense-account"> tag AdSense checks for on the home page.
+           <meta name="google-adsense-account"> tag AdSense checks for on the home page. It also changes what the
+           about, privacy and terms pages say from "no ads" to "ads by Google AdSense".
 --slot     sets the ad unit ID (AdSense > Ads > By ad unit > Display ads) for one named ad space.
            NAME is the space's data-ad-slot / data-slot value, or "default" for every space without its own.
            With no unit IDs at all, the spaces stay hidden and Auto ads (switched on in AdSense) place the ads.
@@ -129,6 +130,28 @@ def set_adsense(pub):
         sys.exit('could not find the viewport tag in index.html to put the AdSense tag after')
     if out != text:
         write(home, out)
+    say_ads_are_on()
+
+
+def say_ads_are_on():
+    """About, privacy and terms say there are no ads. Their parts between <!--ADS:name--> and <!--/ADS--> get the
+    wording for a site with ads (tools/curated/ads_on.json), and the policy and terms today's date."""
+    import datetime
+    import json
+    t = datetime.date.today()
+    es = 'enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
+    day = {'Last updated: ': f'{t.day} {t:%B %Y}', 'Última actualización: ': f'{t.day} de {es[t.month - 1]} de {t.year}'}
+    for rel, parts in json.loads(read(os.path.join(REPO, 'tools', 'curated', 'ads_on.json'))).items():
+        p = os.path.join(SITE, rel)
+        text = out = read(p)
+        for name, html in parts.items():
+            out, n = re.subn(rf'(<!--ADS:{name}-->).*?(<!--/ADS-->)', lambda m: m[1] + html + m[2], out, flags=re.S)
+            if n != 1:
+                sys.exit(f'{rel} has no part <!--ADS:{name}-->')
+        if out != text:
+            for label, d in day.items():
+                out = re.sub(rf'(<p class="updated">{label})[^<]*', lambda m: m[1] + d, out)
+            write(p, out)
 
 
 def set_slots(pairs):

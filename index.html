@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="build" content="e1b2b8c659">
+  <meta name="build" content="7e876b8208">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'">
-  <title>GeoHistory · a world history map you can scroll through time</title>
+  <title>GeoHistory: interactive world history map, 3000 BC to today</title>
   <meta name="description" content="Pick any year from 3000 BC to today and see who ruled where, the largest empires, and the wars, treaties and revolutions of that year on an interactive map.">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#191d25" media="(prefers-color-scheme: dark)">
@@ -70,9 +70,9 @@
   "./js/config.js": "./js/config.js?v=eca19fa497",
   "./js/context.js": "./js/context.js?v=cdc0cbb271",
   "./js/core.js": "./js/core.js?v=04ac09dc30",
-  "./js/data-version.js": "./js/data-version.js?v=a01602aa6e",
+  "./js/data-version.js": "./js/data-version.js?v=0c6124dda1",
   "./js/data.js": "./js/data.js?v=843514ccaf",
-  "./js/es.js": "./js/es.js?v=3458f02e75",
+  "./js/es.js": "./js/es.js?v=795672f7da",
   "./js/flagfill.js": "./js/flagfill.js?v=3098f090d7",
   "./js/flags.js": "./js/flags.js?v=f8bdfec362",
   "./js/fuzzy.js": "./js/fuzzy.js?v=1aa6d4655d",
@@ -81,7 +81,7 @@
   "./js/groups.js": "./js/groups.js?v=0faeafa52d",
   "./js/i18n.js": "./js/i18n.js?v=a67daed459",
   "./js/key.js": "./js/key.js?v=affd64eb53",
-  "./js/main.js": "./js/main.js?v=17f8c9b330",
+  "./js/main.js": "./js/main.js?v=42c3eb0997",
   "./js/map.js": "./js/map.js?v=cccc55c941",
   "./js/outline.js": "./js/outline.js?v=1da4eef13b",
   "./js/prepare.js": "./js/prepare.js?v=f271cd7e0b",
@@ -96,7 +96,7 @@
  }
 }
   </script>
-  <link rel="modulepreload" href="js/main.js?v=17f8c9b330">
+  <link rel="modulepreload" href="js/main.js?v=42c3eb0997">
   <link rel="modulepreload" href="js/map.js?v=cccc55c941">
   <link rel="modulepreload" href="js/data.js?v=843514ccaf">
   <link rel="modulepreload" href="js/prepare.js?v=f271cd7e0b">
@@ -114,10 +114,10 @@
   <link rel="modulepreload" href="js/geo.js?v=c6de447041">
   <link rel="modulepreload" href="js/context.js?v=cdc0cbb271">
   <link rel="modulepreload" href="js/fuzzy.js?v=1aa6d4655d">
-  <link rel="modulepreload" href="js/data-version.js?v=a01602aa6e">
+  <link rel="modulepreload" href="js/data-version.js?v=0c6124dda1">
   <link rel="modulepreload" href="js/flagfill.js?v=3098f090d7">
   <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css?v=ab1e70d59e">
-  <link rel="stylesheet" href="css/style.css?v=b614544226">
+  <link rel="stylesheet" href="css/style.css?v=290e5718c6">
 </head>
 <body>
   <a class="skip" href="#panel">Skip to the year panel</a>
@@ -138,9 +138,25 @@
     <div class="tools">
       <button id="projBtn" class="chip" type="button" title="Switch between a globe and a flat map">Flat</button>
       <button id="modernBtn" class="chip" type="button" aria-pressed="false" title="Draw today's country borders over the map as dashed blue lines">Today's borders</button>
+      <a id="guidesLink" class="chip" href="guides/index.html" title="Articles on empires, wars and borders, with maps">Guides</a>
       <a id="erasLink" class="chip" href="pages/index.html" title="Maps of famous years, region by region">Eras</a>
       <button id="sourcesBtn" class="chip" type="button" title="Where the maps and events come from, and how accurate they are">Sources</button>
       <a id="langLink" class="chip lang" href="https://ngcoding10.github.io/geohistory-es/" hreflang="es" lang="es" title="Versión en español">ES</a>
+      <!-- the menu of the whole site, on every screen size; it opens without any script -->
+      <details id="siteMenu" class="site-menu">
+        <summary class="chip">Menu</summary>
+        <nav aria-label="Site">
+          <a href="guides/index.html">Guides</a>
+          <a href="pages/index.html">Eras and regions</a>
+          <a href="sources.html">Sources and credits</a>
+          <button type="button" id="menuSources">How accurate is the map?</button>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="privacy.html">Privacy policy</a>
+          <a href="terms.html">Terms of service</a>
+          <a id="menuLang" class="to-lang" href="https://ngcoding10.github.io/geohistory-es/" hreflang="es" lang="es">Español</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -165,6 +181,22 @@
       <!-- the page's heading in the HTML itself; the panel replaces it with its own (The world in 1776) -->
       <h1 class="sr">GeoHistory: a world history map</h1>
       <p class="muted">Loading the year…</p>
+      <!-- what the site is: here for readers without the script; the script puts it at the end of the year panel -->
+      <section id="siteIntro" class="site-intro">
+        <h2>About this map</h2>
+        <p>GeoHistory is a free map of world history. Type a year between 3000 BC and today and the map shows who ruled where, the largest powers, and the wars, treaties and discoveries of that year. Click on a country to see its rulers, what was there before and after, and who the land belongs to now.</p>
+        <p>From 1886 to 2019 there is one map for every year. Before that the borders are approximate, and where no state is recorded the map names the peoples who lived there.</p>
+        <h3>Guides</h3>
+        <ul>
+          <li><a href="guides/largest-empires.html">The largest empires in history, measured</a></li>
+          <li><a href="guides/scramble-for-africa.html">The scramble for Africa, year by year</a></li>
+          <li><a href="guides/four-empires-that-vanished.html">Four empires that vanished after 1914</a></li>
+          <li><a href="guides/how-old-are-todays-borders.html">How old are today's borders?</a></li>
+          <li><a href="guides/where-this-map-is-wrong.html">Where this map is wrong</a></li>
+        </ul>
+        <p><a href="guides/index.html">All guides</a> · <a href="pages/index.html">Twenty famous years, region by region</a></p>
+        <p class="site-links"><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="sources.html">Sources and credits</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>
+      </section>
     </div>
   </aside>
 
@@ -213,9 +245,9 @@
     </div>
   </dialog>
 
-  <noscript><p class="noscript">GeoHistory needs JavaScript and WebGL to draw the map.</p></noscript>
+  <noscript><p class="noscript">GeoHistory needs JavaScript and WebGL to draw the map. The <a href="pages/index.html">era pages</a> work without them.</p></noscript>
   <script defer src="vendor/maplibre/maplibre-gl.js?v=e5b398823a"></script>
-  <script type="module" src="js/main.js?v=17f8c9b330"></script>
+  <script type="module" src="js/main.js?v=42c3eb0997"></script>
   <script defer src="analytics.js"></script>
 </body>
 </html>
