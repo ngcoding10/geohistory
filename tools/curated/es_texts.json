@@ -1,0 +1,6 @@
+{
+ "about": "Spanish by hand for texts of data/ (whole texts, English -> Spanish), used by tools/build_es_repo.py --keep before the translations the Spanish site already has.",
+ "texts": {
+  "treaty by which the Kingdom of Kandy in Ceylon came under British rule": "tratado por el que el Reino de Kandy, en Ceilán, quedó bajo dominio británico"
+ }
+}

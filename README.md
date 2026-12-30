@@ -722,7 +722,11 @@ page are in English only.
 
 The Spanish site is https://ngcoding10.github.io/geohistory-es/, the repository ngcoding10/geohistory-es, reached
 by the ES / EN link at the top of every page. It is written from this repository by
-`python3 -s tools/build_es_repo.py CLONE CACHE.db` and holds no hand-made files: change things here and run it again.
+`python3 -s tools/build_es_repo.py CLONE --keep` and holds no hand-made files: change things here and run it again.
+The translation cache (`CACHE.db`, given in place of `--keep` when there is one) is not in the repository. `--keep` does without it:
+it pairs the English texts of the commit named in the clone's README.md with the Spanish ones in the clone and keeps every
+translation whose English has not changed. Texts that are new or changed stay English unless `tools/curated/es_texts.json` gives
+their Spanish; the run lists them. After a large data build, translate the new sentences with the model first. Commit `data/` before running it.
 
 - Interface: every interface text in the modules is written `tx('…')` or ``tx`… ${x} …` `` (`js/i18n.js`). On a page
   with `<html lang="es">` tx looks the English up in `js/es.js` (keys use `{0}`, `{1}` for the values) and gives the
@@ -743,6 +747,8 @@ by the ES / EN link at the top of every page. It is written from this repository
   in non-Latin letters lost: about 1 sentence in 80). Everything else (borders, flags, rulers, ...) it reads from this site: its page names
   `/geohistory/data/` in `<meta name="gh-shared-data">` and lists its own files in `data-own` (`js/data.js`), so the
   two sites together stay under GitHub Pages' 1 GB limit.
+- The guides, the sources page and the comments on the era pages are written in English only. The Spanish menu, footers and
+  era pages link to them with "(en inglés)".
 - What stays in English: the names of states, rulers, people and places (on the map and in the panel), the
   summaries of states, and the titles of the sources. Machine translation reads well for most sentences but can
   translate a name word by word ("Mount Bonaparte Lookout" became "Montaje Bonaparte Mirador").

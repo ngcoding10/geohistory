@@ -36,10 +36,11 @@ PAIRS = [
      'title="Dibuja sobre el mapa las fronteras actuales de los países en líneas azules discontinuas">Fronteras actuales<'),
     ('href="pages/index.html" title="Maps of famous years, region by region">Eras<',
      'href="pages/index.html" title="Mapas de años famosos, región por región">Épocas<'),
-    # the guides and the sources page are in English only: the Spanish page does not list them
-    ('      <a id="guidesLink" class="chip" href="guides/index.html" title="Articles on empires, wars and borders, with maps">Guides</a>\n', ''),
-    ('          <a href="guides/index.html">Guides</a>\n', ''),
-    ('          <a href="sources.html">Sources and credits</a>\n', ''),
+    # the guides and the sources page are in English only: the Spanish page links them and says so
+    ('      <a id="guidesLink" class="chip" href="guides/index.html" title="Articles on empires, wars and borders, with maps">Guides</a>\n',
+     '      <a id="guidesLink" class="chip" href="../guides/index.html" hreflang="en" title="Artículos sobre imperios, guerras y fronteras, con mapas (en inglés)">Guías (en inglés)</a>\n'),
+    ('          <a href="guides/index.html">Guides</a>\n', '          <a href="../guides/index.html" hreflang="en">Guías (en inglés)</a>\n'),
+    ('          <a href="sources.html">Sources and credits</a>\n', '          <a href="../sources.html" hreflang="en">Fuentes y créditos (en inglés)</a>\n'),
     ('<summary class="chip">Menu</summary>\n        <nav aria-label="Site">', '<summary class="chip">Menú</summary>\n        <nav aria-label="Sitio">'),
     ('          <a href="pages/index.html">Eras and regions</a>', '          <a href="pages/index.html">Épocas y regiones</a>'),
     ('>How accurate is the map?<', '>Fuentes y precisión<'),
@@ -61,10 +62,18 @@ PAIRS = [
           <li><a href="guides/where-this-map-is-wrong.html">Where this map is wrong</a></li>
         </ul>
         <p><a href="guides/index.html">All guides</a> · <a href="pages/index.html">Twenty famous years, region by region</a></p>
-''', '''        <p><a href="pages/index.html">Veinte años famosos, región por región</a></p>
+''', '''        <h3>Guías (en inglés)</h3>
+        <ul>
+          <li><a href="../guides/largest-empires.html" hreflang="en">Los mayores imperios de la historia, medidos</a></li>
+          <li><a href="../guides/scramble-for-africa.html" hreflang="en">El reparto de África, año por año</a></li>
+          <li><a href="../guides/four-empires-that-vanished.html" hreflang="en">Cuatro imperios que desaparecieron después de 1914</a></li>
+          <li><a href="../guides/how-old-are-todays-borders.html" hreflang="en">¿Qué edad tienen las fronteras de hoy?</a></li>
+          <li><a href="../guides/where-this-map-is-wrong.html" hreflang="en">Dónde se equivoca este mapa</a></li>
+        </ul>
+        <p><a href="../guides/index.html" hreflang="en">Todas las guías (en inglés)</a> · <a href="pages/index.html">Veinte años famosos, región por región</a></p>
 '''),
     ('<p class="site-links"><a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="sources.html">Sources and credits</a> · <a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of service</a></p>',
-     '<p class="site-links"><a href="about.html">Acerca de</a> · <a href="contact.html">Contacto</a> · <a href="privacy.html">Política de privacidad</a> · <a href="terms.html">Condiciones de uso</a></p>'),
+     '<p class="site-links"><a href="about.html">Acerca de</a> · <a href="contact.html">Contacto</a> · <a href="../sources.html" hreflang="en">Fuentes y créditos (en inglés)</a> · <a href="privacy.html">Política de privacidad</a> · <a href="terms.html">Condiciones de uso</a></p>'),
     ('title="Where the maps and events come from, and how accurate they are">Sources<',
      'title="De dónde vienen los mapas y los eventos, y cuán precisos son">Fuentes<'),
     ('<a id="langLink" class="chip lang" href="https://ngcoding10.github.io/geohistory-es/" hreflang="es" lang="es" title="Versión en español">ES</a>',

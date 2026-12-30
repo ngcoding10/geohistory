@@ -67,6 +67,6 @@ and no person has checked them. Correct what you would not sign: the texts are i
    A space with no unit stays hidden, so there are never empty boxes.
 
 ## 3. The Spanish site
-Its about, privacy and terms pages were corrected here (`es/`) on 30 December 2026, but the Spanish site is its own repository and shows the old
-text ("paid for by advertising") until it is written again with `tools/build_es_repo.py` (README, "Spanish"). Do that before you apply, and again
-after step 2.
+It is its own repository, written from this one: a change to a page in `es/` shows there only after
+`python3 -s tools/build_es_repo.py <clone of geohistory-es> --keep` (README, "Spanish") and a push of that clone. This was last done on
+30 December 2026, with the corrected about, privacy and terms pages. Do it again after step 2.

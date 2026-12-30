@@ -72,9 +72,10 @@ const roundArea = (a, sep, dec) => (a >= 1e6 ? { m: (a / 1e6).toFixed(a >= 1e7 ?
 // of the pages. The text of the data (names, descriptions, events, summaries) is English in both; `data` and
 // `dataLang` mark it lang="en" on the Spanish pages. Links between the pages, and to the map (../?y=…: the map of the
 // page's own language), are the same in both; files of the site (`root`) and the pictures (`img`) are one level
-// further up from es/pages/.
+// further up from es/pages/. The guides and the sources page (`guides`: the folder they are in) are in English only, and the
+// Spanish pages say so where they link them.
 const EN = {
-  code: 'en', dir: 'pages', url: `${SITE}pages/`, home: SITE, root: '../', img: 'img/',
+  code: 'en', dir: 'pages', url: `${SITE}pages/`, home: SITE, root: '../', img: 'img/', guides: '../', enOnly: '', barStyle: '',
   other: { code: 'es', href: `${ES_SITE}pages/`, label: 'ES', title: 'Versión en español' },
   data: (html) => html, dataLang: '',
   regions: {
@@ -133,7 +134,7 @@ const EN = {
   },
 };
 const ES = {
-  code: 'es', dir: 'es/pages', url: `${ES_SITE}pages/`, home: ES_SITE, root: '../../', img: '../../pages/img/',
+  code: 'es', dir: 'es/pages', url: `${ES_SITE}pages/`, home: ES_SITE, root: '../../', img: '../../pages/img/', guides: '../../', enOnly: ' hreflang="en"', barStyle: ' style="height:auto;min-height:60px"',   // the menu's longer names take a second row on tablets
   other: { code: 'en', href: `${SITE}pages/`, label: 'EN', title: 'English version' },
   data: (html) => `<span lang="en">${html}</span>`, dataLang: ' lang="en"',
   regions: {
@@ -167,9 +168,10 @@ const ES = {
     borders: { clio: 'Fronteras aproximadas (Cliopatria, Seshat).', cs: (y) => `Fronteras reconocidas el 1 de julio de ${y} (GeoHistory, a partir de Natural Earth y Cliopatria).`,
       hb: (y) => `Fronteras de ${y}, aproximadas (historical-basemaps).` },
     curated: 'revisado', curatedPartly: 'revisado, no todos los años confirmados en Wikidata', curatedUnverified: 'revisado, sin verificar',
-    site: 'Sitio', erasRegions: 'Eras y regiones', about: 'Acerca de', contact: 'Contacto', openMap: 'Abrir el mapa', theMap: 'El mapa', privacy: 'Política de privacidad', terms: 'Términos del servicio',
+    site: 'Sitio', guides: 'Guías (en inglés)', sources: 'Fuentes y créditos (en inglés)', erasRegions: 'Eras y regiones', about: 'Acerca de', contact: 'Contacto', openMap: 'Abrir el mapa', theMap: 'El mapa', privacy: 'Política de privacidad', terms: 'Términos del servicio',
     breadcrumb: 'Ruta de navegación', map: 'Mapa',
     openYear: (y) => `Abrir ${y} en el mapa`,
+    noteHead: 'Comentario del mapa, en inglés', noteOnlyEn: (href, h) => `El comentario sobre qué mirar en este mapa solo está escrito en inglés: <a href="${href}" hreflang="en">«<span lang="en">${h}</span>» (página en inglés)</a>.`,
     mapAlt: (of, y, showing) => `Mapa ${of} en ${y}${showing ? ', con ' + showing : ''}`,
     clickMap: (y) => `Haz clic en el mapa para explorar ${y}.`,
     powers: 'Las potencias',
@@ -187,7 +189,7 @@ const ES = {
     pageNote: (y) => `Esta página se compone con los datos del propio mapa: las fronteras del mapa de ${y}, banderas de Wikimedia Commons a través de Wikidata, descripciones escritas para GeoHistory (marcadas «revisado») o las de Wikidata, y acontecimientos de Wikidata y Wikipedia. Los nombres, las descripciones y los acontecimientos se muestran en inglés, tal como están en esos datos. Las fronteras anteriores a 1886 son aproximadas.`,
     whereFrom: 'De dónde viene la historia',
     indexDesc: 'El mundo, Europa, Oriente Medio, África, Asia y América en años célebres del 1 al 2000: mapas de quién gobernaba dónde, con las banderas de la época y lo que pasó ese año.',
-    indexSub: (n) => `El mapa en ${n} años célebres, región por región: quién dominaba cada territorio, las banderas que usaban y qué pasó ese año. Cada página enlaza con el mapa interactivo.`,
+    indexSub: (n) => `El mapa en ${n} años célebres, región por región: quién dominaba cada territorio, las banderas que usaban y qué pasó ese año. Cada página enlaza con el mapa interactivo y con el comentario de ese mapa, que solo está en inglés.`,
   },
 };
 const LANGS = [EN, ES];
@@ -524,8 +526,8 @@ ${LANGS.map((x) => `  <link rel="alternate" hreflang="${x.code}" href="${x.url}$
 </head>`;
 }
 // the map (../), about.html and the rest are the same links from pages/ and es/pages/: each language's own
-const topBar = (cur, L, file) => `<header class="top"><div class="in"><a class="logo" href="../"><img src="${L.root}assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="${L.t.site}">${L.t.guides ? `<a href="../guides/index.html">${L.t.guides}</a>` : ''}<a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>${L.t.erasRegions}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a class="lang" href="${L.other.href}${file}" hreflang="${L.other.code}" lang="${L.other.code}" title="${L.other.title}">${L.other.label}</a><a class="cta" href="../">${L.t.openMap}</a></nav></div></header>`;
-const footer = (L) => `<footer><a href="../">${L.t.theMap}</a>${L.t.guides ? `<a href="../guides/index.html">${L.t.guides}</a>` : ''}<a href="index.html">${L.t.erasRegions}</a>${L.t.sources ? `<a href="../sources.html">${L.t.sources}</a>` : ''}<a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a href="../privacy.html">${L.t.privacy}</a><a href="../terms.html">${L.t.terms}</a></footer>`;
+const topBar = (cur, L, file) => `<header class="top"><div class="in"${L.barStyle}><a class="logo" href="../"><img src="${L.root}assets/icon.svg" alt="" width="28" height="28">GeoHistory</a><nav aria-label="${L.t.site}"><a href="${L.guides}guides/index.html"${L.enOnly}>${L.t.guides}</a><a href="index.html"${cur === 'index' ? ' aria-current="page"' : ''}>${L.t.erasRegions}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a class="lang" href="${L.other.href}${file}" hreflang="${L.other.code}" lang="${L.other.code}" title="${L.other.title}">${L.other.label}</a><a class="cta" href="../">${L.t.openMap}</a></nav></div></header>`;
+const footer = (L) => `<footer><a href="../">${L.t.theMap}</a><a href="${L.guides}guides/index.html"${L.enOnly}>${L.t.guides}</a><a href="index.html">${L.t.erasRegions}</a><a href="${L.guides}sources.html"${L.enOnly}>${L.t.sources}</a><a href="../about.html">${L.t.about}</a><a href="../contact.html">${L.t.contact}</a><a href="../privacy.html">${L.t.privacy}</a><a href="../terms.html">${L.t.terms}</a></footer>`;
 // room for an ad, shown only when ads are switched on (analytics.js fills it and adds body class "ads")
 const adSlot = (id) => `<div class="ad-slot" data-slot="${id}" aria-hidden="true"></div>`;
 
@@ -546,8 +548,8 @@ function pageHtml(slug, d, manifest, L) {
   const st = info.states.slice(0, 8);
   const ev = eventsOf(y);
   const inBox = (e) => e.lo != null && !skipped(e) && inShape(r.shape, e.lo, e.la);
-  const nt = L.code === 'en' ? NOTES[slug] : null;
-  if (L.code === 'en' && !nt) throw new Error(`no comment for ${slug} in tools/curated/era_notes`);
+  const nt = NOTES[slug];   // written in English only: the Spanish page names it and links to it
+  if (!nt) throw new Error(`no comment for ${slug} in tools/curated/era_notes`);
   const minor = (e) => ['birth', 'death', 'founding', 'culture'].includes(e.t);
   const byS = (a, b) => (b.s || 0) - (a.s || 0);
   const here = ev.events.filter(inBox);
@@ -598,7 +600,7 @@ ${topBar('page', L, file)}
   <p class="actions"><a class="button" href="${mapUrl}">${esc(L.t.openYear(fy(y)))}</a>${prev ? `<a class="button ghost" href="${prev[0]}.html">← ${esc(fy(prev[1].y))}</a>` : ''}${next ? `<a class="button ghost" href="${next[0]}.html">${esc(fy(next[1].y))} →</a>` : ''}</p>
   <figure class="mapfig"><a href="${mapUrl}"><img src="${L.img}${slug}.webp" width="1200" height="750" alt="${esc(L.t.mapAlt(rg.of, fy(y), st.length ? L.list(st.slice(0, 5).map((s) => L.the(s.name))) : ''))}" fetchpriority="high"></a>
     <figcaption>${esc(sourceNote(info, L))} ${esc(L.t.clickMap(fy(y)))}</figcaption></figure>
-  ${nt ? `<section class="eranote"><h2>${esc(nt.h)}</h2>${nt.ps.map((p) => `<p>${noteText(p)}</p>`).join('')}</section>` : ''}
+  ${L.code === 'en' ? `<section class="eranote"><h2>${esc(nt.h)}</h2>${nt.ps.map((p) => `<p>${noteText(p)}</p>`).join('')}</section>` : `<section class="eranote"><h2>${L.t.noteHead}</h2><p>${L.t.noteOnlyEn(`${L.other.href}${slug}.html`, esc(nt.h))}</p></section>`}
   ${adSlot('era-top')}
   ${st.length ? `<section>
     <h2>${L.t.powers}</h2>
