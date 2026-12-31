@@ -32,7 +32,7 @@ def scan(args):
     for (x, k, _), (y, _k, _l) in zip(B.text_slots(name, en), B.text_slots(name, es)):
         have = set(B.SPLIT.split(y[k]))
         for s in B.SPLIT.split(x[k]):
-            if s in have and EN & set(re.findall('[a-z]+', s)):
+            if s in have and not (k == 'l' and re.match('(Birth|Death) of ', x[k])) and EN & set(re.findall('[a-z]+', s)):
                 left[s] = max(left.get(s, 0), x.get('s') or 0)
         if x[k] != y[k]:
             words.update(set(WORD.findall(y[k])))

@@ -195,6 +195,10 @@ def keeper(out, ref, add=None):
             stats['by hand'] += 1
             return hand[text]
         old = known.get((label, text))
+        m = label and old is None and next((f.format(r.match(text)[1]) for r, f in TPL if r.match(text)), None)
+        if m:   # "Birth of X"
+            stats['kept'] += 1
+            return m
         new = added(text, old or text) if more else old or text
         if new != text:
             new = ordinals(new)
