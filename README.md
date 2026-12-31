@@ -2852,6 +2852,15 @@ neither say
   "Bishop of Ayacucho" -> "Bishop of Huamanga"), and offices that were then only a title or that Wikidata files
   wrongly (the Latin patriarchs of Constantinople and Antioch, a viceroyalty of the Caucasus) are left out. Wikidata
   files the khans of Bukhara and the kings of Champasak as governors; they are told as khans and kings.
+- 1800 to 1900 in Asia, Africa and Latin America (31 December 2026): the passes above stop at 1800, and the event passes take
+  only what is on 3 editions or more. `--century` asks for the rest there, and for what the caps of the earlier passes left
+  out: `wd_people_early.py --century` writes `wd_people_century.json` ('tp2nb…', 'tp2nd…': 22,625 births and 6,211 deaths
+  before 1900 of people on 2 or more editions; a person known only to a country or province is left out),
+  `wd_early.py --century` writes `wd_century_built.json` ('tp2y…': 6,587 towns, churches, mosques, temples, schools, stations
+  and districts, from 1 edition on; without Japan, whose 11,900 items are mostly the municipalities of the laws of 1878 and
+  1889) and `wd_century_mentions.json` ('tp2z…': 38), `wd_early_events.py --century` writes `wd_century_events.json`
+  ('tp2h…': 157 battles, treaties, revolts and expeditions on 1 or 2 editions). Oceania and the deaths after 1900 are fetched
+  too and kept out for the site's size.
 - Witchcraft accusations in Scotland, 1563 to 1736: `tools/wd_witch_trials.py` reads from Wikidata (CC0) the 3,215
   people accused of witchcraft whom the Survey of Scottish Witchcraft (Goodare, Martin, Miller and Yeoman, University
   of Edinburgh, 2003) lists, as the University put them on Wikidata in 2019: the Survey's reference (P4478), the place
