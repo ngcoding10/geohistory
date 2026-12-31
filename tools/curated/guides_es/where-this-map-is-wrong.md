@@ -43,7 +43,7 @@ La lista de nuestras [páginas de épocas](../pages/index.html) está ordenada s
 
 ## Cómo lo comprobamos
 
-Cada vez que se recompilan los datos, un programa los compara con una lista de 1.402 hechos fáciles de verificar, como quién gobernaba un país en cierto año o a qué lado de una frontera quedaba una ciudad. En la última comprobación completa, el 22 de diciembre de 2026, 1.390 de ellos eran correctos. Es el 99 %, para hechos muy conocidos. Para los poco conocidos la proporción será menor, y no podemos decirte cuánto.
+Cada vez que se recompilan los datos, un programa los compara con una lista de 1.402 hechos fáciles de verificar, como quién gobernaba un país en cierto año o a qué lado de una frontera quedaba una ciudad. En la última comprobación completa, el 31 de diciembre de 2026, 1.390 de ellos eran correctos. Es el 99 %, para hechos muy conocidos. Para los poco conocidos la proporción será menor, y no podemos decirte cuánto.
 
 Los textos tienen sus propias reglas. Los textos largos del panel del mapa usan cada uno al menos dos fuentes, que aparecen en una lista, y dicen dónde no coinciden las fuentes. Esos textos y las guías de este sitio se escribieron con ayuda de un modelo de IA, que puede equivocarse con mucha seguridad. Es una razón más para que las fuentes estén ahí. En la versión en español hay además otra fuente de errores: muchos acontecimientos y textos largos están traducidos del inglés de forma automática.
 

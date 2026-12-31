@@ -43,7 +43,7 @@ The list on our [era pages](../pages/index.html) is put in order by how widely e
 
 ## How we check
 
-Each time the data is rebuilt, a program compares it with a list of 1,402 facts that are easy to verify, such as who ruled a country in a certain year or on which side of a border a city lay. In the last full check, on 22 December 2026, 1,390 of them were right. That is 99 per cent, for well-known facts. For little-known ones the rate will be lower, and we cannot tell you by how much.
+Each time the data is rebuilt, a program compares it with a list of 1,402 facts that are easy to verify, such as who ruled a country in a certain year or on which side of a border a city lay. In the last full check, on 31 December 2026, 1,390 of them were right. That is 99 per cent, for well-known facts. For little-known ones the rate will be lower, and we cannot tell you by how much.
 
 The texts have their own rules. The longer write-ups in the map's panel each use at least two sources, which are listed, and they say so where the sources disagree. Those write-ups and the guides on this site were written with the help of an AI model, which can be wrong with great confidence. This is one more reason why the sources are there.
 
