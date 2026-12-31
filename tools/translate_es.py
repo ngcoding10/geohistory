@@ -17,11 +17,14 @@ from concurrent.futures import ProcessPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import build_es_repo as B  # noqa: E402
-from es_rules import ordinals, rule, roman  # noqa: E402
+from es_rules import ordinals, rule, roman, title  # noqa: E402
 
 EN = set('the of and in by to an is was from with for on at as his her their which that between against during born died after before who are were it its into over under than'.split())
 WORD = re.compile(r"[^\W\d_]{3,}")
 plain = lambda w: ''.join(c for c in unicodedata.normalize('NFD', w.lower()) if not unicodedata.combining(c))
+
+
+ENDS = re.compile(r' (?:founded|built|established|opens|closes|completed)$')
 
 
 def scan(args):
@@ -31,6 +34,12 @@ def scan(args):
     left, words = {}, collections.Counter()
     for (x, k, _), (y, _k, _l) in zip(B.text_slots(name, en), B.text_slots(name, es)):
         have = set(B.SPLIT.split(y[k]))
+        # a short text without one of EN's words: a person's trade ("French presbyter"), a town or building and its verb
+        # ("Surabaya Museum founded", which build_es_repo.py has given with the name in English)
+        if k == 'd' and y[k] == x[k] and len(x[k]) < 160 and re.search(r'\b[a-z]{4,}', x[k]):
+            left.update({s: x.get('s') or 0 for s in B.SPLIT.split(x[k]) if re.search(r'\b[a-z]{4,}', s)})
+        if k == 'l' and ENDS.search(x[k]) and y[k] in (x[k], title(x[k], x[k])):
+            left[x[k]] = x.get('s') or 0
         for s in B.SPLIT.split(x[k]):
             if s in have and not (k == 'l' and re.match('(Birth|Death) of ', x[k])) and EN & set(re.findall('[a-z]+', s)):
                 left[s] = max(left.get(s, 0), x.get('s') or 0)

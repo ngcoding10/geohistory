@@ -33,7 +33,7 @@ from urllib.parse import urljoin, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-from es_rules import ordinals, title  # noqa: E402
+from es_rules import jobs, ordinals, title  # noqa: E402
 HOST = 'https://ngcoding10.github.io'
 EN, ES = '/geohistory/', '/geohistory-es/'  # Pages paths are case-sensitive: the repository's name exactly
 CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
@@ -155,7 +155,7 @@ def git(*args):
 
 def keeper(out, ref, add=None):
     """es(text, label) from the Spanish texts already in OUT, whose English is data/ at the commit REF."""
-    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0, 'sentences added': 0, 'names put right': 0}, []
+    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0, 'sentences added': 0, 'names put right': 0, 'trades put right': 0}, []
     more = dict(sqlite3.connect(add).execute('select en, es from t where es is not null')) if add else {}
     gc.disable()   # millions of small lists and dictionaries, none of them in cycles: a third of the time
     tar = tarfile.open(fileobj=io.BytesIO(git('archive', '--format=tar', ref, '--', *('data/' + n for n in OWN))))
@@ -195,13 +195,15 @@ def keeper(out, ref, add=None):
             stats['by hand'] += 1
             return hand[text]
         old = known.get((label, text))
-        m = label and old is None and next((f.format(r.match(text)[1]) for r, f in TPL if r.match(text)), None)
+        m = label and old in (None, text) and next((f.format(r.match(text)[1]) for r, f in TPL if r.match(text)), None)
         if m:   # "Birth of X"
             stats['kept'] += 1
             return m
         new = added(text, old or text) if more else old or text
         if new != text:
-            new = ordinals(new)
+            right = jobs(text, ordinals(new))
+            stats['trades put right'] += right != new
+            new = right
         if label:
             fixed = title(text, new)
             stats['names put right'] += fixed != new
@@ -334,7 +336,7 @@ def main(out, db, keep=None, add=None):
         with open(os.path.join(out, 'data', f), 'w', encoding='utf-8') as fh:
             json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
     if keep:
-        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'], 'sentences added', stats['sentences added'], 'names put right', stats['names put right'])
+        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'], 'sentences added', stats['sentences added'], 'names put right', stats['names put right'], 'trades put right', stats['trades put right'])
         for t in left:
             print('  no Spanish for:', t[:200])
         return

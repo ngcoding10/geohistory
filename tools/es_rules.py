@@ -259,3 +259,37 @@ def ordinals(t):
     """Spanish ordinals as Spanish writes them: "del 19no siglo" is "del siglo XIX", "15o Festival" "15.º Festival"."""
     t = re.sub(r'\b(\d{1,2})(?:no|vo|mo|to|er|ro|do|th|st|nd|rd|o|º|°)\.? siglo\b', lambda m: 'siglo ' + roman(int(m[1])), t)
     return re.sub(r'\b(\d+)o(?= [A-ZÁÉÍÓÚ]| aniversario| señor)', r'\1.º', t)
+
+
+# Trades the model took for things: a conductor for a driver ("conductor"), a coach for a bus ("autocar"), a printer for a
+# machine, a ruler for a measure, a bishop for the piece of chess, a drawer for one of a desk, a hurler for a pitcher.
+JOBS = [   # (the English word, English that means the thing after all, the wrong Spanish word, the right one, does it change gender)
+    (r'[Cc]onductors?', r'\b(?:trains?|bus|trams?|rail\w*|lightning|semi-?conductors?|super-?conductors?|electric\w*|streetcars?|heat|copper|underground|metro|subway|ticket|cable|wire)\b',
+     r'\b([Cc])onductor(a|es|as)?\b', lambda m: ('D' if m[1] == 'C' else 'd') + 'irector' + (m[2] or '') + ' de orquesta', False),
+    (r'coach', r'\b(?:stage|mail|bus|motor|railway|rail|passengers?|horses?|crash\w*|collision|driver|tour|carriage|wagon|drawn|station|express|royal|state)\b',
+     r'\b([Aa])utocar\b', lambda m: ('E' if m[1] == 'A' else 'e') + 'ntrenador', False),
+    (r'printer', r'\b(?:3D|laser|inkjet|computer|printing press|machine|HP|dot matrix)\b', r'\b([Ii])mpresora\b', lambda m: m[1] + 'mpresor', True),
+    (r'ruler', r'\b(?:rules?|measur\w+|slide)\b', r'\b([Rr])egla\b', lambda m: ('G' if m[1] == 'R' else 'g') + 'obernante', True),
+    (r'bishops?', r'\bchess\b', r'\b([Aa])lfil(es)?\b', lambda m: ('O' if m[1] == 'A' else 'o') + 'bispo' + ('s' if m[2] else ''), False),
+    (r'drawer', r'\b(?:file|chest|desk|cabinet|furniture|drawers)\b', r'\b([Cc])aj[oó]n\b', lambda m: ('D' if m[1] == 'C' else 'd') + 'ibujante', False),
+    (r'Irish hurler', r'\bbaseball\b', r'\b([Ll])anzador\b', lambda m: ('J' if m[1] == 'L' else 'j') + 'ugador de hurling', False),
+]
+JOBS = [(re.compile(rf'\b{a}\b'), re.compile(b, re.I), re.compile(c), d, e) for a, b, c, d, e in JOBS]
+PEOPLE = r'(?:[a-záéíóúñü]+-)?(?:alemana|francesa|inglesa|holandesa|danesa|escocesa|irlandesa|portuguesa|japonesa|[a-záéíóúñü]*(?:ana|ina|eña|aca|ica|uca|enia|ola|ara|arda|ega|ena|ota|eca|sarda|sueca|suiza|rusa|turca|belga))'
+
+
+def jobs(en, es):
+    """The Spanish text `es` of `en` with these trades put right."""
+    for word, thing, bad, good_, gender in JOBS:
+        if not bad.search(es) or not word.search(en) or thing.search(en):
+            continue
+        if gender:   # "una impresora británica" -> "un impresor británico"
+            def man(m):
+                w = re.sub(r'esa\b', 'és', m[2].replace('alemana', 'alemán'))
+                return m[1] + (w if w.endswith(('án', 'és', 'belga')) else w[:-1] + 'o')
+            es = re.sub(rf'({bad.pattern} )({PEOPLE})\b'.replace('([Ii])', '[Ii]').replace('([Rr])', '[Rr]'), man, es)
+            es = re.sub(rf'\b([Uu])na (?={bad.pattern})', r'\1n ', es)
+            es = re.sub(rf'\bla (?={bad.pattern})', 'el ', es)
+            es = re.sub(rf'\bLa (?={bad.pattern})', 'El ', es)
+        es = bad.sub(good_, es)
+    return es
