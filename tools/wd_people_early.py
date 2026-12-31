@@ -73,9 +73,10 @@ in the late 16th), the best known first, in tools/curated/added/wd_people_europe
 
     python3 tools/wd_people_early.py --century [--fetch] [--data data]
 
-takes everyone born before 1900 on 2 or more editions whose place is outside Europe and North America, without caps:
-the 19th century, which no pass had asked for there, and those the caps of the passes above left out. Their deaths
-are taken up to 1984. Written to tools/curated/added/wd_people_century.json ('tp2nb…', 'tp2nd…').
+takes the births and deaths before 1900 of people on 2 or more editions whose place is in Asia, Africa or Latin
+America, without caps: the 19th century, which no pass had asked for there, and those the caps of the passes above
+left out. One known only to a country or a province is left out (5,300: a point in the middle of Iran tells little).
+(The query brings the deaths up to 1984 too, and Oceania: 40,000 more records, 17 MB, kept out for the site's size.) Written to tools/curated/added/wd_people_century.json ('tp2nb…', 'tp2nd…').
 """
 import collections
 import json
@@ -177,7 +178,8 @@ if CENTURY:
     OUT, PREFIX = 'wd_people_century.json', 'tp2n'
     MINSL, MAXSL, FROM, UNTIL = 2, None, -3000, 1900
     CAP_YEAR = CAP_COUNTRY = 10 ** 6
-LAST = {'birth': UNTIL, 'death': 1985 if CENTURY else UNTIL}
+LAST = {'birth': UNTIL, 'death': 1985 if CENTURY and '--fetch' in sys.argv else UNTIL}
+FAR_OFF = ('Europe', 'North America', 'Oceania', 'Antarctica', 'Seven seas (open ocean)')
 
 
 def slices(until=None):
@@ -442,7 +444,7 @@ def main():
                 continue
             if EUROPE_PASS and not (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
                 continue
-            if CENTURY and (not mc or region.get(mc, 'Europe') in ('Europe', 'North America')):
+            if CENTURY and (not mc or region.get(mc, 'Europe') in FAR_OFF):
                 continue
             if per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
@@ -522,6 +524,8 @@ def main():
             stats[kind] += 1
     recs.sort(key=lambda e: (e['y'], e.get('m') or 0, e.get('dd') or 0, e['i']))
     stats.update(mark(recs, place_of))      # born "in Japan": the point is the country's, not a town's
+    if CENTURY:
+        recs = [e for e in recs if e['y'] < UNTIL and not e.get('mi')]
     recs = mend(recs)
     doc = {'source': 'Wikidata (CC0), https://query.wikidata.org/, as tools/wd_people_early.py reads it', 'events': recs}
     with open(os.path.join(TOOLS, 'curated', 'added', OUT), 'w', encoding='utf-8') as fh:

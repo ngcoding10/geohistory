@@ -31,8 +31,9 @@ earliest date falls before 1600 is the first pass's.
 
     python3 tools/wd_early.py --century [--fetch] [--data data]
 
-does the same up to 1900 for the regions outside Europe and North America, without caps and from 1 edition on: the
-19th century, which no pass had asked for there, and what the passes above left out. The beginnings and the first
+does the same up to 1900 for Asia, Africa and Latin America, without caps and from 1 edition on: the 19th century,
+which no pass had asked for there, and what the passes above left out. Left out are districts and villages since
+dissolved, and Japan, whose 11,900 items are mostly the municipalities the laws of 1878 and 1889 set up. The beginnings and the first
 mentions only: wd_century_built.json ('tp2y…') and wd_century_mentions.json ('tp2z…').
 """
 import collections
@@ -62,6 +63,8 @@ if CENTURY:
     RAW = os.path.join(CACHE, 'wd_century_raw.json')
     UNTIL = 1900
     FILES = {'P571': ('wd_century_built.json', 'tp2y'), 'P1249': ('wd_century_mentions.json', 'tp2z')}
+FAR_OFF = ('Europe', 'North America', 'Oceania', 'Antarctica', 'Seven seas (open ocean)')
+DISSOLVED = re.compile(r'dissolved municip|former (district|municip|village|town)|abolished', re.I)
 NOT_THIN = ('(?lat > 43 && ?lon > -25 && ?lon < 45) || (?lat > 37.5 && ?lat <= 43 && ?lon > -10 && ?lon < 26) || '
             '(?lat > 33 && ?lon > -170 && ?lon < -50)')
 
@@ -346,7 +349,7 @@ def select(raw, have):
             y = r[2][0]
             mc = modern.near(*r[4])
             if CENTURY:
-                if mc and region.get(mc, 'Europe') not in ('Europe', 'North America'):
+                if mc and mc != 'JP' and region.get(mc, 'Europe') not in FAR_OFF:
                     kept.append(r + [mc])
                 continue
             town = prop == 'P571' and r[1] == 'town'
@@ -439,6 +442,9 @@ def main():
             seen.add((core(name), y))
             recorded = prop == 'P571' and k == 'town' and mc in RECORDED and y >= 1000
             desc = (det.get('desc') or '').strip()
+            if CENTURY and DISSOLVED.search(desc):
+                stats['dissolved since'] += 1
+                continue
             typ = 'founding'
             if prop == 'P576':
                 if k in ('worship', 'built') and not GONE.search(desc):
