@@ -2,15 +2,19 @@
 
     python3 -s tools/build_es_repo.py OUT CACHE.db          (Spanish events)
     python3 -s tools/build_es_repo.py OUT --keep [REF]      (Spanish events, with the translations OUT already has)
+    python3 -s tools/build_es_repo.py OUT --keep [REF] --add CACHE.db
+                                                            (the same, and what is still English from CACHE.db)
     python3 -s tools/build_es_repo.py OUT --english-events  (no data/ at all: every file from the English site)
 
 OUT is a clone of the Spanish repository; everything in it but .git is replaced. CACHE.db is the sqlite table
 t(en, es) of machine translations (English sentence -> Spanish) made with the OPUS-MT English-Spanish model.
-It is not in the repository. Without it, use --keep: REF is the commit of this repository whose data/ OUT was last
+It is not in the repository. With it alone, every translation OUT has is thrown away; so use --keep: REF is the commit of this repository whose data/ OUT was last
 built from; OUT's README.md names it, so it is only needed if that line is missing. Before anything is replaced, every text of data/ at REF is paired with the
 Spanish one in the same place in OUT, and a text that is still the same in English keeps its Spanish word for word.
 A text that is new or changed since REF is taken from tools/curated/es_texts.json (English -> Spanish, by hand) or
 stays English; the end of the run lists how many, and the first of them. If REF does not fit OUT, nothing is written.
+With --add, every sentence that is then still the English one is taken from CACHE.db (tools/translate_es.py makes it,
+and checks each sentence); the Spanish that is there already is not touched.
 
 What goes there:
 - the map's code and look (js/, css/, vendor/, fonts/, assets/), copied as they are;
@@ -146,9 +150,10 @@ def git(*args):
     return subprocess.run(['git', '-C', ROOT, *args], check=True, stdout=subprocess.PIPE).stdout
 
 
-def keeper(out, ref):
+def keeper(out, ref, add=None):
     """es(text, label) from the Spanish texts already in OUT, whose English is data/ at the commit REF."""
-    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0}, []
+    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0, 'sentences added': 0}, []
+    more = dict(sqlite3.connect(add).execute('select en, es from t where es is not null')) if add else {}
     gc.disable()   # millions of small lists and dictionaries, none of them in cycles: a third of the time
     tar = tarfile.open(fileobj=io.BytesIO(git('archive', '--format=tar', ref, '--', *('data/' + n for n in OWN))))
     names = set()
@@ -186,17 +191,31 @@ def keeper(out, ref):
         if text in hand:
             stats['by hand'] += 1
             return hand[text]
-        if (label, text) in known:
+        old = known.get((label, text))
+        new = added(text, old or text) if more else old or text
+        if old is not None:
             stats['kept'] += 1
-            return known[label, text]
-        stats['left'] += 1
-        if len(left) < 20:
-            left.append(text)
-        return text
+        elif new == text:
+            stats['left'] += 1
+            if len(left) < 20:
+                left.append(text)
+        return new
+
+    def added(text, now):
+        """`now` (the Spanish of `text` so far) with its sentences that are still the English ones from CACHE.db."""
+        english = {x for x in SPLIT.split(text) if x in more}
+        if not english:
+            return now
+        parts = re.split('(' + SPLIT.pattern + ')', now)
+        for i in range(0, len(parts), 2):
+            if parts[i] in english:
+                parts[i] = more[parts[i]]
+                stats['sentences added'] += 1
+        return ''.join(parts)
     return es, stats, left
 
 
-def main(out, db, keep=None):
+def main(out, db, keep=None, add=None):
     if not os.path.isdir(os.path.join(out, '.git')):
         sys.exit(f'{out} is not a clone')
     if git('status', '--porcelain', '--', 'data'):
@@ -209,7 +228,7 @@ def main(out, db, keep=None):
         if keep and named and git('rev-parse', keep + '^{commit}').decode().strip() != named[1]:
             sys.exit(f'{out}/README.md says its data was built from {named[1]}, not {keep}. Nothing was changed.')
         keep = keep or named[1]
-        es, stats, left = keeper(out, keep)
+        es, stats, left = keeper(out, keep, add)
     elif db is not None:
         es, stats = translator(db)
         left = []
@@ -227,7 +246,7 @@ def main(out, db, keep=None):
         'https://ngcoding10.github.io/geohistory-es/\n\nThis repository is generated: do not edit it by hand. It is '
         'written by `tools/build_es_repo.py` in [ngcoding10/geohistory](https://github.com/ngcoding10/geohistory), '
         'which explains what is here. The event texts in `data/events/` are machine-translated from English with the '
-        'OPUS-MT English-Spanish model (Helsinki-NLP, Apache-2.0); the rest of the data is read from the English site.\n\n'
+        'OPUS-MT English-Spanish models (Helsinki-NLP, Apache-2.0 and CC BY 4.0); the rest of the data is read from the English site.\n\n'
         + (f'Data built from commit {commit} of ngcoding10/geohistory (`build_es_repo.py --keep` reads this line).\n' if keep or db else ''))
 
     es_dir = os.path.join(ROOT, 'es')
@@ -256,7 +275,9 @@ def main(out, db, keep=None):
             open(dst, 'w', encoding='utf-8').write(text)
 
     pages = json.load(open(os.path.join(es_dir, 'pages', 'pages.json'), encoding='utf-8'))
-    urls = [f'  <url><loc>{HOST}{ES}{f}</loc></url>' for f in ('', 'about.html', 'contact.html', 'privacy.html', 'terms.html')]
+    urls = [f'  <url><loc>{HOST}{ES}{f}</loc></url>' for f in ('', 'about.html', 'contact.html', 'privacy.html', 'terms.html', 'sources.html', 'guides/index.html')]
+    guides = [f for f in sorted(os.listdir(os.path.join(es_dir, 'guides'))) if f != 'index.html']
+    urls += [f'  <url><loc>{HOST}{ES}guides/{f}</loc></url>' for f in guides]
     urls += [f'  <url><loc>{HOST}{ES}pages/index.html</loc></url>']
     urls += [f'  <url><loc>{HOST}{ES}pages/{k}.html</loc><lastmod>{m["built"]}</lastmod></url>' for k, m in sorted(pages.items())]
     open(os.path.join(out, 'sitemap.xml'), 'w', encoding='utf-8').write(
@@ -300,7 +321,7 @@ def main(out, db, keep=None):
         with open(os.path.join(out, 'data', f), 'w', encoding='utf-8') as fh:
             json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
     if keep:
-        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'])
+        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'], 'sentences added', stats['sentences added'])
         for t in left:
             print('  no Spanish for:', t[:200])
         return
@@ -308,7 +329,14 @@ def main(out, db, keep=None):
 
 
 if __name__ == '__main__':
-    if sys.argv[2] == '--keep':
-        main(sys.argv[1], None, sys.argv[3] if len(sys.argv) > 3 else '')
+    args, add = sys.argv[1:], None
+    if '--add' in args:
+        i = args.index('--add')
+        add = args[i + 1]
+        del args[i:i + 2]
+        if not os.path.isfile(add) or args[1] != '--keep':
+            sys.exit('--add needs a cache file that exists, and --keep')
+    if args[1] == '--keep':
+        main(args[0], None, args[2] if len(args) > 2 else '', add)
     else:
-        main(sys.argv[1], None if sys.argv[2] == '--english-events' else sys.argv[2])
+        main(args[0], None if args[1] == '--english-events' else args[1])

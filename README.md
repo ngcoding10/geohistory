@@ -715,8 +715,8 @@ The map page has its menu in the top bar (`#siteMenu`, on every screen size) and
 `E2E_ONLY=site node tools/e2e.cjs` checks titles, menus, links and layout of all the text pages, on a computer and on phones.
 
 What about, privacy and terms say about ads lies between `<!--ADS:name-->` and `<!--/ADS-->`: "no ads" now, and the wording
-for a site with ads in `tools/curated/ads_on.json`, which `tools/go_live.py --adsense` puts in. The guides and the sources
-page are in English only.
+for a site with ads in `tools/curated/ads_on.json`, which `tools/go_live.py --adsense` puts in. The guides are
+made in both languages by `tools/build_guides.py`, with the menu and footer of every text page.
 
 ## Spanish (its own site)
 
@@ -726,7 +726,9 @@ by the ES / EN link at the top of every page. It is written from this repository
 The translation cache (`CACHE.db`, given in place of `--keep` when there is one) is not in the repository. `--keep` does without it:
 it pairs the English texts of the commit named in the clone's README.md with the Spanish ones in the clone and keeps every
 translation whose English has not changed. Texts that are new or changed stay English unless `tools/curated/es_texts.json` gives
-their Spanish; the run lists them. After a large data build, translate the new sentences with the model first. Commit `data/` before running it.
+their Spanish; the run lists them. After a large data build, make
+a cache of what is still English with `tools/translate_es.py` (its head says how) and give it with `--keep --add CACHE.db`: it fills only
+sentences that are still in English and leaves the rest alone. Commit `data/` before running it.
 
 - Interface: every interface text in the modules is written `tx('…')` or ``tx`… ${x} …` `` (`js/i18n.js`). On a page
   with `<html lang="es">` tx looks the English up in `js/es.js` (keys use `{0}`, `{1}` for the values) and gives the
@@ -735,8 +737,8 @@ their Spanish; the run lists them. After a large data build, translate the new s
   "1.604.315"); the year box also reads Spanish dates.
 - Pages: the Spanish pages are made here, in `es/` (which this site does not publish, `_config.yml`): `es/index.html`
   from `index.html` by `tools/build_es.py` (run by `tools/build_assets.py`), the era pages by `tools/build_pages.cjs`
-  (`es/pages/`), and `es/about.html`, `privacy.html`, `terms.html`, `contact.html`, `404.html` by hand next to the
-  English ones. build_es_repo.py puts them at the root of the Spanish site, with its links to the code pointing at
+  (`es/pages/`), the guides by `tools/build_guides.py` (`es/guides/`), and `es/about.html`, `sources.html`, `privacy.html`,
+  `terms.html`, `contact.html`, `404.html` by hand next to the English ones: change both when one changes. build_es_repo.py puts them at the root of the Spanish site, with its links to the code pointing at
   its own copy and those to English pages at this site. An old address under /geohistory/es/ reaches `404.html`,
   which sends it to the same page there.
 - Data: the Spanish site has its own `data/events/` and `data/writeups/`, and `centuries.json`, `decades.json`,
@@ -747,9 +749,12 @@ their Spanish; the run lists them. After a large data build, translate the new s
   in non-Latin letters lost: about 1 sentence in 80). Everything else (borders, flags, rulers, ...) it reads from this site: its page names
   `/geohistory/data/` in `<meta name="gh-shared-data">` and lists its own files in `data-own` (`js/data.js`), so the
   two sites together stay under GitHub Pages' 1 GB limit.
-- The guides, the sources page and the comments on the era pages are written in English only. The Spanish menu, footers and
-  era pages link to them with "(en inglés)".
-- What stays in English: the names of states, rulers, people and places (on the map and in the panel), the
+- Texts translated by hand (with an AI model, read through and compared with the English for numbers and links): the guides
+  (`tools/curated/guides_es/`), the comments on the era pages (`tools/curated/era_notes_es/`) and what those pages take from
+  the data: names of states, descriptions, summaries and events (`tools/curated/es_era_texts.json`). When a guide or comment changes
+  in English, change its Spanish too: build_guides.py stops when the two are not built alike, but it cannot see a changed sentence.
+  build_pages.cjs lists what has no Spanish yet.
+- What stays in English: the names of states, rulers, people and places (on the map and in its panel, not on the era pages), the
   summaries of states, and the titles of the sources. Machine translation reads well for most sentences but can
   translate a name word by word ("Mount Bonaparte Lookout" became "Montaje Bonaparte Mirador").
 

@@ -2063,17 +2063,30 @@ async function r32Run(page, from, to) {
           if (!there(p)) bad.push(`${f}: ${u} leads nowhere`);
         }
       }
+      // the Spanish pages: the same pages, every link and picture there, nothing said to be in English only
+      const esBad = [], esAll = [...all.filter((x) => x !== '404.html')].map((x) => 'es/' + x);
+      for (const f of esAll) {
+        if (!there(f)) { esBad.push(`${f} is missing`); continue; }
+        const t = fs.readFileSync(path.join(ROOT, f), 'utf8');
+        if (!t.includes('<html lang="es">') || /en inglés\)<\/a>/.test(t.match(/<header class="top">.*?<\/header>/s)?.[0] + t.match(/<footer>.*?<\/footer>/s)?.[0])) esBad.push(`${f}: language or menu`);
+        for (const [, u] of t.matchAll(/(?:href|src)="([^"]+)"/g)) {
+          if (/^(https?:|mailto:|data:|#)/.test(u)) continue;
+          if (!there(path.posix.join(path.posix.dirname(f), decodeURIComponent(u.split(/[?#]/)[0])))) esBad.push(`${f}: ${u} leads nowhere`);
+        }
+      }
+      ok(!esBad.length, `all ${esAll.length} Spanish text pages are there, with no broken link (${esBad.slice(0, 6).join('; ') || 'no faults'})`);
       ok(!bad.length, `all ${all.length} text pages have a title of their own, one heading, the menu, the footer, no ads and no broken link (${bad.length} faults${bad.length ? ': ' + bad.slice(0, 6).join('; ') : ''})`);
       const js = fs.readFileSync(path.join(ROOT, 'analytics.js'), 'utf8');
       const off = /ADSENSE_CLIENT = ''/.test(js), says = fs.readFileSync(path.join(ROOT, 'privacy.html'), 'utf8').includes('There are no ads on GeoHistory at the moment');
       ok(off === says, `the privacy policy says what is so: ads are ${off ? 'off' : 'on'}`);
-      for (const [name, viewport] of [['computer', { width: 1366, height: 820 }], ['phone', { width: 390, height: 780 }], ['small phone', { width: 320, height: 640 }]]) {
+      for (const [name, viewport] of [['computer', { width: 1366, height: 820 }], ['tablet', { width: 768, height: 1024 }], ['small tablet', { width: 600, height: 960 }], ['phone', { width: 390, height: 780 }], ['small phone', { width: 320, height: 640 }]]) {
         const { page: sp, errors: se, ctx: sc } = await newPage(browser, viewport);
         const wide = [];
-        for (const f of ['about.html', 'contact.html', 'privacy.html', 'terms.html', 'sources.html', 'pages/index.html', 'pages/europe-1914.html', ...guides]) {
+        for (const f of ['about.html', 'contact.html', 'privacy.html', 'terms.html', 'sources.html', 'pages/index.html', 'pages/europe-1914.html', ...guides,
+          ...['about.html', 'sources.html', 'pages/index.html', 'pages/europe-1914.html', 'guides/index.html', 'guides/largest-empires.html'].map((x) => 'es/' + x)]) {
           await sp.goto(BASE + f);
           const o = await sp.evaluate(() => ({ over: document.documentElement.scrollWidth - innerWidth,
-            hidden: [...document.querySelectorAll('.top nav a')].filter((a) => { const r = a.getBoundingClientRect(); return !r.width || r.right > innerWidth + 1 || r.left < -1; }).length }));
+            hidden: [...document.querySelectorAll('.top nav a')].filter((a) => { const r = a.getBoundingClientRect(); return !r.width || r.right > innerWidth + 1 || r.left < -1 || r.bottom > document.querySelector('header.top').getBoundingClientRect().bottom + 1; }).length }));
           if (o.over > 0 || o.hidden) wide.push(`${f} (${o.over} px over, ${o.hidden} menu links out of sight)`);
         }
         ok(!wide.length && !se.length, `${name}: the text pages fit the screen with the whole menu in sight (${[...wide, ...se].slice(0, 4).join('; ') || 'no errors'})`);

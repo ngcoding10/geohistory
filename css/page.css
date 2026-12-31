@@ -22,7 +22,7 @@ a { color: var(--accent); text-underline-offset: 2px; }
 a:hover { color: var(--accent-2); }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
 .top { position: sticky; top: 0; z-index: 2; background: color-mix(in srgb, var(--card) 88%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
-.top .in { max-width: 860px; margin: 0 auto; padding: 0 20px; height: 60px; display: flex; align-items: center; gap: 16px; }
+.top .in { max-width: 860px; margin: 0 auto; padding: 0 20px; min-height: 60px; display: flex; align-items: center; gap: 16px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; font: 700 18px/1 "Inter", system-ui, sans-serif; letter-spacing: -.02em; color: var(--ink); text-decoration: none; }
 .logo img, .logo svg { border-radius: 8px; }
 .top nav { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
@@ -47,10 +47,13 @@ b, strong { color: var(--ink); font-weight: 600; }
 footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-3); font-size: 14px; display: flex; flex-wrap: wrap; gap: 8px 20px; }
 footer a { color: var(--ink-3); }
 footer a:hover { color: var(--accent); }
-@media (max-width: 560px) {
-  .top .in { height: auto; padding: 10px 16px; flex-wrap: wrap; }
+@media (max-width: 780px) {   /* the logo above, the menu below it: on one row it would not fit beside the logo */
+  .top .in { padding-top: 10px; padding-bottom: 10px; flex-wrap: wrap; }
   .top nav { margin-left: -8px; width: calc(100% + 8px); gap: 2px 4px; }   /* every link stays in sight: a second row before a hidden one */
   .top nav a { padding: 7px 11px; white-space: nowrap; }
+}
+@media (max-width: 560px) {
+  .top .in { padding-left: 16px; padding-right: 16px; }
   .wrap { padding: 28px 16px 56px; }
   .lead { padding: 16px 18px; font-size: 17px; }
 }
