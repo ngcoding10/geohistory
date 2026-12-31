@@ -253,3 +253,9 @@ def title(en, es):
         who = a[1].lower() + who[len(a[1]):] if a else who
         return (new + who).replace(' de el ', ' del ', 1) if who.startswith('el ') else new + who
     return es
+
+
+def ordinals(t):
+    """Spanish ordinals as Spanish writes them: "del 19no siglo" is "del siglo XIX", "15o Festival" "15.º Festival"."""
+    t = re.sub(r'\b(\d{1,2})(?:no|vo|mo|to|er|ro|do|th|st|nd|rd|o|º|°)\.? siglo\b', lambda m: 'siglo ' + roman(int(m[1])), t)
+    return re.sub(r'\b(\d+)o(?= [A-ZÁÉÍÓÚ]| aniversario| señor)', r'\1.º', t)

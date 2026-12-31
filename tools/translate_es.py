@@ -17,7 +17,7 @@ from concurrent.futures import ProcessPoolExecutor
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import build_es_repo as B  # noqa: E402
-from es_rules import rule, roman  # noqa: E402
+from es_rules import ordinals, rule, roman  # noqa: E402
 
 EN = set('the of and in by to an is was from with for on at as his her their which that between against during born died after before who are were it its into over under than'.split())
 WORD = re.compile(r"[^\W\d_]{3,}")
@@ -76,6 +76,7 @@ def numbers(s, t):
 
 def tidy(s, t):
     """The end of the Spanish sentence as the English one has it: a "…" or a closing bracket the model dropped or changed."""
+    t = ordinals(t)
     if s.endswith('…'):
         t = re.sub(r'[\s.…]+$', '', t) + ('.…' if s.endswith('.…') else '…')
     if s.endswith(')') and s.count('(') == s.count(')') and t.count('(') == t.count(')') + 1:

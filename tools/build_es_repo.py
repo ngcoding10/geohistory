@@ -33,7 +33,7 @@ from urllib.parse import urljoin, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
-from es_rules import title  # noqa: E402
+from es_rules import ordinals, title  # noqa: E402
 HOST = 'https://ngcoding10.github.io'
 EN, ES = '/geohistory/', '/geohistory-es/'  # Pages paths are case-sensitive: the repository's name exactly
 CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
@@ -196,6 +196,8 @@ def keeper(out, ref, add=None):
             return hand[text]
         old = known.get((label, text))
         new = added(text, old or text) if more else old or text
+        if new != text:
+            new = ordinals(new)
         if label:
             fixed = title(text, new)
             stats['names put right'] += fixed != new
