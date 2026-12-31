@@ -212,3 +212,44 @@ def rule(s):
             except (KeyError, TypeError):
                 return None
     return None
+
+
+# Names of events that are a name and a fixed word ("Gatchina first mentioned in writing"), which the first model often read
+# as something the place did ("Gatchina mencionó por primera vez por escrito", "X fundó") or left without its verb.
+TITLES = [   # (the English word, what the Spanish then must look like to be wrong, the Spanish for it)
+    ('first mentioned in writing', r'(.+?),? (?:se |fue |es )?mencion(?:ó|ad[oa]s?|a|an|aron)(?: por)?(?: primera vez)?(?: (?:por|en)(?: la)? (?:escrito|escritura|escritos))', 'Primera mención escrita de '),
+    ('founded', r'(.+) fundó|Fundación (?!de |del )(.+)', 'Fundación de '),
+    ('built', r'(.+) construyó|Edificio (.+)', 'Construcción de '),
+    ('established', r'(.+) estableció', 'Creación de '),
+    ('dissolved', r'(.+) disolvió', 'Disolución de '),
+    ('ends', r'(?:Fines|Finales|Los extremos) de (.+)', 'Fin de '),
+    ('completed', None, 'Finalización de '), ('formed', None, 'Formación de '), ('opens', None, 'Apertura de '), ('closes', None, 'Cierre de '),
+    ('incorporated', None, 'Constitución de '),
+]
+TITLES = [(w, re.compile('(.+) ' + w), re.compile(bad) if bad else None, es) for w, bad, es in TITLES]
+NOT_NAME = re.compile(r'\b(?:is|are|was|were|be|been|being|has|have|had|and|newly|re|officially|which|that|who|when|after|formally|first|again)$', re.I)
+
+
+def title(en, es):
+    """The Spanish name `es` of the event `en`, put right if it is one of those."""
+    for word, form, bad, new in TITLES:
+        m = form.fullmatch(en)
+        if not m:
+            continue
+        name = m[1]
+        if NOT_NAME.search(name) or CLAUSE.search(name) or not (name[0].isupper() or name[0].isdigit()):
+            return es
+        if es in (en, name):   # not translated, or the word lost
+            who = re.sub('^The ', '', name)
+        else:
+            b = bad and bad.fullmatch(es)
+            if not b and word.startswith('first') and not re.search('menci|escrit', es):
+                return new + es
+            if not b or (b[1] or '').endswith(' se') or (word in ('founded', 'built') and b.lastindex == 2 and (b[2] != name or es == name)):
+                return es
+            who = b[1] or b[2]
+        a = re.match(r'(El|La|Los|Las) ', who)   # "El monasterio de X": del monasterio de X; but La Paz keeps its La
+        a = a if a and not name.startswith(a[0]) else None
+        who = a[1].lower() + who[len(a[1]):] if a else who
+        return (new + who).replace(' de el ', ' del ', 1) if who.startswith('el ') else new + who
+    return es

@@ -83,7 +83,7 @@ const EL = /^(Imperio|Primer|Gran|Sacro|Reino|Principado|Protectorado|Califato|S
 const LA = /^(Dinastía|Tercera|Confederación|Triple|Corona|Cultura|Horda|Liga|Unión|Monarquía|Ocupación|Casa|República|Mancomunidad|Rus|Civilización|RD)(?=\s|$)/;
 const LAS = /^(Ciudades-Estado|Reducciones)\b/;
 const LOS = /^(Emiratos|Mayas|Britanos|Heftalitas|Idrisíes|Indopartos|Indoescitas|Karajánidas|Kara-Kitai|Mongoles|Nabateos|Toltecas|Tibetanos|Tuyuhun|Yuezhi|Wusun|Xiongnu|Qasimíes|Reinos|Pequeños|Asentamientos|Nuevos|Cuatro|Song|Wei|Yuan|Ming|Qi|Aq|Qara|Haudenosaunee|Indios|Países Bajos)(?=\s|$)/;
-const SMALL = /^(Dinastía|Cultura|Ocupación|Casa|Civilización|Califato|Sultanato|Kanato|Emiratos?|Zarato|Antiguo|Ciudades|Reducciones|Mayas|Britanos|Heftalitas|Idrisíes|Indopartos|Indoescitas|Karajánidas|Kara-Kitai|Mongoles|Nabateos|Toltecas|Tibetanos|Tuyuhun|Yuezhi|Wusun|Xiongnu|Qasimíes|Pequeños|Asentamientos|Cuatro|Haudenosaunee|Indios)(?=[\s-]|$)/;
+const SMALL = /^(Dinastía|Cultura|Ocupación|Casa|Civilización|Califato|Sultanato|Kanato|Emiratos?|Zarato|Antiguo|Ciudades|Reducciones|Mayas|Britanos|Heftalitas|Idrisíes|Indopartos|Indoescitas|Karajánidas|Mongoles|Nabateos|Toltecas|Tibetanos|Tuyuhun|Yuezhi|Wusun|Xiongnu|Qasimíes|Pequeños|Asentamientos|Cuatro|Haudenosaunee|Indios)(?=[\s-]|$)/;
 const esThe = (n) => {
   const art = EL.test(n) ? 'el ' : LA.test(n) ? 'la ' : LOS.test(n) ? 'los ' : LAS.test(n) ? 'las ' : '';
   return art + (SMALL.test(n) ? n.charAt(0).toLowerCase() + n.slice(1) : n);
@@ -172,7 +172,7 @@ const ES = {
   months: ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
   fdate(e) { return e.m ? `${e.dd ? e.dd + ' de ' : ''}${this.months[e.m - 1]} de ${this.fy(e.y)}` : this.fy(e.y); },
   area: (a) => { const r = roundArea(a, '.', ','); return r.m ? `unos ${r.m} millones de km²` : `unos ${r.n} km²`; },
-  list: joinList('y'),
+  list: (a) => joinList('y')(a).replace(/ y (?=(?:(?:<[^>]*>|&nbsp;)\s*)*I(?![aeou]))/, ' e '),   // "Rusia e India"
   the: esThe,
   types: { war: 'Guerra', battle: 'Batalla', revolt: 'Revuelta', violence: 'Masacre o atentado', treaty: 'Tratado', state: 'Cambio de Estado', ruler: 'Gobernante',
     politics: 'Política', economy: 'Economía', epidemic: 'Epidemia', disaster: 'Desastre', discovery: 'Descubrimiento', invention: 'Invento', religion: 'Religión',

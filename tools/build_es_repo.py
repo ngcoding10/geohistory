@@ -14,7 +14,8 @@ Spanish one in the same place in OUT, and a text that is still the same in Engli
 A text that is new or changed since REF is taken from tools/curated/es_texts.json (English -> Spanish, by hand) or
 stays English; the end of the run lists how many, and the first of them. If REF does not fit OUT, nothing is written.
 With --add, every sentence that is then still the English one is taken from CACHE.db (tools/translate_es.py makes it,
-and checks each sentence); the Spanish that is there already is not touched.
+and checks each sentence); the Spanish that is there already is not touched, but for the names of events that title() of
+tools/es_rules.py knows to be wrong.
 
 What goes there:
 - the map's code and look (js/, css/, vendor/, fonts/, assets/), copied as they are;
@@ -31,6 +32,8 @@ import gc, gzip, io, json, os, posixpath, re, shutil, sqlite3, subprocess, sys, 
 from urllib.parse import urljoin, urlsplit
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, 'tools'))
+from es_rules import title  # noqa: E402
 HOST = 'https://ngcoding10.github.io'
 EN, ES = '/geohistory/', '/geohistory-es/'  # Pages paths are case-sensitive: the repository's name exactly
 CODE = ('js', 'css', 'vendor', 'fonts', 'assets')
@@ -152,7 +155,7 @@ def git(*args):
 
 def keeper(out, ref, add=None):
     """es(text, label) from the Spanish texts already in OUT, whose English is data/ at the commit REF."""
-    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0, 'sentences added': 0}, []
+    known, stats, left = {}, {'kept': 0, 'by hand': 0, 'left': 0, 'sentences added': 0, 'names put right': 0}, []
     more = dict(sqlite3.connect(add).execute('select en, es from t where es is not null')) if add else {}
     gc.disable()   # millions of small lists and dictionaries, none of them in cycles: a third of the time
     tar = tarfile.open(fileobj=io.BytesIO(git('archive', '--format=tar', ref, '--', *('data/' + n for n in OWN))))
@@ -193,6 +196,10 @@ def keeper(out, ref, add=None):
             return hand[text]
         old = known.get((label, text))
         new = added(text, old or text) if more else old or text
+        if label:
+            fixed = title(text, new)
+            stats['names put right'] += fixed != new
+            new = fixed
         if old is not None:
             stats['kept'] += 1
         elif new == text:
@@ -321,7 +328,7 @@ def main(out, db, keep=None, add=None):
         with open(os.path.join(out, 'data', f), 'w', encoding='utf-8') as fh:
             json.dump(doc, fh, ensure_ascii=False, separators=(',', ':'))
     if keep:
-        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'], 'sentences added', stats['sentences added'])
+        print('texts kept from the Spanish site', stats['kept'], 'translated by hand', stats['by hand'], 'new and still English', stats['left'], 'sentences added', stats['sentences added'], 'names put right', stats['names put right'])
         for t in left:
             print('  no Spanish for:', t[:200])
         return

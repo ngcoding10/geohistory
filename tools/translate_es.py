@@ -74,8 +74,18 @@ def numbers(s, t):
     return s
 
 
+def tidy(s, t):
+    """The end of the Spanish sentence as the English one has it: a "…" or a closing bracket the model dropped or changed."""
+    if s.endswith('…'):
+        t = re.sub(r'[\s.…]+$', '', t) + ('.…' if s.endswith('.…') else '…')
+    if s.endswith(')') and s.count('(') == s.count(')') and t.count('(') == t.count(')') + 1:
+        t += ')'
+    return t
+
+
 def good(s, t, words):
-    return B.good(numbers(s, t), t) and ok_words(s, t, words)
+    level = s.count('(') != s.count(')') or t.count('(') == t.count(')')   # brackets in pairs stay in pairs
+    return level and B.good(numbers(s, t), t) and ok_words(s, t, words)
 
 
 def ok_words(s, t, words):
@@ -96,6 +106,10 @@ def run(left, db, model):
     con.commit()
     got = {s for s, _ in ruled}
     todo = sorted((s for s in todo if s not in got), key=len)
+    now = [(s, t, tidy(s, t)) for s, t in con.execute('select en, es from t where es is not null').fetchall()]   # those of an older run
+    con.executemany('update t set es = ? where en = ?', [(n if n == t or good(s, n, words) else None, s) for s, t, n in now
+                                                         if n != t or s.count('(') == s.count(')') and t.count('(') != t.count(')')])
+    con.commit()
     print('by rule', len(ruled), 'for the model', len(todo), flush=True)
     src, tgt = (sentencepiece.SentencePieceProcessor(os.path.join(model, f + '.spm')) for f in ('source', 'target'))
     tr = ctranslate2.Translator(os.path.join(model, 'ct2'), 'cpu', compute_type='int8', inter_threads=os.cpu_count(), intra_threads=1)
@@ -115,6 +129,7 @@ def run(left, db, model):
                 t = re.sub(r'(?<=\d)-(?=\d)', '–', t) if '–' in s else t
                 t = re.sub(r'\b\d{1,3}(?:,\d{3})+\b', lambda x: x[0].replace(',', '.'), t)
                 t = re.sub(r'^Grabado en ', 'Registrado en ', t) if s.startswith('Recorded in ') else t
+                t = tidy(s, t)
                 if fits and t != s and 'XQ' not in t and good(s, t, words):
                     es = t
                     break

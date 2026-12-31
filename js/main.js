@@ -612,7 +612,7 @@ async function renderYear() {
   const dec = y >= 1500 ? await getJSON('decades.json').then((d) => d.decades.find((c) => c.from <= y && c.to >= y)).catch(() => null) : null;
   if (dec) nodes.push(h('h2.context', null, tx`Context: the ${dec.from}s`), h('p.lead.century', null, dec.text, h('span.unver', { title: dec.verified
     ? tx('Written for GeoHistory; every event it names is dated to this decade by Wikidata') : tx('Written for GeoHistory; not every statement could be confirmed in Wikidata') },
-  dec.verified ? 'curated' : tx('curated, unverified'))));
+  dec.verified ? tx('curated') : tx('curated, unverified'))));
   else if (cen) nodes.push(h('h2.context', null, tx`Context: ${cen.from >= 100 ? tx`the ${cen.from}s` : cen.to < 0 ? tx`${-cen.from} to ${-cen.to} BC` : tx`AD ${cen.from} to ${cen.to}`}`),
     h('p.lead.century', null, cen.text, h('span.unver', { title: tx('Curated summary, not checked against a dataset') }, tx('curated'))));
   // the era and region pages of this very year, if there are any (pages/pages.json, tools/build_pages.cjs)
@@ -1237,7 +1237,7 @@ async function selectionHeader(s) {
       if (pd && (pd.from == null || pd.from - 10 <= state.year) && (pd.to == null || pd.to + 3 >= state.year)) {
         box.insertBefore(h('p.about', null, pd.text, h('span.unver', { title: pd.verified
           ? tx('Written for GeoHistory; the years in it match Wikidata') : tx('Written for GeoHistory; not every year in it could be confirmed in Wikidata') },
-        pd.verified ? 'curated' : tx('curated, unverified'))), facts);
+        pd.verified ? tx('curated') : tx('curated, unverified'))), facts);
       }
     } catch { /* optional */ }
     try {
@@ -1350,7 +1350,7 @@ const stop = (t) => (/[.!?…]["'”’)\]]*$/.test(t) ? t : t + '.');
 
 /** The small tag after a membership: where it comes from and whether Wikidata confirms it. */
 function memTag(flags = '') {
-  const src = flags.includes('c') ? tx('Cliopatria') : flags.includes('x') ? 'curated' : flags.includes('d') ? tx('curated list of colonial rulers') : tx('sketch map');
+  const src = flags.includes('c') ? tx('Cliopatria') : flags.includes('x') ? tx('curated') : flags.includes('d') ? tx('curated list of colonial rulers') : tx('sketch map');
   return flags.includes('v')
     ? h('span.unver', { title: tx`Source: ${src}. Wikidata names this power as its country or parent.` }, tx('verified'))
     : h('span.unver', { title: tx`Source: ${src}. Not confirmed by Wikidata.` }, flags.includes('c') ? tx('Cliopatria') : 'unverified');
@@ -1743,7 +1743,7 @@ async function renderEvent() {
   if (e.on) nodes.push(h('p.note', null, h('span.unver', null, tx('corrected by hand')), ' ', e.on));
   if (e.dq) nodes.push(h('p.note', null, h('span.unver', null, tx('doubtful date')), tx(' Wikidata dates this outside the war it is filed under. One of the two is wrong, so treat the date as unverified.')));
   if (e.cur === 1) nodes.push(h('p.note', null, tx('From GeoHistory\'s hand-checked list of American Revolution events. Day and place are checked against the linked article.')));
-  if (e.cur === 2) nodes.push(h('p.note', null, h('span.unver', null, e.uv ? tx('curated, unverified') : 'curated'), e.uv
+  if (e.cur === 2) nodes.push(h('p.note', null, h('span.unver', null, e.uv ? tx('curated, unverified') : tx('curated')), e.uv
     ? tx(' Written for GeoHistory from general knowledge. Its date could not be confirmed in Wikidata.')
     : tx(' Written for GeoHistory; its year matches the Wikidata item of the linked article.')));
   if (e.lo != null) nodes.push(h('p', null, h('button.more', { type: 'button', onclick: () => mapOk && map.flyTo(e.lo, e.la, 6) }, tx('Show on map'))));
