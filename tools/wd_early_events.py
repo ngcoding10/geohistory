@@ -32,6 +32,10 @@ in each half-century, against 15,000 to 17,000 in the 1500s; the event pass take
 or more editions), and writes tools/curated/added/wd_modern_events.json ('tp2e…'). The events of the "YEAR in
 COUNTRY" articles and city timelines (tools/country_years.py, tools/city_timelines.py) count as ours: an event they
 already name is left out.
+
+    python3 tools/wd_early_events.py --century [--fetch] [--data data]
+
+does the same for 1800 to 1900 outside Europe and North America: wd_century_events.json ('tp2h…').
 """
 import collections
 import json
@@ -51,6 +55,10 @@ MODERN = '--modern' in sys.argv
 if MODERN:
     RAW = os.path.join(CACHE, 'wd_modern_events_raw.json')
     OUT, PREFIX, FROM, UNTIL = 'wd_modern_events.json', 'tp2e', 1600, 1800
+CENTURY = '--century' in sys.argv
+if CENTURY:
+    RAW = os.path.join(CACHE, 'wd_century_events_raw.json')
+    OUT, PREFIX, FROM, UNTIL = 'wd_century_events.json', 'tp2h', 1800, 1900
 KEEP = {'battle', 'war', 'revolt', 'violence', 'treaty', 'state', 'epidemic', 'disaster', 'discovery', 'religion',
         'politics'}
 
@@ -67,7 +75,7 @@ def slices():
     span(-500, 500, 100)
     span(500, 1000, 50)
     span(1000, 1600, 20)
-    span(1600, 1800, 5)
+    span(1600, 1900, 5)
     return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
@@ -101,6 +109,9 @@ def ours(data):
             if e['i'].startswith(PREFIX):
                 continue
             qids.update(re.findall(r'Q\d+', e['i']))
+            m = CENTURY and re.match(r'tp[12][a-z](\d+)$', e['i'])
+            if m:
+                qids.add('Q' + m[1])
             if e.get('w'):
                 titles.add(e['w'])
             if FROM - 10 <= e['y'] < UNTIL + 10:
@@ -332,6 +343,7 @@ def main():
     from open_data import Modern
     from wd_early import label_of
     modern = Modern(data)
+    region = json.load(open(os.path.join(data, 'meta.json'), encoding='utf-8'))['regionOf']
     recs = []
     for k, t in sorted(typed.items(), key=lambda kv: int(kv[0][1:])):
         r = raw['det'].get(k)
@@ -424,6 +436,9 @@ def main():
             continue
         e['lo'], e['la'] = pt
         mc = modern.near(*pt)
+        if CENTURY and (not mc or region.get(mc, 'Europe') in ('Europe', 'North America')):
+            stats['in Europe, North America or at sea'] += 1
+            continue
         if mc:
             e['mc'] = mc
         parts = split_pairs(r.get('parts'))

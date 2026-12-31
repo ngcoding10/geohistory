@@ -28,6 +28,12 @@ does the same for 1600 to 1800, the thinnest years of our events after the passe
 in each half-century of the 1600s, against 3,400 to 4,000 in the 1500s), with the same caps a year, and writes
 wd_modern_built.json ('tp2b…'), wd_modern_mentions.json ('tp2m…') and wd_modern_ends.json ('tp2x…'). An item whose
 earliest date falls before 1600 is the first pass's.
+
+    python3 tools/wd_early.py --century [--fetch] [--data data]
+
+does the same up to 1900 for the regions outside Europe and North America, without caps and from 1 edition on: the
+19th century, which no pass had asked for there, and what the passes above left out. The beginnings and the first
+mentions only: wd_century_built.json ('tp2y…') and wd_century_mentions.json ('tp2z…').
 """
 import collections
 import json
@@ -51,6 +57,13 @@ if MODERN:
     FROM, UNTIL = 1600, 1800
     FILES = {'P571': ('wd_modern_built.json', 'tp2b'), 'P1249': ('wd_modern_mentions.json', 'tp2m'),
              'P576': ('wd_modern_ends.json', 'tp2x')}
+CENTURY = '--century' in sys.argv
+if CENTURY:
+    RAW = os.path.join(CACHE, 'wd_century_raw.json')
+    UNTIL = 1900
+    FILES = {'P571': ('wd_century_built.json', 'tp2y'), 'P1249': ('wd_century_mentions.json', 'tp2z')}
+NOT_THIN = ('(?lat > 43 && ?lon > -25 && ?lon < 45) || (?lat > 37.5 && ?lat <= 43 && ?lon > -10 && ?lon < 26) || '
+            '(?lat > 33 && ?lon > -170 && ?lon < -50)')
 
 
 def slices():
@@ -66,18 +79,20 @@ def slices():
     span(500, 1000, 50)
     span(1000, 1200, 20)
     span(1200, 1600, 10)
-    span(1600, 1800, 2)
+    span(1600, 1800, 2 if not CENTURY else 10)
+    span(1800, 1900, 2)
     return [(a, b) for a, b in out if FROM <= a < UNTIL]
 
 
-def cands(prop, a, b, minsl=2):
+def cands(prop, a, b, minsl=1 if CENTURY else 2):
+    thin = f'BIND(geof:longitude(?coord) AS ?lon) BIND(geof:latitude(?coord) AS ?lat) FILTER(!({NOT_THIN}))' if CENTURY else ''
     q = f'''SELECT ?item ?sl ?d ?prec ?cal (SAMPLE(?coord) AS ?pt) (GROUP_CONCAT(DISTINCT STRAFTER(STR(?c), "entity/")) AS ?cls)
 WHERE {{
   ?item p:{prop} ?st . ?st psv:{prop} ?v . ?v wikibase:timeValue ?d ; wikibase:timePrecision ?prec ; wikibase:timeCalendarModel ?cal .
   FILTER(?d >= "{xsd(a)}"^^xsd:dateTime && ?d < "{xsd(b)}"^^xsd:dateTime)
   ?st wikibase:rank ?rk . FILTER(?rk != wikibase:DeprecatedRank)
   ?item wikibase:sitelinks ?sl . FILTER(?sl >= {minsl})
-  ?item wdt:P625 ?coord .
+  ?item wdt:P625 ?coord . {thin}
   OPTIONAL {{ ?item wdt:P31 ?c }}
 }} GROUP BY ?item ?sl ?d ?prec ?cal'''
     try:
@@ -257,8 +272,11 @@ def ours(data):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
             # our own early files ('tp1' and a letter: not the topic articles' 'tp1450-…')
-            if (re.match(r'tp1[a-z]', e['i']) if not MODERN else e['i'].startswith(tuple(v[1] for v in FILES.values()))):
+            if (re.match(r'tp1[a-z]', e['i']) if not (MODERN or CENTURY) else e['i'].startswith(tuple(v[1] for v in FILES.values()))):
                 continue
+            m = CENTURY and re.match(r'tp[12][a-z](\d+)$', e['i'])
+            if m:
+                qids.add('Q' + m[1])
             qids.update(re.findall(r'Q\d+', e['i']))
             if e.get('w'):
                 titles[e['w']].append(e['y'])
@@ -288,13 +306,13 @@ def select(raw, have):
         return int(t.lstrip('+-').split('-')[0]) * (-1 if t.startswith('-') else 1)
     close = {q for q in both
              if abs(year(min(raw['cands']['P571'][q]['dates'])[0]) - year(min(raw['cands']['P1249'][q]['dates'])[0])) <= 10}
-    for prop in ('P571', 'P1249', 'P576'):
+    for prop in FILES:
         rows = []
         for q, v in raw['cands'][prop].items():
             if q in qids:
                 continue
             k = kind_of(v['cls'], raw['anc'], END_ORDER if prop == 'P576' else None)
-            if k is None or (MODERN and k == 'site' and prop != 'P576'):
+            if k is None or ((MODERN or CENTURY) and k == 'site' and prop != 'P576'):
                 continue        # (a site "first used" after 1600 is a wreck or a battlefield: not a beginning)
             ds = []
             for val, prec, cal in v['dates']:
@@ -327,6 +345,10 @@ def select(raw, have):
         for r in rows:
             y = r[2][0]
             mc = modern.near(*r[4])
+            if CENTURY:
+                if mc and region.get(mc, 'Europe') not in ('Europe', 'North America'):
+                    kept.append(r + [mc])
+                continue
             town = prop == 'P571' and r[1] == 'town'
             if per_yc[(y, mc)] >= CAP_COUNTRY[prop] or (town and per_yc[(y, mc, 'town')] >= 6):
                 continue
@@ -358,11 +380,11 @@ def main():
         DATA_DIR[0] = sys.argv[sys.argv.index('--data') + 1]
     raw = json.load(open(RAW, encoding='utf-8')) if os.path.exists(RAW) else {}
     if '--fetch' in sys.argv or 'cands' not in raw:
-        raw['cands'] = stage_a()
+        raw['cands'] = stage_a(tuple(FILES))
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     c = raw['cands']
-    if 'P576' not in c:         # added after the first run: the ends only, and the classes they bring
+    if 'P576' not in c and not CENTURY:         # added after the first run: the ends only, and the classes they bring
         seen = {k for prop in c for v in c[prop].values() for k in v['cls']}
         c['P576'] = stage_a(('P576',))['P576']
         new = {k for v in c['P576'].values() for k in v['cls']} - seen
@@ -371,7 +393,7 @@ def main():
         with open(RAW, 'w', encoding='utf-8') as f:
             json.dump(raw, f)
     log(f"candidates: {len(c['P571'])} with an inception, {len(c['P1249'])} with an earliest written record, "
-        f"{len(c['P576'])} with an end")
+        f"{len(c.get('P576', {}))} with an end")
     if '--fetch' in sys.argv or 'anc' not in raw:
         classes = {k for prop in c for v in c[prop].values() for k in v['cls']}
         raw['anc'] = stage_b(classes)

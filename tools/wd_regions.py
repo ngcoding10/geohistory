@@ -45,7 +45,7 @@ STATE = re.compile(r'\b(historical country|colony|empire|eyalet|khanate|kingdom|
 SMALL = 100     # square km
 PART = 400
 
-PEOPLE = ('early', 'thin', 'world', 'far', 'east', 'modern', 'europe')
+PEOPLE = ('early', 'thin', 'world', 'far', 'east', 'modern', 'europe', 'century')
 MARRIAGES = {'wd_marriages.json': 'wd_marriages_raw.json', 'wd_modern_marriages.json': 'wd_modern_marriages_raw.json'}
 
 

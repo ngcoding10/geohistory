@@ -56,7 +56,7 @@ from us_place import us_state   # noqa: E402
 FAR = 100           # km: a transmitter or a suburb across the border stands nearer and is right
 OWN = ('open_ncei_', 'epica_', 'cfti_', 'edh_', 'reaches_', 'open_places_us', 'wd_')    # these have their own points
 OWNPT = ('wd_early_built', 'wd_modern_built', 'wd_early_ends', 'wd_modern_ends', 'wd_early_mentions',
-         'wd_early_events', 'wd_modern_events', 'country_years', 'open_ror')     # their points are their own...
+         'wd_early_events', 'wd_modern_events', 'wd_century_built', 'wd_century_mentions', 'wd_century_events', 'country_years', 'open_ror')     # their points are their own...
 ALWAYS = ('open_ncei_quakes', 'cfti_quakes', 'open_museums_uk', 'open_music')     # ...and these, even marked as near
 NOTAFTER = ('Province|County|District|Governorate|Prefecture|Oblast|Region|State|Strait|Bay|River|Domain|Valley|'
             'Mountains|Island|Township|Sea|Party|Movement|Accords|Agreement|Declaration')

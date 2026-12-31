@@ -29,7 +29,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import TOOLS, log, sparql   # noqa: E402
 
 FILES = ['wd_people_early.json', 'wd_people_thin.json', 'wd_people_world.json', 'wd_people_far.json',
-         'wd_people_east.json', 'wd_people_unplaced.json', 'wd_people_modern.json', 'wd_people_europe.json']
+         'wd_people_east.json', 'wd_people_unplaced.json', 'wd_people_modern.json', 'wd_people_europe.json',
+         'wd_people_century.json']
 MODERN = re.compile(r'ice hockey|footballer|basketball|baseball|VTuber|Twitch|YouTube|streamer|\brapper|television|'
                     r'\bTV\b|\bfilm|voice act|Army Reserve|music producer|record producer|singer-songwriter|K-pop|'
                     r'racing driver|astronaut|cyclist|tennis|volleyball|handball|snooker|esports|influencer|'

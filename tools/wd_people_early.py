@@ -70,6 +70,12 @@ takes the people of 1600 to 1800 on 8 or more editions whose place is in Europe,
 and fills each year up to 60 births and 60 deaths in Europe, 15 in one of today's countries, counting the births
 and deaths in Europe our events already have (the 17th century had 37 to 40 births a year in Europe, against 53
 in the late 16th), the best known first, in tools/curated/added/wd_people_europe.json ('tp2pb…', 'tp2pd…').
+
+    python3 tools/wd_people_early.py --century [--fetch] [--data data]
+
+takes everyone born before 1900 on 2 or more editions whose place is outside Europe and North America, without caps:
+the 19th century, which no pass had asked for there, and those the caps of the passes above left out. Their deaths
+are taken up to 1984. Written to tools/curated/added/wd_people_century.json ('tp2nb…', 'tp2nd…').
 """
 import collections
 import json
@@ -163,9 +169,18 @@ if EUROPE_PASS:
 # --europe: our births and deaths in Europe by (kind, year) and (kind, year, country)
 EXISTING = collections.Counter()
 PREFIX = 'tp2p' if MODERN or EUROPE_PASS else 'tp1p'
+# --century: everyone born before 1900 on 2 or more editions, outside Europe and North America, without caps
+CENTURY = '--century' in sys.argv
+NOT_THIN = NOT_WORLD + ' || (?lat > 33 && ?lon > -170 && ?lon < -50)'
+if CENTURY:
+    RAW = os.path.join(CACHE, 'wd_people_century_raw.json')
+    OUT, PREFIX = 'wd_people_century.json', 'tp2n'
+    MINSL, MAXSL, FROM, UNTIL = 2, None, -3000, 1900
+    CAP_YEAR = CAP_COUNTRY = 10 ** 6
+LAST = {'birth': UNTIL, 'death': 1985 if CENTURY else UNTIL}
 
 
-def slices():
+def slices(until=None):
     out = []
 
     def span(a, b, step):
@@ -179,14 +194,17 @@ def slices():
     span(1000, 1300, 10)
     span(1300, 1600, 5)
     span(1600, 1800, 2)
-    return [(a, b) for a, b in out if FROM <= a < UNTIL]
+    span(1800, 1985, 2)
+    return [(a, min(b, until or UNTIL)) for a, b in out if FROM <= a < (until or UNTIL)]
 
 
 def rows(prop, place, a, b):
-    if FAR or MODERN or EUROPE_PASS or EAST:
-        box = IN_EUROPE if EUROPE_PASS else IN_EAST if EAST else f'!({NOT_FAR if FAR else NOT_WORLD})'
+    if FAR or MODERN or EUROPE_PASS or EAST or CENTURY:
+        box = IN_EUROPE if EUROPE_PASS else IN_EAST if EAST else f'!({NOT_FAR if FAR else NOT_THIN if CENTURY else NOT_WORLD})'
         where = (f'?p wdt:{place} ?pl . ?pl wdt:P625 ?pc . BIND(geof:longitude(?pc) AS ?lon) '
                  f'BIND(geof:latitude(?pc) AS ?lat) FILTER({box})')
+        if CENTURY and prop == 'P570' and b > 1800:
+            where += ' ?p wdt:P569 ?born . FILTER(YEAR(?born) < 1900)'
     else:
         where = f'OPTIONAL {{ ?p wdt:{place} ?pl . ?pl wdt:P625 ?pc }}'
     q = f'''SELECT ?p ?sl ?d ?prec ?cal ?rank (SAMPLE(?pl) AS ?place) (SAMPLE(?pc) AS ?pt) WHERE {{
@@ -210,7 +228,7 @@ def rows(prop, place, a, b):
 def stage_a():
     out = {'birth': {}, 'death': {}}
     for kind, prop, place in (('birth', 'P569', 'P19'), ('death', 'P570', 'P20')):
-        for a, b in slices():
+        for a, b in slices(LAST[kind]):
             rs = rows(prop, place, a, b)
             for r in rs:
                 k = qid(r['p'])
@@ -308,6 +326,9 @@ def told(kind, name, y):
                for y0 in (y - 1, y, y + 1) for t in TEXTS.get(y0, ()))
 
 
+TAKEN = set()      # --century: the births and deaths the other passes wrote
+
+
 def ours(data):
     """Wikidata items of our births and deaths, and the names of our births and deaths with their years."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -319,8 +340,11 @@ def ours(data):
         if not re.match(r'-?\d+_-?\d+\.json$', f):
             continue
         for e in json.load(open(os.path.join(d, f), encoding='utf-8'))['events']:
-            if e['i'].startswith(('tp1p', 'tp1u', 'tp2p')):
+            if e['i'].startswith('tp2n' if CENTURY else ('tp1p', 'tp1u', 'tp2p', 'tp2n')):
                 continue
+            m = CENTURY and re.match(r'tp[12][pu]([bd])(\d+)$', e['i'])
+            if m:
+                TAKEN.add((m[1], 'Q' + m[2]))
             qids.update(re.findall(r'Q\d+', e['i']))
             if UNPLACED and e['y'] < UNTIL + 1:
                 TEXTS[e['y']].append(e['l'])
@@ -358,6 +382,8 @@ def main():
     # The earlier passes keep theirs (most such second dates are the doubtful ones), and the European pass keeps
     # its own against the world's (Sir William Temple died at Moor Park, not at a Surrey in British Columbia)
     taken_kind = set()
+    if CENTURY:
+        taken_kind |= TAKEN
     if MODERN or EUROPE_PASS:
         for f in ('wd_people_early.json', 'wd_people_thin.json', 'wd_people_world.json', 'wd_people_far.json',
                   'wd_people_east.json', 'wd_people_unplaced.json') + (('wd_people_europe.json',) if MODERN else ()):
@@ -378,7 +404,7 @@ def main():
                 dt = to_date(val, prec, cal)
                 if dt:
                     break
-            if not dt or dt[0] >= UNTIL or dt[0] < FROM:
+            if not dt or dt[0] >= LAST[kind] or dt[0] < FROM:
                 continue
             if UNPLACED and kind == 'birth' and dt[0] < 1:
                 continue        # the birth years of the rulers of antiquity are mostly reckoned back from a reign
@@ -415,6 +441,8 @@ def main():
             if MODERN and (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
                 continue
             if EUROPE_PASS and not (mc in EUROPE or (mc is None and -25 <= pt[0] <= 45 and 34 <= pt[1] <= 72)):
+                continue
+            if CENTURY and (not mc or region.get(mc, 'Europe') in ('Europe', 'North America')):
                 continue
             if per_yc[(dt[0], mc)] >= CAP_COUNTRY:
                 continue
